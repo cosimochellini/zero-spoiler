@@ -13,8 +13,12 @@ is copied. A comment above each drawing names the object and its chapter.
 
 - **The object is from the record's own chapter, or tells nothing more.** Fred is
   the trunk he lifts at the station, not the bat he plays with three chapters
-  later. Three records of chapter 1 are drawn by a plain object of chapter 2 that
-  gives away no plot: Harry's glasses, Petunia's scissors and Dudley's presents.
+  later. A few are
+  ahead of their record and give away no plot: Harry's glasses, Petunia's
+  scissors and Dudley's presents (chapter 2 objects, chapter 1 records), the
+  story heading's letter (chapter 3) and each house's animal.
+- **One drawing serves three media.** Leave out an object one of them
+  contradicts: Percy has his badge and not his glasses, which the films drop.
 - **A secret is a stage.** Quirrell's turban, on from chapter 7, comes off at chapter 17 and film 1,
   with `untold: 'episode'` until the show tells it.
 

@@ -2,10 +2,10 @@ import { circle, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
 /**
- * The four houses, each by its animal on a small banner hung from a rod, as
- * they hang over the tables of the Great Hall. The animals are the books'
- * own (the crest on the school's letters, chapter 3). No house's colour is
- * shaded in: the tint carries it.
+ * The four houses, each by its animal on a small banner hung from a rod. The
+ * animals are the books' own (the crest on the school's letters, chapter 3).
+ * Which house each belongs to is drawn before a page tells it, because it
+ * gives away no plot. No house's colour is shaded in: the tint carries it.
  */
 const BANNER: Stroke[] = [
   { d: 'M22 26 H138' },

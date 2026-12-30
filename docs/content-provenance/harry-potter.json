@@ -25,7 +25,8 @@
       "Book gate: from the Harry Potter Wiki’s chapter summaries and knowledge of the text. The book was not opened for this research.",
       "Show: the page puts the record in episode 1 and quotes no line that says the name.",
       "Name: “Minerva” may be said later than chapter 1 in the books, where the record opens with the full name.",
-      "Show: filed as deputy headmistress at episode 2. The episode pages do not say when the show tells the post."
+      "Show: filed as deputy headmistress at episode 2. The episode pages do not say when the show tells the post.",
+      "Film: whether the first film tells that she is the deputy headmistress."
     ]
   },
   "rubeus-hagrid": {
@@ -268,7 +269,8 @@
     ],
     "unverified": [
       "Book gate: from the Harry Potter Wiki’s chapter summaries and knowledge of the text. The book was not opened for this research.",
-      "Show: the page puts the record in episode 2 and quotes no line that says the name."
+      "Show: the page puts the record in episode 2 and quotes no line that says the name.",
+      "Film: no line of the first film’s dialogue says the name, by an unofficial transcript. It counts from the credits."
     ]
   },
   "severus-snape": {
@@ -294,7 +296,8 @@
     ],
     "unverified": [
       "Book gate: from the Harry Potter Wiki’s chapter summaries and knowledge of the text. The book was not opened for this research.",
-      "Show: in the cast of episode 2 and not in its plot, so he is filed as not told by the show yet. If he is named there, the gate is episode 2."
+      "Show: in the cast of episode 2 and not in its plot, so he is filed as not told by the show yet. If he is named there, the gate is episode 2.",
+      "Drawing: no page read gives him the lamp and the keys in the books."
     ]
   },
   "peeves": {
@@ -318,7 +321,8 @@
     ],
     "unverified": [
       "Book gate: from the Harry Potter Wiki’s chapter summaries and knowledge of the text. The book was not opened for this research.",
-      "Show: in the cast of episode 2 and not in its plot, so he is filed as not told by the show yet. If he is named there, the gate is episode 2."
+      "Show: in the cast of episode 2 and not in its plot, so he is filed as not told by the show yet. If he is named there, the gate is episode 2.",
+      "Film: no line of the first film’s dialogue says the name, by an unofficial transcript. It counts from the credits."
     ]
   },
   "firenze": {
@@ -483,7 +487,8 @@
     ],
     "unverified": [
       "Book gate: from the Harry Potter Wiki’s chapter summaries and knowledge of the text. The book was not opened for this research.",
-      "Show: the page sets the Sorting there and quotes no line."
+      "Show: the page sets the Sorting there and quotes no line.",
+      "Show: no page read says that the ceiling looks like the sky in episode 2."
     ]
   },
   "third-floor-corridor": {

@@ -195,6 +195,12 @@ describe('what the first story keeps for its end', () => {
     expect(sent('quirrell', 'episode', 2)).toContain('Hogwarts teacher')
   })
 
+  it('says Flitwick’s subject to a reader of the books alone', () => {
+    expect(sent('flitwick', 'chapter', 9)).toContain('Charms teacher')
+    expect(sent('flitwick', 'film', 1)).toContain('Hogwarts teacher')
+    expect(sent('flitwick', 'film', 8)).not.toContain('Charms')
+  })
+
   it('says Snape’s subject at once, and not in the show', () => {
     expect(sent('severus-snape', 'chapter', 7)).toContain('Potions teacher')
     expect(sent('severus-snape', 'film', 1)).toContain('Potions teacher')

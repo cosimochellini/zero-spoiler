@@ -185,8 +185,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Hermione Granger', it: 'Hermione Granger' },
       summary: {
-        en: 'A girl with Muggle parents who has already studied magic before term starts.',
-        it: 'Una ragazza con genitori babbani che ha studiato la magia ancora prima dell’inizio delle lezioni.',
+        en: 'A girl who loves books and starts at Hogwarts in the same year as Harry.',
+        it: 'Una ragazza che ama i libri e comincia Hogwarts nello stesso anno di Harry.',
       },
       visual: { art: 'hermione-granger', tint: 'magenta' },
     },
@@ -213,8 +213,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Draco Malfoy', it: 'Draco Malfoy' },
       summary: {
-        en: 'A boy from an old family of wizards who looks down on Ron’s family.',
-        it: 'Un ragazzo di un’antica famiglia di maghi che disprezza la famiglia di Ron.',
+        en: 'A boy from a family of wizards who looks down on Ron’s family.',
+        it: 'Un ragazzo di una famiglia di maghi che disprezza la famiglia di Ron.',
       },
       visual: { art: 'draco-malfoy', tint: 'ice' },
     },
@@ -296,10 +296,7 @@ export const philosophersStone: PotterSaga = {
       revealedAtChapter: 6,
       revealedAtFilm: 1,
       name: { en: 'Ginny Weasley', it: 'Ginny Weasley' },
-      summary: {
-        en: 'Ron’s younger sister, not yet old enough for Hogwarts.',
-        it: 'La sorella minore di Ron, ancora troppo piccola per Hogwarts.',
-      },
+      summary: { en: 'Ron’s younger sister.', it: 'La sorella minore di Ron.' },
       visual: { art: 'ginny-weasley', tint: 'flamingo' },
     },
     // Books: Percy names him at the feast; who says his first name is not checked. Show: Ron says it at the feast.
@@ -355,8 +352,8 @@ export const philosophersStone: PotterSaga = {
       untold: NOT_SHOWN.untold,
       name: { en: 'Flitwick', it: 'Vitious' },
       summary: {
-        en: 'The Charms teacher, a very small wizard.',
-        it: 'L’insegnante di Incantesimi, un mago molto piccolo.',
+        en: 'A Hogwarts teacher, a very small wizard.',
+        it: 'Un insegnante di Hogwarts, un mago molto piccolo.',
       },
       visual: { art: 'flitwick', tint: 'cyan' },
     },
@@ -634,8 +631,8 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'She has spent the day outside the Dursleys’ house as a cat.',
-        it: 'Ha passato la giornata davanti alla casa dei Dursley in forma di gatto.',
+        en: 'She waits for Dumbledore outside the Dursleys’ house as a cat.',
+        it: 'Aspetta Silente davanti alla casa dei Dursley in forma di gatto.',
       },
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
@@ -717,8 +714,8 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'He is one year old when Lord Voldemort attacks his family. It leaves him with a scar shaped like a bolt of lightning.',
-        it: 'Ha un anno quando Lord Voldemort attacca la sua famiglia. Gli resta una cicatrice a forma di saetta.',
+        en: 'He is a baby when Lord Voldemort attacks his family. It leaves him with a scar shaped like a bolt of lightning.',
+        it: 'È molto piccolo quando Lord Voldemort attacca la sua famiglia. Gli resta una cicatrice a forma di saetta.',
       },
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
@@ -873,8 +870,8 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'He travels with an old rat called Scabbers.',
-        it: 'Viaggia con un vecchio topo di nome Crosta.',
+        en: 'He travels with a rat called Scabbers.',
+        it: 'Viaggia con un topo di nome Crosta.',
       },
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
@@ -1117,7 +1114,20 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 8, chapter: 7, source: 'chapter', value: 'alive' }],
     },
     'flitwick': {
-      role: { en: 'Charms teacher', it: 'Insegnante di Incantesimi' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 9,
+          film: 1,
+          value: { en: 'Hogwarts teacher', it: 'Insegnante di Hogwarts' },
+        },
+        // The first film shows the lesson and does not say the subject.
+        {
+          ...NOT_SHOWN,
+          chapter: 9,
+          value: { en: 'Charms teacher', it: 'Insegnante di Incantesimi' },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -1167,8 +1177,8 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
       it: 'La casa dei Dursley, al numero quattro',
     },
     log: {
-      en: 'Harry grows up here. His bedroom is the cupboard under the stairs.',
-      it: 'Harry cresce qui. La sua camera è il ripostiglio sotto le scale.',
+      en: 'Harry grows up here, and for years he sleeps in the cupboard under the stairs.',
+      it: 'Harry cresce qui, e per anni dorme nel ripostiglio sotto le scale.',
     },
     filedHere: [
       'harry-potter',
@@ -1188,8 +1198,8 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
       it: 'Le lettere che invitano gli studenti',
     },
     log: {
-      en: 'Students start at eleven. A letter tells Harry that he has a place here.',
-      it: 'Gli studenti cominciano a undici anni. Una lettera annuncia a Harry che è stato ammesso.',
+      en: 'A letter tells Harry that he has a place here.',
+      it: 'Una lettera annuncia a Harry che è stato ammesso.',
     },
     filedHere: ['filch', 'peeves', 'flitwick'],
   },
@@ -1201,8 +1211,8 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
       it: 'Le facciate storte dei negozi',
     },
     log: {
-      en: 'Harry buys his robes and his wand here before his first year.',
-      it: 'Harry compra qui le divise e la bacchetta prima del primo anno.',
+      en: 'Harry buys what he needs for his first year here, a wand included.',
+      it: 'Harry compra qui quello che serve per il primo anno, bacchetta compresa.',
     },
     filedHere: ['ollivander'],
   },
@@ -1237,8 +1247,8 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
       it: 'I due archi e l’orologio',
     },
     log: {
-      en: 'The train leaves on the first of September.',
-      it: 'Il treno parte il primo settembre.',
+      en: 'Harry’s ticket to Hogwarts is for a train from here.',
+      it: 'Il biglietto di Harry per Hogwarts è per un treno che parte da qui.',
     },
     filedHere: [],
   },

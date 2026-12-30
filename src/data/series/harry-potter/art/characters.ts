@@ -283,28 +283,31 @@ export const CHARACTER_DRAWINGS = {
     },
     shadow(80, 188, 50),
   ],
-  // The prefect's badge, in tint, beside his horn-rimmed glasses: chapter 6.
+  // The prefect's badge, in tint, pinned to the front of his robes: chapter 6,
+  // film 1, episode 2.
   'percy-weasley': [
-    { d: 'M54 24 H106 V58 Q106 82 80 94 Q54 82 54 58 Z', role: 'accent' },
-    { d: 'M60 30 H100 V57 Q100 76 80 86 Q60 76 60 57 Z' },
     {
-      d: 'M80 38 L84 49 H95 L86 56 L89 68 L80 61 L71 68 L74 56 L65 49 H76 Z',
+      d: 'M 35.8 38 H 124.2 V 95.8 Q 124.2 136.6 80 157 Q 35.8 136.6 35.8 95.8 Z',
+      role: 'accent',
+    },
+    { d: 'M 46 48.2 H 114 V 94.1 Q 114 126.4 80 143.4 Q 46 126.4 46 94.1 Z' },
+    {
+      d: 'M 80 61.8 L 86.8 80.5 H 105.5 L 90.2 92.4 L 95.3 112.8 L 80 100.9 L 64.7 112.8 L 69.8 92.4 L 54.5 80.5 H 73.2 Z',
+    },
+    {
+      d: 'M 124.2 38 L 132.7 44.8 V 99.2 Q 131 140 83.4 163.8 L 80 157',
       role: 'soft',
     },
-    { d: 'M106 24 L111 28 V60 Q110 84 82 98 L80 94', role: 'soft' },
+    { d: 'M30 20 Q24 100 8 176 M136 20 Q140 100 152 176' },
     {
-      d: 'M18 122 H70 Q72 150 46 152 Q18 150 18 122 Z M90 122 H142 Q142 150 114 152 Q88 150 90 122 Z',
-    },
-    {
-      d: 'M23 127 H65 Q66 146 46 147 Q24 146 23 127 Z M95 127 H137 Q136 146 114 147 Q94 146 95 127 Z',
+      d: 'M80 164 V184 M56 150 Q50 168 48 184 M108 150 Q112 168 114 184',
       role: 'soft',
     },
-    { d: 'M70 128 Q80 120 90 128 M18 124 L8 112 M142 124 L152 112' },
     {
-      d: 'M34 142 l8 -10 M106 142 l8 -10 M96 78 l6 -8 M90 84 l6 -8',
+      d: 'M108 128 l12 -16 M100 138 l22 -28 M16 168 l12 -18 M20 176 l14 -20 M132 176 l10 -14',
       role: 'ambient',
     },
-    shadow(80, 170, 60),
+    { d: 'M8 176 Q80 196 152 176', role: 'ambient', dashed: true },
   ],
   // Harry's trunk, which the twins lift onto the train, its lock in tint:
   // chapter 6.
@@ -415,8 +418,8 @@ export const CHARACTER_DRAWINGS = {
     },
     shadow(82, 172, 54),
   ],
-  // The lamp he carries at night, its flame in tint, and his ring of keys:
-  // chapter 7, film 1.
+  // A lamp, its flame in tint, and a ring of keys: the tools of any caretaker.
+  // No page read gives them to him in the books.
   'filch': [
     { d: 'M52 72 H108 L114 146 H46 Z' },
     { d: 'M58 72 L66 54 H94 L102 72 M70 54 V46 H90 V54' },

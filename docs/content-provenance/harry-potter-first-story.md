@@ -7,8 +7,8 @@ for the Italian names. No text is copied from them. The revisions read are
 pinned in `sources.json` under `hp-en-`.
 
 - **Gates.** A record opens at the first place where a character says its name,
-  or where it is printed for the reader to see, in each medium. A narrator's
-  mention does not count.
+  or where it is printed for the reader to see, in each medium; a film's credits
+  count. A narrator's mention does not count.
 - **Films** count whole: film 1 opens all it tells at once.
 - **The show** has aired two episodes. A record or a step it has not told is
   marked `untold: 'episode'`, and no episode reader is sent it. Its episode
@@ -46,7 +46,7 @@ pinned in `sources.json` under `hp-en-`.
 | Fred Weasley / Fred Weasley (`fred-weasley`)                                                      | character | 6       | 2            | 1        | Books: his mother calls him at the barrier. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.                               |
 | George Weasley / George Weasley (`george-weasley`)                                                | character | 6       | 2            | 1        | Books: he gives his name at the barrier. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.                                  |
 | Ginny Weasley / Ginny Weasley (`ginny-weasley`)                                                   | character | 6       | 2            | 1        | Books: her mother says her name on the platform. Show: with her mother at the station.                                                                               |
-| Severus Snape / Severus Piton (`severus-snape`)                                                   | character | 7       | 2            | 1        | Books: Percy says his name at the feast. Show: Ron says it at the feast.                                                                                             |
+| Severus Snape / Severus Piton (`severus-snape`)                                                   | character | 7       | 2            | 1        | Books: Percy names him at the feast; who says his first name is not checked. Show: Ron says it at the feast.                                                         |
 | Filch / Gazza (`filch`)                                                                           | character | 7       | not told yet | 1        | Books: Dumbledore names him at the feast. Films: the caretaker of the first film. Show: seen at the feast in episode 2, not named by any source read.                |
 | Peeves / Pix (`peeves`)                                                                           | character | 7       | not told     | not told | Books: Percy says his name on the way to the common room. Films: cut from the first one. Show: not in episodes 1 and 2.                                              |
 | Flitwick / Vitious (`flitwick`)                                                                   | character | 9       | not told yet | 1        | Books: McGonagall says his name at his classroom door. Films: the teacher of the feather lesson. Show: seen at the feast in episode 2, not named by any source read. |
@@ -90,6 +90,12 @@ not tell it.
   death, at chapter 17, which the show has not told. His drawing changes at the
   same point. In the books he wears the turban from chapter 7: the wiki’s book
   page has it in chapter 5, two others at the feast, and the later one is kept.
+
+- **Flitwick.** A teacher at chapter 9 and film 1. His subject is the books’
+  alone: the first film shows the lesson and does not say its name.
+
+A text with no date is read in all three media, so it says only what each of
+them tells.
 
 ## Left out
 
