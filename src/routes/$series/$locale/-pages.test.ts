@@ -55,7 +55,7 @@ interface GuardedRoute {
 }
 
 function guardOf(route: GuardedRoute): Guard {
-  const guard: unknown = route.options.beforeLoad
+  const guard = route.options.beforeLoad
   if (!isGuard(guard)) {
     throw new TypeError('A route guard is required')
   }

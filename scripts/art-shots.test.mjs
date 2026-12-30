@@ -254,14 +254,12 @@ describe('bookmark capture', () => {
       .mockResolvedValueOnce(first.context)
       .mockResolvedValueOnce(second.context)
 
-    await captureBookmark(first.browser, origin, row, {
-      value: '91',
-      open: false,
-    })
-    await captureBookmark(first.browser, origin, row, {
-      value: '92',
-      open: true,
-    })
+    await expect(
+      captureBookmark(first.browser, origin, row, { value: '91', open: false }),
+    ).resolves.toMatchObject([{ image: null }, { image: null }])
+    await expect(
+      captureBookmark(first.browser, origin, row, { value: '92', open: true }),
+    ).resolves.toHaveLength(2)
 
     expect(first.browser.createBrowserContext).toHaveBeenCalledTimes(2)
     expect(first.context.close).toHaveBeenCalledOnce()

@@ -28,6 +28,9 @@
   // gate script or a config that exports something nothing reads is a finding
   // like any other unused export.
   "includeEntryExports": true,
+  // A helper its own file uses may be exported for its test alone. An export
+  // that only tests use is code production has lost.
+  "ignoreExportsUsedInFile": { "testOnlyExports": true },
   // Exports a tool loads by name, so nothing imports them: react-doctor's
   // and cf's configs, the router and Start instance TanStack Start looks up,
   // the Worker entry cloudflare.config.ts names, and the Vitest reporter the
@@ -69,21 +72,21 @@
     "require": "complete",
   },
   "rules": {
-    "private-type-leaks": "error",
-    "deprecated-exports-in-use": "error",
+    "private-type-leak": "error",
+    "deprecated-export-in-use": "error",
     "package-cycle": "error",
-    "unused-dev-dependencies": "error",
-    "unused-optional-dependencies": "error",
-    "unused-store-members": "error",
-    "unprovided-injects": "error",
-    "unrendered-components": "error",
-    "unused-component-props": "error",
-    "unused-component-emits": "error",
-    "unused-component-inputs": "error",
-    "unused-component-outputs": "error",
-    "unused-svelte-events": "error",
-    "unused-server-actions": "error",
-    "unused-load-data-keys": "error",
+    "unused-dev-dependency": "error",
+    "unused-optional-dependency": "error",
+    "unused-store-member": "error",
+    "unprovided-inject": "error",
+    "unrendered-component": "error",
+    "unused-component-prop": "error",
+    "unused-component-emit": "error",
+    "unused-component-input": "error",
+    "unused-component-output": "error",
+    "unused-svelte-event": "error",
+    "unused-server-action": "error",
+    "unused-load-data-key": "error",
     "prop-drilling": "error",
     "thin-wrapper": "error",
     "duplicate-prop-shape": "error",
@@ -92,26 +95,56 @@
     "css-selector-complexity": "error",
     "css-dead-surface": "error",
     "css-broken-reference": "error",
-    "type-only-dependencies": "error",
-    "test-only-dependencies": "error",
-    "dev-dependencies-in-production": "error",
+    "type-only-dependency": "error",
+    "test-only-dependency": "error",
+    "dev-dependency-in-production": "error",
     "re-export-cycle": "error",
     "boundary-violation": "error",
     "coverage-gaps": "error",
-    "feature-flags": "off",
-    "stale-suppressions": "error",
-    "require-suppression-reason": "error",
-    "unused-catalog-entries": "error",
-    "empty-catalog-groups": "error",
-    "unused-dependency-overrides": "error",
-    "security-client-server-leak": "error",
-    "security-sink": "error",
+    "feature-flag": "off",
+    "suppressions": "error",
+    "unused-catalog-entry": "error",
+    "empty-catalog-group": "error",
+    "unused-dependency-override": "error",
+    "server-leaks": "error",
+    "security-sinks": "error",
+    // fallow leaves these two off even when their group is on.
+    "hardcoded-secret": "error",
+    "secret-to-network": "error",
     "policy-violation": "off",
     "invalid-client-export": "error",
     "mixed-client-server-barrel": "error",
     "misplaced-directive": "error",
     "route-collision": "error",
     "dynamic-segment-name-conflict": "error",
+    // The dead-code rules fallow leaves off by default.
+    "absent-component-prop": "error",
+    "constant-parameter": "error",
+    "low-signal-test": "error",
+    "missing-package-target": "error",
+    "namespace-escape": "error",
+    "test-only-export": "error",
+    "test-only-file": "error",
+    "unused-package-import": "error",
+    "unused-protected-class-member": "error",
+    "unused-file": "error",
+    "unused-enum-member": "error",
+    "unused-class-member": "error",
+    // A group: cyclomatic, cognitive, CRAP and file length.
+    "complexity": "error",
+    "unresolved-import": "error",
+    "duplicate-export": "error",
+    "unresolved-catalog-reference": "error",
+    "misconfigured-dependency-override": "error",
+  },
+  // These read the source as text: a compiled StyleX constant is not in the
+  // module they would import.
+  "lowSignalTests": {
+    "keep": [
+      "src/styles/bar.test.ts",
+      "src/styles/fit.test.ts",
+      "src/styles/selectors.test.ts",
+    ],
   },
   "unusedComponentProps": { "ignorePattern": "^_" },
   "boundaries": {
@@ -200,21 +233,22 @@
       ],
     },
   },
-  "duplicates": {
-    "mode": "mild",
-    // Any clone fails the run. `0` means "no limit" to fallow, so the ceiling
-    // is the smallest share it keeps: a single five-line clone is about
-    // 0.007% of the code.
-    "threshold": 0.001,
+  "duplication": {
+    "mode": "exact",
+    // Any clone fails the run.
+    "threshold": 0,
     "minLines": 5,
     // Also near-identical bodies that differ by a small edit, and a .ts body
-    // that matches a .mjs one once the type annotations are stripped.
+    // that matches a .mjs one once the type annotations are stripped. fallow 4
+    // keeps near matches out of the threshold; scripts/fallow-gate.mjs fails
+    // on them.
     "near": true,
     "crossLanguage": true,
-    // `ignoreDefaults` stays on, and its defaults keep the test files out: a
-    // test that repeats its arrange block reads better than one that calls a
-    // shared fixture builder.
-    "ignore": ["src/styles/global.css"],
+    // The test files stay out: a test that repeats its arrange block reads
+    // better than one that calls a shared fixture builder. fallow's own test
+    // filter is off because it would drop the helpers under src/test/ too.
+    "ignore": ["src/styles/global.css", "**/*.test.*"],
+    "tests": { "ignore": false },
   },
   "health": {
     "maxCyclomatic": 8,
@@ -236,63 +270,8 @@
       "scripts/**/*.test.mjs",
     ],
   },
-  // `fallow security` runs only the categories listed here once a list is
-  // given, and the two include-required ones (hardcoded-secret,
-  // secret-to-network) run only when listed. So this is every id
-  // `fallow schema` knows, and scripts/fallow-config.test.mjs fails when an
-  // upgrade adds one.
-  "security": {
-    "categories": {
-      "include": [
-        "angular-trusted-html",
-        "cleartext-transport",
-        "code-injection",
-        "command-injection",
-        "dangerous-html",
-        "deprecated-cipher",
-        "dom-document-write",
-        "dynamic-module-load",
-        "dynamic-regex",
-        "electron-unsafe-webpreferences",
-        "hardcoded-secret",
-        "header-injection",
-        "insecure-cookie",
-        "insecure-randomness",
-        "insecure-temp-file",
-        "jquery-html",
-        "jwt-alg-none",
-        "jwt-verify-missing-algorithms",
-        "llm-call-injection",
-        "mass-assignment",
-        "mysql-multiple-statements",
-        "nextjs-open-redirect",
-        "nosql-injection",
-        "open-redirect",
-        "path-traversal",
-        "permissive-cors",
-        "postmessage-wildcard-origin",
-        "prototype-pollution",
-        "react-router-open-redirect",
-        "redos-regex",
-        "remix-open-redirect",
-        "resource-amplification",
-        "route-send-file",
-        "secret-pii-log",
-        "secret-to-network",
-        "sql-injection",
-        "ssrf",
-        "ssti",
-        "template-escape-bypass",
-        "tls-validation-disabled",
-        "unsafe-buffer-alloc",
-        "unsafe-deserialization",
-        "weak-crypto",
-        "webview-injection",
-        "world-writable-permission",
-        "xpath-injection",
-        "xxe",
-        "zip-slip",
-      ],
-    },
-  },
+  // By default `fallow security` reports only a match whose source it traces.
+  // Both groups are listed so that it reports every match, traced or not; a
+  // category a later fallow adds joins its group by itself.
+  "security": { "candidates": ["security-sinks", "server-leaks"] },
 }

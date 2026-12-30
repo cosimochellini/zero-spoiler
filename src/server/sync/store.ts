@@ -10,18 +10,3 @@ export interface SyncStore {
   get: (id: string) => Promise<null | SyncRecord>
   set: (id: string, record: SyncRecord) => Promise<void>
 }
-
-/** A store in a `Map`, for the tests. */
-export function memorySyncStore(): SyncStore {
-  const records = new Map<string, SyncRecord>()
-  return {
-    get: async (id) => {
-      await Promise.resolve()
-      return records.get(id) ?? null
-    },
-    set: async (id, record) => {
-      await Promise.resolve()
-      records.set(id, { ...record })
-    },
-  }
-}

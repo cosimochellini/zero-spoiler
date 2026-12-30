@@ -3,13 +3,21 @@ import {
   inside,
   type LabelFrame,
   type LabelSearch,
-  labelsOverlap,
   layoutWith,
   rowOffset,
   rowsIn,
   shiftsOf,
 } from '~/components/chartLabelLayout'
+import { GAP, HALVES } from '~/components/chartLabelObstacles'
 import type { LabelBox, NameSpot } from '~/components/chartLabels'
+
+/** Whether two boxes touch, including a small reading gap. */
+export function labelsOverlap(a: LabelBox, b: LabelBox): boolean {
+  return (
+    Math.abs(a.x - b.x) < (a.width + b.width) / HALVES + GAP
+    && Math.abs(a.y - b.y) < (a.height + b.height) / HALVES + GAP
+  )
+}
 
 /**
  * `layoutLabels`' search as it was before #1736: every candidate checked

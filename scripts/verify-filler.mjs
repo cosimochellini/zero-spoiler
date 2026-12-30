@@ -19,7 +19,7 @@ import { setTimeout as sleep } from 'node:timers/promises'
 import { importOrExit, seriesOrExit } from './archive-loader.mjs'
 import { classesOf } from './filler-classes.mjs'
 import { isMain } from './is-main.mjs'
-import { cached, pageOf, wikiOf } from './wiki.mjs'
+import { cached, pageOf, wikiOf, wikitextOf } from './wiki.mjs'
 
 /**
  * @typedef {{ episode: number, kind: string, chapter: number, title: { en: string, it: string } }} Numbered
@@ -218,7 +218,7 @@ async function wikitextBatch(wiki, language, batch) {
 
   return batch.flatMap((asked) => {
     const page = /** @type {Page | undefined} */ (pageOf(query, asked))
-    const text = page?.revisions?.[0]?.slots?.main?.content
+    const text = wikitextOf(page)
 
     return text === undefined ? [] : [[asked, text]]
   })

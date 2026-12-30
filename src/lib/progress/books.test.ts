@@ -16,7 +16,7 @@ const BOOKS: Book[] = [
 const WITH_BOOKS: BookmarkSeries = { ...ONE_PIECE_BOOKMARK, books: BOOKS }
 
 const grade = (group: string, number: string): null | string =>
-  gradeDraft({ mode: 'chapter', group, number }, WITH_BOOKS).problem ?? null
+  gradeDraft({ mode: 'chapter', group, number }, WITH_BOOKS).problem
 
 /** Every book's first and last chapter, as the book form and the absolute one. */
 const EDGES = BOOKS.flatMap((book) => [

@@ -25,9 +25,9 @@ import {
   italianTitles,
   pageOf,
   printPairs,
-  redirectsOf,
   textOf,
   wikiOf,
+  wikitextOf,
 } from './wiki.mjs'
 
 // Cache pacing and retry delays need no wall-clock time in unit tests.
@@ -135,6 +135,24 @@ describe('the wiki cache', () => {
       'Luffy: the API did not answer with JSON',
     )
   })
+})
+
+describe('a page’s wikitext', () => {
+  it.each([
+    ['format version 1', { '*': 'text' }, 'text'],
+    ['format version 2', { content: 'text' }, 'text'],
+    ['an empty page', { '*': '' }, ''],
+    ['a slot with no text', {}, undefined],
+  ])('reads %s', (_, main, text) => {
+    expect(wikitextOf({ revisions: [{ slots: { main } }] })).toBe(text)
+  })
+
+  it.each([undefined, {}, { revisions: [] }, { revisions: [{}] }])(
+    'has none for a missing page: %j',
+    (page) => {
+      expect(wikitextOf(page)).toBeUndefined()
+    },
+  )
 })
 
 describe('a chapter page', () => {
@@ -493,25 +511,6 @@ describe('the wiki of a series', () => {
 
     expect(wiki.episodes?.en).toBe('https://s')
     expect(wiki.episodes?.cache).toBe(path.join(wiki.cache, 'episodes'))
-  })
-
-  it('reads the redirects that name a page, after its own title', async () => {
-    const wiki = { ...wikiOf(onePiece), cache: directory }
-    answering(
-      JSON.stringify({
-        batchcomplete: '',
-        query: {
-          pages: {
-            1: { title: 'Syrio Forel', redirects: [{ title: 'Syrio' }] },
-          },
-        },
-      }),
-    )
-
-    await expect(redirectsOf('Syrio Forel', wiki)).resolves.toStrictEqual([
-      'Syrio Forel',
-      'Syrio',
-    ])
   })
 
   it('asks the same queries the One Piece Wiki was asked before the list', async () => {

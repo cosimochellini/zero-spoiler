@@ -34,9 +34,13 @@ describe('the KV store', () => {
 
     await store?.set(ID, { 'one-piece': '1120' })
 
-    expect(kv.put).toHaveBeenCalledWith(`sync:${ID}`, '{"one-piece":"1120"}', {
-      expirationTtl: COOKIE_MAX_AGE_SECONDS,
-    })
+    expect(kv.put.mock.calls).toStrictEqual([
+      [
+        `sync:${ID}`,
+        '{"one-piece":"1120"}',
+        { expirationTtl: COOKIE_MAX_AGE_SECONDS },
+      ],
+    ])
   })
 
   it('reads a record, keeping only its string values', async () => {

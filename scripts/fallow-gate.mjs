@@ -7,25 +7,27 @@
  * class it was, so a red step says whether to fix the code, the config, or
  * the analyzer.
  *
- * Three runs, in order, each only when the one before passed:
+ * Four runs, in order, each only when the one before passed:
  *   1. the full analysis (dead code, duplication, health), over the coverage
  *      `npm test` writes, so the CRAP score is measured rather than estimated;
- *   2. `fallow security --gate new`, which fails only on a security candidate
+ *   2. `fallow duplication`, for the near-identical bodies: fallow 4 lists
+ *      them but fails nothing on them, whatever the flags;
+ *   3. `fallow security --gate new`, which fails only on a security candidate
  *      that the branch introduces against SECURITY_BASE. The backlog it
  *      already lists is reviewed by hand, not gated;
- *   3. `fallow health --min-score`, which fails when the health score drops
+ *   4. `fallow health --min-score`, which fails when the health score drops
  *      below MIN_SCORE. It leaves out the hotspot penalty that the README
  *      badge subtracts, so the badge can read lower.
  *
  * Exit codes are fallow's own, forwarded as-is:
  *   0   clean
  *   1   error-severity findings (severity policy lives in .fallowrc.jsonc),
- *       or a health score below MIN_SCORE
+ *       near-identical bodies, or a health score below MIN_SCORE
  *   2   invalid config or input, not a code finding (also: no coverage file)
  *   3+  analyzer failure, see `fallow schema.exit_codes`
  *   8   the branch introduces a new security candidate
  *
- * `--fail-on-issues` is deliberately not passed: it promotes every warn rule
+ * `--fail-on-findings` is deliberately not passed: it promotes every warn rule
  * to error for that run and would override the config's severity policy.
  */
 import { execFileSync, spawnSync } from 'node:child_process'
@@ -104,12 +106,17 @@ if (newer.length > 0) {
 /**
  * Runs fallow with the given arguments and returns its exit status.
  * @param {string[]} args The arguments after the binary.
- * @returns {number} fallow's exit status.
+ * @param {'inherit' | 'pipe'} [stdout] Where its report goes: this gate's
+ *   output, or the result.
+ * @returns {{ status: number, report: null | string }} fallow's exit status,
+ *   and its report when piped.
  */
-function fallow(args) {
+function run(args, stdout = 'inherit') {
   const child = spawnSync(command, args, {
     cwd: repositoryRoot,
-    stdio: 'inherit',
+    encoding: 'utf8',
+    maxBuffer: 64 * 1024 * 1024,
+    stdio: ['inherit', stdout, 'inherit'],
   })
 
   if (child.error) {
@@ -128,7 +135,42 @@ function fallow(args) {
     process.exit(3)
   }
 
-  return child.status ?? 3
+  return { status: child.status, report: child.stdout }
+}
+
+/**
+ * Runs fallow, its report on this gate's output.
+ * @param {string[]} args The arguments after the binary.
+ * @returns {number} fallow's exit status.
+ */
+function fallow(args) {
+  return run(args).status
+}
+
+/**
+ * Looks for bodies that differ by a small edit (`duplication.near`).
+ * @returns {number} 1 when there is one, else fallow's exit status.
+ */
+function nearMatches() {
+  const { status, report } = run(
+    ['duplication', '--quiet', '--format', 'json'],
+    'pipe',
+  )
+  if (status !== 0) {
+    // With `--format json` fallow puts its error in the report.
+    process.stderr.write(`${report}\n`)
+    return status
+  }
+  // No `?? []`: a report without the list fails here, not passes unread.
+  const groups = JSON.parse(report).near_clone_groups
+  for (const { instances } of groups) {
+    const places = instances.map(
+      ({ file, start_line, end_line }) => `${file}:${start_line}-${end_line}`,
+    )
+    process.stderr.write(`near-identical: ${places.join(', ')}\n`)
+  }
+
+  return groups.length === 0 ? 0 : 1
 }
 
 // --format human is the default, passed explicitly for two reasons: a stray
@@ -145,8 +187,10 @@ const analysis = fallow([
   sarifPath,
 ])
 
+const duplication = analysis === 0 ? nearMatches() : analysis
+
 const findings =
-  analysis === 0 ?
+  duplication === 0 ?
     fallow([
       'security',
       '--quiet',
@@ -157,7 +201,7 @@ const findings =
       '--changed-since',
       SECURITY_BASE,
     ])
-  : analysis
+  : duplication
 
 const status =
   findings === 0 ?

@@ -628,8 +628,8 @@ describe.each(LOADED_SERIES)(
       // would wait on the derived table, which can reach the episode chapters
       // before the manga says where the character comes from.
       for (const { chapter, label, place } of linkedOrigins(archive)) {
-        expect(archive.getPlace(place), label).toBeDefined()
-        expect(chapter, label).toBeDefined()
+        expect(archive.getPlace(place)?.id, label).toBe(place)
+        expect(chapter, label).toBeGreaterThan(0)
       }
     })
 

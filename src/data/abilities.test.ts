@@ -49,10 +49,10 @@ describe.each(ARCHIVES)('the abilities of $slug', ({ archive }) => {
 
   it('name only filed abilities, each entry pinned to its chapter', () => {
     for (const entry of entries) {
-      expect(entry.chapter, entry.label).toBeDefined()
+      expect(entry.chapter, entry.label).toBeGreaterThan(0)
 
       for (const id of entry.value) {
-        expect(getAbility(id), `${entry.label} ${id}`).toBeDefined()
+        expect(getAbility(id)?.id, entry.label).toBe(id)
       }
     }
   })

@@ -399,7 +399,7 @@ const BREASTPLATE: Stroke[] = [
  * tourney in and takes off her helm in, in "What Is Dead May Never Die"
  * (episode 13) and in Catelyn II (chapter 96).
  */
-const BRIENNE_PLATE: Stroke[] = BREASTPLATE
+const BRIENNE_PLATE = BREASTPLATE
 
 /**
  * The stand Brienne's plate and then the gown hung on, empty: its round
@@ -513,7 +513,7 @@ const GOWN: Stroke[] = [
  * Never Die" (episode 13) and in Catelyn II (chapter 96). The neckline is
  * the accent.
  */
-const MARGAERY_GOWN: Stroke[] = GOWN
+const MARGAERY_GOWN = GOWN
 
 /**
  * A queen's small crown of antlers with roses wound through them, at the
@@ -588,7 +588,7 @@ const GLOVE: Stroke[] = [
  * under Storm's End, challenging him to single combat, in Davos II
  * (chapter 116), the record the books' alone.
  */
-const CORTNAY_GLOVE: Stroke[] = GLOVE
+const CORTNAY_GLOVE = GLOVE
 
 /** Ground, as a dashed line. */
 const GROUND: Stroke = { d: 'M14 156 H146', role: 'ambient', dashed: true }

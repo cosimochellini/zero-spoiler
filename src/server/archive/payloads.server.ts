@@ -330,6 +330,7 @@ export interface Payload {
 }
 
 /** Load an archive once; every projection and sweep then stays synchronous. */
+// fallow-ignore-next-line test-only-export -- scripts/archive-dump.mjs loads it by name, through Vite.
 export function payloadsFor(archive: SeriesArchive): Payload[] {
   const entries: [string, Swept][] = Object.entries(ENDPOINTS)
   return entries.map(([name, { drawnAt, keys, plain, sweep }]) => ({

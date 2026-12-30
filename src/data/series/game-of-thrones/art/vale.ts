@@ -211,7 +211,7 @@ const VARDIS: Stroke[] = [...HELM, shadow(80, 140, 36)]
  * truncheon; the show is the reference. Its underside is hatched; the
  * accent is the truncheon. Retinted from `wine`: nothing on it is red.
  */
-const TRUNCHEON: Stroke[] = moved(
+const TRUNCHEON = moved(
   [
     {
       d: 'M26 145.5 L124 154.3 Q135 144 124 134.3 L26 137.5 Q21 141.5 26 145.5 Z',

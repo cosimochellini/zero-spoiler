@@ -1,3 +1,4 @@
+// fallow-ignore-file test-only-file -- scripts/archive-table.mjs loads it by path, through Vite.
 import type { Dated, Entity } from '~/data/types'
 
 import { timelines } from './dated'

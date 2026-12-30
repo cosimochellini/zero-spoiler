@@ -165,7 +165,7 @@ function freePort() {
  *   What it answered.
  */
 async function ask(url, cookie) {
-  // fallow-ignore-next-line security-sink -- the preview server this gate started on 127.0.0.1
+  // fallow-ignore-next-line security-sinks -- the preview server this gate started on 127.0.0.1
   const response = await fetch(url, {
     headers: cookie === undefined ? {} : { cookie },
     redirect: 'manual',

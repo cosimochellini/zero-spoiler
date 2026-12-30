@@ -11,8 +11,6 @@ import {
 import type { BookmarkSeries } from './series'
 import { type Gated, thresholdIn } from './spoiler'
 
-export { FIRST_CHAPTER, FIRST_EPISODE } from './bounds'
-
 /**
  * The three ways a reader may count where they have got to. There is no
  * conversion between them: a reader picks one, and every threshold on the

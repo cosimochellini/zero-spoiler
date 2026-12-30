@@ -19,7 +19,7 @@ import type {
   Story,
 } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
-import { FIRST_CHAPTER, FIRST_EPISODE } from '~/lib/progress/episode'
+import { FIRST_CHAPTER, FIRST_EPISODE } from '~/lib/progress/bounds'
 import type { Source } from '~/lib/progress/spoiler'
 import { tokenize } from '~/lib/prose/markers'
 import { COPIES } from '~/server/copy.server'

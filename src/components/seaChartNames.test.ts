@@ -1,11 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
 import { openingOf } from '~/components/maps/one-piece/layout'
-import { tailOf } from '~/components/maps/one-piece/route'
+import { tailLine } from '~/components/maps/one-piece/route'
 import { at, stop } from '~/test/fixtures'
 
-import type { Point, Rect } from './chartGeometry'
-import { openingView } from './chartView'
+import { DEFAULT_BOX, type Point, type Rect } from './chartGeometry'
+import { spacedAlong } from './chartRoute'
+import { viewsOf } from './chartView'
 import { pointOf } from './seaChartNames'
 
 const eastBlue = [
@@ -29,7 +30,7 @@ describe('the window the chart opens on', () => {
   it('frames a Blue on its stops and the first dots under fog (#1380)', () => {
     const points = eastBlue.map((port) => pointOf(port))
     const here = eastBlue.at(-1) ?? null
-    const tail = tailOf(points.at(-1) ?? points[0]!, 10)
+    const tail = spacedAlong(tailLine(points.at(-1) ?? points[0]!), 10)
     const view = openingOf(eastBlue, here, tail)
 
     expect(
@@ -37,7 +38,7 @@ describe('the window the chart opens on', () => {
     ).toBe(true)
     // Narrower than the window round the reader's own stop, the old opening.
     expect(view.width).toBeLessThan(
-      openingView(points, points.at(-1) ?? null).width,
+      viewsOf(DEFAULT_BOX).openingView(points, points.at(-1) ?? null).width,
     )
   })
 
@@ -49,7 +50,7 @@ describe('the window the chart opens on', () => {
     const here = grandLine.at(-1) ?? null
     const from = pointOf(here!)
     // Far dots: three of them reach the New World's end.
-    const tail = tailOf(from, 3)
+    const tail = spacedAlong(tailLine(from), 3)
     const view = openingOf(grandLine, here, tail)
 
     expect(view).toStrictEqual(openingOf(grandLine, here, []))

@@ -2,7 +2,6 @@ import { describe, expect, it } from 'vitest'
 
 import type { Locale } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import type { ArcView } from '~/lib/view/arcs'
 import type { StageChip } from '~/routes/$series/$locale/-stage'
 import { arcPage } from '~/server/archive/arcs.server'
 import { readerFor } from '~/server/archive/reader.server'
@@ -28,7 +27,7 @@ function chipsOf(
   if (slot?.open !== true) {
     throw new Error(`${id} is not open`)
   }
-  const record: ArcView = slot.record
+  const record = slot.record
   return arcChips(translatorOf(archive.series, locale), record, {
     mode: bookmark.mode,
     series: archive.series,

@@ -49,7 +49,7 @@ interface ParsedRoute {
 }
 
 function parserOf<Key extends string>(route: ParsedRoute): PrefixParser<Key> {
-  const parser: unknown = route.options.params?.parse
+  const parser = route.options.params?.parse
   if (!isParser<Key>(parser)) {
     throw new TypeError('A prefix parser is required')
   }
@@ -80,7 +80,7 @@ interface GuardedRoute {
 }
 
 function guardOf(route: GuardedRoute): RouteGuard {
-  const guard: unknown = route.options.beforeLoad
+  const guard = route.options.beforeLoad
   if (!isGuard(guard)) {
     throw new TypeError('A route guard is required')
   }

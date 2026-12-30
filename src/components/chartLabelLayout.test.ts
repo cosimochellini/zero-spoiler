@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
 import { loadedSeries } from '~/test/series'
-import { slowLayoutLabels } from '~/test/slowLabelLayout'
+import { labelsOverlap, slowLayoutLabels } from '~/test/slowLabelLayout'
 
 import { boxOf } from './chartGeometry'
-import { labelsOverlap, layoutLabels } from './chartLabelLayout'
+import { layoutLabels } from './chartLabelLayout'
 import type { LabelBox, NameSpot } from './chartLabels'
 
 /** The names a layout wrote, those it left out aside. */

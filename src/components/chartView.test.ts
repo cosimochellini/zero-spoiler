@@ -1,15 +1,17 @@
 import { describe, expect, it } from 'vitest'
 
-import {
+import { DEFAULT_BOX } from './chartGeometry'
+import { MAX_ZOOM, viewsOf } from './chartView'
+
+const {
   clampView,
-  MAX_ZOOM,
   openingView,
   panView,
   showing,
-  WHOLE,
+  whole: WHOLE,
   zoomOf,
   zoomView,
-} from './chartView'
+} = viewsOf(DEFAULT_BOX)
 
 describe('the chart’s window', () => {
   it('zooms about its anchor, which stays where it was in the window', () => {

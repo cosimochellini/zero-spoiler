@@ -133,7 +133,7 @@ describe('the eaters of a fruit', () => {
     for (const fruit of fruits) {
       for (const { entity, gate } of eatersOf(fruit.id)) {
         const named = datedOf(entity, 'devilFruit').filter((entry) => {
-          const ids: string[] = entry.value
+          const ids = entry.value
 
           return ids.includes(fruit.id)
         })

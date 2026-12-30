@@ -75,16 +75,7 @@ function offsetOf(spot: NameSpot): LabelBox {
   }
 }
 
-/** A name's box at a scale, centred: off its point on its side. */
-export function labelBoxOf(
-  spot: NameSpot,
-  orientation: Orientation,
-  scale: number,
-): LabelBox {
-  return labelBoxAt(spot, project(spot.at, orientation), scale)
-}
-
-/** As `labelBoxOf`, its point already drawn in the world's box. */
+/** A name's box at a scale, centred: off its drawn point, on its side. */
 export function labelBoxAt(
   spot: NameSpot,
   drawn: Point,

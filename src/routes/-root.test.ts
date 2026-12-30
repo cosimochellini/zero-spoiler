@@ -59,8 +59,9 @@ describe('the root route', () => {
   it("starts a known series' copy in the address's language, and does not wait on it", async () => {
     vi.mocked(seriesDescription).mockResolvedValue(ONE_PIECE_SERIES)
 
-    await call('beforeLoad', entering('/one-piece/en/characters'))
-
+    await expect(
+      call('beforeLoad', entering('/one-piece/en/characters')),
+    ).resolves.toMatchObject({ series: ONE_PIECE_SERIES, locale: 'en' })
     expect(seriesCopy).toHaveBeenCalledExactlyOnceWith('one-piece', 'en')
 
     vi.mocked(seriesCopy).mockClear()

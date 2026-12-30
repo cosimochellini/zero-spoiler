@@ -409,8 +409,8 @@ describe('the slice of the archive a page is given', () => {
   }, 15_000)
 
   it('carries the home page in the locale the page asked for', () => {
-    const en: HomeView = homePage(ep(650), 'en')
-    const italian: HomeView = homePage(ep(650), 'it')
+    const en = homePage(ep(650), 'en')
+    const italian = homePage(ep(650), 'it')
 
     expect(en.saga.id).toBe(italian.saga.id)
     expect(en.saga.name).toBe(onFile(en.saga.id).name.en)

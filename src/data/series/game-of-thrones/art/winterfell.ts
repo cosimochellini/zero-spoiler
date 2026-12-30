@@ -76,7 +76,7 @@ const SHEATHED_SWORD: Stroke[] = [
 ]
 
 /** Robb's first drawing: the sheathed sword at a slant, as it stands. */
-const ROBB_SWORD: Stroke[] = moved(SHEATHED_SWORD, 'rotate(-38 80 90)')
+const ROBB_SWORD = moved(SHEATHED_SWORD, 'rotate(-38 80 90)')
 
 /**
  * The crown the book forges for him as King in the North, a circlet of

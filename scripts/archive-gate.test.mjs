@@ -1141,6 +1141,10 @@ describe('the place word canaries', () => {
   it('reads every listed series', async () => {
     const { SERIES } = await importArchive('data/series/index.ts')
 
-    expect(() => placeWordCanaries(SERIES)).not.toThrow()
+    const canaries = placeWordCanaries(SERIES)
+
+    expect(canaries.length).toBeGreaterThan(0)
+    // A null phrase is a table the gate cannot read.
+    expect(canaries.filter(({ phrase }) => phrase === null)).toEqual([])
   })
 })

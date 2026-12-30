@@ -64,19 +64,19 @@ describe('SpoilerVeil', () => {
     // The one that matters. The whole page used to build the real JSX — name,
     // role, drawing — and then throw it away; with the archive on the server
     // there is nothing to build from, and this holds that it is never tried.
-    expect(() => {
-      renderWithProviders(
-        <SpoilerVeil
-          peek={peekPending()}
-          placeholder={<p>Entry under fog</p>}
-          slot={coveredSlot<CharacterView>()}
-        >
-          {() => {
-            throw new Error('the covered children were built')
-          }}
-        </SpoilerVeil>,
-      )
-    }).not.toThrow()
+    renderWithProviders(
+      <SpoilerVeil
+        peek={peekPending()}
+        placeholder={<p>Entry under fog</p>}
+        slot={coveredSlot<CharacterView>()}
+      >
+        {() => {
+          throw new Error('the covered children were built')
+        }}
+      </SpoilerVeil>,
+    )
+
+    expect(screen.getByText('Entry under fog')).toBeInTheDocument()
   })
 
   it('names the threshold on the uncover control', () => {

@@ -11,12 +11,11 @@ const fallow = path.join(repositoryRoot, 'node_modules', '.bin', 'fallow')
 
 /**
  * Runs the declared fallow binary and parses what it prints as JSON.
- * @param {string} subcommand - `config` for the resolved configuration, or
- *   `schema` for what this fallow version knows.
+ * @param {...string} args The arguments after the binary.
  * @returns {Record<string, unknown>} The parsed output.
  */
-function read(subcommand) {
-  const child = spawnSync(fallow, [subcommand], {
+function read(...args) {
+  const child = spawnSync(fallow, args, {
     cwd: repositoryRoot,
     encoding: 'utf8',
   })
@@ -42,27 +41,37 @@ function reachesSeries({ allow = [], allowTypeOnly = [] }) {
 }
 
 describe('the fallow configuration', { timeout: 60_000 }, () => {
-  it('lists every security category this fallow version has', () => {
-    // Once `include` is set, a category it leaves out never runs, and an
-    // upgrade that adds one would be silently skipped.
+  it('turns on every security category this fallow version has', () => {
+    // fallow leaves some categories off even when their group is on, so an
+    // upgrade that adds one like that would be silently skipped.
     const known = read('schema').security_categories.categories.map(
       ({ id }) => id,
     )
-    const listed = read('config').security.categories.include
+    // `severity` is what bare fallow does with a rule, and only
+    // `fallow security` runs these: the config's word is `configured`.
+    const { rules } = read('config', 'show', '--resolved')
+    const off = known.filter((id) => rules[id]?.configured !== 'error')
 
-    expect(new Set(listed)).toStrictEqual(new Set(known))
+    expect(known.length).toBeGreaterThan(40)
+    expect(off).toStrictEqual([])
+  })
+
+  it('looks for near-identical bodies', () => {
+    // scripts/fallow-gate.mjs fails on the list this fills; off, the list is
+    // there and empty, so the gate would pass unread.
+    expect(read('config', 'show').duplication.near).toBe(true)
   })
 
   it('puts the series zones before the engine, which would swallow them', () => {
     // A file belongs to the first zone that matches it, and the engine's
     // `src/data/**` matches every series file too. Listed after it, a series
     // zone would hold nothing, and its boundary would pass without a check.
-    const child = spawnSync(
-      fallow,
-      ['list', '--boundaries', '--format', 'json'],
-      { cwd: repositoryRoot, encoding: 'utf8' },
-    )
-    const zones = JSON.parse(child.stdout).boundaries.zones
+    const { zones } = read(
+      'project',
+      'boundaries',
+      '--format',
+      'json',
+    ).boundaries
     const count = (name) => zones.find((zone) => zone.name === name)?.file_count
 
     expect(count('series/one-piece')).toBeGreaterThan(50)
@@ -73,7 +82,7 @@ describe('the fallow configuration', { timeout: 60_000 }, () => {
 
   it('lets only the server read the registry, without directly importing a series', () => {
     // Runtime requests select archives through the same registry as the gates.
-    const rules = read('config').boundaries.rules
+    const rules = read('config', 'show').boundaries.rules
     const reaching = rules
       .filter(({ allow = [], allowTypeOnly = [] }) =>
         [...allow, ...allowTypeOnly].includes('series-list'),
@@ -93,7 +102,7 @@ describe('the fallow configuration', { timeout: 60_000 }, () => {
   it('lets no zone but the registry take anything from a series, types included', () => {
     // The record shapes took One Piece's types until #758; a series now
     // narrows the engine's shapes for itself.
-    const reaching = read('config')
+    const reaching = read('config', 'show')
       .boundaries.rules.filter((rule) => reachesSeries(rule))
       .map(({ from }) => from)
 

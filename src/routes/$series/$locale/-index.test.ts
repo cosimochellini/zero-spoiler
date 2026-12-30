@@ -1,3 +1,4 @@
+import { setImmediate } from 'node:timers/promises'
 import { describe, expect, it, vi } from 'vitest'
 
 import { LANDING_CHUNKS } from '~/lib/chunks'
@@ -140,9 +141,7 @@ describe('the landing loader', () => {
     vi.mocked(loadHome).mockResolvedValue(landing)
     let fetched = false
     vi.mocked(preloadLanding).mockImplementation(async () => {
-      await new Promise((resolve) => {
-        setTimeout(resolve, 0)
-      })
+      await setImmediate()
       fetched = true
     })
 

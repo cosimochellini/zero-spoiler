@@ -155,18 +155,10 @@ export interface Placement {
 }
 
 /**
- * Where a point is drawn in the window (`view`, as drawn), as CSS `left` and
- * `top` over the frame: what stands outside the world, a peek, is placed so.
+ * Where a point already drawn in the world's box stands in the window (`view`,
+ * as drawn), as CSS `left` and `top` over the frame: what stands outside the
+ * world, a peek, is placed so.
  */
-export function placeIn(
-  point: Point,
-  orientation: Orientation,
-  view: Rect,
-): Placement {
-  return placeAt(project(point, orientation), view)
-}
-
-/** As `placeIn`, the point already drawn in the world's box. */
 export function placeAt(drawn: Point, view: Rect): Placement {
   return {
     left: percent(drawn.x - view.x, view.width),
@@ -199,20 +191,6 @@ export function wholeOf(
   return { x: 0, y: 0, width: box.x, height: box.y }
 }
 
-/**
- * The CSS `transform` for words set beside a point: on the given side, or
- * centred on it with none. Above, below or centred, they are pulled left in
- * proportion to how far right the point is on the chart, so words at the
- * edge never run off it. In the default box; `pullIn` takes a world's.
- */
-export function pullOf(
-  point: Point,
-  orientation: Orientation,
-  side: null | Side,
-): string {
-  return pullIn(point, side, { orientation, view: wholeOf(orientation) })
-}
-
 /** The orientation drawn, and the window the pull is in proportion to. */
 export interface PullInOptions {
   /** The world's box; the default box when left out. */
@@ -221,7 +199,12 @@ export interface PullInOptions {
   view: Rect
 }
 
-/** As `pullOf`, in proportion to where the point is in a zoomed window. */
+/**
+ * The CSS `transform` for words set beside a point: on the given side, or
+ * centred on it with none. Above, below or centred, they are pulled left in
+ * proportion to how far right the point is in the window (`view`), so words
+ * at the edge never run off it.
+ */
 export function pullIn(
   point: Point,
   side: null | Side,

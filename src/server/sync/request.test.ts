@@ -2,9 +2,10 @@
 import { describe, expect, it, type MockInstance, vi } from 'vitest'
 
 import { SYNC_ENDPOINT } from '~/lib/endpoints'
+import { memorySyncStore } from '~/test/syncStore'
 
 import { syncedFetch } from './request'
-import { memorySyncStore, type SyncStore } from './store'
+import type { SyncStore } from './store'
 
 const ID = '0f8fad5b-d9cb-469f-a165-70867728950e'
 const OTHER = '7c9e6679-7425-40de-944b-e07fc1f90ae7'

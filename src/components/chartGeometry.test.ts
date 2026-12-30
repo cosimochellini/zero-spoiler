@@ -5,22 +5,22 @@ import {
   ORIGIN,
   REVERSE_MOUNTAIN,
 } from '~/components/maps/one-piece/regions'
-import { legsOf, tailLine, tailOf } from '~/components/maps/one-piece/route'
+import { legsOf, tailLine } from '~/components/maps/one-piece/route'
 import { regionsFor } from '~/lib/view/chart'
 
 import {
   across,
   boxOf,
   nextOf,
-  placeIn,
+  placeAt,
   placeOf,
   project,
   projectRect,
   pullIn,
-  pullOf,
   sideOf,
+  wholeOf,
 } from './chartGeometry'
-import { pathsOf, type RouteStop, startsOf } from './chartRoute'
+import { pathsOf, type RouteStop, spacedAlong, startsOf } from './chartRoute'
 
 const a = { x: 1300, y: 100 }
 const b = { x: 1200, y: 400 }
@@ -117,11 +117,11 @@ describe('the chart geometry', () => {
   })
 
   it('spaces the stops under fog evenly along the Grand Line to the fog’s end', () => {
-    const tail = tailOf({ x: 444, y: 400 }, 4)
+    const tail = spacedAlong(tailLine({ x: 444, y: 400 }), 4)
 
     expect(tail.map((point) => point.x)).toStrictEqual([344, 244, 144, 44])
     expect(tail.at(-1)).toStrictEqual(FOG_END)
-    expect(tailOf(a, 0)).toStrictEqual([])
+    expect(spacedAlong(tailLine(a), 0)).toStrictEqual([])
     // From East Blue the tail climbs Reverse Mountain first.
     expect(tailLine(a)).toStrictEqual([a, REVERSE_MOUNTAIN, FOG_END])
     expect(tailLine({ x: 900, y: 450 })).toStrictEqual([
@@ -148,17 +148,23 @@ describe('the chart geometry', () => {
       left: '25.00%',
       top: '25.00%',
     })
-    expect(pullOf({ x: 400, y: 200 }, 'across', 'below')).toBe(
+
+    const whole = {
+      across: { orientation: 'across', view: wholeOf('across') },
+      down: { orientation: 'down', view: wholeOf('down') },
+    } as const
+
+    expect(pullIn({ x: 400, y: 200 }, 'below', whole.across)).toBe(
       'translate(-25.00%, 1rem)',
     )
-    expect(pullOf({ x: 400, y: 200 }, 'across', 'above')).toBe(
+    expect(pullIn({ x: 400, y: 200 }, 'above', whole.across)).toBe(
       'translate(-25.00%, calc(-100% - 1rem))',
     )
-    expect(pullOf(a, 'down', 'left')).toBe(
+    expect(pullIn(a, 'left', whole.down)).toBe(
       'translate(calc(-100% - 1rem), -50%)',
     )
-    expect(pullOf(a, 'down', 'right')).toBe('translate(1rem, -50%)')
-    expect(pullOf({ x: 400, y: 200 }, 'across', null)).toBe(
+    expect(pullIn(a, 'right', whole.down)).toBe('translate(1rem, -50%)')
+    expect(pullIn({ x: 400, y: 200 }, null, whole.across)).toBe(
       'translate(-25.00%, -50%)',
     )
 
@@ -170,7 +176,7 @@ describe('the chart geometry', () => {
         view: window,
       }),
     ).toBe('translate(-25.00%, 1rem)')
-    expect(placeIn({ x: 400, y: 200 }, 'across', window)).toStrictEqual({
+    expect(placeAt({ x: 400, y: 200 }, window)).toStrictEqual({
       left: '25.00%',
       top: '25.00%',
     })
