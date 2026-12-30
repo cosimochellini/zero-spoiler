@@ -16,7 +16,8 @@ is copied. A comment above each drawing names the object and its chapter.
   later. A few are
   ahead of their record and give away no plot: Harry's glasses, Petunia's
   scissors and Dudley's presents (chapter 2 objects, chapter 1 records), the
-  story heading's letter (chapter 3), the front of King's Cross (chapter 6) and
+  story heading's letter (chapter 3), the front of King's Cross (chapter 6),
+  Filch's cat (chapter 8) and
   each house's animal.
 - **No lettering, but for one seal.** The H on Hogwarts' seal is the school's
   emblem. Percy's badge has a star in place of its letter.

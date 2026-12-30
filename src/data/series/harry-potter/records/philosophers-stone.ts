@@ -730,8 +730,8 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'Most wizards avoid his name and call him You-Know-Who. He could not kill the baby Harry.',
-        it: 'Quasi tutti i maghi evitano il suo nome e lo chiamano Tu-Sai-Chi. Non è riuscito a uccidere il piccolo Harry.',
+        en: 'Most wizards avoid his name. He could not kill the baby Harry.',
+        it: 'Quasi tutti i maghi evitano il suo nome. Non è riuscito a uccidere il piccolo Harry.',
       },
       status: [
         { episode: 1, chapter: 1, film: 1, value: 'unknown' },

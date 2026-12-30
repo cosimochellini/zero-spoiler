@@ -8,8 +8,8 @@ import type { Stroke } from '~/lib/view/records'
  * theirs is copied.
  */
 export const CHARACTER_DRAWINGS = {
-  // His round glasses, taped at the bridge, under the untidy fringe that
-  // hides the scar: chapter 2.
+  // The scar, in tint, through his untidy fringe: chapter 1. His round
+  // glasses, taped at the bridge: chapter 2.
   'harry-potter': [
     { d: 'M24 84 Q14 34 62 26 Q74 12 92 24 Q142 22 138 84' },
     {
@@ -418,25 +418,28 @@ export const CHARACTER_DRAWINGS = {
     },
     shadow(82, 172, 54),
   ],
-  // A lamp, its flame in tint, and a ring of keys: the tools of any caretaker.
-  // No page read gives them to him in the books.
+  // Mrs Norris, his scrawny cat, on the prowl, the ridge of her back in tint:
+  // chapter 8. She tells nothing more of him than chapter 7 does.
   'filch': [
-    { d: 'M52 72 H108 L114 146 H46 Z' },
-    { d: 'M58 72 L66 54 H94 L102 72 M70 54 V46 H90 V54' },
-    { d: 'M70 46 Q62 18 80 16 Q98 18 90 46' },
-    { d: 'M40 146 H120 V156 H40 Z' },
-    { d: 'M80 132 Q64 116 80 90 Q96 116 80 132 Z', role: 'accent' },
-    { d: 'M80 128 Q74 120 80 110 M72 138 H88', role: 'soft' },
-    { d: 'M66 72 L62 146 M94 72 L98 146', role: 'soft' },
+    { d: 'M46 84 Q56 72 66 82 Q80 90 96 78 Q112 70 122 86', role: 'accent' },
     {
-      d: `${circle(136, 104, 12)} M130 115 L126 142 M126 136 L120 135 M126 142 L120 141 M138 116 L140 146 M140 138 H146 M140 146 H146`,
+      d: 'M122 86 Q140 78 142 54 Q142 34 130 30 Q122 32 126 40 Q134 48 130 62 Q126 74 116 76',
     },
-    { d: 'M22 88 L36 94 M18 112 H34 M22 136 L34 130', role: 'soft' },
     {
-      d: 'M104 90 l4 -6 M104 106 l5 -7 M104 122 l6 -8 M104 138 l7 -9',
-      role: 'ambient',
+      d: 'M46 84 L44 66 L35 76 L24 74 L18 62 L14 80 Q8 90 14 98 L10 104 Q20 112 32 108 Q42 104 46 96',
     },
-    shadow(84, 176, 56),
+    { d: 'M46 96 Q50 112 62 114 Q84 104 104 112' },
+    { d: 'M52 110 L44 134 L32 160 L24 164 H36 L52 138 L62 114' },
+    { d: 'M64 113 L70 138 L66 164 H78 L80 138 L76 109' },
+    { d: 'M122 86 Q130 102 122 114 L132 136 L126 164 H138 L142 134 L132 112' },
+    { d: 'M104 112 L110 130 L98 164 H110 L120 134 L116 116', role: 'soft' },
+    {
+      d: 'M68 90 Q64 100 68 108 M78 92 Q74 100 78 106 M88 90 Q84 98 88 105 M98 86 Q95 96 98 106',
+      role: 'soft',
+    },
+    { d: 'M12 100 L0 98 M13 103 L2 108', role: 'soft' },
+    { d: 'M108 86 l6 8 M112 82 l7 10 M116 80 l6 8', role: 'ambient' },
+    shadow(80, 178, 62),
   ],
   // The bundle of walking sticks that floats over the first-years, one in
   // tint: chapter 7.
