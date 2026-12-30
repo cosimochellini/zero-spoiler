@@ -3491,6 +3491,18 @@ export const season1: ThronesSaga = {
             en: 'Back at Winterfell after the Boltons’ defeat',
           },
         },
+        // Stage 7 (#2550), the show's alone: Jon leaves her to rule the North
+        // while he sails to Dragonstone, "Stormborn" (episode 62). Chapter
+        // 344 only orders it.
+        {
+          episode: 62,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Alla guida del Nord in assenza di Jon Snow',
+            en: 'Ruling the North while Jon Snow is away',
+          },
+        },
       ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Il re propone a suo padre di darla in sposa al principe ereditario.',
@@ -3653,6 +3665,18 @@ export const season1: ThronesSaga = {
             en: 'Back in Westeros, avenging her family',
           },
         },
+        // Stage 7 (#2550), the show's alone: she comes home to Winterfell and
+        // finds Sansa and Bran there, "The Spoils of War" (episode 64).
+        // Chapter 344 only orders it.
+        {
+          episode: 64,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Tornata a Grande Inverno, con Sansa e Bran',
+            en: 'Home at Winterfell, with Sansa and Bran',
+          },
+        },
       ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Come i suoi fratelli, tiene uno dei cuccioli di meta-lupo.',
@@ -3785,6 +3809,28 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Il nuovo Corvo con tre occhi, oltre la Barriera',
             en: 'The new Three-Eyed Raven, beyond the Wall',
+          },
+        },
+        // Stage 7 (#2550), the show's alone: he and Meera reach the gate of
+        // Castle Black, "Dragonstone" (episode 61), and Winterfell, "The
+        // Queen's Justice" (episode 63). Chapter 344 only orders both.
+        {
+          episode: 61,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Il Corvo con tre occhi, giunto a Castello Nero con Meera Reed',
+            en: 'The Three-Eyed Raven, come to Castle Black with Meera Reed',
+          },
+        },
+        // Stage 7 (#2550), the show's alone, as above.
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Il Corvo con tre occhi, tornato a Grande Inverno',
+            en: 'The Three-Eyed Raven, back at Winterfell',
           },
         },
       ],
@@ -4030,6 +4076,20 @@ export const season1: ThronesSaga = {
           factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
+        // Stage 7 (#2550), the show's alone: he calls Daenerys his queen and
+        // agrees to bend the knee, "Beyond the Wall" (episode 66). Chapter
+        // 344 only orders it. Its faction tags stay as they were: the stage's
+        // factions child (#2573) tags any new one.
+        {
+          episode: 66,
+          chapter: 344,
+          source: 'episode',
+          factions: ['house-stark'],
+          value: {
+            it: 'Casa Stark, fedele a Daenerys Targaryen',
+            en: 'House Stark, pledged to Daenerys Targaryen',
+          },
+        },
       ],
     },
     'benjen-stark': {
@@ -4126,7 +4186,25 @@ export const season1: ThronesSaga = {
     'nymeria': {
       relationships: season1Relationships.nymeria,
       chronicle: season1Chronicles.nymeria,
-      role: { it: 'Meta-lupa di Arya Stark', en: 'Arya Stark’s direwolf' },
+      role: [
+        {
+          episode: 2,
+          chapter: 8,
+          value: { it: 'Meta-lupa di Arya Stark', en: 'Arya Stark’s direwolf' },
+        },
+        // Stage 7 (#2550), the show's alone: Arya meets her in the riverlands
+        // at the head of a wolf pack, and she goes back to it, "Stormborn"
+        // (episode 62). Chapter 344 only orders it.
+        {
+          episode: 62,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Meta-lupa di Arya Stark, a capo di un branco di lupi',
+            en: 'Arya Stark’s direwolf, at the head of a wolf pack',
+          },
+        },
+      ],
       log: {
         it: 'È una dei cuccioli trovati accanto alla madre morta, sulla via del ritorno a Grande Inverno. La prende Arya.',
         en: 'She is one of the pups found beside their dead mother on the way back to Winterfell. Arya takes her.',
@@ -4363,6 +4441,29 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Al fianco della sorella, alleato di Daenerys Targaryen',
             en: 'At his sister’s side, allied with Daenerys Targaryen',
+          },
+        },
+        // Stage 7 (#2550), the show's alone: he jumps overboard when Euron
+        // takes his sister's ship, "Stormborn" (episode 62), and wins back
+        // her men to go and save her, "The Dragon and the Wolf" (episode 67).
+        // Chapter 344 only orders both.
+        {
+          episode: 62,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Sopravvissuto all’attacco di Euron alla flotta della sorella',
+            en: 'Survivor of Euron’s attack on his sister’s fleet',
+          },
+        },
+        // Stage 7 (#2550), the show's alone, as above.
+        {
+          episode: 67,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'A capo degli uomini di ferro superstiti della sorella, deciso a salvarla',
+            en: 'At the head of his sister’s surviving ironborn, set on saving her',
           },
         },
       ],
@@ -4901,6 +5002,28 @@ export const season1: ThronesSaga = {
             en: 'Brother of the Night’s Watch, admitted to the Citadel’s library',
           },
         },
+        // Stage 7 (#2550), the show's alone: he leaves the Citadel with
+        // Gilly, "Eastwatch" (episode 65), and reaches Winterfell, "The
+        // Dragon and the Wolf" (episode 67). Chapter 344 only orders both.
+        {
+          episode: 65,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Confratello dei Guardiani della notte, partito dalla Cittadella con Gilly',
+            en: 'Brother of the Night’s Watch, gone from the Citadel with Gilly',
+          },
+        },
+        // Stage 7 (#2550), the show's alone, as above.
+        {
+          episode: 67,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Confratello dei Guardiani della notte, giunto a Grande Inverno',
+            en: 'Brother of the Night’s Watch, come to Winterfell',
+          },
+        },
       ],
       log: {
         it: 'Arriva a Castello Nero grasso, impacciato e incapace di combattere. Alliser Thorne lo umilia nel cortile, e Jon prende le sue difese. Racconta che è stato suo padre a mandarlo alla Barriera.',
@@ -5288,6 +5411,29 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Lord Comandante della Guardia reale, scomparso nelle Terre dei Fiumi',
             en: 'Lord Commander of the Kingsguard, missing in the riverlands',
+          },
+        },
+        // Stage 7 (#2550), the show's alone: Cersei names him commander of
+        // her armies, "The Queen's Justice" (episode 63), and he leaves
+        // King's Landing alone to keep his pledge to fight the dead, "The
+        // Dragon and the Wolf" (episode 67). Chapter 344 only orders both.
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Comandante degli eserciti della regina Cersei',
+            en: 'Commander of Queen Cersei’s armies',
+          },
+        },
+        // Stage 7 (#2550), the show's alone, as above.
+        {
+          episode: 67,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Partito da solo da Approdo del Re per combattere i morti',
+            en: 'Gone from King’s Landing alone to fight the dead',
           },
         },
       ],
@@ -6696,6 +6842,17 @@ export const season1: ThronesSaga = {
             en: 'Former master of whisperers, back in the Red Keep in secret',
           },
         },
+        // Stage 7 (#2550), the show's alone: he lands on Dragonstone with
+        // Daenerys, "Dragonstone" (episode 61). Chapter 344 only orders it.
+        {
+          episode: 61,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Consigliere di Daenerys a Roccia del Drago',
+            en: 'Adviser to Daenerys on Dragonstone',
+          },
+        },
       ],
       log: {
         it: 'Siede nel Concilio ristretto, e i suoi informatori gli riferiscono ciò che accade in città. Sa che Catelyn è arrivata in segreto e si unisce al suo incontro con Ditocorto per esaminare il pugnale.',
@@ -6841,6 +6998,42 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Invitato a unirsi alla Fratellanza senza vessilli',
             en: 'Asked to join the Brotherhood Without Banners',
+          },
+        },
+        // Stage 7 (#2550), the show's alone: he rides north with the
+        // Brotherhood, "Dragonstone" (episode 61), and joins Jon Snow's party
+        // beyond the Wall, "Eastwatch" (episode 65). Chapter 344 only orders
+        // both. His affiliation stays "No allegiance": the stage's factions
+        // child (#2573) decides any membership.
+        {
+          episode: 61,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'In viaggio verso nord con la Fratellanza senza vessilli',
+            en: 'Riding north with the Brotherhood Without Banners',
+          },
+        },
+        // Stage 7 (#2550), the show's alone, as above.
+        {
+          episode: 65,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Nel gruppo di Jon Snow, partito oltre la Barriera per catturare un non morto',
+            en: 'In Jon Snow’s party, gone beyond the Wall to capture a wight',
+          },
+        },
+        // Stage 7 (#2550, verifier correction), the show's alone: he brings
+        // the wight to the Dragonpit in King's Landing, "The Dragon and the
+        // Wolf" (episode 67). Chapter 344 only orders it.
+        {
+          episode: 67,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Giunto ad Approdo del Re con il non morto catturato oltre la Barriera',
+            en: 'Come to King’s Landing with the wight captured beyond the Wall',
           },
         },
       ],
@@ -7019,6 +7212,18 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Fuggito da Roccia del Drago',
             en: 'Escaped from Dragonstone',
+          },
+        },
+        // Stage 7 (#2550), the show's alone: Davos finds him at a forge in
+        // King's Landing, and he joins Jon Snow's party beyond the Wall,
+        // "Eastwatch" (episode 65). Chapter 344 only orders it.
+        {
+          episode: 65,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Fabbro unitosi a Jon Snow',
+            en: 'Smith who has joined Jon Snow',
           },
         },
       ],
@@ -7380,6 +7585,29 @@ export const season1: ThronesSaga = {
             en: 'Queen sailing for Westeros with her fleet',
           },
         },
+        // Stage 7 (#2550), the show's alone: she lands on Dragonstone,
+        // "Dragonstone" (episode 61), and sets out for Winterfell with Jon
+        // Snow, "The Dragon and the Wolf" (episode 67). Chapter 344 only
+        // orders both.
+        {
+          episode: 61,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Regina sbarcata a Roccia del Drago',
+            en: 'Queen landed on Dragonstone',
+          },
+        },
+        // Stage 7 (#2550), the show's alone, as above.
+        {
+          episode: 67,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Regina diretta a Grande Inverno con Jon Snow',
+            en: 'Queen bound for Winterfell with Jon Snow',
+          },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
       // chapter 4. Show: the Pentos synopsis of season 1 episode 1 (GOT101):
@@ -7642,6 +7870,29 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Cavaliere arruolato nei Secondi Figli, mercenari al soldo di Yunkai',
             en: 'Knight enlisted in the Second Sons, sellswords in Yunkai’s pay',
+          },
+        },
+        // Stage 7 (#2550), the show's alone: the archmaester finds his
+        // greyscale gone and lets him leave, "The Queen's Justice" (episode
+        // 63), and Daenerys takes him back, "Eastwatch" (episode 65). Chapter
+        // 344 only orders both.
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere guarito dal morbo grigio, di ritorno da Daenerys',
+            en: 'Knight cured of greyscale, going back to Daenerys',
+          },
+        },
+        // Stage 7 (#2550), the show's alone, as above.
+        {
+          episode: 65,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere di nuovo al servizio di Daenerys',
+            en: 'Knight back in Daenerys’s service',
           },
         },
       ],
