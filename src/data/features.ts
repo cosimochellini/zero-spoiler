@@ -5,6 +5,7 @@ import type { FillerKind } from '~/lib/view/filler'
 import type { BodyKind } from '~/lib/view/power'
 import type { FruitForm, FruitLook, Stroke } from '~/lib/view/records'
 
+import { soleUntold } from './chapterTable'
 import type {
   Dated,
   Entity,
@@ -330,7 +331,7 @@ function gateBy(gateOf: SeriesArchive['gateOf']): Gate {
     const source = soleSource(label, [entry, ...owners])
     const gates = owners.map((owner) => gateOf(entry, owner))
     const films = gates.flatMap((gate) => gate.revealedAtFilm ?? [])
-    const untold = gates.find((gate) => gate.untold !== undefined)?.untold
+    const untold = soleUntold(label, gates)
 
     return {
       ...entry,

@@ -24,8 +24,8 @@ export interface SagaRow {
 export interface SagaTable {
   chapter: SagaRow[]
   episode: SagaRow[]
-  /** Sent for a series with films only. */
   filler: SkipRange[]
+  /** Sent for a series with films only. */
   film?: SagaRow[]
 }
 

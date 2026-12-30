@@ -121,8 +121,12 @@ function openedBy(
     )
 }
 
-/** Every series but Harry Potter, which files no relationship yet (#2585). */
-const RELATED = LOADED_SERIES.filter(({ slug }) => slug !== 'harry-potter')
+/** Every series that files a relationship; Harry Potter has none yet (#2585). */
+const RELATED = LOADED_SERIES.filter(({ archive }) =>
+  archive.characters.some(
+    (entity) => archive.datedOf(entity, 'relationships').length > 0,
+  ),
+)
 
 describe.each(RELATED)('$slug relationships', (series) => {
   const { archive } = series

@@ -115,6 +115,15 @@ describe('the redirect a link answers with', () => {
     )
   })
 
+  it('leaves `film` alone on a series without films', () => {
+    expect(visit('/one-piece/en?film=3')).toBeUndefined()
+
+    const response = visit('/one-piece/en?ep=650&film=3')
+
+    expect(response?.headers.get('Set-Cookie')).toMatch(/^zs_one-piece=650;/u)
+    expect(target(response)).toBe('/one-piece/en?film=3')
+  })
+
   it('answers HEAD like GET', () => {
     expect(
       visit('/one-piece/en?ep=650', 'HEAD')?.headers.has('Set-Cookie'),

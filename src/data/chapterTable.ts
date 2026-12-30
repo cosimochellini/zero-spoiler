@@ -182,6 +182,23 @@ function filmOf(owner: Gated, entry: Dated<unknown>): number | undefined {
     : Math.max(owner.revealedAtFilm, entry.film)
 }
 
+/**
+ * The one source that has not told an entry yet, its record's or its own.
+ * Throws when the two differ: a gate holds one, so the other would be lost
+ * and the entry would open to the reader it was kept from.
+ */
+export function soleUntold(
+  label: string,
+  gates: Pick<Gated, 'untold'>[],
+): Gated['untold'] {
+  const untold = new Set(gates.flatMap((gate) => gate.untold ?? []))
+  if (untold.size > 1) {
+    throw new Error(`${label} is untold by two different sources`)
+  }
+
+  return [...untold][0]
+}
+
 /** A series' chapter table, from its records and anchors. */
 export function chapterTable(source: TableSource): ChapterTable {
   const { chapterCeiling } = source
@@ -199,7 +216,7 @@ export function chapterTable(source: TableSource): ChapterTable {
     gateOf: (entry, owner) => {
       const revealedAtEpisode = Math.max(owner.revealedAtEpisode, entry.episode)
       const told = owner.source ?? entry.source
-      const untold = owner.untold ?? entry.untold
+      const untold = soleUntold('A dated entry', [owner, entry])
       const film = filmOf(owner, entry)
 
       return {

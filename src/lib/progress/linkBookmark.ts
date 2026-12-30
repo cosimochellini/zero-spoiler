@@ -5,7 +5,11 @@ import { type Bookmark, parseBookmark, serialiseBookmark } from './episode'
 import type { BookmarkSeries } from './series'
 
 /** The query parameters a shared link can carry a bookmark in. */
-const LINK_PARAMS = ['ep', 's', 'ch', 'film'] as const
+const LINK_PARAMS = ['ep', 's', 'ch'] as const
+
+/** `film` is a bookmark on a series with films, and any other word elsewhere. */
+const paramsOf = (series: BookmarkSeries | null): string[] =>
+  series?.films === undefined ? [...LINK_PARAMS] : [...LINK_PARAMS, 'film']
 
 const DIGITS = /^\d+$/u
 
@@ -57,7 +61,7 @@ export function bookmarkFromSearch(
   search: URLSearchParams,
   series: BookmarkSeries,
 ): Bookmark {
-  if (search.has('film')) {
+  if (series.films !== undefined && search.has('film')) {
     return filmFromSearch(search, series)
   }
 
@@ -76,9 +80,7 @@ function filmFromSearch(
   series: BookmarkSeries,
 ): Bookmark {
   const film = linkValue(search, 'film') ?? ''
-  const alone = LINK_PARAMS.every(
-    (name) => name === 'film' || !search.has(name),
-  )
+  const alone = LINK_PARAMS.every((name) => !search.has(name))
   return alone ? parseBookmark(`f${film}`, series) : null
 }
 
@@ -108,15 +110,16 @@ export function linkRedirect(
   }
 
   const url = new URL(request.url)
+  const params = paramsOf(series)
   if (
     url.pathname.startsWith(SERVER_FN_BASE)
-    || LINK_PARAMS.every((name) => !url.searchParams.has(name))
+    || params.every((name) => !url.searchParams.has(name))
   ) {
     return undefined
   }
 
   const cookie = cookieFromLink(url, series)
-  for (const name of LINK_PARAMS) {
+  for (const name of params) {
     url.searchParams.delete(name)
   }
 

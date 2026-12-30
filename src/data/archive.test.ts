@@ -704,6 +704,18 @@ describe.each(LOADED_SERIES)(
       expect(crossed).toStrictEqual([])
     })
 
+    it('files no entry for the one source that has not told it', () => {
+      // Such an entry would open to nobody.
+      const unseen = DATED.filter(({ entry, owner }) => {
+        const source = owner.source ?? entry.source
+        const untold = owner.untold ?? entry.untold
+
+        return untold !== undefined && source === untold
+      }).map(({ label }) => label)
+
+      expect(unseen).toStrictEqual([])
+    })
+
     it('tells no other dated fact by a source its record does not', () => {
       // A visit, a fruit's redrawing, a body's description and a seat's
       // holding open at the later of their own gate and their records', so

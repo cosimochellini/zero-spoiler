@@ -6,7 +6,7 @@ import { aroundGates } from '~/data/sweep'
 
 import { draftOf, gradeDraft } from './draft'
 import { type Bookmark, parseBookmark, serialiseBookmark } from './episode'
-import { bookmarkFromSearch } from './linkBookmark'
+import { bookmarkFromSearch, linkRedirect } from './linkBookmark'
 import { parseTrial } from './requestBookmark'
 import {
   type BookmarkSeries,
@@ -74,6 +74,16 @@ describe('a film bookmark', () => {
     expect(from('film=3&ep=1')).toBeNull()
     expect(from('film=3&ch=1')).toBeNull()
     expect(from('film=3&film=4')).toBeNull()
+  })
+
+  it('turns such a link into the cookie and drops it from the address', () => {
+    const response = linkRedirect(
+      new Request('https://zero-spoiler.test/filmed/en?film=3&x=1'),
+      FILMED,
+    )
+
+    expect(response?.headers.get('Set-Cookie')).toMatch(/^zs_filmed=f3;/u)
+    expect(response?.headers.get('Location')).toBe('/filmed/en?x=1')
   })
 
   it('is a trial only inside the demo', () => {
