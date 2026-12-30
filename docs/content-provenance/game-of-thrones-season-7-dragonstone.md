@@ -101,13 +101,13 @@ owner and episode (a card carried from the snapshot before is not listed):
 | Jon        | 65      | Daenerys, Jorah, Gendry, Tyrion, Davos                       |
 | Jon        | 66      | Daenerys, Jorah (Longclaw), Benjen, Beric, Gendry            |
 | Jon        | 67      | Daenerys (Lover), Cersei, Theon, Tyrion                      |
-| Tyrion     | 62      | Daenerys, Jon, Ellaria, Grey Worm                            |
-| Tyrion     | 63      | Jon, Daenerys, Grey Worm                                     |
+| Tyrion     | 62      | Daenerys, Jon, Ellaria, Grey Worm, Varys                     |
+| Tyrion     | 63      | Jon, Daenerys, Grey Worm, Missandei                          |
 | Tyrion     | 64      | Daenerys, Jaime                                              |
 | Tyrion     | 65      | Daenerys, Jaime, Randyll, Varys, Davos                       |
 | Tyrion     | 66      | Daenerys                                                     |
 | Tyrion     | 67      | Cersei, Jaime, Daenerys, Jon                                 |
-| Varys      | 62      | Daenerys, Melisandre                                         |
+| Varys      | 62      | Daenerys, Melisandre, Tyrion                                 |
 | Varys      | 63      | Melisandre, Ellaria                                          |
 | Varys      | 65      | Daenerys, Tyrion                                             |
 | Jorah      | 62      | Samwell (the cure)                                           |
@@ -128,7 +128,7 @@ owner and episode (a card carried from the snapshot before is not listed):
 | Yara       | 63      | Euron, Cersei, Ellaria                                       |
 | Missandei  | 62      | Grey Worm, Daenerys                                          |
 | Missandei  | 64      | Grey Worm, Jon, Davos                                        |
-| Grey Worm  | 62      | Missandei, Tyrion                                            |
+| Grey Worm  | 62      | Missandei, Tyrion, Daenerys                                  |
 | Grey Worm  | 63      | Tyrion, Euron                                                |
 
 The Dragonstone row of `STAGE_7_GROUPS` lists the eleven, and
@@ -152,6 +152,11 @@ snapshot leaves the page there. Choices and omissions:
   tells it.
 - **Grazdan** leaves Missandei's and Grey Worm's pages at 62, and Daario
   Tyrion's at 62 and Daenerys's at 62, for the five-card cap.
+- **Season-6 cards that went stale after the landing** are dropped or replaced:
+  Tyrion as the queen's adviser leaves Theon's page at 62 and Jorah's at 62 (he
+  has been her Hand since 60), Grey Worm leaves Jorah's page at 62, and
+  Daenerys, Varys, Tyrion and Missandei get new cards where their season-6 cards
+  told the fleet still at sea.
 - **Tyene and Nymeria Sand** are the books' records alone, so no card names
   them; Ellaria's cards say "Ellaria" or "her".
 - **Harrag, Qhono and Archmaester Ebrose** have no record. The captain Theon

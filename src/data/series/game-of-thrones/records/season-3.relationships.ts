@@ -6199,8 +6199,8 @@ const dragonstone7 = {
     character: 'grey-worm',
     type: { en: 'Beloved', it: 'Amato' },
     summary: {
-      en: 'The Unsullied commander. Before he sails for Casterly Rock he tells her that she is his one fear, and they spend the night together.',
-      it: 'Il comandante degli Immacolati. Prima di salpare per Castel Granito le dice che lei è la sua unica paura, e passano la notte insieme.',
+      en: 'The Unsullied commander. Before he sails for Casterly Rock he tells her that she is his one weakness, and they spend the night together.',
+      it: 'Il comandante degli Immacolati. Prima di salpare per Castel Granito le dice che lei è la sua unica debolezza, e passano la notte insieme.',
     },
   },
   misDaenerys62: {
@@ -6215,8 +6215,8 @@ const dragonstone7 = {
     character: 'grey-worm',
     type: { en: 'Beloved', it: 'Amato' },
     summary: {
-      en: 'The Unsullied commander, gone to Casterly Rock. With no news yet she worries for him, and smiles when the queen asks what passed between them.',
-      it: 'Il comandante degli Immacolati, partito per Castel Granito. Senza ancora notizie è in pensiero per lui, e sorride quando la regina le chiede che cosa sia successo tra loro.',
+      en: 'The Unsullied commander, who sailed for Casterly Rock. Before any news of him came she worried, and she smiled when the queen asked what had passed between them.',
+      it: 'Il comandante degli Immacolati, salpato per Castel Granito. Prima che arrivassero notizie era in pensiero per lui, e ha sorriso quando la regina le ha chiesto che cosa fosse successo tra loro.',
     },
   },
   misJon64: {
@@ -6239,8 +6239,8 @@ const dragonstone7 = {
     character: 'missandei',
     type: { en: 'Beloved', it: 'Amata' },
     summary: {
-      en: 'Daenerys’s interpreter. Before he sails for Casterly Rock he tells her that she is his one fear, and they spend the night together.',
-      it: 'L’interprete di Daenerys. Prima di salpare per Castel Granito le dice che lei è la sua unica paura, e passano la notte insieme.',
+      en: 'Daenerys’s interpreter. Before he sails for Casterly Rock he tells her that she is his one weakness, and they spend the night together.',
+      it: 'L’interprete di Daenerys. Prima di salpare per Castel Granito le dice che lei è la sua unica debolezza, e passano la notte insieme.',
     },
   },
   greTyrion62: {
@@ -6249,6 +6249,14 @@ const dragonstone7 = {
     summary: {
       en: 'The queen’s Hand, whose plan sends Grey Worm and the Unsullied to take Casterly Rock.',
       it: 'Il Primo Cavaliere della regina, il cui piano manda Verme Grigio e gli Immacolati a prendere Castel Granito.',
+    },
+  },
+  greDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves, who has landed on Dragonstone. She accepts Tyrion’s plan to send Grey Worm and the Unsullied to Casterly Rock.',
+      it: 'La regina che serve, sbarcata a Roccia del Drago. Accetta il piano di Tyrion di mandare Verme Grigio e gli Immacolati a Castel Granito.',
     },
   },
   greTyrion63: {
@@ -6758,7 +6766,7 @@ export const season3Relationships = {
       value: [
         dragonstone7.greMissandei62,
         dragonstone7.greTyrion62,
-        meereen6.greDaenerys60,
+        dragonstone7.greDaenerys62,
         meereen6.greDaario60,
       ],
     },
@@ -6770,7 +6778,7 @@ export const season3Relationships = {
         dragonstone7.greTyrion63,
         dragonstone7.greEuron63,
         dragonstone7.greMissandei62,
-        meereen6.greDaenerys60,
+        dragonstone7.greDaenerys62,
         meereen6.greDaario60,
       ],
     },

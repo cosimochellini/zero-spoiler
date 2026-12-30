@@ -12624,8 +12624,8 @@ const dragonstone7 = {
     character: 'daenerys-targaryen',
     type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
     summary: {
-      en: 'Daenerys Targaryen, to whom Melisandre comes on Dragonstone. She tells the queen that she may be the prince who was promised, and so may Jon Snow.',
-      it: 'Daenerys Targaryen, da cui Melisandre si presenta a Roccia del Drago. Le dice che potrebbe essere lei il principe promesso, e potrebbe esserlo anche Jon Snow.',
+      en: 'Daenerys Targaryen, to whom Melisandre comes on Dragonstone. She speaks to the queen of the prince who was promised, and tells her that she has a part to play in the war to come.',
+      it: 'Daenerys Targaryen, da cui Melisandre si presenta a Roccia del Drago. Le parla del principe promesso, e le dice che avrà un ruolo nella guerra che verrà.',
     },
   },
   mlVarys62: {
@@ -12640,8 +12640,8 @@ const dragonstone7 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'Jon, who banished her. On Dragonstone she names him to Daenerys as another who may be the prince who was promised.',
-      it: 'Jon, che l’ha bandita. A Roccia del Drago lo indica a Daenerys come un altro che potrebbe essere il principe promesso.',
+      en: 'Jon, who banished her. On Dragonstone she tells Daenerys that he too has a part to play, and urges her to meet him.',
+      it: 'Jon, che l’ha bandita. A Roccia del Drago dice a Daenerys che anche lui avrà un ruolo, e la esorta a incontrarlo.',
     },
   },
   mlVarys63: {
@@ -12656,7 +12656,7 @@ const dragonstone7 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'His king, whom he takes to Dragonstone. Before Daenerys he speaks for Jon, and starts to tell of the mutiny until Jon cuts him off.',
+      en: 'His king, whom he accompanies to Dragonstone. Before Daenerys he speaks for Jon, and starts to tell of the mutiny until Jon cuts him off.',
       it: 'Il suo re, che accompagna a Roccia del Drago. Davanti a Daenerys parla in favore di Jon, e comincia a raccontare dell’ammutinamento finché Jon non lo interrompe.',
     },
   },
@@ -12672,8 +12672,8 @@ const dragonstone7 = {
     character: 'missandei',
     type: { en: 'Queen’s interpreter', it: 'Interprete della regina' },
     summary: {
-      en: 'The queen’s interpreter, who meets them on the beach. On the walk up to the castle she tells him she comes from Naath.',
-      it: 'L’interprete della regina, che li accoglie sulla spiaggia. Salendo al castello gli racconta di venire da Naath.',
+      en: 'The queen’s interpreter, who meets him and Jon on the beach. On the walk up to the castle she tells him she comes from Naath.',
+      it: 'L’interprete della regina, che accoglie lui e Jon sulla spiaggia. Salendo al castello gli racconta di venire da Naath.',
     },
   },
   daJon64: {
@@ -12704,8 +12704,8 @@ const dragonstone7 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'His king, whom he takes to Eastwatch. Davos stays there, saying he would only slow the hunt beyond the Wall.',
-      it: 'Il suo re, che accompagna al Forte Orientale. Davos resta lì, dicendo che oltre la Barriera rallenterebbe soltanto la spedizione.',
+      en: 'His king, whom he accompanies to Eastwatch. Davos stays there, saying he would be a liability beyond the Wall.',
+      it: 'Il suo re, che accompagna al Forte Orientale. Davos resta lì, dicendo che oltre la Barriera sarebbe solo un peso.',
     },
   },
   daTyrion65: {
@@ -12760,24 +12760,24 @@ const dragonstone7 = {
     character: 'daenerys-targaryen',
     type: { en: 'Ally', it: 'Alleata' },
     summary: {
-      en: 'The dragon queen, whom Yara backs with her ships. At the council on Dragonstone Yara urges an attack on King’s Landing at once; on Tyrion’s plan, her fleet takes the Dornish home.',
-      it: 'La regina dei draghi, che Yara sostiene con le sue navi. Al consiglio a Roccia del Drago Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la sua flotta riporta a casa i dorniani.',
+      en: 'The dragon queen, whom Yara backs with her ships. At the council on Dragonstone Yara urges an attack on King’s Landing at once; on Tyrion’s plan, her fleet is to take the Dornish home.',
+      it: 'La regina dei draghi, che Yara sostiene con le sue navi. Al consiglio a Roccia del Drago Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la sua flotta deve riportare a casa i dorniani.',
     },
   },
   asEuron63: {
     character: 'euron-greyjoy',
     type: { en: 'Uncle', it: 'Zio' },
     summary: {
-      en: 'Her uncle, who parades her in chains through King’s Landing and gives her to Cersei as a gift.',
-      it: 'Suo zio, che la fa sfilare in catene per Approdo del Re e la regala a Cersei.',
+      en: 'Her uncle, who parades her in chains through King’s Landing and brings her before Cersei.',
+      it: 'Suo zio, che la fa sfilare in catene per Approdo del Re e la porta davanti a Cersei.',
     },
   },
   asCersei63: {
     character: 'cersei-lannister',
     type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'The queen in King’s Landing, to whom Euron brings Yara as a gift, winning an alliance with the crown.',
-      it: 'La regina ad Approdo del Re, a cui Euron porta Yara in dono, ottenendo un’alleanza con la corona.',
+      en: 'The queen in King’s Landing, before whom Euron brings Yara and his other captives. She agrees to an alliance with him.',
+      it: 'La regina ad Approdo del Re, davanti a cui Euron porta Yara e le altre prigioniere. Accetta un’alleanza con lui.',
     },
   },
   asEllaria63: {

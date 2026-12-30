@@ -38568,16 +38568,16 @@ const dragonstone7 = {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
-      en: 'Her Hand. At the war council on Dragonstone he warns her against attacking King’s Landing. On his plan, which she takes, the Unsullied sail to take Casterly Rock while Yara’s ships carry the Dornish to besiege the city.',
-      it: 'Il suo Primo Cavaliere. Al consiglio di guerra a Roccia del Drago la sconsiglia di attaccare Approdo del Re. Secondo il suo piano, che lei accetta, gli Immacolati salpano per prendere Castel Granito mentre le navi di Yara portano i dorniani ad assediare la città.',
+      en: 'Her Hand. At the war council on Dragonstone he warns her against attacking King’s Landing. On his plan, which she takes, the Unsullied are to take Casterly Rock while Yara’s ships carry the Dornish to besiege the city.',
+      it: 'Il suo Primo Cavaliere. Al consiglio di guerra a Roccia del Drago la sconsiglia di attaccare Approdo del Re. Secondo il suo piano, che lei accetta, gli Immacolati devono prendere Castel Granito mentre le navi di Yara devono portare i dorniani ad assediare la città.',
     },
   },
   daeJon62: {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'The King in the North, whom Melisandre names as another who may be the prince who was promised. Tyrion vouches for him, and Daenerys has Tyrion invite Jon to Dragonstone to bend the knee.',
-      it: 'Il Re del Nord, che Melisandre indica come un altro che potrebbe essere il principe promesso. Tyrion garantisce per lui, e Daenerys gli fa invitare Jon a Roccia del Drago perché pieghi il ginocchio.',
+      en: 'The King in the North. Melisandre tells Daenerys he has a part to play; Tyrion vouches for him, and Daenerys has Tyrion invite Jon to Dragonstone to bend the knee.',
+      it: 'Il Re del Nord. Melisandre dice a Daenerys che anche lui avrà un ruolo; Tyrion garantisce per lui, e Daenerys gli fa invitare Jon a Roccia del Drago perché pieghi il ginocchio.',
     },
   },
   daeVarys62: {
@@ -38600,8 +38600,8 @@ const dragonstone7 = {
     character: 'asha-greyjoy',
     type: { en: 'Ally', it: 'Alleata' },
     summary: {
-      en: 'Theon’s sister, who sailed to Westeros with her hundred ships. At the war council Yara presses for an attack on King’s Landing at once; on Tyrion’s plan, her fleet takes Ellaria home to Dorne.',
-      it: 'La sorella di Theon, salpata per Westeros con le sue cento navi. Al consiglio di guerra Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la sua flotta riporta Ellaria a Dorne.',
+      en: 'Theon’s sister, who sailed to Westeros with her hundred ships. At the war council Yara presses for an attack on King’s Landing at once; on Tyrion’s plan, her fleet is to take Ellaria home to Dorne.',
+      it: 'La sorella di Theon, salpata per Westeros con le sue cento navi. Al consiglio di guerra Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la sua flotta deve riportare Ellaria a Dorne.',
     },
   },
   daeJon63: {
@@ -38640,8 +38640,8 @@ const dragonstone7 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'The King in the North. In the dragonglass caves he shows her old carvings of the White Walkers, left by those who once fought them together. She will fight for the North once he bends the knee. When she thinks of burning the Red Keep, Jon warns her that it would make her no different.',
-      it: 'Il Re del Nord. Nelle grotte del vetro di drago le mostra antiche incisioni degli Estranei, lasciate da chi un tempo li combatté insieme. Lei combatterà per il Nord quando lui piegherà il ginocchio. Quando pensa di bruciare la Fortezza Rossa, Jon le dice che così non sarebbe diversa dagli altri.',
+      en: 'The King in the North. In the dragonglass caves he shows her old carvings of the White Walkers, left by those who once fought them together. She will fight for the North once he bends the knee. When she thinks of burning the Red Keep, Jon warns her that it would make her no different from the tyrants before her.',
+      it: 'Il Re del Nord. Nelle grotte del vetro di drago le mostra antiche incisioni degli Estranei, lasciate da chi un tempo li combatté insieme. Lei combatterà per il Nord quando lui piegherà il ginocchio. Quando pensa di bruciare la Fortezza Rossa, Jon le dice che così non sarebbe diversa dai tiranni venuti prima di lei.',
     },
   },
   daeTyrion64: {
@@ -38792,8 +38792,8 @@ const dragonstone7 = {
     character: 'daenerys-targaryen',
     type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
     summary: {
-      en: 'The daughter of the king who burned Jon’s grandfather and uncle. On Dragonstone she asks him to bend the knee, and he refuses. She keeps him on the island, then lets him mine its dragonglass.',
-      it: 'La figlia del re che bruciò il nonno e lo zio di Jon. A Roccia del Drago gli chiede di piegare il ginocchio, e lui rifiuta. Lei lo trattiene sull’isola, poi gli permette di estrarre il vetro di drago.',
+      en: 'The daughter of the king who killed Jon’s grandfather and uncle. On Dragonstone she asks him to bend the knee, and he refuses. She keeps him on the island, then lets him mine its dragonglass.',
+      it: 'La figlia del re che uccise il nonno e lo zio di Jon. A Roccia del Drago gli chiede di piegare il ginocchio, e lui rifiuta. Lei lo trattiene sull’isola, poi gli permette di estrarre il vetro di drago.',
     },
   },
   jnTyrion63: {
@@ -38872,8 +38872,8 @@ const dragonstone7 = {
     character: 'davos-seaworth',
     type: { en: 'Adviser', it: 'Consigliere' },
     summary: {
-      en: 'Stannis’s former Hand. He takes Jon’s party to Eastwatch and stays there, saying he would only slow them down beyond the Wall.',
-      it: 'L’ex Primo Cavaliere di Stannis. Accompagna la spedizione di Jon al Forte Orientale e resta lì, dicendo che oltre la Barriera li rallenterebbe soltanto.',
+      en: 'Stannis’s former Hand. He takes Jon’s party to Eastwatch and stays there, since he thinks he would be a liability beyond the Wall.',
+      it: 'L’ex Primo Cavaliere di Stannis. Accompagna la spedizione di Jon al Forte Orientale e resta lì, perché pensa che oltre la Barriera sarebbe solo un peso.',
     },
   },
   jnDaenerys66: {
@@ -38905,15 +38905,15 @@ const dragonstone7 = {
     type: { en: 'Companion', it: 'Compagno' },
     summary: {
       en: 'The lord of the Brotherhood Without Banners, brought back from death six times. On the hunt for a wight he tells Jon that they were both brought back to fight for the living.',
-      it: 'Il lord della Fratellanza senza Vessilli, riportato in vita sei volte. Durante la spedizione dice a Jon che sono stati entrambi riportati indietro per combattere per i vivi.',
+      it: 'Il lord della Fratellanza senza Vessilli, riportato in vita sei volte. Durante la caccia a un non morto dice a Jon che sono stati entrambi riportati indietro per combattere per i vivi.',
     },
   },
   jnGendry66: {
     character: 'gendry',
     type: { en: 'Companion', it: 'Compagno' },
     summary: {
-      en: 'Robert Baratheon’s bastard son, who joins the hunt. When the dead surround them, Jon sends Gendry running back to Eastwatch to call for help.',
-      it: 'Il figlio bastardo di Robert Baratheon, che si unisce alla spedizione. Quando i morti li circondano, Jon manda Gendry di corsa al Forte Orientale a chiamare aiuto.',
+      en: 'Robert Baratheon’s bastard son, who joins the hunt. As the dead close in, Jon sends Gendry running back to Eastwatch to call for help.',
+      it: 'Il figlio bastardo di Robert Baratheon, che si unisce alla spedizione. Mentre i morti si avvicinano, Jon manda Gendry di corsa al Forte Orientale a chiamare aiuto.',
     },
   },
   jnDaenerys67: {
@@ -38980,6 +38980,14 @@ const dragonstone7 = {
       it: 'Il comandante degli Immacolati, che il piano di Tyrion manda a prendere Castel Granito, la sede della sua stessa famiglia.',
     },
   },
+  tyVarys62: {
+    character: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The eunuch who serves the queen with him. Varys is with Tyrion and Daenerys on Dragonstone when she questions his loyalty.',
+      it: 'L’eunuco che serve la regina con lui. Varys è con Tyrion e Daenerys a Roccia del Drago quando lei mette in dubbio la sua lealtà.',
+    },
+  },
   tyJon63: {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
@@ -39002,6 +39010,14 @@ const dragonstone7 = {
     summary: {
       en: 'The commander of the Unsullied, who takes Casterly Rock through the tunnel Tyrion built as a young man. He finds the castle almost empty, and Euron’s fleet burns the Unsullied ships.',
       it: 'Il comandante degli Immacolati, che prende Castel Granito dal passaggio costruito da Tyrion da giovane. Trova il castello quasi vuoto, e la flotta di Euron dà fuoco alle navi degli Immacolati.',
+    },
+  },
+  tyMissandei62: {
+    character: 'missandei',
+    type: { en: 'Queen’s interpreter', it: 'Interprete della regina' },
+    summary: {
+      en: 'The queen’s interpreter, at the war council on Dragonstone. When Melisandre speaks of the prince who was promised, Missandei explains the High Valyrian word.',
+      it: 'L’interprete della regina, al consiglio di guerra a Roccia del Drago. Quando Melisandre parla del principe promesso, Missandei spiega la parola in alto valyriano.',
     },
   },
   tyDaenerys64: {
@@ -39116,6 +39132,14 @@ const dragonstone7 = {
       it: 'La sacerdotessa rossa che ha servito Stannis. Arriva a Roccia del Drago, e Varys la interroga sul re che ha seguito.',
     },
   },
+  vaTyrion62: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s Hand, with Varys on Dragonstone. At the war council Tyrion warns the queen against attacking King’s Landing, and she takes his plan.',
+      it: 'Il Primo Cavaliere della regina, con Varys a Roccia del Drago. Al consiglio di guerra Tyrion sconsiglia alla regina di attaccare Approdo del Re, e lei accetta il suo piano.',
+    },
+  },
   vaMelisandre63: {
     character: 'melisandre',
     type: { en: 'Red priestess', it: 'Sacerdotessa rossa' },
@@ -39209,7 +39233,7 @@ const dragonstone7 = {
     type: { en: 'Old comrade', it: 'Vecchio commilitone' },
     summary: {
       en: 'A red priest he fought beside at Pyke. A dead bear mauls Thoros until Jorah kills it with dragonglass, and Thoros dies of his wounds on the frozen lake.',
-      it: 'Un prete rosso con cui ha combattuto a Pyke. Un orso morto sbrana Thoros finché Jorah non lo uccide con il vetro di drago, e Thoros muore delle ferite sul lago ghiacciato.',
+      it: 'Un prete rosso con cui ha combattuto a Pyke. Un orso morto azzanna Thoros finché Jorah non lo uccide con il vetro di drago, e Thoros muore delle ferite sul lago ghiacciato.',
     },
   },
   joJeor66: {
@@ -40766,25 +40790,13 @@ export const season1Relationships = {
       episode: 62,
       chapter: 344,
       source: 'episode',
-      value: [
-        dragonstone7.joSamwell62,
-        meereen6.joDaenerys55,
-        road5.jorJeor46,
-        meereen6.joTyrion55,
-        meereen6.joGreyWorm55,
-      ],
+      value: [dragonstone7.joSamwell62, meereen6.joDaenerys55, road5.jorJeor46],
     },
     {
       episode: 63,
       chapter: 344,
       source: 'episode',
-      value: [
-        dragonstone7.joSamwell63,
-        meereen6.joDaenerys55,
-        road5.jorJeor46,
-        meereen6.joTyrion55,
-        meereen6.joGreyWorm55,
-      ],
+      value: [dragonstone7.joSamwell63, meereen6.joDaenerys55, road5.jorJeor46],
     },
     {
       episode: 65,
@@ -45010,7 +45022,6 @@ export const season1Relationships = {
         dragonstone7.thYara62,
         dragonstone7.thEuron62,
         meereen6.thDaenerys59,
-        meereen6.thTyrion59,
         meereen6.thSansa57,
       ],
     },
@@ -50075,7 +50086,7 @@ export const season1Relationships = {
         dragonstone7.tyJon62,
         dragonstone7.tyEllaria62,
         dragonstone7.tyGreyWorm62,
-        meereen6.tyVarys60,
+        dragonstone7.tyVarys62,
       ],
     },
     {
@@ -50086,8 +50097,8 @@ export const season1Relationships = {
         dragonstone7.tyJon63,
         dragonstone7.tyDaenerys63,
         dragonstone7.tyGreyWorm63,
-        meereen6.tyVarys60,
-        meereen6.tyMissandei60,
+        dragonstone7.tyVarys62,
+        dragonstone7.tyMissandei62,
       ],
     },
     {
@@ -50099,7 +50110,7 @@ export const season1Relationships = {
         dragonstone7.tyJaime64,
         dragonstone7.tyJon63,
         dragonstone7.tyGreyWorm63,
-        meereen6.tyVarys60,
+        dragonstone7.tyVarys62,
       ],
     },
     {
@@ -54086,7 +54097,7 @@ export const season1Relationships = {
       value: [
         dragonstone7.vaDaenerys62,
         dragonstone7.vaMelisandre62,
-        meereen6.vaTyrion60,
+        dragonstone7.vaTyrion62,
         meereen6.vaOlenna60,
         meereen6.vaEllaria60,
       ],
@@ -54098,7 +54109,7 @@ export const season1Relationships = {
       value: [
         dragonstone7.vaMelisandre63,
         dragonstone7.vaDaenerys62,
-        meereen6.vaTyrion60,
+        dragonstone7.vaTyrion62,
         dragonstone7.vaEllaria63,
         road5.varIllyrio41,
       ],

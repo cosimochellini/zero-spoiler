@@ -26,7 +26,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'Casterly Rock while Yara’s ships carry the Dornish to besiege the city',
-      it: 'mentre le navi di Yara portano i dorniani ad assediare la città',
+      it: 'le navi di Yara devono portare i dorniani ad assediare la città',
     },
   },
   {
@@ -73,8 +73,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 62,
     order: 344,
     words: {
-      en: 'on Tyrion’s plan, her fleet takes Ellaria home to Dorne',
-      it: 'secondo il piano di Tyrion, la sua flotta riporta Ellaria a Dorne',
+      en: 'on Tyrion’s plan, her fleet is to take Ellaria home to Dorne',
+      it: 'il piano di Tyrion, la sua flotta deve riportare Ellaria a Dorne',
     },
   },
   {
@@ -133,8 +133,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 64,
     order: 344,
     words: {
-      en: 'Red Keep, Jon warns her that it would make her no different',
-      it: 'Fortezza Rossa, Jon le dice che così non sarebbe diversa dagli altri',
+      en: 'that it would make her no different from the tyrants before her',
+      it: 'dice che così non sarebbe diversa dai tiranni venuti prima di lei',
     },
   },
   {
@@ -481,8 +481,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 65,
     order: 344,
     words: {
-      en: 'stays there, saying he would only slow them down beyond the Wall',
-      it: 'Orientale e resta lì, dicendo che oltre la Barriera li rallenterebbe soltanto',
+      en: 'there, since he thinks he would be a liability beyond the Wall',
+      it: 'resta lì, perché pensa che oltre la Barriera sarebbe solo un peso',
     },
   },
   {
@@ -541,8 +541,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 66,
     order: 344,
     words: {
-      en: 'them, Jon sends Gendry running back to Eastwatch to call for help',
-      it: 'circondano, Jon manda Gendry di corsa al Forte Orientale a chiamare aiuto',
+      en: 'in, Jon sends Gendry running back to Eastwatch to call for help',
+      it: 'avvicinano, Jon manda Gendry di corsa al Forte Orientale a chiamare aiuto',
     },
   },
   {
@@ -643,6 +643,18 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
   {
     owner: 'tyrion-lannister',
+    person: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    unit: 'episode',
+    at: 62,
+    order: 344,
+    words: {
+      en: 'is with Tyrion and Daenerys on Dragonstone when she questions his loyalty',
+      it: 'a Roccia del Drago quando lei mette in dubbio la sua lealtà',
+    },
+  },
+  {
+    owner: 'tyrion-lannister',
     person: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     unit: 'episode',
@@ -675,6 +687,18 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     words: {
       en: 'finds the castle almost empty, and Euron’s fleet burns the Unsullied ships',
       it: 'vuoto, e la flotta di Euron dà fuoco alle navi degli Immacolati',
+    },
+  },
+  {
+    owner: 'tyrion-lannister',
+    person: 'missandei',
+    type: { en: 'Queen’s interpreter', it: 'Interprete della regina' },
+    unit: 'episode',
+    at: 63,
+    order: 344,
+    words: {
+      en: 'of the prince who was promised, Missandei explains the High Valyrian word',
+      it: 'Melisandre parla del principe promesso, Missandei spiega la parola in alto valyriano',
     },
   },
   {
@@ -843,6 +867,18 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     words: {
       en: 'comes to Dragonstone, and Varys questions her about the king she followed',
       it: 'Roccia del Drago, e Varys la interroga sul re che ha seguito',
+    },
+  },
+  {
+    owner: 'varys',
+    person: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    unit: 'episode',
+    at: 62,
+    order: 344,
+    words: {
+      en: 'warns the queen against attacking King’s Landing, and she takes his plan',
+      it: 'regina di attaccare Approdo del Re, e lei accetta il suo piano',
     },
   },
   {
@@ -1093,8 +1129,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 62,
     order: 344,
     words: {
-      en: 'may be the prince who was promised, and so may Jon Snow',
-      it: 'potrebbe essere lei il principe promesso, e potrebbe esserlo anche Jon Snow',
+      en: 'that she has a part to play in the war to come',
+      it: 'promesso, e le dice che avrà un ruolo nella guerra che verrà',
     },
   },
   {
@@ -1117,8 +1153,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 62,
     order: 344,
     words: {
-      en: 'to Daenerys as another who may be the prince who was promised',
-      it: 'indica a Daenerys come un altro che potrebbe essere il principe promesso',
+      en: 'too has a part to play, and urges her to meet him',
+      it: 'Daenerys che anche lui avrà un ruolo, e la esorta a incontrarlo',
     },
   },
   {
@@ -1213,8 +1249,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 65,
     order: 344,
     words: {
-      en: 'stays there, saying he would only slow the hunt beyond the Wall',
-      it: 'Davos resta lì, dicendo che oltre la Barriera rallenterebbe soltanto la spedizione',
+      en: 'Davos stays there, saying he would be a liability beyond the Wall',
+      it: 'Davos resta lì, dicendo che oltre la Barriera sarebbe solo un peso',
     },
   },
   {
@@ -1297,8 +1333,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 62,
     order: 344,
     words: {
-      en: 'on Tyrion’s plan, her fleet takes the Dornish home',
-      it: 'il piano di Tyrion, la sua flotta riporta a casa i dorniani',
+      en: 'on Tyrion’s plan, her fleet is to take the Dornish home',
+      it: 'piano di Tyrion, la sua flotta deve riportare a casa i dorniani',
     },
   },
   {
@@ -1309,8 +1345,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 63,
     order: 344,
     words: {
-      en: 'chains through King’s Landing and gives her to Cersei as a gift',
-      it: 'sfilare in catene per Approdo del Re e la regala a Cersei',
+      en: 'parades her in chains through King’s Landing and brings her before Cersei',
+      it: 'in catene per Approdo del Re e la porta davanti a Cersei',
     },
   },
   {
@@ -1321,8 +1357,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 63,
     order: 344,
     words: {
-      en: 'Euron brings Yara as a gift, winning an alliance with the crown',
-      it: 'a cui Euron porta Yara in dono, ottenendo un’alleanza con la corona',
+      en: 'She agrees to an alliance with him',
+      it: 'Accetta un’alleanza con lui',
     },
   },
   {
@@ -1345,8 +1381,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 62,
     order: 344,
     words: {
-      en: 'that she is his one fear, and they spend the night together',
-      it: 'che lei è la sua unica paura, e passano la notte insieme',
+      en: 'that she is his one weakness, and they spend the night together',
+      it: 'che lei è la sua unica debolezza, e passano la notte insieme',
     },
   },
   {
@@ -1369,8 +1405,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 64,
     order: 344,
     words: {
-      en: 'for him, and smiles when the queen asks what passed between them',
-      it: 'sorride quando la regina le chiede che cosa sia successo tra loro',
+      en: 'and she smiled when the queen asked what had passed between them',
+      it: 'quando la regina le ha chiesto che cosa fosse successo tra loro',
     },
   },
   {
@@ -1405,8 +1441,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 62,
     order: 344,
     words: {
-      en: 'that she is his one fear, and they spend the night together',
-      it: 'che lei è la sua unica paura, e passano la notte insieme',
+      en: 'that she is his one weakness, and they spend the night together',
+      it: 'che lei è la sua unica debolezza, e passano la notte insieme',
     },
   },
   {
@@ -1419,6 +1455,18 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     words: {
       en: 'whose plan sends Grey Worm and the Unsullied to take Casterly Rock',
       it: 'cui piano manda Verme Grigio e gli Immacolati a prendere Castel Granito',
+    },
+  },
+  {
+    owner: 'grey-worm',
+    person: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    unit: 'episode',
+    at: 62,
+    order: 344,
+    words: {
+      en: 'Tyrion’s plan to send Grey Worm and the Unsullied to Casterly Rock',
+      it: 'di Tyrion di mandare Verme Grigio e gli Immacolati a Castel Granito',
     },
   },
   {
@@ -1656,26 +1704,8 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
     },
   ],
   'jorah-mormont': [
-    {
-      at: 62,
-      shown: [
-        'samwell-tarly',
-        'daenerys-targaryen',
-        'jeor-mormont',
-        'tyrion-lannister',
-        'grey-worm',
-      ],
-    },
-    {
-      at: 63,
-      shown: [
-        'samwell-tarly',
-        'daenerys-targaryen',
-        'jeor-mormont',
-        'tyrion-lannister',
-        'grey-worm',
-      ],
-    },
+    { at: 62, shown: ['samwell-tarly', 'daenerys-targaryen', 'jeor-mormont'] },
+    { at: 63, shown: ['samwell-tarly', 'daenerys-targaryen', 'jeor-mormont'] },
     {
       at: 65,
       shown: [
@@ -1714,7 +1744,6 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'asha-greyjoy',
         'euron-greyjoy',
         'daenerys-targaryen',
-        'tyrion-lannister',
         'sansa-stark',
       ],
     },
