@@ -125,6 +125,8 @@ export const POINTS: Record<string, MapPoint> = {
   'hayford': { x: 276, y: 514 },
   'sows-horn': { x: 266, y: 506 },
   'the-whispers': { x: 364, y: 494 },
+  // #2551: the Dragonpit, on the hill above Flea Bottom
+  'dragonpit': { x: 326, y: 512 },
 
   // The Stormlands
   'storms-end': { x: 362, y: 640 },
