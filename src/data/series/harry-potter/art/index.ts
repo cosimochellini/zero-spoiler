@@ -1,6 +1,6 @@
 import type { Drawings, Redrawings } from '~/data/art/stroke'
 
-import { CHARACTER_DRAWINGS, TURBAN_UNWOUND } from './characters'
+import { CHARACTER_DRAWINGS, TURBAN, TURBAN_UNWOUND } from './characters'
 import { HOUSE_DRAWINGS } from './houses'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
 
@@ -22,8 +22,11 @@ export const REDRAWINGS: Redrawings = {
   'third-floor-corridor': [
     { episode: 8, chapter: 9, film: 1, untold: 'episode', value: LOCKED_DOOR },
   ],
-  // The turban comes off in front of the mirror.
+  // He wears the turban from the first feast, and it comes off in front of the
+  // mirror. The first stage is held in chapters alone: the show opens the
+  // record and tells the feast in one episode, and the film tells it all.
   'quirrell': [
+    { episode: 2, chapter: 7, source: 'chapter', value: TURBAN },
     {
       episode: 8,
       chapter: 17,

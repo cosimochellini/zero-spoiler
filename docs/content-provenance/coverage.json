@@ -36,9 +36,9 @@
     }
   },
   "harry-potter": {
-    "chronicle": "ruling:#2576",
-    "featured": "ruling:#2576",
+    "chronicle": "#2586",
+    "featured": "#2586",
     "features": "ruling:#2576",
-    "leadsNamed": "ruling:#2576"
+    "leadsNamed": "#2586"
   }
 }

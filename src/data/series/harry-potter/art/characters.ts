@@ -144,41 +144,50 @@ export const CHARACTER_DRAWINGS = {
     },
     { d: 'M66 90 l6 -8 M76 90 l7 -9 M86 90 l7 -9', role: 'ambient' },
   ],
-  // The turban he wears from the first feast, wound tight, its loose end in
-  // tint: chapter 7, film 1, episode 2.
+  // A book in two shaking hands, the tremor in tint: he is all nerves in the
+  // Leaky Cauldron, and says he is there for a book on vampires: chapter 5.
   'quirrell': [
-    { d: 'M34 104 Q22 52 78 38 Q136 40 128 104' },
+    { d: 'M46 52 L104 40 L114 118 L56 132 Z' },
+    { d: 'M46 52 L38 58 L48 138 L56 132 M48 138 L106 124 L114 118' },
+    { d: 'M43 62 L51 134 M41 60 L49 137', role: 'soft' },
+    { d: 'M56 60 L98 51 L105 110 L63 121 Z', role: 'soft' },
     {
-      d: 'M34 104 Q80 84 128 104 Q126 122 118 126 Q80 108 44 126 Q36 120 34 104 Z',
+      d: 'M36 96 Q28 98 28 106 Q28 112 36 112 L62 106 Q68 102 64 98 Q60 95 52 97 L42 99 M36 112 Q30 116 32 122 Q34 128 42 126 L64 120 Q70 116 66 112 Q64 109 58 110',
     },
-    { d: 'M30 88 Q66 58 124 78 M32 72 Q66 44 114 58 M46 54 Q70 38 98 44' },
-    { d: 'M124 78 Q104 96 92 118 M114 58 Q84 76 62 114', role: 'soft' },
     {
-      d: 'M118 122 Q134 134 126 150 Q122 162 132 172 L114 170 Q106 158 112 146 Q116 134 104 118',
+      d: 'M124 82 Q132 84 132 92 Q132 98 124 99 L100 104 Q93 102 96 97 Q98 93 106 92 L117 89 M124 99 Q132 102 130 108 Q128 114 120 114 L102 118 Q95 117 97 111 Q99 108 105 108',
+    },
+    {
+      d: 'M30 122 L14 146 L34 172 L56 136 M130 108 L148 132 L130 164 L108 126',
+    },
+    { d: 'M20 146 L36 164 M142 132 L128 154', role: 'soft' },
+    {
+      d: 'M20 90 Q12 98 20 106 M12 86 Q2 98 12 110 M140 76 Q148 84 140 92 M148 72 Q158 84 148 96',
       role: 'accent',
     },
-    { d: 'M72 44 Q80 32 90 40 Q88 50 78 50 Z', role: 'soft' },
+    { d: 'M94 58 l-14 16 M98 68 l-18 20 M100 80 l-12 12', role: 'ambient' },
+    shadow(80, 186, 46),
+  ],
+  // The Potters' house as he left it, its torn roof in tint. Hagrid tells
+  // Dumbledore that it was almost destroyed: chapter 1.
+  'lord-voldemort': [
+    { d: 'M28 152 V92 L20 96 L50 58' },
     {
-      d: 'M112 90 l8 -8 M116 98 l8 -8 M106 72 l8 -7 M98 60 l7 -6',
+      d: 'M50 58 L62 72 L68 66 L74 84 L82 78 L88 100 L98 96 L104 116 L116 112 L122 132',
+      role: 'accent',
+    },
+    { d: 'M122 132 V152' },
+    { d: 'M34 84 V48 H46 V63 M31 48 H49' },
+    { d: 'M50 152 V122 H70 V152' },
+    { d: 'M38 98 H54 V112 H38 Z M46 98 V112 M38 105 H54' },
+    { d: 'M64 70 L84 38 M76 82 L100 54 M90 98 L114 72 M106 114 L126 94' },
+    { d: 'M126 152 L132 140 L142 144 L150 152 M10 152 L16 144 L26 152' },
+    { d: 'M94 152 L102 142 L114 152', role: 'soft' },
+    {
+      d: 'M78 112 H90 M80 122 H94 M78 134 H92 M100 132 H112 M32 122 H42 M34 134 H44',
       role: 'ambient',
     },
-    { d: 'M52 128 Q48 148 58 160 M96 124 Q100 140 96 152', role: 'soft' },
-    shadow(78, 182, 46),
-  ],
-  // A green flash from the end of a wand, all that Harry remembers of the
-  // night: chapter 2, episode 1.
-  'lord-voldemort': [
-    { d: 'M20 172 L80 100 L86 105 L28 178 Q20 180 20 172 Z' },
-    { d: 'M34 156 L42 163 M40 149 L48 156', role: 'soft' },
-    {
-      d: 'M88 98 L94 66 L104 76 L112 34 L122 62 L144 44 L130 74 L152 80 L126 90 L138 108 L112 98 L104 116 L100 98 Z',
-      role: 'accent',
-    },
-    { d: 'M112 78 L118 66 M116 84 L128 82 M106 86 L100 80', role: 'soft' },
-    { d: 'M76 74 L70 58 M66 86 L48 78 M108 128 L112 144 M130 122 L144 132' },
-    { d: 'M52 60 L44 48 M88 48 L86 32 M146 112 L156 116', role: 'soft' },
-    { d: 'M24 168 l8 5 M52 134 l8 6 M60 124 l8 6', role: 'ambient' },
-    shadow(40, 188, 30),
+    { d: 'M4 152 H156 M16 162 H60 M78 162 H146 M40 172 H112', role: 'ambient' },
   ],
   // The black robe with the silver clasp he is being fitted for, on its
   // stand, the clasp in tint: chapter 5.
@@ -359,23 +368,33 @@ export const CHARACTER_DRAWINGS = {
     },
     { d: 'M8 168 H152 M14 176 H146', role: 'ambient' },
   ],
-  // The cauldron of his first lesson, the fumes in tint: chapter 8, film 1.
+  // His hooked nose, in tint, between curtains of black hair, as Harry sees
+  // him across the hall at the first feast: chapter 7, film 1, episode 2.
   'severus-snape': [
-    { d: 'M38 88 Q22 142 80 150 Q138 142 122 88' },
-    { d: 'M30 84 Q80 66 130 84 Q80 102 30 84 Z' },
-    { d: 'M42 84 Q80 74 118 84 Q80 94 42 84 Z', role: 'soft' },
     {
-      d: 'M62 74 Q46 58 62 46 Q76 34 60 16 M84 72 Q72 56 88 44 Q104 32 90 12 M104 74 Q98 62 108 54 Q118 46 112 34',
+      d: 'M78 24 Q40 20 32 62 Q26 100 34 134 Q42 142 52 136 Q46 96 58 62 Q64 46 78 40',
+    },
+    {
+      d: 'M78 24 Q120 18 128 62 Q134 100 126 134 Q118 142 108 136 Q114 96 102 62 Q96 46 78 40',
+    },
+    { d: 'M54 118 Q62 144 80 150 Q98 144 106 118' },
+    {
+      d: 'M82 62 Q70 72 66 92 Q60 108 68 116 Q74 112 84 114 Q90 112 90 106',
       role: 'accent',
     },
-    { d: 'M52 144 L44 162 M108 144 L116 162 M80 150 V166' },
-    { d: 'M32 98 Q18 102 28 118 M128 98 Q142 102 132 118' },
-    { d: 'M48 104 Q46 124 58 136', role: 'soft' },
+    { d: 'M66 142 V158 M94 142 V158' },
     {
-      d: 'M96 140 l20 -30 M88 144 l20 -30 M106 134 l14 -20 M78 146 l18 -28',
+      d: 'M66 154 L56 148 L24 168 Q16 174 14 186 H146 Q144 174 136 168 L104 148 L94 154 L80 172 Z',
+    },
+    { d: 'M80 172 V186', role: 'soft' },
+    {
+      d: 'M40 58 Q34 92 42 130 M50 48 Q40 84 46 116 M120 58 Q126 92 118 130 M110 48 Q120 84 114 116',
       role: 'ambient',
     },
-    shadow(80, 178, 54),
+    {
+      d: 'M30 184 L42 170 M42 184 L54 168 M118 184 L106 168 M130 184 L118 170',
+      role: 'ambient',
+    },
   ],
   // The pile of books he stands on to see over his desk, and his wand, in
   // tint: chapter 8, film 1.
@@ -553,6 +572,30 @@ export const CHARACTER_DRAWINGS = {
     shadow(82, 174, 66),
   ],
 } satisfies Record<string, Stroke[]>
+
+/**
+ * The turban he wears from the first feast, wound tight, its loose end in
+ * tint: chapter 7.
+ */
+export const TURBAN: Stroke[] = [
+  { d: 'M34 104 Q22 52 78 38 Q136 40 128 104' },
+  {
+    d: 'M34 104 Q80 84 128 104 Q126 122 118 126 Q80 108 44 126 Q36 120 34 104 Z',
+  },
+  { d: 'M30 88 Q66 58 124 78 M32 72 Q66 44 114 58 M46 54 Q70 38 98 44' },
+  { d: 'M124 78 Q104 96 92 118 M114 58 Q84 76 62 114', role: 'soft' },
+  {
+    d: 'M118 122 Q134 134 126 150 Q122 162 132 172 L114 170 Q106 158 112 146 Q116 134 104 118',
+    role: 'accent',
+  },
+  { d: 'M72 44 Q80 32 90 40 Q88 50 78 50 Z', role: 'soft' },
+  {
+    d: 'M112 90 l8 -8 M116 98 l8 -8 M106 72 l8 -7 M98 60 l7 -6',
+    role: 'ambient',
+  },
+  { d: 'M52 128 Q48 148 58 160 M96 124 Q100 140 96 152', role: 'soft' },
+  shadow(78, 182, 46),
+]
 
 /**
  * Quirrell with the turban off: the cloth he unwinds in front of the mirror

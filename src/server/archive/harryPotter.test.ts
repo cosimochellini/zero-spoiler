@@ -159,14 +159,18 @@ describe('what the first story keeps for its end', () => {
     }
   })
 
-  it('takes the turban off at the same points', () => {
+  it('puts the turban on at the feast and takes it off at the same points', () => {
     const quirrell = entityOf('quirrell')
     const strokes = (medium: Medium, count: number): unknown =>
       drawingOf(quirrell, readerAt(medium, count)).strokes
-    const unwound = REDRAWINGS['quirrell']?.[0]?.value
+    const [worn, unwound] = (REDRAWINGS['quirrell'] ?? []).map(
+      ({ value }) => value,
+    )
 
     expect(unwound).toBeDefined()
-    expect(strokes('chapter', 16)).toStrictEqual(DRAWINGS.quirrell)
+    expect(strokes('chapter', 6)).toStrictEqual(DRAWINGS.quirrell)
+    expect(strokes('chapter', 7)).toStrictEqual(worn)
+    expect(strokes('chapter', 16)).toStrictEqual(worn)
     expect(strokes('chapter', 17)).toStrictEqual(unwound)
     expect(strokes('film', 1)).toStrictEqual(unwound)
     expect(strokes('episode', 8)).toStrictEqual(DRAWINGS.quirrell)

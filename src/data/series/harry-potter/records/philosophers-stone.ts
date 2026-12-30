@@ -302,7 +302,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'ginny-weasley', tint: 'flamingo' },
     },
-    // Books: Percy says his name at the feast. Show: Ron says it at the feast.
+    // Books: Percy names him at the feast; who says his first name is not checked. Show: Ron says it at the feast.
     {
       id: 'severus-snape',
       kind: 'character',

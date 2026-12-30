@@ -13,8 +13,9 @@ is copied. A comment above each drawing names the object and its chapter.
 
 - **The object is from the record's own chapter, or tells nothing more.** Fred is
   the trunk he lifts at the station, not the bat he plays with three chapters
-  later.
-- **A secret is a stage.** Quirrell's turban comes off at chapter 17 and film 1,
+  later. Three records of chapter 1 are drawn by a plain object of chapter 2 that
+  gives away no plot: Harry's glasses, Petunia's scissors and Dudley's presents.
+- **A secret is a stage.** Quirrell's turban, on from chapter 7, comes off at chapter 17 and film 1,
   with `untold: 'episode'` until the show tells it.
 
 ## Houses

@@ -86,7 +86,9 @@ not tell it.
 - **Voldemort.** Status unknown at the gate, alive at chapter 15, which the show
   has not told.
 - **Quirrell.** Whom he serves, and his death, at chapter 17, which the show has
-  not told. His drawing changes at the same point.
+  not told. His drawing changes at the same point. In the books he wears the
+  turban from chapter 7: the wiki’s book page has it in chapter 5, two others at
+  the feast, and the later one is kept.
 
 ## Left out
 
