@@ -136,6 +136,8 @@ episode, show only.
   candidate show gate: #2599. Her show side was never named to episode 60 either
   (the season-6 Dorne and Reach inventory). A show side on her record is a step
   on an earlier record, so it is left to #2550's follow-up, not added here.
+  #2599 opens it at 63 (owner, 2026-12-30), with her death there, her show cards
+  and a show drawing; her book side is unchanged.
 
 ## Relationships (#2572)
 

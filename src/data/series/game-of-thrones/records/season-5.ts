@@ -782,12 +782,12 @@ export const season5: ThronesSaga = {
       ],
       // The show's log, at its gate (63): Ellaria's daughter, as "Sons of
       // the Harpy" (44) tells; taken at sea in "Stormborn" (62); poisoned
-      // by Cersei with a kiss and left chained in the cell facing her
-      // mother in "The Queen's Justice" (63). The poison's end is not shown
-      // there, so no death is filed (owner check).
+      // by Cersei with a kiss, the poison Ellaria used on Myrcella, and
+      // left to die chained in the cell facing her mother in "The Queen's
+      // Justice" (63; Game of Thrones Wiki, the episode and Tyene Sand).
       episodeLog: {
-        it: 'È la figlia di Oberyn Martell e di Ellaria Sand, una delle Serpi delle Sabbie. Catturata in mare con la madre, viene portata alla regina Cersei, che la avvelena con un bacio e la lascia incatenata in una cella davanti a Ellaria.',
-        en: 'She is the daughter of Oberyn Martell and Ellaria Sand, and one of the Sand Snakes. Taken at sea with her mother, she is brought to Queen Cersei, who poisons her with a kiss and leaves her chained in a cell facing Ellaria.',
+        it: 'È la figlia di Oberyn Martell e di Ellaria Sand, una delle Serpi delle Sabbie. Catturata in mare con la madre, viene portata alla regina Cersei, che la avvelena con un bacio e la lascia morire incatenata in una cella davanti a Ellaria.',
+        en: 'She is the daughter of Oberyn Martell and Ellaria Sand, and one of the Sand Snakes. Taken at sea with her mother, she is brought to Queen Cersei, who poisons her with a kiss and leaves her to die chained in a cell facing Ellaria.',
       },
       log: {
         it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Consiglia allo zio Doran di dare in sposa la principessa Myrcella al figlio di Doran, e di incoronare Myrcella regina, come vuole la legge di Dorne: i Lannister marcerebbero su Dorne e si dissanguerebbero nei suoi passi.',
@@ -796,8 +796,12 @@ export const season5: ThronesSaga = {
       status: [
         { episode: 42, chapter: 228, source: 'chapter', value: 'captured' },
         { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
-        // The show's, at her gate: see her role.
-        { episode: 63, chapter: 344, source: 'episode', value: 'captured' },
+        // The show's, at her gate: Cersei poisons her in the cell in "The
+        // Queen's Justice" (63). Her death is not shown on screen; the Game
+        // of Thrones Wiki gives that episode as her death (Tyene Sand,
+        // DeathEp; the episode's Behind the scenes cites HBO's viewer's
+        // guide listing her deceased after it). Owner check.
+        { episode: 63, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         sandSnake({ episode: 42, chapter: 228, source: 'chapter' }),

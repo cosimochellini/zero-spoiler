@@ -1126,6 +1126,8 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   { group: 'Oldtown and the Citadel', issue: '#2566', owners: [] },
   { group: 'Beyond the Wall', issue: '#2569', owners: [] },
   { group: 'The war in the south', issue: '#2572', owners: ['dickon-tarly'] },
+  // A stage-5 record whose show side opens in season 7.
+  { group: 'Tyene Sand’s show side', issue: '#2599', owners: ['tyene-sand'] },
 ]
 
 /** Ids in alphabetical order. */
@@ -13213,7 +13215,8 @@ describe.each(LOCALES)(
       'gerold-dayne',
       'lollys-stokeworth',
       'nymeria-sand',
-      'tyene-sand',
+      // Tyene Sand's show cards open in season 7 (#2599):
+      // `thronesTyeneShow.test.ts` pins them.
     ])('keeps %s off show pages', (owner) => {
       expect(
         projected(owner, ep(archive.series.episodeCeiling), locale),

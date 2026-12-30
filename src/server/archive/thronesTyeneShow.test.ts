@@ -1,0 +1,242 @@
+import { describe, expect, it } from 'vitest'
+
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
+import { type Locale, LOCALES } from '~/i18n/locales'
+import { recordIn, slotOpen, type Unit } from '~/test/gates'
+import { loadedSeries } from '~/test/series'
+import { reader } from '~/test/thrones'
+import {
+  cardOn,
+  checkPins,
+  people,
+  type RelationshipPin,
+  typeOn,
+} from '~/test/thronesRelationships'
+
+import { characterPage } from './pages.server'
+import { placePage } from './placePage.server'
+import { drawingOf } from './project.server'
+
+const { archive } = loadedSeries('game-of-thrones')
+
+// Tyene Sand's show side (#2599, owner ruling 2026-12-30). The books open
+// her at The Captain of Guards (228); the show at "The Queen's Justice"
+// (63), where Varys reports her captured. Every number here is written by
+// hand from the Game of Thrones Wiki, never read from the archive.
+const ID = 'tyene-sand'
+
+/** Her gate in each medium. */
+const GATE: Record<Unit, number> = { episode: 63, chapter: 228 }
+
+/** The show's last episode, and the books' last site chapter. */
+const END: Record<Unit, number> = { episode: 73, chapter: 344 }
+
+/** Her show steps at her gate, each the show's alone. */
+const SHOW_ROLE = {
+  en: 'Sand Snake, Queen Cersei’s prisoner',
+  it: 'Serpe delle Sabbie, prigioniera della regina Cersei',
+}
+const SHOW_AFFILIATION = {
+  en: 'Sand Snakes, Dorne',
+  it: 'Serpi delle Sabbie, Dorne',
+}
+
+/** A phrase of each log, to tell which one a page prints. */
+const SHOW_LOG = {
+  en: 'who poisons her with a kiss',
+  it: 'che la avvelena con un bacio',
+}
+const BOOK_LOG = {
+  en: 'She urges her uncle Doran',
+  it: 'Consiglia allo zio Doran',
+}
+
+/** Her show cards, all at her gate, ordered by chapter 344. */
+const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
+  {
+    owner: ID,
+    person: 'ellaria-sand',
+    type: { en: 'Mother', it: 'Madre' },
+    unit: 'episode',
+    at: 63,
+    order: 344,
+    words: {
+      en: 'so that Ellaria must watch her daughter die',
+      it: 'perché Ellaria guardi morire la figlia',
+    },
+  },
+  {
+    owner: ID,
+    person: 'oberyn-martell',
+    type: { en: 'Father', it: 'Padre' },
+    unit: 'episode',
+    at: 63,
+    order: 344,
+    words: {
+      en: 'Cersei recalls how Oberyn died',
+      it: 'Cersei ricorda come è morto Oberyn',
+    },
+  },
+  {
+    owner: ID,
+    person: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    unit: 'episode',
+    at: 63,
+    order: 344,
+    words: {
+      en: 'Cersei kisses Tyene with the same poison',
+      it: 'Cersei bacia Tyene con lo stesso veleno',
+    },
+  },
+  {
+    owner: ID,
+    person: 'euron-greyjoy',
+    type: { en: 'Captor', it: 'Carceriere' },
+    unit: 'episode',
+    at: 63,
+    order: 344,
+    words: {
+      en: 'His men overpower Tyene below decks',
+      it: 'I suoi uomini sopraffanno Tyene sottocoperta',
+    },
+  },
+]
+
+/** The people her book page shows at her book gate. */
+const BOOK_PEOPLE = [
+  'areo-hotah',
+  'doran-martell',
+  'myrcella-baratheon',
+  'nymeria-sand',
+  'oberyn-martell',
+]
+
+const byId = (a: string, b: string): number => a.localeCompare(b)
+
+/** Her status for a reader at this count. */
+function statusAt(unit: Unit, count: number): string | undefined {
+  return archive.latestOf(reader(unit, count), recordIn(archive, ID), 'status')
+}
+
+/** Sunspear's page for a reader at this count, as one string. */
+function sunspearAt(unit: Unit, count: number): string {
+  return JSON.stringify(placePage('sunspear', reader(unit, count)) ?? null)
+}
+
+function page(unit: Unit, count: number, locale: Locale = 'en'): string {
+  return JSON.stringify(characterPage(ID, reader(unit, count, locale)) ?? null)
+}
+
+describe.each(LOCALES)('Tyene Sand’s show side in %s', (locale) => {
+  it.each(['episode', 'chapter'] as const)(
+    'opens her by %s at her gate, and not one before',
+    (unit) => {
+      expect(slotOpen(ID, reader(unit, GATE[unit] - 1, locale))).toBe(false)
+      expect(slotOpen(ID, reader(unit, GATE[unit], locale))).toBe(true)
+    },
+  )
+
+  it('gives a show reader the show’s log, and a book reader the books’', () => {
+    const shown = page('episode', GATE.episode, locale)
+    const told = page('chapter', END.chapter, locale)
+
+    expect(shown).toContain(SHOW_LOG[locale])
+    expect(shown).not.toContain(BOOK_LOG[locale])
+    expect(told).toContain(BOOK_LOG[locale])
+    expect(told).not.toContain(SHOW_LOG[locale])
+  })
+
+  it('gives a show reader her show role and affiliation at her gate', () => {
+    const shown = page('episode', GATE.episode, locale)
+
+    expect(shown).toContain(SHOW_ROLE[locale])
+    expect(shown).toContain(SHOW_AFFILIATION[locale])
+  })
+
+  it('keeps her show steps off every book page', () => {
+    const told = page('chapter', END.chapter, locale)
+
+    expect(told).not.toContain(SHOW_ROLE[locale])
+    expect(told).not.toContain(SHOW_AFFILIATION[locale])
+  })
+
+  checkPins(PINS, locale)
+
+  it.each(PINS)('types her card on $person', ({ person, type }) => {
+    expect(typeOn([ID, person], ['episode', GATE.episode], locale)).toBe(
+      type[locale],
+    )
+  })
+
+  it('shows her show cards from her gate to the end of the show', () => {
+    const shown = PINS.map(({ person }) => person).toSorted(byId)
+
+    expect(people(ID, ['episode', GATE.episode - 1], locale)).toStrictEqual([])
+    for (let count = GATE.episode; count <= END.episode; count += 1) {
+      expect(
+        people(ID, ['episode', count], locale).toSorted(byId),
+        `episode ${String(count)}`,
+      ).toStrictEqual(shown)
+    }
+    for (const { person } of PINS) {
+      expect(cardOn([ID, person], ['episode', END.episode], locale)).toBe(
+        cardOn([ID, person], ['episode', GATE.episode], locale),
+      )
+    }
+  })
+
+  it('keeps her book cards on book pages, and the show’s off them', () => {
+    expect(
+      people(ID, ['chapter', GATE.chapter], locale).toSorted(byId),
+    ).toStrictEqual(BOOK_PEOPLE)
+    for (const { person } of PINS) {
+      expect(cardOn([ID, person], ['chapter', END.chapter], locale)).not.toBe(
+        cardOn([ID, person], ['episode', GATE.episode], locale),
+      )
+    }
+  })
+})
+
+describe('Tyene Sand’s show status', () => {
+  it('files her dead at her show gate, and never for a book reader', () => {
+    expect(statusAt('episode', GATE.episode)).toBe('deceased')
+    expect(statusAt('episode', END.episode)).toBe('deceased')
+    expect(statusAt('chapter', GATE.chapter)).toBe('captured')
+    expect(statusAt('chapter', 310)).toBe('alive')
+    expect(statusAt('chapter', END.chapter)).toBe('alive')
+  })
+})
+
+describe('Tyene Sand’s drawings', () => {
+  const entity = recordIn(archive, ID)
+  const stage = REDRAWINGS[ID]?.[0]
+
+  it('draws the show’s daggers from her show gate', () => {
+    expect(stage?.episode).toBe(GATE.episode)
+    expect(stage?.chapter).toBe(END.chapter)
+    expect(stage?.source).toBe('episode')
+    expect(
+      drawingOf(entity, reader('episode', GATE.episode)).strokes,
+    ).toStrictEqual(stage?.value)
+    expect(
+      drawingOf(entity, reader('episode', END.episode)).strokes,
+    ).toStrictEqual(stage?.value)
+  })
+
+  it('keeps the books’ embroidery for a book reader to the end', () => {
+    expect(
+      drawingOf(entity, reader('chapter', GATE.chapter)).strokes,
+    ).toStrictEqual(DRAWINGS[ID])
+    expect(
+      drawingOf(entity, reader('chapter', END.chapter)).strokes,
+    ).toStrictEqual(DRAWINGS[ID])
+  })
+})
+
+describe('Sunspear’s records', () => {
+  it('meets Tyene there in the books, never in the show', () => {
+    expect(sunspearAt('chapter', GATE.chapter)).toContain(`"${ID}"`)
+    expect(sunspearAt('episode', END.episode)).not.toContain(`"${ID}"`)
+  })
+})
