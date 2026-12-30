@@ -295,7 +295,6 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'fire-against-the-snow': 'stannis-baratheon arnolf-karstark',
     'home-to-pyke': 'theon-greyjoy asha-greyjoy',
     'the-tyrell-army': 'jaime-lannister kevan-lannister',
-    'the-walk-margaery-faces': 'tommen-baratheon pycelle',
     'defeated-in-battle': 'melisandre davos-seaworth',
     'the-cobblers-story': 'margaery-tyrell high-sparrow unella',
     'seven-years': 'tyrion-lannister missandei grey-worm',

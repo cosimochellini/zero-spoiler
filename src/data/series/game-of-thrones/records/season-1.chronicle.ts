@@ -7095,7 +7095,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [54, 344, 'the-walk-margaery-faces'],
+      [54, 344],
       { it: 'La camminata di Margaery', en: 'The walk Margaery faces' },
       {
         it: 'Il Gran Maestro [[pycelle|Pycelle]] consiglia a Tommen di assecondare l’[[high-sparrow|Alto Passero]] e il Credo Militante, finché non entra [[cersei-lannister|Cersei]], che manda via Pycelle. Tommen dice alla madre che la Corona non deve inimicarsi ancora i passeri, per paura che facciano del male a [[margaery-tyrell|Margaery]]. Cersei gli ricorda come l’hanno umiliata, fa leva sul suo amore per Margaery e dice che l’Alto Passero non rispetta né re né regine. Allora Tommen le rivela un segreto che l’Alto Passero gli ha confidato: Margaery dovrà compiere la camminata dell’espiazione.',
@@ -8361,7 +8361,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [54, 344, 'the-walk-margaery-faces'],
+      [54, 344],
       { it: 'Consigli al re', en: 'Advice for the king' },
       {
         it: 'Pycelle sta consigliando a re [[tommen-baratheon|Tommen]] di assecondare l’[[high-sparrow|Alto Passero]] e il Credo Militante quando entra [[cersei-lannister|Cersei]]. La regina madre chiede a Pycelle di lasciarla sola con il figlio, con il pretesto di sapere delle ultime riunioni del concilio ristretto, e Pycelle se ne va. Sola con Tommen, Cersei lo mette contro l’Alto Passero e scopre che [[margaery-tyrell|Margaery]] dovrà compiere la camminata dell’espiazione.',
