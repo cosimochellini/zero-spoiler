@@ -13,6 +13,8 @@
  */
 export const THRONES_STAGE_7_TITLES = {
   // #2561, the seventh stage's Winterfell and North cast.
+  // Section 5.5.3, Rickard's daughter: the page has a second "Lyanna Stark"
+  // section, for Cregan's.
   'lyanna-stark': 'Casa Stark#Lyanna Stark',
   'rhaegar-targaryen': 'Casa Targaryen#Rhaegar Targaryen',
 }

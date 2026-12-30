@@ -76,9 +76,10 @@ export const season7: ThronesSaga = {
     // Bran sees the wedding before a heart tree, says that Rhaegar did not
     // kidnap Lyanna and that they loved each other, and hears her last words
     // to Ned (Game of Thrones Wiki, the episode's "At Winterfell", Lyanna
-    // Stark and Rhaegar Targaryen). Her earlier visions, "Home" (52),
-    // "Oathbreaker" (53) and "The Winds of Winter" (60), come before the
-    // gate and are told as such. The name Jon is given there is left out:
+    // Stark and Rhaegar Targaryen). Her earlier sights, in visions at
+    // "Home" (52), "Blood of My Blood" (56, a flash) and "The Winds of
+    // Winter" (60), come before the gate and are told as such; at
+    // "Oathbreaker" (53) she is only heard. The name Jon is given there is left out:
     // the books' Aegon Targaryen is Young Griff's claim, a record of the
     // books alone.
     'lyanna-stark': {
@@ -111,8 +112,8 @@ export const season7: ThronesSaga = {
         en: 'Prince of House Targaryen',
       },
       log: {
-        it: 'È il fratello maggiore di Daenerys Targaryen, ucciso da Robert Baratheon durante la ribellione, molti anni prima dell’inizio della storia. A Grande Inverno Samwell Tarly racconta a Bran Stark che l’Alto Septon ha annullato il primo matrimonio di Rhaegar e lo ha sposato in segreto a un’altra donna, a Dorne. Bran guarda nel passato e vede Rhaegar sposare Lyanna Stark davanti a un albero del cuore. Dice che Rhaegar non ha rapito Lyanna: i due si amavano, e Jon Snow è il loro figlio legittimo.',
-        en: 'He is Daenerys Targaryen’s elder brother, killed by Robert Baratheon in the rebellion, many years before the story begins. At Winterfell Samwell Tarly tells Bran Stark that the High Septon annulled Rhaegar’s first marriage and married him in secret to another woman, in Dorne. Bran looks into the past and sees Rhaegar marry Lyanna Stark before a heart tree. He says that Rhaegar did not kidnap Lyanna: the two loved each other, and Jon Snow is their trueborn son.',
+        it: 'È il fratello maggiore di Daenerys Targaryen, ucciso da Robert Baratheon durante la ribellione, molti anni prima dell’inizio della storia. A Grande Inverno Samwell Tarly racconta a Bran Stark che l’Alto Septon ha annullato il primo matrimonio di Rhaegar e lo ha sposato in segreto a Lyanna Stark. Bran guarda nel passato e vede le nozze, davanti a un albero del cuore. Dice che Rhaegar non ha rapito Lyanna: i due si amavano, e Jon Snow è il loro figlio legittimo.',
+        en: 'He is Daenerys Targaryen’s elder brother, killed by Robert Baratheon in the rebellion, many years before the story begins. At Winterfell Samwell Tarly tells Bran Stark that the High Septon annulled Rhaegar’s first marriage and married him in secret to Lyanna Stark. Bran looks into the past and sees the wedding, before a heart tree. He says that Rhaegar did not kidnap Lyanna: the two loved each other, and Jon Snow is their trueborn son.',
       },
       status: [
         { episode: 67, chapter: 344, source: 'episode', value: 'deceased' },
@@ -156,14 +157,20 @@ export const season7: ThronesSaga = {
     // "The Dragon and the Wolf" (episode 67): Bran to Sam, "He's the son of
     // Rhaegar Targaryen and my aunt Lyanna Stark", then the vision of her
     // wedding (Game of Thrones Wiki, Rhaegar Targaryen, quotes, and the
-    // episode's "At Winterfell"). She is seen first in visions in "Home"
-    // (52), "Oathbreaker" (53) and "The Winds of Winter" (60), where no line
-    // read says her name: floors only, so she was left pending in the sixth
-    // stage (#1951). The show says her name long before, from "Winter Is
+    // episode's "At Winterfell"). She is seen in visions at "Home" (52),
+    // "Blood of My Blood" (56, a flash) and "The Winds of Winter" (60), and
+    // only heard at "Oathbreaker" (53). A vision counts as narration (owner,
+    // 2026-11-22, #1525), so a sight in a vision opens nobody, even when the
+    // name was said before; a vision character is filed only where the show
+    // names them on screen in that scene (owner, #1951), so she was left
+    // pending in the sixth stage. "The Broken Man" (57) has Sansa tell Lyanna
+    // Mormont "You were named for my aunt Lyanna": named aloud, but not in a
+    // scene where she is seen. The show says her name long before, from "Winter Is
     // Coming" (episode 1), where Robert asks to pay his respects to her in
     // the crypts (the episode's synopsis, reported speech), so `nameSaidAt`.
     // The books have her only in Eddard's memories and dreams. Italian:
-    // Italian Wikipedia's "Casa Stark" page has her section.
+    // Italian Wikipedia's "Casa Stark" page has two "Lyanna Stark" sections;
+    // hers is 5.5.3, Rickard's daughter, not Cregan's.
     {
       id: 'lyanna-stark',
       kind: 'character',

@@ -10,9 +10,11 @@ the northern lords, and Brienne and Podrick.
   (`filing-records` §2, owner, 2026-11-26, #1145). Narration and the credits
   never count. Each gate cites its naming scene (#1425). A name only a
   transcript gives stays pending.
-- **Visions.** A character seen only in Bran's visions opens where a line says
-  the name in the scene where the character is seen. The sixth stage left Lyanna
-  Stark pending on that reading (#1951), and this file keeps it.
+- **Visions.** A vision counts as narration (owner, 2026-11-22, #1525), so a
+  sight in a vision opens nobody, even when the name was said before. A vision
+  character is filed only where the show names them on screen in that scene
+  (owner, #1951). The sixth stage left Lyanna Stark pending on that ruling.
+  Owner check: whether #1951's test carries into season 7.
 - **Show only.** Every record filed here is `source: 'episode'`, with chapter
   344 only to order it (#852, #2548).
 - **Earlier records.** The group's returning characters (Sansa, Arya, Bran,
@@ -41,11 +43,11 @@ Each record is the show's alone, gated as an episode, with chapter 344 ordering
 it. Each shows the placeholder bust until #2562 draws it, and is `pending` →
 #2563 in the relationship registry.
 
-| Record              | Gate and naming                                                                                                                                                                                 | Lower points (owner check)                                                                                        |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `ned-umber`         | 61, "Dragonstone", his first sight: "Jon speaks Ned's name and he stands up from amongst the other lords" (Ned Umber page, reported speech)                                                     | none: he is first seen there. The episode's synopsis says only that Jon summons him (narration)                   |
-| `lyanna-stark`      | 67, "The Dragon and the Wolf": Bran to Sam, "He's the son of Rhaegar Targaryen and my aunt Lyanna Stark" (Rhaegar Targaryen page, quotes), then the vision of her wedding                       | 52 ("Home"), 53 ("Oathbreaker") and 60 ("The Winds of Winter"): seen in visions, no line read says her name there |
-| `rhaegar-targaryen` | 67, "The Dragon and the Wolf", his first sight (the episode's Firsts): the same line, and "Rhaegar didn't kidnap or rape my aunt. He loved her, and she loved him." (Lyanna Stark page, quotes) | none: he is seen only in that vision                                                                              |
+| Record              | Gate and naming                                                                                                                                                                                 | Lower points (owner check)                                                                                                                                                                                                                                                                                   |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `ned-umber`         | 61, "Dragonstone", his first sight: "Jon speaks Ned's name and he stands up from amongst the other lords" (Ned Umber page, reported speech)                                                     | none: he is first seen there. The episode's synopsis says only that Jon summons him (narration)                                                                                                                                                                                                              |
+| `lyanna-stark`      | 67, "The Dragon and the Wolf": Bran to Sam, "He's the son of Rhaegar Targaryen and my aunt Lyanna Stark" (Rhaegar Targaryen page, quotes), then the vision of her wedding                       | Seen in visions at 52 ("Home"), 56 ("Blood of My Blood", a flash) and 60 ("The Winds of Winter"); only heard at 53 ("Oathbreaker"); no line read says her name there. 57 ("The Broken Man"): Sansa to Lyanna Mormont, "You were named for my aunt Lyanna", named aloud, but not in a scene where she is seen |
+| `rhaegar-targaryen` | 67, "The Dragon and the Wolf", his first sight (the episode's Firsts): the same line, and "Rhaegar didn't kidnap or rape my aunt. He loved her, and she loved him." (Lyanna Stark page, quotes) | none: he is seen only in that vision                                                                                                                                                                                                                                                                         |
 
 - **Ned Umber**: the boy at the head of House Umber, lord of Last Hearth, alive.
   At Winterfell Jon will not take Last Hearth from the Umbers for siding with
@@ -64,7 +66,8 @@ it. Each shows the placeholder bust until #2562 draws it, and is `pending` →
   reported speech). A season-1 story of Cersei's, at 5, says her name. Lyanna
   Mormont's record no longer drops "Lyanna", since the word is now in two
   characters' names and so says neither. Italian: Italian Wikipedia, "Casa
-  Stark".
+  Stark", section 5.5.3 "Lyanna Stark", Rickard's daughter (the page has a
+  second section of that name, for Cregan's daughter).
 - **Rhaegar Targaryen**: Daenerys's elder brother, House Targaryen, dead at his
   gate. Robert kills him in the rebellion, which the show says from season 1.
   `nameSaidAt: 1`: in "Winter Is Coming" Robert tells Eddard he kills Rhaegar in
