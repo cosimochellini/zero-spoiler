@@ -825,6 +825,14 @@ placeholder bust until #2562 draws it. The season has no chronicles, so
 `coverage.json` waives their stories and the season's leads. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-north.md`.
 
+Its war in the south group (#2570) files Dickon Tarly at 62, where he gives
+Jaime his name at Cersei's court, with his death at 65. He shows the placeholder
+bust until #2571 draws him. The season has no chronicles, so `coverage.json`
+waives his stories and the leads no story names; it also waives his death
+drawing until #2571. Harrag and three of the Lannister soldiers Arya meets stay
+pending. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-south.md`.
+
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). Their
 faction tags wait for the stage's factions child (#2573).
@@ -1413,17 +1421,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 497                                                                                     |
-| Characters             | 341                                                                                     |
+| Records                | 498                                                                                     |
+| Characters             | 342                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 7                                                                                       |
-| Line drawings          | 504, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
+| Line drawings          | 505, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
 | Chronicle stories      | 3091, for 338 characters                                                                |
-| Dated timelines        | 1735                                                                                    |
-| Affiliation steps      | 428                                                                                     |
-| Status steps           | 662                                                                                     |
+| Dated timelines        | 1737                                                                                    |
+| Affiliation steps      | 430                                                                                     |
+| Status steps           | 664                                                                                     |
 | Later visits to places | 53                                                                                      |
 
 <!-- End of the generated counts. -->

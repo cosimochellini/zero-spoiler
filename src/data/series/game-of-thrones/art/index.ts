@@ -280,6 +280,8 @@ export const DRAWINGS = {
   'ned-umber': PERSON,
   'lyanna-stark': PERSON,
   'rhaegar-targaryen': PERSON,
+  // #2570: the seventh stage's war in the south, until #2571 draws it.
+  'dickon-tarly': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

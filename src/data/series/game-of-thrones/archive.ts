@@ -276,6 +276,15 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'arya-stark',
     'bran-stark',
     'petyr-baelish',
+    // The war in the south (#2570): the ironborn princess and the Dornish
+    // lady whose fleet Euron takes, the lady of Highgarden, and the lord who
+    // turns from the Tyrells to the Lannisters. Season 7 has no chronicles
+    // (#2075), so the first three are waived in `coverage.json`'s
+    // `leadsNamed`; a chapter-344 story already names Randyll.
+    'asha-greyjoy',
+    'ellaria-sand',
+    'olenna-tyrell',
+    'randyll-tarly',
   ],
 }
 
