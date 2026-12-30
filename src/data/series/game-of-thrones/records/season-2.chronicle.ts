@@ -221,7 +221,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [49, 324],
+      [49, 324, 'the-great-pit'],
       { it: 'Dalle fiamme', en: 'Out of the flames' },
       {
         it: 'Nella grande fossa di Meereen i Figli dell’Arpia hanno accerchiato [[daenerys-targaryen|Daenerys]] e i suoi compagni quando Drogon scende da una vampata di fuoco. Brucia, morde e schiaccia gli assalitori più vicini, e molti fuggono atterriti. Gli altri gli scagliano contro lance che gli si conficcano nella pelle. Daenerys gli estrae una lancia, e Drogon ruggisce e si volta contro di lei, ma si ferma e si calma. Daenerys gli sale in groppa, gli ordina di volare, e Drogon la porta fuori dall’arena e lontano da Meereen.',
@@ -229,7 +229,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [50, 343],
+      [50, 343, 'a-sea-of-grass'],
       { it: 'La collina', en: 'The hill' },
       {
         it: 'Drogon ha portato [[daenerys-targaryen|Daenerys]] su una collina del Mare Dothraki, lontano da Meereen. Ancora ferito dalle lance dell’arena, Drogon non vuole riportarla indietro, e quando Daenerys cerca di salirgli in groppa la scrolla via. Drogon non trova nemmeno da mangiare per nessuno dei due, così Daenerys si allontana da sola in cerca di cibo, e presto un khalasar dothraki la circonda.',
@@ -735,7 +735,7 @@ export const season2Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [41, 282],
+      [41, 282, 'a-king-on-the-wall'],
       { it: 'Piegare il ginocchio', en: 'Bend the knee' },
       {
         it: 'In cima alla Barriera Stannis dice a [[jon-snow|Jon]] che vuole riprendersi il Nord da [[roose-bolton|Roose Bolton]] e che gli serve un esercito: vuole che il popolo libero combatta per lui. Jon deve convincere [[mance-rayder|Mance Rayder]] a piegare il ginocchio, e in cambio Stannis libererà i bruti e darà loro terre a Westeros. Mance rifiuta e viene condannato al rogo. La notte dell’esecuzione Mance si presenta davanti a Stannis; non può piegare il ginocchio, ma augura a Stannis buona fortuna nelle guerre che verranno. [[melisandre|Melisandre]] accende la pira, e Jon mette fine alle sofferenze di Mance con una freccia.',
@@ -751,7 +751,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [43, 279],
+      [43, 279, 'the-order-refused'],
       {
         it: 'Un cenno dall’altra parte del cortile',
         en: 'A nod across the yard',
@@ -762,7 +762,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [44, 279],
+      [44, 279, 'a-doll-from-dorne'],
       { it: 'Una bambola da Dorne', en: 'A doll from Dorne' },
       {
         it: 'Stannis e [[selyse-baratheon|Selyse]] guardano [[jon-snow|Jon Snow]] addestrare le reclute, insieme alla figlia [[shireen-baratheon|Shireen]]. Selyse teme che Stannis vorrebbe Jon come figlio, perché lei gli ha dato solo bambini nati morti; Stannis dice che non è colpa sua. [[melisandre|Melisandre]] chiede se la lascerà indietro per la battaglia di Grande Inverno, come fece alle Acque Nere, e Stannis promette di no. Più tardi Shireen gli chiede se si vergogna di lei. Stannis le racconta come una bambola portata da un mercante dorniano le abbia trasmesso il morbo grigio, e come lui si sia rifiutato di mandarla dagli uomini di pietra a Valyria e abbia chiamato tutti i guaritori che poteva. Shireen lo abbraccia.',
@@ -770,7 +770,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [45, 314],
+      [45, 314, 'orders-to-march'],
       { it: 'L’ordine di marcia', en: 'Orders to march' },
       {
         it: 'In biblioteca Stannis trova [[samwell-tarly|Sam]] con [[gilly|Gilly]]. Ricorda come il padre di Sam sconfisse [[robert-baratheon|Robert]] ad Ashford e chiede a Sam come abbia ucciso un Estraneo; con il vetro di drago, risponde Sam. A Roccia del Drago ce n’è in abbondanza, riflette Stannis, e dice a Sam di continuare le ricerche. Più tardi dice a [[davos-seaworth|Davos]] che il mattino dopo marceranno su Grande Inverno. Davos propone di aspettare [[jon-snow|Jon]] e i bruti, ma Stannis non vuole dare tempo ai Bolton, e porterà con sé [[selyse-baratheon|Selyse]] e [[shireen-baratheon|Shireen]], che alla Barriera, tra i criminali, non sono al sicuro. Il mattino dopo Stannis guida fuori l’esercito con [[melisandre|Melisandre]].',
@@ -779,7 +779,7 @@ export const season2Chronicles = {
     ),
     // Winterfell, the fifth stage (#1870).
     onScreen(
-      [47, 314],
+      [47, 314, 'no-retreat'],
       { it: 'Nessuna ritirata', en: 'No retreat' },
       {
         it: 'L’esercito di Stannis si accampa in una violenta tempesta di neve. [[davos-seaworth|Davos Seaworth]] riferisce che quaranta cavalli sono morti nella notte e che i Corvi della Tempesta, una compagnia di mercenari, sono fuggiti. Davos vorrebbe tornare al Castello Nero e aspettare che il tempo migliori, ma Stannis non vuole ritirarsi, né rischiare di restare bloccato lì per anni mentre i Bolton si rafforzano. Chiede a [[melisandre|Melisandre]] se è sicura della vittoria. Lei risponde che serve un sacrificio di sangue reale, lasciando intendere la figlia di Stannis, [[shireen-baratheon|Shireen]], e Stannis la caccia infuriato.',
@@ -787,7 +787,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [49, 344],
+      [49, 344, 'the-choice'],
       { it: 'La scelta', en: 'The choice' },
       {
         it: 'Dopo che l’incursione di [[ramsay-snow|Ramsay]] ha bruciato gran parte delle provviste e le macchine d’assedio, Stannis fa giustiziare le sentinelle e macellare i cavalli morti. Manda [[davos-seaworth|Davos]] al Castello Nero a chiedere rifornimenti, perché il suo Primo Cavaliere non sia lì a fermarlo. Stannis va dalla figlia, [[shireen-baratheon|Shireen]], le dice che a volte un uomo è costretto a scegliere, e lei si offre di aiutarlo. Più tardi Shireen viene legata a un rogo davanti all’esercito, e [[melisandre|Melisandre]] lo accende. La moglie di Stannis, [[selyse-baratheon|Selyse]], crolla e implora di fermarsi, ma i soldati la trattengono. Mentre Shireen muore tra le fiamme, nemmeno Stannis riesce più a guardare.',
@@ -1010,7 +1010,7 @@ export const season2Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [41, 282],
+      [41, 282, 'a-king-on-the-wall'],
       { it: 'La pira nel cortile', en: 'The pyre in the yard' },
       {
         it: '[[stannis-baratheon|Stannis]] manda Melisandre a chiamare [[jon-snow|Jon Snow]] nel cortile di Castello Nero, e mentre salgono in cima alla Barriera la presenza e le domande di Melisandre mettono Jon a disagio. Stannis vuole che i bruti combattano per lui, ma [[mance-rayder|Mance Rayder]] non piega il ginocchio e viene condannato al rogo. La notte dell’esecuzione Melisandre accende la pira, accusa Mance di essere un re della menzogna e proclama Stannis unico vero re. Mance comincia a bruciare, ma quando inizia a urlare una freccia scoccata da Jon gli trafigge il petto, e Mance muore prima di sentire il peggio delle fiamme.',
@@ -1026,7 +1026,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [47, 314],
+      [47, 314, 'no-retreat'],
       { it: 'Sangue di re', en: 'King’s blood' },
       {
         it: 'L’esercito di [[stannis-baratheon|Stannis]] è bloccato nell’accampamento da una tempesta di neve sulla strada per Grande Inverno. Stannis chiede a Melisandre se sia sicura della vittoria. Lei gli ricorda che l’ha vista anche lui nelle fiamme, ma Stannis non è più sicuro di ciò che ha visto. Melisandre gli assicura che le sue visioni si avvereranno, ma dice che per garantire la vittoria serve un sacrificio di sangue di re, e intende la figlia di Stannis, [[shireen-baratheon|Shireen]]. Stannis va su tutte le furie e ordina a Melisandre di andarsene.',
@@ -1034,7 +1034,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [49, 344],
+      [49, 344, 'the-choice'],
       { it: 'La pira nell’accampamento', en: 'The pyre in the camp' },
       {
         it: 'Melisandre sta fissando le fiamme del suo braciere quando gli uomini di [[ramsay-snow|Ramsay]] danno fuoco all’accampamento di [[stannis-baratheon|Stannis]]. Più tardi i soldati si radunano intorno a una pira con un palo, e Melisandre aspetta davanti. Alcuni soldati trascinano [[shireen-baratheon|Shireen]] al palo e ve la legano, e Melisandre le dice che presto sarà tutto finito. Stannis e [[selyse-baratheon|Selyse]] guardano. Melisandre offre la vita della bambina al Signore della Luce, perché faccia cessare la bufera, e accende la pira. Selyse crolla e si slancia in avanti, ma i soldati la trattengono, e Shireen muore bruciata.',
@@ -1316,7 +1316,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [45, 314],
+      [45, 314, 'orders-to-march'],
       { it: 'Senza aspettare', en: 'No waiting' },
       {
         it: '[[stannis-baratheon|Stannis]] dice a Davos che il mattino dopo marceranno su Grande Inverno. Davos propone di aspettare che [[jon-snow|Jon Snow]] torni con i bruti, ma Stannis rifiuta, perché ogni ritardo favorisce i Bolton. Stannis vuole anche portare con sé [[selyse-baratheon|Selyse]] e [[shireen-baratheon|Shireen]], perché non crede che alla Barriera, circondate da criminali, sarebbero al sicuro. Il mattino dopo l’esercito parte da Castello Nero verso Grande Inverno, con Stannis e [[melisandre|Melisandre]] alla testa.',
@@ -1562,7 +1562,7 @@ export const season2Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [42, 223],
+      [42, 223, 'learning-letters'],
       { it: 'Una bruta in biblioteca', en: 'A wildling in the library' },
       {
         it: 'Selyse trova la figlia [[shireen-baratheon|Shireen]] che insegna a leggere a [[gilly|Gilly]] nella biblioteca di Castello Nero, sotto gli occhi di [[samwell-tarly|Sam]]. Le interrompe e manda via Sam e Gilly. Poi Selyse fa la predica a Shireen sui pericoli di frequentare i bruti: [[stannis-baratheon|Stannis]] ha sconfitto il popolo di Gilly, e i bruti potrebbero usare Gilly per colpire Stannis attraverso Shireen. Shireen dubita che le cose andranno così, e Selyse la rimprovera di essere ingenua nonostante tutti i suoi libri.',
@@ -1578,7 +1578,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [49, 344],
+      [49, 344, 'the-choice'],
       { it: 'Davanti alla pira', en: 'At the pyre' },
       {
         it: 'Nell’accampamento sulla strada per Grande Inverno i soldati si radunano intorno a una pira dove aspetta [[melisandre|Melisandre]], e Selyse e [[stannis-baratheon|Stannis]] sono tra la folla mentre la figlia [[shireen-baratheon|Shireen]] viene legata al palo. Shireen li implora di aiutarla, e Selyse ripete a se stessa che il sacrificio è ciò che vuole il Signore della Luce. Melisandre accende la pira. Mentre Shireen continua a chiamare la madre, Selyse all’improvviso crolla, si slancia in avanti e supplica di fermarsi. I soldati la trattengono, e Selyse cade a terra in lacrime mentre Shireen brucia.',
@@ -1646,7 +1646,7 @@ export const season2Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [42, 223],
+      [42, 223, 'learning-letters'],
       { it: 'Le lettere per Gilly', en: 'Letters for Gilly' },
       {
         it: 'Nella biblioteca di Castello Nero Shireen insegna a leggere a [[gilly|Gilly]] sotto gli occhi di [[samwell-tarly|Sam]]. Gilly chiede a Shireen delle cicatrici del morbo grigio, e racconta che due delle sue sorelle hanno preso la malattia e sono impazzite, finché [[craster|Craster]] non ha messo fine alle loro sofferenze. La madre di Shireen, la regina [[selyse-baratheon|Selyse]], entra e manda via Sam e Gilly, poi avverte Shireen che una bruta potrebbe essere usata per colpire [[stannis-baratheon|Stannis]] attraverso di lei. Shireen dubita che le cose andranno così.',
@@ -1654,7 +1654,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [44, 279],
+      [44, 279, 'a-doll-from-dorne'],
       { it: 'Nessuna vergogna', en: 'Not ashamed' },
       {
         it: 'Shireen guarda [[jon-snow|Jon Snow]] addestrare le reclute con i genitori, [[stannis-baratheon|Stannis]] e [[selyse-baratheon|Selyse]]. Più tardi va nelle stanze del padre. Stannis comincia a scusarsi per averla portata a Castello Nero, che non è un posto per una bambina, ma Shireen è contenta di essere lì: si aspettava di restare a Roccia del Drago, come voleva sua madre. Chiede al padre se si vergogna di lei. Stannis le racconta come la bambola di un mercante dorniano le abbia trasmesso il morbo grigio quando era piccola, come gli avessero consigliato di mandarla dagli uomini di pietra a Valyria e come lui abbia rifiutato e chiamato tutti i guaritori e i maestri che poteva. Shireen lo abbraccia, e dopo un attimo Stannis ricambia l’abbraccio.',
@@ -1971,7 +1971,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [43, 235],
+      [43, 235, 'the-boy-who-follows-her'],
       { it: 'Il ragazzo che la segue', en: 'The boy who follows her' },
       {
         it: 'A Duskendale il maestro del castello dice a Brienne che molti sono venuti prima di lei a chiedere di Sansa e di [[dontos-hollard|ser Dontos Hollard]]. Le racconta di quando lord Darklyn prese in ostaggio re Aerys, che poi fece uccidere o privare dei titoli quasi tutti i Darklyn e gli Hollard; Dontos, allora un ragazzo, si salvò perché ser Barristan chiese al re di risparmiarlo. Il castellano dice che Duskendale sarebbe l’ultimo posto dove Dontos fuggirebbe. In una locanda un confratello nano parla a Brienne di un uomo di Maidenpool che si vanta di aver gabbato un giullare in cerca di un passaggio per tre oltre il Mare Stretto. Brienne riparte verso Maidenpool, e accampata vicino a un castello in rovina scopre il ragazzo che la segue da Rosby: è [[podrick-payne|Podrick Payne]], che chiede di restare con lei.',
@@ -1987,7 +1987,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [43, 246],
+      [43, 246, 'the-ruins-of-the-whispers'],
       { it: 'Le rovine dei Sussurri', en: 'The ruins of the Whispers' },
       {
         it: '[[podrick-payne|Podrick]] sorprende [[nimble-dick|Dick lo Svelto]] a frugare nelle bisacce di Brienne, ma a Brienne non resta che seguire Dick fino a Punta della Chela Spezzata. Alle rovine dei Sussurri scatta la trappola: il giullare è Shagwell, uno dei Bravi Camerati, e uccide Dick con la sua mazza ferrata. Shagwell dice che [[rorge|Rorge]] è andato a Saltpans, e che la figlia di lord Stark è stata vista l’ultima volta con [[sandor-clegane|Sandor Clegane]]. Brienne abbatte con Giuramento i due compagni di Shagwell, e un sasso lanciato da Podrick colpisce Shagwell alla testa. Brienne costringe Shagwell a scavare una fossa per Dick, e uccide Shagwell quando lui la attacca. Sulla tomba lascia due draghi d’oro. Poi dal muro in rovina ride [[hyle-hunt|Hyle Hunt]]: lord Randyll lo ha mandato a restare al fianco di Brienne nel caso trovi Sansa.',
@@ -1995,7 +1995,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [57, 251],
+      [57, 251, 'with-septon-meribald'],
       { it: 'Con septon Meribald', en: 'With Septon Meribald' },
       {
         it: 'Tornato a Maidenpool, [[hyle-hunt|Hyle Hunt]] riferisce a lord Randyll Tarly che Brienne ha ucciso tre dei Bravi Camerati. Randyll avverte ancora una volta Brienne di smettere di giocare al cavaliere, ma Brienne non rinuncia a cercare [[sansa-stark|Sansa]]. Il mattino dopo Hyle spiega a Brienne e a [[podrick-payne|Podrick]] come trovare [[sandor-clegane|Sandor Clegane]]: il Mastino non si è unito a [[beric-dondarrion|Beric Dondarrion]], e la parte della banda di Beric nella scorreria a Saltpans è una voce messa in giro da lord Randyll per mettere il popolo contro Beric. Hyle propone di andare a Saltpans con un septon esperto delle Terre dei Fiumi. Quando Brienne rifiuta di viaggiare con lui, Hyle dice di non essere più al servizio di lord Tarly. Partono con septon Meribald, che li avverte degli uomini spezzati che potrebbero incontrare lungo la strada.',
@@ -2019,7 +2019,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [58, 268],
+      [58, 268, 'the-hooded-lady'],
       { it: 'La signora incappucciata', en: 'The hooded lady' },
       {
         it: 'Ferita gravemente e in preda alla febbre, Brienne viene portata via dai fuorilegge. Viene a sapere che [[biter|Mordente]] è morto, trafitto dalla lancia di [[gendry|Gendry]]. In una grotta [[thoros-of-myr|Thoros di Myr]] le racconta che il fuoco di [[beric-dondarrion|lord Beric]] si è spento e che ora li guida un’ombra più cupa. Portata con [[podrick-payne|Podrick]] e [[hyle-hunt|Hyle]] davanti a Lady Stoneheart, Brienne vede posare davanti a Lady Stoneheart Giuramento e il mandato di re [[tommen-baratheon|Tommen]]. Lady Stoneheart si toglie il cappuccio: è [[catelyn-stark|Catelyn Stark]], tornata dalla tomba. Thoros dice che lord Beric le ha dato il bacio della vita, a costo della propria. Lady Stoneheart ordina a Brienne di uccidere [[jaime-lannister|Jaime]] o di essere impiccata. Brienne rifiuta di scegliere, e i tre vengono issati con il cappio al collo; Brienne grida una parola.',
@@ -2028,7 +2028,7 @@ export const season2Chronicles = {
     ),
     // Winterfell, the fifth stage (#1870).
     onScreen(
-      [41, 267],
+      [41, 267, 'separate-ways'],
       { it: 'Strade separate', en: 'Separate ways' },
       {
         it: '[[podrick-payne|Podrick]] cerca di decidere dove andare con Brienne, ma lei non vuole nessuno al seguito. Pod le ricorda il giuramento fatto a [[jaime-lannister|Jaime]] di trovare le ragazze Stark, e Brienne risponde che [[arya-stark|Arya]] non ha voluto la sua protezione. Ad Approdo del Re Pod non era al sicuro, dice Brienne, ma ora che sono lontani dalla capitale lo è, e le loro strade possono separarsi. Li supera una carrozza che porta [[petyr-baelish|Petyr Baelish]] e [[sansa-stark|Sansa]], e Brienne non sa quanto è vicina alla sua meta.',
@@ -2044,7 +2044,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [43, 246],
+      [43, 246, 'the-dance-with-renly'],
       { it: 'Il ballo con Renly', en: 'The dance with Renly' },
       {
         it: 'Da lontano Brienne e [[podrick-payne|Podrick]] vedono [[petyr-baelish|Petyr]] e [[sansa-stark|Sansa]] arrivare a Moat Cailin. Brienne decide di aggirare il castello, sicura di sapere dove sono diretti. All’accampamento scopre come Pod è diventato scudiero di [[tyrion-lannister|Tyrion]], si scusa per averlo trattato male e si offre di insegnargli la spada e l’equitazione. Gli racconta di un ballo dato da suo padre, dove i giovani lord si presero gioco di lei e [[renly-baratheon|Renly]] la invitò a ballare. Ha amato Renly, anche se a lui interessavano solo gli uomini, e vuole vendicarlo uccidendo [[stannis-baratheon|Stannis]], perché l’ombra che uccise Renly aveva il volto di Stannis.',
@@ -2052,7 +2052,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [45, 309],
+      [45, 309, 'a-message-for-sansa'],
       { it: 'Un messaggio per Sansa', en: 'A message for Sansa' },
       {
         it: 'Sempre sulle tracce di [[sansa-stark|Sansa]], Brienne e [[podrick-payne|Podrick]] arrivano in una locanda vicino a Grande Inverno. Pod pensa che Sansa possa stare meglio lì, lontana dai Lannister, ma Brienne è convinta che non sarà al sicuro con i Bolton, che hanno ucciso la madre e il fratello di Sansa. Intuendo che un servitore della locanda è ancora fedele agli Stark, Brienne parla al servitore del suo servizio presso [[catelyn-stark|Catelyn]] e convince il vecchio a far arrivare un messaggio a Sansa. Il messaggio raggiunge Sansa attraverso una cameriera: se le servirà aiuto, dovrà accendere una candela alla finestra più alta della Torre Spezzata.',
@@ -2315,7 +2315,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [43, 250],
+      [43, 250, 'at-the-quintain'],
       { it: 'I tornei di Robert', en: 'Robert’s tourneys' },
       {
         it: 'Dietro la nuova pretesa di [[tommen-baratheon|Tommen]] di sedere sul Trono di Spade e di partecipare al concilio c’è Margaery, come capisce [[cersei-lannister|Cersei]]. È di Margaery anche l’idea di far cavalcare Tommen contro la quintana. Mentre la corte lo applaude, Cersei dice al figlio che un giorno dominerà le giostre come il padre di Tommen. Margaery coglie la svista e chiede quali tornei abbia vinto re [[robert-baratheon|Robert]], e Cersei risponde ricordando le imprese di Robert al Tridente. Quella notte Cersei trova tre gattini nel letto di Tommen, un dono di Margaery.',
@@ -2443,7 +2443,7 @@ export const season2Chronicles = {
     ),
     // King’s Landing, the fifth stage (#1866).
     onScreen(
-      [42, 243],
+      [42, 243, 'a-viper-from-dorne'],
       { it: 'Maestro del conio', en: 'Master of coin' },
       {
         it: 'Al concilio ristretto [[cersei-lannister|Cersei]] annuncia che re [[tommen-baratheon|Tommen]] ha nominato Mace maestro del conio, oltre che maestro delle navi. Mace si pavoneggia per i nuovi incarichi. Nella stessa seduta [[qyburn|Qyburn]] diventa maestro dei sussurri, tra l’indignazione di [[pycelle|Pycelle]], e [[kevan-lannister|Kevan Lannister]] rifiuta la carica di maestro della guerra e se ne va: Kevan aspetterà gli ordini del re in persona a Castel Granito.',
@@ -2451,7 +2451,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [44, 344],
+      [44, 344, 'bound-for-braavos'],
       { it: 'Un inviato a Braavos', en: 'An envoy to Braavos' },
       {
         it: 'Al concilio ristretto Mace porta cattive notizie: la Banca di Ferro di Braavos ha cominciato a reclamare un decimo del debito della corona, e la corona può pagarne solo la metà. Mace offre l’oro dei Tyrell per coprirlo, ma [[cersei-lannister|Cersei]] non vuole dare ai Tyrell altro potere sulla corona. Manda invece Mace a Braavos, a trattare per avere più tempo. Mace lo prende come un grande onore, senza capire che Cersei lo sta allontanando dalla capitale, e ser [[meryn-trant|Meryn Trant]] della Guardia reale parte con lui come scorta.',
@@ -3926,7 +3926,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [46, 309],
+      [46, 309, 'giving-the-bride-away'],
       { it: 'Reek consegna la sposa', en: 'Reek gives the bride away' },
       {
         it: 'Ramsay sposa [[sansa-stark|Sansa]] nel parco degli dèi di Grande Inverno, e il padre, [[roose-bolton|Roose Bolton]], celebra il rito davanti a molti lord del Nord. È [[theon-greyjoy|Reek]] a consegnare la sposa, e Ramsay gli permette perfino di presentarsi come Theon Greyjoy. Nella camera nuziale Ramsay interroga Sansa sulla sua verginità, le ordina di spogliarsi e costringe Reek a restare, schernendolo perché è cresciuto con lei. Poi Ramsay le strappa il vestito e la violenta, mentre Reek piange.',
@@ -3934,7 +3934,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [47, 318],
+      [47, 318, 'the-old-woman'],
       { it: 'Sui bastioni', en: 'On the ramparts' },
       {
         it: 'Ramsay porta [[sansa-stark|Sansa]] sui bastioni ancora in costruzione di Grande Inverno. I suoi uomini, abituati a combattere nella neve, sconfiggeranno facilmente l’esercito di [[stannis-baratheon|Stannis]], dice, e un giorno lui sarà signore di Grande Inverno e Protettore del Nord. Sansa gli ricorda che il figlio che aspetta [[walda-frey|Walda]], se sarà maschio, sarà legittimo. Ramsay risponde che il re lo ha legittimato, e Sansa gli fa notare che anche il re è un bastardo. Ramsay le dice che [[jon-snow|Jon Snow]] è ora Lord Comandante dei Guardiani della notte, poi le mostra il corpo scuoiato della vecchia che le aveva promesso aiuto. [[theon-greyjoy|Reek]] ha raccontato tutto a Ramsay.',
@@ -4616,7 +4616,7 @@ export const season2Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [41, 282],
+      [41, 282, 'a-promise-to-gilly'],
       { it: 'Rammendi nel cortile', en: 'Mending in the yard' },
       {
         it: 'Gilly rammenda i vestiti dei Guardiani della notte nel cortile di Castello Nero. Dice a [[samwell-tarly|Sam]] che [[alliser-thorne|Alliser Thorne]] la odia perché è una bruta, e teme di essere mandata via. Sam le promette di nuovo che ovunque andrà lei, andrà anche lui. Gilly risponde che Sam non può lasciare Castello Nero con lei: verrebbe giustiziato per aver tradito i voti. Più tardi Gilly è nel cortile quando [[melisandre|Melisandre]] brucia [[mance-rayder|Mance Rayder]], che si è rifiutato di piegare il ginocchio davanti a [[stannis-baratheon|Stannis]]. Inorridita, Gilly distoglie lo sguardo prima che le fiamme raggiungano Mance.',
@@ -4624,7 +4624,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [42, 223],
+      [42, 223, 'learning-letters'],
       { it: 'Imparare a leggere', en: 'Learning letters' },
       {
         it: 'Nella biblioteca di Castello Nero [[shireen-baratheon|Shireen]] insegna a leggere a Gilly sotto gli occhi di [[samwell-tarly|Sam]]. Gilly chiede a Shireen delle cicatrici del morbo grigio. I bruti non hanno una vera parola per quella malattia, dice Gilly, e due delle sue sorelle l’hanno presa e sono impazzite, finché [[craster|Craster]] non ha messo fine alle loro sofferenze. Entra la regina [[selyse-baratheon|Selyse]], che manda via Sam e Gilly. Poi Selyse mette in guardia Shireen dal frequentare i bruti: potrebbero usare Gilly per colpire [[stannis-baratheon|Stannis]] attraverso Shireen. Shireen ne dubita.',
@@ -4632,7 +4632,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [47, 261],
+      [47, 261, 'at-the-maesters-bedside'],
       { it: 'L’avvertimento di Aemon', en: 'Aemon’s warning' },
       {
         it: 'Gilly e [[samwell-tarly|Sam]] vanno da maestro [[aemon|Aemon]], costretto a letto e morente. Gilly fa tenere il figlio in braccio ad Aemon; il bambino ride come rideva da piccolo Egg, il fratello minore di Aemon. In un momento di lucidità Aemon avverte Gilly che lei e il bambino devono lasciare la Barriera prima che arrivi l’inverno. Gilly insiste perché Sam vada a dormire, ma Sam resta con Aemon, che verso la fine chiama Egg e muore. Dopo che Sam ha acceso la pira di Aemon, due confratelli aggrediscono Gilly nella sala. Sam la difende e viene picchiato duramente, finché il metalupo di [[jon-snow|Jon]], [[ghost-direwolf|Spettro]], non la soccorre. Gilly cura le ferite di Sam, e fanno l’amore.',
@@ -4667,7 +4667,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [42, 252],
+      [42, 252, 'into-the-canal'],
       { it: 'In attesa a Braavos', en: 'Waiting in Braavos' },
       {
         it: 'A Braavos Gilly alloggia in una locanda con [[samwell-tarly|Sam]] e maestro [[aemon|Aemon]], e niente la consola. [[dareon|Dareon]] li ha lasciati per i bordelli, Aemon peggiora di giorno in giorno e Sam ha speso quasi tutto il denaro per le stanze, un guaritore e il passaggio su una nave su cui non sono potuti salire per la salute di Aemon. Quella notte Sam esce a cercare Dareon e a saperne di più su una voce che parla di draghi. In un bordello Sam si batte con Dareon e viene gettato in un canale, e [[xhondo|Xhondo]], un uomo delle Isole dell’Estate, lo tira fuori e gli dice di sapere di quei draghi.',

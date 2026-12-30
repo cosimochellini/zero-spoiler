@@ -136,7 +136,7 @@ export const season5Chronicles = {
   // King’s Landing (#1866).
   'high-sparrow': [
     onScreen(
-      [43, 262],
+      [43, 262, 'two-queens'],
       { it: 'Pane per i poveri', en: 'Bread for the poor' },
       {
         it: 'L’Alto Passero guida i passeri. I suoi seguaci irrompono in un bordello, trovano l’Alto Septon con delle prostitute vestite come i Sette e lo fanno sfilare nudo per le strade, proclamandolo peccatore. L’Alto Septon vuole che il concilio ristretto faccia arrestare i passeri e giustiziare il loro capo. Invece la regina madre, [[cersei-lannister|Cersei]], va a incontrare l’Alto Passero, e trova un uomo umile e scalzo che serve cibo ai poveri. Lui non nasconde ciò che hanno fatto i passeri. Cersei gli dice che non sarà punito, e che in cella è finito l’Alto Septon, cosa che sorprende l’Alto Passero.',
@@ -152,7 +152,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [46, 269],
+      [46, 269, 'the-birthmark'],
       { it: 'Un’inchiesta sacra', en: 'A holy inquest' },
       {
         it: 'L’Alto Passero tiene un’udienza sulle accuse contro [[loras-tyrell|Loras Tyrell]]. Interroga prima Loras, che le nega, poi la sorella [[margaery-tyrell|Margaery]], che dice di non saperne nulla. Poi chiama Olyvar, che conferma le accuse, racconta che una volta Margaery lo sorprese con Loras e descrive una voglia a forma di Dorne sul corpo di Loras. L’Alto Passero lo giudica sufficiente per un’inchiesta sacra e fa arrestare Loras in vista dell’inchiesta. Poiché Margaery ha testimoniato il falso davanti agli dèi, fa arrestare anche lei.',
@@ -288,7 +288,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [44, 262],
+      [44, 262, 'the-assault-on-dragonstone'],
       {
         it: 'Migliaia di morti nell’assalto',
         en: 'Thousands dead in the assault',
@@ -427,7 +427,7 @@ export const season5Chronicles = {
   ],
   'falyse-stokeworth': [
     inBooks(
-      [43, 250],
+      [43, 250, 'dinner-with-the-queen'],
       { it: 'A cena con la regina', en: 'Dinner with the queen' },
       {
         it: 'Falyse Stokeworth e il marito, [[balman-byrch|ser Balman Byrch]], cenano con [[cersei-lannister|Cersei]]. Falyse porta la notizia che la madre, lady Tanda, è caduta da cavallo e si è rotta l’anca. Cersei induce i due a credere che tema che [[bronn|Bronn]] nasconda Tyrion o raccolga spade per lui, e che Bronn voglia uccidere [[tommen-baratheon|Tommen]]. Falyse e Balman assicurano a Cersei che chiamare Tyrion il figlio della sorella di Falyse, [[lollys-stokeworth|Lollys]], è stata un’idea soltanto di Bronn, e Balman capisce che la regina vorrebbe vedere Bronn tolto di mezzo.',
@@ -445,7 +445,7 @@ export const season5Chronicles = {
   ],
   'balman-byrch': [
     inBooks(
-      [43, 250],
+      [43, 250, 'dinner-with-the-queen'],
       { it: 'Il messaggio implicito', en: 'The hint' },
       {
         it: 'Ser Balman Byrch e la moglie, [[falyse-stokeworth|Falyse Stokeworth]], sono ospiti a cena di [[cersei-lannister|Cersei]]. Cersei dice loro di temere che [[bronn|Bronn]] nasconda Tyrion o raccolga spade per lui, e che Bronn voglia uccidere [[tommen-baratheon|Tommen]]. I due assicurano a Cersei che il nome dato al figlio della sorella di Falyse, [[lollys-stokeworth|Lollys]], cioè Tyrion, è stato un’idea soltanto di Bronn. Balman coglie il messaggio: la regina vorrebbe vedere Bronn tolto di mezzo. E le dice di non preoccuparsi più.',
@@ -560,7 +560,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [48, 341],
+      [48, 341, 'ollys-question'],
       { it: 'Cibo per Sam', en: 'Food for Sam' },
       {
         it: 'Saputo quello che è successo, Olly porta da mangiare a [[samwell-tarly|Sam]], le cui ferite sono curate da [[gilly|Gilly]]. Uscita Gilly, Olly chiede perché [[jon-snow|Jon]] voglia allearsi con i bruti, soprattutto con [[tormund|Tormund]], che ha guidato la razzia in cui sono stati uccisi i genitori di Olly. Sam lo rassicura: Jon sa quello che fa, e se non ci riesce, né i Guardiani né Westeros hanno speranza contro gli Estranei. Jon torna sempre, dice Sam. Olly non sembra convinto.',
@@ -576,7 +576,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [50, 341],
+      [50, 341, 'news-of-an-uncle'],
       { it: 'Notizie di Benjen', en: 'Word of Benjen' },
       {
         it: 'Olly viene mandato nella stanza del Lord Comandante [[jon-snow|Jon Snow]] a dirgli che un bruto sa dove si trova lo zio di Jon, [[benjen-stark|Benjen]], scomparso da tempo. Jon corre fuori con [[alliser-thorne|Alliser Thorne]] e trova un cartello con la scritta traditore. Alliser pugnala Jon per primo, e gli altri confratelli lo seguono, uno dopo l’altro. Olly arriva per ultimo, in lacrime. Jon pronuncia a fatica il nome di Olly, e Olly sferra il colpo finale. I confratelli lasciano Jon a morire da solo nella neve.',
@@ -616,7 +616,7 @@ export const season5Chronicles = {
   ],
   'xhondo': [
     inBooks(
-      [42, 252],
+      [42, 252, 'into-the-canal'],
       { it: 'Un tuffo nel canale', en: 'A dive into the canal' },
       {
         it: 'Xhondo, un uomo enorme delle Isole dell’Estate, secondo su una nave del suo paese, sta giocando a tessere in un bordello di Braavos quando [[samwell-tarly|Sam]] si batte con [[dareon|Dareon]], che ha abbandonato i Guardiani della notte. Sam viene gettato nel canale e per poco non annega. Xhondo si tuffa, lo tira fuori e gli fa sputare l’acqua dai polmoni. Poi Xhondo dice a Sam di sapere dei draghi di cui Sam va chiedendo per conto di maestro [[aemon|Aemon]].',
@@ -684,7 +684,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [46, 247],
+      [46, 247, 'watching-from-above'],
       { it: 'Dall’alto dei giardini', en: 'Watching from above' },
       {
         it: 'Dall’alto dei Giardini dell’Acqua il principe Doran e la sua guardia del corpo, [[areo-hotah|Areo Hotah]], guardano [[myrcella-baratheon|Myrcella]] passeggiare con il figlio di Doran, [[trystane-martell|Trystane]]. Doran dice che i due stanno bene insieme, ma che non si rendono conto di quanto sia pericoloso il loro fidanzamento, e che Areo e lui devono proteggerli. Chiede ad Areo se ricorda ancora come si usa la sua ascia dal lungo manico, e Areo gli assicura di sì. Poco dopo [[jaime-lannister|Jaime Lannister]], [[bronn|Bronn]] e le Serpi delle Sabbie vengono a prendere Myrcella, e Areo e le guardie di Doran li arrestano tutti, insieme a [[ellaria-sand|Ellaria]].',
@@ -735,7 +735,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [46, 247],
+      [46, 247, 'watching-from-above'],
       { it: 'Le guardie nei giardini', en: 'Guards in the gardens' },
       {
         it: 'Areo Hotah è con il principe [[doran-martell|Doran]] sopra i Giardini dell’Acqua e guarda [[myrcella-baratheon|Myrcella]] passeggiare con il figlio del principe, [[trystane-martell|Trystane]]. Doran dice che il fidanzamento è pericoloso e che devono proteggere i due ragazzi, e chiede ad Areo se ricorda ancora come si usa la sua ascia dal lungo manico. Areo gli assicura di sì. Quando [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]] cercano di portare via Myrcella e le Serpi delle Sabbie li attaccano, Areo e le guardie del principe li circondano tutti e li costringono a gettare le armi. Jaime, Bronn, [[ellaria-sand|Ellaria]] e le Serpi delle Sabbie vengono arrestati.',
@@ -778,7 +778,7 @@ export const season5Chronicles = {
   ],
   'trystane-martell': [
     onScreen(
-      [46, 247],
+      [46, 247, 'dornish-robes'],
       { it: 'Due sconosciuti', en: 'Two strangers' },
       {
         it: 'Trystane Martell, il figlio del principe [[doran-martell|Doran]], passeggia per i Giardini dell’Acqua con la promessa sposa, la principessa [[myrcella-baratheon|Myrcella]], mentre Doran e [[areo-hotah|Areo Hotah]] li guardano dall’alto. Mentre i due si baciano, [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]] li sorprendono in vesti dorniane, e Jaime cerca di convincere Myrcella a partire con lui. Insospettito dalle macchie di sangue sulle loro vesti, Trystane cerca di sguainare la spada, ma Bronn lo stende subito. Poi le Serpi delle Sabbie attaccano gli intrusi, finché Areo e le guardie del principe non li circondano tutti e li arrestano.',
@@ -821,7 +821,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [46, 247],
+      [46, 247, 'for-oberyn'],
       { it: 'Lo scontro nei giardini', en: 'The fight in the gardens' },
       {
         it: 'Mandate da [[ellaria-sand|Ellaria]], Obara e due delle sorelle vanno a rapire [[myrcella-baratheon|Myrcella]] ai Giardini dell’Acqua. Trovano già lì [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]], che cercano di portarla via. Obara attacca Jaime con la lancia e lo allontana da Myrcella, mentre le sorelle combattono contro Bronn. Obara ordina a una sorella di staccarsi e prendere la principessa, ma [[areo-hotah|Areo Hotah]] e le guardie del principe [[doran-martell|Doran]] le tagliano la strada e costringono tutti a gettare le armi. Obara viene arrestata con le sorelle, Ellaria, Jaime e Bronn.',
@@ -910,7 +910,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [42, 239],
+      [42, 239, 'two-princesses'],
       { it: 'Un incontro segreto', en: 'A secret meeting' },
       {
         it: 'In un luogo segreto di Lancia del Sole, Arianne incontra il suo amante, [[arys-oakheart|ser Arys Oakheart]], venuto con l’intenzione di chiudere la loro storia. Arianne risponde a ogni suo dubbio: altri cavalieri della Guardia reale hanno infranto i voti, e lo disonorano i mostri che ha servito. Gli dice che a Dorne regna il primogenito, quindi il trono spetterebbe a [[myrcella-baratheon|Myrcella]] e non al fratello [[tommen-baratheon|Tommen]], e che il principe Doran vuole portare Myrcella ai Giardini dell’Acqua per tenerla lontana da chi vorrebbe incoronarla. Se le Serpi delle Sabbie possono essere rinchiuse per averlo voluto, dice Arianne, può esserlo anche lei. Crede che suo fratello, a cui una lettera del padre prometteva Dorne, sia oltre il Mare Stretto ad assoldare la Compagnia Dorata. Arys giura di difendere il diritto di Myrcella al trono, e quello di Arianne.',
@@ -1055,7 +1055,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [43, 246],
+      [43, 246, 'the-ruins-of-the-whispers'],
       { it: 'Il cavaliere alle loro spalle', en: 'The rider behind them' },
       {
         it: 'Un cavaliere segue [[brienne-of-tarth|Brienne]], [[podrick-payne|Podrick]] e [[nimble-dick|Dick lo Svelto]] attraverso Punta della Chela Spezzata, un paio di miglia dietro di loro, come nota Podrick. Alle rovine dei Sussurri Brienne uccide Shagwell e i suoi due compagni, fa scavare una fossa per Dick e lascia due draghi d’oro sulla tomba. Poi sente una risata dal muro in rovina: è Hyle. Lord Randyll Tarly ha mandato Hyle a restare al fianco di Brienne, nel caso Brienne trovi [[sansa-stark|Sansa Stark]].',
@@ -1063,7 +1063,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [57, 251],
+      [57, 251, 'with-septon-meribald'],
       { it: 'Un septon esperto', en: 'A septon who knows the way' },
       {
         it: 'Tornato a Maidenpool, Hyle riferisce a lord Randyll Tarly che [[brienne-of-tarth|Brienne]] ha ucciso tre dei Bravi Camerati. Il mattino dopo raggiunge Brienne e [[podrick-payne|Podrick]] con un piano per trovare [[sandor-clegane|Sandor Clegane]]. Il Mastino non si è unito a [[beric-dondarrion|Beric Dondarrion]], spiega Hyle, e la parte di Beric nella scorreria a Saltpans è una voce messa in giro da lord Randyll per mettere il popolo contro Beric. Hyle conosce un septon esperto delle Terre dei Fiumi, e propone di andare a Saltpans con il septon. Quando Brienne rifiuta di viaggiare con Hyle, lui le dice di non essere più al servizio di lord Tarly. Partono con septon Meribald.',
@@ -1071,7 +1071,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [58, 268],
+      [58, 268, 'the-hooded-woman'],
       {
         it: 'Davanti al capo dei fuorilegge',
         en: 'Before the outlaws’ leader',
@@ -1092,7 +1092,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [43, 246],
+      [43, 246, 'the-ruins-of-the-whispers'],
       { it: 'La trappola ai Sussurri', en: 'The trap at the Whispers' },
       {
         it: 'Dick lo Svelto guida [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]] verso la cala dove aveva mandato il giullare. Podrick sorprende Dick a frugare nelle bisacce di Brienne, e Dick racconta loro la storia della regione. Brienne, già diffidente, arriva a sospettare che Dick sia un disertore. Alle rovine dei Sussurri Brienne e Dick trovano un fuoco spento da poco. Poi scatta la trappola: il giullare è Shagwell, uno dei Bravi Camerati, e uccide Dick con la sua mazza ferrata. Brienne sconfigge Shagwell e i suoi compagni, costringe Shagwell a scavare una fossa per Dick e poi uccide Shagwell. Sulla tomba di Dick lascia due draghi d’oro.',
@@ -1186,7 +1186,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [45, 302],
+      [45, 302, 'the-heads-of-the-great-families'],
       { it: 'In ginocchio', en: 'On his knees' },
       {
         it: 'Dopo la morte di [[barristan-selmy|ser Barristan]], Hizdahr porge le condoglianze a [[daenerys-targaryen|Daenerys]]. Daenerys fa arrestare i capi delle grandi famiglie di Meereen, Hizdahr compreso, e li fa portare nelle catacombe, dove [[rhaegal|Rhaegal]] dà fuoco a uno dei prigionieri e Rhaegal e [[viserion|Viserion]] divorano quel prigioniero. Daenerys tocca la schiena di Hizdahr come per spingerlo avanti, poi lascia portare via gli altri. Più tardi Daenerys va da Hizdahr nella sua cella, e lui implora di avere salva la vita. Daenerys gli annuncia che riaprirà le fosse da combattimento, solo per uomini liberi, e che sposerà il capo di un’antica famiglia di Meereen, uno già in ginocchio davanti a lei.',
@@ -1194,7 +1194,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [47, 315],
+      [47, 315, 'the-lower-pits'],
       { it: 'La tradizione', en: 'Tradition' },
       {
         it: 'Hizdahr, ormai promesso sposo di [[daenerys-targaryen|Daenerys]], la convince che chi governa Meereen deve visitare di tanto in tanto le fosse minori, dove si mettono alla prova i combattenti per la grande fossa. La violenza turba Daenerys, ma Hizdahr la convince a restare per rispetto della tradizione. Un combattente batte tutti gli altri senza uccidere nessuno, poi scopre il volto: è [[jorah-mormont|ser Jorah]], e Daenerys ordina di portarlo via. Jorah dice di averle portato un dono, e [[tyrion-lannister|Tyrion Lannister]] entra nella fossa e le rivela chi è. Hizdahr assiste a tutto.',

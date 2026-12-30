@@ -452,7 +452,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [44, 283],
+      [44, 283, 'rhaegars-songs'],
       { it: 'Le canzoni di Rhaegar', en: 'Rhaegar’s songs' },
       {
         it: 'Dalla Grande Piramide Daenerys ascolta [[barristan-selmy|ser Barristan]] ricordare il fratello di lei, Rhaegar, che amava cantare per qualche moneta nelle strade di Approdo del Re, con Barristan a proteggerlo. [[viserys-targaryen|Viserys]] le aveva detto soltanto che Rhaegar era un grande uccisore. [[daario-naharis|Daario]] annuncia che i supplici del giorno aspettano, e primo fra tutti [[hizdahr-zo-loraq|Hizdahr zo Loraq]]. Daenerys dà a Barristan il giorno libero. Nella sala del trono Hizdahr le chiede di nuovo di riaprire le fosse da combattimento, nel giorno in cui un tempo cominciava la stagione dei combattimenti, e di nuovo Daenerys rifiuta. Intanto i Figli dell’Arpia attaccano in tutta la città. Barristan accorre in aiuto di [[grey-worm|Verme Grigio]], ferito, uccide molti degli assalitori e viene ucciso.',
@@ -460,7 +460,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [45, 302],
+      [45, 302, 'the-heads-of-the-great-families'],
       {
         it: 'I capi delle grandi famiglie',
         en: 'The heads of the great families',
@@ -471,7 +471,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [47, 315],
+      [47, 315, 'the-lower-pits'],
       { it: 'Le fosse minori', en: 'The lower pits' },
       {
         it: '[[daario-naharis|Daario]] chiede a Daenerys di sposare lui invece di [[hizdahr-zo-loraq|Hizdahr]], e lei rifiuta. Allora Daario le consiglia di radunare tutti i padroni il giorno in cui riapriranno le fosse da combattimento e di ucciderli, ma Daenerys non vuole passare per una macellaia. Hizdahr convince Daenerys a visitare una delle fosse minori, dove si mettono alla prova i combattenti per la grande fossa. Lo spettacolo la disgusta e vuole andarsene, ma un combattente entra in anticipo e batte tutti gli altri senza uccidere nessuno, e Daenerys resta. Quando il combattente scopre il volto, è [[jorah-mormont|ser Jorah]], e lei ordina di portarlo via. Jorah dice di averle portato un dono, e [[tyrion-lannister|Tyrion Lannister]] entra nella fossa e le rivela chi è.',
@@ -479,7 +479,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [48, 338],
+      [48, 338, 'the-adviser'],
       { it: 'Il consigliere', en: 'The adviser' },
       {
         it: 'Nella sala del trono Daenerys chiede a [[tyrion-lannister|Tyrion]] perché non dovrebbe ucciderlo, visto che è un Lannister. Tyrion risponde di aver ucciso entrambi i genitori, e di essere quindi anche lui un nemico dei Lannister; a Daenerys, senza esperienza politica e senza conoscere Westeros, servono i suoi consigli. Daenerys lo risparmia, e Tyrion difende [[jorah-mormont|Jorah]]: le è devoto, ma l’ha spiata senza mai dirglielo. Daenerys esilia di nuovo Jorah dalla città. Più tardi, davanti al vino, Daenerys e Tyrion parlano dei loro padri e di [[varys|Varys]]. Daenerys fa di Tyrion il suo consigliere, ma gli toglie il vino. Tyrion le suggerisce di restare a governare Meereen; Daenerys resterà finché la città non sarà stabile, ma vuole spezzare la ruota delle grandi casate che schiaccia la gente comune.',
@@ -487,7 +487,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [49, 324],
+      [49, 324, 'the-great-pit'],
       { it: 'La grande fossa', en: 'The great pit' },
       {
         it: 'Daenerys siede nel palco reale della grande fossa con [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] e [[daario-naharis|Daario]]. [[hizdahr-zo-loraq|Hizdahr]] arriva in ritardo e le fa dare inizio ai giochi con un battito di mani. [[jorah-mormont|Jorah]] le dedica il suo combattimento e resta l’ultimo in piedi nella mischia, poi scaglia una lancia verso il palco e uccide un Figlio dell’Arpia alle spalle di Daario. I Figli dell’Arpia insorgono in tutta l’arena e uccidono padroni e liberti, anche Hizdahr. Accerchiata al centro della fossa, Daenerys prende la mano di Missandei. Allora scende [[drogon|Drogon]] e brucia gli assalitori. Quando le loro lance feriscono Drogon, Daenerys ne estrae una, gli sale in groppa e vola via da Meereen.',
@@ -495,7 +495,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 343],
+      [50, 343, 'a-sea-of-grass'],
       { it: 'Un mare d’erba', en: 'A sea of grass' },
       {
         it: 'Lontano da Meereen, Daenerys si ritrova su una collina in mezzo al Mare Dothraki con [[drogon|Drogon]], che si sta ancora riprendendo dalle ferite dell’arena. Drogon non vuole riportarla indietro, e quando Daenerys cerca di salirgli in groppa la scrolla via. Drogon non trova nemmeno da mangiare per nessuno dei due. Daenerys si allontana da sola in cerca di cibo, e compaiono tre cavalieri di sangue dothraki. In pochi minuti un intero khalasar la circonda. Daenerys si sfila un anello e lo lascia cadere nell’erba, per lasciare una traccia.',
@@ -1083,7 +1083,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [44, 299],
+      [44, 299, 'a-fishermans-boat'],
       { it: 'La barca di un pescatore', en: 'A fisherman’s boat' },
       {
         it: 'Di notte, a Volantis, Jorah stordisce un pescatore e gli ruba la barca, portando [[tyrion-lannister|Tyrion Lannister]] verso est, verso Meereen. In mare Tyrion mugola sotto il bavaglio finché Jorah non glielo toglie. Jorah non dice nulla di sé, ma dall’orso sull’armatura di Jorah Tyrion capisce chi è il rapitore di Tyrion. Jorah ammette che la regina da cui porta Tyrion è quella che Jorah serve, [[daenerys-targaryen|Daenerys]]. Tyrion intuisce che Daenerys ha bandito Jorah quando ha saputo che Jorah la spiava per conto di [[varys|Varys]]. Tyrion ride del rapimento, perché era già in viaggio per raggiungerla, e si fa beffe della speranza di Jorah di essere perdonato: la regina potrebbe anche perdonare Tyrion e far decapitare Jorah. Jorah colpisce Tyrion in faccia.',
@@ -1091,7 +1091,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [45, 305],
+      [45, 305, 'greyscale-on-his-wrist'],
       { it: 'Il morbo grigio sul polso', en: 'Greyscale on his wrist' },
       {
         it: 'Jorah conduce la barca con [[tyrion-lannister|Tyrion]] tra le rovine di Valyria, una via più breve per Meereen che i pirati evitano. Tyrion recita una poesia sulla fine di Valyria, e Jorah si unisce a Tyrion nei versi finali. Poi [[drogon|Drogon]] passa in volo, e i due restano a guardarlo. Uomini di pietra malati di morbo grigio saltano sulla barca da un acquedotto. Jorah li respinge, ma Tyrion, ancora legato, si getta in acqua e viene trascinato sotto. Jorah lo porta in salvo su una riva, ed entrambi dicono di non essere stati toccati. Jorah spera di trovare una barca in un villaggio di pescatori, o dovranno girare a piedi intorno alla Baia degli Schiavisti. Mentre cerca legna, non visto da Tyrion, Jorah si guarda il polso: la pelle è screpolata dal morbo grigio. Jorah guarda Tyrion, poi verso Meereen.',
@@ -1099,7 +1099,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [46, 312],
+      [46, 312, 'berries-and-roots'],
       { it: 'Bacche e radici', en: 'Berries and roots' },
       {
         it: 'Jorah porta [[tyrion-lannister|Tyrion]] a piedi verso Meereen lungo la Baia degli Schiavisti, mangiando bacche e radici. Tyrion spiega a Jorah perché Tyrion si trovava a Volantis: Tyrion ha ucciso il proprio padre, [[tywin-lannister|Tywin]]. Tyrion, che ha conosciuto [[jeor-mormont|Jeor Mormont]] alla Barriera, dice che almeno Jorah ha avuto un buon padre. Da Tyrion, Jorah apprende che Jeor è morto, ucciso dai propri uomini in un ammutinamento oltre la Barriera, e soffre in silenzio prima di dire che devono proseguire. Quando Tyrion chiede a Jorah perché segue [[daenerys-targaryen|Daenerys]], Jorah risponde di aver cominciato a credere in lei vedendola uscire illesa dalle fiamme con i draghi appena nati, e che il Trono di Spade le spetta di diritto. Alcuni schiavisti catturano entrambi. Il loro capo vuole venderli a Volantis, ma Tyrion convince il capo a portare Jorah nelle fosse da combattimento di Meereen.',
@@ -1107,7 +1107,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [47, 319],
+      [47, 319, 'a-helmet-in-the-pit'],
       { it: 'Un elmo nella fossa', en: 'A helmet in the pit' },
       {
         it: 'Fuori Meereen lo schiavista mette all’asta Jorah, esagerandone le imprese. Un padrone di combattenti compra Jorah, e [[tyrion-lannister|Tyrion]] convince il padrone a comprare anche Tyrion. Il padrone porta i suoi combattenti in una delle fosse minori di Meereen. Saputo che [[daenerys-targaryen|Daenerys]] sta guardando, Jorah prende una spada, entra nella fossa prima del suo turno con il volto nascosto da un elmo e batte gli altri combattenti senza ucciderne nessuno. Jorah si avvicina alla regina e si toglie l’elmo. Daenerys ordina di portare via Jorah, ma Jorah le dice di averle portato un dono, e Tyrion si fa avanti davanti a lei.',
@@ -1135,7 +1135,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 327],
+      [50, 327, 'the-search'],
       { it: 'La ricerca', en: 'The search' },
       {
         it: 'Ora che [[daenerys-targaryen|Daenerys]] è volata via su [[drogon|Drogon]], Jorah, [[tyrion-lannister|Tyrion]] e [[daario-naharis|Daario]] discutono del tradimento di Jorah, ma decidono di non giudicare nulla senza la regina. Drogon è stato visto portarla verso nord, e Jorah e Daario andranno a cercarla. Daario rifiuta di portare Tyrion o [[grey-worm|Verme Grigio]]: con l’aiuto di [[missandei|Missandei]], quei due dovranno tenere Meereen sotto controllo. Jorah e Daario lasciano la città a cavallo, mentre Tyrion li guarda partire.',
@@ -2185,7 +2185,7 @@ export const season1Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [41, 282],
+      [41, 282, 'a-king-on-the-wall'],
       { it: 'Un re sulla Barriera', en: 'A king on the Wall' },
       {
         it: 'Jon sta addestrando una giovane recluta nel cortile di Castello Nero quando [[melisandre|Melisandre]] viene a chiamarlo per conto di [[stannis-baratheon|Stannis]]. Mentre salgono in cima alla Barriera, la presenza e le domande di Melisandre mettono Jon a disagio. Stannis vuole riprendersi il Nord da [[roose-bolton|Roose Bolton]] e vuole che il popolo libero combatta per lui: Jon deve convincere [[mance-rayder|Mance]] a piegare il ginocchio, e in cambio i bruti saranno liberati e avranno terre a Westeros. Mance rifiuta e viene condannato al rogo. Melisandre accende la pira. Jon non riesce a guardare e se ne va. Poi una freccia scoccata da Jon trafigge Mance al petto, e Mance muore prima di sentire il peggio delle fiamme.',
@@ -2193,7 +2193,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [42, 223],
+      [42, 223, 'an-offer-and-a-vote'],
       { it: 'Un’offerta e un voto', en: 'An offer and a vote' },
       {
         it: '[[stannis-baratheon|Stannis]] mostra a Jon una lettera della signora dell’Isola dell’Orso, una bambina di dieci anni: Casa Mormont non riconosce altro re che il Re del Nord, e il suo nome è Stark. Jon dice che gli uomini del Nord seguiranno solo uno dei loro. Allora Stannis si offre di legittimarlo come Jon Stark, lord di Grande Inverno, se Jon lascerà i Guardiani della notte e radunerà il Nord. Jon è commosso, ma dice a [[samwell-tarly|Sam]] che rifiuterà. Alla scelta del nuovo Lord Comandante [[janos-slynt|Janos Slynt]] propone [[alliser-thorne|Alliser Thorne]], un altro confratello propone [[denys-mallister|Denys Mallister]] e Sam propone Jon. Jon e Alliser sono pari finché maestro [[aemon|Aemon]] vota per Jon, e i confratelli acclamano Jon novecentonovantottesimo Lord Comandante.',
@@ -2201,7 +2201,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [43, 279],
+      [43, 279, 'the-order-refused'],
       { it: 'L’ordine rifiutato', en: 'The order refused' },
       {
         it: 'Jon rifiuta di nuovo l’offerta di [[stannis-baratheon|Stannis]]: il suo posto è con i Guardiani della notte, che non si schierano nelle guerre del regno. Castello Nero non può sfamare tutti a lungo, e Stannis dice che presto marcerà su Grande Inverno. Lascia a Jon i prigionieri bruti e gli suggerisce di mandare [[alliser-thorne|Alliser]] a comandare Forte Orientale; Jon preferisce tenersi vicini i nemici. Nella sala Jon nomina Alliser Primo Ranger e ordina a [[janos-slynt|Janos Slynt]] di restaurare Guardia Grigia, un castello in rovina. Janos rifiuta tre volte e lo insulta. Jon fa portare fuori Janos e chiede a [[olly|Olly]] di portargli la spada. Nel cortile Janos implora pietà, e Jon gli taglia la testa mentre Stannis guarda e annuisce.',
@@ -2236,7 +2236,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [49, 330],
+      [49, 330, 'through-the-gate'],
       { it: 'Oltre il cancello', en: 'Through the gate' },
       {
         it: 'Jon, [[tormund|Tormund]] e le poche migliaia di bruti sopravvissuti ad Aspra Dimora tornano alla Barriera. Per un momento di tensione [[alliser-thorne|Alliser Thorne]] esita, poi ordina di aprire il cancello di Castello Nero, e migliaia di bruti, tra cui donne, bambini e perfino un gigante, passano sotto gli sguardi ostili di molti confratelli. Con freddezza Alliser dice a Jon che il suo buon cuore potrebbe farli ammazzare tutti. Jon dice a [[samwell-tarly|Sam]] che la missione è stata un disastro e che hanno salvato solo una piccola parte dei bruti. Sam indica i bruti che passano: ognuno di loro sarebbe morto, se Jon non avesse fatto niente.',
@@ -2244,7 +2244,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 341],
+      [50, 341, 'news-of-an-uncle'],
       { it: 'Notizie di uno zio', en: 'News of an uncle' },
       {
         it: 'Jon racconta a [[samwell-tarly|Sam]] che cosa ha visto ad Aspra Dimora, e gli permette di partire per Vecchia Città per diventare maestro al posto di [[aemon|Aemon]], con [[gilly|Gilly]] e suo figlio. [[davos-seaworth|Davos]], tornato a Castello Nero, insiste perché Jon convinca i bruti a combattere per [[stannis-baratheon|Stannis]]; Jon rifiuta. Poi arriva a cavallo [[melisandre|Melisandre]], e quando Davos le chiede di [[shireen-baratheon|Shireen]] lei non risponde. Quella notte [[olly|Olly]] dice a Jon che un bruto sa dove si trova lo zio di Jon, [[benjen-stark|Benjen]]. Jon corre fuori e trova un cartello con la scritta traditore. [[alliser-thorne|Alliser]] lo pugnala per primo, poi altri confratelli, e Olly per ultimo. Lo lasciano da solo nella neve, e lì Jon muore.',
@@ -2717,7 +2717,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [43, 241],
+      [43, 241, 'a-voyage-remembered'],
       { it: 'Un viaggio ricordato', en: 'A voyage remembered' },
       {
         it: 'Aemon parte per Braavos su una nave dei Guardiani della notte con [[samwell-tarly|Sam]], [[gilly|Gilly]], il bambino e [[dareon|Dareon]]. Racconta del suo viaggio verso la Barriera di tanti anni prima, con il Lord Comandante di allora come guardia d’onore. Con il passare dei giorni la salute di Aemon peggiora. Quando Sam non riesce a consolare Gilly, Aemon gli dice di guardare bene il bambino, e Sam capisce che è il figlio di [[dalla|Dalla]] e di [[mance-rayder|Mance Rayder]]. Quali minacce o promesse abbia fatto [[jon-snow|Jon]] a Gilly, dice Aemon, lui può solo immaginarlo.',
@@ -2988,7 +2988,7 @@ export const season1Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [41, 282],
+      [41, 282, 'a-promise-to-gilly'],
       { it: 'Una promessa a Gilly', en: 'A promise to Gilly' },
       {
         it: 'Nel cortile di Castello Nero [[gilly|Gilly]] dice a Sam che [[alliser-thorne|Alliser Thorne]] la odia perché è una bruta, e che teme di essere mandata via se i confratelli sceglieranno Alliser come Lord Comandante. Sam le promette di nuovo che ovunque andranno lei e il bambino, andrà anche lui. Gilly risponde che Sam non può partire con lei: verrebbe giustiziato per aver tradito i voti. Più tardi Sam è nel cortile quando [[melisandre|Melisandre]] brucia [[mance-rayder|Mance Rayder]], che si è rifiutato di piegare il ginocchio davanti a [[stannis-baratheon|Stannis]]. Gilly distoglie lo sguardo dal fuoco e piange sulla spalla di Sam.',
@@ -3020,7 +3020,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [47, 261],
+      [47, 261, 'at-the-maesters-bedside'],
       { it: 'Al capezzale del maestro', en: 'At the maester’s bedside' },
       {
         it: 'Prima che [[jon-snow|Jon]] parta con [[tormund|Tormund]], Sam gli dà delle armi di vetro di drago. Sam e [[gilly|Gilly]] vanno da maestro [[aemon|Aemon]], costretto a letto e morente. Aemon dice che il figlio di Gilly ride come rideva suo fratello minore Egg, e avverte Gilly di lasciare la Barriera con il bambino prima che arrivi l’inverno. Sam resta con Aemon per tutta la notte, e verso la fine Aemon chiama Egg e muore. Nel cortile Sam pronuncia l’elogio di Aemon e accende la pira. [[alliser-thorne|Alliser]] dice a Sam che sta perdendo gli amici uno dopo l’altro. Due confratelli aggrediscono Gilly nella sala; Sam la difende e viene picchiato duramente, finché il metalupo di Jon, [[ghost-direwolf|Spettro]], non la soccorre. Gilly cura le ferite di Sam, e fanno l’amore.',
@@ -3028,7 +3028,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [48, 341],
+      [48, 341, 'ollys-question'],
       { it: 'La domanda di Olly', en: 'Olly’s question' },
       {
         it: '[[gilly|Gilly]] sta ancora curando le ferite di Sam quando [[olly|Olly]] porta da mangiare. Uscita Gilly, Olly chiede perché [[jon-snow|Jon]] voglia allearsi con i bruti, e soprattutto con [[tormund|Tormund]], che ha guidato la razzia in cui sono stati uccisi i genitori di Olly. Sam risponde che Jon sa quello che fa: se Jon non ci riesce, né i Guardiani della notte né Westeros hanno speranza contro gli Estranei. È una scelta difficile e impopolare, dice Sam, e Olly non deve preoccuparsi, perché Jon torna sempre. Olly non sembra convinto.',
@@ -3036,7 +3036,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [49, 330],
+      [49, 330, 'through-the-gate'],
       { it: 'Ognuno di loro', en: 'Each one saved' },
       {
         it: '[[jon-snow|Jon]] torna a Castello Nero con [[tormund|Tormund]] e le poche migliaia di bruti sopravvissuti ad Aspra Dimora, e dopo un momento di esitazione [[alliser-thorne|Alliser Thorne]] fa aprire il cancello. Molti confratelli guardano con ostilità i bruti che passano. Sam trova Jon abbattuto: la missione è stata un disastro, dice Jon, e hanno salvato solo una piccola parte dei bruti. Sam indica i bruti che passano. Ognuno di loro, dice, sarebbe morto se Jon non avesse fatto niente, quindi non è stato un fallimento completo.',
@@ -3068,7 +3068,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [42, 252],
+      [42, 252, 'into-the-canal'],
       { it: 'Nel canale', en: 'Into the canal' },
       {
         it: 'A Braavos Sam non sa più che fare. [[dareon|Dareon]] li ha lasciati per i bordelli, [[gilly|Gilly]] è inconsolabile e maestro [[aemon|Aemon]] peggiora ogni giorno. Sam ha speso quasi tutto il denaro, e non sono potuti salire sulla loro nave per la salute di Aemon. In preda alla febbre, Aemon supplica Sam di saperne di più su una voce che parla di draghi. Quella notte due bravi fermano Sam perché porta la spada, finché una ragazza chiamata Cat non lo salva e gli parla di un altro confratello in nero. In un bordello Dareon dice a Sam che con il nero ha chiuso. Sam gli dà un pugno e viene gettato nel canale, e [[xhondo|Xhondo]], secondo su una nave delle Isole dell’Estate, lo tira fuori e gli dice di sapere di quei draghi.',
@@ -3171,7 +3171,7 @@ export const season1Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [42, 223],
+      [42, 223, 'an-offer-and-a-vote'],
       { it: 'Per un voto', en: 'One vote short' },
       {
         it: 'Con la scelta del nuovo Lord Comandante ormai vicina, Alliser è il favorito. [[janos-slynt|Janos Slynt]] propone il suo nome, un altro confratello propone [[denys-mallister|Denys Mallister]] e [[samwell-tarly|Sam]] propone [[jon-snow|Jon Snow]]. Alliser riconosce quello che Jon ha fatto, ma ricorda ai confratelli la simpatia di Jon per i bruti. Al voto Alliser e Jon sono pari, e maestro [[aemon|Aemon]] dà il suo voto a Jon. Alliser perde per quel solo voto, e i confratelli acclamano Jon novecentonovantottesimo Lord Comandante.',
@@ -3187,7 +3187,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [49, 330],
+      [49, 330, 'through-the-gate'],
       { it: 'Il cancello', en: 'The gate' },
       {
         it: '[[jon-snow|Jon Snow]] e [[tormund|Tormund]] tornano alla Barriera con le poche migliaia di bruti sopravvissuti ad Aspra Dimora. Per un momento di tensione Alliser esita a far passare tanti vecchi nemici, poi dà l’ordine di aprire il cancello di Castello Nero. Migliaia di bruti, tra cui molte donne e bambini e perfino un gigante, entrano nel castello sotto gli sguardi ostili di molti confratelli. Con freddezza Alliser riconosce a Jon un buon cuore, e lo avverte che quel cuore potrebbe finire per farli ammazzare tutti.',
@@ -3195,7 +3195,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 341],
+      [50, 341, 'news-of-an-uncle'],
       { it: 'Notte nel cortile', en: 'Night in the yard' },
       {
         it: '[[olly|Olly]] dice al Lord Comandante [[jon-snow|Jon Snow]] che un bruto sa dove si trova lo zio di Jon, [[benjen-stark|Benjen]], scomparso da tempo, e Jon corre fuori con Alliser. Invece trova un gruppo di confratelli intorno a un cartello con la scritta traditore. Alliser pugnala Jon per primo. Gli altri si stringono intorno a Jon e lo pugnalano uno dopo l’altro, tra loro [[othell-yarwyck|Othell Yarwyck]] e [[bowen-marsh|Bowen Marsh]], e Olly per ultimo. Alliser e gli ammutinati se ne vanno e lasciano Jon a morire nella neve.',
@@ -3655,7 +3655,7 @@ export const season1Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     inBooks(
-      [43, 241],
+      [43, 241, 'a-voyage-remembered'],
       { it: 'Disprezzo per la bruta', en: 'Scorn for the wildling' },
       {
         it: 'Dareon parte per Braavos su una nave dei Guardiani della notte con [[samwell-tarly|Sam]], [[gilly|Gilly]], il bambino e maestro [[aemon|Aemon]], per assumere un nuovo incarico come reclutatore dei Guardiani. Durante il viaggio difficile Gilly è inconsolabile, Aemon si indebolisce e Dareon ha solo disprezzo per la ragazza dei bruti. Aemon dice a Sam di guardare bene il bambino, e Sam capisce che è il figlio di [[dalla|Dalla]] e di [[mance-rayder|Mance Rayder]].',
@@ -3663,7 +3663,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [42, 252],
+      [42, 252, 'into-the-canal'],
       { it: 'Basta con il nero', en: 'Done with the black' },
       {
         it: 'A Braavos Dareon lascia [[samwell-tarly|Sam]], [[gilly|Gilly]] e maestro [[aemon|Aemon]] alla locanda per andare nei bordelli. In una bettola ha sentito una voce che parla di draghi, e Aemon, morente, manda Sam a saperne di più. Sam trova Dareon in un bordello, ma Dareon non vuole più avere niente a che fare con il nero, né con Gilly e Aemon. Sam gli dà un pugno in faccia, e i padroni del bordello gettano Sam nel canale, dove lo salva [[xhondo|Xhondo]], un uomo delle Isole dell’Estate.',
@@ -3776,7 +3776,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 341],
+      [50, 341, 'a-mutiny-against-jon'],
       { it: 'Un ammutinamento contro Jon', en: 'A mutiny against Jon' },
       {
         it: 'Othell aiuta a organizzare un ammutinamento contro il Lord Comandante [[jon-snow|Jon Snow]], che secondo molti confratelli ha tradito i Guardiani della notte per i bruti. [[olly|Olly]] attira Jon nel cortile con notizie dello zio di Jon, e Jon trova un cartello con la scritta traditore. [[alliser-thorne|Alliser Thorne]] pugnala Jon per primo e Othell per secondo, poi [[bowen-marsh|Bowen Marsh]] e altri, e Olly per ultimo. Othell e gli altri ammutinati lasciano il loro Lord Comandante a dissanguarsi nella neve.',
@@ -3858,7 +3858,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 341],
+      [50, 341, 'a-mutiny-against-jon'],
       { it: 'Una trappola nel cortile', en: 'A trap in the yard' },
       {
         it: 'Bowen aiuta a organizzare un ammutinamento contro il Lord Comandante [[jon-snow|Jon Snow]], che secondo molti confratelli ha tradito i Guardiani della notte per i bruti. [[olly|Olly]] attira Jon nel cortile con notizie dello zio di Jon, e gli ammutinati lo chiudono in un angolo. [[alliser-thorne|Alliser Thorne]] pugnala Jon per primo e [[othell-yarwyck|Othell Yarwyck]] per secondo; Bowen è il terzo, con un’aria quasi pentita. Seguono altri confratelli, e Olly per ultimo. Bowen e gli ammutinati lasciano Jon in fin di vita.',
@@ -4669,7 +4669,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [44, 299],
+      [44, 299, 'a-fishermans-boat'],
       { it: 'Una barca rubata', en: 'A stolen boat' },
       {
         it: 'Di notte, a Volantis, [[jorah-mormont|Jorah Mormont]] stordisce un pescatore e gli ruba la barca, con Tyrion prigioniero. In mare Tyrion insiste finché Jorah non gli toglie il bavaglio. Jorah non dice nulla di sé, ma dall’orso sull’armatura di Jorah Tyrion capisce chi è il rapitore di Tyrion. Jorah ammette che la regina da cui porta Tyrion non è [[cersei-lannister|Cersei]] ma [[daenerys-targaryen|Daenerys]]. Tyrion ricorda dal Concilio ristretto che Jorah spiava Daenerys per conto di [[varys|Varys]], e intuisce che Daenerys ha scoperto lo spionaggio e ha bandito Jorah, che ora spera di riconquistarne il favore portandole Tyrion in dono. Tyrion ride, perché era già in viaggio per raggiungerla. Daenerys potrebbe restare arrabbiata con Jorah, aggiunge Tyrion, e accogliere Tyrion come alleato. Jorah colpisce Tyrion in faccia.',
@@ -4677,7 +4677,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [45, 305],
+      [45, 305, 'greyscale-on-his-wrist'],
       { it: 'Tra le rovine di Valyria', en: 'Through the ruins of Valyria' },
       {
         it: 'Tyrion chiede a [[jorah-mormont|Jorah]] dove si trovano, e capisce che stanno attraversando le rovine di Valyria, una via più breve per Meereen che i pirati evitano. Mentre cupole e torri affiorano dalla nebbia, Tyrion recita una poesia sulla fine di Valyria, e Jorah si unisce a Tyrion nei versi finali. Poi [[drogon|Drogon]] passa in volo, e i due restano a guardarlo. Non si accorgono che le statue su un acquedotto si alzano: sono uomini di pietra, malati di morbo grigio, e saltano sulla barca. Jorah li respinge. Ancora legato, Tyrion si getta in acqua per sfuggire a uno di loro, e altri uomini di pietra trascinano Tyrion sott’acqua. Tyrion si risveglia su una riva, tirato fuori dall’acqua da Jorah. Entrambi si confermano a vicenda di non essere stati toccati, e Jorah va a cercare legna per il fuoco.',
@@ -4685,7 +4685,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [46, 312],
+      [46, 312, 'berries-and-roots'],
       { it: 'A piedi lungo la baia', en: 'On foot along the bay' },
       {
         it: 'Persa la barca, Tyrion e [[jorah-mormont|Jorah Mormont]] proseguono a piedi lungo la Baia degli Schiavisti verso Meereen. Tyrion spiega perché si trovava a Volantis: Tyrion ha ucciso il proprio padre, [[tywin-lannister|Tywin]], che aveva cercato di far giustiziare Tyrion per un delitto che Tyrion non aveva commesso ed era a letto con la donna amata da Tyrion. Tyrion dice che almeno Jorah ha avuto un buon padre, [[jeor-mormont|Jeor Mormont]], conosciuto da Tyrion alla Barriera. Jorah non sapeva che Jeor è morto: Tyrion racconta a Jorah che Jeor è stato ucciso dai propri uomini in un ammutinamento oltre la Barriera. Più tardi Tyrion dubita che [[daenerys-targaryen|Daenerys]], figlia del Re Folle, governerà bene. Alcuni schiavisti catturano entrambi. Il loro capo vuole riportarli a Volantis, ma Tyrion convince il capo che Jorah varrà di più nelle fosse da combattimento di Meereen, appena riaperte.',
@@ -4693,7 +4693,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [47, 319],
+      [47, 319, 'a-helmet-in-the-pit'],
       { it: 'Il mercato degli schiavi', en: 'The slave market' },
       {
         it: 'Fuori Meereen lo schiavista mette all’asta [[jorah-mormont|Jorah Mormont]], e un padrone di combattenti compra Jorah. Prima che il padrone se ne vada, Tyrion convince il padrone che Tyrion e Jorah sono una squadra, e il padrone compra anche Tyrion. Il padrone porta i suoi combattenti a Meereen per metterli alla prova in una fossa minore, dove è venuta ad assistere [[daenerys-targaryen|Daenerys]]. Jorah entra nella fossa prima del suo turno e batte gli altri combattenti senza ucciderne nessuno. Quando Jorah si fa riconoscere, la regina ordina di portare via Jorah, ma Jorah dice di averle portato un dono. Tyrion entra nella fossa e dice il proprio nome alla regina, sbalordita.',
@@ -4705,7 +4705,7 @@ export const season1Chronicles = {
     // the stage (#852). Each story is ordered by a Meereen chapter its
     // episode page lists, or by the pair of the step it tells.
     onScreen(
-      [48, 338],
+      [48, 338, 'the-adviser'],
       { it: 'Davanti alla regina', en: 'Before the queen' },
       {
         it: 'Portato con [[jorah-mormont|Jorah]] davanti a [[daenerys-targaryen|Daenerys]] nella sala del trono, Tyrion si sente chiedere perché lei non dovrebbe ucciderlo, visto che è un Lannister. Tyrion risponde di aver ucciso entrambi i genitori, quindi è anch’egli nemico dei Lannister, e racconta di aver saputo di lei da [[varys|Varys]]. Daenerys risparmia Tyrion e gli chiede che cosa fare di Jorah. Tyrion dice che Jorah le è devoto, ma l’ha spiata senza mai dirglielo, e Daenerys esilia di nuovo Jorah. Più tardi, bevendo, Tyrion e Daenerys parlano dei loro padri e di Varys. Daenerys fa di Tyrion il suo consigliere, ma gli toglie il vino. Quando lei parla del Trono di Spade, Tyrion la avverte che i Lannister e Stannis non la sosterranno mai, e che i soli Tyrell non bastano; Daenerys vuole spezzare la ruota delle grandi casate.',
@@ -4721,7 +4721,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 327],
+      [50, 327, 'left-to-hold-the-city'],
       { it: 'Al governo della città', en: 'Left to hold the city' },
       {
         it: 'Ora che [[daenerys-targaryen|Daenerys]] è volata via su Drogon, Tyrion, [[jorah-mormont|Jorah]] e [[daario-naharis|Daario]] non sanno come andare avanti. Tyrion parla dei sentimenti che entrambi provano per la regina, e i tre discutono del tradimento di Jorah, ma decidono di non giudicare nulla senza di lei. Tyrion si offre di partecipare alla ricerca, ma Daario rifiuta: Tyrion è l’unico con esperienza politica, e con l’aiuto di [[missandei|Missandei]] dovrà tenere Meereen sotto controllo insieme a [[grey-worm|Verme Grigio]]. Mentre Tyrion guarda Daario e Jorah partire, [[varys|Varys]] gli si avvicina, lo prende in giro per aver abbandonato Varys a Volantis e gli fa capire che Varys e i suoi uccelletti sono lì per aiutarlo.',
@@ -5254,7 +5254,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [46, 247],
+      [46, 247, 'dornish-robes'],
       { it: 'Vesti dorniane', en: 'Dornish robes' },
       {
         it: 'Jaime e [[bronn|Bronn]] arrivano ai Giardini dell’Acqua con le vesti dei soldati che hanno ucciso. Trovano [[myrcella-baratheon|Myrcella]] che bacia [[trystane-martell|Trystane Martell]]. Jaime cerca di convincerla a venire con lui, ma Trystane, insospettito dalle macchie di sangue sulle loro vesti, mette mano alla spada, e Bronn lo stende, con orrore di Myrcella. Mentre Jaime la porta via, le Serpi delle Sabbie attaccano, e [[obara-sand|Obara]] allontana Jaime da Myrcella con la lancia. Poi [[areo-hotah|Areo Hotah]] e le guardie del principe [[doran-martell|Doran]] li circondano e li costringono a gettare le armi, e Jaime e Bronn vengono arrestati con [[ellaria-sand|Ellaria]] e le Serpi delle Sabbie.',
@@ -5262,7 +5262,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [47, 266],
+      [47, 266, 'a-diplomatic-mission'],
       { it: 'Una missione diplomatica', en: 'A diplomatic mission' },
       {
         it: 'Jaime è confinato in un alloggio dei Giardini dell’Acqua. Poiché Jaime teme per la sicurezza di [[myrcella-baratheon|Myrcella]], il principe [[doran-martell|Doran]] gliela fa portare da [[areo-hotah|Areo Hotah]]. Myrcella diffida della missione diplomatica che, secondo Jaime, lo ha portato a riprenderla per Approdo del Re, e Jaime le risponde soltanto che ci sono di mezzo questioni complicate. Myrcella rifiuta senza esitare di tornare con lui: vuole sposare [[trystane-martell|Trystane]].',
@@ -5270,7 +5270,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [49, 310],
+      [49, 310, 'received-by-the-prince'],
       { it: 'Ricevuto dal principe', en: 'Received by the prince' },
       {
         it: '[[areo-hotah|Areo Hotah]] scorta Jaime dal principe [[doran-martell|Doran]], che lo riceve con [[ellaria-sand|Ellaria]], il figlio di Doran, [[trystane-martell|Trystane]], e [[myrcella-baratheon|Myrcella]]. Jaime racconta della minaccia mandata ad Approdo del Re, il pendente di Myrcella nella bocca di una vipera, e Doran fulmina Ellaria con lo sguardo. Doran non farà decapitare Jaime, perché non vuole la guerra, e brinda a re [[tommen-baratheon|Tommen]]. Myrcella tornerà a casa con Trystane, che prenderà il seggio di [[oberyn-martell|Oberyn]] nel concilio ristretto. Jaime chiede di [[bronn|Bronn]], che viene portato fuori dalle celle ed è libero a una condizione: Areo colpisce Bronn in faccia per aver colpito Trystane. Più tardi Ellaria trova Jaime che scrive con la sinistra e gli dice di sapere che Myrcella, la figlia di Jaime, non ha avuto parte nella morte di Oberyn.',
@@ -5278,7 +5278,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 344],
+      [50, 344, 'out-to-sea'],
       { it: 'In mare', en: 'Out to sea' },
       {
         it: 'A un molo di Dorne, Jaime, [[bronn|Bronn]], [[myrcella-baratheon|Myrcella]] e [[trystane-martell|Trystane]] salutano i Martell per salpare verso Approdo del Re; [[ellaria-sand|Ellaria]] bacia Myrcella sulle labbra. A bordo, Jaime parla con Myrcella di [[cersei-lannister|Cersei]] e comincia, impacciato, a dirle che nessuno sceglie chi amare. Myrcella risponde che sa che Jaime è suo padre, e che ne è felice. I due si abbracciano. Poi il sorriso di Myrcella svanisce, le esce sangue dal naso e Myrcella si accascia e muore tra le braccia di Jaime.',
@@ -5755,7 +5755,7 @@ export const season1Chronicles = {
     ),
     // King’s Landing, the fifth stage (#1866).
     onScreen(
-      [42, 243],
+      [42, 243, 'a-viper-from-dorne'],
       { it: 'Maestro della guerra', en: 'Master of war' },
       {
         it: 'Al concilio ristretto [[cersei-lannister|Cersei]], dal seggio del Primo Cavaliere, annuncia le nomine del re: [[qyburn|Qyburn]] maestro dei sussurri, [[mace-tyrell|Mace Tyrell]] maestro del conio, e Kevan maestro della guerra, una carica che lei si è appena inventata. Kevan è disgustato. Rifiuta, dice a Cersei che lei non è altro che la regina madre e la accusa di riempire il concilio di leccapiedi. Poi Kevan se ne va: aspetterà gli ordini di re [[tommen-baratheon|Tommen]] in persona a Castel Granito.',
@@ -5763,7 +5763,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [48, 326],
+      [48, 326, 'water-from-the-floor'],
       { it: 'Primo Cavaliere', en: 'Hand of the King' },
       {
         it: 'Con [[cersei-lannister|Cersei]] prigioniera della Fede, il Gran Maestro [[pycelle|Pycelle]] richiama Kevan ad Approdo del Re come Primo Cavaliere del re. Kevan arriva, ma si rifiuta di andare a trovare la nipote in cella. È [[qyburn|Qyburn]] a portare la notizia a Cersei, insieme a quella che [[tommen-baratheon|Tommen]] non vede nessuno e non mangia.',
@@ -6226,7 +6226,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [42, 243],
+      [42, 243, 'a-viper-from-dorne'],
       { it: 'Una vipera da Dorne', en: 'A viper from Dorne' },
       {
         it: 'A Cersei portano l’ennesima testa di un nano che non è Tyrion. Lei non punisce gli uomini, perché altri continuino a cercarlo. Da Dorne arriva un dono: una vipera scolpita con il ciondolo di [[myrcella-baratheon|Myrcella]] tra le zanne. Cersei la legge come una minaccia, e [[jaime-lannister|Jaime]] dice che rimedierà lui. Al concilio ristretto, dal seggio del Primo Cavaliere, Cersei annuncia le scelte del re: [[qyburn|Qyburn]] maestro dei sussurri, [[mace-tyrell|Mace Tyrell]] maestro del conio, nessun Primo Cavaliere finché [[tommen-baratheon|Tommen]] non potrà sceglierlo, e lo zio [[kevan-lannister|Kevan]] maestro della guerra. Kevan rifiuta, chiama Cersei soltanto regina madre e se ne va: aspetterà gli ordini di Tommen in persona a Castel Granito.',
@@ -6234,7 +6234,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [43, 262],
+      [43, 262, 'two-queens'],
       { it: 'Due regine', en: 'Two queens' },
       {
         it: 'Lungo la strada per il Grande Tempio di Baelor la folla acclama [[margaery-tyrell|Margaery]] e ignora Cersei. [[tommen-baratheon|Tommen]] sposa Margaery. Il mattino dopo Tommen suggerisce alla madre di tornare a Castel Granito, se questo la renderà felice. Cersei rifiuta, e quando va da Margaery la giovane regina le fa capire chi è la regina adesso. I passeri trascinano l’Alto Septon nudo fuori da un bordello e per le strade, e lui vuole che il loro capo sia messo a morte. Cersei va invece a incontrare l’[[high-sparrow|Alto Passero]], un uomo scalzo che serve cibo ai poveri. Gli dice che non sarà punito, e che in cella è finito l’Alto Septon.',
@@ -6258,7 +6258,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [47, 269],
+      [47, 269, 'the-septas'],
       { it: 'Le septa', en: 'The septas' },
       {
         it: '[[tommen-baratheon|Tommen]] vuole fare guerra per [[margaery-tyrell|Margaery]], e Cersei si offre di parlare all’[[high-sparrow|Alto Passero]] al posto di Tommen. Porta da mangiare a Margaery in cella, ma Margaery sa chi l’ha fatta rinchiudere, si fa beffe delle bugie di Cersei e le getta addosso lo stufato. Sorridente, Cersei va dall’Alto Passero in una cappella più antica del Grande Tempio di Baelor. Parlano del processo a Margaery, finché non entra [[lancel-lannister|Lancel]] e Cersei capisce che cosa la aspetta. L’Alto Passero la fa prendere da alcune septa. Mentre la porta della cella si chiude, Cersei minaccia di morte la septa che l’ha chiusa dentro.',
@@ -6266,7 +6266,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [48, 326],
+      [48, 326, 'water-from-the-floor'],
       { it: 'L’acqua dal pavimento', en: 'Water from the floor' },
       {
         it: 'Una septa continua a esigere che Cersei confessi. Cersei rifiuta, anche se la sete la spinge a bere l’acqua dal pavimento della cella. [[qyburn|Qyburn]] va a trovarla. Le dice che il processo comincerà presto, per fornicazione, tradimento, incesto e l’omicidio di re [[robert-baratheon|Robert]], e Cersei lo chiama un mucchio di bugie. Il Gran Maestro [[pycelle|Pycelle]] ha convocato lo zio [[kevan-lannister|Kevan]] come Primo Cavaliere, e Kevan, già in città, si rifiuta di andarla a trovare. [[tommen-baratheon|Tommen]] non vede nessuno e non mangia. Prima di andarsene, Qyburn le dice che il lavoro continua.',
@@ -6274,7 +6274,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 337],
+      [50, 337, 'the-walk-of-atonement'],
       { it: 'La camminata dell’espiazione', en: 'The walk of atonement' },
       {
         it: 'Cersei cede e confessa all’[[high-sparrow|Alto Passero]] di essere stata l’amante di [[lancel-lannister|Lancel]], ma nega di esserlo stata del fratello [[jaime-lannister|Jaime]]. Potrà tornare da [[tommen-baratheon|Tommen]] alla Fortezza Rossa, ma un processo giudicherà ancora le accuse che nega. La spogliano e le tagliano i capelli. Nuda, Cersei cammina dal Grande Tempio di Baelor alla Fortezza Rossa mentre una septa suona una campana e la folla le lancia sporcizia e insulti. Ai cancelli, con i piedi che sanguinano, scoppia in lacrime. Ad aspettarla ci sono [[kevan-lannister|Kevan]], [[pycelle|Pycelle]] e [[qyburn|Qyburn]]. Qyburn la copre con un mantello, e un enorme nuovo cavaliere della Guardia reale la porta dentro in braccio.',
@@ -6930,7 +6930,7 @@ export const season1Chronicles = {
     // Dorne, the fifth stage (#1867). The show and the books tell her
     // year in Dorne differently, so each story is one medium's.
     onScreen(
-      [46, 247],
+      [46, 247, 'dornish-robes'],
       { it: 'Un bacio nei giardini', en: 'A kiss in the gardens' },
       {
         it: 'Myrcella passeggia per i Giardini dell’Acqua con il promesso sposo, [[trystane-martell|Trystane Martell]], e i due si baciano. Due uomini in vesti dorniane macchiate di sangue li sorprendono: [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]]. Jaime cerca di convincere Myrcella a venire con lui. Quando Trystane mette mano alla spada, Bronn lo stende, e Myrcella ne è inorridita. Mentre Jaime la porta via, le Serpi delle Sabbie attaccano, e una di loro cerca di prendere Myrcella prigioniera, ma [[areo-hotah|Areo Hotah]] e le guardie del principe [[doran-martell|Doran]] li circondano e li arrestano tutti.',
@@ -6938,7 +6938,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [47, 266],
+      [47, 266, 'a-diplomatic-mission'],
       { it: 'Restare a Dorne', en: 'Staying in Dorne' },
       {
         it: 'Per ordine del principe [[doran-martell|Doran]], [[areo-hotah|Areo Hotah]] porta Myrcella nell’alloggio dove è confinato [[jaime-lannister|Jaime]], perché Jaime teme per la sicurezza di Myrcella. Myrcella diffida della missione diplomatica che, secondo Jaime, lo ha portato a riprenderla per Approdo del Re, e Jaime risponde soltanto che ci sono di mezzo questioni complicate. Myrcella rifiuta senza esitare di tornare con lui: vuole sposare [[trystane-martell|Trystane]].',
@@ -6946,7 +6946,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [49, 310],
+      [49, 310, 'received-by-the-prince'],
       { it: 'Il ritorno a casa', en: 'Going home' },
       {
         it: 'Myrcella, che ora porta un abito dorniano, siede stretta a [[trystane-martell|Trystane]] quando il principe [[doran-martell|Doran]] riceve [[jaime-lannister|Jaime]]. Myrcella dice a Jaime che il clima caldo di Dorne le fa bene. Quando Jaime parla del pendente di Myrcella arrivato ad Approdo del Re nella bocca di una vipera, Myrcella, confusa, spiega che le era stato semplicemente rubato dalla stanza. Doran dice di non poter disobbedire al suo re, il fratello di Myrcella, [[tommen-baratheon|Tommen]]: Myrcella tornerà ad Approdo del Re. Myrcella ci resta male, finché Doran non aggiunge che Trystane partirà con lei per prendere un seggio nel concilio ristretto; allora è felicissima.',
@@ -6954,7 +6954,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 344],
+      [50, 344, 'out-to-sea'],
       { it: 'Lasciare Dorne', en: 'Leaving Dorne' },
       {
         it: 'Myrcella lascia Dorne per Approdo del Re con [[jaime-lannister|Jaime]], [[bronn|Bronn]] e [[trystane-martell|Trystane]]. Al molo, mentre salutano i Martell, [[ellaria-sand|Ellaria]] la bacia sulle labbra. Sulla nave Jaime comincia, impacciato, a parlarle della madre, [[cersei-lannister|Cersei]], e del fatto che nessuno sceglie chi amare. Myrcella gli dice che sa che Jaime è il suo vero padre, e che ne è felice, e i due si abbracciano. Poi le esce sangue dal naso, e Myrcella si accascia e muore tra le braccia di Jaime.',
@@ -7062,7 +7062,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [43, 250],
+      [43, 250, 'at-the-quintain'],
       { it: 'Alla quintana', en: 'At the quintain' },
       {
         it: 'Tommen pretende di sedere sul Trono di Spade e di partecipare al concilio, e la madre [[cersei-lannister|Cersei]] capisce che dietro c’è [[margaery-tyrell|Margaery]]. Cersei rifiuta. Poi lo trova a cavalcare contro la quintana tra gli applausi della corte, un’altra idea di Margaery, con [[loras-tyrell|ser Loras]] a fargli da maestro. Quella sera Tommen va da lei con [[jaime-lannister|Jaime]] a chiedere il cavallo di Tommen per il giorno dopo, perché Loras possa continuare ad addestrare il re. Cersei lo convince ad aspettare un nuovo maestro d’armi. Quella notte trova Tommen addormentato con tre gattini, un dono di Margaery.',
@@ -7234,7 +7234,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [47, 269],
+      [47, 269, 'the-septas'],
       { it: 'Fratello Lancel', en: 'Brother Lancel' },
       {
         it: 'Uscita dalla cella di [[margaery-tyrell|Margaery]], [[cersei-lannister|Cersei]] va dall’[[high-sparrow|Alto Passero]], in una cappella più antica del Grande Tempio di Baelor, soddisfatta di sé. Parlano del procedimento che attende Margaery e il fratello. Poi l’Alto Passero rivolge il discorso a Cersei, ed entra fratello Lancel. Vedendolo, Cersei capisce che cosa sta per succedere, e il suo sorriso si incrina. L’Alto Passero la fa prendere in custodia da un gruppo di septa.',
@@ -7758,7 +7758,7 @@ export const season1Chronicles = {
     ),
     // Winterfell, the fifth stage (#1870).
     onScreen(
-      [41, 267],
+      [41, 267, 'away-from-runestone'],
       { it: 'Verso ovest da Runestone', en: 'West from Runestone' },
       {
         it: 'A Runestone Petyr e [[sansa-stark|Sansa]] guardano [[robin-arryn|Robin Arryn]] battersi con un altro ragazzo. [[yohn-royce|Lord Yohn Royce]] ha accettato di prendere Robin come pupillo e di insegnargli a combattere. Petyr legge un messaggio e lo nasconde nella manica. Ha detto a lord Yohn che Sansa e lui sarebbero andati alle Dita, ma i due si dirigono invece verso ovest. Quando Sansa gli chiede se abbiano qualcosa da temere da Yohn, Petyr risponde di non fidarsi dei servitori e dei soldati che li hanno visti, e che la porterà dove i Lannister non la troveranno mai.',
@@ -7782,7 +7782,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [44, 292],
+      [44, 292, 'the-crypts'],
       { it: 'La tomba di Lyanna', en: 'Lyanna’s tomb' },
       {
         it: 'Petyr trova [[sansa-stark|Sansa]] nelle cripte di Grande Inverno, davanti alla tomba della zia Lyanna. Lui vide Lyanna una volta, al torneo di Harrenhal, quando il principe Rhaegar passò davanti alla propria moglie per posare la corona di rose d’inverno in grembo a Lyanna; poi Rhaegar portò via Lyanna, e morirono in migliaia. Petyr è vestito per partire: [[cersei-lannister|Cersei]] lo ha convocato ad Approdo del Re. Dice a Sansa che probabilmente [[stannis-baratheon|Stannis]] attaccherà i Bolton, vincerà e la nominerà signora del Nord; se Stannis cadrà, il matrimonio con [[ramsay-snow|Ramsay]] le permetterà di distruggere i Bolton dall’interno. Petyr la bacia e parte.',
@@ -8113,7 +8113,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 327],
+      [50, 327, 'left-to-hold-the-city'],
       { it: 'Un’offerta di aiuto', en: 'An offer of help' },
       {
         it: 'A Meereen, dopo che [[daenerys-targaryen|Daenerys]] è volata via in groppa a [[drogon|Drogon]], [[daario-naharis|Daario Naharis]] lascia [[tyrion-lannister|Tyrion]] a tenere in ordine la città con [[grey-worm|Verme Grigio]] e [[missandei|Missandei]]. Mentre Tyrion guarda Daario e [[jorah-mormont|Jorah Mormont]] partire per cercare Daenerys, Varys si avvicina con calma a Tyrion e lo prende in giro perché Tyrion ha abbandonato Varys a Volantis. Varys è contento di vedere Tyrion già a suo agio in un ruolo adatto a Tyrion. Varys ricorda a Tyrion che Tyrion ha esperienza nel governare una città piena di gente che cerca di uccidersi a vicenda, e gli fa capire che Varys e i suoi informatori sono lì per aiutarlo.',
@@ -8824,7 +8824,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [43, 279],
+      [43, 279, 'the-order-refused'],
       { it: 'Guardia Grigia', en: 'Greyguard' },
       {
         it: 'Il Lord Comandante [[jon-snow|Jon Snow]] affida a Janos il compito di restaurare e presidiare Guardia Grigia, un castello in rovina sulla Barriera. Janos rifiuta tre volte, e quando Jon lo avverte che sta disobbedendo a un ordine diretto, lo insulta davanti ai confratelli. Jon chiede a [[olly|Olly]] di portargli la spada. [[eddison-tollett|Edd]] e altri confratelli afferrano Janos, che si vanta dei suoi amici potenti a corte, e lo trascinano nel cortile. Lì Janos crolla, piange e implora pietà, dicendo di aver sempre avuto paura. Jon decapita Janos con un solo colpo di Lungo Artiglio.',
@@ -9187,7 +9187,7 @@ export const season1Chronicles = {
     // Crows Meryn stays at court with no scene of his own. Both stories sit
     // at 344, A Dance with Dragons' epilogue, as his Braavos steps do (#852).
     onScreen(
-      [44, 344],
+      [44, 344, 'bound-for-braavos'],
       { it: 'Verso Braavos', en: 'Bound for Braavos' },
       {
         it: 'Durante una riunione del Concilio ristretto, [[mace-tyrell|Mace Tyrell]], maestro del conio, riferisce che la Banca di Ferro di Braavos chiede la restituzione di una parte dei debiti della corona, e la corona può pagarne solo metà. [[cersei-lannister|Cersei]] non vuole che i Tyrell anticipino il denaro, e manda Mace in persona a Braavos per ottenere più tempo. Ser Meryn della Guardia reale andrà con Mace come scorta.',
@@ -9289,7 +9289,7 @@ export const season1Chronicles = {
     ),
     // Dorne, the fifth stage (#1867), books only.
     inBooks(
-      [42, 239],
+      [42, 239, 'two-princesses'],
       { it: 'Due principesse', en: 'Two princesses' },
       {
         it: 'Ser Arys Oakheart, scudo giurato della principessa [[myrcella-baratheon|Myrcella]] a Dorne, attraversa di notte Lancia del Sole per incontrare la principessa [[arianne-martell|Arianne]]. Il principe Doran gli ha detto che Myrcella sarà più al sicuro ai Giardini dell’Acqua, e gli ha chiesto di non scrivere ad Approdo del Re dello spostamento. Arys vuole dire ad Arianne che la loro storia deve finire, ma i due giacciono di nuovo insieme. Poi Arianne risponde ai sensi di colpa di Arys: Myrcella sarebbe una regina migliore di [[tommen-baratheon|Tommen]], e a Dorne regna il primogenito. Dice che i Giardini dell’Acqua servono a tenere Myrcella lontana da chi vorrebbe incoronarla, e che il fratello di Arianne potrebbe togliere ad Arianne ciò che le spetta. Arys giura di difendere il diritto di Myrcella al trono, e di proteggere quello di Arianne.',
@@ -9553,7 +9553,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [46, 269],
+      [46, 269, 'the-birthmark'],
       { it: 'La voglia', en: 'The birthmark' },
       {
         it: 'L’[[high-sparrow|Alto Passero]] tiene un’udienza sulle accuse contro Loras. Loras le nega, e la sorella [[margaery-tyrell|Margaery]] dice di non saperne nulla. Allora l’Alto Passero chiama Olyvar, che conferma le accuse e dice che una volta Margaery lo sorprese con Loras. Per provarlo, Olyvar descrive una voglia a forma di Dorne sul corpo di Loras, che ne resta sconvolto e furioso. L’Alto Passero fa arrestare Loras in vista dell’inchiesta della Fede, e fa arrestare anche Margaery.',
@@ -9569,7 +9569,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [43, 250],
+      [43, 250, 'at-the-quintain'],
       { it: 'Nessun maestro d’armi', en: 'No master-at-arms' },
       {
         it: 'Loras insegna a [[tommen-baratheon|Tommen]] a cavalcare contro la quintana, e la corte applaude il giovane re. [[cersei-lannister|Cersei]] rimprovera Loras per questo. Loras le ricorda che la Fortezza Rossa non ha un maestro d’armi da quando Aron Santagar è stato ucciso. Quella sera Tommen chiede alla madre il cavallo per il giorno dopo, perché Loras possa continuare ad addestrarlo, e [[jaime-lannister|Jaime]] si prende gioco di Cersei, che sostiene che ser [[osmund-kettleblack|Osmund Kettleblack]] valga tre volte Loras. Cersei fa aspettare a Tommen un nuovo maestro d’armi.',
@@ -9588,7 +9588,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [44, 262],
+      [44, 262, 'the-assault-on-dragonstone'],
       { it: 'L’assalto a Roccia del Drago', en: 'The assault on Dragonstone' },
       {
         it: 'Lord [[aurane-waters|Aurane Waters]] torna da Roccia del Drago con la notizia che la fortezza è caduta. Loras è stato gravemente ferito durante l’assalto: dalle mura gli hanno versato addosso olio bollente, e ora è in fin di vita. Aurane ritiene Loras responsabile di aver trasformato la battaglia in un massacro, in cui migliaia di soldati della corona sono morti all’assalto del mastio. [[cersei-lannister|Cersei]] porta la notizia di persona alla sorella di Loras, [[margaery-tyrell|Margaery]], e Margaery la caccia.',
@@ -10045,7 +10045,7 @@ export const season1Chronicles = {
     ),
     // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
     inBooks(
-      [58, 268],
+      [58, 268, 'the-hooded-lady'],
       { it: 'Un’ombra più cupa', en: 'A grimmer shadow' },
       {
         it: 'Thoros di Myr è il fantasma del prete rosso che era. Quando [[brienne-of-tarth|Brienne di Tarth]], gravemente ferita, si risveglia nella grotta dei fuorilegge, Thoros le dice che il fuoco di [[beric-dondarrion|lord Beric]] si è spento, e ha lasciato questo mondo, che al posto di Beric li guida un’ombra più cupa, e che la guerra rende tutti dei mostri. Quando Brienne viene portata davanti a Lady Stoneheart, Lady Stoneheart si toglie il cappuccio: è [[catelyn-stark|Catelyn Stark]]. Thoros rivela che lord Beric ha dato a Catelyn il bacio della vita, rinunciando per questo alla propria.',
@@ -10720,7 +10720,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [46, 247],
+      [46, 247, 'dornish-robes'],
       { it: 'Travestiti da dorniani', en: 'Dressed as Dornishmen' },
       {
         it: 'Bronn e [[jaime-lannister|Jaime]] si avvicinano ai Giardini dell’Acqua con le vesti dei soldati dorniani che hanno ucciso. Bronn chiede che cosa farà Jaime una volta dentro, e Jaime risponde che gli piace improvvisare. Trovano [[myrcella-baratheon|Myrcella]] che bacia [[trystane-martell|Trystane Martell]]; quando Trystane, insospettito dalle macchie di sangue, cerca di sguainare la spada, Bronn lo stende. Le Serpi delle Sabbie attaccano, e Bronn ne affronta due contemporaneamente. Poi [[areo-hotah|Areo Hotah]] e le guardie del principe li circondano tutti e li costringono a gettare le armi. Bronn e Jaime vengono arrestati, insieme a [[ellaria-sand|Ellaria]] e alle Serpi delle Sabbie.',
@@ -11044,7 +11044,7 @@ export const season1Chronicles = {
     ),
     // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
     inBooks(
-      [43, 235],
+      [43, 235, 'the-boy-who-follows-her'],
       { it: 'Sulle tracce di Brienne', en: 'On Brienne’s trail' },
       {
         it: 'Un ragazzo magro su un cavallo pezzato segue [[brienne-of-tarth|Brienne]] da Rosby. A Duskendale Brienne lo urta per strada, e il ragazzo scappa. Oltre Duskendale, mentre Brienne è accampata vicino alle rovine del castello degli Hollard, sente arrivare un cavaliere e scopre chi la segue: è Podrick Payne. Podrick chiede di restare con Brienne, sperando che, se Brienne troverà [[sansa-stark|Sansa]], questo lo riporti da [[tyrion-lannister|Tyrion]].',
@@ -11060,7 +11060,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [58, 268],
+      [58, 268, 'the-hooded-woman'],
       { it: 'Giudicati nella grotta', en: 'Judged in the cave' },
       {
         it: 'I fuorilegge portano Podrick, [[brienne-of-tarth|Brienne]] e [[hyle-hunt|ser Hyle Hunt]] in una grotta, perché li giudichi il loro capo, Lady Stoneheart. Davanti a Lady Stoneheart vengono posati la spada di Brienne e il mandato di re [[tommen-baratheon|Tommen]], prova che Brienne serve i Lannister. Quando Lady Stoneheart si toglie il cappuccio, è [[catelyn-stark|Catelyn Stark]]. Lady Stoneheart ordina a Brienne di uccidere [[jaime-lannister|Jaime Lannister]] o di essere impiccata, e quando Brienne rifiuta li condanna all’impiccagione. Mentre Hyle implora pietà, Podrick resta impassibile, e i tre vengono issati con il cappio al collo.',
@@ -11069,7 +11069,7 @@ export const season1Chronicles = {
     ),
     // Winterfell, the fifth stage (#1870).
     onScreen(
-      [41, 267],
+      [41, 267, 'separate-ways'],
       { it: 'Il giuramento a Jaime', en: 'The oath to Jaime' },
       {
         it: 'Podrick cerca di decidere la prossima mossa per sé e per [[brienne-of-tarth|Brienne]], ma lei non vuole nessuno al seguito. Pod le ricorda il giuramento fatto a [[jaime-lannister|Jaime]] di trovare le ragazze Stark, e Brienne risponde che [[arya-stark|Arya]] non ha voluto la sua protezione. Ad Approdo del Re Pod non era al sicuro, dice Brienne, ma ora che ne sono lontani lo è, e le loro strade possono separarsi. Poi li supera una carrozza che porta [[petyr-baelish|Petyr Baelish]] e [[sansa-stark|Sansa]].',
@@ -11085,7 +11085,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [43, 246],
+      [43, 246, 'the-dance-with-renly'],
       { it: 'Come Pod divenne scudiero', en: 'How Pod became a squire' },
       {
         it: 'Podrick e [[brienne-of-tarth|Brienne]] guardano [[petyr-baelish|Petyr]] e [[sansa-stark|Sansa]] avvicinarsi a Moat Cailin. Pod teme di perderli di vista, ma Brienne dice di sapere dove sono diretti. All’accampamento Pod le racconta come è diventato scudiero di [[tyrion-lannister|Tyrion]], loda l’abilità di Brienne in combattimento e dice di essere fiero di servirla. Brienne si scusa per la sua scortesia e si offre di insegnargli la spada e l’equitazione. Poi Pod le chiede di [[renly-baratheon|Renly]], e lei gli racconta del ballo in cui Renly la invitò a ballare.',
@@ -11093,7 +11093,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [45, 309],
+      [45, 309, 'a-message-for-sansa'],
       {
         it: 'La locanda vicino a Grande Inverno',
         en: 'The inn near Winterfell',
@@ -11381,7 +11381,7 @@ export const season1Chronicles = {
     // Arya, as his steps and relationships (#1860) do: 232 for 42, 248 for
     // 43, 260 for 46, 48 and 50, and 336 for 49.
     onScreen(
-      [42, 232],
+      [42, 232, 'the-closed-door'],
       { it: 'La porta del tempio', en: 'The temple door' },
       {
         it: 'Alla Casa del Bianco e del Nero di Braavos un vecchio respinge [[arya-stark|Arya]], anche se lei gli mostra la moneta di Jaqen e chiede di Jaqen. Arya aspetta fuori per giorni, poi getta la moneta in acqua e se ne va. Quando alcuni giovani teppisti la minacciano per strada, scappano all’arrivo del vecchio. Arya segue il vecchio fino al tempio, dove lui le restituisce la moneta, si toglie il volto e mostra quello di Jaqen. Dice di non essere Jaqen H’ghar, ma nessuno, e che è questo che Arya deve diventare. Poi la fa entrare.',
@@ -11389,7 +11389,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [43, 248],
+      [43, 248, 'arya-starks-things'],
       { it: 'Vestiti, argento e una spada', en: 'Clothes, silver and a sword' },
       {
         it: 'Al tempio Jaqen aiuta uno sconosciuto a bere dalla fonte, e non dà retta ad [[arya-stark|Arya]] quando lei dice di voler imparare. Una ragazza del tempio colpisce Arya ogni volta che Arya dice di essere nessuno, e Jaqen interviene, perché la ragazza è andata troppo oltre. Ma Jaqen fa notare che Arya non può essere nessuno: indossa i vestiti di Arya Stark, tiene l’argento rubato da Arya Stark ed era pronta a colpire con la spada di Arya Stark. Arya getta in acqua i vestiti e l’argento, e nasconde Ago. Poi Jaqen la lascia entrare in una stanza più interna, ad aiutare a lavare i morti.',
@@ -11397,7 +11397,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [46, 260],
+      [46, 260, 'the-game-of-faces'],
       { it: 'La verga', en: 'The switch' },
       {
         it: 'Di notte Jaqen chiede ad [[arya-stark|Arya]] chi sia. Arya racconta come è arrivata al tempio, infilando nel racconto qualche bugia, e Jaqen la colpisce con una verga ogni volta che Arya mente, più e più volte quando dice di aver odiato il [[sandor-clegane|Mastino]]. Arya mente anche a sé stessa, le dice Jaqen. Più tardi Arya convince una bambina malata a bere l’acqua del tempio, e la bambina muore in pace. Arya ha dimostrato di saper mentire. Jaqen la porta nella Sala dei Volti, dove sono conservati i volti dei morti lavati nel tempio. Arya non è pronta a essere nessuno, dice Jaqen, ma è pronta a essere qualcun altro.',
@@ -11405,7 +11405,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [48, 260],
+      [48, 260, 'oysters-clams-and-cockles'],
       { it: 'L’uomo magro', en: 'The thin man' },
       {
         it: 'Nei panni di Lanna, una ragazza che vende molluschi, [[arya-stark|Arya]] dimostra a Jaqen di saper essere qualcun altro, con tutta una storia inventata. Jaqen la manda al porto, dove Arya vede un uomo magro rifiutarsi di assicurare la barca di un uomo. Jaqen le spiega che l’uomo magro assicura le navi, ma quando un capitano muore in mare, spesso l’uomo magro non paga la famiglia del capitano. Jaqen ordina ad Arya di uccidere l’uomo magro, e le dà una fiala di veleno da offrirgli in dono.',
@@ -11421,7 +11421,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 260],
+      [50, 260, 'the-third-girl'],
       { it: 'Un debito da pagare', en: 'A debt to be paid' },
       {
         it: '[[arya-stark|Arya]] torna al tempio dal bordello e restituisce il volto che ha usato per uccidere ser [[meryn-trant|Meryn Trant]]. Jaqen e una ragazza del tempio la aspettano: la vita di Meryn non spettava ad Arya, e c’è un debito da pagare. La ragazza tiene ferma Arya mentre Jaqen tira fuori una fiala, ma è Jaqen a bere il veleno e a cadere a terra. Arya grida che Jaqen era suo amico. Poi sente la voce di Jaqen alle sue spalle: ora la ragazza ha il volto di Jaqen, e dice che l’uomo a terra era nessuno. Arya stacca dal corpo un volto dopo l’altro, finché non trova il proprio. Poi perde la vista.',
@@ -11693,7 +11693,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [41, 236],
+      [41, 236, 'the-singers-confession'],
       { it: 'Nel letto di Sansa', en: 'In Sansa’s bed' },
       {
         it: 'Al Nido dell’Aquila [[marillion|Marillion]] canta dalla sua cella del cielo dopo aver confessato l’assassinio di [[lysa-arryn|Lysa]], la madre di Robin. [[nestor-royce|Nestor Royce]] sale al castello per indagare, e il cantore e [[sansa-stark|Sansa]] gli raccontano come è morta Lysa. Quella notte Robin si infila di nuovo nel letto di Sansa, come fa da quando la madre è morta, e le chiede se adesso è lei sua madre. Sansa risponde di sì, perché sa che quella bugia lo calmerà.',
@@ -11797,7 +11797,7 @@ export const season1Chronicles = {
     ),
     // Winterfell, the fifth stage (#1870).
     onScreen(
-      [41, 267],
+      [41, 267, 'away-from-runestone'],
       { it: 'Un pupillo a Runestone', en: 'A ward at Runestone' },
       {
         it: 'Lord Yohn ha accettato di prendere [[robin-arryn|Robin Arryn]] come pupillo a Runestone e di insegnargli a combattere. Mentre Robin si batte con un altro ragazzo davanti a [[petyr-baelish|Petyr Baelish]] e [[sansa-stark|Sansa]], Yohn non si fa illusioni sull’abilità del ragazzo con la spada. Petyr gli ha detto che Sansa e lui sarebbero andati alle Dita, ma i due partono invece verso ovest. A Sansa Petyr spiega di non fidarsi dei servitori e dei soldati che li hanno visti.',
@@ -12661,7 +12661,7 @@ export const season1Chronicles = {
     ),
     // Winterfell, the fifth stage (#1870).
     onScreen(
-      [41, 267],
+      [41, 267, 'away-from-runestone'],
       { it: 'Via da Runestone', en: 'Away from Runestone' },
       {
         it: 'A Runestone, Sansa e [[petyr-baelish|Petyr Baelish]] guardano [[robin-arryn|Robin Arryn]] che fatica a battersi con un altro ragazzo. [[yohn-royce|Lord Yohn Royce]] ha accettato di prendere Robin come pupillo e di addestrarlo, anche se se ne aspetta poco. Sansa vede Petyr leggere un messaggio e nasconderlo nella manica. Petyr ha detto a lord Yohn che sarebbero andati alle Dita, ma i due si dirigono invece verso ovest. Petyr dice di non fidarsi degli uomini che li hanno visti, e che porterà Sansa dove i Lannister non la troveranno mai. Per strada la loro carrozza supera [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]].',
@@ -12685,7 +12685,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [44, 292],
+      [44, 292, 'the-crypts'],
       { it: 'Le cripte', en: 'The crypts' },
       {
         it: 'Nelle cripte di Grande Inverno Sansa si ferma davanti alla tomba della zia Lyanna, morta prima che lei nascesse. [[petyr-baelish|Petyr]] la raggiunge e le racconta del torneo di Harrenhal, quando il principe Rhaegar Targaryen passò davanti alla propria moglie per posare la corona di rose d’inverno in grembo a Lyanna; poco dopo Rhaegar la portò via, e ne seguì la ribellione di Robert. Sansa ribatte che Rhaegar rapì e violentò Lyanna. Petyr è vestito per partire: [[cersei-lannister|Cersei]] lo ha convocato ad Approdo del Re. Prevede che [[stannis-baratheon|Stannis]] attaccherà i Bolton e vincerà, e nominerà Sansa signora del Nord; se Stannis cadrà, il matrimonio con [[ramsay-snow|Ramsay]] le permetterà comunque di distruggere i Bolton dall’interno. Petyr la bacia e parte.',
@@ -12712,7 +12712,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [47, 318],
+      [47, 318, 'the-old-woman'],
       { it: 'La vecchia serva', en: 'The old woman' },
       {
         it: 'Chiusa nella sua stanza dalle nozze, con [[ramsay-snow|Ramsay]] che la violenta ogni notte, Sansa implora [[theon-greyjoy|Reek]] di aiutarla quando le porta da mangiare. Reek le dice di obbedire. Lei gli ricorda che ha tradito la famiglia di lei, lo chiama con il suo vero nome, Theon Greyjoy, e gli fa promettere di accendere una candela nella Torre Spezzata. Reek porta invece la candela a Ramsay. Sui bastioni Sansa si mette in tasca un cavatappi. Ramsay si vanta che sconfiggerà [[stannis-baratheon|Stannis]] e che un giorno sarà Protettore del Nord, e Sansa gli ricorda che il figlio che aspetta [[walda-frey|Walda]], se sarà maschio, sarà legittimo. Poi Ramsay le mostra il corpo scuoiato della vecchia che le aveva promesso aiuto.',
@@ -12720,7 +12720,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [48, 323],
+      [48, 323, 'not-theon'],
       { it: 'Il confronto con Reek', en: 'Confronting Reek' },
       {
         it: 'Sansa affronta [[theon-greyjoy|Reek]] per il suo tradimento. Lui dice che la stava aiutando: da [[ramsay-snow|Ramsay]] non si scappa, e quando Theon Greyjoy ci provò, Ramsay lo riprese e lo torturò finché di Theon non rimase nulla. Sansa risponde che, se potesse, gli farebbe lo stesso. Reek ammette di essersela meritata per aver ucciso quei ragazzi. Davanti alla furia di Sansa, Reek confessa che non erano i fratelli di lei, [[bran-stark|Bran]] e [[rickon-stark|Rickon]], ma due ragazzi di una fattoria. Quando Sansa gli chiede dove siano andati i fratelli, chiamandolo di nuovo Theon, Reek crolla e scappa dalla stanza.',
@@ -12736,7 +12736,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [41, 236],
+      [41, 236, 'the-singers-confession'],
       { it: 'La confessione del cantore', en: 'The singer’s confession' },
       {
         it: 'Al Nido dell’Aquila [[marillion|Marillion]] canta giorno e notte dalla sua cella del cielo. [[petyr-baelish|Petyr]] spiega a Sansa che il cantore ha confessato di aver ucciso [[lysa-arryn|Lysa]], in cambio della vita e della voce, e che lei dovrà confermare la confessione. Sansa sa che non è stato Marillion, e teme che le sue bugie vengano scoperte. Quando [[nestor-royce|Nestor Royce]] arriva a indagare, Sansa gli dice che Lysa è stata uccisa da Marillion, e la paura e le lacrime la rendono soltanto più convincente. Quella notte [[robin-arryn|Robin]] si infila nel suo letto, come fa da quando è morta sua madre, e le chiede se adesso è lei sua madre. Sansa dice di sì, per calmarlo.',
@@ -13277,7 +13277,7 @@ export const season1Chronicles = {
     // (232), 43 for Arya II (248) and 50 for Cat of the Canals (260), where
     // Brusco (49) is open. A book reader at 271 leaves her blind.
     onScreen(
-      [42, 232],
+      [42, 232, 'the-closed-door'],
       { it: 'La porta chiusa', en: 'The closed door' },
       {
         it: 'Arya arriva a Braavos per nave e viene portata in barca alla Casa del Bianco e del Nero. Alla porta un vecchio la respinge, anche se Arya gli mostra la moneta di [[jaqen-hghar|Jaqen]] e chiede di Jaqen. Arya aspetta fuori per giorni, ripetendo i nomi delle persone che vuole uccidere, poi getta la moneta in acqua e se ne va per la città. Quando alcuni giovani teppisti minacciano di prenderle il cibo e Ago, scappano all’arrivo del vecchio. Arya segue il vecchio fino al tempio. Lì il vecchio le restituisce la moneta, si toglie il volto e mostra quello di Jaqen. Dice di non essere Jaqen H’ghar, ma nessuno, e che anche Arya deve diventare nessuno. Poi la fa entrare.',
@@ -13285,7 +13285,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [43, 248],
+      [43, 248, 'arya-starks-things'],
       { it: 'Le cose di Arya Stark', en: 'Arya Stark’s things' },
       {
         it: 'Arya pulisce il tempio mentre [[jaqen-hghar|Jaqen]] aiuta uno sconosciuto a bere dalla fonte. Arya vuole imparare, ma Jaqen non le dà retta. Nella stanza di Arya una ragazza del tempio le chiede più e più volte chi sia, e la colpisce ogni volta che Arya risponde di essere nessuno. Jaqen interviene, ma fa notare ad Arya che indossa ancora i vestiti di Arya Stark, tiene l’argento rubato da Arya Stark ed era pronta a colpire con la spada di Arya Stark. Arya lega i vestiti a un sasso e li getta in acqua insieme all’argento. Non riesce a separarsi da Ago, e lo nasconde in un muro sul mare. Al tempio, Jaqen le permette di aiutare la ragazza a lavare i corpi dei morti.',
@@ -13293,7 +13293,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [46, 260],
+      [46, 260, 'the-game-of-faces'],
       { it: 'Il gioco dei volti', en: 'The game of faces' },
       {
         it: 'Una ragazza del tempio tiene Arya lontana dalla porta da cui vengono portati via i morti lavati. Arya chiede di giocare al gioco dei volti. La ragazza racconta di essere stata quasi avvelenata dalla matrigna, poi chiede ad Arya se ci abbia creduto. Quella notte [[jaqen-hghar|Jaqen]] chiede ad Arya chi sia, e la colpisce con una verga ogni volta che Arya mente, soprattutto quando dice di aver odiato il [[sandor-clegane|Mastino]]. Poi un padre porta al tempio la figlia malata. Arya racconta alla bambina che un tempo l’acqua del tempio ha guarito anche Arya, e la bambina beve e muore in pace. Jaqen porta Arya nella Sala dei Volti. Arya non è pronta a essere nessuno, dice Jaqen, ma è pronta a essere qualcun altro.',
@@ -13301,7 +13301,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [48, 260],
+      [48, 260, 'oysters-clams-and-cockles'],
       { it: 'Ostriche, vongole e cuori', en: 'Oysters, clams and cockles' },
       {
         it: 'Arya diventa Lanna, una ragazza che vende ostriche, vongole e cuori di mare, e dimostra a [[jaqen-hghar|Jaqen]] di saper essere qualcun altro, con tutta una storia inventata. Jaqen la manda al porto nei panni di Lanna. Lì Arya vede un uomo magro rifiutarsi di assicurare la barca di un uomo, che resta disperato. Jaqen le spiega che l’uomo magro assicura le navi, ma quando un capitano muore in mare, spesso l’uomo magro non paga la famiglia del capitano. Jaqen le ordina di uccidere l’uomo magro, e le dà una fiala di veleno da offrirgli in dono. Una ragazza del tempio dubita che Arya ci riesca.',
@@ -13317,7 +13317,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 260],
+      [50, 260, 'the-third-girl'],
       { it: 'La terza ragazza', en: 'The third girl' },
       {
         it: 'Nel bordello di Braavos, [[meryn-trant|Meryn Trant]] frusta tre ragazzine. Manda via le due che gridano, e colpisce con un pugno la terza, che non grida. È Arya, con il volto della bambina malata che ha bevuto l’acqua del tempio. Arya si toglie quel volto, pugnala Meryn più e più volte e, dopo avergli rinfacciato la morte di [[syrio-forel|Syrio Forel]], gli taglia la gola. Al tempio Arya restituisce il volto. [[jaqen-hghar|Jaqen]] dice che la vita di Meryn non spettava ad Arya, e che c’è un debito da pagare. Jaqen beve un veleno e cade a terra. Poi Arya vede il volto di Jaqen su una ragazza del tempio. Sotto i volti del corpo a terra Arya trova il proprio, e perde la vista.',
@@ -14503,7 +14503,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [46, 309],
+      [46, 309, 'giving-the-bride-away'],
       { it: 'Accompagnare la sposa', en: 'Giving the bride away' },
       {
         it: 'Reek va a prendere [[sansa-stark|Sansa]] per le nozze e la supplica di prendergli il braccio, perché [[ramsay-snow|Ramsay]] lo punirà se lei non lo farà. Sansa rifiuta con freddezza. Nel parco degli dèi, davanti a [[roose-bolton|Roose Bolton]] e a molti lord del Nord, Reek consegna Sansa a Ramsay, che gli permette di presentarsi come Theon Greyjoy. Nella camera nuziale Ramsay ordina a Reek di restare a guardare. Reek piange in silenzio mentre Ramsay violenta Sansa.',
@@ -14519,7 +14519,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [48, 323],
+      [48, 323, 'not-theon'],
       { it: 'Non Theon', en: 'Not Theon' },
       {
         it: '[[sansa-stark|Sansa]] affronta Reek per il suo tradimento. Lui dice che da [[ramsay-snow|Ramsay]] non si scappa: Theon Greyjoy ci provò, e Ramsay lo riprese e lo torturò finché di Theon non rimase nulla. Reek ammette di essersela meritata per aver ucciso quei ragazzi. Quando Sansa gli chiede perché i suoi fratelli debbano essere morti mentre lui respira ancora, Reek confessa che quei ragazzi non erano [[bran-stark|Bran]] e [[rickon-stark|Rickon]], ma due ragazzi di una fattoria. Quando Sansa gli chiede dove siano andati i fratelli e lo chiama di nuovo Theon, Reek crolla e scappa via gridando di essere Reek.',
@@ -14527,7 +14527,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [50, 323],
+      [50, 323, 'over-the-walls'],
       { it: 'Oltre le mura', en: 'Over the walls' },
       {
         it: 'Durante la battaglia contro [[stannis-baratheon|Stannis]], [[myranda|Myranda]] e Reek fermano [[sansa-stark|Sansa]] sui bastioni di Grande Inverno mentre lei cerca di fuggire. Myranda le punta contro l’arco e le dice che a [[ramsay-snow|Ramsay]] Sansa serve soltanto per avere un erede. Allora Theon spezza finalmente il potere dei Bolton su di lui: fa sbagliare il tiro a Myranda e la getta giù dai bastioni, uccidendola. Con Ramsay di ritorno dalla battaglia e nessuna via di fuga, Theon e Sansa si prendono per mano e saltano dalle mura, sperando di finire nella neve alta.',
@@ -15854,7 +15854,7 @@ export const season1Chronicles = {
     ),
     // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
     inBooks(
-      [58, 268],
+      [58, 268, 'the-hooded-woman'],
       { it: 'La donna incappucciata', en: 'The hooded woman' },
       {
         it: 'I fuorilegge della Fratellanza senza vessilli ora seguono una donna incappucciata che chiamano Lady Stoneheart. In una grotta [[brienne-of-tarth|Brienne di Tarth]], [[podrick-payne|Podrick Payne]] e [[hyle-hunt|ser Hyle Hunt]] vengono portati davanti a Lady Stoneheart per essere giudicati. I fuorilegge posano davanti a Lady Stoneheart Giuramento, la spada di Brienne, e il mandato di re [[tommen-baratheon|Tommen]]. Per parlare Lady Stoneheart deve tenersi una mano sulla gola. Quando si toglie il cappuccio, Brienne vede che è Catelyn, tornata dalla tomba. [[thoros-of-myr|Thoros di Myr]] racconta che [[beric-dondarrion|lord Beric]] ha dato a Catelyn il bacio della vita, a costo della propria. Catelyn ordina a Brienne di uccidere [[jaime-lannister|Jaime Lannister]] o di essere impiccata; quando Brienne non sceglie, Catelyn ordina di impiccare i tre, che vengono issati con il cappio al collo.',

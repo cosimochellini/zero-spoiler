@@ -180,7 +180,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [50, 327],
+      [50, 327, 'the-search'],
       { it: 'Tenere Meereen', en: 'Holding Meereen' },
       {
         it: 'Ora che [[daenerys-targaryen|Daenerys]] è volata via su Drogon, Missandei porta [[grey-worm|Verme Grigio]] da [[tyrion-lannister|Tyrion]], [[jorah-mormont|Jorah]] e [[daario-naharis|Daario]], che stanno discutendo. Missandei cerca di spiegare come Tyrion l’abbia salvata senza usare la parola dell’alto valyriano per “nano”, e Tyrion la corregge. Jorah e Daario decidono di partire in cerca della regina, e Daario dice agli altri di restare: Missandei, la confidente più vicina a Daenerys, servirà ad aiutare Verme Grigio e Tyrion a governare Meereen in assenza della regina.',
@@ -609,7 +609,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [44, 283],
+      [44, 283, 'rhaegars-songs'],
       { it: 'I supplici del giorno', en: 'The day’s supplicants' },
       {
         it: 'Daario annuncia a [[daenerys-targaryen|Daenerys]] che i supplici del giorno la aspettano nella sala del trono, e primo fra tutti [[hizdahr-zo-loraq|Hizdahr zo Loraq]]. Daario la proteggerà, e Daenerys dà a [[barristan-selmy|ser Barristan]] il giorno libero. Daario è accanto a Daenerys quando Hizdahr le chiede ancora una volta di riaprire le fosse da combattimento, e lei rifiuta di nuovo. Intanto i Figli dell’Arpia attaccano nelle strade, e Barristan, uscito in città, muore combattendo contro di loro.',
@@ -641,7 +641,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [50, 327],
+      [50, 327, 'the-search'],
       { it: 'La partenza', en: 'Riding out' },
       {
         it: 'Ora che [[daenerys-targaryen|Daenerys]] è volata via su [[drogon|Drogon]], Daario discute nella sala del trono con [[tyrion-lannister|Tyrion]] e [[jorah-mormont|Jorah]] del tradimento di Jorah, ma decidono di non giudicare nulla senza la regina. Drogon è stato visto portarla verso nord, e Daario e Jorah andranno a cercarla. Daario rifiuta di portare con sé Tyrion o [[grey-worm|Verme Grigio]], ancora convalescente: Verme Grigio deve comandare gli Immacolati e tenere la città sotto controllo, e Tyrion è l’unico con esperienza politica. Con l’aiuto di [[missandei|Missandei]], dice Daario, i due terranno Meereen. Poi Daario e Jorah partono a cavallo.',
@@ -1072,7 +1072,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [46, 247],
+      [46, 247, 'for-oberyn'],
       { it: 'Per Oberyn', en: 'For Oberyn' },
       {
         it: 'Dentro i Giardini dell’Acqua, Ellaria manda le Serpi delle Sabbie a rapire [[myrcella-baratheon|Myrcella]], per [[oberyn-martell|Oberyn]]. Le sorelle trovano la principessa con [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]], venuti a prenderla travestiti da dorniani, e li attaccano. [[obara-sand|Obara]] allontana Jaime da Myrcella con la lancia e ordina a una sorella di prendere la ragazza. Ma [[areo-hotah|Areo Hotah]] e le guardie del principe [[doran-martell|Doran]] tagliano loro la strada e costringono tutti a gettare le armi. Ellaria, le Serpi delle Sabbie, Jaime e Bronn vengono arrestati.',
@@ -1637,7 +1637,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [48, 326],
+      [48, 326, 'water-from-the-floor'],
       { it: 'Visita in cella', en: 'A visit to the cell' },
       {
         it: 'Qyburn va a trovare [[cersei-lannister|Cersei]] nella cella di lei nel Grande Tempio di Baelor. Le dice che presto comincerà il processo, per fornicazione, tradimento, incesto e l’omicidio di re [[robert-baratheon|Robert]], e Cersei chiama ogni accusa una menzogna. Qyburn le dice che il Gran Maestro [[pycelle|Pycelle]] ha convocato lo zio di lei, [[kevan-lannister|Kevan]], come Primo Cavaliere, e che [[tommen-baratheon|Tommen]] non vede nessuno e non mangia. Prima di andarsene, Qyburn assicura a Cersei che il lavoro sul loro progetto segreto continua.',
@@ -1645,7 +1645,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [50, 337],
+      [50, 337, 'the-walk-of-atonement'],
       { it: 'Un mantello ai cancelli', en: 'A cloak at the gates' },
       {
         it: '[[cersei-lannister|Cersei]] arriva alla Fortezza Rossa alla fine della sua camminata nuda per la città, con i piedi che sanguinano. Qyburn la aspetta ai cancelli con [[kevan-lannister|Kevan]] e [[pycelle|Pycelle]], e copre Cersei con un mantello. Si sentono passi pesanti. Qyburn presenta il nuovo cavaliere della Guardia reale, un gigante in armatura d’oro, che ha fatto voto di silenzio finché tutti i loro nemici non saranno sconfitti. Qyburn si offre di curare i piedi di Cersei, e l’enorme cavaliere la solleva e la porta dentro.',
@@ -1875,7 +1875,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [50, 323],
+      [50, 323, 'over-the-walls'],
       { it: 'L’arco', en: 'The bow' },
       {
         it: 'Durante la battaglia contro [[stannis-baratheon|Stannis]], Myranda e [[theon-greyjoy|Reek]] fermano [[sansa-stark|Sansa]] sui bastioni di Grande Inverno mentre cerca di scappare. Myranda punta l’arco contro Sansa e le dice che a [[ramsay-snow|Ramsay]] Sansa serve soltanto per avere un erede, e che per quello non gli serve tutta intera. Mentre Myranda tende l’arco, Theon si libera del potere dei Bolton, le fa sbagliare il tiro e la getta giù dai bastioni. Myranda muore sul colpo nel cortile sottostante.',
@@ -1943,7 +1943,7 @@ export const season3Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [41, 282],
+      [41, 282, 'a-king-on-the-wall'],
       { it: 'Il re del popolo libero', en: 'The free folk’s king' },
       {
         it: '[[stannis-baratheon|Stannis]] vuole che i bruti combattano per lui contro i Bolton, e manda [[jon-snow|Jon Snow]] a convincere Mance a piegare il ginocchio in cambio di libertà e terre. Mance rifiuta: agli occhi della sua gente inginocchiarsi sarebbe una debolezza imperdonabile. Poiché non combatterà per Stannis, viene condannato al rogo. La notte dell’esecuzione Mance si presenta davanti a Stannis e, pur non potendo piegare il ginocchio, augura al re buona fortuna nelle guerre che verranno. [[melisandre|Melisandre]] accende la pira. Quando Mance comincia a urlare, una freccia scoccata da Jon gli trafigge il petto, e Mance muore prima che le fiamme facciano il peggio.',
@@ -2075,7 +2075,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [49, 330],
+      [49, 330, 'through-the-gate'],
       { it: 'Di nuovo alla Barriera', en: 'Back to the Wall' },
       {
         it: 'Tormund e [[jon-snow|Jon Snow]] tornano alla Barriera con le poche migliaia di bruti sopravvissuti ad Aspra Dimora. Davanti al cancello di Castello Nero [[alliser-thorne|Alliser Thorne]] esita per un momento di tensione, poi dà l’ordine di aprirlo. Migliaia di bruti attraversano la Barriera ed entrano a Castello Nero, tra cui molte donne e bambini e perfino un gigante, sotto gli sguardi ostili di molti uomini dei Guardiani della notte.',
