@@ -5,7 +5,12 @@ import {
   modeOf,
 } from '~/lib/progress/episode'
 import type { BookmarkSeries } from '~/lib/progress/series'
-import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
+import {
+  type Gated,
+  type Medium,
+  mediumOf,
+  thresholdIn,
+} from '~/lib/progress/spoiler'
 
 /**
  * What a reader at one bookmark may see, decided once.
@@ -45,7 +50,7 @@ export interface Reveal {
    * with no bookmark, count episodes. Not `sourceOf(bookmark)`: a page drawn
    * for a record of one source only has no bookmark and may count chapters.
    */
-  unit: Source
+  unit: Medium
 }
 
 /** Whether a record may be shown at this bookmark; see `Reveal.sees`. */
@@ -60,29 +65,44 @@ function isRevealed(
   if (bookmark.mode === 'chapter') {
     return bookmark.chapter >= gated.revealedAtChapter
   }
+  if (bookmark.mode === 'film') {
+    return bookmark.film >= thresholdIn(gated, 'film')
+  }
 
   const episode = absoluteEpisodeOf(bookmark, series)
   return episode !== null && episode >= gated.revealedAtEpisode
 }
 
 /**
- * The source a bookmark counts in: chapters for a chapter bookmark, episodes
- * for an episode or a season one. `null` for no bookmark, which counts in
- * neither.
+ * The source a bookmark counts in: chapters for a chapter bookmark, films for
+ * a film one, episodes for an episode or a season one. `null` for no bookmark,
+ * which counts in none.
  */
-export function sourceOf(bookmark: Bookmark): null | Source {
+export function sourceOf(bookmark: Bookmark): Medium | null {
   if (bookmark === null) {
     return null
   }
 
-  return bookmark.mode === 'chapter' ? 'chapter' : 'episode'
+  return mediumOf(bookmark.mode)
 }
 
-/** Whether a reader of this source, or of none, has this record at all. */
+/**
+ * Whether a reader of this source, or of none, has this record at all. A film
+ * viewer has only what names its film: a missing number fails closed.
+ */
 export function toldIn(
-  gated: Pick<Gated, 'source'>,
-  source: null | Source,
+  gated: Pick<Gated, 'revealedAtFilm' | 'source' | 'untold'>,
+  source: Medium | null,
 ): boolean {
+  if (source === 'film' && gated.revealedAtFilm === undefined) {
+    return false
+  }
+
+  // A reader who counts in no source has only what every source tells.
+  if (gated.untold !== undefined && (source ?? gated.untold) === gated.untold) {
+    return false
+  }
+
   return gated.source === undefined || gated.source === source
 }
 
@@ -97,7 +117,7 @@ export function reveal(bookmark: Bookmark, series: BookmarkSeries): Reveal {
     mode,
     sees: (gated) => has(gated) && isRevealed(gated, bookmark, series),
     threshold: (gated) => thresholdIn(gated, mode),
-    unit: mode === 'chapter' ? 'chapter' : 'episode',
+    unit: mediumOf(mode),
   }
 }
 
@@ -119,6 +139,8 @@ export function revealAt(point: Gated, series: BookmarkSeries): Reveal {
     sees: (gated) =>
       visitor.has(gated)
       && gated.revealedAtEpisode <= point.revealedAtEpisode
-      && gated.revealedAtChapter <= point.revealedAtChapter,
+      && gated.revealedAtChapter <= point.revealedAtChapter
+      && (point.revealedAtFilm === undefined
+        || thresholdIn(gated, 'film') <= point.revealedAtFilm),
   }
 }

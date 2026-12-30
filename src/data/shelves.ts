@@ -178,6 +178,7 @@ function headingOf({ entries, heading, headingEpisode, name }: Saga): Entity {
   }
   const startIn = (unit: Source): number =>
     Math.min(...told(unit).map((entry) => thresholdIn(entry, unit)))
+  const films = entries.flatMap((entry) => entry.revealedAtFilm ?? [])
   const sources = new Set(entries.map((entry) => entry.source))
   const [source] = sources.size === 1 ? sources : []
 
@@ -187,6 +188,7 @@ function headingOf({ entries, heading, headingEpisode, name }: Saga): Entity {
     name,
     revealedAtEpisode: headingEpisode ?? startIn('episode'),
     revealedAtChapter: startIn('chapter'),
+    ...(films.length > 0 && { revealedAtFilm: Math.min(...films) }),
     ...(source !== undefined && { source }),
   }
 }

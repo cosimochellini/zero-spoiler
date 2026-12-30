@@ -1,4 +1,4 @@
-import type { Gated, Source } from '~/lib/progress/spoiler'
+import type { Gated, Medium } from '~/lib/progress/spoiler'
 
 import { type Eater, type ReaderArchive, withFeatures } from './features'
 import { toldIn } from './reveal'
@@ -36,7 +36,7 @@ import type { BookSection, Entity, SeriesArchive } from './types'
  */
 
 /** Each archive's copies, built once per source and kept with the archive. */
-const copies = new WeakMap<SeriesArchive, Map<null | Source, ReaderArchive>>()
+const copies = new WeakMap<SeriesArchive, Map<Medium | null, ReaderArchive>>()
 
 /**
  * The archive without the records of the source it is not, every feature
@@ -44,10 +44,10 @@ const copies = new WeakMap<SeriesArchive, Map<null | Source, ReaderArchive>>()
  */
 export function archiveIn(
   archive: SeriesArchive,
-  source: null | Source,
+  source: Medium | null,
 ): ReaderArchive {
   const bySource =
-    copies.get(archive) ?? new Map<null | Source, ReaderArchive>()
+    copies.get(archive) ?? new Map<Medium | null, ReaderArchive>()
   copies.set(archive, bySource)
 
   let copy = bySource.get(source)
@@ -67,7 +67,7 @@ export function archiveIn(
  * story's subject and a place's native too, so no page resolves a name by
  * hand (#2048).
  */
-function namedIn(source: null | Source): (entity: Entity) => Entity {
+function namedIn(source: Medium | null): (entity: Entity) => Entity {
   return (entity) => {
     const { episodeName, ...own } = entity
     if (episodeName === undefined) {
@@ -79,7 +79,7 @@ function namedIn(source: null | Source): (entity: Entity) => Entity {
 }
 
 /** Builds one copy; `archiveIn` keeps it. */
-function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
+function copyIn(archive: ReaderArchive, source: Medium | null): ReaderArchive {
   const has = (gated: Gated): boolean => toldIn(gated, source)
   const named = namedIn(source)
   const kept = (entities: Entity[]): Entity[] => {
@@ -108,8 +108,8 @@ function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
     // the arc at its chapter, the arc its page's debut and the arc pages
     // name (`arcTableOf`, #2061), not the anime's shelf it was filed under.
     bookSections:
-      source === 'chapter' ?
-        shelvesOf(kept(archive.arcs), kept(archive.characters), 'chapter')
+      source === 'chapter' || source === 'film' ?
+        shelvesOf(kept(archive.arcs), kept(archive.characters), source)
       : shelvedIn(archive.bookSections, { has, named, project: kept }),
     sagas: archive.sagas.map((saga) => ({
       ...saga,
@@ -117,7 +117,8 @@ function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
     })),
     // The seasons' pages are the show's: the books get none (#2002).
     ...(archive.seasonPages !== undefined
-      && source === 'chapter' && { seasonPages: [] }),
+      && source !== null
+      && source !== 'episode' && { seasonPages: [] }),
     stories: relinked(archive.stories, (filed) => {
       const character = found(filed.character)
       return character === undefined ? undefined : { ...filed, character }

@@ -59,9 +59,8 @@ function trialWords(
     return t('trial.book', { ...book })
   }
 
-  return t(bookmark.mode === 'chapter' ? 'trial.chapter' : 'trial.episode', {
-    threshold: bookmarkValue(bookmark),
-  })
+  const unit = bookmark.mode === 'season' ? 'episode' : bookmark.mode
+  return t(`trial.${unit}`, { threshold: bookmarkValue(bookmark) })
 }
 
 const styles = stylex.create({

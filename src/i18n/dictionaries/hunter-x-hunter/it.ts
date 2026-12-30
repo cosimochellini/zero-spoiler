@@ -71,6 +71,7 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'ability.opensAt.season': 'Mostrata per la prima volta in {threshold}',
   'ability.opensAt.chapter':
     'Mostrata per la prima volta nel capitolo {threshold}',
+  'ability.opensAt.film': 'Mostrata per la prima volta nel film {threshold}',
   'ability.opensAt.book':
     'Mostrata per la prima volta nel libro {book}, capitolo {chapter}',
   'ability.foggedName': 'Un’abilità nella nebbia',
@@ -81,6 +82,8 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
     'Un’abilità Nen di Hunter x Hunter mostrata per la prima volta in {threshold}. Imposta il segnalibro per leggere la pagina.',
   'ability.foggedDescription.chapter':
     'Un’abilità Nen di Hunter x Hunter mostrata per la prima volta nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'ability.foggedDescription.film':
+    'Un’abilità Nen di Hunter x Hunter mostrata per la prima volta nel film {threshold}. Imposta il segnalibro per leggere la pagina.',
   'ability.foggedDescription.book':
     'Un’abilità Nen di Hunter x Hunter mostrata per la prima volta nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'ability.pageTitle': '{name} | {series} | Zero Spoiler',
@@ -118,6 +121,8 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
     'Una fazione di {series} nominata per la prima volta in {threshold}. Imposta il segnalibro per leggere la pagina.',
   'faction.foggedDescription.chapter':
     'Una fazione di {series} nominata per la prima volta nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'faction.foggedDescription.film':
+    'Una fazione di {series} nominata per la prima volta nel film {threshold}. Imposta il segnalibro per leggere la pagina.',
   'faction.foggedDescription.book':
     'Una fazione di {series} nominata per la prima volta nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'faction.back': 'Tutte le fazioni',
@@ -143,6 +148,8 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
     'Una saga di {series} che comincia in {threshold}. Imposta il segnalibro per leggere la pagina.',
   'arc.foggedDescription.chapter':
     'Una saga di {series} che comincia nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.film':
+    'Una saga di {series} che comincia nel film {threshold}. Imposta il segnalibro per leggere la pagina.',
   'arc.foggedDescription.book':
     'Una saga di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le saghe',

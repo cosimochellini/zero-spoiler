@@ -2,7 +2,12 @@ import type { SeriesArchive } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Gated } from '~/lib/progress/spoiler'
 import type { Payload } from '~/server/archive/payloads.server'
-import { bandOf, ownBookmark, pointOf } from '~/server/archive/reader.server'
+import {
+  bandOf,
+  ownBookmark,
+  pointOf,
+  soleTellerOf,
+} from '~/server/archive/reader.server'
 
 /** One ask of a payload: the bookmark, the key and the payload's sweep rule. */
 export interface HeldToOptions {
@@ -15,8 +20,8 @@ export interface HeldToOptions {
  * The bookmarks a payload asked for at this one is held to. A page drawn for
  * a reader with no bookmark at a point (`Payload.drawnAt`, #1430) must name
  * nothing that an anime viewer at the point's episode, nor a manga reader at
- * its chapter, has not reached; a record page of one source only, nothing
- * a reader of that source at its own threshold has not (#1431); any other
+ * its chapter, has not reached; a record page of one source only, or of one
+ * the other source has not told yet (`soleTellerOf`), nothing a reader of that source at its own threshold has not (#1431); any other
  * page, nothing the bookmark itself has not. The point is `pageReader`'s own
  * (`pointOf`): a record's own lists (`band`, #2043) are held to the demo's
  * end once the demo has reached the record, else to the record's (`bandOf`).
@@ -27,16 +32,17 @@ export function heldTo(
 ): Bookmark[] {
   const point = pointDrawnAt(archive, options)
 
-  if (point?.source !== undefined) {
-    return [ownBookmark(point, point.source)]
+  if (point === undefined) {
+    return [options.bookmark]
   }
+  const teller = soleTellerOf(point)
 
-  return point === undefined ?
-      [options.bookmark]
-    : [
+  return teller === undefined ?
+      [
         { mode: 'episode', episode: point.revealedAtEpisode },
         { mode: 'chapter', chapter: point.revealedAtChapter },
       ]
+    : [ownBookmark(point, teller)]
 }
 
 /**
@@ -52,9 +58,11 @@ export function drawnFor(
 ): Bookmark {
   const point = pointDrawnAt(archive, options)
 
-  return point?.source === undefined ?
+  const teller = point === undefined ? undefined : soleTellerOf(point)
+
+  return point === undefined || teller === undefined ?
       options.bookmark
-    : ownBookmark(point, point.source)
+    : ownBookmark(point, teller)
 }
 
 /** The point a payload is drawn at with no bookmark, if it is one. */

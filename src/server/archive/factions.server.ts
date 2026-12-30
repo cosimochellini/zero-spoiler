@@ -329,6 +329,9 @@ const SOURCES: Source[] = ['episode', 'chapter']
  * neither may go on in either, so in both.
  */
 function opensWith(gate: Gated, entity: Entity, r: Reader): boolean {
+  if (r.bookmark?.mode === 'film') {
+    return r.has(gate) && r.threshold(gate) <= r.threshold(entity)
+  }
   const own = SOURCES.find((source) => r.has({ ...gate, source }))
   const units = own === undefined ? SOURCES : [own]
 

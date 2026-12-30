@@ -5,7 +5,7 @@ import { type Bookmark, parseBookmark, serialiseBookmark } from './episode'
 import type { BookmarkSeries } from './series'
 
 /** The query parameters a shared link can carry a bookmark in. */
-const LINK_PARAMS = ['ep', 's', 'ch'] as const
+const LINK_PARAMS = ['ep', 's', 'ch', 'film'] as const
 
 const DIGITS = /^\d+$/u
 
@@ -47,9 +47,9 @@ function linkForm(
 
 /**
  * The bookmark a link's query string names: `?ep=650`, `?s=2&ep=3` or
- * `?ch=1044`.
+ * `?ch=1044`, and `?film=3` on a series with films.
  *
- * The three forms are rewritten into the cookie's own grammar and handed to
+ * The forms are rewritten into the cookie's own grammar and handed to
  * `parseBookmark`, so a link can name exactly the bookmarks the dialog can
  * save and nothing else. Anything ambiguous fails closed with `null`.
  */
@@ -57,14 +57,29 @@ export function bookmarkFromSearch(
   search: URLSearchParams,
   series: BookmarkSeries,
 ): Bookmark {
+  if (search.has('film')) {
+    return filmFromSearch(search, series)
+  }
+
   const ep = linkValue(search, 'ep')
   const season = linkValue(search, 's')
   const chapter = linkValue(search, 'ch')
   if (ep === null || season === null || chapter === null) {
     return null
   }
-
   return parseBookmark(linkForm(ep, season, chapter), series)
+}
+
+/** The film a link names, or `null` when it names anything beside it. */
+function filmFromSearch(
+  search: URLSearchParams,
+  series: BookmarkSeries,
+): Bookmark {
+  const film = linkValue(search, 'film') ?? ''
+  const alone = LINK_PARAMS.every(
+    (name) => name === 'film' || !search.has(name),
+  )
+  return alone ? parseBookmark(`f${film}`, series) : null
 }
 
 /**

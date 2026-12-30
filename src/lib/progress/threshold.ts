@@ -143,6 +143,9 @@ export function bookmarkPoint(
     case 'episode': {
       return t('home.point.episode', { threshold: bookmark.episode })
     }
+    case 'film': {
+      return t('home.point.film', { threshold: bookmark.film })
+    }
     case 'season': {
       return t('home.point.season', {
         season: bookmark.season,

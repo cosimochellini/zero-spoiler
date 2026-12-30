@@ -130,6 +130,7 @@ export interface CoveredRecord {
   kind: EntityKind
   revealedAtChapter: number
   revealedAtEpisode: number
+  revealedAtFilm?: number
 }
 
 /**
@@ -148,6 +149,7 @@ export interface RecordView {
   name: string
   revealedAtChapter: number
   revealedAtEpisode: number
+  revealedAtFilm?: number
   visual: Drawing
 }
 
@@ -218,6 +220,7 @@ export interface ChronicleEntry {
   body: ProseSegment[]
   revealedAtChapter: number
   revealedAtEpisode: number
+  revealedAtFilm?: number
   title: string
 }
 

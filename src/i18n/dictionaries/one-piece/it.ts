@@ -31,6 +31,8 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
     'Una fazione di {series} nominata per la prima volta in {threshold}. Imposta il segnalibro per leggere la pagina.',
   'faction.foggedDescription.chapter':
     'Una fazione di {series} nominata per la prima volta nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'faction.foggedDescription.film':
+    'Una fazione di {series} nominata per la prima volta nel film {threshold}. Imposta il segnalibro per leggere la pagina.',
   'faction.foggedDescription.book':
     'Una fazione di {series} nominata per la prima volta nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'faction.back': 'Tutte le fazioni',
@@ -57,6 +59,8 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
     'Una saga di {series} che comincia in {threshold}. Imposta il segnalibro per leggere la pagina.',
   'arc.foggedDescription.chapter':
     'Una saga di {series} che comincia nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.film':
+    'Una saga di {series} che comincia nel film {threshold}. Imposta il segnalibro per leggere la pagina.',
   'arc.foggedDescription.book':
     'Una saga di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le saghe',
@@ -139,6 +143,8 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
     'Una nave di One Piece, nella nebbia fino a {threshold}. Imposta il segnalibro per leggerne la voce.',
   'ship.foggedDescription.chapter':
     'Una nave di One Piece, nella nebbia fino al capitolo {threshold}. Imposta il segnalibro per leggerne la voce.',
+  'ship.foggedDescription.film':
+    'Una nave di One Piece, nella nebbia fino al film {threshold}. Imposta il segnalibro per leggerne la voce.',
   'ship.foggedDescription.book':
     'Una nave di One Piece, nella nebbia fino al libro {book}, capitolo {chapter}. Imposta il segnalibro per leggerne la voce.',
   'ship.drawingsLede':
@@ -265,6 +271,7 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'fruits.lastFruit.season': 'L’ultimo è stato il {name}, in {threshold}.',
   'fruits.lastFruit.chapter':
     'L’ultimo è stato il {name}, nel capitolo {threshold}.',
+  'fruits.lastFruit.film': 'L’ultimo è stato il {name}, nel film {threshold}.',
   'fruits.lastFruit.book':
     'L’ultimo è stato il {name}, nel libro {book}, capitolo {chapter}.',
   'fruits.moreEaters': 'e altri {count} personaggi che l’hanno mangiato',
@@ -275,6 +282,7 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'fruit.opensAt.season': 'Nominato per la prima volta in {threshold}',
   'fruit.opensAt.chapter':
     'Nominato per la prima volta nel capitolo {threshold}',
+  'fruit.opensAt.film': 'Nominato per la prima volta nel film {threshold}',
   'fruit.opensAt.book':
     'Nominato per la prima volta nel libro {book}, capitolo {chapter}',
   'fruit.foggedName': 'Un frutto nella nebbia',
@@ -285,6 +293,8 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
     'Un frutto del diavolo di One Piece nominato per la prima volta in {threshold}. Imposta il segnalibro per leggere la pagina.',
   'fruit.foggedDescription.chapter':
     'Un frutto del diavolo di One Piece nominato per la prima volta nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'fruit.foggedDescription.film':
+    'Un frutto del diavolo di One Piece nominato per la prima volta nel film {threshold}. Imposta il segnalibro per leggere la pagina.',
   'fruit.foggedDescription.book':
     'Un frutto del diavolo di One Piece nominato per la prima volta nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'fruit.pageTitle': '{name} | {series} | Zero Spoiler',

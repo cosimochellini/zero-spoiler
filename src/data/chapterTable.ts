@@ -44,9 +44,13 @@ import type { Dated, Entity } from './types'
  * when one source alone tells it, and not when it is marked `unanchored`.
  */
 export function vouches(
-  dated: Pick<Entity, 'unanchored'> & Pick<Gated, 'source'>,
+  dated: Pick<Entity, 'unanchored'> & Pick<Gated, 'source' | 'untold'>,
 ): boolean {
-  return dated.source === undefined && dated.unanchored !== true
+  return (
+    dated.source === undefined
+    && dated.untold === undefined
+    && dated.unanchored !== true
+  )
 }
 
 /** What a series builds its chapter table from. */
@@ -171,6 +175,13 @@ function chaptersAt(
   return chapterAt
 }
 
+/** The later film of an entry and its record; none unless both name one. */
+function filmOf(owner: Gated, entry: Dated<unknown>): number | undefined {
+  return owner.revealedAtFilm === undefined || entry.film === undefined ?
+      undefined
+    : Math.max(owner.revealedAtFilm, entry.film)
+}
+
 /** A series' chapter table, from its records and anchors. */
 export function chapterTable(source: TableSource): ChapterTable {
   const { chapterCeiling } = source
@@ -188,6 +199,8 @@ export function chapterTable(source: TableSource): ChapterTable {
     gateOf: (entry, owner) => {
       const revealedAtEpisode = Math.max(owner.revealedAtEpisode, entry.episode)
       const told = owner.source ?? entry.source
+      const untold = owner.untold ?? entry.untold
+      const film = filmOf(owner, entry)
 
       return {
         revealedAtEpisode,
@@ -195,7 +208,9 @@ export function chapterTable(source: TableSource): ChapterTable {
           owner.revealedAtChapter,
           entry.chapter ?? chapterAtEpisode(revealedAtEpisode),
         ),
+        ...(film !== undefined && { revealedAtFilm: film }),
         ...(told !== undefined && { source: told }),
+        ...(untold !== undefined && { untold }),
       }
     },
   }

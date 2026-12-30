@@ -34,6 +34,7 @@ const TAIL_COUNT = 6
 export function inDemo(gated: Gated, r: Reader): boolean {
   return (
     gated.source === undefined
+    && gated.untold === undefined
     && gated.revealedAtEpisode <= r.archive.series.demoLastEpisode
     && gated.revealedAtChapter <= r.archive.series.demoLastChapter
   )

@@ -12,7 +12,7 @@ import { Button } from '~/components/ui/Button'
 import { onlyUnder, useSeriesT, useT } from '~/i18n/LocaleContext'
 import type { SeriesTranslate } from '~/i18n/types'
 import { useBookmarkSeries } from '~/lib/progress/BookmarkContext'
-import { type Draft, stepperOf } from '~/lib/progress/episode'
+import { type Draft, stepperOf } from '~/lib/progress/draft'
 import { type SagaAt, sagaAt, useSagaTable } from '~/lib/progress/sagaLabel'
 
 /**

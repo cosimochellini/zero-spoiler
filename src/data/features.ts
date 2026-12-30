@@ -329,13 +329,19 @@ function gateBy(gateOf: SeriesArchive['gateOf']): Gate {
   return (entry, owners, label) => {
     const source = soleSource(label, [entry, ...owners])
     const gates = owners.map((owner) => gateOf(entry, owner))
+    const films = gates.flatMap((gate) => gate.revealedAtFilm ?? [])
+    const untold = gates.find((gate) => gate.untold !== undefined)?.untold
 
     return {
       ...entry,
       gate: {
         revealedAtEpisode: Math.max(...gates.map((g) => g.revealedAtEpisode)),
         revealedAtChapter: Math.max(...gates.map((g) => g.revealedAtChapter)),
+        ...(films.length === gates.length && {
+          revealedAtFilm: Math.max(...films),
+        }),
         ...(source !== undefined && { source }),
+        ...(untold !== undefined && { untold }),
       },
     }
   }

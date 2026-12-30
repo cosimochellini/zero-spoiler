@@ -3,7 +3,7 @@ import type { ReaderArchive } from '~/data/features'
 import { toldIn } from '~/data/reveal'
 import type { LocalizedText } from '~/data/types'
 import type { SagaRow, SagaTable } from '~/lib/progress/sagaLabel'
-import { thresholdIn } from '~/lib/progress/spoiler'
+import { type Medium, thresholdIn } from '~/lib/progress/spoiler'
 
 import { skipRangesOf } from './fillerRows.server'
 import type { Reader } from './reader.server'
@@ -15,7 +15,7 @@ export interface SagaStart {
 }
 const cached = new WeakMap<
   ReaderArchive,
-  { chapter: SagaStart[]; episode: SagaStart[]; filler: SagaTable['filler'] }
+  Pick<SagaTable, 'filler'> & Record<Medium, SagaStart[]>
 >()
 
 /**
@@ -23,7 +23,7 @@ const cached = new WeakMap<
  * unit's saga starts at the arcs its own source tells, or at the saga's own
  * heading where it files no arc (`headingsOf`).
  */
-function startsIn(mode: 'chapter' | 'episode', r: Reader): SagaStart[] {
+function startsIn(mode: Medium, r: Reader): SagaStart[] {
   return r.archive.sagas
     .map((saga) => {
       const ids = new Set(saga.entries.map((entry) => entry.id))
@@ -47,6 +47,7 @@ function tableFor(r: Reader): NonNullable<ReturnType<typeof cached.get>> {
     table = {
       chapter: startsIn('chapter', r),
       episode: startsIn('episode', r),
+      film: startsIn('film', r),
       filler: skipRangesOf(
         r.archive.filler.filter((entry) => entry.kind === 'filler'),
       ),
@@ -60,7 +61,7 @@ function tableFor(r: Reader): NonNullable<ReturnType<typeof cached.get>> {
  * One unit's rows: the arcs its source tells, so a reader trying the other
  * unit in the dialog is never shown an arc that unit does not have.
  */
-function rowsIn(mode: 'chapter' | 'episode', r: Reader): SagaRow[] {
+function rowsIn(mode: Medium, r: Reader): SagaRow[] {
   return arcTableOf(r.archive).route[mode].map((arc) => ({
     from: thresholdIn(arc, mode),
     name: arc.name[r.locale],
@@ -72,21 +73,19 @@ export function sagaLabels(r: Reader): SagaTable {
   return {
     episode: rowsIn('episode', r),
     chapter: rowsIn('chapter', r),
+    ...(r.archive.series.films !== undefined && { film: rowsIn('film', r) }),
     filler: tableFor(r).filler,
   }
 }
 
 /** Saga starts in the reader's unit, cached per archive. */
-export function sagaStarts(
-  mode: 'chapter' | 'episode',
-  r: Reader,
-): SagaStart[] {
+export function sagaStarts(mode: Medium, r: Reader): SagaStart[] {
   return tableFor(r)[mode]
 }
 
 /** The saga containing one episode or chapter. */
 export function sagaOf(
-  mode: 'chapter' | 'episode',
+  mode: Medium,
   at: number,
   r: Reader,
 ): SagaStart | undefined {

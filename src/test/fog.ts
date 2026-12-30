@@ -9,7 +9,7 @@ import type {
 } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import type { Source } from '~/lib/progress/spoiler'
+import type { Medium } from '~/lib/progress/spoiler'
 import { foldName } from '~/lib/search/fold'
 import type { Stroke } from '~/lib/view/records'
 import {
@@ -199,7 +199,7 @@ const ALIASES_KEPT: Kept<string[]> = {
 function fogOf(
   bookmark: Bookmark,
   { entities, series }: SeriesArchive,
-  source: null | Source,
+  source: Medium | null,
 ): Map<string, Entity[]> {
   const at = reveal(bookmark, series)
   const namings = namingsIn(entities, source)
@@ -230,7 +230,7 @@ interface Naming {
 }
 
 /** Every naming of every record, in the copy of this source. */
-function namingsIn(entities: Entity[], source: null | Source): Naming[] {
+function namingsIn(entities: Entity[], source: Medium | null): Naming[] {
   return entities.flatMap((entity) =>
     namingsOf(entity, source).map((naming) => ({ entity, naming })),
   )
@@ -284,7 +284,7 @@ export function laterNameOf(entity: Entity): Entity | undefined {
  * payload of an episode reader's copy never says that one (`~/data/source`):
  * the sweep holds the rule both ways. A copy of no source, every name.
  */
-function namingsOf(entity: Entity, source: null | Source = null): Entity[] {
+function namingsOf(entity: Entity, source: Medium | null = null): Entity[] {
   const later = laterNameOf(entity)
   if (later === undefined) {
     return [entity]
@@ -305,7 +305,7 @@ function namingsOf(entity: Entity, source: null | Source = null): Entity[] {
 function foldedFogOf(
   bookmark: Bookmark,
   { entities, series }: SeriesArchive,
-  source: null | Source,
+  source: Medium | null,
 ): Map<string, Entity[]> {
   const at = reveal(bookmark, series)
   const folded = (naming: Entity): string[] =>
@@ -638,7 +638,7 @@ interface Fogged {
 function foggedAt(
   series: ListedSeries,
   bookmark: Bookmark,
-  source: null | Source,
+  source: Medium | null,
 ): Fogged {
   return {
     fog: {
