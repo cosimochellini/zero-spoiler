@@ -737,7 +737,10 @@ export const season5: ThronesSaga = {
         sandSnake({ episode: 42, chapter: 228, source: 'chapter' }),
       ],
     },
-    // Books only, as Nymeria above, released with her at 310.
+    // The books, as Nymeria above, released with her at 310. The show's
+    // side opens at "The Queen's Justice" (episode 63, #2599), its entries
+    // the show's alone, each ordered by chapter 344, as Obara's season-7
+    // step is.
     'tyene-sand': {
       relationships: season5Relationships['tyene-sand'],
       chronicle: season5Chronicles['tyene-sand'],
@@ -763,7 +766,29 @@ export const season5: ThronesSaga = {
             en: 'Daughter of Oberyn Martell, charged with getting close to the High Septon',
           },
         },
+        // The show's: Euron's fleet takes her at sea with her mother in
+        // "Stormborn" (episode 62), and in "The Queen's Justice" (63) she is
+        // brought to Cersei, who has her chained in a cell (Game of Thrones
+        // Wiki, both episodes and Tyene Sand). Her gate.
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Serpe delle Sabbie, prigioniera della regina Cersei',
+            en: 'Sand Snake, Queen Cersei’s prisoner',
+          },
+        },
       ],
+      // The show's log, at its gate (63): Ellaria's daughter, as "Sons of
+      // the Harpy" (44) tells; taken at sea in "Stormborn" (62); poisoned
+      // by Cersei with a kiss and left chained in the cell facing her
+      // mother in "The Queen's Justice" (63). The poison's end is not shown
+      // there, so no death is filed (owner check).
+      episodeLog: {
+        it: 'È la figlia di Oberyn Martell e di Ellaria Sand, una delle Serpi delle Sabbie. Catturata in mare con la madre, viene portata alla regina Cersei, che la avvelena con un bacio e la lascia incatenata in una cella davanti a Ellaria.',
+        en: 'She is the daughter of Oberyn Martell and Ellaria Sand, and one of the Sand Snakes. Taken at sea with her mother, she is brought to Queen Cersei, who poisons her with a kiss and leaves her chained in a cell facing Ellaria.',
+      },
       log: {
         it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Consiglia allo zio Doran di dare in sposa la principessa Myrcella al figlio di Doran, e di incoronare Myrcella regina, come vuole la legge di Dorne: i Lannister marcerebbero su Dorne e si dissanguerebbero nei suoi passi.',
         en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes. She urges her uncle Doran to wed Princess Myrcella to his son and crown Myrcella queen, as Dornish law allows: the Lannisters would march on Dorne and bleed in its passes.',
@@ -771,9 +796,20 @@ export const season5: ThronesSaga = {
       status: [
         { episode: 42, chapter: 228, source: 'chapter', value: 'captured' },
         { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
+        // The show's, at her gate: see her role.
+        { episode: 63, chapter: 344, source: 'episode', value: 'captured' },
       ],
       affiliation: [
         sandSnake({ episode: 42, chapter: 228, source: 'chapter' }),
+        // The show's, at her gate: a Sand Snake of Dorne, as Obara is from
+        // "Oathbreaker" (53) once the coup has ended House Martell's rule.
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          factions: ['sand-snakes'],
+          value: { it: 'Serpi delle Sabbie, Dorne', en: 'Sand Snakes, Dorne' },
+        },
       ],
     },
     // Books only: The Captain of Guards (228), then her plot in The Soiled
@@ -1970,17 +2006,23 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'nymeria-sand', tint: 'violet' },
     },
-    // Books only: The Captain of Guards (228), where Arianne tells her
-    // father that Tyene Sand awaits him in the throne room (A Wiki of Ice
-    // and Fire, Chapter 2; the line is not quoted). The show has her from
-    // "Sons of the Harpy" (44), but no line read says her name in season 5
-    // (owner check). Episode 42 only orders her.
+    // Books: The Captain of Guards (228), where Arianne tells her father
+    // that Tyene Sand awaits him in the throne room (A Wiki of Ice and
+    // Fire, Chapter 2; the line is not quoted). Show (#2599): "The Queen's
+    // Justice" (episode 63), where Varys tells Daenerys that Yara, Ellaria
+    // and Tyene were captured (the episode page's synopsis; reported
+    // speech, first name only: owner check). She is on screen from "Sons
+    // of the Harpy" (44), but no line quoted or synopsis read to episode 62
+    // has her name said. The two gates are far out of step, so the pair
+    // vouches for no chapter table row. The summary holds in both media;
+    // her log and her place are each medium's own (see her dossier, and
+    // Sunspear's).
     {
       id: 'tyene-sand',
       kind: 'character',
-      source: 'chapter',
-      revealedAtEpisode: 42,
+      revealedAtEpisode: 63,
       revealedAtChapter: 228,
+      unanchored: true,
       name: { it: 'Tyene Sand', en: 'Tyene Sand' },
       summary: {
         it: 'Una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie.',

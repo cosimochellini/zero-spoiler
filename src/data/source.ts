@@ -1,9 +1,19 @@
 import type { Gated, Source } from '~/lib/progress/spoiler'
 
-import { type Eater, type ReaderArchive, withFeatures } from './features'
+import {
+  type Eater,
+  type ReaderArchive,
+  type ReaderPlaceDossier,
+  withFeatures,
+} from './features'
 import { toldIn } from './reveal'
 import { shelvesOf } from './shelves'
-import type { BookSection, Entity, SeriesArchive } from './types'
+import type {
+  BookSection,
+  CharacterDossier,
+  Entity,
+  SeriesArchive,
+} from './types'
 
 /**
  * The archive as one source tells it.
@@ -126,6 +136,9 @@ function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
       const owner = found(owned.owner)
       return owner === undefined ? undefined : { ...owned, owner }
     }),
+    // A log or a place's met list one medium alone tells (#2599).
+    dossierOf: (entity) => loggedIn(archive.dossierOf(entity), source),
+    placeDossierOf: (entity) => metIn(archive.placeDossierOf(entity), source),
     nativesOf: (id) => toldOf(archive.nativesOf(id), has, named),
     getCharacter: (id) => found(archive.getCharacter(id)),
     getEntity: (id) => found(archive.getEntity(id)),
@@ -137,6 +150,46 @@ function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
     abilities: kept(archive.abilities),
     getAbility: (id) => found(archive.getAbility(id)),
     usersOf: (id) => toldOf(archive.usersOf(id), has, named),
+  }
+}
+
+/**
+ * A character's dossier as a copy tells it: an episode reader's copy reads
+ * the `episodeLog` as its log, where one is filed, and no copy carries it
+ * under its own name, so a chapter reader's payload never holds it.
+ */
+function loggedIn(
+  dossier: CharacterDossier | undefined,
+  source: null | Source,
+): CharacterDossier | undefined {
+  if (dossier?.episodeLog === undefined) {
+    return dossier
+  }
+  const { episodeLog, ...own } = dossier
+
+  return source === 'episode' ? { ...own, log: episodeLog } : own
+}
+
+/**
+ * A place's dossier as a copy tells it: without the records `filedHereIn`
+ * gives to the other medium, and without `filedHereIn` itself.
+ */
+function metIn(
+  dossier: ReaderPlaceDossier | undefined,
+  source: null | Source,
+): ReaderPlaceDossier | undefined {
+  if (dossier?.filedHereIn === undefined) {
+    return dossier
+  }
+  const { filedHereIn, ...own } = dossier
+
+  return {
+    ...own,
+    filedHere: own.filedHere.filter((id) => {
+      const only = filedHereIn[id]
+
+      return only === undefined || only === source
+    }),
   }
 }
 

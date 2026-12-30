@@ -659,6 +659,10 @@ export const SEASON_4_PLACES: Record<
       en: 'It is the seat of the princes of Dorne, where Prince Doran Martell lives.',
     },
     filedHere: ['tyene-sand', 'arianne-martell'],
+    // #2599: the books meet Tyene here, in The Captain of Guards (228); the
+    // show's Tyene, whose record opens at "The Queen's Justice" (63), never
+    // comes here.
+    filedHereIn: { 'tyene-sand': 'chapter' },
     // #1838: the first visit, the books' alone, The Captain of the Guards
     // (site chapter 228). The show's Doran stays at the Water Gardens in
     // season 5; episode 42, which adapts the chapter, only orders it.
