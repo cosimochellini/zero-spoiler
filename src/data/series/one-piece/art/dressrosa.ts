@@ -756,57 +756,42 @@ export const dressrosaArt = {
 
   'bartolomeo': [...BARTOLOMEO_HEAD, shadow(80, 188, 47)],
 
-  // Ricky's masked helmet seen from behind and to one side, its face turned
-  // away: the bowl, the mask's edge coming down on the far side, the neck
-  // guard flaring out at the back and hatched, the flame up its side, the
-  // crack Blue Gilly's kick leaves across it at 644; and his old blunt sword
-  // beside it in two pieces, broken on the King Punch.
+  // Ricky’s helmet at the Colosseum, still masking his face (659).
   'riku-doldo-iii': [
     {
-      d: 'M34 104 C32 68 58 46 86 46 C114 46 132 66 130 98 C134 106 142 112 148 118 L120 130 C96 138 60 142 38 142 C34 130 33 116 34 104 Z',
+      d: 'M30 104L32 62Q35 18 80 14Q129 20 130 64L128 106L104 144L80 157L55 143Z M36 70L73 80L69 98L45 89ZM124 70L87 80L91 98L115 89Z',
     },
-    { d: 'M130 98 C112 110 70 116 36 114', role: 'soft' },
-    { d: 'M120 130 C124 122 128 112 130 98', role: 'soft' },
     {
-      d: 'M54 106 C46 94 50 80 58 70 C58 80 62 84 66 84 C64 74 70 62 80 54 C80 68 86 76 92 78',
+      d: 'M76 65L68 114L80 123L92 114L84 65M43 103L57 133L79 147L102 134L117 102M30 102L16 154L47 143M129 103L145 154L114 144',
+    },
+    {
+      d: 'M42 62Q53 49 47 39Q68 46 70 60Q73 35 86 24Q80 43 94 52L114 36L104 61M80 49V67',
       role: 'accent',
     },
-    { d: 'M98 48 l-4 10 l6 4 l-5 9 l5 6', role: 'soft' },
     {
-      d: 'M114 64 l8 -4 M118 76 l8 -4 M120 88 l8 -4 M126 108 l7 -4 M134 114 l7 -4',
-      role: 'ambient',
+      d: 'M111 67L104 55L117 50L120 40M63 122L69 133M98 122L92 133M52 150L29 173L74 166M110 150L135 173L91 166',
+      role: 'soft',
     },
-    { d: 'M24 168 L74 156 M26 175 L76 163 M74 156 l3 3 l-4 2 l3 2' },
-    { d: 'M18 160 L30 184 M10 174 L22 170 M8 176 C4 180 8 184 12 180' },
-    { d: 'M90 166 l3 -2 l2 4 l3 -2 L146 156 L150 162 L98 176 Z' },
-    shadow(84, 190, 70),
+    shadow(80, 188, 46),
   ],
 
-  // His long ragged coat standing on its hem, seen from the side: hunched
-  // high over the back like a snail's shell, the neck low at the front, the
-  // front open on its far lapel with the dark lining hatched, an empty
-  // sleeve, and his mucus running off the hem. He stands at Doflamingo's
-  // shoulder at 632.
+  // The bowl cut and glasses above the coat, before it slips off at 724.
   'trebol': [
-    { d: TREBOL_SHELL },
-    { d: 'M104 62 C108 56 120 58 123 66 C118 68 108 67 104 62' },
-    { d: 'M123 66 C116 82 112 104 112 126 C112 144 112 156 112 166' },
-    TREBOL_FAR_LAPEL,
     {
-      d: 'M118 82 l6 3 M115 96 l10 4 M114 110 l13 4 M113 124 l16 4 M113 138 l17 4 M113 152 l19 4',
-      role: 'ambient',
+      d: 'M27 71Q29 19 77 17Q130 16 132 67Q83 56 27 71ZM32 71L41 136L80 174L120 135L127 68M41 99Q49 140 80 141Q111 139 120 99',
     },
     {
-      d: 'M58 58 C50 76 46 104 48 128 L54 134 L58 128 L64 134 L68 126 C70 100 70 76 66 58',
+      d: 'M38 74L72 72L67 88L45 90ZM86 72L120 74L114 90L92 88ZM71 78H86M64 90Q47 107 80 104Q115 107 93 89M57 113Q80 108 103 113Q81 144 57 113ZM69 113V122H76V113M86 113V122H93V113',
+    },
+    {
+      d: 'M74 101Q74 116 84 106L84 94M32 98Q6 110 16 161Q24 179 28 155L37 153M124 98Q152 108 145 152L131 145Q128 172 118 159',
+      role: 'accent',
+    },
+    {
+      d: 'M44 51L48 39M54 46L59 33M56 77L61 83M102 77L108 83M69 145L80 159L91 145',
       role: 'soft',
     },
-    {
-      d: 'M36 66 C33 96 35 126 37 152 M92 50 C96 86 96 124 94 156',
-      role: 'soft',
-    },
-    TREBOL_BACK,
-    { d: TREBOL_MUCUS, role: 'accent' },
-    shadow(80, 192, 62),
+    shadow(80, 188, 46),
   ],
 
   // Plumed tricorne and flowing hair (ep. 634).
@@ -1156,35 +1141,23 @@ export const dressrosaArt = {
     shadow(80, 188, 46),
   ],
 
-  // His hat set down on the stone rail of the colosseum: a small crown with
-  // its band, the top hatched, and the ring of long pointed petals standing
-  // round it, a zigzag down each. He is shown in it on the colosseum's
-  // screens in episode 632, as its hero. No sword and no banner: his cape
-  // only flaps in a fight much later.
+  // The hat and rectangular streaks on the Colosseum screens (632).
   'diamante': [
     {
-      d: 'M52 106.2 Q30.1 108.6 17 94.9 Q34 86.5 53.8 96.2 M54.1 95.3 Q33 88.9 26.3 71.1 Q45.3 70 59.7 86.7 M60.4 86 Q43.4 71.9 44.2 52.9 Q62.1 59.3 68.8 80.3 M69.7 79.9 Q59.7 60.3 67.8 43.2 Q81.7 56 79.8 78 M80.2 78 Q78.3 56 92.2 43.2 Q100.3 60.3 90.3 79.9 M91.2 80.3 Q97.9 59.3 115.8 52.9 Q116.6 71.9 99.6 86 M100.3 86.7 Q114.7 70 133.7 71.1 Q127 88.9 105.9 95.3 M106.2 96.2 Q126 86.5 143 94.9 Q129.9 108.6 108 106.2',
+      d: 'M17 56Q81 38 143 56Q131 67 21 64ZM39 47Q42 11 77 12Q118 8 123 48M40 66L48 125L70 154H92L114 125L121 65',
+    },
+    {
+      d: 'M45 77L70 87L53 88M89 87L116 77L106 89M78 83L66 112L85 109M57 119Q78 127 104 115Q91 149 57 119ZM66 128L95 125',
+    },
+    {
+      d: 'M51 66L58 139M63 66L70 115M71 134L74 151M96 65L90 114M89 136L86 151M108 66L102 114M101 124L99 142',
       role: 'accent',
     },
     {
-      d: 'M47.5 100.3 L40.2 102.5 L35.4 94.9 L27.4 99.5 M52.3 88 L44.7 87.2 L43.3 78.3 L34.1 79.5 M61.5 78.6 L54.8 74.9 L57 66.2 L48.1 63.7 M73.7 73.6 L69 67.5 L74.4 60.3 L67.2 54.6 M86.3 73.6 L84.2 66.2 L91.9 61.6 L87.4 53.5 M98.5 78.6 L99.4 71 L108.3 69.8 L107.3 60.6 M107.7 88 L111.5 81.4 L120.2 83.7 L122.9 74.8 M112.5 100.3 L118.6 95.6 L125.7 101.2 L131.6 94.1',
+      d: 'M34 66Q16 97 29 121T21 161M123 67Q147 86 131 115T143 160M38 145L11 169L57 163M123 145L148 171L103 164',
       role: 'soft',
     },
-    { d: 'M54 108 A26 26 0 0 1 106 108' },
-    { d: 'M48 110 C56 120 104 120 112 110 C104 104 56 104 48 110 Z' },
-    { d: 'M55 99 Q80 108 105 99', role: 'soft' },
-    { d: 'M64 88 l8 -6 M68 95 l14 -11 M80 95 l13 -10', role: 'ambient' },
-    { d: 'M12 120 H148 V128 H12 Z' },
-    { d: 'M18 128 V162 M142 128 V162 M10 162 H150' },
-    {
-      d: 'M18 145 H142 M60 128 V145 M100 128 V145 M40 145 V162 M80 145 V162 M120 145 V162',
-      role: 'soft',
-    },
-    {
-      d: 'M22 136 l6 -6 M22 152 l8 -8 M132 136 l6 -6 M130 154 l8 -8',
-      role: 'ambient',
-    },
-    shadow(80, 176, 66),
+    shadow(80, 188, 46),
   ],
 
   // The empty spade chair of the Hall of Suits, in three-quarters: a tall

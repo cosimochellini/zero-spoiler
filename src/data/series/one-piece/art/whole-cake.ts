@@ -165,20 +165,6 @@ const RAIZO_KNOT: Stroke[] = [
   },
 ]
 
-/**
- * One of Brulee's mirrors standing on its rim in three quarters: the frame,
- * its edge turning away and hatched, the glass inside it.
- */
-const BRULEE_MIRROR: Stroke[] = [
-  { d: ellipse(92, 104, 36, 58) },
-  { d: 'M92 46 C116 46 134 72 134 104 C134 136 116 162 92 162', role: 'soft' },
-  { d: ellipse(92, 104, 28, 49), role: 'soft' },
-  {
-    d: 'M124 72 l6 -3 M128 92 l6 -2 M128 114 l6 -1 M124 136 l6 0',
-    role: 'ambient',
-  },
-]
-
 /** Stussy's sunhat with its rose, the accent, and her handbag, without their shadow. */
 const STUSSY_HAT_AND_BAG: Stroke[] = [
   { d: ellipse(70, 118, 54, 15) },
@@ -673,29 +659,23 @@ export const wholeCakeArt = {
     shadow(80, 188, 49),
   ],
 
-  // Warney, the crocodile-boar she rides, side on: the long ridged body,
-  // the tusk at the corner of the mouth, the tail curled up, and the saddle
-  // strapped round its belly that she offers Luffy a seat on at 754.
+  // Canine ears, fur and the Musketeer cape on Zou (754).
   'wanda': [
     {
-      d: 'M8 112 C8 104 16 98 30 96 C44 82 66 76 88 76 C112 76 132 84 140 100 C144 108 146 116 146 122 C140 132 126 138 108 138 H54 C40 138 32 132 28 124 C20 124 8 122 8 112 Z M146 122 C152 120 156 110 152 102 C148 96 140 98 142 106',
+      d: 'M35 51Q18 39 8 55Q13 75 10 110Q14 125 31 110L38 76M125 51Q142 39 152 55Q147 75 150 110Q146 125 129 110L122 76',
     },
     {
-      d: 'M36 92 l4 -7 l3 5 l4 -7 l3 4 l4 -7 l3 3 M106 78 l4 -7 l4 8 l4 -7 l4 9 l4 -7 l4 10 l4 -6 l4 12',
-      role: 'soft',
+      d: 'M31 81Q23 28 67 26L60 13L85 24L102 13L99 29Q138 40 127 77L97 46L106 65L74 46L45 69L48 56Z',
     },
-    { d: 'M10 116 C16 118 22 118 28 116', role: 'soft' },
-    { d: 'M34 124 C28 112 30 102 36 96 C36 106 38 116 42 122 Z' },
-    { d: 'M54 138 V158 h14 V138 M112 138 V158 h14 V136' },
-    { d: 'M72 138 V152 h10 V138 M128 134 V152 h8 V130', role: 'ambient' },
     {
-      d: 'M64 78 C62 70 66 64 72 66 C76 74 92 74 98 66 C104 60 112 62 110 74',
+      d: 'M35 78L38 104L30 110L61 133Q80 143 99 133L130 110L122 104L125 78M47 82L65 86M95 86L113 82M68 99Q80 92 92 99L80 109Z M80 109V116Q66 124 58 110M80 116Q96 124 102 110',
+    },
+    {
+      d: 'M45 126L14 156L65 174L56 148L80 154L104 148L95 174L146 156L115 126M56 148L45 126M104 148L115 126',
       role: 'accent',
     },
-    { d: 'M70 80 V102 C76 106 96 106 102 102 V78', role: 'accent' },
-    { d: 'M86 106 V138', role: 'soft' },
-    { d: 'M82 116 h8 v8 h-8 Z', role: 'soft' },
-    shadow(80, 172, 70),
+    { d: 'M17 62L20 100M143 62L140 100M52 100H56M104 100H108', role: 'soft' },
+    shadow(80, 188, 51),
   ],
 
   'carrot': [...CARROT_HEAD, shadow(80, 188, 47)],
@@ -914,17 +894,26 @@ export const wholeCakeArt = {
     shadow(80, 188, 46),
   ],
 
-  // Two of her mirrors standing on their rims in three quarters, the far one
-  // smaller, each frame's edge turning away and hatched, a glint across the
-  // near glass (the accent). She makes doubles with her mirror power at 790
-  // and reflects Luffy at 791 (ch. 831), before her record opens at 792; the
-  // wiki gives no frame or stand, so both are plain.
+  // The sharp cheek scar and hooked nose in the Seducing Woods (792).
   'charlotte-brulee': [
-    ...moved(BRULEE_MIRROR, 'translate(-26 46) scale(0.6)'),
-    shadow(32, 152, 22),
-    ...BRULEE_MIRROR,
-    { d: 'M72 88 L90 66 M74 104 L102 70 M80 116 L94 100', role: 'accent' },
-    shadow(94, 174, 40),
+    {
+      d: 'M34 156Q12 132 32 102L8 115L26 75L7 81Q29 16 79 16Q131 14 153 81L133 75L151 114L129 103Q149 130 127 157',
+    },
+    {
+      d: 'M39 61Q60 59 84 31Q90 57 122 67L109 126L98 148H63L47 124L39 61M40 98L29 173L53 136M121 92L131 172L107 138',
+    },
+    {
+      d: 'M46 74Q51 51 71 81M88 79Q110 50 114 72M79 73Q76 90 53 97Q61 109 88 102L83 93M56 109Q76 130 106 103Q88 148 56 109Z',
+    },
+    {
+      d: 'M53 56L64 70L57 73L70 85M90 96L101 107L97 113L110 124',
+      role: 'accent',
+    },
+    {
+      d: 'M48 82L66 85M95 85L112 78M67 118L96 115M70 152L61 168M92 152L100 168',
+      role: 'soft',
+    },
+    shadow(80, 188, 51),
   ],
 
   // The rose on her wide hat at the Tea Party (830).
@@ -1081,66 +1070,48 @@ export const wholeCakeArt = {
     shadow(80, 186, 66),
   ],
 
-  // A cloth wrung from both ends, its juice running into a stemmed glass:
-  // she wrings a subordinate dry like a cloth and drinks what comes out,
-  // at 812.
+  // The oversized beret, scarf and sweep of hair over her right eye (812).
   'charlotte-smoothie': [
     {
-      d: 'M30 36 C50 28 70 50 90 40 C108 32 122 44 132 38 M30 52 C50 60 70 40 90 50 C108 58 122 48 132 54',
+      d: 'M17 74Q-3 40 39 31Q54 6 115 21Q160 20 149 56L131 76Q76 56 17 74ZM28 72Q23 88 36 109T24 148M129 75Q141 89 126 116T137 146',
     },
     {
-      d: 'M48 34 L56 54 M68 42 L76 52 M88 42 L96 54 M106 38 L114 52',
-      role: 'soft',
+      d: 'M88 65Q84 102 37 129L55 96L38 110L48 69M95 66Q103 79 120 79L112 117L84 141L59 121',
     },
     {
-      d: 'M30 36 C22 30 14 34 12 28 M30 52 C22 58 14 56 10 62 M30 36 V52',
-      role: 'soft',
+      d: 'M91 90L111 85Q104 98 91 90M82 97L78 106H84M71 117Q82 109 95 116Q82 130 71 117Z',
     },
     {
-      d: 'M132 38 C140 32 148 36 150 30 M132 54 C140 60 148 58 152 64 M132 38 V54',
-      role: 'soft',
-    },
-    { d: 'M80 56 V100 M86 70 v6', role: 'accent' },
-    { d: ellipse(80, 94, 30, 7) },
-    { d: 'M50 94 C50 126 64 138 80 138 C96 138 110 126 110 94' },
-    { d: 'M54 108 C66 114 94 114 106 108', role: 'accent' },
-    { d: 'M98 116 l6 -4 M96 126 l6 -6', role: 'ambient' },
-    { d: 'M80 138 V164' },
-    { d: ellipse(80, 166, 20, 5) },
-    shadow(80, 182, 34),
-  ],
-
-  // His orange cape from the front: the tall collar standing round the
-  // neck and flaring at the top, the front edges with the inside hatched,
-  // and the big yellow bow it ties with at the throat. He wears it to the
-  // chateau at 827. Nothing of his heat, which chapter readers meet later.
-  'charlotte-oven': [
-    {
-      d: 'M40 32 C56 24 104 24 120 32 C116 44 112 56 112 64 M40 32 C44 44 48 56 48 64',
-    },
-    { d: 'M40 32 C56 40 104 40 120 32', role: 'soft' },
-    {
-      d: 'M48 64 L62 60 M112 64 L98 60 M62 60 C58 52 56 44 56 38 M98 60 C102 52 104 44 104 38',
-      role: 'soft',
-    },
-    { d: 'M104 44 l8 -5 M104 54 l8 -5', role: 'ambient' },
-    {
-      d: 'M48 64 C36 68 30 78 28 90 C24 116 20 140 14 164 C28 170 40 162 52 168 C60 172 66 166 70 162 M112 64 C124 68 130 78 132 90 C136 116 140 140 146 164 C132 170 120 162 108 168 C100 172 94 166 90 162',
-    },
-    { d: 'M70 162 C68 128 68 96 72 64 M90 162 C92 128 92 96 88 64' },
-    {
-      d: 'M42 84 C38 110 34 136 30 160 M118 84 C122 110 126 136 130 160',
-      role: 'soft',
-    },
-    {
-      d: 'M72 80 l6 -4 M72 96 l8 -6 M72 112 l8 -6 M72 128 l8 -6 M72 144 l8 -6',
-      role: 'ambient',
-    },
-    {
-      d: 'M76 62 H84 V70 H76 Z M76 64 C64 56 54 62 58 70 C62 76 70 72 76 68 M84 64 C94 58 104 62 102 70 C100 78 92 74 84 68 M78 70 C74 84 70 94 64 100 M82 70 C88 82 94 90 102 94',
+      d: 'M50 127L19 140Q25 169 99 175L135 157L121 133L84 146L50 127ZM48 146L101 166M86 147L120 137',
       role: 'accent',
     },
-    shadow(80, 182, 66),
+    {
+      d: 'M34 59Q68 44 131 61M69 68L54 88M115 73Q136 99 118 111',
+      role: 'soft',
+    },
+    shadow(80, 188, 51),
+  ],
+
+  // Three curved locks over the high collar at the chateau (827), before his heat.
+  'charlotte-oven': [
+    {
+      d: 'M33 83Q1 56 26 19Q28 52 65 52Q40 24 79 5Q120 24 95 52Q132 52 134 19Q159 56 127 83M32 80L47 65H113L128 80',
+    },
+    {
+      d: 'M33 83L41 121L54 119L51 132L65 128L64 140L79 135L95 140L94 128L110 132L106 119L119 121L127 83M47 81L68 86M92 86L113 81M77 85L70 104H87M61 114H100',
+    },
+    {
+      d: 'M40 115L8 97L28 145L8 161L45 173M120 115L152 97L132 145L152 161L115 173',
+    },
+    {
+      d: 'M70 154L48 140L51 174L70 163H90L109 174L112 140L90 154ZM70 154V163M90 154V163',
+      role: 'accent',
+    },
+    {
+      d: 'M74 22L71 44M86 22L89 44M26 43L46 59M134 43L114 59M22 119L39 141M138 119L121 141',
+      role: 'soft',
+    },
+    shadow(80, 188, 51),
   ],
 
   // A genie's lamp in three quarters, the one worked on his belt: the
@@ -1516,30 +1487,26 @@ export const wholeCakeArt = {
     shadow(76, 184, 64),
   ],
 
-  // His naginata, a blade of Whitebeard's kind with a spur on its back,
-  // planted in the rubble of a town he has flattened, the broken walls
-  // hatched. Shown at 751.
+  // The black bandanna, braided locks and thin crescent moustache (751).
   'edward-weevil': [
-    { d: 'M70 164 L90 56 M76 165 L96 57' },
-    { d: 'M86 56 L102 59 L100 68 L84 65 Z' },
     {
-      d: 'M88 56 C78 38 80 18 92 4 C100 12 106 20 106 28 L114 26 L108 36 C106 44 102 52 100 58',
+      d: 'M16 94L7 60L26 63L9 30L45 41L30 13L66 30L84 6L100 33L139 16L121 43L152 39L135 67L152 70L143 95',
+    },
+    {
+      d: 'M33 85Q23 33 79 33Q137 33 126 85Q84 67 33 85ZM38 86L43 109M122 86L117 109M50 134Q77 167 110 134M62 95H98V108H62Z',
+    },
+    {
+      d: 'M79 114Q20 113 6 87Q17 132 79 121Q142 132 154 87Q141 113 79 114Z',
       role: 'accent',
     },
-    { d: 'M98 16 q4 3 2 7 M100 28 q4 3 2 7 M100 40 q4 3 2 7', role: 'ambient' },
-    { d: 'M92 54 C86 40 86 24 92 10', role: 'soft' },
-    { d: 'M79 120 l8 2 M77 128 l8 2', role: 'soft' },
     {
-      d: 'M12 172 V146 L20 138 L24 148 L32 142 V172 M120 172 V150 L128 142 L132 152 L142 144 V172',
+      d: 'M30 123Q9 135 29 144Q46 136 30 123ZM29 144Q11 155 27 166Q44 155 29 144ZM27 166L15 174H38ZM131 123Q114 136 131 144Q150 134 131 123ZM131 144Q114 157 133 166Q150 154 131 144ZM133 166L121 174H145Z',
     },
-    { d: 'M44 172 L52 160 L62 164 L70 154 L84 160 L94 156 L104 172' },
     {
-      d: 'M16 168 l6 -8 M24 168 l6 -8 M124 168 l6 -8 M132 168 l6 -8 M84 170 l5 -8 M92 170 l5 -8',
-      role: 'ambient',
+      d: 'M43 62Q78 52 117 62M105 78L104 109M99 88H111M50 89H59M55 151L47 168L111 162L105 154M65 162V172M78 159V170M92 158V168',
+      role: 'soft',
     },
-    { d: 'M38 166 l6 -4 l4 4 Z M108 168 l5 -5 l5 3 Z', role: 'soft' },
-    { d: 'M2 172 H158', role: 'ambient', dashed: true },
-    shadow(80, 184, 64),
+    shadow(80, 188, 51),
   ],
 
   // Zou from the sea: one of Zunesha's legs rising out of the water, its
