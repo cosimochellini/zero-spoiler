@@ -229,20 +229,21 @@ const HUNTSMAN_DRAWING: Stroke[] = [
 
 /**
  * Dickon Tarly: the standard of his house, hung from its crossbar with a
- * dagged hem, and on it the Tarly sigil, a striding huntsman drawing his
- * bow, the house's red huntsman on green (Game of Thrones Wiki, House
- * Tarly). He opens at Cersei's court in "Stormborn" (episode 62), beside
- * his father, with nothing of his own the show singles out, so the sigil
- * stands in; the season's Tarly men-at-arms carry it on their shields
- * (House Tarly, gallery). The standard, its hem and the huntsman's pose are
- * drawn by eye; no frame viewed. The show's alone. The fold that turns
- * away is hatched; the accent is the huntsman's bow, in the record's green,
- * not the sigil's red (#851).
+ * straight hem, so that only the burnt one is jagged (#2575), and on it
+ * the Tarly sigil, a striding huntsman drawing his bow, the house's red
+ * huntsman on green (Game of Thrones Wiki, House Tarly). He opens at
+ * Cersei's court in "Stormborn" (episode 62), beside his father, with
+ * nothing of his own the show singles out, so the sigil stands in; the
+ * season's Tarly men-at-arms carry it on their shields (House Tarly,
+ * gallery). The standard and the huntsman's pose are drawn by eye; no
+ * frame viewed. The show's alone. The fold that turns away is hatched;
+ * the accent is the huntsman's bow, in the record's green, not the
+ * sigil's red (#851).
  */
 const TARLY_STANDARD: Stroke[] = [
   TARLY_CROSSBAR,
   { d: 'M116 30 L122 35 V116 L116 120', role: 'soft' },
-  { d: 'M44 30 V120 L62 128 L80 120 L98 128 L116 120 V30' },
+  { d: 'M44 30 V120 H116 V30' },
   { d: 'M44 37 H116', role: 'soft' },
   {
     d: 'M118 50 l3 -3 M118 66 l3 -3 M118 82 l3 -3 M118 98 l3 -3 M118 112 l3 -3',
@@ -306,8 +307,9 @@ const DISSECTING_TABLE: Stroke[] = [
 
 /**
  * Weyland: his body under a sheet on the Citadel's dissecting table, a
- * maester's chain of square links across the chest. Over it the
- * archmaester says "Maester Weyland. A drinker's liver if ever I saw one",
+ * maester's chain across the chest, four large square links spaced apart
+ * so they read as a chain at 56 px, not a yellow line (#2575). Over it
+ * the archmaester says "Maester Weyland. A drinker's liver if ever I saw one",
  * with Samwell helping him, in "Dragonstone" (episode 61), the record's
  * one scene, where he is already dead (Game of Thrones Wiki, Weyland). The
  * sheet keeps the dissection out of sight; it, the table and the chain on
@@ -330,7 +332,7 @@ const SHROUDED_MAESTER: Stroke[] = [
     role: 'soft',
   },
   {
-    d: 'M55.5 87.5 h5 v5 h-5 Z M61.5 93.5 h5 v5 h-5 Z M69.5 97.5 h5 v5 h-5 Z M78.5 98.5 h5 v5 h-5 Z M87.5 96.5 h5 v5 h-5 Z M94.5 91.5 h5 v5 h-5 Z M99.5 85.5 h5 v5 h-5 Z',
+    d: 'M56 87 h8 v8 h-8 Z M69.5 93 h8 v8 h-8 Z M83.5 93 h8 v8 h-8 Z M97 87 h8 v8 h-8 Z',
     role: 'accent',
   },
   { d: 'M8 150 H160', role: 'ambient', dashed: true },
