@@ -10,7 +10,7 @@ import { loadedSeries } from './series'
 
 /**
  * The checks every stage of Game of Thrones' house tags runs on its own pins
- * (#2026 to #2031): a stage's test lists its tables and calls
+ * (#2026 to #2031, #2573): a stage's test lists its tables and calls
  * `describeStageTags`, and nothing else. Each row is a member's change of
  * side and the episode and chapter that tell it, from the stage's section of
  * `docs/content-provenance/game-of-thrones-factions.md`, never read from the

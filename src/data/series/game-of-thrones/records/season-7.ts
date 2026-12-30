@@ -81,11 +81,14 @@ export const season7: ThronesSaga = {
       status: [
         { episode: 67, chapter: 344, source: 'episode', value: 'deceased' },
       ],
+      // Her birth house (#2573). She is met dead, so she is a former member
+      // from her gate: membership ends at death.
       affiliation: [
         {
           episode: 67,
           chapter: 344,
           source: 'episode',
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -106,11 +109,14 @@ export const season7: ThronesSaga = {
       status: [
         { episode: 67, chapter: 344, source: 'episode', value: 'deceased' },
       ],
+      // His birth house (#2573), met dead as Lyanna is: a former member from
+      // his gate.
       affiliation: [
         {
           episode: 67,
           chapter: 344,
           source: 'episode',
+          factions: ['house-targaryen'],
           value: { it: 'Casa Targaryen', en: 'House Targaryen' },
         },
       ],
