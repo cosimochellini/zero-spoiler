@@ -203,6 +203,17 @@ interface Opening {
   opens: unknown
 }
 
+/** Where a chronicle's first story the show tells opens, if it has one. */
+function shownOpening(
+  character: Entity,
+  timeline: Timeline<unknown>,
+): Opening[] {
+  const shown = timeline.find((entry) => toldIn(entry, 'episode'))
+  return shown === undefined ?
+      []
+    : [{ opens: shown.episode, expected: character.revealedAtEpisode }]
+}
+
 /** A dated step, by its gate. */
 interface RoleOpeningOptions {
   gate: Gated
@@ -1002,25 +1013,32 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
   /**
    * Where a chronicle opens, and where it must. A record both media tell
    * whose chronicle opens on a story the books alone tell, ordered before
-   * the show's gate (#2599), opens at the record's chapter; any other, at
-   * its episode.
+   * the show's gate (#2599), opens at the record's chapter, and its first
+   * story the show tells, if any, at its episode; any other, at its
+   * episode.
    */
-  function chronicleOpening(
+  function chronicleOpenings(
     character: Entity,
     timeline: Timeline<unknown>,
-  ): Opening {
+  ): Opening[] {
     const [first] = timeline
     const booksFirst =
       oneMediumOf(first, character) === 'chapter'
       && (first?.episode ?? 0) < character.revealedAtEpisode
-
-    return booksFirst ?
-        { opens: first?.chapter, expected: character.revealedAtChapter }
-      : {
+    if (!booksFirst) {
+      return [
+        {
           opens: first?.episode,
           expected:
             LATER_FIRST_STORY.get(character.id) ?? character.revealedAtEpisode,
-        }
+        },
+      ]
+    }
+
+    return [
+      { opens: first?.chapter, expected: character.revealedAtChapter },
+      ...shownOpening(character, timeline),
+    ]
   }
 
   it('opens every chronicle at the episode the character is filed at', () => {
@@ -1032,9 +1050,12 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
       (c) => archive.dossierOf(c)?.chronicle,
     )
     for (const { character, label, timeline } of chronicles) {
-      const { expected, opens } = chronicleOpening(character, timeline)
-
-      expect(opens, label).toBe(expected)
+      for (const { expected, opens } of chronicleOpenings(
+        character,
+        timeline,
+      )) {
+        expect(opens, label).toBe(expected)
+      }
     }
   })
 
@@ -1093,6 +1114,19 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
       const inItalian = markedIds(story.body.it).toSorted(byString())
 
       expect(inItalian, label).toStrictEqual(inEnglish)
+    }
+  })
+})
+
+describe.each(LOADED_SERIES)('the show logs of $slug', ({ archive }) => {
+  // A log of the show's own stands beside the books' only on a record both
+  // media tell (#2599): one medium's record has a single log, its own.
+  it('files a show log only on a record both media tell', () => {
+    const logged = archive.characters.filter(
+      (character) => archive.dossierOf(character)?.episodeLog !== undefined,
+    )
+    for (const character of logged) {
+      expect(character.source, character.id).toBeUndefined()
     }
   })
 })
@@ -1238,6 +1272,27 @@ describe.each(LOADED_SERIES)('the shelves of $slug', ({ archive }) => {
   })
 })
 
+/** A record a place meets in one medium only. */
+interface MetInOneMediumResult {
+  filed: boolean
+  label: string
+  record: Entity | undefined
+}
+
+/** Every record a place meets in one medium only, and whether it files it. */
+function metInOneMedium(archive: SeriesArchive): MetInOneMediumResult[] {
+  return archive.places.flatMap((place) => {
+    const dossier = archive.placeDossierOf(place)
+    const filed = dossier?.filedHere ?? []
+
+    return Object.keys(dossier?.filedHereIn ?? {}).map((id) => ({
+      filed: filed.includes(id),
+      label: `${place.id} → ${id}`,
+      record: archive.getEntity(id),
+    }))
+  })
+}
+
 /** Every record a place's dossier files there, beside the place's id. */
 function filedHereOf(archive: SeriesArchive): [string, string][] {
   return archive.places.flatMap((place) => {
@@ -1354,6 +1409,16 @@ describe.each(LOADED_SERIES)('the places of $slug', ({ archive }) => {
 
       expect(record, `${place} → ${id}`).toBeDefined()
       expect(record?.kind, `${place} → ${id}`).not.toBe('place')
+    }
+  })
+
+  // A place meets a record both media tell in one medium only by naming it
+  // in `filedHere` too: the key thins that list in one copy (#2599).
+  it('meets in one medium only records it files, both media telling them', () => {
+    for (const { filed, label, record } of metInOneMedium(archive)) {
+      expect(filed, label).toBe(true)
+      expect(record, label).toBeDefined()
+      expect(record?.source, label).toBeUndefined()
     }
   })
 

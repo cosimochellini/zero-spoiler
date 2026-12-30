@@ -13,9 +13,10 @@ import {
   typeOn,
 } from '~/test/thronesRelationships'
 
-import { characterPage } from './pages.server'
+import { characterPage, relationshipsPage } from './pages.server'
 import { placePage } from './placePage.server'
 import { drawingOf } from './project.server'
+import { pageReader, pageUnit, type Reader } from './reader.server'
 
 const { archive } = loadedSeries('game-of-thrones')
 
@@ -114,6 +115,34 @@ const BOOK_PEOPLE = [
 
 const byId = (a: string, b: string): number => a.localeCompare(b)
 
+/**
+ * Her page with no bookmark, as it stood before her show side opened: the
+ * books' page at her book gate (#2599, review round 1).
+ */
+const UNBOOKED = {
+  en: {
+    role: 'Bastard daughter of Oberyn Martell',
+    affiliation: 'Sand Snakes, House Martell',
+    story: 'The embroidery',
+  },
+  it: {
+    role: 'Figlia bastarda di Oberyn Martell',
+    affiliation: 'Serpi delle Sabbie, Casa Martell',
+    story: 'Il ricamo',
+  },
+}
+
+/** The reader her page is drawn for with no bookmark. */
+function unbooked(locale: Locale): Reader {
+  return pageReader(archive, null, { id: ID, locale })
+}
+
+/** Her role for a reader at this count who lifts her: "Show anyway". */
+function liftedRole(unit: Unit, count: number, locale: Locale): string {
+  const r = reader(unit, count, locale)
+  return r.archive.roleOf(r, recordIn(archive, ID))?.[locale] ?? ''
+}
+
 /** Her status for a reader at this count. */
 function statusAt(unit: Unit, count: number): string | undefined {
   return archive.latestOf(reader(unit, count), recordIn(archive, ID), 'status')
@@ -195,6 +224,49 @@ describe.each(LOCALES)('Tyene Sand’s show side in %s', (locale) => {
         cardOn([ID, person], ['episode', GATE.episode], locale),
       )
     }
+  })
+})
+
+describe.each(LOCALES)('Tyene Sand’s page with no bookmark in %s', (locale) => {
+  it('is the books’ page at her book gate, as before her show side', () => {
+    const r = unbooked(locale)
+    const shown = characterPage(ID, r)
+    const words = JSON.stringify(shown ?? null)
+
+    expect(pageUnit(r)).toStrictEqual({ unit: 'chapter' })
+    expect(shown?.detail.log).toContain(BOOK_LOG[locale])
+    expect(words).not.toContain(SHOW_LOG[locale])
+    expect(words).toContain(`"role":"${UNBOOKED[locale].role}"`)
+    expect(words).not.toContain(SHOW_ROLE[locale])
+    expect(words).toContain(`"affiliation":"${UNBOOKED[locale].affiliation}"`)
+    expect(words).not.toContain(SHOW_AFFILIATION[locale])
+    expect(words).toContain('"status":"captured"')
+    expect(words).toContain(`"title":"${UNBOOKED[locale].story}"`)
+  })
+
+  it('shows her book cards, and none of the show’s', () => {
+    expect(
+      relationshipsPage(ID, unbooked(locale))
+        .map(({ person }) => person.id)
+        .toSorted(byId),
+    ).toStrictEqual(BOOK_PEOPLE)
+  })
+
+  it('draws the books’ embroidery', () => {
+    expect(
+      drawingOf(recordIn(archive, ID), unbooked(locale)).strokes,
+    ).toStrictEqual(DRAWINGS[ID])
+  })
+
+  // "Show anyway" before either gate: a book reader is never handed the
+  // show's role; a show reader peeks at the role her show gate files.
+  it('lifts her with the role her reader’s medium files first', () => {
+    expect(liftedRole('chapter', GATE.chapter - 1, locale)).toBe(
+      UNBOOKED[locale].role,
+    )
+    expect(liftedRole('episode', GATE.episode - 1, locale)).toBe(
+      SHOW_ROLE[locale],
+    )
   })
 })
 

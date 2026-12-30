@@ -91,18 +91,24 @@ function namedIn(source: null | Source): (entity: Entity) => Entity {
 /** Builds one copy; `archiveIn` keeps it. */
 function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
   const has = (gated: Gated): boolean => toldIn(gated, source)
+  // A record both media tell whose page is drawn in one medium with no
+  // bookmark (`pageSourceOf`, #2599) is, like a record of one source, in
+  // no copy for a reader of neither.
+  const holds = (entity: Entity): boolean =>
+    has(entity)
+    && (source !== null || archive.pageSourceOf(entity) === undefined)
   const named = namedIn(source)
   const kept = (entities: Entity[]): Entity[] => {
     const result: Entity[] = []
     for (const entity of entities) {
-      if (has(entity)) {
+      if (holds(entity)) {
         result.push(named(entity))
       }
     }
     return result
   }
   const found = (entity: Entity | undefined): Entity | undefined =>
-    entity !== undefined && has(entity) ? named(entity) : undefined
+    entity !== undefined && holds(entity) ? named(entity) : undefined
 
   return {
     ...archive,
@@ -166,6 +172,11 @@ function loggedIn(
     return dossier
   }
   const { episodeLog, ...own } = dossier
+  if (source === null) {
+    // A reader of neither medium has no log of the record's own: its page
+    // is drawn in the books' copy (`pageSourceOf`).
+    return undefined
+  }
 
   return source === 'episode' ? { ...own, log: episodeLog } : own
 }

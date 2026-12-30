@@ -44,7 +44,12 @@ gates.
 - Episode and season bookmarks read anime thresholds; chapter bookmarks read
   manga thresholds. Records exclusive to the other source are absent, including
   from counts and handles. Facts exclusive to it stay closed
-  (`src/data/source.ts`).
+  (`src/data/source.ts`). On a record both media tell, the episode copy reads
+  `episodeLog` as its `log` and the chapter copy keeps the books' `log`; a
+  place's `filedHereIn` names the one medium it meets such a record in. An entry
+  only the books tell keeps its own episode, which only orders it: the record's
+  show gate does not reach a book reader (`gateOf` in
+  `src/data/chapterTable.ts`).
 - Without a bookmark, `reveal` opens no records. Onboarding receives the series'
   bounded demo, with every record and dated fact inside both limits. Trial
   cookies are restricted to that demo and yield to a saved bookmark. The hub's
@@ -74,10 +79,13 @@ gates.
   resolves a marked handle in the copy it names (`liftReader`); under a bookmark
   a marked handle is no handle and fails closed. A page about a record only the
   manga or the books tell says so (`detail.unit`), and the browser prints its
-  thresholds, and opens the bookmark form, in chapters. Lists keep the null
-  copy. A bookmark or a trial gets its own reader, unchanged. Each such payload
-  says so (`reads: 'page'`, `reads: 'list'` for a list keyed by a word that is
-  no record id, or `reads: 'band'` for an arc's or a faction page's bands, in
+  thresholds, and opens the bookmark form, in chapters. A record both media tell
+  whose log is each medium's own (`episodeLog` beside `log`, #2599) is drawn the
+  same way, in the books (`pageSourceOf` in `src/data/features.ts`): the null
+  copy leaves it out and never serves either log. Lists keep the null copy. A
+  bookmark or a trial gets its own reader, unchanged. Each such payload says so
+  (`reads: 'page'`, `reads: 'list'` for a list keyed by a word that is no record
+  id, or `reads: 'band'` for an arc's or a faction page's bands, in
   `src/server/archive/payloads.server.ts`, hence its `drawnAt`), and the leak
   sweep reads every key of it with no bookmark, in both locales, held to both of
   its points, or, for a record of one source only, to the one bookmark of its
