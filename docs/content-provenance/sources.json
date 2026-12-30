@@ -21582,6 +21582,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723027",
       "contentSha256": "aad066d28df5b6b8be0be84b8a0a749c45e60d3b5b372cca9d6aebc622f7eccf"
     },
+    "got-en-Bloodrider-723226.json": {
+      "locale": "en",
+      "title": "Bloodrider",
+      "revision": 723226,
+      "revisionDate": "2026-01-12T08:00:20Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Bloodrider",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723226",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723226",
+      "contentSha256": "d7464157499917897f5bb5dd949f0c5010e5d65ebc42aa4a303b03c1ec4fdfed"
+    },
     "got-en-Bloody_Gate-717286.json": {
       "locale": "en",
       "title": "Bloody Gate",
@@ -22191,6 +22201,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=745328",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=745328",
       "contentSha256": "b89e98214421f70a2739dcc9c4f298204913015a8a462912bb58dbf6cc1cbe61"
+    },
+    "got-en-Dothraki_(language)-680982.json": {
+      "locale": "en",
+      "title": "Dothraki (language)",
+      "revision": 680982,
+      "revisionDate": "2024-05-26T05:04:45Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Dothraki_%28language%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=680982",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=680982",
+      "contentSha256": "20f6f1cd41c1a1c2c734d011be52b23d36d87119d1d2d3dbd0fa0f887d53117c"
     },
     "got-en-Dragonstone_(episode)-739572.json": {
       "locale": "en",
@@ -26501,6 +26521,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=746359",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=746359",
       "contentSha256": "8c7241963c27db833581fd103fb20cc886406f0c70b2c7da665eb68c8a329e27"
+    },
+    "got-en-The_Queen's_Justice/Appearances-723016.json": {
+      "locale": "en",
+      "title": "The Queen's Justice/Appearances",
+      "revision": 723016,
+      "revisionDate": "2026-01-12T06:20:34Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Queen's_Justice/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723016",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723016",
+      "contentSha256": "1d9fb910bc16e59fe4788058aed452ea0636807f4a76cdace6718186fec33cf0"
     },
     "got-en-The_Rains_of_Castamere-737710.json": {
       "locale": "en",
