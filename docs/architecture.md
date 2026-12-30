@@ -786,7 +786,16 @@ The seventh stage, season 7 (episodes 61–67), is being filed under #2548 in
 books, so every record and step it files is the show's alone
 (`source: 'episode'`), with chapter 344 only to order it, and it has no
 chronicles. The heading's drawing, a ship at sea, is in `art/seasons.ts` and
-stays out of the archive until the season files a record (#2549).
+stayed out of the archive until the season filed its first record (#2549). Every
+record is the show's, so its heading is too: a book reader never meets it, and
+chapter 344 stays season 6's.
+
+The stage's places (#2551) add the one place season 7 first visits and names:
+the Dragonpit, named by a soldier in episode 61 and visited at the summit of
+episode 67, with its own drawing and a point on the map. Casterly Rock,
+Highgarden and Eastwatch, filed as named only, take their first visits (63, 63
+and 65) as show-only `visits` entries. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-places.md`.
 
 Its Dragonstone group (#2555) files no new character. Qhono and Harrag, its only
 unfiled named characters, stay pending: no page read shows either name said
@@ -1387,17 +1396,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 493                                                                                     |
+| Records                | 494                                                                                     |
 | Characters             | 338                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
-| Places                 | 137                                                                                     |
-| Saga modules           | 6                                                                                       |
-| Line drawings          | 499, one per record and 6 for the seasons' headings, plus 307 redrawings of 218 records |
+| Places                 | 138                                                                                     |
+| Saga modules           | 7                                                                                       |
+| Line drawings          | 501, one per record and 7 for the seasons' headings, plus 307 redrawings of 218 records |
 | Chronicle stories      | 3091, for 338 characters                                                                |
 | Dated timelines        | 1725                                                                                    |
 | Affiliation steps      | 422                                                                                     |
 | Status steps           | 655                                                                                     |
-| Later visits to places | 50                                                                                      |
+| Later visits to places | 53                                                                                      |
 
 <!-- End of the generated counts. -->

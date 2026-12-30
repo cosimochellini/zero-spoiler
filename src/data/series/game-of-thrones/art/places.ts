@@ -3351,6 +3351,37 @@ const GRIFFINS_ROOST: Stroke[] = [
   ...SEA,
 ]
 
+// #2551: the seventh stage's places.
+
+/**
+ * The Dragonpit: the broken ring of stone tiers in King's Landing, its
+ * front wall fallen low, and one tall wall with an arch still standing at
+ * the back, as the summit finds it in "The Dragon and the Wolf"
+ * (episode 67), the show's alone. A soldier calls it a ruin in
+ * "Dragonstone" (episode 61), where it opens, so the ruin is no reveal.
+ * Nothing first seen at 67 inside it is drawn. The tall wall's far face is
+ * hatched; the accent is that wall.
+ */
+const DRAGONPIT: Stroke[] = [
+  { d: 'M16 112 Q16 86 80 86 Q144 86 144 112' },
+  {
+    d: 'M28 110 Q30 96 80 96 Q130 96 132 110 M42 112 Q46 104 80 104 Q114 104 118 112',
+    role: 'soft',
+  },
+  {
+    d: 'M16 112 V136 Q30 146 50 150 V132 L56 138 L62 128 L70 134 L76 126 M96 128 L104 136 L110 126 V150 Q130 146 144 136 V112',
+  },
+  { d: 'M16 112 Q20 124 50 130 M110 126 Q140 124 144 112', role: 'soft' },
+  {
+    d: 'M22 138 V128 Q26 122 30 128 V141 M36 143 V133 Q40 129 44 133 V146 M116 146 V132 Q120 126 124 132 V143 M130 141 V128 Q134 122 138 128 V138',
+    role: 'soft',
+  },
+  { d: 'M96 86.5 V52 L102 46 L108 54 L114 48 L120 56 V89.9', role: 'accent' },
+  { d: 'M102 87 V72 Q108 64 114 72 V88.6 M104 62 V56', role: 'soft' },
+  { d: 'M120 60 l-5 3 M120 74 l-5 3 M120 84 l-5 3', role: 'ambient' },
+  shadow(80, 156, 66),
+]
+
 /**
  * The first season's places (#1053), the ones it only names (#1035), the
  * second stage's visited places (#1469) and named ones (#1476), the third
@@ -3496,6 +3527,8 @@ export const PLACE_DRAWINGS = {
   'pennytree': PENNYTREE,
   'isle-of-cedars': ISLE_OF_CEDARS,
   'griffins-roost': GRIFFINS_ROOST,
+  // #2551: the seventh stage's places.
+  'dragonpit': DRAGONPIT,
 } satisfies Drawings
 
 /** Smoke rising from a ruin: two curls. */

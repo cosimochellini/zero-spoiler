@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import { seasonPageOf } from '~/data/series/game-of-thrones/archive'
 import { archiveIn } from '~/data/source'
-import type { Entity, SeriesArchive } from '~/data/types'
+import type { Entity } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { ArcIndexView } from '~/lib/view/arcs'
 import { loadedSeries } from '~/test/series'
@@ -18,6 +18,10 @@ import { pageReader, type Reader, readerFor } from './reader.server'
  * bookmark stands inside it.
  */
 
+/**
+ * Game of Thrones, whose seventh season, the show's alone (#2551), puts a
+ * tile on the index past the ones that ship their drawings.
+ */
 const THRONES = loadedSeries('game-of-thrones').archive
 
 const episode = (count: number): NonNullable<Bookmark> => ({
@@ -42,67 +46,51 @@ function indexOf(r: Reader): ArcIndexView {
 const tilesOf = (index: ArcIndexView): ArcIndexView['sagas'][number]['arcs'] =>
   index.sagas.flatMap(({ arcs }) => arcs)
 
-/**
- * Season 7's heading as the show alone will file it: season 6's again, at
- * episode 63, with every record the show's, so a source of its own.
- */
-function seventhHeading(archive: SeriesArchive): Entity {
-  const sixth = archive.seasonPages?.at(-1)
-  if (sixth === undefined) {
-    throw new Error('no sixth season to copy')
+/** Season 7's heading, which the archive holds. */
+function seventhHeading(): Entity {
+  const heading = THRONES.arcs.find(({ id }) => id === 'season-7')
+  if (heading === undefined) {
+    throw new Error('no season-7 heading')
   }
-  return {
-    ...sixth,
-    id: 'season-7',
-    name: { en: 'Season 7', it: 'Stagione 7' },
-    revealedAtChapter: 344,
-    revealedAtEpisode: 63,
-    source: 'episode',
-  }
+  return heading
 }
-
-/**
- * Game of Thrones with a seventh season filed, so the index has a tile past
- * the ones that ship their drawings. Its page is made as the six others are.
- */
-function withSeventh(archive: SeriesArchive): SeriesArchive {
-  const heading = seventhHeading(archive)
-  return {
-    ...archive,
-    sagas: [
-      ...archive.sagas,
-      { dossiers: {}, entries: [], heading, name: heading.name },
-    ],
-    seasonPages: [...(archive.seasonPages ?? []), seasonPageOf(heading)],
-  } satisfies SeriesArchive
-}
-
-const SEVEN = withSeventh(THRONES)
 
 describe('a season the show alone tells', () => {
   it('has a page with no source, open at the season’s first episode', () => {
-    const page = SEVEN.seasonPages?.at(-1)
+    const page = THRONES.seasonPages?.at(-1)
 
     expect(page?.id).toBe('season-7')
     expect(page?.source).toBeUndefined()
     expect(page?.revealedAtEpisode).toBe(61)
   })
 
+  it('makes a page at the season’s first episode, with no source, from a show-only heading', () => {
+    // A heading whose first record is at episode 63 and the show's alone.
+    const page = seasonPageOf({
+      ...seventhHeading(),
+      revealedAtEpisode: 63,
+      source: 'episode',
+    })
+
+    expect(page.revealedAtEpisode).toBe(61)
+    expect(page.source).toBeUndefined()
+  })
+
   it('meets a visitor as the six before it: counted, covered, its page drawn', () => {
-    const index = indexOf(pageReader(SEVEN, null, { locale: 'en' }))
+    const index = indexOf(pageReader(THRONES, null, { locale: 'en' }))
     const point = { id: 'season-7', locale: 'en' } as const
-    const r = pageReader(SEVEN, null, point)
+    const r = pageReader(THRONES, null, point)
 
     expect(index.filed).toBe(7)
     expect(index.covered).toHaveLength(6)
     // The visitor's own copy, whose handles the index minted: not the
     // show's marked one, as a record the show alone tells is drawn in.
-    expect(r.archive).toBe(archiveIn(SEVEN, null))
+    expect(r.archive).toBe(archiveIn(THRONES, null))
     expect(arcPage('season-7', r)?.detail.slot.open).toBe(true)
   })
 
   it('is no page for a book reader', () => {
-    const books = readerFor(SEVEN, chapter(344), 'en')
+    const books = readerFor(THRONES, chapter(344), 'en')
 
     expect(arcIndex(books)).toBeUndefined()
     expect(arcPage('season-7', books)).toBeUndefined()
@@ -111,7 +99,7 @@ describe('a season the show alone tells', () => {
 
 describe('a season tile whose drawing is left behind', () => {
   it('is drawn by id for a reader who has the season open', () => {
-    const r = readerFor(SEVEN, episode(65), 'en')
+    const r = readerFor(THRONES, episode(65), 'en')
     const seventh = tilesOf(indexOf(r)).at(-1)
 
     expect(seventh?.id).toBe('season-7')
@@ -120,8 +108,8 @@ describe('a season tile whose drawing is left behind', () => {
   })
 
   it('is drawn for no reader who has not reached it, nor a book reader', () => {
-    const before = readerFor(SEVEN, episode(60), 'en')
-    const books = readerFor(SEVEN, chapter(344), 'en')
+    const before = readerFor(THRONES, episode(60), 'en')
+    const books = readerFor(THRONES, chapter(344), 'en')
 
     expect(drawingsFor(['season-7'], before)).toStrictEqual({})
     expect(drawingsFor(['season-7'], books)).toStrictEqual({})
@@ -136,10 +124,12 @@ describe('the season the bookmark stands in', () => {
   it('is the last open one while the bookmark is inside it', () => {
     expect(thronesCurrent(51)).toBe('season-6')
     expect(thronesCurrent(60)).toBe('season-6')
+    expect(thronesCurrent(61)).toBe('season-7')
+    expect(thronesCurrent(67)).toBe('season-7')
   })
 
   it('is none past the last season with a page', () => {
-    expect(thronesCurrent(61)).toBeUndefined()
+    expect(thronesCurrent(68)).toBeUndefined()
     expect(thronesCurrent(73)).toBeUndefined()
   })
 })
