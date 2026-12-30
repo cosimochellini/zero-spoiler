@@ -31,9 +31,11 @@ function brother(told: Gated, ...holders: Holding[]): Seat {
  * a captive, a knight sent away or one missing keeps it, and an acting
  * commander takes none. The show and the books part after the Blackwater:
  * the books refill every seat by name, the show names only Gregor Clegane,
- * in Meryn Trant's, and dismisses Jaime with no one named after him. Nothing is filed past episode 60 or chapter 344 (epic
- * #2504), except a death through its status step, which ends a holding
- * (Gregor's, at 72). The scenes behind every pin are in
+ * in Meryn Trant's, and dismisses Jaime with no one named after him. Nothing
+ * is filed past episode 60 or chapter 344 (epic #2504), except a death
+ * through its status step, which ends a holding (Gregor's, at 72). Season 7
+ * (#2574) names no new knight and no Lord Commander. The scenes behind every
+ * pin are in
  * `docs/content-provenance/game-of-thrones-ranks-kingsguard.md`.
  */
 export const KINGSGUARD: PowerBody<ThronesVocabulary> = {

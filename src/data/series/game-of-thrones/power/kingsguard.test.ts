@@ -121,6 +121,10 @@ describe('the Kingsguard', () => {
     [56, GREAT_SEPT],
     [57, GREAT_SEPT],
     [58, NO_ONE],
+    // Season 7 (#2574) names no knight and no Lord Commander.
+    [60, NO_ONE],
+    [61, NO_ONE],
+    [67, NO_ONE],
     [71, NO_ONE],
     // Past episode 60, only a death changes a seat: Gregor's at 72.
     [72, FALLEN],

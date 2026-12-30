@@ -52,8 +52,9 @@ const BULWER_DIES = { episode: 55, chapter: 303, source: 'chapter' } as const
  * the books) keeps it. An acting Lord Commander takes no
  * seat, as Feitan does not take the Phantom Troupe's (#1445): Alliser Thorne
  * after Mormont's death and after Jon's, and Edd after Jon leaves, both the
- * show's alone. The castle commanders, Cotter Pyke and Denys Mallister, are
- * not among the five seats.
+ * show's alone. Edd still commands as acting Lord Commander through season 7
+ * (#2574), which names no officer, so no seat changes there. The castle
+ * commanders, Cotter Pyke and Denys Mallister, are not among the five seats.
  */
 export const NIGHTS_WATCH: PowerBody<ThronesVocabulary> = {
   ...NAMED,

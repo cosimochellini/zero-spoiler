@@ -270,11 +270,15 @@ const OILSTONE_SWORD: Stroke[] = [
   shadow(80, 156, 64),
 ]
 
-/** How Obara's spear lies once it has fallen flat. */
-const LAID = 'translate(8 52) scale(0.9) rotate(-90 80 80)'
+/**
+ * How Obara's spear lies once it has fallen: on a diagonal at full length,
+ * the point to the lower right, the butt to the upper left. Laid level it
+ * read as an arrow at 56 px (#2575).
+ */
+const LAID = 'translate(20 42) rotate(-70 60 83)'
 
 /**
- * Obara's spear fallen flat on the ground, the whole head out of the earth
+ * Obara's spear fallen on the ground, the whole head out of the earth
  * now, its point closed where the standing spear's was buried. The far
  * edge of the shaft is hatched; the accent is still the head.
  */
@@ -364,7 +368,7 @@ export const dorneRedrawn: Redrawings = {
     },
   ],
   'obara-sand': [
-    // Her spear fallen flat on the ground: Euron kills her with it when he
+    // Her spear fallen on the ground: Euron kills her with it when he
     // takes his niece's fleet, in "Stormborn" (episode 62; Game of Thrones
     // Wiki, the episode). The show's alone (#2550): the books leave her
     // alive, so chapter 344, their last, orders it. How she dies is not

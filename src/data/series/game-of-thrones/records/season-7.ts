@@ -81,11 +81,14 @@ export const season7: ThronesSaga = {
       status: [
         { episode: 67, chapter: 344, source: 'episode', value: 'deceased' },
       ],
+      // Her birth house (#2573). She is met dead, so she is a former member
+      // from her gate: membership ends at death.
       affiliation: [
         {
           episode: 67,
           chapter: 344,
           source: 'episode',
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -106,11 +109,14 @@ export const season7: ThronesSaga = {
       status: [
         { episode: 67, chapter: 344, source: 'episode', value: 'deceased' },
       ],
+      // His birth house (#2573), met dead as Lyanna is: a former member from
+      // his gate.
       affiliation: [
         {
           episode: 67,
           chapter: 344,
           source: 'episode',
+          factions: ['house-targaryen'],
           value: { it: 'Casa Targaryen', en: 'House Targaryen' },
         },
       ],
@@ -160,6 +166,7 @@ export const season7: ThronesSaga = {
           },
         },
       ],
+      relationships: season7Relationships['dickon-tarly'], // #2572
     },
     // #2570 end.
     // #2601: a named corpse (owner, 2026-12-30: a corpse named on screen
@@ -334,7 +341,9 @@ export const season7: ThronesSaga = {
     // episode's synopsis says only that Sam helps dissect a corpse. The
     // Oldtown inventory (#2564) had omitted him as a bit part pending this
     // ruling. The books have no Weyland. Italian: the name is kept, as no
-    // Italian Wikipedia page or section has him.
+    // Italian Wikipedia page or section has him. Yellow, the Order's gold,
+    // not the filed ivory: an ivory accent is lost against the ink at 56 px
+    // (#2201, #2565).
     {
       id: 'weyland',
       kind: 'character',
@@ -346,7 +355,7 @@ export const season7: ThronesSaga = {
         it: 'Un maestro della Cittadella, morto, il cui corpo viene sezionato da un arcimaestro.',
         en: 'A dead maester of the Citadel, whose body an archmaester dissects.',
       },
-      visual: { art: 'weyland', tint: 'ivory' },
+      visual: { art: 'weyland', tint: 'yellow' },
     },
     // #2601 end.
   ],

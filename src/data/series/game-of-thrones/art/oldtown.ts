@@ -1,5 +1,5 @@
 import type { Drawings, Redrawings, Stroke } from '~/data/art/stroke'
-import { circle, ellipse, shadow } from '~/lib/svg/primitives'
+import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 
 /**
  * What both of Xhondo's drawings share: the peg rail and its hook, the
@@ -209,12 +209,143 @@ const HEARTSBANE: Stroke[] = [
   ...HEARTSBANE_SWORD,
 ]
 
+/** The crossbar of Dickon's standard, its finial and the pole above it. */
+const TARLY_CROSSBAR: Stroke = {
+  d: `M34 30 H126 ${circle(80, 22, 3)} M80 25 V30`,
+}
+
+/**
+ * House Tarly's sigil as the standard carries it, a striding huntsman
+ * drawing his bow to dexter, from the head to the waist: the bow, the
+ * drawn string and the arrow.
+ */
+const HUNTSMAN_DRAWING: Stroke[] = [
+  { d: circle(88, 50, 5) },
+  { d: 'M87 56 L84 82 M86 66 H72 M86 62 L97 67 L91 60' },
+  { d: 'M68 42 Q54 61 68 80', role: 'accent' },
+  { d: 'M68 42 L91 60 L68 80', role: 'soft' },
+  { d: 'M91 60 L56 61 M56 61 l5 -3 M56 61 l5 3' },
+]
+
+/**
+ * Dickon Tarly: the standard of his house, hung from its crossbar with a
+ * straight hem, so that only the burnt one is jagged (#2575), and on it
+ * the Tarly sigil, a striding huntsman drawing his bow, the house's red
+ * huntsman on green (Game of Thrones Wiki, House Tarly). He opens at
+ * Cersei's court in "Stormborn" (episode 62), beside his father, with
+ * nothing of his own the show singles out, so the sigil stands in; the
+ * season's Tarly men-at-arms carry it on their shields (House Tarly,
+ * gallery). The standard and the huntsman's pose are drawn by eye; no
+ * frame viewed. The show's alone. The fold that turns away is hatched;
+ * the accent is the huntsman's bow, in the record's green, not the
+ * sigil's red (#851).
+ */
+const TARLY_STANDARD: Stroke[] = [
+  TARLY_CROSSBAR,
+  { d: 'M116 30 L122 35 V116 L116 120', role: 'soft' },
+  { d: 'M44 30 V120 H116 V30' },
+  { d: 'M44 37 H116', role: 'soft' },
+  {
+    d: 'M118 50 l3 -3 M118 66 l3 -3 M118 82 l3 -3 M118 98 l3 -3 M118 112 l3 -3',
+    role: 'ambient',
+  },
+  ...HUNTSMAN_DRAWING,
+  { d: 'M84 82 L72 106 L65 107 M84 82 L95 104 L101 106' },
+  { d: 'M80 120 V150' },
+  shadow(80, 154, 26),
+]
+
+/**
+ * The same standard burnt off below the huntsman's waist, its hem a ragged
+ * edge with scorched cloth above it and ash falling to the ground. Drogon
+ * burns him beside his father in "Eastwatch" (episode 65). Unlike his
+ * father's empty antlers, the drawing keeps his own object and shows the
+ * fire on it; how he dies is not drawn.
+ */
+const BURNT_STANDARD: Stroke[] = [
+  TARLY_CROSSBAR,
+  { d: 'M116 30 L122 35 V86 L116 85', role: 'soft' },
+  {
+    d: 'M44 30 V88 L49 96 L54 86 L60 98 L66 89 L72 99 L78 90 L85 100 L91 90 L97 98 L103 87 L109 95 L116 85 V30',
+  },
+  { d: 'M44 37 H116', role: 'soft' },
+  ...HUNTSMAN_DRAWING,
+  { d: 'M84 82 L81 90' },
+  {
+    d: 'M50 84 l4 -4 M64 88 l4 -4 M100 82 l4 -4 M110 80 l4 -4',
+    role: 'ambient',
+  },
+  { d: 'M80 93 V150' },
+  {
+    d: dots([
+      [60, 112],
+      [96, 116],
+      [70, 128],
+      [104, 134],
+      [54, 140],
+      [90, 140],
+    ]),
+    role: 'ambient',
+  },
+  {
+    d: 'M40 150 Q60 146 80 150 Q100 154 120 149',
+    role: 'ambient',
+    dashed: true,
+  },
+]
+
+/** The dissecting table in 3/4, its top, its edge and its legs. */
+const DISSECTING_TABLE: Stroke[] = [
+  { d: 'M23 103.5 L12 112 H126 L152 92 H145' },
+  { d: 'M12 112 V120 H126 V112 M126 120 L152 100 V92' },
+  { d: 'M20 120 V150 M118 120 V150 M144 106 V142' },
+  {
+    d: 'M26 118 l3 -3 M46 118 l3 -3 M66 118 l3 -3 M86 118 l3 -3 M106 118 l3 -3 M132 114 l3 -3 M140 108 l3 -3',
+    role: 'ambient',
+  },
+]
+
+/**
+ * Weyland: his body under a sheet on the Citadel's dissecting table, a
+ * maester's chain across the chest, four large square links spaced apart
+ * so they read as a chain at 56 px, not a yellow line (#2575). Over it
+ * the archmaester says "Maester Weyland. A drinker's liver if ever I saw one",
+ * with Samwell helping him, in "Dragonstone" (episode 61), the record's
+ * one scene, where he is already dead (Game of Thrones Wiki, Weyland). The
+ * sheet keeps the dissection out of sight; it, the table and the chain on
+ * the body are drawn by eye, the chain from the Order of Maesters page,
+ * which says a maester is expected to wear his at all times and gives
+ * the Order's sigil as a golden chain of square links. No frame viewed.
+ * The show's alone.
+ * The table's front edge is hatched; the accent is the chain, in yellow,
+ * the Order's gold, not the filed ivory, which is lost against the ink at
+ * 56 px (#2201).
+ */
+const SHROUDED_MAESTER: Stroke[] = [
+  ...DISSECTING_TABLE,
+  {
+    d: 'M24 106 Q18 80 34 74 Q48 70 52 82 Q58 72 76 70 Q96 70 104 80 Q116 78 126 80 Q132 62 140 66 Q148 72 144 88 Q146 96 138 100',
+  },
+  { d: 'M24 106 Q80 110 138 100', role: 'soft' },
+  {
+    d: 'M56 80 Q76 84 100 82 M108 86 Q120 84 128 86 M130 70 Q136 80 134 94',
+    role: 'soft',
+  },
+  {
+    d: 'M56 87 h8 v8 h-8 Z M69.5 93 h8 v8 h-8 Z M83.5 93 h8 v8 h-8 Z M97 87 h8 v8 h-8 Z',
+    role: 'accent',
+  },
+  { d: 'M8 150 H160', role: 'ambient', dashed: true },
+]
+
 /**
  * The fifth stage's people of Sam's road to Oldtown (#1845), all the
  * books': the Summer Islander who pulls him from a canal in Braavos, and
- * the Citadel's novice, archmaester and acolyte (#1853); and the sixth
+ * the Citadel's novice, archmaester and acolyte (#1853); the sixth
  * stage's Randyll Tarly (#1961), his father at Horn Hill on the road
- * (#1962). Keyed by record id.
+ * (#1962); and the seventh stage's Dickon Tarly (#2570, drawn by #2571)
+ * and Weyland, the named corpse of the Citadel (#2601, drawn by #2565).
+ * Keyed by record id.
  */
 export const OLDTOWN_DRAWINGS = {
   'xhondo': FEATHER_CLOAK,
@@ -222,10 +353,20 @@ export const OLDTOWN_DRAWINGS = {
   'marwyn': GLASS_CANDLE,
   'alleras': GOLDENHEART_BOW,
   'randyll-tarly': HEARTSBANE,
+  'dickon-tarly': TARLY_STANDARD,
+  'weyland': SHROUDED_MAESTER,
 } satisfies Drawings
 
 /** Sam's road to Oldtown drawn again later in the story. */
 export const oldtownRedrawn: Redrawings = {
+  'dickon-tarly': [
+    // The standard burnt off below the huntsman: he refuses to bend the
+    // knee beside his father, and Drogon burns them both at Daenerys's
+    // command, in "Eastwatch" (episode 65; Game of Thrones Wiki, Dickon
+    // Tarly). The show's alone: the books never show him, so chapter 344,
+    // their last, orders it.
+    { episode: 65, chapter: 344, source: 'episode', value: BURNT_STANDARD },
+  ],
   'randyll-tarly': [
     // The mantel with its rests empty, Heartsbane gone from them, the rests
     // drawn as the antlers they are: Daenerys has Drogon burn him for

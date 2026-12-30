@@ -73,9 +73,10 @@ Counts: 1 filed, 4 pending, the rest omitted or other groups'.
   father's dossier files there (#2550).
 - **Italian.** No Italian Wikipedia page or section has him, so the name is kept
   (`THRONES_STAGE_7_KEPT`).
-- **Drawing and stories.** The placeholder bust until #2571 draws him. The
-  season has no chronicles (#2075), so `coverage.json` waives his stories, and
-  his death drawing waits for #2571. His relationships are #2572's.
+- **Drawing and stories.** #2571 draws him in `art/oldtown.ts`, beside his
+  father: the Tarly standard with its striding huntsman, burnt off below the
+  huntsman from his death at 65. The season has no chronicles (#2075), so
+  `coverage.json` waives his stories. His relationships are #2572's.
 
 ## Pending
 
@@ -135,6 +136,47 @@ episode, show only.
   candidate show gate: #2599. Her show side was never named to episode 60 either
   (the season-6 Dorne and Reach inventory). A show side on her record is a step
   on an earlier record, so it is left to #2550's follow-up, not added here.
+
+## Relationships (#2572)
+
+Dickon Tarly, the one owner filed above, gets four snapshots, all
+`source: 'episode'` at chapter 344, in `season-7.relationships.ts`:
+
+| Snapshot                   | Cards                                                                                      |
+| -------------------------- | ------------------------------------------------------------------------------------------ |
+| 62, "Stormborn", his gate  | Randyll (Father), Samwell (Brother), Cersei (Queen), Jaime (The queen's commander)         |
+| 63, "The Queen's Justice"  | Randyll rewritten (at his side when Highgarden falls), Jaime retyped (Commander)           |
+| 64, "The Spoils of War"    | Randyll and Jaime rewritten (Jaime: Commander he saved), Bronn (Jaime's sellsword) added   |
+| 65, "Eastwatch", his death | Randyll rewritten, Daenerys (Queen who sentenced him) and Tyrion (Hand of the Queen) added |
+
+The South row of `STAGE_7_GROUPS` lists him, and
+`thronesSeason7SouthRelationships.test.ts` checks each card, in both locales,
+closed at its episode − 1 and open at it, with its type, kept off the books'
+pages, and every card he died with unchanged to the end of the show. A book
+reader sees none of it.
+
+The 63 snapshot rests on his presence at Highgarden: the synopsis of "The
+Queen's Justice" does not name him, but he is in its cast, his page puts him at
+his father's side there, citing the episode, and the Sack of Highgarden page
+lists him among the leaders. His first battle, the grain and the attack are told
+at 64.
+
+Each card opens no earlier than both records and the fact it states. He dies at
+65 and keeps the cards he died with; nothing on them is later than 65. Left out:
+
+- **Cersei and Bronn at 65**: they leave his page there for the five-card cap,
+  to make room for Daenerys and Tyrion, who sentence him and plead with him.
+- **Sam learning of the deaths**: that is "Winterfell" (68), past the window.
+- **Heartsbane by name**: no record holds the sword. The Samwell card says "the
+  family's Valyrian steel sword".
+- **Dickon as his father's heir**: no episode page read quotes a line that names
+  him heir; the Tyrion card at 65 carries the point as "the future of House
+  Tarly".
+- **The Goldroad by name**: it has no record and no checked Italian name, so the
+  cards leave the battle unnamed.
+- **Returning characters' cards on Dickon** (Jaime's at 62 and after), and the
+  season-7 cards between earlier characters of this group (Yara, Ellaria,
+  Olenna, Randyll, Arya's road), are not authored here: #2603 authors those.
 
 ## Other groups
 

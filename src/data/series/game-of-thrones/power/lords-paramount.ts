@@ -39,6 +39,12 @@ const REWARDED = { episode: 30, chapter: 197 }
  * claimants at the kingsmoot, and Ellaria, who rules Dorne in the show with
  * no title. Every holding is in
  * `docs/content-provenance/game-of-thrones-ranks-lords-paramount.md`.
+ *
+ * Season 7 (#2574) moves one seat, through Olenna's death at 63. Sansa
+ * rules the North while Jon is away, acting, so he keeps Winterfell. The
+ * Unsullied take Casterly Rock and the Lannisters Highgarden, and neither
+ * names a lord; Randyll is promised the Wardenship of the South, not the
+ * castle; and Littlefinger, Lord Protector of the Vale, rules for Robin.
  */
 export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
   ...NAMED,
@@ -168,7 +174,8 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
           value: 'olenna-tyrell',
         },
         // Dead at Highgarden: "The Queen's Justice" (episode 63), the show's
-        // alone, her status step in `records/season-3.ts`.
+        // alone, her status step in `records/season-3.ts`. No one holds the
+        // castle after her within season 7.
         { episode: 63, chapter: 344, source: 'episode', value: null },
       ],
     },

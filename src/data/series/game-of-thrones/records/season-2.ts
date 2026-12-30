@@ -2679,7 +2679,7 @@ export const season2: ThronesSaga = {
           value: { it: 'Casa Tarly', en: 'House Tarly' },
         },
         // Stage 7 (#2550), the show's alone: see his role. Untagged, as the
-        // step before it; any tag is the stage's factions child's (#2573).
+        // step before it: House Tarly has no faction (#2573).
         {
           episode: 63,
           chapter: 344,

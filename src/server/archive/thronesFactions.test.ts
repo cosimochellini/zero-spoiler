@@ -140,6 +140,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     // Stage 2 (#2027).
     ['osha', [16, 54], [124]],
     ['farlen', [], [124, 130]],
+    // Stage 7 (#2573): met dead, the show's alone.
+    ['lyanna-stark', [67, 67], []],
   ],
   'house-baratheon': [
     ['robert-baratheon', [1, 7], [5, 50]],
@@ -191,6 +193,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['daenerys-targaryen', [1, 73], [4]],
     ['viserys-targaryen', [1, 6], [4, 47]],
     ['aemon', [9, 47], [61, 261]],
+    // Stage 7 (#2573): met dead, the show's alone.
+    ['rhaegar-targaryen', [67, 67], []],
   ],
   'kingsguard': [
     ['jaime-lannister', [1, 56], [5]],
@@ -310,9 +314,9 @@ const MEMBERS: Record<string, FactionMember[]> = {
  * The last episode and the last chapter tagged: the series' ceilings
  * (`src/lib/progress/series.ts`), set by stage 6 (#2031), the last. The
  * affiliation entries dated past episode 60 (#2550) carry the tags of the
- * entry before them, and season 7's factions child (#2573) adds any new one:
- * the bound only lets the member pins, the texts checked and the counts run to
- * the end of the show.
+ * entry before them, and season 7's factions child (#2573) tags its new
+ * records: the bound only lets the member pins, the texts checked and the
+ * counts run to the end of the show.
  */
 const TAGGED = { chapter: 344, episode: 73 }
 
@@ -372,9 +376,6 @@ const NAMED_ONLY = [
   // claim told as his own account is no membership.
   'duck: Prince Aegon’s Kingsguard',
   'young-griff: House Targaryen, by his own account',
-  // Stage 7 (#2561): untagged until the stage's tags (#2573) tag them.
-  'lyanna-stark: House Stark',
-  'rhaegar-targaryen: House Targaryen',
 ]
 
 /** The factions a text names, and the ones its entry tags, each sorted. */
@@ -484,10 +485,10 @@ describe('the factions of Game of Thrones', () => {
       countsAt(archive, readerAt('episode', TAGGED.episode)),
     ).toStrictEqual({
       'nights-watch': '6/23/0',
-      'house-stark': '7/12/0',
+      'house-stark': '7/13/0',
       'house-baratheon': '0/9/0',
       'house-lannister': '2/9/0',
-      'house-targaryen': '0/3/0',
+      'house-targaryen': '0/4/0',
       'kingsguard': '1/6/0',
       'house-arryn': '2/2/0',
       'house-greyjoy': '2/4/0',
