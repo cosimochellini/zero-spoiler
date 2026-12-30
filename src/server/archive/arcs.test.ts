@@ -108,6 +108,7 @@ const PAGED: Record<string, string[]> = {
     'season-4',
     'season-5',
     'season-6',
+    'season-7',
   ],
 }
 
@@ -567,6 +568,6 @@ describe('the arcs’ index', () => {
     const show = at(THRONES, episode(73))
 
     expect(indexOrNone(books)).toBeUndefined()
-    expect(arcIndex(show).filed).toBe(6)
+    expect(arcIndex(show).filed).toBe(7)
   })
 })
