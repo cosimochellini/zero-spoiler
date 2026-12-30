@@ -3354,9 +3354,9 @@ const GRIFFINS_ROOST: Stroke[] = [
 // #2551: the seventh stage's places.
 
 /**
- * The Dragonpit: the broken ring of stone tiers on its hill in King's
- * Landing, its front wall fallen low, and one tall wall of arches still
- * standing at the back, as the summit finds it in "The Dragon and the Wolf"
+ * The Dragonpit: the broken ring of stone tiers in King's Landing, its
+ * front wall fallen low, and one tall wall with an arch still standing at
+ * the back, as the summit finds it in "The Dragon and the Wolf"
  * (episode 67), the show's alone. A soldier calls it a ruin in
  * "Dragonstone" (episode 61), where it opens, so the ruin is no reveal.
  * Nothing first seen at 67 inside it is drawn. The tall wall's far face is
@@ -3373,12 +3373,12 @@ const DRAGONPIT: Stroke[] = [
   },
   { d: 'M16 112 Q20 124 50 130 M110 126 Q140 124 144 112', role: 'soft' },
   {
-    d: 'M22 138 V128 Q26 122 30 128 V141 M36 143 V130 Q40 124 44 130 V146 M116 146 V132 Q120 126 124 132 V143 M130 141 V128 Q134 122 138 128 V138',
+    d: 'M22 138 V128 Q26 122 30 128 V141 M36 143 V133 Q40 129 44 133 V146 M116 146 V132 Q120 126 124 132 V143 M130 141 V128 Q134 122 138 128 V138',
     role: 'soft',
   },
-  { d: 'M96 92 V52 L102 46 L108 54 L114 48 L120 56 V96', role: 'accent' },
-  { d: 'M102 92 V72 Q108 64 114 72 V92 M104 62 V56', role: 'soft' },
-  { d: 'M120 60 l-5 3 M120 74 l-5 3 M120 88 l-5 3', role: 'ambient' },
+  { d: 'M96 86.5 V52 L102 46 L108 54 L114 48 L120 56 V89.9', role: 'accent' },
+  { d: 'M102 87 V72 Q108 64 114 72 V88.6 M104 62 V56', role: 'soft' },
+  { d: 'M120 60 l-5 3 M120 74 l-5 3 M120 84 l-5 3', role: 'ambient' },
   shadow(80, 156, 66),
 ]
 

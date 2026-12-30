@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 
+import { seasonPageOf } from '~/data/series/game-of-thrones/archive'
 import { archiveIn } from '~/data/source'
+import type { Entity } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { ArcIndexView } from '~/lib/view/arcs'
 import { loadedSeries } from '~/test/series'
@@ -44,6 +46,15 @@ function indexOf(r: Reader): ArcIndexView {
 const tilesOf = (index: ArcIndexView): ArcIndexView['sagas'][number]['arcs'] =>
   index.sagas.flatMap(({ arcs }) => arcs)
 
+/** Season 7's heading, which the archive holds. */
+function seventhHeading(): Entity {
+  const heading = THRONES.arcs.find(({ id }) => id === 'season-7')
+  if (heading === undefined) {
+    throw new Error('no season-7 heading')
+  }
+  return heading
+}
+
 describe('a season the show alone tells', () => {
   it('has a page with no source, open at the season’s first episode', () => {
     const page = THRONES.seasonPages?.at(-1)
@@ -51,6 +62,18 @@ describe('a season the show alone tells', () => {
     expect(page?.id).toBe('season-7')
     expect(page?.source).toBeUndefined()
     expect(page?.revealedAtEpisode).toBe(61)
+  })
+
+  it('makes a page at the season’s first episode, with no source, from a show-only heading', () => {
+    // A heading whose first record is at episode 63 and the show's alone.
+    const page = seasonPageOf({
+      ...seventhHeading(),
+      revealedAtEpisode: 63,
+      source: 'episode',
+    })
+
+    expect(page.revealedAtEpisode).toBe(61)
+    expect(page.source).toBeUndefined()
   })
 
   it('meets a visitor as the six before it: counted, covered, its page drawn', () => {

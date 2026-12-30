@@ -5,6 +5,7 @@ import {
   season7,
   SEASON_7_PLACES,
 } from '~/data/series/game-of-thrones/records/season-7'
+import type { Entity } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import { gateCases, opened, recordIn, sidesOf } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
@@ -48,6 +49,34 @@ const VISITS: {
   { id: 'highgarden', episode: 63, chapter: 344, source: 'episode' },
   { id: 'eastwatch', episode: 65, chapter: 344, source: 'episode' },
 ]
+
+/** A visit's row: its place, its pair and its source. */
+interface VisitRow {
+  chapter: number
+  episode: number
+  id: string
+  source: string | undefined
+}
+
+/** Two rows by their place. */
+const byId = (a: VisitRow, b: VisitRow): number => a.id.localeCompare(b.id)
+
+/** One place's visits dated in season 7's episodes, as rows. */
+function season7VisitsOf(place: Entity): VisitRow[] {
+  return (archive.placeDossierOf(place)?.visits ?? [])
+    .filter(({ episode }) => episode >= 61 && episode <= 67)
+    .map(({ chapter, episode, source }) => ({
+      chapter,
+      episode,
+      id: place.id,
+      source,
+    }))
+}
+
+/** Every place visit the archive dates in episodes 61 to 67. */
+function visitsInSeason7(): VisitRow[] {
+  return archive.places.flatMap((place) => season7VisitsOf(place))
+}
 
 /** A book reader at the last chapter, past every one of the books. */
 const BOOKS: NonNullable<Bookmark> = { mode: 'chapter', chapter: 344 }
@@ -190,6 +219,12 @@ describe.each(
 })
 
 describe('the visits season 7 alone tells', () => {
+  it('are every place visit dated in episodes 61 to 67, and no other', () => {
+    expect(visitsInSeason7().toSorted(byId)).toStrictEqual(
+      VISITS.toSorted(byId),
+    )
+  })
+
   it.each(VISITS)(
     'never shows the visit to $id to a book reader',
     ({ chapter, episode, id }) => {

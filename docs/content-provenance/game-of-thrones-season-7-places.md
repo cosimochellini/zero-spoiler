@@ -89,11 +89,11 @@ share chapter 344, so the first visit is the one told.
 - **A road**: the Goldroad (64, 65), where the Loot Train is attacked. The show
   names it only in season 8 (the place page cites `GOT804` and `GOT806`), and
   roads are not filed.
-- **First visited in an earlier stage**: the Blackwater Rush (64, 65; Randyll
-  calls it "the Blackwater" in 64). Arya and the Hound reach it in "Second Sons"
-  (28), where she asks if it is the Blackwater, so it is not this stage's first
-  visit. No stage filed it (owner check). The Land of Always Winter (61, 65;
-  seen in "Oathkeeper", 34, and season 6), a region too. The farmhouse where the
+- **Folded into a filed place**: the Blackwater Rush (64, 65; Randyll calls it
+  "the Blackwater" in 64), folded into `blackwater-bay` in stage 2
+  (`game-of-thrones-season-2-places.md`).
+- **First visited in an earlier stage**: the Land of Always Winter (61, 65; seen
+  in "Oathkeeper", 34, and season 6), a region too. The farmhouse where the
   Hound buries the farmer and his daughter (61; season 4).
 - **Never named in the show**: Tumbleton, which the "The Spoils of War"
   Appearances page lists; its page cites only _House of the Dragon_. The Tower
@@ -116,13 +116,21 @@ share chapter 344, so the first visit is the one told.
   Street of Steel (65), the Wall and Castle Black (61), the Haunted Forest (67).
   These are returns, not first visits, so no `visits` entry (owner check:
   Dragonstone's change of hands at 61 has a Winterfell precedent at 59).
-- **Named only**: Last Hearth, Karhold, Bear Island, Sunspear, the Sea of Dorne,
-  the Iron Islands, Asshai, Meereen, Naath, Volantis, Braavos, White Harbor,
-  Pyke, Lord Harroway's Town, the River Road and the others under Mentions. The
-  books do not reach the stage, so a place one medium names stays out, as in
-  every earlier stage; most are filed already.
+- **Named only, already filed** (every place under Mentions on the seven
+  Appearances pages): Winter town, Old Valyria (`valyria`), the Whispering Wood,
+  Hardhome, the Fist of the First Men, the Dothraki Sea, Blackwater Bay, the
+  Eyrie, Horn Hill, Bear Island, Last Hearth, Karhold, Sunspear, Highgarden,
+  Casterly Rock, Eastwatch-by-the-Sea, the Great Sept of Baelor, the Dragonpit
+  (this issue), Asshai, Meereen, Naath, Volantis, Braavos, White Harbor, Pyke,
+  Lord Harroway's Town, the Wall, Castle Black, Flea Bottom, King's Landing and
+  the Citadel.
+- **Named only, not filed**: the Sea of Dorne, the Fourteen Seas and the Cave of
+  the Three-Eyed Raven (named here, never visited in season 7), the Mud Gate
+  (inside King's Landing) and the River Road (a road). The books do not reach
+  the stage, so a place one medium names stays out, as in every earlier stage.
 - **Regions and lands**: the Riverlands, the North, the Reach, the Westerlands,
-  the Crownlands, the Vale, Dorne, beyond the Wall, Essos and Westeros.
+  the Crownlands, the Vale of Arryn, the Iron Islands, Dorne, beyond the Wall,
+  Essos and Westeros.
 
 ## Open points
 
