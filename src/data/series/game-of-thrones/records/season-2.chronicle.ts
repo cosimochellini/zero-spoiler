@@ -3778,7 +3778,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [24, 168],
+      [24, 168, 'follow-the-raven'],
       { it: 'Su per l’albero', en: 'Up the tree' },
       {
         it: 'In un sogno condiviso con [[bran-stark|Bran]], Jojen cammina con lui nel bosco fino al corvo con tre occhi, e gli dice che deve seguirlo arrampicandosi sull’albero dove si è posato. Terrorizzato dal ricordo della caduta, Bran cade, e tutti e due si svegliano nell’accampamento, delusi.',
@@ -3813,7 +3813,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [22, 153],
+      [22, 153, 'to-the-crow'],
       { it: 'Niente più da insegnare', en: 'No more to teach' },
       {
         it: 'Jojen, la sorella [[meera-reed|Meera]], [[bran-stark|Bran]] e [[hodor|Hodor]] si riposano in una vecchia torre di guardia, lontano dagli uomini di ferro e da quelli dei Bolton. Bran dovrebbe esercitarsi nei panni di [[summer-direwolf|Estate]], ma si limita a godersi il lupo. Jojen gli ricorda che lui ed Estate sono due creature diverse, e lo avverte di non trascurare il proprio corpo. Poi dice che è ora di partire per la Barriera: Bran deve trovare il corvo con tre occhi al di là, perché Jojen non ha più niente da insegnargli. Meera preferirebbe restare, ma Bran chiede loro di portarlo dal corvo.',
@@ -4898,7 +4898,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [25, 170],
+      [25, 170, 'the-cave-under-the-wall'],
       { it: 'Nasconderci per sempre', en: 'Hide here forever' },
       {
         it: 'La banda di [[styr|Styr]] e [[jarl|Jarl]] passa la notte in una grotta vicino alla Barriera, prima della scalata. Mentre i due capi interrogano [[jon-snow|Jon]] sulle pattuglie dei Guardiani della notte, Ygritte lo porta in una caverna che, si dice, passa sotto la Barriera, anche se dai tempi di Gendel e Gorne nessuno conosce più la strada. Mentre fanno l’amore, Ygritte chiede a Jon di restare con lei e di nascondersi lì per sempre.',

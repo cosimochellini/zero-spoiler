@@ -12,7 +12,6 @@ import {
   house,
   SEA,
   shadow,
-  sheath,
   star,
   wave,
 } from '~/lib/svg/primitives'
@@ -98,15 +97,6 @@ const PEKOMS_BOOTS: Stroke[] = [
   ...PEKOMS_BOOT,
 ]
 
-/**
- * The sword Pekoms wears on his right hip, in its sheath, leaning against
- * his boots.
- */
-const PEKOMS_SWORD: Stroke[] = [
-  // Turned hilt up and steepened, so it leans in from the right.
-  ...moved(sheath(0, 'soft'), 'translate(74 230) scale(0.76 -1)'),
-]
-
 /** Pekoms's boots smaller, standing on the floor, for his last two stages. */
 const PEKOMS_LOW_BOOTS = moved(
   softened(PEKOMS_BOOTS),
@@ -131,14 +121,6 @@ const TAMAGO_CUP: Stroke[] = [
     d: 'M56 96 c-6 -8 6 -14 0 -24 M70 94 c-6 -10 6 -16 0 -30 M84 96 c-6 -8 6 -14 0 -24',
     role: 'ambient',
   },
-]
-
-/** Tamago's long wooden cane with its crook, standing beside the cup. */
-const TAMAGO_CANE: Stroke[] = [
-  {
-    d: 'M128 188 V56 C128 38 108 38 108 52 M134 188 V56 C134 32 102 32 102 52 M102 52 h6',
-  },
-  { d: 'M128 182 h6', role: 'soft' },
 ]
 
 /**
@@ -737,20 +719,48 @@ export const fishManIslandArt = {
     shadow(96, 196, 36),
   ],
 
-  // His black high-heeled boots, one standing behind the other, the white
-  // ruffles round their tops in his colour and the dark leather hatched on
-  // the side that turns away, and the sword he wears on his right hip
-  // leaning against them. Both are on him at 571, under the pink suit; the
-  // dark glasses are left out. The stages are in `fishManIslandRedrawn`: the
-  // turtle shell at 572, Bege's cliff at 795, the shore at 824, the Nazoms
-  // mask at 871 and the Sulong mane at 872.
-  'pekoms': [...PEKOMS_BOOTS, ...PEKOMS_SWORD, shadow(86, 186, 58)],
-  // The cup of hot tea he wears on his head, on its saucer, steam rising off
-  // it, and his long wooden cane with its crook beside it. The cup, not a
-  // top hat, is what he wears from his first scene. The stages are in
-  // `fishManIslandRedrawn`: the shell broken open on a chick's wing at 820
-  // and the rooster's comb and tail at 822.
-  'baron-tamago': [...TAMAGO_CUP, ...TAMAGO_CANE, shadow(84, 192, 58)],
+  // Rounded lion mane, sunglasses and bow tie on Fish-Man Island (571), before the shell at 572.
+  'pekoms': [
+    {
+      d: 'M37 137C15 142 8 124 17 110Q0 98 13 81Q1 55 23 51Q18 27 44 28Q54 6 79 19Q99 6 114 26Q140 24 136 47Q159 54 144 78Q160 96 143 109Q152 135 122 138',
+    },
+    {
+      d: 'M39 90Q32 124 78 143Q128 127 120 90M40 65Q27 37 53 53Q80 40 107 53Q133 37 120 65',
+    },
+    {
+      d: 'M33 69L72 74Q73 100 44 91ZM88 74L128 69L117 91Q88 100 88 74ZM72 76H88',
+      role: 'accent',
+    },
+    {
+      d: 'M69 98Q79 94 92 98L80 109ZM80 109Q66 121 55 110M80 109Q94 124 106 110Q113 133 96 124',
+    },
+    {
+      d: 'M41 143L70 151H89L119 143L116 176L89 164H70L42 176ZM70 151V164M89 151V164',
+    },
+    { d: 'M52 77L60 85M99 77L107 85M132 58a6 7 0 1 0 1 0', role: 'soft' },
+    shadow(80, 188, 50),
+  ],
+  // The cup and saucer over his curled moustache (571). His shell opens at 820.
+  'baron-tamago': [
+    {
+      d: 'M49 22Q81 13 107 22Q102 51 84 54H70Q53 51 49 22ZM50 23Q77 31 106 23M105 29C130 13 127 47 100 42M60 53L29 54Q80 73 132 54L95 53',
+      role: 'accent',
+    },
+    {
+      d: 'M45 62Q31 75 39 105M115 62Q130 80 121 106M44 86L72 89Q71 109 52 102ZM88 89L116 86L108 102Q89 109 88 89ZM72 91H88',
+    },
+    {
+      d: 'M79 94L71 113H88M77 119C28 157 0 92 25 95Q37 97 28 107C28 130 51 117 71 116M83 119C132 157 160 92 135 95Q123 97 132 107C132 130 109 117 89 116',
+    },
+    {
+      d: 'M47 133Q80 155 111 135M43 149L72 154H88L119 149L115 176L88 166H72L44 176ZM72 154V166M88 154V166',
+    },
+    {
+      d: 'M58 70H102M53 78H108M107 67L98 85M96 103L93 109M77 16Q70 12 79 4',
+      role: 'soft',
+    },
+    shadow(80, 188, 50),
+  ],
   // His frayed straw hat in 3/4, the striped band in his colour, the crown's
   // far side hatched and straw sticking out of the brim, and the flintlock
   // he shoots with lying under it. Both are on him from his first scene at

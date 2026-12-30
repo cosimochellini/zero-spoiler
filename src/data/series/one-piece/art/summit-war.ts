@@ -159,12 +159,6 @@ const JINBE_HELM: Stroke[] = [
 const PEARLS = 'translate(80 104) scale(1.15) translate(-80 -136)'
 
 /**
- * Marigold's coil: a flat spiral drawn round, then squashed into the floor it
- * lies on.
- */
-const MARIGOLD_COIL = 'translate(12 142) scale(1 0.5)'
-
-/**
  * The Heart Pirates' Jolly Roger as the flag draws it, centred on the
  * origin: a smiling face with six short spikes round it.
  */
@@ -1023,64 +1017,42 @@ export const summitWarArt = {
     shadow(80, 188, 49),
   ],
 
-  // Her anaconda tail rising out of its coil on the arena floor, the outer
-  // edge in her colour, bands across the scales and the shaded side hatched,
-  // the tip curling at the top. She turns into a half snake to fight Luffy
-  // in the arena in episode 412 (chapter 518).
+  // The forked tongue and coiled anaconda tail in the arena (412, ch. 518).
   'boa-sandersonia': [
     {
-      d: 'M44 136 C14 140 10 158 36 166 C66 174 116 172 132 160 C146 150 132 136 104 134',
+      d: 'M24 91Q2 90 14 67Q0 38 28 41Q31 12 61 24Q82 5 102 23Q139 14 137 47Q158 49 146 73Q158 98 133 99M23 77Q35 118 79 121Q129 119 139 76',
     },
     {
-      d: 'M52 148 C40 150 38 156 50 158 C70 162 104 160 116 154 C122 150 116 146 104 146',
-      role: 'soft',
+      d: 'M21 71L44 44L42 62L73 39L94 57L103 40L140 70M33 71L64 78Q45 94 33 71M95 77L129 69Q117 91 95 77M48 97Q82 111 113 95M77 88H84',
     },
     {
-      d: 'M58 142 C50 116 54 92 78 80 C104 66 112 44 98 30 C90 22 78 26 80 36 C82 42 90 40 90 36',
+      d: 'M73 104Q65 139 105 137L92 131L108 128Q77 133 82 104M55 120C18 116 8 144 36 154Q83 169 135 151Q107 177 54 172Q1 169 16 151',
       role: 'accent',
     },
-    { d: 'M86 140 C78 116 80 100 98 88 C126 70 132 40 110 20' },
     {
-      d: 'M58 126 l24 -2 M60 108 l22 4 M68 92 l18 8 M86 80 l12 12 M102 64 l16 6 M108 48 l16 0 M24 156 l8 -8 M46 168 l4 -10 M120 164 l-4 -10',
+      d: 'M49 77V82M111 75V81M110 119Q164 116 132 144Q114 154 54 146Q30 142 47 131M44 156L50 171M67 161L70 172M93 161L95 170',
       role: 'soft',
     },
-    {
-      d: 'M114 72 l8 -4 M122 56 l8 -2 M90 118 l8 -2 M128 154 l8 -4',
-      role: 'ambient',
-    },
-    { d: 'M0 180 H160 M30 190 l14 -10 M106 190 l16 -10', role: 'ambient' },
-    shadow(76, 186, 60),
+    shadow(80, 188, 46),
   ],
 
-  // Her snake form's heavy tail coiled flat on the arena floor, seen from
-  // above, the tip curling out at the front and the near side hatched; beside
-  // it the guandao she carries, its great blade in her colour, the far face
-  // hatched, the back spur and the collar on the haft. She turns in the arena
-  // in episode 412.
+  // The flower band above the cobra hood in the arena (412, ch. 518).
   'boa-marigold': [
     {
-      d: 'M142 0 A62 62 0 0 0 18 0 A52 52 0 0 0 122 0 A40 40 0 0 0 42 0 A30 30 0 0 0 102 0 C102 -8 90 -9 88 0',
-      transform: MARIGOLD_COIL,
+      d: 'M49 45Q23 50 12 10Q6 48 30 63Q0 91 22 125L49 149Q12 151 20 169Q80 181 141 167Q148 151 111 147L139 122Q158 86 130 62Q154 43 148 10Q134 48 112 44M48 43Q80 9 112 43',
     },
     {
-      d: 'M128 0 A48 48 0 0 0 32 0 A38 38 0 0 0 108 0 A26 26 0 0 0 56 0 A16 16 0 0 0 88 0',
-      transform: MARIGOLD_COIL,
+      d: 'M41 80Q42 117 80 134Q117 115 119 80M46 81L70 89L56 91M90 89L113 81L105 91M78 90L72 102H84M59 109Q79 122 102 109L97 122L92 114M62 111L66 122L70 114',
     },
     {
-      d: 'M142 0 C144 34 140 60 120 70 C110 74 102 70 108 64 M128 0 C130 26 128 48 116 58 C112 62 108 64 108 64',
-      transform: MARIGOLD_COIL,
+      d: 'M33 66Q41 55 65 61Q60 47 74 52Q80 34 86 52Q101 48 95 62Q114 54 127 66M65 61Q59 74 75 69Q81 85 87 69Q102 75 95 62M76 60H85',
+      role: 'accent',
     },
     {
-      d: 'M44 46 l8 -14 M68 56 l8 -14 M96 56 l8 -14 M120 40 l8 -14',
-      role: 'ambient',
-      transform: MARIGOLD_COIL,
+      d: 'M23 80Q11 106 53 130M136 79Q149 107 106 130M30 90Q28 106 44 112M129 91Q131 104 118 112M47 148Q82 162 112 147M30 154Q79 175 130 154',
+      role: 'soft',
     },
-    { d: 'M20 186 V74 M26 186 V74 M20 186 h6' },
-    { d: 'M26 74 V12 L2 22 C-2 42 6 62 20 74 Z', role: 'accent' },
-    { d: 'M26 30 l8 -8 v12 M9 26 C6 42 10 56 20 66', role: 'soft' },
-    { d: 'M14 46 l10 -8 M16 56 l8 -7', role: 'ambient' },
-    { d: 'M16 74 h14 v6 h-14z' },
-    shadow(92, 178, 62),
+    shadow(80, 188, 46),
   ],
 
   // Her snake bow standing on its tail: the snake's body bent into the stave,
@@ -1553,23 +1525,23 @@ export const summitWarArt = {
     shadow(80, 188, 46),
   ],
 
-  // His katana in its scabbard, the flower-shaped guard in his colour and the
-  // hilt wrapped, and beside it the tanto he stabs himself with to stay free
-  // of the empress's charm in episode 410.
+  // Mohawk and striped lapels aboard his ship (410).
   'momonga': [
-    { d: 'M44 136 L120 108 M48 146 L124 118' },
-    { d: 'M120 108 C130 106 134 114 124 118', role: 'soft' },
-    { d: 'M98 116 l3 8 M106 113 l3 8', role: 'soft' },
     {
-      d: 'M44 132 C40 124 48 118 54 122 C56 114 66 116 66 124 C72 122 76 132 70 136 C76 140 72 150 66 148 C66 156 56 158 54 150 C48 154 40 148 44 142 C38 140 38 132 44 132 Z',
+      d: 'M36 87Q30 45 63 36M95 36Q130 44 123 87L115 119L81 144L46 119L36 87M34 83L25 79Q23 101 40 103M125 83L135 79Q137 101 120 103',
+    },
+    {
+      d: 'M45 73L70 82L54 83M90 82L115 73L106 83M79 81L70 101H86M80 110Q61 97 41 117L78 115L81 112L84 115L119 117Q104 99 80 110ZM69 123H91',
+    },
+    {
+      d: 'M66 58L56 15L69 23L74 7L83 18L101 9L93 58ZM71 43L69 29M81 42V25M88 44L92 27',
       role: 'accent',
     },
-    { d: 'M42 138 L12 149 M44 147 L16 158 M12 149 L16 158' },
-    { d: 'M16 151 l6 4 l3 -7 l6 4 l3 -7 l6 4', role: 'soft' },
-    { d: 'M70 170 L124 156 M72 176 L126 162 M124 156 L132 158 L126 162' },
-    { d: 'M84 163 C82 160 82 170 86 170', role: 'soft' },
-    { d: 'M80 133 l4 -5 M90 129 l4 -5 M110 122 l4 -5', role: 'ambient' },
-    shadow(76, 182, 66),
+    {
+      d: 'M48 126L19 140L10 171L55 162L46 145L71 175L78 153L57 139M111 127L141 141L150 171L105 162L114 145L91 175L82 153L103 139M32 140L26 163M40 143L36 163M126 141L134 161',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // The curls, pink beads and cigarette in the flashback (477).

@@ -406,6 +406,10 @@ const SATURN_HORNED: Stroke[] = [
   { d: 'M35 55Q5 55 12 7Q16 32 38 35M124 55Q153 55 149 7Q143 32 122 35' },
 ]
 
+const SERAPHIM_PUPILS: Stroke = {
+  d: `${star(59, 88, 5, 2.4)} ${star(101, 88, 5, 2.4)}`,
+}
+
 export const eggheadArt = {
   // The cracked laboratory on its cloud before the Frontier Dome appears (1090).
   'egghead': [
@@ -433,27 +437,23 @@ export const eggheadArt = {
 
   'vegapunk': [...VEGAPUNK_HEAD, shadow(80, 188, 47)],
 
-  // Shaka's helmet seen from the side, as it first shows at 1091: the black
-  // dome hatched on the far side, the edge of the face plate, the band
-  // at its base, the gold drum at the ear with the antenna rising out of it.
-  // No number on it, and no grille.
+  // The helmet and antenna above the coat at Egghead (1091).
   'shaka': [
-    { d: 'M36 140 C30 96 46 54 84 52 C120 50 134 92 128 140' },
-    { d: 'M36 140 L34 150 Q82 162 130 150 L128 140' },
-    { d: 'M36 140 Q82 150 128 140', role: 'soft' },
-    { d: 'M58 58 C42 84 42 116 54 142', role: 'soft' },
     {
-      d: `M96 94 a10 16 0 0 0 0 32 ${ellipse(104, 110, 10, 16)}`,
+      d: 'M31 112Q19 27 82 21Q139 14 138 89L128 121L76 140L38 128Z M33 67Q64 51 98 57L103 106L42 119L32 103',
+    },
+    {
+      d: 'M40 69L43 105L86 98M48 77L64 66M49 89L77 66M60 91L79 75M46 126L76 132L121 117',
+    },
+    {
+      d: 'M105 85a15 21 0 1 0 30 0a15 21 0 1 0 -30 0M114 85a7 13 0 1 0 14 0a7 13 0 1 0 -14 0M132 68L151 9',
       role: 'accent',
     },
-    { d: 'M96 94 H104 M96 126 H104', role: 'accent' },
-    { d: 'M98 99 h4 M97 106 h4 M97 114 h4 M98 121 h4', role: 'soft' },
-    { d: 'M108 95 L134 32' },
     {
-      d: 'M40 84 l7 -6 M37 98 l8 -7 M36 112 l8 -7 M36 126 l8 -7 M38 140 l6 -5',
-      role: 'ambient',
+      d: 'M34 125L15 130L24 167L76 178L140 160L147 119L135 116M30 137L72 154L128 137M74 157V171M98 156L121 150',
+      role: 'soft',
     },
-    shadow(82, 178, 50),
+    shadow(80, 188, 46),
   ],
 
   'lilith': [
@@ -471,15 +471,45 @@ export const eggheadArt = {
     shadow(80, 188, 46),
   ],
 
-  // Her serpent earring, the same as Hancock's, with her lunarian flame
-  // behind it, as she wears it from her first appearance (1087). Her
-  // Love-Love beam is added at 1101, in `eggheadRedrawn`.
-  's-snake': S_SNAKE_EARRING,
+  // Serpent earrings and star pupils at Egghead (1099), before the beam at 1101.
+  's-snake': [
+    {
+      d: 'M23 171L26 76Q21 17 81 15Q138 16 134 79L140 170M35 82Q64 62 77 32Q97 66 126 80M39 79Q37 121 80 144Q121 121 121 78',
+    },
+    {
+      d: 'M45 78Q57 69 71 79M89 79Q102 69 115 78M46 88Q58 72 72 88Q60 106 46 88ZM88 88Q100 72 114 88Q102 106 88 88ZM76 103L81 106M68 118Q81 114 92 119',
+    },
+    {
+      d: 'M34 96Q57 102 40 121Q32 132 45 138Q55 144 39 153M125 96Q103 102 120 121Q129 133 116 138Q105 144 122 153',
+      role: 'accent',
+    },
+    {
+      d: 'M22 131L5 113L10 145L20 155M138 131L155 113L150 145L140 155M61 134L58 153L37 172M99 134L103 154L124 172M56 157Q80 178 106 157',
+      role: 'soft',
+    },
+    SERAPHIM_PUPILS,
+    shadow(80, 188, 46),
+  ],
 
-  // His cross-shaped sword and the lunarian flame, both with him from his
-  // first appearance (1087), over a shadow. His leg turned into a blade is
-  // added at 1108, in `eggheadRedrawn`.
-  's-hawk': [...S_HAWK_SWORD, shadow(80, 188, 46)],
+  // The ringed eyes and wings at Egghead (1099), before the blade at 1108.
+  's-hawk': [
+    {
+      d: 'M35 83L19 57L36 60L22 27L53 42L49 17L76 31L95 9L98 37L133 23L123 50L145 48L124 82M36 82L48 119L80 142L113 118L124 81',
+    },
+    {
+      d: 'M37 73L59 48L58 65L81 49L111 69L109 54L125 70M41 76L72 83M88 83L119 76M48 88Q59 73 70 88Q61 103 48 88ZM90 88Q101 73 112 88Q101 103 90 88ZM78 95L74 107H82M67 119H94',
+    },
+    {
+      d: 'M48 132L7 96L14 132L26 146L15 145L44 169L64 147M112 132L153 96L146 132L134 146L145 145L116 169L96 147',
+      role: 'accent',
+    },
+    {
+      d: 'M16 116L41 144M144 116L119 144M57 130L80 158L102 130M60 166H101',
+      role: 'soft',
+    },
+    SERAPHIM_PUPILS,
+    shadow(80, 188, 46),
+  ],
 
   // Kuma's spotted bucket hat with its two round bear ears, the near one
   // whole, and the flame of a lunarian rising from behind its crown. His
@@ -588,27 +618,23 @@ export const eggheadArt = {
     shadow(84, 168, 50),
   ],
 
-  // One of her Light-Pressure Gloves as a fist in 3/4, the white sleeve
-  // attached to it, punching through a hologram as she does at 1091: the
-  // knuckles and fingers in soft, the thumb across them, the underside
-  // hatched, and the pane of light breaking where it lands, as the accent.
+  // Split curls and drooping ears at Egghead (1091), before the later glove stages.
   'atlas': [
-    { d: 'M58 82 H96 Q108 82 108 94 V116 Q108 128 96 128 H62' },
-    { d: 'M58 82 L66 74 H98 Q108 74 112 84', role: 'soft' },
-    { d: 'M72 94 H104 M72 105 H106 M72 116 H104', role: 'soft' },
-    { d: 'M62 128 Q56 112 72 110 H88 q6 0 6 6 q0 6 -6 6 H72' },
-    { d: 'M58 76 C46 72 30 78 22 84 M58 134 C46 138 30 136 22 130' },
-    { d: 'M22 84 q-8 23 0 46 M40 80 q-6 26 0 52', role: 'soft' },
-    { d: 'M64 132 l6 -6 M76 132 l6 -6', role: 'ambient' },
-    { d: 'M114 40 L150 52 V172 L114 160 Z', role: 'soft' },
     {
-      d: 'M112 104 L126 84 M112 104 L134 98 M112 104 L130 120 M112 104 L122 140',
+      d: 'M33 87Q10 111 6 78Q2 60 23 62Q8 31 43 34Q47 11 76 24Q104 3 114 30Q151 26 137 62Q160 59 153 85Q146 108 129 85M38 81Q38 129 80 145Q124 130 123 81',
+    },
+    {
+      d: 'M28 66Q50 77 56 53Q77 70 82 43Q99 69 113 54Q118 70 135 66M47 90Q54 73 69 88Q60 106 47 90M92 87Q105 74 114 90Q100 106 92 87M58 84V93M103 84V93M64 113Q80 123 97 112Q81 142 64 113Z',
+    },
+    {
+      d: 'M76 25L82 43M32 90C5 124 55 124 24 151Q10 164 30 175M128 90C156 124 105 128 137 152Q148 164 132 176',
       role: 'accent',
     },
     {
-      d: 'M136 66 l6 4 l-5 5z M140 134 l6 2 l-3 7z M126 58 l4 -4',
+      d: 'M19 48L36 42M27 55L44 49M54 33L65 29M59 41L71 36M61 140L47 153L80 173L114 153L98 140',
       role: 'soft',
     },
+    shadow(80, 188, 46),
   ],
 
   'york': [
@@ -1259,11 +1285,15 @@ const PYTHAGORAS_KEY_ALONE = eggheadArt.pythagoras.slice(0, -1)
  * Atlas's gloved fist and its sleeve, without the hologram it breaks. With
  * the pane gone the accent moves to the glove, on the line of her knuckles.
  */
-const ATLAS_GLOVE: Stroke[] = eggheadArt.atlas
-  .slice(0, 7)
-  .map((stroke, index) =>
-    index === 2 ? { ...stroke, role: 'accent' } : stroke,
-  )
+const ATLAS_GLOVE: Stroke[] = [
+  { d: 'M58 82 H96 Q108 82 108 94 V116 Q108 128 96 128 H62' },
+  { d: 'M58 82 L66 74 H98 Q108 74 112 84', role: 'soft' },
+  { d: 'M72 94 H104 M72 105 H106 M72 116 H104', role: 'accent' },
+  { d: 'M62 128 Q56 112 72 110 H88 q6 0 6 6 q0 6 -6 6 H72' },
+  { d: 'M58 76 C46 72 30 78 22 84 M58 134 C46 138 30 136 22 130' },
+  { d: 'M22 84 q-8 23 0 46 M40 80 q-6 26 0 52', role: 'soft' },
+  { d: 'M64 132 l6 -6 M76 132 l6 -6', role: 'ambient' },
+]
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const eggheadRedrawn: Redrawings = {
@@ -1292,7 +1322,10 @@ export const eggheadRedrawn: Redrawings = {
       episode: 1110,
       chapter: 1077,
       value: [
-        ...eggheadArt.shaka.slice(0, 4),
+        { d: 'M36 140 C30 96 46 54 84 52 C120 50 134 92 128 140' },
+        { d: 'M36 140 L34 150 Q82 162 130 150 L128 140' },
+        { d: 'M36 140 Q82 150 128 140', role: 'soft' },
+        { d: 'M58 58 C42 84 42 116 54 142', role: 'soft' },
         {
           d: 'M94 98 L100 94 L103 101 L110 96 L111 105 L117 110 L110 115 L113 124 L104 122 L100 129 L96 122 L91 117 L95 110 Z',
           role: 'accent',
@@ -1307,7 +1340,11 @@ export const eggheadRedrawn: Redrawings = {
           role: 'soft',
         },
         { d: 'M104 172 L146 158' },
-        ...eggheadArt.shaka.slice(8),
+        {
+          d: 'M40 84 l7 -6 M37 98 l8 -7 M36 112 l8 -7 M36 126 l8 -7 M38 140 l6 -5',
+          role: 'ambient',
+        },
+        shadow(82, 178, 50),
       ],
     },
     {

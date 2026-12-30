@@ -79,6 +79,28 @@ function thronesStories(
     : storiesFor(season, r)
 }
 
+/** The unit and the two tellers of each merged Game of Thrones scene tested. */
+const SCENES = new Map<
+  number,
+  [(count: number) => NonNullable<Bookmark>, [string, string]]
+>([
+  [11, [episode, ['sansa-stark', 'sandor-clegane']]],
+  [142, [chapter, ['jon-snow', 'ghost-direwolf']]],
+  [23, [episode, ['mance-rayder', 'tormund']]],
+  [196, [chapter, ['arya-stark', 'sandor-clegane']]],
+])
+
+/** The unit and the two tellers of the merged scene tested at a count. */
+function sceneAt(
+  count: number,
+): [(count: number) => NonNullable<Bookmark>, [string, string]] {
+  const scene = SCENES.get(count)
+  if (scene === undefined) {
+    throw new Error(`No merged scene is tested at ${String(count)}`)
+  }
+  return scene
+}
+
 /** The stories whose subjects include a character. */
 const toldBy = (stories: ArcStory[], id: string): ArcStory[] =>
   stories.filter(({ subjects }) =>
@@ -316,28 +338,81 @@ describe('an arc page’s stories', () => {
   )
 
   it.each([
-    ['en', 11, ['A fool, not a corpse', 'On Sansa’s side']],
-    ['it', 11, ['Un giullare, non un morto', 'Dalla parte di Sansa']],
-    ['en', 142, ['Bastard blood', 'The bite']],
-    ['it', 142, ['Sangue bastardo', 'Il morso']],
+    {
+      locale: 'en',
+      season: 'season-2',
+      count: 11,
+      shown: 'A fool, not a corpse',
+      other: 'On Sansa’s side',
+    },
+    {
+      locale: 'it',
+      season: 'season-2',
+      count: 11,
+      shown: 'Un giullare, non un morto',
+      other: 'Dalla parte di Sansa',
+    },
+    {
+      locale: 'en',
+      season: 'season-2',
+      count: 142,
+      shown: 'Bastard blood',
+      other: 'The bite',
+    },
+    {
+      locale: 'it',
+      season: 'season-2',
+      count: 142,
+      shown: 'Sangue bastardo',
+      other: 'Il morso',
+    },
+    {
+      locale: 'en',
+      season: 'season-3',
+      count: 23,
+      shown: 'Always the artists',
+      other: 'Twenty men over the Wall',
+    },
+    {
+      locale: 'it',
+      season: 'season-3',
+      count: 23,
+      shown: 'Sempre artisti',
+      other: 'Venti uomini oltre la Barriera',
+    },
+    {
+      locale: 'en',
+      season: 'season-3',
+      count: 196,
+      shown: 'Too late',
+      other: 'Already dead',
+    },
+    {
+      locale: 'it',
+      season: 'season-3',
+      count: 196,
+      shown: 'Troppo tardi',
+      other: 'Già morti',
+    },
   ] as const)(
-    'tells a season 2 scene two chronicles title apart once (%s, %s)',
-    (locale, count, [shown, other]) => {
-      // The gates already filed: episode 11, "The North Remembers", where
-      // Sansa talks Joffrey out of drowning Dontos and Sandor backs her (the
-      // show's telling), and chapter 142, Jon VIII of A Clash of Kings, where
-      // Ghost bites Qhorin and Jon cuts him down (the books'). The first
-      // filed telling is shown, with both subjects.
-      const [at, tellers] =
-        count === 11 ?
-          [episode, ['sansa-stark', 'sandor-clegane']]
-        : [chapter, ['jon-snow', 'ghost-direwolf']]
-      const stories = thronesStories('season-2', at(count), locale)
+    'tells a scene two chronicles title apart once ($locale, $season, $count)',
+    ({ locale, season, count, shown, other }) => {
+      // The gates already filed. Season 2: episode 11, "The North
+      // Remembers", where Sansa talks Joffrey out of drowning Dontos and
+      // Sandor backs her (the show's telling), and chapter 142, Jon VIII of
+      // A Clash of Kings, where Ghost bites Qhorin and Jon cuts him down (the
+      // books'). Season 3: episode 23, "Walk of Punishment", where Mance
+      // sends Tormund over the Wall with twenty men and Jon, and chapter
+      // 196, Arya XI of A Storm of Swords, where the Hound tells Arya that
+      // her mother and brother are already dead. The first filed telling is
+      // shown, with both subjects.
+      const [at, tellers] = sceneAt(count)
+      const stories = thronesStories(season, at(count), locale)
 
       expect(subjectsOf(titled(stories, shown))).toStrictEqual([tellers])
-      expect(toldBy(titled(stories, other), tellers[1] ?? '')).toStrictEqual([])
-      // One unit before, the scene is not told: season 2 has no page open
-      // to an episode reader yet, so the home page is checked.
+      expect(toldBy(titled(stories, other), tellers[1])).toStrictEqual([])
+      // One unit before, the scene is not told. Season 2 has no page open to
+      // an episode reader at episode 10, so the home page is checked.
       const before = homePage(readerFor(THRONES, at(count - 1), locale))
 
       expect(before.stories).not.toStrictEqual([])

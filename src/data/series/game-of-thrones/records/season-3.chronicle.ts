@@ -1910,7 +1910,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [23, 159],
+      [23, 159, 'always-the-artists'],
       { it: 'Sempre artisti', en: 'Always the artists' },
       {
         it: 'Al Pugno dei Primi Uomini Mance guarda i cavalli morti dei Guardiani della notte, disposti a spirale: gli Estranei, dice, sono sempre artisti. Dei trecento confratelli di cui parla [[jon-snow|Jon]] non resta nessun corpo. Mance ammette che il lord comandante può essere scappato, ma i morti del Pugno ora servono gli Estranei. Poi ordina a [[tormund|Tormund]] di prendere venti uomini, scalare la Barriera e attaccare Castello Nero alle spalle quando Mance accenderà il fuoco più grande che il Nord abbia mai visto. Con loro manda Jon, che conosce il castello. Se Jon si rivela falso, Tormund può buttarlo giù dalla Barriera.',
@@ -1986,7 +1986,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [23, 159],
+      [23, 159, 'always-the-artists'],
       { it: 'Venti uomini oltre la Barriera', en: 'Twenty men over the Wall' },
       {
         it: 'Nell’accampamento dei bruti [[jon-snow|Jon Snow]] si era inginocchiato davanti a Tormund scambiandolo per il re, tra le risate di tutti. Al Pugno dei Primi Uomini, davanti ai cavalli morti dei Guardiani della notte, [[mance-rayder|Mance]] ordina a Tormund di prendere venti uomini, scalare la Barriera e attaccare Castello Nero alle spalle. Il segnale sarà un grande fuoco acceso da Mance. Tormund deve portare con sé Jon, che conosce il castello: se Jon si rivela falso, Tormund può buttarlo giù dalla Barriera.',
