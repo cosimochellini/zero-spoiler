@@ -248,8 +248,8 @@ const PERSON: Stroke[] = [
  * stage's Winterfell and North cast (#2561) is drawn in `north.ts` by
  * #2562; its war in the south cast (#2570) shows `PERSON` until #2571
  * draws it (#2553), and so do the named corpses of #2601, Weyland until
- * #2565 and Sally until #2568. The houses and sworn bodies filed as factions (#2024)
- * are drawn in `factions.ts`.
+ * #2565 and Sally until #2568. The houses and sworn bodies filed as
+ * factions (#2024) are drawn in `factions.ts`.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
