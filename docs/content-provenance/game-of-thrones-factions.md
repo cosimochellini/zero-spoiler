@@ -1209,7 +1209,9 @@ house have no faction, Thoros of Myr (66) and Petyr Baelish (67) carry none,
 Viserion (66) is named and not tagged, and Weyland and Sally (61) are met dead
 with no faction. Nor is any filed Frey killed at the feast of 61: Walder, Lothar
 and Walder Rivers die at 60, and the Game of Thrones Wiki gives the show's
-Stevron no death.
+Stevron no death. Nymeria Sand (62) and Tyene Sand (63) die in the show too, but
+their records are the books' alone, so no show membership ends; Tyene's show
+side is #2599.
 
 **Offices.** The Hand, the small council and the Lords Paramount are seats on
 the ranks page, not factions; their season-7 changes are #2574's. No Kingsguard,
