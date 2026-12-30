@@ -23402,6 +23402,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=743871",
       "contentSha256": "6a204c6b1733b1dea46030e9fcb72a0427d6c1e26c54d8eb56c4922241d9db82"
     },
+    "got-en-House_Umber-748045.json": {
+      "locale": "en",
+      "title": "House Umber",
+      "revision": 748045,
+      "revisionDate": "2026-08-15T14:35:11Z",
+      "url": "https://gameofthrones.fandom.com/wiki/House_Umber",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748045",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748045",
+      "contentSha256": "3f7a463b5cc725fd85777ba81ea76ca81c7c56397ada84202e7a2c27a92df223"
+    },
     "got-en-House_of_Black_and_White-740205.json": {
       "locale": "en",
       "title": "House of Black and White",

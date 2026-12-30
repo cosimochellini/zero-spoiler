@@ -172,23 +172,6 @@ const GOBLET: Stroke[] = [
 ]
 
 /**
- * What a seventh-stage person shows until its drawing child draws it (#2553,
- * one drawing child for each cast group): a bust with a blank head and no
- * face, the collar in the record's tint, as the sixth stage's cast showed
- * until #1942's children drew it. It stands for nobody, so it tells a reader
- * nothing.
- */
-const PERSON: Stroke[] = [
-  { d: circle(80, 58, 19) },
-  { d: 'M72 76 V88 M88 76 V88', role: 'soft' },
-  { d: 'M72 88 Q44 92 38 118 L36 150 M88 88 Q116 92 122 118 L124 150' },
-  { d: 'M64 90 Q80 104 96 90', role: 'accent' },
-  { d: 'M56 112 Q60 130 58 148 M104 112 Q100 130 102 148', role: 'soft' },
-  { d: 'M30 150 H130', role: 'ambient' },
-  shadow(80, 154, 46),
-]
-
-/**
  * Game of Thrones' drawings, keyed by the id of the record each was drawn
  * for. The Winterfell household's are in `winterfell.ts` (#854), the
  * southern cast's in `south.ts` (#1051), the Night's Watch's in `wall.ts`
@@ -244,10 +227,10 @@ const PERSON: Stroke[] = [
  * group (#1959) files no new character, and its sixth-stage stages,
  * Balon's, the Hound's, the Blackfish's and the three Freys', are drawn
  * already, in the files of the casts that first filed them (checked by
- * #1960). So every sixth-stage record has its own drawing. A
- * seventh-stage cast whose drawing child has not landed shows `PERSON` until
- * it does (#2553). The houses and sworn bodies filed as factions
- * (#2024) are drawn in `factions.ts`.
+ * #1960). So every sixth-stage record has its own drawing. The seventh
+ * stage's Winterfell and North cast (#2561) is drawn in `north.ts` by
+ * #2562, and no record shows the placeholder bust (#2553). The houses and
+ * sworn bodies filed as factions (#2024) are drawn in `factions.ts`.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -275,11 +258,6 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
-  // #2561: the seventh stage's Winterfell and North cast, until #2562 draws
-  // it.
-  'ned-umber': PERSON,
-  'lyanna-stark': PERSON,
-  'rhaegar-targaryen': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

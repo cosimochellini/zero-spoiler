@@ -40,8 +40,8 @@ omitted or other groups'.
 ## Filed
 
 Each record is the show's alone, gated as an episode, with chapter 344 ordering
-it. Each shows the placeholder bust until #2562 draws it, and is `pending` →
-#2563 in the relationship registry.
+it. Each is drawn in `art/north.ts` by #2562, and is `pending` → #2563 in the
+relationship registry.
 
 | Record              | Gate and naming                                                                                                                                                           | Lower points (owner check)                                                                                                                                                                                                                                                                                       |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

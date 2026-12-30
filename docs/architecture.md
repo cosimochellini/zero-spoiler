@@ -815,9 +815,10 @@ name of their own. Its inventory is
 
 Its Winterfell and North group (#2561) files Ned Umber at 61, where Jon calls
 him forward to swear fealty, and Lyanna Stark and Rhaegar Targaryen at 67, where
-Bran names them both as Jon's parents and sees their wedding. Each shows the
-placeholder bust until #2562 draws it. The season has no chronicles, so
-`coverage.json` waives their stories and the season's leads. Its inventory is
+Bran names them both as Jon's parents and sees their wedding. #2562 draws them
+in `art/north.ts`: Ned's shield and sword, Lyanna's crown of winter roses and
+Rhaegar's silver hair. The season has no chronicles, so `coverage.json` waives
+their stories and the season's leads. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-north.md`.
 
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed

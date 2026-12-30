@@ -150,7 +150,9 @@ export const season7: ThronesSaga = {
     // he stands up" (Game of Thrones Wiki, Ned
     // Umber, citing the episode; reported speech, an owner check). The
     // episode's synopsis says only that Jon summons him. Italian: the name is
-    // kept, as Italian Wikipedia's season-7 cast list writes it.
+    // kept, as Italian Wikipedia's season-7 cast list writes it. Azure, not
+    // the filed ivory: an ivory accent is lost against the ink at 56 px
+    // (#2201), and nothing he holds is red (#2562).
     {
       id: 'ned-umber',
       kind: 'character',
@@ -164,7 +166,7 @@ export const season7: ThronesSaga = {
         it: 'Il ragazzo a capo di Casa Umber, la casata dell’Ultimo Focolare.',
         en: 'The boy at the head of House Umber, the house of Last Hearth.',
       },
-      visual: { art: 'ned-umber', tint: 'ivory' },
+      visual: { art: 'ned-umber', tint: 'azure' },
     },
     // "The Dragon and the Wolf" (episode 67): Bran to Sam, "He's the son of
     // Rhaegar Targaryen and my aunt Lyanna Stark", then the vision of her
