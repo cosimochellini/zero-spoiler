@@ -185,7 +185,6 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'supper-with-roose-bolton': 'jaime-lannister brienne-of-tarth',
     'a-wife-and-a-mistress': 'tyrion-lannister shae',
     'the-power-in-a-kings-blood': 'melisandre edric-storm',
-    'the-heads-of-two-captains': 'daario-naharis prendahl-na-ghezn',
     'the-mill-in-the-storm': 'bran-stark shaggydog',
     'queenscrown': 'bran-stark hodor',
     'the-direwolf-by-the-lake': 'jon-snow ygritte',

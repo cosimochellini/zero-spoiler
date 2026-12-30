@@ -533,7 +533,7 @@ export const season3Chronicles = {
       },
     ),
     inBooks(
-      [28, 186, 'the-heads-of-two-captains'],
+      [28, 186],
       { it: 'Le teste di due capitani', en: 'The heads of two captains' },
       {
         it: 'Daario Naharis è uno dei tre capitani dei Corvi della Tempesta, una compagnia di mercenari assoldata per difendere Yunkai. Alla trattativa [[daenerys-targaryen|Daenerys]] offre loro oro e bottino perché cambino parte; [[prendahl-na-ghezn|Prendahl na Ghezn]] rifiuta, ma Daario le sorride mentre se ne vanno. Mentre la compagnia discute l’offerta, Daario uccide Prendahl e Sallor il Calvo e porta le loro teste a Daenerys, come prova che i Corvi della Tempesta passano con lei. [[jorah-mormont|Ser Jorah]] la avverte di non fidarsi di Daario, ma i Corvi della Tempesta la aiutano a vincere la battaglia.',
@@ -724,7 +724,7 @@ export const season3Chronicles = {
   ],
   'prendahl-na-ghezn': [
     inBooks(
-      [28, 186, 'the-heads-of-two-captains'],
+      [28, 186],
       {
         it: 'La risposta dei Corvi della Tempesta',
         en: 'The Stormcrows’ answer',
