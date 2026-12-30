@@ -156,5 +156,17 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'before-the-great-sept': 'eddard-stark ilyn-payne yoren',
     'longclaw': 'jon-snow aemon',
     'a-new-lover': 'cersei-lannister lancel-lannister',
+    // Stage 2: season 2 and A Clash of Kings (#2528).
+    'a-fool-not-a-corpse': 'sansa-stark sandor-clegane',
+    'a-year-ago': 'thoren-smallwood jarman-buckwell',
+    'janos-slynts-dinner': 'tyrion-lannister janos-slynt',
+    'rakharos-head': 'daenerys-targaryen rakharo',
+    'three-parties': 'jeor-mormont thoren-smallwood',
+    'prisoner-in-his-own-castle': 'bran-stark mikken',
+    'hiding-in-the-crypts': 'bran-stark luwin',
+    'the-secret-wedding': 'robb-stark catelyn-stark',
+    'not-dead-but-broken': 'bran-stark hodor',
+    'bastard-blood': 'jon-snow ghost-direwolf',
+    'the-house-of-the-undying': 'daenerys-targaryen rakharo',
   },
 }
