@@ -11692,6 +11692,22 @@ export const SEASON_1_PLACES: Record<
       en: 'It is one of the few castles the Night’s Watch still holds. It stands at the eastern end of their line, where the land meets the sea.',
     },
     filedHere: [],
+    // #2551: the first visit, the show's alone, "Eastwatch" (episode 65;
+    // Game of Thrones Wiki, the episode's "At Eastwatch-by-the-Sea"). No
+    // chapter goes there, so 344 orders it. Its fall in episode 67 is a
+    // drawing stage in `../art/places.ts`; two visits cannot share chapter
+    // 344, so the first visit is the one told.
+    visits: [
+      {
+        episode: 65,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'Jon Snow sbarca qui con un piccolo gruppo e trova Tormund e il popolo libero a presidiare il castello. Con tre prigionieri liberati dalle sue celle, partono oltre la Barriera per catturare uno dei morti.',
+          en: 'Jon Snow lands here with a small party and finds Tormund and the free folk manning the castle. With three prisoners freed from its cells, they set out beyond the Wall to capture one of the dead.',
+        },
+      },
+    ],
   },
   'pyke': {
     form: 'castle',
@@ -11770,6 +11786,20 @@ export const SEASON_1_PLACES: Record<
       en: 'It is the seat of House Lannister, in the west of the realm.',
     },
     filedHere: [],
+    // #2551: the first visit, the show's alone, "The Queen's Justice"
+    // (episode 63; Game of Thrones Wiki, the episode's "At Casterly Rock").
+    // No chapter goes there, so 344 orders it.
+    visits: [
+      {
+        episode: 63,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'Gli Immacolati entrano da un tunnel delle fogne e prendono il castello, ma trovano solo una piccola guarnigione: il grosso dell’esercito dei Lannister è altrove.',
+          en: 'The Unsullied get in through a tunnel in the sewers and take the castle, but find only a small garrison: the main Lannister army is elsewhere.',
+        },
+      },
+    ],
   },
   'lannisport': {
     form: 'city',

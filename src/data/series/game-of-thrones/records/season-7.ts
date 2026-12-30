@@ -7,32 +7,17 @@ import type { ThronesSaga, ThronesVocabulary } from './saga'
  * the first stage past the books, so every record and step it files is the
  * show's alone (`source: 'episode'`), and its chapter, 344, the books' last
  * site chapter, only orders it (#852). It gets no chronicles (owner,
- * 2026-12-16, #2075), so it has no `season-7.chronicle.ts`. No records filed
- * yet; each cast group's filing child (#2552) adds its new characters here.
- * A character an earlier season filed keeps its dossier and its new dated
- * steps in the module that filed it.
+ * 2026-12-16, #2075), so it has no `season-7.chronicle.ts`. Its places are
+ * filed (#2551); each cast group's filing child (#2552) adds its new
+ * characters here. A character an earlier season filed keeps its dossier
+ * and its new dated steps in the module that filed it.
  *
  * The heading opens with the season's first record, at episode 61, the
  * season's first in the show's table, so its summary names only the season,
  * as the earlier seasons' do. Its `visual.art` names the season's own
- * drawing in `../art/seasons.ts`, which the home page's frame draws (#1601);
- * the archive keeps it out until the season files its first record.
- *
- * The child that files the season's first record also (#2549):
- * - adds season 7 to `SEASONS` and `OPENINGS` (61 and 344) in
- *   `src/server/archive/thronesSeasonHeadings.test.ts`. Its `SEASONS` row has
- *   no chapter, so `SEASONS.flatMap` skips the chapter case for it and
- *   chapter 344 stays season 6's. It drops that file's "before its first
- *   record" block;
- * - adds season 7 to `arcs.test.ts`, `seasonPages.test.ts` and
- *   `seasonTiles.test.ts` in `src/server/archive`; in the last, the real
- *   season replaces the made-up seventh one;
- * - adds 7 to the seasons `src/server/seo/sitemap.test.ts` pins (`[1..6]`);
- * - drops `season-7` from the `unfiled Game of Thrones seasons` test in
- *   `src/data/series/index.test.ts`;
- * - corrects "seasons 7 or 8, which have no page" in `currentOf`'s comment
- *   in `src/server/archive/arcs.server.ts`;
- * - deletes this paragraph.
+ * drawing in `../art/seasons.ts`, which the home page's frame draws (#1601).
+ * Every record is the show's, so the heading is too: a book reader never
+ * meets it, and chapter 344 stays season 6's.
  */
 export const season7: ThronesSaga = {
   name: { it: 'Stagione 7', en: 'Season 7' },
@@ -130,6 +115,33 @@ export const season7: ThronesSaga = {
     // #2561 end.
   },
   entries: [
+    // #2551: the seventh stage's places. Each is a place season 7 first
+    // visits, gated at the first episode that says its name aloud, even
+    // before the visit (`filing-records` §2). Every one is the show's alone
+    // (`source: 'episode'`), and chapter 344 only orders it. The inventory
+    // is `docs/content-provenance/game-of-thrones-season-7-places.md`.
+    //
+    // "Dragonstone" (episode 61): one of the Lannister soldiers Arya meets on
+    // the road, Geoff, says he went to see the Dragonpit in King's Landing
+    // and found it a ruin (Game of Thrones Wiki, the Dragonpit's page, which
+    // cites the episode for the name, and the episode's notes, which call it
+    // the place's first mention on screen). The summit of "The Dragon and
+    // the Wolf" (episode 67) is its first visit; a visit cannot come after
+    // chapter 344, so its log stays with what the soldier says.
+    {
+      id: 'dragonpit',
+      kind: 'place',
+      source: 'episode',
+      revealedAtEpisode: 61,
+      revealedAtChapter: 344,
+      name: { it: 'Fossa del Drago', en: 'the Dragonpit' },
+      summary: {
+        it: 'Un monumento di Approdo del Re, ormai in rovina.',
+        en: 'A monument of King’s Landing, now in ruins.',
+      },
+      visual: { art: 'dragonpit', tint: 'sand' },
+    },
+    // #2551 end.
     // #2561: Winterfell and the North. The inventory is
     // `docs/content-provenance/game-of-thrones-season-7-north.md`. Each
     // record is the show's alone, and chapter 344 only orders it.
@@ -212,10 +224,22 @@ export const season7: ThronesSaga = {
 
 /**
  * The log entry of every season-7 place, by the place's id, in its own words
- * (`../placeWords`), as `SEASON_6_PLACES` has season 6's. Empty until the
- * stage's places are filed (#2551).
+ * (`../placeWords`), as `SEASON_6_PLACES` has season 6's (#2551).
  */
 export const SEASON_7_PLACES: Record<
   string,
   PlaceDossier<ThronesVocabulary>
-> = {}
+> = {
+  // #2551: the seventh stage's places.
+  dragonpit: {
+    form: 'ruin',
+    region: 'the-crownlands',
+    landmark: { it: 'Rovine nella capitale', en: 'Ruins in the capital' },
+    log: {
+      it: 'Un giovane soldato dei Lannister che Arya Stark incontra per strada racconta di essere andato a vederla nella capitale e di averla trovata in rovina.',
+      en: 'A young Lannister soldier Arya Stark meets on the road says he went to see it in the capital and found it a ruin.',
+    },
+    filedHere: [],
+  },
+  // #2551 end.
+}
