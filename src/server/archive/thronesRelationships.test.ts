@@ -1123,6 +1123,29 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#2563',
     owners: ['lyanna-stark', 'ned-umber', 'rhaegar-targaryen'],
   },
+  {
+    group: 'Winterfell and the North, returning characters',
+    issue: '#2615',
+    // Jon's Winterfell steps (61, 62) and his cards on Sansa, Arya, Bran
+    // and his parents are this row's; his cards on Daenerys, Davos, Tyrion
+    // and Jorah are the Dragonstone row's (#2613), and he is listed once.
+    owners: [
+      'arya-stark',
+      'bran-stark',
+      'brienne-of-tarth',
+      'hot-pie',
+      'jon-snow',
+      'lyanna-mormont',
+      'meera-reed',
+      'nymeria',
+      'petyr-baelish',
+      'podrick-payne',
+      'robett-glover',
+      'sansa-stark',
+      'wolkan',
+      'yohn-royce',
+    ],
+  },
   { group: 'Oldtown and the Citadel', issue: '#2566', owners: [] },
   { group: 'Beyond the Wall', issue: '#2569', owners: [] },
   { group: 'The war in the south', issue: '#2572', owners: ['dickon-tarly'] },

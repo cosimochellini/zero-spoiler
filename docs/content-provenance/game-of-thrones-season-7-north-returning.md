@@ -1,0 +1,130 @@
+# Game of Thrones, season 7 relationships: the North's returning characters
+
+Research for #2615, part of #2603 (stage 7, #2548): the season-7 relationship
+cards of the characters of Winterfell and the North who were filed before
+stage 7. The cards of the three records season 7 files there (Ned Umber, Lyanna
+Stark, Rhaegar Targaryen) are #2563's, in `game-of-thrones-season-7-north.md`.
+
+- **Show only.** Every snapshot is `source: 'episode'`, at episodes 61 to 67,
+  with chapter 344, the books' last, only to order it (#852). A book reader's
+  pages do not change at any chapter.
+- **Where they live.** A returning character's snapshots stay in the
+  relationships file of the module that first filed it: Jon, Sansa, Arya, Bran,
+  Petyr, Podrick, Robett Glover and Yohn Royce in `season-1.relationships.ts`,
+  Hot Pie and Nymeria in `season-1.relationships.ts` too, Brienne and Meera in
+  `season-2.relationships.ts`, Lyanna Mormont and Wolkan in
+  `season-6.relationships.ts`. Each file holds the new cards in a `north7`
+  block.
+- **Sources.** The episodes were not viewed. Every fact is from the Game of
+  Thrones Wiki's synopses of "Dragonstone" (61, revision 739572), "Stormborn"
+  (62, 740228), "The Queen's Justice" (63, 746359), "The Spoils of War" (64,
+  740232), "Eastwatch" (65, 740233), "Beyond the Wall" (66, 749411) and "The
+  Dragon and the Wolf" (67, 748723), read through its API. All seven are already
+  pinned in `sources.json`. No transcript was read and no line is quoted.
+  Nothing was fetched from A Wiki of Ice and Fire.
+- **Five cards a page.** A snapshot is the whole page, so each one keeps the
+  earlier cards that still hold, up to five, and drops the ones the season
+  leaves behind.
+
+## Snapshots
+
+Each row is one snapshot. "New" are the cards first written for that episode;
+the rest are carried from earlier snapshots.
+
+| Owner              | Episode | New cards                                                            |
+| ------------------ | ------- | -------------------------------------------------------------------- |
+| `jon-snow`         | 61      | Sansa (Lady of Winterfell), Ned Umber (Bannerman), Lyanna Mormont    |
+|                    | 62      | Sansa (left to rule), Petyr (in the crypts), Lyanna Mormont          |
+|                    | 65      | Arya (Half-sister), Bran (Half-brother): word of their return        |
+|                    | 67      | Lyanna Stark (Mother), Rhaegar (Father)                              |
+| `sansa-stark`      | 61      | Jon (King in the North), Ned Umber (Bannerman), Petyr, Brienne       |
+|                    | 62      | Jon (leaves her to rule the North)                                   |
+|                    | 63      | Bran (Brother), Petyr                                                |
+|                    | 64      | Arya (Sister), Bran                                                  |
+|                    | 65      | Arya, Jon (she rules in his name)                                    |
+|                    | 66      | Arya (the letter, the faces), Petyr, Brienne (sent south)            |
+|                    | 67      | Petyr (Accused), Arya, Bran                                          |
+| `arya-stark`       | 61      | Walder Frey (Enemy): the Freys' feast                                |
+|                    | 62      | Jon (King in the North), Hot Pie (Friend), Nymeria (Direwolf)        |
+|                    | 64      | Sansa (Sister), Bran (Brother), Brienne, Petyr                       |
+|                    | 65      | Sansa, Petyr (the letter in his room)                                |
+|                    | 66      | Sansa                                                                |
+|                    | 67      | Petyr (Accused), Sansa                                               |
+| `bran-stark`       | 61      | Eddison Tollett (Lord Commander), Meera                              |
+|                    | 63      | Sansa (Sister)                                                       |
+|                    | 64      | Petyr (the dagger), Meera (her farewell), Arya (Sister)              |
+|                    | 67      | Petyr (Accused), Samwell, Lyanna Stark (Aunt), Rhaegar, Jon (Cousin) |
+| `petyr-baelish`    | 61      | Sansa, Brienne                                                       |
+|                    | 62      | Jon (in the crypts)                                                  |
+|                    | 63      | Sansa                                                                |
+|                    | 64      | Bran (the dagger), Arya                                              |
+|                    | 65      | Arya (the letter)                                                    |
+|                    | 66      | Sansa                                                                |
+|                    | 67      | Sansa, Arya, Bran, Yohn Royce: his trial, where he dies              |
+| `brienne-of-tarth` | 61      | Sansa, Podrick, Petyr (Enemy)                                        |
+|                    | 64      | Arya (Catelyn's daughter), Podrick                                   |
+|                    | 66      | Sansa (sends her to King's Landing)                                  |
+|                    | 67      | Jaime, Sandor (Old opponent), Podrick: the Dragonpit                 |
+| `podrick-payne`    | 61      | Brienne, Tormund (Wildling)                                          |
+|                    | 64      | Brienne                                                              |
+|                    | 66      | Brienne                                                              |
+|                    | 67      | Brienne, Bronn, Tyrion (Former master): the Dragonpit                |
+| `robett-glover`    | 61      | Jon, Lyanna Mormont                                                  |
+|                    | 62      | Jon                                                                  |
+|                    | 65      | Sansa (Lady of Winterfell)                                           |
+| `yohn-royce`       | 61      | Sansa                                                                |
+|                    | 62      | Jon                                                                  |
+|                    | 65      | Sansa                                                                |
+|                    | 67      | Petyr (Lord Protector): the trial                                    |
+| `meera-reed`       | 61      | Bran, Eddison Tollett (Lord Commander)                               |
+|                    | 64      | Bran (her farewell)                                                  |
+| `lyanna-mormont`   | 61      | Jon, Robett Glover                                                   |
+|                    | 62      | Jon                                                                  |
+| `hot-pie`          | 62      | Arya (Friend): at his inn                                            |
+| `nymeria`          | 62      | Arya (Mistress): she leaves with her pack                            |
+| `wolkan`           | 61      | Jon, Sansa (Cersei's letter)                                         |
+|                    | 64      | Bran (his chair)                                                     |
+|                    | 65      | Bran (the ravens), Petyr (the only copy)                             |
+
+`STAGE_7_GROUPS` in `thronesRelationships.test.ts` lists the fourteen owners in
+a row of their own, and `thronesSeason7NorthReturningRelationships.test.ts`
+checks every new card, in both locales: closed at its episode − 1 and open at
+it, with its type, kept off the books' side, and each snapshot's people.
+
+## Decisions
+
+- **Jon's page is shared.** This group writes Jon's Winterfell snapshots
+  (61, 62) and his cards on Sansa, Arya, Bran, Ned Umber, Lyanna Mormont, Petyr,
+  Lyanna Stark and Rhaegar. His cards on Daenerys, Davos, Tyrion and Jorah are
+  the Dragonstone group's (#2613), and Tormund's the Beyond the Wall group's
+  (#2616). Until those land, the 61, 62 and 65 snapshots carry Davos's and
+  Tormund's season-6 cards, and the 67 snapshot has no room for them. When the
+  groups merge, each Jon snapshot keeps five cards from both sides.
+- **Jon on Arya and Bran from 65.** Jon never meets them in the season. In
+  "Eastwatch" he tells Daenerys that the two are home, which is the first scene
+  where the pair changes for him.
+- **Jon on his parents at 67.** Bran and Sam learn it, not Jon; the cards say so
+  ("Far from Jon"). The name Jon is given at birth is left out, as in #2563.
+- **Titles name no fate.** Petyr's card on his own trial is typed "Accused" on
+  Sansa's, Arya's and Bran's pages; Walder Frey's card on Arya's page changes
+  from "Man she killed" to "Enemy" at 61.
+- **The letter in Petyr's room.** The synopsis of 65 shows Petyr asking Wolkan
+  whether something is the only copy, then Arya finding Sansa's letter. That
+  Petyr planned it is told only at 66, as a narrator's aside, so no card says he
+  planted it.
+- **The dagger at 66.** Arya leaves Sansa alone with it; the synopsis does not
+  say she hands it over.
+
+## Left out
+
+- **Ned Umber's sight at 62** and Alys Karstark (the books' record alone): as in
+  #2563.
+- **Sansa and the armour, 63**: she tells Yohn Royce to line it with leather.
+  Too slight for a card on either page.
+- **Wolkan at 62 and 66** (Sam's letter to Jon, Cersei's second letter to
+  Sansa): carried by Jon's and Sansa's cards.
+- **Lyanna Mormont after 62**: she is only named at 66, not seen.
+- **Sam's and Gilly's cards on Bran at 67**: the Oldtown group's (#2617).
+- **Edd's and Tormund's own pages**: the Beyond the Wall group's (#2616).
+- **Jaime's, Bronn's, Tyrion's and Sandor's pages at the Dragonpit**: the King's
+  Landing, Dragonstone and Beyond the Wall groups'.

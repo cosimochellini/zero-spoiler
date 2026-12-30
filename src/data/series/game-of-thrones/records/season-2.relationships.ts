@@ -12611,6 +12611,113 @@ const riverlands6 = {
   },
 } satisfies Record<string, Relationship>
 
+// Season 7 at Winterfell and in the North (#2615), the show alone: every
+// snapshot is `source: 'episode'`, its chapter, 344, only ordering it
+// (Game of Thrones Wiki, the synopses of episodes 61 to 67).
+const north7 = {
+  // Brienne, the show: Winterfell in "Dragonstone" (61), "The Spoils of
+  // War" (64) and "Beyond the Wall" (66), and the Dragonpit in "The Dragon
+  // and the Wolf" (67).
+  briSansa61: {
+    character: 'sansa-stark',
+    type: { en: 'Lady she serves', it: 'Lady che serve' },
+    summary: {
+      en: 'The lady she serves, now the Lady of Winterfell. Brienne sees Littlefinger with Sansa and walks over, then asks why he is still at Winterfell.',
+      it: 'La lady che serve, ora lady di Grande Inverno. Brienne vede Ditocorto con Sansa e si avvicina, poi le chiede perché lui sia ancora a Grande Inverno.',
+    },
+  },
+  briPodrick61: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, whom she trains with the sword in Winterfell’s yard. He struggles to keep up.',
+      it: 'Il suo scudiero, che lei addestra con la spada nel cortile di Grande Inverno. Lui fatica a tenere il passo.',
+    },
+  },
+  briPetyr61: {
+    character: 'petyr-baelish',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Littlefinger, who stays on at Winterfell. When Brienne walks over to Sansa, he leaves.',
+      it: 'Ditocorto, che resta a Grande Inverno. Quando Brienne si avvicina a Sansa, lui se ne va.',
+    },
+  },
+  briArya64: {
+    character: 'arya-stark',
+    type: { en: 'Catelyn’s daughter', it: 'Figlia di Catelyn' },
+    summary: {
+      en: 'Catelyn’s younger daughter, home at Winterfell with her sister and brother. Arya asks to spar with her, and the two fight to a draw, each with a blade at the other’s throat.',
+      it: 'La figlia più piccola di Catelyn, tornata a Grande Inverno con la sorella e il fratello. Arya le chiede di battersi con lei, e le due finiscono alla pari, ognuna con una lama alla gola dell’altra.',
+    },
+  },
+  briPodrick64: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire. When they see Catelyn’s three children together, he tells her Catelyn would be proud of her.',
+      it: 'Il suo scudiero. Quando vedono insieme i tre figli di Catelyn, lui le dice che Catelyn sarebbe fiera di lei.',
+    },
+  },
+  briSansa66: {
+    character: 'sansa-stark',
+    type: { en: 'Lady she serves', it: 'Lady che serve' },
+    summary: {
+      en: 'The lady she serves, who sends Brienne to King’s Landing in her place to answer a letter from Cersei. Brienne warns her about Littlefinger and offers to leave Podrick with her; Sansa says she can look after herself.',
+      it: 'La lady che serve, che la manda ad Approdo del Re al posto suo per rispondere a una lettera di Cersei. Brienne la mette in guardia da Ditocorto e le offre di lasciarle Podrick; Sansa risponde che sa badare a sé stessa.',
+    },
+  },
+  briJaime67: {
+    character: 'jaime-lannister',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Jaime, at the meeting in the Dragonpit. When Cersei walks out, Brienne begs him to make her see that the dead matter more than houses and thrones. He walks away without an answer.',
+      it: 'Jaime, all’incontro alla Fossa del Drago. Quando Cersei se ne va, Brienne lo supplica di farle capire che i morti contano più delle casate e dei troni. Lui si allontana senza rispondere.',
+    },
+  },
+  briSandor67: {
+    character: 'sandor-clegane',
+    type: { en: 'Old opponent', it: 'Vecchio avversario' },
+    summary: {
+      en: 'The Hound, whom she once fought over Arya. At the Dragonpit the two agree that each fought to protect her, and Brienne tells him that Arya no longer needs looking after.',
+      it: 'Il Mastino, che un tempo ha combattuto per Arya. Alla Fossa del Drago i due convengono di essersi battuti entrambi per proteggerla, e Brienne gli dice che Arya non ha più bisogno di essere protetta.',
+    },
+  },
+  briPodrick67: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, who comes with her to King’s Landing for the meeting at the Dragonpit.',
+      it: 'Il suo scudiero, che la accompagna ad Approdo del Re per l’incontro alla Fossa del Drago.',
+    },
+  },
+  // Meera, the show: Castle Black in "Dragonstone" (61), her farewell in
+  // "The Spoils of War" (64).
+  meBran61: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she protects. Meera brings Bran to the gate of Castle Black, where the Night’s Watch takes them in.',
+      it: 'Il ragazzo che protegge. Meera porta Bran al cancello di Castello Nero, dove i Guardiani della notte li accolgono.',
+    },
+  },
+  meEdd61: {
+    character: 'eddison-tollett',
+    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    summary: {
+      en: 'The head of the Night’s Watch, who asks who they are at the gate. Meera gives their names, and Edd lets them in once Bran speaks of the battles Edd fought.',
+      it: 'Il capo dei Guardiani della notte, che al cancello chiede chi siano. Meera dice i loro nomi, ed Edd li fa entrare quando Bran parla delle battaglie che Edd ha combattuto.',
+    },
+  },
+  meBran64: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'Bran, safe at Winterfell. Meera comes to say goodbye: she is going home to her family before the dead come. When he only thanks her, she tells him that he died in the cave, and leaves.',
+      it: 'Bran, al sicuro a Grande Inverno. Meera viene a salutarlo: torna dalla sua famiglia prima che arrivino i morti. Quando lui si limita a ringraziarla, lei gli dice che è morto nella grotta, e se ne va.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Dorne and the Reach (#1971). The show: "Blood of My Blood" (56), his
   // gate, ordered at 344 as Gilly's is. The books, each ordered at his
@@ -15573,6 +15680,31 @@ export const season2Relationships = {
         beyond6.meBran306,
         beyond6.meCrow306,
         beyond6.meHodor285,
+      ],
+    },
+    // Season 7, the show (#2615): Castle Black at 61, her farewell at 64.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.meBran61,
+        north7.meEdd61,
+        beyond6.meBenjen60,
+        beyond6.meHodor55,
+        wall4.meJojen40,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.meBran64,
+        north7.meEdd61,
+        beyond6.meBenjen60,
+        beyond6.meHodor55,
+        wall4.meJojen40,
       ],
     },
   ],
@@ -18636,6 +18768,56 @@ export const season2Relationships = {
         riverlands6.briPodrick320,
         riverlands6.briHyle320,
         riverlands5.briGendry268,
+      ],
+    },
+    // Season 7, the show (#2615): Winterfell at 61, 64 and 66, the Dragonpit
+    // at 67.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.briSansa61,
+        north7.briPodrick61,
+        north7.briPetyr61,
+        riverlands6.briJaime58,
+        riverlands6.briBrynden58,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.briArya64,
+        north7.briPodrick64,
+        north7.briSansa61,
+        north7.briPetyr61,
+        riverlands6.briJaime58,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.briSansa66,
+        north7.briArya64,
+        north7.briPodrick64,
+        north7.briPetyr61,
+        riverlands6.briJaime58,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.briJaime67,
+        north7.briSandor67,
+        north7.briPodrick67,
+        north7.briSansa66,
+        north7.briArya64,
       ],
     },
   ],
