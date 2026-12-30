@@ -6553,6 +6553,17 @@
         "got-en-Lyanna_Stark-748777.json",
         "got-en-Winter_Is_Coming-740149.json"
       ]
+    },
+    "dickon-tarly": {
+      "sources": [
+        "got-en-Dickon_Tarly-736325.json",
+        "got-en-Randyll_Tarly-731311.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Eastwatch-740233.json"
+      ]
     }
   },
   "omitted": {
@@ -6560,5 +6571,5 @@
     "weyland": "A show-only maester filed as a named corpse (#2601). He is seen once, already dead, on the archmaester's table at the Citadel, so he has no relationships to author.",
     "sally": "A show-only farmer's daughter filed as a named corpse (#2601). She is seen in one scene of season 4, where Arya and Sandor spend a night at her father's farm, and then dead in season 7; her father has no record, so she has no relationships to author."
   },
-  "pending": { "dickon-tarly": "#2572" }
+  "pending": {}
 }

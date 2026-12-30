@@ -160,6 +160,7 @@ export const season7: ThronesSaga = {
           },
         },
       ],
+      relationships: season7Relationships['dickon-tarly'], // #2572
     },
     // #2570 end.
     // #2601: a named corpse (owner, 2026-12-30: a corpse named on screen

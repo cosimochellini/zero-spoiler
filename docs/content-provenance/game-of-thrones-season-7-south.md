@@ -136,6 +136,40 @@ episode, show only.
   (the season-6 Dorne and Reach inventory). A show side on her record is a step
   on an earlier record, so it is left to #2550's follow-up, not added here.
 
+## Relationships (#2572)
+
+Dickon Tarly, the one owner filed above, gets three snapshots, all
+`source: 'episode'` at chapter 344, in `season-7.relationships.ts`:
+
+| Snapshot                   | Cards                                                                                      |
+| -------------------------- | ------------------------------------------------------------------------------------------ |
+| 62, "Stormborn", his gate  | Randyll (Father), Samwell (Brother), Cersei (Queen), Jaime (Commander)                     |
+| 64, "The Spoils of War"    | Randyll and Jaime rewritten (Jaime: Commander he saved), Bronn (Jaime's sellsword) added   |
+| 65, "Eastwatch", his death | Randyll rewritten, Daenerys (Queen who sentenced him) and Tyrion (Hand of the Queen) added |
+
+The South row of `STAGE_7_GROUPS` lists him, and
+`thronesSeason7SouthRelationships.test.ts` checks each card, in both locales,
+closed at its episode − 1 and open at it, with its type, kept off the books'
+pages, and every card he died with unchanged to the end of the show. A book
+reader sees none of it.
+
+Each card opens no earlier than both records and the fact it states. He dies at
+65 and keeps the cards he died with; nothing on them is later than 65. Left out:
+
+- **"The Queen's Justice"** (63): its synopsis has no scene of his. The sack of
+  Highgarden goes on his cards at 64, where he calls it his first battle.
+- **Cersei and Bronn at 65**: they leave his page there for the five-card cap,
+  to make room for Daenerys and Tyrion, who sentence him and plead with him.
+- **Sam learning of the deaths**: that is "Winterfell" (68), past the window.
+- **Heartsbane by name, and Dickon as his father's heir**: no record holds the
+  sword, and the heir is told only in the books and the wiki's unsourced
+  background. The Samwell card says "the family's Valyrian steel sword".
+- **The Goldroad by name**: it has no record and no checked Italian name, so the
+  cards leave the battle unnamed.
+- **Returning characters' cards on Dickon** (Jaime's at 62 and after), and the
+  season-7 cards between earlier characters of this group (Yara, Ellaria,
+  Olenna, Randyll, Arya's road), are not authored here: #2603 authors those.
+
 ## Other groups
 
 - **Sandor Clegane and the Brotherhood** at the farm of Sally and her father in

@@ -2,9 +2,10 @@ import type { Relationship, Timeline } from '~/data/types'
 
 /**
  * The relationships of the characters season 7 files (#2552), one cast group
- * per child of #2554, Winterfell and the North first (#2563). The stage is
- * the show's alone, so every snapshot is `source: 'episode'`, and its
- * chapter, 344, the books' last site chapter, only orders it (#852). A card
+ * per child of #2554: Winterfell and the North (#2563), and the war in the
+ * south (#2572). The stage is the show's alone, so every snapshot is
+ * `source: 'episode'`, and its chapter, 344, the books' last site chapter,
+ * only orders it (#852). A card
  * opens no earlier than its owner, its person and the fact it states.
  *
  * A returning character's stage-7 snapshots stay in the relationships file
@@ -123,6 +124,109 @@ const north = {
   },
 } satisfies Record<string, Relationship>
 
+// The war in the south (#2572): Dickon Tarly, from "Stormborn" (62), his
+// gate, to "Eastwatch" (65), where he dies and keeps the cards he died with.
+// Every fact is from the Game of Thrones Wiki's pages of Dickon Tarly,
+// Randyll Tarly and episodes 56 and 62 to 65. "The Queen's Justice" (63) has
+// no scene of his in its synopsis, so his page gets no 63 snapshot; the
+// sack of Highgarden is told at 64, where he calls it his first battle.
+const south = {
+  // "Stormborn" (62): Cersei gathers the lords of the Reach at court, Randyll
+  // and Dickon among them; Jaime takes Dickon for "Rickard", then sees
+  // Randyll alone (the episode's "In King's Landing" and Behind the scenes).
+  // The dinner at Horn Hill is "Blood of My Blood" (56).
+  dtRandyll62: {
+    character: 'randyll-tarly',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Lord Randyll Tarly, a bannerman of House Tyrell. Dickon stands beside him when Queen Cersei gathers the lords of the Reach at court, where Randyll warns that Daenerys has three dragons.',
+      it: 'Lord Randyll Tarly, alfiere dei Tyrell. Dickon è al suo fianco quando la regina Cersei raduna a corte i lord dell’Altopiano, e Randyll ricorda che Daenerys ha tre draghi.',
+    },
+  },
+  dtSamwell62: {
+    character: 'samwell-tarly',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His older brother. When Sam came home to Horn Hill with Gilly and her son, Dickon sat at the family table with them, and their father told Sam it was his last night there. Sam left with Gilly and the family’s Valyrian steel sword.',
+      it: 'Il fratello maggiore. Quando Sam è tornato a Collina del Corno con Gilly e il figlio di lei, Dickon era a tavola con loro, e il padre ha detto a Sam che era la sua ultima notte lì. Sam è partito con Gilly e la spada di acciaio di Valyria della famiglia.',
+    },
+  },
+  dtCersei62: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen in King’s Landing. She calls the lords of the Reach to court, Dickon’s father among them, and asks them to stand by the Iron Throne and not follow House Tyrell to Daenerys.',
+      it: 'La regina, ad Approdo del Re. Convoca a corte i lord dell’Altopiano, tra cui il padre di Dickon, e chiede loro di restare fedeli al Trono di Spade invece di seguire Casa Tyrell al fianco di Daenerys.',
+    },
+  },
+  dtJaime62: {
+    character: 'jaime-lannister',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'Cersei’s brother, who leads her armies. At court he takes Dickon for a “Rickard”, and Dickon tells him his name. Jaime then asks to see his father alone.',
+      it: 'Il fratello di Cersei, a capo dei suoi eserciti. A corte scambia Dickon per un “Rickard”, e Dickon gli dice come si chiama. Poi Jaime chiede di parlare da solo con suo padre.',
+    },
+  },
+  // "The Spoils of War" (64): after the sack of Highgarden the Tarlys gather
+  // the Reach's grain; on the ride back Jaime calls Dickon "Rickon", Bronn
+  // laughs at his name, and Dickon owns that he hunted with Tyrell men they
+  // killed; on the Dothraki charge he stabs the warrior fighting Jaime (the
+  // episode's "In the Reach", Behind the scenes, and Dickon Tarly).
+  dtRandyll64: {
+    character: 'randyll-tarly',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Lord Randyll Tarly, who has left House Tyrell for the queen. Dickon fought beside him when Jaime’s army took Highgarden, his first battle, and the two gather the Reach’s grain for King’s Landing until Dothraki riders and a dragon fall on the army.',
+      it: 'Lord Randyll Tarly, che ha lasciato Casa Tyrell per la regina. Dickon ha combattuto al suo fianco quando l’esercito di Jaime ha preso Alto Giardino, la sua prima battaglia, e i due raccolgono il grano dell’Altopiano per Approdo del Re finché cavalieri dothraki e un drago non attaccano l’esercito.',
+    },
+  },
+  dtJaime64: {
+    character: 'jaime-lannister',
+    type: { en: 'Commander he saved', it: 'Comandante da lui salvato' },
+    summary: {
+      en: 'Cersei’s brother, who leads her armies. On the road from Highgarden he gets Dickon’s name wrong again and asks about his first battle; Dickon admits he hunted with some of the Tyrell men they killed. When the Dothraki charge, Dickon stabs a warrior who has Jaime in trouble.',
+      it: 'Il fratello di Cersei, a capo dei suoi eserciti. Sulla strada da Alto Giardino sbaglia di nuovo il nome di Dickon e gli chiede della sua prima battaglia; Dickon ammette di essere andato a caccia con alcuni degli uomini dei Tyrell che hanno ucciso. Alla carica dei dothraki, Dickon pugnala un guerriero che ha messo Jaime in difficoltà.',
+    },
+  },
+  dtBronn64: {
+    character: 'bronn',
+    type: { en: 'Jaime’s sellsword', it: 'Mercenario di Jaime' },
+    summary: {
+      en: 'He rides with Jaime’s army out of Highgarden. He laughs at Dickon’s name, and tells him what the songs about battle leave out.',
+      it: 'Cavalca con l’esercito di Jaime da Alto Giardino. Ride del nome di Dickon, e gli dice che cosa le canzoni sulle battaglie non raccontano.',
+    },
+  },
+  // "Eastwatch" (65): the prisoners are brought before Daenerys; Randyll
+  // will not kneel, Dickon refuses with him, Tyrion urges him to kneel and
+  // asks Daenerys for cells instead, and Drogon burns father and son at her
+  // command (the episode's "In the Reach" and Deaths, and both Tarlys'
+  // pages). Cersei and Bronn leave his page here for the five-card cap.
+  dtRandyll65: {
+    character: 'randyll-tarly',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Lord Randyll Tarly. After the battle they are among the prisoners brought before Daenerys. Randyll will not bend the knee, and Dickon refuses with him, though his father tries to silence him. Holding hands, the two are burned by Drogon at her command.',
+      it: 'Lord Randyll Tarly. Dopo la battaglia sono tra i prigionieri portati davanti a Daenerys. Randyll non piega il ginocchio, e Dickon rifiuta con lui, anche se il padre cerca di zittirlo. Mano nella mano, i due vengono bruciati da Drogon per ordine di Daenerys.',
+    },
+  },
+  dtDaenerys65: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who sentenced him', it: 'Regina che lo ha condannato' },
+    summary: {
+      en: 'The Targaryen queen whose Dothraki and dragon broke the Lannister army. She offers the prisoners a choice, to bend the knee or die. Dickon refuses with his father, and she has Drogon burn them both.',
+      it: 'La regina Targaryen i cui dothraki e il cui drago hanno travolto l’esercito dei Lannister. Offre ai prigionieri una scelta: piegare il ginocchio o morire. Dickon rifiuta con il padre, e lei li fa bruciare entrambi da Drogon.',
+    },
+  },
+  dtTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand. He tells Dickon that he is the future of House Tarly, reminds him what became of House Tyrell and urges him to kneel. When Dickon will not, Tyrion asks Daenerys to hold the two in cells instead.',
+      it: 'Il Primo Cavaliere di Daenerys. Ricorda a Dickon che è il futuro di Casa Tarly e che fine ha fatto Casa Tyrell, e lo esorta a inginocchiarsi. Quando Dickon rifiuta, Tyrion chiede a Daenerys di metterli invece in cella.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season7Relationships = {
   // The show only: "Dragonstone" (61), his gate (#2563).
   'ned-umber': [
@@ -160,6 +264,45 @@ export const season7Relationships = {
         north.rhJon67,
         north.rhRobert67,
         north.rhDaenerys67,
+      ],
+    },
+  ],
+  // The show only: "Stormborn" (62), his gate, "The Spoils of War" (64) and
+  // "Eastwatch" (65), where he dies and keeps these cards (#2572).
+  'dickon-tarly': [
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south.dtRandyll62,
+        south.dtSamwell62,
+        south.dtCersei62,
+        south.dtJaime62,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south.dtRandyll64,
+        south.dtSamwell62,
+        south.dtCersei62,
+        south.dtJaime64,
+        south.dtBronn64,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south.dtRandyll65,
+        south.dtSamwell62,
+        south.dtJaime64,
+        south.dtDaenerys65,
+        south.dtTyrion65,
       ],
     },
   ],
