@@ -102,6 +102,7 @@ const STAGES: (Edge & { stage: number })[] = [
   { stage: 4, episode: 40, chapter: 225 },
   { stage: 5, episode: 50, chapter: 271 },
   { stage: 6, episode: 60, chapter: 344 },
+  { stage: 7, episode: 67, chapter: 344 },
 ]
 
 /**
@@ -1108,6 +1109,21 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   },
 ]
 
+/**
+ * The owners each stage-7 relationships child authors (#2554), one row per
+ * cast group of #2548: its new characters and the earlier characters it
+ * gives a stage-7 snapshot. Each child fills its own row's `owners`. The
+ * stage is the show's alone, so its snapshots are all told in episodes.
+ */
+const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
+  { group: 'Dragonstone', issue: '#2557', owners: [] },
+  { group: 'King’s Landing', issue: '#2560', owners: [] },
+  { group: 'Winterfell and the North', issue: '#2563', owners: [] },
+  { group: 'Oldtown and the Citadel', issue: '#2566', owners: [] },
+  { group: 'Beyond the Wall', issue: '#2569', owners: [] },
+  { group: 'The war in the south', issue: '#2572', owners: [] },
+]
+
 /** Ids in alphabetical order. */
 function byId(a: string, b: string): number {
   return a.localeCompare(b)
@@ -1236,6 +1252,7 @@ describe('Game of Thrones relationship stages', () => {
     { stage: 4, groups: STAGE_4_GROUPS, early: STAGE_4_EARLY },
     { stage: 5, groups: STAGE_5_GROUPS, early: STAGE_5_EARLY },
     { stage: 6, groups: STAGE_6_GROUPS, early: {} },
+    { stage: 7, groups: STAGE_7_GROUPS, early: {} },
   ])(
     'files every stage-$stage owner in exactly one group row',
     ({ stage, groups, early }) => {
@@ -1257,6 +1274,7 @@ describe('Game of Thrones relationship stages', () => {
     ...STAGE_4_GROUPS,
     ...STAGE_5_GROUPS,
     ...STAGE_6_GROUPS,
+    ...STAGE_7_GROUPS,
   ])('moves the $group group ($issue) out of pending', ({ owners: ids }) => {
     for (const id of ids) {
       expect(Object.keys(coverage.authored), id).toContain(id)
@@ -1299,6 +1317,7 @@ describe.each(LOCALES)(
       ...STAGE_4_GROUPS.map((row) => ({ ...row, stage: 4 })),
       ...STAGE_5_GROUPS.map((row) => ({ ...row, stage: 5 })),
       ...STAGE_6_GROUPS.map((row) => ({ ...row, stage: 6 })),
+      ...STAGE_7_GROUPS.map((row) => ({ ...row, stage: 7 })),
     ])(
       'holds the $group selections at the stage-$stage edge',
       ({ owners: ids, stage }) => {

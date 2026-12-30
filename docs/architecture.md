@@ -672,7 +672,7 @@ Sunspear books-only ones. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-places.md`.
 
 The sixth stage, season 6 and the whole of _A Dance with Dragons_, prologue to
-epilogue (episodes 51–60, site chapters 272–344), is being filed under #1937 in
+epilogue (episodes 51–60, site chapters 272–344), was filed under #1937 in
 `records/season-6.ts` and its `SEASON_6_PLACES`. It finishes the books; seasons
 7 and 8 are later, show-only stages. The heading's drawing, a weirwood heart
 tree, is in `art/seasons.ts` and stays out of the archive until the season files
@@ -961,6 +961,13 @@ the bookmark the reader had, so a link from someone further ahead can open
 entries they have not reached. `src/server.ts` is the Worker entry: it adds a
 `Link` header for the stylesheet and the fonts the root route preloads, which
 Cloudflare replays as a `103 Early Hints`.
+
+The seventh stage, season 7 (episodes 61–67), is being filed under #2548 in
+`records/season-7.ts` and its `SEASON_7_PLACES`. It is the first stage past the
+books, so every record and step it files is the show's alone
+(`source: 'episode'`), with chapter 344 only to order it, and it has no
+chronicles. The heading's drawing, a ship at sea, is in `art/seasons.ts` and
+stays out of the archive until the season files a record (#2549).
 
 ### Chronicles
 
