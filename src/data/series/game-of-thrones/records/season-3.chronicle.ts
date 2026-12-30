@@ -1245,7 +1245,7 @@ export const season3Chronicles = {
   ],
   'martyn-lannister': [
     onScreen(
-      [23, 164, 'the-full-moon'],
+      [23, 164],
       { it: 'Le storie sul lupo', en: 'Tales of the wolf' },
       {
         it: 'Martyn Lannister e il fratello [[willem-lannister|Willem]], scudieri di quindici e quattordici anni, sono stati catturati quando gli uomini di [[edmure-tully|Edmure Tully]] hanno respinto i Lannister ai guadi, e sono tenuti in una cella a Delta delle Acque. [[talisa-maegyr|Talisa]] scende a medicare la mano ferita di Martyn. Lui le chiede se sia vero che [[robb-stark|Robb]] di notte si trasforma in lupo e mangia la carne dei suoi nemici. Talisa risponde di sì, ma non quella dei bambini, tranne con la luna piena. Chiede a una guardia se stanotte la luna è piena, poi rassicura il ragazzo spaventato: è al sicuro.',
@@ -1821,7 +1821,7 @@ export const season3Chronicles = {
   ],
   'edric-storm': [
     inBooks(
-      [28, 180, 'the-power-in-a-kings-blood'],
+      [28, 180],
       { it: 'Tre sanguisughe', en: 'Three leeches' },
       {
         it: 'Edric Storm è un figlio bastardo del defunto re [[robert-baratheon|Robert]] e vive a Roccia del Drago. Al ritorno di [[davos-seaworth|Davos]] giocava a mostri e fanciulle nel giardino del castello con [[shireen-baratheon|Shireen]] e il giullare di lei. Il ragazzo, che somiglia a Robert e lo venera, aveva detto a Davos che suo zio [[stannis-baratheon|Stannis]] non avrebbe mai dovuto tagliare le dita a Davos. Ora [[melisandre|Melisandre]] vuole che Edric Storm sia dato al fuoco: nel sangue di un re c’è potere, e lei crede che la morte del ragazzo risveglierebbe il drago di pietra. Stannis non vuole sentirne parlare. Getta invece in un braciere tre sanguisughe gonfie del sangue del ragazzo, una alla volta, e per ognuna nomina un falso re: Joffrey, Balon Greyjoy e Robb Stark.',

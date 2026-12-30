@@ -86,7 +86,7 @@ const SCENES = new Map<
 >([
   [11, [episode, ['sansa-stark', 'sandor-clegane']]],
   [142, [chapter, ['jon-snow', 'ghost-direwolf']]],
-  [23, [episode, ['talisa-maegyr', 'martyn-lannister']]],
+  [23, [episode, ['mance-rayder', 'tormund']]],
   [196, [chapter, ['arya-stark', 'sandor-clegane']]],
 ])
 
@@ -370,15 +370,15 @@ describe('an arc page’s stories', () => {
       locale: 'en',
       season: 'season-3',
       count: 23,
-      shown: 'The full moon',
-      other: 'Tales of the wolf',
+      shown: 'Always the artists',
+      other: 'Twenty men over the Wall',
     },
     {
       locale: 'it',
       season: 'season-3',
       count: 23,
-      shown: 'La luna piena',
-      other: 'Le storie sul lupo',
+      shown: 'Sempre artisti',
+      other: 'Venti uomini oltre la Barriera',
     },
     {
       locale: 'en',
@@ -401,9 +401,8 @@ describe('an arc page’s stories', () => {
       // Remembers", where Sansa talks Joffrey out of drowning Dontos and
       // Sandor backs her (the show's telling), and chapter 142, Jon VIII of
       // A Clash of Kings, where Ghost bites Qhorin and Jon cuts him down (the
-      // books'). Season 3: episode 23, "Walk of Punishment", where Talisa
-      // tells Martyn Lannister that Robb eats children only at the full moon,
-      // and chapter 196, Arya XI of A Storm of Swords, where the Hound tells
+      // books'). Season 3: episode 23, "Walk of Punishment", where Mance
+      // sends Tormund over the Wall with twenty men and Jon, and chapter 196, Arya XI of A Storm of Swords, where the Hound tells
       // Arya that her mother and brother are already dead. The first filed
       // telling is shown, with both subjects.
       const [at, tellers] = sceneAt(count)

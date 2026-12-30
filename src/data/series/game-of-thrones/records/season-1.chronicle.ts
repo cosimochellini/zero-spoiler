@@ -2093,7 +2093,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [29, 185, 'the-direwolf-by-the-lake'],
+      [29, 185],
       { it: 'Il meta-lupo del lago', en: 'The direwolf by the lake' },
       {
         it: 'Con i Thenn di [[styr|Styr]] Jon arriva a un villaggio sulle rive di un lago, e capisce che deve fuggire e avvertire Castello Nero prima che vi arrivino i bruti. I Thenn catturano un vecchio, e Styr ordina a Jon di ucciderlo. Jon esita, e [[ygritte|Ygritte]] taglia la gola al vecchio. All’improvviso un meta-lupo si avventa sui Thenn. Per un attimo Jon pensa a [[ghost-direwolf|Spettro]] o a [[grey-wind|Vento Grigio]]. Nella confusione monta sul cavallo del vecchio e fugge, ma una freccia lo colpisce al polpaccio: crede che l’abbia tirata Ygritte. Galoppa per ore verso Castello Nero.',
@@ -2101,7 +2101,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [30, 192, 'three-arrows'],
+      [30, 192],
       { it: 'Tre frecce', en: 'Three arrows' },
       {
         it: 'Mentre si ferma a curarsi le ferite, Jon si trova davanti [[ygritte|Ygritte]], furiosa, con una freccia incoccata. Le dice che la ama ancora, ma che lei doveva sapere che la lealtà di lui ai Guardiani della notte non era mai sparita. Ygritte lo colpisce con tre frecce mentre lui fugge a cavallo, e lo guarda andare via con le lacrime agli occhi. Gravemente ferito e mezzo svenuto, Jon arriva a Castello Nero portato dal cavallo. Le guardie lo portano dentro, dove [[samwell-tarly|Sam]] e [[pypar|Pyp]], felici di rivederlo, chiedono che venga curato.',
@@ -3543,7 +3543,7 @@ export const season1Chronicles = {
     // Stage 3 (#1664): the show's Castle Black of "Mhysa" (30), at Jon VI
     // (192).
     onScreen(
-      [30, 192, 'three-arrows'],
+      [30, 192],
       { it: 'Jon è tornato', en: 'Jon is back' },
       {
         it: 'A Castello Nero Pyp è con [[samwell-tarly|Sam]], tornato da oltre la Barriera, quando le guardie portano dentro [[jon-snow|Jon]]. Jon è arrivato a cavallo da sud, gravemente ferito da tre frecce e mezzo svenuto, dopo essere fuggito dai bruti. Pyp e Sam sono felicissimi di rivederlo vivo, e insistono perché le sue ferite vengano curate subito.',
@@ -5058,7 +5058,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [26, 181, 'supper-with-roose-bolton'],
+      [26, 181],
       { it: 'A cena con Roose Bolton', en: 'Supper with Roose Bolton' },
       {
         it: 'A cena con [[roose-bolton|Roose Bolton]] e [[brienne-of-tarth|Brienne]], Jaime cerca goffamente di tagliare la carne con una mano sola, finché Brienne, seccata, non lo aiuta. Roose osserva che la cosa più sicura sarebbe ucciderli entrambi, che le guerre costano e che molti pagherebbero parecchio per Jaime. Jaime risponde che suo padre, per quanto impegnato nella guerra, troverebbe il tempo per lui. Roose accetta di mandarlo ad Approdo del Re quando potrà viaggiare, a patto che Jaime dica a lord Tywin che Roose non ha avuto parte nella mutilazione. Brienne invece deve restare, accusata di complicità in tradimento, e le proteste di Jaime non servono.',
@@ -5106,7 +5106,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [25, 175, 'a-lannister-pays-his-debts'],
+      [25, 175],
       {
         it: 'Un Lannister paga sempre i suoi debiti',
         en: 'A Lannister pays his debts',
@@ -9316,7 +9316,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [26, 160, 'lannisters-with-flowers'],
+      [26, 160],
       {
         it: 'Un avvertimento nel parco degli dei',
         en: 'A warning in the godswood',
@@ -10088,7 +10088,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [29, 193, 'bread-and-salt'],
+      [29, 193],
       { it: 'Insulti velati', en: 'Veiled insults' },
       {
         it: 'Lord Walder riceve [[robb-stark|Robb]] nella sala grande delle Torri Gemelle, con l’ottava moglie, Joyeuse, al suo fianco. Non smette di lanciare insulti velati, e chiarisce che il re lo ha tradito infrangendo il suo giuramento solenne. Robb si scusa. Lord Walder fa condurre [[roslin-frey|Roslin]] davanti a [[edmure-tully|Edmure]], e quando [[catelyn-stark|Catelyn]] chiede da mangiare offre pane e sale e accoglie gli ospiti alla sua tavola.',
@@ -10233,7 +10233,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [25, 164, 'three-strokes'],
+      [25, 164],
       { it: 'Un ostaggio da tenere', en: 'A hostage worth keeping' },
       {
         it: 'Dopo che [[rickard-karstark|lord Karstark]] ha ucciso [[willem-lannister|Willem Lannister]] e Tion Frey nelle loro celle, Edmure insiste con [[robb-stark|Robb]] perché tenga Karstark come ostaggio invece di ucciderlo, e perché la notizia della morte degli scudieri non arrivi ai Frey e ai Lannister. Robb si sente tradito da quegli omicidi e non lo ascolta. Condanna a morte Karstark, e all’alba lo decapita di persona nel parco degli dei.',
@@ -12541,7 +12541,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [26, 160, 'lannisters-with-flowers'],
+      [26, 160],
       { it: 'Lannister con i fiori', en: 'Lannisters with flowers' },
       {
         it: 'Sansa prova un nuovo abito, dono di [[cersei-lannister|Cersei]], e passa le giornate con [[margaery-tyrell|Margaery]] e le cugine di lei. Margaery dice di non temere [[joffrey-baratheon|Joffrey]], perché il padre ha accettato il matrimonio solo a patto che il fratello [[loras-tyrell|Loras]] entrasse nella Guardia reale. Nel parco degli dei Sansa racconta a [[dontos-hollard|Dontos]] del progetto di farle sposare Willas. I Tyrell vogliono solo il diritto di Sansa su Grande Inverno, la avverte Dontos: sono Lannister con i fiori. Fuggiranno il giorno delle nozze di Joffrey, come promesso. Sansa sogna ancora una vita con Willas ad Alto Giardino.',
@@ -13998,7 +13998,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [30, 200, 'through-the-nightfort'],
+      [30, 200],
       { it: 'Attraverso il Forte della Notte', en: 'Through the Nightfort' },
       {
         it: 'Nel Forte della Notte abbandonato, Bran racconta a [[meera-reed|Meera]], [[jojen-reed|Jojen]] e [[hodor|Hodor]] la storia del Cuoco Ratto, un confratello dei Guardiani della notte che uccise un ospite sotto il suo tetto. Nella notte un rumore sveglia Bran, che desta gli altri mentre qualcosa esce dal pozzo. Meera lo sopraffà: è [[samwell-tarly|Sam]], con [[gilly|Gilly]]. Sam riconosce Hodor ed [[summer-direwolf|Estate]], e quindi Bran. Bran gli chiede di portarli oltre la Barriera. Sam protesta, ma mostra loro il passaggio e dà loro il suo vetro di drago, che può uccidere gli Estranei. Bran passa oltre la Barriera con i Reed e Hodor.',
@@ -14022,7 +14022,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [29, 184, 'queenscrown'],
+      [29, 184],
       { it: 'Corona della Regina', en: 'Queenscrown' },
       {
         it: 'Bran e gli altri raggiungono un villaggio deserto su un lago, con una torre su un’isola dove, dice Bran, un tempo soggiornò la buona regina Alysanne. Bran sa di una passerella nascosta appena sotto il pelo dell’acqua che porta fin lì. Passano la notte nella torre mentre infuria un temporale terribile, e Bran spiega che le porte della Barriera furono sbarrate quando i suoi castelli vennero abbandonati. Quando [[hodor|Hodor]] comincia a urlare per la paura dei tuoni, Bran lo raggiunge con la mente come fa con [[summer-direwolf|Estate]], e lo calma.',
@@ -14859,7 +14859,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [30, 200, 'through-the-nightfort'],
+      [30, 200],
       { it: 'Attraverso la Barriera', en: 'Through the Wall' },
       {
         it: 'Hodor raggiunge il Forte della Notte abbandonato con [[bran-stark|Bran]] e i Reed. Nella notte qualcosa esce dal pozzo; [[meera-reed|Meera]] lo sopraffà, ed è [[samwell-tarly|Sam]], con [[gilly|Gilly]]. Sam riconosce il gigantesco Hodor ed [[summer-direwolf|Estate]], e capisce così chi è Bran. Sam mostra loro il passaggio e dà loro il suo vetro di drago, e Hodor passa oltre la Barriera con Bran, Meera e [[jojen-reed|Jojen]].',
@@ -14867,7 +14867,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [29, 184, 'queenscrown'],
+      [29, 184],
       { it: 'Tuoni sul lago', en: 'Thunder over the lake' },
       {
         it: 'Hodor e i suoi compagni raggiungono un villaggio deserto su un lago, e per una passerella nascosta sotto il pelo dell’acqua arrivano a una torre su un’isola. Lì passano la notte mentre infuria un temporale terribile. Quando arrivano i tuoni, Hodor comincia a urlare di paura. [[bran-stark|Bran]] lo raggiunge con la mente come fa con [[summer-direwolf|Estate]], e calma il gigante.',
@@ -16065,7 +16065,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [25, 164, 'three-strokes'],
+      [25, 164],
       { it: 'Tre colpi', en: 'Three strokes' },
       {
         it: 'I corpi di [[willem-lannister|Willem Lannister]] e di Tion Frey, assassinati nelle loro celle, vengono deposti davanti a Robb nella sala grande, e il [[greatjon-umber|Greatjon]] porta dentro [[rickard-karstark|lord Karstark]] e quattro dei suoi uomini. Robb fa impiccare i quattro. [[edmure-tully|Edmure]] gli consiglia di tenere Karstark come ostaggio e di non far trapelare le morti, ma Robb si sente tradito e condanna Karstark. All’alba, sotto la pioggia del parco degli dei, prende un’ascia e lo fa di persona, perché Stark e Karstark discendono entrambi dai Primi Uomini. Karstark lo accusa di versare il sangue dei suoi parenti. Robb lo uccide con un solo colpo davanti all’albero del cuore, ma gliene servono tre per staccargli la testa.',
@@ -16116,7 +16116,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [29, 193, 'bread-and-salt'],
+      [29, 193],
       { it: 'Pane e sale', en: 'Bread and salt' },
       {
         it: 'Robb arriva alle Torri Gemelle sotto la pioggia, con [[catelyn-stark|Catelyn]] ed [[edmure-tully|Edmure]] al suo fianco e [[raynald-westerling|ser Raynald]] che porta lo stendardo del re. [[ryman-frey|Ser Ryman Frey]] va loro incontro, irritato perché la regina [[jeyne-westerling|Jeyne]] non è venuta. Alla porta [[grey-wind|Vento Grigio]] si rifiuta di proseguire, e Robb lo lascia fuori con Raynald. Nella sala grande lord [[walder-frey|Walder]] punzecchia Robb sulla promessa infranta. Robb si scusa, e [[roslin-frey|Roslin]] viene presentata a Edmure. Catelyn chiede da mangiare, e lord Walder offre pane e sale e accoglie tutti come ospiti.',
@@ -16610,7 +16610,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [25, 175, 'a-lannister-pays-his-debts'],
+      [25, 175],
       { it: 'Il prigioniero mutilato', en: 'The maimed prisoner' },
       {
         it: 'Roose tiene Harrenhal quando [[vargo-hoat|Vargo Hoat]] arriva con i suoi prigionieri, [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]]. Vargo presenta a Roose lo Sterminatore di re, febbricitante e con la mano della spada mozzata lungo la strada. Roose è disgustato che i mercenari abbiano mutilato Jaime. Fa pulire e fasciare il moncherino da [[qyburn|Qyburn]], e Jaime chiede a Qyburn di occuparsi anche delle ferite di Brienne.',

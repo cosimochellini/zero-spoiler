@@ -297,7 +297,7 @@ export const season2Chronicles = {
     ),
     // The Essos cast of the third stage (#1659): the books', at his show gate.
     inBooks(
-      [41, 152, 'play-over-the-sea'],
+      [41, 152],
       { it: 'Giochi sul mare', en: 'Play over the sea' },
       {
         it: 'Durante la navigazione da Qarth Rhaegal vola sul mare con i suoi fratelli intorno alle navi di [[daenerys-targaryen|Daenerys]]. Lui e [[viserion|Viserion]] spesso giocano tra loro, mentre [[drogon|Drogon]] preferisce cacciare. [[jorah-mormont|Ser Jorah]] e [[arstan-whitebeard|Arstan Barbabianca]] parlano con Daenerys dei draghi: Balerion visse duecento anni. Nella sua cabina Daenerys mostra di aver insegnato ai suoi draghi a sputare fuoco alla parola “dracarys”.',
@@ -393,7 +393,7 @@ export const season2Chronicles = {
     ),
     // The Essos cast of the third stage (#1659): the books', at his show gate.
     inBooks(
-      [41, 152, 'play-over-the-sea'],
+      [41, 152],
       { it: 'Sopra le navi', en: 'Above the ships' },
       {
         it: 'Durante la navigazione da Qarth il drago color crema e oro vola con i suoi fratelli sopra le tre navi di [[daenerys-targaryen|Daenerys]]. Viserion e [[rhaegal|Rhaegal]] spesso giocano insieme in aria, mentre [[drogon|Drogon]] preferisce cacciare. Nella sua cabina Daenerys mostra a [[jorah-mormont|ser Jorah]] che i draghi hanno imparato a sputare fuoco quando lei dice “dracarys”, la parola alto valyriana per il fuoco di drago.',
@@ -646,7 +646,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [21, 154, 'alone-with-the-priestess'],
+      [21, 154],
       { it: 'Solo con la sacerdotessa', en: 'Alone with the priestess' },
       {
         it: 'Dopo le Acque Nere Stannis si chiude a Roccia del Drago e non lascia avvicinare nessuno tranne [[melisandre|Melisandre]]. [[davos-seaworth|Davos]] torna e lo trova abbattuto, solo con lei nella sala della Tavola dipinta. Davos chiama Melisandre sua nemica, la condanna per i roghi di uomini vivi e dice che sta portando Stannis fuori strada. Lei risponde che è stato Davos a convincere Stannis a tenerla lontana dalla battaglia, e che gli uomini bruciati laggiù, suo figlio compreso, pesano su Davos. Davos le punta contro un coltello e le guardie lo bloccano. Stannis lo fa gettare in cella.',
@@ -926,7 +926,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [21, 154, 'alone-with-the-priestess'],
+      [21, 154],
       { it: 'La colpa di Davos', en: 'On Davos’s head' },
       {
         it: 'Dopo le Acque Nere Melisandre fa bruciare vivo chiunque parli contro di lei, e [[stannis-baratheon|Stannis]] non lascia avvicinare nessun altro. [[davos-seaworth|Davos]] torna a Roccia del Drago e li trova soli nella sala della Tavola dipinta. La chiama sua nemica, la condanna per i sacrifici umani e dice che sta portando Stannis fuori strada. Melisandre gli ricorda che è stato lui a convincere Stannis a tenerla lontana dalla battaglia, e lascia intendere che le migliaia di uomini bruciati, suo figlio compreso, sono morti per questo. Davos le punta contro un coltello e le guardie lo bloccano. Stannis lo fa gettare in cella.',
@@ -982,7 +982,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [28, 180, 'the-power-in-a-kings-blood'],
+      [28, 180],
       {
         it: 'Il potere nel sangue di un re',
         en: 'The power in a king’s blood',
@@ -1817,7 +1817,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [26, 181, 'supper-with-roose-bolton'],
+      [26, 181],
       { it: 'Trattenuta a Harrenhal', en: 'Held at Harrenhal' },
       {
         it: 'Brienne cena con [[roose-bolton|Roose Bolton]] e [[jaime-lannister|Jaime]] e, seccata dai goffi tentativi di Jaime di tagliare la carne con una mano sola, lo aiuta. Roose dice che la cosa più sicura sarebbe ucciderli entrambi, ma accetta di mandare Jaime ad Approdo del Re se Jaime dirà a lord Tywin che non è stato Roose a mutilarlo. Brienne non partirà con lui: Roose la trattiene a Harrenhal, accusata di complicità in tradimento, nonostante le proteste di Jaime.',
@@ -1865,7 +1865,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [25, 175, 'a-lannister-pays-his-debts'],
+      [25, 175],
       { it: 'Il grido di Jaime', en: 'Jaime’s shout' },
       {
         it: 'Sulla strada per Harrenhal [[jaime-lannister|Jaime]] ha perso la mano della spada, e la ferita si infetta. Quando di notte alcuni dei Bravi Camerati vengono a stuprare Brienne, Jaime le dice di portare la mente lontano; lei vuole resistere. Jaime la salva di nuovo gridando “zaffiri” così forte che [[vargo-hoat|Vargo Hoat]] lo sente, e Brienne lo ringrazia. A Harrenhal Vargo li presenta a [[roose-bolton|Roose Bolton]], il cui guaritore, [[qyburn|Qyburn]], cura il moncherino di Jaime, e Jaime gli chiede di occuparsi anche delle ferite di Brienne.',
@@ -2611,7 +2611,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [23, 164, 'the-full-moon'],
+      [23, 164],
       { it: 'La luna piena', en: 'The full moon' },
       {
         it: 'A Delta delle Acque, dopo il funerale di [[hoster-tully|lord Hoster]], Talisa scende nelle celle a medicare le ferite di [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]], due scudieri di quattordici e quindici anni catturati ai guadi. Martyn le chiede se [[robb-stark|Robb]] si trasformi davvero in lupo e mangi la carne dei suoi nemici. Talisa risponde di sì, ma non quella dei bambini, tranne con la luna piena. Chiede alla guardia se stanotte la luna è piena, poi rassicura il ragazzo terrorizzato: è al sicuro.',
@@ -4938,7 +4938,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [29, 185, 'the-direwolf-by-the-lake'],
+      [29, 185],
       { it: 'La gola del vecchio', en: 'The old man’s throat' },
       {
         it: 'A sud della Barriera Ygritte è con i Thenn di [[styr|Styr]] quando arrivano a un villaggio sulle rive di un lago e catturano un vecchio. Styr ordina a [[jon-snow|Jon]] di ucciderlo. Jon esita, e Ygritte taglia la gola al vecchio con il pugnale. Poco dopo un meta-lupo si avventa sui Thenn, e Jon fugge sul cavallo del vecchio. Una freccia lo colpisce al polpaccio mentre si allontana: Jon crede che l’abbia tirata Ygritte.',
