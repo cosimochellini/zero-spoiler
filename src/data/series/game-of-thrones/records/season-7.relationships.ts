@@ -31,7 +31,7 @@ const north = {
   },
   nuSansa61: {
     character: 'sansa-stark',
-    type: { en: 'Lady of House Stark', it: 'Dama di Casa Stark' },
+    type: { en: 'Lady of House Stark', it: 'Lady di Casa Stark' },
     summary: {
       en: 'Eddard Stark’s daughter, at Jon’s council in Winterfell. Sansa asks Jon to give Last Hearth to a house that stayed loyal, as punishment for the Umbers siding with the Boltons. Jon refuses, and Ned keeps his castle.',
       it: 'La figlia di Eddard Stark, al consiglio di Jon a Grande Inverno. Sansa chiede a Jon di dare l’Ultimo Focolare a una casata rimasta fedele, per punire gli Umber che si erano schierati con i Bolton. Jon rifiuta, e Ned conserva il suo castello.',
