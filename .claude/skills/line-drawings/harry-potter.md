@@ -16,7 +16,10 @@ is copied. A comment above each drawing names the object and its chapter.
   later. A few are
   ahead of their record and give away no plot: Harry's glasses, Petunia's
   scissors and Dudley's presents (chapter 2 objects, chapter 1 records), the
-  story heading's letter (chapter 3) and each house's animal.
+  story heading's letter (chapter 3), the front of King's Cross (chapter 6) and
+  each house's animal.
+- **No lettering, but for one seal.** The H on Hogwarts' seal is the school's
+  emblem. Percy's badge has a star in place of its letter.
 - **One drawing serves three media.** Leave out an object one of them
   contradicts: Percy has his badge and not his glasses, which the films drop.
 - **A secret is a stage.** Quirrell's turban, on from chapter 7, comes off at chapter 17 and film 1,

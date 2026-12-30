@@ -328,13 +328,13 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'filch', tint: 'sand' },
     },
-    // Books: Percy says his name on the way to the common room. Films: cut from the first one. Show: not in episodes 1 and 2.
+    // Books: Percy says his name on the way to the common room. Films: cut from the first one. Show: the wiki lists a mention in episode 2, which no page read describes.
     {
       id: 'peeves',
       kind: 'character',
-      revealedAtEpisode: 8,
+      revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 7,
-      source: 'chapter',
+      untold: NOT_SHOWN.untold,
       name: { en: 'Peeves', it: 'Pix' },
       summary: {
         en: 'The poltergeist of Hogwarts, who throws things at the first-years.',
@@ -730,8 +730,8 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'Most wizards avoid his name and call him You-Know-Who. He could not kill the baby Harry, and nobody knows why.',
-        it: 'Quasi tutti i maghi evitano il suo nome e lo chiamano Tu-Sai-Chi. Non è riuscito a uccidere il piccolo Harry, e nessuno sa perché.',
+        en: 'Most wizards avoid his name and call him You-Know-Who. He could not kill the baby Harry.',
+        it: 'Quasi tutti i maghi evitano il suo nome e lo chiamano Tu-Sai-Chi. Non è riuscito a uccidere il piccolo Harry.',
       },
       status: [
         { episode: 1, chapter: 1, film: 1, value: 'unknown' },
@@ -1100,18 +1100,13 @@ export const philosophersStone: PotterSaga = {
     'peeves': {
       role: { en: 'Poltergeist', it: 'Poltergeist' },
       affiliation: [
-        {
-          episode: 8,
-          chapter: 7,
-          source: 'chapter',
-          value: { en: 'Hogwarts', it: 'Hogwarts' },
-        },
+        { ...NOT_SHOWN, chapter: 7, value: { en: 'Hogwarts', it: 'Hogwarts' } },
       ],
       log: {
         en: 'Percy tells him to leave, and he drops a bundle of walking sticks on Neville.',
         it: 'Percy gli dice di andarsene, e lui lascia cadere un fascio di bastoni su Neville.',
       },
-      status: [{ episode: 8, chapter: 7, source: 'chapter', value: 'alive' }],
+      status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
     },
     'flitwick': {
       role: [

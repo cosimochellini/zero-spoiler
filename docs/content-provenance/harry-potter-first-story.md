@@ -48,7 +48,7 @@ pinned in `sources.json` under `hp-en-`.
 | Ginny Weasley / Ginny Weasley (`ginny-weasley`)                                                   | character | 6       | 2            | 1        | Books: her mother says her name on the platform. Show: with her mother at the station.                                                                               |
 | Severus Snape / Severus Piton (`severus-snape`)                                                   | character | 7       | 2            | 1        | Books: Percy names him at the feast; who says his first name is not checked. Show: Ron says it at the feast.                                                         |
 | Filch / Gazza (`filch`)                                                                           | character | 7       | not told yet | 1        | Books: Dumbledore names him at the feast. Films: the caretaker of the first film. Show: seen at the feast in episode 2, not named by any source read.                |
-| Peeves / Pix (`peeves`)                                                                           | character | 7       | not told     | not told | Books: Percy says his name on the way to the common room. Films: cut from the first one. Show: not in episodes 1 and 2.                                              |
+| Peeves / Pix (`peeves`)                                                                           | character | 7       | not told yet | not told | Books: Percy says his name on the way to the common room. Films: cut from the first one. Show: the wiki lists a mention in episode 2, which no page read describes.  |
 | Flitwick / Vitious (`flitwick`)                                                                   | character | 9       | not told yet | 1        | Books: McGonagall says his name at his classroom door. Films: the teacher of the feather lesson. Show: seen at the feast in episode 2, not named by any source read. |
 | Firenze / Fiorenzo (`firenze`)                                                                    | character | 15      | not told yet | 1        | Books: another centaur says his name. Films: Hagrid greets him. Show: not in episodes 1 and 2.                                                                       |
 | Slytherin / Serpeverde (`slytherin`)                                                              | faction   | 5       | 2            | 1        | Books and show: Draco names it in the robe shop.                                                                                                                     |
@@ -95,7 +95,7 @@ not tell it.
   alone: the first film shows the lesson and does not say its name.
 
 A text with no date is read in all three media, so it says only what each of
-them tells.
+them tells, and what still holds at the end of the first film.
 
 ## Left out
 

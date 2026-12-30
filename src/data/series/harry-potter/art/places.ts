@@ -124,7 +124,8 @@ export const PLACE_DRAWINGS = {
     shadow(80, 182, 62),
   ],
   // The front of the station, two great arches and the clock between them in
-  // tint: chapter 6, film 1, episode 2.
+  // tint: chapter 6, film 1, episode 2. The record opens at chapter 5, which
+  // names the station; its front tells nothing more.
   'kings-cross': [
     { d: 'M12 150 V60 H148 V150' },
     { d: 'M20 150 V100 Q42 66 64 100 V150 M96 150 V100 Q118 66 140 100 V150' },

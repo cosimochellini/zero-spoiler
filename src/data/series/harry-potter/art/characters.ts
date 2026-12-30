@@ -284,7 +284,7 @@ export const CHARACTER_DRAWINGS = {
     shadow(80, 188, 50),
   ],
   // The prefect's badge, in tint, pinned to the front of his robes: chapter 6,
-  // film 1, episode 2.
+  // film 1, episode 2. A star stands in for its letter.
   'percy-weasley': [
     {
       d: 'M 35.8 38 H 124.2 V 95.8 Q 124.2 136.6 80 157 Q 35.8 136.6 35.8 95.8 Z',
