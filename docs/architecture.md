@@ -823,9 +823,10 @@ placeholder bust until #2562 draws it. The season has no chronicles, so
 Its war in the south group (#2570) files Dickon Tarly at 62, where he gives
 Jaime his name at Cersei's court, with his death at 65. He shows the placeholder
 bust until #2571 draws him. The season has no chronicles, so `coverage.json`
-waives his stories, his death drawing until #2571, and the leads its stories do
-not name. Harrag and three of the Lannister soldiers Arya meets stay pending.
-Its inventory is `docs/content-provenance/game-of-thrones-season-7-south.md`.
+waives his stories and the leads no story names; it also waives his death
+drawing until #2571. Harrag and three of the Lannister soldiers Arya meets stay
+pending. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-south.md`.
 
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). Their
