@@ -22,16 +22,18 @@ Sam, Gilly and little Sam, Archmaester Ebrose and Jorah's cure.
   "Eastwatch", Weyland, Pylos, Faull, Ch'Vyalthan, Sam (Gilly's son), High
   Septon (Robert's Rebellion), the Citadel maester of season 6, the Conclave,
   Archmaester, the Order of Maesters, the Citadel and the Stone Men; the
-  season-7 sections of Samwell Tarly, Gilly and Jorah Mormont; and "The Iron
-  Throne", for Ebrose's later scenes. All were read through the wiki's API and
-  are pinned in `sources.json`. Every open point is under `unverified` in
+  season-7 sections of Samwell Tarly, Gilly and Jorah Mormont; "The Winds of
+  Winter" (60) and its Appearances subpage; and "The Iron Throne", for Ebrose's
+  later scenes. All were read through the wiki's API and are pinned in
+  `sources.json`. Every open point is under `unverified` in
   `game-of-thrones.json`.
 
 Candidates come from every "In Oldtown" synopsis of the season (61, 62, 63 and
 65; 64, 66 and 67 have no Oldtown section), its notes under Behind the scenes,
 the Firsts and Cast lists and the Appearances subpages of those episodes, and
 every person those sections link to. Historical figures linked only in the
-episodes' commentary (Behind the scenes, In the books) are not listed.
+episodes' commentary (Behind the scenes, In the books) are not listed, unless
+the commentary says the name is shown on screen.
 
 Counts: 0 filed, 1 pending, the rest omitted or other groups'.
 
@@ -58,7 +60,8 @@ episode, show only.
   read there says his name. "Dragonstone" lists him among its Firsts, which is a
   floor, not a gate. The pages read for season 8 name him in narration only.
   Owner check: whether Sam, Jorah or another archmaester says "Ebrose" in 60,
-  61, 62, 63 or 65.
+  61, 62, 63 or 65. A naming at 60 would gate him at his first sight, 61, as
+  Wolkan's at 45 gates him at 51.
 
 ## Omitted
 
@@ -86,9 +89,10 @@ episode, show only.
 - **Only mentioned in Oldtown:** Archmaester Pylos, whose forbidden greyscale
   treatment Sam follows (62); Ch'Vyalthan and Faull, whose books Ebrose hands
   Sam (62); High Septon Maynard, whose diary Gilly reads (65); Jenny of
-  Oldstones and Lodos (65); Lomas Longstrider, whose name is legible in a book
-  Sam reads (61); Shireen Baratheon, Maester Cressen, Jeor Mormont and Stannis
-  Baratheon, already filed.
+  Oldstones, Lodos and Elia Martell (65); Lomas Longstrider, whose name is
+  legible in a book Sam reads (61); Daenerys Targaryen, whom Jorah asks about
+  (61), Shireen Baratheon, Maester Cressen, Jeor Mormont and Stannis Baratheon,
+  already filed.
 
 ## Other groups
 
@@ -96,6 +100,8 @@ episode, show only.
   Winterfell and the North (#2561).
 - **Rhaegar Targaryen**, only mentioned in Oldtown (65), first seen at
   Winterfell (67): Winterfell and the North (#2561).
+- **Lyanna Stark**, only mentioned in Oldtown (65), first seen at Winterfell
+  (67): Winterfell and the North (#2561).
 - Little Sam at Winterfell (67) is in that episode's cast list, not its
   synopsis; he is omitted above.
 - **Jorah Mormont's** return to Daenerys (63 onward) is Dragonstone's (#2555)
