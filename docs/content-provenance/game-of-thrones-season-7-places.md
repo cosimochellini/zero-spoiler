@@ -51,10 +51,15 @@ and the Wolf" (67). The gate takes the naming, as `filing-records` §2 rules
 344, and a visit needs a later chapter, so the summit cannot be a `visits`
 entry: the log says only what the soldier says (owner check below).
 
-It has its own drawing (the broken ring of tiers, one tall wall of arches, and
-one of the small dragon skulls the snow falls on at the end of episode 67; the
-accent is the skull), `filedHere: []` for the cast groups (#2552) to fill, and a
-point on the map.
+The books name it (at least at site 152), but no book shares this stage, so it
+stays show only.
+
+It has its own drawing (the broken ring of tiers, its front wall fallen low, and
+one tall wall of arches; the accent is that wall), `filedHere: []` for the cast
+groups (#2552) to fill, and a point on the map. Its texts and its drawing hold
+only what episode 61 tells, a ruin in the capital: the arena, its dragons' past
+and the skulls inside are first seen at 67, and nothing of them is drawn or
+written (verifier, #2592).
 
 ## Map points (1)
 

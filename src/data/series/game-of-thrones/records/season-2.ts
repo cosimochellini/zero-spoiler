@@ -4732,8 +4732,8 @@ export const SEASON_2_PLACES: Record<
         chapter: 344,
         source: 'episode',
         value: {
-          it: 'L’esercito dei Lannister prende il castello in una battaglia rapida, e Jaime Lannister trova Olenna Tyrell che lo aspetta da sola nel suo studio.',
-          en: 'The Lannister army takes the castle in a swift battle, and Jaime Lannister finds Olenna Tyrell waiting alone in her study.',
+          it: 'L’esercito dei Lannister prende il castello in una battaglia rapida, e Jaime Lannister trova Olenna Tyrell seduta da sola nel suo studio.',
+          en: 'The Lannister army takes the castle in a swift battle, and Jaime Lannister finds Olenna Tyrell sitting alone in her study.',
         },
       },
     ],

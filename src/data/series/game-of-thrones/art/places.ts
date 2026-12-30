@@ -3355,16 +3355,17 @@ const GRIFFINS_ROOST: Stroke[] = [
 
 /**
  * The Dragonpit: the broken ring of stone tiers on its hill in King's
- * Landing, one tall wall of arches still standing at the back, and one of
- * the small dragon skulls the snow falls on at the end of "The Dragon and
- * the Wolf" (episode 67), where the summit is held, the show's alone. A
- * soldier calls it a ruin in "Dragonstone" (episode 61), where it opens.
- * The tall wall's far face is hatched; the accent is the skull.
+ * Landing, its front wall fallen low, and one tall wall of arches still
+ * standing at the back, as the summit finds it in "The Dragon and the Wolf"
+ * (episode 67), the show's alone. A soldier calls it a ruin in
+ * "Dragonstone" (episode 61), where it opens, so the ruin is no reveal.
+ * Nothing first seen at 67 inside it is drawn. The tall wall's far face is
+ * hatched; the accent is that wall.
  */
 const DRAGONPIT: Stroke[] = [
   { d: 'M16 112 Q16 86 80 86 Q144 86 144 112' },
   {
-    d: 'M28 110 Q30 96 80 96 Q130 96 132 110 M42 112 Q44 106 56 105 M100 106 Q114 106 118 112',
+    d: 'M28 110 Q30 96 80 96 Q130 96 132 110 M42 112 Q46 104 80 104 Q114 104 118 112',
     role: 'soft',
   },
   {
@@ -3375,13 +3376,9 @@ const DRAGONPIT: Stroke[] = [
     d: 'M22 138 V128 Q26 122 30 128 V141 M36 143 V130 Q40 124 44 130 V146 M116 146 V132 Q120 126 124 132 V143 M130 141 V128 Q134 122 138 128 V138',
     role: 'soft',
   },
-  { d: 'M96 92 V52 L102 46 L108 54 L114 48 L120 56 V96' },
+  { d: 'M96 92 V52 L102 46 L108 54 L114 48 L120 56 V96', role: 'accent' },
   { d: 'M102 92 V72 Q108 64 114 72 V92 M104 62 V56', role: 'soft' },
   { d: 'M120 60 l-5 3 M120 74 l-5 3 M120 88 l-5 3', role: 'ambient' },
-  {
-    d: 'M62 118 Q60 108 70 108 L94 114 Q99 116 95 119 L72 121 Q63 122 62 118 M70 113 h0.01 M73 121 L90 125 M64 110 L54 104 M68 108 L62 101',
-    role: 'accent',
-  },
   shadow(80, 156, 66),
 ]
 

@@ -52,8 +52,8 @@ export const season7: ThronesSaga = {
       revealedAtChapter: 344,
       name: { it: 'Fossa del Drago', en: 'the Dragonpit' },
       summary: {
-        it: 'Le rovine dell’arena di Approdo del Re dove i Targaryen tenevano un tempo i loro draghi.',
-        en: 'The ruins of the arena in King’s Landing where the Targaryens once kept their dragons.',
+        it: 'Un monumento di Approdo del Re, ormai in rovina.',
+        en: 'A monument of King’s Landing, now in ruins.',
       },
       visual: { art: 'dragonpit', tint: 'sand' },
     },
@@ -73,10 +73,7 @@ export const SEASON_7_PLACES: Record<
   dragonpit: {
     form: 'ruin',
     region: 'the-crownlands',
-    landmark: {
-      it: 'Un’arena di pietra in rovina, con il teschio di un drago sul fondo',
-      en: 'A ruined stone arena, a dragon’s skull on its floor',
-    },
+    landmark: { it: 'Rovine nella capitale', en: 'Ruins in the capital' },
     log: {
       it: 'Un giovane soldato dei Lannister che Arya Stark incontra per strada racconta di essere andato a vederla nella capitale e di averla trovata in rovina.',
       en: 'A young Lannister soldier Arya Stark meets on the road says he went to see it in the capital and found it a ruin.',
