@@ -828,21 +828,22 @@ their stories and the season's leads. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-north.md`.
 
 Its war in the south group (#2570) files Dickon Tarly at 62, where he gives
-Jaime his name at Cersei's court, with his death at 65. He shows the placeholder
-bust until #2571 draws him. The season has no chronicles, so `coverage.json`
-waives his stories and the leads no story names; it also waives his death
-drawing until #2571. Harrag and three of the Lannister soldiers Arya meets stay
-pending. Its inventory is
-`docs/content-provenance/game-of-thrones-season-7-south.md`.
+Jaime his name at Cersei's court, with his death at 65. #2571 draws him in
+`art/oldtown.ts` beside his father: the Tarly standard, burnt from 65. The
+season has no chronicles, so `coverage.json` waives his stories and the leads no
+story names. Harrag and three of the Lannister soldiers Arya meets stay pending.
+Its inventory is `docs/content-provenance/game-of-thrones-season-7-south.md`.
 
 Two named corpses (#2601) follow the owner's ruling that a corpse named on
 screen counts as a character. Weyland, the maester the archmaester names over
 his body at the Citadel, opens dead at 61. Sally, the farmer's daughter Arya and
 the Hound meet in season 4, is filed in `season-4.ts` at 33, where her father
-names her, with her death at 61, where the Brotherhood find her body. Both show
-the placeholder bust until their drawing children draw them: #2565 for Weyland,
-#2568 for Sally. `coverage.json` waives Weyland's stories under #2075, Sally's
-season-4 story until #2605 decides it, and her death drawing until #2568.
+names her, with her death at 61, where the Brotherhood find her body. #2565
+draws Weyland in `art/oldtown.ts`, his body under a sheet with a maester's
+chain, and #2568 draws Sally in `art/riverlands.ts`, a pot of rabbit stew that
+is cold and empty from 61. With them no record shows the placeholder bust any
+more, and `PERSON` is gone. `coverage.json` waives Weyland's stories under #2075
+and Sally's season-4 story until #2605 decides it.
 
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). The
@@ -1438,9 +1439,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 7                                                                                       |
-| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
+| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 311 redrawings of 222 records |
 | Chronicle stories      | 3091, for 338 characters                                                                |
-| Dated timelines        | 1744                                                                                    |
+| Dated timelines        | 1746                                                                                    |
 | Affiliation steps      | 432                                                                                     |
 | Status steps           | 667                                                                                     |
 | Later visits to places | 53                                                                                      |

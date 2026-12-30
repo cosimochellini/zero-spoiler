@@ -1154,6 +1154,41 @@ const MAIL_ON_FUR: Stroke[] = [
   shadow(80, 162, 70),
 ]
 
+/**
+ * The iron pot on its three feet, its lugs and the far side hatched, as
+ * both of Sally's drawings keep it.
+ */
+const STEW_POT: Stroke[] = [
+  { d: 'M46 92 Q44 128 64 138 H96 Q116 128 114 92' },
+  { d: 'M58 136 l-4 10 M102 136 l4 10 M80 139 V148' },
+  { d: 'M104 102 l4 -4 M106 114 l4 -4 M102 126 l4 -4', role: 'ambient' },
+  {
+    d: 'M46 94 Q40 92 40 98 Q40 104 47 104 M114 94 Q120 92 120 98 Q120 104 113 104',
+    role: 'soft',
+  },
+]
+
+/**
+ * Sally: a pot of rabbit stew, steaming, a ladle in it. Her father says
+ * "Sally here makes rabbit stew just like her mum used to do" to Arya and
+ * the Hound at their farm in "Breaker of Chains" (episode 33), where the
+ * record opens (Game of Thrones Wiki, Sally, quote). The stew is her one
+ * detail in the show; the pot, its feet and the ladle are drawn by eye; no
+ * frame viewed. The show's alone. The pot's far side is hatched; the
+ * accent is the stew.
+ */
+const RABBIT_STEW: Stroke[] = [
+  ...STEW_POT,
+  { d: ellipse(80, 92, 34, 9) },
+  { d: ellipse(80, 93, 28, 5), role: 'accent' },
+  { d: 'M94 93 L114 52 M112 56 l4 2', role: 'soft' },
+  {
+    d: 'M66 82 q-6 -8 0 -16 q6 -8 0 -16 M80 80 q-6 -8 0 -16 q6 -8 0 -16',
+    role: 'soft',
+  },
+  shadow(80, 152, 44),
+]
+
 /** The first season's Riverlands and kingsroad cast (#1057), keyed by record id. */
 export const RIVERLANDS_DRAWINGS = {
   'jason-mallister': EAGLE_HELM,
@@ -1203,10 +1238,53 @@ export const RIVERLANDS_DRAWINGS = {
   'genna-lannister': LION_STANDARD,
   'emmon-frey': DECREE,
   'daven-lannister': MAIL_ON_FUR,
+  // The seventh stage's named corpse filed at her season-4 naming (#2601,
+  // drawn by #2568).
+  'sally': RABBIT_STEW,
 } satisfies Drawings
 
 /** The Riverlands cast drawn again later in the story. */
 export const riverlandsRedrawn: Redrawings = {
+  'sally': [
+    // The same pot, cold and empty, its rim crusted with snow and snow
+    // falling around it: the Brotherhood, riding north with the Hound,
+    // shelter at the farmhouse and find her and her father long dead
+    // inside, and the Hound and Thoros bury them in the snow, in
+    // "Dragonstone" (episode 61; Game of Thrones Wiki, Sally, and the
+    // episode's "In the Riverlands"). The show's alone: the books have no
+    // Sally, so chapter 344, their last, orders it. How she dies is not
+    // drawn. The accent moves to the empty rim.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...STEW_POT,
+        { d: ellipse(80, 92, 34, 9), role: 'accent' },
+        { d: 'M50 94 Q80 101 110 94', role: 'soft' },
+        { d: 'M48 88 Q56 82 64 85 M96 84 Q106 82 112 88', role: 'soft' },
+        {
+          d: dots([
+            [40, 50],
+            [62, 40],
+            [96, 46],
+            [122, 56],
+            [52, 66],
+            [110, 70],
+            [30, 82],
+            [134, 84],
+            [84, 30],
+          ]),
+          role: 'ambient',
+        },
+        {
+          d: 'M20 148 Q40 142 60 146 Q80 150 100 145 Q120 141 140 147',
+          role: 'ambient',
+          dashed: true,
+        },
+      ],
+    },
+  ],
   'lommy': [
     // The show's: Polliver kills him in "What Is Dead May Never Die"
     // (episode 13), before the show names him at episode 31 ("What the

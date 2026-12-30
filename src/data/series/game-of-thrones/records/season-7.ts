@@ -340,7 +340,9 @@ export const season7: ThronesSaga = {
     // episode's synopsis says only that Sam helps dissect a corpse. The
     // Oldtown inventory (#2564) had omitted him as a bit part pending this
     // ruling. The books have no Weyland. Italian: the name is kept, as no
-    // Italian Wikipedia page or section has him.
+    // Italian Wikipedia page or section has him. Yellow, the Order's gold,
+    // not the filed ivory: an ivory accent is lost against the ink at 56 px
+    // (#2201, #2565).
     {
       id: 'weyland',
       kind: 'character',
@@ -352,7 +354,7 @@ export const season7: ThronesSaga = {
         it: 'Un maestro della Cittadella, morto, il cui corpo viene sezionato da un arcimaestro.',
         en: 'A dead maester of the Citadel, whose body an archmaester dissects.',
       },
-      visual: { art: 'weyland', tint: 'ivory' },
+      visual: { art: 'weyland', tint: 'yellow' },
     },
     // #2601 end.
   ],
