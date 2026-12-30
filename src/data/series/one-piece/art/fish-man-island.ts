@@ -21,8 +21,6 @@ import { SUNNY_SHIP } from './water-seven'
 
 /** The Sunny made small enough to sail inside its coating, in the arc's drawing. */
 const SUNNY_DESCENT = 'translate(24 48) scale(0.69)'
-/** The slant Fukaboshi's trident is drawn at. */
-const FUKABOSHI_SLANT = 'rotate(16 80 110)'
 /** Where Hyouzou's gourd stands, leaning toward his sword. */
 const HYOUZOU_GOURD = 'translate(118 180) rotate(-16)'
 /** The tilt of the pill Zeo holds up. */
@@ -383,18 +381,23 @@ export const fishManIslandArt = {
     shadow(62, 154, 30),
   ],
 
-  // The Flying Dutchman side on, the ghost ship he sails: torn sails hanging
-  // from their yards in his colour, the mainmast built up like a clock
-  // tower, a high stern and ragged holes in the hull. No flag, no name and
-  // no figurehead. It looms out of the dark at 525, with its captain still a
-  // shadow on deck. The mast cut by his own axe is a stage at 532, in
-  // `fishManIslandRedrawn`.
+  // Fedora and jagged moustache on the wanted poster (529), before the axe at 532.
   'vander-decken-ix': [
-    ...DUTCHMAN_HULL,
-    { d: 'M70 116 V40 M78 116 V40 M66 40 H82 V24 H66 Z M64 24 L74 8 L84 24' },
-    { d: 'M66 32 H82', role: 'soft' },
-    ...DUTCHMAN_RIG,
-    ...SEA,
+    {
+      d: 'M11 70Q86 44 149 69Q103 83 11 70ZM36 59L45 18L77 28L114 14L125 59M38 76L18 104L30 101L14 135L32 126L21 158L52 147M124 75L143 104L131 101L148 135L130 126L140 158L110 147',
+    },
+    {
+      d: 'M44 84L66 92L56 95M94 92L117 84L105 95M75 92L68 118L87 101M61 131L102 125L83 141ZM73 130L79 136L84 128L89 134L93 128M64 142L81 166L98 141M76 153L78 171M87 153L85 171',
+    },
+    {
+      d: 'M69 110Q55 115 38 111L47 118L36 121L59 125L79 117L99 122L124 114L112 112L121 104Q98 114 82 109M39 46Q79 40 122 46',
+      role: 'accent',
+    },
+    {
+      d: 'M42 139L52 147M119 137L110 147M51 33L59 36M100 33L108 28M30 166Q48 174 61 171M101 171L126 165',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   'hody-jones': [...HODY_JONES_HEAD, shadow(80, 188, 47)],
@@ -453,38 +456,23 @@ export const fishManIslandArt = {
     },
     shadow(80, 188, 46),
   ],
-  // His gold trident at a slant, long and thin as he carries it: three
-  // straight prongs rising from a square-cornered crossbar, the middle one
-  // the tallest, all in his colour, over a small collar and a capped butt.
-  // Nothing in it is a shark, and it is not his father's crowned one.
+  // The forehead mark and neck stripes between the waves of hair at the port (529).
   'fukaboshi': [
-    { d: 'M78 64 V188 H82 V64', transform: FUKABOSHI_SLANT },
-    { d: 'M76 188 h8 v6 h-8 Z', transform: FUKABOSHI_SLANT },
     {
-      d: 'M75 64 a5 2 0 0 0 10 0 V58 a5 2 0 0 0 -10 0 Z',
-      transform: FUKABOSHI_SLANT,
+      d: 'M19 150Q37 137 23 110T31 63Q44 13 79 23Q119 4 131 65Q151 92 137 112T146 151L116 137M42 76L51 117L79 149L110 116L118 76M24 146L43 137',
     },
     {
-      d: 'M78 150 h4 M78 156 h4 M78 162 h4',
-      role: 'soft',
-      transform: FUKABOSHI_SLANT,
+      d: 'M45 76L70 85L56 87M90 85L115 76L106 87M79 80L66 111L85 107M62 121L96 119M38 93L44 122L32 135M124 93L117 119L128 132',
     },
     {
-      d: 'M68 30 V50 Q68 56 74 56 H86 Q92 56 92 50 V30 M80 56 V16',
+      d: 'M41 69Q46 34 71 36Q57 42 58 58Q80 35 99 37L119 66M76 62a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M39 144L53 150M33 151L49 158M27 159L45 165M121 144L107 150M127 151L111 158M133 159L115 165',
       role: 'accent',
-      transform: FUKABOSHI_SLANT,
     },
     {
-      d: 'M71 30 V49 Q71 53 75 53 H85 Q89 53 89 49 V30',
+      d: 'M51 120L43 136M109 119L117 136M21 147L8 167L52 175L71 159M139 147L152 167L108 175L89 159',
       role: 'soft',
-      transform: FUKABOSHI_SLANT,
     },
-    {
-      d: 'M68 34 L65.5 27 L68 16 L70.5 27 Z M92 34 L89.5 27 L92 16 L94.5 27 Z M80 18 L77.5 11 L80 0 L82.5 11 Z',
-      role: 'accent',
-      transform: FUKABOSHI_SLANT,
-    },
-    shadow(66, 196, 30),
+    shadow(80, 188, 46),
   ],
   // His two rapiers in their plain sheaths, crossed low the way he wears
   // them behind his back, and the sash that holds them knotted at the cross

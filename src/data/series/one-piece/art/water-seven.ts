@@ -410,21 +410,23 @@ export const waterSevenArt = {
     shadow(80, 188, 51),
   ],
 
-  // Kokoro's dark bottle at the station (ch. 325), with the far glass
-  // hatched and a plain label wrapped around the body.
+  // The stationmaster’s cap and broad smile at Shift Station (229).
   'kokoro': [
     {
-      d: 'M66 32 V66 C65 78 48 80 43 96 Q40 103 40 116 V159 Q40 173 80 177 Q120 173 120 159 V116 Q120 103 117 96 C112 80 95 78 94 66 V32',
+      d: 'M30 71Q2 85 21 104Q6 141 47 142Q81 165 114 142Q154 141 139 103Q157 86 130 70M36 69Q18 90 38 116M123 71Q141 91 122 116',
     },
-    { d: ellipse(80, 32, 14, 5) },
-    { d: 'M66 43 Q80 52 94 43 M40 158 Q80 177 120 158', role: 'soft' },
-    { d: 'M42 111 Q80 126 118 111 V145 Q80 161 42 145 Z', role: 'accent' },
-    { d: 'M52 101 Q55 90 66 86 M51 151 v7 M72 54 v15', role: 'soft' },
     {
-      d: 'M99 84 l6 7 M105 86 l8 13 M107 97 l9 12 M106 153 l10 -6 M106 162 l10 -6 M94 170 l8 -6',
-      role: 'ambient',
+      d: 'M41 84Q53 73 66 85M94 85Q109 73 119 84M42 91Q52 97 64 92M96 92Q109 98 118 91M72 91Q57 109 84 105Q99 103 87 91M32 103Q81 131 129 103Q82 176 32 103ZM49 118Q79 130 111 118',
     },
-    shadow(80, 187, 47),
+    {
+      d: 'M30 60L17 32Q81 4 144 32L130 59Q76 86 30 60ZM30 50Q79 34 130 50M32 59Q80 45 129 59M73 35L80 25L87 35L80 40Z',
+      role: 'accent',
+    },
+    {
+      d: 'M44 143L13 161L58 172L80 156L100 173L147 161L114 143M63 122L68 132M97 122L92 132',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Gonbe, the rabbit who lives with her at the station, sitting side on at
@@ -461,52 +463,42 @@ export const waterSevenArt = {
     shadow(80, 188, 47),
   ],
 
-  // Kalifa's rimless glasses on a half-open binder, the paperwork she
-  // brings Iceburg at Dock One (230, ch. 325).
+  // Her hair is still pinned up at Dock One (230, ch. 325).
   'kalifa': [
-    { d: 'M17 74 L79 51 L146 78 L143 150 L80 158 L21 174 Z M79 51 L80 158' },
     {
-      d: 'M17 74 L12 72 L16 174 L21 174 M80 158 L142 156 L143 150',
-      role: 'soft',
+      d: 'M55 32C41 2 113 0 106 33M30 109Q13 24 80 26Q146 23 130 109L115 89L112 119L80 144L48 119L43 88ZM33 86Q63 69 84 37Q100 62 126 78',
     },
     {
-      d: 'M24 79 L70 62 L71 147 L28 158 Z M29 85 L65 72 M30 92 L60 81 M34 139 L65 131',
-      role: 'soft',
+      d: 'M48 77L70 81M94 79L112 75M79 89L74 105H82M68 116Q80 112 92 116Q83 125 68 116M53 88L64 91M96 91L107 86',
     },
     {
-      d: 'M88 62 L140 82 L137 142 L88 148 Z M94 73 L134 88 M93 82 L130 96 M93 129 L130 124',
-      role: 'soft',
-    },
-    {
-      d: 'M72 75 q-8 -5 -9 1 q1 6 9 4 M74 116 q-8 -5 -9 1 q1 6 9 4 M80 93 l6 -5 M80 103 l6 -5 M80 113 l6 -5',
-      role: 'ambient',
-    },
-    {
-      d: 'M40 62 Q51 57 64 57 L73 60 Q72 67 63 71 L49 73 Q39 71 40 62 Z M84 62 Q94 60 105 63 L119 69 Q116 77 105 78 L94 77 Q83 74 84 62 Z M73 61 q5 -4 11 2',
+      d: 'M40 85L72 88L69 101L45 98ZM88 88L119 82L114 97L92 100ZM72 90H88M39 85L30 78M118 83L128 75',
       role: 'accent',
     },
-    { d: 'M42 61 L54 54 L70 56 M119 69 L124 64 L106 57', role: 'soft' },
-    shadow(81, 185, 66),
+    {
+      d: 'M60 131L59 145L29 163L66 159L81 175L96 159L132 163L101 144L99 130M64 141L80 156L96 141M36 110H39M121 110H124',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // The corner of Blueno's counter in Water Seven (240, ch. 339).
-  // The glass he polishes stands above the front, with cloth over its rim.
+  // Horn-shaped hair and the spotted shirt behind the bar (240, ch. 339).
   'blueno': [
-    { d: 'M8 104 H125 L152 86 H35 Z' },
-    { d: 'M8 104 V162 H125 V104 M125 162 L152 143 V86' },
-    BLUENO_TRIM,
-    { d: 'M132 151 V108 M141 145 V102 M147 138 V100', role: 'ambient' },
     {
-      d: 'M98 49 C95 37 49 37 46 49 C44 59 96 61 98 49 M46 49 L53 94 Q73 103 91 93 L98 49',
+      d: 'M32 63L37 117L53 142L80 151L107 142L123 117L128 63M35 83L21 77Q19 103 36 105M125 83L139 77Q141 103 124 105',
+    },
+    {
+      d: 'M44 76L70 85L52 86M90 85L116 76L108 86M77 81L68 103H91M54 116Q65 107 80 114Q96 108 106 116Q80 136 54 116ZM63 117H97',
+    },
+    {
+      d: 'M29 70Q5 48 19 9Q32 43 57 33Q80 24 103 33Q128 43 141 9Q155 48 131 70L112 57L80 67L48 57Z',
       role: 'accent',
     },
-    { d: 'M54 60 L59 86 M61 92 Q73 96 85 92', role: 'soft' },
     {
-      d: 'M56 51 Q66 34 80 37 Q101 38 105 54 L116 87 L108 92 L105 87 L100 90 L94 65 L89 49 Q79 43 73 52 M103 62 l7 22',
+      d: 'M43 101L56 131L80 138L104 131L117 101M47 140L12 160L56 175L69 151M113 140L148 160L104 175L91 151M35 160H40M121 160H126',
       role: 'soft',
     },
-    { d: 'M49 97 q23 10 46 0', role: 'ambient', dashed: true },
-    shadow(80, 176, 72),
+    shadow(80, 188, 46),
   ],
 
   // Their katanas, lying one above the other in 3/4: one drawn, its curved
@@ -680,39 +672,23 @@ export const waterSevenArt = {
     ...SEA.slice(2),
   ],
 
-  // His black jacket, cut like a kung fu tunic: a standing collar, white
-  // edges with knotted buttons, worn open over a black tie, and the red sash
-  // knotted at the waist with its ends hanging. The far side is hatched. The
-  // agent who quarrels with the others when the four meet again (264).
+  // The queue and long moustache at the meeting (264), before the wolf at 266.
   'jabra': [
-    { d: 'M68 38 L40 50 Q30 56 28 70 L20 118 H36 L42 80 L44 142 H66 L68 42' },
     {
-      d: 'M92 38 L120 50 Q130 56 132 70 L140 118 H124 L118 80 L116 142 H94 L92 42',
+      d: 'M33 87Q18 20 76 24Q124 18 123 82L108 126L79 151L47 124ZM36 64L61 43L77 55L95 42L119 62M66 141L80 171L94 141',
     },
-    { d: 'M68 38 V28 Q80 24 92 28 V38' },
-    { d: 'M73 44 L71 142 M87 44 L89 142', role: 'soft' },
     {
-      d: dots([
-        [66, 60],
-        [66, 78],
-        [66, 96],
-        [94, 60],
-        [94, 78],
-        [94, 96],
-      ]),
-      role: 'soft',
+      d: 'M41 74L67 84L48 85M89 83L115 73L103 85M74 83L66 104L82 102M51 137Q52 106 76 111Q103 104 105 137M66 120H90',
     },
-    { d: 'M77 36 H83 L85 104 L80 110 L75 104 Z' },
     {
-      d: 'M100 66 l12 -8 M100 82 l14 -9 M100 98 l14 -9 M126 102 l8 -5 M124 88 l6 -4',
-      role: 'ambient',
-    },
-    { d: 'M64 118 Q80 123 96 118 V130 Q80 135 64 130 Z', role: 'accent' },
-    {
-      d: 'M86 126 l8 -4 v10 z M88 130 Q86 150 80 168 M92 132 Q98 150 104 164',
+      d: 'M97 57L108 97M121 147Q159 130 138 107Q119 87 136 72Q152 59 136 44Q122 28 99 30M140 107L126 125M145 118L134 132M132 78L141 88M126 37L119 47',
       role: 'accent',
     },
-    shadow(80, 184, 40),
+    {
+      d: 'M52 132L31 145L6 171L52 158L65 170M110 140L115 162L98 170M73 151H87',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // His khakkhara standing on its butt: the long shaft, the pointed loop at
@@ -1375,6 +1351,95 @@ export const waterSevenArt = {
   ],
 } satisfies Drawings
 
+const KOKORO_BOTTLE: Stroke[] = [
+  {
+    d: 'M66 32 V66 C65 78 48 80 43 96 Q40 103 40 116 V159 Q40 173 80 177 Q120 173 120 159 V116 Q120 103 117 96 C112 80 95 78 94 66 V32',
+  },
+  { d: ellipse(80, 32, 14, 5) },
+  { d: 'M66 43 Q80 52 94 43 M40 158 Q80 177 120 158', role: 'soft' },
+  { d: 'M42 111 Q80 126 118 111 V145 Q80 161 42 145 Z', role: 'accent' },
+  { d: 'M52 101 Q55 90 66 86 M51 151 v7 M72 54 v15', role: 'soft' },
+  {
+    d: 'M99 84 l6 7 M105 86 l8 13 M107 97 l9 12 M106 153 l10 -6 M106 162 l10 -6 M94 170 l8 -6',
+    role: 'ambient',
+  },
+]
+
+const JABRA_SASH: Stroke[] = [
+  { d: 'M68 38 L40 50 Q30 56 28 70 L20 118 H36 L42 80 L44 142 H66 L68 42' },
+  {
+    d: 'M92 38 L120 50 Q130 56 132 70 L140 118 H124 L118 80 L116 142 H94 L92 42',
+  },
+  { d: 'M68 38 V28 Q80 24 92 28 V38' },
+  { d: 'M73 44 L71 142 M87 44 L89 142', role: 'soft' },
+  {
+    d: dots([
+      [66, 60],
+      [66, 78],
+      [66, 96],
+      [94, 60],
+      [94, 78],
+      [94, 96],
+    ]),
+    role: 'soft',
+  },
+  { d: 'M77 36 H83 L85 104 L80 110 L75 104 Z' },
+  {
+    d: 'M100 66 l12 -8 M100 82 l14 -9 M100 98 l14 -9 M126 102 l8 -5 M124 88 l6 -4',
+    role: 'ambient',
+  },
+  { d: 'M64 118 Q80 123 96 118 V130 Q80 135 64 130 Z', role: 'accent' },
+  {
+    d: 'M86 126 l8 -4 v10 z M88 130 Q86 150 80 168 M92 132 Q98 150 104 164',
+    role: 'accent',
+  },
+  shadow(80, 184, 40),
+]
+
+const KALIFA_BINDER: Stroke[] = [
+  { d: 'M17 74 L79 51 L146 78 L143 150 L80 158 L21 174 Z M79 51 L80 158' },
+  {
+    d: 'M17 74 L12 72 L16 174 L21 174 M80 158 L142 156 L143 150',
+    role: 'soft',
+  },
+  {
+    d: 'M24 79 L70 62 L71 147 L28 158 Z M29 85 L65 72 M30 92 L60 81 M34 139 L65 131',
+    role: 'soft',
+  },
+  {
+    d: 'M88 62 L140 82 L137 142 L88 148 Z M94 73 L134 88 M93 82 L130 96 M93 129 L130 124',
+    role: 'soft',
+  },
+  {
+    d: 'M72 75 q-8 -5 -9 1 q1 6 9 4 M74 116 q-8 -5 -9 1 q1 6 9 4 M80 93 l6 -5 M80 103 l6 -5 M80 113 l6 -5',
+    role: 'ambient',
+  },
+  {
+    d: 'M40 62 Q51 57 64 57 L73 60 Q72 67 63 71 L49 73 Q39 71 40 62 Z M84 62 Q94 60 105 63 L119 69 Q116 77 105 78 L94 77 Q83 74 84 62 Z M73 61 q5 -4 11 2',
+    role: 'accent',
+  },
+  { d: 'M42 61 L54 54 L70 56 M119 69 L124 64 L106 57', role: 'soft' },
+  shadow(81, 185, 66),
+]
+
+const BLUENO_COUNTER: Stroke[] = [
+  { d: 'M8 104 H125 L152 86 H35 Z' },
+  { d: 'M8 104 V162 H125 V104 M125 162 L152 143 V86' },
+  BLUENO_TRIM,
+  { d: 'M132 151 V108 M141 145 V102 M147 138 V100', role: 'ambient' },
+  {
+    d: 'M98 49 C95 37 49 37 46 49 C44 59 96 61 98 49 M46 49 L53 94 Q73 103 91 93 L98 49',
+    role: 'accent',
+  },
+  { d: 'M54 60 L59 86 M61 92 Q73 96 85 92', role: 'soft' },
+  {
+    d: 'M56 51 Q66 34 80 37 Q101 38 105 54 L116 87 L108 92 L105 87 L100 90 L94 65 L89 49 Q79 43 73 52 M103 62 l7 22',
+    role: 'soft',
+  },
+  { d: 'M49 97 q23 10 46 0', role: 'ambient', dashed: true },
+  shadow(80, 176, 72),
+]
+
 /**
  * Kaku's CP0 mask off the face, drawn level about the plate's centre: the
  * square plate and its thickness, the slot on the forehead, three bars on
@@ -1603,7 +1668,7 @@ export const waterSevenRedrawn: Redrawings = {
       episode: 266,
       chapter: 385,
       value: [
-        ...waterSevenArt.jabra,
+        ...JABRA_SASH,
         {
           d: 'M123 117 L122 129 L118 133 L124 136 L121 140 L127 143 Q126 149 129 152 Q132 156 136 152 Q140 155 143 150 Q147 152 150 147 Q154 145 151 139 L145 130 L140 118 M130 152 l-2 7 q6 -1 7 -7 M139 152 l1 6 q5 -2 5 -8 M147 150 l3 5 q4 -3 1 -8',
         },
@@ -1681,10 +1746,7 @@ export const waterSevenRedrawn: Redrawings = {
       episode: 306,
       chapter: 423,
       value: [
-        ...moved(
-          waterSevenArt.kokoro.slice(0, -1),
-          'translate(-16 54) scale(0.72)',
-        ),
+        ...moved(KOKORO_BOTTLE, 'translate(-16 54) scale(0.72)'),
         {
           d: 'M80 159 C88 146 109 150 118 136 Q128 122 117 107 C106 96 103 81 108 64 Q117 72 124 90 Q133 72 152 65 C151 82 139 94 132 105 C147 130 135 151 111 161',
         },
@@ -1708,7 +1770,7 @@ export const waterSevenRedrawn: Redrawings = {
       episode: 243,
       chapter: 345,
       value: [
-        ...plainInk(waterSevenArt.kalifa),
+        ...plainInk(KALIFA_BINDER),
         {
           d: 'M25 153 L48 156 M47 155 C53 158 51 172 64 170 C81 166 76 144 95 140 C111 136 138 148 144 133 C149 121 137 112 124 117 C112 121 112 130 121 130 M64 170 l3 6 M77 151 l-5 -3 M92 141 l-1 -6 M109 141 l2 5 M130 143 l2 5 M145 127 l6 -2 M133 115 l2 -6',
           role: 'accent',
@@ -1722,7 +1784,7 @@ export const waterSevenRedrawn: Redrawings = {
       episode: 293,
       chapter: 408,
       value: [
-        ...plainInk(waterSevenArt.kalifa),
+        ...plainInk(KALIFA_BINDER),
         {
           d: `${circle(38, 37, 12)} ${circle(78, 22, 16)} ${circle(114, 31, 9)} ${circle(139, 14, 6)}`,
           role: 'accent',
@@ -1741,7 +1803,7 @@ export const waterSevenRedrawn: Redrawings = {
       episode: 243,
       chapter: 345,
       value: [
-        ...plainInk(waterSevenArt.blueno, BLUENO_TRIM),
+        ...plainInk(BLUENO_COUNTER, BLUENO_TRIM),
         { d: 'M8 111 H125 L152 93 M11 155 H41 M96 155 H121', role: 'soft' },
         {
           d: 'M42 157 V130 Q66 109 94 130 V157 Z M42 130 L17 117 V151 L42 157',

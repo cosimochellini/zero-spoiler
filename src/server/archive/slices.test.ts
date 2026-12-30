@@ -941,18 +941,18 @@ describe('a record drawn again later in the story', () => {
 
   it('turns Ulti into her pachycephalosaur only from episode 990', () => {
     const ulti = filed('ulti')
-    const heels = DRAWINGS.ulti
+    const portrait = DRAWINGS.ulti
     const beast = REDRAWINGS['ulti']?.[0]
     const drawnAt = (bookmark: Bookmark | null): Stroke[] =>
       characterOf(ulti, readerFor(bookmark, 'en')).visual.strokes
 
     expect(beast?.episode).toBe(990)
 
-    expect(drawnAt(ep(989))).toBe(heels)
+    expect(drawnAt(ep(989))).toBe(portrait)
     expect(drawnAt(ep(990))).toBe(beast?.value)
-    expect(drawnAt(null)).toBe(heels)
+    expect(drawnAt(null)).toBe(portrait)
     // The manga shows her Zoan in chapter 983, no earlier.
-    expect(drawnAt({ mode: 'chapter', chapter: 982 })).toBe(heels)
+    expect(drawnAt({ mode: 'chapter', chapter: 982 })).toBe(portrait)
     expect(drawnAt({ mode: 'chapter', chapter: 983 })).toBe(beast?.value)
   })
 

@@ -5,15 +5,7 @@ import {
   softened,
   type Stroke,
 } from '~/data/art/stroke'
-import {
-  circle,
-  dots,
-  ellipse,
-  house,
-  SEA,
-  shadow,
-  wave,
-} from '~/lib/svg/primitives'
+import { circle, dots, ellipse, SEA, shadow, wave } from '~/lib/svg/primitives'
 
 // The gull with wings spread over the peaked cap, seen head on.
 const SENGOKU_CAP: Stroke[] = [
@@ -504,27 +496,23 @@ export const skypieaArt = {
   // Jaya coat and brow scar (ep. 146).
   'bellamy': [...BELLAMY_HEAD, shadow(80, 188, 47)],
 
-  // The castle he lives in, which is a plywood board: onion domes painted on
-  // a flat front, its thin edge showing, and the small house standing behind
-  // it. The Straw Hats see through it on arrival (148).
+  // The chestnut and cigarette on Jaya (148).
   'montblanc-cricket': [
-    { d: 'M12 150 V92 H30 V108 H46 V80 H78 V108 H94 V92 H112 V150' },
     {
-      d: 'M12 92 C6 82 16 74 21 64 C26 74 36 82 30 92 M46 80 C36 66 54 54 62 42 C70 54 88 66 78 80 M94 92 C88 82 98 74 103 64 C108 74 118 82 112 92',
+      d: 'M52 53L32 61L39 66L22 78L35 82L43 118L63 147H96L115 120M122 102L127 80L141 77L122 65L129 59L108 53M37 81L56 65L68 71L84 64L104 69L124 81',
+    },
+    {
+      d: 'M45 88L68 95L55 96M90 95L115 87L108 95M79 93L68 112L83 113M62 124L92 121L142 101L145 107L94 126L83 127',
+    },
+    {
+      d: 'M52 52C34 35 72 24 80 5C89 26 122 30 108 52ZM48 41Q80 35 111 41M79 19L68 34M87 26L92 34',
       role: 'accent',
     },
     {
-      d: 'M16 88 Q20 78 25 70 M54 76 Q60 62 68 48 M98 88 Q102 78 107 70',
+      d: 'M51 133L40 148L15 155L6 171M107 134L123 148L145 155L154 170M35 158L66 165L79 176L92 165L124 158M139 104L141 108',
       role: 'soft',
     },
-    { d: 'M54 150 V130 a8 8 0 0 1 16 0 V150', role: 'soft' },
-    { d: 'M18 116 v10 M24 116 v10 M100 116 v10 M106 116 v10', role: 'soft' },
-    { d: 'M112 150 l5 -4 V89 l-5 3' },
-    { d: 'M113 104 l3 -2 M113 118 l3 -2 M113 132 l3 -2', role: 'ambient' },
-    { d: house(124, 24, 122, 106) },
-    { d: 'M124 122 l10 -6 M126 136 l10 -6', role: 'ambient' },
-    { d: 'M2 150 H158', role: 'ambient', dashed: true },
-    ...SEA.slice(1),
+    shadow(80, 188, 46),
   ],
 
   // Bandana, thick curls and a short beard at Mock Town (151). The tricorne
@@ -723,34 +711,23 @@ export const skypieaArt = {
     shadow(84, 182, 40),
   ],
 
-  // Her harp, the strings soft and the base hatched, and the Tone Dial she uses
-  // to show the crew what dials do: she is playing the harp on Angel Beach when
-  // they arrive (154).
+  // Antennae and twin braids on Angel Beach (154), before the later fringe.
   'conis': [
-    { d: 'M38 160 C32 120 34 70 46 30 C50 22 58 22 60 30' },
-    { d: 'M44 160 C38 120 40 72 52 34', role: 'soft' },
     {
-      d: 'M60 30 C72 34 90 50 108 74 C120 90 124 104 122 112 L118 116',
+      d: 'M33 95Q25 37 79 36Q135 38 127 95L109 125L79 141L50 125ZM34 88Q60 82 80 47Q99 82 126 88M72 35Q59 16 49 14M88 36Q103 14 112 13',
+    },
+    {
+      d: 'M48 90Q60 83 71 94Q59 105 48 90ZM90 94Q101 83 112 90Q101 105 90 94ZM59 90V95M101 90V95M80 101L76 107M66 116Q80 128 95 116',
+    },
+    {
+      d: 'M36 101Q8 102 26 122Q46 108 36 101ZM26 122Q5 131 26 143Q45 131 26 122ZM26 143Q12 155 32 173L39 161ZM124 101Q152 102 134 122Q114 108 124 101ZM134 122Q155 131 134 143Q115 131 134 122ZM134 143Q148 155 128 173L121 161Z',
       role: 'accent',
     },
-    { d: 'M38 160 H60 L118 116 L122 124 L64 166 H42 Z' },
     {
-      d: 'M50 38 V158 M60 44 V156 M70 50 V148 M80 58 V141 M90 66 V133 M100 76 V126 M110 88 V119',
+      d: 'M64 134L60 149L40 158M96 134L100 149L120 158M49 154Q80 187 111 154M43 14a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M112 13a3 3 0 1 0 6 0a3 3 0 1 0 -6 0',
       role: 'soft',
     },
-    {
-      d: 'M62 160 l6 -4 M78 150 l6 -4 M94 138 l6 -4 M108 128 l6 -4',
-      role: 'ambient',
-    },
-    {
-      d: 'M120 178 C114 164 124 150 140 150 C152 150 158 162 152 172 C148 180 132 182 120 178 Z',
-    },
-    {
-      d: 'M140 150 C134 156 134 166 142 168 C148 168 148 160 142 160',
-      role: 'soft',
-    },
-    { d: 'M140 150 l4 -8' },
-    shadow(84, 188, 62),
+    shadow(80, 188, 46),
   ],
 
   // His Waver in 3/4, the handlebars up front and the dial shell at its stern

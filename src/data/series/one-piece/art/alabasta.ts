@@ -524,30 +524,23 @@ export const alabastaArt = {
     ...SEA.slice(2),
   ],
 
-  // A tenor saxophone in 3/4, the keys down its body and the golden bell
-  // open: the instrument he carries when he greets the ship at 64. That it
-  // fires is shown the next episode.
+  // The curls and high collar of his Whisky Peak disguise (64).
   'igaram': [
-    { d: 'M56 42 C58 90 60 128 64 148 C68 170 104 172 110 150 L120 80' },
-    { d: 'M70 44 C70 90 72 124 76 144 C80 158 94 158 98 146 L104 84' },
-    { d: 'M104 84 C102 79 100 76 98 72.5 M120 80 C124 71 128 64 133.7 59.6' },
     {
-      d: 'M98 72.5 a19 7 -20 1 0 35.7 -12.9 a19 7 -20 1 0 -35.7 12.9',
+      d: 'M35 71Q7 57 31 32Q48 12 79 19Q123 9 140 43Q148 66 126 72M43 63L53 120L78 143L108 122L116 63M35 65Q69 61 80 31Q92 61 127 66',
+    },
+    {
+      d: 'M50 75L70 82L55 84M91 82L110 75L104 84M72 98a8 7 0 1 0 16 0a8 7 0 1 0 -16 0M62 115Q78 111 97 115',
+    },
+    {
+      d: 'M28 66C1 68 6 111 32 102C54 95 36 69 25 83Q19 92 30 93M28 104C5 104 9 137 30 137C55 136 51 109 32 114Q21 118 32 127M132 66C159 68 154 111 128 102C106 95 124 69 135 83Q141 92 130 93M132 104C155 104 151 137 130 137C105 136 109 109 128 114Q139 118 128 127',
       role: 'accent',
     },
-    { d: 'M106 70 l7 -5 M113 69 l8 -5.5 M121 66.5 l6 -4', role: 'ambient' },
-    { d: 'M56 42 C55 30 47 24 38 24 M70 44 C68 26 56 16 40 17' },
-    { d: 'M38 24 L27 22 L29 16 L40 17' },
     {
-      d: `${circle(66, 70, 3.5)} ${circle(67, 88, 3.5)} ${circle(68, 106, 3.5)} ${circle(70, 124, 3.5)}`,
+      d: 'M45 134L73 154L51 174L33 141ZM115 134L87 154L109 174L127 141ZM70 161H90V173H70Z',
       role: 'soft',
     },
-    { d: 'M63 140 H76 M100 136 L111 139', role: 'soft' },
-    {
-      d: 'M100 152 l6 -5 M104 142 l6 -5 M107 130 l6 -5 M109 118 l6 -5',
-      role: 'ambient',
-    },
-    shadow(84, 184, 36),
+    shadow(80, 188, 46),
   ],
 
   // A wine barrel from the banquet with her tankard on the lid, the fizz of
@@ -865,35 +858,23 @@ export const alabastaArt = {
   // encounter (78).
   'bon-clay': [...BENTHAM, shadow(80, 188, 47)],
 
-  // His spade in its sheath, slung by its strap: the long round-tipped blade
-  // he carries on his back when he turns the ship away at 80. The beast he
-  // becomes comes the next episode: its foreleg joins the spade from 81, in
-  // `alabastaRedrawn`.
+  // Slicked hair and the fur collar on Drum (80), before the bison at 81.
   'dalton': [
-    { d: circle(124, 24, 7) },
-    { d: 'M117.8 27.1 L90.5 69 M123.7 30.9 L96.4 72.8' },
-    { d: 'M85.9 66 L101 75.8 L102.2 88.6 L73.7 70 Z' },
-    { d: 'M73.7 70 L29.5 141.5 A15 15 0 0 0 54.7 157.9 L102.2 88.6' },
-    { d: 'M58.2 95.7 L85 113.2 M41.1 122.8 L67.1 139.7', role: 'accent' },
-    { d: 'M85 113.2 C118.4 127.8 96.2 173 67.1 139.7', role: 'accent' },
-    { d: 'M84.7 84.3 L37.7 156.4', role: 'soft' },
     {
-      d: 'M87.9 96 l5 3.3 M74.8 116.1 l5 3.3 M66 129.5 l5 3.3 M54 147.9 l5 3.3',
-      role: 'ambient',
+      d: 'M34 79L23 49L34 54L26 27L47 35Q79 11 123 25L117 34L138 29L124 80L116 119L94 143H66L44 119Z M35 68L51 44L80 57L110 44L125 68',
     },
-    { d: 'M108 46 l6 4 M102 56 l6 4', role: 'soft' },
     {
-      d: dots([
-        [24, 40],
-        [44, 24],
-        [140, 70],
-        [150, 112],
-        [20, 92],
-        [132, 150],
-      ]),
-      role: 'ambient',
+      d: 'M42 72L70 82L50 83M90 82L118 72L107 83M77 83L69 105H86M61 117Q80 112 99 117M68 126L80 139L93 126',
     },
-    shadow(76, 184, 52),
+    {
+      d: 'M43 115L15 105L22 123L6 133L29 140L14 150L43 155L40 168L72 173L56 139M117 115L145 105L138 123L154 133L131 140L146 150L117 155L120 168L88 173L104 139',
+      role: 'accent',
+    },
+    {
+      d: 'M43 31L65 43M62 25L80 41M92 42L111 28M51 91L64 94M96 94L109 91',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // A length of the mast of the Marine ship he is tied to, the rope wound
@@ -1205,47 +1186,23 @@ export const alabastaArt = {
 
   'nefertari-cobra': [...NEFERTARI_COBRA_HEAD, shadow(80, 188, 47)],
 
-  // The crude wooden club of the Sand-Sand Clan, the one the boy knocks the
-  // bandit down with (ch 164 p8, ep 100), lying in 3/4: a heavy head out of
-  // a thin grip, its outline drawn rough. The sawn end with its whorl of end
-  // grain, the long split and the nicked grain along the head are as ep 100
-  // draws them. Beside it lie the grown man's purple-tinted glasses, the
-  // lenses hatched, the arms folded under them: he wears them as the rebel
-  // leader the arc shows (ch 164 p19, ep 105).
+  // His glasses and the scar over his left eye in Alabasta (105).
   'kohza': [
     {
-      d: 'M133.4 92.5 C129.6 90.7 126.4 90.2 122.8 90.5 L120.6 93.2 L116.1 92.2 C109.5 94.1 103.4 97.8 98.9 102 C89.8 110.8 81.8 122.3 67.9 131.3 C56 138.8 37.7 142.5 16.4 151 C10.5 153.4 13.1 160.5 19 158.2 C40.8 150.9 61.3 146.7 79.4 142.8 C95.7 140.5 115.4 140.7 133.1 135.5 C139.6 133.3 143.5 130.5 146.6 125.6',
-    },
-    { d: 'M133.4 92.5 C145.3 91.8 155.9 117.4 146.6 125.6' },
-    { d: 'M133.4 92.5 C130.3 101 138.3 121.3 146.6 125.6', role: 'soft' },
-    {
-      d: 'M142.9 108.6 C145 106 147.7 111.8 144.9 113.5 C141.5 115.5 137.6 106.9 141.2 103.9 C145.7 100.8 151.9 114.7 147.3 119.3',
-      role: 'soft',
-    },
-    { d: 'M80.6 125.8 C94 115.4 109.7 104.8 127 98.5', role: 'soft' },
-    { d: 'M90.8 133.7 C106.5 129.8 122.5 126.5 136.5 121.4', role: 'soft' },
-    { d: 'M28.3 150.3 C41.2 145.4 54.8 142.4 68.3 139.2', role: 'soft' },
-    {
-      d: 'M98.8 112 L99 108 M113.1 104.1 L113 100.4 M113.4 128.4 L115.7 131.5',
-      role: 'soft',
+      d: 'M36 91L18 76L32 69L10 47L36 49L29 23L57 34L74 8L87 30L113 15L111 39L141 27L126 59L147 62L125 87M36 73L47 121L80 146L113 121L124 74',
     },
     {
-      d: 'M100.1 138.9 L106.1 140.4 M109.3 137.3 L115.4 139 M118.3 135.2 L124.5 137.1 M127.3 132.9 L133.4 134.6',
-      role: 'ambient',
+      d: 'M36 71L54 50L53 67L74 42L88 65L95 49L115 67M77 87L71 106H81M63 118L96 116M99 62L110 110',
     },
-    shadow(80, 182, 58),
     {
-      d: 'M93.2 155.3 a11 7 -12 1 0 21.6 -4.6 a11 7 -12 1 0 -21.6 4.6 M123.2 148.3 a11 7 -12 1 0 21.6 -4.6 a11 7 -12 1 0 -21.6 4.6',
+      d: 'M31 78L72 81L68 99L40 95ZM88 81L128 77L119 95L91 99ZM72 84H88M48 85L55 92M98 85L105 92',
       role: 'accent',
     },
-    { d: 'M114.8 150.7 Q119 146.6 123.2 148.3' },
     {
-      d: 'M93.2 155.3 C94 164 106 168 126 163 M144.8 143.7 C148 152 146 158 136 160',
+      d: 'M44 124L23 146Q74 178 130 147L116 126M29 150L24 166L92 178L139 160L128 151M52 147L98 155',
+      role: 'soft',
     },
-    {
-      d: 'M99 156 l6 -6 M105 157 l6 -6 M129 150 l6 -6 M135 150 l6 -6',
-      role: 'ambient',
-    },
+    shadow(80, 188, 46),
   ],
 
   // His lined cheeks and star-patterned headcloth (91). The wing first appears at 106.
@@ -1611,16 +1568,23 @@ export const alabastaArt = {
     { d: 'M30 146 l6 4 M34 136 l6 4', role: 'ambient' },
   ],
 
-  // A cigarette in 3/4, burning, its smoke drifting up, and behind it on the
-  // sea the warships she has blockading every dock of Alabasta (ch 214,
-  // ep 128): the nearest with its hull and square sail drawn whole, the far
-  // ones small and grey. An iron cuff closes round it from 130, in
-  // `alabastaRedrawn`.
+  // Centre part and cigarette in Alabasta (128), before the cuffs at 130.
   'hina': [
-    { d: 'M20 98 L118 54 M26 110 L124 66' },
-    ...HINA_CIGARETTE,
-    { d: HINA_EMBER, role: 'accent' },
-    ...HINA_SMOKE_AND_FLEET,
+    {
+      d: 'M13 169L26 66Q32 13 80 16Q132 14 135 68L137 107M139 135L144 171M40 69L49 116L78 141L111 119L120 70M31 78Q65 65 80 25Q96 63 130 74',
+    },
+    {
+      d: 'M45 78Q57 73 69 81M91 81Q105 72 115 76M47 86L69 89Q60 98 47 86M91 89L113 84Q102 98 91 89M79 92L74 105L81 106M64 116Q78 111 96 114Q83 125 64 116Z',
+    },
+    {
+      d: 'M93 115L149 127L148 133L93 119ZM146 127Q137 111 147 101T147 73M54 131L39 151L65 164L79 177L95 164L121 151L104 131',
+      role: 'accent',
+    },
+    {
+      d: 'M61 132L59 145L80 159L100 145L99 132M31 103L23 158M42 121L35 144M123 137L130 161',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // A cooking pot in 3/4 steaming on the palace stove, a ladle standing in
@@ -1665,6 +1629,44 @@ export const alabastaArt = {
     },
   ],
 } satisfies Drawings
+
+const DALTON_SPADE: Stroke[] = [
+  { d: circle(124, 24, 7) },
+  { d: 'M117.8 27.1 L90.5 69 M123.7 30.9 L96.4 72.8' },
+  { d: 'M85.9 66 L101 75.8 L102.2 88.6 L73.7 70 Z' },
+  { d: 'M73.7 70 L29.5 141.5 A15 15 0 0 0 54.7 157.9 L102.2 88.6' },
+  { d: 'M58.2 95.7 L85 113.2 M41.1 122.8 L67.1 139.7', role: 'accent' },
+  { d: 'M85 113.2 C118.4 127.8 96.2 173 67.1 139.7', role: 'accent' },
+  { d: 'M84.7 84.3 L37.7 156.4', role: 'soft' },
+  {
+    d: 'M87.9 96 l5 3.3 M74.8 116.1 l5 3.3 M66 129.5 l5 3.3 M54 147.9 l5 3.3',
+    role: 'ambient',
+  },
+  { d: 'M108 46 l6 4 M102 56 l6 4', role: 'soft' },
+]
+
+const IGARAM_SAX: Stroke[] = [
+  { d: 'M56 42 C58 90 60 128 64 148 C68 170 104 172 110 150 L120 80' },
+  { d: 'M70 44 C70 90 72 124 76 144 C80 158 94 158 98 146 L104 84' },
+  { d: 'M104 84 C102 79 100 76 98 72.5 M120 80 C124 71 128 64 133.7 59.6' },
+  {
+    d: 'M98 72.5 a19 7 -20 1 0 35.7 -12.9 a19 7 -20 1 0 -35.7 12.9',
+    role: 'accent',
+  },
+  { d: 'M106 70 l7 -5 M113 69 l8 -5.5 M121 66.5 l6 -4', role: 'ambient' },
+  { d: 'M56 42 C55 30 47 24 38 24 M70 44 C68 26 56 16 40 17' },
+  { d: 'M38 24 L27 22 L29 16 L40 17' },
+  {
+    d: `${circle(66, 70, 3.5)} ${circle(67, 88, 3.5)} ${circle(68, 106, 3.5)} ${circle(70, 124, 3.5)}`,
+    role: 'soft',
+  },
+  { d: 'M63 140 H76 M100 136 L111 139', role: 'soft' },
+  {
+    d: 'M100 152 l6 -5 M104 142 l6 -5 M107 130 l6 -5 M109 118 l6 -5',
+    role: 'ambient',
+  },
+  shadow(84, 184, 36),
+]
 
 const PELL_ROBE_AND_SWORD: Stroke[] = [
   { d: 'M14 150 L104 136 L148 156 L58 172 Z' },
@@ -2062,10 +2064,7 @@ export const alabastaRedrawn: Redrawings = {
       episode: 67,
       chapter: 114,
       value: [
-        ...moved(
-          alabastaArt.igaram.slice(0, 10),
-          'translate(-4 46) scale(0.66)',
-        ),
+        ...moved(IGARAM_SAX.slice(0, 10), 'translate(-4 46) scale(0.66)'),
         shadow(50, 172, 26),
         { d: 'M2 120 H32 M72 120 H158', role: 'ambient' },
         {
@@ -2093,7 +2092,7 @@ export const alabastaRedrawn: Redrawings = {
       episode: 111,
       chapter: 180,
       value: [
-        ...alabastaArt.igaram,
+        ...IGARAM_SAX,
         { d: PLASTER, transform: 'translate(70 134) rotate(35) scale(0.8)' },
         { d: PLASTER, transform: 'translate(70 134) rotate(-35) scale(0.8)' },
       ],
@@ -2377,10 +2376,7 @@ export const alabastaRedrawn: Redrawings = {
       episode: 81,
       chapter: 135,
       value: [
-        ...moved(
-          alabastaArt.dalton.slice(0, 9),
-          'translate(-12 22) scale(0.78)',
-        ),
+        ...moved(DALTON_SPADE, 'translate(-12 22) scale(0.78)'),
         ...DALTON_FORELEG,
         shadow(86, 186, 68),
       ],
