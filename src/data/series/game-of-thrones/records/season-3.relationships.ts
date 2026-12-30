@@ -6186,6 +6186,68 @@ const dorne6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 7, the war in the south (#2618): Olenna's season-7 snapshots, the
+ * show's alone. "Stormborn" (62): she sits at Daenerys's council on
+ * Dragonstone, balks with Ellaria at spending her own soldiers on Tyrion's
+ * siege of King's Landing, then counsels Daenerys alone. "The Queen's
+ * Justice" (63): Jaime's army takes Highgarden, and Olenna drinks the poison
+ * Jaime gives her and owns to Joffrey's death; she keeps these cards. Every
+ * fact is from the Game of Thrones Wiki's pages of both episodes and of
+ * Olenna Tyrell, read through its API; chapter 344 only orders each entry.
+ * The inventory is docs/content-provenance/game-of-thrones-season-7-south.md.
+ */
+const south7 = {
+  oleDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen she backs', it: 'Regina che sostiene' },
+    summary: {
+      en: 'The Targaryen queen, whose council Olenna joins on Dragonstone. Afterwards Daenerys keeps her back alone. Olenna doubts that any peace will last, and tells her to be feared as well as loved: the lords are sheep, and she is a dragon.',
+      it: 'La regina Targaryen, al cui consiglio Olenna siede a Roccia del Drago. Poi Daenerys la trattiene da sola. Olenna dubita che una pace possa durare, e le dice di farsi temere oltre che amare: i lord sono pecore, e lei è un drago.',
+    },
+  },
+  oleTyrion62: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand, whose plan sends the Unsullied to Casterly Rock and the Dornish, on Yara’s ships, to besiege King’s Landing. Olenna balks at spending her own soldiers, then agrees. She tells Daenerys she has outlived many clever men by not listening to them.',
+      it: 'Il Primo Cavaliere di Daenerys, il cui piano manda gli Immacolati a Castel Granito e i dorniani, sulle navi di Yara, ad assediare Approdo del Re. Olenna non vuole sacrificare i propri soldati, poi accetta. A Daenerys dice di essere sopravvissuta a molti uomini intelligenti non dando loro ascolto.',
+    },
+  },
+  oleEllaria62: {
+    character: 'ellaria-sand',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Ellaria Sand, who sits beside her at Daenerys’s council and wants King’s Landing attacked at once. Neither of them wants her own soldiers spent on Tyrion’s siege.',
+      it: 'Ellaria Sand, che siede accanto a lei al consiglio di Daenerys e vuole attaccare subito Approdo del Re. Nessuna delle due vuole sacrificare i propri soldati nell’assedio di Tyrion.',
+    },
+  },
+  oleJaime63: {
+    character: 'jaime-lannister',
+    type: { en: 'Enemy commander', it: 'Comandante nemico' },
+    summary: {
+      en: 'Cersei’s brother, who leads the army that takes Highgarden. He tells Olenna that Casterly Rock was a trap, then pours poison into her wine and promises it will not hurt. She drinks it, then tells him the truth about Joffrey’s death, for Cersei to hear.',
+      it: 'Il fratello di Cersei, a capo dell’esercito che prende Alto Giardino. Le spiega che Castel Granito era una trappola, poi le versa del veleno nel vino e le promette che non soffrirà. Lei lo beve, poi gli rivela la verità sulla morte di Joffrey, perché la sappia anche Cersei.',
+    },
+  },
+  oleJoffrey63: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Granddaughter’s husband', it: 'Marito della nipote' },
+    summary: {
+      en: 'The king Margaery married, who choked at the wedding feast. After drinking Jaime’s poison, Olenna tells him that she poisoned Joffrey, and that she had never seen that poison work before.',
+      it: 'Il re che Margaery aveva sposato, morto soffocato al banchetto di nozze. Dopo aver bevuto il veleno di Jaime, Olenna gli confessa di aver avvelenato Joffrey, e di non aver mai visto prima quel veleno all’opera.',
+    },
+  },
+  oleCersei63: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen whose army takes Highgarden. Jaime says that Cersei wanted Olenna whipped and beheaded, or flayed alive, and that he talked her out of it. Olenna calls Cersei a monster, and warns Jaime that she will be the end of him.',
+      it: 'La regina il cui esercito prende Alto Giardino. Jaime racconta che Cersei voleva Olenna frustata e decapitata, o scorticata viva, e che lui l’ha dissuasa. Olenna chiama Cersei un mostro, e avverte Jaime che sarà la sua fine.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -7730,6 +7792,34 @@ export const season3Relationships = {
         kingsLanding6.oleMace326,
         kingsLanding4.oleJoffreyDead,
         kingsLanding6.oleLoras326,
+      ],
+    },
+    // Stage 7, the war in the south (#2618), the show: Daenerys's council in
+    // "Stormborn" (62), and the fall of Highgarden in "The Queen's Justice"
+    // (63), where she dies and keeps these cards. Loras and Mace leave her
+    // page at 62 for the five-card cap; Tyrion and Ellaria leave it at 63.
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.oleDaenerys62,
+        south7.oleTyrion62,
+        south7.oleEllaria62,
+        kingsLanding6.oleCersei60,
+        kingsLanding6.oleMargaery60,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.oleJaime63,
+        south7.oleJoffrey63,
+        south7.oleCersei63,
+        south7.oleDaenerys62,
+        kingsLanding6.oleMargaery60,
       ],
     },
   ],
