@@ -155,13 +155,15 @@ closed at its episode − 1 and open at it, with its type, kept off the books'
 pages, and every card he died with unchanged to the end of the show. A book
 reader sees none of it.
 
+The 63 snapshot rests on his presence at Highgarden: the synopsis of "The
+Queen's Justice" does not name him, but he is in its cast, his page puts him at
+his father's side there, citing the episode, and the Sack of Highgarden page
+lists him among the leaders. His first battle, the grain and the attack are told
+at 64.
+
 Each card opens no earlier than both records and the fact it states. He dies at
 65 and keeps the cards he died with; nothing on them is later than 65. Left out:
 
-- **"The Queen's Justice"** (63): its synopsis does not name him, but he is in
-  its cast, his page puts him at his father's side at Highgarden, citing the
-  episode, and the Sack of Highgarden page lists him. The 63 snapshot says only
-  that; his first battle, the grain and the attack are told at 64.
 - **Cersei and Bronn at 65**: they leave his page there for the five-card cap,
   to make room for Daenerys and Tyrion, who sentence him and plead with him.
 - **Sam learning of the deaths**: that is "Winterfell" (68), past the window.

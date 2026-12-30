@@ -79,6 +79,18 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
   {
     owner: 'dickon-tarly',
+    person: 'jaime-lannister',
+    type: { en: 'Commander', it: 'Comandante' },
+    unit: 'episode',
+    at: 63,
+    order: 344,
+    words: {
+      en: 'Dickon and his father march with him on Highgarden',
+      it: 'Dickon e il padre marciano con lui su Alto Giardino',
+    },
+  },
+  {
+    owner: 'dickon-tarly',
     person: 'randyll-tarly',
     type: { en: 'Father', it: 'Padre' },
     unit: 'episode',
@@ -166,6 +178,12 @@ const RETYPED: {
   },
 ]
 
+/** A card carried unchanged from one snapshot through a later count. */
+const CARRIED: { from: number; person: string; through: number }[] = [
+  { person: 'samwell-tarly', from: 62, through: 65 },
+  { person: 'cersei-lannister', from: 62, through: 64 },
+]
+
 /** Dickon's snapshots: the people his page shows from each count. */
 const STEPS: { at: number; shown: string[] }[] = [
   {
@@ -244,6 +262,21 @@ describe.each(LOCALES)(
         expect(typeOn([OWNER, person], ['episode', at], locale)).toBe(
           type[locale],
         )
+      },
+    )
+
+    it.each(CARRIED)(
+      'carries dickon-tarly’s card on $person unchanged from episode $from to $through',
+      ({ person, from, through }) => {
+        const opened = cardOn([OWNER, person], ['episode', from], locale)
+
+        expect(opened).toBeDefined()
+        for (let count = from + 1; count <= through; count += 1) {
+          expect(
+            cardOn([OWNER, person], ['episode', count], locale),
+            `episode ${String(count)}`,
+          ).toBe(opened)
+        }
       },
     )
 

@@ -183,8 +183,8 @@ const south = {
     character: 'jaime-lannister',
     type: { en: 'Commander', it: 'Comandante' },
     summary: {
-      en: 'Cersei’s brother, who leads her armies. At court he takes Dickon for a “Rickard”, and Dickon tells him his name. Jaime then asks to see Lord Randyll alone.',
-      it: 'Il fratello di Cersei, a capo dei suoi eserciti. A corte scambia Dickon per un “Rickard”, e Dickon gli dice come si chiama. Poi Jaime chiede di parlare in privato con Lord Randyll.',
+      en: 'Cersei’s brother, who leads her armies. Dickon and his father march with him on Highgarden.',
+      it: 'Il fratello di Cersei, a capo dei suoi eserciti. Dickon e il padre marciano con lui su Alto Giardino.',
     },
   },
   // "The Spoils of War" (64): after the sack of Highgarden the Tarlys gather
