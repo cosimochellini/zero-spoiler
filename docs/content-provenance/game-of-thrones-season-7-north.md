@@ -147,8 +147,12 @@ earlier. Left out:
   Griff's claim.
 - **Elia Martell and the High Septon who married Rhaegar and Lyanna**: neither
   is filed, so the cards say "his first marriage" and "the High Septon".
+- **Benjen Stark**, Lyanna's brother: her page is at the five-card cap.
+- **Viserys Targaryen**, Rhaegar's brother: left out by choice; #2603 can add
+  him.
 - **Returning characters' cards on the three** (Jon's, Bran's, Sam's) are not
-  authored here: this child files the three owners' own cards.
+  authored here: this child files the three owners' own cards, and #2603 authors
+  those.
 
 ## Other groups
 
