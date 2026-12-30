@@ -164,7 +164,7 @@ export const season3Chronicles = {
     // the stage (#852). Each story is ordered by a Meereen chapter its
     // episode page lists, or by the pair of the step it tells.
     onScreen(
-      [45, 295],
+      [45, 295, 'at-grey-worms-side'],
       { it: 'Accanto a Verme Grigio', en: 'At Grey Worm’s side' },
       {
         it: 'Missandei veglia [[grey-worm|Verme Grigio]], privo di sensi per le ferite ricevute dai Figli dell’Arpia. Quando Verme Grigio si sveglia e chiede di [[barristan-selmy|ser Barristan]], Missandei scuote la testa. Verme Grigio si vergogna di aver avuto paura, e Missandei gli dice che tutti temono la morte; lui risponde che temeva di non rivedere mai più Missandei, e lei lo bacia. Più tardi [[daenerys-targaryen|Daenerys]] chiede a Missandei se debba riaprire le fosse da combattimento. Missandei risponde che la regina ascolta i consiglieri quando le manca l’esperienza, e li ignora quando la regina li ritiene in errore.',
@@ -180,7 +180,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [50, 327],
+      [50, 327, 'the-search'],
       { it: 'Tenere Meereen', en: 'Holding Meereen' },
       {
         it: 'Ora che [[daenerys-targaryen|Daenerys]] è volata via su Drogon, Missandei porta [[grey-worm|Verme Grigio]] da [[tyrion-lannister|Tyrion]], [[jorah-mormont|Jorah]] e [[daario-naharis|Daario]], che stanno discutendo. Missandei cerca di spiegare come Tyrion l’abbia salvata senza usare la parola dell’alto valyriano per “nano”, e Tyrion la corregge. Jorah e Daario decidono di partire in cerca della regina, e Daario dice agli altri di restare: Missandei, la confidente più vicina a Daenerys, servirà ad aiutare Verme Grigio e Tyrion a governare Meereen in assenza della regina.',
@@ -357,7 +357,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [42, 215],
+      [42, 215, 'the-false-wall'],
       { it: 'Il falso muro', en: 'The false wall' },
       {
         it: '[[daario-naharis|Daario]] guida Verme Grigio alla casa di un Figlio dell’Arpia ritenuto responsabile dell’uccisione del soldato. Daario spiega di usare i Secondi Figli come spie in tutta Meereen, perché danno meno nell’occhio degli Immacolati e condividono i vizi dei loro informatori, poi pianta il pugnale in un falso muro e ferisce gravemente l’uomo nascosto dietro. Verme Grigio siede nel consiglio di [[daenerys-targaryen|Daenerys]] quando si discute del prigioniero, ed è presente quando il liberto che ha ucciso il prigioniero viene giustiziato. Quando scoppia una rivolta, Verme Grigio guida gli Immacolati che portano via Daenerys.',
@@ -373,7 +373,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [45, 295],
+      [45, 295, 'at-grey-worms-side'],
       { it: 'La paura', en: 'Afraid' },
       {
         it: '[[missandei|Missandei]] veglia Verme Grigio, privo di sensi per le ferite. Quando si sveglia, Verme Grigio chiede se [[barristan-selmy|ser Barristan]] sia sopravvissuto, e Missandei scuote la testa. Verme Grigio dice di aver deluso Barristan, i suoi uomini e [[daenerys-targaryen|Daenerys]], e di vergognarsi di aver avuto paura quando è stato pugnalato. Missandei risponde che tutti temono la morte, ma Verme Grigio dice che a spaventarlo non era la morte: era il pensiero di non rivedere mai più Missandei. Missandei lo bacia.',
@@ -601,7 +601,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [42, 215],
+      [42, 215, 'the-false-wall'],
       { it: 'Spie in città', en: 'Spies in the city' },
       {
         it: 'Daario guida [[grey-worm|Verme Grigio]] alla casa di un Figlio dell’Arpia ritenuto responsabile dell’uccisione del soldato. I suoi Secondi Figli, spiega Daario, sono spie migliori degli Immacolati, perché danno meno nell’occhio e condividono i vizi dei loro informatori. Per dimostrarlo, Daario pianta il pugnale in un falso muro e ferisce gravemente l’uomo nascosto dietro. Al consiglio di [[daenerys-targaryen|Daenerys]] Daario riferisce che il prigioniero sa ben poco. Quando un liberto del consiglio uccide il prigioniero, Daenerys fa decapitare il liberto da Daario in pubblico, e scoppia una rivolta.',
@@ -609,7 +609,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [44, 283],
+      [44, 283, 'rhaegars-songs'],
       { it: 'I supplici del giorno', en: 'The day’s supplicants' },
       {
         it: 'Daario annuncia a [[daenerys-targaryen|Daenerys]] che i supplici del giorno la aspettano nella sala del trono, e primo fra tutti [[hizdahr-zo-loraq|Hizdahr zo Loraq]]. Daario la proteggerà, e Daenerys dà a [[barristan-selmy|ser Barristan]] il giorno libero. Daario è accanto a Daenerys quando Hizdahr le chiede ancora una volta di riaprire le fosse da combattimento, e lei rifiuta di nuovo. Intanto i Figli dell’Arpia attaccano nelle strade, e Barristan, uscito in città, muore combattendo contro di loro.',
@@ -625,7 +625,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [47, 315],
+      [47, 315, 'the-lower-pits'],
       { it: 'Una proposta', en: 'A proposal' },
       {
         it: 'A letto con [[daenerys-targaryen|Daenerys]], Daario le chiede se presto [[hizdahr-zo-loraq|Hizdahr]] prenderà lì il posto di Daario, e Daenerys trova divertente la gelosia di Daario. Daario si propone come marito al posto di Hizdahr, e Daenerys rifiuta. Allora Daario le consiglia di far arrestare tutti i Grandi, i Saggi e i Buoni Padroni il giorno in cui riapriranno le fosse da combattimento, e di farli giustiziare. Daenerys inorridisce: è una regina, non una macellaia.',
@@ -641,7 +641,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [50, 327],
+      [50, 327, 'the-search'],
       { it: 'La partenza', en: 'Riding out' },
       {
         it: 'Ora che [[daenerys-targaryen|Daenerys]] è volata via su [[drogon|Drogon]], Daario discute nella sala del trono con [[tyrion-lannister|Tyrion]] e [[jorah-mormont|Jorah]] del tradimento di Jorah, ma decidono di non giudicare nulla senza la regina. Drogon è stato visto portarla verso nord, e Daario e Jorah andranno a cercarla. Daario rifiuta di portare con sé Tyrion o [[grey-worm|Verme Grigio]], ancora convalescente: Verme Grigio deve comandare gli Immacolati e tenere la città sotto controllo, e Tyrion è l’unico con esperienza politica. Con l’aiuto di [[missandei|Missandei]], dice Daario, i due terranno Meereen. Poi Daario e Jorah partono a cavallo.',
@@ -1072,7 +1072,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [46, 247],
+      [46, 247, 'for-oberyn'],
       { it: 'Per Oberyn', en: 'For Oberyn' },
       {
         it: 'Dentro i Giardini dell’Acqua, Ellaria manda le Serpi delle Sabbie a rapire [[myrcella-baratheon|Myrcella]], per [[oberyn-martell|Oberyn]]. Le sorelle trovano la principessa con [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]], venuti a prenderla travestiti da dorniani, e li attaccano. [[obara-sand|Obara]] allontana Jaime da Myrcella con la lancia e ordina a una sorella di prendere la ragazza. Ma [[areo-hotah|Areo Hotah]] e le guardie del principe [[doran-martell|Doran]] tagliano loro la strada e costringono tutti a gettare le armi. Ellaria, le Serpi delle Sabbie, Jaime e Bronn vengono arrestati.',
@@ -1637,7 +1637,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [48, 326],
+      [48, 326, 'water-from-the-floor'],
       { it: 'Visita in cella', en: 'A visit to the cell' },
       {
         it: 'Qyburn va a trovare [[cersei-lannister|Cersei]] nella cella di lei nel Grande Tempio di Baelor. Le dice che presto comincerà il processo, per fornicazione, tradimento, incesto e l’omicidio di re [[robert-baratheon|Robert]], e Cersei chiama ogni accusa una menzogna. Qyburn le dice che il Gran Maestro [[pycelle|Pycelle]] ha convocato lo zio di lei, [[kevan-lannister|Kevan]], come Primo Cavaliere, e che [[tommen-baratheon|Tommen]] non vede nessuno e non mangia. Prima di andarsene, Qyburn assicura a Cersei che il lavoro sul loro progetto segreto continua.',
@@ -1645,7 +1645,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [50, 337],
+      [50, 337, 'the-walk-of-atonement'],
       { it: 'Un mantello ai cancelli', en: 'A cloak at the gates' },
       {
         it: '[[cersei-lannister|Cersei]] arriva alla Fortezza Rossa alla fine della sua camminata nuda per la città, con i piedi che sanguinano. Qyburn la aspetta ai cancelli con [[kevan-lannister|Kevan]] e [[pycelle|Pycelle]], e copre Cersei con un mantello. Si sentono passi pesanti. Qyburn presenta il nuovo cavaliere della Guardia reale, un gigante in armatura d’oro, che ha fatto voto di silenzio finché tutti i loro nemici non saranno sconfitti. Qyburn si offre di curare i piedi di Cersei, e l’enorme cavaliere la solleva e la porta dentro.',
@@ -1701,7 +1701,7 @@ export const season3Chronicles = {
       },
     ),
     inBooks(
-      [47, 269],
+      [47, 269, 'off-the-council'],
       { it: 'Fuori dal concilio', en: 'Off the council' },
       {
         it: 'Dopo due giorni in cui a [[cersei-lannister|Cersei]] è stato impedito di dormire, Qyburn va da lei in cella. Non può riportarla a casa: sarà processata per omicidio, tradimento e fornicazione, dallo stesso tribunale di [[margaery-tyrell|Margaery]]. Qyburn ha consegnato il [[blue-bard|Bardo Blu]] alla Fede, e sotto la loro tortura il cantore canta ancora la canzone che gli hanno insegnato Qyburn e Cersei. Dalla caduta di Cersei, Qyburn è stato escluso dal concilio ristretto, ma dirige ancora gli informatori. Qyburn dice che il proprio campione è pronto, e su ordine di Cersei scrive a [[jaime-lannister|Jaime]], supplicandolo di venire a salvarla.',
@@ -1867,7 +1867,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [46, 309],
+      [46, 309, 'the-wedding-in-the-godswood'],
       { it: 'Il bagno', en: 'The bath' },
       {
         it: 'Myranda si offre di aiutare [[sansa-stark|Sansa]] a fare il bagno, perché Sansa sia presentabile per [[ramsay-snow|Ramsay]] alle nozze. Mentre le lava la schiena, Myranda le parla di altre tre ragazze con cui Ramsay è stato, e di come se la sia presa con loro quando lo hanno annoiato. Sansa capisce dove vuole arrivare e le chiede da quanto tempo Myranda ami Ramsay. Poi Sansa le ricorda di essere una Stark di Grande Inverno, che non si lascia intimidire, e la manda via per finire il bagno da sola.',
@@ -1875,7 +1875,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [50, 323],
+      [50, 323, 'over-the-walls'],
       { it: 'L’arco', en: 'The bow' },
       {
         it: 'Durante la battaglia contro [[stannis-baratheon|Stannis]], Myranda e [[theon-greyjoy|Reek]] fermano [[sansa-stark|Sansa]] sui bastioni di Grande Inverno mentre cerca di scappare. Myranda punta l’arco contro Sansa e le dice che a [[ramsay-snow|Ramsay]] Sansa serve soltanto per avere un erede, e che per quello non gli serve tutta intera. Mentre Myranda tende l’arco, Theon si libera del potere dei Bolton, le fa sbagliare il tiro e la getta giù dai bastioni. Myranda muore sul colpo nel cortile sottostante.',
@@ -1943,7 +1943,7 @@ export const season3Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [41, 282],
+      [41, 282, 'a-king-on-the-wall'],
       { it: 'Il re del popolo libero', en: 'The free folk’s king' },
       {
         it: '[[stannis-baratheon|Stannis]] vuole che i bruti combattano per lui contro i Bolton, e manda [[jon-snow|Jon Snow]] a convincere Mance a piegare il ginocchio in cambio di libertà e terre. Mance rifiuta: agli occhi della sua gente inginocchiarsi sarebbe una debolezza imperdonabile. Poiché non combatterà per Stannis, viene condannato al rogo. La notte dell’esecuzione Mance si presenta davanti a Stannis e, pur non potendo piegare il ginocchio, augura al re buona fortuna nelle guerre che verranno. [[melisandre|Melisandre]] accende la pira. Quando Mance comincia a urlare, una freccia scoccata da Jon gli trafigge il petto, e Mance muore prima che le fiamme facciano il peggio.',
@@ -2059,7 +2059,7 @@ export const season3Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [45, 325],
+      [45, 325, 'an-alliance-with-the-free-folk'],
       { it: 'Senza catene', en: 'Unchained' },
       {
         it: 'Il Lord Comandante [[jon-snow|Jon Snow]] offre un’alleanza a Tormund, che è in catene: se Tormund radunerà i bruti oltre la Barriera, Jon aprirà i cancelli e darà loro terre a sud, e in cambio i bruti combatteranno al fianco dei Guardiani della notte quando arriveranno gli Estranei. Tormund è riluttante, così Jon gli toglie le catene. Allora Tormund rivela dove si è radunata la maggior parte dei bruti. Jon offre cavalli e uomini, ma Tormund dice che serviranno delle navi, e Jon le chiederà a [[stannis-baratheon|Stannis]]. L’ultima condizione di Tormund è che Jon vada con lui, perché il popolo libero non tema una trappola.',
@@ -2075,7 +2075,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [49, 330],
+      [49, 330, 'through-the-gate'],
       { it: 'Di nuovo alla Barriera', en: 'Back to the Wall' },
       {
         it: 'Tormund e [[jon-snow|Jon Snow]] tornano alla Barriera con le poche migliaia di bruti sopravvissuti ad Aspra Dimora. Davanti al cancello di Castello Nero [[alliser-thorne|Alliser Thorne]] esita per un momento di tensione, poi dà l’ordine di aprirlo. Migliaia di bruti attraversano la Barriera ed entrano a Castello Nero, tra cui molte donne e bambini e perfino un gigante, sotto gli sguardi ostili di molti uomini dei Guardiani della notte.',

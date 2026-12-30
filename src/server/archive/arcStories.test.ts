@@ -88,6 +88,8 @@ const SCENES = new Map<
   [142, [chapter, ['jon-snow', 'ghost-direwolf']]],
   [23, [episode, ['mance-rayder', 'tormund']]],
   [196, [chapter, ['arya-stark', 'sandor-clegane']]],
+  [42, [episode, ['arya-stark', 'jaqen-hghar']]],
+  [235, [chapter, ['brienne-of-tarth', 'podrick-payne']]],
 ])
 
 /** The unit and the two tellers of the merged scene tested at a count. */
@@ -394,6 +396,34 @@ describe('an arc page’s stories', () => {
       shown: 'Troppo tardi',
       other: 'Già morti',
     },
+    {
+      locale: 'en',
+      season: 'season-5',
+      count: 42,
+      shown: 'The closed door',
+      other: 'The temple door',
+    },
+    {
+      locale: 'it',
+      season: 'season-5',
+      count: 42,
+      shown: 'La porta chiusa',
+      other: 'La porta del tempio',
+    },
+    {
+      locale: 'en',
+      season: 'season-5',
+      count: 235,
+      shown: 'The boy who follows her',
+      other: 'On Brienne’s trail',
+    },
+    {
+      locale: 'it',
+      season: 'season-5',
+      count: 235,
+      shown: 'Il ragazzo che la segue',
+      other: 'Sulle tracce di Brienne',
+    },
   ] as const)(
     'tells a scene two chronicles title apart once ($locale, $season, $count)',
     ({ locale, season, count, shown, other }) => {
@@ -404,8 +434,11 @@ describe('an arc page’s stories', () => {
       // books'). Season 3: episode 23, "Walk of Punishment", where Mance
       // sends Tormund over the Wall with twenty men and Jon, and chapter
       // 196, Arya XI of A Storm of Swords, where the Hound tells Arya that
-      // her mother and brother are already dead. The first filed telling is
-      // shown, with both subjects.
+      // her mother and brother are already dead. Season 5: episode 42,
+      // "The House of Black and White", where the old man at the temple door
+      // shows Arya Jaqen's face and lets her in, and chapter 235, Brienne II
+      // of A Feast for Crows, where Brienne catches Podrick following her.
+      // The first filed telling is shown, with both subjects.
       const [at, tellers] = sceneAt(count)
       const stories = thronesStories(season, at(count), locale)
 
