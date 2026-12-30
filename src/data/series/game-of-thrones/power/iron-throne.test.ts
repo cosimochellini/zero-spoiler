@@ -157,6 +157,23 @@ describe('the Iron Throne and the small council', () => {
     expect(seatsAt(at)).toStrictEqual(seats)
   })
 
+  // Season 7 (#2574) moves no seat: Cersei keeps the throne with Qyburn as
+  // her Hand, and the rest stays vacant. Euron commands her fleet and Tyrion
+  // is Daenerys's Hand, neither a seat of the crown's council.
+  it.each([60, 61, 67])(
+    'holds its seats through season 7 at episode %i',
+    (at) => {
+      expect(seatsAt(episode(at))).toStrictEqual(EP_SEPT)
+    },
+  )
+
+  it('seats neither Euron nor Tyrion on the council in season 7', () => {
+    expect(seatLinksAt('euron-greyjoy', episode(67))).toStrictEqual([
+      { id: 'lords-paramount', title: 'Pyke' },
+    ])
+    expect(seatLinksAt('tyrion-lannister', episode(67))).toBeUndefined()
+  })
+
   // The page's order (#2504): the throne first; later bodies follow.
   it('comes first on the page', () => {
     expect(BODIES[0]?.id).toBe('iron-throne')

@@ -173,6 +173,29 @@ describe('the Lords Paramount', () => {
     expect(seatsAt(at)).toStrictEqual(seats)
   })
 
+  // Season 7 (#2574): only Olenna's death moves a seat. Jon keeps
+  // Winterfell while Sansa rules for him, the Unsullied's taking of Casterly
+  // Rock seats no one, Randyll is promised the Wardenship of the South, not
+  // Highgarden, and the Freys poisoned at 61 hold no seat.
+  it.each([
+    [60, EP_END],
+    [61, EP_END],
+    [62, EP_END],
+    [63, EP_NO_OLENNA],
+    [67, EP_NO_OLENNA],
+  ] as const)('holds its seats through season 7 at episode %i', (at, seats) => {
+    expect(seatsAt(episode(at))).toStrictEqual(seats)
+  })
+
+  it('keeps Winterfell with Jon through season 7, and Sansa unseated', () => {
+    const seat = [{ id: 'lords-paramount', title: 'Winterfell' }]
+
+    expect(seatLinksAt('jon-snow', episode(61))).toStrictEqual(seat)
+    expect(seatLinksAt('jon-snow', episode(67))).toStrictEqual(seat)
+    expect(seatLinksAt('sansa-stark', episode(62))).toBeUndefined()
+    expect(seatLinksAt('sansa-stark', episode(67))).toBeUndefined()
+  })
+
   it('names the body and titles every seat in Italian', () => {
     const body = powerPage(
       readerFor(THRONES.archive, chapter(344), 'it'),

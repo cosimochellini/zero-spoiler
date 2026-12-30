@@ -104,3 +104,12 @@ names no change of holder, which the seats show, and neither names anyone.
 Italian titles: "Lord Comandante", as the records' role steps give Jaime's and
 Barristan's command, and "Confratello giurato", the sworn brother the records
 use for the Night's Watch; the body's name is the faction's, "Guardia reale".
+
+## Season 7 (#2574)
+
+Episodes 61 to 67 name no knight of Cersei's guard and no Lord Commander after
+Jaime's dismissal (56): the wiki lists the command as unknown or vacant under
+Cersei, and her guard's only named knight is Gregor, who holds his seat until
+"The Bells" (72). No seat changes. Pages read:
+[Lord Commander of the Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=744930),
+[Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=748510).

@@ -24212,6 +24212,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=739859",
       "contentSha256": "ccdcc3c41d3f71afa9bd054abf4b5342e9b24b99e56bdbe765356bd11da1a2e5"
     },
+    "got-en-Lord_Commander_of_the_Kingsguard-744930.json": {
+      "locale": "en",
+      "title": "Lord Commander of the Kingsguard",
+      "revision": 744930,
+      "revisionDate": "2026-07-27T04:06:13Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_Commander_of_the_Kingsguard",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=744930",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=744930",
+      "contentSha256": "306025c5ed0dcb2aa2ffa6b236ea8908fa3fb7740146b110f6dafbba5c443e88"
+    },
     "got-en-Lord_Commander_of_the_Night's_Watch-726974.json": {
       "locale": "en",
       "title": "Lord Commander of the Night's Watch",
@@ -24262,6 +24272,36 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749203",
       "contentSha256": "4f074dc71a9fbbd8a20e94bcba7b5e88897beabbbdb0307828d7b2a48a6af565"
     },
+    "got-en-Lord_of_Casterly_Rock-734894.json": {
+      "locale": "en",
+      "title": "Lord of Casterly Rock",
+      "revision": 734894,
+      "revisionDate": "2026-05-12T01:43:39Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_of_Casterly_Rock",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=734894",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=734894",
+      "contentSha256": "aac2db37452bc7df190ef21e7410e75cab21fba76c521384de8817208df0ca50"
+    },
+    "got-en-Lord_of_Highgarden-698156.json": {
+      "locale": "en",
+      "title": "Lord of Highgarden",
+      "revision": 698156,
+      "revisionDate": "2024-07-13T03:33:04Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_of_Highgarden",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=698156",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=698156",
+      "contentSha256": "fac231ae41641711c8eba55bbfcc754f6abc7436583e7b55df82c6722b59fe36"
+    },
+    "got-en-Lord_of_Riverrun-685699.json": {
+      "locale": "en",
+      "title": "Lord of Riverrun",
+      "revision": 685699,
+      "revisionDate": "2024-06-13T15:37:19Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_of_Riverrun",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=685699",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=685699",
+      "contentSha256": "704f999d2be889d03eff83090c28f001122aa0820a98081a7c177c70e55b8f9b"
+    },
     "got-en-Lord_of_Storm's_End-726972.json": {
       "locale": "en",
       "title": "Lord of Storm's End",
@@ -24281,6 +24321,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717470",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717470",
       "contentSha256": "b9c51e4d95261f16eb8bb928d49c15a6f88c47ce2cce0d8a84bf64e1ab4b963d"
+    },
+    "got-en-Lord_of_the_Eyrie-685696.json": {
+      "locale": "en",
+      "title": "Lord of the Eyrie",
+      "revision": 685696,
+      "revisionDate": "2024-06-13T15:36:32Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_of_the_Eyrie",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=685696",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=685696",
+      "contentSha256": "bf81e7978c9235628c249e1895b9609f479db722c9cbc513ba4d87e0e42cbfe3"
     },
     "got-en-Lordsport-724048.json": {
       "locale": "en",
@@ -26191,6 +26241,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723856",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723856",
       "contentSha256": "a07dddb7f66c4ddbc1164ee315af05f83e64764e07f38ee6091c79255965794c"
+    },
+    "got-en-Small_Council-749797.json": {
+      "locale": "en",
+      "title": "Small Council",
+      "revision": 749797,
+      "revisionDate": "2026-12-13T14:28:24Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Small_Council",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749797",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749797",
+      "contentSha256": "d464cf236f5d209bdca70b74b9df4dfd48598827eb0286e47369b67efd984007"
     },
     "got-en-Smalljon_Umber-739891.json": {
       "locale": "en",
