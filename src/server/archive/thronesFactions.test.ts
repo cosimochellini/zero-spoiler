@@ -290,8 +290,9 @@ const MEMBERS: Record<string, FactionMember[]> = {
   ],
   'iron-bank': [],
   'sand-snakes': [
-    // Stage 5 (#2030).
-    ['obara-sand', [44], [228]],
+    // Stage 5 (#2030); her death in "Stormborn" (episode 62) ends it, the
+    // show's alone (#2550).
+    ['obara-sand', [44, 62], [228]],
     ['nymeria-sand', [], [228]],
     ['tyene-sand', [], [228]],
   ],
@@ -307,8 +308,9 @@ const MEMBERS: Record<string, FactionMember[]> = {
 
 /**
  * The last episode and the last chapter tagged: the series' ceilings
- * (`src/lib/progress/series.ts`), set by stage 6 (#2031), the last. No
- * affiliation entry is dated past episode 60, so seasons 7 and 8 add no tag:
+ * (`src/lib/progress/series.ts`), set by stage 6 (#2031), the last. The
+ * affiliation entries dated past episode 60 (#2550) carry the tags of the
+ * entry before them, and season 7's factions child (#2573) adds any new one:
  * the bound only lets the member pins, the texts checked and the counts run to
  * the end of the show.
  */
@@ -494,7 +496,7 @@ describe('the factions of Game of Thrones', () => {
       'house-martell': '0/6/0',
       'iron-bank': '0/0/0',
       'golden-company': '0/0/0',
-      'sand-snakes': '1/0/0',
+      'sand-snakes': '0/1/0',
       'faith-militant': '0/1/0',
     })
     expect(

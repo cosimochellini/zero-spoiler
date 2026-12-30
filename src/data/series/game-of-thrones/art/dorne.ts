@@ -270,6 +270,29 @@ const OILSTONE_SWORD: Stroke[] = [
   shadow(80, 156, 64),
 ]
 
+/** How Obara's spear lies once it has fallen flat. */
+const LAID = 'translate(8 52) scale(0.9) rotate(-90 80 80)'
+
+/**
+ * Obara's spear fallen flat on the ground, the whole head out of the earth
+ * now, its point closed where the standing spear's was buried. The far
+ * edge of the shaft is hatched; the accent is still the head.
+ */
+const LAID_SPEAR: Stroke[] = [
+  {
+    d: 'M58 110 L50 126 L60 156 L70 126 L62 110',
+    role: 'accent',
+    transform: LAID,
+  },
+  { d: 'M60 150 V114', role: 'soft', transform: LAID },
+  { d: 'M58 110 H62 V98 H58 Z', transform: LAID },
+  { d: 'M58 104 H62', role: 'soft', transform: LAID },
+  { d: 'M59 98 V14 Q60 10 61 14 V98', transform: LAID },
+  { d: 'M61.5 30 V90', role: 'ambient', transform: LAID },
+  GROUND,
+  shadow(82, 156, 66),
+]
+
 /** The fifth stage's Dorne cast (#1843), drawn by #1851. */
 export const DORNE_DRAWINGS = {
   'doran-martell': WHEELED_CHAIR,
@@ -339,6 +362,14 @@ export const dorneRedrawn: Redrawings = {
         shadow(80, 156, 66),
       ],
     },
+  ],
+  'obara-sand': [
+    // Her spear fallen flat on the ground: Euron kills her with it when he
+    // takes his niece's fleet, in "Stormborn" (episode 62; Game of Thrones
+    // Wiki, the episode). The show's alone (#2550): the books leave her
+    // alive, so chapter 344, their last, orders it. How she dies is not
+    // drawn.
+    { episode: 62, chapter: 344, source: 'episode', value: LAID_SPEAR },
   ],
   'trystane-martell': [
     // His sword bare and fallen flat on the ground, the scabbard and the
