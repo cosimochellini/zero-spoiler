@@ -35,9 +35,6 @@ function placed(strokes: Stroke[], transform: string): Stroke[] {
 
 const MARIA_PIPE = 'translate(0 12)'
 
-/** Who's-Who's scabbard and hilt, drawn level and then laid at a slant on the floor. */
-const WHOS_WHO_LAY = 'translate(0 26) rotate(-12 80 112)'
-
 /** His hilt drawn out of the scabbard, tipped up on the dagger's blade. */
 const WHOS_WHO_DRAWN = 'translate(16 -12) rotate(-18 40 112)'
 
@@ -721,38 +718,28 @@ export const wanoArt = {
     { d: 'M8 172 H46 M58 172 H108 M120 172 H152', role: 'ambient' },
   ],
 
-  // The spinosaurus he walks into the capital as, seen a little from the
-  // front: the near face of the sail and its spines in his colour, the far
-  // face showing past it and hatched, the far legs and the belly drawn
-  // light, no eye. His power is shown with him, and named, the night he is
-  // sent after the soba seller (923, ch. 929 p. 17-18).
+  // The Spinosaurus already hunting the soba seller at 923 (ch. 929), in profile.
   'page-one': [
     {
-      d: 'M2 96 C8 86 24 82 36 82 C46 82 50 90 52 98 C54 106 56 110 60 112 C78 110 104 108 124 112 C138 114 150 122 158 134 C146 132 132 130 120 136 C110 146 92 150 74 146 C62 144 50 138 44 128 C40 118 36 108 28 104 C20 102 8 102 2 96 Z',
+      d: 'M147 176Q134 145 122 101Q111 71 90 70Q74 68 64 83L23 92Q6 86 5 108L18 118Q58 116 90 108Q68 137 19 131L32 146Q63 161 100 132L112 176',
     },
-    { d: 'M60 112 C64 70 82 42 100 40 C118 40 132 72 128 114', role: 'soft' },
     {
-      d: 'M112 52 l8 2 M118 64 l8 2 M122 78 l7 2 M124 92 l6 2 M126 104 l5 1',
-      role: 'ambient',
+      d: 'M75 68Q78 13 104 17Q136 20 154 144L146 158M85 62L90 25M97 62L105 18M112 70L121 29M126 90L135 56M137 119L144 86',
+      role: 'accent',
     },
-    { d: 'M54 112 C56 70 74 46 92 46 C110 46 124 76 122 114', role: 'accent' },
+    { d: 'M63 92L88 80Q86 97 63 92ZM77 87V91M17 101L24 99' },
     {
-      d: 'M66 111 L68 66 M80 110 L83 50 M94 110 L95 46 M108 111 L110 56 M118 113 L119 80',
+      d: 'M20 119L27 129L31 118M40 116L46 124L51 116M60 113L64 121L70 112M34 131L37 124L42 131M51 128L57 122L61 126',
+    },
+    {
+      d: 'M29 105L53 99M33 140Q66 147 92 126M101 90Q120 112 121 142',
       role: 'soft',
     },
     {
-      d: 'M100 146 C102 156 98 166 96 176 H108 M84 148 C86 158 84 168 82 176 H92',
-    },
-    {
-      d: 'M56 138 C54 150 54 164 56 176 H66 M46 132 C44 146 42 162 44 176 H52',
-      role: 'soft',
-    },
-    { d: 'M48 130 Q72 138 98 134', role: 'soft' },
-    {
-      d: 'M62 142 l4 4 M72 144 l4 4 M112 142 l4 4 M122 140 l4 4',
+      d: 'M110 101L115 94M117 111L122 104M121 122L127 115M125 135L131 129M130 148L136 143',
       role: 'ambient',
     },
-    shadow(80, 182, 64),
+    shadow(80, 188, 50),
   ],
 
   // The paper door in his castle with the shadow behind it: one body and
@@ -1119,17 +1106,26 @@ export const wanoArt = {
     shadow(80, 188, 46),
   ],
 
-  // His long pink scabbard with the white flowers on it, its underside
-  // hatched, the hilt and its quatrefoil guard in his colour, laid at a
-  // slant, and the cigarette left burning beside it: he walks into
-  // Onigashima with both at 982 (ch. 977). What the scabbard holds is not
-  // the katana it looks like: his saber-toothed tiger waits for 1013 and the
-  // short dagger he draws from it for 1039, in `wanoRedrawn`.
+  // The horned mask with round lenses and the cigarette on Onigashima (982).
   'whos-who': [
-    ...placed(WHOS_WHO_HILT, WHOS_WHO_LAY),
-    ...placed(WHOS_WHO_SCABBARD, WHOS_WHO_LAY),
-    ...WHOS_WHO_CIGARETTE,
-    shadow(80, 186, 70),
+    {
+      d: 'M35 70Q23 68 24 50Q6 34 9 6Q19 37 46 41M125 70Q137 68 136 50Q154 34 151 6Q141 37 114 41',
+    },
+    {
+      d: 'M36 69Q35 24 80 23Q126 24 125 71L119 91L81 104L41 91ZM41 72a15 15 0 1 0 30 0a15 15 0 1 0 -30 0M89 72a15 15 0 1 0 30 0a15 15 0 1 0 -30 0',
+      role: 'accent',
+    },
+    {
+      d: 'M41 94L51 133H107L113 120M116 109L119 93M62 113Q80 108 101 113Q83 126 62 113ZM100 113L148 111V118L99 117',
+    },
+    {
+      d: 'M29 74Q10 83 21 117T14 164M132 73Q151 80 140 106M138 123Q135 145 149 162M45 135L25 158L67 173L55 143M109 137L133 157L94 173L104 145',
+    },
+    {
+      d: 'M34 92a6 8 0 1 0 1 0M126 92a6 8 0 1 0 1 0M49 74L57 65M97 74L105 65M142 112V117',
+      role: 'soft',
+    },
+    shadow(80, 188, 50),
   ],
 
   // Two swords in her hair at Onigashima (982), before the spider at 1013.

@@ -249,12 +249,6 @@ const YONJI_CUFF: Stroke[] = [
   { d: 'M57 150 C72 156 94 156 109 150', role: 'soft' },
 ]
 
-/** The ascot of his raid suit, knotted, its two ends falling (the accent). */
-const YONJI_ASCOT: Stroke = {
-  d: `${ellipse(140, 136, 5, 4)} M136 139 C128 150 124 166 128 182 L136 172 L140 140 M144 139 C152 150 156 166 150 182 L144 172 L140 140`,
-  role: 'accent',
-}
-
 /**
  * The underside of Zunesha seen from the sea, without the sea: the near leg
  * rising from the water (the accent, with its toenails at the waterline),
@@ -976,98 +970,109 @@ export const wholeCakeArt = {
     shadow(80, 188, 49),
   ],
 
-  // His white raid-suit cape laid out from the front: the high collar, the
-  // folds, the front edges turned back on the dark lining, which is
-  // hatched, and the red scarf knotted at the throat with its ends falling
-  // to one side. He wears it on Broc Coli Island at 787. No number and no
-  // glasses.
+  // The three swept locks and sunglasses at the Germa reunion (800, ch. 839).
   'vinsmoke-ichiji': [
-    { d: 'M58 52 C56 42 58 32 62 26 C74 32 86 32 98 26 C102 32 104 42 102 52' },
-    { d: 'M62 26 C70 22 90 22 98 26', role: 'soft' },
+    { d: 'M34 83L22 53L8 48L42 34L14 17L70 23L57 6Q126 9 129 63L121 85' },
     {
-      d: 'M58 52 C46 54 38 60 36 72 C30 104 24 134 18 160 C28 168 40 158 52 166 C60 172 68 166 74 164 M102 52 C114 54 122 60 124 72 C130 104 136 134 142 160 C132 168 120 158 108 166 C100 172 92 166 86 164',
-    },
-    { d: 'M74 164 C72 128 74 92 78 58 M86 164 C88 128 86 92 82 58' },
-    {
-      d: 'M74 164 C66 130 66 94 72 60 M86 164 C94 130 94 94 88 60',
-      role: 'soft',
+      d: 'M46 97L47 121L80 146L113 121L115 97M35 72L55 52L80 61L101 41L119 69',
     },
     {
-      d: 'M68 80 l6 -4 M67 96 l7 -5 M67 112 l7 -5 M67 128 l7 -5 M68 144 l6 -4 M86 76 l5 -3 M87 92 l6 -4 M87 108 l6 -4 M87 124 l6 -4 M87 140 l6 -4 M88 156 l5 -3',
-      role: 'ambient',
-    },
-    {
-      d: 'M44 72 C40 100 36 130 34 158 M116 72 C120 100 124 130 126 158',
-      role: 'soft',
-    },
-    {
-      d: 'M74 46 L86 46 L84 56 L76 56 Z M84 56 C92 66 98 78 96 92 C92 84 88 76 82 70 M78 56 C78 68 82 80 80 94 C78 86 76 80 74 76',
+      d: 'M32 77L73 82L68 98L45 96ZM87 82L128 77L115 96L92 98ZM73 83H87',
       role: 'accent',
     },
-    shadow(80, 180, 64),
+    { d: 'M78 91L73 107H84M65 118H96' },
+    { d: 'M53 130L29 120L8 151L53 170L80 155L107 170L152 151L131 120L107 130' },
+    {
+      d: 'M39 141L80 155L121 141M36 49L65 39L48 35M77 26Q103 22 119 43',
+      role: 'soft',
+    },
+    { d: 'M47 85L53 92M100 87L106 93', role: 'ambient' },
+    shadow(80, 188, 50),
   ],
 
-  // His earphones set down in three quarters: the band arching over, the
-  // near cup with its depth hatched, the far cup turned away, and the horn
-  // standing up off each cup. He wears them on Broc Coli Island at 787. No
-  // goggles, no bolt. Stage: his electricity at 803.
-  'vinsmoke-niji': [...NIJI_EARPHONES, shadow(88, 168, 52)],
+  // The curved forelock and horned earphones (800), before the discharge at 803.
+  'vinsmoke-niji': [
+    {
+      d: 'M38 81Q24 62 35 46Q56 5 112 22Q144 32 149 14Q153 32 138 43L153 38L135 55L147 53Q125 76 94 49Q57 32 38 81Z',
+      role: 'accent',
+    },
+    { d: 'M37 77L47 121L79 145L111 122L122 72M45 77Q78 65 116 76L109 98H53Z' },
+    {
+      d: 'M23 76L12 24L34 73Q47 107 26 109Q8 102 23 76ZM124 75L138 61L135 77Q150 110 123 109',
+    },
+    { d: 'M79 98L72 107H84M64 118Q79 124 101 113' },
+    { d: 'M45 129L21 156L62 171L80 155L100 172L142 154L115 129' },
+    {
+      d: 'M60 79L54 89M68 79L63 88M90 27Q58 21 41 50M24 83Q17 98 29 101M132 84V99',
+      role: 'soft',
+    },
+    shadow(80, 188, 50),
+  ],
 
-  // The metal glove of his raid suit closed in a fist, in three quarters,
-  // on its flared cuff, and the ascot of the suit knotted beside it (the
-  // accent; orange in the wiki): he wears both when he is named at 784
-  // (ch. 826 p. 4). Stage: the fist shot out on the winch's cable at 873.
+  // Swept hair, headset and knotted ascot off the coast of Totto Land (784, ch. 826).
   'vinsmoke-yonji': [
-    ...YONJI_FIST,
-    ...YONJI_CUFF,
-    YONJI_ASCOT,
-    shadow(86, 184, 62),
+    {
+      d: 'M34 72Q23 15 75 13Q106 10 119 31Q127 43 146 28Q145 55 122 58L120 73L103 51L72 60L53 47Z',
+    },
+    {
+      d: 'M37 97L47 124L78 143L111 124L122 97M32 67Q10 81 24 106L36 100ZM123 67Q147 80 136 106L122 99Z',
+    },
+    {
+      d: 'M38 77L71 81Q74 104 48 94ZM89 81L120 76L111 94Q89 104 89 81ZM71 82H89M76 90L72 106H83M58 115Q84 134 104 111Q82 117 58 115Z',
+    },
+    {
+      d: 'M58 141L78 148L98 141L105 157L86 165L99 176L78 171L58 177L70 164L53 157Z',
+      role: 'accent',
+    },
+    {
+      d: 'M51 31Q83 10 113 40M63 40Q85 32 103 43M52 134L10 150L42 172M109 134L152 150L118 171M67 153L80 157L92 152',
+      role: 'soft',
+    },
+    shadow(80, 188, 50),
   ],
 
   // The high feather scarf and spiky hair in the chateau (825).
   'charlotte-katakuri': [...KATAKURI_HEAD, shadow(80, 188, 47)],
 
-  // A hospital bed with a packed lunch left on the sheet.
+  // The loose wave over her right eye and frilled neckline in Sanji’s memory (819).
   'vinsmoke-sora': [
-    { d: 'M24 150 H136 V160 H24 Z' },
-    { d: 'M32 160 V176 M128 160 V176' },
-    { d: 'M24 150 V76 H40 V150' },
-    { d: 'M24 86 H40 M24 104 H40 M24 122 H40 M24 138 H40', role: 'soft' },
-    { d: 'M30 150 V128 H130 V150' },
-    { d: 'M30 138 q50 -10 100 0', role: 'soft' },
-    { d: 'M38 128 q-4 -14 10 -14 h22 q12 0 8 14' },
-    { d: 'M84 110 h34 v18 h-34 Z', role: 'accent' },
-    { d: 'M84 119 h34 M96 110 v18', role: 'accent' },
-    shadow(80, 184, 56),
+    {
+      d: 'M20 156C3 121 32 114 23 82Q14 15 79 15Q136 11 136 69C133 108 161 125 132 153',
+    },
+    { d: 'M48 106Q53 129 80 141Q116 122 117 76Q103 65 94 40' },
+    { d: 'M91 31Q91 98 36 109Q58 81 57 59L33 88Q33 40 77 28', role: 'accent' },
+    { d: 'M90 83Q100 91 113 79M79 94L75 103H81M68 114Q83 126 97 111' },
+    {
+      d: 'M61 130L56 147L31 158M98 130L104 148L132 158M45 157Q44 170 58 166Q61 180 73 172Q80 183 89 172Q101 179 103 166Q120 170 118 155',
+    },
+    {
+      d: 'M35 113Q28 130 40 144M127 86C120 112 144 126 123 144M60 151Q79 168 100 151',
+      role: 'soft',
+    },
+    shadow(80, 188, 50),
   ],
 
-  // Her baby son's things: his onesie laid out flat, the little fedora he
-  // wears like his father's set beside it, and his pacifier shaped like a
-  // cigar. She stands with him on the cliff at 795.
+  // Two short pigtails, round cheeks and full lips at the cliff with Pez (795).
   'charlotte-chiffon': [
     {
-      d: 'M25.6 70 L8 79.6 L14.4 94 L25.6 89.2 V122.8 C25.6 130.8 33.6 135.6 43.2 137.2 H59.2 C68.8 135.6 76.8 130.8 76.8 122.8 V89.2 L88 94 L94.4 79.6 L76.8 70 C70.4 76.4 32 76.4 25.6 70 Z',
-    },
-    { d: 'M43.2 137.2 V142 H59.2 V137.2', role: 'soft' },
-    {
-      d: 'M25.6 89.2 C24 84.4 24 79.6 25.6 74.8 M76.8 89.2 C78.4 84.4 78.4 79.6 76.8 74.8',
-      role: 'soft',
+      d: 'M31 77Q27 23 81 23Q137 23 129 79C153 119 116 150 81 149C37 153 13 119 31 77Z',
     },
     {
-      d: 'M35.2 98.8 C36.8 110 35.2 119.6 38.4 129.2 M67.2 100.4 C65.6 111.6 68.8 121.2 64 130.8',
+      d: 'M36 52Q10 22 5 65L14 59L12 75L28 63M124 52Q150 22 155 65L146 59L148 75L132 63',
+    },
+    {
+      d: 'M34 73Q69 67 79 42Q88 67 125 72M49 85Q57 77 66 85M95 85Q104 77 112 85M75 91Q65 100 81 101Q92 101 87 93',
+    },
+    {
+      d: 'M47 111Q67 103 80 110Q97 103 114 111Q81 152 47 111ZM56 114Q81 123 105 114M65 122Q81 132 96 122',
+      role: 'accent',
+    },
+    {
+      d: 'M35 99a6 5 0 1 0 12 0a6 5 0 1 0 -12 0M113 99a6 5 0 1 0 12 0a6 5 0 1 0 -12 0',
       role: 'soft',
     },
-    { d: 'M30.4 71.6 C33.6 84.4 68.8 84.4 72 71.6', role: 'soft' },
-    { d: ellipse(122, 132, 28, 7) },
-    { d: 'M104 130 C102 110 108 100 122 102 C136 100 142 110 140 130' },
-    { d: 'M114 104 C118 110 128 110 132 104', role: 'soft' },
-    { d: 'M105 122 C114 126 130 126 139 122', role: 'soft' },
-    { d: 'M132 110 l6 -3 M134 118 l6 -3', role: 'ambient' },
-    { d: ellipse(58, 166, 8, 14), role: 'accent' },
-    { d: 'M64 160 L80 156 a5 5 0 0 1 2 10 L65 172', role: 'accent' },
-    { d: 'M51 158 C40 156 38 176 51 174', role: 'soft' },
-    { d: 'M70 158 V169', role: 'soft' },
-    shadow(80, 186, 66),
+    { d: 'M48 144L21 158L55 175L78 155L106 175L139 158L112 144' },
+    shadow(80, 188, 50),
   ],
 
   // The oversized beret, scarf and sweep of hair over her right eye (812).
@@ -1167,31 +1172,24 @@ export const wholeCakeArt = {
     shadow(80, 182, 50),
   ],
 
-  // His very large hat, the brim seen from a little above, the soft crown
-  // hatched on the far side and the big feather sweeping up and back from
-  // the band; his stopwatch lies beside it on its chain. He wears both over
-  // the wedding cake at 827.
+  // The feathered hat and clover-ended moustache at the wedding cake (827).
   'streusen': [
-    { d: ellipse(70, 120, 60, 15) },
-    { d: 'M36 116 C32 84 42 60 68 58 C94 60 104 84 100 116' },
-    { d: 'M36 104 C50 112 86 112 100 104', role: 'soft' },
-    { d: 'M14 126 C30 138 110 138 126 126', role: 'soft' },
-    { d: 'M90 72 l6 -3 M94 84 l7 -4 M96 96 l6 -4', role: 'ambient' },
     {
-      d: 'M98 106 C112 92 118 70 132 50 C140 38 148 30 156 28 C156 44 150 62 140 78 C130 94 116 104 100 110',
+      d: 'M31 67Q13 17 74 26Q91 22 107 32M126 54L129 66M7 79Q78 52 151 79Q85 98 7 79Z',
+    },
+    { d: 'M91 61Q101 10 148 7L139 25L147 24Q129 50 91 61ZM103 48L135 19' },
+    {
+      d: 'M38 86L43 106M121 86L116 106M50 94L65 99M96 99L109 94M79 91L61 115L88 107L81 98',
+    },
+    {
+      d: 'M76 114Q56 117 44 108C39 92 20 106 29 115C10 115 13 137 31 131C32 147 50 142 47 128Q62 134 79 120Q98 134 114 128C111 143 131 146 130 131C149 135 148 115 132 116C140 102 118 97 115 110Q103 117 76 114Z',
       role: 'accent',
     },
     {
-      d: 'M108 98 C122 84 138 60 152 34 M118 92 l2 -10 M126 82 l3 -10 M134 70 l3 -10 M142 56 l2 -9',
-      role: 'soft',
+      d: 'M49 134Q79 164 112 134M62 135Q77 143 98 134M57 147L29 158L68 174L80 157L95 175L132 158L105 148',
     },
-    { d: ellipse(132, 152, 15, 8) },
-    {
-      d: 'M132 144 V139 M128 139 h8 M132 152 l6 -3 M132 152 v-5',
-      role: 'soft',
-    },
-    { d: 'M128 139 C118 138 114 144 106 140', role: 'soft' },
-    shadow(74, 164, 62),
+    { d: 'M36 45L47 37M40 54L52 44M48 58L57 50', role: 'ambient' },
+    shadow(80, 188, 50),
   ],
 
   // Her portrait's frame, stood up in three quarters with its side
