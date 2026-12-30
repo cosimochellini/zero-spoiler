@@ -793,6 +793,13 @@ unfiled named characters, stay pending: no page read shows either name said
 aloud or in a caption. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-dragonstone.md`.
 
+Its Winterfell and North group (#2561) files Ned Umber at 61, where Jon calls
+him forward to swear fealty, and Lyanna Stark and Rhaegar Targaryen at 67, where
+Bran names them both as Jon's parents and sees their wedding. Each shows the
+placeholder bust until #2562 draws it. The season has no chronicles, so
+`coverage.json` waives their stories and the season's leads. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-north.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1377,17 +1384,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 493                                                                                     |
-| Characters             | 338                                                                                     |
+| Records                | 496                                                                                     |
+| Characters             | 341                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 137                                                                                     |
-| Saga modules           | 6                                                                                       |
-| Line drawings          | 499, one per record and 6 for the seasons' headings, plus 307 redrawings of 218 records |
+| Saga modules           | 7                                                                                       |
+| Line drawings          | 503, one per record and 7 for the seasons' headings, plus 307 redrawings of 218 records |
 | Chronicle stories      | 3091, for 338 characters                                                                |
-| Dated timelines        | 1725                                                                                    |
-| Affiliation steps      | 422                                                                                     |
-| Status steps           | 655                                                                                     |
+| Dated timelines        | 1731                                                                                    |
+| Affiliation steps      | 425                                                                                     |
+| Status steps           | 658                                                                                     |
 | Later visits to places | 50                                                                                      |
 
 <!-- End of the generated counts. -->

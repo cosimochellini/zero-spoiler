@@ -370,6 +370,9 @@ const NAMED_ONLY = [
   // claim told as his own account is no membership.
   'duck: Prince Aegon’s Kingsguard',
   'young-griff: House Targaryen, by his own account',
+  // Stage 7 (#2561): untagged until the stage's tags (#2573) tag them.
+  'lyanna-stark: House Stark',
+  'rhaegar-targaryen: House Targaryen',
 ]
 
 /** The factions a text names, and the ones its entry tags, each sorted. */

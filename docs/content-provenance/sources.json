@@ -21032,6 +21032,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748537",
       "contentSha256": "518c1d7ba1a3511da6ad3dace1d189915761a6715a63fce0695bcb81c6e834a7"
     },
+    "got-en-Aberdolf_Strongbeard-728464.json": {
+      "locale": "en",
+      "title": "Aberdolf Strongbeard",
+      "revision": 728464,
+      "revisionDate": "2026-02-05T08:50:21Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Aberdolf_Strongbeard",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728464",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728464",
+      "contentSha256": "916be3dff8534aa0f4bd3e4be08711d6ec76888b4bfe7739a6a3d0b26fdefdfc"
+    },
     "got-en-Acorn_Hall-683258.json": {
       "locale": "en",
       "title": "Acorn Hall",
@@ -21141,6 +21151,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748547",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748547",
       "contentSha256": "10a48e4fac2f3f78b295d43426a53c1f021a9d7577ebda24bcc0d3ea8bb43f82"
+    },
+    "got-en-Alys_Karstark-736328.json": {
+      "locale": "en",
+      "title": "Alys Karstark",
+      "revision": 736328,
+      "revisionDate": "2026-05-25T11:04:13Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Alys_Karstark",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=736328",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736328",
+      "contentSha256": "3499d4b05e564030fbcf911b65b09197a757020a625dd783b32f4e0e54eac6fd"
     },
     "got-en-Amory_Lorch-728245.json": {
       "locale": "en",
@@ -21481,6 +21501,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749411",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749411",
       "contentSha256": "1cfa81fa9223ca3c2befd3299d2ebc25cdc242823b939583c9dd602eb11fa77a"
+    },
+    "got-en-Beyond_the_Wall_(episode)/Appearances-694287.json": {
+      "locale": "en",
+      "title": "Beyond the Wall (episode)/Appearances",
+      "revision": 694287,
+      "revisionDate": "2024-06-30T12:53:03Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Beyond_the_Wall_%28episode%29/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=694287",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=694287",
+      "contentSha256": "65aac6657d0eb938ad6581d0e9a7d0ee470ec6c8ebda86f029a544f2823d51f5"
     },
     "got-en-Bianca-727962.json": {
       "locale": "en",
@@ -22222,6 +22252,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=739572",
       "contentSha256": "708a015656e6719e7bf72196224adb2c4a944572ee11072a8f93f5922885e689"
     },
+    "got-en-Dragonstone_(episode)/Appearances-694282.json": {
+      "locale": "en",
+      "title": "Dragonstone (episode)/Appearances",
+      "revision": 694282,
+      "revisionDate": "2024-06-30T12:51:30Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Dragonstone_%28episode%29/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=694282",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=694282",
+      "contentSha256": "2e3c7e0f97ed0f4ebb99817b5f5e55051b5faf30140b4c24fc2dddd8459d065c"
+    },
     "got-en-Dreadfort-734389.json": {
       "locale": "en",
       "title": "Dreadfort",
@@ -22281,6 +22321,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740233",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740233",
       "contentSha256": "a720de222b993978e161d0142f11d5747aa427c4c13ad3f4843f208d53bbfcd1"
+    },
+    "got-en-Eastwatch/Appearances-723018.json": {
+      "locale": "en",
+      "title": "Eastwatch/Appearances",
+      "revision": 723018,
+      "revisionDate": "2026-01-12T06:20:42Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Eastwatch/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723018",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723018",
+      "contentSha256": "5a84a420ec921a064f27844588ead0c11c55af96e73f3e076f8d407af12c6b19"
     },
     "got-en-Eddard_Stark-736432.json": {
       "locale": "en",
@@ -22952,6 +23002,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717426",
       "contentSha256": "69e612e1ef08a395f0e9c3eea9f751dd7823a8ed97ce01072a24ad3667e96dcb"
     },
+    "got-en-Henk-728169.json": {
+      "locale": "en",
+      "title": "Henk",
+      "revision": 728169,
+      "revisionDate": "2026-02-05T05:41:48Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Henk",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728169",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728169",
+      "contentSha256": "f2420b482e1a40434224eb8662c4c32ca9cc859ebdca083681aa1eb6ee01e9bd"
+    },
     "got-en-High_Heart-699428.json": {
       "locale": "en",
       "title": "High Heart",
@@ -22981,6 +23041,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=746332",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=746332",
       "contentSha256": "a66314783a3af7ffb79c1ea00070d2ed959cd8703b4102c8b87a587e9fcc9665"
+    },
+    "got-en-High_Septon_(Robert's_Rebellion)-728174.json": {
+      "locale": "en",
+      "title": "High Septon (Robert's Rebellion)",
+      "revision": 728174,
+      "revisionDate": "2026-02-05T05:42:24Z",
+      "url": "https://gameofthrones.fandom.com/wiki/High_Septon_%28Robert's_Rebellion%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728174",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728174",
+      "contentSha256": "3d810a1f4ed8940a1196fbc6800088bcf74661bfa73076ad0986e954c53e81c1"
     },
     "got-en-High_Sparrow-749217.json": {
       "locale": "en",
@@ -23651,6 +23721,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728074",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728074",
       "contentSha256": "fc611b64511faee1c1980f18ed439b1ba2af0b52b1620fe4dc93dfc1ca813300"
+    },
+    "got-en-Koner-728214.json": {
+      "locale": "en",
+      "title": "Koner",
+      "revision": 728214,
+      "revisionDate": "2026-02-05T07:01:26Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Koner",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728214",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728214",
+      "contentSha256": "148175428eee6a3a934decfa250330963004bc09cdf3ad82f9a7c7dacc841b19"
     },
     "got-en-Kovarro-689005.json": {
       "locale": "en",
@@ -24592,6 +24672,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720819",
       "contentSha256": "c4c7523226e68d665b174e0672295c32ad33c36dc914ecb5b832d4f1b5065195"
     },
+    "got-en-Ned_Umber-743976.json": {
+      "locale": "en",
+      "title": "Ned Umber",
+      "revision": 743976,
+      "revisionDate": "2026-07-18T14:09:06Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Ned_Umber",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=743976",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=743976",
+      "contentSha256": "fa5e2c42df07c7d0a4b049923c7335a0ade365025e1b6ae51fa174f6c581a1ba"
+    },
     "got-en-Needle-739917.json": {
       "locale": "en",
       "title": "Needle",
@@ -25252,6 +25342,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748039",
       "contentSha256": "1d3fa88012924a8cb71147ef54225d0c57e84d25b23014633e016a3942cadf98"
     },
+    "got-en-Rhaegar_Targaryen-750352.json": {
+      "locale": "en",
+      "title": "Rhaegar Targaryen",
+      "revision": 750352,
+      "revisionDate": "2026-12-28T01:10:33Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Rhaegar_Targaryen",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=750352",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=750352",
+      "contentSha256": "40a72f54ba2e28cf80a5d352e322ad75d826f93545b1e706d22858637b7edfe2"
+    },
     "got-en-Rhaego-728394.json": {
       "locale": "en",
       "title": "Rhaego",
@@ -25852,6 +25952,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=745076",
       "contentSha256": "d3f5d952c6b646046ef5bc5364a235a83b251c8fb537618b9f21f31b0492948e"
     },
+    "got-en-Stark_soldier_(The_Queen's_Justice)-721645.json": {
+      "locale": "en",
+      "title": "Stark soldier (The Queen's Justice)",
+      "revision": 721645,
+      "revisionDate": "2026-01-08T02:24:41Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Stark_soldier_%28The_Queen's_Justice%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=721645",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=721645",
+      "contentSha256": "d9067ce913708c3dc8da02f7263eaff1dde65fd70de51f449c2bb25273583596"
+    },
     "got-en-Steelshanks-728451.json": {
       "locale": "en",
       "title": "Steelshanks",
@@ -25951,6 +26061,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740228",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740228",
       "contentSha256": "5522633f03d4e66cdac2625aeaf9bc1e6e0d6dc64ba3db278c2e5c64895ec07a"
+    },
+    "got-en-Stormborn/Appearances-726946.json": {
+      "locale": "en",
+      "title": "Stormborn/Appearances",
+      "revision": 726946,
+      "revisionDate": "2026-02-02T03:56:01Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Stormborn/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=726946",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=726946",
+      "contentSha256": "e128d41f53370aa7189b99badf373d02d9a30267eb92196587c31b1499a4b439"
     },
     "got-en-Stormcrows-723222.json": {
       "locale": "en",
@@ -26292,6 +26412,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748723",
       "contentSha256": "d8ef0db3f9e330bc8ab45ee0a674c870af94808a457b68133bd4131dfb4d4395"
     },
+    "got-en-The_Dragon_and_the_Wolf/Appearances-723688.json": {
+      "locale": "en",
+      "title": "The Dragon and the Wolf/Appearances",
+      "revision": 723688,
+      "revisionDate": "2026-01-14T14:53:52Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723688",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723688",
+      "contentSha256": "2a5d0a187cef641dc2b14097b39e0cfb993da21d7f4a46723291b86fd57d1d3f"
+    },
     "got-en-The_Ghost_of_Harrenhal-748633.json": {
       "locale": "en",
       "title": "The Ghost of Harrenhal",
@@ -26592,6 +26722,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740232",
       "contentSha256": "ef2b1e1eb03f395872c98eedadb0c27283384fe62540f279363699b136d5a681"
     },
+    "got-en-The_Spoils_of_War/Appearances-694285.json": {
+      "locale": "en",
+      "title": "The Spoils of War/Appearances",
+      "revision": 694285,
+      "revisionDate": "2024-06-30T12:52:42Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=694285",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=694285",
+      "contentSha256": "029f229db8071ca8471bd8adb212ff4eec70a161774d128991321cd7944bb4b3"
+    },
     "got-en-The_Wars_To_Come-740202.json": {
       "locale": "en",
       "title": "The Wars To Come",
@@ -26821,6 +26961,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=736933",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736933",
       "contentSha256": "9d94f32c21c7f9023622def56c5b53d24bcca389316b08d008e0de6f86813366"
+    },
+    "got-en-Trial_of_Petyr_Baelish-709792.json": {
+      "locale": "en",
+      "title": "Trial of Petyr Baelish",
+      "revision": 709792,
+      "revisionDate": "2025-03-23T11:35:46Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Trial_of_Petyr_Baelish",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=709792",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=709792",
+      "contentSha256": "d7c75c20bbd10df768c5c92f02f8166e5753071f125eca3be60700b4b1c5da92"
     },
     "got-en-Trystane_Martell-728270.json": {
       "locale": "en",
@@ -27351,6 +27501,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=729847",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=729847",
       "contentSha256": "683b2e635018a2c30fbe4b252df6df864049fe213fe029f859313678ef222878"
+    },
+    "got-en-Winterfell_spy-721717.json": {
+      "locale": "en",
+      "title": "Winterfell spy",
+      "revision": 721717,
+      "revisionDate": "2026-01-08T02:34:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Winterfell_spy",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=721717",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=721717",
+      "contentSha256": "f49ea10d6017a9d1e2a067646c72df056b6bec837243fc1af3af91f7c95552e4"
     },
     "got-en-Wise_Masters-667566.json": {
       "locale": "en",
