@@ -1118,7 +1118,11 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
 const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   { group: 'Dragonstone', issue: '#2557', owners: [] },
   { group: 'King’s Landing', issue: '#2560', owners: [] },
-  { group: 'Winterfell and the North', issue: '#2563', owners: [] },
+  {
+    group: 'Winterfell and the North',
+    issue: '#2563',
+    owners: ['lyanna-stark', 'ned-umber', 'rhaegar-targaryen'],
+  },
   { group: 'Oldtown and the Citadel', issue: '#2566', owners: [] },
   { group: 'Beyond the Wall', issue: '#2569', owners: [] },
   { group: 'The war in the south', issue: '#2572', owners: [] },

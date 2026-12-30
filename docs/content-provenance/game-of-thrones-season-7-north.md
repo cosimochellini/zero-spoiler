@@ -122,6 +122,38 @@ episode, show only.
   Luwin and Rodrik Cassel (filed already), Lysa and Jon Arryn, Rickon, Elia
   Martell, and the rest of the histories in the synopses.
 
+## Relationships (#2563)
+
+The three owners filed above get one snapshot each, all `source: 'episode'` at
+chapter 344, in the new `season-7.relationships.ts`: Ned Umber at his gate,
+"Dragonstone" (61), with cards on Jon and Sansa; Lyanna Stark at hers, "The
+Dragon and the Wolf" (67), with cards on Rhaegar, Jon, Eddard, Bran and Robert;
+Rhaegar Targaryen at his, 67, with cards on Lyanna, Jon, Robert and Daenerys.
+The North row of `STAGE_7_GROUPS` lists the three, and
+`thronesSeason7NorthRelationships.test.ts` checks each card, in both locales,
+closed at its gate − 1 and open at its gate, kept off the books' pages, and
+unchanged to the end of the show. A book reader sees none of it.
+
+Each card opens no earlier than both records and the fact it states: the secret
+wedding, the annulment and Jon's parentage are told at 67, so no card says them
+earlier. Left out:
+
+- **Ned Umber at "Stormborn"** (62): in the background of the council, with no
+  line, so no new snapshot.
+- **Alys Karstark**, who swears beside Ned at 61: her record is the books'
+  alone, so the show has no page to link.
+- **The Smalljon** as Ned's father: only HBO's viewer's guide says it.
+- **The name Jon is given at birth**: the books' Aegon Targaryen is Young
+  Griff's claim.
+- **Elia Martell and the High Septon who married Rhaegar and Lyanna**: neither
+  is filed, so the cards say "his first marriage" and "the High Septon".
+- **Benjen Stark**, Lyanna's brother: her page is at the five-card cap.
+- **Viserys Targaryen**, Rhaegar's brother: left out by choice; #2603 can add
+  him.
+- **Returning characters' cards on the three** (Jon's, Bran's, Sam's) are not
+  authored here: this child files the three owners' own cards, and #2603 authors
+  those.
+
 ## Other groups
 
 - **Gendry, the Hound, Beric and the wight hunt** (65 to 67), and the captured

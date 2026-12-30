@@ -6529,15 +6529,34 @@
           "https://awoiaf.westeros.org/index.php/Jack_Bulwer"
         ]
       }
+    },
+    "ned-umber": {
+      "sources": [
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Ned_Umber-743976.json",
+        "got-en-Stormborn-740228.json"
+      ]
+    },
+    "lyanna-stark": {
+      "sources": [
+        "got-en-The_Dragon_and_the_Wolf-748723.json",
+        "got-en-Lyanna_Stark-748777.json",
+        "got-en-Rhaegar_Targaryen-750352.json",
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Winter_Is_Coming-740149.json"
+      ]
+    },
+    "rhaegar-targaryen": {
+      "sources": [
+        "got-en-The_Dragon_and_the_Wolf-748723.json",
+        "got-en-Rhaegar_Targaryen-750352.json",
+        "got-en-Lyanna_Stark-748777.json",
+        "got-en-Winter_Is_Coming-740149.json"
+      ]
     }
   },
   "omitted": {
     "preston-greenfield": "A book-only knight filed for his Kingsguard seat on the ranks page (#2507). He is a guard at court in a few scenes and dies in the riot, so he has no relationships to author."
   },
-  "pending": {
-    "ned-umber": "#2563",
-    "lyanna-stark": "#2563",
-    "rhaegar-targaryen": "#2563",
-    "dickon-tarly": "#2572"
-  }
+  "pending": { "dickon-tarly": "#2572" }
 }

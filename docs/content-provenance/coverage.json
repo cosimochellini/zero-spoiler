@@ -30,10 +30,7 @@
       "rhaegar-targaryen": "ruling:#2075",
       "dickon-tarly": "ruling:#2075"
     },
-    "arcFields": {
-      "season-7:chronicle": "ruling:#2075",
-      "season-7:relationships": "#2554"
-    },
+    "arcFields": { "season-7:chronicle": "ruling:#2075" },
     "deathDrawing": { "dickon-tarly": "#2571" },
     "leadsNamed": {
       "season-7:sansa-stark": "ruling:#2075",
