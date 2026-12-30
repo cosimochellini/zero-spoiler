@@ -1,13 +1,9 @@
-import type { Drawings } from '~/data/art/stroke'
+import { type Drawings, moved } from '~/data/art/stroke'
 import { shadow } from '~/lib/svg/primitives'
 
-/** First objects, with direct frame/page checks still required before merge. */
-export const CHAPTER_ONE_DRAWINGS = {
-  // Kite's peaked cap, the soft crown slouching over the band like a beret
-  // and the peak in the record's tint: what he wears when he saves Gon in
-  // chapter 1, which the 2011 anime first shows in episode 76's flashback.
-  // No sword, card or later ability. Reference not viewed.
-  kite: [
+// The empty cap also appears on its own in Chimera Ant.
+export const KITE_CAP = moved(
+  [
     {
       d: 'M50 116 C36 108 34 90 46 78 C60 62 96 56 118 66 C134 74 138 96 128 114',
     },
@@ -24,7 +20,27 @@ export const CHAPTER_ONE_DRAWINGS = {
     { d: 'M84 60 C76 76 70 96 72 118', role: 'soft' },
     { d: 'M46 78 C58 90 84 94 112 86', role: 'soft' },
     { d: 'M124 84 l6 4 M126 96 l6 4 M122 106 l6 4', role: 'ambient' },
-    shadow(76, 150, 54),
+  ],
+  'translate(4 -39) scale(0.96)',
+)
+
+/** First objects, with direct frame/page checks still required before merge. */
+export const CHAPTER_ONE_DRAWINGS = {
+  // Kite's peaked cap, the soft crown slouching over the band like a beret
+  // and the peak in the record's tint: what he wears when he saves Gon in
+  // chapter 1, which the 2011 anime first shows in episode 76's flashback.
+  // No sword, card or later ability. Reference not viewed.
+  kite: [
+    // Kite’s long straight hair falls from under the peak.
+    {
+      d: 'M47 94 C41 115 45 144 25 168 L43 158 L39 176 Q62 147 60 91 M126 79 C125 111 139 143 149 162 L132 151 L137 176 Q110 149 109 82',
+    },
+    {
+      d: 'M52 99 Q52 135 45 145 M117 90 Q119 121 130 141 M69 86 L64 115 L80 87 M91 86 L98 111 L103 84',
+      role: 'soft',
+    },
+    ...KITE_CAP,
+    shadow(82, 186, 58),
   ],
   // The foxbear cub sitting, seen from behind: the stocky bear body with a
   // few tufts of fur, the pointed fox ears on its head and the claws of its
