@@ -157,13 +157,31 @@ export function shelvesOf(
  * none, one heading built from the saga itself (`Saga.heading`). A built
  * heading opens in each unit at the earliest entry that unit's source tells,
  * or, in episodes, at the saga's `headingEpisode` where it gives one, and is
- * one source's alone when the other tells none of the saga.
+ * one source's alone, or untold by the other, when the other tells none of
+ * the saga.
  */
 export function headingsOf(sagas: Saga[]): Entity[] {
   return sagas.flatMap((saga) => {
     const arcs = saga.entries.filter((entry) => entry.kind === 'arc')
     return arcs.length > 0 ? arcs : headingOf(saga)
   })
+}
+
+/**
+ * Which sources tell a saga: the one all its records name, or all but the one
+ * that has told none of them yet, where its start only orders the saga too.
+ */
+function tellersOf(entries: Entity[]): Pick<Entity, 'source' | 'untold'> {
+  const sources = new Set(entries.map((entry) => entry.source))
+  const [source] = sources.size === 1 ? sources : []
+  if (source !== undefined) {
+    return { source }
+  }
+  const untold = (['episode', 'chapter'] as const).find((unit) =>
+    entries.every((entry) => !toldIn(entry, unit)),
+  )
+
+  return untold === undefined ? {} : { untold }
 }
 
 /** An arc-less saga's heading, as a record of kind `arc` no page links to. */
@@ -179,8 +197,6 @@ function headingOf({ entries, heading, headingEpisode, name }: Saga): Entity {
   const startIn = (unit: Source): number =>
     Math.min(...told(unit).map((entry) => thresholdIn(entry, unit)))
   const films = entries.flatMap((entry) => entry.revealedAtFilm ?? [])
-  const sources = new Set(entries.map((entry) => entry.source))
-  const [source] = sources.size === 1 ? sources : []
 
   return {
     ...heading,
@@ -189,7 +205,7 @@ function headingOf({ entries, heading, headingEpisode, name }: Saga): Entity {
     revealedAtEpisode: headingEpisode ?? startIn('episode'),
     revealedAtChapter: startIn('chapter'),
     ...(films.length > 0 && { revealedAtFilm: Math.min(...films) }),
-    ...(source !== undefined && { source }),
+    ...tellersOf(entries),
   }
 }
 
