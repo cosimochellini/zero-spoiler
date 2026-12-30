@@ -21612,6 +21612,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723027",
       "contentSha256": "aad066d28df5b6b8be0be84b8a0a749c45e60d3b5b372cca9d6aebc622f7eccf"
     },
+    "got-en-Bloodrider-723226.json": {
+      "locale": "en",
+      "title": "Bloodrider",
+      "revision": 723226,
+      "revisionDate": "2026-01-12T08:00:20Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Bloodrider",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723226",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723226",
+      "contentSha256": "d7464157499917897f5bb5dd949f0c5010e5d65ebc42aa4a303b03c1ec4fdfed"
+    },
     "got-en-Bloody_Gate-717286.json": {
       "locale": "en",
       "title": "Bloody Gate",
@@ -22231,6 +22241,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=745328",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=745328",
       "contentSha256": "b89e98214421f70a2739dcc9c4f298204913015a8a462912bb58dbf6cc1cbe61"
+    },
+    "got-en-Dothraki_(language)-680982.json": {
+      "locale": "en",
+      "title": "Dothraki (language)",
+      "revision": 680982,
+      "revisionDate": "2024-05-26T05:04:45Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Dothraki_%28language%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=680982",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=680982",
+      "contentSha256": "20f6f1cd41c1a1c2c734d011be52b23d36d87119d1d2d3dbd0fa0f887d53117c"
     },
     "got-en-Dragonpit-737395.json": {
       "locale": "en",

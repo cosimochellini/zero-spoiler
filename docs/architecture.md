@@ -797,6 +797,11 @@ Highgarden and Eastwatch, filed as named only, take their first visits (63, 63
 and 65) as show-only `visits` entries. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-places.md`.
 
+Its Dragonstone group (#2555) files no new character. Qhono and Harrag, its only
+unfiled named characters, stay pending: no page read shows either name said
+aloud or in a caption. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-dragonstone.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
