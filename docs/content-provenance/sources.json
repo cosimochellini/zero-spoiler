@@ -21862,6 +21862,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=727990",
       "contentSha256": "78d2f113b9fe9785e07635f8e20afa33bc8378c01177b9aef27ff955c4f09530"
     },
+    "got-en-Captured_wight-708575.json": {
+      "locale": "en",
+      "title": "Captured wight",
+      "revision": 708575,
+      "revisionDate": "2025-02-10T05:01:08Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Captured_wight",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=708575",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=708575",
+      "contentSha256": "510de282711cc64380529f85c79ddfb54658ee462d52aadd56d9880d928d78e2"
+    },
     "got-en-Castamere-699209.json": {
       "locale": "en",
       "title": "Castamere",
@@ -27622,6 +27632,36 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728538",
       "contentSha256": "1bcad07d045a911c0023084c97003bc2befe75bf93f3e945163bc241471052ac"
     },
+    "got-en-White_Walker_(The_Dragon_and_the_Wolf)-708758.json": {
+      "locale": "en",
+      "title": "White Walker (The Dragon and the Wolf)",
+      "revision": 708758,
+      "revisionDate": "2025-02-20T14:10:34Z",
+      "url": "https://gameofthrones.fandom.com/wiki/White_Walker_%28The_Dragon_and_the_Wolf%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=708758",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=708758",
+      "contentSha256": "fdae7566a2ebd63656de11e5b40a4bf9591e27a29d93921263700d801451983a"
+    },
+    "got-en-White_Walker_1_(Beyond_the_Wall)-708579.json": {
+      "locale": "en",
+      "title": "White Walker 1 (Beyond the Wall)",
+      "revision": 708579,
+      "revisionDate": "2025-02-10T05:03:28Z",
+      "url": "https://gameofthrones.fandom.com/wiki/White_Walker_1_%28Beyond_the_Wall%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=708579",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=708579",
+      "contentSha256": "9f07319305ae5ff6382514773e89afb85b2462cc14e8638a7bde20eea2cc410e"
+    },
+    "got-en-White_Walker_2_(Beyond_the_Wall)-708643.json": {
+      "locale": "en",
+      "title": "White Walker 2 (Beyond the Wall)",
+      "revision": 708643,
+      "revisionDate": "2025-02-20T10:57:45Z",
+      "url": "https://gameofthrones.fandom.com/wiki/White_Walker_2_%28Beyond_the_Wall%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=708643",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=708643",
+      "contentSha256": "7b186ab45d0cf482046641e82f364423f92d20aa4634bae202ae1f0ba0a64e85"
+    },
     "got-en-Widow's_Watch-683253.json": {
       "locale": "en",
       "title": "Widow's Watch",
@@ -27631,6 +27671,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=683253",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=683253",
       "contentSha256": "e854a5e1846280505fed7ee0dbcd3ce15cc9eee6fc848509fab845109b007e2f"
+    },
+    "got-en-Wight_hunt-717039.json": {
+      "locale": "en",
+      "title": "Wight hunt",
+      "revision": 717039,
+      "revisionDate": "2026-01-01T16:08:50Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Wight_hunt",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717039",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717039",
+      "contentSha256": "cf3c1e32ff2b4d1c437397659df89902185d2b3eb8385fd3b0a1da2a5daed3d2"
     },
     "got-en-Willem_Lannister-728229.json": {
       "locale": "en",
