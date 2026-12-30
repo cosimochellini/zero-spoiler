@@ -133,7 +133,10 @@ no field; Edd's book posting to Long Barrow (307) is an owner check, not filed.
 
 - Named in earlier books, so their gate would fall before the stage and open the
   heading early: Toregg, Satin, Iron Emmett, Clydas, Godry Farring, Devan
-  Seaworth, Patchface; Tycho Nestoris (show gate 36).
+  Seaworth, Patchface.
+- Tycho Nestoris: no show gate, pending (see the season-7 King's Landing
+  inventory).
+
 - Only mentioned: Mother Mole, Morna White Mask, Soren Shieldbreaker.
 - Bit parts: the queen's men Malegorn, Brus Buckler, Narbert, Benethon, Dorden,
   Lambert and Perkin; Halleck; Wick Whittlestick; Ty, Mully, Owen, Jax, Arron,

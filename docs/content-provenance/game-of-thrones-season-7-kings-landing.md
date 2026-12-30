@@ -22,10 +22,10 @@ the dragonpit meeting.
   Behind the scenes) and their Appearances subpages; the pages of Tycho
   Nestoris, Bernadette, Aberdolf Strongbeard, Cragorn, the two Gold Cloaks of
   "Eastwatch", Dickon Tarly, Tyene Sand, the Iron Bank of Braavos and the Golden
-  Company; the season-7 sections of Euron Greyjoy, Qyburn, Gregor Clegane and
-  Bronn; and "The Laws of Gods and Men" and "The Dance of Dragons" for Tycho's
-  earlier scenes. All were read through the wiki's API and are pinned in
-  `sources.json`. Every open point is under `unverified` in
+  Company; the season-7 sections of Cersei Lannister, Euron Greyjoy, Qyburn,
+  Gregor Clegane and Bronn; and "The Laws of Gods and Men" and "The Dance of
+  Dragons" for Tycho's earlier scenes. All were read through the wiki's API and
+  are pinned in `sources.json`. Every open point is under `unverified` in
   `game-of-thrones.json`.
 
 Candidates come from every "In King's Landing" synopsis of the season (61 to 65
@@ -47,17 +47,20 @@ of the window is found that says the name, the character is filed at that
 episode, show only.
 
 - **Tycho Nestoris** (seen in 36 and 49, both in Braavos). In season 7 he comes
-  to King's Landing for the Iron Bank. In "The Queen's Justice" (63) the servant
-  who announces him speaks only of a visitor from Braavos, and he and Cersei
-  talk about the Crown's debt. In "The Spoils of War" (64) she thanks him and
-  calls him a lord, and he answers that he is no lord, only an employee of the
-  bank. The synopses name him only in narration. His page quotes one line, his
-  own, from 36. Neither episode's Quotes section has a line of his scenes. No
-  page read for 36 or 49 has his name said either (season 5's Braavos inventory,
-  #1844, kept him pending for the same reason). The season-6 Wall and North
-  inventories speak of a "show gate 36", but no record was filed and no page
-  read supports a naming there. The books name him in _A Dance with Dragons_;
-  that side is not checked here, because this stage files the show alone.
+  to King's Landing for the Iron Bank. In "The Queen's Justice" (63) the episode
+  page's servant announces only a visitor from Braavos, and he and Cersei talk
+  about the Crown's debt. The Cersei Lannister page's season-7 account says the
+  servant tells her that Tycho Nestoris has arrived; the episode page does not,
+  and no line is quoted: owner check. In "The Spoils of War" (64), his own page
+  says, she thanks him and calls him a lord, and he answers that he is no lord,
+  only an employee of the bank. The synopses name him only in narration. His
+  page quotes one line, his own, from 36. Neither episode's Quotes section has a
+  line of his scenes. No page read for 36 or 49 has his name said either (season
+  5's Braavos inventory, #1844, kept him pending for the same reason). The
+  season-6 Wall and North inventories spoke of a "show gate 36", but no record
+  was filed and no page read supports a naming there; #2558 corrects both. The
+  books name him in _A Dance with Dragons_; that side is not checked here,
+  because this stage files the show alone.
 
 ## Omitted
 
