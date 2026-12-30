@@ -33,11 +33,6 @@ function placed(strokes: Stroke[], transform: string): Stroke[] {
   return strokes.map((stroke) => ({ ...stroke, transform }))
 }
 
-/** One of the short swords Black Maria wears in her hair: point up and right, guard, grip. */
-const MARIA_HAIR_SWORD =
-  'M0 0 L46 -30 L52 -36 L48 -28 L3 4 M-2 -5 L6 7 M-1 1 L-16 11 L-13 15 L2 5'
-
-/** Black Maria's pipe, set down on the crossing of her two hair swords. */
 const MARIA_PIPE = 'translate(0 12)'
 
 /** Who's-Who's scabbard and hilt, drawn level and then laid at a slant on the floor. */
@@ -191,19 +186,6 @@ const IZO_FAN: Stroke[] = [
     d: 'M-33.2 -34.7 L-40.8 -42.6 M-7.3 -47.4 L-9 -58.3 M21.2 -43 L26.1 -52.9 M42.1 -23.1 L51.7 -28.4',
     role: 'ambient',
   },
-]
-
-/**
- * One of Ulti's red high heels, side on, the toe at (0, 0) on the floor and
- * the heel to the right: the shoe with its stiletto, and the edge of the
- * opening along the near side.
- */
-const ULTI_HEEL: Stroke[] = [
-  {
-    d: 'M0 0 C-3 -7 2 -14 10 -15 C22 -20 34 -28 42 -38 C46 -44 50 -50 55 -50 C59 -50 61 -46 60 -40 L60 -30 L57 0 H53 L53 -26 C46 -22 38 -14 30 -6 C22 -1 12 0 0 0 Z',
-    role: 'accent',
-  },
-  { d: 'M10 -15 C20 -12 32 -18 42 -30 C48 -38 54 -42 60 -40', role: 'soft' },
 ]
 
 /**
@@ -1118,25 +1100,23 @@ export const wanoArt = {
     shadow(80, 188, 51),
   ],
 
-  // Her red high heels on the trailing hem of her dark cape: one standing,
-  // the other tipped onto its toe with the heel in the air. The cape lies in
-  // folds, hatched where it is dark, its light fur in uneven tufts along the
-  // edge. She wears all of it when the Tobiroppo wait to be called at 982
-  // (ch. 978). Her Zoan waits for 990, in `wanoRedrawn`.
+  // Horns and scalloped mask at Onigashima (982), before the Zoan at 990.
   'ulti': [
     {
-      d: 'M4 160 C6.3 156.1 9 152.5 11.9 149.4 M84.2 128.1 C88.1 130.1 90.1 134 94 136 C95.2 135.1 96.6 134.2 98 133.4 M121 126.1 C122 126 123 126 124 126 C130 130 132 134 136 138 C144 140 152 146 156 154',
+      d: 'M30 73Q25 23 80 25Q130 19 131 74M51 36Q13 46 8 9Q1 68 34 78M110 36Q147 46 152 9Q159 68 127 78M31 80Q7 118 24 151Q34 174 49 151L45 107M128 80Q152 126 136 151Q124 173 112 149L116 107',
     },
-    { d: 'M4 160 C40 172 120 174 156 154' },
     {
-      d: 'M5.1 160.4 C6.1 166.4 13.8 169 14.7 163 C16.3 171 28.6 173.9 30.2 165.9 C31.3 170.9 40 172.3 41.1 167.3 C43.6 176.3 63.6 177.9 66.1 168.9 C67.5 173.9 78.6 174 80 169 C82.2 177 100.2 175.8 102.4 167.8 C104.6 173.8 121.6 170.8 123.7 164.8 C124.9 172.8 134.5 170 135.7 162 C137.4 168 150.9 161.7 152.6 155.7',
+      d: 'M36 70H92L97 49L104 70H126M44 85Q55 74 71 86Q58 109 44 85ZM90 86Q105 75 117 85Q103 108 90 86ZM57 82V92M103 82V92M81 25Q87 3 107 14',
+    },
+    {
+      d: 'M42 104Q50 98 59 104Q69 96 80 102Q90 96 102 104Q109 98 118 104L111 132L80 149L49 131ZM49 113Q80 121 112 113',
+      role: 'accent',
+    },
+    {
+      d: 'M55 49V69M73 45V69M34 97L33 146M123 96L126 144M52 145L80 160L108 145L105 175L80 162L56 174Z',
       role: 'soft',
     },
-    { d: 'M136 138 C140 146 140 154 136 164', role: 'soft' },
-    { d: 'M142 154 L148 148', role: 'ambient' },
-    ...placed(ULTI_HEEL, 'translate(14 158) scale(1.15)'),
-    ...placed(ULTI_HEEL, 'translate(98 150) rotate(-30) scale(0.85)'),
-    shadow(80, 188, 72),
+    shadow(80, 188, 46),
   ],
 
   // His long pink scabbard with the white flowers on it, its underside
@@ -1152,42 +1132,23 @@ export const wanoArt = {
     shadow(80, 186, 70),
   ],
 
-  // Her long pipe, the bowl still smoking, laid on the two short swords she
-  // wears in her hair: how she walks into Onigashima at 982. Her spider
-  // waits for 1013, in `wanoRedrawn`.
+  // Two swords in her hair at Onigashima (982), before the spider at 1013.
   'black-maria': [
-    { d: MARIA_HAIR_SWORD, transform: 'translate(52 170)' },
-    { d: MARIA_HAIR_SWORD, transform: 'translate(108 170) scale(-1 1)' },
     {
-      d: 'M-10 6 l2 4 M-6 4 l2 4',
-      role: 'soft',
-      transform: 'translate(52 170)',
+      d: 'M26 93Q15 70 27 53M42 39Q49 8 78 19Q113 5 119 39M133 53Q145 70 135 92M38 81Q56 74 79 43Q95 74 122 79M40 84L49 117L80 141L111 118L119 82M48 26L39 7L48 4L55 20M112 24L121 7L113 4L105 19',
     },
     {
-      d: 'M-10 6 l2 4 M-6 4 l2 4',
-      role: 'soft',
-      transform: 'translate(108 170) scale(-1 1)',
+      d: 'M48 84L69 88L53 91M90 88L112 83L104 91M78 90L72 104L79 105M93 60Q107 81 95 105M63 115Q82 111 97 113Q83 129 63 115Z',
     },
     {
-      d: 'M12 140 L28 133 L30 138 L14 145 Z',
+      d: 'M39 73Q21 57 31 10Q38 44 55 53ZM121 73Q139 57 129 10Q122 44 105 53ZM57 133L40 146L89 177M106 133L121 146L80 171',
       role: 'accent',
-      transform: MARIA_PIPE,
     },
-    { d: 'M28 133 L124 94 M30 138 L126 99', transform: MARIA_PIPE },
     {
-      d: 'M124 94 L134 90 C134 84 136 80 140 78 L152 78 C152 86 146 94 136 98 L126 99',
-      role: 'accent',
-      transform: MARIA_PIPE,
+      d: 'M40 146L7 159M121 146L153 159M62 132L60 148L80 162L102 147L99 130M59 35Q81 26 101 35',
+      role: 'soft',
     },
-    { d: ellipse(146, 78, 6, 2), role: 'accent', transform: MARIA_PIPE },
-    { d: 'M60 120 l2 5 M90 108 l2 5', role: 'soft', transform: MARIA_PIPE },
-    {
-      d: 'M146 72 C138 62 150 56 142 46 C136 38 146 32 140 22',
-      role: 'ambient',
-      dashed: true,
-      transform: MARIA_PIPE,
-    },
-    shadow(80, 190, 60),
+    shadow(80, 188, 46),
   ],
 
   // His cap: the puffed white crown dented along the top, the black band with
@@ -1924,10 +1885,25 @@ const QUEEN_BRAID: Stroke[] = [
   },
 ]
 
-/** Black Maria's pipe as her first drawing lays it: mouthpiece, stem, bowl, rim and smoke. */
-const MARIA_LAID_PIPE = [
-  ...wanoArt['black-maria'].slice(4, 8),
-  ...wanoArt['black-maria'].slice(9, 10),
+const MARIA_LAID_PIPE: Stroke[] = [
+  {
+    d: 'M12 140 L28 133 L30 138 L14 145 Z',
+    role: 'accent',
+    transform: MARIA_PIPE,
+  },
+  { d: 'M28 133 L124 94 M30 138 L126 99', transform: MARIA_PIPE },
+  {
+    d: 'M124 94 L134 90 C134 84 136 80 140 78 L152 78 C152 86 146 94 136 98 L126 99',
+    role: 'accent',
+    transform: MARIA_PIPE,
+  },
+  { d: ellipse(146, 78, 6, 2), role: 'accent', transform: MARIA_PIPE },
+  {
+    d: 'M146 72 C138 62 150 56 142 46 C136 38 146 32 140 22',
+    role: 'ambient',
+    dashed: true,
+    transform: MARIA_PIPE,
+  },
 ]
 
 /**

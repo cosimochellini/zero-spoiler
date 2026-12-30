@@ -756,34 +756,23 @@ export const summitWarArt = {
     ...SEA.slice(1),
   ],
 
-  // Her clam-shell backpack, the one she carries her takoyaki in, sat on its
-  // hinge, the ribs fanning out to a scalloped rim, the lower valve and the far
-  // side hatched; from behind it, the end of a mermaid's tail curling up, the
-  // fin in her colour. A sea rabbit spits her out onto the Sunny as
-  // episode 385 ends; she gives her name, and her record opens, in 386.
+  // Pappag perched on her short hair aboard the Sunny (386).
   'camie': [
     {
-      d: 'M12.4 143.1 Q8.9 126.5 17.6 116.8 Q18.6 100.3 27.8 95.1 Q32.5 81.4 41.9 80.9 Q49.2 71.5 58 76 Q66.8 71.5 74.1 80.9 Q83.5 81.4 88.2 95.1 Q97.4 100.3 98.4 116.8 Q107.1 126.5 103.6 143.1 L64 154 H52 Z',
+      d: 'M31 128L13 133L23 97Q9 59 55 44M106 45Q149 59 137 99L148 132L118 123M35 88Q37 132 81 147Q121 133 125 86M21 91L43 67L40 86L66 59L62 79L86 62L102 83L102 68L129 86',
     },
     {
-      d: 'M58 154 L17.6 116.8 M58 154 L27.8 95.1 M58 154 L41.9 80.9 M58 154 L58 76 M58 154 L74.1 80.9 M58 154 L88.2 95.1 M58 154 L98.4 116.8',
-      role: 'soft',
+      d: 'M44 97Q57 84 68 98Q59 113 44 97ZM91 98Q102 84 117 97Q104 113 91 98ZM57 94V101M103 94V101M73 109L78 111M67 123Q80 114 94 123Q80 138 67 123Z',
     },
     {
-      d: 'M12.4 143.1 C14 154 30 160 46 160 M103.6 143.1 C102 154 86 160 70 160',
-    },
-    { d: 'M46 160 H70 L66 154 H50 Z' },
-    {
-      d: 'M78 157 L82 151 M87 156 L91 149.6 M96 152.5 L99 146.6',
-      role: 'ambient',
-    },
-    { d: 'M99 104 C106 96 114 86 120 72 M106 128 C114 112 120 94 124 72' },
-    { d: 'M104 114 q6 -2 10 -6 M110 100 q5 -2 8 -6', role: 'soft' },
-    {
-      d: 'M120 72 C114 60 104 54 96 52 C104 62 110 70 112 76 M124 72 C130 60 140 54 146 52 C140 64 134 72 128 78 M120 72 Q122 74 124 72',
+      d: 'M69 25L75 11L87 14L91 27L118 27L97 40L103 58L80 46L57 56L64 39L42 24ZM69 12Q76 1 98 11L90 16Z',
       role: 'accent',
     },
-    shadow(70, 178, 62),
+    {
+      d: 'M76 31V34M85 31V34M59 139L56 151L26 161M100 139L104 151L136 163M44 157Q80 185 116 156M37 158L24 143M122 156L135 140',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // A starfish turned three-quarters to the reader, its arms ridged and their
@@ -792,34 +781,23 @@ export const summitWarArt = {
   // tie, from 529 (ch. 610), in `summitWarRedrawn`.
   'pappag': [...PAPPAG_STAR, shadow(80, 186, 46)],
 
-  // His harpoon gun in three-quarters: the stock joined to a boxy receiver,
-  // its far side hatched, the barrel, and four harpoons out of the muzzle,
-  // the barbs in his colour; the rifle-like gun he loads with four harpoons
-  // at a time. He arrives in episode 386 (ch. 491), and his face is out from
-  // under the mask by episode 388 (ch. 494).
+  // The iron mask and its crest from his entrance (386), before the face underneath at 388.
   'duval': [
-    { d: 'M4 166 L40 140 V154 L16 178 Z M4 166 L8 172 L16 178' },
-    { d: 'M14 166 l10 -7 M22 170 l10 -7', role: 'ambient' },
     {
-      d: 'M40 130 H82 V154 H40 Z M40 130 L50 122 H92 L82 130 M92 122 V146 L82 154',
-    },
-    { d: 'M84 132 l6 -5 M84 142 l6 -5', role: 'ambient' },
-    {
-      d: 'M56 154 L52 170 H62 L66 154 M62 158 C70 158 72 164 68 168',
-      role: 'soft',
-    },
-    { d: 'M92 128 L130 118 M92 142 L132 132' },
-    { d: ellipse(131, 125, 4, 7.5) },
-    {
-      d: 'M133 119 L150 112 M134 123 L153 119 M134 127 L153 127 M133 131 L150 135',
-      role: 'soft',
+      d: 'M27 86Q24 35 80 37Q136 35 133 86L125 129L101 155H59L35 129ZM26 83L15 91V120L31 124M134 83L145 91V120L129 124',
     },
     {
-      d: 'M150 112 l6 -4 l-1 7 M153 119 l7 -2 l-3 6 M153 127 l7 1 l-4 5 M150 135 l6 3 l-6 2',
+      d: 'M38 81L71 91L64 98L38 92ZM89 91L122 81V92L96 98ZM75 76L69 103L80 109L91 103L85 76M50 114L60 140H100L110 114ZM66 115L70 139M80 115V139M94 115L90 139',
+    },
+    {
+      d: 'M43 42Q28 25 7 28Q24 7 61 19L50 6L82 16L100 3L97 17Q136 9 153 38L126 31L120 46L107 38L115 24L81 30L55 26L66 34Z',
       role: 'accent',
     },
-    { d: 'M50 142 H72', role: 'soft' },
-    shadow(80, 186, 72),
+    {
+      d: 'M46 64H50M111 64H115M78 52H82M24 133L6 151L36 145L25 170L54 159M137 133L155 151L123 145L136 170L106 159',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   'shakky': [
@@ -1167,58 +1145,44 @@ export const summitWarArt = {
 
   'magellan': [...MAGELLAN_HEAD, shadow(80, 188, 47)],
 
-  // The chief warden's chair he wants for himself: the tall arch of its
-  // padded back in his colour, the back's thickness and the side going away
-  // hatched, the rolled arms, the seat cushion and the carved base on its
-  // feet in three-quarters. He sits in it and says it will be his in
-  // episode 425.
+  // The striped nemes and long pointed chin at Impel Down (425).
   'hannyabal': [
-    { d: 'M42 112 V62 C42 18 116 18 116 62 V112', role: 'accent' },
-    { d: 'M79 29 L87 23 C112 23 124 38 124 60 V106 L116 112' },
-    { d: 'M52 110 V64 C52 32 106 32 106 64 V110', role: 'soft' },
-    { d: 'M66 40 l4 8 M79 34 v9 M92 40 l-4 8', role: 'soft' },
     {
-      d: 'M117 100 l6 -6 M117 84 l6 -6 M117 68 l6 -6 M112 36 l6 -6',
-      role: 'ambient',
+      d: 'M21 64Q23 15 80 12Q137 16 139 64L128 114L147 160L115 166L104 141M22 64L32 114L13 160L45 166L56 141M37 79L47 121L67 143L71 175L89 175L93 143L113 121L122 79',
     },
     {
-      d: 'M30 132 V104 C30 96 42 96 42 104 V116 M116 116 V104 C116 96 128 96 128 104 V122',
-    },
-    { d: 'M33 104 a3 3 0 1 1 6 0 M119 104 a3 3 0 1 1 6 0', role: 'soft' },
-    {
-      d: 'M30 132 L42 116 H128 L116 132 Z M30 132 V142 H116 V132 M116 142 L128 130 V116',
+      d: 'M34 50L43 87L69 95L56 86ZM126 50L117 87L91 95L104 86ZM74 88L65 108H94L86 88M54 111Q79 144 106 111M69 139H91',
     },
     {
-      d: 'M34 142 V164 H112 V142 M112 164 L124 154 V136 M40 164 v6 M106 164 v6 M120 158 v6',
+      d: 'M20 63L31 62M49 59Q80 52 111 59M128 62L140 63M24 45Q80 24 136 45M51 18L60 36M80 12V34M108 18L100 36M28 95L39 92M32 113L44 108M24 131L48 122M18 146L54 138M132 95L121 92M128 113L116 108M136 131L112 122M142 146L106 138',
+      role: 'accent',
     },
-    { d: 'M44 150 C56 156 90 156 102 150 M60 158 h26', role: 'soft' },
-    { d: 'M114 158 l8 -7 M114 148 l8 -7', role: 'ambient' },
-    shadow(80, 176, 58),
+    {
+      d: 'M47 93L60 100M113 93L100 100M69 148L91 148M70 155L90 155M71 163H89',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // Newkama Land (438). A double crown over a vast afro and a high collar.
   'emporio-ivankov': IVANKOV,
 
-  // His wine glass, the left half of the rim, bowl, stem and foot in his
-  // colour and the right half plain, the way his hair and clothes are split;
-  // the wine inside hatched. He carries it through the frozen fifth level in
-  // episode 438.
+  // Split hair and collar, with the lightning scar on the right at Level Five (438).
   'inazuma': [
-    { d: 'M80 58 C62 58 50 55 50 50 C50 45 62 42 80 42', role: 'accent' },
-    { d: 'M80 42 C98 42 110 45 110 50 C110 55 98 58 80 58' },
-    { d: 'M50 50 C48 98 64 118 80 118', role: 'accent' },
-    { d: 'M110 50 C112 98 96 118 80 118' },
-    { d: 'M53 82 C60 87 100 87 107 82', role: 'soft' },
-    { d: 'M56 92 h48 M60 100 h40 M66 108 h28', role: 'ambient' },
     {
-      d: 'M77 118 V160 C70 162 58 164 54 168 C54 172 66 174 80 174',
+      d: 'M34 84L17 71L31 62L12 42L38 41L27 19L58 28L81 7L104 27L133 17L122 40L149 44L128 63L142 71L126 85M37 87L49 132L70 146H93L113 131L124 87',
+    },
+    {
+      d: 'M36 80L72 84L68 102H45ZM88 84L124 80L115 102H92ZM71 87H89M79 91L74 111H86M63 122L99 120M120 144L144 113L138 161L81 177',
+    },
+    {
+      d: 'M81 7L80 68M52 48L42 64L60 59L52 77M55 105L62 112M36 141L14 111L22 161L81 177L80 147',
       role: 'accent',
     },
-    { d: 'M83 118 V160 C90 162 102 164 106 168 C106 172 94 174 80 174' },
     {
-      d: 'M54 168 C54 164 66 162 80 162 C94 162 106 164 106 168',
+      d: 'M31 76L52 32L43 37M62 36L64 52L80 43L97 57L114 46L126 70M48 87L56 95M99 88L106 95M99 144L94 160M64 143L69 160',
       role: 'soft',
     },
-    shadow(80, 184, 38),
+    shadow(80, 188, 46),
   ],
 
   // Jailer cap and cigar behind the bars (ep. 445).
@@ -1491,24 +1455,23 @@ export const summitWarArt = {
     shadow(80, 182, 40),
   ],
 
-  // His two sabres crossed, each with its knuckle guard seen round, over his
-  // top hat with its shaded side hatched. He holds the front line in the bay
-  // with both in episode 461.
+  // Curled moustache under the high hat on the Marineford front line (461).
   'vista': [
-    { d: 'M35.9 121.7 L131.9 15.7 L128.1 12.3 L32.1 118.3 Z' },
-    { d: 'M127.9 118.3 L31.9 12.3 L28.1 15.7 L124.1 121.7 Z' },
     {
-      d: 'M24 120 C20 132 36 140 46 130 M136 120 C140 132 124 140 114 130 M30 112 l12 12 M130 112 l-12 12',
+      d: 'M39 59L34 16Q80 3 126 16L121 59M10 70Q78 47 150 70Q129 80 10 70ZM37 76L41 103M45 134L67 152H94L115 134M122 76L118 103',
+    },
+    {
+      d: 'M45 82L69 90L51 91M91 90L115 82L109 91M78 90L70 108L87 108M67 132H94M31 82Q17 79 25 98M129 82Q143 79 135 98',
+    },
+    {
+      d: 'M80 116C53 106 27 144 13 119C2 98 33 94 30 113Q24 101 20 112C16 128 46 114 54 113M80 116C107 106 133 144 147 119C158 98 127 94 130 113Q136 101 140 112C144 128 114 114 106 113M44 127Q62 127 80 116Q98 127 116 127',
       role: 'accent',
     },
-    { d: 'M34 120 l-6 8 M126 120 l6 8', role: 'soft' },
-    { d: `${ellipse(80, 116, 22, 5)} M58 116 V158 M102 116 V158` },
-    { d: 'M58 150 C70 154 90 154 102 150', role: 'soft' },
     {
-      d: 'M40 160 C40 154 58 154 58 158 M102 158 C102 154 120 154 120 160 C120 168 40 168 40 160',
+      d: 'M38 45Q82 33 122 45M54 141L38 146L13 170L62 162L80 177L98 162L147 170L122 146L102 141M39 158L46 151L53 157L46 161ZM107 157L114 151L121 158L114 161Z',
+      role: 'soft',
     },
-    { d: 'M90 124 l8 -4 M90 134 l8 -4 M90 144 l8 -4', role: 'ambient' },
-    shadow(80, 182, 44),
+    shadow(80, 188, 46),
   ],
 
   // His katana, sheathed, on the slant: the dark scabbard with its slight
@@ -2346,23 +2309,23 @@ export const summitWarArt = {
     shadow(80, 186, 54),
   ],
 
-  // An empty cell in Impel Down, the place he left: a front of bars with its
-  // door shut, the door and its lock in his colour, and the stone side wall.
-  // Sengoku remembers him as the first prisoner ever to break out,
-  // episode 425.
+  // Sengoku recalls the escape at 425. Keep his face in shadow behind the cell bars.
   'shiki': [
-    { d: 'M20 40 H112 M20 150 H112 M20 40 V150 M112 40 V150' },
-    { d: 'M32 40 V150 M44 40 V150 M100 40 V150', role: 'soft' },
-    { d: 'M56 46 H88 V150 M56 46 V150 M72 46 V150 M56 98 H88', role: 'accent' },
-    { d: 'M84 92 h8 v12 h-8 z', role: 'accent' },
-    { d: 'M112 40 L146 58 V136 L112 150' },
     {
-      d: 'M112 66 L146 80 M112 94 L146 102 M112 122 L146 124 M128 52 V74 M134 84 V98 M124 108 V128',
+      d: 'M32 158L43 104L24 118L39 71L27 84L42 45L61 29L80 31L105 36L128 64L115 60L135 111L118 97L136 158L109 137L102 153L79 160L61 151L51 133Z',
+    },
+    {
+      d: 'M45 82L62 125L80 143L105 121L116 83M53 62L73 42M50 78L88 40M56 92L103 45M62 105L109 58M68 118L112 74M76 129L103 102',
+    },
+    {
+      d: 'M8 15H152V27H8ZM8 165H152V176H8ZM15 27V165M146 27V165',
+      role: 'accent',
+    },
+    {
+      d: 'M32 27V53M52 27V34M110 27V35M130 27V54M32 124V151M128 112V121',
       role: 'soft',
     },
-    { d: 'M120 70 l8 -4 M130 76 l8 -4 M120 140 l8 -4', role: 'ambient' },
-    { d: 'M20 150 L54 132 H112 M54 132 V48', role: 'ambient' },
-    shadow(80, 176, 66),
+    shadow(80, 188, 46),
   ],
 } satisfies Drawings
 
