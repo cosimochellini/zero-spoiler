@@ -29,8 +29,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 62,
     order: 344,
     words: {
-      en: 'the lords are sheep, and she is a dragon',
-      it: 'i lord sono pecore, e lei è un drago',
+      en: 'that the lords are sheep, and she is a dragon',
+      it: 'che i lord sono pecore, e lei è un drago',
     },
   },
   {
@@ -55,6 +55,18 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     words: {
       en: 'of them wants her own soldiers spent on Tyrion’s siege',
       it: 'delle due vuole sacrificare i propri soldati nell’assedio di Tyrion',
+    },
+  },
+  {
+    owner: 'olenna-tyrell',
+    person: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    unit: 'episode',
+    at: 62,
+    order: 344,
+    words: {
+      en: 'At Daenerys’s council Olenna recalls how Margaery died there',
+      it: 'consiglio di Daenerys Olenna ricorda come vi è morta Margaery',
     },
   },
   {
@@ -120,7 +132,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'randyll-tarly',
     person: 'olenna-tyrell',
-    type: { en: 'Liege lady', it: 'Sua signora' },
+    type: { en: 'Liege lady', it: 'Signora' },
     unit: 'episode',
     at: 62,
     order: 344,
@@ -197,8 +209,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 64,
     order: 344,
     words: {
-      en: 'at his side when the Dothraki fall on the army',
-      it: 'e combatte al suo fianco quando i dothraki attaccano l’esercito',
+      en: 'and fights the Dothraki when they fall on the army',
+      it: 'grano dell’Altopiano, e combatte contro i dothraki quando attaccano l’esercito',
     },
   },
   {
@@ -377,8 +389,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 64,
     order: 344,
     words: {
-      en: 'at how little of war the young lord had seen',
-      it: 'di quanto poco della guerra abbia visto il giovane lord',
+      en: 'at how little of it the young lord had seen',
+      it: 'diverte per quanto poca ne abbia vista il giovane lord',
     },
   },
   {

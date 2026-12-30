@@ -38645,15 +38645,15 @@ const south7 = {
     type: { en: 'Friend', it: 'Amico' },
     summary: {
       en: 'Jaime, who pays him a bag of Highgarden gold but not the castle and noble wife he was promised, and will not give him Highgarden. When the Dothraki charge, Bronn urges Jaime to ride for King’s Landing, but Jaime stays. As the dragon’s fire comes for Jaime, Bronn knocks him off his horse into the river.',
-      it: 'Jaime, che lo paga con un sacco d’oro di Alto Giardino ma non con il castello e la moglie nobile promessi, e non gli concede Alto Giardino. Alla carica dei dothraki Bronn lo esorta a fuggire verso Approdo del Re, ma Jaime resta. Quando il fuoco del drago sta per investire Jaime, Bronn lo getta giù da cavallo nel fiume.',
+      it: 'Jaime, che lo paga con un sacco d’oro di Alto Giardino ma non con il castello e la moglie nobile promessi, e non gli concede Alto Giardino. Alla carica dei dothraki Bronn lo esorta a cavalcare verso Approdo del Re, ma Jaime resta. Quando il fuoco del drago sta per investire Jaime, Bronn lo getta giù da cavallo nel fiume.',
     },
   },
   brnDickon64: {
     character: 'dickon-tarly',
     type: { en: 'Randyll Tarly’s son', it: 'Figlio di Randyll Tarly' },
     summary: {
-      en: 'Randyll Tarly’s son, who rides with the army out of Highgarden. Bronn asks what he made of the fighting, and laughs at how little of war the young lord had seen.',
-      it: 'Il figlio di Randyll Tarly, che cavalca con l’esercito da Alto Giardino. Bronn gli chiede che cosa pensi dei combattimenti, e ride di quanto poco della guerra abbia visto il giovane lord.',
+      en: 'Randyll Tarly’s son, who rides with the army out of Highgarden. Bronn presses him for his honest view of war, and is amused at how little of it the young lord had seen.',
+      it: 'Il figlio di Randyll Tarly, che cavalca con l’esercito da Alto Giardino. Bronn insiste per sapere che cosa pensi davvero della guerra, e si diverte per quanto poca ne abbia vista il giovane lord.',
     },
   },
   brnDaenerys64: {

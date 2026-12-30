@@ -6202,8 +6202,8 @@ const south7 = {
     character: 'daenerys-targaryen',
     type: { en: 'Queen she backs', it: 'Regina che sostiene' },
     summary: {
-      en: 'The Targaryen queen, whose council Olenna joins on Dragonstone. Afterwards Daenerys keeps her back alone. Olenna doubts that any peace will last, and tells her to be feared as well as loved: the lords are sheep, and she is a dragon.',
-      it: 'La regina Targaryen, al cui consiglio Olenna siede a Roccia del Drago. Poi Daenerys la trattiene da sola. Olenna dubita che una pace possa durare, e le dice di farsi temere oltre che amare: i lord sono pecore, e lei è un drago.',
+      en: 'The Targaryen queen, whose council Olenna joins on Dragonstone. Olenna warns her that she must be feared as well as loved. Afterwards, alone with her, Olenna doubts that any peace will last, and tells her that the lords are sheep, and she is a dragon.',
+      it: 'La regina Targaryen, al cui consiglio Olenna siede a Roccia del Drago. Olenna l’avverte che deve farsi temere oltre che amare. Poi, da sola con lei, Olenna dubita che una pace possa durare, e le dice che i lord sono pecore, e lei è un drago.',
     },
   },
   oleTyrion62: {
@@ -6218,8 +6218,16 @@ const south7 = {
     character: 'ellaria-sand',
     type: { en: 'Ally', it: 'Alleata' },
     summary: {
-      en: 'Ellaria Sand, who sits beside her at Daenerys’s council and wants King’s Landing attacked at once. Neither of them wants her own soldiers spent on Tyrion’s siege.',
-      it: 'Ellaria Sand, che siede accanto a lei al consiglio di Daenerys e vuole attaccare subito Approdo del Re. Nessuna delle due vuole sacrificare i propri soldati nell’assedio di Tyrion.',
+      en: 'Ellaria Sand, who attends Daenerys’s council with her and wants King’s Landing attacked at once. Neither of them wants her own soldiers spent on Tyrion’s siege.',
+      it: 'Ellaria Sand, che partecipa con lei al consiglio di Daenerys e vuole attaccare subito Approdo del Re. Nessuna delle due vuole sacrificare i propri soldati nell’assedio di Tyrion.',
+    },
+  },
+  oleCersei62: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, who had the Great Sept burned with Olenna’s family inside and took the Iron Throne. At Daenerys’s council Olenna recalls how Margaery died there.',
+      it: 'La regina, che ha fatto bruciare il Grande Tempio di Baelor con dentro la famiglia di Olenna ed è salita sul Trono di Spade. Al consiglio di Daenerys Olenna ricorda come vi è morta Margaery.',
     },
   },
   oleJaime63: {
@@ -7806,7 +7814,7 @@ export const season3Relationships = {
         south7.oleDaenerys62,
         south7.oleTyrion62,
         south7.oleEllaria62,
-        kingsLanding6.oleCersei60,
+        south7.oleCersei62,
         kingsLanding6.oleMargaery60,
       ],
     },

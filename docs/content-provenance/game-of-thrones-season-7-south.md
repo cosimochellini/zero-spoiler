@@ -192,7 +192,7 @@ card carried from the snapshot before is not listed):
 
 | Owner   | Episode | New cards                                 |
 | ------- | ------- | ----------------------------------------- |
-| Olenna  | 62      | Daenerys, Tyrion, Ellaria                 |
+| Olenna  | 62      | Daenerys, Tyrion, Ellaria, Cersei         |
 | Olenna  | 63      | Jaime (the poison), Joffrey, Cersei       |
 | Randyll | 62      | Cersei, Jaime (the offer), Olenna, Dickon |
 | Randyll | 63      | Jaime, Olenna (former liege), Dickon      |

@@ -12641,7 +12641,7 @@ const south7 = {
   },
   raOlenna62: {
     character: 'olenna-tyrell',
-    type: { en: 'Liege lady', it: 'Sua signora' },
+    type: { en: 'Liege lady', it: 'Signora' },
     summary: {
       en: 'Olenna Tyrell, to whose house the Tarlys are sworn. She has sided with Daenerys, and Jaime reminds Randyll that she is bringing a foreign army into Westeros.',
       it: 'Olenna Tyrell, alla cui casata i Tarly hanno giurato fedeltà. Si è schierata con Daenerys, e Jaime ricorda a Randyll che sta portando a Westeros un esercito straniero.',
@@ -12691,8 +12691,8 @@ const south7 = {
     character: 'dickon-tarly',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'His younger son, who after Highgarden, his first battle, gathers the Reach’s grain with him, and fights at his side when the Dothraki fall on the army.',
-      it: 'Il figlio minore, che dopo Alto Giardino, la sua prima battaglia, raccoglie con lui il grano dell’Altopiano, e combatte al suo fianco quando i dothraki attaccano l’esercito.',
+      en: 'His younger son, who after Highgarden, his first battle, gathers the Reach’s grain with him, and fights the Dothraki when they fall on the army.',
+      it: 'Il figlio minore, che dopo Alto Giardino, la sua prima battaglia, raccoglie con lui il grano dell’Altopiano, e combatte contro i dothraki quando attaccano l’esercito.',
     },
   },
   raDaenerys65: {
@@ -12715,8 +12715,8 @@ const south7 = {
     character: 'dickon-tarly',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'His younger son. Dickon refuses to kneel with him, though Randyll tries to silence him and then nods to him to give way. Holding hands, the two are burned by Drogon.',
-      it: 'Il figlio minore. Dickon rifiuta di inginocchiarsi con lui, anche se Randyll cerca di zittirlo e poi con un cenno lo invita a cedere. Mano nella mano, i due vengono bruciati da Drogon.',
+      en: 'His younger son. Dickon, like him, refuses to kneel, though Randyll tries to silence him and then nods to him to give way. Holding hands, the two are burned by Drogon.',
+      it: 'Il figlio minore. Anche Dickon rifiuta di inginocchiarsi, benché Randyll cerchi di zittirlo e poi con un cenno lo inviti a cedere. Mano nella mano, i due vengono bruciati da Drogon.',
     },
   },
   raCersei65: {
