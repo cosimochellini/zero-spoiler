@@ -44,7 +44,8 @@ gates.
 - Episode and season bookmarks read anime thresholds; chapter bookmarks read
   manga thresholds. Records exclusive to the other source are absent, including
   from counts and handles. Facts exclusive to it stay closed
-  (`src/data/source.ts`).
+  (`src/data/source.ts`). Film bookmarks, on a series with films, read film
+  thresholds; a record or fact with no film number is absent for them.
 - Without a bookmark, `reveal` opens no records. Onboarding receives the series'
   bounded demo, with every record and dated fact inside both limits. Trial
   cookies are restricted to that demo and yield to a saved bookmark. The hub's
@@ -973,12 +974,13 @@ locale-first content routes redirect under `/one-piece` before bookmark
 parameters are read. `src/start.ts` handles shared-link bookmarks, legacy cookie
 migration and the `/` redirect (cookie, then country, then `Accept-Language`)
 before loaders. A link to a series page sets the bookmark: `?ep=650` for an
-episode, `?s=2&ep=3` for an episode in a season, or `?ch=1044` for a chapter.
-Links on the root, legal and privacy pages set no bookmark. The link replaces
-the bookmark the reader had, so a link from someone further ahead can open
-entries they have not reached. `src/server.ts` is the Worker entry: it adds a
-`Link` header for the stylesheet and the fonts the root route preloads, which
-Cloudflare replays as a `103 Early Hints`.
+episode, `?s=2&ep=3` for an episode in a season, `?ch=1044` for a chapter, or
+`?film=3` for a film on a series that has films. Links on the root, legal and
+privacy pages set no bookmark. The link replaces the bookmark the reader had, so
+a link from someone further ahead can open entries they have not reached.
+`src/server.ts` is the Worker entry: it adds a `Link` header for the stylesheet
+and the fonts the root route preloads, which Cloudflare replays as a
+`103 Early Hints`.
 
 ### Chronicles
 

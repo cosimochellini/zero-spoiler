@@ -86,8 +86,8 @@ export interface Entity {
    * are still filed, the other one only to order and shelve the record.
    */
   source?: Source
-  /** The one source that has not told this record yet (`Gated.untold`). */
   summary: LocalizedText
+  /** The one source that has not told this record yet (`Gated.untold`). */
   untold?: Source
   /**
    * Set on a record whose two thresholds are too far out of step to say how

@@ -609,14 +609,14 @@
         "displayName": "Candlelit Paper",
         "canonical": "oklch(13% 0.025 300)",
         "tonalRamp": [
-          "oklch(13% 0.022 20)",
-          "oklch(17% 0.025 20)",
-          "oklch(22% 0.028 20)",
-          "oklch(30% 0.022 20)",
-          "oklch(52% 0.026 20)",
-          "oklch(72% 0.018 20)",
-          "oklch(84% 0.013 20)",
-          "oklch(95% 0.009 20)"
+          "oklch(13% 0.025 300)",
+          "oklch(17% 0.028 300)",
+          "oklch(22% 0.032 300)",
+          "oklch(30% 0.028 300)",
+          "oklch(53% 0.03 300)",
+          "oklch(73% 0.02 300)",
+          "oklch(84% 0.015 300)",
+          "oklch(95% 0.01 300)"
         ]
       },
       "harry-potter-paper2": {
@@ -624,14 +624,14 @@
         "displayName": "Candlelit Paper 2",
         "canonical": "oklch(17% 0.028 300)",
         "tonalRamp": [
-          "oklch(13% 0.022 20)",
-          "oklch(17% 0.025 20)",
-          "oklch(22% 0.028 20)",
-          "oklch(30% 0.022 20)",
-          "oklch(52% 0.026 20)",
-          "oklch(72% 0.018 20)",
-          "oklch(84% 0.013 20)",
-          "oklch(95% 0.009 20)"
+          "oklch(13% 0.025 300)",
+          "oklch(17% 0.028 300)",
+          "oklch(22% 0.032 300)",
+          "oklch(30% 0.028 300)",
+          "oklch(53% 0.03 300)",
+          "oklch(73% 0.02 300)",
+          "oklch(84% 0.015 300)",
+          "oklch(95% 0.01 300)"
         ]
       },
       "harry-potter-paper3": {
@@ -639,14 +639,14 @@
         "displayName": "Candlelit Paper 3",
         "canonical": "oklch(22% 0.032 300)",
         "tonalRamp": [
-          "oklch(13% 0.022 20)",
-          "oklch(17% 0.025 20)",
-          "oklch(22% 0.028 20)",
-          "oklch(30% 0.022 20)",
-          "oklch(52% 0.026 20)",
-          "oklch(72% 0.018 20)",
-          "oklch(84% 0.013 20)",
-          "oklch(95% 0.009 20)"
+          "oklch(13% 0.025 300)",
+          "oklch(17% 0.028 300)",
+          "oklch(22% 0.032 300)",
+          "oklch(30% 0.028 300)",
+          "oklch(53% 0.03 300)",
+          "oklch(73% 0.02 300)",
+          "oklch(84% 0.015 300)",
+          "oklch(95% 0.01 300)"
         ]
       },
       "harry-potter-rule": {
@@ -654,14 +654,14 @@
         "displayName": "Candlelit Rule",
         "canonical": "oklch(30% 0.028 300)",
         "tonalRamp": [
-          "oklch(13% 0.022 20)",
-          "oklch(17% 0.025 20)",
-          "oklch(22% 0.028 20)",
-          "oklch(30% 0.022 20)",
-          "oklch(52% 0.026 20)",
-          "oklch(72% 0.018 20)",
-          "oklch(84% 0.013 20)",
-          "oklch(95% 0.009 20)"
+          "oklch(13% 0.025 300)",
+          "oklch(17% 0.028 300)",
+          "oklch(22% 0.032 300)",
+          "oklch(30% 0.028 300)",
+          "oklch(53% 0.03 300)",
+          "oklch(73% 0.02 300)",
+          "oklch(84% 0.015 300)",
+          "oklch(95% 0.01 300)"
         ]
       },
       "harry-potter-rule2": {
@@ -669,14 +669,14 @@
         "displayName": "Candlelit Rule 2",
         "canonical": "oklch(53% 0.03 300)",
         "tonalRamp": [
-          "oklch(13% 0.022 20)",
-          "oklch(17% 0.025 20)",
-          "oklch(22% 0.028 20)",
-          "oklch(30% 0.022 20)",
-          "oklch(52% 0.026 20)",
-          "oklch(72% 0.018 20)",
-          "oklch(84% 0.013 20)",
-          "oklch(95% 0.009 20)"
+          "oklch(13% 0.025 300)",
+          "oklch(17% 0.028 300)",
+          "oklch(22% 0.032 300)",
+          "oklch(30% 0.028 300)",
+          "oklch(53% 0.03 300)",
+          "oklch(73% 0.02 300)",
+          "oklch(84% 0.015 300)",
+          "oklch(95% 0.01 300)"
         ]
       },
       "harry-potter-muted": {
@@ -684,14 +684,14 @@
         "displayName": "Candlelit Muted",
         "canonical": "oklch(73% 0.02 300)",
         "tonalRamp": [
-          "oklch(13% 0.022 20)",
-          "oklch(17% 0.025 20)",
-          "oklch(22% 0.028 20)",
-          "oklch(30% 0.022 20)",
-          "oklch(52% 0.026 20)",
-          "oklch(72% 0.018 20)",
-          "oklch(84% 0.013 20)",
-          "oklch(95% 0.009 20)"
+          "oklch(13% 0.025 300)",
+          "oklch(17% 0.028 300)",
+          "oklch(22% 0.032 300)",
+          "oklch(30% 0.028 300)",
+          "oklch(53% 0.03 300)",
+          "oklch(73% 0.02 300)",
+          "oklch(84% 0.015 300)",
+          "oklch(95% 0.01 300)"
         ]
       },
       "harry-potter-ink2": {
@@ -699,14 +699,14 @@
         "displayName": "Candlelit Ink 2",
         "canonical": "oklch(84% 0.015 300)",
         "tonalRamp": [
-          "oklch(13% 0.022 20)",
-          "oklch(17% 0.025 20)",
-          "oklch(22% 0.028 20)",
-          "oklch(30% 0.022 20)",
-          "oklch(52% 0.026 20)",
-          "oklch(72% 0.018 20)",
-          "oklch(84% 0.013 20)",
-          "oklch(95% 0.009 20)"
+          "oklch(13% 0.025 300)",
+          "oklch(17% 0.028 300)",
+          "oklch(22% 0.032 300)",
+          "oklch(30% 0.028 300)",
+          "oklch(53% 0.03 300)",
+          "oklch(73% 0.02 300)",
+          "oklch(84% 0.015 300)",
+          "oklch(95% 0.01 300)"
         ]
       },
       "harry-potter-ink": {
@@ -714,14 +714,14 @@
         "displayName": "Candlelit Ink",
         "canonical": "oklch(95% 0.01 300)",
         "tonalRamp": [
-          "oklch(13% 0.022 20)",
-          "oklch(17% 0.025 20)",
-          "oklch(22% 0.028 20)",
-          "oklch(30% 0.022 20)",
-          "oklch(52% 0.026 20)",
-          "oklch(72% 0.018 20)",
-          "oklch(84% 0.013 20)",
-          "oklch(95% 0.009 20)"
+          "oklch(13% 0.025 300)",
+          "oklch(17% 0.028 300)",
+          "oklch(22% 0.032 300)",
+          "oklch(30% 0.028 300)",
+          "oklch(53% 0.03 300)",
+          "oklch(73% 0.02 300)",
+          "oklch(84% 0.015 300)",
+          "oklch(95% 0.01 300)"
         ]
       },
       "harry-potter-accent": {

@@ -19,8 +19,8 @@ export interface HeldToOptions {
 /**
  * The bookmarks a payload asked for at this one is held to. A page drawn for
  * a reader with no bookmark at a point (`Payload.drawnAt`, #1430) must name
- * nothing that an anime viewer at the point's episode, nor a manga reader at
- * its chapter, has not reached; a record page of one source only, or of one
+ * nothing that an anime viewer at the point's episode, a manga reader at its
+ * chapter, nor a film viewer at its film, if it has one, has not reached; a record page of one source only, or of one
  * the other source has not told yet (`soleTellerOf`), nothing a reader of that source at its own threshold has not (#1431); any other
  * page, nothing the bookmark itself has not. The point is `pageReader`'s own
  * (`pointOf`): a record's own lists (`band`, #2043) are held to the demo's
@@ -41,6 +41,9 @@ export function heldTo(
       [
         { mode: 'episode', episode: point.revealedAtEpisode },
         { mode: 'chapter', chapter: point.revealedAtChapter },
+        ...(point.revealedAtFilm === undefined ?
+          []
+        : [{ mode: 'film' as const, film: point.revealedAtFilm }]),
       ]
     : [ownBookmark(point, teller)]
 }
