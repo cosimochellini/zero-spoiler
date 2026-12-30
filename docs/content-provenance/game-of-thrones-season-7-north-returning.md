@@ -35,8 +35,8 @@ the rest are carried from earlier snapshots.
 | ------------------ | ------- | -------------------------------------------------------------------- |
 | `jon-snow`         | 61      | Sansa (Lady of Winterfell), Ned Umber (Bannerman), Lyanna Mormont    |
 |                    | 62      | Sansa (left to rule), Petyr (in the crypts), Lyanna Mormont          |
-|                    | 65      | Arya (Half-sister), Bran (Half-brother): word of their return        |
-|                    | 67      | Lyanna Stark (Mother), Rhaegar (Father)                              |
+|                    | 65      | Arya (Half-sister), Bran (Half-brother), with Dragonstone's three    |
+|                    | 67      | Lyanna Stark (Mother), Rhaegar (Father), with Dragonstone's three    |
 | `sansa-stark`      | 61      | Jon (King in the North), Ned Umber (Bannerman), Petyr, Brienne       |
 |                    | 62      | Jon (leaves her to rule the North)                                   |
 |                    | 63      | Bran (Brother), Petyr                                                |
@@ -96,11 +96,17 @@ it, with its type, kept off the books' side, and each snapshot's people.
 
 - **Jon's page is shared.** This group writes Jon's Winterfell snapshots
   (61, 62) and his cards on Sansa, Arya, Bran, Ned Umber, Lyanna Mormont, Petyr,
-  Lyanna Stark and Rhaegar. His cards on Daenerys, Davos, Tyrion and Jorah are
-  the Dragonstone group's (#2613), and Tormund's the Beyond the Wall group's
-  (#2616). Until those land, the 61, 62 and 65 snapshots carry Davos's and
-  Tormund's season-6 cards, and the 67 snapshot has no room for them. When the
-  groups merge, each Jon snapshot keeps five cards from both sides.
+  Lyanna Stark and Rhaegar. His cards on Daenerys, Davos, Tyrion, Jorah, Theon,
+  Gendry, Benjen, Beric and Cersei are the Dragonstone group's (#2613), and Jon
+  is filed in that group's row. Each episode has one snapshot of at most five
+  cards, each episode's new cards first:
+  - 61 and 62 carry Davos's and Tormund's season-6 cards, since Dragonstone
+    writes no newer one before 63;
+  - 63 and 64 carry the North's card on Sansa from 62;
+  - 65 keeps Daenerys, Jorah, Gendry, Arya and Bran, so Dragonstone's new cards
+    on Tyrion and Davos give way;
+  - 67 keeps Daenerys, Cersei, Theon, Lyanna Stark and Rhaegar, so Dragonstone's
+    new card on Tyrion gives way.
 - **Jon on Arya and Bran from 65.** Jon never meets them in the season. In
   "Eastwatch" he tells Daenerys that the two are home, which is the first scene
   where the pair changes for him.

@@ -1303,22 +1303,22 @@ const SNAPSHOTS: { at: number; owner: string; shown: string[] }[] = [
     owner: 'jon-snow',
     at: 65,
     shown: [
+      'daenerys-targaryen',
+      'jorah-mormont',
+      'gendry',
       'arya-stark',
       'bran-stark',
-      'sansa-stark',
-      'davos-seaworth',
-      'tormund',
     ],
   },
   {
     owner: 'jon-snow',
     at: 67,
     shown: [
+      'daenerys-targaryen',
+      'cersei-lannister',
+      'theon-greyjoy',
       'lyanna-stark',
       'rhaegar-targaryen',
-      'arya-stark',
-      'bran-stark',
-      'sansa-stark',
     ],
   },
   {
