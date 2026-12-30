@@ -811,6 +811,12 @@ Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). Their
 faction tags wait for the stage's factions child (#2573).
 
+Its Beyond the Wall group (#2567) files no new character. The wight hunt's and
+Eastwatch's named characters, the Night King and Viserion are filed already; the
+garrison, the hunt's captured wight and the White Walkers of 66 and 67 have no
+name of their own. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-beyond-the-wall.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
