@@ -188,6 +188,13 @@ describe('what the first story keeps for its end', () => {
     expect(strokes(at)).toStrictEqual(REDRAWINGS[id]?.[0]?.value)
   })
 
+  it('says Quirrell’s subject at once, and not in the show', () => {
+    expect(sent('quirrell', 'chapter', 5)).toContain('Defence Against')
+    expect(sent('quirrell', 'film', 1)).toContain('served Lord Voldemort')
+    expect(sent('quirrell', 'episode', 8)).not.toContain('Defence Against')
+    expect(sent('quirrell', 'episode', 2)).toContain('Hogwarts teacher')
+  })
+
   it('says Snape’s subject at once, and not in the show', () => {
     expect(sent('severus-snape', 'chapter', 7)).toContain('Potions teacher')
     expect(sent('severus-snape', 'film', 1)).toContain('Potions teacher')

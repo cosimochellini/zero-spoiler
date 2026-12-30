@@ -61,7 +61,7 @@ pinned in `sources.json` under `hp-en-`.
 | Leaky Cauldron / Paiolo Magico (`leaky-cauldron`)                                                 | place     | 5       | 2            | 1        | Books: Hagrid names it at the door. Show: visited in episode 1, where no source read gives its name.                                                                 |
 | Gringotts / Gringott (`gringotts`)                                                                | place     | 5       | 2            | 1        | Books: Hagrid names it on the way to London. Show: Harry and Hagrid visit it.                                                                                        |
 | King’s Cross / King’s Cross (`kings-cross`)                                                       | place     | 5       | 2            | 1        | Books: Hagrid names it when he gives Harry the ticket. Show: Vernon drives him there.                                                                                |
-| Platform Nine and Three-Quarters / Binario Nove e Tre Quarti (`platform-nine-and-three-quarters`) | place     | 6       | 2            | 1        | Books: Vernon reads it off the ticket. Show: Harry tells Vernon.                                                                                                     |
+| Platform Nine and Three-Quarters / Binario Nove e Tre Quarti (`platform-nine-and-three-quarters`) | place     | 6       | 2            | 1        | Books: it is on the ticket, and Harry tells Vernon. Show: Harry tells Vernon.                                                                                        |
 | Great Hall / Sala Grande (`great-hall`)                                                           | place     | 7       | 2            | 1        | Books: McGonagall names it before the Sorting. Show: the Sorting of episode 2.                                                                                       |
 | Third-floor corridor / Corridoio del terzo piano (`third-floor-corridor`)                         | place     | 7       | not told yet | 1        | Books: Dumbledore forbids it at the feast. Films: the same speech. Show: not in episodes 1 and 2.                                                                    |
 | Forbidden Forest / Foresta Proibita (`forbidden-forest`)                                          | place     | 15      | not told yet | 1        | Books: the forest is mentioned from chapter 7, and its name is safe from its own chapter. Films: the detention. Show: not in episodes 1 and 2.                       |
@@ -85,10 +85,11 @@ not tell it.
   9, which the show has not told.
 - **Voldemort.** Status unknown at the gate, alive at chapter 15, which the show
   has not told.
-- **Quirrell.** Whom he serves, and his death, at chapter 17, which the show has
-  not told. His drawing changes at the same point. In the books he wears the
-  turban from chapter 7: the wiki’s book page has it in chapter 5, two others at
-  the feast, and the later one is kept.
+- **Quirrell.** His subject at chapter 5, which the show’s pages do not say:
+  they call him a teacher at the feast of episode 2. Whom he serves, and his
+  death, at chapter 17, which the show has not told. His drawing changes at the
+  same point. In the books he wears the turban from chapter 7: the wiki’s book
+  page has it in chapter 5, two others at the feast, and the later one is kept.
 
 ## Left out
 

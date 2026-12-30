@@ -515,7 +515,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'kings-cross', tint: 'yellow' },
     },
-    // Books: Vernon reads it off the ticket. Show: Harry tells Vernon.
+    // Books: it is on the ticket, and Harry tells Vernon. Show: Harry tells Vernon.
     {
       id: 'platform-nine-and-three-quarters',
       kind: 'place',
@@ -814,6 +814,12 @@ export const philosophersStone: PotterSaga = {
           episode: 2,
           chapter: 5,
           film: 1,
+          value: { en: 'Hogwarts teacher', it: 'Insegnante di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 5,
+          film: 1,
           value: {
             en: 'Defence Against the Dark Arts teacher',
             it: 'Insegnante di Difesa contro le Arti Oscure',
@@ -844,8 +850,8 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'His subject teaches students to protect themselves from dark magic.',
-        it: 'La sua materia insegna agli studenti a proteggersi dalla magia oscura.',
+        en: 'He meets Harry on the day Harry buys his school things.',
+        it: 'Incontra Harry il giorno in cui Harry compra il materiale per la scuola.',
       },
       status: [
         { episode: 2, chapter: 5, film: 1, value: 'alive' },
