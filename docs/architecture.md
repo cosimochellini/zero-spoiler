@@ -550,16 +550,16 @@ Ramsay's bed and House Bolton in the show. Ramsay and Theon keep the id and name
 they open with.
 
 The Wall and beyond (#1752) adds Karl Tanner, the show's alone and the stage's
-first record in the show; Coldhands and Cotter Pyke, the books' alone; the
-Three-Eyed Raven, filed under the books' "three-eyed crow" with his show name
-for an episode reader and his book gate in _A Dance with Dragons_ (#852); and
-Mag the Mighty, filed in `records/season-3.ts` because his book gate is stage
-3's. It steps Mance Rayder (captured), Tormund (captured, in the show), Val and
-the Lord of Bones (captured, in the books), Jon Snow (held in an ice cell in the
-books, Lord Commander at site chapter 223 and episode 42), Alliser Thorne
-(acting Lord Commander, in the show), Janos Slynt (a brother at Castle Black),
-Gilly, and Bran's party at Craster's Keep and in the cave. Styr stays the books'
-alone: no line read says his name on screen.
+first record in the show until #2601 filed Sally at 33; Coldhands and Cotter
+Pyke, the books' alone; the Three-Eyed Raven, filed under the books' "three-eyed
+crow" with his show name for an episode reader and his book gate in _A Dance
+with Dragons_ (#852); and Mag the Mighty, filed in `records/season-3.ts` because
+his book gate is stage 3's. It steps Mance Rayder (captured), Tormund (captured,
+in the show), Val and the Lord of Bones (captured, in the books), Jon Snow (held
+in an ice cell in the books, Lord Commander at site chapter 223 and episode 42),
+Alliser Thorne (acting Lord Commander, in the show), Janos Slynt (a brother at
+Castle Black), Gilly, and Bran's party at Craster's Keep and in the cave. Styr
+stays the books' alone: no line read says his name on screen.
 
 The stage's places (#1743) add the Saltpans, where the books' Arya finds her
 ship, and three places both media name and neither visits, each with its own
