@@ -138,12 +138,13 @@ episode, show only.
 
 ## Relationships (#2572)
 
-Dickon Tarly, the one owner filed above, gets three snapshots, all
+Dickon Tarly, the one owner filed above, gets four snapshots, all
 `source: 'episode'` at chapter 344, in `season-7.relationships.ts`:
 
 | Snapshot                   | Cards                                                                                      |
 | -------------------------- | ------------------------------------------------------------------------------------------ |
-| 62, "Stormborn", his gate  | Randyll (Father), Samwell (Brother), Cersei (Queen), Jaime (Commander)                     |
+| 62, "Stormborn", his gate  | Randyll (Father), Samwell (Brother), Cersei (Queen), Jaime (The queen's commander)         |
+| 63, "The Queen's Justice"  | Randyll rewritten (at his side when Highgarden falls), Jaime retyped (Commander)           |
 | 64, "The Spoils of War"    | Randyll and Jaime rewritten (Jaime: Commander he saved), Bronn (Jaime's sellsword) added   |
 | 65, "Eastwatch", his death | Randyll rewritten, Daenerys (Queen who sentenced him) and Tyrion (Hand of the Queen) added |
 
@@ -156,14 +157,18 @@ reader sees none of it.
 Each card opens no earlier than both records and the fact it states. He dies at
 65 and keeps the cards he died with; nothing on them is later than 65. Left out:
 
-- **"The Queen's Justice"** (63): its synopsis has no scene of his. The sack of
-  Highgarden goes on his cards at 64, where he calls it his first battle.
+- **"The Queen's Justice"** (63): its synopsis does not name him, but he is in
+  its cast, his page puts him at his father's side at Highgarden, citing the
+  episode, and the Sack of Highgarden page lists him. The 63 snapshot says only
+  that; his first battle, the grain and the attack are told at 64.
 - **Cersei and Bronn at 65**: they leave his page there for the five-card cap,
   to make room for Daenerys and Tyrion, who sentence him and plead with him.
 - **Sam learning of the deaths**: that is "Winterfell" (68), past the window.
-- **Heartsbane by name, and Dickon as his father's heir**: no record holds the
-  sword, and the heir is told only in the books and the wiki's unsourced
-  background. The Samwell card says "the family's Valyrian steel sword".
+- **Heartsbane by name**: no record holds the sword. The Samwell card says "the
+  family's Valyrian steel sword".
+- **Dickon as his father's heir**: no episode page read quotes a line that names
+  him heir; the Tyrion card at 65 carries the point as "the future of House
+  Tarly".
 - **The Goldroad by name**: it has no record and no checked Italian name, so the
   cards leave the battle unnamed.
 - **Returning characters' cards on Dickon** (Jaime's at 62 and after), and the

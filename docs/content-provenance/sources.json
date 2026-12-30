@@ -25832,6 +25832,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=721541",
       "contentSha256": "0d95b51419f635aac116a471bd43d6e91a409a151f9ab4f1ea4f5ba512b289de"
     },
+    "got-en-Sack_of_Highgarden-733771.json": {
+      "locale": "en",
+      "title": "Sack of Highgarden",
+      "revision": 733771,
+      "revisionDate": "2026-03-26T10:32:12Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Sack_of_Highgarden",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=733771",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=733771",
+      "contentSha256": "87172aac24dbdca9d96faf97d421292e4fb1aa9fbfad25c1fd5e8a9777b38c20"
+    },
     "got-en-Salladhor_Saan-728409.json": {
       "locale": "en",
       "title": "Salladhor Saan",

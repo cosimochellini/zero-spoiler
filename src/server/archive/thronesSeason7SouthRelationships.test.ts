@@ -11,8 +11,8 @@ import {
 
 // The seventh stage's war in the south (#2572): the cards of Dickon Tarly,
 // whom #2570 filed, each the show's alone. Every row is written from the
-// scene: Cersei's court and Jaime's wrong name in "Stormborn" (62), the
-// ride from Highgarden and the Dothraki charge in "The Spoils of War" (64),
+// scene: Cersei's court and Jaime's wrong name in "Stormborn" (62), the fall
+// of Highgarden in "The Queen's Justice" (63), the ride from Highgarden and the Dothraki charge in "The Spoils of War" (64),
 // and the prisoners before Daenerys in "Eastwatch" (65), where he dies.
 // `order` is chapter 344, the books' last, which only orders a show entry.
 // `type` is the card's type from that scene.
@@ -56,13 +56,25 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'dickon-tarly',
     person: 'jaime-lannister',
-    type: { en: 'Commander', it: 'Comandante' },
+    type: { en: 'The queen’s commander', it: 'Comandante della regina' },
     unit: 'episode',
     at: 62,
     order: 344,
     words: {
       en: 'he takes Dickon for a “Rickard”',
       it: 'scambia Dickon per un “Rickard”',
+    },
+  },
+  {
+    owner: 'dickon-tarly',
+    person: 'randyll-tarly',
+    type: { en: 'Father', it: 'Padre' },
+    unit: 'episode',
+    at: 63,
+    order: 344,
+    words: {
+      en: 'Dickon is at his side when Jaime’s army takes Highgarden',
+      it: 'Dickon è al suo fianco quando l’esercito di Jaime prende Alto Giardino',
     },
   },
   {
@@ -136,10 +148,37 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
 ]
 
+/**
+ * A card whose words stay and whose type changes: the type it takes at `at`,
+ * and the one it had the count before.
+ */
+const RETYPED: {
+  at: number
+  before: Record<Locale, string>
+  person: string
+  type: Record<Locale, string>
+}[] = [
+  {
+    person: 'jaime-lannister',
+    at: 63,
+    before: { en: 'The queen’s commander', it: 'Comandante della regina' },
+    type: { en: 'Commander', it: 'Comandante' },
+  },
+]
+
 /** Dickon's snapshots: the people his page shows from each count. */
 const STEPS: { at: number; shown: string[] }[] = [
   {
     at: 62,
+    shown: [
+      'randyll-tarly',
+      'samwell-tarly',
+      'cersei-lannister',
+      'jaime-lannister',
+    ],
+  },
+  {
+    at: 63,
     shown: [
       'randyll-tarly',
       'samwell-tarly',
@@ -193,6 +232,18 @@ describe.each(LOCALES)(
       'types $owner’s card on $person at $unit $at',
       ({ owner, person, unit, at, type }) => {
         expect(typeOn([owner, person], [unit, at], locale)).toBe(type[locale])
+      },
+    )
+
+    it.each(RETYPED)(
+      'retypes dickon-tarly’s card on $person at episode $at',
+      ({ person, at, before, type }) => {
+        expect(typeOn([OWNER, person], ['episode', at - 1], locale)).toBe(
+          before[locale],
+        )
+        expect(typeOn([OWNER, person], ['episode', at], locale)).toBe(
+          type[locale],
+        )
       },
     )
 

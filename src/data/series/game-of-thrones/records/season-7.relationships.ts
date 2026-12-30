@@ -127,9 +127,9 @@ const north = {
 // The war in the south (#2572): Dickon Tarly, from "Stormborn" (62), his
 // gate, to "Eastwatch" (65), where he dies and keeps the cards he died with.
 // Every fact is from the Game of Thrones Wiki's pages of Dickon Tarly,
-// Randyll Tarly and episodes 56 and 62 to 65. "The Queen's Justice" (63) has
-// no scene of his in its synopsis, so his page gets no 63 snapshot; the
-// sack of Highgarden is told at 64, where he calls it his first battle.
+// Randyll Tarly and episodes 56 and 62 to 65. In "The Queen's Justice" (63)
+// he is at his father's side when Highgarden falls; at 64 he calls it his
+// first battle.
 const south = {
   // "Stormborn" (62): Cersei gathers the lords of the Reach at court, Randyll
   // and Dickon among them; Jaime takes Dickon for "Rickard", then sees
@@ -161,10 +161,30 @@ const south = {
   },
   dtJaime62: {
     character: 'jaime-lannister',
+    type: { en: 'The queen’s commander', it: 'Comandante della regina' },
+    summary: {
+      en: 'Cersei’s brother, who leads her armies. At court he takes Dickon for a “Rickard”, and Dickon tells him his name. Jaime then asks to see Lord Randyll alone.',
+      it: 'Il fratello di Cersei, a capo dei suoi eserciti. A corte scambia Dickon per un “Rickard”, e Dickon gli dice come si chiama. Poi Jaime chiede di parlare in privato con Lord Randyll.',
+    },
+  },
+  // "The Queen's Justice" (63): Jaime, Randyll and Bronn lead the army that
+  // takes Highgarden (the episode's "At Highgarden"), "with Dickon by his
+  // side" (Game of Thrones Wiki, Dickon Tarly, citing the episode; he is in
+  // its cast, and the Sack of Highgarden page lists him).
+  dtRandyll63: {
+    character: 'randyll-tarly',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Lord Randyll Tarly, who has left House Tyrell for the queen. Dickon is at his side when Jaime’s army takes Highgarden.',
+      it: 'Lord Randyll Tarly, che ha lasciato Casa Tyrell per la regina. Dickon è al suo fianco quando l’esercito di Jaime prende Alto Giardino.',
+    },
+  },
+  dtJaime63: {
+    character: 'jaime-lannister',
     type: { en: 'Commander', it: 'Comandante' },
     summary: {
-      en: 'Cersei’s brother, who leads her armies. At court he takes Dickon for a “Rickard”, and Dickon tells him his name. Jaime then asks to see his father alone.',
-      it: 'Il fratello di Cersei, a capo dei suoi eserciti. A corte scambia Dickon per un “Rickard”, e Dickon gli dice come si chiama. Poi Jaime chiede di parlare da solo con suo padre.',
+      en: 'Cersei’s brother, who leads her armies. At court he takes Dickon for a “Rickard”, and Dickon tells him his name. Jaime then asks to see Lord Randyll alone.',
+      it: 'Il fratello di Cersei, a capo dei suoi eserciti. A corte scambia Dickon per un “Rickard”, e Dickon gli dice come si chiama. Poi Jaime chiede di parlare in privato con Lord Randyll.',
     },
   },
   // "The Spoils of War" (64): after the sack of Highgarden the Tarlys gather
@@ -267,8 +287,9 @@ export const season7Relationships = {
       ],
     },
   ],
-  // The show only: "Stormborn" (62), his gate, "The Spoils of War" (64) and
-  // "Eastwatch" (65), where he dies and keeps these cards (#2572).
+  // The show only: "Stormborn" (62), his gate, "The Queen's Justice" (63),
+  // "The Spoils of War" (64) and "Eastwatch" (65), where he dies and keeps
+  // these cards (#2572).
   'dickon-tarly': [
     {
       episode: 62,
@@ -279,6 +300,17 @@ export const season7Relationships = {
         south.dtSamwell62,
         south.dtCersei62,
         south.dtJaime62,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south.dtRandyll63,
+        south.dtSamwell62,
+        south.dtCersei62,
+        south.dtJaime63,
       ],
     },
     {
