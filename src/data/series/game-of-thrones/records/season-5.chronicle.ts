@@ -109,8 +109,9 @@ import { inBooks, onScreen } from './media'
  * Captain of Guards and The Soiled Knight, 46 for The Queenmaker, 49 for The
  * Princess in the Tower. A character's first story sits at the character's
  * own gate (Doran and Obara 44 / 228, Areo 46 / 228), so a book story there
- * links no one the show opens later. Nym, Tyene, Arianne and Gerold Dayne
- * are the books' alone: the show stories leave the two Sand Snakes unnamed.
+ * links no one the show opens later. Nym, Arianne and Gerold Dayne are the
+ * books' alone, and so are Tyene's stories (her show side opens at 63,
+ * #2599): the show stories leave the two Sand Snakes unnamed.
  *
  * The Riverlands and Iron Islands cast (#1873) is the books' alone here:
  * season 5 shows none of Brienne's search, Jaime at Riverrun or the

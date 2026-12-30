@@ -223,11 +223,10 @@ const BACK_DAGGER = 'translate(160 20) scale(-1 1) rotate(-28 80 100)'
 /**
  * The show's Tyene: her pair of long daggers crossed on the ground, the
  * pommels resting on it. The Game of Thrones Wiki (Tyene Sand) has her
- * fight with a pair of long daggers; in "Stormborn" (episode 62) she
- * fights Euron's men with them below decks to defend her mother, until
- * they overpower her. Her show record opens in "The Queen's Justice"
- * (63), where Cersei poisons her in a cell and she is filed dead, so the
- * daggers lie where they fell; how she dies is not drawn. The show's
+ * fight with a pair of long daggers. Her show record opens in "The
+ * Queen's Justice" (63), where Cersei poisons her in a cell and she is
+ * filed dead, so the daggers lie on the ground, by eye; how she dies is
+ * not drawn. The show's
  * alone (#2599): the books keep the needle and embroidery, and chapter
  * 344, their last, only orders it. The back blade breaks where the front
  * one crosses it; the accent is the front blade. The blades' shape and
