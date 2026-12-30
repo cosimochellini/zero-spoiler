@@ -533,7 +533,7 @@ export const season3Chronicles = {
       },
     ),
     inBooks(
-      [28, 186],
+      [28, 186, 'the-heads-of-two-captains'],
       { it: 'Le teste di due capitani', en: 'The heads of two captains' },
       {
         it: 'Daario Naharis è uno dei tre capitani dei Corvi della Tempesta, una compagnia di mercenari assoldata per difendere Yunkai. Alla trattativa [[daenerys-targaryen|Daenerys]] offre loro oro e bottino perché cambino parte; [[prendahl-na-ghezn|Prendahl na Ghezn]] rifiuta, ma Daario le sorride mentre se ne vanno. Mentre la compagnia discute l’offerta, Daario uccide Prendahl e Sallor il Calvo e porta le loro teste a Daenerys, come prova che i Corvi della Tempesta passano con lei. [[jorah-mormont|Ser Jorah]] la avverte di non fidarsi di Daario, ma i Corvi della Tempesta la aiutano a vincere la battaglia.',
@@ -724,7 +724,7 @@ export const season3Chronicles = {
   ],
   'prendahl-na-ghezn': [
     inBooks(
-      [28, 186],
+      [28, 186, 'the-heads-of-two-captains'],
       {
         it: 'La risposta dei Corvi della Tempesta',
         en: 'The Stormcrows’ answer',
@@ -1245,7 +1245,7 @@ export const season3Chronicles = {
   ],
   'martyn-lannister': [
     onScreen(
-      [23, 164],
+      [23, 164, 'the-full-moon'],
       { it: 'Le storie sul lupo', en: 'Tales of the wolf' },
       {
         it: 'Martyn Lannister e il fratello [[willem-lannister|Willem]], scudieri di quindici e quattordici anni, sono stati catturati quando gli uomini di [[edmure-tully|Edmure Tully]] hanno respinto i Lannister ai guadi, e sono tenuti in una cella a Delta delle Acque. [[talisa-maegyr|Talisa]] scende a medicare la mano ferita di Martyn. Lui le chiede se sia vero che [[robb-stark|Robb]] di notte si trasforma in lupo e mangia la carne dei suoi nemici. Talisa risponde di sì, ma non quella dei bambini, tranne con la luna piena. Chiede a una guardia se stanotte la luna è piena, poi rassicura il ragazzo spaventato: è al sicuro.',
@@ -1821,7 +1821,7 @@ export const season3Chronicles = {
   ],
   'edric-storm': [
     inBooks(
-      [28, 180],
+      [28, 180, 'the-power-in-a-kings-blood'],
       { it: 'Tre sanguisughe', en: 'Three leeches' },
       {
         it: 'Edric Storm è un figlio bastardo del defunto re [[robert-baratheon|Robert]] e vive a Roccia del Drago. Al ritorno di [[davos-seaworth|Davos]] giocava a mostri e fanciulle nel giardino del castello con [[shireen-baratheon|Shireen]] e il giullare di lei. Il ragazzo, che somiglia a Robert e lo venera, aveva detto a Davos che suo zio [[stannis-baratheon|Stannis]] non avrebbe mai dovuto tagliare le dita a Davos. Ora [[melisandre|Melisandre]] vuole che Edric Storm sia dato al fuoco: nel sangue di un re c’è potere, e lei crede che la morte del ragazzo risveglierebbe il drago di pietra. Stannis non vuole sentirne parlare. Getta invece in un braciere tre sanguisughe gonfie del sangue del ragazzo, una alla volta, e per ognuna nomina un falso re: Joffrey, Balon Greyjoy e Robb Stark.',
@@ -1902,7 +1902,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [22, 151],
+      [22, 151, 'what-a-warg-is'],
       { it: 'Novanta clan', en: 'Ninety clans' },
       {
         it: 'In marcia verso sud con il suo esercito, Mance spiega a [[jon-snow|Jon]] che i bruti sono novanta clan diversi, che parlano sette lingue e hanno molte rivalità tra loro. Li ha uniti dicendo loro la verità: se restano a nord della Barriera, moriranno tutti. Poi porta Jon da uno dei suoi esploratori, [[orell|Orell]], seduto con gli occhi rovesciati mentre un’aquila gli vola sopra. Orell è un warg, spiega Mance, uno che entra nella mente di un animale e vede quello che vede lui. Gli chiede cosa ha visto, e Orell risponde: il Pugno dei Primi Uomini, e molti corvi morti.',
@@ -1910,7 +1910,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [23, 159],
+      [23, 159, 'always-the-artists'],
       { it: 'Sempre artisti', en: 'Always the artists' },
       {
         it: 'Al Pugno dei Primi Uomini Mance guarda i cavalli morti dei Guardiani della notte, disposti a spirale: gli Estranei, dice, sono sempre artisti. Dei trecento confratelli di cui parla [[jon-snow|Jon]] non resta nessun corpo. Mance ammette che il lord comandante può essere scappato, ma i morti del Pugno ora servono gli Estranei. Poi ordina a [[tormund|Tormund]] di prendere venti uomini, scalare la Barriera e attaccare Castello Nero alle spalle quando Mance accenderà il fuoco più grande che il Nord abbia mai visto. Con loro manda Jon, che conosce il castello. Se Jon si rivela falso, Tormund può buttarlo giù dalla Barriera.',
@@ -1986,7 +1986,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [23, 159],
+      [23, 159, 'always-the-artists'],
       { it: 'Venti uomini oltre la Barriera', en: 'Twenty men over the Wall' },
       {
         it: 'Nell’accampamento dei bruti [[jon-snow|Jon Snow]] si era inginocchiato davanti a Tormund scambiandolo per il re, tra le risate di tutti. Al Pugno dei Primi Uomini, davanti ai cavalli morti dei Guardiani della notte, [[mance-rayder|Mance]] ordina a Tormund di prendere venti uomini, scalare la Barriera e attaccare Castello Nero alle spalle. Il segnale sarà un grande fuoco acceso da Mance. Tormund deve portare con sé Jon, che conosce il castello: se Jon si rivela falso, Tormund può buttarlo giù dalla Barriera.',
