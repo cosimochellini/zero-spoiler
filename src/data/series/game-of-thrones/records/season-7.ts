@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { season7Relationships } from './season-7.relationships'
 
 /**
  * Season 7 of the show: the seventh stage (#2548), episodes 61 to 67. It is
@@ -54,6 +55,7 @@ export const season7: ThronesSaga = {
           value: { it: 'Casa Umber', en: 'House Umber' },
         },
       ],
+      relationships: season7Relationships['ned-umber'], // #2563
     },
     // "The Dragon and the Wolf" (episode 67): at Winterfell Bran tells Sam
     // that Jon is Rhaegar's and Lyanna's son, born in Dorne; Sam recalls the
@@ -87,6 +89,7 @@ export const season7: ThronesSaga = {
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
+      relationships: season7Relationships['lyanna-stark'], // #2563
     },
     // The same scene as Lyanna's. That Robert killed him in the rebellion is
     // said from season 1 on ("Fire and Blood", episode 10: Bran to Osha;
@@ -111,6 +114,7 @@ export const season7: ThronesSaga = {
           value: { it: 'Casa Targaryen', en: 'House Targaryen' },
         },
       ],
+      relationships: season7Relationships['rhaegar-targaryen'], // #2563
     },
     // #2561 end.
   },
