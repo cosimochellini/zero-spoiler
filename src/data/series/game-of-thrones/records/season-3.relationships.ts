@@ -6186,6 +6186,97 @@ const dorne6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 7, Dragonstone (#2613): the season-7 snapshots of Missandei and Grey Worm,
+ * returning characters of the Dragonstone group. The show only, from
+ * "Stormborn" (62) to "The Dragon and the Wolf" (67); chapter 344, the books'
+ * last, only orders each entry. Every fact is from the Game of Thrones
+ * Wiki's pages of episodes 61 to 67 (their synopses); the inventory is
+ * docs/content-provenance/game-of-thrones-season-7-dragonstone.md.
+ */
+const dragonstone7 = {
+  misGreyWorm62: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'The Unsullied commander. Before he sails for Casterly Rock he tells her that she is his one weakness, and they spend the night together.',
+      it: 'Il comandante degli Immacolati. Prima di salpare per Castel Granito le dice che lei è la sua unica debolezza, e passano la notte insieme.',
+    },
+  },
+  misDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves. When Melisandre speaks of the prince who was promised, Missandei explains that in High Valyrian the word means a prince or a princess.',
+      it: 'La regina che serve. Quando Melisandre parla del principe promesso, Missandei spiega che in alto valyriano la parola vuol dire principe o principessa.',
+    },
+  },
+  misGreyWorm64: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'The Unsullied commander, who sailed for Casterly Rock. Before any news of him came she worried, and she smiled when the queen asked what had passed between them.',
+      it: 'Il comandante degli Immacolati, salpato per Castel Granito. Prima che arrivassero notizie era in pensiero per lui, e ha sorriso quando la regina le ha chiesto che cosa fosse successo tra loro.',
+    },
+  },
+  misJon64: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, whom she meets on Dragonstone. She asks him why he is called Snow, and he tells her he is a bastard.',
+      it: 'Il Re del Nord, che incontra a Roccia del Drago. Gli chiede perché si chiama Snow, e lui le dice di essere un bastardo.',
+    },
+  },
+  misDavos64: {
+    character: 'davos-seaworth',
+    type: { en: 'Jon’s adviser', it: 'Consigliere di Jon' },
+    summary: {
+      en: 'Jon’s adviser. She tells him that slavers took her from Naath; when he asks if she has only changed masters, she answers that she serves Daenerys by choice.',
+      it: 'Il consigliere di Jon. Gli racconta che i mercanti di schiavi l’hanno portata via da Naath; quando lui le chiede se ha solo cambiato padrone, risponde che serve Daenerys per scelta.',
+    },
+  },
+  greMissandei62: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Daenerys’s interpreter. Before he sails for Casterly Rock he tells her that she is his one weakness, and they spend the night together.',
+      it: 'L’interprete di Daenerys. Prima di salpare per Castel Granito le dice che lei è la sua unica debolezza, e passano la notte insieme.',
+    },
+  },
+  greTyrion62: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s Hand, whose plan sends Grey Worm and the Unsullied to take Casterly Rock.',
+      it: 'Il Primo Cavaliere della regina, il cui piano manda Verme Grigio e gli Immacolati a prendere Castel Granito.',
+    },
+  },
+  greDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves, who has landed on Dragonstone. She accepts Tyrion’s plan to send Grey Worm and the Unsullied to Casterly Rock.',
+      it: 'La regina che serve, sbarcata a Roccia del Drago. Accetta il piano di Tyrion di mandare Verme Grigio e gli Immacolati a Castel Granito.',
+    },
+  },
+  greTyrion63: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s Hand. Through a tunnel Tyrion built, the Unsullied take Casterly Rock, but the castle was left almost empty.',
+      it: 'Il Primo Cavaliere della regina. Da un passaggio costruito da Tyrion, gli Immacolati prendono Castel Granito, ma il castello era stato lasciato quasi vuoto.',
+    },
+  },
+  greEuron63: {
+    character: 'euron-greyjoy',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The ironborn whose fleet comes up behind the Unsullied at Casterly Rock and burns their ships.',
+      it: 'L’uomo di ferro la cui flotta sorprende alle spalle gli Immacolati a Castel Granito e dà fuoco alle loro navi.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -6384,6 +6475,29 @@ export const season3Relationships = {
         meereen6.misDaario60,
         meereen6.misGreyWorm59,
         meereen6.misGrazdan59,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.misGreyWorm62,
+        dragonstone7.misDaenerys62,
+        meereen6.misTyrion60,
+        meereen6.misDaario60,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.misGreyWorm64,
+        dragonstone7.misJon64,
+        dragonstone7.misDavos64,
+        dragonstone7.misDaenerys62,
+        meereen6.misTyrion60,
       ],
     },
     {
@@ -6643,6 +6757,29 @@ export const season3Relationships = {
         meereen6.greDaario60,
         meereen6.greMissandei58,
         meereen6.greGrazdan59,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greMissandei62,
+        dragonstone7.greTyrion62,
+        dragonstone7.greDaenerys62,
+        meereen6.greDaario60,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greTyrion63,
+        dragonstone7.greEuron63,
+        dragonstone7.greMissandei62,
+        dragonstone7.greDaenerys62,
+        meereen6.greDaario60,
       ],
     },
     {

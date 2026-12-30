@@ -12662,6 +12662,185 @@ const riverlands6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 7, Dragonstone (#2613): the season-7 snapshots of Melisandre, Davos and Yara,
+ * returning characters of the Dragonstone group. The show only, from
+ * "Stormborn" (62) to "The Dragon and the Wolf" (67); chapter 344, the books'
+ * last, only orders each entry. Every fact is from the Game of Thrones
+ * Wiki's pages of episodes 61 to 67 (their synopses); the inventory is
+ * docs/content-provenance/game-of-thrones-season-7-dragonstone.md.
+ */
+const dragonstone7 = {
+  mlDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'Daenerys Targaryen, to whom Melisandre comes on Dragonstone. She speaks to the queen of the prince who was promised, and tells her that she has a part to play in the war to come.',
+      it: 'Daenerys Targaryen, da cui Melisandre si presenta a Roccia del Drago. Le parla del principe promesso, e le dice che avrà un ruolo nella guerra che verrà.',
+    },
+  },
+  mlVarys62: {
+    character: 'varys',
+    type: { en: 'The queen’s adviser', it: 'Consigliere della regina' },
+    summary: {
+      en: 'The eunuch who advises the queen. He questions Melisandre about her service to Stannis.',
+      it: 'L’eunuco che consiglia la regina. Interroga Melisandre sui suoi servigi a Stannis.',
+    },
+  },
+  mlJon62: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, who banished her. On Dragonstone she tells Daenerys that he too has a part to play, and urges her to meet him.',
+      it: 'Jon, che l’ha bandita. A Roccia del Drago dice a Daenerys che anche lui avrà un ruolo, e la esorta a incontrarlo.',
+    },
+  },
+  mlVarys63: {
+    character: 'varys',
+    type: { en: 'The queen’s adviser', it: 'Consigliere della regina' },
+    summary: {
+      en: 'The eunuch who advises the queen. As Jon and Davos arrive, she tells Varys she will keep away from them and leave for Volantis, and that she will come back to Westeros to die, as Varys will.',
+      it: 'L’eunuco che consiglia la regina. Mentre arrivano Jon e Davos, gli dice che starà lontana da loro e partirà per Volantis, e che tornerà a Westeros a morire, come lui.',
+    },
+  },
+  daJon63: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'His king, whom he accompanies to Dragonstone. Before Daenerys he speaks for Jon, and starts to tell of the mutiny until Jon cuts him off.',
+      it: 'Il suo re, che accompagna a Roccia del Drago. Davanti a Daenerys parla in favore di Jon, e comincia a raccontare dell’ammutinamento finché Jon non lo interrompe.',
+    },
+  },
+  daDaenerys63: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'Daenerys Targaryen, who asks Jon to bend the knee. Davos tells her that it matters little who kneels if they all die to the dead.',
+      it: 'Daenerys Targaryen, che chiede a Jon di piegare il ginocchio. Davos le dice che importa poco chi si inginocchia, se poi muoiono tutti per mano dei morti.',
+    },
+  },
+  daMissandei63: {
+    character: 'missandei',
+    type: { en: 'Queen’s interpreter', it: 'Interprete della regina' },
+    summary: {
+      en: 'The queen’s interpreter, who meets him and Jon on the beach. On the walk up to the castle she tells him she comes from Naath.',
+      it: 'L’interprete della regina, che accoglie lui e Jon sulla spiaggia. Salendo al castello gli racconta di venire da Naath.',
+    },
+  },
+  daJon64: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'His king. Davos tells Jon he seems taken with the queen; Jon answers that the North needs her.',
+      it: 'Il suo re. Davos dice a Jon che la regina sembra piacergli; Jon risponde che il Nord ha bisogno di lei.',
+    },
+  },
+  daMissandei64: {
+    character: 'missandei',
+    type: { en: 'Queen’s interpreter', it: 'Interprete della regina' },
+    summary: {
+      en: 'The queen’s interpreter. She tells him that slavers took her from Naath, and that she serves Daenerys by choice.',
+      it: 'L’interprete della regina. Gli racconta che i mercanti di schiavi l’hanno portata via da Naath, e che serve Daenerys per scelta.',
+    },
+  },
+  daGendry65: {
+    character: 'gendry',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'The smith Davos set free in a rowboat years before. Davos finds him in King’s Landing and takes him to Dragonstone; when gold cloaks stop them on the shore, Gendry kills both.',
+      it: 'Il fabbro che Davos ha liberato su una barca a remi anni prima. Davos lo ritrova ad Approdo del Re e lo porta a Roccia del Drago; quando due cappe dorate li fermano sulla riva, Gendry li uccide entrambi.',
+    },
+  },
+  daJon65: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'His king, whom he accompanies to Eastwatch. Davos stays there, saying he would be a liability beyond the Wall.',
+      it: 'Il suo re, che accompagna al Forte Orientale. Davos resta lì, dicendo che oltre la Barriera sarebbe solo un peso.',
+    },
+  },
+  daTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s Hand, whom Davos smuggles into King’s Landing to meet his brother.',
+      it: 'Il Primo Cavaliere della regina, che Davos porta di nascosto ad Approdo del Re per incontrare il fratello.',
+    },
+  },
+  daGendry66: {
+    character: 'gendry',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'The smith he brought from King’s Landing. Gendry runs back to Eastwatch from beyond the Wall and collapses at the gate; Davos has a raven sent to the queen.',
+      it: 'Il fabbro che ha portato da Approdo del Re. Gendry torna di corsa al Forte Orientale da oltre la Barriera e crolla al cancello; Davos fa mandare un corvo alla regina.',
+    },
+  },
+  daJon66: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'His king, who comes back from beyond the Wall half frozen. Davos tends him on the ship.',
+      it: 'Il suo re, che torna da oltre la Barriera mezzo congelato. Davos lo cura sulla nave.',
+    },
+  },
+  asEuron62: {
+    character: 'euron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, whose fleet ambushes hers at night. He boards her ship, beats her in a fight and takes her prisoner.',
+      it: 'Suo zio, la cui flotta tende un agguato notturno alla sua. Abborda la sua nave, la sconfigge in combattimento e la fa prigioniera.',
+    },
+  },
+  asTheon62: {
+    character: 'theon-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, whom she names her adviser and guard. When Euron dares him to save her, Theon jumps overboard instead.',
+      it: 'Suo fratello, che lei nomina suo consigliere e protettore. Quando Euron lo sfida a salvarla, Theon invece si getta in mare.',
+    },
+  },
+  asEllaria62: {
+    character: 'ellaria-sand',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Ellaria Sand, sailing with Yara’s fleet home to Dorne. The two drink and flirt aboard Yara’s ship until Euron attacks, and Ellaria is taken with her.',
+      it: 'Ellaria Sand, che torna a Dorne con la flotta di Yara. Le due bevono e flirtano sulla nave di Yara finché Euron non attacca, ed Ellaria viene catturata con lei.',
+    },
+  },
+  asDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The dragon queen, whom Yara backs with her ships. At the council on Dragonstone Yara urges an attack on King’s Landing at once; on Tyrion’s plan, her fleet is to take the Dornish home.',
+      it: 'La regina dei draghi, che Yara sostiene con le sue navi. Al consiglio a Roccia del Drago Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la sua flotta deve riportare a casa i dorniani.',
+    },
+  },
+  asEuron63: {
+    character: 'euron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, who parades her in chains through King’s Landing and brings her before Cersei.',
+      it: 'Suo zio, che la fa sfilare in catene per Approdo del Re e la porta davanti a Cersei.',
+    },
+  },
+  asCersei63: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen in King’s Landing, before whom Euron brings Yara and his other captives. She agrees to an alliance with him.',
+      it: 'La regina ad Approdo del Re, davanti a cui Euron porta Yara e le altre prigioniere. Accetta un’alleanza con lui.',
+    },
+  },
+  asEllaria63: {
+    character: 'ellaria-sand',
+    type: { en: 'Fellow prisoner', it: 'Compagna di prigionia' },
+    summary: {
+      en: 'Ellaria Sand, taken with her and paraded through the streets of King’s Landing.',
+      it: 'Ellaria Sand, catturata con lei e fatta sfilare per le strade di Approdo del Re.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Dorne and the Reach (#1971). The show: "Blood of My Blood" (56), his
   // gate, ordered at 344 as Gilly's is. The books, each ordered at his
@@ -15189,6 +15368,30 @@ export const season2Relationships = {
         meereen6.asBalon57,
       ],
     },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.asEuron62,
+        dragonstone7.asTheon62,
+        dragonstone7.asEllaria62,
+        dragonstone7.asDaenerys62,
+        meereen6.asBalon57,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.asEuron63,
+        dragonstone7.asCersei63,
+        dragonstone7.asEllaria63,
+        dragonstone7.asTheon62,
+        dragonstone7.asDaenerys62,
+      ],
+    },
   ],
   'aeron-greyjoy': [
     {
@@ -17372,6 +17575,30 @@ export const season2Relationships = {
         wall6.mlBrienne54,
       ],
     },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.mlDaenerys62,
+        dragonstone7.mlVarys62,
+        dragonstone7.mlJon62,
+        wall6.mlDavos60,
+        wall6.mlStannis53,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.mlVarys63,
+        dragonstone7.mlDaenerys62,
+        dragonstone7.mlJon62,
+        wall6.mlDavos60,
+        wall6.mlStannis53,
+      ],
+    },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
     // made true for the whole stretch before the next snapshot.
     {
@@ -17890,6 +18117,54 @@ export const season2Relationships = {
         wall6.daJon60,
         wall6.daTormund59,
         wall6.daLyanna57,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daJon63,
+        dragonstone7.daDaenerys63,
+        dragonstone7.daMissandei63,
+        wall6.daMelisandre60,
+        wall6.daShireen60,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daJon64,
+        dragonstone7.daMissandei64,
+        dragonstone7.daDaenerys63,
+        wall6.daMelisandre60,
+        wall6.daShireen60,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daGendry65,
+        dragonstone7.daJon65,
+        dragonstone7.daTyrion65,
+        dragonstone7.daMissandei64,
+        wall6.daMelisandre60,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daGendry66,
+        dragonstone7.daJon66,
+        dragonstone7.daTyrion65,
+        dragonstone7.daMissandei64,
+        wall6.daMelisandre60,
       ],
     },
   ],

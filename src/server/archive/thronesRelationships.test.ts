@@ -1112,11 +1112,28 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
 /**
  * The owners each stage-7 relationships child authors (#2554), one row per
  * cast group of #2548: its new characters and the earlier characters it
- * gives a stage-7 snapshot. Each child fills its own row's `owners`. The
+ * gives a stage-7 snapshot. Each child fills its own row's `owners`, and the
+ * returning characters' children of #2603 add theirs (Dragonstone, #2613). The
  * stage is the show's alone, so its snapshots are all told in episodes.
  */
 const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
-  { group: 'Dragonstone', issue: '#2557', owners: [] },
+  {
+    group: 'Dragonstone',
+    issue: '#2613',
+    owners: [
+      'asha-greyjoy',
+      'daenerys-targaryen',
+      'davos-seaworth',
+      'grey-worm',
+      'jon-snow',
+      'jorah-mormont',
+      'melisandre',
+      'missandei',
+      'theon-greyjoy',
+      'tyrion-lannister',
+      'varys',
+    ],
+  },
   { group: 'King’s Landing', issue: '#2560', owners: [] },
   {
     group: 'Winterfell and the North',
