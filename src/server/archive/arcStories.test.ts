@@ -14,6 +14,7 @@ import {
 } from './arcs.server'
 import { CHRONICLE_OPEN } from './chronicle.server'
 import { readerAt } from './endpoint.server'
+import { homePage } from './home.server'
 import { type Reader, readerFor } from './reader.server'
 
 /**
@@ -24,6 +25,7 @@ import { type Reader, readerFor } from './reader.server'
 
 const ONE_PIECE = loadedSeries('one-piece').archive
 const HUNTER = loadedSeries('hunter-x-hunter').archive
+const THRONES = loadedSeries('game-of-thrones').archive
 
 const episode = (count: number): NonNullable<Bookmark> => ({
   mode: 'episode',
@@ -262,6 +264,44 @@ describe('an arc page’s stories', () => {
         expect(stories).not.toStrictEqual([])
         expect(titled(stories, shown)).toStrictEqual([])
         expect(titled(stories, other)).toStrictEqual([])
+      }
+    },
+  )
+
+  it.each([
+    ['en', 'Before the Great Sept', ['Ice', 'Held back in the crowd']],
+    ['it', 'Davanti al Grande Tempio', ['Ghiaccio', 'Trattenuta tra la folla']],
+  ] as const)(
+    'tells a Game of Thrones scene three chronicles title apart once (%s)',
+    (locale, shown, others) => {
+      // Episode 9 and chapter 66, Arya V (Game of Thrones Wiki, "Baelor";
+      // Ice and Fire Wiki, Arya V): Eddard confesses before the Great Sept
+      // of Baelor and Ser Ilyn beheads him. Eddard's telling is the first
+      // filed; Ilyn and Yoren tell it too. Sansa's, Arya's, Joffrey's and
+      // Cersei's stand apart: each tells a beat Eddard's leaves out. A
+      // book reader has no season page, so the home page gathers it there.
+      const storiesOf = (bookmark: NonNullable<Bookmark>): ArcStory[] => {
+        const r = readerFor(THRONES, bookmark, locale)
+        return bookmark.mode === 'chapter' ?
+            homePage(r).stories
+          : storiesFor('season-1', r)
+      }
+      for (const bookmark of [episode(9), chapter(66)]) {
+        const stories = storiesOf(bookmark)
+
+        expect(subjectsOf(titled(stories, shown))).toStrictEqual([
+          ['eddard-stark', 'ilyn-payne', 'yoren'],
+        ])
+        for (const title of others) {
+          expect(titled(stories, title), title).toStrictEqual([])
+        }
+        expect(JSON.stringify(stories)).not.toContain('before-the-great-sept')
+      }
+      for (const bookmark of [episode(8), chapter(65)]) {
+        const stories = storiesOf(bookmark)
+
+        expect(stories).not.toStrictEqual([])
+        expect(titled(stories, shown)).toStrictEqual([])
       }
     },
   )
