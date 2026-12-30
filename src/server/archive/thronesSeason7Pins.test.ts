@@ -434,18 +434,13 @@ const EARLIER = [
 /** The fields the reverse check reads. */
 const FIELDS = ['role', 'affiliation', 'status', 'redrawing'] as const
 
-/** A record's show entries dated in season 7, as `id field episode`. */
+/** A record's entries dated in season 7, as `id field episode`. */
 function seasonSevenEntries(id: string): string[] {
   const owner = character(id)
   return FIELDS.flatMap((field) =>
     archive
       .datedOf(owner, field)
-      .filter(
-        (entry) =>
-          (entry.source ?? owner.source) !== 'chapter'
-          && entry.episode > 60
-          && entry.episode <= 67,
-      )
+      .filter((entry) => entry.episode > 60 && entry.episode <= 67)
       .map((entry) => `${id} ${field} ${String(entry.episode)}`),
   )
 }
