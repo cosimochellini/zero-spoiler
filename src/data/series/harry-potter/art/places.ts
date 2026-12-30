@@ -40,29 +40,24 @@ export const PLACE_DRAWINGS = {
     },
     shadow(76, 178, 60),
   ],
-  // The castle on its rock over the lake, as the first-years see it from the
-  // boats, one small boat with its lamp: chapter 6, film 1, episode 2.
+  // The wax seal on the letter that invites a student, its ribbon in tint:
+  // chapters 3 and 4, film 1. The castle is a later stage.
   'hogwarts': [
-    { d: 'M24 128 L36 104 L52 100 L108 98 L128 106 L140 128' },
-    { d: 'M62 98 V50 L71 28 L80 50 V98 M62 50 H80' },
-    { d: 'M42 101 V72 L49 56 L56 72 V100 M42 72 H56' },
-    { d: 'M94 98 V62 L102 42 L110 62 V98 M94 62 H110' },
-    { d: 'M118 102 V82 L124 68 L130 82 V108 M118 82 H130' },
-    { d: 'M80 80 H94 M80 74 H94 M56 84 H62 M110 86 H118', role: 'soft' },
     {
-      d: 'M71 58 v6 M71 72 v6 M102 70 v6 M49 80 v5 M124 90 v5 M87 88 v5',
-      role: 'soft',
+      d: 'M80 18 Q96 12 106 24 Q122 24 126 40 Q140 50 134 66 Q142 82 130 94 Q128 110 112 114 Q100 126 84 120 Q68 128 56 116 Q40 114 36 98 Q22 88 28 72 Q20 56 34 44 Q38 28 54 26 Q64 14 80 18 Z',
     },
+    { d: circle(81, 69, 38), role: 'soft' },
+    { d: 'M58 46 H104 V74 Q102 94 81 102 Q60 94 58 74 Z' },
+    { d: 'M71 56 V88 M91 56 V88 M71 72 H91' },
+    { d: 'M66 56 H76 M86 56 H96 M66 88 H76 M86 88 H96', role: 'soft' },
     {
-      d: 'M34 120 l8 -10 M46 124 l10 -16 M62 126 l8 -14 M100 126 l8 -14 M116 126 l6 -12',
-      role: 'ambient',
-    },
-    {
-      d: 'M58 160 Q72 168 86 160 M72 160 V146 M69 146 h6 v6 h-6 Z',
+      d: 'M62 118 L46 172 L60 164 L68 176 L80 121 M94 120 L104 176 L114 164 L126 170 L108 115',
       role: 'accent',
     },
-    { d: wave(140), role: 'ambient' },
-    { d: wave(176), role: 'ambient' },
+    {
+      d: 'M40 60 q2 -10 8 -16 M38 76 q0 -4 0 -8 M118 94 l6 -8 M112 102 l8 -8',
+      role: 'ambient',
+    },
   ],
   // The crooked shops leaning over the cobbles, one striped awning in tint:
   // chapter 5, film 1, episode 2.
@@ -202,24 +197,24 @@ export const PLACE_DRAWINGS = {
     },
     { d: 'M14 164 H146 M24 172 H136', role: 'ambient' },
   ],
-  // The door at the end of the corridor, locked, its iron lock in tint and
-  // one torch on the wall: chapters 7 and 9, film 1.
+  // The corridor itself, empty and going dark, a torch in tint on each wall:
+  // chapter 7, film 1. The locked door is a later stage.
   'third-floor-corridor': [
-    { d: 'M14 20 L46 48 V136 L14 166 M146 20 L114 48 V136 L146 166' },
-    { d: 'M46 48 Q80 22 114 48', role: 'soft' },
-    { d: 'M56 136 V74 Q80 46 104 74 V136 Z' },
-    { d: 'M68 136 V64 M80 136 V60 M92 136 V64', role: 'soft' },
-    { d: 'M56 84 H76 M56 120 H76' },
+    { d: 'M14 166 V50 Q80 -14 146 50 V166' },
+    { d: 'M36 148 V60 Q80 14 124 60 V148', role: 'soft' },
+    { d: 'M54 134 V70 Q80 42 106 70 V134', role: 'soft' },
+    { d: 'M66 124 V80 Q80 62 94 80 V124' },
+    { d: 'M14 166 L66 124 H94 L146 166' },
+    { d: 'M22 112 H32 L27 134 Z M128 112 H138 L133 134 Z' },
     {
-      d: `M88 94 H102 V112 H88 Z ${circle(95, 101, 2)} M95 103 V108`,
+      d: 'M27 110 Q18 98 27 84 Q36 98 27 110 M133 110 Q124 98 133 84 Q142 98 133 110',
       role: 'accent',
     },
-    { d: 'M28 96 L32 72 H22 Z M27 72 Q20 62 27 52 Q34 62 27 72', role: 'soft' },
-    { d: 'M46 136 H114 M46 136 L30 166 M114 136 L130 166 M80 136 V166' },
     {
-      d: 'M120 60 l10 -10 M120 78 l14 -14 M120 96 l16 -16 M120 114 l16 -16 M122 130 l14 -14',
+      d: 'M68 92 l12 -14 M67 104 l22 -26 M67 116 l26 -30 M74 122 l19 -22 M84 123 l9 -10',
       role: 'ambient',
     },
+    { d: 'M72 132 L52 164 M88 132 L108 164', role: 'ambient' },
     shadow(80, 178, 50),
   ],
   // The trees close over the path, and Hagrid's lamp, in tint, stands where
@@ -248,3 +243,53 @@ export const PLACE_DRAWINGS = {
     { d: 'M8 164 H44 M118 164 H152', role: 'ambient' },
   ],
 } satisfies Record<string, Stroke[]>
+
+/**
+ * Hogwarts' castle on its rock over the lake, as the first-years see it from
+ * the boats, one small boat with its lamp: chapter 6, film 1, episode 2.
+ */
+export const HOGWARTS_CASTLE: Stroke[] = [
+  { d: 'M24 128 L36 104 L52 100 L108 98 L128 106 L140 128' },
+  { d: 'M62 98 V50 L71 28 L80 50 V98 M62 50 H80' },
+  { d: 'M42 101 V72 L49 56 L56 72 V100 M42 72 H56' },
+  { d: 'M94 98 V62 L102 42 L110 62 V98 M94 62 H110' },
+  { d: 'M118 102 V82 L124 68 L130 82 V108 M118 82 H130' },
+  { d: 'M80 80 H94 M80 74 H94 M56 84 H62 M110 86 H118', role: 'soft' },
+  {
+    d: 'M71 58 v6 M71 72 v6 M102 70 v6 M49 80 v5 M124 90 v5 M87 88 v5',
+    role: 'soft',
+  },
+  {
+    d: 'M34 120 l8 -10 M46 124 l10 -16 M62 126 l8 -14 M100 126 l8 -14 M116 126 l6 -12',
+    role: 'ambient',
+  },
+  {
+    d: 'M58 160 Q72 168 86 160 M72 160 V146 M69 146 h6 v6 h-6 Z',
+    role: 'accent',
+  },
+  { d: wave(140), role: 'ambient' },
+  { d: wave(176), role: 'ambient' },
+]
+
+/**
+ * The locked door of the third-floor corridor, its iron lock in tint and one
+ * torch on the wall: chapter 9, film 1.
+ */
+export const LOCKED_DOOR: Stroke[] = [
+  { d: 'M14 20 L46 48 V136 L14 166 M146 20 L114 48 V136 L146 166' },
+  { d: 'M46 48 Q80 22 114 48', role: 'soft' },
+  { d: 'M56 136 V74 Q80 46 104 74 V136 Z' },
+  { d: 'M68 136 V64 M80 136 V60 M92 136 V64', role: 'soft' },
+  { d: 'M56 84 H76 M56 120 H76' },
+  {
+    d: `M88 94 H102 V112 H88 Z ${circle(95, 101, 2)} M95 103 V108`,
+    role: 'accent',
+  },
+  { d: 'M28 96 L32 72 H22 Z M27 72 Q20 62 27 52 Q34 62 27 72', role: 'soft' },
+  { d: 'M46 136 H114 M46 136 L30 166 M114 136 L130 166 M80 136 V166' },
+  {
+    d: 'M120 60 l10 -10 M120 78 l14 -14 M120 96 l16 -16 M120 114 l16 -16 M122 130 l14 -14',
+    role: 'ambient',
+  },
+  shadow(80, 178, 50),
+]

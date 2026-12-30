@@ -148,7 +148,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'ollivander', tint: 'ice' },
     },
-    // Books: Hagrid introduces him in the Leaky Cauldron. Show: at the feast of episode 2, where no source read says who names him.
+    // Books: Hagrid introduces him in the Leaky Cauldron. Show: Harry meets him in Diagon Alley in episode 2, and no source read says who names him.
     {
       id: 'quirrell',
       kind: 'character',
@@ -213,8 +213,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Draco Malfoy', it: 'Draco Malfoy' },
       summary: {
-        en: 'A boy from an old family of wizards who looks down on anyone with Muggle parents.',
-        it: 'Un ragazzo di un’antica famiglia di maghi che disprezza chi ha genitori babbani.',
+        en: 'A boy from an old family of wizards who looks down on Ron’s family.',
+        it: 'Un ragazzo di un’antica famiglia di maghi che disprezza la famiglia di Ron.',
       },
       visual: { art: 'draco-malfoy', tint: 'ice' },
     },
@@ -384,8 +384,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Slytherin', it: 'Serpeverde' },
       summary: {
-        en: 'One of the four houses of Hogwarts. Its emblem is a snake.',
-        it: 'Una delle quattro case di Hogwarts. Il suo simbolo è un serpente.',
+        en: 'One of the four houses of Hogwarts.',
+        it: 'Una delle quattro case di Hogwarts.',
       },
       visual: { art: 'slytherin', tint: 'green' },
     },
@@ -398,12 +398,12 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Hufflepuff', it: 'Tassorosso' },
       summary: {
-        en: 'One of the four houses of Hogwarts. Its emblem is a badger.',
-        it: 'Una delle quattro case di Hogwarts. Il suo simbolo è un tasso.',
+        en: 'One of the four houses of Hogwarts.',
+        it: 'Una delle quattro case di Hogwarts.',
       },
       visual: { art: 'hufflepuff', tint: 'yellow' },
     },
-    // Books: Ron and Hermione name it on the train. Show: Draco names it in the robe shop.
+    // Books: Ron and Hermione name it on the train. Show: Draco names it in the robe shop; the wiki lists it among episode 1’s mentions, unconfirmed, so the later one.
     {
       id: 'gryffindor',
       kind: 'faction',
@@ -412,8 +412,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Gryffindor', it: 'Grifondoro' },
       summary: {
-        en: 'One of the four houses of Hogwarts. Its emblem is a lion.',
-        it: 'Una delle quattro case di Hogwarts. Il suo simbolo è un leone.',
+        en: 'One of the four houses of Hogwarts.',
+        it: 'Una delle quattro case di Hogwarts.',
       },
       visual: { art: 'gryffindor', tint: 'red' },
     },
@@ -426,8 +426,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Ravenclaw', it: 'Corvonero' },
       summary: {
-        en: 'One of the four houses of Hogwarts. Its emblem is an eagle.',
-        it: 'Una delle quattro case di Hogwarts. Il suo simbolo è un’aquila.',
+        en: 'One of the four houses of Hogwarts.',
+        it: 'Una delle quattro case di Hogwarts.',
       },
       visual: { art: 'ravenclaw', tint: 'blue' },
     },
@@ -454,8 +454,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Hogwarts', it: 'Hogwarts' },
       summary: {
-        en: 'A school of witchcraft and wizardry in a castle.',
-        it: 'Una scuola di magia e stregoneria in un castello.',
+        en: 'A school of witchcraft and wizardry.',
+        it: 'Una scuola di magia e stregoneria.',
       },
       visual: { art: 'hogwarts', tint: 'lavender' },
     },
@@ -627,7 +627,7 @@ export const philosophersStone: PotterSaga = {
       ],
       affiliation: [
         {
-          episode: 2,
+          episode: 1,
           chapter: 4,
           film: 1,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
@@ -867,8 +867,8 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'He travels with an old grey rat called Scabbers.',
-        it: 'Viaggia con un vecchio topo grigio di nome Crosta.',
+        en: 'He travels with an old rat called Scabbers.',
+        it: 'Viaggia con un vecchio topo di nome Crosta.',
       },
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
@@ -1049,7 +1049,7 @@ export const philosophersStone: PotterSaga = {
         },
         {
           ...NOT_SHOWN,
-          chapter: 8,
+          chapter: 7,
           film: 1,
           value: { en: 'Potions teacher', it: 'Insegnante di Pozioni' },
         },
@@ -1178,8 +1178,8 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
     form: 'school',
     region: 'school-grounds',
     landmark: {
-      en: 'The castle above the lake',
-      it: 'Il castello sopra il lago',
+      en: 'The letters that invite its students',
+      it: 'Le lettere che invitano gli studenti',
     },
     log: {
       en: 'Students start at eleven. A letter tells Harry that he has a place here.',
@@ -1231,8 +1231,8 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
       it: 'I due archi e l’orologio',
     },
     log: {
-      en: 'Harry arrives with his trunk and his owl, and cannot find his platform.',
-      it: 'Harry arriva con il baule e la civetta, e non trova il suo binario.',
+      en: 'The train leaves on the first of September.',
+      it: 'Il treno parte il primo settembre.',
     },
     filedHere: [],
   },
@@ -1276,7 +1276,10 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
   'third-floor-corridor': {
     form: 'corridor',
     region: 'school-grounds',
-    landmark: { en: 'The door at its end', it: 'La porta in fondo' },
+    landmark: {
+      en: 'The right-hand side, which is out of bounds',
+      it: 'Il lato destro, dove è vietato andare',
+    },
     log: {
       en: 'Dumbledore warns the whole school to stay away from it this year.',
       it: 'Silente avverte tutta la scuola di starne alla larga per quest’anno.',

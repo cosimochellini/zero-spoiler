@@ -1405,9 +1405,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Factions          | 4                                                                                  |
 | Places            | 10                                                                                 |
 | Saga modules      | 1                                                                                  |
-| Line drawings     | 40, one per record and 1 for the seasons' headings, plus 1 redrawings of 1 records |
+| Line drawings     | 40, one per record and 1 for the seasons' headings, plus 3 redrawings of 3 records |
 | Chronicle stories | 0, for 0 characters                                                                |
-| Dated timelines   | 57                                                                                 |
+| Dated timelines   | 59                                                                                 |
 | Affiliation steps | 27                                                                                 |
 | Status steps      | 27                                                                                 |
 

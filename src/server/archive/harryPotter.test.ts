@@ -172,6 +172,25 @@ describe('what the first story keeps for its end', () => {
     expect(strokes('episode', 8)).toStrictEqual(DRAWINGS.quirrell)
   })
 
+  it.each([
+    ['hogwarts', 'chapter', 6],
+    ['hogwarts', 'episode', 2],
+    ['third-floor-corridor', 'chapter', 9],
+  ] as const)('redraws %s at %s %i, not before', (id, medium, at) => {
+    const strokes = (count: number): unknown =>
+      drawingOf(entityOf(id), readerAt(medium, count)).strokes
+
+    expect(strokes(at - 1)).toStrictEqual(DRAWINGS[id])
+    expect(strokes(at)).toStrictEqual(REDRAWINGS[id]?.[0]?.value)
+  })
+
+  it('says Snape’s subject at once, and not in the show', () => {
+    expect(sent('severus-snape', 'chapter', 7)).toContain('Potions teacher')
+    expect(sent('severus-snape', 'film', 1)).toContain('Potions teacher')
+    expect(sent('severus-snape', 'episode', 8)).not.toContain('Potions')
+    expect(sent('severus-snape', 'episode', 2)).toContain('Hogwarts teacher')
+  })
+
   it('tells that Snape protected Harry at chapter 17, and not in the show', () => {
     expect(sent('severus-snape', 'chapter', 16)).not.toContain('protected')
     expect(sent('severus-snape', 'chapter', 17)).toContain('protected')

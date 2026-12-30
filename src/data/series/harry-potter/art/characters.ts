@@ -30,7 +30,7 @@ export const CHARACTER_DRAWINGS = {
     },
     shadow(80, 160, 54),
   ],
-  // Scabbers, his old grey rat, asleep, the bald tail in tint: chapter 6,
+  // Scabbers, his old rat, asleep, the bald tail in tint: chapter 6,
   // film 1, episode 2.
   'ron-weasley': [
     {

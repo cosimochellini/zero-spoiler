@@ -35,7 +35,7 @@ pinned in `sources.json` under `hp-en-`.
 | Dudley Dursley / Dudley Dursley (`dudley-dursley`)                                                | character | 1       | 1            | 1        | Books: his father says his name on the first evening. Show: his parents teach him to talk.                                                                           |
 | Vernon Dursley / Vernon Dursley (`vernon-dursley`)                                                | character | 2       | 1            | 1        | Books: Petunia calls him by name when Mrs Figg breaks her leg. Show: at home with Petunia and Dudley.                                                                |
 | Ollivander / Olivander (`ollivander`)                                                             | character | 5       | 2            | 1        | Books: Hagrid names the only place for wands. Show: Harry buys his wand.                                                                                             |
-| Quirrell / Raptor (`quirrell`)                                                                    | character | 5       | 2            | 1        | Books: Hagrid introduces him in the Leaky Cauldron. Show: at the feast of episode 2, where no source read says who names him.                                        |
+| Quirrell / Raptor (`quirrell`)                                                                    | character | 5       | 2            | 1        | Books: Hagrid introduces him in the Leaky Cauldron. Show: Harry meets him in Diagon Alley in episode 2, and no source read says who names him.                       |
 | Ron Weasley / Ron Weasley (`ron-weasley`)                                                         | character | 6       | 2            | 1        | Books: his mother says his name on the platform. Show: he meets Harry on the train; no source read says he is named at breakfast in episode 1.                       |
 | Hermione Granger / Hermione Granger (`hermione-granger`)                                          | character | 6       | 2            | 1        | Books: she gives her name on the train. Show: she boards the same train; no source read says she is named in the visit to her parents in episode 1.                  |
 | Neville Longbottom / Neville Paciock (`neville-longbottom`)                                       | character | 6       | 2            | 1        | Books: his grandmother says his name on the platform. Show: he looks for his toad on the train.                                                                      |
@@ -76,9 +76,13 @@ not tell it.
 - **Harry.** First-year at Hogwarts at chapter 7 and episode 2. Gryffindor
   Seeker at chapter 9, which the show has not told.
 - **Dumbledore, McGonagall and Hagrid.** Their posts at Hogwarts at chapter 4,
-  where the letter and Hagrid tell them, and at episode 2.
-- **Snape.** Potions teacher at chapter 8, and what he did for Harry at
-  chapter 17. The show has told neither.
+  where the letter and Hagrid tell them, and at episode 2. McGonagall belongs to
+  the school from episode 1, when she brings Hermione’s invitation.
+- **Snape.** Potions teacher at chapter 7, and what he did for Harry at
+  chapter 17. The show has told neither, and calls him a teacher in episode 2.
+- **Hogwarts and the third-floor corridor.** Drawn first by what their gate
+  tells. The castle comes at chapter 6 and episode 2, the locked door at chapter
+  9, which the show has not told.
 - **Voldemort.** Status unknown at the gate, alive at chapter 15, which the show
   has not told.
 - **Quirrell.** Whom he serves, and his death, at chapter 17, which the show has

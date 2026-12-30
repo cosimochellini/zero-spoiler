@@ -572,9 +572,14 @@ describe.each(LOADED_SERIES)(
       // manga-only stage is held in chapters, where the anime has ended and a
       // record filed at its last episode can still change.
       for (const entity of entities) {
-        const stages = archive
-          .datedOf(entity, 'redrawing')
-          .map((stage) => ({ ...stage, told: entity.source ?? stage.source }))
+        const stages = archive.datedOf(entity, 'redrawing').map((stage) => ({
+          ...stage,
+          // One the show has not told yet is walked in chapters too.
+          told:
+            entity.source
+            ?? stage.source
+            ?? (stage.gate.untold === 'episode' ? 'chapter' : undefined),
+        }))
         const episodes = stages
           .filter((stage) => stage.told !== 'chapter')
           .map((stage) => stage.episode)
