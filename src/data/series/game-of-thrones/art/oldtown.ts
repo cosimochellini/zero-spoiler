@@ -221,7 +221,7 @@ const TARLY_CROSSBAR: Stroke = {
  */
 const HUNTSMAN_DRAWING: Stroke[] = [
   { d: circle(88, 50, 5) },
-  { d: 'M87 56 L84 82 M86 62 H66 M86 62 L97 67 L91 60' },
+  { d: 'M87 56 L84 82 M86 66 H72 M86 62 L97 67 L91 60' },
   { d: 'M68 42 Q54 61 68 80', role: 'accent' },
   { d: 'M68 42 L91 60 L68 80', role: 'soft' },
   { d: 'M91 60 L56 61 M56 61 l5 -3 M56 61 l5 3' },
@@ -241,7 +241,7 @@ const HUNTSMAN_DRAWING: Stroke[] = [
  */
 const TARLY_STANDARD: Stroke[] = [
   TARLY_CROSSBAR,
-  { d: 'M116 30 L122 35 V116', role: 'soft' },
+  { d: 'M116 30 L122 35 V116 L116 120', role: 'soft' },
   { d: 'M44 30 V120 L62 128 L80 120 L98 128 L116 120 V30' },
   { d: 'M44 37 H116', role: 'soft' },
   {
@@ -250,7 +250,7 @@ const TARLY_STANDARD: Stroke[] = [
   },
   ...HUNTSMAN_DRAWING,
   { d: 'M84 82 L72 106 L65 107 M84 82 L95 104 L101 106' },
-  { d: 'M80 126 V150' },
+  { d: 'M80 120 V150' },
   shadow(80, 154, 26),
 ]
 
@@ -263,7 +263,7 @@ const TARLY_STANDARD: Stroke[] = [
  */
 const BURNT_STANDARD: Stroke[] = [
   TARLY_CROSSBAR,
-  { d: 'M116 30 L122 35 V86', role: 'soft' },
+  { d: 'M116 30 L122 35 V86 L116 85', role: 'soft' },
   {
     d: 'M44 30 V88 L49 96 L54 86 L60 98 L66 89 L72 99 L78 90 L85 100 L91 90 L97 98 L103 87 L109 95 L116 85 V30',
   },
@@ -274,7 +274,7 @@ const BURNT_STANDARD: Stroke[] = [
     d: 'M50 84 l4 -4 M64 88 l4 -4 M100 82 l4 -4 M110 80 l4 -4',
     role: 'ambient',
   },
-  { d: 'M80 96 V150' },
+  { d: 'M80 93 V150' },
   {
     d: dots([
       [60, 112],
@@ -295,7 +295,7 @@ const BURNT_STANDARD: Stroke[] = [
 
 /** The dissecting table in 3/4, its top, its edge and its legs. */
 const DISSECTING_TABLE: Stroke[] = [
-  { d: 'M12 112 L38 92 H152 L126 112 Z' },
+  { d: 'M23 103.5 L12 112 H126 L152 92 H145' },
   { d: 'M12 112 V120 H126 V112 M126 120 L152 100 V92' },
   { d: 'M20 120 V150 M118 120 V150 M144 106 V142' },
   {
@@ -312,8 +312,9 @@ const DISSECTING_TABLE: Stroke[] = [
  * one scene, where he is already dead (Game of Thrones Wiki, Weyland). The
  * sheet keeps the dissection out of sight; it, the table and the chain on
  * the body are drawn by eye, the chain from the Order of Maesters page,
- * which says a maester wears his at all times and gives the Order's sigil
- * as a golden chain of square links. No frame viewed. The show's alone.
+ * which says a maester is expected to wear his at all times and gives
+ * the Order's sigil as a golden chain of square links. No frame viewed.
+ * The show's alone.
  * The table's front edge is hatched; the accent is the chain, in yellow,
  * the Order's gold, not the filed ivory, which is lost against the ink at
  * 56 px (#2201).

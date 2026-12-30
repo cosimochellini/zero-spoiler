@@ -354,14 +354,14 @@ describe('the new records’ drawings', () => {
   )
 
   it.each(STAGES)(
-    'never shows $id’s stage to a reader of the books',
+    'keeps $id’s first drawing for a reader of the books, whom its show-only source closes it to',
     ({ id }) => {
       expect(
         drawingOf(
           character(id),
           reader('chapter', archive.series.chapterCeiling),
         ).strokes,
-      ).not.toStrictEqual(REDRAWINGS[id]?.[0]?.value)
+      ).toStrictEqual(DRAWINGS[id])
     },
   )
 })

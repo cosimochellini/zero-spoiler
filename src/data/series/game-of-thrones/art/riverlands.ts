@@ -1180,8 +1180,8 @@ const STEW_POT: Stroke[] = [
 const RABBIT_STEW: Stroke[] = [
   ...STEW_POT,
   { d: ellipse(80, 92, 34, 9) },
-  { d: 'M50 95 Q80 103 110 95', role: 'accent' },
-  { d: 'M92 96 L114 52 M112 56 l4 2', role: 'soft' },
+  { d: ellipse(80, 93, 28, 5), role: 'accent' },
+  { d: 'M94 93 L114 52 M112 56 l4 2', role: 'soft' },
   {
     d: 'M66 82 q-6 -8 0 -16 q6 -8 0 -16 M80 80 q-6 -8 0 -16 q6 -8 0 -16',
     role: 'soft',
