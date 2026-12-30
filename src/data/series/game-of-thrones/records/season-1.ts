@@ -4462,8 +4462,8 @@ export const season1: ThronesSaga = {
           chapter: 344,
           source: 'episode',
           value: {
-            it: 'A capo degli uomini di ferro, deciso a salvare la sorella',
-            en: 'At the head of the ironborn, set on saving his sister',
+            it: 'A capo degli uomini di ferro superstiti della sorella, deciso a salvarla',
+            en: 'At the head of his sister’s surviving ironborn, set on saving her',
           },
         },
       ],
@@ -7024,6 +7024,18 @@ export const season1: ThronesSaga = {
             en: 'In Jon Snow’s party, gone beyond the Wall to capture a wight',
           },
         },
+        // Stage 7 (#2550, verifier correction), the show's alone: he brings
+        // the wight to the Dragonpit in King's Landing, "The Dragon and the
+        // Wolf" (episode 67). Chapter 344 only orders it.
+        {
+          episode: 67,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Giunto ad Approdo del Re con il non morto catturato oltre la Barriera',
+            en: 'Come to King’s Landing with the wight captured beyond the Wall',
+          },
+        },
       ],
       log: {
         it: 'Arriva a Grande Inverno con il seguito del re. È un uomo enorme, al servizio del principe Joffrey.',
@@ -7210,8 +7222,8 @@ export const season1: ThronesSaga = {
           chapter: 344,
           source: 'episode',
           value: {
-            it: 'Fabbro unitosi a Jon Snow per catturare un non morto',
-            en: 'Smith who has joined Jon Snow to capture a wight',
+            it: 'Fabbro unitosi a Jon Snow',
+            en: 'Smith who has joined Jon Snow',
           },
         },
       ],

@@ -1143,6 +1143,29 @@ export const season3: ThronesSaga = {
             en: 'Wildling chief, sent to hold Eastwatch',
           },
         },
+        // Stage 7 (#2550, verifier correction), the show's alone: he leaves
+        // Eastwatch with Jon Snow's party, "Eastwatch" (episode 65), and is
+        // back on the Wall there with Beric, "The Dragon and the Wolf"
+        // (episode 67). Chapter 344 only orders both.
+        {
+          episode: 65,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, partito oltre la Barriera con Jon Snow per catturare un non morto',
+            en: 'Wildling chief, gone beyond the Wall with Jon Snow to capture a wight',
+          },
+        },
+        // Stage 7 (#2550), the show's alone, as above.
+        {
+          episode: 67,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, di nuovo sulla Barriera a Forte Orientale',
+            en: 'Wildling chief, back on the Wall at Eastwatch',
+          },
+        },
       ],
       log: {
         it: 'È nella tenda di Mance Rayder quando Jon Snow viene portato davanti al Re oltre la Barriera.',

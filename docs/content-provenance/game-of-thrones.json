@@ -2167,7 +2167,8 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74",
       "https://gameofthrones.fandom.com/wiki/No_One",
       "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)",
-      "https://gameofthrones.fandom.com/wiki/Eastwatch"
+      "https://gameofthrones.fandom.com/wiki/Eastwatch",
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf"
     ],
     "unverified": [
       "Episode gate: on screen from episode 1; gate set at 4, where Littlefinger names him to Sansa. If 'Sandor' or 'the Hound' is said aloud in episode 1 or 2, lower the gate.",
@@ -2184,7 +2185,7 @@
       "Chronicles (#1774): the show stories rest on the Game of Thrones Wiki’s Sandor Clegane and Arya Stark pages and the synopses of episodes 31 and 40; the episodes were not viewed. The show story of episode 38 is ordered at Cat of the Canals (site 260, #852). The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 65 and 74 (sites 209 and 218) and the Ice and Fire Wiki’s Sandor Clegane and Polliver pages, which alone say he cuts Polliver down and give the weeks, the palisade, the infected wounds and the tree by the Trident. No story says he dies.",
       "Stage 6 (#1959), show only: role \"Survivor of the massacre of the community that took him in\" at 57 (\"The Broken Man\", with his status) and \"Asked to join the Brotherhood Without Banners\" at 58 (\"No One\"). No chapter tells either, so 344 orders them. The septon's name is pending (the inventory), so no text uses it. The Italian texts are mine. Neither the episodes nor the books were viewed.",
       "Chronicles (#1979): 2 show stories rest on the Game of Thrones Wiki’s synopses of “The Broken Man” and “No One” and its character pages; the episodes were not viewed. A show story’s chapter and a book story’s episode only order it (#852).",
-      "Season 7 steps (#2550), the show's alone, at episodes 61, 65 with chapter 344 only ordering them: each from the Game of Thrones Wiki synopsis of its episode, pinned in sources.json. The episodes were not viewed."
+      "Season 7 steps (#2550), the show's alone, at episodes 61, 65, 67 with chapter 344 only ordering them: each from the Game of Thrones Wiki synopsis of its episode, pinned in sources.json. The episodes were not viewed."
     ]
   },
   "janos-slynt": {
@@ -8354,7 +8355,9 @@
       "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_58",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_69",
-      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)"
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Eastwatch",
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf"
     ],
     "unverified": [
       "Show gate 23 (\"Walk of Punishment\"): Mance orders Tormund to take twenty men and Jon over the Wall (the episode's synopsis; the Game of Thrones Wiki's Mance Rayder page), reported speech whose line is not quoted. Owner check: episodes 21 and 22 name him only in narration (Jon takes him for Mance in \"Valar Dohaeris\"; he stands beside Orell in \"Dark Wings, Dark Words\"), and none of his season-3 quotes on his page says his name.",
@@ -8372,7 +8375,7 @@
       "Stage 6 (#1947), show only: role \"Wildling chief, marching with Jon Snow\" at 55, \"The Door\" (war council; he leaves Castle Black with Jon). Chapter 344 orders it. The books' own alliance step (Jon XI, 325) is the check child's (#1984), as the waiting-pins inventory lists his 45/325 step.",
       "Stage 6 (#1984), books only: role \"Wildling chief, allied with Jon Snow to bring his people south of the Wall\" at 325, Jon XI of A Dance with Dragons (Jon treats with him at Castle Black; his people pass the Wall for hostages and their valuables; A Wiki of Ice and Fire, Chapter 53). No season-6 episode lists the chapter, so 58 orders it, as it does Val's step. Owner check: from the breaking of Mance's host (217) to 324 the books still read his first role, \"Wildling chief in Mance Rayder's host\"; Jon XIII (341) plans to send him to Hardhome in command, a plan not filed.",
       "Chronicles (#1973): 6 show stories rest on the Game of Thrones Wiki’s synopses of “Home”, “Oathbreaker”, “Book of the Stranger”, “The Broken Man”, “Battle of the Bastards” and “The Winds of Winter” and its Tormund page; the episodes were not viewed; 3 book stories rest on A Wiki of Ice and Fire’s cached synopses of Jon XI (Chapter 53, site 325), Jon XII (Chapter 58, site 330) and Jon XIII (Chapter 69, site 341) of A Dance with Dragons, and its cached Tormund page; the chapters’ own text was not read. A show story’s chapter and a book story’s episode only order it (#852).",
-      "Season 7 steps (#2550), the show's alone, at episode 61 with chapter 344 only ordering them: each from the Game of Thrones Wiki synopsis of its episode, pinned in sources.json. The episodes were not viewed."
+      "Season 7 steps (#2550), the show's alone, at episodes 61, 65, 67 with chapter 344 only ordering them: each from the Game of Thrones Wiki synopsis of its episode, pinned in sources.json. The episodes were not viewed."
     ]
   },
   "orell": {

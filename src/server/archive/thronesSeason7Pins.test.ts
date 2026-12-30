@@ -180,8 +180,8 @@ const STEPS: {
     id: 'gendry',
     field: 'role',
     episode: 65,
-    en: 'Smith who has joined Jon Snow to capture a wight',
-    it: 'Fabbro unitosi a Jon Snow per catturare un non morto',
+    en: 'Smith who has joined Jon Snow',
+    it: 'Fabbro unitosi a Jon Snow',
   },
   {
     id: 'gilly',
@@ -264,8 +264,30 @@ const STEPS: {
     id: 'theon-greyjoy',
     field: 'role',
     episode: 67,
-    en: 'At the head of the ironborn, set on saving his sister',
-    it: 'A capo degli uomini di ferro, deciso a salvare la sorella',
+    en: 'At the head of his sister’s surviving ironborn, set on saving her',
+    it: 'A capo degli uomini di ferro superstiti della sorella, deciso a salvarla',
+  },
+  // Independent verifier corrections (#2550).
+  {
+    id: 'tormund',
+    field: 'role',
+    episode: 65,
+    en: 'Wildling chief, gone beyond the Wall with Jon Snow to capture a wight',
+    it: 'Capo dei bruti, partito oltre la Barriera con Jon Snow per catturare un non morto',
+  },
+  {
+    id: 'tormund',
+    field: 'role',
+    episode: 67,
+    en: 'Wildling chief, back on the Wall at Eastwatch',
+    it: 'Capo dei bruti, di nuovo sulla Barriera a Forte Orientale',
+  },
+  {
+    id: 'sandor-clegane',
+    field: 'role',
+    episode: 67,
+    en: 'Come to King’s Landing with the wight captured beyond the Wall',
+    it: 'Giunto ad Approdo del Re con il non morto catturato oltre la Barriera',
   },
 ]
 
