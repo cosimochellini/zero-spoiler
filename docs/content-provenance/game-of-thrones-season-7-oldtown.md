@@ -30,7 +30,8 @@ Sam, Gilly and little Sam, Archmaester Ebrose and Jorah's cure.
 Candidates come from every "In Oldtown" synopsis of the season (61, 62, 63 and
 65; 64, 66 and 67 have no Oldtown section), its notes under Behind the scenes,
 the Firsts and Cast lists and the Appearances subpages of those episodes, and
-every person those sections link to.
+every person those sections link to. Historical figures linked only in the
+episodes' commentary (Behind the scenes, In the books) are not listed.
 
 Counts: 0 filed, 1 pending, the rest omitted or other groups'.
 
@@ -51,11 +52,13 @@ episode, show only.
   beyond cure (62), finds him cured and sets Sam to copying old manuscripts
   (63), and speaks at the Conclave about Bran's letter (65). The synopses name
   him only in narration ("Samwell helps Archmaester Ebrose to dissect a corpse",
-  61), and the credits list him. Every line his page and the four episode pages
-  quote is his own, and none says his name. In one he calls Sam "Tarly" (62).
-  "Dragonstone" lists him among its Firsts, which is a floor, not a gate. The
-  pages read for season 8 name him in narration only. Owner check: whether Sam,
-  Jorah or another archmaester says "Ebrose" in 61, 62, 63 or 65.
+  61), and the credits list him. No line quoted on his page or on the four
+  episode pages says his name, his own included. In one he calls Sam "Tarly"
+  (62). The wiki lists him as mentioned in "The Winds of Winter" (60); no line
+  read there says his name. "Dragonstone" lists him among its Firsts, which is a
+  floor, not a gate. The pages read for season 8 name him in narration only.
+  Owner check: whether Sam, Jorah or another archmaester says "Ebrose" in 60,
+  61, 62, 63 or 65.
 
 ## Omitted
 
@@ -64,8 +67,9 @@ episode, show only.
     dissect. He is seen only as a corpse, and his page quotes Ebrose naming him
     over the body ("Maester Weyland. A drinker's liver..."). Owner check: file
     him at 61 if a named corpse in one scene should have a record, as Hoster
-    Tully's funeral did in stage 1; the stage-4 bit parts Lowell and Sally were
-    omitted with the same check.
+    Tully, filed with stage 1 for book chapter 72, takes his show gate (23) from
+    his funeral under "a named corpse counts"; the stage-4 bit parts Lowell and
+    Sally were omitted with the same check.
   - Sandhu ("Eastwatch", 65): the archmaester who mocks Sam at the Conclave. His
     name comes from the credits; no line his page or the episode page quotes
     says it.
@@ -82,14 +86,17 @@ episode, show only.
 - **Only mentioned in Oldtown:** Archmaester Pylos, whose forbidden greyscale
   treatment Sam follows (62); Ch'Vyalthan and Faull, whose books Ebrose hands
   Sam (62); High Septon Maynard, whose diary Gilly reads (65); Jenny of
-  Oldstones and Lodos (65); Shireen Baratheon, Maester Cressen, Jeor Mormont,
-  Stannis Baratheon and Rhaegar Targaryen, already filed.
+  Oldstones and Lodos (65); Lomas Longstrider, whose name is legible in a book
+  Sam reads (61); Shireen Baratheon, Maester Cressen, Jeor Mormont and Stannis
+  Baratheon, already filed.
 
 ## Other groups
 
 - **Maester Wolkan**, filed already, sends Bran's letter from Winterfell (65):
   Winterfell and the North (#2561).
-- **Little Sam's arrival at Winterfell** (67) is told on his page only; he is
-  omitted above.
+- **Rhaegar Targaryen**, only mentioned in Oldtown (65), first seen at
+  Winterfell (67): Winterfell and the North (#2561).
+- Little Sam at Winterfell (67) is in that episode's cast list, not its
+  synopsis; he is omitted above.
 - **Jorah Mormont's** return to Daenerys (63 onward) is Dragonstone's (#2555)
   and Beyond the Wall's (#2567), and his season-7 steps are #2550's.
