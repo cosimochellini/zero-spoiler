@@ -189,6 +189,10 @@ describe('the steps one medium alone tells', () => {
 // second step can sit: the opening role has to stay true after the crowning.
 describe('Euron on his brother’s throne', () => {
   const opening = 'Ironborn captain, who has taken his brother Balon’s throne'
+  // Season 7's step (#2550), at "The Queen's Justice" (episode 63), keeps
+  // the crown in its words.
+  const commander =
+    'King of the Iron Islands, commander of Queen Cersei’s fleet'
 
   it('tells every show reader from episode 55 that he holds it', () => {
     const roles = bookmarksOf('episode').map((bookmark) =>
@@ -198,8 +202,11 @@ describe('Euron on his brother’s throne', () => {
     expect(
       roles.slice(0, 54).filter((role) => role !== undefined),
     ).toHaveLength(0)
-    for (const role of roles.slice(54)) {
+    for (const role of roles.slice(54, 62)) {
       expect(role).toMatchObject({ en: opening })
+    }
+    for (const role of roles.slice(62)) {
+      expect(role).toMatchObject({ en: commander })
     }
   })
 

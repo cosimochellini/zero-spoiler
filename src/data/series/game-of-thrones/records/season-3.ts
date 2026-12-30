@@ -601,6 +601,29 @@ export const season3: ThronesSaga = {
             en: 'In control of Dorne, allied with House Tyrell and Daenerys Targaryen',
           },
         },
+        // Stage 7 (#2550), the show's alone, with her status: Euron takes her
+        // captive at sea, "Stormborn" (episode 62), and hands her to Cersei,
+        // who has her chained in a cell, "The Queen's Justice" (episode 63).
+        // Chapter 344 only orders them.
+        {
+          episode: 62,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Prigioniera di Euron Greyjoy, catturata in mare',
+            en: 'Euron Greyjoy’s captive, taken at sea',
+          },
+        },
+        // Stage 7 (#2550), the show's alone, as above.
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Prigioniera della regina Cersei',
+            en: 'Queen Cersei’s prisoner',
+          },
+        },
       ],
       log: {
         it: 'Segue il principe Oberyn ad Approdo del Re per le nozze del re.',
@@ -616,6 +639,8 @@ export const season3: ThronesSaga = {
         // her 49 story sits, only order them.
         { episode: 46, chapter: 247, source: 'episode', value: 'captured' },
         { episode: 49, chapter: 310, source: 'episode', value: 'alive' },
+        // Stage 7 (#2550), the show's alone: see her role.
+        { episode: 62, chapter: 344, source: 'episode', value: 'captured' },
       ],
       affiliation: [
         {
@@ -1104,6 +1129,18 @@ export const season3: ThronesSaga = {
           value: {
             it: 'Capo dei bruti, alleato di Jon Snow per portare la sua gente a sud della Barriera',
             en: 'Wildling chief, allied with Jon Snow to bring his people south of the Wall',
+          },
+        },
+        // Stage 7 (#2550), the show's alone: Jon asks him and his people to
+        // man Eastwatch, "Dragonstone" (episode 61). Chapter 344 only orders
+        // it.
+        {
+          episode: 61,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, mandato a difendere Forte Orientale',
+            en: 'Wildling chief, sent to hold Eastwatch',
           },
         },
       ],

@@ -628,8 +628,10 @@ describe('the new records’ drawings', () => {
   })
 
   // Randyll's roles leave Heartsbane as it is, and Samwell takes it in the
-  // episode that opens him, so no stage can follow (#1962).
-  it.each(byUnit(RECORDS))(
+  // episode that opens him (#1962). His one stage is his death in
+  // "Eastwatch" (65), the seventh stage's, which `thronesSeason7Pins.test.ts`
+  // pins (#2550).
+  it.each(byUnit(RECORDS.filter(({ id }) => id !== 'randyll-tarly')))(
     'keeps $id’s first drawing by $unit to the end of that medium',
     ({ id, unit }) => {
       expect(REDRAWINGS[id]).toBeUndefined()

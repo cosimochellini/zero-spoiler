@@ -672,6 +672,10 @@ export const season5: ThronesSaga = {
         // in The Watcher of A Dance with Dragons (site chapter 310), so that
         // later pin stands (#852) and nothing of it is told before then.
         { episode: 49, chapter: 310, value: 'alive' },
+        // Stage 7 (#2550), the show's alone: Euron kills her with her own
+        // spear when he attacks the fleet, "Stormborn" (episode 62). The
+        // books leave her alive; chapter 344 only orders it.
+        { episode: 62, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         sandSnake({ episode: 44, chapter: 228 }),
@@ -1509,6 +1513,18 @@ export const season5: ThronesSaga = {
             en: 'King of the Iron Islands',
           },
         },
+        // Stage 7 (#2550), the show's alone: Cersei takes him as an ally and
+        // names him commander of her fleet, "The Queen's Justice" (episode
+        // 63). Chapter 344 only orders it, and his affiliation below.
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Re delle Isole di Ferro, comandante della flotta della regina Cersei',
+            en: 'King of the Iron Islands, commander of Queen Cersei’s fleet',
+          },
+        },
       ],
       log: {
         it: 'Dopo anni passati per mare è tornato alle Isole di Ferro per reclamare il trono del defunto fratello Balon.',
@@ -1527,6 +1543,18 @@ export const season5: ThronesSaga = {
           chapter: 244,
           factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
+        },
+        // Stage 7 (#2550), the show's alone: see his role. Its faction tags
+        // stay as they were (#2573).
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          factions: ['house-greyjoy'],
+          value: {
+            it: 'Casa Greyjoy, alleata della regina Cersei',
+            en: 'House Greyjoy, allied with Queen Cersei',
+          },
         },
       ],
     },

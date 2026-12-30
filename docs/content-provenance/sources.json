@@ -22192,6 +22192,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=745328",
       "contentSha256": "b89e98214421f70a2739dcc9c4f298204913015a8a462912bb58dbf6cc1cbe61"
     },
+    "got-en-Dragonstone_(episode)-739572.json": {
+      "locale": "en",
+      "title": "Dragonstone (episode)",
+      "revision": 739572,
+      "revisionDate": "2026-06-25T18:44:08Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Dragonstone_%28episode%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=739572",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=739572",
+      "contentSha256": "708a015656e6719e7bf72196224adb2c4a944572ee11072a8f93f5922885e689"
+    },
     "got-en-Dreadfort-734389.json": {
       "locale": "en",
       "title": "Dreadfort",
@@ -22241,6 +22251,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728046",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728046",
       "contentSha256": "8d0fec04eacdca45adf180fbdd661027de01b37818b6038972ebebc5f3eb12fb"
+    },
+    "got-en-Eastwatch-740233.json": {
+      "locale": "en",
+      "title": "Eastwatch",
+      "revision": 740233,
+      "revisionDate": "2026-06-27T12:42:29Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Eastwatch",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740233",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740233",
+      "contentSha256": "a720de222b993978e161d0142f11d5747aa427c4c13ad3f4843f208d53bbfcd1"
     },
     "got-en-Eddard_Stark-736432.json": {
       "locale": "en",
@@ -25902,6 +25922,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749060",
       "contentSha256": "93e07c5716155cd18af9d6dd3827a7462c66780818596b938d3ac7572ca1bb6b"
     },
+    "got-en-Stormborn-740228.json": {
+      "locale": "en",
+      "title": "Stormborn",
+      "revision": 740228,
+      "revisionDate": "2026-06-27T12:39:47Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Stormborn",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740228",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740228",
+      "contentSha256": "5522633f03d4e66cdac2625aeaf9bc1e6e0d6dc64ba3db278c2e5c64895ec07a"
+    },
     "got-en-Stormcrows-723222.json": {
       "locale": "en",
       "title": "Stormcrows",
@@ -26232,6 +26262,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723026",
       "contentSha256": "4ee9b3ef6f356ad471d6a77ad3738571e8bd426a135b87d64214534f65d3ee9d"
     },
+    "got-en-The_Dragon_and_the_Wolf-748723.json": {
+      "locale": "en",
+      "title": "The Dragon and the Wolf",
+      "revision": 748723,
+      "revisionDate": "2026-09-13T19:51:17Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748723",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748723",
+      "contentSha256": "d8ef0db3f9e330bc8ab45ee0a674c870af94808a457b68133bd4131dfb4d4395"
+    },
     "got-en-The_Ghost_of_Harrenhal-748633.json": {
       "locale": "en",
       "title": "The Ghost of Harrenhal",
@@ -26452,6 +26492,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=694238",
       "contentSha256": "5282c01fa8fa5ed1d8452d0e0eac3a11fb4eedebd39208dc06b56be03438c12b"
     },
+    "got-en-The_Queen's_Justice-746359.json": {
+      "locale": "en",
+      "title": "The Queen's Justice",
+      "revision": 746359,
+      "revisionDate": "2026-08-04T07:39:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Queen's_Justice",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=746359",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=746359",
+      "contentSha256": "8c7241963c27db833581fd103fb20cc886406f0c70b2c7da665eb68c8a329e27"
+    },
     "got-en-The_Rains_of_Castamere-737710.json": {
       "locale": "en",
       "title": "The Rains of Castamere",
@@ -26501,6 +26551,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=694271",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=694271",
       "contentSha256": "0bc97474b132e8543790113fa58ee622d3c01002aef414a7c47dc8ad0a8dcebf"
+    },
+    "got-en-The_Spoils_of_War-740232.json": {
+      "locale": "en",
+      "title": "The Spoils of War",
+      "revision": 740232,
+      "revisionDate": "2026-06-27T12:41:37Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740232",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740232",
+      "contentSha256": "ef2b1e1eb03f395872c98eedadb0c27283384fe62540f279363699b136d5a681"
     },
     "got-en-The_Wars_To_Come-740202.json": {
       "locale": "en",
