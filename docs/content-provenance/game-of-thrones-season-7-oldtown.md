@@ -45,7 +45,8 @@ Counts: 1 filed (by #2601), 1 pending, the rest omitted or other groups'.
   Weyland. A drinker's liver..." (Weyland page, quote cited to the episode). The
   episode's synopsis says only that Sam helps dissect a corpse. Status
   `deceased` from the gate; affiliation the Citadel. Chapter 344 only orders
-  him: the books have no Weyland. Filed in `season-7.ts`.
+  him: the books have no Weyland. Filed in `season-7.ts`. He shows the
+  placeholder bust until #2565 draws him.
 
 Ebrose, the group's one newcomer seen in more than one episode, has no explicit
 naming signal on the pages read (see Pending).

@@ -11582,10 +11582,15 @@
       "https://gameofthrones.fandom.com/wiki/Stormborn",
       "https://gameofthrones.fandom.com/wiki/The_Queen's_Justice",
       "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War",
-      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf"
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf",
+      "https://gameofthrones.fandom.com/wiki/Stormborn/Appearances",
+      "https://gameofthrones.fandom.com/wiki/The_Queen's_Justice/Appearances",
+      "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War/Appearances",
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf/Appearances"
     ],
     "unverified": [
-      "Pending, not filed (#2555). Show only: the ironborn captain of one of Yara's surviving ships, first seen in \"Stormborn\" (62). He pulls Theon from the sea in \"The Queen's Justice\" (63), lands with him on Dragonstone in \"The Spoils of War\" (64), and fights him on Dragonstone's shore in \"The Dragon and the Wolf\" (67). The synopses name him only in narration, and the lines his page quotes (63, 67) do not say his name. If a line of 62 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed. The books' Harrag Sharp is another man."
+      "Pending, not filed (#2555). Show only: the ironborn captain of one of Yara's surviving ships, first seen in \"Stormborn\" (62). He pulls Theon from the sea in \"The Queen's Justice\" (63), lands with him on Dragonstone in \"The Spoils of War\" (64), and fights him on Dragonstone's shore in \"The Dragon and the Wolf\" (67). The synopses name him only in narration, and the lines his page quotes (63, 67) do not say his name. If a line of 62 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed. The books' Harrag Sharp is another man.",
+      "Rechecked by #2570, the war in the south, which his first scene at sea falls in: still pending. \"Stormborn\" (62) lists him among its Firsts, but neither its synopsis nor its Appearances subpage names him in a scene; the synopsis of \"The Queen's Justice\" (63) and the Behind the scenes of \"The Dragon and the Wolf\" (67) name him only in narration, and the one line of his that 67's notes quote, \"your sister's dead\", does not say his name."
     ]
   },
   "tycho-nestoris": {
@@ -11687,7 +11692,7 @@
       "Show only: the books have no Weyland (the episode's notes). Chapter 344 only orders the record.",
       "Log: the dissection and the archmaester's judgement that drink killed him (Weyland). The archmaester is not filed, so no text names him.",
       "Italian: the name is kept: no Italian Wikipedia page or section has him, and its season-7 episode list does not name him.",
-      "Drawing: the placeholder bust until a drawing child draws him."
+      "Drawing: the placeholder bust until #2565 draws him."
     ]
   },
   "sally": {
@@ -11703,7 +11708,7 @@
       "Show only: the books have no Sally (her page, In the books). Chapter 344 only orders the record.",
       "Log: the farm in the Riverlands, Arya's claim that Sandor is a Tully knight, the night's shelter and the robbery the next morning are the episode's synopsis; her dead mother and the rabbit stew are the farmer's line her page quotes.",
       "Italian: the name is kept, as Italian Wikipedia's season-4 cast list writes it (\"Sally\"); no page or section has her.",
-      "Drawing: the placeholder bust; her death at 61 has no drawing of its own (waived in coverage.json)."
+      "Drawing: the placeholder bust until #2568 draws her, her death at 61 included (waived in coverage.json until then). Her season-4 story waits for #2605."
     ]
   },
   "henk": {
@@ -11737,6 +11742,63 @@
     ],
     "unverified": [
       "Pending, not filed (#2561). Show only: the High Septon of Robert's Rebellion, seen only in Bran's vision of Rhaegar's and Lyanna's wedding in \"The Dragon and the Wolf\" (67), where he officiates. Gilly reads his name aloud from his journal in \"Eastwatch\" (65, Oldtown; his page quotes the line), but at 67 Sam's mention of him is narration on the pages read, and no line ties the name to the man seen. If a line of 67 says \"Maynard\" in that scene, he is filed there, show only. The episodes were not viewed."
+    ]
+  },
+  "dickon-tarly": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Dickon_Tarly",
+      "https://gameofthrones.fandom.com/wiki/Blood_of_My_Blood",
+      "https://gameofthrones.fandom.com/wiki/Stormborn",
+      "https://gameofthrones.fandom.com/wiki/Stormborn/Appearances",
+      "https://gameofthrones.fandom.com/wiki/The_Queen's_Justice",
+      "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War",
+      "https://gameofthrones.fandom.com/wiki/Eastwatch",
+      "https://gameofthrones.fandom.com/wiki/Eastwatch/Appearances"
+    ],
+    "unverified": [
+      "Show gate 62, \"Stormborn\": the episode's Behind the scenes (In King's Landing) says that Jaime, not recognising him, asks if his name is \"Rickard\", \"causing him to announce to both Jaime and the audience that he is in fact Dickon Tarly\" (reported speech, owner check). His own page reports only the wrong name in 62, and has him correct a second wrong name, \"Rickon\", on the ride from Highgarden in \"The Spoils of War\" (64), which 64's notes confirm; 64 is the later point if the scene of 62 gives no name. The season-6 Dorne and Reach inventory (#1961) had him named first in \"Eastwatch\" (65), where Daenerys sentences him. No page read quotes the line of 62. The episodes were not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2570).",
+      "Floor: first seen, unnamed, at Horn Hill in \"Blood of My Blood\" (56), played there by another actor; no line read there says his name. Show only: the books name him from A Game of Thrones on and never show him. Chapter 344 only orders the record.",
+      "Log: he is at Cersei's court beside his father in 62 (Dickon Tarly; the episode's \"In King's Landing\" names only Randyll). That he is Randyll's younger son and Sam's brother is shown at the Tarlys' table in 56.",
+      "Status: deceased at 65, \"Eastwatch\": he refuses to bend the knee with his father and Drogon burns them both (the episode's \"In the Reach\" and Deaths). Chapter 344 pinned.",
+      "Affiliation: House Tarly at 62; \"House Tarly, fighting for Queen Cersei\" at 63, \"The Queen's Justice\", where he rides with his father in the Lannister army that takes Highgarden (Dickon Tarly, citing the episode), the same step and text as his father's there (#2550). Chapter 344 pinned.",
+      "Italian: the name is kept; no Italian Wikipedia page or section has him.",
+      "Drawing: the placeholder bust until #2571 draws him, and his death drawing waits for it too (coverage.json)."
+    ]
+  },
+  "eddie": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Eddie",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)/Appearances"
+    ],
+    "unverified": [
+      "Pending, not filed (#2570). Show only: the singer among the young Lannister soldiers Arya meets at a campfire in the Riverlands in \"Dragonstone\" (61), the episode's Firsts. The synopsis does not name the soldiers, and the line of his that his page quotes does not say his name. If a line of 61 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed.",
+      "His name comes from an outside source (Time, cited by his page), and his page lists him as mentioned in \"Winterfell\" (68), past the window, without quoting the line."
+    ]
+  },
+  "geoff": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Geoff",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)/Appearances"
+    ],
+    "unverified": [
+      "Pending, not filed (#2570). Show only: one of the young Lannister soldiers Arya meets at a campfire in the Riverlands in \"Dragonstone\" (61), the episode's Firsts. The synopsis does not name the soldiers, and the line of his that his page quotes does not say his name. If a line of 61 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed.",
+      "The name is the credits' (Thomas Turgoose as Geoff). He is the soldier who says he went to see the Dragonpit and found it a ruin, the naming of the Dragonpit (#2551)."
+    ]
+  },
+  "theo": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Theo",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)/Appearances"
+    ],
+    "unverified": [
+      "Pending, not filed (#2570). Show only: one of the young Lannister soldiers Arya meets at a campfire in the Riverlands in \"Dragonstone\" (61), the episode's Firsts. The synopsis does not name the soldiers, and the line of his that his page quotes does not say his name. If a line of 61 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed.",
+      "The name is the credits' (William Postlethwaite as Theo)."
     ]
   }
 }

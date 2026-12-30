@@ -48,7 +48,8 @@ earlier records stepped or checked, 4 checked and not stepped.
   344 only orders her: the books have no Sally. Status `alive` at 33, then
   `deceased` at 61, "Dragonstone", where the Brotherhood find her and her father
   dead in their house; that synopsis names her in narration only. Filed in
-  `season-4.ts`.
+  `season-4.ts`. She shows the placeholder bust until #2568 draws her, and her
+  season-4 story waits for #2605.
 
 The group's own research filed nobody. Every other new name of the pair's scenes
 is a bit part with one scene in the stage, a descriptor, an animal or only

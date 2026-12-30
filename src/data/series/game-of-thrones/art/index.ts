@@ -280,8 +280,10 @@ export const DRAWINGS = {
   'ned-umber': PERSON,
   'lyanna-stark': PERSON,
   'rhaegar-targaryen': PERSON,
-  // #2601: the named corpses, Weyland at the Citadel and Sally, the
-  // season-4 farmer's daughter, until a drawing child draws them.
+  // #2570: the seventh stage's war in the south, until #2571 draws it.
+  'dickon-tarly': PERSON,
+  // #2601: the named corpses, Weyland at the Citadel until #2565 draws him,
+  // and Sally, the season-4 farmer's daughter, until #2568 draws her.
   'weyland': PERSON,
   'sally': PERSON,
 } satisfies Drawings

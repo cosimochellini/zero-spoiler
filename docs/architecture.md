@@ -826,13 +826,22 @@ placeholder bust until #2562 draws it. The season has no chronicles, so
 `coverage.json` waives their stories and the season's leads. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-north.md`.
 
+Its war in the south group (#2570) files Dickon Tarly at 62, where he gives
+Jaime his name at Cersei's court, with his death at 65. He shows the placeholder
+bust until #2571 draws him. The season has no chronicles, so `coverage.json`
+waives his stories and the leads no story names; it also waives his death
+drawing until #2571. Harrag and three of the Lannister soldiers Arya meets stay
+pending. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-south.md`.
+
 Two named corpses (#2601) follow the owner's ruling that a corpse named on
 screen counts as a character. Weyland, the maester the archmaester names over
 his body at the Citadel, opens dead at 61. Sally, the farmer's daughter Arya and
 the Hound meet in season 4, is filed in `season-4.ts` at 33, where her father
 names her, with her death at 61, where the Brotherhood find her body. Both show
-the placeholder bust, and `coverage.json` waives their stories and Sally's death
-drawing.
+the placeholder bust until their drawing children draw them: #2565 for Weyland,
+#2568 for Sally. `coverage.json` waives Weyland's stories under #2075, Sally's
+season-4 story until #2605 decides it, and her death drawing until #2568.
 
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). Their
@@ -1422,17 +1431,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 499                                                                                     |
-| Characters             | 343                                                                                     |
+| Records                | 500                                                                                     |
+| Characters             | 344                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 7                                                                                       |
-| Line drawings          | 506, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
+| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
 | Chronicle stories      | 3091, for 338 characters                                                                |
-| Dated timelines        | 1739                                                                                    |
-| Affiliation steps      | 430                                                                                     |
-| Status steps           | 665                                                                                     |
+| Dated timelines        | 1741                                                                                    |
+| Affiliation steps      | 432                                                                                     |
+| Status steps           | 667                                                                                     |
 | Later visits to places | 53                                                                                      |
 
 <!-- End of the generated counts. -->
