@@ -788,6 +788,11 @@ books, so every record and step it files is the show's alone
 chronicles. The heading's drawing, a ship at sea, is in `art/seasons.ts` and
 stays out of the archive until the season files a record (#2549).
 
+Its Dragonstone group (#2555) files no new character. The only newcomers seen
+there, Qhono and Harrag, are named in no line the pages read quote, so both stay
+pending. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-dragonstone.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
