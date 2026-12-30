@@ -109,12 +109,20 @@ describe('the Night’s Watch officers', () => {
     },
   )
 
-  // Neither medium tells a change past these, to the end of the stage.
+  // Neither medium tells a change past these, to the end of the stage. In
+  // season 7 (#2574) Edd commands the Watch as acting Lord Commander, which
+  // takes no seat, and no officer is named.
   it.each([
     [chapter(344), NO_BULWER],
     [episode(60), EP_HANGED],
+    [episode(61), EP_HANGED],
+    [episode(67), EP_HANGED],
   ] as const)('holds its seats at %o', (at, seats) => {
     expect(seatsAt(at)).toStrictEqual(seats)
+  })
+
+  it('seats Edd nowhere as acting Lord Commander', () => {
+    expect(seatLinksAt('eddison-tollett', episode(67))).toBeUndefined()
   })
 
   it('names the order and titles every seat in Italian', () => {

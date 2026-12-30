@@ -106,3 +106,11 @@ summary).
   ... he then gave up his position"); no episode line was viewed.
 - No frame or line of any episode was viewed; page numbers of the books were not
   checked.
+
+## Season 7 (#2574)
+
+Episodes 61 to 67 name no officer. Edd commands Castle Black as acting Lord
+Commander, a title his wiki page gives as acting, so he takes no seat; every
+seat stays vacant from "Oathbreaker" (53). Pages read:
+[Lord Commander of the Night's Watch](https://gameofthrones.fandom.com/index.php?oldid=726974),
+[Eddison Tollett](https://gameofthrones.fandom.com/index.php?oldid=728493).

@@ -70,6 +70,10 @@ const THE_BELLS = { episode: 72, chapter: 344, source: 'episode' } as const
  * A title only a book's appendix gives (Kevan as master of laws, Mace as
  * master of ships in the books) is left out: no chapter tells it. Every
  * holding is in `docs/content-provenance/game-of-thrones-ranks-throne.md`.
+ *
+ * Season 7 (#2574) moves no seat: Cersei keeps the throne, with Qyburn as
+ * Hand, and names no one else to her council. Euron commands her fleet,
+ * not as master of ships, and Tyrion is Daenerys's Hand, not the crown's.
  */
 export const IRON_THRONE: PowerBody<ThronesVocabulary> = {
   ...NAMED,
