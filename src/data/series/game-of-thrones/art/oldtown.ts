@@ -125,6 +125,63 @@ const GOLDENHEART_BOW: Stroke[] = [
   shadow(90, 156, 50),
 ]
 
+/** The mantel under Heartsbane, its shade hatched. */
+const MANTEL_SHELF: Stroke[] = [
+  { d: 'M8 128 L22 116 H152 L140 128 Z' },
+  { d: 'M8 128 V136 H140 V128 M140 136 L152 124 V116' },
+  {
+    d: 'M24 142 l6 -4 M50 142 l6 -4 M76 142 l6 -4 M102 142 l6 -4 M126 142 l6 -4',
+    role: 'ambient',
+  },
+]
+
+/** The two antler rests standing on the mantel. */
+const ANTLER_RESTS: Stroke[] = [
+  {
+    d: 'M64 122 Q60 106 62 96 Q58 86 52 80 M62 96 Q68 88 70 80 M62 108 Q56 104 52 106',
+  },
+  {
+    d: 'M118 122 Q122 106 120 96 Q124 86 130 80 M120 96 Q114 88 112 80 M120 108 Q126 104 130 106',
+  },
+]
+
+/**
+ * The rests with Heartsbane gone, redrawn as antlers that read at tile size
+ * (#2550 review): each a double-lined beam sweeping outward from its burr,
+ * with two pointed tines turned in towards the other. The burrs are the
+ * accent; the shapes are drawn by eye.
+ */
+const EMPTY_ANTLERS: Stroke[] = [
+  {
+    d: 'M52 116 Q18 100 26 38 Q30 38 31 44 Q28 94 60 116 M44 100.3 Q44 84 54 72 Q50 86 48.6 106 M35.1 82.6 Q35 64 45 52 Q41 66 36.8 87',
+  },
+  {
+    d: 'M126 116 Q160 100 152 38 Q148 38 147 44 Q150 94 118 116 M134 100.3 Q134 84 124 72 Q128 86 129.4 106 M142.9 82.6 Q143 64 133 52 Q137 66 141.2 87',
+  },
+  {
+    d: `${ellipse(56, 117, 9, 3.5)} ${ellipse(122, 117, 9, 3.5)}`,
+    role: 'accent',
+  },
+]
+
+/** Heartsbane itself, sheathed, as it lies on the mantel's rests. */
+const HEARTSBANE_SWORD: Stroke[] = [
+  { d: 'M14 66 L24 71 L14 76' },
+  { d: 'M24 69 H42 M24 73 H42' },
+  { d: 'M29 69 l3 4 M35 69 l3 4', role: 'soft' },
+  {
+    d: 'M44 56 Q41 54 45 53 Q50 62 45 71 Q50 80 45 89 Q41 88 44 86',
+    role: 'accent',
+  },
+  { d: 'M46 67 Q110 66 156 71 Q110 76 46 75 Z' },
+  { d: 'M46 67 V75', role: 'soft' },
+  { d: ellipse(92, 71, 6, 2.5), role: 'soft' },
+  {
+    d: 'M60 75 l3 -3 M74 75 l3 -3 M108 75 l3 -3 M124 74 l3 -3',
+    role: 'ambient',
+  },
+]
+
 /**
  * Randyll Tarly: Heartsbane, his house's Valyrian steel greatsword, as the
  * show has it, sheathed and laid on two antler rests on a mantel at Horn
@@ -147,32 +204,9 @@ const GOLDENHEART_BOW: Stroke[] = [
  * crossguard's bow.
  */
 const HEARTSBANE: Stroke[] = [
-  { d: 'M8 128 L22 116 H152 L140 128 Z' },
-  { d: 'M8 128 V136 H140 V128 M140 136 L152 124 V116' },
-  {
-    d: 'M24 142 l6 -4 M50 142 l6 -4 M76 142 l6 -4 M102 142 l6 -4 M126 142 l6 -4',
-    role: 'ambient',
-  },
-  {
-    d: 'M64 122 Q60 106 62 96 Q58 86 52 80 M62 96 Q68 88 70 80 M62 108 Q56 104 52 106',
-  },
-  {
-    d: 'M118 122 Q122 106 120 96 Q124 86 130 80 M120 96 Q114 88 112 80 M120 108 Q126 104 130 106',
-  },
-  { d: 'M14 66 L24 71 L14 76' },
-  { d: 'M24 69 H42 M24 73 H42' },
-  { d: 'M29 69 l3 4 M35 69 l3 4', role: 'soft' },
-  {
-    d: 'M44 56 Q41 54 45 53 Q50 62 45 71 Q50 80 45 89 Q41 88 44 86',
-    role: 'accent',
-  },
-  { d: 'M46 67 Q110 66 156 71 Q110 76 46 75 Z' },
-  { d: 'M46 67 V75', role: 'soft' },
-  { d: ellipse(92, 71, 6, 2.5), role: 'soft' },
-  {
-    d: 'M60 75 l3 -3 M74 75 l3 -3 M108 75 l3 -3 M124 74 l3 -3',
-    role: 'ambient',
-  },
+  ...MANTEL_SHELF,
+  ...ANTLER_RESTS,
+  ...HEARTSBANE_SWORD,
 ]
 
 /**
@@ -192,7 +226,23 @@ export const OLDTOWN_DRAWINGS = {
 
 /** Sam's road to Oldtown drawn again later in the story. */
 export const oldtownRedrawn: Redrawings = {
-  xhondo: [
+  'randyll-tarly': [
+    // The mantel with its rests empty, Heartsbane gone from them, the rests
+    // drawn as the antlers they are: Daenerys has Drogon burn him for
+    // refusing to bend the knee, in "Eastwatch" (episode 65; Game of
+    // Thrones Wiki, the episode). Samwell took the sword from Horn Hill in
+    // the episode that opens him, which the first drawing leaves out
+    // (#1962); the empty rests stand for its lord gone. The show's alone
+    // (#2550): the books leave him alive, so chapter 344, their last,
+    // orders it. How he dies is not drawn.
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [...MANTEL_SHELF, ...EMPTY_ANTLERS],
+    },
+  ],
+  'xhondo': [
     // The same cloak ruined, a whole run of the hem's feathers gone on the
     // left and fallen in a heap under it, and Sam's sword in its scabbard
     // hung by its belt from the same hook. A Wiki of Ice and Fire's Xhondo

@@ -814,6 +814,10 @@ waives his stories, his death drawing until #2571, and the leads its stories do
 not name. Harrag and three of the Lannister soldiers Arya meets stay pending.
 Its inventory is `docs/content-provenance/game-of-thrones-season-7-south.md`.
 
+Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
+earlier, with drawing stages for Obara's death (62) and Randyll's (65). Their
+faction tags wait for the stage's factions child (#2573).
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1404,11 +1408,11 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 7                                                                                       |
-| Line drawings          | 502, one per record and 7 for the seasons' headings, plus 307 redrawings of 218 records |
+| Line drawings          | 502, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
 | Chronicle stories      | 3091, for 338 characters                                                                |
-| Dated timelines        | 1727                                                                                    |
-| Affiliation steps      | 423                                                                                     |
-| Status steps           | 657                                                                                     |
+| Dated timelines        | 1731                                                                                    |
+| Affiliation steps      | 426                                                                                     |
+| Status steps           | 661                                                                                     |
 | Later visits to places | 53                                                                                      |
 
 <!-- End of the generated counts. -->
