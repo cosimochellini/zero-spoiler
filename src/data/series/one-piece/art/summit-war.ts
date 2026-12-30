@@ -947,27 +947,20 @@ export const summitWarArt = {
   // The folded cap, cheek piercing and slice of pizza at Sabaody (392).
   'jewelry-bonney': [...BONNEY_PORTRAIT, ...BONNEY_BITE, shadow(80, 188, 47)],
 
-  // His gold pistol on its side: the round barrel in his colour, the muzzle
-  // to the left with the smoke still curling off it, the frame in
-  // three-quarters with its far side hatched, the raked grip hatched for its
-  // dark wood. He shoots Hatchan with it in episode 396.
+  // The curl inside the resin bubble at the auction house (396).
   'saint-charloss': [
-    { d: `${ellipse(26, 100, 4, 9)} M26 91 H100 M26 109 H92`, role: 'accent' },
-    { d: 'M24 98 h4', role: 'soft' },
-    { d: 'M36 91 v-4 h6 v4' },
-    { d: 'M92 109 H128 V84 H100 V91' },
-    { d: 'M100 84 L108 78 H136 L128 84 M128 109 L136 103 V78' },
-    { d: 'M130 92 l4 -3 M130 100 l4 -3', role: 'ambient' },
-    { d: 'M128 80 l6 -8 l5 3 l-4 7', role: 'soft' },
-    { d: 'M104 109 L112 154 H134 L128 109' },
-    { d: 'M114 124 l12 -5 M116 136 l13 -5 M118 148 l13 -5', role: 'ambient' },
-    { d: 'M70 109 C68 130 92 132 100 116' },
-    { d: 'M84 109 c2 7 0 11 -4 13', role: 'soft' },
     {
-      d: 'M20 92 C10 86 16 76 22 72 C28 68 26 58 18 54 C12 50 16 42 22 40',
+      d: 'M33 144C-13 104 4 11 81 10Q150 11 153 85Q154 121 128 145M26 142Q80 156 134 142L142 159Q81 182 18 159ZM35 99Q39 64 66 62L59 45Q45 21 81 21Q106 22 96 42Q86 53 75 39Q75 29 85 33M96 45L93 62Q125 67 127 105L115 127Q80 148 45 126L35 99',
+    },
+    {
+      d: 'M45 87L65 92L52 94M95 92L116 87L107 94M69 99Q79 89 91 99Q82 107 69 99M88 102Q99 121 91 116L85 103M59 113L80 112M60 118Q79 132 102 115',
+    },
+    { d: 'M28 152Q80 165 132 152M56 74L70 68H91L106 74', role: 'accent' },
+    {
+      d: 'M20 88Q16 53 42 32M28 66L35 52M50 110L53 114M110 109L107 114M72 127V131M84 127V131',
       role: 'soft',
     },
-    shadow(82, 166, 58),
+    shadow(80, 188, 46),
   ],
 
   // At Sabaody (401), amber shades, short curls, a thin beard and
@@ -1296,113 +1289,61 @@ export const summitWarArt = {
     shadow(80, 188, 46),
   ],
 
-  // His drinking gourd in three-quarters, the stopper in, a cord round its
-  // waist and the rope he carries it by trailing off to the side in his
-  // colour, the far side hatched. No lettering. He drinks from it at
-  // Marineford in episode 484.
+  // The jester’s cap and long nose on the Marineford scaffold (484).
   'vasco-shot': [
     {
-      d: 'M74 56 C62 60 60 82 70 95 C44 104 38 150 62 165 C72 171 88 171 98 165 C122 150 116 104 90 95 C100 82 98 60 86 56',
+      d: 'M29 80Q43 30 80 32Q127 32 134 88L143 111L130 146L101 163H57L27 142L17 111ZM35 61Q22 36 11 57Q31 2 80 19Q136 0 149 57Q131 35 123 61M5 64a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M141 64a7 7 0 1 0 14 0a7 7 0 1 0 -14 0',
     },
-    { d: `${ellipse(80, 56, 6, 2)} M75 56 V47 M85 56 V47` },
-    { d: ellipse(80, 46, 5, 2), role: 'soft' },
     {
-      d: 'M69 94 C74 99 86 99 91 94 M69 94 C72 90 88 90 91 94',
+      d: 'M33 81L59 69M98 69L128 80M35 87Q46 100 57 83M102 83Q113 100 125 86M66 70C65 94 53 124 77 126Q103 126 94 102L93 70Q84 57 66 70Z',
+    },
+    {
+      d: 'M34 104Q43 112 62 115M98 116L129 104Q121 151 78 149Q44 147 34 104M48 113Q49 129 61 123M99 123Q111 129 112 113M68 146Q84 125 101 145',
       role: 'accent',
     },
     {
-      d: 'M91 96 C106 98 116 110 120 128 C124 148 130 164 146 170 M90 98 C98 106 102 116 100 124',
-      role: 'accent',
+      d: 'M60 47H99M64 55H93M42 96L39 101M49 97L46 104M116 97L119 103M112 100L114 105M62 153H98',
+      role: 'soft',
     },
-    { d: 'M52 132 C52 118 56 110 64 104', role: 'soft' },
-    { d: 'M102 122 l9 -7 M104 138 l10 -8 M98 156 l10 -8', role: 'ambient' },
-    shadow(80, 180, 46),
+    shadow(80, 188, 46),
   ],
 
-  // The top of a fortress wall, small and far off, and behind it, far bigger,
-  // the top of his head with its spiky round hair, his ears and the slope of
-  // his shoulders. No face: he rises behind Marine headquarters in
-  // episode 484.
+  // His head looming above the ramparts at Marineford (484).
   'san-juan-wolf': [
     {
-      d: 'M-4 140 H2 V134 H8 V140 H14 V134 H20 V140 H26 V134 H32 V140 H38 V134 H44 V140 H50 V134 H56 V140 H62 V134 H68 V140 H74 V134 H80 V140 H86 V134 H92 V140 H98 V134 H104 V140 H110 V134 H116 V140 H122 V134 H128 V140 H134 V134 H140 V140 H146 V134 H152 V140 H158 V134 H164',
-    },
-    { d: 'M-4 182 H164', role: 'ambient' },
-    { d: 'M-4 150 H164 M-4 160 H164 M-4 170 H164', role: 'soft' },
-    {
-      d: 'M12 140 V150 M36 140 V150 M60 140 V150 M84 140 V150 M108 140 V150 M132 140 V150 M156 140 V150 M24 150 V160 M48 150 V160 M72 150 V160 M96 150 V160 M120 150 V160 M144 150 V160',
-      role: 'ambient',
+      d: 'M23 130L9 103L20 99L6 71L22 74L12 42L36 51L35 25L56 35L65 14L80 27L98 12L103 35L129 23L124 48L149 42L138 71L154 70L142 95L152 101L137 130M27 92Q28 46 79 42Q132 46 133 92L116 123L80 137L45 122Z',
     },
     {
-      d: 'M45 140 C37.5 110 45 77.5 80 72.5 C115 77.5 122.5 110 115 140',
+      d: 'M39 81a13 13 0 1 0 26 0a13 13 0 1 0 -26 0M95 81a13 13 0 1 0 26 0a13 13 0 1 0 -26 0M51 79V84M108 79V84M44 92L39 101M54 95V104M105 95V104M116 92L121 101M73 94Q80 104 88 94M64 112Q82 120 96 111',
+    },
+    {
+      d: 'M7 173V139H26V148H42V139H60V148H73V139H89V148H102V139H119V148H134V139H153V173Z',
       role: 'accent',
     },
     {
-      d: 'M42.4 117.5 L33.5 119.4 M43.5 106.8 L34.5 106.1 M46.5 96.9 L38 94 M51.6 88.1 L43.9 83.2 M58.8 81 L52.4 74.5 M68.1 75.6 L63.5 67.8 M91.9 75.6 L91.8 66.5 M101.2 81 L103.2 72 M108.4 88.1 L112.4 80 M113.5 96.9 L119.2 89.9 M116.5 106.8 L123.9 101.5 M117.6 117.5 L126.1 114.4',
-      role: 'accent',
-    },
-    {
-      d: 'M57.5 95 l6.2 -6.2 M72.5 87.5 l6.2 -6.2 M87.5 87.5 l6.2 -6.2 M100 97.5 l6.2 -6.2 M62.5 110 l6.2 -6.2 M92.5 110 l6.2 -6.2',
+      d: 'M28 156V164M55 156V164M81 156V164M108 156V164M134 156V164M52 119L80 131L108 119',
       role: 'soft',
     },
-    {
-      d: 'M42.5 112.5 C32.5 107.5 30 125 42.5 130 M117.5 112.5 C127.5 107.5 130 125 117.5 130',
-    },
-    {
-      d: 'M45 140 C25 120 -7.5 117.5 -27.5 122.5 M115 140 C135 120 167.5 117.5 187.5 122.5',
-    },
-    {
-      d: 'M-2.5 130 l7.5 7.5 M12.5 127.5 l7.5 10 M147.5 127.5 l-7.5 10 M162.5 130 l-7.5 7.5',
-      role: 'ambient',
-    },
+    shadow(80, 188, 46),
   ],
 
-  // His patterned fur collar laid down in a ring, ragged at the edge, the
-  // bead necklaces draped across it, and the two white horns on their black
-  // plates resting on top. No crown: that comes after the timeskip. He stands
-  // on the scaffold with Blackbeard in episode 484.
+  // The horns and drooping whiskers on the scaffold (484), before the crown at 917.
   'avalo-pizarro': [
     {
-      d: 'M14 150 L22 144 L16 136 L28 132 L26 122 L40 122 L44 112 L56 118 L66 108 L76 116 L86 108 L96 116 L106 108 L114 118 L126 114 L128 124 L140 126 L136 136 L148 140 L140 148 L148 156 L136 160 L138 170 L124 170 L118 178 L106 172 L94 180 L84 172 L72 180 L62 172 L50 178 L42 170 L28 172 L28 162 L16 158 Z',
+      d: 'M26 112L6 118L19 87L6 91L26 57L37 33L49 46L57 23L68 32L82 11L95 33L119 18L115 39L133 61L152 91L141 88L155 117L133 111M41 79L48 112L79 143L112 116L120 77M36 58Q8 57 7 10Q19 37 44 43ZM119 43Q141 39 153 10Q152 57 126 60Z',
     },
     {
-      d: 'M44 146 C44 132 116 132 116 146 C116 156 44 156 44 146 Z',
-      role: 'soft',
+      d: 'M44 76L68 85Q50 98 44 76ZM93 85L116 76Q110 98 93 85ZM55 81V88M105 81V88M73 93L81 101L89 93ZM68 122L92 120',
     },
     {
-      d: 'M50 140 l4 6 M60 136 l3 6 M100 136 l-3 6 M110 140 l-4 6',
-      role: 'ambient',
-    },
-    { d: 'M34 128 C44 160 116 160 126 128', role: 'soft' },
-    {
-      d: dots([
-        [36, 136],
-        [42, 146],
-        [52, 154],
-        [64, 158],
-        [80, 160],
-        [96, 158],
-        [108, 154],
-        [118, 146],
-        [124, 136],
-        [46, 164],
-        [62, 170],
-        [80, 172],
-        [98, 170],
-        [114, 164],
-      ]),
-      role: 'soft',
-    },
-    {
-      d: 'M40 116 L54 112 L58 124 L44 128 Z M106 112 L120 116 L116 128 L102 124 Z',
-    },
-    { d: 'M44 118 l6 6 M108 116 l6 6', role: 'ambient' },
-    {
-      d: 'M48 114 C36 102 32 84 38 66 C44 82 52 96 56 112 M112 114 C124 102 128 84 122 66 C116 82 108 96 104 112',
+      d: 'M80 105Q28 94 9 153Q34 122 63 120L80 113L98 120Q130 120 152 154Q133 98 80 105ZM18 150L42 135M142 150L119 135',
       role: 'accent',
     },
-    { d: 'M38 88 l7 -2 M122 88 l-7 -2', role: 'soft' },
-    shadow(80, 190, 60),
+    {
+      d: 'M41 140L52 164L61 155L80 174L99 155L112 164L122 141M36 51L41 55M122 53L126 49',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Marineford (459). Low cap, square jaw and a rose on his left lapel.
@@ -2796,7 +2737,7 @@ export const summitWarRedrawn: Redrawings = {
     },
   ],
 
-  // The same collar, beads and horns, with his crown standing in the ring
+  // His fur collar, beads and horns, with his crown standing in the ring
   // between the horns: a band of points, a jewel on two of them and studs
   // round its base, no mark on it. He is first seen clearly in it at 917
   // (ch. 925).
@@ -2805,7 +2746,46 @@ export const summitWarRedrawn: Redrawings = {
       episode: 917,
       chapter: 925,
       value: [
-        ...summitWarArt['avalo-pizarro'].slice(0, 9),
+        {
+          d: 'M14 150 L22 144 L16 136 L28 132 L26 122 L40 122 L44 112 L56 118 L66 108 L76 116 L86 108 L96 116 L106 108 L114 118 L126 114 L128 124 L140 126 L136 136 L148 140 L140 148 L148 156 L136 160 L138 170 L124 170 L118 178 L106 172 L94 180 L84 172 L72 180 L62 172 L50 178 L42 170 L28 172 L28 162 L16 158 Z',
+        },
+        {
+          d: 'M44 146 C44 132 116 132 116 146 C116 156 44 156 44 146 Z',
+          role: 'soft',
+        },
+        {
+          d: 'M50 140 l4 6 M60 136 l3 6 M100 136 l-3 6 M110 140 l-4 6',
+          role: 'ambient',
+        },
+        { d: 'M34 128 C44 160 116 160 126 128', role: 'soft' },
+        {
+          d: dots([
+            [36, 136],
+            [42, 146],
+            [52, 154],
+            [64, 158],
+            [80, 160],
+            [96, 158],
+            [108, 154],
+            [118, 146],
+            [124, 136],
+            [46, 164],
+            [62, 170],
+            [80, 172],
+            [98, 170],
+            [114, 164],
+          ]),
+          role: 'soft',
+        },
+        {
+          d: 'M40 116 L54 112 L58 124 L44 128 Z M106 112 L120 116 L116 128 L102 124 Z',
+        },
+        { d: 'M44 118 l6 6 M108 116 l6 6', role: 'ambient' },
+        {
+          d: 'M48 114 C36 102 32 84 38 66 C44 82 52 96 56 112 M112 114 C124 102 128 84 122 66 C116 82 108 96 104 112',
+          role: 'accent',
+        },
+        { d: 'M38 88 l7 -2 M122 88 l-7 -2', role: 'soft' },
         {
           d: 'M58 140 V114 L64 122 L71 108 L80 120 L89 108 L96 122 L102 114 V140',
         },
@@ -2823,7 +2803,7 @@ export const summitWarRedrawn: Redrawings = {
         {
           d: `${circle(71, 106, 2)} ${circle(89, 106, 2)} ${circle(64, 120, 1.6)} ${circle(96, 120, 1.6)}`,
         },
-        ...summitWarArt['avalo-pizarro'].slice(9),
+        shadow(80, 190, 60),
       ],
     },
   ],

@@ -6,9 +6,6 @@ import {
 } from '~/data/art/stroke'
 import { circle, dots, ellipse, SEA, shadow } from '~/lib/svg/primitives'
 
-/** The plate flying off the top of the stack. */
-const PLATE_FALL = 'rotate(-30 118 76)'
-
 /** One of Cerberus's heads in profile, drawn about its middle, with no eye. */
 const DOG_HEAD =
   'M-14 6 C-16 -6 -8 -13 2 -12 L24 -4 C28 -2 28 4 24 6 L6 9 C0 13 -10 13 -14 6 Z'
@@ -239,28 +236,22 @@ export const thrillerBarkArt = {
 
   'perona': [...PERONA_HEAD, shadow(80, 188, 47)],
 
-  // The bridal veil under its crown of flowers, folds falling to a wavy hem,
-  // and the two warthog's tusks curving up out from under it. She proposes
-  // to Absalom in it at 345. In `thrillerBarkRedrawn` the real Lola's bowler
-  // hat replaces it from 370, her shadow is back from 375, and Big Mom's
-  // Jolly Roger stands beside the hat from 797.
+  // The warthog bride at Thriller Bark (345). The bowler hat waits until 370.
   'lola': [
-    { d: LOLA_CROWN, role: 'accent' },
-    { d: LOLA_BLOOMS, role: 'accent' },
-    { d: 'M64 42 C50 58 42 96 40 140 M96 42 C110 58 118 96 120 140' },
-    { d: 'M40 140 q10 7 20 1 t20 1 t20 1 t20 -3' },
     {
-      d: 'M72 46 C66 76 64 106 64 140 M88 46 C94 76 96 106 96 140 M80 46 V140',
+      d: 'M16 154Q7 116 25 86L9 50L43 61Q48 35 80 36Q112 35 118 61L151 50L134 86Q154 117 144 154L121 147L102 162H57L40 147Z M35 54Q40 26 65 28M95 28Q120 28 126 54',
+    },
+    {
+      d: 'M35 78L60 83Q47 94 35 78M100 83L125 78Q113 95 100 83M53 109Q53 85 80 87Q107 85 107 109Q81 124 53 109ZM66 99V106M94 99V106M69 103H91',
+    },
+    {
+      d: 'M49 120Q79 130 111 120Q81 170 49 120ZM60 32Q53 16 70 21Q80 2 90 21Q108 16 99 32Q95 43 80 32Q66 43 60 32Z',
+      role: 'accent',
+    },
+    {
+      d: 'M52 139Q14 137 30 88Q31 114 47 122M108 139Q146 137 130 88Q129 114 113 122M63 125V134M74 127V140M86 127V140M97 125V134M44 152L29 180M115 152L131 180',
       role: 'soft',
     },
-    { d: 'M54 136 C34 136 18 118 16 84 C26 104 40 116 56 120' },
-    { d: 'M106 136 C126 136 142 118 144 84 C134 104 120 116 104 120' },
-    {
-      d: 'M24 112 l5 -5 M34 124 l4 -6 M136 112 l-5 -5 M126 124 l-4 -6',
-      role: 'ambient',
-    },
-    { d: 'M112 64 l6 -3 M116 82 l6 -3 M118 100 l6 -3', role: 'ambient' },
-    shadow(80, 172, 50),
   ],
 
   'gecko-moria': MORIA_PORTRAIT,
@@ -284,60 +275,41 @@ export const thrillerBarkArt = {
     shadow(80, 188, 46),
   ],
 
-  // His violet feathery cape standing on its own hem, the fluffy collar on
-  // top, one side turned back to show the black lining, hatched, the
-  // feathered hem in his colour; the surgical mask he wears under his chin
-  // hangs off the collar by one ear loop. He greets the three at his mansion
-  // door in both at 340.
+  // The pointed ears, scar and surgical mask at the mansion door (340).
   'hogback': [
-    { d: 'M64 40 C50 70 34 120 24 168 M129 160 C122 118 110 70 96 40' },
-    { d: 'M96 40 C104 76 108 124 106 170' },
     {
-      d: 'M100 66 l8 -4 M102 84 l10 -5 M104 102 l12 -6 M105 120 l13 -6 M106 138 l14 -6 M106 156 l16 -7',
-      role: 'ambient',
+      d: 'M31 70Q17 14 75 19L108 8L105 21L139 15L129 73L154 51L132 106L115 114L103 134H56L42 116L25 105L5 51Z M32 66Q79 17 128 66',
     },
     {
-      d: 'M62 40 q-6 -8 2 -10 q2 -8 10 -4 q4 -6 10 0 q8 -4 10 4 q8 2 2 10 q-16 6 -34 0 Z',
+      d: 'M38 104C47 27 118 24 122 104M80 71L60 101L92 92M40 104Q82 117 120 104Q84 151 40 104ZM51 109L61 128L65 111M97 111L102 128L109 108',
+    },
+    {
+      d: 'M48 78a10 8 0 1 0 20 0a10 8 0 1 0 -20 0M92 78a10 8 0 1 0 20 0a10 8 0 1 0 -20 0M68 77H92M48 78L33 71M112 78L128 71',
       role: 'accent',
     },
     {
-      d: 'M24 168 q2 10 10 6 q3 9 11 4 q4 9 11 3 q5 8 12 2 q5 8 12 0 q6 8 12 -2 q6 7 11 -3 q7 6 10 -4 q7 4 8 -6 q8 2 8 -8',
-      role: 'accent',
-    },
-    {
-      d: 'M60 70 C54 96 46 128 42 160 M76 46 C72 90 70 130 68 170',
+      d: 'M45 115L33 154L80 168L127 154L115 114M48 145Q80 156 112 145M32 130L9 137L22 144L7 158L30 163M128 130L151 137L138 144L153 158L130 163',
       role: 'soft',
     },
-    { d: 'M38 62 Q54 58 70 62 V74 Q54 92 38 74 Z' },
-    { d: 'M70 64 C76 56 74 44 68 38 M38 64 C30 62 28 72 38 74', role: 'soft' },
-    { d: 'M40 68 Q54 64 68 68 M42 74 Q54 72 66 74', role: 'soft' },
-    shadow(78, 186, 58),
+    shadow(80, 188, 46),
   ],
 
-  // A stack of serving plates, one more flying off the top and another broken
-  // in two on the floor. She throws them at Usopp at the mansion door (340).
+  // The stitched face and fur boa at the mansion (342), before the plates fall at 373.
   'victoria-cindry': [
-    { d: ellipse(58, 100, 38, 10) },
-    { d: ellipse(58, 100, 21, 5.5), role: 'soft' },
     {
-      d: 'M20 100 q38 14 76 0 M20 112 q38 14 76 0 M22 124 q36 14 74 0 M20 136 q38 14 76 0',
+      d: 'M21 131L24 72Q23 19 80 18Q137 19 136 72L140 130L112 125M25 129L48 124M40 74L45 112L80 138L115 111L120 74M35 64H125M55 42V64M92 39V64M106 47V64',
     },
     {
-      d: 'M28 108 q30 10 60 0 M28 120 q30 10 60 0 M30 132 q28 10 58 0 M28 144 q30 10 60 0 V150 q-30 10 -60 0 Z',
+      d: 'M46 81H70Q59 95 46 81M90 81H114Q102 95 90 81M79 91L75 103H83M67 115H93M97 104L115 92M97 97L104 106M106 91L113 100',
     },
     {
-      d: 'M90 112 l6 -3 M90 124 l6 -3 M90 136 l6 -3 M90 148 l6 -3',
-      role: 'ambient',
-    },
-    { d: ellipse(118, 76, 26, 7), transform: PLATE_FALL, role: 'accent' },
-    { d: ellipse(118, 76, 14, 3.5), transform: PLATE_FALL, role: 'soft' },
-    { d: 'M96 52 l-8 -6 M104 44 l-4 -8', role: 'ambient' },
-    {
-      d: 'M100 176 Q102 168 118 168 L114 172 L120 176 L116 182 Q102 182 100 176 Z M126 168 Q144 168 148 175 Q146 182 128 182 L122 177 L128 172 Z',
+      d: 'M60 129Q38 116 40 141Q18 131 25 151Q0 153 18 174L45 163L55 176L80 151L104 176L116 163L142 174Q160 156 135 151Q141 131 119 141Q122 116 101 129',
       role: 'accent',
     },
-    { d: 'M104 164 l-4 -4 M150 164 l4 -4 M126 160 v-5', role: 'soft' },
-    shadow(58, 166, 40),
+    {
+      d: 'M56 82V87M103 82V87M31 77L32 119M128 78L129 117M60 131L81 151L99 132',
+      role: 'soft',
+    },
   ],
 
   // Bandages across the skull and scarf at Thriller Bark (345), before the duel ends at 362.
@@ -376,31 +348,23 @@ export const thrillerBarkArt = {
     },
   ],
 
-  // His white cowboy hat on top of a coat stand, and the green captain's coat
-  // hung beneath it, gold epaulettes in his colour. He is first seen whole in
-  // Brook's memory at 378.
+  // The cowboy hat and paired tattoos in Brook’s memory (380).
   'yorki': [
-    { d: 'M24 48 Q34 64 80 64 Q126 64 136 48' },
-    { d: 'M24 48 Q38 52 54 50 M106 50 Q122 52 136 48', role: 'soft' },
-    { d: 'M54 52 C52 36 58 22 66 22 Q80 30 94 22 C102 22 108 36 106 52' },
-    { d: 'M55 44 Q80 50 105 44 M80 28 V40', role: 'soft' },
     {
-      d: 'M66 72 C56 74 46 76 42 84 L40 170 H120 L118 84 C114 76 104 74 94 72',
+      d: 'M7 47Q28 58 38 47L48 12L77 22L112 13L122 49Q133 58 153 47Q148 74 80 72Q14 75 7 47ZM43 72L49 117L78 149L112 120L118 71M43 76L26 99L40 96L29 121L46 113M118 74L134 102L121 95L131 120L114 111',
     },
-    { d: 'M42 84 L30 146 H44 L52 100 M118 84 L130 146 H116 L108 100' },
-    { d: 'M66 72 L80 90 L94 72 M80 90 V170' },
-    { d: 'M66 72 L70 106 L80 90 M94 72 L90 106 L80 90', role: 'soft' },
-    { d: 'M36 88 Q44 76 60 78 M124 88 Q116 76 100 78', role: 'accent' },
     {
-      d: 'M38 90 v8 M43 86 v10 M48 83 v10 M53 81 v10 M122 90 v8 M117 86 v10 M112 83 v10 M107 81 v10',
+      d: 'M48 83L69 89M92 89L112 83M78 88L72 104H82M62 112Q85 121 106 108Q83 139 62 112Z',
+    },
+    {
+      d: 'M49 95H61V106H50M52 100H61M74 129H86V138H74M76 134H86',
       role: 'accent',
     },
     {
-      d: 'M121 104 l6 -3 M123 116 l6 -3 M125 128 l6 -3 M114 152 l6 -3',
-      role: 'ambient',
+      d: 'M41 43Q79 52 120 44M44 126L54 153L77 168L108 151L117 126M8 158L34 142L45 152L15 170ZM115 152L126 142L152 158L145 170Z',
+      role: 'soft',
     },
-    { d: 'M80 64 V72 M80 170 V178 M64 184 L80 178 L96 184', role: 'soft' },
-    shadow(80, 186, 40),
+    shadow(80, 188, 46),
   ],
   // A bat-winged cape folded shut and hanging upside down from a dead branch,
   // the wings in his colour and spiky hair poking out at the bottom, with the
@@ -1013,7 +977,7 @@ export const thrillerBarkRedrawn: Redrawings = {
     },
   ],
 
-  // The same stack of plates, and nothing in the air any more: only the one
+  // Her stack of plates, nothing in the air any more, and only the one
   // already broken on the floor. Moria's Shadow's Asgard takes back her
   // shadow at 373 (ch. 481), and she goes still.
   'victoria-cindry': [
@@ -1021,8 +985,22 @@ export const thrillerBarkRedrawn: Redrawings = {
       episode: 373,
       chapter: 481,
       value: [
-        ...thrillerBarkArt['victoria-cindry'].slice(0, 5),
-        ...thrillerBarkArt['victoria-cindry'].slice(8, 9),
+        { d: ellipse(58, 100, 38, 10) },
+        { d: ellipse(58, 100, 21, 5.5), role: 'soft' },
+        {
+          d: 'M20 100 q38 14 76 0 M20 112 q38 14 76 0 M22 124 q36 14 74 0 M20 136 q38 14 76 0',
+        },
+        {
+          d: 'M28 108 q30 10 60 0 M28 120 q30 10 60 0 M30 132 q28 10 58 0 M28 144 q30 10 60 0 V150 q-30 10 -60 0 Z',
+        },
+        {
+          d: 'M90 112 l6 -3 M90 124 l6 -3 M90 136 l6 -3 M90 148 l6 -3',
+          role: 'ambient',
+        },
+        {
+          d: 'M100 176 Q102 168 118 168 L114 172 L120 176 L116 182 Q102 182 100 176 Z M126 168 Q144 168 148 175 Q146 182 128 182 L122 177 L128 172 Z',
+          role: 'accent',
+        },
         shadow(58, 166, 40),
       ],
     },
