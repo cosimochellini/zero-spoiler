@@ -11604,5 +11604,87 @@
     "unverified": [
       "Pending, not filed (#2558). Show: the Iron Bank of Braavos's representative, seen in \"The Laws of Gods and Men\" (36) and \"The Dance of Dragons\" (49), and in season 7 in King's Landing in \"The Queen's Justice\" (63), where the episode page's servant speaks only of a visitor from Braavos, and \"The Spoils of War\" (64), where, his page says, Cersei thanks him and calls him a lord, and he answers that he is no lord. Owner check: the Cersei Lannister page's season-7 account says the servant tells her that Tycho Nestoris has arrived; the episode page does not, and no line is quoted. No page read has his name said aloud or shown on screen: the synopses name him only in narration, and the lines quoted on his page and the episode pages do not say it. If a line of 61 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed. The books name him in A Dance with Dragons; that side is not checked here, because the seventh stage files the show alone."
     ]
+  },
+  "ned-umber": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Ned_Umber",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)/Appearances",
+      "https://gameofthrones.fandom.com/wiki/Stormborn"
+    ],
+    "unverified": [
+      "Show gate 61, \"Dragonstone\", his first sight: the Game of Thrones Wiki's Ned Umber page says \"Jon speaks Ned's name and he stands up\" (reported speech, owner check). The episode's synopsis says only that Jon summons Ned Umber and Alys Karstark (narration), and no quoted line read says the name. The episodes were not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2561).",
+      "Show only: the books have no Ned Umber. Chapter 344 only orders the record.",
+      "Log: Sansa asks Jon to take Last Hearth from the Umbers, Jon refuses to punish children for their fathers' crimes, and Ned kneels and swears fealty again (the episode's \"At Winterfell\" and Ned Umber). That he is the Smalljon's son and ten years old comes from HBO's viewer's guide only, so no text says it.",
+      "Italian: the name is kept, as Italian Wikipedia's season-7 episode list writes it (\"Lord Ned Umber\"); no Italian page or section has him.",
+      "Drawing: the placeholder bust until #2562 draws him."
+    ]
+  },
+  "lyanna-stark": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Lyanna_Stark",
+      "https://gameofthrones.fandom.com/wiki/Rhaegar_Targaryen",
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf",
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf/Appearances",
+      "https://gameofthrones.fandom.com/wiki/Winter_Is_Coming"
+    ],
+    "unverified": [
+      "Show gate 67, \"The Dragon and the Wolf\": Bran to Sam at Winterfell, \"He's the son of Rhaegar Targaryen and my aunt Lyanna Stark\" (Game of Thrones Wiki, Rhaegar Targaryen, quotes), then the vision of her wedding to Rhaegar, where she is seen. Lower points: seen in visions at \"Home\" (52), \"Blood of My Blood\" (56, a flash) and \"The Winds of Winter\" (60), and only heard at \"Oathbreaker\" (53), with no line read that says her name there; in \"The Broken Man\" (57) Sansa tells Lyanna Mormont that she was named for Sansa's aunt Lyanna, named aloud, but not in a scene where she is seen. A vision counts as narration (owner, 2026-11-22, #1525), so a sight in a vision opens nobody, even when the name was said before; a vision character is filed only where the show names them on screen in that scene (owner, #1951), which is why the sixth stage left her pending. Owner check: whether #1951's test carries into season 7. The episodes were not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2561).",
+      "nameSaidAt 1: \"Winter Is Coming\", where Robert asks to see the crypts and pay his respects to Eddard's sister Lyanna (the episode's synopsis, reported speech; owner check). \"Fire and Blood\" (10) has Bran say it in a quoted line, as he shows Osha her statue in the crypts (Game of Thrones Wiki, Lyanna Stark, quotes). A season-1 story of Cersei's, at episode 5, needs it.",
+      "Show only: the books have her in Eddard's memories and dreams, never on the page. Chapter 344 only orders the record.",
+      "Log: the girl at Winterfell (52) and the dying woman at the tower (60) are the earlier visions; the reveal, the annulment Sam recalls and the wedding before a heart tree are 67 (the episode's \"At Winterfell\" and Lyanna Stark). The name she gives her son is left out of every text: the books' Aegon Targaryen is Young Griff's claim.",
+      "Italian: Italian Wikipedia, \"Casa Stark\", section \"Lyanna Stark\": the page has two sections of that name, and hers is 5.5.3, Rickard's daughter, not Cregan's.",
+      "Drawing: the placeholder bust until #2562 draws her."
+    ]
+  },
+  "rhaegar-targaryen": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Rhaegar_Targaryen",
+      "https://gameofthrones.fandom.com/wiki/Lyanna_Stark",
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf",
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf/Appearances",
+      "https://gameofthrones.fandom.com/wiki/Winter_Is_Coming"
+    ],
+    "unverified": [
+      "Show gate 67, \"The Dragon and the Wolf\", his first sight (the episode's Firsts, in a vision): Bran to Sam, \"He's the son of Rhaegar Targaryen and my aunt Lyanna Stark\", and \"Rhaegar didn't kidnap or rape my aunt.\" (Game of Thrones Wiki, Rhaegar Targaryen and Lyanna Stark, quotes). The episodes were not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2561).",
+      "nameSaidAt 1: \"Winter Is Coming\", where Robert tells Eddard in the crypts that he kills Rhaegar in his dreams every night (the episode's synopsis, reported speech; owner check). The first quoted line read that says the name is Jorah's in \"Cripples, Bastards, and Broken Things\" (4), where he calls Daenerys's brother Rhaegar the last dragon (Game of Thrones Wiki, Rhaegar Targaryen, quotes). A season-1 story of Robert's, at episode 1, needs it. The line the Rhaegar Targaryen page quotes from episode 1 (Robert's dream of killing him) says \"him\", not the name; the first quoted naming read is at 4.",
+      "Show only: the books never show him outside memories and visions. Chapter 344 only orders the record.",
+      "Log: Robert kills him in the rebellion, said from \"Fire and Blood\" (10), Bran to Osha (Lyanna Stark, quotes); the annulment, the secret wedding and Bran's words are 67.",
+      "Italian: Italian Wikipedia, \"Casa Targaryen\", section \"Rhaegar Targaryen\".",
+      "Drawing: the placeholder bust until #2562 draws him."
+    ]
+  },
+  "henk": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Henk",
+      "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War",
+      "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War/Appearances"
+    ],
+    "unverified": [
+      "Pending, not filed (#2561). Show only: one of the two guards at Winterfell's gate who turn Arya Stark away in \"The Spoils of War\" (64). The synopsis and his page name him only in narration and the credits, and the line his page quotes does not say his name. If a line of 61 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episode was not viewed. The books have no such guard."
+    ]
+  },
+  "koner": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Koner",
+      "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War",
+      "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War/Appearances"
+    ],
+    "unverified": [
+      "Pending, not filed (#2561). Show only: the other guard at Winterfell's gate who turns Arya Stark away in \"The Spoils of War\" (64). The synopsis and his page name him only in narration and the credits, and the line his page quotes does not say his name. If a line of 61 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episode was not viewed. The books have no such guard."
+    ]
+  },
+  "maynard": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/High_Septon_(Robert's_Rebellion)",
+      "https://gameofthrones.fandom.com/wiki/Eastwatch",
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf"
+    ],
+    "unverified": [
+      "Pending, not filed (#2561). Show only: the High Septon of Robert's Rebellion, seen only in Bran's vision of Rhaegar's and Lyanna's wedding in \"The Dragon and the Wolf\" (67), where he officiates. Gilly reads his name aloud from his journal in \"Eastwatch\" (65, Oldtown; his page quotes the line), but at 67 Sam's mention of him is narration on the pages read, and no line ties the name to the man seen. If a line of 67 says \"Maynard\" in that scene, he is filed there, show only. The episodes were not viewed."
+    ]
   }
 }

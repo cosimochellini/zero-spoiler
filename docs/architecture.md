@@ -807,15 +807,22 @@ its only unfiled named newcomer, stays pending: no page read shows his name said
 aloud or in a caption. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-kings-landing.md`.
 
-Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
-earlier, with drawing stages for Obara's death (62) and Randyll's (65). Their
-faction tags wait for the stage's factions child (#2573).
-
 Its Beyond the Wall group (#2567) files no new character. The wight hunt's and
 Eastwatch's named characters, the Night King and Viserion are filed already; the
 garrison, the hunt's captured wight and the White Walkers of 66 and 67 have no
 name of their own. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-beyond-the-wall.md`.
+
+Its Winterfell and North group (#2561) files Ned Umber at 61, where Jon calls
+him forward to swear fealty, and Lyanna Stark and Rhaegar Targaryen at 67, where
+Bran names them both as Jon's parents and sees their wedding. Each shows the
+placeholder bust until #2562 draws it. The season has no chronicles, so
+`coverage.json` waives their stories and the season's leads. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-north.md`.
+
+Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
+earlier, with drawing stages for Obara's death (62) and Randyll's (65). Their
+faction tags wait for the stage's factions child (#2573).
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -1401,17 +1408,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 494                                                                                     |
-| Characters             | 338                                                                                     |
+| Records                | 497                                                                                     |
+| Characters             | 341                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 7                                                                                       |
-| Line drawings          | 501, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
+| Line drawings          | 504, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
 | Chronicle stories      | 3091, for 338 characters                                                                |
-| Dated timelines        | 1729                                                                                    |
-| Affiliation steps      | 425                                                                                     |
-| Status steps           | 659                                                                                     |
+| Dated timelines        | 1735                                                                                    |
+| Affiliation steps      | 428                                                                                     |
+| Status steps           | 662                                                                                     |
 | Later visits to places | 53                                                                                      |
 
 <!-- End of the generated counts. -->
