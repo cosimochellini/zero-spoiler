@@ -4078,8 +4078,8 @@ export const season1: ThronesSaga = {
         },
         // Stage 7 (#2550), the show's alone: he calls Daenerys his queen and
         // agrees to bend the knee, "Beyond the Wall" (episode 66). Chapter
-        // 344 only orders it. Its faction tags stay as they were: the stage's
-        // factions child (#2573) tags any new one.
+        // 344 only orders it. Its faction tags stay as they were: bending the
+        // knee makes no House Targaryen membership (#2573).
         {
           episode: 66,
           chapter: 344,
@@ -7003,8 +7003,8 @@ export const season1: ThronesSaga = {
         // Stage 7 (#2550), the show's alone: he rides north with the
         // Brotherhood, "Dragonstone" (episode 61), and joins Jon Snow's party
         // beyond the Wall, "Eastwatch" (episode 65). Chapter 344 only orders
-        // both. His affiliation stays "No allegiance": the stage's factions
-        // child (#2573) decides any membership.
+        // both. His affiliation stays "No allegiance": #2573 adds no
+        // membership.
         {
           episode: 61,
           chapter: 344,
