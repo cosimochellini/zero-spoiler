@@ -92,6 +92,8 @@ const SCENES = new Map<
   [213, [chapter, ['jon-snow', 'janos-slynt']]],
   [42, [episode, ['arya-stark', 'jaqen-hghar']]],
   [235, [chapter, ['brienne-of-tarth', 'podrick-payne']]],
+  [52, [episode, ['arya-stark', 'jaqen-hghar']]],
+  [290, [chapter, ['tyrion-lannister', 'griff']]],
 ])
 
 /** The unit and the two tellers of the merged scene tested at a count. */
@@ -454,24 +456,54 @@ describe('an arc page’s stories', () => {
       shown: 'Il ragazzo che la segue',
       other: 'Sulle tracce di Brienne',
     },
+    {
+      locale: 'en',
+      season: 'season-6',
+      count: 52,
+      shown: 'A beggar no more',
+      other: 'No name to give',
+    },
+    {
+      locale: 'it',
+      season: 'season-6',
+      count: 52,
+      shown: 'Non più mendicante',
+      other: 'Nessun nome da dare',
+    },
+    {
+      locale: 'en',
+      season: 'season-6',
+      count: 290,
+      shown: 'Fog on the river',
+      other: 'Stone men in the fog',
+    },
+    {
+      locale: 'it',
+      season: 'season-6',
+      count: 290,
+      shown: 'Nebbia sul fiume',
+      other: 'Uomini di pietra nella nebbia',
+    },
   ] as const)(
     'tells a scene two chronicles title apart once ($locale, $season, $count)',
     ({ locale, season, count, shown, other }) => {
-      // The gates already filed. Season 2: episode 11, "The North
-      // Remembers", where Sansa talks Joffrey out of drowning Dontos and
-      // Sandor backs her (the show's telling), and chapter 142, Jon VIII of
-      // A Clash of Kings, where Ghost bites Qhorin and Jon cuts him down (the
-      // books'). Season 3: episode 23, "Walk of Punishment", where Mance
-      // sends Tormund over the Wall with twenty men and Jon, and chapter
-      // 196, Arya XI of A Storm of Swords, where the Hound tells Arya that
-      // her mother and brother are already dead. Season 4: episode 35,
-      // "First of His Name", where Pod tells Brienne on the road that he
-      // killed Ser Mandon Moore, and chapter 213, chapter 69 of A Storm of
-      // Swords, where Janos Slynt has Jon thrown into an ice cell. Season 5:
-      // episode 42,
-      // "The House of Black and White", where the old man at the temple door
-      // shows Arya Jaqen's face and lets her in, and chapter 235, Brienne II
-      // of A Feast for Crows, where Brienne catches Podrick following her.
+      // The gates already filed. Season 2: episode 11, "The North Remembers",
+      // where Sansa talks Joffrey out of drowning Dontos and Sandor backs her
+      // (the show's telling), and chapter 142, Jon VIII of A Clash of Kings,
+      // where Ghost bites Qhorin and Jon cuts him down (the books'). Season 3:
+      // episode 23, "Walk of Punishment", where Mance sends Tormund over the
+      // Wall with twenty men and Jon, and chapter 196, Arya XI of A Storm of
+      // Swords, where the Hound tells Arya that her mother and brother are
+      // already dead. Season 4: episode 35, "First of His Name", where Pod
+      // tells Brienne on the road that he killed Ser Mandon Moore, and chapter
+      // 213, chapter 69 of A Storm of Swords, where Janos Slynt has Jon thrown
+      // into an ice cell. Season 5: episode 42, "The House of Black and White",
+      // where the old man at the temple door shows Arya Jaqen's face and lets
+      // her in, and chapter 235, Brienne II of A Feast for Crows, where Brienne
+      // catches Podrick following her. Season 6: episode 52, "Home", where
+      // Jaqen stops the temple girl's blow and takes the blind Arya back to the
+      // temple, and chapter 290, Tyrion V of A Dance with Dragons, where stone
+      // men drag Tyrion into the river.
       // The first filed telling is shown, with both subjects.
       const [at, tellers] = sceneAt(count)
       const stories = thronesStories(season, at(count), locale)

@@ -185,7 +185,7 @@ export const season5Chronicles = {
     ),
     // The sixth stage, King’s Landing (#1972).
     onScreen(
-      [51, 344],
+      [51, 344, 'the-septas-hand'],
       { it: 'Sulla buona strada', en: 'On the right path' },
       {
         it: 'L’Alto Passero visita [[margaery-tyrell|Margaery]] in cella proprio mentre la septa [[unella|Unella]] fa per colpirla. Ferma Unella, la manda dagli altri ospiti della Fede e ammette che a volte la septa spinge troppo in là la sua devozione. Margaery chiede del fratello, [[loras-tyrell|Loras]], ma l’Alto Passero le risponde che prima deve confessare. Quando lei concede che nessuno è senza peccato, lui le dice che è sulla buona strada, ma che ne ha ancora molta da fare.',
@@ -193,7 +193,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [52, 344],
+      [52, 344, 'a-threat-in-the-sept'],
       { it: 'Molti e senza nome', en: 'Many and nameless' },
       {
         it: 'L’Alto Passero entra nel Grande Tempio durante il funerale di [[myrcella-baratheon|Myrcella]]. Ser [[jaime-lannister|Jaime]] lo minaccia, chiedendogli perché [[cersei-lannister|Cersei]] debba essere punita per i suoi peccati quando Jaime ha ucciso il re che aveva giurato di proteggere. L’Alto Passero non mostra paura di morire. Se Jaime lo ucciderà, dice, molti passeri moriranno combattendo, e non avrà importanza: da soli non hanno né nome né potere, ma insieme possono rovesciare un impero.',
@@ -201,7 +201,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [53, 344],
+      [53, 344, 'the-will-of-the-seven'],
       { it: 'L’amore della Madre', en: 'The love of the Mother' },
       {
         it: 'Re [[tommen-baratheon|Tommen]] arriva con la Guardia reale a pretendere che la madre, [[cersei-lannister|Cersei]], possa visitare la tomba di [[myrcella-baratheon|Myrcella]] nel Grande Tempio. L’Alto Passero rifiuta: Cersei non è stata assolta dalle altre accuse. Ammira l’amore di Cersei per il figlio, dice, che è l’amore della Madre, ed esegue soltanto la volontà dei Sette. Esorta Tommen a cercarne la saggezza, e gli dice che i Sette hanno agito attraverso il nonno e la madre di Tommen, che lo sapessero o no.',
@@ -209,7 +209,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [54, 344],
+      [54, 344, 'the-cobblers-story'],
       { it: 'Il calzolaio', en: 'The cobbler' },
       {
         it: 'L’Alto Passero chiede a [[margaery-tyrell|Margaery]] che cosa farebbe se la lasciasse andare. Rispetta il suo amore per la famiglia, ma le dice che l’attaccamento porta al peccato. Le racconta la propria giovinezza da calzolaio, tra vino e donne, finché una mattina, tra gli ospiti ubriachi, vide quanto era vuota la sua vita e la dedicò ai poveri. Margaery riconosce il Libro dello Sconosciuto, che la septa [[unella|Unella]] le legge spesso, e lui ride: Unella legge alle persone senza mai parlare con loro. Le permette di visitare [[loras-tyrell|Loras]].',
@@ -499,7 +499,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [55, 304],
+      [55, 304, 'the-millers-wife'],
       { it: 'Una moglie feconda', en: 'A fertile wife' },
       {
         it: 'Walda è venuta a nord con il marito [[roose-bolton|Roose]], e ha conosciuto il figliastro [[ramsay-snow|Ramsay]] e [[theon-greyjoy|Theon]] dopo la caduta di Moat Cailin. Durante la cavalcata verso Barrow Hall, Roose confida a Theon di essersi stranamente affezionato alla sua giovane moglie grassoccia, e che lei potrebbe dargli molti figli. Roose si aspetta che Ramsay li uccida tutti, e pensa che sia meglio così, perché non vivrà abbastanza da vederli crescere e i lord bambini sono la rovina di ogni casata. Walda, aggiunge, soffrirà nel vederli morire.',
@@ -593,7 +593,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [53, 344],
+      [53, 344, 'the-end-of-a-watch'],
       { it: 'Silenzio sul patibolo', en: 'Silence on the gallows' },
       {
         it: 'Olly viene portato al patibolo con [[alliser-thorne|Alliser Thorne]], [[othell-yarwyck|Othell Yarwyck]] e [[bowen-marsh|Bowen Marsh]], per essere impiccato per l’omicidio di [[jon-snow|Jon]], che è tornato in vita. Quando Jon chiede a ciascuno le ultime parole, Olly tace e fissa Jon con odio. Jon taglia la corda, e Olly viene impiccato con gli altri. Poi Jon guarda il corpo di Olly.',
@@ -709,7 +709,7 @@ export const season5Chronicles = {
     ),
     // The sixth stage, Dorne and the Reach (#1980).
     onScreen(
-      [51, 344],
+      [51, 344, 'the-people-of-dorne'],
       { it: 'Un messaggio per il principe', en: 'A message for the prince' },
       {
         it: 'Nei Giardini dell’Acqua [[ellaria-sand|Ellaria]] aiuta Doran a sedersi sulla sedia a rotelle, e i due ricordano [[oberyn-martell|Oberyn]]. Doran confessa di aver invidiato al fratello la sua vita avventurosa. Poi il maestro di Doran gli porta un messaggio: [[myrcella-baratheon|Myrcella]] è morta. Prima che Doran possa reagire, una delle Serpi delle Sabbie pugnala alla schiena [[areo-hotah|Areo Hotah]], ed Ellaria pugnala Doran al petto. Le altre guardie non fanno nulla. Ellaria rinfaccia a Doran di non aver fatto niente quando sono stati uccisi la sorella e il fratello del principe, e gli dice che ora il popolo di Dorne sta con lei. Doran la supplica di risparmiare il figlio, [[trystane-martell|Trystane]], ma Ellaria lo deride, e Doran muore sul pavimento.',
@@ -795,7 +795,7 @@ export const season5Chronicles = {
     ),
     // The sixth stage, Dorne and the Reach (#1980).
     onScreen(
-      [51, 310],
+      [51, 310, 'aboard-the-princes-ship'],
       { it: 'La scelta dell’avversaria', en: 'A choice of opponent' },
       {
         it: 'Trystane è sulla sua nave quando due delle Serpi delle Sabbie, [[obara-sand|Obara]] e un’altra delle sorelle, salgono a bordo e annunciano di essere venute a ucciderlo. La sorella di Obara lascia scegliere a Trystane quale delle due affrontare, e Trystane sceglie la sorella. Mentre Trystane la fronteggia, Obara gli trafigge la nuca con una lancia, e il principe muore.',
@@ -838,7 +838,7 @@ export const season5Chronicles = {
     ),
     // The sixth stage, Dorne and the Reach (#1980).
     onScreen(
-      [51, 310],
+      [51, 310, 'aboard-the-princes-ship'],
       { it: 'Sulla nave del principe', en: 'Aboard the prince’s ship' },
       {
         it: 'Obara e un’altra delle Serpi delle Sabbie salgono sulla nave di [[trystane-martell|Trystane]], il figlio del principe Doran, e annunciano di essere venute a ucciderlo. La sorella di Obara lascia scegliere a Trystane quale delle due affrontare, e Trystane sceglie la sorella. Mentre Trystane la fronteggia, Obara gli trafigge la nuca con una lancia, e il principe cade morto.',
@@ -998,7 +998,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [49, 336],
+      [49, 336, 'cat-of-the-canals-again'],
       { it: 'Il veleno e il volto', en: 'The poison and the face' },
       {
         it: 'Nel tempio, l’Orfana partecipa all’adunanza di chi serve il Dio dei Mille Volti. Dopo, ad [[arya-stark|Arya]] viene affidata la sua prima uccisione per il tempio: un vecchio che vende assicurazioni. Arya sceglie il veleno, che l’Orfana la aiuta a preparare. Il vecchio sacerdote dice che per quel compito Arya ha bisogno di un volto nuovo. Lui e l’Orfana portano Arya in una sala nascosta nel profondo del tempio, con le pareti coperte dai volti dei morti. Lì l’Orfana aiuta il sacerdote a dare ad Arya il volto di una ragazza brutta. Quando la moneta avvelenata di Arya ha raggiunto il vecchio, Arya torna al tempio e viene fatta accolita.',
@@ -1227,7 +1227,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [58, 295],
+      [58, 295, 'ninety-days'],
       { it: 'La promessa di un pretendente', en: 'A suitor’s promise' },
       {
         it: 'La somma sacerdotessa di Meereen propone Hizdahr come marito a [[daenerys-targaryen|Daenerys]], e lui aspetta di essere convocato. Nessuno dei due mostra per l’altro molto amore o desiderio, ma Hizdahr promette di porre fine agli attacchi dei Figli dell’Arpia. Daenerys gli concede novanta giorni senza un solo omicidio; se ci riuscirà, potrà accettare la sua proposta. Quando Hizdahr se ne va, [[barristan-selmy|ser Barristan]] dice di disapprovare.',
@@ -1243,7 +1243,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [56, 315],
+      [56, 315, 'the-suns-son'],
       { it: 'Le nozze', en: 'The wedding' },
       {
         it: 'Il giorno delle nozze [[daenerys-targaryen|Daenerys]] esita ancora. Fuori dalle mura quelli di Yunkai radunano navi e costruiscono macchine per lanciare pietre sulla città. Daenerys ascolta tre dorniani, tra cui [[quentyn-martell|Quentyn Martell]], che le mostrano un vecchio patto di nozze tra Dorne e la sua casa, e respinge Quentyn. Poi sposa Hizdahr come stabilito. Non prova alcun desiderio per lui; lo sposa per la pace di Meereen.',
@@ -1259,7 +1259,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [58, 324],
+      [58, 324, 'daznaks-pit'],
       { it: 'Locuste speziate', en: 'Spiced locusts' },
       {
         it: 'Hizdahr porta [[daenerys-targaryen|Daenerys]] alla grande fossa per la riapertura dei combattimenti. Le offre delle locuste speziate, che lei rifiuta, e [[strong-belwas|Belwas il Forte]] le mangia. Hizdahr annuncia i combattimenti e vuole liberare dei leoni contro due nani che giostrano, finché Daenerys non lo vieta. Quando [[drogon|Drogon]] scende nell’arena e un uomo lo colpisce con una lancia, Hizdahr ordina ai suoi lancieri di uccidere il drago. Daenerys salta nell’arena e vola via in groppa a Drogon, e Hizdahr resta un re senza la sua regina.',
@@ -1275,7 +1275,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [60, 339],
+      [60, 339, 'the-signal'],
       { it: 'Un cavaliere alla porta', en: 'A knight at the door' },
       {
         it: 'Di notte [[barristan-selmy|ser Barristan]] arriva negli appartamenti di Hizdahr in armatura, con la scusa di un messaggio, e gli chiede se sia in combutta con i Figli dell’Arpia e se abbia avuto parte nell’attentato alla regina. Hizdahr nega. Quando Barristan sguaina la spada, Hizdahr chiama in sua difesa uno dei suoi combattenti delle arene, e Barristan uccide l’uomo. Hizdahr implora di avere salva la vita; Barristan gli dice che intende portarlo in una cella fino al ritorno della regina. Poi arriva un coppiere con la notizia che i draghi sono liberi in città.',

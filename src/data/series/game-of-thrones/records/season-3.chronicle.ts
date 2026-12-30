@@ -189,7 +189,7 @@ export const season3Chronicles = {
     ),
     // The sixth stage, Meereen and the Dothraki (#1977).
     onScreen(
-      [52, 277],
+      [52, 277, 'dragons-that-will-not-eat'],
       { it: 'Draghi che non mangiano', en: 'Dragons that will not eat' },
       {
         it: 'Missandei e [[grey-worm|Verme Grigio]] dicono a [[tyrion-lannister|Tyrion]] che [[rhaegal|Rhaegal]] e [[viserion|Viserion]] non mangiano da quando [[daenerys-targaryen|Daenerys]] è partita. Tyrion spiega che i draghi in cattività deperiscono e che probabilmente torneranno a mangiare se verranno liberati dalle catene. Aggiunge che i draghi sono abbastanza intelligenti da ricordare gli amici, e che probabilmente non faranno del male a Missandei, che ha passato tanto tempo con loro quando erano piccoli. Poi Tyrion scende sotto la piramide per liberarli.',
@@ -197,7 +197,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [53, 344],
+      [53, 344, 'games-nobody-plays'],
       { it: 'Chi paga l’Arpia', en: 'Who pays the Harpy' },
       {
         it: 'Missandei e [[grey-worm|Verme Grigio]] non sono interessati quando [[tyrion-lannister|Tyrion]] cerca di passare il tempo con chiacchiere e giochi. [[varys|Varys]] porta la notizia che i padroni di Yunkai e di Astapor e la città di Volantis finanziano in segreto i Figli dell’Arpia. Verme Grigio vuole attaccarli, ma Missandei lo sconsiglia, perché Meereen resterebbe senza protezione. Tyrion chiede invece a Varys di mandare un messaggio a tutti e tre tramite i suoi uccelletti.',
@@ -205,7 +205,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [54, 322],
+      [54, 322, 'seven-years'],
       { it: 'Schiavo per un giorno', en: 'One day a slave' },
       {
         it: 'Mentre gli inviati delle città schiaviste entrano nel porto di Meereen, [[tyrion-lannister|Tyrion]] dice di capire gli schiavi perché lo è stato per un giorno; Missandei risponde che lui non ha conosciuto la schiavitù. Quando Missandei difende la regina per aver liberato gli schiavi, i padroni rispondono che la schiavitù esiste da secoli. Tyrion offre loro sette anni per abolirla. Missandei e [[grey-worm|Verme Grigio]] chiedono che venga abolita subito, ma quando alcuni liberti protestano nella sala del trono, i due sostengono Tyrion davanti a loro, e solo in privato lo avvertono che i padroni lo raggireranno.',
@@ -213,7 +213,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [58, 342],
+      [58, 342, 'back-in-meereen'],
       { it: 'La flotta degli schiavisti', en: 'The slavers’ fleet' },
       {
         it: 'Nella Grande Piramide [[tyrion-lannister|Tyrion]] convince Missandei e [[grey-worm|Verme Grigio]] a bere del vino in onore della regina. Missandei, che lo trova buono, racconta una barzelletta su due interpreti, e ride quando Verme Grigio ne fa una tutta sua. Poi comincia il bombardamento. È arrivata una grande flotta di Astapor, di Yunkai e di Volantis, e Missandei dice a Tyrion che gli schiavisti sono venuti a riprendersi ciò che considerano loro. Tyrion affida il comando a Verme Grigio, e i tre scoprono che [[daenerys-targaryen|Daenerys]] è tornata in groppa a [[drogon|Drogon]].',
@@ -221,7 +221,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [59, 344],
+      [59, 344, 'terms-of-surrender'],
       { it: 'Non in vendita', en: 'Not for sale' },
       {
         it: 'Missandei accompagna [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] e [[grey-worm|Verme Grigio]] all’incontro con tre padroni delle città schiaviste. Le loro condizioni sono che Daenerys e Tyrion potranno lasciare Meereen se gli Immacolati e Missandei saranno consegnati per essere rivenduti come schiavi, e se i draghi saranno uccisi. Daenerys risponde di essere venuta a offrire loro la possibilità di arrendersi, e [[drogon|Drogon]] arriva in volo da lei.',
@@ -229,7 +229,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [60, 344],
+      [60, 344, 'the-hands-pin'],
       { it: 'Verso ovest', en: 'Sailing west' },
       {
         it: 'Missandei è sul ponte della nave ammiraglia con [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] e [[varys|Varys]]; Varys sta subito dietro la regina, accanto a Missandei. Daenerys veste il nero di Casa Targaryen. [[drogon|Drogon]], [[rhaegal|Rhaegal]] e [[viserion|Viserion]] sorvolano la flotta che porta verso Westeros i dothraki, gli uomini di ferro, i dorniani, gli uomini dell’Altopiano e gli Immacolati.',
@@ -390,7 +390,7 @@ export const season3Chronicles = {
     ),
     // The sixth stage, Meereen and the Dothraki (#1977).
     onScreen(
-      [52, 277],
+      [52, 277, 'dragons-that-will-not-eat'],
       { it: 'Il digiuno dei draghi', en: 'Not eating' },
       {
         it: 'Verme Grigio e [[missandei|Missandei]] dicono a [[tyrion-lannister|Tyrion]] che [[rhaegal|Rhaegal]] e [[viserion|Viserion]] non mangiano nulla da quando [[daenerys-targaryen|Daenerys]] è partita. Tyrion risponde che i draghi in cattività deperiscono, e che probabilmente torneranno a mangiare se verranno liberati dalle catene. Dice anche che i draghi ricordano gli amici, quindi probabilmente non faranno del male a Missandei, che ha passato tanto tempo con loro quando erano piccoli. Poi Tyrion scende sotto la piramide per liberarli.',
@@ -398,7 +398,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [53, 344],
+      [53, 344, 'games-nobody-plays'],
       { it: 'Attaccare le città', en: 'Attack the cities' },
       {
         it: 'Verme Grigio e [[missandei|Missandei]] rifiutano le chiacchiere e i giochi di [[tyrion-lannister|Tyrion]]. [[varys|Varys]] torna con i nomi di chi finanzia in segreto i Figli dell’Arpia: i padroni di Yunkai e di Astapor e la città di Volantis. Verme Grigio vuole attaccare quelle città, ma Missandei avverte che Meereen resterebbe senza protezione. Tyrion chiede invece a Varys di mandare loro un messaggio tramite i suoi uccelletti.',
@@ -406,7 +406,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [54, 322],
+      [54, 322, 'seven-years'],
       { it: 'Trattative con i padroni', en: 'Talks with the masters' },
       {
         it: 'Mentre gli inviati di Astapor, di Yunkai e di Volantis entrano nel porto, Verme Grigio vorrebbe usare la forza. All’incontro [[tyrion-lannister|Tyrion]] offre ai padroni sette anni per abolire la schiavitù, con un compenso per le perdite, se smetteranno di sostenere i Figli dell’Arpia. Verme Grigio e [[missandei|Missandei]] insistono perché la schiavitù finisca. Nella sala del trono alcuni liberti diffidano di Tyrion e si rivolgono a Verme Grigio e a Missandei, che lo sostengono entrambi in pubblico. In privato avvertono Tyrion che i padroni lo raggireranno.',
@@ -473,7 +473,7 @@ export const season3Chronicles = {
     ),
     // The sixth stage, Meereen and the Dothraki (#1977).
     onScreen(
-      [54, 322],
+      [54, 322, 'envoys-by-sea'],
       { it: 'Un’offerta per la regina', en: 'An offer for the queen' },
       {
         it: 'Razdal mo Eraz arriva a Meereen dal mare con gli inviati di Astapor e di Volantis, per incontrare [[tyrion-lannister|Tyrion]], [[grey-worm|Verme Grigio]], [[missandei|Missandei]] e [[varys|Varys]]. I padroni offrono di pagare la regina perché lasci la Baia degli Schiavisti. Quando Missandei difende la regina per aver liberato gli schiavi, Razdal risponde che la schiavitù esiste da secoli. Tyrion offre sette anni per abolirla, con un compenso ai padroni per le perdite, se smetteranno di sostenere i Figli dell’Arpia, e lascia loro il tempo di pensarci.',
@@ -650,7 +650,7 @@ export const season3Chronicles = {
     ),
     // The sixth stage, Meereen and the Dothraki (#1977).
     onScreen(
-      [51, 344],
+      [51, 344, 'the-ring-in-the-grass'],
       { it: 'Impronte di zoccoli', en: 'Hoof prints' },
       {
         it: 'Daario e [[jorah-mormont|Jorah]] cercano [[daenerys-targaryen|Daenerys]] nel Mare Dothraki. Lungo la strada Daario fa ammettere a Jorah di amare Daenerys. Trovano i resti di un montone carbonizzato dal fuoco di [[drogon|Drogon]], e così sanno di essere sulla pista giusta. Lì vicino il terreno è segnato da molte impronte di zoccoli, e Jorah capisce che di lì sono passati dei dothraki. Poi Jorah trova l’anello che Daenerys ha lasciato cadere a terra.',
@@ -666,7 +666,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [56, 343],
+      [56, 343, 'all-of-them-bloodriders'],
       { it: 'Mille navi', en: 'A thousand ships' },
       {
         it: '[[daenerys-targaryen|Daenerys]] cavalca con Daario alla testa del suo nuovo khalasar e chiede quanto ci vorrà per arrivare a Meereen e quante navi servano per portare il suo esercito oltre il Mare Stretto. Una settimana, risponde Daario, e almeno mille navi. Daario le dice che non è una sovrana, ma una conquistatrice. Daenerys ferma il khalasar e va avanti da sola. Quando Daario sta per andarla a cercare, sopra di loro passa l’ombra di un drago, e [[drogon|Drogon]] atterra davanti ai dothraki con Daenerys in groppa.',
@@ -821,7 +821,7 @@ export const season3Chronicles = {
     ),
     // The sixth stage, King’s Landing (#1972).
     onScreen(
-      [53, 344],
+      [53, 344, 'little-birds'],
       { it: 'La regina legittima', en: 'The rightful queen' },
       {
         it: 'Olenna partecipa al concilio ristretto di ser [[kevan-lannister|Kevan]] per chiedere la liberazione dei nipoti, [[margaery-tyrell|Margaery]] e [[loras-tyrell|Loras]]. [[cersei-lannister|Cersei]] entra con [[jaime-lannister|Jaime]] e ser [[gregor-clegane|Gregor]], e rivendica il suo posto di regina. Olenna la corregge: la regina è quella sposata con il re, ed è Margaery. Quando Cersei e Jaime avanzano le loro pretese, Kevan e il concilio escono dalla sala.',
@@ -854,7 +854,7 @@ export const season3Chronicles = {
     ),
     // The sixth stage, Dorne and the Reach (#1980).
     onScreen(
-      [60, 344],
+      [60, 344, 'an-offer-in-the-water-gardens'],
       {
         it: 'Un’offerta nei Giardini dell’Acqua',
         en: 'An offer in the Water Gardens',
@@ -1097,7 +1097,7 @@ export const season3Chronicles = {
     ),
     // The sixth stage, Dorne and the Reach (#1980).
     onScreen(
-      [51, 344],
+      [51, 344, 'the-people-of-dorne'],
       { it: 'Il popolo di Dorne', en: 'The people of Dorne' },
       {
         it: 'Nei Giardini dell’Acqua Ellaria aiuta il principe [[doran-martell|Doran]] a sedersi sulla sedia a rotelle, e i due ricordano [[oberyn-martell|Oberyn]]. Ellaria dice che Doran sarebbe stato un pessimo avventuriero, e Oberyn un pessimo sovrano. Quando il maestro di Doran porta la notizia che [[myrcella-baratheon|Myrcella]] è morta, una delle Serpi delle Sabbie pugnala alla schiena [[areo-hotah|Areo Hotah]], ed Ellaria pugnala Doran al petto. Le altre guardie non fanno nulla. Rigirando il pugnale, Ellaria rinfaccia a Doran di non aver fatto niente quando sono stati uccisi la sorella e il fratello del principe, e gli dice che ora il popolo di Dorne sta con lei. Doran la supplica di risparmiare il figlio, [[trystane-martell|Trystane]]. Ellaria lo deride, e Doran muore.',
@@ -1105,7 +1105,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [60, 344],
+      [60, 344, 'an-offer-in-the-water-gardens'],
       { it: 'Giustizia e vendetta', en: 'Justice and vengeance' },
       {
         it: 'Nei Giardini dell’Acqua Ellaria e le Serpi delle Sabbie ricevono [[olenna-tyrell|Olenna Tyrell]], in lutto per il figlio e per i nipoti. Olenna dice di non fidarsi di Ellaria, per la morte del fratello di [[oberyn-martell|Oberyn]], [[doran-martell|Doran]], e del figlio di Doran, [[trystane-martell|Trystane]], e zittisce le Serpi delle Sabbie quando cercano di parlare. Ellaria dice che devono collaborare per sopravvivere, perché [[cersei-lannister|Cersei]] ha mosso guerra a entrambe. Olenna risponde che, ora che alla sua casata è stato tolto il futuro, la sopravvivenza non le interessa più. Ellaria promette allora a Olenna ciò che Olenna desidera ora: giustizia e vendetta. In quel momento [[varys|Varys]] si fa avanti e lo dice con altre parole: fuoco e sangue.',
@@ -1718,7 +1718,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [58, 344],
+      [58, 344, 'seven-septons'],
       { it: 'Più di una voce', en: 'More than a rumour' },
       {
         it: 'Qyburn avverte [[cersei-lannister|Cersei]] che il Credo Militante è stato fatto entrare nella Fortezza Rossa e chiede di vederla. Più tardi segue Cersei e ser [[gregor-clegane|Gregor]] nella sala del trono, dove re [[tommen-baratheon|Tommen]] vieta il processo per combattimento, rovinando il piano di Cersei di far combattere Gregor per lei. Mentre Tommen esce, Qyburn dice a Cersei, sconvolta, che gli uccelletti di Qyburn hanno indagato su una vecchia voce di cui lei gli aveva parlato, e che è molto più di una voce.',
@@ -1734,7 +1734,7 @@ export const season3Chronicles = {
       },
     ),
     inBooks(
-      [50, 337],
+      [50, 337, 'at-the-castle-gates'],
       { it: 'Ser Robert', en: 'Ser Robert' },
       {
         it: '[[cersei-lannister|Cersei]] conclude la camminata dell’espiazione, nuda per la città, crollando nel cortile della Fortezza Rossa. Lo zio, [[kevan-lannister|Kevan]], ordina di coprirla, e un cavaliere gigantesco con l’armatura e il mantello bianco della Guardia reale la solleva. Qyburn lo presenta come ser [[robert-strong|Robert Strong]], il campione della regina e di suo figlio, e Cersei ne è molto compiaciuta.',
@@ -1952,7 +1952,7 @@ export const season3Chronicles = {
     ),
     // The sixth stage, the Wall (#1973).
     inBooks(
-      [52, 282],
+      [52, 282, 'arrows-for-the-cage'],
       { it: 'La gabbia', en: 'The cage' },
       {
         it: 'A Castello Nero [[melisandre|Melisandre]] brucia Mance Rayder come disertore dei Guardiani della notte, in una gabbia di legno della Foresta Stregata, nonostante [[jon-snow|Jon]] abbia supplicato [[stannis-baratheon|Stannis]] di risparmiarlo. Alla vista della gabbia il coraggio abbandona Mance, che va incontro alla morte implorando pietà, negando di essere un re e urlando alla stregoneria. Jon ordina ai suoi arcieri di colpire Mance con le frecce, una fine degna di un uomo dei Guardiani della notte. Con Mance, Melisandre brucia anche il Corno di Joramun.',
@@ -1960,7 +1960,7 @@ export const season3Chronicles = {
       },
     ),
     inBooks(
-      [55, 303],
+      [55, 303, 'the-man-in-the-bones'],
       { it: 'Vivo sotto un incantesimo', en: 'Alive under a glamour' },
       {
         it: 'Mance Rayder è vivo. L’uomo che si aggira per Castello Nero come il [[lord-of-bones|Lord delle Ossa]], con le ossa addosso e un rubino al polso, è Mance, nascosto da un incantesimo di [[melisandre|Melisandre]], e l’uomo bruciato nella gabbia era il Lord delle Ossa. Melisandre ha chiesto a Mance di andare a prendere la ragazza che ha visto nel fuoco su un cavallo morente, e Mance pensa che sia a ovest del Lago Lungo. Nelle sue stanze Melisandre scioglie l’incantesimo davanti a [[jon-snow|Jon]], e gli dice che Mance gli riporterà la sorella.',
@@ -2092,7 +2092,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [53, 344],
+      [53, 344, 'the-end-of-a-watch'],
       { it: 'Non un dio', en: 'Not a god' },
       {
         it: 'Tormund è nel cortile tra il popolo libero e i confratelli quando [[davos-seaworth|Davos]] accompagna fuori dalle sue stanze [[jon-snow|Jon]], vivo. Tormund dice a Jon che i bruti lo credono un dio, scherza in modo volgare dicendo di sapere che non è così, e abbraccia Jon così forte da fargli male alle ferite. Più tardi, tra la folla, Tormund assiste all’impiccagione dei quattro ammutinati.',
@@ -2100,7 +2100,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [54, 341],
+      [54, 341, 'sansa-at-castle-black'],
       { it: 'Duemila combattenti', en: 'Two thousand fighters' },
       {
         it: 'Tormund guarda [[sansa-stark|Sansa]] arrivare a Castello Nero con [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]], e non riesce a staccare gli occhi da Brienne. A cena, [[jon-snow|Jon]] legge una lettera di [[ramsay-snow|Ramsay]], che minaccia di massacrare i bruti di Castello Nero. Tormund smette di mangiare per ascoltare. Sansa dice che Ramsay ha circa cinquemila uomini; delle migliaia di bruti salvati ad Aspra Dimora, dice Tormund a Jon, solo duemila possono combattere.',
@@ -2124,7 +2124,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [60, 344],
+      [60, 344, 'invited-not-invaders'],
       { it: 'Invitati, non invasori', en: 'Invited, not invaders' },
       {
         it: 'Nella sala grande di Grande Inverno, lord [[yohn-royce|Yohn Royce]] si oppone all’alleanza tra i cavalieri della Valle e gli invasori bruti. Tormund risponde che il popolo libero è stato invitato. [[jon-snow|Jon]] ricorda ai lord che i bruti hanno combattuto al fianco degli uomini del Nord e dei cavalieri della Valle, e hanno vinto. Dopo il discorso della giovane [[lyanna-mormont|Lyanna Mormont]], i lord acclamano Jon Re del Nord.',
@@ -2140,7 +2140,7 @@ export const season3Chronicles = {
       },
     ),
     inBooks(
-      [58, 330],
+      [58, 330, 'the-hostages'],
       {
         it: 'Il passaggio a Castello Nero',
         en: 'The crossing at Castle Black',

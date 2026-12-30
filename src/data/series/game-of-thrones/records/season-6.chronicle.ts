@@ -99,7 +99,7 @@ export const season6Chronicles = {
       },
     ),
     onScreen(
-      [51, 344],
+      [51, 344, 'the-septas-hand'],
       { it: 'Prima la confessione', en: 'Confession first' },
       {
         it: 'La septa Unella legge a [[margaery-tyrell|Margaery]] del peccato nella cella sotto il Grande Tempio. Quando Margaery chiede del fratello, [[loras-tyrell|Loras]], Unella le risponde che prima deve confessare, e quando Margaery insiste, Unella fa per colpirla. L’[[high-sparrow|Alto Passero]] interviene, ferma Unella e la manda a occuparsi degli altri ospiti della Fede. Uscita Unella, ammette con Margaery che a volte Unella spinge troppo in là la sua devozione.',
@@ -115,7 +115,7 @@ export const season6Chronicles = {
       },
     ),
     onScreen(
-      [54, 344],
+      [54, 344, 'the-cobblers-story'],
       { it: 'Leggere senza parlare', en: 'Reading at people' },
       {
         it: 'La septa Unella va a prendere [[margaery-tyrell|Margaery]] in cella e la conduce a un incontro privato con l’[[high-sparrow|Alto Passero]]. Quando l’Alto Passero racconta a Margaery la propria giovinezza, lei riconosce la storia dal Libro dello Sconosciuto, e spiega che Unella gliel’ha letto spesso, senza mai parlarle. L’Alto Passero ride, e conviene che Unella ha l’abitudine di leggere alle persone senza parlare con loro.',
@@ -131,7 +131,7 @@ export const season6Chronicles = {
       },
     ),
     onScreen(
-      [57, 344],
+      [57, 344, 'a-rose-on-paper'],
       { it: 'Un’amica e una maestra', en: 'A friend and teacher' },
       {
         it: 'Ora la septa Unella sorveglia [[margaery-tyrell|Margaery]] a ogni ora, anche quando viene a trovarla la nonna, [[olenna-tyrell|Olenna]]. Olenna insulta la septa, e quando porta Margaery in un’altra stanza Unella le segue. Olenna minaccia di chiamare le guardie, ma Margaery difende ancora la septa. Margaery difende Unella come una vera amica e maestra, e quando Margaery dice di essere devota alla Fede, Unella quasi sorride. Unella non vede Margaery far scivolare in mano a Olenna il disegno di una rosa.',
@@ -149,7 +149,7 @@ export const season6Chronicles = {
   ],
   'robert-strong': [
     inBooks(
-      [50, 337],
+      [50, 337, 'naked-through-the-city'],
       { it: 'Il campione della regina', en: 'The queen’s champion' },
       {
         it: 'Ser Robert Strong è il più recente cavaliere della Guardia reale, un gigante alto otto piedi con armatura e mantello bianchi. Quando [[cersei-lannister|Cersei]] crolla nel cortile della Fortezza Rossa al termine della camminata dell’espiazione, lui la solleva tra le braccia. [[qyburn|Qyburn]] le presenta il cavaliere come il campione della regina e del re suo figlio, e spiega che ser Robert ha fatto voto di silenzio. Cersei ne è molto compiaciuta.',
@@ -176,7 +176,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [57, 316],
+      [57, 316, 'the-giant'],
       { it: 'In ginocchio davanti alla regina', en: 'Kneeling to the queen' },
       {
         it: 'Quando la regina [[selyse-baratheon|Selyse]] arriva a Castello Nero, Wun Wun si inginocchia davanti a lei e alla principessa [[shireen-baratheon|Shireen]], che resta affascinata dal gigante. Il gigante dice qualche parola gentile, ma la storpia, perché sta appena imparando la lingua comune. Quando il giullare saltella via e cade in un cumulo di neve, Wun Wun ride forte, e uno dei cavalieri della regina sguaina la spada. [[jon-snow|Jon]] avverte il cavaliere di non sguainare mai la spada contro un gigante protetto dal diritto dell’ospite. Prima di Castello Nero Wun Wun non aveva mai assaggiato il vino, e gli piace.',
@@ -318,7 +318,7 @@ export const season6Chronicles = {
   ],
   'arnolf-karstark': [
     inBooks(
-      [53, 284],
+      [53, 284, 'a-bath-for-reek'],
       { it: 'Il pupillo degli Stark', en: 'Stark’s ward' },
       {
         it: 'Arnolf Karstark è a Forte Terrore con [[ramsay-snow|Ramsay]] e Hother Umber quando [[big-walder-frey|Grande Walder]] e [[little-walder-frey|Piccolo Walder]] portano su dalle segrete un prigioniero distrutto. Ramsay deride l’uomo davanti agli ospiti, e Arnolf riconosce in lui [[theon-greyjoy|Theon]], un tempo pupillo degli Stark. Ramsay dice al prigioniero che sta per partire per la guerra.',
@@ -334,7 +334,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [54, 334],
+      [54, 334, 'fire-against-the-snow'],
       { it: 'Cavalieri da Karhold', en: 'Riders from Karhold' },
       {
         it: 'Gli uomini di Arnolf Karstark si sono uniti otto giorni fa all’esercito di [[stannis-baratheon|Stannis]], bloccato dalla neve nel villaggio di contadini tra i laghi. Arnolf, castellano di Karhold, torna al villaggio con Stannis e ser Richard Horpe, dopo che il re ha passato quattro giorni sul tetto di una torre accanto a un fuoco. Si dice che Arnolf potrebbe tenere Grande Inverno per Stannis, se il re la riprenderà. Poi Stannis autorizza gli uomini della regina a bruciare quattro cannibali in sacrificio al Signore della Luce, e assiste fino alla fine.',
@@ -378,7 +378,7 @@ export const season6Chronicles = {
   ],
   'lyanna-mormont': [
     onScreen(
-      [57, 344],
+      [57, 344, 'sixty-two-men'],
       { it: 'La lady dell’Isola dell’Orso', en: 'The lady of Bear Island' },
       {
         it: 'Lyanna Mormont, a dieci anni a capo di Casa Mormont, riceve sull’Isola dell’Orso [[jon-snow|Jon Snow]], [[sansa-stark|Sansa Stark]] e [[davos-seaworth|Davos Seaworth]]. Liquida i loro convenevoli sulla madre [[maege-mormont|Maege]] e sullo zio [[jeor-mormont|Jeor]], e chiede che cosa vogliano. Dice che Casa Stark è morta, che i suoi uomini le servono per difendere l’isola, e che un bastardo e una ragazza sposata due volte con casate nemiche non possono dirsi Stark. Poi Davos le parla del proprio passato e della guerra tra i vivi e i morti. Lyanna accetta di concedere sessantadue uomini, tutti quelli che può, e promette che ogni Mormont combatte come dieci uomini.',
@@ -386,7 +386,7 @@ export const season6Chronicles = {
       },
     ),
     onScreen(
-      [60, 344],
+      [60, 344, 'king-in-the-north'],
       { it: 'Il Nord ricorda', en: 'The North remembers' },
       {
         it: 'Nella sala grande di Grande Inverno i cavalieri della Valle, i lord del Nord e il popolo libero litigano. Lyanna si alza e rimprovera lord [[wyman-manderly|Wyman Manderly]], lord [[robett-glover|Robett Glover]] e lord Cerwyn per aver rifiutato la chiamata di [[jon-snow|Jon]] e [[sansa-stark|Sansa]]. Dichiara che Casa Mormont ricorda che il Nord non conosce altro re che il Re del Nord, il cui nome è Stark. Non le importa che Jon sia un bastardo: nelle sue vene scorre il sangue di Ned Stark, ed è lui il re di Lyanna. Wyman, Robett e gli altri seguono l’esempio di Lyanna, e lei esulta mentre acclamano Jon Re del Nord.',
@@ -407,7 +407,7 @@ export const season6Chronicles = {
   // Braavos (#1976).
   'lady-crane': [
     onScreen(
-      [55, 344],
+      [55, 344, 'a-task-at-the-playhouse'],
       {
         it: 'L’attrice che interpreta Cersei',
         en: 'The actress who plays Cersei',
@@ -437,7 +437,7 @@ export const season6Chronicles = {
   // Meereen and the Dothraki (#1977).
   'moro': [
     onScreen(
-      [51, 344],
+      [51, 344, 'drogos-widow'],
       { it: 'Un dono per il khal', en: 'A gift for the khal' },
       {
         it: 'Due dothraki portano in dono a khal Moro una donna con le mani legate: [[daenerys-targaryen|Daenerys]]. Moro vuole violentarla, ma Daenerys gli dice di essere la vedova di khal Drogo. Moro la slega e le promette che non le sarà fatto alcun male. Quando Daenerys chiede a Moro di riaccompagnarla a Meereen, in cambio di mille cavalli, la moglie di Moro le dice che dovrà passare il resto dei suoi giorni tra le dosh khaleen, le vedove dei khal, nel tempio di Vaes Dothrak.',
@@ -471,7 +471,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [56, 315],
+      [56, 315, 'the-suns-son'],
       { it: 'Un patto stretto a Braavos', en: 'A pact made in Braavos' },
       {
         it: 'Lasciata la Compagnia del Vento per la compagnia di [[daario-naharis|Daario]], Quentyn e i suoi due compagni vengono portati davanti a [[daenerys-targaryen|Daenerys]] e rivelano chi sono. Quentyn le mostra un patto segreto, firmato molto tempo prima, per suggellare un’alleanza tra Dorne e la sua casa con le nozze di suo fratello Viserys e di una principessa di Dorne. Daenerys ride quando scopre chi è Quentyn. Si rifiuta di sposarlo, e quando i dorniani le rivolgono un’ultima supplica prima delle sue nozze, lei la respinge e sposa [[hizdahr-zo-loraq|Hizdahr]].',
@@ -487,7 +487,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [59, 331],
+      [59, 331, 'a-head-at-court'],
       { it: 'Torna a Dorne', en: 'Go home to Dorne' },
       {
         it: 'Alla corte di re [[hizdahr-zo-loraq|Hizdahr]], [[barristan-selmy|ser Barristan]], che un tempo ha servito nella Guardia reale con il principe Lewyn Martell di Dorne, vede Quentyn e i suoi compagni e si chiede se le locuste avvelenate dovessero aprire la strada a un matrimonio dorniano. Poi gli inviati di Yunkai mostrano la testa dell’ammiraglio della regina. In seguito Barristan esorta i dorniani a tornare subito a casa, perché il re ha notato Quentyn, e si offre di pagare il loro viaggio. Quando Barristan racconta loro del tentativo di avvelenare la regina o il suo consorte, lo sgomento di Quentyn convince Barristan che i dorniani non c’entrano.',
@@ -555,7 +555,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [58, 327],
+      [58, 327, 'a-meeting-in-the-stables'],
       { it: 'Veleno nelle locuste', en: 'Poison in the locusts' },
       {
         it: 'Skahaz, che non comanda più la guardia cittadina, fa sapere tramite [[missandei|Missandei]] che desidera incontrare in segreto [[barristan-selmy|ser Barristan]]. Nelle stalle, al tramonto, dice a Barristan che i Figli dell’Arpia hanno avvelenato le locuste mangiate da [[strong-belwas|Belwas il Forte]] per uccidere la regina; che Volantis ha mandato la sua flotta; e che [[hizdahr-zo-loraq|Hizdahr]] intende aprirle le porte. Skahaz chiede a Barristan di convincere [[grey-worm|Verme Grigio]]. Barristan accetta di agire contro Hizdahr, se la sua colpa potrà essere provata.',
@@ -590,7 +590,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [52, 286],
+      [52, 286, 'no-wine-for-the-dwarf'],
       { it: 'Niente vino per il nano', en: 'No wine for the dwarf' },
       {
         it: 'Mentre la barca di Griff scende lungo il Rhoyne, Griff proibisce il vino al nano [[tyrion-lannister|Tyrion]] e gli ordina di mettere per iscritto tutto ciò che sa dei draghi, anche se Tyrion fa il buffone per l’equipaggio vestito da giullare. Mentre [[duck|Duck]] addestra con la spada il figlio di Griff, Griff butta Duck nel fiume con una spallata. Quando Tyrion ride, Griff getta in acqua anche Tyrion.',
@@ -598,7 +598,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [53, 290],
+      [53, 290, 'fog-on-the-river'],
       { it: 'Uomini di pietra nella nebbia', en: 'Stone men in the fog' },
       {
         it: 'In una fitta nebbia sul fiume, oltre le rovine di Chroyane, Griff teme un attacco e ordina al figlio di scendere sottocoperta con la septa. Allora [[tyrion-lannister|Tyrion]] rivela che secondo lui il ragazzo è il principe Aegon, figlio di Rhaegar, e Griff è Jon Connington, un tempo Primo Cavaliere del Re Folle; Tyrion rivela anche di essere un Lannister. Non c’è tempo per parlarne: degli uomini di pietra saltano sulla barca, e uno di loro trascina Tyrion nel fiume.',
@@ -614,7 +614,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [54, 296],
+      [54, 296, 'the-golden-companys-camp'],
       {
         it: 'Il campo della Compagnia Dorata',
         en: 'The Golden Company’s camp',
@@ -625,7 +625,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [59, 333],
+      [59, 333, 'back-at-griffins-roost'],
       { it: 'Di nuovo al Posatoio del Grifone', en: 'Back at Griffin’s Roost' },
       {
         it: 'Jon Connington e la Compagnia Dorata sono sbarcati nelle Terre della Tempesta e hanno preso di sorpresa il Posatoio del Grifone, perdendo solo quattro uomini. Lasciati gli ufficiali, Jon percorre i camminamenti e ricorda la propria sconfitta a Tempio di Pietra, che costò cara a Rhaegar; giura che non deluderà [[young-griff|il principe]] come allora. Quasi tutto il castello giura fedeltà a Jon. [[haldon|Haldon]], che ora svolge il lavoro del maestro ucciso, esorta Jon a conquistarsi i lord offrendo in matrimonio la mano dello stesso Jon e quella del principe, ma Jon rifiuta. In privato Jon cura il morbo grigio con il vino. Quattro giorni dopo arriva il principe, con [[duck|Duck]] come primo cavaliere della propria Guardia reale, una scelta che Jon aveva osteggiato. Jon intende prendere Capo Tempesta entro dieci giorni, e il principe dice che guiderà l’attacco di persona.',
@@ -635,7 +635,7 @@ export const season6Chronicles = {
   ],
   'young-griff': [
     inBooks(
-      [54, 296],
+      [54, 296, 'the-golden-companys-camp'],
       { it: 'Salpare subito a ovest', en: 'Sail west at once' },
       {
         it: 'Griff il Giovane arriva al campo della Compagnia Dorata vicino a Volon Therys con [[griff|Jon Connington]], che lo ha cresciuto come un figlio, e con [[haldon|Haldon]]. Lì Jon presenta Griff il Giovane agli ufficiali come il principe Aegon, figlio di Rhaegar. Gli ufficiali sono turbati perché [[daenerys-targaryen|Daenerys]] è rimasta a Meereen. Griff il Giovane propone invece di salpare subito per Westeros e di cercare appoggio a Dorne, confidando che Daenerys si unirà alla guerra una volta cominciata. Il piano, che per primo gli aveva suggerito [[tyrion-lannister|Tyrion]], conquista tutti gli ufficiali tranne il comandante della compagnia. Poi Griff il Giovane viene accompagnato a visitare il campo.',
@@ -643,7 +643,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [59, 333],
+      [59, 333, 'back-at-griffins-roost'],
       { it: 'La Guardia reale del principe', en: 'The prince’s Kingsguard' },
       {
         it: 'Quattro giorni dopo la presa del Posatoio del Grifone, Griff il Giovane, presentato come il principe Aegon, vi arriva con [[duck|Duck]], che il principe ha nominato primo cavaliere della propria Guardia reale. [[griff|Jon Connington]] avrebbe voluto lasciare posti per cavalieri famosi e per i figli cadetti dei grandi lord, ma al principe interessano solo uomini pronti a morire per lui. Jon intende prendere Capo Tempesta entro dieci giorni. Il principe è d’accordo, con un cambiamento: guiderà l’attacco di persona.',
@@ -653,7 +653,7 @@ export const season6Chronicles = {
   ],
   'haldon': [
     inBooks(
-      [52, 280],
+      [52, 280, 'fetching-the-dwarf'],
       { it: 'A prendere il nano', en: 'Fetching the dwarf' },
       {
         it: 'All’alba Haldon, un mezzo maestro, e [[duck|Duck]] raggiungono lungo la strada la lettiga di [[illyrio-mopatis|Illyrio]]. Prendono in consegna le provviste di Illyrio e un nano, [[tyrion-lannister|Tyrion]], che Illyrio chiama Yollo, e cavalcano con il nano fino al fiume. Lungo la strada Haldon e Tyrion mettono alla prova l’uno la cultura libresca dell’altro, e Tyrion capisce che con Haldon deve stare attento. A Ghoyan Drohe raggiungono la barca dove li aspetta il loro capo, [[griff|Griff]].',
@@ -687,7 +687,7 @@ export const season6Chronicles = {
   ],
   'duck': [
     inBooks(
-      [52, 280],
+      [52, 280, 'fetching-the-dwarf'],
       { it: 'Storie di pirati di fiume', en: 'Tales of river pirates' },
       {
         it: 'Duck, un cavaliere robusto, cavalca con [[haldon|Haldon]] incontro alla lettiga di [[illyrio-mopatis|Illyrio]] per prendere un nano, [[tyrion-lannister|Tyrion]], e portarlo al loro capo, [[griff|Griff]]. Sulla strada per il fiume Duck stuzzica Tyrion con storie di pirati di fiume, e racconta di come Griff lo abbia preso con sé e nominato cavaliere, e di come Duck abbia avuto il suo nome. A Ghoyan Drohe raggiungono la barca di Griff.',
@@ -695,7 +695,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [52, 286],
+      [52, 286, 'no-wine-for-the-dwarf'],
       { it: 'Allenamento con la spada', en: 'Sword practice' },
       {
         it: 'Duck scende lungo il Rhoyne sulla barca di [[griff|Griff]] con il resto del gruppo e un nano, [[tyrion-lannister|Tyrion]]. Dopo la colazione, Duck addestra con la spada il figlio di Griff. Durante l’allenamento Griff butta Duck nel fiume con una spallata, e quando Tyrion ride, Griff getta in acqua anche Tyrion.',
@@ -703,7 +703,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [59, 333],
+      [59, 333, 'back-at-griffins-roost'],
       { it: 'Primo della Guardia reale', en: 'First of the Kingsguard' },
       {
         it: 'Duck è sbarcato nelle Terre della Tempesta con la Compagnia Dorata. [[young-griff|Griff il Giovane]], presentato come il principe Aegon, ha nominato Duck primo cavaliere della Guardia reale del principe, e quattro giorni dopo la presa del Posatoio del Grifone Duck vi arriva con il principe. [[griff|Jon Connington]], che ha nominato cavaliere Duck, ritiene Duck solido e leale, ma avrebbe voluto cavalieri di maggior fama; il principe vuole cavalieri pronti a morire per lui.',
@@ -741,7 +741,7 @@ export const season6Chronicles = {
   ],
   'moqorro': [
     inBooks(
-      [55, 305],
+      [55, 305, 'dragons-in-the-flames'],
       { it: 'Le preghiere della sera', en: 'The evening prayers' },
       {
         it: 'Moqorro, un sacerdote rosso che il tempio di Volantis ha mandato a [[daenerys-targaryen|Daenerys]], viaggia sulla Selaesori Qhoran con cinque soldati del tempio. Sul ponte guida le preghiere della sera. Quando il nano [[tyrion-lannister|Tyrion]] chiede a Moqorro che cosa veda nelle fiamme, Moqorro risponde draghi, con Tyrion in mezzo a loro. Vicino alla costa di Valyria, Moqorro dice a Tyrion che altri cercano Daenerys, e che ne vede le ombre, soprattutto quella di una cosa alta e contorta con un solo occhio nero e dieci braccia, che naviga su un mare di sangue.',
@@ -757,7 +757,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [57, 328],
+      [57, 328, 'a-priest-from-the-sea'],
       { it: 'Fuoco per una mano infetta', en: 'Fire for a festering hand' },
       {
         it: 'Dieci giorni dopo la tempesta, la Grief, una delle navi della Flotta di Ferro, trova Moqorro aggrappato a un relitto e lo porta da [[victarion-greyjoy|Victarion Greyjoy]], vicino all’Isola dei Cedri. Gli uomini di ferro vogliono mettere a morte il sacerdote, ma Moqorro resta calmo. Moqorro dice a Victarion di sapere che Victarion cerca [[daenerys-targaryen|Daenerys]], e che senza l’aiuto del sacerdote Victarion morirà per la mano ferita. Con il fuoco Moqorro guarisce la mano infetta, e Victarion fa uccidere il maestro della flotta.',
@@ -775,7 +775,7 @@ export const season6Chronicles = {
   ],
   'yezzan-zo-qaggaz': [
     inBooks(
-      [57, 319],
+      [57, 319, 'sold-outside-meereen'],
       { it: 'Un’asta contesa', en: 'A bidding war' },
       {
         it: 'Al mercato degli schiavi davanti a Meereen, Yezzan zo Qaggaz, un Saggio Padrone di Yunkai enormemente grasso, batte gli altri offerenti, tra cui un capitano mercenario, e si aggiudica il nano [[tyrion-lannister|Tyrion]] e una nana. Su insistenza di Tyrion, il sorvegliante di Yezzan compra anche [[jorah-mormont|Jorah]]. Nel padiglione di Yezzan i due nani conoscono gli altri schiavi preziosi del padrone e ricevono il collare. Quella sera Yezzan fa giostrare i due nani per i suoi ospiti, tra cui il comandante yunkai, e vince dell’oro scommettendo su Tyrion a cyvasse. Soddisfatto, Yezzan annuncia che i nani giostreranno di nuovo nella Fossa di Daznak.',
@@ -793,7 +793,7 @@ export const season6Chronicles = {
   ],
   'ben-plumm': [
     inBooks(
-      [58, 329],
+      [58, 329, 'out-of-the-camp'],
       { it: 'Un nano tra le tende', en: 'A dwarf at the tents' },
       {
         it: 'Ben Plumm, detto Ben il Marrone, comanda i Secondi Figli, mercenari passati dalla parte di Yunkai. Quando il nano [[tyrion-lannister|Tyrion]] arriva alle tende della compagnia con [[jorah-mormont|Jorah]] e una nana, in fuga dal loro padrone morente, [[yezzan-zo-qaggaz|Yezzan]], i mercenari riconoscono in Tyrion il nano che Plumm aveva cercato di comprare al mercato degli schiavi e lo portano da Plumm. Tyrion fa capire di sapere che Plumm l’ha riconosciuto, e parla del sangue Targaryen nella famiglia di Plumm. Plumm riconosce Jorah a prima vista. Tyrion convince Plumm a non portare la testa di Tyrion a [[cersei-lannister|Cersei]] in cambio di un titolo di lord, ma a prendere Tyrion e Jorah nella compagnia; poi Tyrion propone una partita a cyvasse.',
