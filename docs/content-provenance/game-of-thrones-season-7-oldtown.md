@@ -35,13 +35,20 @@ every person those sections link to. Historical figures linked only in the
 episodes' commentary (Behind the scenes, In the books) are not listed, unless
 the commentary says the name is shown on screen.
 
-Counts: 0 filed, 1 pending, the rest omitted or other groups'.
+Counts: 1 filed (by #2601), 1 pending, the rest omitted or other groups'.
 
 ## Filed
 
-None. Ebrose, the group's one newcomer seen in more than one episode, has no
-explicit naming signal on the pages read. Weyland, named over his body in a
-single scene, is omitted as a bit part, with an owner check.
+- **Weyland** (`weyland`, show only), filed by #2601 under the owner's ruling of
+  2026-12-30 that a corpse named on screen counts as a character. Gate **61**,
+  "Dragonstone": over the body Ebrose and Sam dissect, Ebrose says "Maester
+  Weyland. A drinker's liver..." (Weyland page, quote cited to the episode). The
+  episode's synopsis says only that Sam helps dissect a corpse. Status
+  `deceased` from the gate; affiliation the Citadel. Chapter 344 only orders
+  him: the books have no Weyland. Filed in `season-7.ts`.
+
+Ebrose, the group's one newcomer seen in more than one episode, has no explicit
+naming signal on the pages read (see Pending).
 
 ## Pending
 
@@ -66,13 +73,6 @@ episode, show only.
 ## Omitted
 
 - **Bit parts, one scene in the stage:**
-  - Weyland ("Dragonstone", 61): the dead maester whose body Ebrose and Sam
-    dissect. He is seen only as a corpse, and his page quotes Ebrose naming him
-    over the body ("Maester Weyland. A drinker's liver..."). Owner check: file
-    him at 61 if a named corpse in one scene should have a record, as Hoster
-    Tully, filed with stage 1 for book chapter 72, takes his show gate (23) from
-    his funeral under "a named corpse counts"; the stage-4 bit parts Lowell and
-    Sally were omitted with the same check.
   - Sandhu ("Eastwatch", 65): the archmaester who mocks Sam at the Conclave. His
     name comes from the credits; no line his page or the episode page quotes
     says it.
