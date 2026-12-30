@@ -156,7 +156,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [12, 86],
+      [12, 86, 'rakharos-head'],
       { it: 'La testa di Rakharo', en: 'Rakharo’s head' },
       {
         it: 'Nel Deserto Rosso il khalasar aspetta i cavalieri di sangue sotto il sole, e l’acqua scarseggia. Il cavallo di [[rakharo|Rakharo]] torna senza di lui. [[jorah-mormont|Ser Jorah]] trova nella bisaccia la testa di Rakharo e la sua treccia tagliata, e pensa che lo abbia ucciso un khalasar rivale. [[irri|Irri]] teme che, mutilato così, Rakharo non possa raggiungere l’aldilà dei dothraki. Daenerys promette di celebrare il suo funerale e di bruciarne il corpo, perché possa raggiungere i suoi antenati.',
@@ -239,7 +239,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [20, 122],
+      [20, 122, 'the-house-of-the-undying'],
       { it: 'La Casa degli Eterni', en: 'The House of the Undying' },
       {
         it: 'Daenerys entra da sola nella Casa degli Eterni, con Drogon. [[pyat-pree|Pyat Pree]] le dice di prendere sempre la porta a destra, di salire soltanto e di non entrare in nessuna stanza. Lei vede visioni del passato e di giorni che verranno. Gli Eterni le parlano nella testa di tre fuochi, tre cavalcature e tre tradimenti, poi cercano di divorarla, finché Drogon non fa a pezzi il loro cuore. Daenerys fugge dalla casa in fiamme. Fuori Pyat Pree la aggredisce con un pugnale: la frusta di [[jhogo|Jhogo]] gli fa volare via la lama e [[rakharo|Rakharo]] lo butta a terra. [[jorah-mormont|Ser Jorah]] la stringe a sé.',
@@ -1435,7 +1435,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [12, 86],
+      [12, 86, 'rakharos-head'],
       { it: 'Il cavallo senza cavaliere', en: 'The riderless horse' },
       {
         it: 'Il cavallo di Rakharo torna al khalasar senza di lui, dipinto per la guerra. Nella bisaccia [[jorah-mormont|ser Jorah]] trova la testa e la treccia tagliata di Rakharo, e pensa che lo abbia ucciso un khalasar rivale. [[irri|Irri]] teme che lo spirito di Rakharo non possa raggiungere l’aldilà, e [[daenerys-targaryen|Daenerys]] promette per lui un funerale.',
@@ -1451,7 +1451,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [20, 122],
+      [20, 122, 'the-house-of-the-undying'],
       { it: 'Lo stregone a terra', en: 'The warlock on the ground' },
       {
         it: 'Rakharo aspetta fuori dalla Casa degli Eterni con [[jorah-mormont|ser Jorah]] e gli altri cavalieri di sangue, mentre [[daenerys-targaryen|Daenerys]] entra da sola. Quando lei fugge dalla casa in fiamme, [[pyat-pree|Pyat Pree]] la aggredisce con un pugnale. La frusta di [[jhogo|Jhogo]] fa volare via la lama, e Rakharo butta a terra lo stregone.',
@@ -1982,7 +1982,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [20, 142],
+      [20, 142, 'bastard-blood'],
       { it: 'Sangue bastardo', en: 'Bastard blood' },
       {
         it: 'Con i bruti sempre più vicini, [[qhorin-halfhand|Qhorin]] manda [[ebben|Ebben]] verso est e [[stonesnake|Stonesnake]] a piedi ad avvertire il lord comandante. Fa recitare il giuramento a Jon insieme a lui, poi gli ordina di arrendersi quando li prenderanno, e di fare qualunque cosa i bruti gli chiedano, per scoprire i loro piani. Il [[lord-of-bones|Lord delle Ossa]] li raggiunge con [[ygritte|Ygritte]] e con la testa di Ebben. Jon si arrende, e Qhorin dice che il sangue bastardo è vile. Quando gli ordinano di uccidere Qhorin per mettersi alla prova, Jon lo abbatte nel momento in cui [[ghost-direwolf|Spettro]] morde la gamba del ranger. I bruti accolgono Jon, e Ygritte gli dice che Mance Rayder marcia sulla Barriera.',
@@ -2538,7 +2538,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [15, 117],
+      [15, 117, 'three-parties'],
       { it: 'Tre gruppi', en: 'Three parties' },
       {
         it: 'Nella tenda di Jeor Mormont, [[qhorin-halfhand|Qhorin il Monco]] riferisce quello che gli ha detto un prigioniero: Mance Rayder ha dei warg e dei mammut, e vuole abbattere la Barriera. Mance cerca qualcosa di potente sulle vette delle montagne. Qhorin consiglia di mandare esploratori, e Mormont è d’accordo. [[jarman-buckwell|Jarman Buckwell]] porterà quattro uomini su per le montagne, [[thoren-smallwood|Thoren Smallwood]] guiderà un gruppo lungo il fiume, e Qhorin ne porterà un terzo in un passo. Qhorin sceglie l’attendente di Mormont, [[jon-snow|Jon]], tra i suoi uomini.',
@@ -4222,7 +4222,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [12, 82],
+      [12, 82, 'janos-slynts-dinner'],
       { it: 'La cena di Janos Slynt', en: 'Janos Slynt’s dinner' },
       {
         it: 'Tyrion cena con [[janos-slynt|Janos Slynt]], comandante della Guardia cittadina, che ammette senza problemi la sua parte nel massacro dei bastardi di Robert ma non dice chi l’abbia ordinato. Tyrion lo fa arrestare e lo manda alla Barriera a prendere il nero, e affida la Guardia cittadina a [[bronn|Bronn]]. [[varys|Varys]] ha scoperto [[shae|Shae]] nella Torre del Primo Cavaliere e glielo fa capire. Tyrion conclude che il massacro l’ha ordinato [[joffrey-baratheon|Joffrey]], e avverte [[cersei-lannister|Cersei]] che sta perdendo il popolo.',
@@ -8451,7 +8451,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [11, 76],
+      [11, 76, 'a-fool-not-a-corpse'],
       { it: 'Dalla parte di Sansa', en: 'On Sansa’s side' },
       {
         it: 'Al torneo per il giorno del nome di [[joffrey-baratheon|Joffrey]], il re ordina di affogare nel vino [[dontos-hollard|ser Dontos Hollard]], arrivato tardi e ubriaco. Quando [[sansa-stark|Sansa]] dice che ordinare una morte nel proprio giorno del nome porta sfortuna, Joffrey la liquida come superstizione, ma Sandor le dà ragione, e invece di essere ucciso Dontos diventa il giullare del re.',
@@ -8783,7 +8783,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [12, 82],
+      [12, 82, 'janos-slynts-dinner'],
       { it: 'Mandato alla Barriera', en: 'Sent to the Wall' },
       {
         it: '[[tyrion-lannister|Tyrion]] invita Janos a cena e lo interroga sul massacro dei bastardi reali. Janos ammette senza problemi la sua parte, ma non dice chi abbia dato l’ordine. Tyrion lo fa arrestare e lo manda ai Guardiani della notte, e affida a [[bronn|Bronn]] il comando della Guardia cittadina.',
@@ -12351,7 +12351,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [11, 76],
+      [11, 76, 'a-fool-not-a-corpse'],
       { it: 'Un giullare, non un morto', en: 'A fool, not a corpse' },
       {
         it: 'Al torneo per il giorno del nome di [[joffrey-baratheon|Joffrey]], il re ordina di affogare nel vino [[dontos-hollard|ser Dontos Hollard]], arrivato tardi e ubriaco. Sansa gli dice che ordinare una morte nel proprio giorno del nome porta sfortuna. Joffrey la chiama superstizione, ma [[sandor-clegane|Sandor Clegane]] le dà ragione, e Sansa convince il re a fare di Dontos il suo giullare. Dontos le è grato. Poi [[tyrion-lannister|Tyrion]] torna in città.',
@@ -13950,7 +13950,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [18, 130],
+      [18, 130, 'hiding-in-the-crypts'],
       { it: 'Nascosti nelle cripte', en: 'Hiding in the crypts' },
       {
         it: 'Bran e gli altri non sono rimasti alla fattoria: sono tornati indietro lungo un torrente per depistare i cani, e ora si nascondono nelle cripte sotto Grande Inverno, sotto il naso di [[theon-greyjoy|Theon]]. Il maestro [[luwin|Luwin]] segue [[osha|Osha]] quando lei porta loro del pane. Capisce che i corpi bruciati erano i due orfani che Bran aveva mandato alla fattoria, e le chiede di non dirlo ai ragazzi, perché Bran se ne darebbe la colpa. Bran, seduto lì vicino al buio, sente tutto.',
@@ -13966,7 +13966,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [20, 143],
+      [20, 143, 'not-dead-but-broken'],
       { it: 'Non morto, ma spezzato', en: 'Not dead, but broken' },
       {
         it: 'Per tre giorni Bran ha vissuto come [[summer-direwolf|Estate]], guardando Grande Inverno bruciare dalla Foresta del Lupo, mentre il suo corpo restava nascosto nelle cripte. Lo sveglia Jojen. Prendono delle spade dalle tombe, [[hodor|Hodor]] sposta la pietra davanti alla porta, e trovano il castello in cenere e il maestro [[luwin|Luwin]] morente nel parco degli dei. Dopo gli ultimi consigli di Luwin, Bran parte verso nord con Jojen, Meera, Hodor ed Estate, mentre [[osha|Osha]] porta [[rickon-stark|Rickon]] per un’altra strada. Grande Inverno non è morto, pensa Bran, è solo spezzato, come lui.',
@@ -14727,7 +14727,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [18, 130],
+      [18, 130, 'hiding-in-the-crypts'],
       { it: 'Il pane nelle cripte', en: 'Bread in the crypts' },
       {
         it: 'Luwin vede [[osha|Osha]] scendere di nascosto nelle cripte con del pane e la segue. Lei gli spiega che, arrivati alla fattoria, sono tornati indietro lungo un torrente per nascondere il loro odore ai cani. Luwin capisce che i corpi bruciati erano i due orfani che [[bran-stark|Bran]] aveva mandato alla fattoria. Chiede a Osha di non dirlo ai ragazzi, perché Bran se ne darebbe la colpa, ma Bran li ascolta, nascosto dietro un angolo.',
@@ -14843,7 +14843,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [20, 143],
+      [20, 143, 'not-dead-but-broken'],
       { it: 'La pietra alla porta', en: 'The stone at the door' },
       {
         it: 'Hodor è fuggito da Grande Inverno con [[bran-stark|Bran]] nella gerla, e si è nascosto con gli altri nelle cripte. Quando escono, è Hodor a spostare l’enorme pietra che blocca la porta della cripta. Trovano il castello in cenere e il maestro [[luwin|Luwin]] morente nel parco degli dei. Poi Hodor va a nord con Bran, Jojen, Meera ed [[summer-direwolf|Estate]].',
@@ -15387,7 +15387,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [20, 142],
+      [20, 142, 'bastard-blood'],
       { it: 'Il morso', en: 'The bite' },
       {
         it: 'Quando i bruti del [[lord-of-bones|Lord delle Ossa]] raggiungono [[jon-snow|Jon]] e [[qhorin-halfhand|Qhorin]], Jon si arrende, come Qhorin gli ha ordinato. Per mettersi alla prova deve uccidere il ranger. Spettro si lancia e morde il polpaccio di Qhorin, e in quell’attimo Jon abbatte Qhorin con Lungo Artiglio. I bruti accolgono Jon come uno di loro.',
@@ -15721,7 +15721,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [20, 141],
+      [20, 141, 'the-secret-wedding'],
       { it: 'Non libero di amare', en: 'Not free to love' },
       {
         it: '[[robb-stark|Robb]] va nella tenda di Catelyn per dirle che intende rompere il fidanzamento con una Frey e sposare [[talisa-maegyr|Talisa]]. Catelyn gli racconta che lei ed [[eddard-stark|Eddard]] non si amavano quando si sposarono, e che il loro amore è cresciuto col tempo, e lo mette in guardia dal rompere un giuramento per passione. Robb risponde che lei non ha il diritto di dare dell’avventato a nessuno. Contro il consiglio della madre, sposa Talisa in segreto.',
@@ -16014,7 +16014,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [20, 141],
+      [20, 141, 'the-secret-wedding'],
       { it: 'Le nozze segrete', en: 'The secret wedding' },
       {
         it: 'Robb dice a sua madre, [[catelyn-stark|Catelyn]], che ama [[talisa-maegyr|Talisa]] e non sposerà una figlia di [[walder-frey|Walder Frey]]. Catelyn lo mette in guardia dal rompere il giuramento, e gli racconta che lei e [[eddard-stark|Eddard]] non si amavano quando si sposarono, ma che il loro amore è cresciuto col tempo. Robb risponde che, dopo aver liberato [[jaime-lannister|Jaime]], lei non ha il diritto di dare dell’avventato a nessuno. Quella notte un septon sposa in segreto Robb e Talisa.',

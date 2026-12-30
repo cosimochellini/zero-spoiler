@@ -64,6 +64,21 @@ const storiesAt = (
 const subjectsOf = (stories: ArcStory[]): string[][] =>
   stories.map(({ subjects }) => subjects.map(({ id }) => id))
 
+/**
+ * The Game of Thrones stories a reader sees: an episode reader on a season's
+ * page, a book reader, who has no season page, on the home page.
+ */
+function thronesStories(
+  season: string,
+  bookmark: NonNullable<Bookmark>,
+  locale: Locale,
+): ArcStory[] {
+  const r = readerFor(THRONES, bookmark, locale)
+  return bookmark.mode === 'chapter' ?
+      homePage(r).stories
+    : storiesFor(season, r)
+}
+
 /** The stories whose subjects include a character. */
 const toldBy = (stories: ArcStory[], id: string): ArcStory[] =>
   stories.filter(({ subjects }) =>
@@ -280,14 +295,8 @@ describe('an arc page’s stories', () => {
       // filed; Ilyn and Yoren tell it too. Sansa's, Arya's, Joffrey's and
       // Cersei's stand apart: each tells a beat Eddard's leaves out. A
       // book reader has no season page, so the home page gathers it there.
-      const storiesOf = (bookmark: NonNullable<Bookmark>): ArcStory[] => {
-        const r = readerFor(THRONES, bookmark, locale)
-        return bookmark.mode === 'chapter' ?
-            homePage(r).stories
-          : storiesFor('season-1', r)
-      }
       for (const bookmark of [episode(9), chapter(66)]) {
-        const stories = storiesOf(bookmark)
+        const stories = thronesStories('season-1', bookmark, locale)
 
         expect(subjectsOf(titled(stories, shown))).toStrictEqual([
           ['eddard-stark', 'ilyn-payne', 'yoren'],
@@ -298,11 +307,41 @@ describe('an arc page’s stories', () => {
         expect(JSON.stringify(stories)).not.toContain('before-the-great-sept')
       }
       for (const bookmark of [episode(8), chapter(65)]) {
-        const stories = storiesOf(bookmark)
+        const stories = thronesStories('season-1', bookmark, locale)
 
         expect(stories).not.toStrictEqual([])
         expect(titled(stories, shown)).toStrictEqual([])
       }
+    },
+  )
+
+  it.each([
+    ['en', 11, ['A fool, not a corpse', 'On Sansa’s side']],
+    ['it', 11, ['Un giullare, non un morto', 'Dalla parte di Sansa']],
+    ['en', 142, ['Bastard blood', 'The bite']],
+    ['it', 142, ['Sangue bastardo', 'Il morso']],
+  ] as const)(
+    'tells a season 2 scene two chronicles title apart once (%s, %s)',
+    (locale, count, [shown, other]) => {
+      // The gates already filed: episode 11, "The North Remembers", where
+      // Sansa talks Joffrey out of drowning Dontos and Sandor backs her (the
+      // show's telling), and chapter 142, Jon VIII of A Clash of Kings, where
+      // Ghost bites Qhorin and Jon cuts him down (the books'). The first
+      // filed telling is shown, with both subjects.
+      const [at, tellers] =
+        count === 11 ?
+          [episode, ['sansa-stark', 'sandor-clegane']]
+        : [chapter, ['jon-snow', 'ghost-direwolf']]
+      const stories = thronesStories('season-2', at(count), locale)
+
+      expect(subjectsOf(titled(stories, shown))).toStrictEqual([tellers])
+      expect(toldBy(titled(stories, other), tellers[1] ?? '')).toStrictEqual([])
+      // One unit before, the scene is not told: season 2 has no page open
+      // to an episode reader yet, so the home page is checked.
+      const before = homePage(readerFor(THRONES, at(count - 1), locale))
+
+      expect(before.stories).not.toStrictEqual([])
+      expect(titled(before.stories, shown)).toStrictEqual([])
     },
   )
 
