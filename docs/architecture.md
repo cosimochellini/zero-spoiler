@@ -580,11 +580,11 @@ The fifth stage, season 5 and the whole of _A Feast for Crows_, prologue to
 chapter 45 (episodes 41–50, site chapters 226–271), was filed under #1834 in
 `records/season-5.ts` and its `SEASON_5_PLACES`; _A Dance with Dragons_ (site
 chapters 272–344) waits for stage 6. The heading's drawing, the Titan of
-Braavos, is in `art/seasons.ts` and stays out of the archive until the season
-files a record (#1835). The King's Landing group (#1842) files records in both
-media: the High Sparrow at episode 43 and chapter 262, and eight book-only
-members of Cersei's court from chapter 233, so the heading opens in both. Its
-inventory is
+Braavos, is in `art/seasons.ts` and stayed out of the archive until the season
+filed its first record (#1835). The King's Landing group (#1842) files records
+in both media: the High Sparrow at episode 43 and chapter 262, and eight
+book-only members of Cersei's court from chapter 233, so the heading opens in
+both. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-kings-landing.md`. Paxter
 Redwyne (242, books only) is filed later with the Iron Throne's ranks (#2506),
 master of ships from 326.
@@ -672,11 +672,11 @@ Sunspear books-only ones. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-places.md`.
 
 The sixth stage, season 6 and the whole of _A Dance with Dragons_, prologue to
-epilogue (episodes 51–60, site chapters 272–344), is being filed under #1937 in
+epilogue (episodes 51–60, site chapters 272–344), was filed under #1937 in
 `records/season-6.ts` and its `SEASON_6_PLACES`. It finishes the books; seasons
 7 and 8 are later, show-only stages. The heading's drawing, a weirwood heart
-tree, is in `art/seasons.ts` and stays out of the archive until the season files
-a record (#1938). The stage's chronicle notes are in
+tree, is in `art/seasons.ts` and stayed out of the archive until the season
+filed its first record (#1938). The stage's chronicle notes are in
 `scripts/chronicle-sources-got-6.mjs`.
 
 The stage's places (#1941) add the places a scene is set in for the first time,
@@ -780,6 +780,13 @@ Snakes and Ser Balon's hunt for Gerold Dayne. The check of the earlier records
 (#1991) adds the show's first visits to Horn Hill (56), Oldtown and the Citadel
 (60), and rewords Myrcella's shared role at 49 / 310. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-dorne-and-the-reach.md`.
+
+The seventh stage, season 7 (episodes 61–67), is being filed under #2548 in
+`records/season-7.ts` and its `SEASON_7_PLACES`. It is the first stage past the
+books, so every record and step it files is the show's alone
+(`source: 'episode'`), with chapter 344 only to order it, and it has no
+chronicles. The heading's drawing, a ship at sea, is in `art/seasons.ts` and
+stays out of the archive until the season files a record (#2549).
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to

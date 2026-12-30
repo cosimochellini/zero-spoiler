@@ -6,6 +6,7 @@ import { archiveIn } from '~/data/source'
 import { loadedSeries } from '~/test/series'
 import { reader } from '~/test/thrones'
 
+import { arcPage } from './arcs.server'
 import { homePage } from './home.server'
 
 const { archive } = loadedSeries('game-of-thrones')
@@ -122,4 +123,33 @@ describe('the seasons’ headings', () => {
       tint: 'teal',
     })
   })
+})
+
+describe('the seventh season’s heading, before its first record', () => {
+  // Season 7 is the show's alone (#2548) and files no record yet (#2549),
+  // so the archive holds neither its heading nor its drawing, and a reader
+  // anywhere past season 6 is still framed in it. The child that files the
+  // season's first record drops this block; the steps are in
+  // `records/season-7.ts`.
+  it('holds no season-7 heading, page or drawing', () => {
+    expect(archive.arcs.map(({ id }) => id)).not.toContain('season-7')
+    expect(archive.drawings['season-7']).toBeUndefined()
+  })
+
+  it.each([
+    { unit: 'episode', count: 61 },
+    { unit: 'episode', count: 67 },
+    { unit: 'chapter', count: 344 },
+  ] as const)(
+    'frames a reader at $unit $count in season 6, with no season-7 page',
+    ({ unit, count }) => {
+      const r = reader(unit, count)
+
+      expect(homePage(r).saga.visual).toStrictEqual({
+        strokes: DRAWINGS['season-6'],
+        tint: 'vermilion',
+      })
+      expect(arcPage('season-7', r)).toBeUndefined()
+    },
+  )
 })

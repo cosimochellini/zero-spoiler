@@ -12,6 +12,7 @@ import * as stage3 from './verify-names.thrones-stage3.mjs'
 import * as stage4 from './verify-names.thrones-stage4.mjs'
 import * as stage5 from './verify-names.thrones-stage5.mjs'
 import * as stage6 from './verify-names.thrones-stage6.mjs'
+import * as stage7 from './verify-names.thrones-stage7.mjs'
 import * as thrones from './verify-names.thrones.mjs'
 
 /**
@@ -220,6 +221,7 @@ export const ITALIAN_TITLES = {
     ...stage4.THRONES_STAGE_4_TITLES,
     ...stage5.THRONES_STAGE_5_TITLES,
     ...stage6.THRONES_STAGE_6_TITLES,
+    ...stage7.THRONES_STAGE_7_TITLES,
     ...PLACE_ITALIAN_TITLES['game-of-thrones'],
   },
 }
@@ -235,6 +237,7 @@ export const NAMES_KEPT = {
   ...stage4.THRONES_STAGE_4_KEPT,
   ...stage5.THRONES_STAGE_5_KEPT,
   ...stage6.THRONES_STAGE_6_KEPT,
+  ...stage7.THRONES_STAGE_7_KEPT,
   ...KAKIN_NAMES_KEPT,
   ...PLACE_NAMES_KEPT,
   // His page is titled Kuzan and gives Aokiji as his nickname; the record
