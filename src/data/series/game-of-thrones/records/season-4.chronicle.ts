@@ -307,7 +307,7 @@ export const season4Chronicles = {
       },
     ),
     onScreen(
-      [52, 306],
+      [52, 306, 'winterfell-years-ago'],
       { it: 'Troppo a lungo nel passato', en: 'Too long in the past' },
       {
         it: 'Il Corvo con tre occhi continua ad addestrare [[bran-stark|Bran]] presso l’albero. Insieme guardano Grande Inverno com’era quando il padre di Bran, [[eddard-stark|Ned]], era un ragazzo e si allenava nel cortile con il fratello [[benjen-stark|Benjen]]. Bran vede lì un giovane [[hodor|Hodor]] e vorrebbe restare, ma il Corvo trascina Bran fuori dalla visione. Restare troppo a lungo nel passato è pericoloso, avverte il Corvo: Bran potrebbe amarlo tanto da non voler più tornare.',
