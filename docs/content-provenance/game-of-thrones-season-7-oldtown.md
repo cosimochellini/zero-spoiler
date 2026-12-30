@@ -112,7 +112,7 @@ pinned in `sources.json`.
 | Sam   | 62, "Stormborn"               | Jorah added (Patient: the greyscale he cuts away in secret); Alliser leaves                                                      |
 | Sam   | 63, "The Queen's Justice"     | Jorah rewritten (Man he cured: Jorah thanks him and leaves for Daenerys)                                                         |
 | Sam   | 65, "Eastwatch"               | Bran added (Jon's brother: the raven to the Citadel), Gilly and Randyll rewritten (his death, not yet told to Sam); Aemon leaves |
-| Sam   | 67, "The Dragon and the Wolf" | Bran retyped (Three-Eyed Raven), Jon and Gilly rewritten (Jon's parentage)                                                       |
+| Sam   | 67, "The Dragon and the Wolf" | Bran retyped (Jon's cousin), Jon and Gilly rewritten (Jon's parentage)                                                           |
 | Gilly | 61, 65, 67                    | Sam rewritten each time (Oldtown, the diary and the road out, Winterfell); Randyll rewritten at 65 (his death)                   |
 
 `STAGE_7_GROUPS` lists both under this group, and

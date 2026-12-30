@@ -108,7 +108,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'samwell-tarly',
     person: 'bran-stark',
-    type: { en: 'Three-Eyed Raven', it: 'Corvo con tre occhi' },
+    type: { en: 'Jon’s cousin', it: 'Cugino di Jon' },
     unit: 'episode',
     at: 67,
     order: 344,

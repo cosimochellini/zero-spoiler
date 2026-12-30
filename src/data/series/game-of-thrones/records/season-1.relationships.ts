@@ -38047,8 +38047,8 @@ const oldtown7 = {
     character: 'jon-snow',
     type: { en: 'Friend', it: 'Amico' },
     summary: {
-      en: 'His friend, who as Lord Commander let Sam go to Oldtown. Alive again after the mutiny, Jon left the Watch. At the Citadel Sam finds that Dragonstone stands on a mountain of dragonglass, and writes to tell him.',
-      it: 'Il suo amico, che da Lord Comandante ha lasciato partire Sam per Vecchia Città. Tornato in vita dopo l’ammutinamento, Jon ha lasciato i Guardiani. Alla Cittadella Sam scopre che Roccia del Drago sorge su una montagna di vetro di drago, e gli scrive per dirglielo.',
+      en: 'His friend, who as Lord Commander let Sam go to Oldtown. Alive again after the mutiny, Jon left the Watch. In a book from the Citadel Sam finds that Dragonstone stands on a mountain of dragonglass, and writes to tell him.',
+      it: 'Il suo amico, che da Lord Comandante ha lasciato partire Sam per Vecchia Città. Tornato in vita dopo l’ammutinamento, Jon ha lasciato i Guardiani. In un libro della Cittadella Sam scopre che Roccia del Drago sorge su una montagna di vetro di drago, e gli scrive per dirglielo.',
     },
   },
   // "Stormborn" (62): the archmaester gives Jorah a day; Jorah tells Sam his
@@ -38108,10 +38108,10 @@ const oldtown7 = {
   // Jon is; Sam recalls the annulment, and Bran's vision shows the wedding.
   smBran67: {
     character: 'bran-stark',
-    type: { en: 'Three-Eyed Raven', it: 'Corvo con tre occhi' },
+    type: { en: 'Jon’s cousin', it: 'Cugino di Jon' },
     summary: {
-      en: 'Jon’s brother, now the Three-Eyed Raven, who greets Sam at Winterfell. Bran tells him that Jon is the son of Rhaegar Targaryen and Lyanna Stark. Sam recalls the annulment in the diary, and Bran’s vision shows Rhaegar marrying Lyanna.',
-      it: 'Il fratello di Jon, ora il Corvo con tre occhi, che accoglie Sam a Grande Inverno. Bran gli rivela che Jon è figlio di Rhaegar Targaryen e di Lyanna Stark. Sam ricorda l’annullamento nel diario, e una visione di Bran mostra le nozze di Rhaegar e Lyanna.',
+      en: 'Raised as Jon’s brother, Bran is now the Three-Eyed Raven, and greets Sam at Winterfell. He tells Sam that Jon is the son of Rhaegar Targaryen and Lyanna Stark. Sam recalls the annulment in the diary, and Bran’s vision shows Rhaegar marrying Lyanna.',
+      it: 'Cresciuto come fratello di Jon, Bran è ora il Corvo con tre occhi, e accoglie Sam a Grande Inverno. Rivela a Sam che Jon è figlio di Rhaegar Targaryen e di Lyanna Stark. Sam ricorda l’annullamento nel diario, e una visione di Bran mostra le nozze di Rhaegar e Lyanna.',
     },
   },
   smJon67: {
