@@ -4233,7 +4233,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [11, 87],
+      [11, 87, 'a-year-ago'],
       { it: 'Un anno fa', en: 'A year ago' },
       {
         it: 'A Whitetree Thoren Smallwood guarda il grande albero-diga e dice di capire perché gli uomini, quando arrivarono a Westeros, temessero gli alberi del cuore e li abbattessero. Vestito con un’armatura e un mantello che gli danno un’aria più nobile di quella del lord comandante, dichiara che un anno fa nel villaggio c’erano ancora dei bruti. [[jarman-buckwell|Jarman Buckwell]] risponde che in un anno possono cambiare molte cose. Quando la colonna riparte, Smallwood ne guida l’avanguardia dietro gli esploratori di Buckwell.',
@@ -4241,7 +4241,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [15, 117],
+      [15, 117, 'three-parties'],
       { it: 'Lungo il fiume', en: 'Up the river' },
       {
         it: 'Sul Pugno dei Primi Uomini [[qhorin-halfhand|Qhorin il Monco]] porta la notizia che Mance Rayder ha dei warg e dei mammut e cerca qualcosa di potente tra le montagne, e consiglia di mandare esploratori. Il lord comandante [[jeor-mormont|Mormont]] fa partire tre gruppi. [[jarman-buckwell|Jarman Buckwell]] porta quattro uomini tra le montagne, Qhorin porta i suoi in un passo, e Thoren Smallwood guiderà un gruppo lungo il fiume.',
@@ -4406,7 +4406,7 @@ export const season2Chronicles = {
   ],
   'jarman-buckwell': [
     inBooks(
-      [11, 87],
+      [11, 87, 'a-year-ago'],
       { it: 'In un anno cambia molto', en: 'Much can change in a year' },
       {
         it: 'Jarman Buckwell cavalca con la grande spedizione del lord comandante oltre la Barriera. Al villaggio vuoto di Whitetree, quando [[thoren-smallwood|Thoren Smallwood]] dichiara che un anno prima c’erano ancora dei bruti, Buckwell risponde che in un anno possono cambiare molte cose. Quando la colonna riparte verso un lago per accamparsi, gli esploratori di Buckwell partono per primi, davanti all’avanguardia di Smallwood e al resto dei duecento uomini.',
