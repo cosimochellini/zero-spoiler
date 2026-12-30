@@ -845,8 +845,8 @@ the placeholder bust until their drawing children draw them: #2565 for Weyland,
 season-4 story until #2605 decides it, and her death drawing until #2568.
 
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
-earlier, with drawing stages for Obara's death (62) and Randyll's (65). Their
-faction tags wait for the stage's factions child (#2573).
+earlier, with drawing stages for Obara's death (62) and Randyll's (65). The
+stage's factions child (#2573) tags Lyanna and Rhaegar with their birth houses.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -958,12 +958,12 @@ saga's in `<saga>.factions.ts`, as
 [the Whole Cake Island saga's](content-provenance/one-piece-factions-whole-cake.md)
 (#2420). Both open the pages (#2022, #2008). Game of Thrones files eighteen:
 eleven houses, two sworn bodies and five other bodies, with gates and drawings
-and the tags of all six stages
+and the tags of all six stages and season 7
 ([its inventory](content-provenance/game-of-thrones-factions.md), #2024); each
-stage tags their members (#2026 to #2031), and its pages are open (#2032),
-worded "factions" because seven of the eighteen are no house. Filing and opening
-are separate: a series lists `faction` in its `kinds` with its first record, and
-`features.factionPages` opens `/{series}/{locale}/factions` and
+stage tags their members (#2026 to #2031, #2573), and its pages are open
+(#2032), worded "factions" because seven of the eighteen are no house. Filing
+and opening are separate: a series lists `faction` in its `kinds` with its first
+record, and `features.factionPages` opens `/{series}/{locale}/factions` and
 `/{series}/{locale}/factions/{id}`, the link in the bar, the links from a
 character's facts and the sitemap entries. The index sends the open factions and
 one fog block, up to the end of the demo with no bookmark. (`features.factions`

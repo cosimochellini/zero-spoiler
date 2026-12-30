@@ -10,9 +10,9 @@ Ice and Fire's chapter pages from the shared Firecrawl cache for the books, and
 Italian Wikipedia for the Italian names. No book page and no frame of the show
 was viewed, so every gate rests on a synopsis that reports the line.
 
-Each stage tags its own members (#2026 to #2031), under its own section below,
-from [Stage 1 tags](#stage-1-tags-2026) on. The faction pages open with #2032
-([Opening](#opening-2032)).
+Each stage tags its own members (#2026 to #2031, and #2573 for season 7), under
+its own section below, from [Stage 1 tags](#stage-1-tags-2026) on. The faction
+pages open with #2032 ([Opening](#opening-2032)).
 
 ## Owner rulings (2026-12-28, on #2494)
 
@@ -1175,6 +1175,67 @@ whole (ruling 8). Stage 5's row (Obara, 53 / 344) is done here.
 - **Young Griff's "House Targaryen, by his own account"** names the house as his
   claim, not as a fact. It is not tagged, so the house's page does not list him
   as a member; the owner may rule otherwise.
+
+## Stage 7 tags (#2573)
+
+The members tagged in stage 7: season 7 (episodes 61–67), the first stage past
+the books. Every entry here is the show's alone (`source: 'episode'`), and its
+chapter, 344, only orders it, so the books' counts do not move. The scope is
+every character filed in `src/data/series/game-of-thrones/records/season-7.ts`
+(#2561, #2570, #2601), Sally of `season-4.ts` (#2601), whose death falls at 61,
+and the season-7 steps the sweep (#2550) added to characters filed earlier. Each
+tag sits on an affiliation entry the files already held, so it opens with the
+entry's own episode, at the scene the record sets gave it. No entry was added or
+reworded, and no gate moved.
+
+- **Lyanna Stark**, 67, "House Stark", and **Rhaegar Targaryen**, 67, "House
+  Targaryen": each text names the character's birth house (ruling 3). Both
+  records open dead, so each is met as a former member at the gate, as Lothar
+  Frey and Walder Rivers are at 60.
+- **Jon Snow**'s "House Stark, pledged to Daenerys Targaryen" at 66 keeps its
+  House Stark tag. "Daenerys Targaryen" names a person, not the house (ruling
+  1), so bending the knee makes no membership. The parentage Bran tells at 67 is
+  never tagged (ruling 3): Jon stays House Stark alone.
+- **Euron Greyjoy**'s "House Greyjoy, allied with Queen Cersei" at 63 keeps its
+  House Greyjoy tag: an ally is not a member.
+
+**Deaths.** The season's deaths end memberships through their status steps, as
+every death does. `MEMBERS` already pinned them, and
+`src/server/archive/thronesSeason7Factions.test.ts` pins each on both sides:
+Obara Sand off the Sand Snakes at 62, Olenna Tyrell off House Tyrell at 63, and
+Benjen Stark off the Night's Watch and House Stark at 66. The other deaths of
+the season end no membership: Randyll and Dickon Tarly (65) and Ned Umber's
+house have no faction, Thoros of Myr (66) and Petyr Baelish (67) carry none,
+Viserion (66) is named and not tagged, and Weyland and Sally (61) are met dead
+with no faction. Nor is any filed Frey killed at the feast of 61: Walder, Lothar
+and Walder Rivers die at 60, and the Game of Thrones Wiki gives the show's
+Stevron no death.
+
+**Offices.** The Hand, the small council and the Lords Paramount are seats on
+the ranks page, not factions; their season-7 changes are #2574's. No Kingsguard,
+City Watch, Iron Bank, Golden Company or Faith Militant membership changes in
+episodes 61–67, and no Night's Watch mutiny falls in them.
+
+At episode 73 the counts move by the two new former members: House Stark 7/13/0
+and House Targaryen 0/4/0. The chapter counts are unchanged.
+
+### Named, not tagged
+
+None new. The earlier stages' rows still stand.
+
+### Not tagged
+
+Every other character of `season-7.ts` has no entry that names a faction: Ned
+Umber ("House Umber"; the Umbers have no faction, ruling 7), Dickon Tarly
+("House Tarly", then "House Tarly, fighting for Queen Cersei", as his father's
+entries; House Tarly has no faction) and Weyland ("The Citadel"). Sally's "No
+house" names none. Sandor Clegane's "No allegiance", Gendry's texts and Wolkan's
+"Formerly of House Bolton" stay as they are: their season-7 steps are roles, and
+none names a new faction.
+
+### Deferred
+
+None. No affiliation entry is dated past episode 67.
 
 ## Opening (#2032)
 
