@@ -172,12 +172,9 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'the-great-pyramid': 'daenerys-targaryen barristan-selmy',
     'the-road-north': 'brienne-of-tarth podrick-payne',
     'toward-the-mountains': 'arya-stark sandor-clegane',
-    'the-envoy-from-astapor': 'daenerys-targaryen barristan-selmy',
     'a-girl-for-the-dreadfort': 'roose-bolton ramsay-snow',
     'the-stair': 'jon-snow ygritte',
     'the-ice-cell': 'jon-snow janos-slynt',
-    'the-siege-of-meereen': 'daenerys-targaryen missandei',
     'a-pie-at-the-inn': 'brienne-of-tarth podrick-payne',
-    'trial-by-battle': 'tyrion-lannister podrick-payne',
   },
 }

@@ -152,7 +152,7 @@ export const season3Chronicles = {
       },
     ),
     inBooks(
-      [33, 201, 'the-siege-of-meereen'],
+      [33, 201],
       { it: 'Visita agli accampamenti', en: 'A visit to the camps' },
       {
         it: 'Fuori Meereen i liberti di [[daenerys-targaryen|Daenerys]] stanno consumando le terre intorno alla città. Missandei accompagna la regina e il vecchio scudiero [[arstan-whitebeard|Arstan]] a visitare gli accampamenti. Lì [[mero|Mero]] di Braavos attacca Daenerys, e Arstan lo abbatte con il solo bastone. Quando la regina torna al suo padiglione, Arstan dice di essere un cavaliere, e [[jorah-mormont|ser Jorah]] lo riconosce: è ser [[barristan-selmy|Barristan Selmy]].',

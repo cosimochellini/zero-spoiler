@@ -416,7 +416,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [33, 201, 'the-siege-of-meereen'],
+      [33, 201],
       { it: 'L’assedio di Meereen', en: 'The siege of Meereen' },
       {
         it: 'I liberti di Daenerys stanno consumando le terre intorno a Meereen, e lei deve prendere la città prima che muoiano di fame. Manda [[strong-belwas|Belwas il Forte]] contro il campione della città, [[oznak-zo-pahl|Oznak zo Pahl]], e Belwas lo uccide, ma le mura restano in piedi. Il nuovo comandante dei Secondi Figli conosce una via d’accesso attraverso le fogne. [[daario-naharis|Daario Naharis]] le porta dei fiori, e lei continua a pensare agli occhi azzurri di Daario. Mentre visita gli accampamenti con [[arstan-whitebeard|Arstan]] e [[missandei|Missandei]], [[mero|Mero]] la attacca, e Arstan lo abbatte con il solo bastone. Nel padiglione Arstan dice di essere un cavaliere, e [[jorah-mormont|ser Jorah]] lo riconosce: è ser [[barristan-selmy|Barristan Selmy]]. Jorah avverte che Barristan è passato con Robert; Barristan rivela che Jorah l’ha spiata per conto di [[varys|Varys]]. Daenerys li allontana entrambi.',
@@ -424,7 +424,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [38, 215, 'the-envoy-from-astapor'],
+      [38, 215],
       { it: 'L’inviato di Astapor', en: 'The envoy from Astapor' },
       {
         it: 'Meereen è di Daenerys: gli uomini che ha mandato nelle fogne hanno aperto le porte. Un inviato di Astapor le dice che là ora regna un ex macellaio, che si dice re in nome di lei, vuole sposarla e addestra nuovi schiavi come Immacolati. Daenerys manda a chiamare [[jorah-mormont|ser Jorah]] e [[barristan-selmy|ser Barristan]], tornati vivi dalle fogne. Barristan le rivela che il padre di lei era pazzo, e che [[viserys-targaryen|Viserys]], già da bambino, somigliava al padre più che a Rhaegar. Daenerys perdona Barristan, che le giura la propria spada. Jorah non chiede perdono, così lei lo esilia, minacciando di farlo uccidere se lo rivedrà. [[daario-naharis|Daario]] le dice che avrebbe dovuto tenere Jorah vicino o farlo uccidere. Daenerys decide di restare a Meereen e governare come regina.',
@@ -4621,7 +4621,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [38, 214, 'trial-by-battle'],
+      [38, 214],
       { it: 'Il processo per combattimento', en: 'Trial by battle' },
       {
         it: 'Quando Tyrion chiede a [[podrick-payne|Podrick]] se lo crede colpevole, Podrick esita e balbetta. L’ultima testimone di [[cersei-lannister|Cersei]] è [[shae|Shae]], che accusa dell’omicidio Tyrion e [[sansa-stark|Sansa]]. Le sue bugie sulle loro notti fanno ridere la corte, e Tyrion si offre di confessare, poi chiede invece un processo per combattimento. Il suo campione è [[oberyn-martell|Oberyn Martell]], uno dei giudici, e [[tywin-lannister|Tywin]] fissa il duello per il mattino dopo. Con la lancia e un’armatura leggera, Oberyn ferisce gravemente [[gregor-clegane|Gregor Clegane]] e lo atterra, ma Gregor trascina Oberyn a terra e gli schiaccia la testa, confessando di aver ucciso Elia e i suoi figli. Quando le cappe dorate portano Tyrion nelle celle nere, lui capisce di essere condannato.',
@@ -7400,7 +7400,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [38, 215, 'the-envoy-from-astapor'],
+      [38, 215],
       { it: 'Di ritorno dalle fogne', en: 'Back from the sewers' },
       {
         it: 'Barristan e [[jorah-mormont|ser Jorah]] tornano vivi dalle fogne di Meereen, e gli uomini mandati là sotto hanno aperto le porte. [[daenerys-targaryen|Daenerys]] manda a chiamare i due cavalieri. Barristan le racconta cose che lei non ha mai saputo: il padre di lei era pazzo, e [[viserys-targaryen|Viserys]], già da bambino, somigliava al padre più che a Rhaegar. Daenerys perdona Barristan, che giura la propria spada alla causa della regina. Jorah non chiede perdono, e la regina lo esilia, minacciando di farlo uccidere se lo rivedrà.',
@@ -11035,7 +11035,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [38, 214, 'trial-by-battle'],
+      [38, 214],
       { it: 'L’esitazione di Pod', en: 'Pod hesitates' },
       {
         it: 'La mattina dell’ultimo giorno del processo, [[tyrion-lannister|Tyrion]] chiede a Podrick se lo crede colpevole. Podrick esita e balbetta. Quel giorno [[shae|Shae]] testimonia contro Tyrion, e Tyrion chiede un processo per combattimento. Quando il campione di Tyrion, [[oberyn-martell|Oberyn Martell]], cade per mano di [[gregor-clegane|Gregor Clegane]] la mattina dopo, Tyrion viene condannato e portato nelle celle nere.',
