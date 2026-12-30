@@ -1845,8 +1845,6 @@ export const season6: ThronesSaga = {
       revealedAtEpisode: 57,
       revealedAtChapter: 344,
       name: { it: 'Lyanna Mormont', en: 'Lyanna Mormont' },
-      // Lyanna Stark, Eddard’s late sister, is another woman.
-      shortNames: { drop: ['Lyanna'] },
       summary: {
         it: 'La giovanissima lady dell’Isola dell’Orso.',
         en: 'The young lady of Bear Island.',

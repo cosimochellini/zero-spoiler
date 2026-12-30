@@ -24,9 +24,22 @@
     }
   },
   "game-of-thrones": {
-    "chronicle": {},
+    "chronicle": {
+      "ned-umber": "ruling:#2075",
+      "lyanna-stark": "ruling:#2075",
+      "rhaegar-targaryen": "ruling:#2075"
+    },
+    "arcFields": {
+      "season-7:chronicle": "ruling:#2075",
+      "season-7:relationships": "#2554"
+    },
     "deathDrawing": {},
-    "leadsNamed": {},
+    "leadsNamed": {
+      "season-7:sansa-stark": "ruling:#2075",
+      "season-7:arya-stark": "ruling:#2075",
+      "season-7:bran-stark": "ruling:#2075",
+      "season-7:petyr-baelish": "ruling:#2075"
+    },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
       "factions": "ruling:src/lib/progress/series.ts",
