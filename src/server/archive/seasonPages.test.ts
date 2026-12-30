@@ -29,6 +29,7 @@ const SEASONS = [
   'season-4',
   'season-5',
   'season-6',
+  'season-7',
 ]
 
 const episode = (count: number): NonNullable<Bookmark> => ({
@@ -63,7 +64,7 @@ function bandsFor(id: string, r: Reader): ArcBands {
 }
 
 describe('the seasons with a page', () => {
-  it('are the six seasons filed, for a show reader and a visitor alike', () => {
+  it('are the seven seasons filed, for a show reader and a visitor alike', () => {
     for (const source of ['episode', null] as const) {
       const { arcs } = arcTableOf(archiveIn(THRONES, source))
 
@@ -76,8 +77,8 @@ describe('the seasons with a page', () => {
   })
 
   it('run over each season’s episodes in the show’s table, and no chapter', () => {
-    // Ten episodes a season through season 6 (Game of Thrones Wiki,
-    // "List of Game of Thrones episodes").
+    // Ten episodes a season through season 6, and seven in season 7 (Game
+    // of Thrones Wiki, "List of Game of Thrones episodes").
     const stretches = arcTableOf(THRONES).arcs.map(({ stretch }) => stretch)
 
     expect(stretches).toStrictEqual([
@@ -87,6 +88,7 @@ describe('the seasons with a page', () => {
       { episode: { first: 31, last: 40 } },
       { episode: { first: 41, last: 50 } },
       { episode: { first: 51, last: 60 } },
+      { episode: { first: 61, last: 67 } },
     ])
   })
 })
@@ -193,7 +195,7 @@ describe('the seasons for a reader with no bookmark', () => {
     expect(index?.sagas.flatMap(({ arcs }) => ids(arcs))).toStrictEqual([
       'season-1',
     ])
-    expect(index?.covered).toHaveLength(5)
+    expect(index?.covered).toHaveLength(6)
     expect(index?.current).toBeUndefined()
   })
 

@@ -105,13 +105,10 @@ function isADrawing(id: string, strokes: Stroke[]): void {
 
 // Empty seasons have no archive entry for the drawing checks below.
 describe('unfiled Game of Thrones seasons', () => {
-  it.each(['season-7', 'season-8'] as const)(
-    'checks the drawing for %s',
-    (id) => {
-      expect.hasAssertions()
-      isADrawing(`game-of-thrones/${id}@first`, SEASON_DRAWINGS[id])
-    },
-  )
+  it.each(['season-8'] as const)('checks the drawing for %s', (id) => {
+    expect.hasAssertions()
+    isADrawing(`game-of-thrones/${id}@first`, SEASON_DRAWINGS[id])
+  })
 })
 interface StageAtOptions {
   chapter?: number

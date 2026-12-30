@@ -4723,6 +4723,20 @@ export const SEASON_2_PLACES: Record<
       en: 'It is a castle in the Reach.',
     },
     filedHere: [],
+    // #2551: the first visit, the show's alone, "The Queen's Justice"
+    // (episode 63; Game of Thrones Wiki, the episode's "At Highgarden"). No
+    // chapter goes there, so 344 orders it.
+    visits: [
+      {
+        episode: 63,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'L’esercito dei Lannister prende il castello in una battaglia rapida, e Jaime Lannister trova Olenna Tyrell che lo aspetta da sola nel suo studio.',
+          en: 'The Lannister army takes the castle in a swift battle, and Jaime Lannister finds Olenna Tyrell waiting alone in her study.',
+        },
+      },
+    ],
   },
   'tarth': {
     form: 'island',

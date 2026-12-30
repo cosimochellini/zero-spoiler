@@ -3121,12 +3121,14 @@
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#La_Barriera",
       "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf",
       "https://gameofthrones.fandom.com/wiki/Cripples,_Bastards,_and_Broken_Things/Appearances",
-      "https://iceandfire.fandom.com/wiki/Eastwatch-by-the-Sea"
+      "https://iceandfire.fandom.com/wiki/Eastwatch-by-the-Sea",
+      "https://gameofthrones.fandom.com/wiki/Eastwatch"
     ],
     "unverified": [
       "Show gate: the appearance list of \"Cripples, Bastards, and Broken Things\" (episode 4) mentions Eastwatch-by-the-Sea, and the place's page cites ref GOT104 for the short name. No quoted line was found and the episode was not viewed.",
       "Italian: \"Forte Orientale\" is Italian Wikipedia's form; the dub form is unconfirmed.",
-      "Stage (#1236): destroyed with its stretch of the Wall in episode 67 (Fandom ref GOT707), the show's alone, ordered by chapter 344. Episode not viewed."
+      "Stage (#1236): destroyed with its stretch of the Wall in episode 67 (Fandom ref GOT707), the show's alone, ordered by chapter 344. Episode not viewed.",
+      "Visit 65 / 344 (#2551), the show’s alone: “Eastwatch”, Jon’s party lands, finds Tormund and the free folk manning the castle, and sets out beyond the Wall with the three prisoners freed from its cells (the episode’s “At Eastwatch-by-the-Sea”). No chapter goes there, so 344 orders it. Episode not viewed."
     ]
   },
   "pyke": {
@@ -3183,10 +3185,12 @@
       "https://gameofthrones.fandom.com/wiki/Casterly_Rock",
       "https://gameofthrones.fandom.com/wiki/Winter_Is_Coming",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_2",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Castel_Granito"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Castel_Granito",
+      "https://gameofthrones.fandom.com/wiki/The_Queen%27s_Justice"
     ],
     "unverified": [
-      "Show gate: Cersei's line in episode 1, as the Fandom ref GOT101 places it; not viewed."
+      "Show gate: Cersei's line in episode 1, as the Fandom ref GOT101 places it; not viewed.",
+      "Visit 63 / 344 (#2551), the show’s alone: “The Queen’s Justice”, the Unsullied take the castle through the sewers and find a small garrison (the episode’s “At Casterly Rock”). No chapter goes there, so 344 orders it. Episode not viewed."
     ]
   },
   "lannisport": {
@@ -7733,12 +7737,14 @@
       "https://gameofthrones.fandom.com/wiki/What_Is_Dead_May_Never_Die",
       "https://awoiaf.westeros.org/index.php/Highgarden",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Alto_Giardino",
-      "https://iceandfire.fandom.com/wiki/Daenerys_I_-_A_Game_of_Thrones"
+      "https://iceandfire.fandom.com/wiki/Daenerys_I_-_A_Game_of_Thrones",
+      "https://gameofthrones.fandom.com/wiki/The_Queen%27s_Justice"
     ],
     "unverified": [
       "Show gate 13: Margaery shouts \"Highgarden!\" at Renly's tourney (the place page). Neither the episodes nor the books were viewed.",
       "Book gate 84 (Davos I): Renly marches from Highgarden; the prologue (74) may name it first (not checked). AWOIAF footnotes cite claims, not first namings; the book gate is the earliest A Clash of Kings chapter they cite, not checked against the text.",
-      "nameSaidAt 5: a books-only story of Loras Tyrell (chapter 30) names it; the book names it at chapter 4 (Daenerys I, whose Ice and Fire Wiki page lists Highgarden)."
+      "nameSaidAt 5: a books-only story of Loras Tyrell (chapter 30) names it; the book names it at chapter 4 (Daenerys I, whose Ice and Fire Wiki page lists Highgarden).",
+      "Visit 63 / 344 (#2551), the show’s alone: “The Queen’s Justice”, the Lannister army takes the castle and Jaime finds Olenna alone in her study (the episode’s “At Highgarden”). No chapter goes there, so 344 orders it. Episode not viewed."
     ]
   },
   "tarth": {
@@ -10574,6 +10580,22 @@
       "Books only: no season-6 episode names it (the season 6 Appearances pages and episode pages list it nowhere); episode 59, the stage’s episode at the same point, only orders it.",
       "Point: south-west of Storm’s End near the coast, as the Game of Thrones Wiki places it, by eye.",
       "Italian \"Posatoio del Grifone\": the Italian Game of Thrones Wiki; the name is kept by owner ruling (#2111, 2026-12-25), not checked against a printed Mondadori edition. Drawing by eye; grade B."
+    ]
+  },
+  "dragonpit": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Dragonpit",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)/Appearances",
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf",
+      "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf/Appearances",
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#La_Fossa_del_Drago"
+    ],
+    "unverified": [
+      "Show gate 61 (#2551): Geoff, one of the Lannister soldiers Arya meets on the road in “Dragonstone”, says he saw the Dragonpit and found it a ruin (the Dragonpit page, ref GOT701; the episode’s notes call it the first mention on screen). Taken as a spoken naming; the episode was not viewed, owner check. The first visit, the summit, is “The Dragon and the Wolf” (67); the gate stays at the naming, as filing-records §2 rules.",
+      "Show only: the books are past their end; chapter 344 only orders it.",
+      "Point: on the hill above Flea Bottom, north-east of the Red Keep, as the Dragonpit page places it, by eye.",
+      "Italian \"Fossa del Drago\": Italian Wikipedia’s places page, La Fossa del Drago section; the dub form is unconfirmed. Drawing by eye from the episode pages (the arena’s broken tiers, its one tall wall, the small dragon skulls under snow); not viewed."
     ]
   },
   "sows-horn": {
