@@ -7831,7 +7831,7 @@ export const season1Chronicles = {
     ),
     // The sixth stage, the North (#1974).
     onScreen(
-      [54, 344, 'a-falcon-for-robin'],
+      [54, 344],
       { it: 'Un falco per Robin', en: 'A falcon for Robin' },
       {
         it: 'Petyr arriva a Runestone con le guardie degli Arryn e un falco, regalo tardivo per il giorno del nome di [[robin-arryn|Robin]]. [[yohn-royce|Yohn Royce]] ricorda a Petyr che aveva promesso di portare alle Dita la cugina di Robin, [[sansa-stark|Sansa]], e invece lei è stata data in sposa a [[ramsay-snow|Ramsay Bolton]]. Petyr sostiene che durante il viaggio sono stati assaliti da uomini dei Bolton, e accusa Royce di aver rivelato il loro percorso. Chiede a Robin di giudicare, e quando Robin propone di gettare Royce dalla Porta della Luna, Petyr consiglia di risparmiarlo. Royce giura fedeltà a Robin, e Petyr e Robin decidono di radunare i cavalieri della Valle per marciare a nord in aiuto di Sansa.',
@@ -10113,7 +10113,7 @@ export const season1Chronicles = {
     ),
     // The sixth stage, the Riverlands and the Iron Islands (#1979).
     onScreen(
-      [56, 344, 'news-from-riverrun'],
+      [56, 344],
       { it: 'Notizie da Delta delle Acque', en: 'News from Riverrun' },
       {
         it: 'Alle Torri Gemelle due figli di Walder gli riferiscono che [[brynden-tully|Brynden Tully]] ha ripreso Delta delle Acque, che i Mallister e i Blackwood si sono sollevati contro i Frey e che la Fratellanza senza vessilli raduna il popolino e attacca gli accampamenti e le linee di rifornimento dei Frey. Walder è furioso perché i suoi figli si sono lasciati sfuggire il Pesce Nero alle Nozze Rosse. Non si farà umiliare perdendo un castello per mano dei ribelli, e ordina ai figli di riprendere Delta delle Acque. Per costringere il castello alla resa userà il genero, [[edmure-tully|Edmure]], prigioniero dalle nozze. Walder fa portare Edmure nella sua sala e, beffardo, gli dice di stare allegro, perché torna a casa.',
@@ -10314,7 +10314,7 @@ export const season1Chronicles = {
     ),
     // The sixth stage, the Riverlands and the Iron Islands (#1979).
     onScreen(
-      [56, 344, 'news-from-riverrun'],
+      [56, 344],
       { it: 'Fuori dalle celle', en: 'Up from the cells' },
       {
         it: 'Edmure è ancora prigioniero alle Torri Gemelle, come lo è dalle Nozze Rosse. Quando lo zio [[brynden-tully|Brynden Tully]] riprende Delta delle Acque, lord [[walder-frey|Walder Frey]] fa portare Edmure, trasandato e in catene, dalle segrete alla sua sala. Walder intende servirsene per costringere il Pesce Nero a cedere il castello, e ordina a due dei suoi figli di condurlo a Delta delle Acque. Prendendosi gioco del genero, Walder dice a Edmure di stare allegro, perché torna a casa.',
@@ -11718,7 +11718,7 @@ export const season1Chronicles = {
     ),
     // The sixth stage, the North (#1974).
     onScreen(
-      [54, 344, 'a-falcon-for-robin'],
+      [54, 344],
       { it: 'Tiro con l’arco a Runestone', en: 'Archery at Runestone' },
       {
         it: 'A Runestone Robin si esercita con l’arco sotto lo sguardo di [[yohn-royce|Yohn Royce]], ed è maldestro con l’arco quanto con la spada. [[petyr-baelish|Petyr Baelish]] arriva con un falco, regalo tardivo per il giorno del nome di Robin, che ne è felice. Petyr accusa Royce di aver rivelato il percorso del viaggio fatto con la cugina di Robin, [[sansa-stark|Sansa]], e chiede a Robin di giudicare. Robin domanda se debbano gettare Royce dalla Porta della Luna, e i cavalieri presenti, compresi quelli fedeli a Royce, si preparano. Royce giura fedeltà a Robin e, su consiglio di Petyr, viene risparmiato. Robin e Petyr decidono di radunare i cavalieri della Valle per marciare a nord in aiuto di Sansa.',
