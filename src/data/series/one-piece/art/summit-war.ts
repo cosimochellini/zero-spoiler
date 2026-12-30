@@ -1266,19 +1266,43 @@ export const summitWarArt = {
     },
     shadow(80, 188, 46),
   ],
-  // His basket of apples in three-quarters, the handle over it, the wicker's
-  // shaded side hatched, and one apple set apart in his colour with smoke
-  // coming off it: some of the apples he offers explode. He offers them in
-  // Mock Town in episode 146. His sickness comes off the basket at 1093, in
-  // `summitWarRedrawn`.
-  'doc-q': [...DOC_Q_BASKET, ...DOC_Q_APPLE, ...DOC_Q_SHADOWS],
+  // His battered hat and the lines down to his eyes at Mock Town (146).
+  'doc-q': [
+    {
+      d: 'M5 72Q33 49 62 56Q81 63 103 51Q137 50 155 68Q97 86 5 72ZM31 56L40 21L59 29L74 13L120 23L130 53M37 76L25 136M46 134L69 154H88L110 135M137 142L123 75',
+    },
+    {
+      d: 'M45 91L69 96L51 99M92 96L114 90L105 99M81 91L65 118L84 114M60 132Q75 121 98 131M52 105L60 108M101 108L111 104',
+    },
+    {
+      d: 'M43 76L52 95M116 75L106 95M41 123Q33 169 79 166Q125 167 119 121M123 160L135 173L141 164L127 151Z',
+      role: 'accent',
+    },
+    {
+      d: 'M63 134L60 140M70 136L68 144M81 137V145M94 134L96 141M36 143L14 130L19 164L8 158L17 176M131 144L151 129L144 156',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
 
-  // His top hat standing on its brim, the band and the brim's curl, the far
-  // side of the crown hatched, and his cane lying across the floor in his
-  // colour, its crook hooked under the brim. He walks into the Warlords'
-  // meeting with both in episode 151. His wings open behind the hat at 444,
-  // in `summitWarRedrawn`.
-  'laffitte': [...LAFFITTE_HAT, ...LAFFITTE_CANE, shadow(80, 154, 60)],
+  // The top hat and hoop earrings at the meeting (151), before the wings at 444.
+  'laffitte': [
+    {
+      d: 'M39 59L34 16Q80 7 125 16L119 58M12 69Q75 49 148 66Q121 81 12 69ZM39 75L51 122L79 151L111 122L122 74',
+    },
+    {
+      d: 'M47 87Q58 79 70 92M89 91Q102 79 115 87M79 91L73 111L83 110M37 78Q15 69 32 102L45 104M121 78Q145 69 128 102L116 104',
+    },
+    {
+      d: 'M55 116Q74 123 105 113Q85 142 55 116ZM32 104a8 10 0 1 0 1 0M125 104a8 10 0 1 0 1 0M39 46Q80 40 120 46',
+      role: 'accent',
+    },
+    {
+      d: 'M46 22L49 39M55 21L57 35M29 135L62 150L40 174ZM130 135L98 150L119 174ZM67 154L80 165L93 154',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
 
   // One of the giant Yarukiman mangroves seen from the sea, close: the
   // striped trunk with its far side hatched, the crown with its hanging
@@ -1547,40 +1571,23 @@ export const summitWarArt = {
     shadow(80, 160, 68),
   ],
 
-  // Her vice admiral's coat seen from behind, empty, her two-tone
-  // epaulettes on top. At Marineford, episode 461.
+  // The beaded earrings and epaulettes at Marineford (461).
   'tsuru': [
-    { d: ellipse(80, 41, 22, 4.5) },
-    { d: 'M58 41 C58 45 61 48 65 51 Q80 54 95 51 C99 48 102 45 102 41' },
-    { d: 'M72 43 l5 -4 M84 43 l6 -5', role: 'ambient' },
     {
-      d: 'M64 50 C50 50 40 52 32 60 L24 176 Q80 186 136 176 L128 60 C120 52 110 50 96 50',
+      d: 'M34 82Q21 27 69 22Q123 12 127 79L115 116L80 143L44 116ZM36 70Q64 53 78 30Q95 59 124 69M108 30Q122 4 144 22L131 28L152 52L125 47',
     },
     {
-      d: 'M32 62 C26 80 20 106 18 136 L34 139 C36 112 38 88 40 70 M128 62 C134 80 140 106 142 136 L126 139 C124 112 122 88 120 70',
+      d: 'M45 75L69 81M91 81L114 75M47 85Q59 91 69 86M92 86Q103 91 113 84M80 80L72 106L82 105M64 117L96 115M57 100L51 111M103 99L109 111',
     },
-    { d: 'M18 128 L35 131 M142 128 L125 131', role: 'soft' },
     {
-      d: 'M18 60 C12 48 34 40 62 46 L62 56 C46 58 30 66 18 60 M142 60 C148 48 126 40 98 46 L98 56 C114 58 130 66 142 60',
+      d: 'M29 91a5 5 0 1 0 1 0M29 104a5 5 0 1 0 1 0M132 91a5 5 0 1 0 1 0M132 104a5 5 0 1 0 1 0M10 151L46 136L49 148L12 164ZM110 148L114 136L150 151L148 164Z',
       role: 'accent',
     },
     {
-      d: [
-        circle(39, 52, 1.5),
-        circle(47, 51, 1.5),
-        circle(121, 52, 1.5),
-        circle(113, 51, 1.5),
-      ].join(' '),
-      role: 'accent',
+      d: 'M54 93L66 95M96 95L106 93M66 63H93M71 55H86M60 133L52 150L70 164L80 149L91 164L107 149L100 133M73 161L80 176L88 161',
+      role: 'soft',
     },
-    {
-      d: 'M18 63 l-4 20 M24 64 l-3 20 M30 64 l-2 20 M36 63 l-1 19 M42 62 v18 M48 61 v16 M142 63 l4 20 M136 64 l3 20 M130 64 l2 20 M124 63 l1 19 M118 62 v18 M112 61 v16',
-    },
-    {
-      d: 'M104 100 l10 -6 M104 120 l12 -6 M106 140 l12 -6 M108 160 l14 -7',
-      role: 'ambient',
-    },
-    shadow(80, 192, 58),
+    shadow(80, 188, 46),
   ],
 
   // His katana in its scabbard, the flower-shaped guard in his colour and the

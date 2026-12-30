@@ -265,34 +265,23 @@ export const thrillerBarkArt = {
 
   'gecko-moria': MORIA_PORTRAIT,
 
-  // His ankle-length coat standing open and empty, in one outline from the
-  // high collar over the shoulders and down the hanging sleeves: the inside
-  // hatched, buttons down one lapel, the hem cut like a parapet in his
-  // colour. He wears it when he shows himself in the graveyard at 343
-  // (ch. 449). No bazookas: they are seen at 347 and 359.
+  // The round hat and stitched lion muzzle in the graveyard (343).
   'absalom': [
     {
-      d: 'M36 168 L38 126 H24 L26 70 C27 60 30 52 36 48 L62 42 L58 14 L72 30 Q82 34 92 30 L104 14 L100 42 L124 48 C130 52 133 60 134 70 L136 126 H122 L124 168',
-    },
-    { d: 'M72 30 L68 80 L64 168 M92 30 L96 80 L100 168' },
-    { d: 'M64 164 Q82 160 100 164', role: 'ambient' },
-    {
-      d: 'M74 58 l16 -6 M72 82 l20 -7 M71 106 l22 -8 M70 130 l24 -8 M68 154 l26 -9',
-      role: 'ambient',
+      d: 'M21 71Q18 11 80 13Q144 11 139 71Q83 53 21 71ZM35 70L20 133M40 135L63 151H99L122 134M140 134L125 70',
     },
     {
-      d: dots([
-        [73, 88],
-        [72, 104],
-        [71, 120],
-      ]),
+      d: 'M42 78L68 86L53 88M90 86L116 77L105 88M64 101Q80 94 96 101L80 113Z M80 113V122Q63 136 47 118M80 122Q101 136 113 118M58 127L63 139L69 128M94 128L100 139L105 126',
     },
-    { d: 'M38 126 L40 66 M122 126 L120 66', role: 'soft' },
-    { d: 'M25 116 H38.5 M121.5 116 H135.5', role: 'soft' },
-    { d: 'M124 84 l8 -6 M124 100 l9 -6 M124 116 l10 -6', role: 'ambient' },
-    { d: 'M36 168 v-8 h7 v8 h7 v-8 h7 v8 h7', role: 'accent' },
-    { d: 'M124 168 v-8 h-6 v8 h-6 v-8 h-6 v8 h-6', role: 'accent' },
-    shadow(80, 184, 54),
+    {
+      d: 'M43 97L35 115L43 128M33 99L46 105M30 112L43 116M116 97L125 114L117 128M114 105L127 99M116 117L130 112M31 53Q79 39 130 53',
+      role: 'accent',
+    },
+    {
+      d: 'M54 111H58M101 110H105M43 147L12 129L21 171L60 157M117 147L148 129L139 171L100 157',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // His violet feathery cape standing on its own hem, the fluffy collar on
@@ -351,48 +340,40 @@ export const thrillerBarkArt = {
     shadow(58, 166, 40),
   ],
 
-  // Shusui half drawn: the blade's bare stretch in its colour between the
-  // tsuba, seen as an ellipse, and the mouth of the black scabbard, hatched.
-  // The hilt keeps its diamond wrap. He carries it from 342.
+  // Bandages across the skull and scarf at Thriller Bark (345), before the duel ends at 362.
   'ryuma': [
-    { d: 'M27.7 182.9 L68 100.2 L80.6 106.4 L40.3 189.1 Z' },
-    { d: 'M31.2 175.7 L43.8 181.9' },
     {
-      d: 'M39.3 175.2 L46.8 173.3 M42.8 168 L50.3 166.2 M46.3 160.8 L53.9 159 M49.8 153.6 L57.4 151.8 M53.3 146.4 L60.9 144.6 M56.8 139.3 L64.4 137.4 M60.3 132.1 L67.9 130.2 M63.8 124.9 L71.4 123 M67.3 117.7 L74.9 115.8 M70.8 110.5 L78.4 108.6',
-      role: 'ambient',
-    },
-    { d: 'M70.3 101.3 L81.7 78 M78.4 105.3 L88.4 81.2', role: 'accent' },
-    { d: 'M76.9 95.7 L84.4 80.4', role: 'soft' },
-    { d: 'M80.3 77.3 L82.5 72.8 L93.3 78.1 L91.1 82.6 Z' },
-    { d: 'M76.2 67.5 A14 5 26 1 0 101.4 79.8 A14 5 26 1 0 76.2 67.5' },
-    { d: 'M84.3 69.2 L102.2 32.4 L113 37.6 L95 74.5 Z' },
-    { d: 'M86 65.6 L100.3 63.7 L93 51.2 L107.3 49.3 L100 36.9', role: 'soft' },
-    { d: 'M101.8 32.1 L104.4 26.7 L116.1 32.4 L113.5 37.8 Z' },
-  ],
-
-  // The back of his head over the mansion roof he crashed through at 355: a
-  // shock of hair, the two great horns in his colour, and a house far too
-  // small beneath. Seen from behind, so no face.
-  'oars': [
-    {
-      d: 'M40 112 C38 86 44 68 56 60 L52 50 L64 54 L66 42 L76 50 L82 38 L88 50 L98 42 L100 54 L110 50 L104 62 C116 70 122 86 120 112',
+      d: 'M30 114L19 79L30 85L19 46L38 53L40 19L57 34L75 6L84 29L112 13L107 38L137 32L124 58L146 61L126 95L131 115 M38 79L45 102L58 109L62 122M117 84L110 103L98 111L95 122',
     },
     {
-      d: 'M50 78 C34 70 24 52 26 22 C34 42 46 52 58 58 M112 78 C126 70 136 52 134 22 C126 42 114 52 104 58',
+      d: 'M38 61L105 35L119 48L42 78ZM51 73Q76 63 68 90Q48 107 51 73ZM93 68Q116 66 105 93Q86 96 93 68ZM79 89L73 104H85ZM65 110L93 109M70 106V117M80 107V118M89 105V117',
+    },
+    {
+      d: 'M28 105Q81 140 132 102L121 145L86 168L36 145ZM36 121L96 153M57 131L116 118M83 146L114 133',
       role: 'accent',
     },
     {
-      d: 'M48 86 C46 96 44 104 46 112 M112 86 C114 96 116 104 114 112',
+      d: 'M75 41L118 65M84 61L98 70M40 149L18 168L59 174M117 148L146 170L109 172',
       role: 'soft',
     },
-    { d: 'M20 150 V112 H86 L92 104 L98 114 L106 102 L112 112 H140 V150' },
+  ],
+
+  // The horns and lower canines of the giant at the mansion (358).
+  'oars': [
     {
-      d: 'M34 124 h12 v14 h-12z M114 124 h12 v14 h-12z M74 150 V130 h12 V150',
+      d: 'M27 81L16 116L29 111L17 153L42 137L59 164L100 165L119 137L142 154L131 112L145 120L129 81M44 57L36 31L57 43L68 19L80 35L94 18L101 42L125 28L117 59',
+    },
+    {
+      d: 'M40 83Q52 72 69 85Q65 110 40 95ZM91 86Q106 72 120 83L118 96Q96 108 91 86ZM104 87V94M78 93L70 108L89 108L83 93M57 116H103V130H57ZM70 116V130M90 116V130',
+    },
+    {
+      d: 'M42 79Q3 64 6 8Q18 49 53 60ZM118 79Q157 64 154 8Q143 49 107 60ZM49 142L38 105L63 142L99 142L122 105L110 143',
+      role: 'accent',
+    },
+    {
+      d: 'M47 70L67 62M54 61L60 71M76 134L81 142L86 134M62 152H98M20 85L12 100M138 85L148 102',
       role: 'soft',
     },
-    { d: 'M128 118 l6 -4 M130 132 l6 -4 M130 146 l6 -4', role: 'ambient' },
-    { d: 'M94 98 l-2 -6 M108 96 l3 -5', role: 'ambient' },
-    { d: 'M-4 150 H164', role: 'ambient', dashed: true },
   ],
 
   // His white cowboy hat on top of a coat stand, and the green captain's coat
@@ -859,7 +840,35 @@ export const thrillerBarkRedrawn: Redrawings = {
       episode: 917,
       chapter: 925,
       value: [
-        ...moved(thrillerBarkArt.absalom.slice(0, -1), COAT_FALLEN),
+        ...moved(
+          [
+            {
+              d: 'M36 168 L38 126 H24 L26 70 C27 60 30 52 36 48 L62 42 L58 14 L72 30 Q82 34 92 30 L104 14 L100 42 L124 48 C130 52 133 60 134 70 L136 126 H122 L124 168',
+            },
+            { d: 'M72 30 L68 80 L64 168 M92 30 L96 80 L100 168' },
+            { d: 'M64 164 Q82 160 100 164', role: 'ambient' },
+            {
+              d: 'M74 58 l16 -6 M72 82 l20 -7 M71 106 l22 -8 M70 130 l24 -8 M68 154 l26 -9',
+              role: 'ambient',
+            },
+            {
+              d: dots([
+                [73, 88],
+                [72, 104],
+                [71, 120],
+              ]),
+            },
+            { d: 'M38 126 L40 66 M122 126 L120 66', role: 'soft' },
+            { d: 'M25 116 H38.5 M121.5 116 H135.5', role: 'soft' },
+            {
+              d: 'M124 84 l8 -6 M124 100 l9 -6 M124 116 l10 -6',
+              role: 'ambient',
+            },
+            { d: 'M36 168 v-8 h7 v8 h7 v-8 h7 v8 h7', role: 'accent' },
+            { d: 'M124 168 v-8 h-6 v8 h-6 v-8 h-6 v8 h-6', role: 'accent' },
+          ],
+          COAT_FALLEN,
+        ),
         shadow(80, 182, 64),
       ],
     },
@@ -975,7 +984,27 @@ export const thrillerBarkRedrawn: Redrawings = {
           role: 'soft',
         },
         ...moved(
-          thrillerBarkArt.ryuma,
+          [
+            { d: 'M27.7 182.9 L68 100.2 L80.6 106.4 L40.3 189.1 Z' },
+            { d: 'M31.2 175.7 L43.8 181.9' },
+            {
+              d: 'M39.3 175.2 L46.8 173.3 M42.8 168 L50.3 166.2 M46.3 160.8 L53.9 159 M49.8 153.6 L57.4 151.8 M53.3 146.4 L60.9 144.6 M56.8 139.3 L64.4 137.4 M60.3 132.1 L67.9 130.2 M63.8 124.9 L71.4 123 M67.3 117.7 L74.9 115.8 M70.8 110.5 L78.4 108.6',
+              role: 'ambient',
+            },
+            {
+              d: 'M70.3 101.3 L81.7 78 M78.4 105.3 L88.4 81.2',
+              role: 'accent',
+            },
+            { d: 'M76.9 95.7 L84.4 80.4', role: 'soft' },
+            { d: 'M80.3 77.3 L82.5 72.8 L93.3 78.1 L91.1 82.6 Z' },
+            { d: 'M76.2 67.5 A14 5 26 1 0 101.4 79.8 A14 5 26 1 0 76.2 67.5' },
+            { d: 'M84.3 69.2 L102.2 32.4 L113 37.6 L95 74.5 Z' },
+            {
+              d: 'M86 65.6 L100.3 63.7 L93 51.2 L107.3 49.3 L100 36.9',
+              role: 'soft',
+            },
+            { d: 'M101.8 32.1 L104.4 26.7 L116.1 32.4 L113.5 37.8 Z' },
+          ],
           'translate(80 126) rotate(64) scale(0.82) translate(-72 -108)',
         ),
         { d: 'M84 112 C76 98 92 88 84 72 C78 60 90 50 86 38', role: 'soft' },
@@ -1010,17 +1039,27 @@ export const thrillerBarkRedrawn: Redrawings = {
       value: [
         ...moved(
           [
-            ...thrillerBarkArt.oars.slice(0, 1),
+            {
+              d: 'M40 112 C38 86 44 68 56 60 L52 50 L64 54 L66 42 L76 50 L82 38 L88 50 L98 42 L100 54 L110 50 L104 62 C116 70 122 86 120 112',
+            },
             {
               d: 'M50 78 C34 70 24 52 26 22 C34 42 46 52 58 58',
               role: 'accent',
             },
-            ...thrillerBarkArt.oars.slice(2, 3),
+            {
+              d: 'M48 86 C46 96 44 104 46 112 M112 86 C114 96 116 104 114 112',
+              role: 'soft',
+            },
           ],
           'translate(50 80) rotate(90) scale(0.8) translate(-80 -112)',
         ),
-        ...thrillerBarkArt.oars.slice(3, 6),
-        ...thrillerBarkArt.oars.slice(7),
+        { d: 'M20 150 V112 H86 L92 104 L98 114 L106 102 L112 112 H140 V150' },
+        {
+          d: 'M34 124 h12 v14 h-12z M114 124 h12 v14 h-12z M74 150 V130 h12 V150',
+          role: 'soft',
+        },
+        { d: 'M128 118 l6 -4 M130 132 l6 -4 M130 146 l6 -4', role: 'ambient' },
+        { d: 'M-4 150 H164', role: 'ambient', dashed: true },
       ],
     },
   ],

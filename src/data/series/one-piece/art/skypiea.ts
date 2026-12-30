@@ -144,8 +144,8 @@ const UPPER_YARD_FOREST: Stroke[] = [
 
 /**
  * Gan Fall's lance, its point the accent, and his helmet in 3/4 with the
- * visor raised, the spike on the crown and the dark inside hatched: the
- * first drawing stands them on a plinth, the 158 stage on the God's mantle.
+ * visor raised, the spike on the crown and the dark inside hatched: they
+ * stand on the God's mantle at 158.
  */
 const GAN_FALL_LANCE_AND_HELMET: Stroke[] = [
   { d: 'M30 18 L22 60 H38 Z' },
@@ -568,13 +568,23 @@ export const skypieaArt = {
   // The high tuft, stubble and open jacket on Whitebeard’s ship (316).
   'marco': [...MARCO_PORTRAIT, ...MARCO_LAPELS, shadow(80, 188, 47)],
 
-  // His helmet in 3/4 with the visor raised and a spike on the crown, the dark
-  // inside hatched, beside the lance he jousts with when he rides in to save
-  // the crew from a masked attacker (153).
+  // The raised visor on the White Sea (153), before the mantle at 158.
   'gan-fall': [
-    ...GAN_FALL_LANCE_AND_HELMET,
-    { d: 'M64 140 H148 L152 154 H60 Z' },
-    shadow(104, 168, 50),
+    {
+      d: 'M30 88L33 60Q40 25 70 25L80 5L90 25Q123 28 128 61L131 88M35 90L23 137L44 124L40 143L80 177L121 139L118 122L140 137L124 90',
+    },
+    {
+      d: 'M40 83L68 89L52 91M92 89L119 82L108 92M80 85L70 110H88M78 114Q50 102 35 131Q54 134 80 121Q105 136 126 130Q105 103 78 114Z',
+    },
+    {
+      d: 'M27 77L15 50Q79 30 145 50L133 77Q78 62 27 77ZM39 52L44 65M58 49L61 62M80 47V61M102 49L99 62M121 52L116 65',
+      role: 'accent',
+    },
+    {
+      d: 'M66 135L81 160L95 135M36 143L9 158L35 177L54 159M123 144L151 158L125 177L106 158',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // The tattoo on his left temple once his face is visible (163).

@@ -237,16 +237,6 @@ const KURI_FLANKS: Stroke[] = [
   ...SEA.slice(1),
 ]
 
-/** One small flower of the tattoo on Hyogoro's back: five round petals about (x, y). */
-function blossom(x: number, y: number): string {
-  return [0, 72, 144, 216, 288]
-    .map((angle) => {
-      const a = ((angle - 90) * Math.PI) / 180
-      return circle(x + 3.6 * Math.cos(a), y + 3.6 * Math.sin(a), 2.6)
-    })
-    .join(' ')
-}
-
 /**
  * Kyoshiro's sword in its sheath, level, the guard at (0, 0) and the hilt
  * to the left: the sheath and its ridge, the round guard seen edge on, the
@@ -413,15 +403,6 @@ const DENJIRO_POTS: Stroke[] = [
     d: `${ellipse(134, 140, 14, 4)} M120 141 C114 154 120 166 128 170 H140 C148 166 154 154 148 141`,
   },
 ]
-
-/**
- * The sunglasses Denjiro always wears before Oden's death, folded and laid
- * in front of the pots: two lenses, the bridge, the folded arms.
- */
-const DENJIRO_GLASSES: Stroke = {
-  d: `${ellipse(46, 189, 9, 6)} ${ellipse(68, 189, 9, 6)} M55 188 Q57 185 59 188 M37 187 L30 181 M77 187 L84 181`,
-  role: 'accent',
-}
 
 /**
  * Kyoshiro's sword in its sheath laid in front of Denjiro's pots, the
@@ -849,55 +830,26 @@ export const wanoArt = {
     shadow(80, 176, 56),
   ],
 
-  // Hyogoro seen from behind, as the Udon prison shows him from his first
-  // scene (919, ch. 926): the flame-like tuft of hair, the small scarf at his
-  // neck, his bare shoulders and back with the tattoo that looks like a vest
-  // of flowers, its border, the flowers in his colour, the side that turns
-  // away hatched, and the striped prison yukata undone and fallen round his
-  // waist. Who he really is is told at 929 (ch. 934), before his record opens.
+  // The flame-shaped tuft and goatee, round glasses and scarf in Udon (931).
   'hyogoro': [
-    { d: 'M70 46 C68 32 92 32 90 46 C90 54 86 58 80 58 C74 58 70 54 70 46 Z' },
     {
-      d: 'M76 34 C72 26 78 22 76 14 C82 18 84 24 82 30 C86 26 88 22 86 18 C92 24 90 32 84 36',
-      role: 'soft',
+      d: 'M33 91Q26 47 67 46M92 46Q132 47 126 92M32 91Q18 81 24 106L39 114Q45 137 69 134M127 91Q142 81 136 106L121 114Q115 137 91 134',
     },
     {
-      d: 'M74 58 C72 62 66 64 62 66 M86 58 C88 62 94 64 98 66 M68 64 Q80 70 92 64 M80 68 l-4 8 M80 68 l5 7',
-      role: 'soft',
-    },
-    {
-      d: 'M62 66 C46 68 36 74 34 86 C32 104 34 124 36 140 M98 66 C114 68 124 74 126 86 C128 104 126 124 124 140',
-    },
-    {
-      d: 'M44 92 C46 108 48 124 52 138 M116 92 C114 108 112 124 108 138',
-      role: 'soft',
-    },
-    {
-      d: 'M44 80 C50 74 58 70 66 70 C72 76 88 76 94 70 C102 70 110 74 116 80 C116 98 114 112 110 120 C96 126 64 126 50 120 C46 112 44 98 44 80 Z',
-    },
-    {
-      d: 'M50 84 C54 80 60 76 66 76 M110 84 C106 80 100 76 94 76 M54 116 C68 120 92 120 106 116',
-      role: 'soft',
-    },
-    {
-      d: `${blossom(64, 92)} ${blossom(96, 92)} ${blossom(80, 106)} ${blossom(58, 110)} ${blossom(102, 110)} ${blossom(80, 86)}`,
+      d: 'M66 50Q47 41 59 19L69 31Q68 17 89 6Q82 22 96 26L102 16Q113 46 88 51ZM68 130Q80 136 92 130Q98 142 88 147L91 156Q65 150 68 130Z',
       role: 'accent',
     },
     {
-      d: 'M120 96 l6 -4 M120 110 l6 -4 M118 124 l6 -4 M116 136 l6 -4',
-      role: 'ambient',
+      d: 'M38 91a15 15 0 1 0 30 0a15 15 0 1 0 -30 0M92 91a15 15 0 1 0 30 0a15 15 0 1 0 -30 0M68 91H92M38 92L29 90M122 92L131 90',
     },
     {
-      d: 'M36 140 C30 150 26 166 28 184 H132 C134 166 130 150 124 140 C110 134 50 134 36 140 Z',
-    },
-    {
-      d: 'M30 150 C16 152 10 166 14 180 H28 M130 150 C144 152 150 166 146 180 H132',
+      d: 'M42 67L68 74M92 74L118 67M64 60H96M70 95Q54 114 80 114Q106 114 90 95M58 123L69 119M92 119L102 123',
       role: 'soft',
     },
     {
-      d: 'M46 140 l-4 44 M60 138 l-2 46 M74 137 v47 M88 137 v47 M102 138 l2 46 M116 140 l4 44',
-      role: 'ambient',
+      d: 'M46 128L38 147Q45 155 79 162L116 171M113 128L122 146L99 154M42 151L9 172M118 151L151 172',
     },
+    shadow(80, 188, 51),
   ],
 
   'queen': [...QUEEN_HEAD, shadow(80, 188, 47)],
@@ -1039,33 +991,25 @@ export const wanoArt = {
     },
   ],
 
-  // The arched iron door of his cell at the back of the Udon jail, the dark
-  // behind its bars, and the day's poisoned fish set down in front of it, as
-  // Udon is shown at 916. He is let out at 948, in `wanoRedrawn`.
+  // Only the captive in shadow behind the bars (936). His hat and sword wait until 948.
   'kawamatsu': [
-    { d: 'M30 150 V66 C30 30 110 30 110 66 V150' },
-    { d: 'M40 150 V68 C40 42 100 42 100 68 V150', role: 'soft' },
+    { d: 'M11 150V80C11 1 149 1 149 80V150M22 150V78C22 14 138 14 138 78V150' },
+    { d: 'M44 150V45M80 150V31M116 150V45M23 118H138M4 150H156' },
     {
-      d: 'M52 150 V50 M64 150 V44 M76 150 V44 M88 150 V50 M40 78 H100 M40 106 H100 M40 134 H100',
+      d: 'M27 114L36 92L28 95L39 74M49 66L61 49L62 60L75 54M85 54L100 61L103 50L111 64M121 72L134 95L125 91L134 114',
     },
     {
-      d: 'M44 96 l6 -6 M56 96 l6 -6 M68 96 l6 -6 M80 96 l6 -6 M92 96 l6 -6 M44 124 l6 -6 M56 124 l6 -6 M68 124 l6 -6 M80 124 l6 -6 M92 124 l6 -6',
-      role: 'ambient',
-    },
-    {
-      d: 'M4 56 H24 M116 56 H156 M4 92 H30 M110 92 H156 M4 128 H30 M110 128 H156 M14 56 V92 M136 56 V92 M20 92 V128 M128 92 V128 M12 128 V150 M140 128 V150',
-      role: 'ambient',
-    },
-    { d: 'M4 150 H156', role: 'ambient' },
-    {
-      d: 'M78 170 C92 156 120 156 134 168 C120 180 92 182 78 170 Z M134 168 L150 158 L148 178 Z',
+      d: 'M49 78L73 85Q60 96 49 78ZM86 85L110 78Q99 96 86 85Z',
       role: 'accent',
     },
     {
-      d: 'M90 162 C86 166 86 172 90 176 M104 158 C108 152 116 152 120 160 M96 169 C108 166 120 166 132 168',
+      d: 'M49 102L58 96M54 111L73 96M68 112L74 107M87 102L95 96M91 111L109 97M104 111L111 106M25 130L37 121M52 139L72 124M89 139L109 124M122 133L133 125',
       role: 'soft',
     },
-    shadow(112, 186, 40),
+    {
+      d: 'M35 167Q70 144 105 167Q70 187 35 167ZM105 167L125 155V178ZM51 160Q45 167 51 173M72 156Q76 150 89 157',
+    },
+    shadow(80, 188, 51),
   ],
 
   // Rocks as Sengoku remembers him. The wild outline stays in shadow above the crossed bones.
@@ -1155,14 +1099,23 @@ export const wanoArt = {
     { d: 'M2 172 H158', role: 'ambient' },
   ],
 
-  // Two open folding fans, the smaller one tipped the other way over the
-  // corner of the first: as a boy he dances with a fan in each hand for
-  // coins in the snow of Ringo when Oden finds him (961, ch. 962). His
-  // flintlocks wait for 995, in `wanoRedrawn`.
+  // Parted hair pinned up behind the little dancer and his fan in Ringo (961, ch. 962).
   'izo': [
-    ...placed(IZO_FAN, 'translate(64 134) rotate(-20)'),
-    ...placed(IZO_FAN, 'translate(100 162) rotate(40) scale(0.8)'),
-    shadow(82, 188, 62),
+    {
+      d: 'M35 76Q16 51 51 34Q77 16 107 34Q140 48 123 80L115 96Q83 134 46 99L38 85Z',
+    },
+    {
+      d: 'M64 27Q48 5 78 7Q109 4 95 27M42 20L116 11M32 71Q59 63 63 32M121 71Q95 57 95 30M44 70Q62 65 67 48M112 70Q95 63 91 49',
+    },
+    {
+      d: 'M51 78L68 76M90 76L109 78M76 84L74 91H79M68 100Q79 105 91 100',
+      role: 'soft',
+    },
+    {
+      d: 'M60 111L52 125L17 144L11 170M98 111L105 122M55 121L94 173M49 129L83 175M102 118L80 150',
+    },
+    ...placed(IZO_FAN, 'translate(119 172) rotate(16) scale(0.65)'),
+    shadow(80, 188, 51),
   ],
 
   // Her red high heels on the trailing hem of her dark cape: one standing,
@@ -1765,35 +1718,46 @@ export const wanoArt = {
     ...SEA,
   ],
 
-  // The large clay pot he swaps a small one for at no extra cost, and the
-  // small one beside it, with his sunglasses folded in front of them in his
-  // colour: Oden's flashback shows him first at that shop (960, ch. 960
-  // p. 11). That he is Kyoshiro waits for 976, in `wanoRedrawn`.
-  'denjiro': [...DENJIRO_POTS, shadow(84, 175, 66), DENJIRO_GLASSES],
-
-  // The note that disowns his son, an open scroll seen a little from the
-  // side: the rolled end standing as a roll with its far side hatched, the
-  // sheet curving away, columns of writing too faint to read, and the
-  // sheet's leading edge curling back on itself in his colour. He sends it
-  // at 960 (ch. 960); the wiki gives the note no seal, brush or cord.
-  'kozuki-sukiyaki': [
-    { d: `${ellipse(32, 50, 8, 3)} M24 50 V148 A8 3 0 0 0 40 148 V50` },
-    { d: 'M32 47 V40 M32 151 V158', role: 'soft' },
+  // Round cheeks and a high ponytail at the pot shop (960), before the change at 976.
+  'denjiro': [
     {
-      d: 'M36 58 l3 -3 M36 76 l3 -3 M36 116 l3 -3 M36 134 l3 -3',
-      role: 'ambient',
+      d: 'M40 81Q24 38 68 29Q107 18 123 61L120 81M38 81Q22 73 31 96Q34 101 42 100Q49 129 78 132Q110 128 115 100Q135 96 124 77',
     },
-    { d: 'M40 52 C70 46 100 50 128 46 V144 C100 148 70 144 40 150' },
     {
-      d: 'M128 46 C136 44 140 50 136 56 C133 60 128 58 129 54 M128 144 C136 142 140 148 136 154 C133 158 128 156 129 152 M138 52 V150',
+      d: 'M91 27L97 12L113 18L106 34Q141 3 148 45Q155 67 135 87Q146 54 116 47M40 68Q60 57 70 36M77 34Q90 57 120 65',
+    },
+    {
+      d: 'M39 78Q51 69 70 76Q75 99 53 98Q39 97 39 78ZM86 76Q105 69 118 78Q117 97 103 98Q81 99 86 76ZM70 80Q78 77 86 80',
       role: 'accent',
     },
     {
-      d: 'M114 60 V128 M100 62 V134 M86 62 V118 M72 64 V126 M58 66 V110',
+      d: 'M48 80L55 88M96 80L103 88M78 93L74 104H82M65 113Q79 120 93 111',
       role: 'soft',
-      dashed: true,
     },
-    shadow(80, 176, 60),
+    {
+      d: 'M59 126L54 142L16 163M98 126L104 142L142 164M56 137L91 173M102 137L79 160M111 148L86 175',
+    },
+    shadow(80, 188, 51),
+  ],
+
+  // The shogun in Oden’s flashback (960). Leave the mask out until 1080.
+  'kozuki-sukiyaki': [
+    {
+      d: 'M35 84L27 49L53 64L43 22L68 49L80 5L93 49L117 22L106 64L134 49L125 84M36 81L46 120L66 139M124 81L114 120L94 139',
+    },
+    {
+      d: 'M41 77L69 81L50 71ZM91 81L119 77L110 71ZM71 89Q56 108 80 108Q104 108 89 89',
+    },
+    {
+      d: 'M79 113C52 100 19 135 7 87Q6 148 79 113ZM81 113C106 100 142 135 153 87Q154 148 81 113Z',
+      role: 'accent',
+    },
+    { d: 'M61 129H98L102 154L88 144L80 162L72 144L58 154Z' },
+    {
+      d: 'M55 124L68 120H92L105 124M51 134L12 159L64 176M109 134L148 159L96 176M43 144L72 171M118 144L88 171',
+      role: 'soft',
+    },
+    shadow(80, 188, 51),
   ],
   // Ringo's graves in the snow, each marked by the sword of the one buried
   // there, the shaded side of the mound hatched; his fox lies curled at
@@ -2557,7 +2521,7 @@ export const wanoRedrawn: Redrawings = {
           d: 'M10 126 L8 133 L16 132 L16 138 L26 136 L28 142 L38 139 L42 145 L52 142 L58 148 L66 144 L74 149 L82 145 L90 149 L98 144 L106 147 L112 141 L120 143 L126 137 L134 138 L138 132 L146 132 L148 127 L154 126',
           role: 'accent',
         },
-        ...wanoArt.kawamatsu.slice(5, 6),
+        { d: 'M4 150 H156', role: 'ambient' },
         ...moved(SOTO_MUSO, 'translate(14 184) rotate(-10) scale(0.88)'),
         shadow(82, 192, 64),
       ],
