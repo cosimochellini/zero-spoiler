@@ -198,6 +198,20 @@ describe.each(LOCALES)('Tyene Sand’s show side in %s', (locale) => {
   })
 })
 
+describe('Tyene Sand’s book entries', () => {
+  // An entry the books alone tell keeps its own ordering episode: her show
+  // gate does not reach a book reader (#2599).
+  it('keeps the episode that orders her first book story', () => {
+    const [first] = archive.datedOf(recordIn(archive, ID), 'chronicle')
+
+    expect(first?.gate).toStrictEqual({
+      revealedAtEpisode: 42,
+      revealedAtChapter: GATE.chapter,
+      source: 'chapter',
+    })
+  })
+})
+
 describe('Tyene Sand’s show status', () => {
   it('files her dead at her show gate, and never for a book reader', () => {
     expect(statusAt('episode', GATE.episode)).toBe('deceased')

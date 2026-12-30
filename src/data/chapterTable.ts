@@ -186,8 +186,14 @@ export function chapterTable(source: TableSource): ChapterTable {
     episodeAtChapter: (chapter) =>
       episodeAt[Math.min(Math.max(chapter, 0), chapterCeiling)] ?? 0,
     gateOf: (entry, owner) => {
-      const revealedAtEpisode = Math.max(owner.revealedAtEpisode, entry.episode)
       const told = owner.source ?? entry.source
+      // An entry the books alone tell, of a record both media tell, keeps
+      // its own episode, which only orders it: the record's show gate does
+      // not reach a book reader (#2599).
+      const revealedAtEpisode =
+        owner.source === undefined && entry.source === 'chapter' ?
+          entry.episode
+        : Math.max(owner.revealedAtEpisode, entry.episode)
 
       return {
         revealedAtEpisode,
