@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { season7Relationships } from './season-7.relationships'
 
 /**
  * Season 7 of the show: the seventh stage (#2548), episodes 61 to 67. It is
@@ -54,6 +55,7 @@ export const season7: ThronesSaga = {
           value: { it: 'Casa Umber', en: 'House Umber' },
         },
       ],
+      relationships: season7Relationships['ned-umber'], // #2563
     },
     // "The Dragon and the Wolf" (episode 67): at Winterfell Bran tells Sam
     // that Jon is Rhaegar's and Lyanna's son, born in Dorne; Sam recalls the
@@ -87,6 +89,7 @@ export const season7: ThronesSaga = {
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
+      relationships: season7Relationships['lyanna-stark'], // #2563
     },
     // The same scene as Lyanna's. That Robert killed him in the rebellion is
     // said from season 1 on ("Fire and Blood", episode 10: Bran to Osha;
@@ -111,6 +114,7 @@ export const season7: ThronesSaga = {
           value: { it: 'Casa Targaryen', en: 'House Targaryen' },
         },
       ],
+      relationships: season7Relationships['rhaegar-targaryen'], // #2563
     },
     // #2561 end.
     // #2570: the war in the south. Every fact is the show's alone, told at
@@ -221,7 +225,9 @@ export const season7: ThronesSaga = {
     // he stands up" (Game of Thrones Wiki, Ned
     // Umber, citing the episode; reported speech, an owner check). The
     // episode's synopsis says only that Jon summons him. Italian: the name is
-    // kept, as Italian Wikipedia's season-7 cast list writes it.
+    // kept, as Italian Wikipedia's season-7 cast list writes it. Azure, not
+    // the filed ivory: an ivory accent is lost against the ink at 56 px
+    // (#2201), and the accented ring is silver, not red (#851, #2562).
     {
       id: 'ned-umber',
       kind: 'character',
@@ -235,7 +241,7 @@ export const season7: ThronesSaga = {
         it: 'Il ragazzo a capo di Casa Umber, la casata dell’Ultimo Focolare.',
         en: 'The boy at the head of House Umber, the house of Last Hearth.',
       },
-      visual: { art: 'ned-umber', tint: 'ivory' },
+      visual: { art: 'ned-umber', tint: 'azure' },
     },
     // "The Dragon and the Wolf" (episode 67): Bran to Sam, "He's the son of
     // Rhaegar Targaryen and my aunt Lyanna Stark", then the vision of her

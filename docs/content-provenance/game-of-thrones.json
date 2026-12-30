@@ -11638,14 +11638,15 @@
       "https://gameofthrones.fandom.com/wiki/Ned_Umber",
       "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)",
       "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)/Appearances",
-      "https://gameofthrones.fandom.com/wiki/Stormborn"
+      "https://gameofthrones.fandom.com/wiki/Stormborn",
+      "https://gameofthrones.fandom.com/wiki/House_Umber"
     ],
     "unverified": [
       "Show gate 61, \"Dragonstone\", his first sight: the Game of Thrones Wiki's Ned Umber page says \"Jon speaks Ned's name and he stands up\" (reported speech, owner check). The episode's synopsis says only that Jon summons Ned Umber and Alys Karstark (narration), and no quoted line read says the name. The episodes were not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2561).",
       "Show only: the books have no Ned Umber. Chapter 344 only orders the record.",
       "Log: Sansa asks Jon to take Last Hearth from the Umbers, Jon refuses to punish children for their fathers' crimes, and Ned kneels and swears fealty again (the episode's \"At Winterfell\" and Ned Umber). That he is the Smalljon's son and ten years old comes from HBO's viewer's guide only, so no text says it.",
       "Italian: the name is kept, as Italian Wikipedia's season-7 episode list writes it (\"Lord Ned Umber\"); no Italian page or section has him.",
-      "Drawing: the placeholder bust until #2562 draws him."
+      "Drawing (#2562): a shield in 3/4 with the show's Umber sigil, four manacles chained to a ring (House Umber page, show heraldry), and the sword (its size and shape by eye) he draws to kneel and swear fealty in \"Dragonstone\" (61) (Ned Umber page). Shapes by eye; no frame viewed. Tint azure, not ivory, which is lost against the ink at 56 px; the accented ring is silver, not red (#851)."
     ]
   },
   "lyanna-stark": {
@@ -11662,7 +11663,7 @@
       "Show only: the books have her in Eddard's memories and dreams, never on the page. Chapter 344 only orders the record.",
       "Log: the girl at Winterfell (52) and the dying woman at the tower (60) are the earlier visions; the reveal, the annulment Sam recalls and the wedding before a heart tree are 67 (the episode's \"At Winterfell\" and Lyanna Stark). The name she gives her son is left out of every text: the books' Aegon Targaryen is Young Griff's claim.",
       "Italian: Italian Wikipedia, \"Casa Stark\", section \"Lyanna Stark\": the page has two sections of that name, and hers is 5.5.3, Rickard's daughter, not Cregan's.",
-      "Drawing: the placeholder bust until #2562 draws her."
+      "Drawing (#2562): the crown of winter roses, \"blue with frost\", that Rhaegar lays in her lap at Harrenhal, as Littlefinger tells Sansa in \"Sons of the Harpy\" (44) (Lyanna Stark page, quotes). Dead at her gate, so the drawing is what she left. Shapes by eye; no frame viewed."
     ]
   },
   "rhaegar-targaryen": {
@@ -11679,7 +11680,7 @@
       "Show only: the books never show him outside memories and visions. Chapter 344 only orders the record.",
       "Log: Robert kills him in the rebellion, said from \"Fire and Blood\" (10), Bran to Osha (Lyanna Stark, quotes); the annulment, the secret wedding and Bran's words are 67.",
       "Italian: Italian Wikipedia, \"Casa Targaryen\", section \"Rhaegar Targaryen\".",
-      "Drawing: the placeholder bust until #2562 draws him."
+      "Drawing (#2562): a portrait with no face, long silver hair parted at the middle, a high collar and the Targaryen dragon on the tunic. Littlefinger recalls \"that silver hair\" in \"Sons of the Harpy\" (44); the wiki's note on \"The Dragon and the Wolf\" (67) says his costume appears to reuse Viserys's, sigil included; it is barely visible on screen and shown in publicity photos. The high collar and the centre parting are drawn by eye; no frame viewed."
     ]
   },
   "weyland": {
