@@ -444,7 +444,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [42, 215, 'a-trial-for-the-prisoner'],
+      [42, 215],
       { it: 'Un processo per il prigioniero', en: 'A trial for the prisoner' },
       {
         it: '[[daario-naharis|Daario]] e [[grey-worm|Verme Grigio]] catturano un Figlio dell’Arpia, e il consiglio di Daenerys discute se giustiziarlo, finché un liberto e un nobile del consiglio finiscono per urlarsi contro. Rimasto solo con Daenerys, [[barristan-selmy|ser Barristan]] le dice che il padre di lei era davvero pazzo, e che i suoi crimini contro gli Stark portarono alla ribellione che quasi cancellò i Targaryen. Daenerys promette a Barristan che il prigioniero avrà un processo. Prima del processo il liberto uccide il prigioniero, e Daenerys fa giustiziare il liberto in pubblico. Gli schiavi liberati la fischiano e le tirano pietre, e scoppia una rivolta. Quella notte [[drogon|Drogon]], ormai grande come una piccola casa, si posa sopra il balcone di Daenerys, le annusa la mano e vola via di nuovo.',
@@ -2217,7 +2217,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [45, 325, 'an-alliance-with-the-free-folk'],
+      [45, 325],
       {
         it: 'Un’alleanza con il popolo libero',
         en: 'An alliance with the free folk',
@@ -3060,7 +3060,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [43, 241, 'a-voyage-remembered'],
+      [43, 241],
       { it: 'Il dolore di Gilly', en: 'Gilly’s grief' },
       {
         it: 'Durante un viaggio difficile verso Braavos su una nave dei Guardiani, Sam cerca di tenere calmi [[gilly|Gilly]] e se stesso. Maestro [[aemon|Aemon]] racconta il suo viaggio verso la Barriera di tanti anni prima. Niente di quello che Sam dice consola Gilly, Aemon si indebolisce e [[dareon|Dareon]] ha solo disprezzo per la ragazza dei bruti. Aemon dice a Sam di guardare bene il bambino, e Sam capisce che non è il figlio di Gilly ma quello di [[dalla|Dalla]] e di [[mance-rayder|Mance Rayder]]. Sam capisce che [[jon-snow|Jon]] l’ha fatto per salvare il bambino dai fuochi di [[melisandre|Melisandre]], ma resta sconvolto da quanto costi a Gilly.',
@@ -3084,7 +3084,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [50, 271, 'the-mage'],
+      [50, 271],
       { it: 'Il Mago', en: 'The Mage' },
       {
         it: 'La nave arriva a Vecchia Città, sfuggendo lungo la rotta alle navi lunghe degli uomini di ferro, e [[gilly|Gilly]] resta a bordo mentre Sam va alla Cittadella. Mentre aspetta di essere ricevuto dal siniscalco, Sam incontra [[alleras|Alleras]], detto la Sfinge, e gli racconta la sua storia. Alleras dice che solo un arcimaestro gli crederà, e porta Sam da [[marwyn|Marwyn]]. Sam racconta a Marwyn che maestro [[aemon|Aemon]] vedeva in [[daenerys-targaryen|Daenerys]] la persona promessa dalla profezia. Marwyn dice che gli arcimaestri avrebbero potuto uccidere Aemon per questo. Poi Marwyn parte per la Baia degli Schiavisti per raggiungere Daenerys, e raccomanda a Sam di forgiare in fretta la catena e di non parlare di draghi. Un novizio accompagna Sam nelle sue stanze.',
@@ -5238,7 +5238,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [42, 242, 'a-gift-from-dorne'],
+      [42, 242],
       { it: 'Un dono da Dorne', en: 'A gift from Dorne' },
       {
         it: 'Nello studio del padre morto, [[cersei-lannister|Cersei]] mostra a Jaime un dono arrivato da Dorne: una vipera intagliata, con il pendente di [[myrcella-baratheon|Myrcella]] appeso alle zanne. Cersei lo considera una minaccia contro Myrcella, e Jaime non può darle torto. Cersei lo accusa di non essere mai stato un padre per i propri figli; Jaime risponde che, se lo fosse stato, i loro figli verrebbero lapidati per strada. Promette di sistemare le cose. A Castel Stokeworth trova [[bronn|Bronn]] con la promessa sposa e gli dice che Cersei ha dato la ragazza a un altro. Se Bronn lo aiuterà a riportare Myrcella da Dorne, Jaime gli procurerà una sposa migliore, con un castello migliore.',
@@ -5295,7 +5295,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [42, 242, 'dwarfs-in-every-shadow'],
+      [42, 242],
       { it: 'Nani in ogni ombra', en: 'Dwarfs in every shadow' },
       {
         it: 'Jaime cavalca per un tratto accanto allo zio [[kevan-lannister|Kevan]], che porta verso ovest il feretro di Tywin, e Kevan lo respinge con freddezza. Tornato ad Approdo del Re, Jaime trova [[cersei-lannister|Cersei]] con [[pycelle|Pycelle]], che porta una notizia: [[bronn|ser Bronn]] ha chiamato Tyrion il figlio bastardo appena nato di [[lollys-stokeworth|Lollys]]. Rimasto solo con Cersei, Jaime la mette in guardia da [[taena-merryweather|lady Taena]] e le consiglia di nominare maestro delle navi Paxter Redwyne invece di [[aurane-waters|Aurane Waters]]. Le dice che vede nani in ogni ombra e che si fa nemici degli amici, e Cersei lo caccia. Nella torre della Guardia reale Jaime chiede a [[loras-tyrell|ser Loras]] dei cavalieri del passato, e gli ricorda che anche i peggiori vengono ricordati.',
@@ -5319,7 +5319,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [57, 259, 'before-riverrun'],
+      [57, 259],
       { it: 'Davanti a Delta delle Acque', en: 'Before Riverrun' },
       {
         it: 'Agli accampamenti davanti a Delta delle Acque Jaime incontra il cugino [[daven-lannister|Daven]], che si lamenta dei Frey: [[emmon-frey|Emmon Frey]] teme per il suo nuovo castello, e ogni mattina [[ryman-frey|Ryman Frey]] mette un cappio al collo di [[edmure-tully|Edmure Tully]], una minaccia che [[brynden-tully|Brynden Tully]] ha smascherato da tempo. Jaime pianta la tenda in vista delle mura, e la zia [[genna-lannister|Genna]] arriva con il marito, Emmon. Jaime mente dicendo che il loro figlio [[cleos-frey|Cleos]] è morto da valoroso, e spiega a Emmon che il lord di Delta delle Acque è vassallo di [[petyr-baelish|Petyr Baelish]]. Rimasta sola con Jaime, Genna critica le scelte di [[cersei-lannister|Cersei]] e dice che Jaime farebbe meglio a decapitare Edmure che a trattare. Quando Jaime insiste di essere figlio del padre, Genna risponde che il figlio di [[tywin-lannister|Tywin]] è Tyrion, non Jaime.',
@@ -5327,7 +5327,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [58, 264, 'parley-at-the-drawbridge'],
+      [58, 264],
       { it: 'Trattativa al ponte levatoio', en: 'Parley at the drawbridge' },
       {
         it: 'Jaime tratta da solo con [[brynden-tully|Brynden Tully]] al ponte levatoio di Delta delle Acque. Offre [[edmure-tully|Edmure]] in cambio di lady Sybell Spicer e dei figli di lei, e la libertà o la Barriera per la guarnigione, ma Brynden rifiuta, e rifiuta anche un duello tra campioni. Deciso a infrangere il voto fatto a [[catelyn-stark|lady Catelyn]] e ad assaltare il castello, Jaime riunisce un consiglio di guerra. Poi va all’accampamento dei Frey, fa liberare Edmure da ser [[ilyn-payne|Ilyn]], colpisce [[ryman-frey|Ryman Frey]] con la mano d’oro e rimanda Ryman alle Torri Gemelle. Jaime offre a Edmure le sue condizioni di resa: se Edmure rifiuta, Jaime assalterà il castello, e se Roslin, incinta, partorisce prima della fine dell’assedio, manderà il bambino a Edmure con un trabucco. Uscendo, Jaime fa suonare al cantastorie di Ryman Le piogge di Castamere per Edmure.',
@@ -5335,7 +5335,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [58, 270, 'a-letter-from-cersei'],
+      [58, 270],
       { it: 'Una lettera di Cersei', en: 'A letter from Cersei' },
       {
         it: 'Delta delle Acque è nelle mani dei Lannister, ma [[edmure-tully|Edmure]] ha aiutato [[brynden-tully|Brynden Tully]] a fuggire, e [[emmon-frey|lord Emmon]] vuole la testa di Edmure. Jaime rifiuta e manda Edmure prigioniero a ovest, a Castel Granito, con lady Sybell e la figlia di lei, [[jeyne-westerling|Jeyne]]. Edwyn Frey dice a Jaime che il padre di Edwyn, [[ryman-frey|Ryman]], è stato impiccato dai fuorilegge di Lady Stoneheart vicino a Fairmarket. Jaime permette a due cavalieri di Delta delle Acque di unirsi ai Guardiani della notte. Il cantastorie di Ryman si rivela essere [[tom-of-sevenstreams|Tom di Settecorrenti]]. Al mattino arriva una lettera di [[cersei-lannister|Cersei]], scritta da [[qyburn|Qyburn]]. Jaime la fa gettare nel fuoco.',
@@ -6306,7 +6306,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [42, 243, 'a-council-of-her-own'],
+      [42, 243],
       { it: 'Un concilio tutto suo', en: 'A council of her own' },
       {
         it: 'Cersei riempie il concilio ristretto di uomini che giudica docili e leali, con titoli presi dalle Città Libere: [[orton-merryweather|Orton Merryweather]] giustiziere, [[aurane-waters|Aurane Waters]] grande ammiraglio e [[harys-swyft|Harys Swift]] suo Primo Cavaliere, con [[qyburn|Qyburn]] al posto di Varys. Contro il parere di [[pycelle|Pycelle]] rimanda il pagamento dei debiti della corona verso la Fede e la Banca di Ferro. Poi Cersei manda a chiamare [[osney-kettleblack|Osney Kettleblack]]. Gli promette un posto nella Guardia reale, il proprio letto e un titolo di lord se sedurrà [[margaery-tyrell|Margaery]], così che Margaery possa essere messa a morte secondo la legge, e se poi andrà alla Barriera a uccidere [[jon-snow|Jon Snow]].',
@@ -6330,7 +6330,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [44, 258, 'falyse-in-the-black-cells'],
+      [44, 258],
       { it: 'Falyse nelle celle nere', en: 'Falyse in the black cells' },
       {
         it: 'Gli uomini di ferro hanno preso le Isole Scudo, e [[loras-tyrell|Loras]] chiede a Cersei di ritirare la flotta di lord Redwyne dall’assedio di Roccia del Drago. Cersei rifiuta finché Roccia del Drago non sarà caduta, e allora Loras chiede di guidare lui stesso l’assalto. Cersei acconsente. Nonostante le obiezioni di [[pycelle|Pycelle]], spera che Loras muoia sotto le mura. Quella notte [[falyse-stokeworth|Falyse Stokeworth]] si presenta da lei malconcia: [[bronn|Bronn]] ha ucciso in duello il marito di Falyse, [[balman-byrch|Balman]], dopo avergli fatto confessare chi lo aveva mandato. Temendo che Falyse sveli il ruolo della regina, Cersei fa portare Falyse da [[qyburn|Qyburn]] nelle celle nere.',
@@ -6346,7 +6346,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [46, 265, 'moon-tea'],
+      [46, 265],
       { it: 'Il tè della luna', en: 'Moon tea' },
       {
         it: 'Cersei costringe [[pycelle|Pycelle]] ad ammettere di preparare il tè della luna per [[margaery-tyrell|Margaery]]. A cena nomina [[harys-swyft|Harys Swift]] lord tesoriere e offre la carica di Primo Cavaliere a [[orton-merryweather|Orton Merryweather]], che accetta. Poi accusa il [[blue-bard|Bardo Blu]], il cantore preferito di Margaery, di essere stato l’amante di Margaery, e gli spacca in faccia il suo stesso liuto. Sotto la tortura di [[qyburn|Qyburn]], nelle celle nere, il cantore dice ciò che vogliono e fa i nomi di altri amanti. Infine Cersei manda [[osney-kettleblack|Osney Kettleblack]] a confessare all’Alto Septon di essere andato a letto con Margaery e con le cugine [[megga-tyrell|Megga]] ed [[elinor-tyrell|Elinor]], e poi si concede a Osney.',
@@ -7420,7 +7420,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [42, 215, 'a-trial-for-the-prisoner'],
+      [42, 215],
       { it: 'Il Re Folle', en: 'The Mad King' },
       {
         it: 'Quando il consiglio discute di un Figlio dell’Arpia catturato, ser Barristan consiglia un processo giusto invece di un’esecuzione. Rimasto solo con [[daenerys-targaryen|Daenerys]], Barristan insiste perché lei sappia la verità sul padre: il Re Folle era davvero pazzo, e i suoi crimini, che il Re Folle credeva giustizia, portarono alla ribellione che quasi cancellò i Targaryen. Daenerys promette a Barristan che il prigioniero avrà un processo, ma un liberto del consiglio uccide il prigioniero prima, e Barristan è presente quando il liberto viene decapitato in pubblico.',
@@ -9561,7 +9561,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [42, 242, 'dwarfs-in-every-shadow'],
+      [42, 242],
       { it: 'I cavalieri del passato', en: 'Knights of the past' },
       {
         it: 'Nella torre della Guardia reale [[jaime-lannister|Jaime]], il Lord Comandante, chiede a Loras che cosa sa dei cavalieri più famosi dell’ordine. Loras li conosce bene, ma quando Jaime nomina alcuni confratelli meno noti, Loras non li ha mai sentiti. Jaime gli fa notare che tutti hanno servito bene, forse meglio dei più famosi. Loras dice che i grandi cavalieri saranno sempre ricordati come eroi. Jaime gli ricorda che anche i peggiori saranno ricordati, e che alcuni non si possono giudicare così facilmente, come Criston Cole, il Creatore di Re.',
@@ -9577,7 +9577,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [44, 258, 'falyse-in-the-black-cells'],
+      [44, 258],
       {
         it: 'Roccia del Drago in due settimane',
         en: 'Dragonstone in a fortnight',
@@ -10294,7 +10294,7 @@ export const season1Chronicles = {
     ),
     // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
     inBooks(
-      [58, 264, 'parley-at-the-drawbridge'],
+      [58, 264],
       { it: 'Il cappio tagliato', en: 'The noose cut' },
       {
         it: 'Ser [[jaime-lannister|Jaime Lannister]] arriva all’accampamento dei Frey, fa liberare Edmure da ser [[ilyn-payne|Ilyn Payne]] e rimanda [[ryman-frey|Ryman Frey]] alle Torri Gemelle. Nel padiglione di Jaime, Edmure riceve un bagno, e Jaime dice a Edmure che Edmure verrà riportato a Delta delle Acque: se Edmure cederà il castello, lo zio [[brynden-tully|Brynden]] potrà unirsi ai Guardiani della notte, ed Edmure e la moglie incinta, [[roslin-frey|Roslin]], saranno prigionieri ben trattati a Castel Granito. Se Edmure rifiuta, Jaime assalterà Delta delle Acque; e se Roslin partorisce prima della fine dell’assedio, Jaime manderà il bambino a Edmure con un trabucco. Uscendo, Jaime fa suonare al cantastorie di Ryman Le piogge di Castamere, ed Edmure implora Jaime di portare via il cantastorie.',
@@ -10471,7 +10471,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [58, 264, 'parley-at-the-drawbridge'],
+      [58, 264],
       { it: 'Condizioni respinte', en: 'Terms refused' },
       {
         it: 'Brynden tratta da solo con ser [[jaime-lannister|Jaime Lannister]] al ponte levatoio di Delta delle Acque. Conosce il giuramento di Jaime a [[catelyn-stark|Catelyn]], ma Jaime non ha le figlie di Catelyn. Jaime offre [[edmure-tully|Edmure]] in cambio di lady Sybell e dei figli di lei; Brynden rifiuta, perché ha giurato al suo re di proteggere la moglie del re da un cappio dei Frey. Rifiuta di cedere il castello e di unirsi ai Guardiani della notte: i suoi uomini, dice, preferiscono morire con la spada in pugno, e il castello ha provviste per un lungo assedio. Brynden crede che [[tywin-lannister|lord Tywin]] abbia avuto parte nelle Nozze Rosse. Quando Jaime propone un duello tra campioni, Brynden provoca Jaime a battersi di persona, ma non si fida delle condizioni di Jaime.',
@@ -10704,7 +10704,7 @@ export const season1Chronicles = {
     // Dorne, the fifth stage (#1867): the show's trip; the books only
     // mention Bronn in A Feast for Crows.
     onScreen(
-      [42, 242, 'a-gift-from-dorne'],
+      [42, 242],
       { it: 'Un castello migliore', en: 'A better castle' },
       {
         it: 'A Castel Stokeworth Bronn passa il tempo con la promessa sposa, che gli ricorda che il castello andrà alla sorella maggiore quando la loro madre morirà; Bronn risponde con ironia che le persone cattive di solito ricevono quello che si meritano. [[jaime-lannister|Jaime]] li trova e dice a Bronn che [[cersei-lannister|Cersei]] ha mancato alla parola data e ha promesso la ragazza a ser Wyllis Bracken. Bronn è furioso, finché Jaime non gli fa un’offerta: se Bronn lo aiuterà a riportare la principessa [[myrcella-baratheon|Myrcella]] da Dorne, avrà una ragazza migliore, con diritti su un castello migliore.',
@@ -11413,7 +11413,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [49, 336, 'a-name-on-the-list'],
+      [49, 336],
       { it: 'Niente ostriche', en: 'No oysters today' },
       {
         it: 'Jaqen ha mandato [[arya-stark|Arya]] a uccidere l’uomo magro con delle ostriche avvelenate. Arya torna al tempio a mani vuote: ha seguito invece ser [[meryn-trant|Meryn Trant]], ma non lo dice. Quando Jaqen le chiede che cosa sia successo, Arya mente: oggi l’uomo magro non aveva fame, e non voleva ostriche. Arya promette di finire il lavoro il giorno dopo e se ne va. Jaqen sembra sospettare la bugia, ma non lo dà a vedere.',
@@ -12046,7 +12046,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [43, 249, 'the-lords-declarant'],
+      [43, 249],
       { it: 'Canta ancora', en: 'Still singing' },
       {
         it: 'Marillion è morto, o almeno così [[sansa-stark|Sansa]] assicura al giovane [[robin-arryn|Robin]], anche se il corpo non l’ha visto. Robin, più irritabile che mai ora che i lord dichiaranti tagliano i rifornimenti al Nido dell’Aquila, dice di sentire ancora il cantore ogni notte. Sansa invece non sente più cantare. Sotto le Porte della Luna sono accampati gli eserciti dei lord dichiaranti, che stanno salendo a trattare con [[petyr-baelish|Petyr]].',
@@ -12704,7 +12704,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [46, 309, 'the-wedding-in-the-godswood'],
+      [46, 309],
       { it: 'Le nozze nel parco degli dèi', en: 'The wedding in the godswood' },
       {
         it: '[[myranda|Myranda]] si offre di aiutare Sansa a fare il bagno prima delle nozze, e le parla di altre tre ragazze con cui [[ramsay-snow|Ramsay]] è stato, e di come se la sia presa con loro quando lo hanno annoiato. Sansa capisce dove vuole arrivare e le chiede da quanto tempo ami Ramsay. Poi, dicendo di essere una Stark di Grande Inverno e di non lasciarsi intimidire, manda via Myranda, anche se il racconto l’ha scossa. Quando [[theon-greyjoy|Reek]] viene a prenderla per le nozze, Sansa rifiuta il suo braccio. Nel parco degli dèi Reek la consegna a Ramsay, e [[roose-bolton|Roose Bolton]] celebra il rito davanti a molti lord del Nord. Quella notte Ramsay interroga Sansa, le strappa il vestito e la violenta, costringendo Reek a guardare.',
@@ -12744,7 +12744,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [43, 249, 'the-lords-declarant'],
+      [43, 249],
       { it: 'I lord dichiaranti', en: 'The Lords Declarant' },
       {
         it: 'Nei panni di Alayne Stone, Sansa ha ormai molta influenza al Nido dell’Aquila. Dal balcone guarda gli eserciti dei lord dichiaranti accampati sotto le Porte della Luna. Assicura a [[robin-arryn|Robin]] che [[marillion|Marillion]] è morto, anche se non ha visto il corpo. Teme che [[yohn-royce|Yohn Royce]] la riconosca, perché l’ha vista a Grande Inverno, ma [[petyr-baelish|Petyr]] le risponde che gli uomini vedono ciò che si aspettano di vedere. Al colloquio [[lyn-corbray|Lyn Corbray]] sguaina la spada e fa infuriare gli altri lord, e Petyr ottiene un anno per rimettere in ordine la Valle. Quella sera Petyr le spiega che in un anno qualche lord potrebbe morire, e che Lyn si può comprare.',
@@ -13309,7 +13309,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [49, 336, 'a-name-on-the-list'],
+      [49, 336],
       { it: 'Un nome della lista', en: 'A name on the list' },
       {
         it: 'Nei panni di Lanna, Arya spinge il suo carretto lungo i canali con le ostriche avvelenate per l’uomo magro. Proprio mentre lo raggiunge, vede scendere da una barca [[mace-tyrell|Mace Tyrell]], e con lui ser [[meryn-trant|Meryn Trant]] della Guardia reale, uno dei nomi che Arya ripete ogni giorno. Arya dimentica l’uomo magro e quella notte segue Meryn fino a un bordello. Alla porta [[brusco|Brusco]] vorrebbe mandarla via, ma una delle donne vuole le ostriche di Arya. Da dietro una persiana Arya guarda Meryn rifiutare una ragazza dopo l’altra perché troppo vecchie, finché la tenutaria non gli porta una ragazzina molto giovane. Al tempio Arya dice a [[jaqen-hghar|Jaqen]] che oggi l’uomo magro non voleva ostriche, e promette di finire il lavoro il giorno dopo.',
@@ -13325,7 +13325,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [42, 232, 'the-titan-of-braavos'],
+      [42, 232],
       { it: 'Il Titano di Braavos', en: 'The Titan of Braavos' },
       {
         it: 'Arya avrebbe voluto che il capitano [[ternesio-terys|Ternesio Terys]] la portasse alla Barriera, ma la nave va a Braavos, da dove veniva [[syrio-forel|Syrio Forel]], e forse anche [[jaqen-hghar|Jaqen]]. Il figlio minore del capitano racconta ad Arya del Titano che sorveglia il porto, e il capitano fa portare Arya a terra dal figlio maggiore prima che salgano a bordo i doganieri. Arya viene lasciata alla Casa del Bianco e del Nero, un tempio buio di strane statue e di persone morte o morenti. Un uomo in tonaca dalla voce gentile le chiede il nome finché Arya non ammette di essere Arya Stark. Arya gli dice di non temere la morte. L’uomo si toglie il cappuccio e mostra un volto in decomposizione, ma Arya vede oltre l’illusione. Allora il sacerdote le chiede se ha fame.',

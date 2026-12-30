@@ -251,7 +251,7 @@ export const season5Chronicles = {
   ],
   'osney-kettleblack': [
     inBooks(
-      [42, 243, 'a-council-of-her-own'],
+      [42, 243],
       { it: 'Due compiti', en: 'Two tasks' },
       {
         it: 'Osney Kettleblack è un fratello di ser [[osmund-kettleblack|Osmund]] della Guardia reale. [[cersei-lannister|Cersei]] lo manda a chiamare e lo lusinga con l’offerta di un mantello bianco, e di nuovo del proprio letto, se porterà a termine due compiti. Prima dovrà sedurre la [[margaery-tyrell|regina Margaery]], e portarla a letto se ci riesce, perché Cersei possa farla mettere a morte secondo la legge. Poi, mandato alla Barriera come per punizione, dovrà guidarvi un gruppo di uomini a uccidere [[jon-snow|Jon Snow]]. Cersei promette che non dovranno restare nei Guardiani della notte, e che Osney avrà un titolo di lord.',
@@ -259,7 +259,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [46, 265, 'moon-tea'],
+      [46, 265],
       {
         it: 'Una bugia con un po’ di verità',
         en: 'A lie with some truth in it',
@@ -309,7 +309,7 @@ export const season5Chronicles = {
   ],
   'orton-merryweather': [
     inBooks(
-      [42, 243, 'a-council-of-her-own'],
+      [42, 243],
       { it: 'Il giustiziere', en: 'The justiciar' },
       {
         it: 'Lord Orton Merryweather, marito di [[taena-merryweather|Taena]], è uno degli uomini che [[cersei-lannister|Cersei]] sceglie per il suo nuovo concilio ristretto. Lei vuole uomini che giudica docili e leali, e dà a ogni carica un titolo preso dalle Città Libere, perché nessuno sieda accanto a lei come maestro. Orton diventa il suo giustiziere, il maestro delle leggi, accanto ad [[aurane-waters|Aurane Waters]] grande ammiraglio e a [[harys-swyft|Harys Swift]] Primo Cavaliere.',
@@ -335,7 +335,7 @@ export const season5Chronicles = {
   ],
   'harys-swyft': [
     inBooks(
-      [42, 243, 'a-council-of-her-own'],
+      [42, 243],
       { it: 'Uno scudo contro Kevan', en: 'A shield against Kevan' },
       {
         it: 'Ser Harys Swift è il suocero di [[kevan-lannister|Kevan]], lo zio di [[cersei-lannister|Cersei]]. Cersei nomina Harys suo Primo Cavaliere nel nuovo concilio ristretto, un concilio di uomini che giudica docili e leali. Considera quella scelta uno scudo contro qualunque minaccia possa venire da Kevan. Harys è nel concilio, con [[orton-merryweather|Orton Merryweather]] e [[aurane-waters|Aurane Waters]], quando Cersei decide di rinviare i debiti della corona verso la Fede e la Banca di Ferro, nonostante l’avvertimento di [[pycelle|Pycelle]].',
@@ -471,7 +471,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [47, 269, 'off-the-council'],
+      [47, 269],
       { it: 'La stessa canzone', en: 'The same song' },
       {
         it: 'La Fede imprigiona [[margaery-tyrell|Margaery]] e le sue cugine nel Grande Tempio di Baelor per adulterio e tradimento, e [[qyburn|Qyburn]] consegna il Bardo Blu all’Alto Septon. A sua volta la Fede tortura il cantore, ma lui continua a cantare la canzone che gli hanno insegnato Qyburn e [[cersei-lannister|Cersei]]. Qyburn lo racconta a Cersei nella cella di lei, quando la Fede ha imprigionato anche lei, e aggiunge che Margaery sarà processata dallo stesso tribunale di Cersei.',
@@ -926,7 +926,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [49, 266, 'weeks-in-the-tower'],
+      [49, 266],
       { it: 'Settimane nella torre', en: 'Weeks in the tower' },
       {
         it: 'Arianne è prigioniera in cima alla Torre della Lancia. Non si aspettava che [[gerold-dayne|Gerold Dayne]] attaccasse [[myrcella-baratheon|Myrcella]]: Gerold è fuggito, ma ha lasciato una terribile cicatrice sul viso di Myrcella. Passano settimane in cui nessuno le rivolge la parola; una giovane serva accetta di portare una sua lettera a lord Fowler e non torna più. Poi [[areo-hotah|Areo Hotah]] la conduce dal padre. Il principe [[doran-martell|Doran]] le dice che la ferita di Myrcella ha disonorato la loro casa, che Dorne non sopravvivrebbe a una guerra con il Trono di Spade e che ser [[balon-swann|Balon Swann]] sta arrivando a Lancia del Sole. Arianne lo accusa di averla delusa per anni. Doran le rivela che Dorne sarà sua, che l’aveva promessa al principe [[viserys-targaryen|Viserys]] e che il fratello di Arianne è oltremare per volere del padre.',
@@ -953,7 +953,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [49, 266, 'weeks-in-the-tower'],
+      [49, 266],
       { it: 'La cicatrice', en: 'The scar' },
       {
         it: 'Si scopre ora che sul Sangue Verde Gerold ha colpito [[myrcella-baratheon|Myrcella]]: il colpo non l’ha decapitata, ma le ha lasciato una terribile cicatrice sul viso. Gerold è sfuggito agli uomini di [[areo-hotah|Areo Hotah]] e non è stato preso. La principessa [[arianne-martell|Arianne]], prigioniera nella Torre della Lancia, non si aspettava quell’attacco. Il principe [[doran-martell|Doran]] dice ad Arianne che la ferita inflitta da Gerold a Myrcella, pupilla della loro casa, ha portato ai Martell soltanto disonore.',
@@ -1008,7 +1008,7 @@ export const season5Chronicles = {
   ],
   'ternesio-terys': [
     inBooks(
-      [42, 232, 'the-titan-of-braavos'],
+      [42, 232],
       { it: 'Ritorno a Braavos', en: 'Home to Braavos' },
       {
         it: 'Ternesio Terys è il capitano della nave braavosiana che porta [[arya-stark|Arya]] attraverso il Mare Stretto. Arya voleva che il capitano la portasse alla Barriera, ma la nave torna a casa, a Braavos. Durante il viaggio il capitano e i marinai cercano di farle imparare i loro nomi, e molti dell’equipaggio sembrano avere paura di lei. Il figlio minore del capitano racconta ad Arya di Braavos e del Titano che ne sorveglia il porto. All’arrivo, Ternesio fa portare Arya a terra in barca dal figlio maggiore prima che salgano a bordo gli uomini della dogana, e il figlio la lascia al molo della Casa del Bianco e del Nero.',
@@ -1120,7 +1120,7 @@ export const season5Chronicles = {
       },
     ),
     inBooks(
-      [58, 270, 'a-letter-from-cersei'],
+      [58, 270],
       { it: 'La testa di Edmure', en: 'Edmure’s head' },
       {
         it: 'Il castello di Delta delle Acque è passato ai Lannister, ed Emmon Frey ora ne è lord di fatto oltre che di nome. Poiché [[edmure-tully|Edmure Tully]] ha aiutato lo zio [[brynden-tully|Brynden]] a fuggire quando ha consegnato il castello, Emmon chiede a [[jaime-lannister|Jaime]] la testa di Edmure, ma Jaime rifiuta e manda Edmure prigioniero a ovest, a Castel Granito. Più tardi Emmon tiene un discorso al popolo di Delta delle Acque. Durante il discorso il cantastorie che Jaime ha preso a [[ryman-frey|Ryman Frey]] si rivela a Jaime come [[tom-of-sevenstreams|Tom di Settecorrenti]], e dice di sperare di suonare per [[genna-lannister|lady Genna]] e lord Emmon durante l’inverno.',
@@ -1130,7 +1130,7 @@ export const season5Chronicles = {
   ],
   'daven-lannister': [
     inBooks(
-      [57, 259, 'before-riverrun'],
+      [57, 259],
       { it: 'Le lamentele del campo', en: 'Complaints from the camps' },
       {
         it: 'Ser Daven Lannister comanda gli accampamenti che assediano Delta delle Acque. Sputa quando viene a sapere che fu [[vargo-hoat|Vargo Hoat]] a far tagliare la mano al cugino [[jaime-lannister|Jaime]]. Daven si lamenta dei Frey: [[emmon-frey|Emmon Frey]] teme che l’assedio rovini il suo nuovo castello, e ogni mattina [[ryman-frey|Ryman Frey]] mette un cappio al collo di [[edmure-tully|Edmure Tully]], anche se [[brynden-tully|Brynden Tully]] ha capito da tempo che la minaccia è vuota. Daven racconta a Jaime che [[kevan-lannister|Kevan]] è passato dagli accampamenti diretto a ovest, e che la moglie di Edmure, [[roslin-frey|Roslin]], è incinta.',
@@ -1178,7 +1178,7 @@ export const season5Chronicles = {
   // chapter its episode page lists, or by the pair of the step it tells.
   'hizdahr-zo-loraq': [
     onScreen(
-      [44, 283, 'rhaegars-songs'],
+      [44, 283],
       { it: 'La stagione dei combattimenti', en: 'The fighting season' },
       {
         it: 'Hizdahr zo Loraq è il primo dei supplici del giorno nella sala del trono di [[daenerys-targaryen|Daenerys]]. È il giorno in cui per tradizione comincia la stagione dei combattimenti, e Hizdahr le chiede ancora una volta di riaprire le fosse da combattimento di Meereen. Quando lei rifiuta di nuovo, Hizdahr sostiene che le fosse sono uno spettacolo che padroni e schiavi hanno sempre amato, una delle poche cose capaci di unire la città. Riaprirle non risolverà tutti i problemi della regina, ammette, ma sarebbe un inizio. Intanto i Figli dell’Arpia attaccano nelle strade.',

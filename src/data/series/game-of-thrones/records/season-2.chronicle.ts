@@ -743,7 +743,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [42, 223, 'an-offer-and-a-vote'],
+      [42, 223],
       { it: 'Un’offerta a Jon', en: 'An offer to Jon' },
       {
         it: 'Stannis mostra a [[jon-snow|Jon]] la risposta che ha ricevuto dalla signora dell’Isola dell’Orso, una bambina di dieci anni: Casa Mormont non riconosce altro re che il Re del Nord, e il suo nome è Stark. Jon dice a Stannis che gli uomini del Nord, come i bruti, seguiranno solo uno dei loro. Vedendo che è vero, Stannis fa a Jon un’offerta: se Jon lascerà i Guardiani della notte, Stannis userà la sua autorità di re per legittimarlo come Jon Stark, lord di Grande Inverno, perché Jon raduni il Nord per Stannis e combatta i Bolton, i Frey e i Lannister.',
@@ -795,7 +795,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [50, 344, 'before-winterfell'],
+      [50, 344],
       { it: 'Davanti a Grande Inverno', en: 'Before Winterfell' },
       {
         it: 'Mentre la neve si scioglie, Stannis, ancora in lutto, si prepara a marciare su Grande Inverno. Quasi metà dei suoi uomini ha disertato, i mercenari con tutti i cavalli. La moglie, [[selyse-baratheon|Selyse]], si è impiccata per il dolore della morte della figlia, e [[melisandre|Melisandre]] è fuggita. Con meno di metà dell’esercito, Stannis viene affrontato dalla cavalleria dei Bolton prima di poter cingere d’assedio il castello, e i suoi uomini stremati vengono sbaragliati. Ferito, Stannis respinge due soldati e crolla contro un albero. Lì lo trova [[brienne-of-tarth|Brienne]], che gli dice chi è e lo accusa di aver ucciso [[renly-baratheon|Renly]] con un’ombra. Stannis le dice di fare il suo dovere, e dopo un attimo di esitazione Brienne cala la spada e lo uccide.',
@@ -1324,7 +1324,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [47, 314, 'no-retreat'],
+      [47, 314],
       { it: 'Bloccati dalla neve', en: 'Snowbound' },
       {
         it: 'L’esercito di [[stannis-baratheon|Stannis]] si accampa in una violenta tempesta di neve sulla strada per Grande Inverno. Davos dice a Stannis che nella notte sono morti quaranta cavalli e che altri moriranno prima del tramonto, e che una compagnia di mercenari è fuggita col buio. Con così poco cibo, dice Davos, dovrebbero tornare a Castello Nero e aspettare che il tempo migliori. Stannis rifiuta: non vuole essere ricordato come il re che fuggì, e a Castello Nero l’inverno potrebbe bloccarli per anni mentre i Bolton si rafforzano. Non vedendo modo di fargli cambiare idea, Davos se ne va.',
@@ -1340,7 +1340,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [50, 341, 'news-of-an-uncle'],
+      [50, 341],
       { it: 'Di ritorno a Castello Nero', en: 'Back at Castle Black' },
       {
         it: 'Rimandato a Castello Nero da [[stannis-baratheon|Stannis]], Davos insiste perché [[jon-snow|Jon Snow]] chieda ai bruti di combattere per Stannis. Jon rifiuta: i bruti non si schiererebbero con Stannis, e non è la loro guerra. Poi entrambi restano sconvolti nel vedere [[melisandre|Melisandre]] tornare alla Barriera, muta e abbattuta. Davos le chiede notizie e domanda di [[shireen-baratheon|Shireen]], ma Melisandre non dice niente. Dopo aver visto il vuoto nei suoi occhi, Davos la lascia andare.',
@@ -1586,7 +1586,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [50, 344, 'before-winterfell'],
+      [50, 344],
       { it: 'Il dolore', en: 'Grief' },
       {
         it: 'Dopo il rogo di [[shireen-baratheon|Shireen]] la neve comincia a sciogliersi, e [[melisandre|Melisandre]] esulta. Ancora in lutto, [[stannis-baratheon|Stannis]] si prepara a marciare su Grande Inverno, ma quasi metà dei suoi uomini ha disertato, e i mercenari se ne sono andati con tutti i cavalli. Poi un soldato porta altre notizie: Selyse si è impiccata per il dolore della morte della figlia. Stannis va a vedere il corpo di Selyse, e mentre lo guarda il suo comandante gli riferisce che Melisandre è fuggita.',
@@ -2299,7 +2299,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [47, 269, 'the-septas'],
+      [47, 269],
       { it: 'Lo stufato', en: 'The stew' },
       {
         it: 'Nella sua cella nel Grande Tempio di Baelor, Margaery rifiuta il cibo che le porta [[cersei-lannister|Cersei]]. Margaery dice di sapere che è stata Cersei a far rinchiudere lei e il fratello [[loras-tyrell|Loras]], e si fa beffe delle bugie maldestre di Cersei: Cersei sa mentire e tramare, dice Margaery, ma non sa fingere innocenza e onestà, e Margaery sospetta che sia per questo che [[tommen-baratheon|Tommen]] ama Margaery ed era pronto a rimandare la madre a Castel Granito. Cersei risponde che il processo comincerà presto, e che il figlio ha bisogno della madre più che mai. Margaery le getta addosso lo stufato e le urla di andarsene.',
@@ -4656,7 +4656,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [43, 241, 'a-voyage-remembered'],
+      [43, 241],
       {
         it: 'Nessun conforto durante il viaggio',
         en: 'No comfort on the voyage',
@@ -4683,7 +4683,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [50, 271, 'the-mage'],
+      [50, 271],
       { it: 'Al sicuro a bordo', en: 'Safe aboard' },
       {
         it: 'La nave degli isolani dell’Estate porta Gilly e [[samwell-tarly|Sam]] a Vecchia Città attraverso gli stretti di Redwyne, sfuggendo due volte alle navi lunghe degli uomini di ferro e respingendole una volta. Ora gli uomini di ferro tengono città intorno ad Arbor e lungo il Mander, e perfino Vecchia Città è in pericolo. Sam si chiede se Collina del Corno sarà sicura per Gilly, ora che lì è rimasta solo una piccola guarnigione. Per adesso Gilly resta a bordo, dove sarà al sicuro mentre Sam va alla Cittadella e scopre come stanno le cose a Vecchia Città.',

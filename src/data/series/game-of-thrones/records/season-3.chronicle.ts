@@ -164,7 +164,7 @@ export const season3Chronicles = {
     // the stage (#852). Each story is ordered by a Meereen chapter its
     // episode page lists, or by the pair of the step it tells.
     onScreen(
-      [45, 295, 'at-grey-worms-side'],
+      [45, 295],
       { it: 'Accanto a Verme Grigio', en: 'At Grey Worm’s side' },
       {
         it: 'Missandei veglia [[grey-worm|Verme Grigio]], privo di sensi per le ferite ricevute dai Figli dell’Arpia. Quando Verme Grigio si sveglia e chiede di [[barristan-selmy|ser Barristan]], Missandei scuote la testa. Verme Grigio si vergogna di aver avuto paura, e Missandei gli dice che tutti temono la morte; lui risponde che temeva di non rivedere mai più Missandei, e lei lo bacia. Più tardi [[daenerys-targaryen|Daenerys]] chiede a Missandei se debba riaprire le fosse da combattimento. Missandei risponde che la regina ascolta i consiglieri quando le manca l’esperienza, e li ignora quando la regina li ritiene in errore.',
@@ -373,7 +373,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [45, 295, 'at-grey-worms-side'],
+      [45, 295],
       { it: 'La paura', en: 'Afraid' },
       {
         it: '[[missandei|Missandei]] veglia Verme Grigio, privo di sensi per le ferite. Quando si sveglia, Verme Grigio chiede se [[barristan-selmy|ser Barristan]] sia sopravvissuto, e Missandei scuote la testa. Verme Grigio dice di aver deluso Barristan, i suoi uomini e [[daenerys-targaryen|Daenerys]], e di vergognarsi di aver avuto paura quando è stato pugnalato. Missandei risponde che tutti temono la morte, ma Verme Grigio dice che a spaventarlo non era la morte: era il pensiero di non rivedere mai più Missandei. Missandei lo bacia.',
@@ -625,7 +625,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [47, 315, 'the-lower-pits'],
+      [47, 315],
       { it: 'Una proposta', en: 'A proposal' },
       {
         it: 'A letto con [[daenerys-targaryen|Daenerys]], Daario le chiede se presto [[hizdahr-zo-loraq|Hizdahr]] prenderà lì il posto di Daario, e Daenerys trova divertente la gelosia di Daario. Daario si propone come marito al posto di Hizdahr, e Daenerys rifiuta. Allora Daario le consiglia di far arrestare tutti i Grandi, i Saggi e i Buoni Padroni il giorno in cui riapriranno le fosse da combattimento, e di farli giustiziare. Daenerys inorridisce: è una regina, non una macellaia.',
@@ -1701,7 +1701,7 @@ export const season3Chronicles = {
       },
     ),
     inBooks(
-      [47, 269, 'off-the-council'],
+      [47, 269],
       { it: 'Fuori dal concilio', en: 'Off the council' },
       {
         it: 'Dopo due giorni in cui a [[cersei-lannister|Cersei]] è stato impedito di dormire, Qyburn va da lei in cella. Non può riportarla a casa: sarà processata per omicidio, tradimento e fornicazione, dallo stesso tribunale di [[margaery-tyrell|Margaery]]. Qyburn ha consegnato il [[blue-bard|Bardo Blu]] alla Fede, e sotto la loro tortura il cantore canta ancora la canzone che gli hanno insegnato Qyburn e Cersei. Dalla caduta di Cersei, Qyburn è stato escluso dal concilio ristretto, ma dirige ancora gli informatori. Qyburn dice che il proprio campione è pronto, e su ordine di Cersei scrive a [[jaime-lannister|Jaime]], supplicandolo di venire a salvarla.',
@@ -1867,7 +1867,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [46, 309, 'the-wedding-in-the-godswood'],
+      [46, 309],
       { it: 'Il bagno', en: 'The bath' },
       {
         it: 'Myranda si offre di aiutare [[sansa-stark|Sansa]] a fare il bagno, perché Sansa sia presentabile per [[ramsay-snow|Ramsay]] alle nozze. Mentre le lava la schiena, Myranda le parla di altre tre ragazze con cui Ramsay è stato, e di come se la sia presa con loro quando lo hanno annoiato. Sansa capisce dove vuole arrivare e le chiede da quanto tempo Myranda ami Ramsay. Poi Sansa le ricorda di essere una Stark di Grande Inverno, che non si lascia intimidire, e la manda via per finire il bagno da sola.',
@@ -2059,7 +2059,7 @@ export const season3Chronicles = {
     ),
     // The Wall, the fifth stage (#1869).
     onScreen(
-      [45, 325, 'an-alliance-with-the-free-folk'],
+      [45, 325],
       { it: 'Senza catene', en: 'Unchained' },
       {
         it: 'Il Lord Comandante [[jon-snow|Jon Snow]] offre un’alleanza a Tormund, che è in catene: se Tormund radunerà i bruti oltre la Barriera, Jon aprirà i cancelli e darà loro terre a sud, e in cambio i bruti combatteranno al fianco dei Guardiani della notte quando arriveranno gli Estranei. Tormund è riluttante, così Jon gli toglie le catene. Allora Tormund rivela dove si è radunata la maggior parte dei bruti. Jon offre cavalli e uomini, ma Tormund dice che serviranno delle navi, e Jon le chiederà a [[stannis-baratheon|Stannis]]. L’ultima condizione di Tormund è che Jon vada con lui, perché il popolo libero non tema una trappola.',
