@@ -807,6 +807,11 @@ its only unfiled named newcomer, stays pending: no page read shows his name said
 aloud or in a caption. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-kings-landing.md`.
 
+Its Oldtown and Citadel group (#2564) files no new character either. Ebrose, its
+only unfiled newcomer seen in more than one episode, stays pending: no page read
+shows his name said aloud or in a caption. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-oldtown.md`.
+
 Its Beyond the Wall group (#2567) files no new character. The wight hunt's and
 Eastwatch's named characters, the Night King and Viserion are filed already; the
 garrison, the hunt's captured wight and the White Walkers of 66 and 67 have no
