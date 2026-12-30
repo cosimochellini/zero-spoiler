@@ -24,9 +24,17 @@
     }
   },
   "game-of-thrones": {
-    "chronicle": {},
-    "deathDrawing": {},
-    "leadsNamed": {},
+    "chronicle": { "dickon-tarly": "ruling:#2075" },
+    "arcFields": {
+      "season-7:chronicle": "ruling:#2075",
+      "season-7:relationships": "#2554"
+    },
+    "deathDrawing": { "dickon-tarly": "#2571" },
+    "leadsNamed": {
+      "season-7:asha-greyjoy": "ruling:#2075",
+      "season-7:ellaria-sand": "ruling:#2075",
+      "season-7:olenna-tyrell": "ruling:#2075"
+    },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
       "factions": "ruling:src/lib/progress/series.ts",

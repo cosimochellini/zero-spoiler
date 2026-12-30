@@ -1,0 +1,144 @@
+# Game of Thrones, season 7 characters: the war in the south
+
+Research for #2570, the war in the south group of the seventh stage (#2548,
+#2552): HBO season 7, episodes 61–67. The books do not reach it. The group is
+Yara, Ellaria and the Sand Snakes at sea, Olenna at Highgarden, the Loot Train
+(Randyll and Dickon Tarly), Casterly Rock, and Arya's road (the Twins, the
+Lannister soldiers, Hot Pie, Nymeria).
+
+- **Gates.** A character opens at the first explicit naming signal: an
+  introduction, the name in reported or quoted speech, or a caption
+  (`filing-records` §2, owner, 2026-11-26, #1145). Narration and the credits
+  never count. Each gate cites its naming scene (#1425). A name only a
+  transcript gives stays pending. A named corpse counts (stage 1, Hoster Tully),
+  and a vision counts as narration (#1525).
+- **Show only.** Every record filed here is `source: 'episode'`, with chapter
+  344 only to order it (#852, #2548).
+- **Earlier records.** The group's returning characters (Yara, Theon, Euron,
+  Ellaria, Obara, Nymeria and Tyene Sand, Olenna, Randyll Tarly, Jaime, Bronn,
+  Grey Worm, Arya, Walder Frey, Hot Pie, Nymeria, Daenerys, Tyrion and Drogon)
+  are filed already. Their season-7 steps are #2550's. Nothing here steps them.
+- **Not viewed.** The episodes were not viewed. Facts come from the Game of
+  Thrones Wiki's episode pages for 61–67 (synopses, Firsts, Deaths, Cast, Quotes
+  and Behind the scenes) and their Appearances subpages, "Blood of My Blood"
+  (56) for Dickon's first sight, and the pages of Dickon Tarly, Randyll Tarly,
+  Harrag, Eddie, Geoff, Theo, Kitty Frey, Archie, William, Yara Greyjoy, Euron
+  Greyjoy, Ellaria Sand, Obara Sand, Nymeria Sand, Tyene Sand, Olenna Tyrell,
+  Hot Pie and Nymeria. All were read through the wiki's API and are pinned in
+  `sources.json`. Every open point is under `unverified` in
+  `game-of-thrones.json`.
+
+Candidates come from every synopsis section of the season that tells the group's
+scenes: "In the Riverlands" (61, 62), "In Blackwater Bay" (62), "In King's
+Landing" (62, 63, for the Tarlys and the captives), "At Casterly Rock" and "At
+Highgarden" (63), "In the Reach" (64, 65), and the Dragonstone sections that
+follow Yara's surviving ships (63, 64, 67). Their notes under Behind the scenes,
+the Firsts, Deaths and Cast lists and the Appearances subpages of all seven
+episodes, and every person those sections link to, were read too.
+
+Counts: 1 filed, 4 pending, the rest omitted or other groups'.
+
+## Filed
+
+| Record         | Show gate                                                                                                                                                                                                                                  | Dated steps                   |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------- |
+| `dickon-tarly` | **62**, "Stormborn": at Cersei's court Jaime asks if his name is "Rickard", "causing him to announce to both Jaime and the audience that he is in fact Dickon Tarly" (the episode's Behind the scenes, In King's Landing; reported speech) | `deceased` at 65, "Eastwatch" |
+
+- **Dickon Tarly** (first seen, unnamed, at Horn Hill in "Blood of My Blood",
+  56, played there by Freddie Stroma). The pages read disagree on where his name
+  is first said:
+  - Episode 62's Behind the scenes gives the naming above, the one explicit
+    signal in 62.
+  - His own page has Jaime call him "Rickard" in 62 without saying that Dickon
+    answers, and has Dickon correct a second wrong name, "Rickon", on the ride
+    back from Highgarden in "The Spoils of War" (64). Episode 64's notes confirm
+    the second wrong name. Neither page says that 62 gives no name, so the two
+    do not contradict each other. 62 stands, and is an owner check; 64 is the
+    later point if the scene of 62 turns out to give no name.
+  - The season-6 Dorne and Reach inventory (#1961) had him named first in
+    "Eastwatch" (65), from the pages it read. That stage filed no record of him,
+    so nothing filed moves.
+  - The books name him from _A Game of Thrones_ on and never show him. The
+    record is the show's alone.
+- **His facts.** His log tells only 62: he is Randyll's younger son and Sam's
+  brother (shown at the Tarlys' table in 56), he comes to Cersei's court with
+  his father, and he tells Jaime his name. His status is `alive` at 62 and
+  `deceased` at 65: after the battle on the Goldroad he refuses to bend the knee
+  with his father, and Drogon burns them both at Daenerys's command (the
+  episode's "In the Reach" and its Deaths). Both steps pin chapter 344. His
+  affiliation is House Tarly, at 62.
+- **Italian.** No Italian Wikipedia page or section has him, so the name is kept
+  (`THRONES_STAGE_7_KEPT`).
+- **Drawing and stories.** The placeholder bust until #2571 draws him. The
+  season has no chronicles (#2075), so `coverage.json` waives his stories, and
+  his death drawing waits for #2571. His relationships are #2572's.
+
+## Pending
+
+Each keeps its research in `game-of-thrones.json` with `pending: true`. If a
+line of the window is found that says the name, the character is filed at that
+episode, show only.
+
+- **Harrag** (first seen in 62, handed over from the Dragonstone group, #2555).
+  The captain of one of Yara's surviving ships. "Stormborn" (62) lists him among
+  its Firsts, but its synopsis and its Appearances subpage do not name him in a
+  scene. He pulls Theon from the sea in "The Queen's Justice" (63), lands with
+  him on Dragonstone in "The Spoils of War" (64) and fights him on its shore in
+  "The Dragon and the Wolf" (67). The synopsis of 63 and the notes of 67 name
+  him only in narration, and none of his lines that the pages quote (63, 67)
+  says his name. Rechecked here: still pending.
+- **Eddie** (61). The soldier who sings by the campfire where Arya stops in the
+  Riverlands. The synopsis does not name the soldiers, and his one quoted line
+  does not say his name. The name comes from an outside source (Time, cited by
+  his page). His page lists him as mentioned in "Winterfell" (68), past the
+  window, without quoting the line.
+- **Geoff** (61). The soldier who went to see the Dragonpit and found it a ruin,
+  the line that names the Dragonpit (#2551), and who gives Arya rabbit and
+  blackberry wine. His quoted line does not say his name; the name is the
+  credits'.
+- **Theo** (61). The soldier whose wife has just had their first child. His
+  quoted lines do not say his name; the name is the credits'.
+
+## Omitted
+
+- **Only a credit or an outside source names her:** Kitty Frey, Walder Frey's
+  wife, beside "Walder" at the poisoned feast in 61. Her page says the name was
+  never said in dialogue and comes from HBO's viewer's guide; the season-6
+  Riverlands and Iron Islands inventory omitted her for the same reason.
+- **Only mentioned, past the window:** Archie and William, Lannister soldiers
+  killed on the Goldroad (64, listed among its Deaths), whom Craya names only in
+  "Winterfell" (68).
+- **Descriptors and collectives:** the Freys who die at the feast (credited as
+  "a poisoned Frey" and "a Frey Lord"), the serving girl, the other Lannister
+  soldiers of 61, the Crossroads Inn patrons (62), the wolves of Nymeria's pack
+  (62), the ironborn of both fleets and the _Silence_ crewman (62), the wounded
+  Lannister soldier Grey Worm questions at Casterly Rock and its garrison (63),
+  the Unsullied, the Tyrell soldiers at Highgarden (63), the Lannister and Tarly
+  soldiers, the Lannister spearman and the Dothraki riders of the Goldroad (64),
+  and the prisoners who kneel to Daenerys (65).
+- **Only mentioned in the group's scenes:** Lothar Frey and Walder Rivers (the
+  pies Arya recalls, 62), Myrcella, Oberyn, Margaery, Mace and Loras Tyrell,
+  Joffrey and Tywin, and the rest of the histories in the synopses and notes.
+
+## Gaps for #2550
+
+- **Tyene Sand** is filed for the books alone (`season-5.ts`). In "Stormborn"
+  (62) she is at sea with her mother and sisters, and in "The Queen's Justice"
+  (63) she is a captive in King's Landing, where Cersei poisons her. No line any
+  page read quotes says her name: the synopses name her only in narration, and
+  Cersei's quoted line of 63 calls her "your daughter". Her show side was never
+  named to episode 60 either (the season-6 Dorne and Reach inventory). A show
+  side on her record is a step on an earlier record, so it is left to #2550's
+  follow-up, not added here.
+
+## Other groups
+
+- **Sandor Clegane and the Brotherhood** at the farm of Sally and her father in
+  61, on the road north: Beyond the Wall (#2567).
+- **Tycho Nestoris**, whom Cersei meets between the captives' parade and the
+  fall of Highgarden in 63 and 64: King's Landing (#2558), where he is pending.
+- **Qhono**, beside Tyrion on the Goldroad (64) and at the Tarlys' execution
+  (65): pending in the Dragonstone group's research (#2555).
+- **Henk and Koner**, the first sights of 64, are guards at Winterfell:
+  Winterfell and the North (#2561).
+- **Cragorn**, of Euron's crew in 63: omitted by King's Landing (#2558).

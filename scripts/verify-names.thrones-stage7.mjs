@@ -18,4 +18,8 @@ export const THRONES_STAGE_7_TITLES = {}
  * `NAMES_KEPT`.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_7_KEPT = {}
+export const THRONES_STAGE_7_KEPT = {
+  // #2570, the seventh stage's war in the south. No Italian page or section:
+  // the name is written as it is.
+  'dickon-tarly': 'Dickon Tarly',
+}

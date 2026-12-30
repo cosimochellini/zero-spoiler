@@ -21222,6 +21222,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728533",
       "contentSha256": "d67ea93e3eef531aea71131542c438d68713b94d0ae5ebf91ccc5ebaa7ec5aa7"
     },
+    "got-en-Archie-721058.json": {
+      "locale": "en",
+      "title": "Archie",
+      "revision": 721058,
+      "revisionDate": "2026-01-07T23:30:23Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Archie",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=721058",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=721058",
+      "contentSha256": "0dc5beb58583ec6df11553c13a26d5f179b5acd45aec2e04204eebdb8e702627"
+    },
     "got-en-Areo_Hotah-728185.json": {
       "locale": "en",
       "title": "Areo Hotah",
@@ -22412,6 +22422,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=736432",
       "contentSha256": "ddf63b33e5111f0cbbfcf37ea0d25cf0b2c5b07297bfb0a6858d811a4a7da3c1"
     },
+    "got-en-Eddie-728049.json": {
+      "locale": "en",
+      "title": "Eddie",
+      "revision": 728049,
+      "revisionDate": "2026-02-05T04:55:32Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Eddie",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728049",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728049",
+      "contentSha256": "ec12a6b9175c2eb218b3bca19fe61df562f5f63ea18e43cc73d790b99e55ff16"
+    },
     "got-en-Eddison_Tollett-728493.json": {
       "locale": "en",
       "title": "Eddison Tollett",
@@ -22731,6 +22751,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728135",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728135",
       "contentSha256": "d3ab2803fe316fe8a1bb875315669841510b5c689b2f7fb71579e26671fc0c83"
+    },
+    "got-en-Geoff-728136.json": {
+      "locale": "en",
+      "title": "Geoff",
+      "revision": 728136,
+      "revisionDate": "2026-02-05T05:34:54Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Geoff",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728136",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728136",
+      "contentSha256": "15ba86084016b288e628bd16479f0de319f7bdb9a96427d744d70824046eba96"
     },
     "got-en-Gerold_Hightower-736477.json": {
       "locale": "en",
@@ -24852,6 +24882,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720621",
       "contentSha256": "643dcffeb9dab0aedd3572c4dfeeb416b976b8e626d554bfa3340136e6795923"
     },
+    "got-en-Nymeria-746409.json": {
+      "locale": "en",
+      "title": "Nymeria",
+      "revision": 746409,
+      "revisionDate": "2026-08-05T12:38:23Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Nymeria",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=746409",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=746409",
+      "contentSha256": "111e334ebaf92d534c0f2b06fab51e02415f14bfd9c37ab40b9304aeff4051bb"
+    },
     "got-en-Nymeria_Sand-735730.json": {
       "locale": "en",
       "title": "Nymeria Sand",
@@ -26892,6 +26932,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=671583",
       "contentSha256": "8a8c16578cfa07c161a9c20f8a2a91711db597eb61e0e21f98840daa5cc3a391"
     },
+    "got-en-Theo-728486.json": {
+      "locale": "en",
+      "title": "Theo",
+      "revision": 728486,
+      "revisionDate": "2026-02-05T08:53:42Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Theo",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728486",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728486",
+      "contentSha256": "010a904573c1c5adaade501eeecfc27f63479bccbc79b03d82fafd4ecc547387"
+    },
     "got-en-Theon_Greyjoy-744837.json": {
       "locale": "en",
       "title": "Theon Greyjoy",
@@ -27561,6 +27611,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728229",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728229",
       "contentSha256": "6e66a8a6b424083f1e00b3849b5b3387260988ab921a9a894bd410d24654e5ac"
+    },
+    "got-en-William-729348.json": {
+      "locale": "en",
+      "title": "William",
+      "revision": 729348,
+      "revisionDate": "2026-02-09T01:45:19Z",
+      "url": "https://gameofthrones.fandom.com/wiki/William",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=729348",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=729348",
+      "contentSha256": "435f12280532855312dcc1d08ff1f8b56bc627a04aec30941a33178604d16be1"
     },
     "got-en-Willis_Wode-728545.json": {
       "locale": "en",

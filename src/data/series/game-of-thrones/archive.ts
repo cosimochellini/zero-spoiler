@@ -267,7 +267,16 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   ],
   // The seventh stage's cast row (#2548): its filing children (#2552) add
   // each lead as they file it.
-  'season-7': [],
+  'season-7': [
+    // The war in the south (#2570): the ironborn princess and the Dornish
+    // lady whose fleet Euron takes, the lady of Highgarden, and the lord who
+    // turns from the Tyrells to the Lannisters. Season 7 has no chronicles
+    // (#2075), so each is waived in `coverage.json`'s `leadsNamed`.
+    'asha-greyjoy',
+    'ellaria-sand',
+    'olenna-tyrell',
+    'randyll-tarly',
+  ],
 }
 
 const { core } = sagaArchive({
