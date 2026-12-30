@@ -88,6 +88,8 @@ const SCENES = new Map<
   [142, [chapter, ['jon-snow', 'ghost-direwolf']]],
   [23, [episode, ['mance-rayder', 'tormund']]],
   [196, [chapter, ['arya-stark', 'sandor-clegane']]],
+  [35, [episode, ['brienne-of-tarth', 'podrick-payne']]],
+  [213, [chapter, ['jon-snow', 'janos-slynt']]],
   [42, [episode, ['arya-stark', 'jaqen-hghar']]],
   [235, [chapter, ['brienne-of-tarth', 'podrick-payne']]],
 ])
@@ -398,6 +400,34 @@ describe('an arc page’s stories', () => {
     },
     {
       locale: 'en',
+      season: 'season-4',
+      count: 35,
+      shown: 'The road north',
+      other: 'More than wine',
+    },
+    {
+      locale: 'it',
+      season: 'season-4',
+      count: 35,
+      shown: 'La strada verso nord',
+      other: 'Non solo vino',
+    },
+    {
+      locale: 'en',
+      season: 'season-4',
+      count: 213,
+      shown: 'The ice cell',
+      other: 'The charge against Jon',
+    },
+    {
+      locale: 'it',
+      season: 'season-4',
+      count: 213,
+      shown: 'La cella di ghiaccio',
+      other: 'L’accusa contro Jon',
+    },
+    {
+      locale: 'en',
       season: 'season-5',
       count: 42,
       shown: 'The closed door',
@@ -434,7 +464,11 @@ describe('an arc page’s stories', () => {
       // books'). Season 3: episode 23, "Walk of Punishment", where Mance
       // sends Tormund over the Wall with twenty men and Jon, and chapter
       // 196, Arya XI of A Storm of Swords, where the Hound tells Arya that
-      // her mother and brother are already dead. Season 5: episode 42,
+      // her mother and brother are already dead. Season 4: episode 35,
+      // "First of His Name", where Pod tells Brienne on the road that he
+      // killed Ser Mandon Moore, and chapter 213, chapter 69 of A Storm of
+      // Swords, where Janos Slynt has Jon thrown into an ice cell. Season 5:
+      // episode 42,
       // "The House of Black and White", where the old man at the temple door
       // shows Arya Jaqen's face and lets her in, and chapter 235, Brienne II
       // of A Feast for Crows, where Brienne catches Podrick following her.
@@ -450,36 +484,6 @@ describe('an arc page’s stories', () => {
 
       expect(before.stories).not.toStrictEqual([])
       expect(titled(before.stories, shown)).toStrictEqual([])
-    },
-  )
-
-  // Stage 4 (#2530).
-  it.each([
-    ['en', 35, ['The road north', 'More than wine']],
-    ['it', 35, ['La strada verso nord', 'Non solo vino']],
-    ['en', 213, ['The ice cell', 'The charge against Jon']],
-    ['it', 213, ['La cella di ghiaccio', 'L’accusa contro Jon']],
-  ] as const)(
-    'tells a season 4 scene two chronicles title apart once (%s, %s)',
-    (locale, count, [shown, other]) => {
-      // The gates already filed: episode 35, "First of His Name", where Pod
-      // tells Brienne on the road that he killed Ser Mandon Moore (the
-      // show's telling), and chapter 213, chapter 69 of A Storm of Swords,
-      // where Janos Slynt has Jon thrown into an ice cell (the books'). The
-      // first filed telling is shown, with both subjects.
-      const [at, tellers] =
-        count === 35 ?
-          [episode, ['brienne-of-tarth', 'podrick-payne']]
-        : [chapter, ['jon-snow', 'janos-slynt']]
-      const stories = thronesStories('season-4', at(count), locale)
-
-      expect(subjectsOf(titled(stories, shown))).toStrictEqual([tellers])
-      expect(toldBy(titled(stories, other), tellers[1] ?? '')).toStrictEqual([])
-      // One unit before, the scene is not told.
-      const before = thronesStories('season-4', at(count - 1), locale)
-
-      expect(before).not.toStrictEqual([])
-      expect(titled(before, shown)).toStrictEqual([])
     },
   )
 
