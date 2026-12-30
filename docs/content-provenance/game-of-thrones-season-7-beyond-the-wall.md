@@ -53,9 +53,10 @@ own on the pages read.
   character. Gate **33**, "Breaker of Chains", her father's line "Sally here
   makes rabbit stew" (Sally page). Her body in "Dragonstone" (61) is her
   `deceased` step, not her gate: the synopsis names her there in narration only,
-  and no quoted line of 61 read says her name. Chapter 344 only orders her. She
-  shows the placeholder bust until this group's drawing child, #2568, draws her,
-  her death included.
+  and no quoted line of 61 read says her name; her page reports Sandor naming
+  her there (that Sally would still be alive), but 33 is the earlier naming.
+  Chapter 344 only orders her. She shows the placeholder bust until this group's
+  drawing child, #2568, draws her, her death included.
 
 ## Pending
 

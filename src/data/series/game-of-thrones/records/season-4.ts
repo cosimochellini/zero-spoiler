@@ -357,7 +357,8 @@ export const season4: ThronesSaga = {
     // the service of House Tully, so the farmer takes them in for the night,
     // and the next morning the Hound beats him and takes his silver (Game
     // of Thrones Wiki, the episode's synopsis and Sally). That her mother is
-    // dead is the farmer's line her page quotes.
+    // dead is her page's Background section (GOT403); the rabbit stew is the
+    // farmer's line her page quotes.
     'sally': {
       role: { it: 'Figlia di un contadino', en: 'A farmer’s daughter' },
       log: {

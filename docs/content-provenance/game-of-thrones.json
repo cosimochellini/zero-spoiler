@@ -11704,9 +11704,9 @@
     ],
     "unverified": [
       "Show gate 33, \"Breaker of Chains\": the farmer's line \"Sally here makes rabbit stew\" (Game of Thrones Wiki, Sally, quote cited to the episode), said to Sandor and Arya at his table. The episode's synopsis calls her only his young daughter. The stage-4 Arya and the Hound inventory (#1750) omitted her as a one-scene bit part with an owner check; she is filed under the owner's ruling that a corpse named on screen counts as a character (2026-12-30, #2601), at that naming. The episode was not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2601).",
-      "Deceased at 61, \"Dragonstone\": the Brotherhood, riding north with Sandor, find her and her father dead in their house, and Sandor and Thoros bury them (the episode's \"In the Riverlands\" and Sally). The synopsis names her there in narration only, and her page has Sandor say that Sally would still be alive in reported speech, so 61 is no gate.",
+      "Deceased at 61, \"Dragonstone\": the Brotherhood, riding north with Sandor, find her and her father dead in their house, and Sandor and Thoros bury them (the episode's \"In the Riverlands\" and Sally). The synopsis names her there in narration only. Her page also reports Sandor naming her at 61 (that Sally would still be alive), but 33 is the earlier naming, so 61 is no gate.",
       "Show only: the books have no Sally (her page, In the books). Chapter 344 only orders the record.",
-      "Log: the farm in the Riverlands, Arya's claim that Sandor is a Tully knight, the night's shelter and the robbery the next morning are the episode's synopsis; her dead mother and the rabbit stew are the farmer's line her page quotes.",
+      "Log: the farm in the Riverlands, Arya's claim that Sandor is a Tully knight, the night's shelter and the robbery the next morning are the episode's synopsis; her dead mother is her page's Background section (GOT403), and the rabbit stew the farmer's line her page quotes.",
       "Italian: the name is kept, as Italian Wikipedia's season-4 cast list writes it (\"Sally\"); no page or section has her.",
       "Drawing: the placeholder bust until #2568 draws her, her death at 61 included (waived in coverage.json until then). Her season-4 story waits for #2605."
     ]

@@ -126,12 +126,10 @@ Not stepped:
 - **Bit parts, one scene in the stage:**
   - Lowell (show only, "Two Swords", 31): a Lannister man-at-arms with Polliver
     at the inn, named in Polliver's quoted line ("Lowell there... likes 'em a
-    bit broken in", Lowell page) and killed in the brawl. Owner check: file him
-    if the inn's Lannister men should have a record in the show.
-  - Lowell keeps his omission under the named-corpse ruling (#2601): he is named
-    alive, at the inn, and killed in the same scene; no later scene shows his
-    body by name. Sally, once omitted here with the same check, is filed (see
-    Filed).
+    bit broken in", Lowell page) and killed in the brawl. He keeps his omission
+    under the named-corpse ruling of 2026-12-30 (#2601): he is named alive and
+    killed in the same scene, and no later scene shows his body by name. Sally,
+    once omitted here as a bit part, is filed (see Filed).
 - **Descriptors:** the farmer ("Breaker of Chains"), the dying man
   ("Mockingbird"), the innkeeper and his daughter ("Two Swords"), the archer of
   House Piper whom the Hound gives the gift of mercy (Arya XII, 209), the pimply
