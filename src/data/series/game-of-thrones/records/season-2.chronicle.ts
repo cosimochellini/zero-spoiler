@@ -1919,7 +1919,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [35, 240],
+      [35, 240, 'the-road-north'],
       { it: 'La strada verso nord', en: 'The road north' },
       {
         it: 'Lungo la strada [[podrick-payne|Podrick]] è più d’impiccio che d’aiuto: non sa governare il cavallo e dà fuoco a un coniglio che sta cucinando. Brienne prova a scioglierlo dal giuramento di scudiero, ma Pod non se ne va. Sono diretti al Castello Nero, dove Brienne pensa che [[sansa-stark|Sansa]] possa essersi rifugiata dal fratellastro [[jon-snow|Jon Snow]]. Quando Brienne chiede a Pod che cosa facesse per [[tyrion-lannister|Tyrion]], Pod risponde che per lo più versava il vino a Tyrion. Poi le racconta di aver ucciso [[mandon-moore|ser Mandon Moore]] della Guardia reale, piantandogli una lancia nella testa, quando ser Mandon ha cercato di uccidere Tyrion nella battaglia delle Acque Nere. Brienne lascia che Pod la aiuti a togliersi l’armatura.',
@@ -1927,7 +1927,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [37, 257],
+      [37, 257, 'a-pie-at-the-inn'],
       { it: 'Un pasticcio alla locanda', en: 'A pie at the inn' },
       {
         it: 'In una locanda [[hot-pie|Frittella]] serve a Brienne e a [[podrick-payne|Podrick]] un pasticcio di rognone e si dilunga a spiegare come lo ha fatto. Quando Brienne dice di essere al servizio di [[catelyn-stark|lady Catelyn]] e di cercare [[sansa-stark|Sansa]], Frittella dà degli Stark dei traditori e se ne va. Pod avverte Brienne che parlare a tutti della loro ricerca è pericoloso. Ma mentre ripartono, Frittella porta loro un pane a forma di lupo: non sa niente di Sansa, ma ha visto viva la sorella di Sansa, [[arya-stark|Arya]], con [[sandor-clegane|il Mastino]]. Brienne credeva che Arya fosse morta. Pod ne deduce che il Mastino cercherà di farsi pagare un riscatto dalla zia di Arya, [[lysa-arryn|Lysa Arryn]], e i due partono per il Nido dell’Aquila.',
@@ -2266,7 +2266,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [32, 204],
+      [32, 204, 'the-pigeon-pie'],
       { it: 'La sposa', en: 'The bride' },
       {
         it: 'Margaery sposa re [[joffrey-baratheon|Joffrey]] nel Grande Tempio di Baelor, e quella sera siede accanto a lui al banchetto di nozze. Joffrey deride lo zio [[tyrion-lannister|Tyrion]] con due nani giostratori, gli versa il vino in testa e lo nomina suo coppiere. Dopo il pasticcio di piccione, Joffrey chiede altro vino, poi comincia a tossire e ad artigliarsi la gola. Margaery e la nonna [[olenna-tyrell|Olenna]] gridano aiuto, ma la Guardia reale non può fare nulla, e il re muore.',
@@ -3901,7 +3901,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [38, 216],
+      [38, 216, 'a-girl-for-the-dreadfort'],
       { it: 'Firmato dal re', en: 'Signed by the king' },
       {
         it: 'Ad Approdo del Re, re [[tommen-baratheon|Tommen]] firma i documenti che [[kevan-lannister|ser Kevan]] porta davanti al Concilio ristretto. Con questi la corona legittima Ramsay Snow e nomina il padre di Ramsay, [[roose-bolton|Roose Bolton]], Protettore del Nord. [[steelshanks-walton|Walton Gambe d’Acciaio]] si prepara a partire con una ragazza che dice di essere [[arya-stark|Arya Stark]], da presentare a Roose e a Ramsay a Forte Terrore. [[jaime-lannister|Jaime]] guarda i preparativi, ed è quasi certo che la ragazza non sia la vera Arya.',
@@ -4973,7 +4973,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [39, 199],
+      [39, 199, 'the-stair'],
       { it: 'Fuoco sulla scala', en: 'Fire on the stair' },
       {
         it: 'Ygritte è con i predoni di [[styr|Styr]] quando attaccano Castello Nero da sud. [[jon-snow|Jon]], che tira da un tetto, la tiene sotto tiro ma non riesce a scoccare. [[donal-noye|Donal Noye]] fa saltare i barili sistemati lungo la parte bassa della scala, e la scala e un pezzo della Barriera seppelliscono il Magnar e i suoi uomini. Tra le macerie Jon trova Ygritte, trafitta al petto da un dardo di balestra scoccato da qualcun altro. Ygritte muore tra le braccia di Jon.',

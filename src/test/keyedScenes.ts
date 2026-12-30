@@ -174,6 +174,15 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'the-cave-under-the-wall': 'jon-snow ygritte',
     'a-gift-from-littlefinger': 'joffrey-baratheon ros',
     'too-late': 'arya-stark sandor-clegane',
+    // Stage 4: season 4 and A Storm of Swords, chapters 53–81 (#2530).
+    'the-pigeon-pie': 'joffrey-baratheon margaery-tyrell',
+    'the-great-pyramid': 'daenerys-targaryen barristan-selmy',
+    'the-road-north': 'brienne-of-tarth podrick-payne',
+    'toward-the-mountains': 'arya-stark sandor-clegane',
+    'a-girl-for-the-dreadfort': 'roose-bolton ramsay-snow',
+    'the-stair': 'jon-snow ygritte',
+    'the-ice-cell': 'jon-snow janos-slynt',
+    'a-pie-at-the-inn': 'brienne-of-tarth podrick-payne',
 
     // Stage 5: season 5 and A Feast for Crows (#2531).
     'a-king-on-the-wall': 'jon-snow stannis-baratheon melisandre mance-rayder',
