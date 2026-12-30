@@ -16,10 +16,13 @@ export const YOUPI_ROCK: Stroke = {
   role: 'ambient',
 }
 const YOUPI_STALK: Stroke = {
-  d: 'M76 18 Q74 30 77 42 M84 18 Q86 30 83 42',
+  d: 'M76 18 Q74 30 77 42 M84 18 Q86 30 83 42 M76 26 L84 30 L76 34 L84 38',
   role: 'soft',
 }
 export const YOUPI_SHELL: Stroke[] = [
+  // The twisted silk at the neck of Youpi’s cocoon.
+  { d: 'M75 41 Q60 42 54 56 M86 41 Q101 45 107 56' },
+
   {
     d: 'M80 42 C106 42 118 76 117 108 C116 140 100 162 80 162 C60 162 44 140 43 108 C42 76 54 42 80 42 Z',
     role: 'accent',
@@ -44,25 +47,36 @@ export const YOUPI_SPLIT: Stroke[] = [
   },
 ]
 
-/** The cocoon once he has hatched: split open, with bits of shell on the floor. */
+// Youpi’s close crop, thick neck and broad shoulders after hatching (ch. 206).
 const YOUPI_HATCHED: Stroke[] = [
-  YOUPI_ROCK,
-  YOUPI_STALK,
-  ...YOUPI_SHELL,
-  ...YOUPI_SPLIT,
-  { d: 'M47 76 Q54 86 64 90 M104 90 Q110 86 115 80', role: 'soft' },
+  { d: 'M50 72 V53 Q48 23 80 22 Q112 23 110 53 V72 L92 90 H68 Z' },
+  {
+    d: 'M50 52 L56 42 Q80 36 104 42 L110 52 M56 40 L61 30 M64 39 L70 25 M74 38 L79 23 M85 38 L89 24 M96 39 L99 30',
+    role: 'soft',
+  },
+  {
+    d: 'M52 73 L45 101 L22 114 Q10 121 8 155 L34 163 L42 149 M108 73 L115 101 L138 114 Q150 121 152 155 L126 163 L118 149',
+  },
+  {
+    d: 'M35 126 Q54 120 80 129 Q106 120 125 126 M80 129 V148 Q59 161 39 148 L44 171 M80 148 Q101 161 121 148 L116 171',
+    role: 'accent',
+  },
+  {
+    d: 'M51 98 L69 117 M109 98 L91 117 M63 158 L80 163 L97 158 M80 163 V174',
+    role: 'soft',
+  },
   {
     d: 'M34 182 l10 -6 l4 7 Z M112 184 l12 -2 l-4 -7 Z M60 186 l6 -3 l1 4 Z',
     role: 'soft',
   },
 ]
 
-/** The pair of wings he grows, beside the cocoon, each with a vein. */
+/** The pair of wings he grows behind his shoulders, each with a vein. */
 const YOUPI_WINGS: Stroke[] = [
   {
-    d: 'M44 96 C32 78 12 70 6 78 C0 88 14 104 43 112 M116 96 C128 78 148 70 154 78 C160 88 146 104 117 112',
+    d: 'M46 96 C30 63 8 53 5 66 Q2 88 40 104 M114 96 C130 63 152 53 155 66 Q158 88 120 104',
   },
-  { d: 'M42 102 Q22 90 10 82 M118 102 Q138 90 150 82', role: 'soft' },
+  { d: 'M37 95 L13 70 M123 95 L147 70', role: 'soft' },
 ]
 
 /**
@@ -166,6 +180,15 @@ const POUF_TURNED =
  * each, the far pair smaller and hatched.
  */
 const POUF_WINGS: Stroke[] = [
+  // Shaiapouf’s parted fringe and the branching veins of the forewings.
+  {
+    d: 'M58 55 Q49 12 78 16 Q106 11 99 53 L92 41 L91 59 L80 30 L75 45 L71 32 L63 58 L62 44 Z',
+  },
+  {
+    d: 'M64 34 Q66 22 76 21 M84 21 Q97 26 94 36 M40 56 Q25 55 15 45 M48 65 Q29 67 22 62 M105 65 Q129 59 144 41 M113 64 L131 68 M122 57 L125 47 M35 51 L34 39',
+    role: 'soft',
+  },
+
   {
     d: 'M56 69 C44 42 22 22 8 28 C0 34 6 58 22 74 C30 82 38 88 45 90 M57 128 C40 122 18 124 16 140 C16 154 36 152 57 138',
   },
@@ -315,7 +338,7 @@ export const CHIMERA_ANT_ROYALS_DRAWINGS = {
     ...YOUPI_SHELL,
     { d: 'M47 76 Q60 90 80 92 M43 116 Q52 132 66 140', role: 'soft' },
     {
-      d: 'M68 46 Q54 96 66 156 M92 46 Q104 90 98 128 M80 42 Q74 100 80 162',
+      d: 'M68 46 Q54 96 66 156 M92 46 Q104 90 98 128 M80 42 Q74 100 80 162 M45 89 Q80 125 116 86 M43 107 Q74 144 115 119 M50 136 Q79 161 110 139 M53 65 Q82 91 108 68',
       role: 'soft',
     },
     { d: 'M73 46 Q80 51 87 46 M71 52 Q80 58 89 52', role: 'soft' },
@@ -364,7 +387,7 @@ export const chimeraAntRoyalsRedrawn: Redrawings = {
     },
   ],
   'menthuthuyoupi': [
-    // The same cocoon split open down its front, empty, with bits of shell
+    // His broad shoulders and close-cropped hair, with bits of shell
     // on the floor: he hatches, episode 88 / chapter 206.
     {
       episode: 88,
@@ -390,7 +413,7 @@ export const chimeraAntRoyalsRedrawn: Redrawings = {
         ...YOUPI_HATCHED,
         ...YOUPI_WINGS,
         {
-          d: 'M24 46 l-14 -10 M136 46 l14 -10 M30 124 H10 M130 124 H150 M34 158 l-14 10 M126 158 l14 10',
+          d: 'M24 46 l-14 -10 M136 46 l14 -10 M16 110 L4 102 M144 110 L156 102 M32 169 l-14 8 M128 169 l14 8',
           role: 'ambient',
         },
         {

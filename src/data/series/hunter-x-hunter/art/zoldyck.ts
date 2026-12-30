@@ -15,21 +15,34 @@ import { DRAGON_HEAD } from './yorknew-abilities'
  * edge turned and its hem turning away, the far side hatched.
  */
 const ZENO_ROBE: Stroke[] = [
-  { d: 'M64 40 Q76 46 90 40 V33 Q76 39 64 33 Z' },
-  { d: 'M90 33 L95 36 V42 L90 40', role: 'soft' },
-  { d: 'M64 40 Q46 44 28 56 L20 96 L32 98 L38 72 L40 170 Q54 175 66 172' },
-  { d: 'M90 40 Q102 44 114 52 L120 90 L112 92 L110 72 L108 160' },
+  // Zeno’s upswept hair, forked brows and long drooping moustache.
   {
-    d: 'M64 44 L92 44 C96 80 98 120 104 156 L66 162 C62 124 60 84 64 44 Z',
-    role: 'accent',
+    d: 'M48 61 Q23 46 32 24 L42 38 Q34 19 59 10 Q48 34 71 42 L76 32 L85 42 Q105 33 96 10 Q120 20 113 40 L126 24 Q131 47 108 62 L102 46 L89 53 H66 L53 46 Z',
   },
-  { d: 'M92 44 L96 46 C100 82 102 120 108 154 L104 156' },
-  { d: 'M66 162 C68 168 78 170 90 166 L108 160 L104 156' },
-  { d: 'M73 58 C74 90 74 124 77 154', role: 'soft' },
   {
-    d: 'M99 66 L104 62 M100 88 L106 84 M102 110 L107 106 M104 132 L108 129 M78 167 L82 164 M88 167 L92 164',
-    role: 'ambient',
+    d: 'M49 53 L69 64 L45 60 M104 53 L86 64 L110 60 M77 70 Q54 64 54 111 Q61 81 77 76 Q95 82 100 111 Q101 65 77 70',
   },
+  { d: 'M44 39 L50 49 M107 39 L101 49 M69 78 L77 84 L86 78', role: 'soft' },
+  ...moved(
+    [
+      { d: 'M64 40 Q76 46 90 40 V33 Q76 39 64 33 Z' },
+      { d: 'M90 33 L95 36 V42 L90 40', role: 'soft' },
+      { d: 'M64 40 Q46 44 28 56 L20 96 L32 98 L38 72 L40 170 Q54 175 66 172' },
+      { d: 'M90 40 Q102 44 114 52 L120 90 L112 92 L110 72 L108 160' },
+      {
+        d: 'M64 44 L92 44 C96 80 98 120 104 156 L66 162 C62 124 60 84 64 44 Z',
+        role: 'accent',
+      },
+      { d: 'M92 44 L96 46 C100 82 102 120 108 154 L104 156' },
+      { d: 'M66 162 C68 168 78 170 90 166 L108 160 L104 156' },
+      { d: 'M73 58 C74 90 74 124 77 154', role: 'soft' },
+      {
+        d: 'M99 66 L104 62 M100 88 L106 84 M102 110 L107 106 M104 132 L108 129 M78 167 L82 164 M88 167 L92 164',
+        role: 'ambient',
+      },
+    ],
+    'translate(24 57) scale(0.7)',
+  ),
 ]
 
 /**
@@ -38,18 +51,34 @@ const ZENO_ROBE: Stroke[] = [
  * The near wristband, in tint, is `SILVA_BAND`.
  */
 const SILVA_TOP: Stroke[] = [
+  // Silva’s centre part, blunt fringe and thick flowing side locks.
   {
-    d: 'M62 30 L44 40 Q36 62 46 78 L48 142 Q76 150 104 144 L106 80 Q114 64 110 42 L96 30',
+    d: 'M47 89 Q28 122 9 115 Q27 97 23 67 Q23 10 78 15 Q129 5 133 63 Q134 95 153 109 L131 104 L139 127 Q111 116 108 81',
   },
-  { d: 'M62 30 Q78 36 96 30', role: 'soft' },
-  { d: 'M62 30 C66 56 80 86 104 116' },
-  { d: 'M70 31 C74 54 86 80 105 106', role: 'soft' },
-  { d: 'M96 30 C92 44 86 54 78 64', role: 'soft' },
-  { d: 'M60 98 Q62 120 58 140 M72 110 Q74 126 72 146', role: 'soft' },
   {
-    d: 'M96 56 L102 52 M97 76 L103 72 M98 128 L103 124 M99 138 L103 135',
-    role: 'ambient',
+    d: 'M45 77 Q37 44 61 34 L56 58 L70 36 L67 59 L79 35 L87 59 L88 38 L101 57 L99 36 Q119 50 108 79 M51 57 L63 72 L79 78 L95 73 L104 57',
   },
+  {
+    d: 'M76 22 Q37 16 33 64 Q34 87 24 100 M83 22 Q118 16 124 64 Q123 87 133 95',
+    role: 'soft',
+  },
+  ...moved(
+    [
+      {
+        d: 'M62 30 L44 40 Q36 62 46 78 L48 142 Q76 150 104 144 L106 80 Q114 64 110 42 L96 30',
+      },
+      { d: 'M62 30 Q78 36 96 30', role: 'soft' },
+      { d: 'M62 30 C66 56 80 86 104 116' },
+      { d: 'M70 31 C74 54 86 80 105 106', role: 'soft' },
+      { d: 'M96 30 C92 44 86 54 78 64', role: 'soft' },
+      { d: 'M60 98 Q62 120 58 140 M72 110 Q74 126 72 146', role: 'soft' },
+      {
+        d: 'M96 56 L102 52 M97 76 L103 72 M98 128 L103 124 M99 138 L103 135',
+        role: 'ambient',
+      },
+    ],
+    'translate(10 57) scale(0.88 0.63)',
+  ),
   {
     d: `${ellipse(108, 168, 13, 4.5)} M95 168 V174 A13 4.5 0 0 0 121 174 V168`,
   },
@@ -395,7 +424,7 @@ export const zoldyckRedrawn: Redrawings = {
           DRAGON_HEAD.map((stroke) => {
             return { ...stroke, role: 'ambient' as const }
           }),
-          'translate(72 -10) scale(0.55)',
+          'translate(104 66) scale(0.36)',
         ),
         shadow(78, 186, 44),
       ],
