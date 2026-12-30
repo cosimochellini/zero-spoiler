@@ -35,7 +35,7 @@ of the Wall, the Karstark wedding, Queen Selyse's court and Hardhome by report.
   Wiki's season-6 episode and character pages. Every open point is under
   `unverified` in `game-of-thrones.json`.
 
-Counts: 7 filed (all books only), 8 earlier records stepped, 4 pending or owner
+Counts: 7 filed (all books only), 8 earlier records stepped, 5 pending or owner
 checks, the rest omitted or left to another group.
 
 ## Filed
@@ -128,12 +128,15 @@ no field; Edd's book posting to Long Barrow (307) is an owner check, not filed.
 - **Wun Weg Wun Dar Wun, show side**. See above. Pending.
 - **Val in Hardin's Tower** after her return (owner check; no captive status
   filed).
+- **Tycho Nestoris**: no show gate, pending (see the season-7 King's Landing
+  inventory). His book side (_A Dance with Dragons_) has not been checked:
+  #2594.
 
 ## Omitted
 
 - Named in earlier books, so their gate would fall before the stage and open the
   heading early: Toregg, Satin, Iron Emmett, Clydas, Godry Farring, Devan
-  Seaworth, Patchface; Tycho Nestoris (show gate 36).
+  Seaworth, Patchface.
 - Only mentioned: Mother Mole, Morna White Mask, Soren Shieldbreaker.
 - Bit parts: the queen's men Malegorn, Brus Buckler, Narbert, Benethon, Dorden,
   Lambert and Perkin; Halleck; Wick Whittlestick; Ty, Mully, Owen, Jax, Arron,
