@@ -1125,7 +1125,7 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   },
   { group: 'Oldtown and the Citadel', issue: '#2566', owners: [] },
   { group: 'Beyond the Wall', issue: '#2569', owners: [] },
-  { group: 'The war in the south', issue: '#2572', owners: [] },
+  { group: 'The war in the south', issue: '#2572', owners: ['dickon-tarly'] },
 ]
 
 /** Ids in alphabetical order. */
