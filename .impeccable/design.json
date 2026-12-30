@@ -604,6 +604,156 @@
         "displayName": "Ember Veil",
         "canonical": "oklch(13% 0.022 20 / 0.88)"
       },
+      "harry-potter-paper": {
+        "role": "neutral",
+        "displayName": "Candlelit Paper",
+        "canonical": "oklch(13% 0.025 300)",
+        "tonalRamp": [
+          "oklch(13% 0.022 20)",
+          "oklch(17% 0.025 20)",
+          "oklch(22% 0.028 20)",
+          "oklch(30% 0.022 20)",
+          "oklch(52% 0.026 20)",
+          "oklch(72% 0.018 20)",
+          "oklch(84% 0.013 20)",
+          "oklch(95% 0.009 20)"
+        ]
+      },
+      "harry-potter-paper2": {
+        "role": "neutral",
+        "displayName": "Candlelit Paper 2",
+        "canonical": "oklch(17% 0.028 300)",
+        "tonalRamp": [
+          "oklch(13% 0.022 20)",
+          "oklch(17% 0.025 20)",
+          "oklch(22% 0.028 20)",
+          "oklch(30% 0.022 20)",
+          "oklch(52% 0.026 20)",
+          "oklch(72% 0.018 20)",
+          "oklch(84% 0.013 20)",
+          "oklch(95% 0.009 20)"
+        ]
+      },
+      "harry-potter-paper3": {
+        "role": "neutral",
+        "displayName": "Candlelit Paper 3",
+        "canonical": "oklch(22% 0.032 300)",
+        "tonalRamp": [
+          "oklch(13% 0.022 20)",
+          "oklch(17% 0.025 20)",
+          "oklch(22% 0.028 20)",
+          "oklch(30% 0.022 20)",
+          "oklch(52% 0.026 20)",
+          "oklch(72% 0.018 20)",
+          "oklch(84% 0.013 20)",
+          "oklch(95% 0.009 20)"
+        ]
+      },
+      "harry-potter-rule": {
+        "role": "neutral",
+        "displayName": "Candlelit Rule",
+        "canonical": "oklch(30% 0.028 300)",
+        "tonalRamp": [
+          "oklch(13% 0.022 20)",
+          "oklch(17% 0.025 20)",
+          "oklch(22% 0.028 20)",
+          "oklch(30% 0.022 20)",
+          "oklch(52% 0.026 20)",
+          "oklch(72% 0.018 20)",
+          "oklch(84% 0.013 20)",
+          "oklch(95% 0.009 20)"
+        ]
+      },
+      "harry-potter-rule2": {
+        "role": "neutral",
+        "displayName": "Candlelit Rule 2",
+        "canonical": "oklch(53% 0.03 300)",
+        "tonalRamp": [
+          "oklch(13% 0.022 20)",
+          "oklch(17% 0.025 20)",
+          "oklch(22% 0.028 20)",
+          "oklch(30% 0.022 20)",
+          "oklch(52% 0.026 20)",
+          "oklch(72% 0.018 20)",
+          "oklch(84% 0.013 20)",
+          "oklch(95% 0.009 20)"
+        ]
+      },
+      "harry-potter-muted": {
+        "role": "neutral",
+        "displayName": "Candlelit Muted",
+        "canonical": "oklch(73% 0.02 300)",
+        "tonalRamp": [
+          "oklch(13% 0.022 20)",
+          "oklch(17% 0.025 20)",
+          "oklch(22% 0.028 20)",
+          "oklch(30% 0.022 20)",
+          "oklch(52% 0.026 20)",
+          "oklch(72% 0.018 20)",
+          "oklch(84% 0.013 20)",
+          "oklch(95% 0.009 20)"
+        ]
+      },
+      "harry-potter-ink2": {
+        "role": "neutral",
+        "displayName": "Candlelit Ink 2",
+        "canonical": "oklch(84% 0.015 300)",
+        "tonalRamp": [
+          "oklch(13% 0.022 20)",
+          "oklch(17% 0.025 20)",
+          "oklch(22% 0.028 20)",
+          "oklch(30% 0.022 20)",
+          "oklch(52% 0.026 20)",
+          "oklch(72% 0.018 20)",
+          "oklch(84% 0.013 20)",
+          "oklch(95% 0.009 20)"
+        ]
+      },
+      "harry-potter-ink": {
+        "role": "neutral",
+        "displayName": "Candlelit Ink",
+        "canonical": "oklch(95% 0.01 300)",
+        "tonalRamp": [
+          "oklch(13% 0.022 20)",
+          "oklch(17% 0.025 20)",
+          "oklch(22% 0.028 20)",
+          "oklch(30% 0.022 20)",
+          "oklch(52% 0.026 20)",
+          "oklch(72% 0.018 20)",
+          "oklch(84% 0.013 20)",
+          "oklch(95% 0.009 20)"
+        ]
+      },
+      "harry-potter-accent": {
+        "role": "primary",
+        "displayName": "Candlelit Violet",
+        "canonical": "oklch(78% 0.125 305)"
+      },
+      "harry-potter-accentInk": {
+        "role": "neutral",
+        "displayName": "Candlelit Accent Ink",
+        "canonical": "oklch(16% 0.035 300)"
+      },
+      "harry-potter-focus": {
+        "role": "neutral",
+        "displayName": "Candlelit Focus",
+        "canonical": "oklch(87% 0.07 305)"
+      },
+      "harry-potter-glow": {
+        "role": "neutral",
+        "displayName": "Candlelit Glow",
+        "canonical": "oklch(68% 0.14 305 / 0.2)"
+      },
+      "harry-potter-scrim": {
+        "role": "neutral",
+        "displayName": "Candlelit Scrim",
+        "canonical": "oklch(13% 0.025 300 / 0.72)"
+      },
+      "harry-potter-veil": {
+        "role": "neutral",
+        "displayName": "Candlelit Veil",
+        "canonical": "oklch(13% 0.025 300 / 0.88)"
+      },
       "tint-red": {
         "role": "tertiary",
         "displayName": "Tint Red",
