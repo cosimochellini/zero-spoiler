@@ -810,6 +810,7 @@ describe('the peek', () => {
     expect(navigate).toHaveBeenCalledTimes(1)
   })
 
+  // fallow-ignore-next-line low-signal-test -- waits out the peek's own hover delay, to show it opens nothing.
   it('keeps a held peek when the pointer rests on another stop', async () => {
     const user = userEvent.setup()
     draw({ bookmark: ep(30), open: eastBlue })

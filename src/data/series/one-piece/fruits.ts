@@ -17,7 +17,7 @@ import { devilFruits } from './records/fruits'
  */
 
 /** Every fruit record, in the order the story names them. */
-export const fruits: Entity[] = orderByMode(
+export const fruits = orderByMode(
   entities.filter((entity) => entity.kind === 'fruit'),
   'episode',
 )

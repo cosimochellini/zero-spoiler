@@ -1,9 +1,4 @@
-import {
-  type Box,
-  DEFAULT_BOX,
-  type Point,
-  type Rect,
-} from '~/components/chartGeometry'
+import type { Box, Point, Rect } from '~/components/chartGeometry'
 
 /**
  * The window onto the chart across, and how it zooms and pans (owner,
@@ -175,17 +170,6 @@ export function viewsOf(box: Box): ChartViews {
 
   return views
 }
-
-/** The moves in the default box. */
-export const {
-  clampView,
-  openingView,
-  panView,
-  showing,
-  whole: WHOLE,
-  zoomOf,
-  zoomView,
-} = viewsOf(DEFAULT_BOX)
 
 /** Whether two windows are the same. */
 export function sameRect(a: Rect, b: Rect): boolean {

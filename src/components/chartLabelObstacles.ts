@@ -66,7 +66,7 @@ function merged(a: LabelBox[], b: LabelBox[]): LabelBox[] {
  * Every candidate of one row of the search stands at the same height, so
  * the boxes it can touch are found once a row, from its own bands, and
  * only their columns are then checked for each candidate. The two halves
- * are `labelsOverlap`'s own, so a label lands exactly where checking every
+ * are `labelsOverlap`'s own (src/test/slowLabelLayout.ts), so a label lands exactly where checking every
  * box would put it.
  */
 export class Obstacles {

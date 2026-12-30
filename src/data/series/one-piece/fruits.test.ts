@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 
 import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
-import { FIRST_CHAPTER, FIRST_EPISODE } from '~/lib/progress/episode'
+import { FIRST_CHAPTER, FIRST_EPISODE } from '~/lib/progress/bounds'
 import { ONE_PIECE_BOOKMARK } from '~/lib/progress/series'
 
 import { DRAWINGS } from './art'

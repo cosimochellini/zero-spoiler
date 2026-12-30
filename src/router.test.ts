@@ -87,7 +87,7 @@ async function enter(
   pathname: string,
   navigation: ClientNavigation = {},
 ): Promise<unknown> {
-  const guard: unknown = route.options.beforeLoad
+  const guard = route.options.beforeLoad
   if (typeof guard !== 'function') {
     throw new TypeError('The root route needs its guard')
   }

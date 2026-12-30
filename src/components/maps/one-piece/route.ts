@@ -4,7 +4,6 @@ import {
   type Line,
   type RouteStop,
   same,
-  spacedAlong,
 } from '~/components/chartRoute'
 import type { ChartPoint } from '~/lib/view/chart'
 
@@ -32,7 +31,7 @@ import {
  * a place the story only shows has no leg at all.
  */
 export function legsOf(stops: RouteStop[]): Leg[] {
-  let main: Point = ORIGIN
+  let main = ORIGIN
   let previous: ChartPoint | null = null
 
   return stops.flatMap((stop): Leg[] => {
@@ -89,12 +88,4 @@ export function tailLine(from: Point): Point[] {
   const middle = { x: from.x, y: FOG_END.y }
 
   return same(middle, from) ? [from, FOG_END] : [from, middle, FOG_END]
-}
-
-/**
- * The stops under fog, spaced evenly along the tail's line to the fog's
- * end: where they really lie never reaches the page.
- */
-export function tailOf(from: Point, count: number): Point[] {
-  return spacedAlong(tailLine(from), count)
 }

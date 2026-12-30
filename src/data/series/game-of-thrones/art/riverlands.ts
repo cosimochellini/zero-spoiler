@@ -746,7 +746,7 @@ const SHELL_STANDARD: Stroke[] = [
 ]
 
 /** The Westerling shells on a heater shield, as Raynald bears them. */
-const SHELLS_ON_SHIELD: Stroke[] = sixShells(76, 62)
+const SHELLS_ON_SHIELD = sixShells(76, 62)
 /**
  * Raynald Westerling: a heater shield with the six seashells of his house,
  * for Jeyne's brother, who comes to Riverrun with Robb in Catelyn II of A
@@ -855,7 +855,7 @@ const LION_PENNON: Stroke[] = [
 ]
 
 /** The twin towers and the bridge of House Frey, from Stevron's shield. */
-const FREY_TOWERS: Stroke[] = TOWERS_SHIELD.slice(2, 4)
+const FREY_TOWERS = TOWERS_SHIELD.slice(2, 4)
 /** A square banner of House Frey flying from its staff. */
 const FREY_BANNER_CLOTH: Stroke = {
   d: 'M44 30 Q66 24 88 30 Q108 36 128 30 V98 Q108 104 88 98 Q66 92 44 98',

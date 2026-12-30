@@ -1,4 +1,4 @@
-import { act, fireEvent, screen, within } from '@testing-library/react'
+import { act, fireEvent, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 
@@ -6,7 +6,7 @@ import type { Locale } from '~/i18n/locales'
 import { GAME_OF_THRONES_SERIES } from '~/lib/progress/series'
 import type { MapRect, MapRegionView } from '~/lib/view/map'
 import { at, peekTo, port, seasOf, stop } from '~/test/fixtures'
-import { ep, renderWithProviders } from '~/test/providers'
+import { ep, renderWithProviders, settle } from '~/test/providers'
 
 import { SeaChart } from './SeaChart'
 
@@ -184,11 +184,11 @@ describe('Game of Thrones’ world map', () => {
     )
   })
 
-  it('opens a region’s page on a press on its outline, and not after a drag', () => {
+  it('opens a region’s page on a press on its outline, and not after a drag', async () => {
     stubPointerCapture()
     const { container, router } = drawThrones()
     const press = { button: 0, pointerId: 1, pointerType: 'mouse' }
-    const navigate = vi.spyOn(router, 'navigate')
+    const address = (): string => router.history.location.pathname
     const outline = outlineOf(container)
 
     // A pan that ends on the outline is a pan.
@@ -197,20 +197,15 @@ describe('Game of Thrones’ world map', () => {
     fireEvent.pointerUp(outline, press)
     fireEvent.click(outline, { detail: 1 })
 
-    expect(navigate).not.toHaveBeenCalled()
+    await settle()
+
+    expect(address()).toBe('/game-of-thrones/en/places')
 
     pressOn(outline)
 
-    expect(navigate).toHaveBeenCalledWith(
-      expect.objectContaining({
-        params: {
-          locale: 'en',
-          region: 'the-north',
-          series: 'game-of-thrones',
-        },
-        to: '/$series/$locale/places/regions/$region',
-      }),
-    )
+    await waitFor(() => {
+      expect(address()).toBe('/game-of-thrones/en/places/regions/the-north')
+    })
   })
 })
 

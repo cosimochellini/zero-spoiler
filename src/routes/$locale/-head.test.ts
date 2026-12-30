@@ -52,7 +52,7 @@ function headOf(
   pathname: string,
   series: Series = ONE_PIECE_SERIES,
 ): ReturnType<Head> {
-  const describeHead: unknown = route.options.head
+  const describeHead = route.options.head
   if (!isHead(describeHead)) {
     throw new TypeError('the route has no head')
   }

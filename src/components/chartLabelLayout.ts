@@ -38,14 +38,6 @@ const CURRENT_SHIFT = 30
 /** How far two names may run into each other and still read, in pixels. */
 const HAIRLINE = 1
 
-/** Whether two boxes touch, including a small reading gap. */
-export function labelsOverlap(a: LabelBox, b: LabelBox): boolean {
-  return (
-    Math.abs(a.x - b.x) < (a.width + b.width) / HALVES + GAP
-    && Math.abs(a.y - b.y) < (a.height + b.height) / HALVES + GAP
-  )
-}
-
 /** Whether two boxes lie on one another by more than a hairline. */
 function covers(a: LabelBox, b: LabelBox): boolean {
   return (

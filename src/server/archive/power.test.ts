@@ -32,7 +32,7 @@ function pageAt(bookmark: Bookmark, locale: Locale = 'en'): PowerPageView {
 
 /** Each seat as its holder's id, `vacant` or `unknown`. */
 function seatsAt(bookmark: Bookmark): string[] | undefined {
-  return pageAt(bookmark).bodies[0]?.seats.map((seat: SeatView) =>
+  return pageAt(bookmark).bodies[0]?.seats.map((seat) =>
     seat.state === 'held' ? seat.holder.id : seat.state,
   )
 }

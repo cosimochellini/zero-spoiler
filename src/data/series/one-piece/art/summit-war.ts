@@ -176,7 +176,7 @@ const FISH_RING =
   'M-10 -24 q4 -4 9 0 q-5 4 -9 0 l-3 -3 v6 z M12 -24 q4 -4 9 0 q-5 4 -9 0 l-3 -3 v6 z M22 -4 q-4 -4 -9 0 q5 4 9 0 l3 -3 v6 z M22 12 q-4 -4 -9 0 q5 4 9 0 l3 -3 v6 z M-22 -4 q4 -4 9 0 q-5 4 -9 0 l-3 -3 v6 z M-22 12 q4 -4 9 0 q-5 4 -9 0 l-3 -3 v6 z M-8 26 q4 -4 9 0 q-5 4 -9 0 l-3 -3 v6 z M8 26 q-4 -4 -9 0 q5 4 9 0 l3 -3 v6 z'
 
 /** Bepo's small brown boot side on, set down beside his suit. */
-const BEPO_BOOT: Stroke[] = moved(
+const BEPO_BOOT = moved(
   [
     { d: 'M0 0 H32 V24 C48 26 62 30 64 42 V48 H0 Z' },
     { d: 'M0 42 H64 M32 24 C30 32 28 38 26 42', role: 'soft' },

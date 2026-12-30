@@ -31,6 +31,7 @@ export const FILED = filedTimelines(CHARACTER_DOSSIERS, {
 /** Every record as it is filed, before the fruits are added to it. */
 const RECORDS = sagas.flatMap((saga) => saga.entries)
 
+// fallow-ignore-next-line test-only-export -- scripts/archive-table.mjs loads episodeAtChapter by name, through Vite.
 export const { chapterAtEpisode, episodeAtChapter, gateOf } = chapterTable({
   // A fruit's redrawings anchor it like any other entry.
   anchors: anchorsOf([...RECORDS, ...devilFruits], FILED),

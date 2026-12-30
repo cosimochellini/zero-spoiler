@@ -194,6 +194,7 @@ describe('the check lock', () => {
     30_000,
   )
 
+  // fallow-ignore-next-line low-signal-test -- real processes: only time passing shows that the second check goes on waiting.
   it('keeps the lock while the check runs after its wrapper was killed with SIGKILL', async () => {
     const { run: first, shell } = await startStep()
     first.child.kill('SIGKILL')
@@ -211,6 +212,7 @@ describe('the check lock', () => {
     expect(second.out()).toContain('taking over')
   }, 30_000)
 
+  // fallow-ignore-next-line low-signal-test -- real processes: only time passing shows that the second check goes on waiting.
   it('keeps the lock while a nested check runs after its wrapper was killed with SIGKILL', async () => {
     const { run: outer, shell } = await startStep('nested-step')
     const groups = groupsInLock()

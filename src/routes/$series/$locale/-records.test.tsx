@@ -87,7 +87,7 @@ function optionsFor(
  * last episode is enough here; the payload sweep reads its other bookmarks.
  */
 function bookmarksOf(archive: SeriesArchive): Bookmark[] {
-  const last: Bookmark = ep(archive.series.episodeCeiling)
+  const last = ep(archive.series.episodeCeiling)
   return archive.series.slug === 'one-piece' ?
       [last]
     : [

@@ -708,7 +708,7 @@ const BARE_TREE: Stroke[] = [
 ]
 
 /** The dog's-head helm fallen on its side, the snout turned up. */
-const FALLEN_HOUND_HELM: Stroke[] = moved(
+const FALLEN_HOUND_HELM = moved(
   HOUND_HELM,
   'translate(61 105) scale(0.68) rotate(60) translate(-80 -100)',
 )

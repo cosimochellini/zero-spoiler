@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { type Orientation, type Point, project } from './chartGeometry'
 import {
   type LabelBox,
-  labelBoxOf,
+  labelBoxAt,
   type NameSpot,
   scalesOf,
 } from './chartLabels'
@@ -26,7 +26,7 @@ interface Before {
 /** Whether a name's box at a scale runs over a dot or a name shown there. */
 function clashes(spot: NameSpot, scale: number, before: Before): boolean {
   const { dots, from, orientation, spots } = before
-  const box = labelBoxOf(spot, orientation, scale)
+  const box = labelBoxAt(spot, project(spot.at, orientation), scale)
   const onADot = dots.some((dot) => {
     const drawn = project(dot, orientation)
     const own = dot.x === spot.at.x && dot.y === spot.at.y
@@ -39,7 +39,10 @@ function clashes(spot: NameSpot, scale: number, before: Before): boolean {
     || spots.some(
       (other, index) =>
         Number(from[index]) <= scale
-        && overlap(box, labelBoxOf(other, orientation, scale)),
+        && overlap(
+          box,
+          labelBoxAt(other, project(other.at, orientation), scale),
+        ),
     )
   )
 }

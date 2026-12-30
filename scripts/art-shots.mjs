@@ -362,7 +362,7 @@ async function saveShots(browser, server, rows) {
 
 if (isMain(import.meta)) {
   try {
-    // fallow-ignore-next-line security-sink -- prints only the local evidence path, formed from validated archive ids
+    // fallow-ignore-next-line security-sinks -- prints only the local evidence path, formed from validated archive ids
     console.log(await artShots(process.argv.slice(2)))
   } catch (error) {
     console.error(Error.isError(error) ? error.message : String(error))

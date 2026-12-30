@@ -21,7 +21,7 @@ function parsed(): unknown {
 
 describe('the structured data of a page', () => {
   it('parses, which is the only thing a consumer asks of it', () => {
-    expect(() => parsed()).not.toThrow()
+    expect(parsed()).toHaveProperty('@context', 'https://schema.org')
   })
 
   it('says the site, the page and the trail, in that order', () => {

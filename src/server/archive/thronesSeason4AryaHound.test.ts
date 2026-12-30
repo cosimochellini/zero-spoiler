@@ -12,7 +12,7 @@ import { bookmarkAt, recordIn, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
-import { type Reader, readerFor } from './reader.server'
+import { readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
@@ -91,7 +91,7 @@ describe.each(
   const { id, episode, chapter, unit, locale } = step
   // A page names a role as a whole string of its own.
   const shown = (count: number): boolean => {
-    const view: Reader = readerFor(archive, bookmarkAt(unit, count), locale)
+    const view = readerFor(archive, bookmarkAt(unit, count), locale)
     return JSON.stringify(characterPage(id, view) ?? null).includes(
       JSON.stringify(step[locale]),
     )

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { FIRST_EPISODE } from './bounds'
 import {
   absoluteEpisodeOf,
   type Bookmark,
@@ -8,7 +9,6 @@ import {
   clampIndex,
   type Draft,
   draftOf,
-  FIRST_EPISODE,
   gradeDraft,
   modeOf,
   parseBookmark,

@@ -52,8 +52,8 @@ describe.each(LOCALES)(
     it.each([ep(229), ch(323)])(
       'ties Kokoro and Chimney from the scene that opens both, at %o',
       (at) => {
-        expect(relationAt('kokoro', 'chimney', at)).toBeDefined()
-        expect(relationAt('chimney', 'kokoro', at)).toBeDefined()
+        expect(relationAt('kokoro', 'chimney', at)?.summary).toMatch(/\S/u)
+        expect(relationAt('chimney', 'kokoro', at)?.summary).toMatch(/\S/u)
       },
     )
 

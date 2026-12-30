@@ -67,7 +67,7 @@ const LEO_NEEDLE: Stroke[] = [
 ]
 
 /** One curled fern of Green Bit, small, behind Leo's hat. */
-const LEO_FERN: Stroke[] = moved(
+const LEO_FERN = moved(
   [
     {
       d: 'M40 150 C34 118 30 90 38 64 C44 44 68 38 76 52 C82 62 74 74 64 70 C56 67 58 56 66 58 M48 150 C42 120 38 92 44 70 C47 60 54 54 62 54',
@@ -2349,7 +2349,7 @@ const VIOLET_DRESS: Stroke[] = [
 ]
 
 /** Monet's wing in the snow: its outline, the coverts, the feathers and the hatching. */
-const MONET_WING: Stroke[] = MONET_FEATHERS.slice(0, 4)
+const MONET_WING = MONET_FEATHERS.slice(0, 4)
 
 /** The same strokes with the accent handed on: what was the tint goes soft. */
 const withoutAccent = (strokes: Stroke[]): Stroke[] =>

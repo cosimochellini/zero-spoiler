@@ -142,7 +142,7 @@ export function sharedBy(pages, field) {
  * @returns {Promise<{ head: ReturnType<typeof headOf>, path: string, status: number }[]>} The pages.
  */
 async function readSite(base) {
-  // fallow-ignore-next-line security-sink -- a developer tool: the base is the `--base` the developer typed, and it only reads pages.
+  // fallow-ignore-next-line security-sinks -- a developer tool: the base is the `--base` the developer typed, and it only reads pages.
   const sitemap = await fetch(`${base}/sitemap.xml`)
   if (!sitemap.ok) {
     throw new Error(`${base}/sitemap.xml answers ${sitemap.status}`)
@@ -162,7 +162,7 @@ async function readSite(base) {
   for (let start = 0; start < paths.length; start += BATCH) {
     const batch = paths.slice(start, start + BATCH).map(async (path) => {
       // No bookmark, as a search engine asks: every page answers it the same.
-      // fallow-ignore-next-line security-sink -- a developer tool: the base is the `--base` the developer typed, and it only reads pages.
+      // fallow-ignore-next-line security-sinks -- a developer tool: the base is the `--base` the developer typed, and it only reads pages.
       const response = await fetch(base + path, { redirect: 'manual' })
 
       return {

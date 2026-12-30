@@ -25,7 +25,6 @@ import {
   italianTitles,
   pageOf,
   printPairs,
-  redirectsOf,
   textOf,
   wikiOf,
 } from './wiki.mjs'
@@ -493,25 +492,6 @@ describe('the wiki of a series', () => {
 
     expect(wiki.episodes?.en).toBe('https://s')
     expect(wiki.episodes?.cache).toBe(path.join(wiki.cache, 'episodes'))
-  })
-
-  it('reads the redirects that name a page, after its own title', async () => {
-    const wiki = { ...wikiOf(onePiece), cache: directory }
-    answering(
-      JSON.stringify({
-        batchcomplete: '',
-        query: {
-          pages: {
-            1: { title: 'Syrio Forel', redirects: [{ title: 'Syrio' }] },
-          },
-        },
-      }),
-    )
-
-    await expect(redirectsOf('Syrio Forel', wiki)).resolves.toStrictEqual([
-      'Syrio Forel',
-      'Syrio',
-    ])
   })
 
   it('asks the same queries the One Piece Wiki was asked before the list', async () => {

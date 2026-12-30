@@ -72,13 +72,13 @@ const eastBlueArc = record({
   ...at(1),
 })
 
-const eastBlue: ShelfView = aShelf({
+const eastBlue = aShelf({
   arc: openSlot(eastBlueArc),
   total: 2,
   open: [luffy, nami],
   covered: [],
 })
-const alabasta: ShelfView = aShelf({
+const alabasta = aShelf({
   arc: coveredSlot({ kind: 'arc', ...at(92) }),
   total: 1,
   open: [],

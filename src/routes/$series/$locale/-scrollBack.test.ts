@@ -11,14 +11,16 @@ vi.mock(import('@tanstack/react-router'), async (importOriginal) => ({
 
 const ANCHOR = 'arc-water-seven-arc'
 
+/** The shelves scrolled to, in order: jsdom lays nothing out. */
+const scrolled: HTMLElement[] = []
+
 /** The arc's shelf, added after the page, as the browser's network answers. */
 function addShelf(): HTMLElement {
   const shelf = document.createElement('section')
   shelf.id = ANCHOR
   shelf.scrollIntoView = (): void => {
-    // jsdom lays nothing out; the spy counts the calls.
+    scrolled.push(shelf)
   }
-  vi.spyOn(shelf, 'scrollIntoView')
   document.body.append(shelf)
   return shelf
 }
@@ -33,6 +35,7 @@ async function aTurn(): Promise<void> {
 describe('useScrollToHashOnce', () => {
   afterEach(() => {
     document.body.replaceChildren()
+    scrolled.length = 0
     history.replaceState(null, '', '/')
     vi.mocked(useElementScrollRestoration).mockReset()
   })
@@ -45,14 +48,14 @@ describe('useScrollToHashOnce', () => {
 
     const shelf = addShelf()
     await waitFor(() => {
-      expect(shelf.scrollIntoView).toHaveBeenCalledExactlyOnceWith()
+      expect(scrolled).toStrictEqual([shelf])
     })
 
     // Shelves read again after the bookmark moved are new elements.
-    const again = addShelf()
+    addShelf()
     await aTurn()
 
-    expect(again.scrollIntoView).not.toHaveBeenCalled()
+    expect(scrolled).toStrictEqual([shelf])
   })
 
   it('leaves a restored position alone: Back and a reload', async () => {
@@ -65,10 +68,10 @@ describe('useScrollToHashOnce', () => {
       useScrollToHashOnce()
     })
 
-    const shelf = addShelf()
+    addShelf()
     await aTurn()
 
-    expect(shelf.scrollIntoView).not.toHaveBeenCalled()
+    expect(scrolled).toStrictEqual([])
   })
 
   it.each(['keydown', 'pointerdown', 'wheel'])(
@@ -80,10 +83,10 @@ describe('useScrollToHashOnce', () => {
       })
 
       dispatchEvent(new Event(move))
-      const shelf = addShelf()
+      addShelf()
       await aTurn()
 
-      expect(shelf.scrollIntoView).not.toHaveBeenCalled()
+      expect(scrolled).toStrictEqual([])
     },
   )
 
@@ -98,9 +101,9 @@ describe('useScrollToHashOnce', () => {
       scrollY: 4000,
     })
     rerender()
-    const shelf = addShelf()
+    addShelf()
     await aTurn()
 
-    expect(shelf.scrollIntoView).not.toHaveBeenCalled()
+    expect(scrolled).toStrictEqual([])
   })
 })

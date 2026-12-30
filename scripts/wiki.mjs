@@ -30,7 +30,6 @@ const LANGLINKS =
   '?action=query&prop=langlinks&lllang=it&lllimit=max&redirects=1&format=json&titles='
 const ITALIAN =
   '?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&format=json&titles='
-const REDIRECTS = '?action=query&prop=redirects&rdlimit=max&format=json&titles='
 
 /** @typedef {{ cache: string, en: string, it: string, slug: string, episodes?: Wiki }} Wiki */
 
@@ -73,7 +72,7 @@ const BATCH = 50
  */
 async function download(url, label, attempt = 1) {
   try {
-    // fallow-ignore-next-line security-sink -- The CLI builds a fixed wiki API URL from a validated chapter; no argument supplies a destination.
+    // fallow-ignore-next-line security-sinks -- The CLI builds a fixed wiki API URL from a validated chapter; no argument supplies a destination.
     return await request(url, label)
   } catch (error) {
     if (attempt >= 3) {
@@ -93,7 +92,7 @@ async function download(url, label, attempt = 1) {
  * @returns {Promise<string>} The response body.
  */
 async function request(url, label) {
-  // fallow-ignore-next-line security-sink -- Callers construct source API URLs; CLI input is only a validated chapter number, never a host or URL.
+  // fallow-ignore-next-line security-sinks -- Callers construct source API URLs; CLI input is only a validated chapter number, never a host or URL.
   const response = await fetch(url, {
     headers: { 'User-Agent': 'zero-spoiler verify-chapters' },
   })
@@ -289,24 +288,6 @@ export function textOf(page, titles) {
   const text = page.revisions?.[0]?.slots?.main?.['*']
 
   return text === undefined || chapter === undefined ? [] : [[chapter, text]]
-}
-
-/**
- * A page's title and the titles that redirect to it, which a link can name
- * it by (`[[Syrio]]` for Syrio Forel).
- * @param {string} title The page title.
- * @param {Wiki} wiki The series' wiki.
- * @returns {Promise<string[]>} The title first, then its redirects.
- */
-export async function redirectsOf(title, wiki) {
-  const { query } = await fetchBatch(
-    path.join(wiki.cache, 'redirects', `${encodeURIComponent(title)}.json`),
-    `redirects of ${title}`,
-    wiki.en + REDIRECTS + encodeURIComponent(title),
-  )
-  const redirects = pageOf(query, title)?.redirects ?? []
-
-  return [title, ...redirects.map((redirect) => redirect.title)]
 }
 
 /**
