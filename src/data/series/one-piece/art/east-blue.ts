@@ -2729,7 +2729,8 @@ export const eastBlueRedrawn: Redrawings = {
         'rotate(-16 80 100) translate(9 11) scale(0.88)',
       ),
     },
-    // The three blades drawn on his return to Sabaody.
+    // Back on Sabaody after two years: his three swords, the bandana and the
+    // earrings, as a set of objects and not a moment of the chapter.
     { episode: 518, chapter: 599, value: ZORO_SABAODY },
     // The ronin's sash in Wano.
     { episode: 892, chapter: 909, value: [...ZORO_WANO, ...SHUSUI] },
@@ -2737,7 +2738,7 @@ export const eastBlueRedrawn: Redrawings = {
     { episode: 932, chapter: 936, value: ZORO_WANO },
     // Enma's trefoil guard and cords.
     { episode: 956, chapter: 955, value: [...ZORO_WANO, ...ENMA] },
-    // Back in his usual coat for the raid.
+    // Out of the ronin's sash, in the coat he wears for the raid.
     { episode: 978, chapter: 975, value: [...ZORO_BELT, ...ENMA] },
   ],
 
