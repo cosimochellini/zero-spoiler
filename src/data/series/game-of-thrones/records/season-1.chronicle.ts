@@ -2053,7 +2053,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [25, 170],
+      [25, 170, 'the-cave-under-the-wall'],
       { it: 'La grotta sotto la Barriera', en: 'The cave under the Wall' },
       {
         it: 'La banda di [[styr|Styr]] e [[jarl|Jarl]] passa la notte in una grotta vicino alla Barriera, prima della scalata. Jon dice a [[ghost-direwolf|Spettro]] che non può venire con lui e che si rivedranno a Castello Nero. Styr e Jarl lo costringono a parlare delle pattuglie dei Guardiani della notte, e decidono di salire dove una collina si appoggia alla Barriera. Più tardi Jon e [[ygritte|Ygritte]] si appartano in una caverna che, si dice, passa sotto la Barriera, anche se nessuno ricorda più la strada. Mentre fanno l’amore, Ygritte gli chiede di restare lì con lei e nascondersi per sempre.',
@@ -6640,7 +6640,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [26, 175],
+      [26, 175, 'a-gift-from-littlefinger'],
       { it: 'Un dono di Ditocorto', en: 'A gift from Littlefinger' },
       {
         it: '[[petyr-baelish|Petyr Baelish]] ha scoperto che [[ros|Ros]] fa rapporto su di lui a [[varys|Varys]]. Nella sala del trono dice a Varys di averla data a un amico desideroso di un’esperienza nuova. L’amico è Joffrey. Mentre la nave di Petyr lascia la città, il re, nella sua camera da letto, guarda freddamente il corpo di Ros, trafitto dai dardi di una balestra.',
@@ -8649,7 +8649,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [29, 196],
+      [29, 196, 'too-late'],
       { it: 'Già morti', en: 'Already dead' },
       {
         it: 'Sandor e [[arya-stark|Arya]] stanno ancora cercando di raggiungere il castello quando dal cancello escono dei cavalieri che si scagliano sui padiglioni dove l’esercito degli Stark festeggia le nozze. I padiglioni crollano e bruciano. Degli uomini dei Frey vedono loro due, e devono difendersi. Arya vuole andare da sua madre e da suo fratello nel castello, ma Sandor le dice che sono già morti.',
@@ -9130,7 +9130,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [26, 175],
+      [26, 175, 'a-gift-from-littlefinger'],
       { it: 'Data a un amico', en: 'Given to a friend' },
       {
         it: '[[petyr-baelish|Petyr Baelish]] ha scoperto che Ros lo spia per conto di [[varys|Varys]]. Nella sala del trono dice a Varys di averla data a un amico desideroso di un’esperienza nuova. L’amico è [[joffrey-baratheon|Joffrey]]. Mentre la nave di Petyr lascia la città, il re, nella sua camera da letto, guarda il corpo di Ros, trafitto dai dardi di una balestra.',
@@ -13189,7 +13189,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [29, 196],
+      [29, 196, 'too-late'],
       { it: 'Troppo tardi', en: 'Too late' },
       {
         it: 'Mentre Arya e [[sandor-clegane|il Mastino]] si avvicinano al castello, il cancello si apre ed escono cavalieri armati, diretti ai padiglioni dove l’esercito degli Stark festeggia le nozze. Arya sente un lupo ululare e una musica che le sembra di riconoscere. I padiglioni, preparati per crollare, cadono e prendono fuoco mentre i cavalieri attaccano gli uomini del Nord. Degli uomini dei Frey li vedono, e i due devono difendersi. Arya vuole raggiungere sua madre e suo fratello nel castello, ma il Mastino le dice che sono già morti.',
@@ -13982,7 +13982,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [24, 168],
+      [24, 168, 'follow-the-raven'],
       { it: 'Seguire il corvo', en: 'Follow the raven' },
       {
         it: 'In un sogno condiviso con [[jojen-reed|Jojen]], Bran cammina nel bosco e vede di nuovo il corvo con tre occhi. Jojen gli dice che deve seguirlo, e quando il corvo si posa su un albero, seguirlo vuol dire arrampicarsi. Bran comincia a salire, ma il ricordo della caduta dalla torre di Grande Inverno lo terrorizza. Rivede la madre [[catelyn-stark|Catelyn]] che gli fa promettere di non arrampicarsi mai più, la promessa che ha infranto. Spaventato dalle grida di lei, Bran cade dall’albero. Lui e Jojen si svegliano nell’accampamento, delusi.',
@@ -14006,7 +14006,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [22, 153],
+      [22, 153, 'to-the-crow'],
       { it: 'Dal corvo', en: 'To the crow' },
       {
         it: 'Nei panni di [[summer-direwolf|Estate]], Bran caccia nella Foresta del Lupo, sottomette un branco di lupi e comincia a mangiare il loro cervo, finché [[hodor|Hodor]] non lo sveglia. I viaggiatori si riposano in una vecchia torre di guardia, lontani dalla gente per paura degli uomini di ferro e di quelli dei Bolton. [[jojen-reed|Jojen]] rimprovera Bran perché si gode il lupo invece di esercitarsi: Bran ed Estate sono due creature diverse, e il corpo di Bran ha bisogno di lui. Poi Jojen dice che devono proseguire verso la Barriera. Bran deve trovare il corvo con tre occhi al di là, perché Jojen non ha più niente da insegnargli. [[meera-reed|Meera]] preferirebbe restare. Bran pensa ai castelli del Nord, ma vuole volare, e chiede di essere portato dal corvo.',

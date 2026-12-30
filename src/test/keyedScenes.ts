@@ -167,5 +167,12 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'not-dead-but-broken': 'bran-stark hodor',
     'bastard-blood': 'jon-snow ghost-direwolf',
     'the-house-of-the-undying': 'daenerys-targaryen rakharo',
+    // Stage 3: season 3 and A Storm of Swords to chapter 52 (#2529).
+    'to-the-crow': 'bran-stark jojen-reed',
+    'always-the-artists': 'mance-rayder tormund',
+    'follow-the-raven': 'bran-stark jojen-reed',
+    'the-cave-under-the-wall': 'jon-snow ygritte',
+    'a-gift-from-littlefinger': 'joffrey-baratheon ros',
+    'too-late': 'arya-stark sandor-clegane',
   },
 }
