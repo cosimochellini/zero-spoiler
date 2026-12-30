@@ -12390,6 +12390,57 @@ const dorne6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Season 7's Oldtown and the Citadel (#2617), the show alone, each entry at
+ * chapter 344 only to order it: Gilly in Oldtown from "Dragonstone" (61),
+ * the High Septon's diary and the road out of Oldtown in "Eastwatch" (65),
+ * and Winterfell in "The Dragon and the Wolf" (67). Every fact is from the
+ * Game of Thrones Wiki's pages of Gilly and Samwell Tarly and the episode
+ * pages' "In Oldtown" and "At Winterfell" synopses.
+ */
+const oldtown7 = {
+  // Gilly. "Dragonstone" (61): she plays with her son while Sam reads of the
+  // dragonglass under Dragonstone and says he must tell Jon.
+  giSam61: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, who serves the maesters at the Citadel while she and her son live with him in Oldtown. As she plays with the boy, Sam reads of a mountain of dragonglass under Dragonstone, and says he must tell Jon.',
+      it: 'Il suo amante, che serve i maestri della Cittadella mentre lei e il bambino vivono con lui a Vecchia Città. Mentre lei gioca con il piccolo, Sam legge di una montagna di vetro di drago sotto Roccia del Drago, e dice che deve avvertire Jon.',
+    },
+  },
+  // "Eastwatch" (65): she reads Maynard's diary aloud; Sam, sick of the
+  // maesters, leaves with her and her son, taking books from the library.
+  giSam65: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover. She reads him a High Septon’s diary, which records the annulment of a “Prince Ragger”’s marriage and his wedding in Dorne, but Sam is too angry with the maesters to listen. He gives up his studies and leaves Oldtown with her and her son, taking books from the Citadel.',
+      it: 'Il suo amante. Gilly gli legge il diario di un Alto Septon, che registra l’annullamento del matrimonio di un “principe Ragger” e le sue nozze a Dorne, ma Sam è troppo arrabbiato con i maestri per ascoltarla. Rinuncia agli studi e lascia Vecchia Città con lei e il bambino, portando via libri della Cittadella.',
+    },
+  },
+  // "Eastwatch" (65): Randyll will not kneel, and Drogon burns him at
+  // Daenerys's command (the episode's "In the Reach").
+  giRandyll65: {
+    character: 'randyll-tarly',
+    type: { en: 'Sam’s father', it: 'Padre di Sam' },
+    summary: {
+      en: 'The lord of Horn Hill, who scorned Gilly as a wildling and would have kept her in the kitchens. Taken after the battle in the Reach, Randyll will not bend the knee, and Daenerys has Drogon burn him.',
+      it: 'Il lord di Collina del Corno, che ha disprezzato Gilly perché bruta e l’avrebbe tenuta nelle cucine. Preso prigioniero dopo la battaglia nell’Altopiano, Randyll non piega il ginocchio, e Daenerys lo fa bruciare da Drogon.',
+    },
+  },
+  // "The Dragon and the Wolf" (67): they reach Winterfell, where Sam tells
+  // Bran of the annulment the diary records.
+  giSam67: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, who brings her and her son to Winterfell. There Sam tells Bran of the annulment recorded in the diary she read him.',
+      it: 'Il suo amante, che porta lei e il bambino a Grande Inverno. Lì Sam racconta a Bran dell’annullamento registrato nel diario che lei gli ha letto.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 const riverlands6 = {
   // Dagmer, the show: "The Red Woman" (51), Theon and Luwin typed for the
   // stage, the scenes as at "Mhysa" (30).
@@ -14456,6 +14507,42 @@ export const season2Relationships = {
       value: [
         dorne6.giSam60,
         dorne6.giRandyll56,
+        wall5.giAemon47,
+        wall3.giCraster24,
+      ],
+    },
+    // Stage 7 (#2617), the show alone: Oldtown ("Dragonstone", 61), the
+    // diary and the road out ("Eastwatch", 65) and Winterfell ("The Dragon
+    // and the Wolf", 67). Randyll dies at 65.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.giSam61,
+        dorne6.giRandyll56,
+        wall5.giAemon47,
+        wall3.giCraster24,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.giSam65,
+        oldtown7.giRandyll65,
+        wall5.giAemon47,
+        wall3.giCraster24,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.giSam67,
+        oldtown7.giRandyll65,
         wall5.giAemon47,
         wall3.giCraster24,
       ],

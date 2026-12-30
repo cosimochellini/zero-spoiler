@@ -1123,7 +1123,11 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#2563',
     owners: ['lyanna-stark', 'ned-umber', 'rhaegar-targaryen'],
   },
-  { group: 'Oldtown and the Citadel', issue: '#2566', owners: [] },
+  {
+    group: 'Oldtown and the Citadel',
+    issue: '#2617',
+    owners: ['gilly', 'samwell-tarly'],
+  },
   { group: 'Beyond the Wall', issue: '#2569', owners: [] },
   { group: 'The war in the south', issue: '#2572', owners: ['dickon-tarly'] },
 ]
