@@ -687,35 +687,24 @@ export const wanoArt = {
     shadow(80, 188, 46),
   ],
 
-  // Two plain swords at the moment a blow is caught, one held almost level
-  // and the other coming down on it, the sparks in his colour, over plain
-  // ground: his duel with Oden in Kin'emon's story of Kuri's lawless days
-  // (910, ch. 920). The story keeps him a silhouette, so
-  // neither sword is marked as his and nothing here is what he wears.
+  // Only a silhouette at the clash in Kuri (910, ch. 920), before the kimono at 912.
   'ashura-doji': [
-    { d: 'M38.8 131.8 L132.7 111.8 L123.2 125.1 L41.1 142.5' },
-    { d: 'M44 137.3 L120.3 121.1', role: 'soft' },
-    { d: ellipse(36, 138, 3.4, 9), transform: 'rotate(-12 36 138)' },
-    { d: 'M31.4 135.7 L4 141.5 L5.4 147.8 L32.8 142' },
     {
-      d: 'M22.6 137.6 L27.9 143 M16.7 138.8 L22 144.2 M10.9 140.1 L16.1 145.5 M5 141.3 L10.3 146.7',
-      role: 'soft',
+      d: 'M6 152Q8 126 36 111Q20 108 25 94Q11 87 22 73Q12 54 35 50Q36 32 52 36Q68 19 79 30Q100 19 112 39Q139 38 134 64Q146 74 132 93Q137 105 122 111L148 131',
     },
     {
-      d: 'M123.6 66.6 L95.9 118.6 M88 133.6 L75.7 156.7 L71.6 140.9 L73.9 136.6 M81.9 121.6 L113.9 61.4',
-    },
-    { d: 'M116 67.1 L87.6 120.4 M79.7 135.4 L76.5 141.3', role: 'soft' },
-    { d: ellipse(120.6, 60.5, 3.4, 9), transform: 'rotate(118 120.6 60.5)' },
-    { d: 'M125.3 58.5 L138.4 33.7 L132.8 30.7 L119.7 55.5' },
-    {
-      d: 'M129.5 50.5 L122 51.1 M132.3 45.2 L124.8 45.8 M135.2 39.9 L127.6 40.5 M138 34.6 L130.5 35.2',
-      role: 'soft',
+      d: 'M38 96L55 120L83 131L108 120L123 92 M6 160L115 138L125 141L13 171Z M65 157L92 177L109 175L83 153M49 149L12 122L28 123L65 146',
     },
     {
-      d: 'M66 121.6 L52 119.6 M70.9 116.4 L62.5 110.6 M76.7 112.7 L69.5 99.5 M84 107 L83.5 97 M101 110.6 L109.5 103',
+      d: 'M109 130L112 119M126 133L136 126M134 142L150 145M133 150L143 158',
       role: 'accent',
     },
-    { d: 'M8 172 H46 M58 172 H108 M120 172 H152', role: 'ambient' },
+    { d: 'M23 163L88 149M80 162L95 172', role: 'soft' },
+    {
+      d: 'M31 76L57 43M31 96L79 40M46 101L94 43M55 115L112 47M69 121L123 58M89 119L126 75M106 115L115 104',
+      role: 'ambient',
+    },
+    shadow(80, 188, 46),
   ],
 
   // The Spinosaurus already hunting the soba seller at 923 (ch. 929), in profile.
@@ -787,16 +776,27 @@ export const wanoArt = {
     { d: 'M4 150 H156', role: 'ambient' },
   ],
 
-  // Her katana in its black sheath, the purple wrapping in her colour, laid
-  // down at a slant: she carries it from the day she meets the crew (911).
-  // Her fruit waits for 916, in wanoRedrawn.
+  // Pigtails and heavy brows at Oden Castle (912), before the fruit at 916.
   'shinobu': [
-    ...placed(SHINOBU_KATANA, 'translate(44 146) rotate(-22)'),
     {
-      d: 'M50 156 l8 4 M72 147 l8 4 M94 138 l8 4 M116 129 l8 4',
+      d: 'M35 99Q8 31 79 25Q149 31 125 100M31 51Q4 19 8 77L20 65L12 100L32 80M129 51Q156 19 152 77L140 65L148 100L128 80M34 84Q25 140 80 148Q135 142 126 84',
+    },
+    {
+      d: 'M37 76Q46 58 68 70L66 77Q50 68 37 76ZM92 70Q113 58 123 76Q110 69 94 77ZM43 85Q55 96 67 84M93 84Q106 95 117 85M65 95Q80 79 95 95Q98 111 80 107Q62 111 65 95Z',
+    },
+    {
+      d: 'M58 119Q70 110 80 115Q93 110 102 119Q80 146 58 119ZM64 120H96M43 140L99 173L126 148M62 145L82 155L111 140',
+      role: 'accent',
+    },
+    {
+      d: 'M34 66L61 43L63 55L79 39L98 55L98 43L125 65M57 147L17 159M117 153L144 161',
+      role: 'soft',
+    },
+    {
+      d: 'M43 105L50 99M52 107L59 101M103 106L110 100M112 108L119 102',
       role: 'ambient',
     },
-    shadow(80, 176, 56),
+    shadow(80, 188, 46),
   ],
 
   // The flame-shaped tuft and goatee, round glasses and scarf in Udon (931).
@@ -830,35 +830,24 @@ export const wanoArt = {
   // on them at 921.
   'komurasaki': [...KOMURASAKI_PAIR, ...KOMURASAKI_HAIRPINS],
 
-  // Her purple obi with its pink dots, untied and lying in a loose curve, the
-  // end that turns over hatched, and the small yellow bow it is tied with in
-  // her colour. She wears it from her first scene, at the soba stand (920).
+  // Blunt fringe and wide grin from the soba stand (920).
   'toko': [
     {
-      d: 'M14 150 C30 128 56 128 74 140 C92 152 112 150 128 132 L146 146 C128 168 100 172 78 160 C60 150 40 152 30 168 Z',
+      d: 'M35 76Q32 125 80 143Q128 129 125 76M53 128L54 140L18 163M104 129L107 141L144 163',
     },
     {
-      d: 'M128 132 C134 122 140 110 136 96 L152 104 C156 120 152 134 146 146 Z',
-    },
-    { d: 'M138 104 l8 4 M140 114 l8 4 M140 124 l8 4', role: 'ambient' },
-    {
-      d: 'M22 156 C36 142 58 142 76 152 C94 162 116 158 134 142',
-      role: 'soft',
+      d: 'M43 84Q53 67 67 84M94 84Q105 67 116 84M46 96Q80 108 114 96Q82 157 46 96ZM56 107Q81 116 105 107M68 118Q79 112 92 119',
     },
     {
-      d: `${circle(32, 150, 2.5)} ${circle(50, 146, 2.5)} ${circle(66, 152, 2.5)} ${circle(86, 158, 2.5)} ${circle(104, 158, 2.5)} ${circle(122, 150, 2.5)} ${circle(46, 158, 2.5)} ${circle(96, 166, 2.5)}`,
-      role: 'soft',
-    },
-    {
-      d: 'M60 112 C46 96 28 98 30 112 C32 126 50 122 60 116 C70 122 88 126 90 112 C92 98 74 96 60 112 Z',
+      d: 'M17 128Q0 22 80 18Q155 17 143 128L123 66H37ZM54 43V65M97 41V65',
       role: 'accent',
     },
     {
-      d: 'M56 118 C52 126 50 132 46 138 M64 118 C68 126 72 130 76 136',
-      role: 'accent',
+      d: 'M47 146L83 174M66 141L81 154L100 142M95 170L120 151M25 67L22 94M135 67L138 94',
+      role: 'soft',
     },
-    { d: ellipse(60, 115, 4, 4), role: 'accent' },
-    shadow(84, 186, 66),
+    { d: 'M35 47L48 34M64 37L74 28M113 35L123 45', role: 'ambient' },
+    shadow(80, 188, 46),
   ],
 
   // His sword in its sheath, the sheath in his colour, laid in front of his
@@ -882,33 +871,27 @@ export const wanoArt = {
     shadow(82, 188, 70),
   ],
 
-  // Tonoyasu's polka-dot bandana, still tied in the ring it makes round his
-  // head, set down on its side with the knot's two ends standing up. He wears
-  // it from the day he meets Zoro (922).
+  // Tonoyasu’s knotted bandana and stubble in Ebisu Town (922), before the farewell at 940.
   'shimotsuki-yasuie': [
-    { d: 'M18 132 C18 100 142 100 142 132 C142 164 18 164 18 132 Z' },
-    { d: 'M38 126 C42 112 118 112 122 124 C118 140 42 142 38 126 Z' },
     {
-      d: 'M38 126 C36 136 34 144 32 150 M122 124 C124 134 126 142 128 148',
-      role: 'soft',
+      d: 'M22 82Q9 28 66 27M94 27Q144 29 138 84M23 77Q2 123 55 146Q79 158 109 145Q146 127 136 78Q82 51 23 77Z',
     },
     {
-      d: 'M24 146 l6 -6 M28 152 l6 -6 M128 152 l6 -6 M124 156 l6 -6',
-      role: 'ambient',
-    },
-    { d: 'M70 110 C68 100 76 94 82 98 C88 94 96 100 92 110' },
-    {
-      d: 'M82 98 C72 80 52 72 42 80 C50 90 64 96 76 102 M84 98 C94 80 114 72 124 80 C116 90 102 96 88 102',
+      d: 'M37 90Q48 74 63 89M95 88Q109 73 123 89M70 97Q82 85 91 97M54 102L73 100M87 100L106 102M36 102Q78 117 124 102Q83 169 36 102ZM51 114Q81 124 110 114',
     },
     {
-      d: 'M54 82 C60 86 66 92 72 96 M112 82 C106 86 100 92 94 96',
-      role: 'soft',
-    },
-    {
-      d: `${circle(32, 132, 3.5)} ${circle(52, 144, 3.5)} ${circle(78, 148, 3.5)} ${circle(104, 146, 3.5)} ${circle(124, 136, 3.5)} ${circle(30, 116, 3)} ${circle(130, 114, 3)} ${circle(108, 105, 2.5)}`,
+      d: 'M68 32L49 10Q75 6 80 20Q91 5 113 11L93 32ZM35 51a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M61 43a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M87 48a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M115 57a5 5 0 1 0 10 0a5 5 0 1 0 -10 0',
       role: 'accent',
     },
-    shadow(80, 176, 64),
+    {
+      d: 'M48 144L28 158L72 175L108 145M61 149L79 161M114 144L134 161L91 175',
+      role: 'soft',
+    },
+    {
+      d: 'M28 96L33 92M35 98L40 94M118 97L123 93M126 99L131 95M58 132L55 136M69 137L68 141M81 139V143M92 137L94 141M103 132L106 136',
+      role: 'ambient',
+    },
+    shadow(80, 188, 46),
   ],
 
   // A naginata on the bridge, the stolen swords piled at its foot. The fox
@@ -1147,44 +1130,27 @@ export const wanoArt = {
     shadow(80, 188, 46),
   ],
 
-  // His cap: the puffed white crown dented along the top, the black band with
-  // its row of gold studs, the black visor, and the two slender golden horns
-  // curving up from the front, as he walks into Onigashima at 982. His
-  // triceratops waits for 1012, in `wanoRedrawn`.
+  // Studded cap, horns and protruding lower canines at Onigashima (982), before the Zoan at 1012.
   'sasaki': [
     {
-      d: 'M24 120 C14 96 26 66 58 66 C66 60 92 58 104 64 C134 62 150 92 138 118',
+      d: 'M32 32Q39 14 77 19Q120 12 128 33M30 46L31 53M129 46V54M27 61Q80 75 133 61Q116 92 45 80ZM33 74L24 118L35 112L52 147H108L126 111L138 117L127 73',
     },
     {
-      d: 'M82 62 C76 80 74 100 78 124 M58 66 C66 72 82 72 104 64',
-      role: 'soft',
+      d: 'M44 88L67 94L52 96M93 94L116 88L108 96M77 91L71 108L86 106M43 105L53 125L60 118Q80 125 100 118L107 125L117 105M51 117L44 101L61 115M99 115L116 101L109 117M62 131L72 123L80 132L88 123L98 131',
     },
-    { d: 'M24 120 C54 132 108 132 138 118 V130 C108 144 54 144 24 132 Z' },
     {
-      d: dots([
-        [34, 128],
-        [46, 132],
-        [58, 134],
-        [70, 136],
-        [94, 136],
-        [106, 134],
-        [118, 131],
-        [130, 127],
-      ]),
-      role: 'soft',
-    },
-    { d: 'M126 132 l6 -8 M132 128 l4 -6', role: 'ambient' },
-    { d: 'M24 132 C30 152 70 160 104 150 C92 146 60 144 24 132' },
-    {
-      d: 'M36 146 l6 -6 M48 150 l6 -6 M60 152 l6 -6 M72 152 l6 -6 M84 152 l6 -5',
-      role: 'ambient',
-    },
-    { d: 'M66 132 C40 124 20 96 28 36 C36 90 54 114 74 126 Z', role: 'accent' },
-    {
-      d: 'M86 132 C112 122 132 94 126 38 C118 90 100 114 80 126 Z',
+      d: 'M57 62Q20 61 10 10Q26 39 61 53ZM103 62Q140 61 150 10Q134 39 99 53ZM61 43H99M65 52H66M79 52H81M95 52H96',
       role: 'accent',
     },
-    shadow(80, 172, 64),
+    {
+      d: 'M77 20L80 43M23 121a6 8 0 1 0 1 0M136 121a6 8 0 1 0 1 0M14 163L46 144L72 174M90 174L115 145L145 164',
+      role: 'soft',
+    },
+    {
+      d: 'M47 154L32 163M54 161L41 169M109 157L121 166M114 152L129 161',
+      role: 'ambient',
+    },
+    shadow(80, 188, 46),
   ],
 
   // The horns and flowing mane of the hannya disguise above the studded
@@ -2238,11 +2204,37 @@ export const wanoRedrawn: Redrawings = {
           role: 'soft',
         },
         ...moved(
-          wanoArt.sasaki.slice(2, 4),
+          [
+            {
+              d: 'M24 120 C54 132 108 132 138 118 V130 C108 144 54 144 24 132 Z',
+            },
+            {
+              d: dots([
+                [34, 128],
+                [46, 132],
+                [58, 134],
+                [70, 136],
+                [94, 136],
+                [106, 134],
+                [118, 131],
+                [130, 127],
+              ]),
+              role: 'soft',
+            },
+          ],
           'translate(50 102) rotate(-8) scale(0.4) translate(-81 -131)',
         ),
         ...moved(
-          wanoArt.sasaki.slice(7, 9),
+          [
+            {
+              d: 'M66 132 C40 124 20 96 28 36 C36 90 54 114 74 126 Z',
+              role: 'accent',
+            },
+            {
+              d: 'M86 132 C112 122 132 94 126 38 C118 90 100 114 80 126 Z',
+              role: 'accent',
+            },
+          ],
           'translate(50 100) rotate(-32) scale(0.45) translate(-76 -130)',
         ),
         { d: 'M12 118 C12 110 14 104 18 98 C19 104 21 109 23 112' },
