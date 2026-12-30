@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import type { DRAWINGS } from '~/data/series/game-of-thrones/art'
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season4 } from '~/data/series/game-of-thrones/records/season-4'
 import { season7 } from '~/data/series/game-of-thrones/records/season-7'
 import type { Entity } from '~/data/types'
@@ -266,6 +266,70 @@ describe('the named corpses’ steps', () => {
         'alive',
         'deceased',
       ])
+    },
+  )
+})
+
+describe('the named corpses’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#2565,
+    // #2568).
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([sharer, strokes]) => sharer !== id && strokes === DRAWINGS[id])
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  // Weyland opens dead, so his first drawing is his last (#2565).
+  it('keeps Weyland’s first drawing to the stage’s edge', () => {
+    expect(REDRAWINGS['weyland']).toBeUndefined()
+    expect(
+      drawingOf(character('weyland'), reader('episode', EDGE)).strokes,
+    ).toStrictEqual(DRAWINGS.weyland)
+  })
+
+  // Sally's pot goes cold in "Dragonstone" (61), where the Brotherhood
+  // find her, her one stage, the show's alone (#2568).
+  const STAGES: { death: number; gate: number; id: keyof typeof DRAWINGS }[] = [
+    { id: 'sally', gate: 33, death: 61 },
+  ]
+
+  it.each(STAGES)(
+    'files $id’s one drawing stage at $death, the show’s alone',
+    ({ id, death }) => {
+      expect(
+        REDRAWINGS[id]?.map(({ episode, chapter, source }) => ({
+          episode,
+          chapter,
+          source,
+        })),
+      ).toStrictEqual([{ episode: death, chapter: ORDER, source: 'episode' }])
+    },
+  )
+
+  it.each(STAGES)(
+    'changes $id’s drawing at $death, not one episode before',
+    ({ id, gate, death }) => {
+      const strokes = (count: number): unknown =>
+        drawingOf(character(id), reader('episode', count)).strokes
+
+      expect(strokes(gate)).toStrictEqual(DRAWINGS[id])
+      expect(strokes(death - 1)).toStrictEqual(DRAWINGS[id])
+      expect(strokes(death)).toStrictEqual(REDRAWINGS[id]?.[0]?.value)
+      expect(strokes(death)).not.toStrictEqual(DRAWINGS[id])
+    },
+  )
+
+  it.each(STAGES)(
+    'keeps $id’s first drawing for a reader of the books, whom its show-only source closes it to',
+    ({ id }) => {
+      expect(
+        drawingOf(
+          character(id),
+          reader('chapter', archive.series.chapterCeiling),
+        ).strokes,
+      ).toStrictEqual(DRAWINGS[id])
     },
   )
 })

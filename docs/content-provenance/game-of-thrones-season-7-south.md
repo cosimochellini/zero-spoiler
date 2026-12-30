@@ -73,9 +73,10 @@ Counts: 1 filed, 4 pending, the rest omitted or other groups'.
   father's dossier files there (#2550).
 - **Italian.** No Italian Wikipedia page or section has him, so the name is kept
   (`THRONES_STAGE_7_KEPT`).
-- **Drawing and stories.** The placeholder bust until #2571 draws him. The
-  season has no chronicles (#2075), so `coverage.json` waives his stories, and
-  his death drawing waits for #2571. His relationships are #2572's.
+- **Drawing and stories.** #2571 draws him in `art/oldtown.ts`, beside his
+  father: the Tarly standard with its striding huntsman, burnt off below the
+  huntsman from his death at 65. The season has no chronicles (#2075), so
+  `coverage.json` waives his stories. His relationships are #2572's.
 
 ## Pending
 

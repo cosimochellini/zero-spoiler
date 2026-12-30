@@ -55,8 +55,9 @@ own on the pages read.
   `deceased` step, not her gate: the synopsis names her there in narration only,
   and no quoted line of 61 read says her name; her page reports Sandor naming
   her there (that Sally would still be alive), but 33 is the earlier naming.
-  Chapter 344 only orders her. She shows the placeholder bust until this group's
-  drawing child, #2568, draws her, her death included.
+  Chapter 344 only orders her. #2568 draws her in `art/riverlands.ts`: a pot of
+  rabbit stew at 33, and the same pot cold and empty in the snow from her death
+  at 61.
 
 ## Pending
 
