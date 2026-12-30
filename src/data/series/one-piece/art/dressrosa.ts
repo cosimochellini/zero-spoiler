@@ -32,26 +32,6 @@ const HACK_GI = 'rotate(-8 80 110)'
 const VIOLA_SHOE = 'translate(16 -14)'
 
 /**
- * Leo's crown hat in three-quarters, squat: the band round its base with its
- * front and both edges, three points standing on it, the far two seen inside
- * between them, the right one bent over at a crease and hanging past the
- * side, the near point's right half hatched.
- */
-const LEO_CROWN_HAT: Stroke[] = [
-  {
-    d: 'M34 122 C34 136.7 122 136.7 122 122 V138 C122 152.7 34 152.7 34 138 Z',
-    role: 'accent',
-  },
-  {
-    d: 'M34 122 L40 86 L58 131.8 L78 78 L98 131.8 L106 98 C110 86 124 86 128 100 L131 116 Q120 106 114 110 L122 122',
-    role: 'accent',
-  },
-  { d: 'M51 113.3 L58 92 L65 111.5 M91 111.5 L98 92 L105 113.3', role: 'soft' },
-  { d: 'M106 98 L114 110', role: 'soft' },
-  { d: 'M84 116 l6 -6 M86 126 l7 -7', role: 'ambient' },
-]
-
-/**
  * Leo's big sewing needle pushed through the hat's band like a pin: the eye
  * end out on the left, the point out on the right, the thread trailing from
  * the eye down to the grass.
@@ -803,74 +783,50 @@ export const dressrosaArt = {
     shadow(80, 188, 47),
   ],
 
-  // His dark cape standing on its hem under its great frilled ruff, the
-  // puffs of the ruff seen from a little above, the cape falling open at
-  // the front and its far side hatched. He wears it when the Chinjao family
-  // steps in for Lucy in episode 633. The polearm is not his until the
-  // C Block.
+  // The shaggy fringe, sideburns and frilled collar in the Colosseum (633).
   'sai': [
     {
-      d: 'M44 58 C38 50 46 42 54 46 C56 38 66 36 70 42 C74 34 86 34 90 42 C94 36 104 38 106 46 C114 42 122 50 116 58 C122 64 116 74 108 72 C106 80 96 82 92 76 C88 82 72 82 68 76 C64 82 54 80 52 72 C44 74 38 64 44 58 Z',
+      d: 'M32 94L12 64L31 66L17 39L43 44L38 19L65 32L77 9L93 30L123 15L118 40L143 36L132 60L151 58L127 94M40 77L47 120L65 143H95L114 119L122 74',
+    },
+    {
+      d: 'M44 72L55 47L61 64L76 45L91 65L104 46L115 68M45 77L70 85L57 87M92 85L116 77L105 87M78 87L71 103H86M56 112Q80 121 105 111Q83 144 56 112ZM66 120H95',
+    },
+    {
+      d: 'M38 108L17 105L26 125L6 130L29 145L19 157L53 161L57 174L80 155L106 174L111 160L141 158L132 144L154 131L135 124L144 105L123 108',
       role: 'accent',
     },
     {
-      d: 'M64 56 C70 52 90 52 96 56 M54 46 C58 52 60 56 64 58 M106 46 C102 52 100 56 96 58 M70 42 L74 52 M90 42 L86 52 M52 72 L60 64 M108 72 L100 64 M68 76 L72 66 M92 76 L88 66',
+      d: 'M32 87L35 103L45 111M128 86L126 104L115 112M31 125L50 144M128 125L112 144',
       role: 'soft',
     },
     {
-      d: 'M48 72 C36 78 28 90 28 104 L22 178 M112 72 C124 78 132 90 132 104 L138 178',
-    },
-    { d: 'M76 80 C74 120 68 150 62 178 M84 80 C86 120 92 150 98 178' },
-    {
-      d: 'M22 178 Q32 172 42 180 Q52 186 62 178 M98 178 Q108 172 118 180 Q128 186 138 178 M62 178 Q80 170 98 178',
-    },
-    {
-      d: 'M44 96 C42 124 40 150 38 178 M116 96 C118 124 120 150 122 178',
-      role: 'soft',
-    },
-    {
-      d: 'M66 172 l6 -8 M74 172 l8 -10 M84 172 l8 -10 M92 174 l4 -6',
+      d: 'M32 53L42 61M47 29L54 37M108 38L116 26M128 49L119 56',
       role: 'ambient',
     },
-    {
-      d: 'M124 108 l6 -6 M125 124 l8 -8 M126 140 l9 -9 M127 156 l9 -9 M128 170 l8 -8',
-      role: 'ambient',
-    },
-    shadow(80, 192, 62),
+    shadow(80, 188, 46),
   ],
 
-  // His loose pale green shirt laid open on the floor, the sleeves out, the
-  // white trim down both fronts and round the neck, the white fur fluffed
-  // at the cuffs, toggles on one front and loops on the other, the far half
-  // hatched. He wears it when the Chinjao family speaks up for Lucy in
-  // episode 633. No drill: his head is dented flat until 649, and he is
-  // only called the Drill at 647.
+  // The dented crown at the Colosseum (633), before the fight in Block C.
   'don-chinjao': [
     {
-      d: 'M60 36 C52 40 44 42 38 46 C28 62 18 80 10 96 L34 110 L44 86 L42 172 H118 L116 86 L126 110 L150 96 C142 80 132 62 122 46 C116 42 108 40 100 36',
+      d: 'M33 81Q24 35 54 24L69 36H93L106 24Q138 35 127 81M38 81L32 112M48 128L46 140L58 132L79 176L104 130L114 140L112 129M128 111L121 84',
     },
     {
-      d: 'M60 36 C62 70 66 120 64 172 M100 36 C98 70 94 120 96 172',
-      role: 'accent',
+      d: 'M33 62L59 66L76 78L68 82L42 76L28 70ZM127 62L102 66L84 78L92 82L118 76L132 70ZM52 84L65 87M95 87L108 84M72 85L63 101H96L87 84',
     },
-    { d: 'M60 36 Q80 44 100 36', role: 'accent' },
-    { d: 'M10 96 q2 -6 8 -4 q2 -6 8 -2 q4 -4 8 2 q2 6 0 18', role: 'accent' },
     {
-      d: 'M150 96 q-2 -6 -8 -4 q-2 -6 -8 -2 q-4 -4 -8 2 q-2 6 0 18',
+      d: 'M78 107Q51 91 21 128L41 123L29 137Q55 132 78 114Q104 131 132 136L119 123L139 128Q110 91 78 107Z',
       role: 'accent',
     },
     {
-      d: 'M56 70 h-8 M56 92 h-8 M56 114 h-8 M56 136 h-8 M104 70 h8 M104 92 h8 M104 114 h8 M104 136 h8',
+      d: 'M58 48Q79 53 102 48M61 57H96M69 126H92M68 135L79 155L92 134',
       role: 'soft',
     },
     {
-      d: 'M44 86 C46 76 46 64 48 54 M116 86 C114 76 114 64 112 54',
-      role: 'soft',
-    },
-    {
-      d: 'M100 60 l14 -10 M98 84 l16 -12 M96 108 l18 -14 M96 132 l18 -14 M96 156 l18 -14',
+      d: 'M39 51L47 43M105 53L111 45M111 57L119 48M51 97L56 93M103 96L112 91',
       role: 'ambient',
     },
+    shadow(80, 188, 46),
   ],
 
   // His boxing glove standing on its cuff in three-quarters, the thumb
@@ -1160,36 +1116,27 @@ export const dressrosaArt = {
     shadow(80, 188, 46),
   ],
 
-  // The empty spade chair of the Hall of Suits, in three-quarters: a tall
-  // back cut to the outline of a spade, its thickness showing on the right
-  // and that side hatched, on a broad seat with carved legs. Doflamingo's
-  // executives sit in their suit chairs in episode 629, and Pica's is the
-  // spade, his own shape still in shadow.
+  // The broad silhouette against the spade throne at the palace (652, ch. 722).
   'pica': [
     {
-      d: 'M74 12 C62 32 36 48 36 74 C36 92 54 100 68 90 C66 102 58 110 50 112 H102 C94 110 86 102 84 90 C98 100 116 92 116 74 C116 48 90 32 78 12 Z',
+      d: 'M53 95L47 75L60 60L63 46L79 38L98 46L101 61L114 73L108 96L145 111L151 143H9L16 111Z',
+    },
+    {
+      d: 'M14 144L21 159H140L147 144M28 161V176H40L48 161M112 161L121 176H133V161M54 106L65 128H96L109 106',
+    },
+    {
+      d: 'M48 97Q16 108 11 76Q9 54 41 36L80 6L119 36Q150 54 148 76Q144 107 110 97M36 88Q13 77 32 54L78 18L127 54Q148 74 123 88',
       role: 'accent',
     },
     {
-      d: 'M78 12 L84 16 C96 36 124 52 124 78 C124 96 106 104 92 96 M102 112 H110 C102 110 95 104 92 96',
-    },
-    {
-      d: 'M76 26 C66 42 46 56 46 74 C46 86 58 90 70 82 M76 26 C86 42 106 56 106 74 C106 86 94 90 82 82',
+      d: 'M18 127L33 112M32 136L68 100M107 103L135 131M120 108L141 129',
       role: 'soft',
     },
     {
-      d: 'M110 52 l6 -6 M114 64 l7 -7 M116 78 l7 -7 M110 92 l7 -7',
+      d: 'M56 71L78 49M60 84L91 53M62 95L99 58M66 104L104 65M72 114L103 83M86 118L99 105',
       role: 'ambient',
     },
-    { d: 'M30 112 H118 L136 130 H48 Z' },
-    { d: 'M48 130 V142 H136 V130' },
-    { d: 'M30 112 V124 L48 142', role: 'soft' },
-    { d: 'M40 118 C66 124 108 124 128 124', role: 'soft' },
-    {
-      d: 'M52 142 C50 154 56 162 52 174 M132 142 C134 154 128 162 132 174 M34 124 C32 136 36 144 34 154 M118 130 V156',
-    },
-    { d: 'M128 134 l6 -4', role: 'ambient' },
-    shadow(86, 182, 56),
+    shadow(80, 188, 46),
   ],
 
   // Bonnet, aviators and pacifier in Dressrosa (635). The ground ripples at 664.
@@ -1427,18 +1374,27 @@ export const dressrosaArt = {
     shadow(132, 182, 26),
   ],
 
-  // His green hat shaped like a crown, in three-quarters and squat, one of
-  // its three points bent over, and the big sewing needle he stitches with
-  // pushed through its band, thread trailing from the eye; a small curled
-  // fern of Green Bit behind. He is first seen in the hat in episode 641
-  // (ch. 711), where he pins Robin to the ground with his needle (Nui Nui).
+  // Bent crown point and goggles on Green Bit (641, ch. 711), before his pirate hat at 879.
   'leo': [
-    ...LEO_FERN,
-    ...moved(
-      [...LEO_CROWN_HAT, ...LEO_NEEDLE],
-      'translate(-12 -22.5) scale(1.15)',
-    ),
-    shadow(80, 182, 66),
+    {
+      d: 'M38 83Q37 126 81 143Q118 126 123 83M32 79L17 145L35 134L29 155L59 135M127 80L144 144L121 135L130 153L102 135',
+    },
+    {
+      d: 'M45 94Q56 84 68 94M93 94Q104 84 115 94M78 95L53 110L82 107M69 118Q86 131 103 110',
+    },
+    {
+      d: 'M33 60L21 23L57 43L79 7L102 42L119 25Q138 18 143 47L126 39L126 60M32 60H40M70 60H90M120 60H127M33 76H40M120 76H127',
+      role: 'accent',
+    },
+    {
+      d: 'M39 65a16 16 0 1 0 32 0a16 16 0 1 0 -32 0M89 65a16 16 0 1 0 32 0a16 16 0 1 0 -32 0M70 65H89M67 150L80 145L94 150L80 165ZM73 159L69 176H92L87 160',
+      role: 'soft',
+    },
+    {
+      d: 'M46 66L56 56M54 71L62 63M96 66L106 56M104 71L112 63M27 158L56 145M132 158L105 145',
+      role: 'ambient',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Kyros as the toy soldier. Tall shako, cylindrical head, hinged jaw and a single roller skate.
@@ -1461,28 +1417,27 @@ export const dressrosaArt = {
     shadow(80, 188, 49),
   ],
 
-  // A small crown in three-quarters: the rim an ellipse with the backs of
-  // the far points showing inside it, three points standing at the front,
-  // the band with its second face and one jewel, the far side hatched. The
-  // forest people speak of their princess, held in the factory, from
-  // episode 647. No flower, no cage and no tears: why she is kept, and what
-  // her tears do, are told much later.
+  // The twin buns in the factory (693, ch. 755), before her tears at 714.
   'mansherry': [
-    { d: 'M34 120 C34 104 126 104 126 120', role: 'soft' },
-    { d: 'M58 108 L64 94 L70 107 M90 107 L96 94 L102 108', role: 'soft' },
     {
-      d: 'M34 120 L48 84 L64 117 L80 76 L96 117 L112 84 L126 120',
+      d: 'M35 40Q47 27 81 27Q117 26 126 40M13 44Q14 5 56 30M146 45Q142 7 108 30M31 74Q5 100 24 126Q36 145 13 165Q53 177 59 140M128 74Q155 100 136 126Q125 145 147 165Q109 177 102 140',
+    },
+    {
+      d: 'M37 82Q36 128 80 143Q123 128 123 82M47 90Q58 75 70 89Q60 107 47 90M90 89Q102 75 113 90Q101 107 90 89M58 85V94M102 85V94M73 105L86 101M69 118Q81 113 90 119',
+    },
+    {
+      d: 'M23 57C6 48 22 32 29 48C31 33 49 43 40 56C60 59 42 79 33 63C26 80 7 68 23 57ZM120 56C110 42 129 34 131 49C142 37 154 55 137 59C151 72 132 83 126 64C112 80 106 59 120 56Z',
       role: 'accent',
     },
     {
-      d: 'M34 120 C34 136 126 136 126 120 M34 120 L36 146 M126 120 L124 146',
-      role: 'accent',
+      d: 'M40 81Q70 75 79 46Q88 74 120 81M61 139L49 165L79 174L112 165L99 139',
+      role: 'soft',
     },
-    { d: 'M36 146 C36 162 124 162 124 146', role: 'accent' },
-    { d: 'M35 128 C36 143 124 143 125 128', role: 'soft' },
-    { d: 'M80 139 l5 7 l-5 7 l-5 -7 Z', role: 'accent' },
-    { d: 'M104 144 l16 -16 M112 154 l12 -12', role: 'ambient' },
-    shadow(80, 160, 54),
+    {
+      d: 'M28 95Q20 105 33 119M132 95Q141 105 128 119M38 133Q44 151 31 159M121 133Q116 151 129 159',
+      role: 'ambient',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Kabuki cheek paint and the sparrow he brings to life (ep. 691).
@@ -2986,7 +2941,7 @@ export const dressrosaRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same crown in plain ink, and one healing tear hanging from its rim
+  // Her crown in plain ink, and one healing tear hanging from its rim
   // with a glint in it, the accent: Jora strikes her to make her cry and
   // heal the beaten officers at 714 (ch. 774). The dandelions she makes from
   // her tears come later, a later technique of the same power.
@@ -2996,15 +2951,26 @@ export const dressrosaRedrawn: Redrawings = {
       chapter: 774,
       value: [
         ...withoutAccent([
-          ...dressrosaArt.mansherry.slice(0, 5),
-          ...dressrosaArt.mansherry.slice(6, 8),
+          { d: 'M34 120 C34 104 126 104 126 120', role: 'soft' },
+          { d: 'M58 108 L64 94 L70 107 M90 107 L96 94 L102 108', role: 'soft' },
+          {
+            d: 'M34 120 L48 84 L64 117 L80 76 L96 117 L112 84 L126 120',
+            role: 'accent',
+          },
+          {
+            d: 'M34 120 C34 136 126 136 126 120 M34 120 L36 146 M126 120 L124 146',
+            role: 'accent',
+          },
+          { d: 'M36 146 C36 162 124 162 124 146', role: 'accent' },
+          { d: 'M80 139 l5 7 l-5 7 l-5 -7 Z', role: 'accent' },
+          { d: 'M104 144 l16 -16 M112 154 l12 -12', role: 'ambient' },
         ]),
         {
           d: 'M56 127 C58 134 62 139 62 145 A6 6 0 0 1 50 145 C50 139 54 134 56 127 Z',
           role: 'accent',
         },
         { d: 'M53 144 Q53 147.5 55.5 148.5', role: 'soft' },
-        ...dressrosaArt.mansherry.slice(8),
+        shadow(80, 160, 54),
       ],
     },
   ],
@@ -3089,11 +3055,25 @@ export const dressrosaRedrawn: Redrawings = {
       value: [
         ...moved(
           [
-            ...withoutAccent(dressrosaArt.pica.slice(0, 1)),
-            ...dressrosaArt.pica.slice(1, 5),
+            {
+              d: 'M74 12 C62 32 36 48 36 74 C36 92 54 100 68 90 C66 102 58 110 50 112 H102 C94 110 86 102 84 90 C98 100 116 92 116 74 C116 48 90 32 78 12 Z',
+              role: 'soft',
+            },
+            {
+              d: 'M78 12 L84 16 C96 36 124 52 124 78 C124 96 106 104 92 96 M102 112 H110 C102 110 95 104 92 96',
+            },
+            {
+              d: 'M76 26 C66 42 46 56 46 74 C46 86 58 90 70 82 M76 26 C86 42 106 56 106 74 C106 86 94 90 82 82',
+              role: 'soft',
+            },
+            {
+              d: 'M110 52 l6 -6 M114 64 l7 -7 M116 78 l7 -7 M110 92 l7 -7',
+              role: 'ambient',
+            },
+            { d: 'M30 112 H118 L136 130 H48 Z' },
             { d: 'M48 130 V138 M136 130 V138' },
             { d: 'M30 112 V120', role: 'soft' },
-            ...dressrosaArt.pica.slice(7, 8),
+            { d: 'M40 118 C66 124 108 124 128 124', role: 'soft' },
           ],
           PICA_SUNK,
         ),

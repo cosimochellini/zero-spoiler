@@ -566,56 +566,42 @@ export const eggheadArt = {
     },
   ],
 
-  // A power plug in 3/4, its two prongs as the accent: the record and the
-  // wiki both describe the two appendages on his head as a plug's prongs
-  // (1095). The body hatched on its far face, the grip in soft, the cord
-  // coiling away. A likeness, not something he carries; no bulb.
+  // The plug-shaped prongs and projecting eyes at Egghead (1095).
   'edison': [
-    { d: 'M48 100 H94 V136 Q94 150 80 150 H62 Q48 150 48 136 Z' },
-    { d: 'M48 100 L62 92 H108 L94 100' },
-    { d: 'M108 92 V128 Q108 140 96 146' },
-    { d: 'M98 104 l6 -4 M98 116 l6 -4 M98 128 l6 -4', role: 'ambient' },
-    { d: 'M54 118 h34 M54 126 h34', role: 'soft' },
-    { d: 'M64 96 V64 h7 V96 M82 96 V64 h7 V96', role: 'accent' },
-    { d: 'M71 64 l3 -2 V94 M89 64 l3 -2 V94', role: 'soft' },
     {
-      d: 'M71 150 C72 170 40 160 38 174 C36 186 76 188 98 178 C116 170 132 174 140 186',
+      d: 'M11 96Q22 49 81 45Q134 48 149 96Q126 137 81 137Q30 137 11 96ZM45 132L31 159L58 172H105L130 159L114 130M68 138V172M115 139L102 148L113 157L96 168',
     },
-    shadow(76, 190, 40),
+    {
+      d: 'M27 94Q39 72 80 73Q123 73 133 94Q123 119 80 119Q40 119 27 94ZM40 95a15 15 0 1 0 30 0a15 15 0 1 0 -30 0M90 95a15 15 0 1 0 30 0a15 15 0 1 0 -30 0M53 94H57M103 94H107',
+    },
+    {
+      d: 'M49 50L33 16L48 10L64 46ZM95 46L112 10L127 16L110 51Z',
+      role: 'accent',
+    },
+    {
+      d: 'M46 27L52 39M115 27L109 39M130 105L137 99M121 115L132 108M109 124L121 118M78 139V169',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // The wind-up key that turns on top of his round head, set apart as an
-  // object and laid at a slant, as he is first seen at 1095: the flat bow of
-  // two round lobes as the accent, with its slot and its thickness, the
-  // neck, the thick shaft hatched on its far side, the turning collar, and
-  // the square bit with its teeth.
+  // The winding key over the round head at Egghead (1095).
   'pythagoras': [
     {
-      d: 'M80 40 C70 26 46 30 46 50 C46 70 70 74 80 62 C90 74 114 70 114 50 C114 30 90 26 80 40 Z',
+      d: 'M34 91A46 46 0 1 0 126 91A46 46 0 1 0 34 91M52 128L21 139L13 172Q80 181 147 172L139 139L108 128M29 137L32 172M129 137L126 172',
+    },
+    {
+      d: 'M44 77Q78 69 116 77V104Q80 113 44 104ZM51 89H73Q62 108 51 89ZM87 89H109Q97 107 87 89ZM62 90V94M98 90V94',
+    },
+    {
+      d: 'M74 45V33C42 46 37 2 66 7L80 17L94 7C123 2 118 46 86 33V45M55 21a7 6 0 1 0 14 0a7 6 0 1 0 -14 0M91 21a7 6 0 1 0 14 0a7 6 0 1 0 -14 0',
       role: 'accent',
-      transform: PYTHAGORAS_KEY,
     },
     {
-      d: 'M114 50 C117 60 113 70 104 74 M46 50 C44 58 46 66 52 70',
+      d: 'M52 69Q64 56 77 55M106 109L115 107M101 117L109 115M48 145Q80 157 112 145M39 162Q79 169 121 162',
       role: 'soft',
-      transform: PYTHAGORAS_KEY,
     },
-    { d: 'M78 44 h4 v14 h-4 Z', role: 'soft', transform: PYTHAGORAS_KEY },
-    { d: 'M73 66 h14 v10 h-14 Z', transform: PYTHAGORAS_KEY },
-    { d: 'M74 76 V140 M86 76 V140', transform: PYTHAGORAS_KEY },
-    { d: 'M86 80 l4 -3 V138', role: 'soft', transform: PYTHAGORAS_KEY },
-    { d: 'M70 96 h20 v8 h-20 Z', transform: PYTHAGORAS_KEY },
-    { d: 'M70 100 h20', role: 'soft', transform: PYTHAGORAS_KEY },
-    {
-      d: 'M74 140 h12 v12 h-12 Z M74 146 h-6 v6 h6 M86 144 h5 v5 h-5',
-      transform: PYTHAGORAS_KEY,
-    },
-    {
-      d: 'M82 112 l4 -4 M82 124 l4 -4',
-      role: 'ambient',
-      transform: PYTHAGORAS_KEY,
-    },
-    shadow(84, 168, 50),
+    shadow(80, 188, 46),
   ],
 
   // Split curls and drooping ears at Egghead (1091), before the later glove stages.
@@ -1276,10 +1262,44 @@ export const eggheadArt = {
 } satisfies Drawings
 
 /** Edison's plug, without its cord and its shadow. */
-const EDISON_PLUG = eggheadArt.edison.slice(0, -2)
+const EDISON_PLUG: Stroke[] = [
+  { d: 'M48 100 H94 V136 Q94 150 80 150 H62 Q48 150 48 136 Z' },
+  { d: 'M48 100 L62 92 H108 L94 100' },
+  { d: 'M108 92 V128 Q108 140 96 146' },
+  { d: 'M98 104 l6 -4 M98 116 l6 -4 M98 128 l6 -4', role: 'ambient' },
+  { d: 'M54 118 h34 M54 126 h34', role: 'soft' },
+  { d: 'M64 96 V64 h7 V96 M82 96 V64 h7 V96', role: 'accent' },
+  { d: 'M71 64 l3 -2 V94 M89 64 l3 -2 V94', role: 'soft' },
+]
 
 /** Pythagoras's key, without its shadow. */
-const PYTHAGORAS_KEY_ALONE = eggheadArt.pythagoras.slice(0, -1)
+const PYTHAGORAS_KEY_ALONE: Stroke[] = [
+  {
+    d: 'M80 40 C70 26 46 30 46 50 C46 70 70 74 80 62 C90 74 114 70 114 50 C114 30 90 26 80 40 Z',
+    role: 'accent',
+    transform: PYTHAGORAS_KEY,
+  },
+  {
+    d: 'M114 50 C117 60 113 70 104 74 M46 50 C44 58 46 66 52 70',
+    role: 'soft',
+    transform: PYTHAGORAS_KEY,
+  },
+  { d: 'M78 44 h4 v14 h-4 Z', role: 'soft', transform: PYTHAGORAS_KEY },
+  { d: 'M73 66 h14 v10 h-14 Z', transform: PYTHAGORAS_KEY },
+  { d: 'M74 76 V140 M86 76 V140', transform: PYTHAGORAS_KEY },
+  { d: 'M86 80 l4 -3 V138', role: 'soft', transform: PYTHAGORAS_KEY },
+  { d: 'M70 96 h20 v8 h-20 Z', transform: PYTHAGORAS_KEY },
+  { d: 'M70 100 h20', role: 'soft', transform: PYTHAGORAS_KEY },
+  {
+    d: 'M74 140 h12 v12 h-12 Z M74 146 h-6 v6 h6 M86 144 h5 v5 h-5',
+    transform: PYTHAGORAS_KEY,
+  },
+  {
+    d: 'M82 112 l4 -4 M82 124 l4 -4',
+    role: 'ambient',
+    transform: PYTHAGORAS_KEY,
+  },
+]
 
 /**
  * Atlas's gloved fist and its sleeve, without the hologram it breaks. With
