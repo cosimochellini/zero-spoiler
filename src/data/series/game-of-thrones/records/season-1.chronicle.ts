@@ -5376,7 +5376,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [56, 326, 'out-of-the-kingsguard'],
+      [56, 326],
       { it: 'Fuori dalla Guardia reale', en: 'Out of the Kingsguard' },
       {
         it: 'Jaime aspetta lord [[mace-tyrell|Mace Tyrell]], che guida l’esercito dei Tyrell attraverso la città con un discorso pomposo, e insieme marciano sul Grande Tempio, con lady [[olenna-tyrell|Olenna]] in lettiga. Jaime pretende che l’[[high-sparrow|Alto Passero]] liberi [[margaery-tyrell|Margaery]] e [[loras-tyrell|Loras]]. L’Alto Passero risponde che non ci sarà nessuna camminata dell’espiazione: Margaery ha espiato portando un’altra anima alla Fede. Re [[tommen-baratheon|Tommen]] esce dal tempio e proclama unite la Corona e la Fede. Nella sala del trono Tommen caccia Jaime dalla Guardia reale e lo manda ad aiutare [[walder-frey|Walder Frey]] a riprendere Delta delle Acque.',
@@ -7111,7 +7111,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [58, 344, 'seven-septons'],
+      [58, 344],
       { it: 'Un annuncio reale', en: 'A royal announcement' },
       {
         it: 'Nella sala del trono, davanti a una folla, re Tommen fa un annuncio. [[kevan-lannister|Kevan]] ha tenuto lontana da lui la madre, [[cersei-lannister|Cersei]], e l’ha mandata in galleria. La Corona e la Fede sono i due pilastri che reggono il mondo, dice, e se uno cade cade anche l’altro. I processi di [[loras-tyrell|Loras Tyrell]] e di Cersei si terranno nel Grande Tempio il primo giorno della Festa della Madre. Dopo aver pregato e riflettuto, Tommen vieta il processo per combattimento nei Sette Regni: Loras e Cersei saranno giudicati da sette septon, come nei primi tempi della Fede.',
@@ -8741,7 +8741,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [58, 344, 'the-yellow-cloak'],
+      [58, 344],
       { it: 'Il mantello giallo', en: 'The yellow cloak' },
       {
         it: 'Sandor sorprende quattro uomini attorno a un fuoco, tra cui alcuni di quelli che hanno assalito il villaggio, e li uccide tutti, chiedendo all’ultimo dove sia quello con il mantello giallo. In una radura trova la Fratellanza, guidata da [[beric-dondarrion|Beric Dondarrion]] e [[thoros-of-myr|Thoros di Myr]], che sta per impiccare l’uomo dal mantello giallo e altri due per il massacro. Sandor vuole ucciderli con le sue mani. Beric gli concede di impiccarne due, ma Thoros non gli permette di farli a pezzi. Sandor fa saltare con un calcio i ceppi sotto i piedi di due di loro e prende gli stivali dell’uomo dal mantello giallo. Durante un pasto Beric gli chiede di unirsi alla Fratellanza, che combatte contro cose che vogliono distruggere ogni forma di vita, e gli dice che non è troppo tardi per aiutare.',
@@ -10054,7 +10054,7 @@ export const season1Chronicles = {
     ),
     // The sixth stage, the Riverlands and the Iron Islands (#1979).
     onScreen(
-      [58, 344, 'the-yellow-cloak'],
+      [58, 344],
       { it: 'Impiccati, non macellati', en: 'Hanged, not butchered' },
       {
         it: 'Thoros aiuta [[beric-dondarrion|Beric]] a impiccare tre uomini della Fratellanza che hanno assalito una comunità che costruiva un tempio e ne hanno massacrato gli abitanti. Arriva [[sandor-clegane|Sandor Clegane]], che ha dato la caccia al loro capo, e Thoros gli chiede che cosa ci faccia lì. Quando a Sandor viene concesso di uccidere due degli uomini e lui mette mano all’ascia, Thoros lo ferma: la Fratellanza non è fatta di macellai, e quegli uomini saranno impiccati. Sandor ne impicca due. Più tardi Thoros dice a Sandor che Beric e lo stesso Sandor sono sopravvissuti entrambi per una ragione.',

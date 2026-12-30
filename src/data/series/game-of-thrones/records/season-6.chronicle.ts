@@ -765,7 +765,7 @@ export const season6Chronicles = {
       },
     ),
     inBooks(
-      [59, 335, 'the-dragon-horn'],
+      [59, 335],
       { it: 'I glifi sul corno', en: 'The glyphs on the horn' },
       {
         it: 'Moqorro prosegue il viaggio con la Flotta di Ferro di [[victarion-greyjoy|Victarion]], i cui equipaggi temono il sacerdote. Guidata dalle profezie di Moqorro, la flotta cattura una nave dopo l’altra fino a contarne sessanta, e Victarion brucia sette schiave da letto in onore del Dio Abissale e del dio rosso; poi si leva un vento favorevole. Quella notte Moqorro legge i glifi valyriani sul corno di drago che [[euron-greyjoy|Euron]] ha dato a Victarion, e spiega a Victarion che nessun mortale può suonarlo e vivere, e che per piegare i draghi al proprio volere Victarion deve reclamare il corno con il sangue.',

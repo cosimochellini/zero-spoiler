@@ -422,7 +422,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [59, 344, 'two-throats'],
+      [59, 344],
       { it: 'Due gole', en: 'Two throats' },
       {
         it: 'Verme Grigio è al fianco di [[daenerys-targaryen|Daenerys]] quando tre padroni chiedono gli Immacolati, [[missandei|Missandei]] e i draghi. Dopo che i draghi hanno bruciato alcune delle loro navi, i soldati dei padroni li abbandonano su invito di Verme Grigio. [[tyrion-lannister|Tyrion]] dice che uno dei tre deve morire. Gli altri due indicano quello di nascita più umile, che si inginocchia e implora Verme Grigio di risparmiarlo; Verme Grigio invece taglia la gola agli altri due, tra cui [[grazdan-mo-eraz|Razdal mo Eraz]], con un solo colpo di pugnale.',
@@ -481,7 +481,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [59, 344, 'two-throats'],
+      [59, 344],
       { it: 'Le condizioni dei padroni', en: 'The masters’ terms' },
       {
         it: 'Mentre la loro flotta bombarda Meereen, Razdal mo Eraz e altri due padroni incontrano [[daenerys-targaryen|Daenerys]]. Lasceranno andare lei e [[tyrion-lannister|Tyrion]] se consegnerà gli Immacolati e [[missandei|Missandei]] per essere rivenduti e lascerà uccidere i suoi draghi. Daenerys risponde di essere venuta a offrire loro la possibilità di arrendersi, e i suoi draghi bruciano alcune navi della loro flotta. I loro soldati li abbandonano, e Tyrion dice che uno dei padroni deve morire. Razdal e l’altro padrone di alto lignaggio accusano il terzo per la sua nascita umile, ma [[grey-worm|Verme Grigio]] taglia la gola a entrambi.',
@@ -837,7 +837,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [56, 326, 'out-of-the-kingsguard'],
+      [56, 326],
       { it: 'Battuti', en: 'Beaten' },
       {
         it: 'Olenna arriva al Grande Tempio in lettiga con l’esercito dei Tyrell, guidato dal figlio, [[mace-tyrell|Mace]], e da ser [[jaime-lannister|Jaime]], per fermare la camminata dell’espiazione di [[margaery-tyrell|Margaery]]. L’[[high-sparrow|Alto Passero]] annuncia che Margaery ha espiato portando un’altra anima alla Fede, e re [[tommen-baratheon|Tommen]] esce dal tempio per proclamare unite la Corona e la Fede. Quando Mace chiede che cosa stia succedendo, Olenna risponde disgustata che l’Alto Passero li ha battuti.',

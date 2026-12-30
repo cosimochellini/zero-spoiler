@@ -2476,7 +2476,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [56, 326, 'out-of-the-kingsguard'],
+      [56, 326],
       { it: 'Un discorso per la strada', en: 'A speech in the street' },
       {
         it: 'Mace guida l’esercito dei Tyrell attraverso Approdo del Re fino a ser [[jaime-lannister|Jaime]], e pronuncia un discorso pomposo che fa rabbrividire Jaime. Insieme marciano sul Grande Tempio per liberare [[margaery-tyrell|Margaery]] prima della camminata dell’espiazione. L’[[high-sparrow|Alto Passero]] dichiara che non ci sarà nessuna camminata, e re [[tommen-baratheon|Tommen]] esce dal tempio per proclamare unite la Corona e la Fede. Sconcertato, Mace chiede che cosa stia succedendo. La madre, [[olenna-tyrell|Olenna]], risponde disgustata che l’Alto Passero li ha battuti.',
@@ -3438,7 +3438,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [59, 335, 'the-dragon-horn'],
+      [59, 335],
       { it: 'Il corno di drago', en: 'The dragon horn' },
       {
         it: 'Il braccio di Victarion, bruciato dalla cura di [[moqorro|Moqorro]], ora è più forte che mai, e lui insiste, nonostante l’inquietudine della ciurma, che il dio rosso li aiuterà. Guidata dalle profezie di Moqorro, la Flotta di Ferro cattura lungo la rotta una serie di navi, fino a contarne sessanta. Victarion brucia sette schiave da letto come offerta al Dio Abissale e al dio rosso, e si leva un vento favorevole. Quella notte Moqorro legge i glifi sul corno che [[euron-greyjoy|Euron]] ha dato a Victarion: nessun mortale può suonarlo e vivere.',
