@@ -147,7 +147,7 @@ export const season7: ThronesSaga = {
     // record is the show's alone, and chapter 344 only orders it.
     //
     // "Dragonstone" (episode 61), his first sight: "Jon speaks Ned's name and
-    // he stands up from amongst the other lords" (Game of Thrones Wiki, Ned
+    // he stands up" (Game of Thrones Wiki, Ned
     // Umber, citing the episode; reported speech, an owner check). The
     // episode's synopsis says only that Jon summons him. Italian: the name is
     // kept, as Italian Wikipedia's season-7 cast list writes it.
@@ -175,8 +175,8 @@ export const season7: ThronesSaga = {
     // 2026-11-22, #1525), so a sight in a vision opens nobody, even when the
     // name was said before; a vision character is filed only where the show
     // names them on screen in that scene (owner, #1951), so she was left
-    // pending in the sixth stage. "The Broken Man" (57) has Sansa tell Lyanna
-    // Mormont "You were named for my aunt Lyanna": named aloud, but not in a
+    // pending in the sixth stage. In "The Broken Man" (57) Sansa tells Lyanna
+    // Mormont she was named for her aunt Lyanna: named aloud, but not in a
     // scene where she is seen. The show says her name long before, from "Winter Is
     // Coming" (episode 1), where Robert asks to pay his respects to her in
     // the crypts (the episode's synopsis, reported speech), so `nameSaidAt`.

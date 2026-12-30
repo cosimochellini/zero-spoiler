@@ -20,19 +20,48 @@ const { archive } = series
 
 type Unit = 'chapter' | 'episode'
 
+/** A text in both locales. */
+interface Text {
+  en: string
+  it: string
+}
+
 /**
  * Each season-7 record of Winterfell and the North, by its show gate, as
- * filed (#2561). Every one is the show's alone: chapter 344 only orders it.
- * `opens` is the status at the gate.
+ * filed (#2561), with its opening role, affiliation and status (`opens`).
+ * Every one is the show's alone: chapter 344 only orders it.
  */
 const RECORDS: {
+  affiliation: Text
   episode: number
   id: keyof typeof DRAWINGS
   opens: CharacterStatus
+  role: Text
 }[] = [
-  { id: 'ned-umber', episode: 61, opens: 'alive' },
-  { id: 'lyanna-stark', episode: 67, opens: 'deceased' },
-  { id: 'rhaegar-targaryen', episode: 67, opens: 'deceased' },
+  {
+    id: 'ned-umber',
+    episode: 61,
+    opens: 'alive',
+    role: { en: 'Lord of Last Hearth', it: 'Lord dell’Ultimo Focolare' },
+    affiliation: { en: 'House Umber', it: 'Casa Umber' },
+  },
+  {
+    id: 'lyanna-stark',
+    episode: 67,
+    opens: 'deceased',
+    role: {
+      en: 'Eddard Stark’s sister, wife of Rhaegar Targaryen',
+      it: 'Sorella di Eddard Stark, sposa di Rhaegar Targaryen',
+    },
+    affiliation: { en: 'House Stark', it: 'Casa Stark' },
+  },
+  {
+    id: 'rhaegar-targaryen',
+    episode: 67,
+    opens: 'deceased',
+    role: { en: 'Prince of House Targaryen', it: 'Principe di Casa Targaryen' },
+    affiliation: { en: 'House Targaryen', it: 'Casa Targaryen' },
+  },
 ]
 
 /** The chapter that only orders every season-7 record (#852, #2548). */
@@ -173,6 +202,31 @@ describe('the new records’ status', () => {
         whenOf(dossier?.status),
         whenOf(dossier?.affiliation),
       ]).toStrictEqual([[gate], [gate]])
+    },
+  )
+})
+
+/** Whether this record's page for this reader names this whole string. */
+function shows(id: string, view: Reader, text: string): boolean {
+  // A page names a role as a whole string of its own.
+  return JSON.stringify(characterPage(id, view) ?? null).includes(
+    JSON.stringify(text),
+  )
+}
+
+describe('the new records at their gates', () => {
+  it.each(GATES)(
+    '$id opens with its role and affiliation in $locale, not one episode before',
+    ({ id, episode, locale, role, affiliation }) => {
+      const view = reader('episode', episode, locale)
+
+      expect(shows(id, view, role[locale])).toBe(true)
+      expect(
+        shows(id, reader('episode', episode - 1, locale), role[locale]),
+      ).toBe(false)
+      expect(
+        archive.latestOf(view, character(id), 'affiliation'),
+      ).toStrictEqual(affiliation)
     },
   )
 })
