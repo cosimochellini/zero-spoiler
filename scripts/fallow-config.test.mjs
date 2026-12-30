@@ -56,6 +56,12 @@ describe('the fallow configuration', { timeout: 60_000 }, () => {
     expect(off).toStrictEqual([])
   })
 
+  it('looks for near-identical bodies', () => {
+    // scripts/fallow-gate.mjs fails on the list this fills; off, the list is
+    // there and empty, so the gate would pass unread.
+    expect(read('config', 'show').duplication.near).toBe(true)
+  })
+
   it('puts the series zones before the engine, which would swallow them', () => {
     // A file belongs to the first zone that matches it, and the engine's
     // `src/data/**` matches every series file too. Listed after it, a series

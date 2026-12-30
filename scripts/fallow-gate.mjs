@@ -157,6 +157,8 @@ function nearMatches() {
     'pipe',
   )
   if (status !== 0) {
+    // With `--format json` fallow puts its error in the report.
+    process.stderr.write(`${report}\n`)
     return status
   }
   // No `?? []`: a report without the list fails here, not passes unread.
