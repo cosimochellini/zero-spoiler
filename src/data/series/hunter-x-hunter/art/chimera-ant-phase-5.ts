@@ -103,7 +103,7 @@ const PITOU_HEAD: Stroke[] = [
     role: 'soft',
   },
   {
-    d: 'M78 54 Q64 70 66 92 Q68 106 60 116 M86 56 Q98 74 96 94 Q94 106 100 114 M56 66 Q46 82 48 100',
+    d: 'M80 47 C49 52 72 76 48 88 Q60 89 65 79 Q62 99 49 106 Q58 113 53 119 M80 47 C107 55 88 71 109 84 Q97 85 92 76 Q99 94 93 106 Q89 118 101 119 M76 61 Q72 74 82 85 Q76 103 81 119 M50 64 Q55 71 43 79 M106 94 Q114 103 105 110',
     role: 'soft',
   },
   {
@@ -111,6 +111,10 @@ const PITOU_HEAD: Stroke[] = [
     role: 'ambient',
   },
   { d: 'M70 127 V140 M90 127 V140' },
+  // The pointed collar of Pitou’s double-breasted coat.
+  { d: 'M54 145 L62 165 L80 143 L99 165 L106 145 M80 145 V174' },
+  { d: 'M54 169 h5 M101 169 h5', role: 'soft' },
+
   {
     d: 'M70 140 Q80 145 90 140 M70 140 C54 142 38 150 28 168 M90 140 C106 142 122 150 132 168',
   },
@@ -292,9 +296,8 @@ export const chimeraAntPhase5Redrawn: Redrawings = {
       episode: 118,
       chapter: 279,
       value: [
-        ...POUF,
+        ...moved([...POUF, POUF_SCALES], 'translate(20 46) scale(0.75)'),
         ...POUF_COCOON,
-        POUF_SCALES,
         ...POUF_BUGS,
         shadow(80, 172, 40),
       ],

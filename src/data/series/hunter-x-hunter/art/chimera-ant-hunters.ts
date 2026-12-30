@@ -14,6 +14,15 @@ import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
  * Chimera Ants remake her keeps it.
  */
 const PALM_KNIFE: Stroke[] = [
+  // Palm’s unruly waves before the transformation.
+  {
+    d: 'M12 110 C25 95 5 88 21 70 C10 43 23 14 51 20 C69 7 94 28 87 49 C101 63 81 79 97 91 L91 103 Q78 95 80 82 C65 63 85 48 60 42 Q57 57 64 66 Q51 62 49 40 C26 47 48 68 33 79 Q41 96 30 106',
+  },
+  {
+    d: 'M19 97 Q32 88 25 73 C32 62 13 38 43 28 M60 26 Q83 26 79 50 M70 53 Q66 76 77 91 M40 71 Q49 87 39 98 M47 92 L57 98 L67 89',
+    role: 'soft',
+  },
+
   { d: 'M14 120 L104 112 V142 Q42 146 14 120 Z' },
   { d: 'M104 142 Q42 146 14 120', role: 'accent' },
   { d: 'M18 116 L104 108 V112', role: 'soft' },
@@ -86,6 +95,12 @@ const BLACK_WIDOW: Stroke[] = [
  * both her drawings as a Chimera Ant keep it.
  */
 const PALM_ANT_HAIR: Stroke[] = [
+  // Longer, smoother locks framing the forehead jewel.
+  {
+    d: 'M55 55 Q60 72 72 74 Q60 86 66 105 Q60 119 65 144 M105 55 Q100 72 88 74 Q100 86 94 105 Q100 119 95 144',
+  },
+  { d: 'M59 49 Q66 34 79 36 Q96 35 101 50', role: 'soft' },
+
   { d: 'M54 66 Q50 34 80 30 Q110 34 106 66' },
   {
     d: 'M54 60 Q44 76 52 92 Q42 108 50 124 Q40 138 46 152 M106 60 Q116 76 108 92 Q118 108 110 124 Q120 138 114 152',
@@ -119,22 +134,38 @@ const MIRRORED = 'matrix(-1 0 0 1 160 0)'
  * the rings. The golden rings on it are the accent.
  */
 const KNUCKLE_COAT: Stroke[] = [
-  { d: 'M64 32 L38 42 Q30 46 28 58 L22 118 L36 121 L42 72 L40 164 H92' },
+  // Knuckle’s wide pompadour with the curl in the middle.
   {
-    d: 'M96 32 L114 40 Q120 44 121 56 L126 114 L114 116 L110 72 L112 160 L92 164',
+    d: 'M46 77 C47 59 12 51 18 28 C22 11 62 13 80 20 C104 12 139 12 142 30 C145 52 114 56 113 77 L102 45 Q87 47 80 60 Q72 46 58 45 Z',
   },
-  { d: 'M64 32 Q80 38 96 32 M64 32 L76 62 L88 46 M96 32 L90 48' },
-  { d: 'M88 46 L92 164', role: 'soft' },
   {
-    d: `${circle(84, 76, 3)} ${circle(85, 94, 3)} ${circle(86, 112, 3)} ${circle(87, 130, 3)} ${circle(88, 148, 3)}`,
-    role: 'accent',
+    d: 'M56 39 Q77 30 88 42 Q94 53 81 53 Q75 50 82 46 M52 67 L68 83 H93 L107 67',
   },
-  { d: 'M54 80 Q58 120 54 160 M30 108 L36 110', role: 'soft' },
   {
-    d: 'M100 78 l8 -6 M100 96 l9 -7 M100 114 l9 -7 M100 132 l9 -7 M100 150 l9 -7 M116 64 l4 -3',
-    role: 'ambient',
+    d: 'M27 29 Q47 20 73 28 M93 28 Q117 20 132 30 M31 39 L45 52 M117 51 L131 38',
+    role: 'soft',
   },
-  shadow(78, 172, 46),
+  ...moved(
+    [
+      { d: 'M64 32 L38 42 Q30 46 28 58 L22 118 L36 121 L42 72 L40 164 H92' },
+      {
+        d: 'M96 32 L114 40 Q120 44 121 56 L126 114 L114 116 L110 72 L112 160 L92 164',
+      },
+      { d: 'M64 32 Q80 38 96 32 M64 32 L76 62 L88 46 M96 32 L90 48' },
+      { d: 'M88 46 L92 164', role: 'soft' },
+      {
+        d: `${circle(84, 76, 3)} ${circle(85, 94, 3)} ${circle(86, 112, 3)} ${circle(87, 130, 3)} ${circle(88, 148, 3)}`,
+        role: 'accent',
+      },
+      { d: 'M54 80 Q58 120 54 160 M30 108 L36 110', role: 'soft' },
+      {
+        d: 'M100 78 l8 -6 M100 96 l9 -7 M100 114 l9 -7 M100 132 l9 -7 M100 150 l9 -7 M116 64 l4 -3',
+        role: 'ambient',
+      },
+    ],
+    'translate(14 65) scale(0.82 0.69)',
+  ),
+  shadow(78, 190, 46),
 ]
 
 /**
@@ -176,7 +207,15 @@ const MOREL_PINCE_NEZ: Stroke[] = [
 /** The pipe with the sunglasses beside it, smaller: every stage of his. */
 const MOREL_TABLE: Stroke[] = [
   ...MOREL_PIPE,
-  ...moved(MOREL_PINCE_NEZ, 'translate(6 34) scale(0.5)'),
+  // Morel’s straight, centre-parted hair frames the dark lenses.
+  {
+    d: 'M15 120 C29 88 8 50 54 57 C95 44 82 92 100 118 L84 108 L86 124 L74 103 L70 74 Q63 66 54 70 Q37 62 35 88 L34 110 L24 124 L25 109 Z',
+  },
+  {
+    d: 'M27 97 Q24 60 51 62 M59 62 Q80 57 81 96 M35 99 L43 116 L61 116 L74 100',
+    role: 'soft',
+  },
+  ...moved(MOREL_PINCE_NEZ, 'translate(26 49) scale(0.34)'),
 ]
 
 /** A small smoke rabbit sitting up, facing right, its feet at 0 0. */
@@ -516,7 +555,11 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
     // The same coat with A.P.R., Hakoware's small winged mascot, hovering
     // beside it, seen from behind: it clings to Gon after Knuckle's first
     // punch, episode 90 / chapter 210. No face and no number.
-    { episode: 90, chapter: 210, value: [...KNUCKLE_COAT, ...APR] },
+    {
+      episode: 90,
+      chapter: 210,
+      value: [...KNUCKLE_COAT, ...moved(APR, 'translate(5 42) scale(0.96)')],
+    },
   ],
   'shoot-mcmahon': [
     // The same robe with its left sleeve taken off: the empty shoulder, and

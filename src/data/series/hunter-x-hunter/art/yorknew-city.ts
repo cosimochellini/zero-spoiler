@@ -193,6 +193,21 @@ const UVOGIN_VEST: Stroke[] = [
   },
 ]
 
+// Uvogin’s mane spreads past the fur shoulders.
+const UVOGIN: Stroke[] = [
+  {
+    d: 'M49 102 L12 109 L33 87 L7 92 L32 65 L9 59 L35 53 L15 27 L47 39 L37 12 L64 28 L71 4 L88 25 L105 6 L106 33 L139 14 L122 43 L153 36 L129 61 L154 74 L129 77 L148 102 L111 95',
+  },
+  {
+    d: 'M49 90 L40 61 L56 68 L48 47 L72 57 L81 41 L94 56 L117 46 L106 70 L119 65 L108 92',
+  },
+  {
+    d: 'M55 71 L66 85 L79 88 L94 84 L102 71 M25 76 L37 71 M118 38 L110 44 M82 32 L76 23',
+    role: 'soft',
+  },
+  ...moved(UVOGIN_VEST, 'translate(28 69) scale(0.66)'),
+]
+
 /**
  * Rabid Dog's long-sleeved shirt in 3/4, its high neck a tube seen from a
  * little above, in tint, the far sleeve turning away and the far side
@@ -261,12 +276,25 @@ const PAKUNODA_JACKET: Stroke[] = [
   },
 ]
 
+// Pakunoda’s side-parted bob, cut short at the nape.
+const PAKUNODA: Stroke[] = [
+  {
+    d: 'M48 71 Q30 16 69 14 Q108 3 112 43 L119 66 L103 62 L100 73 Q96 46 72 26 Q66 52 48 71 Z',
+  },
+  {
+    d: 'M51 53 Q51 27 67 21 M79 20 Q103 25 105 53 M58 55 L64 64 L78 70 L95 57',
+    role: 'soft',
+  },
+  ...moved(PAKUNODA_JACKET, 'translate(17 42) scale(0.8)'),
+]
+
 /**
  * Open rings of aura round the jacket's near cuff, where her hand reads a
  * memory by touch: her first Hatsu has no object of its own, so it is
  * drawn as open lines, never the accent.
  */
 const PAKUNODA_READING: Stroke = {
+  transform: 'translate(17 42) scale(0.8)',
   d: 'M24 140 A12 12 0 0 0 46 140 M18 144 A18 18 0 0 0 52 144 M12 148 A24 24 0 0 0 58 148',
   role: 'ambient',
 }
@@ -613,6 +641,15 @@ const MELODY_HAT: Stroke[] = [
  * underside hatched and the skull crest on it in tint, as a symbol.
  */
 const FEITAN_BANDANA: Stroke[] = [
+  // Feitan’s uneven fringe hangs over the skull scarf.
+  {
+    d: 'M37 81 L26 51 L34 55 L31 33 L42 39 Q46 19 70 17 L66 10 Q109 13 117 44 L125 38 L117 77 L104 54 L100 70 L87 40 L79 66 L73 51 L61 69 L63 45 L48 66 L46 53 Z',
+  },
+  {
+    d: 'M43 48 Q48 30 63 26 M78 20 Q101 28 107 49 M70 27 L68 39',
+    role: 'soft',
+  },
+
   {
     d: 'M118 80 C96 74 64 70 46 76 C40 80 34 88 36 94 C38 104 40 116 44 126 C58 134 74 136 88 130 C100 120 110 104 118 98 Z',
   },
@@ -817,7 +854,7 @@ export const YORKNEW_CITY_DRAWINGS = {
   // collar and armholes, the fur edging in tint and the far panel hatched:
   // the Troupe member named on the phone as they flee the auction, episode
   // 43 / chapter 74. The wiki gives bearskin clothing and seldom a shirt.
-  'uvogin': [...UVOGIN_VEST, shadow(76, 182, 56)],
+  'uvogin': [...UVOGIN, shadow(76, 182, 56)],
   // Feitan's dark bandana in 3/4, worn over the lower face and tied
   // behind, its underside hatched, its skull crest in tint as a symbol: he
   // wears it over his mouth, named after the attack on the auction, episode
@@ -983,7 +1020,7 @@ export const YORKNEW_CITY_DRAWINGS = {
   // the far sleeve turning away and the far side hatched: she corners Gon
   // and Killua with Phinks, episode 49 / chapter 90. No gun and no aura,
   // which come later.
-  'pakunoda': [...PAKUNODA_JACKET, shadow(78, 186, 48)],
+  'pakunoda': [...PAKUNODA, shadow(78, 186, 48)],
   // Zenji's small round sunglasses in 3/4, standing open on a table, the
   // far lens foreshortened, the lenses in tint and hatched dark, both arms
   // reaching back: he wears them at the assassins' meeting, episode 51 /
@@ -1161,32 +1198,51 @@ export const YORKNEW_CITY_DRAWINGS = {
   // episode 41 / chapter 71, whose threads are filed from the same pair.
   // The wiki gives the pincushion on her gloves.
   'machi': [
+    // Machi’s high ponytail fans out above the glove and needle.
     {
-      d: 'M52 166 L52 126 C46 114 46 100 52 90 L52 70 H64 L65 84 M74 82 L74 60 H86 L86 82 M95 84 L96 68 H108 L108 92 C114 104 112 118 106 128 L106 166 C94 172 64 172 52 166',
+      d: 'M72 34 Q45 28 32 11 L56 18 L54 6 L76 21 Q87 3 114 10 L99 19 L132 21 Q113 23 106 40',
     },
-    { d: 'M65 84 L64 66 H74 M86 64 H96 L95 84', role: 'soft' },
     {
-      d: `${ellipse(58, 70, 6, 2)} ${ellipse(80, 60, 6, 2)} ${ellipse(102, 68, 6, 2)}`,
+      d: 'M42 90 L40 68 L24 77 L37 55 L19 57 Q45 29 78 33 Q114 24 135 59 L118 52 L132 78 L114 67 L110 93 L99 65 L95 75 L75 50 L82 72 L61 56 L64 75 L55 67 Z',
+    },
+    {
+      d: 'M45 51 Q59 39 76 41 Q98 37 114 52 M50 82 Q63 98 77 103 L95 93',
       role: 'soft',
     },
-    { d: 'M48 112 L34 96 L40 90 L50 98', role: 'soft' },
-    { d: 'M52 156 C64 162 94 162 106 156', role: 'soft' },
-    { d: 'M62 122 C62 98 98 98 98 122', role: 'accent' },
-    { d: ellipse(80, 122, 18, 5) },
-    { d: 'M70 106 L62 84 M80 102 V78 M90 106 L98 86' },
-    {
-      d: dots([
-        [62, 84],
-        [80, 78],
-        [98, 86],
-      ]),
-    },
-    ...moved([{ ...NEN_NEEDLE, role: 'soft' }], 'translate(56 4) scale(0.62)'),
-    {
-      d: 'M122 40 C112 50 116 62 128 68 C142 76 150 92 140 108 C134 118 138 128 148 134',
-      role: 'soft',
-    },
-    { d: 'M96 136 l8 -6 M96 150 l8 -6 M96 166 l8 -6', role: 'ambient' },
+    ...moved(
+      [
+        {
+          d: 'M52 166 L52 126 C46 114 46 100 52 90 L52 70 H64 L65 84 M74 82 L74 60 H86 L86 82 M95 84 L96 68 H108 L108 92 C114 104 112 118 106 128 L106 166 C94 172 64 172 52 166',
+        },
+        { d: 'M65 84 L64 66 H74 M86 64 H96 L95 84', role: 'soft' },
+        {
+          d: `${ellipse(58, 70, 6, 2)} ${ellipse(80, 60, 6, 2)} ${ellipse(102, 68, 6, 2)}`,
+          role: 'soft',
+        },
+        { d: 'M48 112 L34 96 L40 90 L50 98', role: 'soft' },
+        { d: 'M52 156 C64 162 94 162 106 156', role: 'soft' },
+        { d: 'M62 122 C62 98 98 98 98 122', role: 'accent' },
+        { d: ellipse(80, 122, 18, 5) },
+        { d: 'M70 106 L62 84 M80 102 V78 M90 106 L98 86' },
+        {
+          d: dots([
+            [62, 84],
+            [80, 78],
+            [98, 86],
+          ]),
+        },
+        ...moved(
+          [{ ...NEN_NEEDLE, role: 'soft' }],
+          'translate(56 4) scale(0.62)',
+        ),
+        {
+          d: 'M122 40 C112 50 116 62 128 68 C142 76 150 92 140 108 C134 118 138 128 148 134',
+          role: 'soft',
+        },
+        { d: 'M96 136 l8 -6 M96 150 l8 -6 M96 166 l8 -6', role: 'ambient' },
+      ],
+      'translate(44 79) scale(0.56)',
+    ),
     shadow(80, 186, 40),
   ],
   // Shizuku's black-framed glasses folded and standing on a table in 3/4,
@@ -1412,7 +1468,7 @@ export const yorknewCityRedrawn: Redrawings = {
       value: [
         ...moved(
           FEITAN_BANDANA,
-          'translate(80 130) scale(0.62) translate(-94 -103)',
+          'translate(80 144) scale(0.62) translate(-85 -96)',
         ),
         {
           d: `${circle(76, 50, 16)} M76 24 V16 M76 76 V84 M50 50 H42 M102 50 H110 M58 32 l-6 -6 M94 32 l6 -6 M58 68 l-6 6 M94 68 l6 6`,
@@ -1594,7 +1650,7 @@ export const yorknewCityRedrawn: Redrawings = {
       episode: 44,
       chapter: 76,
       value: [
-        ...moved(UVOGIN_VEST, 'translate(4 24) scale(0.5)'),
+        ...moved(UVOGIN, 'translate(4 24) scale(0.5)'),
         ...moved(softened(BIG_BANG_IMPACT), 'translate(50 50) scale(0.68)'),
       ],
     },
@@ -1630,7 +1686,7 @@ export const yorknewCityRedrawn: Redrawings = {
     {
       episode: 50,
       chapter: 92,
-      value: [...PAKUNODA_JACKET, PAKUNODA_READING, shadow(78, 186, 48)],
+      value: [...PAKUNODA, PAKUNODA_READING, shadow(78, 186, 48)],
     },
     // The same jacket and rings made smaller, their lapels softened, and
     // beside them her revolver with a conjured Memory Bomb in tint leaving
@@ -1641,7 +1697,7 @@ export const yorknewCityRedrawn: Redrawings = {
       chapter: 112,
       value: [
         ...moved(
-          softened([...PAKUNODA_JACKET, PAKUNODA_READING]),
+          softened([...PAKUNODA, PAKUNODA_READING]),
           'translate(2 44) scale(0.6)',
         ),
         ...moved(

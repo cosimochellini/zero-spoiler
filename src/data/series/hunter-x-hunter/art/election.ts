@@ -310,22 +310,35 @@ export const ELECTION_DRAWINGS = {
   // shirt, the tie in tint: the vice chairman, who never dresses as the Rat,
   // late to the meeting, episode 137 / chapter 321.
   'pariston-hill': [
-    { d: 'M64 40 L42 50 L32 168 H128 L118 50 L96 40' },
-    { d: 'M64 40 L58 76 L66 80 L72 112 M96 40 L102 76 L94 80 L88 112' },
-    { d: 'M64 40 L72 54 L80 46 L88 54 L96 40', role: 'soft' },
+    // Pariston’s side part and swept, flicked ends over his suit.
     {
-      d: 'M77 48 H83 L85 54 L83 102 L80 108 L77 102 L75 54 Z M75 54 H85',
-      role: 'accent',
+      d: 'M45 64 Q38 54 44 38 L35 43 Q45 14 78 19 Q93 9 110 29 L120 26 L113 37 Q123 50 109 66 L103 48 Q87 44 80 30 Q70 51 51 51 Z',
     },
-    { d: 'M70 60 L73 106 M90 60 L87 106', role: 'soft' },
     {
-      d: `M80 112 V168 ${circle(84, 126, 2)} ${circle(84, 144, 2)}`,
+      d: 'M51 40 Q68 34 76 24 M88 25 Q95 39 109 40 M58 50 L64 68 L78 75 L96 68 L101 49',
       role: 'soft',
     },
-    {
-      d: 'M104 80 l9 -7 M106 102 l10 -7 M108 124 l10 -7 M108 146 l10 -7',
-      role: 'ambient',
-    },
+    ...moved(
+      [
+        { d: 'M64 40 L42 50 L32 168 H128 L118 50 L96 40' },
+        { d: 'M64 40 L58 76 L66 80 L72 112 M96 40 L102 76 L94 80 L88 112' },
+        { d: 'M64 40 L72 54 L80 46 L88 54 L96 40', role: 'soft' },
+        {
+          d: 'M77 48 H83 L85 54 L83 102 L80 108 L77 102 L75 54 Z M75 54 H85',
+          role: 'accent',
+        },
+        { d: 'M70 60 L73 106 M90 60 L87 106', role: 'soft' },
+        {
+          d: `M80 112 V168 ${circle(84, 126, 2)} ${circle(84, 144, 2)}`,
+          role: 'soft',
+        },
+        {
+          d: 'M104 80 l9 -7 M106 102 l10 -7 M108 124 l10 -7 M108 146 l10 -7',
+          role: 'ambient',
+        },
+      ],
+      'translate(18 44) scale(0.78)',
+    ),
     shadow(80, 186, 50),
   ],
 
@@ -491,6 +504,16 @@ export const ELECTION_DRAWINGS = {
   // off, and the two locks that frame her face, each tied with four bands:
   // Killua's sister in her room, episode 138 / chapter 321. No face.
   'alluka-zoldyck': [
+    // Straight fringe between the two bound locks, loose hair behind them.
+    {
+      d: 'M40 66 Q28 100 24 171 L35 163 L40 175 L44 129 M120 66 Q132 100 136 171 L125 163 L120 175 L116 129',
+    },
+    { d: 'M56 83 L58 101 H71 L74 90 L76 101 H92 L95 92 L96 101 H104 L104 83' },
+    {
+      d: 'M37 99 L31 154 M123 99 L129 154 M51 57 Q63 41 80 43 Q96 43 109 57',
+      role: 'soft',
+    },
+
     { d: 'M40 64 C40 34 120 34 120 64', role: 'soft' },
     { d: 'M40 64 V70 C40 86 120 86 120 70 V64 C120 56 40 56 40 64 Z' },
     {
