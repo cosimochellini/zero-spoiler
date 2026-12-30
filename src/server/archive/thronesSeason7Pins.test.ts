@@ -1,3 +1,4 @@
+import { byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
 import type { Entity, LocalizedText } from '~/data/types'
@@ -414,5 +415,60 @@ describe('a book reader at chapter 344', () => {
     expect(strokesAt(id, BOOKS_END)).not.toBe(
       strokesAt(id, { mode: 'episode', episode }),
     )
+  })
+})
+
+/**
+ * Season-7 entries these records filed before this sweep, by hand: Viserion's
+ * death and its drawing (#1475), and Jon's drawing under the three-headed
+ * dragon, for the truth of his birth told in "The Dragon and the Wolf". Every
+ * other entry of theirs dated in episodes 61 to 67 is one of the tables
+ * above.
+ */
+const EARLIER = [
+  'viserion status 66',
+  'viserion redrawing 66',
+  'jon-snow redrawing 67',
+]
+
+/** The fields the reverse check reads. */
+const FIELDS = ['role', 'affiliation', 'status', 'redrawing'] as const
+
+/** A record's show entries dated in season 7, as `id field episode`. */
+function seasonSevenEntries(id: string): string[] {
+  const owner = character(id)
+  return FIELDS.flatMap((field) =>
+    archive
+      .datedOf(owner, field)
+      .filter(
+        (entry) =>
+          (entry.source ?? owner.source) !== 'chapter'
+          && entry.episode > 60
+          && entry.episode <= 67,
+      )
+      .map((entry) => `${id} ${field} ${String(entry.episode)}`),
+  )
+}
+
+describe('the season-7 entries of the stepped records', () => {
+  it('are exactly the tables, and the entries filed before them', () => {
+    const ids = [
+      ...new Set([...STEPS, ...STATUS_STEPS, ...STAGES].map(({ id }) => id)),
+    ]
+    const expected = [
+      ...STEPS.map(
+        ({ episode, field, id }) => `${id} ${field} ${String(episode)}`,
+      ),
+      ...STATUS_STEPS.map(
+        ({ episode, id }) => `${id} status ${String(episode)}`,
+      ),
+      ...STAGES.map(({ episode, id }) => `${id} redrawing ${String(episode)}`),
+      ...EARLIER,
+    ]
+
+    expect(ids).toHaveLength(23)
+    expect(
+      ids.flatMap((id) => seasonSevenEntries(id)).toSorted(byString()),
+    ).toStrictEqual(expected.toSorted(byString()))
   })
 })

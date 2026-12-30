@@ -793,6 +793,10 @@ unfiled named characters, stay pending: no page read shows either name said
 aloud or in a caption. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-dragonstone.md`.
 
+Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
+earlier, with drawing stages for Obara's death (62) and Randyll's (65). Their
+faction tags wait for the stage's factions child (#2573).
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.

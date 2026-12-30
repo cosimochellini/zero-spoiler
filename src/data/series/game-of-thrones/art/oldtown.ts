@@ -145,6 +145,25 @@ const ANTLER_RESTS: Stroke[] = [
   },
 ]
 
+/**
+ * The rests with Heartsbane gone, redrawn as antlers that read at tile size
+ * (#2550 review): each a double-lined beam sweeping outward from its burr,
+ * with two pointed tines turned in towards the other. The burrs are the
+ * accent; the shapes are drawn by eye.
+ */
+const EMPTY_ANTLERS: Stroke[] = [
+  {
+    d: 'M52 116 Q18 100 26 38 Q30 38 31 44 Q28 94 60 116 M42 101 Q44 84 54 72 Q50 86 49 104 M33 82 Q35 64 45 52 Q41 66 39 88',
+  },
+  {
+    d: 'M126 116 Q160 100 152 38 Q148 38 147 44 Q150 94 118 116 M136 101 Q134 84 124 72 Q128 86 129 104 M145 82 Q143 64 133 52 Q137 66 139 88',
+  },
+  {
+    d: `${ellipse(56, 117, 9, 3.5)} ${ellipse(122, 117, 9, 3.5)}`,
+    role: 'accent',
+  },
+]
+
 /** Heartsbane itself, sheathed, as it lies on the mantel's rests. */
 const HEARTSBANE_SWORD: Stroke[] = [
   { d: 'M14 66 L24 71 L14 76' },
@@ -208,8 +227,8 @@ export const OLDTOWN_DRAWINGS = {
 /** Sam's road to Oldtown drawn again later in the story. */
 export const oldtownRedrawn: Redrawings = {
   'randyll-tarly': [
-    // The mantel with its antler rests empty, Heartsbane gone from them,
-    // the accent moved to the rests: Daenerys has Drogon burn him for
+    // The mantel with its rests empty, Heartsbane gone from them, the rests
+    // drawn as the antlers they are: Daenerys has Drogon burn him for
     // refusing to bend the knee, in "Eastwatch" (episode 65; Game of
     // Thrones Wiki, the episode). Samwell took the sword from Horn Hill in
     // the episode that opens him, which the first drawing leaves out
@@ -220,10 +239,7 @@ export const oldtownRedrawn: Redrawings = {
       episode: 65,
       chapter: 344,
       source: 'episode',
-      value: [
-        ...MANTEL_SHELF,
-        { d: ANTLER_RESTS.map(({ d }) => d).join(' '), role: 'accent' },
-      ],
+      value: [...MANTEL_SHELF, ...EMPTY_ANTLERS],
     },
   ],
   'xhondo': [
