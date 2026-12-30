@@ -793,6 +793,11 @@ unfiled named characters, stay pending: no page read shows either name said
 aloud or in a caption. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-dragonstone.md`.
 
+Its King's Landing group (#2558) files no new character either. Tycho Nestoris,
+its only unfiled named newcomer, stays pending: no page read shows his name said
+aloud or in a caption. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-kings-landing.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.

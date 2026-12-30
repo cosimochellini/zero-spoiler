@@ -193,9 +193,9 @@ not a record of its own.
 - Unnamed: Walda's newborn son, the Bolton hunters, the crofters.
 - Other groups' records: Jon Snow, Davos's and Tormund's show steps, Melisandre,
   Edd and the wildlings at Castle Black, and Godry Farring, omitted there
-  (#1947); Tycho Nestoris (show gate 36, Braavos and the Wall); Theon's show
-  side from episode 54 and Yara (#1959, then #1955 from 57); Brienne's and
-  Podrick's show side from 57 (#1959).
+  (#1947); Tycho Nestoris (no show gate: pending, see the season-7 King's
+  Landing inventory); Theon's show side from episode 54 and Yara (#1959, then
+  #1955 from 57); Brienne's and Podrick's show side from 57 (#1959).
 
 ## Drawings (#1950)
 
