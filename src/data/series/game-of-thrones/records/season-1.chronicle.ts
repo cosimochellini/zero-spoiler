@@ -13926,7 +13926,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [16, 120, 'prisoner-in-his-own-castle'],
+      [16, 120],
       { it: 'Prigioniero nel suo castello', en: 'Prisoner in his own castle' },
       {
         it: 'In un sogno di lupo [[summer-direwolf|Estate]] fiuta qualcosa di strano e cade cercando di uscire dal parco degli dei. Bran si sveglia davanti a [[theon-greyjoy|Theon]], che si fa chiamare principe e gli dice che il castello è suo: i suoi uomini di ferro hanno attraversato il fossato a nuoto mentre [[rodrik-cassel|ser Rodrik]] partiva per Piazza di Torrhen. Davanti alla gente di Grande Inverno il sogno di Jojen si avvera: [[mikken|Mikken]] si rifiuta di inginocchiarsi e viene ucciso. Quando [[osha|Osha]] passa al servizio di Theon, Bran ci resta male, ma convince gli altri che combattere non serve.',
@@ -15097,7 +15097,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [16, 120, 'prisoner-in-his-own-castle'],
+      [16, 120],
       { it: 'Il ginocchio che non si piega', en: 'Refusing to kneel' },
       {
         it: 'Quando gli uomini di ferro di [[theon-greyjoy|Theon]] prendono Grande Inverno, la gente del castello viene radunata nella sala grande. Mikken si rifiuta di piegare il ginocchio davanti a Theon e viene abbattuto, e annega nel suo stesso sangue. [[bran-stark|Bran]] vede avverarsi il sogno di Jojen: il mare è arrivato a Grande Inverno.',

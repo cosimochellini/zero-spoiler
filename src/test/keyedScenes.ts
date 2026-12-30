@@ -162,7 +162,6 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'janos-slynts-dinner': 'tyrion-lannister janos-slynt',
     'rakharos-head': 'daenerys-targaryen rakharo',
     'three-parties': 'jeor-mormont thoren-smallwood',
-    'prisoner-in-his-own-castle': 'bran-stark mikken',
     'hiding-in-the-crypts': 'bran-stark luwin',
     'the-secret-wedding': 'robb-stark catelyn-stark',
     'not-dead-but-broken': 'bran-stark hodor',
