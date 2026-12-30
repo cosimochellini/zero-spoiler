@@ -30,6 +30,89 @@ export const season7: ThronesSaga = {
     visual: { art: 'season-7', tint: 'wine' },
   },
   dossiers: {
+    // #2561: Winterfell and the North. Every fact is the show's alone, told
+    // at the record's gate.
+    // "Dragonstone" (episode 61): Jon Snow will not take Last Hearth from the
+    // Umbers for siding with the Boltons, calls Ned forward, and Ned swears
+    // fealty to the Starks again (Game of Thrones Wiki, the episode's "At
+    // Winterfell" and Ned Umber). That he is the Smalljon's son comes only
+    // from HBO's viewer's guide, so no text says it.
+    'ned-umber': {
+      role: { it: 'Lord dell’Ultimo Focolare', en: 'Lord of Last Hearth' },
+      log: {
+        it: 'È un ragazzo, il nuovo capo di Casa Umber: suo padre ha combattuto per i Bolton contro gli Stark. A Grande Inverno Sansa Stark chiede a Jon Snow di togliere l’Ultimo Focolare agli Umber, ma Jon non vuole punire i figli per le colpe dei padri. Chiama Ned davanti a sé, e il ragazzo si inginocchia e giura di nuovo fedeltà agli Stark.',
+        en: 'He is a boy, the new head of House Umber: his father fought for the Boltons against the Starks. At Winterfell Sansa Stark asks Jon Snow to take Last Hearth from the Umbers, but Jon will not punish children for their fathers’ crimes. He calls Ned before him, and the boy kneels and swears fealty to the Starks again.',
+      },
+      status: [
+        { episode: 61, chapter: 344, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 61,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Umber', en: 'House Umber' },
+        },
+      ],
+    },
+    // "The Dragon and the Wolf" (episode 67): at Winterfell Bran tells Sam
+    // that Jon is Rhaegar's and Lyanna's son, born in Dorne; Sam recalls the
+    // High Septon's annulment of Rhaegar's marriage and his secret wedding;
+    // Bran sees the wedding before a heart tree, says that Rhaegar did not
+    // kidnap Lyanna and that they loved each other, and hears her last words
+    // to Ned (Game of Thrones Wiki, the episode's "At Winterfell", Lyanna
+    // Stark and Rhaegar Targaryen). Her earlier sights, in visions at
+    // "Home" (52), "Blood of My Blood" (56, a flash) and "The Winds of
+    // Winter" (60), come before the gate and are told as such; at
+    // "Oathbreaker" (53) she is only heard. The name Jon is given there is left out:
+    // the books' Aegon Targaryen is Young Griff's claim, a record of the
+    // books alone.
+    'lyanna-stark': {
+      role: {
+        it: 'Sorella di Eddard Stark, sposa di Rhaegar Targaryen',
+        en: 'Eddard Stark’s sister, wife of Rhaegar Targaryen',
+      },
+      log: {
+        it: 'È morta molti anni prima dell’inizio della storia. Bran Stark l’ha già vista nelle sue visioni del passato, da ragazza a Grande Inverno e poi morente nella torre dove Eddard l’ha trovata. A Grande Inverno Bran dice a Samwell Tarly che Jon Snow è figlio di Rhaegar Targaryen e di Lyanna, nato a Dorne. Sam sa che Rhaegar ha ottenuto l’annullamento del suo primo matrimonio e si è risposato in segreto. Bran guarda nel passato e vede Lyanna sposare Rhaegar davanti a un albero del cuore. Dice che Rhaegar non l’ha rapita: i due si amavano.',
+        en: 'She died many years before the story begins. Bran Stark has already seen her in his visions of the past, as a girl at Winterfell and then dying in the tower where Eddard found her. At Winterfell Bran tells Samwell Tarly that Jon Snow is the son of Rhaegar Targaryen and of Lyanna, born in Dorne. Sam knows that Rhaegar had his first marriage annulled and married again in secret. Bran looks into the past and sees Lyanna marry Rhaegar before a heart tree. He says that Rhaegar did not kidnap her: the two loved each other.',
+      },
+      status: [
+        { episode: 67, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 67,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Stark', en: 'House Stark' },
+        },
+      ],
+    },
+    // The same scene as Lyanna's. That Robert killed him in the rebellion is
+    // said from season 1 on ("Fire and Blood", episode 10: Bran to Osha;
+    // Game of Thrones Wiki, Lyanna Stark, quotes).
+    'rhaegar-targaryen': {
+      role: {
+        it: 'Principe di Casa Targaryen',
+        en: 'Prince of House Targaryen',
+      },
+      log: {
+        it: 'È il fratello maggiore di Daenerys Targaryen, ucciso da Robert Baratheon durante la ribellione, molti anni prima dell’inizio della storia. A Grande Inverno Samwell Tarly racconta a Bran Stark che l’Alto Septon ha annullato il primo matrimonio di Rhaegar e lo ha sposato in segreto a Lyanna Stark. Bran guarda nel passato e vede le nozze, davanti a un albero del cuore. Dice che Rhaegar non ha rapito Lyanna: i due si amavano, e Jon Snow è il loro figlio legittimo.',
+        en: 'He is Daenerys Targaryen’s elder brother, killed by Robert Baratheon in the rebellion, many years before the story begins. At Winterfell Samwell Tarly tells Bran Stark that the High Septon annulled Rhaegar’s first marriage and married him in secret to Lyanna Stark. Bran looks into the past and sees the wedding, before a heart tree. He says that Rhaegar did not kidnap Lyanna: the two loved each other, and Jon Snow is their trueborn son.',
+      },
+      status: [
+        { episode: 67, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 67,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Targaryen', en: 'House Targaryen' },
+        },
+      ],
+    },
+    // #2561 end.
     // #2570: the war in the south. Every fact is the show's alone, told at
     // the record's gate or at its dated step.
     // "Stormborn" (episode 62): Cersei gathers the lords of the Reach in the
@@ -58,6 +141,19 @@ export const season7: ThronesSaga = {
           chapter: 344,
           source: 'episode',
           value: { it: 'Casa Tarly', en: 'House Tarly' },
+        },
+        // "The Queen's Justice" (episode 63): he rides with his father in the
+        // Lannister army that takes Highgarden (Game of Thrones Wiki, Dickon
+        // Tarly, citing the episode), the step his father's dossier files
+        // there (#2550).
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Casa Tarly, schierata con la regina Cersei',
+            en: 'House Tarly, fighting for Queen Cersei',
+          },
         },
       ],
     },
@@ -91,6 +187,83 @@ export const season7: ThronesSaga = {
       visual: { art: 'dragonpit', tint: 'sand' },
     },
     // #2551 end.
+    // #2561: Winterfell and the North. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-7-north.md`. Each
+    // record is the show's alone, and chapter 344 only orders it.
+    //
+    // "Dragonstone" (episode 61), his first sight: "Jon speaks Ned's name and
+    // he stands up" (Game of Thrones Wiki, Ned
+    // Umber, citing the episode; reported speech, an owner check). The
+    // episode's synopsis says only that Jon summons him. Italian: the name is
+    // kept, as Italian Wikipedia's season-7 cast list writes it.
+    {
+      id: 'ned-umber',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 61,
+      revealedAtChapter: 344,
+      name: { it: 'Ned Umber', en: 'Ned Umber' },
+      // Ned is also Eddard Stark’s name.
+      shortNames: { drop: ['Ned'] },
+      summary: {
+        it: 'Il ragazzo a capo di Casa Umber, la casata dell’Ultimo Focolare.',
+        en: 'The boy at the head of House Umber, the house of Last Hearth.',
+      },
+      visual: { art: 'ned-umber', tint: 'ivory' },
+    },
+    // "The Dragon and the Wolf" (episode 67): Bran to Sam, "He's the son of
+    // Rhaegar Targaryen and my aunt Lyanna Stark", then the vision of her
+    // wedding (Game of Thrones Wiki, Rhaegar Targaryen, quotes, and the
+    // episode's "At Winterfell"). She is seen in visions at "Home" (52),
+    // "Blood of My Blood" (56, a flash) and "The Winds of Winter" (60), and
+    // only heard at "Oathbreaker" (53). A vision counts as narration (owner,
+    // 2026-11-22, #1525), so a sight in a vision opens nobody, even when the
+    // name was said before; a vision character is filed only where the show
+    // names them on screen in that scene (owner, #1951), so she was left
+    // pending in the sixth stage. In "The Broken Man" (57) Sansa tells Lyanna
+    // Mormont she was named for her aunt Lyanna: named aloud, but not in a
+    // scene where she is seen. The show says her name long before, from "Winter Is
+    // Coming" (episode 1), where Robert asks to pay his respects to her in
+    // the crypts (the episode's synopsis, reported speech), so `nameSaidAt`.
+    // The books have her only in Eddard's memories and dreams. Italian:
+    // Italian Wikipedia's "Casa Stark" page has two "Lyanna Stark" sections;
+    // hers is 5.5.3, Rickard's daughter, not Cregan's.
+    {
+      id: 'lyanna-stark',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 67,
+      revealedAtChapter: 344,
+      nameSaidAt: 1,
+      name: { it: 'Lyanna Stark', en: 'Lyanna Stark' },
+      summary: {
+        it: 'La sorella di Eddard Stark, morta molto prima dell’inizio della storia.',
+        en: 'Eddard Stark’s sister, who died long before the story begins.',
+      },
+      visual: { art: 'lyanna-stark', tint: 'ice' },
+    },
+    // The same line of episode 67, then the same vision, his first sight
+    // (the episode's Firsts). He is only spoken of before, from "Winter Is
+    // Coming" (episode 1) on, where Robert tells Eddard that he kills
+    // Rhaegar in his dreams every night (the episode's synopsis, reported
+    // speech), so `nameSaidAt`. The books never show him outside memories and
+    // visions. Italian: Italian Wikipedia's "Casa Targaryen" page has his
+    // section.
+    {
+      id: 'rhaegar-targaryen',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 67,
+      revealedAtChapter: 344,
+      nameSaidAt: 1,
+      name: { it: 'Rhaegar Targaryen', en: 'Rhaegar Targaryen' },
+      summary: {
+        it: 'Il fratello maggiore di Daenerys Targaryen, morto nella ribellione di Robert.',
+        en: 'Daenerys Targaryen’s elder brother, who died in Robert’s Rebellion.',
+      },
+      visual: { art: 'rhaegar-targaryen', tint: 'wine' },
+    },
+    // #2561 end.
     // #2570: the war in the south. The inventory is
     // `docs/content-provenance/game-of-thrones-season-7-south.md`. Each
     // record is the show's alone, and chapter 344 only orders it.

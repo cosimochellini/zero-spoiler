@@ -6534,5 +6534,10 @@
   "omitted": {
     "preston-greenfield": "A book-only knight filed for his Kingsguard seat on the ranks page (#2507). He is a guard at court in a few scenes and dies in the riot, so he has no relationships to author."
   },
-  "pending": { "dickon-tarly": "#2572" }
+  "pending": {
+    "ned-umber": "#2563",
+    "lyanna-stark": "#2563",
+    "rhaegar-targaryen": "#2563",
+    "dickon-tarly": "#2572"
+  }
 }

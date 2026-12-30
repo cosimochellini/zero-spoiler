@@ -40,9 +40,9 @@ Counts: 1 filed, 4 pending, the rest omitted or other groups'.
 
 ## Filed
 
-| Record         | Show gate                                                                                                                                                                                                                                  | Dated steps                   |
-| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------- |
-| `dickon-tarly` | **62**, "Stormborn": at Cersei's court Jaime asks if his name is "Rickard", "causing him to announce to both Jaime and the audience that he is in fact Dickon Tarly" (the episode's Behind the scenes, In King's Landing; reported speech) | `deceased` at 65, "Eastwatch" |
+| Record         | Show gate                                                                                                                                                                                                                                  | Dated steps                                                                  |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
+| `dickon-tarly` | **62**, "Stormborn": at Cersei's court Jaime asks if his name is "Rickard", "causing him to announce to both Jaime and the audience that he is in fact Dickon Tarly" (the episode's Behind the scenes, In King's Landing; reported speech) | affiliation "fighting for Queen Cersei" at 63; `deceased` at 65, "Eastwatch" |
 
 - **Dickon Tarly** (first seen, unnamed, at Horn Hill in "Blood of My Blood",
   56, played there by Freddie Stroma). The pages read disagree on where his name
@@ -67,7 +67,10 @@ Counts: 1 filed, 4 pending, the rest omitted or other groups'.
   `deceased` at 65: after the battle on the Goldroad he refuses to bend the knee
   with his father, and Drogon burns them both at Daenerys's command (the
   episode's "In the Reach" and its Deaths). Both steps pin chapter 344. His
-  affiliation is House Tarly, at 62.
+  affiliation is House Tarly at 62, and "House Tarly, fighting for Queen Cersei"
+  at 63: he rides with his father in the Lannister army that takes Highgarden in
+  "The Queen's Justice" (his page, citing the episode), the step and text his
+  father's dossier files there (#2550).
 - **Italian.** No Italian Wikipedia page or section has him, so the name is kept
   (`THRONES_STAGE_7_KEPT`).
 - **Drawing and stories.** The placeholder bust until #2571 draws him. The

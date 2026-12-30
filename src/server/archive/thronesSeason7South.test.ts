@@ -20,16 +20,45 @@ const { archive } = series
 
 type Unit = 'chapter' | 'episode'
 
+/** A text in both locales. */
+interface Text {
+  en: string
+  it: string
+}
+
 /**
  * Each season-7 record of the war in the south, by its show gate, as filed
- * (#2570). Every one is the show's alone: chapter 344 only orders it.
- * `opens` is the status at the gate.
+ * (#2570), with its opening role, affiliation and status (`opens`). Every
+ * one is the show's alone: chapter 344 only orders it.
  */
 const RECORDS: {
+  affiliation: Text
   episode: number
   id: keyof typeof DRAWINGS
   opens: CharacterStatus
-}[] = [{ id: 'dickon-tarly', episode: 62, opens: 'alive' }]
+  role: Text
+}[] = [
+  {
+    id: 'dickon-tarly',
+    episode: 62,
+    opens: 'alive',
+    role: { en: 'Randyll Tarly’s son', it: 'Figlio di Randyll Tarly' },
+    affiliation: { en: 'House Tarly', it: 'Casa Tarly' },
+  },
+]
+
+/**
+ * Every season-7 character, across the cast groups (#2552): Winterfell and
+ * the North (#2561) and the war in the south (#2570). The Dragonstone, King's
+ * Landing and Beyond the Wall groups file none. A group that files a
+ * character adds it here; #2601 (Weyland and Sally) will extend it.
+ */
+const SEASON_7_CHARACTERS = [
+  'dickon-tarly',
+  'lyanna-stark',
+  'ned-umber',
+  'rhaegar-targaryen',
+]
 
 /** The chapter that only orders every season-7 record (#852, #2548). */
 const ORDER = 344
@@ -74,6 +103,15 @@ describe('the seventh season’s war in the south', () => {
     expect(season7.entries.map(({ id }) => id).toSorted(byText)).toStrictEqual(
       expect.arrayContaining(RECORDS.map(({ id }) => id).toSorted(byText)),
     )
+  })
+
+  it('files no season-7 character a group has not listed', () => {
+    expect(
+      season7.entries
+        .filter(({ kind }) => kind === 'character')
+        .map(({ id }) => id)
+        .toSorted(byText),
+    ).toStrictEqual(SEASON_7_CHARACTERS)
   })
 
   it.each(RECORDS)('files $id as the show’s alone', ({ id }) => {
@@ -157,14 +195,51 @@ describe('the new records’ status', () => {
     ).toBe(opens)
   })
 
-  // Each record's affiliation opens with it: one step, at its gate, the
-  // show's alone.
-  it.each(RECORDS)('files $id’s affiliation at its gate', ({ id, episode }) => {
+  // Each record's affiliation opens with it, at its gate, the show's alone.
+  it.each(RECORDS)('opens $id’s affiliation at its gate', ({ id, episode }) => {
     const dossier = archive.dossierOf(character(id))
     const gate = { at: episode, chapter: ORDER, source: 'episode' }
 
-    expect(whenOf(dossier?.affiliation)).toStrictEqual([gate])
+    expect(whenOf(dossier?.affiliation)?.[0]).toStrictEqual(gate)
   })
+
+  // Each later affiliation step, pinned to the episode that tells it: Dickon
+  // rides with his father in the Lannister army that takes Highgarden in
+  // "The Queen's Justice" (63), his father's step there (#2550).
+  const SIDES = [
+    {
+      id: 'dickon-tarly',
+      gate: 62,
+      at: 63,
+      before: { en: 'House Tarly', it: 'Casa Tarly' },
+      after: {
+        en: 'House Tarly, fighting for Queen Cersei',
+        it: 'Casa Tarly, schierata con la regina Cersei',
+      },
+    },
+  ]
+
+  it.each(SIDES)(
+    'files $id’s affiliation at $gate and the change at $at',
+    ({ id, gate, at }) => {
+      const dossier = archive.dossierOf(character(id))
+
+      expect(whenOf(dossier?.affiliation)).toStrictEqual([
+        { at: gate, chapter: ORDER, source: 'episode' },
+        { at, chapter: ORDER, source: 'episode' },
+      ])
+    },
+  )
+
+  it.each(SIDES)(
+    'changes $id’s affiliation at $at, not one episode before',
+    ({ id, at, before, after }) => {
+      const side = (count: number): unknown =>
+        archive.latestOf(reader('episode', count), character(id), 'affiliation')
+
+      expect([side(at - 1), side(at)]).toStrictEqual([before, after])
+    },
+  )
 
   // Each death after a gate, pinned to the episode that tells it: Dickon
   // refuses to bend the knee and Drogon burns him in "Eastwatch" (65).
@@ -192,6 +267,31 @@ describe('the new records’ status', () => {
         'alive',
         'deceased',
       ])
+    },
+  )
+})
+
+/** Whether this record's page for this reader names this whole string. */
+function shows(id: string, view: Reader, text: string): boolean {
+  // A page names a role as a whole string of its own.
+  return JSON.stringify(characterPage(id, view) ?? null).includes(
+    JSON.stringify(text),
+  )
+}
+
+describe('the new records at their gates', () => {
+  it.each(GATES)(
+    '$id opens with its role and affiliation in $locale, not one episode before',
+    ({ id, episode, locale, role, affiliation }) => {
+      const view = reader('episode', episode, locale)
+
+      expect(shows(id, view, role[locale])).toBe(true)
+      expect(
+        shows(id, reader('episode', episode - 1, locale), role[locale]),
+      ).toBe(false)
+      expect(
+        archive.latestOf(view, character(id), 'affiliation'),
+      ).toStrictEqual(affiliation)
     },
   )
 })

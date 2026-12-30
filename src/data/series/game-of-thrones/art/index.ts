@@ -275,6 +275,11 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
+  // #2561: the seventh stage's Winterfell and North cast, until #2562 draws
+  // it.
+  'ned-umber': PERSON,
+  'lyanna-stark': PERSON,
+  'rhaegar-targaryen': PERSON,
   // #2570: the seventh stage's war in the south, until #2571 draws it.
   'dickon-tarly': PERSON,
 } satisfies Drawings

@@ -807,6 +807,19 @@ its only unfiled named newcomer, stays pending: no page read shows his name said
 aloud or in a caption. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-kings-landing.md`.
 
+Its Beyond the Wall group (#2567) files no new character. The wight hunt's and
+Eastwatch's named characters, the Night King and Viserion are filed already; the
+garrison, the hunt's captured wight and the White Walkers of 66 and 67 have no
+name of their own. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-beyond-the-wall.md`.
+
+Its Winterfell and North group (#2561) files Ned Umber at 61, where Jon calls
+him forward to swear fealty, and Lyanna Stark and Rhaegar Targaryen at 67, where
+Bran names them both as Jon's parents and sees their wedding. Each shows the
+placeholder bust until #2562 draws it. The season has no chronicles, so
+`coverage.json` waives their stories and the season's leads. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-north.md`.
+
 Its war in the south group (#2570) files Dickon Tarly at 62, where he gives
 Jaime his name at Cersei's court, with his death at 65. He shows the placeholder
 bust until #2571 draws him. The season has no chronicles, so `coverage.json`
@@ -1402,17 +1415,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 495                                                                                     |
-| Characters             | 339                                                                                     |
+| Records                | 498                                                                                     |
+| Characters             | 342                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 7                                                                                       |
-| Line drawings          | 502, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
+| Line drawings          | 505, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
 | Chronicle stories      | 3091, for 338 characters                                                                |
-| Dated timelines        | 1731                                                                                    |
-| Affiliation steps      | 426                                                                                     |
-| Status steps           | 661                                                                                     |
+| Dated timelines        | 1737                                                                                    |
+| Affiliation steps      | 430                                                                                     |
+| Status steps           | 664                                                                                     |
 | Later visits to places | 53                                                                                      |
 
 <!-- End of the generated counts. -->
