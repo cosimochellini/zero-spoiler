@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
+import { toldIn } from '~/data/reveal'
 import { type Locale, LOCALES } from '~/i18n/locales'
+import { loadedSeries } from '~/test/series'
 import {
+  cardOn,
   checkPins,
   people,
   type RelationshipPin,
@@ -351,6 +354,18 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     words: {
       en: 'chooses to sail with Jon, Jorah gives her a look she avoids',
       it: 'di navigare con Jon, Jorah le lancia uno sguardo che lei evita',
+    },
+  },
+  {
+    owner: 'daenerys-targaryen',
+    person: 'viserion',
+    type: { en: 'Dragon', it: 'Drago' },
+    unit: 'episode',
+    at: 67,
+    order: 344,
+    words: {
+      en: 'the Wall by the Night King, who raised him from the dead',
+      it: 'dal Re della Notte, che lo ha riportato in vita dai morti',
     },
   },
   {
@@ -1898,12 +1913,189 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
   ],
 }
 
+/**
+ * A card carried unchanged from one count through a later one: from the
+ * snapshot that opens it to the count before the snapshot that drops or
+ * rewrites it, or the show's end.
+ */
+const CARRIED: {
+  from: number
+  owner: string
+  person: string
+  through: number
+}[] = [
+  { owner: 'daenerys-targaryen', person: 'varys', from: 62, through: 63 },
+  { owner: 'daenerys-targaryen', person: 'jon-snow', from: 67, through: 73 },
+  {
+    owner: 'daenerys-targaryen',
+    person: 'cersei-lannister',
+    from: 67,
+    through: 73,
+  },
+  {
+    owner: 'daenerys-targaryen',
+    person: 'tyrion-lannister',
+    from: 67,
+    through: 73,
+  },
+  {
+    owner: 'daenerys-targaryen',
+    person: 'jorah-mormont',
+    from: 67,
+    through: 73,
+  },
+  { owner: 'daenerys-targaryen', person: 'viserion', from: 67, through: 73 },
+  { owner: 'jon-snow', person: 'tyrion-lannister', from: 63, through: 64 },
+  { owner: 'jon-snow', person: 'sansa-stark', from: 63, through: 64 },
+  { owner: 'jon-snow', person: 'daenerys-targaryen', from: 67, through: 73 },
+  { owner: 'jon-snow', person: 'cersei-lannister', from: 67, through: 73 },
+  { owner: 'jon-snow', person: 'theon-greyjoy', from: 67, through: 73 },
+  { owner: 'jon-snow', person: 'tyrion-lannister', from: 67, through: 73 },
+  { owner: 'tyrion-lannister', person: 'varys', from: 62, through: 64 },
+  { owner: 'tyrion-lannister', person: 'jon-snow', from: 63, through: 64 },
+  { owner: 'tyrion-lannister', person: 'grey-worm', from: 63, through: 64 },
+  {
+    owner: 'tyrion-lannister',
+    person: 'jaime-lannister',
+    from: 65,
+    through: 66,
+  },
+  { owner: 'tyrion-lannister', person: 'varys', from: 65, through: 73 },
+  {
+    owner: 'tyrion-lannister',
+    person: 'davos-seaworth',
+    from: 65,
+    through: 66,
+  },
+  {
+    owner: 'tyrion-lannister',
+    person: 'cersei-lannister',
+    from: 67,
+    through: 73,
+  },
+  {
+    owner: 'tyrion-lannister',
+    person: 'jaime-lannister',
+    from: 67,
+    through: 73,
+  },
+  {
+    owner: 'tyrion-lannister',
+    person: 'daenerys-targaryen',
+    from: 67,
+    through: 73,
+  },
+  { owner: 'tyrion-lannister', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'varys', person: 'daenerys-targaryen', from: 62, through: 64 },
+  { owner: 'varys', person: 'tyrion-lannister', from: 62, through: 64 },
+  { owner: 'varys', person: 'melisandre', from: 63, through: 73 },
+  { owner: 'varys', person: 'ellaria-sand', from: 63, through: 73 },
+  { owner: 'varys', person: 'illyrio-mopatis', from: 63, through: 73 },
+  { owner: 'varys', person: 'daenerys-targaryen', from: 65, through: 73 },
+  { owner: 'varys', person: 'tyrion-lannister', from: 65, through: 73 },
+  {
+    owner: 'jorah-mormont',
+    person: 'daenerys-targaryen',
+    from: 62,
+    through: 64,
+  },
+  { owner: 'jorah-mormont', person: 'jeor-mormont', from: 62, through: 65 },
+  { owner: 'jorah-mormont', person: 'samwell-tarly', from: 63, through: 73 },
+  { owner: 'jorah-mormont', person: 'jon-snow', from: 66, through: 73 },
+  { owner: 'jorah-mormont', person: 'thoros-of-myr', from: 66, through: 73 },
+  { owner: 'jorah-mormont', person: 'jeor-mormont', from: 66, through: 73 },
+  {
+    owner: 'jorah-mormont',
+    person: 'daenerys-targaryen',
+    from: 67,
+    through: 73,
+  },
+  { owner: 'theon-greyjoy', person: 'asha-greyjoy', from: 62, through: 66 },
+  { owner: 'theon-greyjoy', person: 'euron-greyjoy', from: 62, through: 66 },
+  {
+    owner: 'theon-greyjoy',
+    person: 'daenerys-targaryen',
+    from: 62,
+    through: 73,
+  },
+  { owner: 'theon-greyjoy', person: 'sansa-stark', from: 62, through: 73 },
+  { owner: 'theon-greyjoy', person: 'jon-snow', from: 64, through: 66 },
+  { owner: 'theon-greyjoy', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'theon-greyjoy', person: 'asha-greyjoy', from: 67, through: 73 },
+  { owner: 'theon-greyjoy', person: 'euron-greyjoy', from: 67, through: 73 },
+  { owner: 'melisandre', person: 'daenerys-targaryen', from: 62, through: 73 },
+  { owner: 'melisandre', person: 'jon-snow', from: 62, through: 73 },
+  { owner: 'melisandre', person: 'davos-seaworth', from: 62, through: 73 },
+  { owner: 'melisandre', person: 'stannis-baratheon', from: 62, through: 73 },
+  { owner: 'melisandre', person: 'varys', from: 63, through: 73 },
+  {
+    owner: 'davos-seaworth',
+    person: 'daenerys-targaryen',
+    from: 63,
+    through: 64,
+  },
+  { owner: 'davos-seaworth', person: 'melisandre', from: 63, through: 73 },
+  {
+    owner: 'davos-seaworth',
+    person: 'shireen-baratheon',
+    from: 63,
+    through: 64,
+  },
+  { owner: 'davos-seaworth', person: 'missandei', from: 64, through: 73 },
+  {
+    owner: 'davos-seaworth',
+    person: 'tyrion-lannister',
+    from: 65,
+    through: 73,
+  },
+  { owner: 'davos-seaworth', person: 'gendry', from: 66, through: 73 },
+  { owner: 'davos-seaworth', person: 'jon-snow', from: 66, through: 73 },
+  { owner: 'asha-greyjoy', person: 'theon-greyjoy', from: 62, through: 73 },
+  {
+    owner: 'asha-greyjoy',
+    person: 'daenerys-targaryen',
+    from: 62,
+    through: 73,
+  },
+  { owner: 'asha-greyjoy', person: 'euron-greyjoy', from: 63, through: 73 },
+  { owner: 'asha-greyjoy', person: 'cersei-lannister', from: 63, through: 73 },
+  { owner: 'asha-greyjoy', person: 'ellaria-sand', from: 63, through: 73 },
+  { owner: 'missandei', person: 'grey-worm', from: 62, through: 63 },
+  { owner: 'missandei', person: 'daenerys-targaryen', from: 62, through: 73 },
+  { owner: 'missandei', person: 'tyrion-lannister', from: 62, through: 73 },
+  { owner: 'missandei', person: 'daario-naharis', from: 62, through: 63 },
+  { owner: 'missandei', person: 'grey-worm', from: 64, through: 73 },
+  { owner: 'missandei', person: 'jon-snow', from: 64, through: 73 },
+  { owner: 'missandei', person: 'davos-seaworth', from: 64, through: 73 },
+  { owner: 'grey-worm', person: 'missandei', from: 62, through: 73 },
+  { owner: 'grey-worm', person: 'daenerys-targaryen', from: 62, through: 73 },
+  { owner: 'grey-worm', person: 'daario-naharis', from: 62, through: 73 },
+  { owner: 'grey-worm', person: 'tyrion-lannister', from: 63, through: 73 },
+  { owner: 'grey-worm', person: 'euron-greyjoy', from: 63, through: 73 },
+]
+
 /** The show's last episode. */
 const SHOW_END = 73
 
 /** Ids in alphabetical order. */
 function byId(a: string, b: string): number {
   return a.localeCompare(b)
+}
+
+const { archive } = loadedSeries('game-of-thrones')
+
+/** An owner's show snapshots told in season 7, as episodes. */
+function seasonSevenSteps(owner: string): number[] {
+  const entity = archive.getCharacter(owner)
+  if (entity === undefined) {
+    throw new Error(`${owner} is not a character`)
+  }
+
+  return archive
+    .datedOf(entity, 'relationships')
+    .filter((entry) => toldIn(entry, 'episode'))
+    .map(({ episode }) => episode)
+    .filter((episode) => episode >= 61 && episode <= SHOW_END)
 }
 
 const OWNERS = Object.entries(STEPS).map(([owner, steps]) => ({ owner, steps }))
@@ -1917,6 +2109,28 @@ describe.each(LOCALES)(
       'types $owner’s card on $person at $unit $at',
       ({ owner, person, unit, at, type }) => {
         expect(typeOn([owner, person], [unit, at], locale)).toBe(type[locale])
+      },
+    )
+
+    it.each(OWNERS)(
+      'files $owner’s season-7 snapshots at the STEPS counts',
+      ({ owner, steps }) => {
+        expect(seasonSevenSteps(owner)).toStrictEqual(steps.map(({ at }) => at))
+      },
+    )
+
+    it.each(CARRIED)(
+      'carries $owner’s card on $person unchanged from episode $from to $through',
+      ({ owner, person, from, through }) => {
+        const opened = cardOn([owner, person], ['episode', from], locale)
+
+        expect(opened).toBeDefined()
+        for (let count = from + 1; count <= through; count += 1) {
+          expect(
+            cardOn([owner, person], ['episode', count], locale),
+            `episode ${String(count)}`,
+          ).toBe(opened)
+        }
       },
     )
 

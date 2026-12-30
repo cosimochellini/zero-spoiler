@@ -38788,6 +38788,14 @@ const dragonstone7 = {
       it: 'Il suo cavaliere, che la avverte che il Nord non è sicuro per lei e le consiglia di volare. Quando lei sceglie di navigare con Jon, Jorah le lancia uno sguardo che lei evita.',
     },
   },
+  daeViserion67: {
+    character: 'viserion',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'One of the three dragons she hatched, killed beyond the Wall by the Night King, who raised him from the dead.',
+      it: 'Uno dei tre draghi che ha fatto schiudere, ucciso oltre la Barriera dal Re della Notte, che lo ha riportato in vita dai morti.',
+    },
+  },
   jnDaenerys63: {
     character: 'daenerys-targaryen',
     type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
@@ -39233,7 +39241,7 @@ const dragonstone7 = {
     type: { en: 'Old comrade', it: 'Vecchio commilitone' },
     summary: {
       en: 'A red priest he fought beside at Pyke. A dead bear mauls Thoros until Jorah kills it with dragonglass, and Thoros dies of his wounds on the frozen lake.',
-      it: 'Un prete rosso con cui ha combattuto a Pyke. Un orso morto azzanna Thoros finché Jorah non lo uccide con il vetro di drago, e Thoros muore delle ferite sul lago ghiacciato.',
+      it: 'Un prete rosso con cui ha combattuto a Pyke. Un orso morto azzanna Thoros finché Jorah non uccide la bestia con il vetro di drago, e Thoros muore delle ferite sul lago ghiacciato.',
     },
   },
   joJeor66: {
@@ -39943,7 +39951,7 @@ export const season1Relationships = {
         dragonstone7.daeCersei67,
         dragonstone7.daeTyrion67,
         dragonstone7.daeJorah67,
-        dragonstone7.daeViserion66,
+        dragonstone7.daeViserion67,
       ],
     },
     {

@@ -95,7 +95,7 @@ owner and episode (a card carried from the snapshot before is not listed):
 | Daenerys   | 64      | Jon (the caves), Tyrion, Drogon (the bolt), Jaime, Grey Worm |
 | Daenerys   | 65      | Jon, Jorah (back, healed), Tyrion, Dickon, Drogon            |
 | Daenerys   | 66      | Jon, Tyrion, Viserion, the Night King, Jorah                 |
-| Daenerys   | 67      | Jon (Lover), Cersei, Tyrion, Jorah                           |
+| Daenerys   | 67      | Jon (Lover), Cersei, Tyrion, Jorah, Viserion (raised)        |
 | Jon        | 63      | Daenerys, Tyrion, Davos                                      |
 | Jon        | 64      | Daenerys, Theon, Davos                                       |
 | Jon        | 65      | Daenerys, Jorah, Gendry, Tyrion, Davos                       |
@@ -150,8 +150,9 @@ snapshot leaves the page there. Choices and omissions:
 - **Olenna** leaves Daenerys's page at 63 and Varys's at 63, where she dies at
   Highgarden; no owner here learns of her death on screen before 64, and no card
   tells it.
-- **Grazdan** leaves Missandei's and Grey Worm's pages at 62, and Daario
-  Tyrion's at 62 and Daenerys's at 62, for the five-card cap.
+- **Grazdan** leaves Missandei's and Grey Worm's pages at 62: his part ended
+  with the masters' defeat in season 6. **Daario** leaves Tyrion's page and
+  Daenerys's at 62, for the five-card cap.
 - **Season-6 cards that went stale after the landing** are dropped or replaced:
   Tyrion as the queen's adviser leaves Theon's page at 62 and Jorah's at 62 (he
   has been her Hand since 60), Grey Worm leaves Jorah's page at 62, and
