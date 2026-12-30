@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import type { DRAWINGS } from '~/data/series/game-of-thrones/art'
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season7 } from '~/data/series/game-of-thrones/records/season-7'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
@@ -261,4 +261,27 @@ describe('the season’s leads', () => {
       ]),
     )
   })
+})
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#2562).
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([sharer, strokes]) => sharer !== id && strokes === DRAWINGS[id])
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  // None of them changes how they look by the stage's edge: Ned Umber's
+  // death is season 8's (#2562).
+  it.each(RECORDS)(
+    'keeps $id’s first drawing to the stage’s edge',
+    ({ id }) => {
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(
+        drawingOf(character(id), reader('episode', EDGE)).strokes,
+      ).toStrictEqual(DRAWINGS[id])
+    },
+  )
 })
