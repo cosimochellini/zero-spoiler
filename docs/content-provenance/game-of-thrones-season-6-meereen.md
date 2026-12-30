@@ -148,7 +148,8 @@ Show:
 
 - **Kinvara** (55): no page read quotes a line that says her name. The books
   have no Kinvara.
-- **Qhono** (60 on): named aloud only in season 7 on the pages read.
+- **Qhono** (60 on): no page read quotes a line that says his name (rechecked
+  for season 7, #2555).
 - **Belicho Paenymion** (54, 59): in synopses and credits only.
 - **Vala** (51 on): her page says season 6 gives her a name; no line is quoted.
 - **Ornela** (54): in synopses only.

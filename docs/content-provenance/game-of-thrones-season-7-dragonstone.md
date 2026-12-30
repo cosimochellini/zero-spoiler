@@ -46,9 +46,7 @@ episode, show only.
   (64), at the Tarlys' execution in "Eastwatch" (65) and at the dragonpit in
   "The Dragon and the Wolf" (67). The synopses name him only in narration. His
   page quotes only his own lines, in 51 and 64, and neither says his name. The
-  Dothraki (language) and Bloodrider pages do not name him. The season-6 Meereen
-  inventory says he is "named aloud only in season 7"; none of these pages bears
-  that out.
+  Dothraki (language) and Bloodrider pages do not name him.
 - **Harrag** (first seen in 62). The captain of one of Yara's surviving ships.
   He pulls Theon from the sea near Dragonstone in "The Queen's Justice" (63),
   lands with him on Dragonstone in "The Spoils of War" (64), and fights him on
@@ -64,7 +62,9 @@ episode, show only.
   "Dragonstone" (61, uncredited), and the ironborn crew of 64 and 67.
 - **Only mentioned on Dragonstone:** Rhaegar, Aerys II, Rhaella, Rickard and
   Torrhen Stark, Aegon I, Rhaenyra and the other figures of the Targaryen past
-  in the synopses and notes.
+  in the synopses and notes, and every other unfiled person the synopses and
+  notes only name (Howland Reed, Kinvara, Elia Sand, Daemon Sand, Arthur Dayne
+  and the rest of the histories).
 
 ## Other groups
 
