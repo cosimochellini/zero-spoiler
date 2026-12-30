@@ -84,7 +84,11 @@ import { inBooks, onScreen } from './media'
  * part: 37 for Arya XII, 31 for the inn of Arya XIII and 40 for the road
  * after it. Rorge and Biter have no show record (#1490), so the show's 37
  * leaves them unnamed, and the harbour and the Braavosi captain stay
- * unnamed in both media.
+ * unnamed in both media. Sally, the farmer's daughter of 33, is the show's
+ * alone (#2601), so her one story is a show story at her own pair, 33 /
+ * 344: a story's chapter is never below its record's, so the farm, which
+ * Sandor's telling orders at Arya XII, 209, sits at 344 here (#2605). Her
+ * father stays unnamed, and her story says nothing of season 7.
  *
  * Essos and Meereen (#1778) file one new character, Oznak zo Pahl, the
  * books' alone, whose one story is a book story at his gate, 33 / 201.
@@ -198,6 +202,17 @@ export const season4Chronicles = {
       {
         it: 'La notte in cui muore re [[joffrey-baratheon|Joffrey]], Oswell aspetta su una piccola barca alla riva del fiume e porta [[sansa-stark|Sansa Stark]] e ser [[dontos-hollard|Dontos]] fino alla nave di [[petyr-baelish|Petyr Baelish]]. Nelle Dita aiuta a portare a terra Sansa e Petyr. Alla torre Petyr lo fa avvicinare perché Sansa lo guardi bene, e lei lo riconosce come un Kettleblack. Petyr le racconta che, quando [[bronn|Bronn]], l’uomo di [[tyrion-lannister|Tyrion]], cercava spade da assoldare, è stato Petyr stesso a consigliare a Oswell di mandare i tre figli ad Approdo del Re, tra cui [[osmund-kettleblack|Osmund]].',
         en: 'On the night King [[joffrey-baratheon|Joffrey]] dies, Oswell waits in a skiff on the riverbank and rows [[sansa-stark|Sansa Stark]] and Ser [[dontos-hollard|Dontos]] out to [[petyr-baelish|Petyr Baelish]]’s ship. In the Fingers he helps row Sansa and Petyr ashore. At the tower Petyr calls him up so that Sansa can take a good look at him, and she knows him for a Kettleblack. Petyr tells her that when [[bronn|Bronn]], [[tyrion-lannister|Tyrion]]’s man, was hiring swords, it was Petyr who advised Oswell to send his three sons to King’s Landing, [[osmund-kettleblack|Osmund]] among them.',
+      },
+    ),
+  ],
+  // Arya and the Hound (#2605).
+  'sally': [
+    onScreen(
+      [33, 344],
+      { it: 'Lo stufato di coniglio', en: 'Rabbit stew' },
+      {
+        it: 'Sally vive con il padre in una fattoria delle Terre dei Fiumi. Sua madre è morta da tempo. Sally e il padre trovano [[arya-stark|Arya]] e [[sandor-clegane|Sandor]] sulla loro terra. Arya dice che Sandor è suo padre, un cavaliere al servizio di Casa Tully, e il padre di Sally li ospita per la notte e divide con loro il cibo. Racconta che Sally cucina lo stufato di coniglio come faceva sua madre. Offre anche a Sandor una paga perché resti a lavorare alla fattoria e a scacciare i predoni, e Sandor accetta. Al mattino le urla di Sally svegliano Arya: Sandor ha picchiato il padre di Sally e gli ha preso l’argento.',
+        en: 'Sally lives with her father on a farm in the Riverlands. Her mother died some time ago. Sally and her father come upon [[arya-stark|Arya]] and [[sandor-clegane|Sandor]] on their land. Arya says that Sandor is her father, a knight in the service of House Tully, and Sally’s father takes the two of them in for the night and shares his food. He says that Sally makes rabbit stew as her mother used to. He also offers Sandor pay to stay, work the farm and drive off raiders, and Sandor agrees. In the morning Sally’s screams wake Arya: Sandor has beaten Sally’s father and taken his silver.',
       },
     ),
   ],

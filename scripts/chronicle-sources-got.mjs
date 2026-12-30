@@ -9101,6 +9101,13 @@ export const GAME_OF_THRONES_SOURCES = {
       note: 'Show, his gate: the Wall synopsis (GOT410): Mance asking about the giant who got through the gate and never came out, Jon telling him the giant died at the inner gate at Grenn’s hands, Mag the Mighty named as king of the giants, the last of a line older than the First Men, Grenn from a farm, the toast. Episode 39’s synopsis (GOT409) has the giant lifting the outer gate and the brothers at the inner gate. His death step is 40 / 208; Jon X (site 217), which the episode adapts, orders it.',
     },
   },
+  // Arya and the Hound (#2605).
+  'sally': {
+    '33:344': {
+      source: `${SHOW}Sally`,
+      note: 'Show only, her gate: the Sally page (GOT403): her father, her mother dead some time ago, the two finding Sandor and Arya on their land, the shelter on the word of House Tully, the father’s fair pay for farm work and driving off raiders, Sandor agreeing, then overpowering him and taking his silver; its quote has the rabbit stew her mother made. The Breaker of Chains synopsis (GOT403): the farmer and his young daughter, Arya’s story of father and daughter and a knight in service of House Tully, the night and the shared meal, Arya waking to the daughter’s screams, the farmer assaulted and his silver taken. The Farmer page (GOT403) agrees. Nothing from GOT701. Her gate pair, 33 / 344: the books have no Sally, and a story’s chapter is never below its record’s, so 344 only orders it.',
+    },
+  },
   // The Wall (#1869).
   // Braavos (#1868).
 }
