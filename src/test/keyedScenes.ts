@@ -183,7 +183,6 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'the-singers-confession': 'sansa-stark robin-arryn',
     'an-offer-and-a-vote': 'jon-snow alliser-thorne',
     'learning-letters': 'gilly selyse-baratheon shireen-baratheon',
-    'the-false-wall': 'grey-worm daario-naharis',
     'the-closed-door': 'arya-stark jaqen-hghar',
     'a-viper-from-dorne': 'cersei-lannister kevan-lannister mace-tyrell',
     'into-the-canal': 'samwell-tarly dareon gilly xhondo',

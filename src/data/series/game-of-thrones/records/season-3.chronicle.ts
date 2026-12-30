@@ -357,7 +357,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [42, 215, 'the-false-wall'],
+      [42, 215],
       { it: 'Il falso muro', en: 'The false wall' },
       {
         it: '[[daario-naharis|Daario]] guida Verme Grigio alla casa di un Figlio dell’Arpia ritenuto responsabile dell’uccisione del soldato. Daario spiega di usare i Secondi Figli come spie in tutta Meereen, perché danno meno nell’occhio degli Immacolati e condividono i vizi dei loro informatori, poi pianta il pugnale in un falso muro e ferisce gravemente l’uomo nascosto dietro. Verme Grigio siede nel consiglio di [[daenerys-targaryen|Daenerys]] quando si discute del prigioniero, ed è presente quando il liberto che ha ucciso il prigioniero viene giustiziato. Quando scoppia una rivolta, Verme Grigio guida gli Immacolati che portano via Daenerys.',
@@ -601,7 +601,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [42, 215, 'the-false-wall'],
+      [42, 215],
       { it: 'Spie in città', en: 'Spies in the city' },
       {
         it: 'Daario guida [[grey-worm|Verme Grigio]] alla casa di un Figlio dell’Arpia ritenuto responsabile dell’uccisione del soldato. I suoi Secondi Figli, spiega Daario, sono spie migliori degli Immacolati, perché danno meno nell’occhio e condividono i vizi dei loro informatori. Per dimostrarlo, Daario pianta il pugnale in un falso muro e ferisce gravemente l’uomo nascosto dietro. Al consiglio di [[daenerys-targaryen|Daenerys]] Daario riferisce che il prigioniero sa ben poco. Quando un liberto del consiglio uccide il prigioniero, Daenerys fa decapitare il liberto da Daario in pubblico, e scoppia una rivolta.',
