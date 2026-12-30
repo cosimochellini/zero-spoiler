@@ -11,15 +11,15 @@ vi.mock(import('@tanstack/react-router'), async (importOriginal) => ({
 
 const ANCHOR = 'arc-water-seven-arc'
 
-/** The shelves scrolled to, in order: jsdom lays nothing out. */
-const scrolled: HTMLElement[] = []
+/** Each scroll, in order, with its options: jsdom lays nothing out. */
+const scrolled: { how: unknown[]; shelf: HTMLElement }[] = []
 
 /** The arc's shelf, added after the page, as the browser's network answers. */
 function addShelf(): HTMLElement {
   const shelf = document.createElement('section')
   shelf.id = ANCHOR
-  shelf.scrollIntoView = (): void => {
-    scrolled.push(shelf)
+  shelf.scrollIntoView = (...how: unknown[]): void => {
+    scrolled.push({ how, shelf })
   }
   document.body.append(shelf)
   return shelf
@@ -48,14 +48,14 @@ describe('useScrollToHashOnce', () => {
 
     const shelf = addShelf()
     await waitFor(() => {
-      expect(scrolled).toStrictEqual([shelf])
+      expect(scrolled).toStrictEqual([{ how: [], shelf }])
     })
 
     // Shelves read again after the bookmark moved are new elements.
     addShelf()
     await aTurn()
 
-    expect(scrolled).toStrictEqual([shelf])
+    expect(scrolled).toStrictEqual([{ how: [], shelf }])
   })
 
   it('leaves a restored position alone: Back and a reload', async () => {
