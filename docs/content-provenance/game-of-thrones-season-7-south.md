@@ -48,7 +48,8 @@ Counts: 1 filed, 4 pending, the rest omitted or other groups'.
   56, played there by Freddie Stroma). The pages read disagree on where his name
   is first said:
   - Episode 62's Behind the scenes gives the naming above, the one explicit
-    signal in 62.
+    signal in 62. The signal is in the episode page's Behind the scenes, not its
+    Synopsis, which does not mention Dickon.
   - His own page has Jaime call him "Rickard" in 62 without saying that Dickon
     answers, and has Dickon correct a second wrong name, "Rickon", on the ride
     back from Highgarden in "The Spoils of War" (64). Episode 64's notes confirm
@@ -106,8 +107,8 @@ episode, show only.
   never said in dialogue and comes from HBO's viewer's guide; the season-6
   Riverlands and Iron Islands inventory omitted her for the same reason.
 - **Only mentioned, past the window:** Archie and William, Lannister soldiers
-  killed on the Goldroad (64, listed among its Deaths), whom Craya names only in
-  "Winterfell" (68).
+  killed on the Goldroad (64, listed among its Deaths), whom Craya and Dirah
+  name only in "Winterfell" (68).
 - **Descriptors and collectives:** the Freys who die at the feast (credited as
   "a poisoned Frey" and "a Frey Lord"), the serving girl, the other Lannister
   soldiers of 61, the Crossroads Inn patrons (62), the wolves of Nymeria's pack
@@ -124,12 +125,13 @@ episode, show only.
 
 - **Tyene Sand** is filed for the books alone (`season-5.ts`). In "Stormborn"
   (62) she is at sea with her mother and sisters, and in "The Queen's Justice"
-  (63) she is a captive in King's Landing, where Cersei poisons her. No line any
-  page read quotes says her name: the synopses name her only in narration, and
-  Cersei's quoted line of 63 calls her "your daughter". Her show side was never
-  named to episode 60 either (the season-6 Dorne and Reach inventory). A show
-  side on her record is a step on an earlier record, so it is left to #2550's
-  follow-up, not added here.
+  (63) she is a captive in King's Landing, where Cersei poisons her. The one
+  naming signal found is reported speech in 63: Varys "informs her that Yara,
+  Ellaria, and Tyene were captured" (synopsis; first name only, owner check). No
+  quoted line says her name; Cersei's calls her "your daughter". 63 is the
+  candidate show gate: #2599. Her show side was never named to episode 60 either
+  (the season-6 Dorne and Reach inventory). A show side on her record is a step
+  on an earlier record, so it is left to #2550's follow-up, not added here.
 
 ## Other groups
 
