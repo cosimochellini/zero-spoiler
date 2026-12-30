@@ -4450,7 +4450,7 @@ export const season2Chronicles = {
     // Stage 3 (#1664), the books alone: the prologue of A Storm of Swords
     // (144).
     inBooks(
-      [21, 144, 'march-at-dawn'],
+      [21, 144],
       { it: 'Tornare alla Barriera', en: 'Fall back to the Wall' },
       {
         it: 'Sul Pugno dei Primi Uomini [[thoren-smallwood|Thoren Smallwood]] torna con la notizia che l’esercito dei bruti scende lungo il Fiumelatte, e vuole dargli battaglia. Ser Mallador Locke e ser Ottyn Wythers sono invece per ritirarsi alla Barriera. Il lord comandante [[jeor-mormont|Mormont]] decide di aspettare le pattuglie di [[jarman-buckwell|Jarman Buckwell]] e di [[qhorin-halfhand|Qhorin il Monco]]. Quella sera annuncia davanti al fuoco che all’alba marceranno in forze contro i bruti, e fa ripetere a tutti il giuramento.',
@@ -4914,7 +4914,7 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
-      [26, 174, 'over-the-top'],
+      [26, 174],
       { it: 'Il Corno di Joramun', en: 'The Horn of Joramun' },
       {
         it: 'Ygritte scala la Barriera con la banda di [[styr|Styr]] e [[jarl|Jarl]], i cui uomini fanno a gara per arrivare per primi. Molti precipitano, Jarl compreso, ma alcuni raggiungono la cima e calano lunghe scale di corda perché salgano gli altri. [[jon-snow|Jon]] vede che Ygritte ha le lacrime agli occhi. Lei gli spiega che non hanno mai trovato il Corno di Joramun: con quello avrebbero fatto crollare la Barriera senza combattere.',

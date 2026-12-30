@@ -168,16 +168,11 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'bastard-blood': 'jon-snow ghost-direwolf',
     'the-house-of-the-undying': 'daenerys-targaryen rakharo',
     // Stage 3: season 3 and A Storm of Swords to chapter 52 (#2529).
-    'march-at-dawn': 'jeor-mormont mallador-locke',
-    'what-a-warg-is': 'jon-snow mance-rayder',
     'to-the-crow': 'bran-stark jojen-reed',
     'always-the-artists': 'mance-rayder tormund',
     'follow-the-raven': 'bran-stark jojen-reed',
     'the-cave-under-the-wall': 'jon-snow ygritte',
-    'over-the-top': 'jon-snow ygritte',
     'a-gift-from-littlefinger': 'joffrey-baratheon ros',
-    'a-wife-and-a-mistress': 'tyrion-lannister shae',
-    'the-mill-in-the-storm': 'bran-stark shaggydog',
     'too-late': 'arya-stark sandor-clegane',
   },
 }

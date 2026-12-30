@@ -2021,7 +2021,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [22, 151, 'what-a-warg-is'],
+      [22, 151],
       { it: 'Che cos’è un warg', en: 'What a warg is' },
       {
         it: 'Jon marcia verso sud con l’esercito dei bruti. [[mance-rayder|Mance]] gli spiega che i suoi sono novanta clan, con sette lingue e molte rivalità, e che li ha uniti dicendo loro la verità: a nord della Barriera moriranno tutti. Poi lo porta da [[orell|Orell]], seduto con gli occhi rovesciati mentre un’aquila gira sopra di lui. Jon non sa cosa sia un warg, e [[ygritte|Ygritte]] se ne stupisce. Mance spiega che Orell entra nella mente degli animali e vede con i loro occhi. Orell dice di aver visto il Pugno dei Primi Uomini, e molti corvi morti.',
@@ -2069,7 +2069,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [26, 174, 'over-the-top'],
+      [26, 174],
       { it: 'In cima alla Barriera', en: 'Over the top' },
       {
         it: 'Jon guarda gli uomini di [[jarl|Jarl]] e quelli del Magnar fare a gara per arrivare per primi in cima alla Barriera. Molti scalatori precipitano e muoiono, Jarl compreso, ma alcuni arrivano in cima e calano lunghe scale di corda perché salgano gli altri. Jon vede che [[ygritte|Ygritte]] ha le lacrime agli occhi. Lei gli dice che non hanno mai trovato il Corno di Joramun, che avrebbe fatto crollare la Barriera senza combattere.',
@@ -2557,7 +2557,7 @@ export const season1Chronicles = {
     // adapts: Samwell I (162) for 21 and 22, Samwell II (177) for 23 and
     // 24. A book story sits at the episode that adapts its chapter.
     inBooks(
-      [21, 144, 'march-at-dawn'],
+      [21, 144],
       { it: 'In marcia all’alba', en: 'March at dawn' },
       {
         it: 'Sul Pugno dei Primi Uomini [[thoren-smallwood|Thoren Smallwood]] è tornato dall’esplorazione: l’esercito dei bruti scende lungo il Fiumelatte, e lui vuole dare battaglia. Ser Ottyn Wythers e ser [[mallador-locke|Mallador Locke]] preferirebbero ritirarsi alla Barriera. Jeor vuole prima aspettare le pattuglie di [[jarman-buckwell|Jarman Buckwell]] e di [[qhorin-halfhand|Qhorin il Monco]]. Poi, una sera, davanti al fuoco annuncia che all’alba marceranno in forze contro i bruti, a una decina di giorni di distanza. Ammette che potrebbero morire tutti, e fa ripetere ai suoi uomini il giuramento. Nella notte comincia a nevicare, e un corno suona tre volte.',
@@ -4452,7 +4452,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [27, 172, 'a-wife-and-a-mistress'],
+      [27, 172],
       { it: 'Una moglie e un’amante', en: 'A wife and a mistress' },
       {
         it: 'Tyrion teme le sue nozze. [[bronn|Bronn]] gli consiglia di sposare [[sansa-stark|Sansa]], dare un erede al padre e tenersi [[shae|Shae]] in disparte: due donne e un regno. Tyrion dubita che Shae sia d’accordo, e non gli piace l’idea di avere una moglie, un’amante e tutto il Nord che lo disprezzano. Bronn risponde che nessuno è amato da tutti. Shae dà ragione a Tyrion: quando sarà sposato, gli dice, non andrà più a letto con lui.',
@@ -10894,7 +10894,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [27, 172, 'a-wife-and-a-mistress'],
+      [27, 172],
       { it: 'Non dopo le nozze', en: 'Not after the wedding' },
       {
         it: 'Shae è la cameriera di [[sansa-stark|Sansa]], e ora Sansa deve sposare [[tyrion-lannister|Tyrion]]. [[bronn|Bronn]] dice a Tyrion che può prendere moglie, dare un erede al padre e continuare a vedere Shae di nascosto. Tyrion teme che lei non sarà d’accordo, e ha ragione. Quando Tyrion sarà sposato, gli dice Shae senza giri di parole, non andrà più a letto con lui.',
@@ -13990,7 +13990,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [29, 184, 'the-mill-in-the-storm'],
+      [29, 184],
       { it: 'Il mulino nella tempesta', en: 'The mill in the storm' },
       {
         it: 'Il gruppo di Bran attraversa il Dono, terre buone e deserte a sud della Barriera, e si ripara da un temporale in un mulino abbandonato. Fuori, i bruti catturano un vecchio che alleva cavalli. Il tuono spaventa [[hodor|Hodor]], che si mette a gridare, e Bran, cercando di farlo tacere, entra nella sua mente e lo fa svenire. Su insistenza di [[jojen-reed|Jojen]] entra poi in [[summer-direwolf|Estate]], che insieme a [[shaggydog|Cagnaccio]] uccide due bruti che minacciano il fratellastro di Bran, [[jon-snow|Jon]]; Jon riesce a fuggire. Quella notte Bran manda [[rickon-stark|Rickon]] all’Ultimo Focolare con [[osha|Osha]] e Cagnaccio, mentre lui intende passare la Barriera con i Reed.',
@@ -15296,7 +15296,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [29, 184, 'the-mill-in-the-storm'],
+      [29, 184],
       { it: 'Con Rickon', en: 'With Rickon' },
       {
         it: 'Cagnaccio è fuori dal mulino abbandonato dove il gruppo di [[bran-stark|Bran]] si ripara da un temporale. Insieme a [[summer-direwolf|Estate]], nella cui mente è entrato Bran, uccide due bruti che minacciano il fratellastro di Bran, [[jon-snow|Jon]], che riesce a fuggire. Quella notte Bran manda [[rickon-stark|Rickon]] all’Ultimo Focolare con [[osha|Osha]], e Cagnaccio parte con loro.',

@@ -402,9 +402,10 @@ describe('an arc page’s stories', () => {
       // Sandor backs her (the show's telling), and chapter 142, Jon VIII of
       // A Clash of Kings, where Ghost bites Qhorin and Jon cuts him down (the
       // books'). Season 3: episode 23, "Walk of Punishment", where Mance
-      // sends Tormund over the Wall with twenty men and Jon, and chapter 196, Arya XI of A Storm of Swords, where the Hound tells
-      // Arya that her mother and brother are already dead. The first filed
-      // telling is shown, with both subjects.
+      // sends Tormund over the Wall with twenty men and Jon, and chapter
+      // 196, Arya XI of A Storm of Swords, where the Hound tells Arya that
+      // her mother and brother are already dead. The first filed telling is
+      // shown, with both subjects.
       const [at, tellers] = sceneAt(count)
       const stories = thronesStories(season, at(count), locale)
 
