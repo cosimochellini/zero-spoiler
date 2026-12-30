@@ -11654,6 +11654,35 @@
       "Drawing: the placeholder bust until #2562 draws him."
     ]
   },
+  "weyland": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Weyland",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)"
+    ],
+    "unverified": [
+      "Show gate 61, \"Dragonstone\", his one scene: over his body the archmaester says \"Maester Weyland. A drinker's liver if ever I saw one\" (Game of Thrones Wiki, Weyland, quote cited to the episode). The episode's \"In Oldtown\" says only that Sam helps dissect a corpse (narration), and its notes call him \"Maester Weyland\". He is seen only dead, filed under the owner's ruling that a corpse named on screen counts as a character (2026-12-30, #2601); the Oldtown inventory (#2564) had omitted him as a bit part with that owner check. The episode was not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2601).",
+      "Show only: the books have no Weyland (the episode's notes). Chapter 344 only orders the record.",
+      "Log: the dissection and the archmaester's judgement that drink killed him (Weyland). The archmaester is not filed, so no text names him.",
+      "Italian: the name is kept: no Italian Wikipedia page or section has him, and its season-7 episode list does not name him.",
+      "Drawing: the placeholder bust until a drawing child draws him."
+    ]
+  },
+  "sally": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Sally",
+      "https://gameofthrones.fandom.com/wiki/Farmer",
+      "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)"
+    ],
+    "unverified": [
+      "Show gate 33, \"Breaker of Chains\": the farmer's line \"Sally here makes rabbit stew\" (Game of Thrones Wiki, Sally, quote cited to the episode), said to Sandor and Arya at his table. The episode's synopsis calls her only his young daughter. The stage-4 Arya and the Hound inventory (#1750) omitted her as a one-scene bit part with an owner check; she is filed under the owner's ruling that a corpse named on screen counts as a character (2026-12-30, #2601), at that naming. The episode was not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2601).",
+      "Deceased at 61, \"Dragonstone\": the Brotherhood, riding north with Sandor, find her and her father dead in their house, and Sandor and Thoros bury them (the episode's \"In the Riverlands\" and Sally). The synopsis names her there in narration only, and her page has Sandor say that Sally would still be alive in reported speech, so 61 is no gate.",
+      "Show only: the books have no Sally (her page, In the books). Chapter 344 only orders the record.",
+      "Log: the farm in the Riverlands, Arya's claim that Sandor is a Tully knight, the night's shelter and the robbery the next morning are the episode's synopsis; her dead mother and the rabbit stew are the farmer's line her page quotes.",
+      "Italian: the name is kept, as Italian Wikipedia's season-4 cast list writes it (\"Sally\"); no page or section has her.",
+      "Drawing: the placeholder bust; her death at 61 has no drawing of its own (waived in coverage.json)."
+    ]
+  },
   "henk": {
     "pending": true,
     "sources": [

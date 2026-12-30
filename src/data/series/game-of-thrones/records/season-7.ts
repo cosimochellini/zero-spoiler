@@ -113,6 +113,32 @@ export const season7: ThronesSaga = {
       ],
     },
     // #2561 end.
+    // #2601: a named corpse (owner, 2026-12-30: a corpse named on screen
+    // counts as a character). Every fact is the show's alone, told at the
+    // record's gate.
+    // "Dragonstone" (episode 61): at the Citadel Sam helps an archmaester
+    // dissect a corpse (the episode's "In Oldtown"). The archmaester puts
+    // the death down to drink (Game of Thrones Wiki, Weyland). He is not
+    // filed yet, so no text names him.
+    'weyland': {
+      role: { it: 'Maestro della Cittadella', en: 'Maester of the Citadel' },
+      log: {
+        it: 'È già morto. Alla Cittadella di Vecchia Città un arcimaestro seziona il suo corpo con l’aiuto di Samwell Tarly, e dal fegato giudica che beveva molto.',
+        en: 'He is already dead. At the Citadel in Oldtown an archmaester dissects his body with Samwell Tarly’s help, and judges from the liver that he drank heavily.',
+      },
+      status: [
+        { episode: 61, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 61,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Cittadella', en: 'The Citadel' },
+        },
+      ],
+    },
+    // #2601 end.
   },
   entries: [
     // #2551: the seventh stage's places. Each is a place season 7 first
@@ -219,6 +245,30 @@ export const season7: ThronesSaga = {
       visual: { art: 'rhaegar-targaryen', tint: 'wine' },
     },
     // #2561 end.
+    // #2601: a named corpse. Each record is the show's alone, and chapter
+    // 344 only orders it.
+    //
+    // "Dragonstone" (episode 61), his one scene: over his body the
+    // archmaester says "Maester Weyland. A drinker's liver if ever I saw
+    // one" (Game of Thrones Wiki, Weyland, quote cited to the episode). The
+    // episode's synopsis says only that Sam helps dissect a corpse. The
+    // Oldtown inventory (#2564) had omitted him as a bit part pending this
+    // ruling. The books have no Weyland. Italian: the name is kept, as no
+    // Italian Wikipedia page or section has him.
+    {
+      id: 'weyland',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 61,
+      revealedAtChapter: 344,
+      name: { it: 'Weyland', en: 'Weyland' },
+      summary: {
+        it: 'Un maestro della Cittadella, morto, il cui corpo viene sezionato da un arcimaestro.',
+        en: 'A dead maester of the Citadel, whose body an archmaester dissects.',
+      },
+      visual: { art: 'weyland', tint: 'ivory' },
+    },
+    // #2601 end.
   ],
 }
 

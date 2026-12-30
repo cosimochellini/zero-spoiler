@@ -820,6 +820,14 @@ placeholder bust until #2562 draws it. The season has no chronicles, so
 `coverage.json` waives their stories and the season's leads. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-north.md`.
 
+Two named corpses (#2601) follow the owner's ruling that a corpse named on
+screen counts as a character. Weyland, the maester the archmaester names over
+his body at the Citadel, opens dead at 61. Sally, the farmer's daughter Arya and
+the Hound meet in season 4, is filed in `season-4.ts` at 33, where her father
+names her, with her death at 61, where the Brotherhood find her body. Both show
+the placeholder bust, and `coverage.json` waives their stories and Sally's death
+drawing.
+
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). Their
 faction tags wait for the stage's factions child (#2573).
@@ -1408,17 +1416,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 497                                                                                     |
-| Characters             | 341                                                                                     |
+| Records                | 499                                                                                     |
+| Characters             | 343                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 7                                                                                       |
-| Line drawings          | 504, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
+| Line drawings          | 506, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
 | Chronicle stories      | 3091, for 338 characters                                                                |
-| Dated timelines        | 1735                                                                                    |
-| Affiliation steps      | 428                                                                                     |
-| Status steps           | 662                                                                                     |
+| Dated timelines        | 1739                                                                                    |
+| Affiliation steps      | 430                                                                                     |
+| Status steps           | 665                                                                                     |
 | Later visits to places | 53                                                                                      |
 
 <!-- End of the generated counts. -->

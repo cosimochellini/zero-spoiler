@@ -29,4 +29,7 @@ export const THRONES_STAGE_7_KEPT = {
   // section: Italian Wikipedia's season-7 episode list writes the name as it
   // is.
   'ned-umber': 'Ned Umber',
+  // #2601, the named corpse of the Citadel. No Italian page or section: the
+  // name is written as it is.
+  'weyland': 'Weyland',
 }

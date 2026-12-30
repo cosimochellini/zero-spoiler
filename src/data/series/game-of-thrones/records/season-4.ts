@@ -349,6 +349,41 @@ export const season4: ThronesSaga = {
         },
       ],
     },
+    // #2601: a named corpse of season 7, filed at her season-4 naming (owner,
+    // 2026-12-30: a corpse named on screen counts as a character). Every
+    // fact is the show's alone.
+    // Show only: her log is "Breaker of Chains"'s (episode 33). Arya and the
+    // Hound are seen on a farmer's land; Arya says the Hound is a knight in
+    // the service of House Tully, so the farmer takes them in for the night,
+    // and the next morning the Hound beats him and takes his silver (Game
+    // of Thrones Wiki, the episode's synopsis and Sally). That her mother is
+    // dead is the farmer's line her page quotes.
+    'sally': {
+      role: { it: 'Figlia di un contadino', en: 'A farmer’s daughter' },
+      log: {
+        it: 'È la figlia di un contadino delle Terre dei Fiumi. Sua madre è morta. Arya Stark e Sandor Clegane arrivano alla fattoria, Arya dice che Sandor è un cavaliere al servizio di Casa Tully e il contadino li ospita per la notte. Il contadino racconta che Sally cucina lo stufato di coniglio come faceva sua madre. La mattina dopo Sandor picchia il contadino e lo deruba del suo argento.',
+        en: 'She is the daughter of a farmer in the Riverlands. Her mother is dead. Arya Stark and Sandor Clegane come to the farm, Arya says that Sandor is a knight in the service of House Tully, and the farmer takes them in for the night. The farmer says that Sally makes rabbit stew as her mother did. The next morning Sandor beats the farmer and robs him of his silver.',
+      },
+      status: [
+        { episode: 33, chapter: 344, source: 'episode', value: 'alive' },
+        // "Dragonstone" (episode 61): the Brotherhood, riding north with
+        // Sandor, shelter at the farmhouse and find her and her father dead
+        // inside, and Sandor and Thoros bury them (Game of Thrones Wiki, the
+        // episode's "In the Riverlands", and Sally).
+        { episode: 61, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
+      // Smallfolk sworn to no house: the farmer only welcomes a man who bled
+      // for House Tully (Game of Thrones Wiki, Farmer, quote).
+      affiliation: [
+        {
+          episode: 33,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Nessuna casata', en: 'No house' },
+        },
+      ],
+    },
+    // #2601 end.
   },
   entries: [
     // #1747: King's Landing.
@@ -577,6 +612,29 @@ export const season4: ThronesSaga = {
       },
       visual: { art: 'saltpans', tint: 'teal' },
     },
+    // #2601: a named corpse of season 7, filed at her season-4 naming.
+    // Show: "Breaker of Chains" (episode 33), the farmer names her to Arya
+    // and the Hound: "Sally here makes rabbit stew" (Game of Thrones Wiki,
+    // Sally, quote cited to the episode). The episode's synopsis calls her
+    // only his young daughter. In "Dragonstone" (episode 61) the synopsis
+    // names her body in narration only, so 33 is her gate. The books have no
+    // Sally; chapter 344 only orders her. Italian: the name is kept, as
+    // Italian Wikipedia's season-4 cast list writes it; no page or section
+    // has her.
+    {
+      id: 'sally',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 33,
+      revealedAtChapter: 344,
+      name: { it: 'Sally', en: 'Sally' },
+      summary: {
+        it: 'La figlia di un contadino delle Terre dei Fiumi, nella cui fattoria Arya Stark e Sandor Clegane passano una notte.',
+        en: 'A farmer’s daughter in the Riverlands, at whose farm Arya Stark and Sandor Clegane spend a night.',
+      },
+      visual: { art: 'sally', tint: 'ocher' },
+    },
+    // #2601 end.
   ],
 }
 

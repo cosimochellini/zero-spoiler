@@ -280,6 +280,10 @@ export const DRAWINGS = {
   'ned-umber': PERSON,
   'lyanna-stark': PERSON,
   'rhaegar-targaryen': PERSON,
+  // #2601: the named corpses, Weyland at the Citadel and Sally, the
+  // season-4 farmer's daughter, until a drawing child draws them.
+  'weyland': PERSON,
+  'sally': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

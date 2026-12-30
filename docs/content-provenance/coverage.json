@@ -27,13 +27,15 @@
     "chronicle": {
       "ned-umber": "ruling:#2075",
       "lyanna-stark": "ruling:#2075",
-      "rhaegar-targaryen": "ruling:#2075"
+      "rhaegar-targaryen": "ruling:#2075",
+      "weyland": "ruling:#2075",
+      "sally": "ruling:#2075"
     },
     "arcFields": {
       "season-7:chronicle": "ruling:#2075",
       "season-7:relationships": "#2554"
     },
-    "deathDrawing": {},
+    "deathDrawing": { "sally": "#2553" },
     "leadsNamed": {
       "season-7:sansa-stark": "ruling:#2075",
       "season-7:arya-stark": "ruling:#2075",
