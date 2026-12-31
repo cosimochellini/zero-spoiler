@@ -66,6 +66,17 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
         it: 'I lord che governano le regioni dei Sette Regni, ognuno dal castello di una grande casata.',
       },
     },
+    // The show's alone (#2660): the North leaves the realm, and the king is
+    // hailed Lord of the Six Kingdoms, "The Iron Throne" (episode 73).
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: {
+        en: 'The lords who rule the regions of Westeros, each from the castle of a great house. The North has left the realm, and the rest are now the Six Kingdoms.',
+        it: 'I lord che governano le regioni di Westeros, ognuno dal castello di una grande casata. Il Nord ha lasciato il reame, e le altre regioni ora formano i Sei Regni.',
+      },
+    },
   ],
   seats: [
     {

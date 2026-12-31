@@ -76,9 +76,12 @@ const BRAAVOS = WEDDING.with(2, V)
 const GREAT_SEPT = BRAAVOS.with(0, V)
 const NO_ONE = GREAT_SEPT.with(2, 'gregor-clegane')
 const FALLEN = NO_ONE.with(2, V)
-// King Bran's guard: Brienne commands, and Podrick takes the first seat the
-// show left vacant.
-const BRANS = FALLEN.with(0, 'brienne-of-tarth').with(1, 'podrick-payne')
+// King Bran's guard, Brienne and Podrick alone: Podrick takes the first seat
+// the show left vacant, and Cersei's last knights leave the white.
+const BRANS = FALLEN.with(0, 'brienne-of-tarth')
+  .with(1, 'podrick-payne')
+  .with(3, V)
+  .with(5, V)
 
 describe('the Kingsguard', () => {
   it.each([
@@ -167,6 +170,20 @@ describe('the Kingsguard', () => {
     ),
   )('holds its season-8 seats in $locale at $at', ({ at, locale, seats }) => {
     expect(guardAt(at, locale)).toStrictEqual(seats)
+  })
+
+  it('unlinks Boros’s page from the white at 73, in the show alone', () => {
+    const seat = [{ id: 'kingsguard', title: 'Sworn brother' }]
+
+    expect(
+      seatLinksAt('boros-blount', { mode: 'episode', episode: 72 }),
+    ).toStrictEqual(seat)
+    expect(
+      seatLinksAt('boros-blount', { mode: 'episode', episode: 73 }),
+    ).toBeUndefined()
+    expect(
+      seatLinksAt('boros-blount', { mode: 'chapter', chapter: 344 }),
+    ).toStrictEqual(seat)
   })
 
   it.each([

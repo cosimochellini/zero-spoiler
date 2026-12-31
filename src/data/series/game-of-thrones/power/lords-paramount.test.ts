@@ -227,6 +227,21 @@ describe('the Lords Paramount', () => {
     expect(seatsAt(at, locale)).toStrictEqual(seats)
   })
 
+  it.each(LOCALES)(
+    'describes the Six Kingdoms from 73 alone in %s',
+    (locale) => {
+      const textAt = (at: Bookmark): string | undefined =>
+        powerPage(readerFor(THRONES.archive, at, locale)).bodies.find(
+          ({ id }) => id === 'lords-paramount',
+        )?.description
+      const [seven, six] = LORDS_PARAMOUNT.description
+
+      expect(textAt(episode(72))).toBe(seven.value[locale])
+      expect(textAt(episode(73))).toBe(six?.value[locale])
+      expect(textAt(chapter(344))).toBe(seven.value[locale])
+    },
+  )
+
   it('moves Winterfell from Jon to Sansa at 68', () => {
     const seat = [{ id: 'lords-paramount', title: 'Winterfell' }]
 

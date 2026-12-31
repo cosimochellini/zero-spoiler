@@ -131,3 +131,16 @@ seats her. Pages read:
 [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992),
 [Lord Commander of the Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=744930),
 [Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=748510).
+
+Bran's guard is Brienne and Podrick alone, as the Kingsguard page lists it under
+Bran I. So at 73 the two seats Cersei's guard still held in the show fall vacant
+too: Boros Blount's, and the one whose knight the show named only in "Two
+Swords" (31). Boros's record gets a show-only step at 73 that takes him out of
+the Kingsguard (`formerFactions`), with a matching `role` step.
+
+### Owner checks
+
+- **O12. Cersei's old guard at 73.** Boros, never dismissed in the show, leaves
+  the Kingsguard at 73 with no death filed: the episode does not name him, and
+  the earlier inventories declined to file one. Bran's guard is Brienne and
+  Podrick alone. If the owner rules otherwise, Boros keeps the seat to the end.

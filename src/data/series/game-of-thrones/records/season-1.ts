@@ -9438,6 +9438,19 @@ export const season1: ThronesSaga = {
             en: 'Knight of the Kingsguard',
           },
         },
+        // Stage 8 (#2660), the show's alone: King Bran's Kingsguard is
+        // Brienne and Podrick, "The Iron Throne" (episode 73), so he is no
+        // longer of it. The episode does not name him, so no death is filed.
+        // Chapter 344 only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Ex cavaliere della Guardia reale',
+            en: 'Former knight of the Kingsguard',
+          },
+        },
       ],
       log: {
         it: 'Fa parte della Guardia reale e veste il mantello bianco dei suoi confratelli. Presta servizio nella Fortezza Rossa, accanto al re.',
@@ -9472,6 +9485,14 @@ export const season1: ThronesSaga = {
           source: 'chapter',
           factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
+        },
+        // Stage 8 (#2660), the show's alone: see his role.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          formerFactions: ['kingsguard'],
+          value: { it: 'Ex Guardia reale', en: 'Formerly of the Kingsguard' },
         },
       ],
     },

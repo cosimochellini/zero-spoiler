@@ -42,7 +42,8 @@ function brother(told: Gated, ...holders: Holding[]): Seat {
  * death, through its status step (Gregor's, at 72), and King Bran's guard.
  * Season 7 (#2574) names no new knight and no Lord Commander. The finale
  * (#2660, owner ruling) names two at 73: Brienne as Lady Commander and
- * Podrick as a sworn brother. The scenes behind every pin are in
+ * Podrick as a sworn brother, and they are the whole of King Bran's guard, so
+ * Boros's seat and the unnamed knight's fall vacant there. The scenes behind every pin are in
  * `docs/content-provenance/game-of-thrones-ranks-kingsguard.md`.
  */
 export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
@@ -130,6 +131,10 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
         source: 'chapter',
         value: 'osmund-kettleblack',
       },
+      // The show alone: King Bran's guard is Brienne and Podrick (#2660),
+      // so Cersei's last knight leaves the white. No death is filed: the
+      // episode does not name him.
+      { ...BRANS_GUARD, value: null },
     ),
     brother(
       { revealedAtEpisode: 19, revealedAtChapter: 52 },
@@ -162,6 +167,8 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
       },
       { episode: 31, chapter: 115, source: 'chapter', value: null },
       { episode: 31, chapter: 123, source: 'chapter', value: 'balon-swann' },
+      // The show alone: the unnamed knight is not among King Bran's guard.
+      { ...BRANS_GUARD, value: null },
     ),
     // The books alone: the show never names a seventh knight.
     brother(
