@@ -173,8 +173,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 63,
     order: 344,
     words: {
-      en: 'the queen, and helps lead the army that takes Highgarden',
-      it: 'regina, e aiuta a guidare l’esercito che prende Alto Giardino',
+      en: 'the queen, and helped lead the army that took Highgarden',
+      it: 'ha aiutato a guidare l’esercito che ha preso Alto Giardino',
     },
   },
   {

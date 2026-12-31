@@ -186,9 +186,9 @@ first filed each, in its `south7` block: Jaime and Bronn in
 `season-1.relationships.ts`, Randyll in `season-2.relationships.ts` and Olenna
 in `season-3.relationships.ts`. Every fact is from the Game of Thrones Wiki's
 pages of "Stormborn" (62), "The Queen's Justice" (63), "The Spoils of War" (64)
-and "Eastwatch" (65), and of Olenna Tyrell, Randyll Tarly and Bronn, read
-through its API; no transcript, and no quote. New cards, by owner and episode (a
-card carried from the snapshot before is not listed):
+and "Eastwatch" (65), and of Olenna Tyrell, Randyll Tarly, Dickon Tarly and
+Bronn, read through its API; no transcript, and no quote. New cards, by owner
+and episode (a card carried from the snapshot before is not listed):
 
 | Owner   | Episode | New cards                                 |
 | ------- | ------- | ----------------------------------------- |

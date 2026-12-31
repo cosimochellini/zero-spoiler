@@ -12785,8 +12785,8 @@ const south7 = {
     character: 'olenna-tyrell',
     type: { en: 'Former liege lady', it: 'Ex signora' },
     summary: {
-      en: 'Olenna Tyrell, whose bannerman Randyll was. He has left her for the queen, and helps lead the army that takes Highgarden.',
-      it: 'Olenna Tyrell, di cui Randyll era alfiere. L’ha lasciata per la regina, e aiuta a guidare l’esercito che prende Alto Giardino.',
+      en: 'Olenna Tyrell, whose bannerman Randyll was. He left her for the queen, and helped lead the army that took Highgarden.',
+      it: 'Olenna Tyrell, di cui Randyll era alfiere. L’ha lasciata per la regina, e ha aiutato a guidare l’esercito che ha preso Alto Giardino.',
     },
   },
   raDickon63: {
