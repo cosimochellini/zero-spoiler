@@ -25,7 +25,7 @@ export const philosophersStone: PotterSaga = {
     visual: { art: 'philosophers-stone', tint: 'red' },
   },
   entries: [
-    // Books: he answers McGonagall by his name on the wall of Privet Drive. Show: the same night.
+    // Books: McGonagall says his name in Privet Drive. Show: the same night.
     {
       id: 'albus-dumbledore',
       kind: 'character',
@@ -137,7 +137,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'vernon-dursley', tint: 'wine' },
     },
-    // Books: Hagrid names the only place for wands. Show: Harry buys his wand.
+    // Books: his name is on the sign of his shop. Show: Harry buys his wand.
     {
       id: 'ollivander',
       kind: 'character',
@@ -165,7 +165,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'quirrell', tint: 'violet' },
     },
-    // Books: his mother says his name on the platform. Show: he meets Harry on the train; no source read says he is named at breakfast in episode 1.
+    // Books: he gives his name on the train. Show: he meets Harry on the train; no source read says he is named at breakfast in episode 1.
     {
       id: 'ron-weasley',
       kind: 'character',
@@ -249,7 +249,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'goyle', tint: 'teal' },
     },
-    // Books: his mother sends him through the barrier first. Show: he leads the first-years in episode 2; no source read says he is named at breakfast in episode 1.
+    // Books: Ron names him on the train, among his older brothers. Show: he leads the first-years in episode 2; no source read says he is named at breakfast in episode 1.
     {
       id: 'percy-weasley',
       kind: 'character',
@@ -277,7 +277,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'fred-weasley', tint: 'vermilion' },
     },
-    // Books: he gives his name at the barrier. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.
+    // Books: Fred jokes at the barrier that he is George. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.
     {
       id: 'george-weasley',
       kind: 'character',
@@ -302,7 +302,7 @@ export const philosophersStone: PotterSaga = {
       summary: { en: 'Ron’s younger sister.', it: 'La sorella minore di Ron.' },
       visual: { art: 'ginny-weasley', tint: 'flamingo' },
     },
-    // Books: Percy names him at the feast; who says his first name is not checked. Show: Ron says it at the feast.
+    // Books: Percy names him at the feast; his first name is first found at chapter 13. Show: Ron says it at the feast.
     {
       id: 'severus-snape',
       kind: 'character',
@@ -331,7 +331,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'filch', tint: 'sand' },
     },
-    // Books: Percy says his name on the way to the common room. Films: cut from the first one. Show: the wiki lists a mention in episode 2, which no page read describes.
+    // Books: the ghosts say his name before the Sorting. Films: cut from the first one. Show: the wiki lists a mention in episode 2, which no page read describes.
     {
       id: 'peeves',
       kind: 'character',
@@ -487,7 +487,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'leaky-cauldron', tint: 'ocher' },
     },
-    // Books: Hagrid names it on the way to London. Show: Harry and Hagrid visit it.
+    // Books: Hagrid names it in the hut, before they leave for London. Show: Harry and Hagrid visit it.
     {
       id: 'gringotts',
       kind: 'place',
@@ -688,7 +688,7 @@ export const philosophersStone: PotterSaga = {
           episode: 1,
           chapter: 1,
           film: 1,
-          value: { en: 'The boy who survived', it: 'Il bambino sopravvissuto' },
+          value: { en: 'The boy who lived', it: 'Il bambino sopravvissuto' },
         },
         {
           episode: 2,

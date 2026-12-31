@@ -276,7 +276,7 @@ export const enDictionary = {
   'characters.allOpen': 'Nothing is under fog. You can see every character.',
   'characters.pageTitle': 'Characters | {series} | Zero Spoiler',
   'characters.pageDescription':
-    '{series} characters, each hidden until the episode where they first appear.',
+    '{series} characters, each hidden until the point in the story where they first appear.',
   'characters.featuredTitle': 'Main characters',
   'characters.bookTitle': 'All characters',
   'characters.loading': 'Loading characters…',

@@ -53,12 +53,12 @@ also tells, are the earlier groups' leads.
   and affiliation the Citadel, all at 73. The log tells his season-7 scenes from
   his page, and the history Sam presents. The book's title is left out: the
   Italian dub's form was not heard. The books only speak of an Archmaester
-  Ebrose (his page's "In the books"), so chapter 344 only orders the record. He
-  shows the placeholder bust until #2656 draws him. Owner check, as the Oldtown
-  inventory left it: whether a line of 60, 61, 62, 63 or 65 says "Ebrose"; a
-  naming there would move the gate to it. The Appearances subpage of 60 lists
-  "Archmaester Ebrose" under Mentions without the {{Unnamed}} tag; if his name
-  is said at 60, the gate moves to 61.
+  Ebrose (his page's "In the books"), so chapter 344 only orders the record.
+  #2656 draws him as his history shut under a maester's chain. Owner check, as
+  the Oldtown inventory left it: whether a line of 60, 61, 62, 63 or 65 says
+  "Ebrose"; a naming there would move the gate to it. The Appearances subpage of
+  60 lists "Archmaester Ebrose" under Mentions without the {{Unnamed}} tag; if
+  his name is said at 60, the gate moves to 61.
 
 ## Other groups
 
