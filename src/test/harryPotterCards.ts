@@ -251,7 +251,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         7,
         [
           'ron-weasley: Friend',
-          'hermione-granger: First-year in his house',
+          'hermione-granger: Student in his house',
           'rubeus-hagrid: Man who tells him he is a wizard',
           'draco-malfoy: Boy whose friendship he refuses',
           'severus-snape: Teacher who stares at him',
@@ -261,7 +261,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         8,
         [
           'ron-weasley: Friend',
-          'hermione-granger: First-year in his house',
+          'hermione-granger: Student in his house',
           'rubeus-hagrid: Man who tells him he is a wizard',
           'draco-malfoy: Boy whose friendship he refuses',
           'severus-snape: Teacher who humiliates him',
@@ -313,7 +313,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         2,
         [
           'ron-weasley: Friend',
-          'hermione-granger: First-year in his house',
+          'hermione-granger: Student in his house',
           'rubeus-hagrid: Man who tells him he is a wizard',
           'draco-malfoy: Boy whose friendship he refuses',
           'severus-snape: Teacher who stares at him',
@@ -604,8 +604,8 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         7,
         [
           'neville-longbottom: Boy she helps',
-          'harry-potter: First-year in her house',
-          'ron-weasley: First-year in her house',
+          'harry-potter: Student in her house',
+          'ron-weasley: Student in her house',
         ],
       ],
       [
@@ -661,8 +661,8 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         2,
         [
           'neville-longbottom: Boy she helps',
-          'harry-potter: First-year in her house',
-          'ron-weasley: First-year in her house',
+          'harry-potter: Student in her house',
+          'ron-weasley: Student in her house',
         ],
       ],
     ],
@@ -686,7 +686,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         7,
         [
           'hermione-granger: Girl who helps him',
-          'harry-potter: First-year in his house',
+          'harry-potter: Student in his house',
         ],
       ],
       [
@@ -732,7 +732,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         2,
         [
           'hermione-granger: Girl who helps him',
-          'harry-potter: First-year in his house',
+          'harry-potter: Student in his house',
         ],
       ],
     ],
@@ -870,7 +870,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
           'fred-weasley: Younger brother',
           'george-weasley: Younger brother',
           'ginny-weasley: Younger sister',
-          'harry-potter: First-year in his house',
+          'harry-potter: Student in his house',
         ],
       ],
     ],
@@ -882,7 +882,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
           'fred-weasley: Younger brother',
           'george-weasley: Younger brother',
           'ginny-weasley: Younger sister',
-          'harry-potter: First-year in his house',
+          'harry-potter: Student in his house',
         ],
       ],
     ],
@@ -894,7 +894,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
           'fred-weasley: Younger brother',
           'george-weasley: Younger brother',
           'ginny-weasley: Younger sister',
-          'harry-potter: First-year in his house',
+          'harry-potter: Student in his house',
         ],
       ],
     ],
@@ -1131,7 +1131,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         7,
         [
           'percy-weasley: Prefect he ignores',
-          'neville-longbottom: First-year he hits',
+          'neville-longbottom: Boy he hits',
         ],
       ],
       [
@@ -1140,7 +1140,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
           'filch: Caretaker he annoys',
           'harry-potter: Pupil he gives away',
           'percy-weasley: Prefect he ignores',
-          'neville-longbottom: First-year he hits',
+          'neville-longbottom: Boy he hits',
         ],
       ],
       [
@@ -1149,7 +1149,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
           'filch: Caretaker he annoys',
           'harry-potter: Pupil who tricks him',
           'percy-weasley: Prefect he ignores',
-          'neville-longbottom: First-year he hits',
+          'neville-longbottom: Boy he hits',
         ],
       ],
     ],

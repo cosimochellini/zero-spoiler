@@ -29182,6 +29182,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2046075",
       "contentSha256": "5e3ee38c5d0356e94019e96d2c2c7538bc982ca360dc9217703112f4e0b492a0"
     },
+    "hp-en-Head_of_Hogwarts_School_of_Witchcraft_and_Wizardry-2043157.json": {
+      "locale": "en",
+      "title": "Head of Hogwarts School of Witchcraft and Wizardry",
+      "revision": 2043157,
+      "revisionDate": "2026-12-15T15:52:24Z",
+      "url": "https://harrypotter.fandom.com/wiki/Head_of_Hogwarts_School_of_Witchcraft_and_Wizardry",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2043157",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2043157",
+      "contentSha256": "a8dea1dff40d0897b791b70c8278fc3b58f36ee2527a5ea9aa6e349c5b001bcd"
+    },
     "hp-en-Headmaster's_office-2049151.json": {
       "locale": "en",
       "title": "Headmaster's office",

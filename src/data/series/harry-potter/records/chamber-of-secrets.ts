@@ -87,7 +87,7 @@ export const chamberOfSecrets: PotterSaga = {
         },
       ],
       log: {
-        en: 'Harry finds him on the bed in his room. He asks Harry not to go back to Hogwarts.',
+        en: 'Harry finds him on the bed in his own room. He asks Harry not to go back to Hogwarts.',
         it: 'Harry lo trova sul letto della propria camera. Chiede a Harry di non tornare a Hogwarts.',
       },
       status: [{ ...NOT_SHOWN, chapter: 19, film: 2, value: 'alive' }],
