@@ -302,7 +302,7 @@ export const philosophersStone: PotterSaga = {
       summary: { en: 'Ron’s younger sister.', it: 'La sorella minore di Ron.' },
       visual: { art: 'ginny-weasley', tint: 'flamingo' },
     },
-    // Books: Percy names him at the feast; who says his first name is not checked. Show: Ron says it at the feast.
+    // Books: Percy names him at the feast; his first name is first found at chapter 13. Show: Ron says it at the feast.
     {
       id: 'severus-snape',
       kind: 'character',
@@ -688,7 +688,7 @@ export const philosophersStone: PotterSaga = {
           episode: 1,
           chapter: 1,
           film: 1,
-          value: { en: 'The boy who survived', it: 'Il bambino sopravvissuto' },
+          value: { en: 'The boy who lived', it: 'Il bambino sopravvissuto' },
         },
         {
           episode: 2,

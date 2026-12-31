@@ -271,7 +271,7 @@ export const itDictionary: Dictionary = {
   'characters.allOpen': 'Non c’è niente nella nebbia: vedi tutti i personaggi.',
   'characters.pageTitle': 'Personaggi | {series} | Zero Spoiler',
   'characters.pageDescription':
-    'I personaggi di {series}, ognuno nascosto fino all’episodio in cui compare per la prima volta.',
+    'I personaggi di {series}, ognuno nascosto fino al punto della storia in cui compare per la prima volta.',
   'characters.featuredTitle': 'Personaggi principali',
   'characters.bookTitle': 'Tutti i personaggi',
   'characters.loading': 'Caricamento dei personaggi…',

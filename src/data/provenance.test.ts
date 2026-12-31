@@ -248,7 +248,7 @@ const PROVENANCE: Provenance[] = [
     wikis: { 'hp-': 'harrypotter.fandom.com' },
     records: {
       ledger: potterEvidence,
-      hosts: ['harrypotter.fandom.com', 'it.wikipedia.org'],
+      hosts: ['harrypotter.fandom.com', 'it.wikipedia.org', 'en.wikiquote.org'],
     },
   },
 ]

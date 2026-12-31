@@ -18,6 +18,11 @@ pinned in `sources.json` under `hp-en-`.
   not opened. The book gates come from the wiki's chapter summaries and from
   knowledge of the text. `harry-potter.json` lists each open point under
   `unverified`, for a hand check.
+- **Checked again** on 2026-12-31 for #2693, against the book lines the Harry
+  Potter Wiki quotes and the first film's dialogue on English Wikiquote
+  (revisions 4011107, the film, and 4072622, the book). Of 111 open points, 49
+  are settled, listed in "Points settled". The other 62 stay in
+  `harry-potter.json`.
 - **Italian names** follow the dub of the films (requester's choice, #2576). The
   show's Italian dub uses other names for some of the cast. Peeves is not in the
   films, so he has the books' name.
@@ -46,7 +51,7 @@ pinned in `sources.json` under `hp-en-`.
 | Fred Weasley / Fred Weasley (`fred-weasley`)                                                      | character | 6       | 2            | 1        | Books: his mother calls him at the barrier. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.                               |
 | George Weasley / George Weasley (`george-weasley`)                                                | character | 6       | 2            | 1        | Books: he gives his name at the barrier. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.                                  |
 | Ginny Weasley / Ginny Weasley (`ginny-weasley`)                                                   | character | 6       | 2            | 1        | Books: her mother says her name on the platform. Show: with her mother at the station.                                                                               |
-| Severus Snape / Severus Piton (`severus-snape`)                                                   | character | 7       | 2            | 1        | Books: Percy names him at the feast; who says his first name is not checked. Show: Ron says it at the feast.                                                         |
+| Severus Snape / Severus Piton (`severus-snape`)                                                   | character | 7       | 2            | 1        | Books: Percy names him at the feast; his first name is first found at chapter 13. Show: Ron says it at the feast.                                                    |
 | Filch / Gazza (`filch`)                                                                           | character | 7       | not told yet | 1        | Books: Dumbledore names him at the feast. Films: the caretaker of the first film. Show: seen at the feast in episode 2, not named by any source read.                |
 | Peeves / Pix (`peeves`)                                                                           | character | 7       | not told yet | not told | Books: Percy says his name on the way to the common room. Films: cut from the first one. Show: the wiki lists a mention in episode 2, which no page read describes.  |
 | Flitwick / Vitious (`flitwick`)                                                                   | character | 9       | not told yet | 1        | Books: McGonagall says his name at his classroom door. Films: the teacher of the feather lesson. Show: seen at the feast in episode 2, not named by any source read. |
@@ -96,6 +101,42 @@ not tell it.
 
 A text with no date is read in all three media, so it says only what each of
 them tells, and what still holds at the end of the first film.
+
+## Points settled
+
+The book was still not opened: each line below is one a wiki quotes, or its
+summary of that chapter.
+
+- **Book gates.** For 34 of the 39 records the wiki quotes, or its summary of
+  the gate's chapter tells, the scene that names them. Still open: Petunia,
+  Vernon, Filch, Gryffindor and Ravenclaw.
+  - Chapter 1: McGonagall says Dumbledore's name, he greets her as Professor
+    McGonagall and says Voldemort's and Hagrid's, and Vernon says Dudley's.
+  - Chapters 3 to 5: the address on the letters, Hagrid's words in the hut, and
+    his lines in London. Draco names Slytherin, and Hagrid Hufflepuff.
+  - Chapter 6: the family's lines on the platform, and the introductions on the
+    train.
+  - Chapters 7 to 15: McGonagall's welcome, Dumbledore's notices, the ghosts on
+    Peeves, and Bane's words to Firenze. Flitwick is named from chapter 8, so
+    chapter 9 is not early. The forest is named from chapter 7, so chapter 15 is
+    not early.
+- **Snape's house.** Ron says it at breakfast before the first Potions lesson,
+  chapter 8.
+- **Voldemort alive.** Firenze leads Harry to it, chapter 15 and the first film.
+- **Quirrell's turban.** Chapter 7. The wiki's pages on how the film and the
+  show differ from the book both say so, against its summary of chapter 5.
+- **Quirrell's death.** The film shows it. In chapter 17 Dumbledore tells Harry
+  that Voldemort left him to die.
+- **The Remembrall.** Glass with smoke inside, chapter 9.
+- **The first film.** Petunia says she always knew and calls her sister a freak.
+  Dudley sees the snake move and shoves Harry aside. Hermione hears Ron call her
+  a nightmare. Ron says that Fred and George are on the team, as Beaters.
+- **The show.** Petunia says Harry's name to Vernon in episode 1. The list of
+  what appears in episode 2 has the enchanted ceiling.
+- **First names.** Four records open with a first name or a surname the books
+  give later: Rubeus and Minerva (chapter 4, filed at 1), Longbottom (found from
+  chapter 7, filed at 6) and Severus (chapter 13, filed at 7). A record's name
+  has no date, so they stay open in `harry-potter.json` until that is decided.
 
 ## Left out
 
