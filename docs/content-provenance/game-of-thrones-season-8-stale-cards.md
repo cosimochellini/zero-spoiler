@@ -115,12 +115,12 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## bronn
 
-| Card on            | Opened | Status        | Reason                                                                                  |
-| ------------------ | ------ | ------------- | --------------------------------------------------------------------------------------- |
-| daenerys-targaryen | 64     | changed at 71 | Bronn takes Tyrion’s offer of Highgarden and bets on Daenerys (71): “Enemy queen” ends. |
-| jaime-lannister    | 67     | still true    | “Friend”; the 67 scene on the walls is finished.                                        |
-| tyrion-lannister   | 67     | changed at 73 | “Tyrion, Daenerys’s Hand”: Tyrion resigns as Hand of the Queen (73).                    |
-| podrick-payne      | 67     | changed at 73 | Podrick is a knight (73): “Brienne’s squire” ends.                                      |
+| Card on            | Opened | Status        | Reason                                                                                                                                               |
+| ------------------ | ------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| daenerys-targaryen | 64     | changed at 71 | Bronn takes Tyrion’s offer of Highgarden and bets on Daenerys (71): “Enemy queen” ends.                                                              |
+| jaime-lannister    | 67     | still true    | “Friend”: Bronn takes Cersei’s offer at 68 but never carries it out; he spares Jaime and Tyrion at 71 and is paid instead, so the friendship stands. |
+| tyrion-lannister   | 67     | changed at 73 | “Tyrion, Daenerys’s Hand”: Tyrion resigns as Hand of the Queen (73).                                                                                 |
+| podrick-payne      | 67     | changed at 73 | Podrick is a knight (73): “Brienne’s squire” ends.                                                                                                   |
 
 ## cersei-lannister
 
@@ -233,13 +233,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## jaime-lannister
 
-| Card on          | Opened | Status        | Reason                                                                                      |
-| ---------------- | ------ | ------------- | ------------------------------------------------------------------------------------------- |
-| cersei-lannister | 67     | changed at 72 | Jaime dies (72): “Queen” and “the queen” after Cersei’s death.                              |
-| tyrion-lannister | 67     | still true    | Brother; the 67 scene is finished.                                                          |
-| brienne-of-tarth | 67     | still true    | “Old companion” and the Dragonpit scene hold; their later nights (71) do not contradict it. |
-| euron-greyjoy    | 67     | still true    | “Rival”; the Dragonpit scene is finished.                                                   |
-| bronn            | 67     | still true    | “Friend”; the 67 scene on the walls is finished.                                            |
+| Card on          | Opened | Status        | Reason                                                                                                                                               |
+| ---------------- | ------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| cersei-lannister | 67     | changed at 72 | Jaime dies (72): “Queen” and “the queen” after Cersei’s death.                                                                                       |
+| tyrion-lannister | 67     | still true    | Brother; the 67 scene is finished.                                                                                                                   |
+| brienne-of-tarth | 67     | still true    | “Old companion” and the Dragonpit scene hold; their later nights (71) do not contradict it.                                                          |
+| euron-greyjoy    | 67     | still true    | “Rival”; the Dragonpit scene is finished.                                                                                                            |
+| bronn            | 67     | still true    | “Friend”: Bronn takes Cersei’s offer at 68 but never carries it out; he spares Jaime and Tyrion at 71 and is paid instead, so the friendship stands. |
 
 ## jon-snow
 

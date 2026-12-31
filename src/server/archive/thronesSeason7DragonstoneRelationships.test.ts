@@ -1312,8 +1312,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 62,
     order: 344,
     words: {
-      en: 'on Tyrion’s plan, her fleet is to take the Dornish home',
-      it: 'piano di Tyrion, la sua flotta deve riportare a casa i dorniani',
+      en: 'on Tyrion’s plan, Yara’s fleet is to take the Dornish home',
+      it: 'piano di Tyrion, la flotta di Yara deve riportare a casa i dorniani',
     },
   },
   {

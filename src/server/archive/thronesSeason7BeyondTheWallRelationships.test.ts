@@ -375,7 +375,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'At Winterfell Tormund flirts with her while she spars with Podrick',
-      it: 'A Grande Inverno Tormund flirta con lei mentre si allena con Podrick',
+      it: 'A Grande Inverno Tormund flirta con lei mentre lei si allena con Podrick',
     },
   },
   {

@@ -172,7 +172,7 @@ const PINS: StalePin[] = [
     type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
     words: {
       en: 'still a sellsword in Jaime’s service',
-      it: 'quando è ancora un mercenario al servizio di Jaime',
+      it: 'ancora un mercenario al servizio di Jaime quando Podrick lo ritrova',
     },
     retyped: false,
   },
@@ -1259,6 +1259,15 @@ describe.each(LOCALES)(
       ({ owner, person, at, type }) => {
         expect(typeOn([owner, person], ['episode', at], locale)).toBe(
           type[locale],
+        )
+      },
+    )
+
+    it.each(PINS.filter(({ words }) => words?.[locale] === undefined))(
+      'keeps $owner’s words on $person across the episode-$at retype',
+      ({ owner, person, at }) => {
+        expect(cardOn([owner, person], ['episode', at], locale)).toBe(
+          cardOn([owner, person], ['episode', at - 1], locale),
         )
       },
     )

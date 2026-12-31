@@ -13155,16 +13155,16 @@ const dragonstone7 = {
     character: 'daenerys-targaryen',
     type: { en: 'Ally', it: 'Alleata' },
     summary: {
-      en: 'The dragon queen, whom Yara backs with her ships. At the council on Dragonstone Yara urges an attack on King’s Landing at once; on Tyrion’s plan, her fleet is to take the Dornish home.',
-      it: 'La regina dei draghi, che Yara sostiene con le sue navi. Al consiglio a Roccia del Drago Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la sua flotta deve riportare a casa i dorniani.',
+      en: 'The dragon queen, whom Yara backs with her ships. At the council on Dragonstone Yara urges an attack on King’s Landing at once; on Tyrion’s plan, Yara’s fleet is to take the Dornish home.',
+      it: 'La regina dei draghi, che Yara sostiene con le sue navi. Al consiglio a Roccia del Drago Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la flotta di Yara deve riportare a casa i dorniani.',
     },
   },
   asDaenerys73: {
     character: 'daenerys-targaryen',
     type: { en: 'Late ally', it: 'Alleata defunta' },
     summary: {
-      en: 'Daenerys Targaryen, whom Yara backed with her ships. At the council on Dragonstone Yara urges an attack on King’s Landing at once; on Tyrion’s plan, her fleet is to take the Dornish home.',
-      it: 'Daenerys Targaryen, che Yara sosteneva con le sue navi. Al consiglio a Roccia del Drago Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la sua flotta deve riportare a casa i dorniani.',
+      en: 'Daenerys Targaryen, whom Yara backed with her ships. At the council on Dragonstone Yara urges an attack on King’s Landing at once; on Tyrion’s plan, Yara’s fleet is to take the Dornish home.',
+      it: 'Daenerys Targaryen, che Yara sosteneva con le sue navi. Al consiglio a Roccia del Drago Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la flotta di Yara deve riportare a casa i dorniani.',
     },
   },
   asEuron63: {

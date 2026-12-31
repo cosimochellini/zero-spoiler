@@ -1809,16 +1809,16 @@ const north7 = {
     character: 'sansa-stark',
     type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
     summary: {
-      en: 'Jon’s half-sister, who is with him when Wolkan brings Cersei’s letter, and warns him not to underestimate Cersei.',
-      it: 'La sorellastra di Jon, che è con lui quando Wolkan porta la lettera di Cersei, e lo avverte di non sottovalutare Cersei.',
+      en: 'Jon’s half-sister, who is with him when Wolkan brings Cersei’s letter, and warns Jon not to underestimate Cersei.',
+      it: 'La sorellastra di Jon, che è con lui quando Wolkan porta la lettera di Cersei, e avverte Jon di non sottovalutare Cersei.',
     },
   },
   woSansa73: {
     character: 'sansa-stark',
     type: { en: 'Queen in the North', it: 'Regina del Nord' },
     summary: {
-      en: 'Jon’s half-sister, who is with him when Wolkan brings Cersei’s letter, and warns him not to underestimate Cersei.',
-      it: 'La sorellastra di Jon, che è con lui quando Wolkan porta la lettera di Cersei, e lo avverte di non sottovalutare Cersei.',
+      en: 'Jon’s half-sister, who is with him when Wolkan brings Cersei’s letter, and warns Jon not to underestimate Cersei.',
+      it: 'La sorellastra di Jon, che è con lui quando Wolkan porta la lettera di Cersei, e avverte Jon di non sottovalutare Cersei.',
     },
   },
   woBran64: {

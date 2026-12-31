@@ -39338,7 +39338,7 @@ const north7 = {
     type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
     summary: {
       en: 'Bronn, still a sellsword in Jaime’s service when Podrick meets him again in King’s Landing. At the Dragonpit Podrick goes off with Bronn.',
-      it: 'Bronn, che Podrick ritrova ad Approdo del Re quando è ancora un mercenario al servizio di Jaime. Alla Fossa del Drago Podrick si allontana con Bronn.',
+      it: 'Bronn, ancora un mercenario al servizio di Jaime quando Podrick lo ritrova ad Approdo del Re. Alla Fossa del Drago Podrick si allontana con Bronn.',
     },
   },
   podTyrion67: {
@@ -47414,7 +47414,7 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "Winterfell" (68): Theon frees Yara from Euron’s ship,
-    // and jon has given up his crown to Daenerys.
+    // and Jon has given up his crown to Daenerys.
     {
       episode: 68,
       chapter: 344,

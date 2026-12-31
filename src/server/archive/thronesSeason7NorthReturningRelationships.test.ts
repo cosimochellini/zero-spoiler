@@ -1149,8 +1149,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 61,
     order: 344,
     words: {
-      en: 'warns him not to underestimate Cersei',
-      it: 'lo avverte di non sottovalutare Cersei',
+      en: 'warns Jon not to underestimate Cersei',
+      it: 'avverte Jon di non sottovalutare Cersei',
     },
   },
   {

@@ -6619,7 +6619,7 @@ const beyond7 = {
     type: { en: 'Woman he admires', it: 'Donna che ammira' },
     summary: {
       en: 'Sansa’s sworn sword. At Winterfell Tormund flirts with her while she spars with Podrick.',
-      it: 'La spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre si allena con Podrick.',
+      it: 'La spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre lei si allena con Podrick.',
     },
   },
   toBrienne73: {
@@ -6627,7 +6627,7 @@ const beyond7 = {
     type: { en: 'Woman he admires', it: 'Donna che ammira' },
     summary: {
       en: 'Brienne, then Sansa’s sworn sword. At Winterfell Tormund flirts with her while she spars with Podrick.',
-      it: 'Brienne, allora spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre si allena con Podrick.',
+      it: 'Brienne, allora spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre lei si allena con Podrick.',
     },
   },
   toJon65: {
