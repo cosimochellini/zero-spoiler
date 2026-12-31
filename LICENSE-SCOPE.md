@@ -40,8 +40,8 @@ checked; they do not establish provenance for every historical entry.
   [Italian Wikipedia](https://it.wikipedia.org/), **CC BY-SA 4.0**. Harry Potter
   is a series of books by J. K. Rowling, adapted into films by Warner Bros. and
   into a show by HBO; MIT grants no rights in any of them.
-- Game of Thrones is filed but not yet open and holds no archive text (#849).
-  Its sources are [A Wiki of Ice and Fire](https://awoiaf.westeros.org/) and the
+- Game of Thrones (#849) has these sources:
+  [A Wiki of Ice and Fire](https://awoiaf.westeros.org/) and the
   [Game of Thrones Wiki](https://gameofthrones.fandom.com/), both declaring **CC
   BY-SA 3.0 Unported** by default, the
   [Ice and Fire Wiki](https://iceandfire.fandom.com/) for book facts, under

@@ -234,6 +234,7 @@ const SITE_WORDS = {
     series: 'The wiki without spoilers',
     crews: 'Crews',
     houses: 'Houses',
+    schoolHouses: 'Houses',
     relationships: 'Relationships',
     nen: 'Nen',
   },
@@ -242,6 +243,7 @@ const SITE_WORDS = {
     series: 'La wiki senza spoiler',
     crews: 'Ciurme',
     houses: 'Casate',
+    schoolHouses: 'Case',
     relationships: 'Relazioni',
     nen: 'Nen',
   },
@@ -253,7 +255,7 @@ const SITE_CHIPS = {
   'one-piece': ['crews', 'relationships'],
   'hunter-x-hunter': ['relationships', 'nen'],
   'game-of-thrones': ['houses', 'relationships'],
-  'harry-potter': ['houses', 'relationships'],
+  'harry-potter': ['schoolHouses', 'relationships'],
 }
 
 /** The bookmark: a ribbon hung from the top edge, the open part before it. */
@@ -306,7 +308,7 @@ function hubCardHtml(locale) {
     const art = drawingSvg(
       { strokes: EMBLEMS[slug] ?? [], tint: 'accent' },
       own,
-      { x: 0, y: 0, width: 72, height: 90 },
+      { x: 0, y: 0, width: 64, height: 80 },
     )
     return `<div class="tile" style="background:${own.paper};border-color:${own.rule}"><div class="art">${art}</div><p style="color:${own.ink}">${escapeHtml(description.name[locale])}</p></div>`
   })
@@ -326,7 +328,7 @@ function hubCardHtml(locale) {
       `.top{position:absolute;left:33px;top:118px}`,
       `.tiles{position:absolute;left:32px;bottom:30px;display:flex;gap:10px}`,
       `.tile{width:102px;height:128px;box-sizing:border-box;border:1px solid;border-radius:4px;display:flex;flex-direction:column;align-items:center;padding:8px 8px 10px}`,
-      `.tile .art{width:72px;height:90px}`,
+      `.tile .art{width:64px;height:80px}`,
       `.tile p{margin:auto 0 0;align-self:flex-start;font:800 12.5px/1.1 'Bricolage Grotesque',sans-serif;letter-spacing:-0.01em}`,
     ].join(''),
   )
