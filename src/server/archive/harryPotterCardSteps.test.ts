@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Medium } from '~/lib/progress/spoiler'
 import { type CardStep, HARRY_POTTER_CARD_PAGES } from '~/test/harryPotterCards'
+import { UNWRITTEN } from '~/test/harryPotterSecondStory'
 import { loadedSeries } from '~/test/series'
 
 import { relationshipsPage } from './pages.server'
@@ -36,9 +37,6 @@ function stepsOf(owner: string, medium: Medium): CardStep[] {
   }
   return steps
 }
-
-// The second story's cards and stories come with #2687 and #2688.
-const UNWRITTEN = new Set(['dobby', 'gilderoy-lockhart'])
 
 describe('Harry Potter card pages', () => {
   it('lists every character', () => {
