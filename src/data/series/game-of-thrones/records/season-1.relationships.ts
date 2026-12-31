@@ -38737,8 +38737,16 @@ const north7 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'Her half-brother, away at Dragonstone. When Lord Glover and Lord Royce say the King in the North should be in the North, Sansa answers that Jon is their king and that she rules in his name.',
-      it: 'Il suo fratellastro, lontano a Roccia del Drago. Quando lord Glover e lord Royce dicono che il Re del Nord dovrebbe stare nel Nord, Sansa risponde che il loro re è Jon e che lei governa in suo nome.',
+      en: 'Her half-brother, away from Winterfell. When Lord Glover and Lord Royce say the King in the North should be in the North, Sansa answers that Jon is their king and that she rules in his name.',
+      it: 'Il suo fratellastro, lontano da Grande Inverno. Quando lord Glover e lord Royce dicono che il Re del Nord dovrebbe stare nel Nord, Sansa risponde che il loro re è Jon e che lei governa in suo nome.',
+    },
+  },
+  saJon67: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Her half-brother, who has pledged himself to Daenerys. Sansa feels betrayed, and Petyr suggests that she would rule better than Jon.',
+      it: 'Il suo fratellastro, che si è schierato con Daenerys. Sansa si sente tradita, e Petyr insinua che lei governerebbe meglio di Jon.',
     },
   },
   saArya66: {
@@ -39221,10 +39229,10 @@ const north7 = {
   },
   yrPetyr67: {
     character: 'petyr-baelish',
-    type: { en: 'Lord Protector', it: 'Lord Protettore' },
+    type: { en: 'Accused', it: 'Accusato' },
     summary: {
-      en: 'Littlefinger, on trial in Winterfell’s great hall. Petyr orders Yohn to take him to safety, and Yohn refuses.',
-      it: 'Ditocorto, sotto processo nella sala grande di Grande Inverno. Petyr ordina a Yohn di portarlo al sicuro, e Yohn rifiuta.',
+      en: 'Littlefinger, on trial in Winterfell’s great hall. Petyr orders Yohn to take him to safety, and Yohn refuses, then watches him die.',
+      it: 'Ditocorto, sotto processo nella sala grande di Grande Inverno. Petyr ordina a Yohn di portarlo al sicuro, e Yohn rifiuta, poi lo guarda morire.',
     },
   },
   // Hot Pie and Nymeria, the show: Arya's road north in "Stormborn" (62).
@@ -43921,7 +43929,7 @@ export const season1Relationships = {
         north7.saPetyr67,
         north7.saArya67,
         north7.saBran67,
-        north7.saJon65,
+        north7.saJon67,
         north7.saBrienne66,
       ],
     },
@@ -47229,7 +47237,8 @@ export const season1Relationships = {
         north6.rgTheon301,
       ],
     },
-    // Season 7, the show (#2615): Jon's councils at 61 and 62, Sansa's at 65.
+    // Season 7, the show (#2615): Jon's councils at 61 and 62, Sansa's at 65;
+    // Petyr's card leaves the page at 67, his trial.
     {
       episode: 61,
       chapter: 344,
@@ -47249,6 +47258,17 @@ export const season1Relationships = {
       value: [
         north7.rgSansa65,
         north7.rgPetyr65,
+        north7.rgJon62,
+        north7.rgLyanna61,
+        north6.rgRobb57,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.rgSansa65,
         north7.rgJon62,
         north7.rgLyanna61,
         north6.rgRobb57,

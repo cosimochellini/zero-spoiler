@@ -12721,7 +12721,7 @@ const north7 = {
   },
   meBran64: {
     character: 'bran-stark',
-    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    type: { en: 'Former companion', it: 'Ex compagno di viaggio' },
     summary: {
       en: 'Bran, safe at Winterfell. Meera comes to say goodbye: she is going home to her family before the dead come. When he only thanks her, she tells him that he died in the cave, and leaves.',
       it: 'Bran, al sicuro a Grande Inverno. Meera viene a salutarlo: torna dalla sua famiglia prima che arrivino i morti. Quando lui si limita a ringraziarla, lei gli dice che è morto nella grotta, e se ne va.',

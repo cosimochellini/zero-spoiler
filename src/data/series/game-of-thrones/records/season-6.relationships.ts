@@ -1821,6 +1821,14 @@ const north7 = {
       it: 'Ditocorto, che chiede a Wolkan se ciò che ha in mano sia l’unica copia. Wolkan gli assicura di sì.',
     },
   },
+  woPetyr67: {
+    character: 'petyr-baelish',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Littlefinger, on trial in Winterfell’s great hall. Wolkan is there when Sansa sentences him to death and Arya cuts his throat.',
+      it: 'Ditocorto, sotto processo nella sala grande di Grande Inverno. Wolkan è presente quando Sansa lo condanna a morte e Arya gli taglia la gola.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season6Relationships = {
@@ -2389,7 +2397,7 @@ export const season6Relationships = {
       ],
     },
     // Season 7, the show (#2615): Cersei's letter at 61, Bran's chair at 64,
-    // Petyr's letter and Bran's ravens at 65.
+    // Petyr's letter and Bran's ravens at 65, Petyr's trial at 67.
     {
       episode: 61,
       chapter: 344,
@@ -2420,6 +2428,18 @@ export const season6Relationships = {
       source: 'episode',
       value: [
         north7.woPetyr65,
+        north7.woBran65,
+        north7.woJon61,
+        north7.woSansa61,
+        north.woRamsay59,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.woPetyr67,
         north7.woBran65,
         north7.woJon61,
         north7.woSansa61,

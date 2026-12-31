@@ -43,7 +43,7 @@ the rest are carried from earlier snapshots.
 |                    | 64      | Arya (Sister), Bran                                                  |
 |                    | 65      | Arya, Jon (she rules in his name)                                    |
 |                    | 66      | Arya (the letter, the faces), Petyr, Brienne (sent south)            |
-|                    | 67      | Petyr (Accused), Arya, Bran                                          |
+|                    | 67      | Petyr (Accused), Arya, Bran, Jon (pledged to Daenerys)               |
 | `arya-stark`       | 61      | Walder Frey (Enemy): the Freys' feast                                |
 |                    | 62      | Jon (King in the North), Hot Pie (Friend), Nymeria (Direwolf)        |
 |                    | 64      | Sansa (Sister), Bran (Brother), Brienne, Petyr                       |
@@ -72,13 +72,14 @@ the rest are carried from earlier snapshots.
 | `robett-glover`    | 61      | Jon, Lyanna Mormont                                                  |
 |                    | 62      | Jon                                                                  |
 |                    | 65      | Sansa (Lady of Winterfell), Petyr (in private with the lords)        |
+|                    | 67      | none: Petyr leaves the page at his trial                             |
 | `yohn-royce`       | 61      | Sansa                                                                |
 |                    | 62      | Jon                                                                  |
 |                    | 65      | Sansa                                                                |
-|                    | 67      | Petyr (Lord Protector): the trial                                    |
+|                    | 67      | Petyr (Accused): the trial, where he dies                            |
 | `meera-reed`       | 61      | Bran, Eddison Tollett (Acting Lord Commander)                        |
 |                    | 63      | Bran (home to Winterfell)                                            |
-|                    | 64      | Bran (her farewell)                                                  |
+|                    | 64      | Bran (Former companion): her farewell                                |
 | `lyanna-mormont`   | 61      | Jon, Robett Glover                                                   |
 |                    | 62      | Jon                                                                  |
 | `hot-pie`          | 62      | Arya (Friend): at his inn                                            |
@@ -86,11 +87,16 @@ the rest are carried from earlier snapshots.
 | `wolkan`           | 61      | Jon, Sansa (Cersei's letter)                                         |
 |                    | 64      | Bran (his chair)                                                     |
 |                    | 65      | Bran (the ravens), Petyr (the only copy)                             |
+|                    | 67      | Petyr (Accused): the trial, where he dies                            |
 
-`STAGE_7_GROUPS` in `thronesRelationships.test.ts` lists the fourteen owners in
-a row of their own, and `thronesSeason7NorthReturningRelationships.test.ts`
-checks every new card, in both locales: closed at its episode − 1 and open at
-it, with its type, kept off the books' side, and each snapshot's people.
+`STAGE_7_GROUPS` in `thronesRelationships.test.ts` lists the thirteen owners in
+a row of their own; Jon is in the Dragonstone row (#2613).
+`thronesSeason7NorthReturningRelationships.test.ts` checks every new card, in
+both locales: closed at its episode − 1 and open at it, with its type, kept off
+the books' side, and each snapshot's people. For the thirteen owners it also
+checks that the season-7 snapshots fall at the listed counts, that each page
+holds from one snapshot to the next, and that the long-carried cards stay
+unchanged.
 
 ## Decisions
 
@@ -113,8 +119,14 @@ it, with its type, kept off the books' side, and each snapshot's people.
 - **Jon on his parents at 67.** Bran tells Sam, not Jon; the cards say so ("Far
   from Jon"). The name Jon is given at birth is left out, as in #2563.
 - **Titles name no fate.** Petyr's card on his own trial is typed "Accused" on
-  Sansa's, Arya's and Bran's pages; Walder Frey's card on Arya's page changes
-  from "Man she killed" to "Enemy" at 61.
+  Sansa's, Arya's, Bran's, Yohn's and Wolkan's pages, and Robett's page drops
+  him at 67; Walder Frey's card on Arya's page changes from "Man she killed" to
+  "Enemy" at 61.
+- **Sansa on Jon at 67.** The Sansa Stark page (revision 735757) tells that she
+  and Petyr discuss Jon's choice to bend the knee to Daenerys, that she feels
+  betrayed, and that Petyr suggests she would make a better ruler. Her 65 card
+  says "away from Winterfell", since it is still shown at 66, when Jon has left
+  Dragonstone for beyond the Wall.
 - **The letter in Petyr's room.** The synopsis of 65 shows Petyr asking Wolkan
   whether something is the only copy, then Arya finding Sansa's letter. That
   Petyr planned it is told only at 66, as a narrator's aside, so no card says he
