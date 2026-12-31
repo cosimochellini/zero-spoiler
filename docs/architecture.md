@@ -883,6 +883,13 @@ has no chronicles. The heading's drawing, snow over Winterfell, is in
 `art/seasons.ts` and stays out of the archive until the season files a record
 (#2632).
 
+The stage's places (#2635) file no new place: every place season 8 shows is
+already filed (Last Hearth as named only, the rest visited earlier), inside a
+filed place, a road, or never named on screen (the Sunset Sea), so
+`SEASON_8_PLACES` stays empty. Last Hearth, filed as named only, takes its first
+visit (68) as a show-only `visits` entry in `season-3.ts`. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-places.md`.
+
 Its Long Night group (#2643), the battle of Winterfell (70), files no new
 character. Martha, the episode's only First, is first named in 72, so the road
 south and the fall (#2651) files her. Qhono dies in the battle with his name
@@ -1485,7 +1492,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Dated timelines        | 1749                                                                                    |
 | Affiliation steps      | 433                                                                                     |
 | Status steps           | 668                                                                                     |
-| Later visits to places | 53                                                                                      |
+| Later visits to places | 54                                                                                      |
 
 ### `harry-potter`
 
