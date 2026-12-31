@@ -889,6 +889,13 @@ pending: no page read shows their names said aloud or in a caption, and Teela's
 comes only from the subtitles, transcripts and credits. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-winterfell.md`.
 
+The stage's places (#2635) file no new place: every place season 8 shows is
+already filed (Last Hearth as named only, the rest visited earlier), inside a
+filed place, a road, or never named on screen (the Sunset Sea), so
+`SEASON_8_PLACES` stays empty. Last Hearth, filed as named only, takes its first
+visit (68) as a show-only `visits` entry in `season-3.ts`. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-places.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1485,7 +1492,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Dated timelines        | 1749                                                                                    |
 | Affiliation steps      | 433                                                                                     |
 | Status steps           | 668                                                                                     |
-| Later visits to places | 53                                                                                      |
+| Later visits to places | 54                                                                                      |
 
 ### `harry-potter`
 
