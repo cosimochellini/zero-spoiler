@@ -29232,6 +29232,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048814",
       "contentSha256": "509a7aaa447f29297129a110fbe75d5a15396a6c4db9d1a76969c72602523227"
     },
+    "hp-en-Hogwarts_acceptance_letter-2049004.json": {
+      "locale": "en",
+      "title": "Hogwarts acceptance letter",
+      "revision": 2049004,
+      "revisionDate": "2026-12-29T23:31:26Z",
+      "url": "https://harrypotter.fandom.com/wiki/Hogwarts_acceptance_letter",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2049004",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049004",
+      "contentSha256": "490d854d72ed65f4b29c841588abdbcd76b40993f456ddaa5860e047da8c9516"
+    },
     "hp-en-Hospital_Wing-2037682.json": {
       "locale": "en",
       "title": "Hospital Wing",

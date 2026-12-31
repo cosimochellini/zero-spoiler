@@ -94,7 +94,8 @@ not tell it.
   they call him a teacher at the feast of episode 2. Whom he serves, and his
   death, at chapter 17, which the show has not told. His drawing changes at the
   same point. In the books he wears the turban from chapter 7: the wiki’s book
-  page has it in chapter 5, two others at the feast, and the later one is kept.
+  page has it in chapter 5, its page on the show first at the feast, and the
+  later one is kept.
 
 - **Flitwick.** A teacher at chapter 9 and film 1. His subject is the books’
   alone: the first film shows the lesson and does not say its name.
@@ -104,8 +105,10 @@ them tells, and what still holds at the end of the first film.
 
 ## Points settled
 
-The book was still not opened: each line below is one a wiki quotes, or its
-summary of that chapter.
+The book was still not opened, and the film and the episodes were not viewed.
+The evidence is what the wikis hold: quoted lines, chapter summaries, Wikiquote
+for the film, and the pages on the episodes and on how they differ from the
+book. Each record in `harry-potter.json` lists its pages.
 
 - **Book gates.** For 33 of the 39 records the wiki quotes, or its summary of
   the gate's chapter tells, the scene that names them. Still open: Petunia,
@@ -133,10 +136,10 @@ summary of that chapter.
 - **The show.** Petunia says Harry's name to Vernon in episode 1. The list of
   what appears in episode 2 has the enchanted ceiling.
 - **First names.** Four records open with a first name or a surname the books
-  give later: Rubeus and Minerva (chapter 4, filed at 1), Longbottom (found from
-  chapter 7, filed at 6) and Severus (chapter 13, filed at 7). A record's name
-  has no date. The requester decided to leave them as they are (#2693): the
-  names tell nothing about the plot.
+  give later: Rubeus and Minerva (chapter 4, filed at 1), Longbottom (filed at
+  6, not in the lines quoted from that chapter) and Severus (chapter 13, filed
+  at 7). A record's name has no date. The requester decided to leave them as
+  they are (#2693): the names tell nothing about the plot.
 
 ## Left out
 
