@@ -1203,14 +1203,14 @@ const CARRIED: {
     from: 67,
     through: 73,
   },
-  { owner: 'cersei-lannister', person: 'euron-greyjoy', from: 67, through: 73 },
+  { owner: 'cersei-lannister', person: 'euron-greyjoy', from: 67, through: 71 },
   {
     owner: 'cersei-lannister',
     person: 'daenerys-targaryen',
     from: 67,
-    through: 73,
+    through: 71,
   },
-  { owner: 'cersei-lannister', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'cersei-lannister', person: 'jon-snow', from: 67, through: 71 },
   {
     owner: 'jaime-lannister',
     person: 'brienne-of-tarth',
@@ -1222,7 +1222,7 @@ const CARRIED: {
     owner: 'jaime-lannister',
     person: 'cersei-lannister',
     from: 67,
-    through: 73,
+    through: 71,
   },
   {
     owner: 'jaime-lannister',
@@ -1239,10 +1239,10 @@ const CARRIED: {
   { owner: 'jaime-lannister', person: 'euron-greyjoy', from: 67, through: 73 },
   { owner: 'jaime-lannister', person: 'bronn', from: 67, through: 73 },
   { owner: 'bronn', person: 'podrick-payne', from: 58, through: 66 },
-  { owner: 'bronn', person: 'daenerys-targaryen', from: 64, through: 73 },
+  { owner: 'bronn', person: 'daenerys-targaryen', from: 64, through: 70 },
   { owner: 'bronn', person: 'jaime-lannister', from: 67, through: 73 },
-  { owner: 'bronn', person: 'tyrion-lannister', from: 67, through: 73 },
-  { owner: 'bronn', person: 'podrick-payne', from: 67, through: 73 },
+  { owner: 'bronn', person: 'tyrion-lannister', from: 67, through: 72 },
+  { owner: 'bronn', person: 'podrick-payne', from: 67, through: 72 },
   {
     owner: 'gregor-clegane',
     person: 'cersei-lannister',
@@ -1256,22 +1256,22 @@ const CARRIED: {
     owner: 'gregor-clegane',
     person: 'cersei-lannister',
     from: 67,
-    through: 73,
+    through: 71,
   },
   { owner: 'gregor-clegane', person: 'sandor-clegane', from: 67, through: 73 },
   {
     owner: 'gregor-clegane',
     person: 'tyrion-lannister',
     from: 67,
-    through: 73,
+    through: 71,
   },
-  { owner: 'gregor-clegane', person: 'jaime-lannister', from: 67, through: 73 },
+  { owner: 'gregor-clegane', person: 'jaime-lannister', from: 67, through: 71 },
   { owner: 'qyburn', person: 'cersei-lannister', from: 62, through: 66 },
-  { owner: 'qyburn', person: 'daenerys-targaryen', from: 62, through: 73 },
+  { owner: 'qyburn', person: 'daenerys-targaryen', from: 62, through: 71 },
   { owner: 'qyburn', person: 'gregor-clegane', from: 62, through: 73 },
   { owner: 'qyburn', person: 'ellaria-sand', from: 63, through: 73 },
-  { owner: 'qyburn', person: 'cersei-lannister', from: 67, through: 73 },
-  { owner: 'qyburn', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'qyburn', person: 'cersei-lannister', from: 67, through: 71 },
+  { owner: 'qyburn', person: 'jon-snow', from: 67, through: 71 },
   { owner: 'ellaria-sand', person: 'cersei-lannister', from: 63, through: 73 },
   { owner: 'ellaria-sand', person: 'tyene-sand', from: 63, through: 73 },
   { owner: 'ellaria-sand', person: 'euron-greyjoy', from: 63, through: 73 },
@@ -1285,16 +1285,16 @@ const CARRIED: {
   { owner: 'euron-greyjoy', person: 'jaime-lannister', from: 63, through: 66 },
   { owner: 'euron-greyjoy', person: 'ellaria-sand', from: 63, through: 66 },
   { owner: 'euron-greyjoy', person: 'tyene-sand', from: 63, through: 66 },
-  { owner: 'euron-greyjoy', person: 'cersei-lannister', from: 67, through: 73 },
+  { owner: 'euron-greyjoy', person: 'cersei-lannister', from: 67, through: 71 },
   { owner: 'euron-greyjoy', person: 'theon-greyjoy', from: 67, through: 73 },
-  { owner: 'euron-greyjoy', person: 'tyrion-lannister', from: 67, through: 73 },
+  { owner: 'euron-greyjoy', person: 'tyrion-lannister', from: 67, through: 71 },
   {
     owner: 'euron-greyjoy',
     person: 'daenerys-targaryen',
     from: 67,
-    through: 73,
+    through: 71,
   },
-  { owner: 'euron-greyjoy', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'euron-greyjoy', person: 'jon-snow', from: 67, through: 71 },
   { owner: 'qyburn', person: 'gregor-clegane', from: 53, through: 61 },
   { owner: 'ellaria-sand', person: 'obara-sand', from: 51, through: 61 },
   { owner: 'ellaria-sand', person: 'doran-martell', from: 51, through: 61 },
@@ -1381,11 +1381,14 @@ function seasonSevenSteps(owner: string): number[] {
     throw new Error(`${owner} is not a character`)
   }
 
-  return archive
-    .datedOf(entity, 'relationships')
-    .filter((entry) => toldIn(entry, 'episode'))
-    .map(({ episode }) => episode)
-    .filter((episode) => episode >= 61 && episode <= SHOW_END)
+  return (
+    archive
+      .datedOf(entity, 'relationships')
+      .filter((entry) => toldIn(entry, 'episode'))
+      .map(({ episode }) => episode)
+      // Season 7 alone: season 8 rewords some of these pages (#2634).
+      .filter((episode) => episode >= 61 && episode <= 67)
+  )
 }
 
 const OWNERS = Object.entries(STEPS).map(([owner, steps]) => ({ owner, steps }))
@@ -1427,9 +1430,11 @@ describe.each(LOCALES)(
     it.each(CARRIED.filter(({ through }) => through < SHOW_END))(
       'changes or drops $owner’s card on $person after episode $through',
       ({ owner, person, from, through }) => {
-        expect(
-          cardOn([owner, person], ['episode', through + 1], locale),
-        ).not.toBe(cardOn([owner, person], ['episode', from], locale))
+        // A season-8 step may retype a card and keep its words (#2634).
+        const card = (count: number): string =>
+          `${String(typeOn([owner, person], ['episode', count], locale))} · ${String(cardOn([owner, person], ['episode', count], locale))}`
+
+        expect(card(through + 1)).not.toBe(card(from))
       },
     )
 

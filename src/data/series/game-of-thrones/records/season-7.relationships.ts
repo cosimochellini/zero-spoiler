@@ -30,9 +30,25 @@ const north = {
       it: 'Il nuovo re, a Grande Inverno. Jon non vuole togliere l’Ultimo Focolare agli Umber per essersi schierati con i Bolton. Chiama Ned davanti a sé, e il ragazzo si inginocchia e giura fedeltà a Casa Stark, ora e per sempre.',
     },
   },
+  nuJon68: {
+    character: 'jon-snow',
+    type: { en: 'King he knelt to', it: 'Re davanti a cui si è inginocchiato' },
+    summary: {
+      en: 'Jon, newly named king, at Winterfell. Jon will not take Last Hearth from the Umbers for siding with the Boltons. He calls Ned before him, and the boy kneels and swears fealty to House Stark, now and always.',
+      it: 'Jon, appena proclamato re, a Grande Inverno. Jon non vuole togliere l’Ultimo Focolare agli Umber per essersi schierati con i Bolton. Chiama Ned davanti a sé, e il ragazzo si inginocchia e giura fedeltà a Casa Stark, ora e per sempre.',
+    },
+  },
   nuSansa61: {
     character: 'sansa-stark',
     type: { en: 'Lady of House Stark', it: 'Lady di Casa Stark' },
+    summary: {
+      en: 'Eddard Stark’s daughter, at Jon’s council in Winterfell. Sansa asks Jon to give Last Hearth to a house that stayed loyal, as punishment for the Umbers siding with the Boltons. Jon refuses, and Ned keeps his castle.',
+      it: 'La figlia di Eddard Stark, al consiglio di Jon a Grande Inverno. Sansa chiede a Jon di dare l’Ultimo Focolare a una casata rimasta fedele, per punire gli Umber che si erano schierati con i Bolton. Jon rifiuta, e Ned conserva il suo castello.',
+    },
+  },
+  nuSansa68: {
+    character: 'sansa-stark',
+    type: { en: 'Lord Eddard’s daughter', it: 'Figlia di lord Eddard' },
     summary: {
       en: 'Eddard Stark’s daughter, at Jon’s council in Winterfell. Sansa asks Jon to give Last Hearth to a house that stayed loyal, as punishment for the Umbers siding with the Boltons. Jon refuses, and Ned keeps his castle.',
       it: 'La figlia di Eddard Stark, al consiglio di Jon a Grande Inverno. Sansa chiede a Jon di dare l’Ultimo Focolare a una casata rimasta fedele, per punire gli Umber che si erano schierati con i Bolton. Jon rifiuta, e Ned conserva il suo castello.',
@@ -245,6 +261,17 @@ const south = {
       it: 'Il Primo Cavaliere di Daenerys. Ricorda a Dickon che è il futuro di Casa Tarly e che fine ha fatto Casa Tyrell, e lo esorta a inginocchiarsi. Quando Dickon rifiuta, Tyrion chiede a Daenerys di metterli invece in cella.',
     },
   },
+  dtTyrion73: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand of the Queen',
+      it: 'Ex Primo Cavaliere della regina',
+    },
+    summary: {
+      en: 'Tyrion, then Daenerys’s Hand. He tells Dickon that he is the future of House Tarly, reminds him what became of House Tyrell and urges him to kneel. When Dickon will not, Tyrion asks Daenerys to hold the two in cells instead.',
+      it: 'Tyrion, allora Primo Cavaliere di Daenerys. Ricorda a Dickon che è il futuro di Casa Tarly e che fine ha fatto Casa Tyrell, e lo esorta a inginocchiarsi. Quando Dickon rifiuta, Tyrion chiede a Daenerys di metterli invece in cella.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season7Relationships = {
@@ -255,6 +282,15 @@ export const season7Relationships = {
       chapter: 344,
       source: 'episode',
       value: [north.nuJon61, north.nuSansa61],
+    },
+    // Season 8 (#2634), "Winterfell" (68): Ned’s corpse is found at Last
+    // Hearth; his death snapshot keeps his cards, reworded to stay true through
+    // 73.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [north.nuJon68, north.nuSansa68],
     },
   ],
   // The show only: "The Dragon and the Wolf" (67), her gate (#2563). She is
@@ -335,6 +371,20 @@ export const season7Relationships = {
         south.dtJaime64,
         south.dtDaenerys65,
         south.dtTyrion65,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Tyrion resigns as Hand of the
+    // Queen.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south.dtRandyll65,
+        south.dtSamwell62,
+        south.dtJaime64,
+        south.dtDaenerys65,
+        south.dtTyrion73,
       ],
     },
   ],

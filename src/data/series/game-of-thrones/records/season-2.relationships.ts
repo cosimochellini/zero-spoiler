@@ -12717,6 +12717,14 @@ const north7 = {
       it: 'La lady che serve, che la manda ad Approdo del Re al posto suo per rispondere a una lettera di Cersei. Brienne la mette in guardia da Ditocorto e le offre di lasciarle Podrick; Sansa risponde che sa badare a sé stessa.',
     },
   },
+  briSansa73: {
+    character: 'sansa-stark',
+    type: { en: 'Lady she served', it: 'Lady che serviva' },
+    summary: {
+      en: 'The lady she served, who sends Brienne to King’s Landing in her place to answer a letter from Cersei. Brienne warns her about Littlefinger and offers to leave Podrick with her; Sansa says she can look after herself.',
+      it: 'La lady che serviva, che la manda ad Approdo del Re al posto suo per rispondere a una lettera di Cersei. Brienne la mette in guardia da Ditocorto e le offre di lasciarle Podrick; Sansa risponde che sa badare a sé stessa.',
+    },
+  },
   briJaime67: {
     character: 'jaime-lannister',
     type: { en: 'Old companion', it: 'Vecchio compagno' },
@@ -12741,6 +12749,14 @@ const north7 = {
       it: 'Il suo scudiero, che la accompagna ad Approdo del Re per l’incontro alla Fossa del Drago.',
     },
   },
+  briPodrick73: {
+    character: 'podrick-payne',
+    type: { en: 'Former squire', it: 'Ex scudiero' },
+    summary: {
+      en: 'Podrick, then her squire, who comes with her to King’s Landing for the meeting at the Dragonpit.',
+      it: 'Podrick, allora suo scudiero, che la accompagna ad Approdo del Re per l’incontro alla Fossa del Drago.',
+    },
+  },
   // Meera, the show: Castle Black in "Dragonstone" (61), Winterfell in "The
   // Queen's Justice" (63), her farewell in "The Spoils of War" (64).
   meBran61: {
@@ -12756,6 +12772,17 @@ const north7 = {
     type: {
       en: 'Acting Lord Commander',
       it: 'Lord Comandante facente funzione',
+    },
+    summary: {
+      en: 'The head of the Night’s Watch, who asks who they are at the gate. Meera gives their names, and Edd lets them in once Bran speaks of the battles Edd fought.',
+      it: 'Il capo dei Guardiani della notte, che al cancello chiede chi siano. Meera dice i loro nomi, ed Edd li fa entrare quando Bran parla delle battaglie che Edd ha combattuto.',
+    },
+  },
+  meEdd70: {
+    character: 'eddison-tollett',
+    type: {
+      en: 'Late acting Lord Commander',
+      it: 'Defunto Lord Comandante facente funzione',
     },
     summary: {
       en: 'The head of the Night’s Watch, who asks who they are at the gate. Meera gives their names, and Edd lets them in once Bran speaks of the battles Edd fought.',
@@ -12880,6 +12907,17 @@ const south7 = {
       it: 'Il Primo Cavaliere di Daenerys. Ricorda a Randyll da quanto poco ha giurato fedeltà a Cersei, che ha distrutto Casa Tyrell; Randyll lo chiama parricida e lo accusa di portare selvaggi a Westeros. Tyrion propone di mandarlo alla Barriera, poi di tenere padre e figlio in cella.',
     },
   },
+  raTyrion73: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand of the Queen',
+      it: 'Ex Primo Cavaliere della regina',
+    },
+    summary: {
+      en: 'Tyrion, then Daenerys’s Hand. He reminds Randyll how recently he swore to Cersei, who destroyed House Tyrell; Randyll calls him a kinslayer who brings savages to Westeros. Tyrion asks that he be sent to the Wall, then that father and son be held in cells.',
+      it: 'Tyrion, allora Primo Cavaliere di Daenerys. Ricorda a Randyll da quanto poco ha giurato fedeltà a Cersei, che ha distrutto Casa Tyrell; Randyll lo chiama parricida e lo accusa di portare selvaggi a Westeros. Tyrion propone di mandarlo alla Barriera, poi di tenere padre e figlio in cella.',
+    },
+  },
   raDickon65: {
     character: 'dickon-tarly',
     type: { en: 'Son', it: 'Figlio' },
@@ -12891,6 +12929,14 @@ const south7 = {
   raCersei65: {
     character: 'cersei-lannister',
     type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he chose over House Tyrell. Before Daenerys, Randyll says that he already has a queen, and that Cersei at least is of Westeros.',
+      it: 'La regina che ha scelto al posto di Casa Tyrell. Davanti a Daenerys, Randyll dice di avere già una regina, e che Cersei almeno è di Westeros.',
+    },
+  },
+  raCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
       en: 'The queen he chose over House Tyrell. Before Daenerys, Randyll says that he already has a queen, and that Cersei at least is of Westeros.',
       it: 'La regina che ha scelto al posto di Casa Tyrell. Davanti a Daenerys, Randyll dice di avere già una regina, e che Cersei almeno è di Westeros.',
@@ -12915,6 +12961,14 @@ const dragonstone7 = {
       it: 'Daenerys Targaryen, da cui Melisandre si presenta a Roccia del Drago. Le parla del principe promesso, e le dice che avrà un ruolo nella guerra che verrà.',
     },
   },
+  mlDaenerys70: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen she counselled', it: 'Regina a cui ha dato consigli' },
+    summary: {
+      en: 'Daenerys Targaryen, to whom Melisandre comes on Dragonstone. She speaks to the queen of the prince who was promised, and tells her that she has a part to play in the war to come.',
+      it: 'Daenerys Targaryen, da cui Melisandre si presenta a Roccia del Drago. Le parla del principe promesso, e le dice che avrà un ruolo nella guerra che verrà.',
+    },
+  },
   mlVarys62: {
     character: 'varys',
     type: { en: 'The queen’s adviser', it: 'Consigliere della regina' },
@@ -12931,12 +12985,31 @@ const dragonstone7 = {
       it: 'Jon, che l’ha bandita. A Roccia del Drago dice a Daenerys che anche lui avrà un ruolo, e la esorta a incontrarlo.',
     },
   },
+  mlJon70: {
+    character: 'jon-snow',
+    type: {
+      en: 'Man she brought back',
+      it: 'Uomo che lei ha riportato in vita',
+    },
+    summary: {
+      en: 'Jon, who banished her. On Dragonstone she tells Daenerys that he too has a part to play, and urges her to meet him.',
+      it: 'Jon, che l’ha bandita. A Roccia del Drago dice a Daenerys che anche lui avrà un ruolo, e la esorta a incontrarlo.',
+    },
+  },
   mlVarys63: {
     character: 'varys',
     type: { en: 'The queen’s adviser', it: 'Consigliere della regina' },
     summary: {
       en: 'The eunuch who advises the queen. As Jon and Davos arrive, she tells Varys she will keep away from them and leave for Volantis, and that she will come back to Westeros to die, as Varys will.',
       it: 'L’eunuco che consiglia la regina. Mentre arrivano Jon e Davos, gli dice che starà lontana da loro e partirà per Volantis, e che tornerà a Westeros a morire, come lui.',
+    },
+  },
+  mlVarys70: {
+    character: 'varys',
+    type: { en: 'Eunuch', it: 'Eunuco' },
+    summary: {
+      en: 'The eunuch who advised the queen. As Jon and Davos arrive, she tells Varys she will keep away from them and leave for Volantis, and that she will come back to Westeros to die, as Varys will.',
+      it: 'L’eunuco che consigliava la regina. Mentre arrivano Jon e Davos, gli dice che starà lontana da loro e partirà per Volantis, e che tornerà a Westeros a morire, come lui.',
     },
   },
   daJon63: {
@@ -13003,6 +13076,17 @@ const dragonstone7 = {
       it: 'Il Primo Cavaliere della regina, che Davos porta di nascosto ad Approdo del Re per incontrare il fratello.',
     },
   },
+  daTyrion73: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand of the Queen',
+      it: 'Ex Primo Cavaliere della regina',
+    },
+    summary: {
+      en: 'Tyrion, then the queen’s Hand. Davos smuggles him into King’s Landing to meet his brother.',
+      it: 'Tyrion, allora Primo Cavaliere della regina. Davos lo porta di nascosto ad Approdo del Re per incontrare il fratello.',
+    },
+  },
   daGendry66: {
     character: 'gendry',
     type: { en: 'Old friend', it: 'Vecchio amico' },
@@ -13017,6 +13101,14 @@ const dragonstone7 = {
     summary: {
       en: 'His king, who comes back from beyond the Wall half frozen. Davos tends him on the ship.',
       it: 'Il suo re, che torna da oltre la Barriera mezzo congelato. Davos lo cura sulla nave.',
+    },
+  },
+  daJon73: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Jon, who comes back from beyond the Wall half frozen. Davos tends him on the ship.',
+      it: 'Jon, che torna da oltre la Barriera mezzo congelato. Davos lo cura sulla nave.',
     },
   },
   asEuron62: {
@@ -13062,6 +13154,14 @@ const dragonstone7 = {
   asCersei63: {
     character: 'cersei-lannister',
     type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen in King’s Landing, before whom Euron brings Yara and his other captives. She agrees to an alliance with him.',
+      it: 'La regina ad Approdo del Re, davanti a cui Euron porta Yara e le altre prigioniere. Accetta un’alleanza con lui.',
+    },
+  },
+  asCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
       en: 'The queen in King’s Landing, before whom Euron brings Yara and his other captives. She agrees to an alliance with him.',
       it: 'La regina ad Approdo del Re, davanti a cui Euron porta Yara e le altre prigioniere. Accetta un’alleanza con lui.',
@@ -13211,6 +13311,33 @@ export const season2Relationships = {
         south7.raTyrion65,
         south7.raDickon65,
         south7.raCersei65,
+        dorne6.raSam56,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.raDaenerys65,
+        south7.raTyrion65,
+        south7.raDickon65,
+        south7.raCersei72,
+        dorne6.raSam56,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Tyrion resigns as Hand of the
+    // Queen.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.raDaenerys65,
+        south7.raTyrion73,
+        south7.raDickon65,
+        south7.raCersei72,
         dorne6.raSam56,
       ],
     },
@@ -15700,6 +15827,19 @@ export const season2Relationships = {
         dragonstone7.asDaenerys62,
       ],
     },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.asEuron63,
+        dragonstone7.asCersei72,
+        dragonstone7.asEllaria63,
+        dragonstone7.asTheon62,
+        dragonstone7.asDaenerys62,
+      ],
+    },
   ],
   'aeron-greyjoy': [
     {
@@ -16220,6 +16360,19 @@ export const season2Relationships = {
       value: [
         north7.meBran64,
         north7.meEdd61,
+        beyond7.meBenjen66,
+        beyond6.meHodor55,
+        wall4.meJojen40,
+      ],
+    },
+    // Season 8 (#2634), "The Long Night" (70): Edd is killed in the battle.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.meBran64,
+        north7.meEdd70,
         beyond7.meBenjen66,
         beyond6.meHodor55,
         wall4.meJojen40,
@@ -17959,6 +18112,20 @@ export const season2Relationships = {
         wall6.mlStannis53,
       ],
     },
+    // Season 8 (#2634), "The Long Night" (70): Melisandre dies at dawn; her
+    // death snapshot keeps her cards, reworded to stay true through 73.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.mlVarys70,
+        dragonstone7.mlDaenerys70,
+        dragonstone7.mlJon70,
+        wall6.mlDavos60,
+        wall6.mlStannis53,
+      ],
+    },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
     // made true for the whole stretch before the next snapshot.
     {
@@ -18523,6 +18690,20 @@ export const season2Relationships = {
         dragonstone7.daGendry66,
         dragonstone7.daJon66,
         dragonstone7.daTyrion65,
+        dragonstone7.daMissandei64,
+        wall6.daMelisandre60,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Tyrion resigns as Hand of the
+    // Queen, and Jon is sent to the Night’s Watch.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daGendry66,
+        dragonstone7.daJon73,
+        dragonstone7.daTyrion73,
         dragonstone7.daMissandei64,
         wall6.daMelisandre60,
       ],
@@ -19407,6 +19588,20 @@ export const season2Relationships = {
         north7.briSandor67,
         north7.briPodrick67,
         north7.briSansa66,
+        north7.briArya64,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Brienne leads Bran’s
+    // Kingsguard, and Podrick is a knight.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.briJaime67,
+        north7.briSandor67,
+        north7.briPodrick73,
+        north7.briSansa73,
         north7.briArya64,
       ],
     },

@@ -859,7 +859,7 @@ const CARRIED: {
     from: 67,
     through: 73,
   },
-  { owner: 'sandor-clegane', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'sandor-clegane', person: 'jon-snow', from: 67, through: 71 },
   { owner: 'beric-dondarrion', person: 'thoros-of-myr', from: 25, through: 65 },
   { owner: 'beric-dondarrion', person: 'arya-stark', from: 58, through: 64 },
   { owner: 'beric-dondarrion', person: 'gendry', from: 58, through: 64 },
@@ -871,7 +871,7 @@ const CARRIED: {
     through: 65,
   },
   { owner: 'beric-dondarrion', person: 'thoros-of-myr', from: 66, through: 73 },
-  { owner: 'beric-dondarrion', person: 'jon-snow', from: 66, through: 73 },
+  { owner: 'beric-dondarrion', person: 'jon-snow', from: 66, through: 69 },
   {
     owner: 'beric-dondarrion',
     person: 'sandor-clegane',
@@ -885,7 +885,7 @@ const CARRIED: {
   { owner: 'thoros-of-myr', person: 'melisandre', from: 58, through: 64 },
   { owner: 'thoros-of-myr', person: 'gendry', from: 58, through: 64 },
   { owner: 'thoros-of-myr', person: 'sandor-clegane', from: 61, through: 65 },
-  { owner: 'thoros-of-myr', person: 'jon-snow', from: 65, through: 73 },
+  { owner: 'thoros-of-myr', person: 'jon-snow', from: 65, through: 72 },
   { owner: 'thoros-of-myr', person: 'sandor-clegane', from: 66, through: 73 },
   { owner: 'thoros-of-myr', person: 'beric-dondarrion', from: 66, through: 73 },
   { owner: 'thoros-of-myr', person: 'jorah-mormont', from: 66, through: 73 },
@@ -894,16 +894,16 @@ const CARRIED: {
   { owner: 'tormund', person: 'davos-seaworth', from: 59, through: 64 },
   { owner: 'tormund', person: 'smalljon-umber', from: 59, through: 64 },
   { owner: 'tormund', person: 'jon-snow', from: 61, through: 64 },
-  { owner: 'tormund', person: 'brienne-of-tarth', from: 61, through: 73 },
+  { owner: 'tormund', person: 'brienne-of-tarth', from: 61, through: 72 },
   { owner: 'tormund', person: 'sandor-clegane', from: 66, through: 73 },
-  { owner: 'tormund', person: 'jon-snow', from: 66, through: 73 },
+  { owner: 'tormund', person: 'jon-snow', from: 66, through: 72 },
   { owner: 'tormund', person: 'beric-dondarrion', from: 67, through: 73 },
   { owner: 'tormund', person: 'night-king', from: 67, through: 73 },
   { owner: 'gendry', person: 'robert-baratheon', from: 27, through: 65 },
   { owner: 'gendry', person: 'melisandre', from: 30, through: 64 },
   { owner: 'gendry', person: 'stannis-baratheon', from: 30, through: 64 },
   { owner: 'gendry', person: 'davos-seaworth', from: 30, through: 64 },
-  { owner: 'gendry', person: 'jon-snow', from: 66, through: 73 },
+  { owner: 'gendry', person: 'jon-snow', from: 66, through: 72 },
   { owner: 'gendry', person: 'davos-seaworth', from: 66, through: 73 },
   { owner: 'gendry', person: 'tormund', from: 66, through: 73 },
   { owner: 'gendry', person: 'sandor-clegane', from: 66, through: 73 },
@@ -979,11 +979,14 @@ function seasonSevenSteps(owner: string): number[] {
     throw new Error(`${owner} is not a character`)
   }
 
-  return archive
-    .datedOf(entity, 'relationships')
-    .filter((entry) => toldIn(entry, 'episode'))
-    .map(({ episode }) => episode)
-    .filter((episode) => episode >= 61 && episode <= SHOW_END)
+  return (
+    archive
+      .datedOf(entity, 'relationships')
+      .filter((entry) => toldIn(entry, 'episode'))
+      .map(({ episode }) => episode)
+      // Season 7 alone: season 8 rewords some of these pages (#2634).
+      .filter((episode) => episode >= 61 && episode <= 67)
+  )
 }
 
 const OWNERS = Object.entries(STEPS).map(([owner, steps]) => ({ owner, steps }))

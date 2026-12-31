@@ -1778,6 +1778,14 @@ const north7 = {
       it: 'Il suo re, che vuole salpare per Roccia del Drago e incontrare Daenerys. Lyanna lo esorta a restare nel Nord, ma lui parte.',
     },
   },
+  lyJon70: {
+    character: 'jon-snow',
+    type: { en: 'King she hailed', it: 'Re che lei ha acclamato' },
+    summary: {
+      en: 'Jon, whom she hailed as king. He means to sail to Dragonstone and meet Daenerys. Lyanna urges him to stay in the North, but he goes.',
+      it: 'Jon, che lei ha acclamato re. Jon vuole salpare per Roccia del Drago e incontrare Daenerys. Lyanna lo esorta a restare nel Nord, ma lui parte.',
+    },
+  },
   // Wolkan: Cersei's letter in "Dragonstone" (61), Bran's chair in "The
   // Spoils of War" (64), Petyr's letter and Bran's ravens in "Eastwatch"
   // (65), and Petyr's trial in "The Dragon and the Wolf" (67).
@@ -1789,9 +1797,25 @@ const north7 = {
       it: 'Il Re del Nord. Wolkan gli porta una lettera di Cersei, che pretende che il Nord si sottometta a lei.',
     },
   },
+  woJon73: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Jon Snow. Wolkan brings him a letter from Cersei, who demands that the North bend the knee to her.',
+      it: 'Jon Snow. Wolkan gli porta una lettera di Cersei, che pretende che il Nord si sottometta a lei.',
+    },
+  },
   woSansa61: {
     character: 'sansa-stark',
     type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'Jon’s half-sister, who is with him when Wolkan brings Cersei’s letter, and warns him not to underestimate Cersei.',
+      it: 'La sorellastra di Jon, che è con lui quando Wolkan porta la lettera di Cersei, e lo avverte di non sottovalutare Cersei.',
+    },
+  },
+  woSansa73: {
+    character: 'sansa-stark',
+    type: { en: 'Queen in the North', it: 'Regina del Nord' },
     summary: {
       en: 'Jon’s half-sister, who is with him when Wolkan brings Cersei’s letter, and warns him not to underestimate Cersei.',
       it: 'La sorellastra di Jon, che è con lui quando Wolkan porta la lettera di Cersei, e lo avverte di non sottovalutare Cersei.',
@@ -2446,6 +2470,20 @@ export const season6Relationships = {
         north.woRamsay59,
       ],
     },
+    // Season 8 (#2634), "The Iron Throne" (73): Jon is sent to the Night’s
+    // Watch, and Sansa is crowned Queen in the North.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.woPetyr67,
+        north7.woBran65,
+        north7.woJon73,
+        north7.woSansa73,
+        north.woRamsay59,
+      ],
+    },
   ],
   'harald-karstark': [
     // Show only: "Oathbreaker" (53), his gate, and "Battle of the Bastards"
@@ -2523,6 +2561,20 @@ export const season6Relationships = {
       source: 'episode',
       value: [
         north7.lyJon62,
+        north7.lyRobett61,
+        north.lyWyman60,
+        north.lyDavos57,
+        north.lyMaege57,
+      ],
+    },
+    // Season 8 (#2634), "The Long Night" (70): Lyanna dies killing the giant;
+    // her death snapshot keeps her cards, reworded to stay true through 73.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.lyJon70,
         north7.lyRobett61,
         north.lyWyman60,
         north.lyDavos57,

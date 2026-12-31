@@ -38104,6 +38104,14 @@ const oldtown7 = {
       it: 'Il padre, lord di Collina del Corno, che ha ordinato a Sam di andarsene per sempre. Preso prigioniero dopo la battaglia nell’Altopiano, Randyll non piega il ginocchio, e Daenerys lo fa bruciare da Drogon insieme a Dickon, il fratello di Sam. Alla Cittadella l’arcimaestro lo sa, e Sam parte senza che nessuno gliel’abbia detto.',
     },
   },
+  smRandyll68: {
+    character: 'randyll-tarly',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, the lord of Horn Hill, who bade Sam leave for good. Taken after the battle in the Reach, Randyll will not bend the knee, and Daenerys has Drogon burn him, with Sam’s brother Dickon beside him. At the Citadel the archmaester knows, and Sam leaves without being told. At Winterfell Daenerys tells Sam that she executed Randyll and Dickon.',
+      it: 'Il padre, lord di Collina del Corno, che ha ordinato a Sam di andarsene per sempre. Preso prigioniero dopo la battaglia nell’Altopiano, Randyll non piega il ginocchio, e Daenerys lo fa bruciare da Drogon insieme a Dickon, il fratello di Sam. Alla Cittadella l’arcimaestro lo sa, e Sam parte senza che nessuno gliel’abbia detto. A Grande Inverno è Daenerys a dire a Sam di aver giustiziato Randyll e Dickon.',
+    },
+  },
   // "The Dragon and the Wolf" (67): at Winterfell Bran tells Sam whose son
   // Jon is; Sam recalls the annulment, and Bran's vision shows the wedding.
   smBran67: {
@@ -38861,6 +38869,14 @@ const north7 = {
       it: 'Il suo fratellastro, che si è schierato con Daenerys. Sansa si sente tradita, e Petyr insinua che lei governerebbe meglio di Jon.',
     },
   },
+  saJon71: {
+    character: 'jon-snow',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Raised as her half-brother. When he pledged himself to Daenerys, Sansa felt betrayed, and Petyr suggested that she would rule better than Jon. In the godswood Jon lets Bran tell her and Arya that Jon is the son of Lyanna and Rhaegar.',
+      it: 'Cresciuto come suo fratellastro. Quando Jon si è schierato con Daenerys, Sansa si è sentita tradita, e Petyr ha insinuato che lei avrebbe governato meglio di Jon. Nel parco degli dei Jon lascia che sia Bran a dire a lei e ad Arya che Jon è figlio di Lyanna e di Rhaegar.',
+    },
+  },
   saArya66: {
     character: 'arya-stark',
     type: { en: 'Sister', it: 'Sorella' },
@@ -38883,6 +38899,14 @@ const north7 = {
     summary: {
       en: 'Her sworn sword. When a letter comes from Cersei, Sansa sends Brienne to King’s Landing in her place. Brienne warns her about Littlefinger and offers to leave Podrick with her; Sansa says she can look after herself.',
       it: 'La sua spada giurata. Quando arriva una lettera di Cersei, Sansa manda Brienne ad Approdo del Re al posto suo. Brienne la mette in guardia da Ditocorto e le offre di lasciarle Podrick; Sansa risponde che sa badare a sé stessa.',
+    },
+  },
+  saBrienne73: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Former sworn sword', it: 'Ex spada giurata' },
+    summary: {
+      en: 'Her sworn sword, until Brienne becomes Lady Commander of Bran’s Kingsguard. When a letter comes from Cersei, Sansa sends Brienne to King’s Landing in her place. Brienne warns her about Littlefinger and offers to leave Podrick with her; Sansa says she can look after herself.',
+      it: 'La sua spada giurata, finché Brienne non diventa Lady Comandante della Guardia reale di Bran. Quando arriva una lettera di Cersei, Sansa manda Brienne ad Approdo del Re al posto suo. Brienne la mette in guardia da Ditocorto e le offre di lasciarle Podrick; Sansa risponde che sa badare a sé stessa.',
     },
   },
   saPetyr67: {
@@ -38941,6 +38965,14 @@ const north7 = {
     summary: {
       en: 'Her half-brother, who has beaten the Boltons and been named King in the North, as Hot Pie tells her. Arya gives up the road to King’s Landing and turns north for home.',
       it: 'Il suo fratellastro, che ha sconfitto i Bolton ed è stato proclamato Re del Nord, come le racconta Frittella. Arya rinuncia alla strada per Approdo del Re e si dirige a nord, verso casa.',
+    },
+  },
+  aryJon71: {
+    character: 'jon-snow',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Raised as her half-brother. Hot Pie told her that Jon had beaten the Boltons and been named King in the North, and Arya turned north for home. In the godswood Jon lets Bran tell her and Sansa that Jon is the son of Lyanna and Rhaegar.',
+      it: 'Cresciuto come suo fratellastro. Frittella le ha raccontato che Jon aveva sconfitto i Bolton ed era stato proclamato Re del Nord, e Arya si è diretta a nord, verso casa. Nel parco degli dei Jon lascia che sia Bran a dire a lei e a Sansa che Jon è figlio di Lyanna e di Rhaegar.',
     },
   },
   arySansa64: {
@@ -39138,6 +39170,14 @@ const north7 = {
       it: 'Il fratellastro di Sansa, Re del Nord. Nelle cripte Petyr dice a Jon di amare Sansa come amava sua madre. Jon lo sbatte contro un muro prendendolo per la gola e lo avverte di starle lontano.',
     },
   },
+  pbJon73: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Sansa’s half-brother. In the crypts Petyr tells Jon that he loves Sansa as he loved her mother. Jon slams him against a wall by the throat and warns him to keep away from her.',
+      it: 'Il fratellastro di Sansa. Nelle cripte Petyr dice a Jon di amare Sansa come amava sua madre. Jon lo sbatte contro un muro prendendolo per la gola e lo avverte di starle lontano.',
+    },
+  },
   pbSansa63: {
     character: 'sansa-stark',
     type: { en: 'Stark girl', it: 'Ragazza Stark' },
@@ -39181,6 +39221,14 @@ const north7 = {
   pbSansa67: {
     character: 'sansa-stark',
     type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'Sansa, whom he urges to think the worst of Arya. In the great hall she charges him instead: with Lysa’s murder and her husband’s, and with setting the Starks against the Lannisters. She sentences him to death.',
+      it: 'Sansa, che lui spinge a pensare il peggio di Arya. Nella sala grande è lui che lei accusa: dell’omicidio di Lysa e di suo marito, e di aver messo gli Stark contro i Lannister. Lo condanna a morte.',
+    },
+  },
+  pbSansa73: {
+    character: 'sansa-stark',
+    type: { en: 'Queen in the North', it: 'Regina del Nord' },
     summary: {
       en: 'Sansa, whom he urges to think the worst of Arya. In the great hall she charges him instead: with Lysa’s murder and her husband’s, and with setting the Starks against the Lannisters. She sentences him to death.',
       it: 'Sansa, che lui spinge a pensare il peggio di Arya. Nella sala grande è lui che lei accusa: dell’omicidio di Lysa e di suo marito, e di aver messo gli Stark contro i Lannister. Lo condanna a morte.',
@@ -39253,6 +39301,14 @@ const north7 = {
       it: 'La donna di cui è scudiero, che lo porta con sé ad Approdo del Re per l’incontro alla Fossa del Drago.',
     },
   },
+  podBrienne73: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squired for', it: 'Lady di cui era scudiero' },
+    summary: {
+      en: 'The woman he squired for, who brings him to King’s Landing for the meeting at the Dragonpit.',
+      it: 'La donna di cui era scudiero, che lo porta con sé ad Approdo del Re per l’incontro alla Fossa del Drago.',
+    },
+  },
   podBronn67: {
     character: 'bronn',
     type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
@@ -39261,12 +39317,28 @@ const north7 = {
       it: 'Il mercenario, ora uomo di Jaime, che ritrova ad Approdo del Re. Alla Fossa del Drago Podrick si allontana con Bronn.',
     },
   },
+  podBronn68: {
+    character: 'bronn',
+    type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
+    summary: {
+      en: 'Bronn, whom he meets again in King’s Landing, then a sellsword in Jaime’s service. At the Dragonpit Podrick goes off with Bronn.',
+      it: 'Bronn, che Podrick ritrova ad Approdo del Re quando è ancora un mercenario al servizio di Jaime. Alla Fossa del Drago Podrick si allontana con Bronn.',
+    },
+  },
   podTyrion67: {
     character: 'tyrion-lannister',
     type: { en: 'Former lord', it: 'Ex signore' },
     summary: {
       en: 'The Lannister he once squired for, now Daenerys’s Hand. Tyrion greets him at the Dragonpit.',
       it: 'Il Lannister di cui un tempo era scudiero, ora Primo Cavaliere di Daenerys. Tyrion lo saluta alla Fossa del Drago.',
+    },
+  },
+  podTyrion73: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former lord', it: 'Ex signore' },
+    summary: {
+      en: 'The Lannister he once squired for, then Daenerys’s Hand. Tyrion greets him at the Dragonpit.',
+      it: 'Il Lannister di cui un tempo era scudiero, allora Primo Cavaliere di Daenerys. Tyrion lo saluta alla Fossa del Drago.',
     },
   },
   // Robett Glover and Yohn Royce, the show: Jon's councils in "Dragonstone"
@@ -39288,6 +39360,17 @@ const north7 = {
       it: 'La giovane lady dell’Isola dell’Orso, che risponde ai suoi dubbi promettendo che ogni ragazza della sua isola si addestrerà accanto ai ragazzi.',
     },
   },
+  rgLyanna70: {
+    character: 'lyanna-mormont',
+    type: {
+      en: 'Late Lady of Bear Island',
+      it: 'Defunta lady dell’Isola dell’Orso',
+    },
+    summary: {
+      en: 'The young lady of Bear Island, who answers his doubts by promising that every girl on her island will train beside the boys.',
+      it: 'La giovane lady dell’Isola dell’Orso, che risponde ai suoi dubbi promettendo che ogni ragazza della sua isola si addestrerà accanto ai ragazzi.',
+    },
+  },
   rgJon62: {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
@@ -39296,9 +39379,25 @@ const north7 = {
       it: 'Jon. Al consiglio in cui Jon ha deciso di incontrare Daenerys, Robett ha avvertito che di una Targaryen non ci si può fidare, dopo ciò che ha fatto suo padre.',
     },
   },
+  rgJon73: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Jon. At the council where Jon decided to meet Daenerys, Robett warned that a Targaryen cannot be trusted, after what her father did.',
+      it: 'Jon. Al consiglio in cui Jon ha deciso di incontrare Daenerys, Robett ha avvertito che di una Targaryen non ci si può fidare, dopo ciò che ha fatto suo padre.',
+    },
+  },
   rgSansa65: {
     character: 'sansa-stark',
     type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'Jon’s half-sister, who rules in his absence. At her council Robett says the King in the North should be in the North, as if Sansa should rule instead. She answers that Jon is their king.',
+      it: 'La sorellastra di Jon, che governa in sua assenza. Al suo consiglio Robett dice che il Re del Nord dovrebbe stare nel Nord, come se a governare dovesse essere Sansa. Lei risponde che il loro re è Jon.',
+    },
+  },
+  rgSansa73: {
+    character: 'sansa-stark',
+    type: { en: 'Queen in the North', it: 'Regina del Nord' },
     summary: {
       en: 'Jon’s half-sister, who rules in his absence. At her council Robett says the King in the North should be in the North, as if Sansa should rule instead. She answers that Jon is their king.',
       it: 'La sorellastra di Jon, che governa in sua assenza. Al suo consiglio Robett dice che il Re del Nord dovrebbe stare nel Nord, come se a governare dovesse essere Sansa. Lei risponde che il loro re è Jon.',
@@ -39331,9 +39430,25 @@ const north7 = {
       it: 'Il Re del Nord. Al consiglio in cui Jon ha deciso di incontrare Daenerys, Yohn ha avvertito che di una Targaryen non ci si può fidare, dopo ciò che ha fatto suo padre.',
     },
   },
+  yrJon73: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Jon Snow. At the council where Jon decided to meet Daenerys, Yohn warned that a Targaryen cannot be trusted, after what her father did.',
+      it: 'Jon Snow. Al consiglio in cui Jon ha deciso di incontrare Daenerys, Yohn ha avvertito che di una Targaryen non ci si può fidare, dopo ciò che ha fatto suo padre.',
+    },
+  },
   yrSansa65: {
     character: 'sansa-stark',
     type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'Jon’s half-sister, who rules in his absence. Yohn and Lord Glover suggest that the North needs a ruler who stays in it, but Sansa answers that Jon is their king.',
+      it: 'La sorellastra di Jon, che governa in sua assenza. Yohn e lord Glover lasciano intendere che il Nord abbia bisogno di qualcuno che governi restando lì, ma Sansa risponde che il loro re è Jon.',
+    },
+  },
+  yrSansa73: {
+    character: 'sansa-stark',
+    type: { en: 'Queen in the North', it: 'Regina del Nord' },
     summary: {
       en: 'Jon’s half-sister, who rules in his absence. Yohn and Lord Glover suggest that the North needs a ruler who stays in it, but Sansa answers that Jon is their king.',
       it: 'La sorellastra di Jon, che governa in sua assenza. Yohn e lord Glover lasciano intendere che il Nord abbia bisogno di qualcuno che governi restando lì, ma Sansa risponde che il loro re è Jon.',
@@ -39362,6 +39477,14 @@ const north7 = {
     summary: {
       en: 'The girl who raised her. Years later Arya finds her at the head of a wolf pack and asks her to come home. Nymeria knows her, but turns away and leaves with the pack.',
       it: 'La ragazza che l’ha cresciuta. Anni dopo Arya la ritrova a capo di un branco di lupi e le chiede di tornare a casa con lei. Nymeria la riconosce, ma si volta e se ne va con il branco.',
+    },
+  },
+  podSansa73: {
+    character: 'sansa-stark',
+    type: { en: 'Lady Brienne served', it: 'Lady che Brienne serviva' },
+    summary: {
+      en: 'The lady Brienne served, who sent Brienne and Podrick to ask the Blackfish for help. Brienne has Podrick send Sansa word by raven that the Blackfish will not help.',
+      it: 'La lady che Brienne serviva, che ha mandato Brienne e Podrick a chiedere aiuto al Pesce Nero. Brienne fa mandare da Podrick un corvo a Sansa: il Pesce Nero non aiuterà.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -39473,6 +39596,14 @@ const south7 = {
     summary: {
       en: 'The Targaryen queen, who fell on the army with her Dothraki and her dragon. Bronn reached Qyburn’s scorpion, missed once, then put a bolt in the dragon’s shoulder. The dragon burned the weapon, and Bronn jumped clear.',
       it: 'La regina Targaryen, che ha attaccato l’esercito con i suoi dothraki e il suo drago. Bronn ha raggiunto lo scorpione di Qyburn, ha mancato il primo colpo, poi ha piantato un dardo nella spalla del drago. Il drago ha incenerito l’arma, e Bronn si è messo in salvo con un salto.',
+    },
+  },
+  brnDaenerys71: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Former enemy', it: 'Ex nemica' },
+    summary: {
+      en: 'Daenerys Targaryen, who fell on the army with her Dothraki and her dragon. Bronn reached Qyburn’s scorpion, missed once, then put a bolt in the dragon’s shoulder. The dragon burned the weapon, and Bronn jumped clear.',
+      it: 'Daenerys Targaryen, che ha attaccato l’esercito con i suoi dothraki e il suo drago. Bronn ha raggiunto lo scorpione di Qyburn, ha mancato il primo colpo, poi ha piantato un dardo nella spalla del drago. Il drago ha incenerito l’arma, e Bronn si è messo in salvo con un salto.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -39607,6 +39738,14 @@ const kingsLanding7 = {
       it: 'Il re delle Isole di Ferro. Alla Fossa del Drago ha visto il non morto e ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
     },
   },
+  cerEuron72: {
+    character: 'euron-greyjoy',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Euron Greyjoy. At the Dragonpit he saw the wight and announced that he was taking his fleet home. In truth he sailed to Essos for her, to bring back the Golden Company.',
+      it: 'Euron Greyjoy. Alla Fossa del Drago ha visto il non morto e ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
+    },
+  },
   cerDaenerys67: {
     character: 'daenerys-targaryen',
     type: { en: 'Enemy queen', it: 'Regina nemica' },
@@ -39615,12 +39754,28 @@ const kingsLanding7 = {
       it: 'La regina Targaryen, arrivata alla Fossa del Drago in groppa a Drogon per l’incontro. Cersei si è rifiutata di trattare con lei e se n’è andata. Più tardi è tornata e ha promesso il suo esercito contro i morti, una promessa che non intendeva mantenere.',
     },
   },
+  cerDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Daenerys Targaryen, who came to the Dragonpit on Drogon for the meeting. Cersei refused to deal with her and walked out. Later she came back and pledged her army against the dead, a pledge she did not mean to keep.',
+      it: 'Daenerys Targaryen, arrivata alla Fossa del Drago in groppa a Drogon per l’incontro. Cersei si è rifiutata di trattare con lei e se n’è andata. Più tardi è tornata e ha promesso il suo esercito contro i morti, una promessa che non intendeva mantenere.',
+    },
+  },
   cerJon67: {
     character: 'jon-snow',
     type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
     summary: {
       en: 'The King in the North. At the Dragonpit his party showed her a wight. She asked him to keep out of her war with Daenerys; he answered that he had already pledged himself to Daenerys, and Cersei walked out.',
       it: 'Il Re del Nord. Alla Fossa del Drago la sua delegazione le ha mostrato un non morto. Cersei gli ha chiesto di restare fuori dalla sua guerra con Daenerys; lui ha risposto di aver già giurato fedeltà a Daenerys, e Cersei se n’è andata.',
+    },
+  },
+  cerJon72: {
+    character: 'jon-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Jon Snow. At the Dragonpit his party showed her a wight. She asked him to keep out of her war with Daenerys; he answered that he had already pledged himself to Daenerys, and Cersei walked out.',
+      it: 'Jon Snow. Alla Fossa del Drago la sua delegazione le ha mostrato un non morto. Cersei gli ha chiesto di restare fuori dalla sua guerra con Daenerys; lui ha risposto di aver già giurato fedeltà a Daenerys, e Cersei se n’è andata.',
     },
   },
   jaiCersei61: {
@@ -39677,6 +39832,14 @@ const kingsLanding7 = {
     summary: {
       en: 'His twin, the queen. After the meeting at the Dragonpit she promised her army for the war against the dead, then told Jaime it was a lie: Euron had gone for the Golden Company. Jaime chose to keep the pledge. The Mountain barred his way, Cersei did not give the order to kill him, and Jaime rode north alone.',
       it: 'La gemella, la regina. Dopo l’incontro alla Fossa del Drago ha promesso il suo esercito per la guerra contro i morti, poi ha detto a Jaime che era una menzogna: Euron era andato a prendere la Compagnia Dorata. Jaime ha scelto di mantenere l’impegno. La Montagna gli ha sbarrato la strada, Cersei non ha dato l’ordine di ucciderlo, e Jaime è partito da solo verso nord.',
+    },
+  },
+  jaiCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin. After the meeting at the Dragonpit she promised her army for the war against the dead, then told Jaime it was a lie: Euron had gone for the Golden Company. Jaime chose to keep the pledge. The Mountain barred his way, Cersei did not give the order to kill him, and Jaime rode north alone.',
+      it: 'La gemella. Dopo l’incontro alla Fossa del Drago ha promesso il suo esercito per la guerra contro i morti, poi ha detto a Jaime che era una menzogna: Euron era andato a prendere la Compagnia Dorata. Jaime ha scelto di mantenere l’impegno. La Montagna gli ha sbarrato la strada, Cersei non ha dato l’ordine di ucciderlo, e Jaime è partito da solo verso nord.',
     },
   },
   jaiTyrion67: {
@@ -39743,12 +39906,28 @@ const kingsLanding7 = {
       it: 'Tyrion, Primo Cavaliere di Daenerys, incontrato da Bronn sulla strada per la Fossa del Drago. Tyrion gli ha detto che la vecchia offerta di raddoppiare qualunque compenso era ancora valida, e i due hanno ammesso che faceva piacere rivedersi.',
     },
   },
+  brnTyrion73: {
+    character: 'tyrion-lannister',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'Tyrion, then Daenerys’s Hand, whom Bronn met on the way to the Dragonpit. Tyrion said his old offer to double any price still stood, and the two owned that it was good to see each other.',
+      it: 'Tyrion, allora Primo Cavaliere di Daenerys, incontrato da Bronn sulla strada per la Fossa del Drago. Tyrion gli ha detto che la vecchia offerta di raddoppiare qualunque compenso era ancora valida, e i due hanno ammesso che faceva piacere rivedersi.',
+    },
+  },
   brnPodrick67: {
     character: 'podrick-payne',
     type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
     summary: {
       en: 'Brienne’s squire, come to King’s Landing with her. At the Dragonpit Bronn led Podrick away, saying they had no place at the talks.',
       it: 'Lo scudiero di Brienne, arrivato ad Approdo del Re con lei. Alla Fossa del Drago Bronn ha portato via Podrick, dicendo che all’incontro non c’era posto per loro.',
+    },
+  },
+  brnPodrick73: {
+    character: 'podrick-payne',
+    type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
+    summary: {
+      en: 'Podrick, then Brienne’s squire, come to King’s Landing with her. At the Dragonpit Bronn led Podrick away, saying they had no place at the talks.',
+      it: 'Podrick, allora scudiero di Brienne, arrivato ad Approdo del Re con lei. Alla Fossa del Drago Bronn ha portato via Podrick, dicendo che all’incontro non c’era posto per loro.',
     },
   },
   greCersei61: {
@@ -39783,6 +39962,14 @@ const kingsLanding7 = {
       it: 'La regina, che gli ha ordinato di uccidere Daenerys, Tyrion e Jon se qualcosa fosse andato storto alla Fossa del Drago. All’incontro lui ha preso posto dietro di lei.',
     },
   },
+  greCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he guarded', it: 'Regina che proteggeva' },
+    summary: {
+      en: 'Cersei, who ordered him to kill Daenerys, Tyrion and Jon if anything went wrong at the Dragonpit. At the meeting he took his place behind her.',
+      it: 'Cersei, che gli ha ordinato di uccidere Daenerys, Tyrion e Jon se qualcosa fosse andato storto alla Fossa del Drago. All’incontro lui ha preso posto dietro di lei.',
+    },
+  },
   greSandor67: {
     character: 'sandor-clegane',
     type: { en: 'Brother', it: 'Fratello' },
@@ -39799,9 +39986,25 @@ const kingsLanding7 = {
       it: 'Il fratello di Cersei. La Montagna lo ha scortato nelle stanze della regina. Tyrion le ha detto di farlo uccidere da Gregor se lo riteneva colpevole della morte di Myrcella e Tommen; la Montagna era pronta, ma Cersei non ha dato l’ordine.',
     },
   },
+  greTyrion72: {
+    character: 'tyrion-lannister',
+    type: { en: 'Cersei’s brother', it: 'Fratello di Cersei' },
+    summary: {
+      en: 'Cersei’s brother. The Mountain escorted him to her chambers. Tyrion told her to have Gregor kill him if she blamed him for Myrcella’s and Tommen’s deaths; the Mountain was ready, but Cersei gave no order.',
+      it: 'Il fratello di Cersei. La Montagna lo ha scortato nelle stanze della regina. Tyrion le ha detto di farlo uccidere da Gregor se lo riteneva colpevole della morte di Myrcella e Tommen; la Montagna era pronta, ma Cersei non ha dato l’ordine.',
+    },
+  },
   greJaime67: {
     character: 'jaime-lannister',
     type: { en: 'The queen’s brother', it: 'Fratello della regina' },
+    summary: {
+      en: 'Cersei’s twin. When Jaime turned to leave and fight the dead, the Mountain barred his way and drew his sword at Cersei’s nod. She gave no order, and Jaime walked past him.',
+      it: 'Il gemello di Cersei. Quando Jaime ha fatto per andarsene a combattere i morti, la Montagna gli ha sbarrato la strada e ha sguainato la spada a un cenno di Cersei. Lei non ha dato l’ordine, e Jaime gli è passato accanto.',
+    },
+  },
+  greJaime72: {
+    character: 'jaime-lannister',
+    type: { en: 'Cersei’s twin', it: 'Gemello di Cersei' },
     summary: {
       en: 'Cersei’s twin. When Jaime turned to leave and fight the dead, the Mountain barred his way and drew his sword at Cersei’s nod. She gave no order, and Jaime walked past him.',
       it: 'Il gemello di Cersei. Quando Jaime ha fatto per andarsene a combattere i morti, la Montagna gli ha sbarrato la strada e ha sguainato la spada a un cenno di Cersei. Lei non ha dato l’ordine, e Jaime gli è passato accanto.',
@@ -40018,6 +40221,14 @@ const dragonstone7 = {
       it: 'Il Re del Nord, che alla Fossa del Drago dice a Cersei di essersi schierato con Daenerys. Lei decide di salpare per il Nord con lui, e sulla nave diventano amanti.',
     },
   },
+  daeJon73: {
+    character: 'jon-snow',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Jon Snow, who tells Cersei at the Dragonpit that he has pledged himself to Daenerys. She decides to sail north with him, and on the ship they become lovers.',
+      it: 'Jon Snow, che alla Fossa del Drago dice a Cersei di essersi schierato con Daenerys. Lei decide di salpare per il Nord con lui, e sulla nave diventano amanti.',
+    },
+  },
   daeCersei67: {
     character: 'cersei-lannister',
     type: { en: 'Enemy', it: 'Nemica' },
@@ -40026,12 +40237,28 @@ const dragonstone7 = {
       it: 'La regina che siede sul Trono di Spade. Alla Fossa del Drago vede il non morto e se ne va quando Jon rifiuta di restare neutrale, poi torna e promette il suo esercito per la guerra al Nord.',
     },
   },
+  daeCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late enemy', it: 'Nemica defunta' },
+    summary: {
+      en: 'The queen who sat on the Iron Throne. At the Dragonpit she sees the wight and walks out when Jon will not stay neutral, then comes back to promise her army for the war in the North.',
+      it: 'La regina che sedeva sul Trono di Spade. Alla Fossa del Drago vede il non morto e se ne va quando Jon rifiuta di restare neutrale, poi torna e promette il suo esercito per la guerra al Nord.',
+    },
+  },
   daeTyrion67: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'Her Hand, who goes alone to Cersei to save the truce and comes back with her promise. On the ship north he sees Jon go into the queen’s cabin.',
       it: 'Il suo Primo Cavaliere, che va da solo da Cersei per salvare la tregua e torna con la sua promessa. Sulla nave per il Nord vede Jon entrare nella cabina della regina.',
+    },
+  },
+  daeTyrion73: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
+    summary: {
+      en: 'Tyrion, her Hand until he resigned. He goes alone to Cersei to save the truce and comes back with her promise. On the ship north he sees Jon go into the queen’s cabin.',
+      it: 'Tyrion, suo Primo Cavaliere finché non si è dimesso. Va da solo da Cersei per salvare la tregua e torna con la promessa di lei. Sulla nave per il Nord vede Jon entrare nella cabina della regina.',
     },
   },
   daeJorah67: {
@@ -40170,9 +40397,25 @@ const dragonstone7 = {
       it: 'Daenerys Targaryen, la regina con cui si è schierato. Alla Fossa del Drago non vuole mentire a Cersei su questo. Daenerys salpa per il Nord con lui, e sulla nave diventano amanti.',
     },
   },
+  jnDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late lover', it: 'Amante defunta' },
+    summary: {
+      en: 'Daenerys Targaryen, the queen he pledged himself to. At the Dragonpit he will not lie to Cersei about it. Daenerys sails north with him, and on the ship they become lovers.',
+      it: 'Daenerys Targaryen, la regina con cui si era schierato. Alla Fossa del Drago non vuole mentire a Cersei su questo. Daenerys salpa per il Nord con lui, e sulla nave diventano amanti.',
+    },
+  },
   jnCersei67: {
     character: 'cersei-lannister',
     type: { en: 'Queen on the Iron Throne', it: 'Regina sul Trono di Spade' },
+    summary: {
+      en: 'Cersei Lannister. At the Dragonpit she asks Jon to stay out of her war with Daenerys. When he says that he cannot serve two queens, she walks out, then comes back to promise her army against the dead.',
+      it: 'Cersei Lannister. Alla Fossa del Drago chiede a Jon di restare fuori dalla sua guerra con Daenerys. Quando lui dice che non può servire due regine, lei se ne va, poi torna e promette il suo esercito contro i morti.',
+    },
+  },
+  jnCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
       en: 'Cersei Lannister. At the Dragonpit she asks Jon to stay out of her war with Daenerys. When he says that he cannot serve two queens, she walks out, then comes back to promise her army against the dead.',
       it: 'Cersei Lannister. Alla Fossa del Drago chiede a Jon di restare fuori dalla sua guerra con Daenerys. Quando lui dice che non può servire due regine, lei se ne va, poi torna e promette il suo esercito contro i morti.',
@@ -40306,6 +40549,14 @@ const dragonstone7 = {
       it: 'L’eunuco che serve la regina con lui. Dopo il rogo dei Tarly, Varys racconta a Tyrion di quando voltava lo sguardo mentre il Re Folle bruciava gli uomini vivi, e gli chiede di tenere a freno la regina.',
     },
   },
+  tyVarys72: {
+    character: 'varys',
+    type: { en: 'Former ally', it: 'Ex alleato' },
+    summary: {
+      en: 'The eunuch who served the queen with him. After the Tarlys burn, Varys tells Tyrion how he looked away while the Mad King burned men alive, and asks him to rein the queen in.',
+      it: 'L’eunuco che serviva la regina con lui. Dopo il rogo dei Tarly, Varys racconta a Tyrion di quando voltava lo sguardo mentre il Re Folle bruciava gli uomini vivi, e gli chiede di tenere a freno la regina.',
+    },
+  },
   tyDavos65: {
     character: 'davos-seaworth',
     type: { en: 'Smuggler', it: 'Contrabbandiere' },
@@ -40330,6 +40581,14 @@ const dragonstone7 = {
       it: 'Sua sorella, la regina. Alla Fossa del Drago abbandona la tregua. Tyrion va da lei da solo; potrebbe farlo uccidere e non lo fa, e lui capisce che è incinta. Lei torna e promette il suo esercito.',
     },
   },
+  tyCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who sat on the Iron Throne. At the Dragonpit she walks out on the truce. Tyrion goes to her alone; she could have him killed and does not, and he sees that she is with child. She comes back to promise her army.',
+      it: 'Sua sorella, che sedeva sul Trono di Spade. Alla Fossa del Drago abbandona la tregua. Tyrion va da lei da solo; potrebbe farlo uccidere e non lo fa, e lui capisce che è incinta. Lei torna e promette il suo esercito.',
+    },
+  },
   tyJaime67: {
     character: 'jaime-lannister',
     type: { en: 'Brother', it: 'Fratello' },
@@ -40346,12 +40605,28 @@ const dragonstone7 = {
       it: 'La regina che serve come Primo Cavaliere. Sulla nave per il Nord, mentre va a parlarle, Tyrion vede Jon entrare nella sua cabina, e se ne va.',
     },
   },
+  tyDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen he served as Hand. On the ship north, on his way to speak with her, Tyrion sees Jon go into her cabin, and walks away.',
+      it: 'La regina che serviva come Primo Cavaliere. Sulla nave per il Nord, mentre va a parlarle, Tyrion vede Jon entrare nella sua cabina, e se ne va.',
+    },
+  },
   tyJon67: {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
       en: 'The King in the North. At the Dragonpit Jon tells Cersei that he has pledged himself to Daenerys, and Tyrion tells him to learn to lie a little.',
       it: 'Il Re del Nord. Alla Fossa del Drago Jon dice a Cersei di essersi schierato con Daenerys, e Tyrion gli dice di imparare a mentire un po’.',
+    },
+  },
+  tyJon73: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Jon Snow. At the Dragonpit Jon tells Cersei that he has pledged himself to Daenerys, and Tyrion tells him to learn to lie a little.',
+      it: 'Jon Snow. Alla Fossa del Drago Jon dice a Cersei di essersi schierato con Daenerys, e Tyrion gli dice di imparare a mentire un po’.',
     },
   },
   vaDaenerys62: {
@@ -40402,12 +40677,28 @@ const dragonstone7 = {
       it: 'La regina che serve, che fa bruciare i Tarly perché non si inginocchiano. Varys racconta a Tyrion di quando voltava lo sguardo mentre il padre di lei bruciava gli uomini vivi, e teme dove possa portarla il suo carattere.',
     },
   },
+  vaDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen he served, who has the Tarlys burned for refusing to kneel. Varys tells Tyrion how he looked away while her father burned men alive, and fears where her temper may lead.',
+      it: 'La regina che serviva, che fa bruciare i Tarly perché non si inginocchiano. Varys racconta a Tyrion di quando voltava lo sguardo mentre il padre di lei bruciava gli uomini vivi, e teme dove possa portarla il suo carattere.',
+    },
+  },
   vaTyrion65: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'The queen’s Hand, whom Varys asks to rein her in. Tyrion plans to show Cersei a wight; Varys calls it suicide to appeal to her.',
       it: 'Il Primo Cavaliere della regina, a cui Varys chiede di tenerla a freno. Tyrion vuole mostrare a Cersei un non morto; Varys dice che appellarsi a lei è un suicidio.',
+    },
+  },
+  vaTyrion72: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former ally', it: 'Ex alleato' },
+    summary: {
+      en: 'Tyrion, then the queen’s Hand. Varys asks him to rein her in. Tyrion plans to show Cersei a wight; Varys calls it suicide to appeal to her.',
+      it: 'Tyrion, allora Primo Cavaliere. Varys gli chiede di tenere a freno la regina. Tyrion vuole mostrare a Cersei un non morto; Varys dice che appellarsi a lei è un suicidio.',
     },
   },
   joSamwell62: {
@@ -40466,6 +40757,14 @@ const dragonstone7 = {
       it: 'Il Re del Nord. Jon offre a Jorah Lungo Artiglio, la spada di Jeor. Jorah non la prende: è di Jon, e dopo di lui dei suoi figli.',
     },
   },
+  joJon70: {
+    character: 'jon-snow',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Jon Snow, named King in the North. Jon offers Jorah Longclaw, Jeor’s sword. Jorah will not take it: it is Jon’s, and his children’s after him.',
+      it: 'Jon Snow, proclamato Re del Nord. Jon offre a Jorah Lungo Artiglio, la spada di Jeor. Jorah non la prende: è di Jon, e dopo di lui dei suoi figli.',
+    },
+  },
   joThoros66: {
     character: 'thoros-of-myr',
     type: { en: 'Old comrade', it: 'Vecchio commilitone' },
@@ -40488,6 +40787,14 @@ const dragonstone7 = {
     summary: {
       en: 'The queen he loves. He urges her to fly to Winterfell; when she chooses to sail with Jon, Jorah gives her a look that she avoids.',
       it: 'La regina che ama. Le consiglia di volare a Grande Inverno; quando lei sceglie di navigare con Jon, Jorah le lancia uno sguardo che lei evita.',
+    },
+  },
+  joDaenerys70: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen he loved. He urges her to fly to Winterfell; when she chooses to sail with Jon, Jorah gives her a look that she avoids.',
+      it: 'La regina che amava. Le consiglia di volare a Grande Inverno; quando lei sceglie di navigare con Jon, Jorah le lancia uno sguardo che lei evita.',
     },
   },
   thYara62: {
@@ -40522,6 +40829,14 @@ const dragonstone7 = {
       it: 'Cresciuto con lui a Grande Inverno, ora Re del Nord. Jon dice a Theon che è sia un Greyjoy sia uno Stark, gli perdona ciò che può, e gli dice di salvare Yara.',
     },
   },
+  thJon70: {
+    character: 'jon-snow',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Raised with him at Winterfell, and later named King in the North. Jon tells Theon he is both a Greyjoy and a Stark, forgives him what he can, and tells him to save Yara.',
+      it: 'Cresciuto con lui a Grande Inverno, e poi proclamato Re del Nord. Jon dice a Theon che è sia un Greyjoy sia uno Stark, gli perdona ciò che può, e gli dice di salvare Yara.',
+    },
+  },
   thYara67: {
     character: 'asha-greyjoy',
     type: { en: 'Sister', it: 'Sorella' },
@@ -40530,12 +40845,28 @@ const dragonstone7 = {
       it: 'Sua sorella, prigioniera di Euron. Theon batte il capitano che gli dà del codardo, e gli uomini di ferro accettano di salpare con lui per liberarla.',
     },
   },
+  thYara68: {
+    character: 'asha-greyjoy',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, whom Euron took prisoner. Theon beats the captain who calls him a coward, and the ironborn agree to sail with him to rescue her. He frees her from Euron’s ship.',
+      it: 'Sua sorella, fatta prigioniera da Euron. Theon batte il capitano che gli dà del codardo, e gli uomini di ferro accettano di salpare con lui per liberarla. Theon la libera dalla nave di Euron.',
+    },
+  },
   thEuron67: {
     character: 'euron-greyjoy',
     type: { en: 'Uncle', it: 'Zio' },
     summary: {
       en: 'His uncle, who holds Yara. At the Dragonpit Euron threatens to kill her unless Theon yields to him.',
       it: 'Suo zio, che tiene prigioniera Yara. Alla Fossa del Drago Euron minaccia di ucciderla se Theon non si arrende a lui.',
+    },
+  },
+  thEuron68: {
+    character: 'euron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'His uncle, who took Yara prisoner. At the Dragonpit Euron threatens to kill her unless Theon yields to him.',
+      it: 'Suo zio, che ha fatto prigioniera Yara. Alla Fossa del Drago Euron minaccia di ucciderla se Theon non si arrende a lui.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -40638,6 +40969,14 @@ const beyond7 = {
       it: 'Il Re del Nord, con cui salpa per Approdo del Re. Alla Fossa del Drago Sandor rovescia con un calcio la cassa del non morto, che si lancia su Cersei finché lui non lo trattiene per la catena e lo taglia in due.',
     },
   },
+  sanJon72: {
+    character: 'jon-snow',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Jon Snow, with whom he sails to King’s Landing. At the Dragonpit Sandor kicks over the crate holding the wight; it runs at Cersei until he pulls it back by its chain and cuts it in half.',
+      it: 'Jon Snow, con cui salpa per Approdo del Re. Alla Fossa del Drago Sandor rovescia con un calcio la cassa del non morto, che si lancia su Cersei finché lui non lo trattiene per la catena e lo taglia in due.',
+    },
+  },
   berSandor61: {
     character: 'sandor-clegane',
     type: { en: 'Companion', it: 'Compagno' },
@@ -40686,6 +41025,14 @@ const beyond7 = {
       it: 'Il Re del Nord, riportato in vita come Beric. Beric gli racconta che un tempo Eddard lo mandò a dare la caccia alla Montagna, e che entrambi devono combattere la morte. Sul lago Beric vuole uccidere il Re della Notte; Jon non vuole rischiare.',
     },
   },
+  berJon70: {
+    character: 'jon-snow',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Jon Snow, brought back from death as Beric was. Beric tells him Eddard once sent him after the Mountain, and that they must both fight death. On the lake Beric wants to kill the Night King; Jon will not risk it.',
+      it: 'Jon Snow, riportato in vita come Beric. Beric gli racconta che un tempo Eddard lo mandò a dare la caccia alla Montagna, e che entrambi devono combattere la morte. Sul lago Beric vuole uccidere il Re della Notte; Jon non vuole rischiare.',
+    },
+  },
   berSandor66: {
     character: 'sandor-clegane',
     type: { en: 'Companion', it: 'Compagno' },
@@ -40732,6 +41079,14 @@ const beyond7 = {
     summary: {
       en: 'The King in the North, who frees the Brotherhood from the ice cells at Eastwatch to join his hunt for a wight beyond the Wall.',
       it: 'Il Re del Nord, che libera la Fratellanza dalle celle di ghiaccio del Forte Orientale perché si unisca alla sua caccia a un non morto oltre la Barriera.',
+    },
+  },
+  thoJon73: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Jon Snow, who frees the Brotherhood from the ice cells at Eastwatch to join his hunt for a wight beyond the Wall.',
+      it: 'Jon Snow, che libera la Fratellanza dalle celle di ghiaccio del Forte Orientale perché si unisca alla sua caccia a un non morto oltre la Barriera.',
     },
   },
   thoGendry65: {
@@ -40812,6 +41167,14 @@ const beyond7 = {
     summary: {
       en: 'The King in the North. As the dead close in beyond the Wall, Jon sends Gendry running back to Eastwatch to have a raven sent to Daenerys. On the ship Gendry helps Davos tend him.',
       it: 'Il Re del Nord. Mentre oltre la Barriera i morti si avvicinano, Jon manda Gendry di corsa al Forte Orientale a far mandare un corvo a Daenerys. Sulla nave Gendry aiuta Davos a curarlo.',
+    },
+  },
+  genJon73: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Jon Snow. As the dead close in beyond the Wall, Jon sends Gendry running back to Eastwatch to have a raven sent to Daenerys. On the ship Gendry helps Davos tend him.',
+      it: 'Jon Snow. Mentre oltre la Barriera i morti si avvicinano, Jon manda Gendry di corsa al Forte Orientale a far mandare un corvo a Daenerys. Sulla nave Gendry aiuta Davos a curarlo.',
     },
   },
   genDavos66: {
@@ -41512,6 +41875,34 @@ export const season1Relationships = {
         dragonstone7.daeJon67,
         dragonstone7.daeCersei67,
         dragonstone7.daeTyrion67,
+        dragonstone7.daeJorah67,
+        dragonstone7.daeViserion67,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daeJon67,
+        dragonstone7.daeCersei72,
+        dragonstone7.daeTyrion67,
+        dragonstone7.daeJorah67,
+        dragonstone7.daeViserion67,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies in the throne
+    // room, after Tyrion resigns as her Hand; her death snapshot keeps her
+    // cards, reworded to stay true.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daeJon73,
+        dragonstone7.daeCersei72,
+        dragonstone7.daeTyrion73,
         dragonstone7.daeJorah67,
         dragonstone7.daeViserion67,
       ],
@@ -42399,6 +42790,20 @@ export const season1Relationships = {
       value: [
         dragonstone7.joDaenerys67,
         dragonstone7.joJon66,
+        dragonstone7.joThoros66,
+        dragonstone7.joJeor66,
+        dragonstone7.joSamwell63,
+      ],
+    },
+    // Season 8 (#2634), "The Long Night" (70): Jorah dies defending Daenerys;
+    // his death snapshot keeps his cards, reworded to stay true through 73.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.joDaenerys70,
+        dragonstone7.joJon70,
         dragonstone7.joThoros66,
         dragonstone7.joJeor66,
         dragonstone7.joSamwell63,
@@ -44820,6 +45225,34 @@ export const season1Relationships = {
         north7.saBrienne66,
       ],
     },
+    // Season 8 (#2634), "The Last of the Starks" (71): Bran tells Sansa and
+    // Arya whose son Jon is.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.saPetyr67,
+        north7.saArya67,
+        north7.saBran67,
+        north7.saJon71,
+        north7.saBrienne66,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Brienne becomes Lady Commander
+    // of Bran’s Kingsguard.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.saPetyr67,
+        north7.saArya67,
+        north7.saBran67,
+        north7.saJon71,
+        north7.saBrienne73,
+      ],
+    },
   ],
   'arya-stark': [
     {
@@ -45549,6 +45982,20 @@ export const season1Relationships = {
         north7.aryBran64,
         north7.aryBrienne64,
         north7.aryJon62,
+      ],
+    },
+    // Season 8 (#2634), "The Last of the Starks" (71): Bran tells Sansa and
+    // Arya whose son Jon is.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.aryPetyr67,
+        north7.arySansa67,
+        north7.aryBran64,
+        north7.aryBrienne64,
+        north7.aryJon71,
       ],
     },
   ],
@@ -46844,6 +47291,33 @@ export const season1Relationships = {
         dragonstone7.thJon67,
         dragonstone7.thYara67,
         dragonstone7.thEuron67,
+        meereen6.thSansa57,
+        meereen6.thDaenerys59,
+      ],
+    },
+    // Season 8 (#2634), "Winterfell" (68): Theon frees Yara from Euron’s ship.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.thJon67,
+        dragonstone7.thYara68,
+        dragonstone7.thEuron68,
+        meereen6.thSansa57,
+        meereen6.thDaenerys59,
+      ],
+    },
+    // Season 8 (#2634), "The Long Night" (70): Theon dies in the godswood; his
+    // death snapshot keeps his cards, reworded to stay true through 73.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.thJon70,
+        dragonstone7.thYara68,
+        dragonstone7.thEuron68,
         meereen6.thSansa57,
         meereen6.thDaenerys59,
       ],
@@ -48175,6 +48649,32 @@ export const season1Relationships = {
         north6.rgRobb57,
       ],
     },
+    // Season 8 (#2634), "The Long Night" (70): Lyanna Mormont is killed in the
+    // battle.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.rgSansa65,
+        north7.rgJon62,
+        north7.rgLyanna70,
+        north6.rgRobb57,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Jon is sent to the Night’s
+    // Watch, and Sansa is crowned Queen in the North.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.rgSansa73,
+        north7.rgJon73,
+        north7.rgLyanna70,
+        north6.rgRobb57,
+      ],
+    },
   ],
   // Dacey is the book's alone (Catelyn X). Both media have Maege at the
   // proclamation: "Fire and Blood" and Catelyn XI.
@@ -49186,6 +49686,33 @@ export const season1Relationships = {
       value: [
         dragonstone7.jnDaenerys67,
         dragonstone7.jnCersei67,
+        dragonstone7.jnTheon67,
+        north7.jnLyanna67,
+        north7.jnRhaegar67,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.jnDaenerys67,
+        dragonstone7.jnCersei72,
+        dragonstone7.jnTheon67,
+        north7.jnLyanna67,
+        north7.jnRhaegar67,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies in the throne
+    // room.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.jnDaenerys73,
+        dragonstone7.jnCersei72,
         dragonstone7.jnTheon67,
         north7.jnLyanna67,
         north7.jnRhaegar67,
@@ -50335,6 +50862,20 @@ export const season1Relationships = {
         oldtown7.smGilly67,
         oldtown7.smJorah63,
         oldtown7.smRandyll65,
+      ],
+    },
+    // Season 8 (#2634), "Winterfell" (68): Daenerys tells Sam that she executed
+    // his father and brother.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.smBran67,
+        oldtown7.smJon67,
+        oldtown7.smGilly67,
+        oldtown7.smJorah63,
+        oldtown7.smRandyll68,
       ],
     },
     {
@@ -52082,6 +52623,34 @@ export const season1Relationships = {
         dragonstone7.tyVarys65,
       ],
     },
+    // Season 8 (#2634), "The Bells" (72): Varys is burned after Tyrion tells
+    // Daenerys of his treason, and Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.tyCersei72,
+        dragonstone7.tyJaime67,
+        dragonstone7.tyDaenerys67,
+        dragonstone7.tyJon67,
+        dragonstone7.tyVarys72,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies, and Jon is sent
+    // to the Night’s Watch.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.tyCersei72,
+        dragonstone7.tyJaime67,
+        dragonstone7.tyDaenerys73,
+        dragonstone7.tyJon73,
+        dragonstone7.tyVarys72,
+      ],
+    },
   ],
   'cersei-lannister': [
     {
@@ -52673,6 +53242,20 @@ export const season1Relationships = {
         kingsLanding7.cerEuron67,
         kingsLanding7.cerDaenerys67,
         kingsLanding7.cerJon67,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep; her
+    // death snapshot keeps her cards, reworded to stay true through 73.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.cerJaime67,
+        kingsLanding7.cerTyrion67,
+        kingsLanding7.cerEuron72,
+        kingsLanding7.cerDaenerys72,
+        kingsLanding7.cerJon72,
       ],
     },
     {
@@ -53429,6 +54012,20 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         kingsLanding7.jaiCersei67,
+        kingsLanding7.jaiTyrion67,
+        kingsLanding7.jaiBrienne67,
+        kingsLanding7.jaiEuron67,
+        kingsLanding7.jaiBronn67,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Jaime dies with Cersei; his death
+    // snapshot keeps his cards, reworded to stay true through 73.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.jaiCersei72,
         kingsLanding7.jaiTyrion67,
         kingsLanding7.jaiBrienne67,
         kingsLanding7.jaiEuron67,
@@ -54902,6 +55499,32 @@ export const season1Relationships = {
         south7.brnDaenerys64,
       ],
     },
+    // Season 8 (#2634), "The Last of the Starks" (71): Bronn takes Tyrion’s
+    // offer of Highgarden, betting on Daenerys’s side.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.brnJaime67,
+        kingsLanding7.brnTyrion67,
+        kingsLanding7.brnPodrick67,
+        south7.brnDaenerys71,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Tyrion is no longer Daenerys’s
+    // Hand, and Podrick is a knight.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.brnJaime67,
+        kingsLanding7.brnTyrion73,
+        kingsLanding7.brnPodrick73,
+        south7.brnDaenerys71,
+      ],
+    },
   ],
   'shae': [
     { episode: 9, chapter: 63, value: [crown.shaTyrion, crown.shaBronn] },
@@ -55988,6 +56611,20 @@ export const season1Relationships = {
         north7.pbJon62,
       ],
     },
+    // Season 8 (#2634), "The Iron Throne" (73): Jon is sent to the Night’s
+    // Watch, and Sansa is crowned Queen in the North.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.pbSansa73,
+        north7.pbArya67,
+        north7.pbBran67,
+        north7.pbYohn67,
+        north7.pbJon73,
+      ],
+    },
   ],
   // The show's Varys meets Illyrio and hears from Jorah; the books never
   // name the man Arya overhears and bring Jorah's reports to the council in
@@ -56328,6 +56965,20 @@ export const season1Relationships = {
       value: [
         dragonstone7.vaDaenerys65,
         dragonstone7.vaTyrion65,
+        dragonstone7.vaMelisandre63,
+        dragonstone7.vaEllaria63,
+        road5.varIllyrio41,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Varys is burned; his death snapshot
+    // keeps his cards, reworded to stay true through 73.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.vaDaenerys72,
+        dragonstone7.vaTyrion72,
         dragonstone7.vaMelisandre63,
         dragonstone7.vaEllaria63,
         road5.varIllyrio41,
@@ -56909,6 +57560,20 @@ export const season1Relationships = {
         beyond7.sanThoros66,
       ],
     },
+    // Season 8 (#2634), "The Bells" (72): Sandor dies fighting Gregor; his
+    // death snapshot keeps his cards, reworded to stay true through 73.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.sanGregor67,
+        beyond7.sanBrienne67,
+        beyond7.sanJon72,
+        beyond7.sanBeric66,
+        beyond7.sanThoros66,
+      ],
+    },
   ],
   'janos-slynt': [
     { episode: 4, chapter: 28, value: [crown.janNed] },
@@ -57277,6 +57942,20 @@ export const season1Relationships = {
         beyond7.genBeric66,
       ],
     },
+    // Season 8 (#2634), "The Iron Throne" (73): Jon is sent to the Night’s
+    // Watch.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.genJon73,
+        beyond7.genDavos66,
+        beyond7.genTormund66,
+        beyond7.genSandor66,
+        beyond7.genBeric66,
+      ],
+    },
     {
       episode: 22,
       chapter: 157,
@@ -57577,6 +58256,20 @@ export const season1Relationships = {
         kingsLanding7.greSandor67,
         kingsLanding7.greTyrion67,
         kingsLanding7.greJaime67,
+        kingsLanding6.greQyburn52,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Gregor dies with Sandor; his death
+    // snapshot keeps his cards, reworded to stay true through 73.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.greCersei72,
+        kingsLanding7.greSandor67,
+        kingsLanding7.greTyrion72,
+        kingsLanding7.greJaime72,
         kingsLanding6.greQyburn52,
       ],
     },
@@ -58498,6 +59191,20 @@ export const season1Relationships = {
         beyond7.berGendry66,
       ],
     },
+    // Season 8 (#2634), "The Long Night" (70): Beric dies saving Arya; his
+    // death snapshot keeps his cards, reworded to stay true through 73.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.berTormund67,
+        beyond7.berThoros66,
+        beyond7.berJon70,
+        beyond7.berSandor66,
+        beyond7.berGendry66,
+      ],
+    },
   ],
   'thoros-of-myr': [
     {
@@ -58638,6 +59345,20 @@ export const season1Relationships = {
         beyond7.thoJorah66,
         beyond7.thoGendry66,
         beyond7.thoJon65,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Jon is sent to the Night’s
+    // Watch.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.thoSandor66,
+        beyond7.thoBeric66,
+        beyond7.thoJorah66,
+        beyond7.thoGendry66,
+        beyond7.thoJon73,
       ],
     },
   ],
@@ -58797,6 +59518,20 @@ export const season1Relationships = {
         north7.yrPetyr67,
         north7.yrSansa65,
         north7.yrJon62,
+        north6.yrTormund60,
+        north6.yrRobin54,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Jon is sent to the Night’s
+    // Watch, and Sansa is crowned Queen in the North.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.yrPetyr67,
+        north7.yrSansa73,
+        north7.yrJon73,
         north6.yrTormund60,
         north6.yrRobin54,
       ],
@@ -59347,6 +60082,34 @@ export const season1Relationships = {
         north7.podBronn67,
         north7.podTyrion67,
         riverlands6.podSansa58,
+        north7.podTormund61,
+      ],
+    },
+    // Season 8 (#2634), "Winterfell" (68): Bronn takes Cersei’s gold to kill
+    // Jaime, so he is no longer Jaime’s man.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.podBrienne67,
+        north7.podBronn68,
+        north7.podTyrion67,
+        riverlands6.podSansa58,
+        north7.podTormund61,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Tyrion is no longer Daenerys’s
+    // Hand, Podrick is a knight and Brienne leads Bran’s Kingsguard.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.podBrienne73,
+        north7.podBronn68,
+        north7.podTyrion73,
+        north7.podSansa73,
         north7.podTormund61,
       ],
     },

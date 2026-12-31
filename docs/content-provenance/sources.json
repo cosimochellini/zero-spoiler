@@ -21012,6 +21012,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749117",
       "contentSha256": "45b777009543b339a78649f8e78ea7a0911b08de51c332556045ebd729a5f2c0"
     },
+    "got-en-A_Knight_of_the_Seven_Kingdoms_(Game_of_Thrones)-729922.json": {
+      "locale": "en",
+      "title": "A Knight of the Seven Kingdoms (Game of Thrones)",
+      "revision": 729922,
+      "revisionDate": "2026-02-15T01:00:57Z",
+      "url": "https://gameofthrones.fandom.com/wiki/A_Knight_of_the_Seven_Kingdoms_%28Game_of_Thrones%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=729922",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=729922",
+      "contentSha256": "a5b468b1a53ee2b1d8eff5dd59edcd30bb5b33d952a92de13a55b57983fe47ec"
+    },
     "got-en-A_Man_Without_Honor-740171.json": {
       "locale": "en",
       "title": "A Man Without Honor",
@@ -26692,6 +26702,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=734072",
       "contentSha256": "dd32f750470354f4cfecf3e1f6978bff00f4cb7a58dda9c651e3bc9d8dc797d9"
     },
+    "got-en-The_Bells-749465.json": {
+      "locale": "en",
+      "title": "The Bells",
+      "revision": 749465,
+      "revisionDate": "2026-11-29T20:02:07Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Bells",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749465",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749465",
+      "contentSha256": "49917a34dfdac3dfdbc7e9f4869ff176a0074bf1a8c85f8645237e4adaecca7f"
+    },
     "got-en-The_Bloody_Hand-731090.json": {
       "locale": "en",
       "title": "The Bloody Hand",
@@ -26941,6 +26961,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740215",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740215",
       "contentSha256": "b5bd8a01ac7deadcbcec1fad781c60f00367a494e2fe52a6b131c0913ec6f723"
+    },
+    "got-en-The_Long_Night-717684.json": {
+      "locale": "en",
+      "title": "The Long Night",
+      "revision": 717684,
+      "revisionDate": "2026-01-02T05:14:48Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Long_Night",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717684",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717684",
+      "contentSha256": "8edc9cdf54f19c12c3b630e842bb99d6a2ad6270fb87a1597400a93c31b782c5"
     },
     "got-en-The_Mountain_and_the_Viper-741423.json": {
       "locale": "en",
