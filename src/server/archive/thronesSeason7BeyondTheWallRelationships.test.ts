@@ -900,6 +900,9 @@ const CARRIED: {
   { owner: 'tormund', person: 'beric-dondarrion', from: 67, through: 73 },
   { owner: 'tormund', person: 'night-king', from: 67, through: 73 },
   { owner: 'gendry', person: 'robert-baratheon', from: 27, through: 65 },
+  { owner: 'gendry', person: 'melisandre', from: 30, through: 64 },
+  { owner: 'gendry', person: 'stannis-baratheon', from: 30, through: 64 },
+  { owner: 'gendry', person: 'davos-seaworth', from: 30, through: 64 },
   { owner: 'gendry', person: 'jon-snow', from: 66, through: 73 },
   { owner: 'gendry', person: 'davos-seaworth', from: 66, through: 73 },
   { owner: 'gendry', person: 'tormund', from: 66, through: 73 },
@@ -909,7 +912,9 @@ const CARRIED: {
   { owner: 'benjen-stark', person: 'three-eyed-crow', from: 56, through: 73 },
   { owner: 'benjen-stark', person: 'meera-reed', from: 60, through: 65 },
   { owner: 'benjen-stark', person: 'meera-reed', from: 66, through: 73 },
+  { owner: 'benjen-stark', person: 'jon-snow', from: 60, through: 65 },
   { owner: 'benjen-stark', person: 'jon-snow', from: 66, through: 73 },
+  { owner: 'benjen-stark', person: 'bran-stark', from: 60, through: 65 },
   { owner: 'benjen-stark', person: 'bran-stark', from: 66, through: 73 },
 ]
 

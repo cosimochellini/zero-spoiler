@@ -40319,7 +40319,7 @@ const beyond7 = {
     character: 'jorah-mormont',
     type: { en: 'Old comrade', it: 'Vecchio commilitone' },
     summary: {
-      en: 'Jorah Mormont, who fought on the same side at Pyke. Jorah kills the dead bear with dragonglass. He remembers Thoros charging with a flaming sword; Thoros says he was too drunk to remember.',
+      en: 'Jorah Mormont, who fought on his side at Pyke. Jorah kills the dead bear with dragonglass. He remembers Thoros charging with a flaming sword; Thoros says he was too drunk to remember.',
       it: 'Jorah Mormont, con cui ha combattuto a Pyke. Jorah uccide l’orso morto con il vetro di drago. Ricorda Thoros alla carica con una spada fiammeggiante; Thoros dice che era troppo ubriaco per ricordarlo.',
     },
   },

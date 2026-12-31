@@ -6331,8 +6331,8 @@ const beyond7 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'Jon, who tells him beyond the Wall that Daenerys wants him to bend the knee. Tormund warns that pride cost Mance and the free folk too many lives.',
-      it: 'Jon, che oltre la Barriera gli racconta che Daenerys vuole che pieghi il ginocchio. Tormund lo avverte che l’orgoglio è costato troppe vite a Mance e al popolo libero.',
+      en: 'Jon, who tells him beyond the Wall that Daenerys wants Jon to bend the knee. Tormund warns that pride cost Mance and the free folk too many lives.',
+      it: 'Jon, che oltre la Barriera gli racconta che Daenerys vuole che Jon pieghi il ginocchio. Tormund lo avverte che l’orgoglio è costato troppe vite a Mance e al popolo libero.',
     },
   },
   toSandor66: {
