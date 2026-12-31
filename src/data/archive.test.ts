@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { arcTableOf } from '~/data/arcs'
 import { vouches } from '~/data/chapterTable'
 import type { PowerBody } from '~/data/features'
-import { toldIn } from '~/data/reveal'
+import { gateKey, toldIn } from '~/data/reveal'
 import { archiveIn } from '~/data/source'
 import type {
   Dated,
@@ -915,9 +915,8 @@ const contentWords = (title: string, locale: 'en' | 'it'): string => {
     .join(' ')
 }
 
-/** A story's whole gate, its source included. */
-const gateOf = ({ gate }: FiledStory): string =>
-  `${String(gate.revealedAtEpisode)}:${String(gate.revealedAtChapter)}:${gate.source ?? ''}`
+/** A story's whole gate, as `eventsOf` keys it. */
+const gateOf = ({ gate }: FiledStory): string => gateKey(gate)
 
 /** Adds a value to the set kept under a key. */
 function addTo(
@@ -980,7 +979,7 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
     const byKey = new Map<string, SeriesArchive['stories']>()
     for (const filed of archive.stories) {
       const { gate, story } = filed
-      const key = `${String(gate.revealedAtEpisode)}:${String(gate.revealedAtChapter)}:${gate.source ?? ''}:${story.title.en}`
+      const key = `${gateKey(gate)}:${story.title.en}`
       byKey.set(key, [...(byKey.get(key) ?? []), filed])
     }
     const differing: Record<string, string[]> = {}
@@ -1038,9 +1037,8 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
       const { at } = arcTableOf(archive)
       const eventsByTitle = new Map<string, Set<string>>()
       for (const { gate, story } of archive.stories) {
-        const { revealedAtChapter, revealedAtEpisode, source } = gate
-        const event = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${source ?? ''}:${story.event ?? story.title.en}`
-        const units = (['episode', 'chapter'] as const).filter((unit) =>
+        const event = `${gateKey(gate)}:${story.event ?? story.title.en}`
+        const units = (['episode', 'chapter', 'film'] as const).filter((unit) =>
           toldIn(gate, unit),
         )
         for (const unit of units) {

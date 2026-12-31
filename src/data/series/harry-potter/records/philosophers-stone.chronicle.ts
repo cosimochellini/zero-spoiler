@@ -161,7 +161,7 @@ export const philosophersStoneChronicles = {
       source: 'episode',
       value: {
         title: {
-          en: 'No time to celebrate',
+          en: 'In no mood to celebrate',
           it: 'Nessuna voglia di festeggiare',
         },
         body: {
@@ -359,13 +359,14 @@ export const philosophersStoneChronicles = {
       chapter: 11,
       film: 1,
       value: {
+        event: 'fire-to-snapes-robes',
         title: {
           en: 'Snape’s robes on fire',
           it: 'La veste di Piton in fiamme',
         },
         body: {
-          en: 'In [[harry-potter|Harry]]’s first Quidditch match his broom goes out of control and tries to throw him off. [[hermione-granger|Hermione]] sees Snape staring at Harry and muttering. She thinks that he is cursing the broom, and sets fire to his robes. Harry regains control and catches the Snitch, and Gryffindor beats Slytherin, Snape’s house.',
-          it: 'Nella prima partita di Quidditch di [[harry-potter|Harry]] la sua scopa impazzisce e cerca di disarcionarlo. [[hermione-granger|Hermione]] vede Piton che fissa Harry e mormora qualcosa. Pensa che stia stregando la scopa e gli dà fuoco alla veste. Harry riprende il controllo e cattura il Boccino, e Grifondoro batte Serpeverde, la casa di Piton.',
+          en: 'In [[harry-potter|Harry]]’s first Quidditch match his broom goes out of control and tries to throw him off. [[hermione-granger|Hermione]] sees Snape staring at Harry and muttering. She thinks that he is cursing the broom, and sets fire to his robes. Harry regains control of the broom.',
+          it: 'Nella prima partita di Quidditch di [[harry-potter|Harry]] la sua scopa impazzisce e cerca di disarcionarlo. [[hermione-granger|Hermione]] vede Piton che fissa Harry e mormora qualcosa. Pensa che stia stregando la scopa e gli dà fuoco alla veste. Harry riprende il controllo della scopa.',
         },
       },
     },

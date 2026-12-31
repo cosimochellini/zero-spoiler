@@ -119,7 +119,7 @@ three independent passes on 2026-11-17. A Game of Thrones story is dated by an
 episode and a site chapter: one both media tell holds at both, and one told by a
 single medium (\`source\`) at that medium's number alone, the other only ordering
 it. A Harry Potter story (#2586) is dated the same way, and says when the first
-film tells it too; one the show has not told sits at its last episode, 8.
+film tells it too. The episode of a row the books alone tell only orders it.
 
 The rule is the one the \`status\` field already follows: **the episode filed is
 the first one at whose end the viewer knows everything the story says**, with or

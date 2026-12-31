@@ -9,7 +9,7 @@ import { NOT_SHOWN } from './saga'
 const beaters: Story = {
   title: { it: 'I Battitori di Grifondoro', en: 'Gryffindor’s Beaters' },
   body: {
-    it: 'Fred e George giocano a Quidditch per Grifondoro. Sono i due Battitori, e devono tenere i Bolidi lontani dai compagni. Con la squadra giocano contro Serpeverde, nella prima partita di [[harry-potter|Harry]]. A metà partita la scopa di Harry smette di ubbidirgli e quasi lo disarciona. Harry resiste, prende il Boccino d’Oro e Grifondoro vince.',
+    it: 'Fred e George giocano a Quidditch per Grifondoro. Sono i due Battitori, e devono tenere i Bolidi lontani dai compagni. Con la squadra giocano contro Serpeverde, nella prima partita di [[harry-potter|Harry]]. Durante la partita la scopa di Harry smette di ubbidirgli e quasi lo disarciona. Harry resiste, prende il Boccino d’Oro e Grifondoro vince.',
     en: 'Fred and George play Quidditch for Gryffindor. They are the two Beaters, and their job is to keep the Bludgers away from their team-mates. They play against Slytherin in [[harry-potter|Harry]]’s first match. During the game Harry’s broom stops obeying him and almost throws him off. Harry holds on, catches the Golden Snitch, and Gryffindor wins.',
   },
 }
@@ -110,8 +110,8 @@ export const philosophersStoneStudentChronicles = {
       value: {
         title: { it: 'Un compleanno allo zoo', en: 'A birthday at the zoo' },
         body: {
-          it: 'Per il suo undicesimo compleanno Dudley riceve una montagna di regali e va allo zoo con i genitori e [[harry-potter|Harry]]. Nel rettilario vuole che un serpente si muova, ma il serpente resta fermo. Più tardi si accorge che si sta muovendo davanti a Harry. Torna alla teca e spinge via il cugino. Il vetro sparisce e il serpente esce.',
-          en: 'For his eleventh birthday Dudley gets a pile of presents and goes to the zoo with his parents and [[harry-potter|Harry]]. In the reptile house he wants a snake to move, but it stays still. Later he notices that it is moving in front of Harry. He goes back to the tank and pushes his cousin aside. The glass vanishes and the snake gets out.',
+          it: 'Per il suo undicesimo compleanno Dudley riceve una montagna di regali e va allo zoo con i genitori e [[harry-potter|Harry]]. Nel rettilario vuole che un serpente si muova, ma il serpente resta fermo. Più tardi il serpente comincia a muoversi davanti a Harry. Dudley torna alla teca e spinge via il cugino. Il vetro sparisce e il serpente esce.',
+          en: 'For his eleventh birthday Dudley gets a pile of presents and goes to the zoo with his parents and [[harry-potter|Harry]]. In the reptile house he wants a snake to move, but it stays still. Later the snake starts to move in front of Harry. Dudley goes back to the tank and pushes his cousin aside. The glass vanishes and the snake gets out.',
         },
       },
     },
@@ -312,6 +312,7 @@ export const philosophersStoneStudentChronicles = {
       chapter: 11,
       film: 1,
       value: {
+        event: 'fire-to-snapes-robes',
         title: {
           it: 'Hermione sospetta di Piton',
           en: 'Hermione suspects Snape',
@@ -319,6 +320,18 @@ export const philosophersStoneStudentChronicles = {
         body: {
           it: 'Alla prima partita di Quidditch di [[harry-potter|Harry]] la sua scopa si mette a sobbalzare e cerca di buttarlo giù. Hermione vede che [[severus-snape|Piton]] lo fissa e muove le labbra, e pensa che stia lanciando una maledizione. Lo raggiunge di nascosto e gli dà fuoco alla veste. Harry riprende il controllo della scopa.',
           en: 'At [[harry-potter|Harry]]’s first Quidditch match his broom starts to jerk about and tries to throw him off. Hermione sees that [[severus-snape|Snape]] is staring at him and moving his lips, and she thinks that he is casting a curse. She gets close to Snape unseen and sets fire to his robes. Harry gets his broom back under control.',
+        },
+      },
+    },
+    {
+      ...NOT_SHOWN,
+      chapter: 13,
+      film: 1,
+      value: {
+        title: { it: 'Chi è Nicolas Flamel', en: 'Who Nicolas Flamel is' },
+        body: {
+          it: 'Hermione, [[harry-potter|Harry]] e [[ron-weasley|Ron]] cercano da tempo di sapere chi è Nicolas Flamel. La risposta è in un libro che Hermione ha preso in biblioteca. Flamel è l’unico ad aver creato la Pietra Filosofale. Dalla Pietra si ottiene l’Elisir di Lunga Vita, che rende immortale chi lo beve. I tre capiscono che è questo che il cane a tre teste sorveglia.',
+          en: 'Hermione, [[harry-potter|Harry]] and [[ron-weasley|Ron]] have been trying to find out who Nicolas Flamel is. The answer is in a book that Hermione has taken from the library. Flamel is the only known maker of the Philosopher’s Stone. The Stone produces the Elixir of Life, which makes the drinker immortal. The three understand that this is what the three-headed dog is guarding.',
         },
       },
     },
@@ -503,8 +516,8 @@ export const philosophersStoneStudentChronicles = {
       value: {
         title: { it: 'Il baule di Harry', en: 'Harry’s trunk' },
         body: {
-          it: 'Al binario George e [[fred-weasley|Fred]] aiutano un ragazzo a caricare il baule sul treno. Poi si accorgono che è [[harry-potter|Harry Potter]]. Prima della partenza la sorella [[ginny-weasley|Ginny]] piange, perché non può andare con loro. Fred le promette di mandarle tanti gufi. George le promette una tavoletta del water di Hogwarts.',
-          en: 'On the platform George and [[fred-weasley|Fred]] help a boy to get his trunk onto the train. Then they realise that he is [[harry-potter|Harry Potter]]. Before the train leaves, their sister [[ginny-weasley|Ginny]] cries because she cannot go with them. Fred promises to send her lots of owls. George promises her a Hogwarts toilet seat.',
+          it: 'Al binario George e [[fred-weasley|Fred]] aiutano un ragazzo a caricare il baule sul treno. Poi si accorgono che è [[harry-potter|Harry Potter]]. Prima della partenza la sorella [[ginny-weasley]] piange, perché non può andare con loro. Fred le promette di mandarle tanti gufi. George le promette una tavoletta del water di Hogwarts.',
+          en: 'On the platform George and [[fred-weasley|Fred]] help a boy to get his trunk onto the train. Then they realise that he is [[harry-potter|Harry Potter]]. Before the train leaves, their sister [[ginny-weasley]] cries because she cannot go with them. Fred promises to send her lots of owls. George promises her a Hogwarts toilet seat.',
         },
       },
     },

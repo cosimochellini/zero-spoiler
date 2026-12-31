@@ -39,7 +39,7 @@ export const HARRY_POTTER_STORIES: Record<
       [15, 'Fifty points each'],
     ],
     episode: [
-      [1, 'No time to celebrate'],
+      [1, 'In no mood to celebrate'],
       [1, 'A visit to two Muggle parents'],
     ],
     film: [
@@ -192,6 +192,7 @@ export const HARRY_POTTER_STORIES: Record<
       [9, 'The trapdoor under the dog'],
       [10, 'The lie to McGonagall'],
       [11, 'Hermione suspects Snape'],
+      [13, 'Who Nicolas Flamel is'],
       [16, 'The riddle of the potions'],
     ],
     episode: [
@@ -202,6 +203,7 @@ export const HARRY_POTTER_STORIES: Record<
       [1, 'The search for a toad'],
       [1, 'The lie to McGonagall'],
       [1, 'Hermione suspects Snape'],
+      [1, 'Who Nicolas Flamel is'],
     ],
   },
   'neville-longbottom': {

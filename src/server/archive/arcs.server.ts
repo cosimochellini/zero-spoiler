@@ -1,6 +1,7 @@
-import { byNumber, byValue } from 'sort-es'
+import { byNumber, byValues } from 'sort-es'
 
 import { arcTableOf, type PagedArc } from '~/data/arcs'
+import { gateKey } from '~/data/reveal'
 import type { Entity, FiledStory, SeriesArchive } from '~/data/types'
 import type {
   ArcBands,
@@ -305,25 +306,37 @@ function eventsIn(paged: PagedArc, r: Reader): ArcEvent[] {
   const told = r.archive.stories.filter(
     ({ gate }) => r.sees(gate) && inSpan(span, r.threshold(gate)),
   )
-  return eventsOf(told).toSorted(
-    byValue(({ told: first }) => r.threshold(first.gate), byNumber()),
+  return inTellingOrder(eventsOf(told), r)
+}
+
+/**
+ * Events by when the reader reaches them, ties in the order given. A series
+ * with films opens many at once, a whole film or an episode that covers
+ * several chapters: there the chapter breaks the tie, as the story runs.
+ */
+export function inTellingOrder(events: ArcEvent[], r: Reader): ArcEvent[] {
+  const byChapter = r.archive.series.films !== undefined
+
+  return events.toSorted(
+    byValues([
+      [({ told }) => r.threshold(told.gate), byNumber()],
+      [({ told }) => (byChapter ? told.gate.revealedAtChapter : 0), byNumber()],
+    ]),
   )
 }
 
 /**
  * Stories gathered into events, in the order given: one per gate (its film,
- * `source` and `untold` included) and event key, or English title where a story has none, shown as
- * the first one filed, its subjects in the order filed. The one rule for what
- * counts as one scene (#2244): the home page gathers its stories and ranks its
+ * `source` and `untold` included) and event key, or English title where a
+ * story has none, shown as the first one filed, its subjects in the order
+ * filed. The one rule for what counts as one scene (#2244): the home page gathers its stories and ranks its
  * cast with it too (`./home.server`).
  */
 export function eventsOf(stories: FiledStory[]): ArcEvent[] {
   const events: ArcEvent[] = []
   const byKey = new Map<string, ArcEvent>()
   for (const filed of stories) {
-    const { revealedAtChapter, revealedAtEpisode, revealedAtFilm } = filed.gate
-    const { source = '', untold = '' } = filed.gate
-    const key = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${String(revealedAtFilm)}:${source}:${untold}:${filed.story.event ?? filed.story.title.en}`
+    const key = `${gateKey(filed.gate)}:${filed.story.event ?? filed.story.title.en}`
     const event = byKey.get(key)
     if (event === undefined) {
       const first = { subjects: [filed.character], told: filed }

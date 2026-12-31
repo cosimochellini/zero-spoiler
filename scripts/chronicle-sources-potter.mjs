@@ -188,7 +188,7 @@ export const HARRY_POTTER_SOURCES = {
     },
     '8:15': {
       source: `${WIKI}Argus_Filch`,
-      note: `His page: he takes the students to Hagrid and tries to frighten them with the creatures of the forest. The book page puts it in chapter 15 (${BOOK}). In the film he warns Malfoy about the creatures (${FILM}, "Differences from the book", section 15). The fourth student differs, so the story says only who is there in both.`,
+      note: `His page: he takes the students to Hagrid and tries to frighten them with the creatures of the forest. The book page puts it in chapter 15 (${BOOK}). In the film he warns Malfoy about the creatures (${FILM}, "Differences from the book", section 15). The fourth student differs, so the story says only who is there in both. The pages disagree on the book: Filch's page has him tell of dangerous creatures, and the film page says he speaks only of werewolves. The story follows what both have, that he talks of what lives there.`,
     },
   },
   'peeves': {

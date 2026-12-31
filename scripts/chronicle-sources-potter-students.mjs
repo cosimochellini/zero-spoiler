@@ -128,6 +128,10 @@ export const HARRY_POTTER_STUDENT_SOURCES = {
       source: BOOK,
       note: `Chapter 11 and the plot of ${FILM} have the broom, Snape staring and muttering, and the fire. She knocks Quirrell over only in the book, so it is left out. The story gives what she believes; who jinxed the broom is chapter 17's. The show has not told it.`,
     },
+    '8:13': {
+      source: BOOK,
+      note: `Chapter 13: Hermione has seen the name in a library book, and the three learn that Flamel is the only known maker of the Stone and what its Elixir does. Film: the plot of ${FILM} tells the same, and its “Differences from the book”, chapter 13, has them find it through a book. The Chocolate Frog card is the book's and a deleted scene's, so it is left out.`,
+    },
     '8:16': {
       source: BOOK,
       note: `Chapter 16 has the seven bottles, the clues, logic and not magic, and the two potions. The film leaves the riddle out, and Hermione stays with Ron (${FILM}, “Differences from the book”, chapter 16). The show has not told it.`,

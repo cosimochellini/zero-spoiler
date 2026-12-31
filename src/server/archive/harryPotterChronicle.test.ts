@@ -1,3 +1,4 @@
+import { byNumber } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
 import { type Locale, LOCALES } from '~/i18n/locales'
@@ -7,6 +8,7 @@ import { HARRY_POTTER_STORIES, type StoryStep } from '~/test/harryPotterStories'
 import { loadedSeries } from '~/test/series'
 
 import { chronicleOf, chronicleRestOf } from './chronicle.server'
+import { homePage } from './home.server'
 import { readerFor } from './reader.server'
 
 const { archive } = loadedSeries('harry-potter')
@@ -80,11 +82,31 @@ describe('Harry Potter chronicles', () => {
     },
   )
 
+  // A film opens the whole story at once, and an episode several chapters: the
+  // home page lists both as the story runs, the last scene first.
+  it.each([
+    { bookmark: at.film(1), last: 17 },
+    { bookmark: at.episode(1), last: 4 },
+    { bookmark: at.episode(8), last: 7 },
+    { bookmark: at.chapter(17), last: 17 },
+  ])(
+    'lists the home page’s stories last first at $bookmark',
+    ({ bookmark, last }) => {
+      const { stories } = homePage(readerFor(archive, bookmark, 'en'))
+      const chapters = stories.map(({ revealedAtChapter }) => revealedAtChapter)
+
+      expect(chapters[0]).toBe(last)
+      expect(chapters).toStrictEqual(
+        chapters.toSorted(byNumber({ desc: true })),
+      )
+    },
+  )
+
   // Late reveals: the last chapter whose readers must not see the words, and
   // the first at whose end a story says them.
   it.each([
     { told: 'Hogwarts', last: 3, first: 4, said: /Hogwarts/u },
-    { told: 'the Stone', last: 12, first: 15, said: /Philosopher|Filosofale/u },
+    { told: 'the Stone', last: 12, first: 13, said: /Philosopher|Filosofale/u },
     {
       told: 'that Voldemort lives',
       last: 14,
