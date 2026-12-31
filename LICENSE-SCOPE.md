@@ -34,9 +34,9 @@ checked; they do not establish provenance for every historical entry.
   default **CC BY-SA 3.0 Unported**, subject to page-specific exceptions and
   separately owned imported material. It is not a license for every image,
   quotation or underlying One Piece element on a wiki page.
-- Harry Potter is filed but not yet open and holds its first story (#2576). Its
-  sources are the [Harry Potter Wiki](https://harrypotter.fandom.com/), which
-  declares **CC BY-SA 3.0 Unported** by default, and
+- Harry Potter holds its first story (#2576). Its sources are the
+  [Harry Potter Wiki](https://harrypotter.fandom.com/), which declares **CC
+  BY-SA 3.0 Unported** by default, and
   [Italian Wikipedia](https://it.wikipedia.org/), **CC BY-SA 4.0**. Harry Potter
   is a series of books by J. K. Rowling, adapted into films by Warner Bros. and
   into a show by HBO; MIT grants no rights in any of them.

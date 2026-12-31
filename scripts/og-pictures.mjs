@@ -294,11 +294,11 @@ function bookmarkParts(palette, ribbon, chips) {
 function hubCardHtml(locale) {
   const words = SITE_WORDS[locale]
   const palette = neutralPalette()
-  // ponytail: the ribbon stands after three tiles; a fourth open series
-  // needs the tiles narrowed or the ribbon moved.
+  // ponytail: the ribbon stands after four tiles; a fifth open series needs
+  // the tiles narrowed again or a second row.
   const parts = bookmarkParts(
     palette,
-    434,
+    484,
     SITE_CHIPS.hub.map((chip) => words[chip]),
   )
   const tiles = OPEN_SERIES.map(({ slug, description }) => {
@@ -324,8 +324,8 @@ function hubCardHtml(locale) {
       `.mark{position:absolute;left:32px;top:26px;margin:0;font:800 50px/1 'Bricolage Grotesque',sans-serif;letter-spacing:-0.01em;text-transform:uppercase}`,
       `.line{position:absolute;left:33px;top:84px;margin:0;font:400 19px/1.2 'Instrument Sans',sans-serif;color:${palette.ink2}}`,
       `.top{position:absolute;left:33px;top:118px}`,
-      `.tiles{position:absolute;left:32px;bottom:30px;display:flex;gap:12px}`,
-      `.tile{width:120px;height:128px;box-sizing:border-box;border:1px solid;border-radius:4px;display:flex;flex-direction:column;align-items:center;padding:8px 8px 10px}`,
+      `.tiles{position:absolute;left:32px;bottom:30px;display:flex;gap:10px}`,
+      `.tile{width:102px;height:128px;box-sizing:border-box;border:1px solid;border-radius:4px;display:flex;flex-direction:column;align-items:center;padding:8px 8px 10px}`,
       `.tile .art{width:72px;height:90px}`,
       `.tile p{margin:auto 0 0;align-self:flex-start;font:800 12.5px/1.1 'Bricolage Grotesque',sans-serif;letter-spacing:-0.01em}`,
     ].join(''),
