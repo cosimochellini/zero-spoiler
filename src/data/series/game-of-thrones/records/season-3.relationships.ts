@@ -6380,7 +6380,7 @@ const kingsLanding7 = {
     type: { en: 'Prisoner', it: 'Prigioniera' },
     summary: {
       en: 'Myrcella’s poisoner, brought to King’s Landing in chains by Euron. Qyburn worked out the poison she used. In the cell, after Cersei kissed Tyene with it, Qyburn gagged the girl again and confirmed that she would die, though not when.',
-      it: 'L’avvelenatrice di Myrcella, portata in catene ad Approdo del Re da Euron. Qyburn ha scoperto quale veleno ha usato. Nella cella, dopo che Cersei ha baciato Tyene con quel veleno, Qyburn ha imbavagliato di nuovo la ragazza e ha confermato che sarebbe morta, senza poter dire quando.',
+      it: 'L’avvelenatrice di Myrcella, portata in catene ad Approdo del Re da Euron. Qyburn ha scoperto quale veleno Ellaria aveva usato. Nella cella, dopo che Cersei ha baciato Tyene con quel veleno, Qyburn ha imbavagliato di nuovo la ragazza e ha confermato che sarebbe morta, senza poter dire quando.',
     },
   },
   qybCersei67: {
@@ -6452,7 +6452,7 @@ const kingsLanding7 = {
     type: { en: 'Enemy', it: 'Nemica' },
     summary: {
       en: 'The queen, whose daughter Myrcella Ellaria poisoned. In the throne room Ellaria spat at her feet. In the cell, where the two were chained to opposite walls, Cersei kissed Tyene with the same poison, and said Ellaria would be kept alive to watch her die.',
-      it: 'La regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove le due erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardarla morire.',
+      it: 'La regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove le due erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardare morire la figlia.',
     },
   },
   ellTyene63: {
@@ -6476,7 +6476,7 @@ const kingsLanding7 = {
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'The Mountain, who killed Oberyn and by then guarded Cersei. Ellaria was horrified at the sight of him in the throne room. In the cell Cersei recalled how he crushed Oberyn’s skull, and said she had thought of having him crush Ellaria’s the same way.',
-      it: 'La Montagna, che ha ucciso Oberyn e allora faceva da guardia a Cersei. Nella sala del trono Ellaria è rimasta inorridita alla sua vista. Nella cella Cersei ha ricordato come aveva schiacciato il cranio di Oberyn, e ha detto di aver pensato di fargli schiacciare allo stesso modo quello di Ellaria.',
+      it: 'La Montagna, che ha ucciso Oberyn e allora faceva da guardia a Cersei. Nella sala del trono Ellaria è rimasta inorridita alla sua vista. Nella cella Cersei ha ricordato come lui aveva schiacciato il cranio di Oberyn, e ha detto di aver pensato di fargli schiacciare allo stesso modo quello di Ellaria.',
     },
   },
   ellYara63: {

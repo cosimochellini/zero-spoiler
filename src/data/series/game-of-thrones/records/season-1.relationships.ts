@@ -39508,7 +39508,7 @@ const kingsLanding7 = {
     type: { en: 'Son', it: 'Figlio' },
     summary: {
       en: 'Her youngest son, who stepped from a window after the Great Sept burned. When Jaime asks about him, she answers that Tommen betrayed them.',
-      it: 'Il figlio minore, che si è gettato da una finestra dopo l’incendio del Grande Tempio di Baelor. Quando Jaime le chiede di lui, Cersei risponde che Tommen li ha traditi.',
+      it: 'Il figlio minore, che si è gettato da una finestra dopo l’incendio del Grande Tempio di Baelor. Quando Jaime le chiede di Tommen, Cersei risponde che il figlio li ha traditi.',
     },
   },
   cerDaenerys61: {
@@ -39580,7 +39580,7 @@ const kingsLanding7 = {
     type: { en: 'Late enemy', it: 'Nemica defunta' },
     summary: {
       en: 'The Lady of Highgarden, who drank the poison Jaime gave her. Before she died she confessed to poisoning Joffrey. When Jaime told Cersei, she raged that Olenna’s death had been painless.',
-      it: 'La signora di Alto Giardino, che ha bevuto il veleno datole da Jaime. Prima di morire ha confessato di aver avvelenato Joffrey. Quando Jaime l’ha riferito, Cersei si è infuriata perché la morte di Olenna era stata indolore.',
+      it: 'La signora di Alto Giardino, che ha bevuto il veleno datole da Jaime. Prima di morire Olenna ha confessato di aver avvelenato Joffrey. Quando Jaime l’ha riferito, Cersei si è infuriata perché la morte di Olenna era stata indolore.',
     },
   },
   cerJaime67: {
@@ -39636,7 +39636,7 @@ const kingsLanding7 = {
     type: { en: 'Rival', it: 'Rivale' },
     summary: {
       en: 'The new king of the Iron Islands, who came to King’s Landing for an alliance with Cersei. He hinted that a man with one hand was no use in the wars ahead, and asked for her hand; she refused him.',
-      it: 'Il nuovo re delle Isole di Ferro, venuto ad Approdo del Re per allearsi con Cersei. Ha lasciato intendere che un uomo con una mano sola non serviva nelle guerre a venire, e ha chiesto la mano della regina; lei lo ha rifiutato.',
+      it: 'Il nuovo re delle Isole di Ferro, venuto ad Approdo del Re per allearsi con Cersei. Euron ha lasciato intendere che un uomo con una mano sola non serviva nelle guerre a venire, e ha chiesto la mano della regina; lei lo ha rifiutato.',
     },
   },
   jaiCersei63: {
@@ -39652,7 +39652,7 @@ const kingsLanding7 = {
     type: { en: 'Queen', it: 'Regina' },
     summary: {
       en: 'His twin, the queen. Jaime told her they could not beat Daenerys, and that Olenna had poisoned Joffrey; she would fight on. After his meeting with Tyrion, Cersei told him she was carrying his child and would name him as the father. Embracing him, she warned him never to betray her again.',
-      it: 'La gemella, la regina. Jaime le ha detto che non potevano battere Daenerys, e che Joffrey era stato avvelenato da Olenna; lei avrebbe combattuto comunque. Dopo l’incontro di Jaime con Tyrion, Cersei gli ha detto di aspettare un figlio da lui e che lo avrebbe indicato come padre. Abbracciandolo, lo ha avvertito di non tradirla mai più.',
+      it: 'La gemella, la regina. Jaime le ha detto che non potevano battere Daenerys, e che Joffrey era stato avvelenato da Olenna; lei avrebbe combattuto comunque. Dopo l’incontro con Tyrion, Cersei ha detto a Jaime di aspettare un figlio da lui e che lo avrebbe indicato come padre. Abbracciandolo, lo ha avvertito di non tradirla mai più.',
     },
   },
   jaiBronn65: {
@@ -39660,7 +39660,7 @@ const kingsLanding7 = {
     type: { en: 'Friend', it: 'Amico' },
     summary: {
       en: 'Bronn, who pulled him from the river after the battle: nobody was to kill Jaime before Bronn was paid. In King’s Landing Bronn led him beneath the Red Keep, where Tyrion was waiting.',
-      it: 'Bronn, che lo ha tirato fuori dal fiume dopo la battaglia: nessuno doveva ucciderlo prima che Bronn fosse pagato. Ad Approdo del Re Bronn lo ha condotto sotto la Fortezza Rossa, dove lo aspettava Tyrion.',
+      it: 'Bronn, che lo ha tirato fuori dal fiume dopo la battaglia: nessuno doveva uccidere Jaime prima che Bronn fosse pagato. Ad Approdo del Re Bronn lo ha condotto sotto la Fortezza Rossa, dove lo aspettava Tyrion.',
     },
   },
   jaiTyrion65: {
@@ -39692,7 +39692,7 @@ const kingsLanding7 = {
     type: { en: 'Old companion', it: 'Vecchia compagna' },
     summary: {
       en: 'Brienne, with the North’s delegation at the Dragonpit. Their eyes met, and Jaime looked away when Cersei noticed. When Cersei walked out, Brienne begged him to make her see reason; Jaime walked away, not knowing what he could say.',
-      it: 'Brienne, nella delegazione del Nord alla Fossa del Drago. I loro sguardi si sono incrociati, e Jaime ha distolto gli occhi quando Cersei se n’è accorta. Quando Cersei se n’è andata, Brienne lo ha implorato di farla ragionare; Jaime si è allontanato, senza sapere che cosa avrebbe potuto dirle.',
+      it: 'Brienne, nella delegazione del Nord alla Fossa del Drago. I loro sguardi si sono incrociati, e Jaime ha distolto gli occhi quando Cersei se n’è accorta. Quando Cersei se n’è andata, Brienne lo ha implorato di farla ragionare; Jaime si è allontanato, senza sapere che cosa avrebbe potuto dire a Cersei.',
     },
   },
   jaiEuron67: {
@@ -39700,7 +39700,7 @@ const kingsLanding7 = {
     type: { en: 'Rival', it: 'Rivale' },
     summary: {
       en: 'Euron Greyjoy, who mocked Tyrion and Theon at the Dragonpit. Jaime told him to sit down, but Euron obeyed only when Cersei repeated it. He left saying he was taking his fleet home; Jaime later learned from Cersei that Euron had sailed for the Golden Company.',
-      it: 'Euron Greyjoy, che alla Fossa del Drago ha deriso Tyrion e Theon. Jaime gli ha ordinato di sedersi, ma Euron ha obbedito solo quando Cersei lo ha ripetuto. Se n’è andato dicendo che avrebbe riportato a casa la flotta; Jaime ha poi saputo da Cersei che Euron era salpato per prendere la Compagnia Dorata.',
+      it: 'Euron Greyjoy, che alla Fossa del Drago ha deriso Tyrion e Theon. Jaime gli ha ordinato di sedersi, ma Euron ha obbedito solo quando Cersei lo ha ripetuto. Euron se n’è andato dicendo che avrebbe riportato a casa la flotta; Jaime ha poi saputo da Cersei che Euron era salpato per prendere la Compagnia Dorata.',
     },
   },
   jaiBronn67: {
@@ -39716,7 +39716,7 @@ const kingsLanding7 = {
     type: { en: 'Friend', it: 'Amico' },
     summary: {
       en: 'Jaime, whom Bronn pulled from the river after the battle: nobody was to kill Jaime before Bronn was paid. In King’s Landing Bronn led him beneath the Red Keep to meet Tyrion in secret.',
-      it: 'Jaime, che Bronn ha tirato fuori dal fiume dopo la battaglia: nessuno doveva ucciderlo prima che Bronn fosse pagato. Ad Approdo del Re Bronn lo ha condotto sotto la Fortezza Rossa per incontrare Tyrion in segreto.',
+      it: 'Jaime, che Bronn ha tirato fuori dal fiume dopo la battaglia: nessuno doveva uccidere Jaime prima che Bronn fosse pagato. Ad Approdo del Re Bronn lo ha condotto sotto la Fortezza Rossa per incontrare Tyrion in segreto.',
     },
   },
   brnTyrion65: {
@@ -39772,7 +39772,7 @@ const kingsLanding7 = {
     type: { en: 'Prisoner', it: 'Prigioniera' },
     summary: {
       en: 'Oberyn’s paramour, brought to Cersei in chains with her daughter Tyene. Ellaria was horrified at the sight of the Mountain. In the cell Cersei recalled how he crushed Oberyn’s skull, but did not have him kill Ellaria the same way: she poisoned Tyene instead.',
-      it: 'L’amante di Oberyn, portata in catene a Cersei con la figlia Tyene. Ellaria è rimasta inorridita alla vista della Montagna. Nella cella Cersei ha ricordato come lui aveva schiacciato il cranio di Oberyn, ma non gli ha fatto uccidere Ellaria allo stesso modo: ha avvelenato Tyene.',
+      it: 'L’amante di Oberyn, portata in catene a Cersei con la figlia Tyene. Ellaria è rimasta inorridita alla vista della Montagna. Nella cella Cersei ha ricordato come la Montagna aveva schiacciato il cranio di Oberyn, ma non gli ha fatto uccidere Ellaria allo stesso modo: ha avvelenato Tyene.',
     },
   },
   greCersei67: {
@@ -39788,7 +39788,7 @@ const kingsLanding7 = {
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
       en: 'His younger brother, come to the Dragonpit with Daenerys’s party. Seeing him for the first time in years, Sandor told Gregor that he was now the uglier of the two, and that this was not how it would end: Sandor was coming for him.',
-      it: 'Il fratello minore, venuto alla Fossa del Drago con la delegazione di Daenerys. Rivedendolo dopo anni, Sandor gli ha detto che ora era più brutto di lui, e che non sarebbe finita così: sarebbe venuto a prenderlo.',
+      it: 'Il fratello minore, venuto alla Fossa del Drago con la delegazione di Daenerys. Rivedendolo dopo anni, Sandor gli ha detto che ora il più brutto dei due era Gregor, e che non sarebbe finita così: sarebbe venuto a prenderlo.',
     },
   },
   greTyrion67: {

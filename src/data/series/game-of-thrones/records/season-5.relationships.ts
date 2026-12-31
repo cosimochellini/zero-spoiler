@@ -3713,7 +3713,7 @@ const kingsLanding7 = {
     type: { en: 'Queen he courts', it: 'Regina che corteggia' },
     summary: {
       en: 'The queen in King’s Landing, who invited him to an alliance. Euron offered her his fleet and asked for her hand; she refused him for his broken oaths and his murdered brother. He left promising to come back with a gift.',
-      it: 'La regina di Approdo del Re, che lo ha invitato ad allearsi. Euron le ha offerto la sua flotta e le ha chiesto la mano; lei lo ha rifiutato per i giuramenti traditi e il fratello assassinato. Se n’è andato promettendo di tornare con un dono.',
+      it: 'La regina di Approdo del Re, che lo ha invitato ad allearsi. Euron le ha offerto la sua flotta e le ha chiesto la mano; lei lo ha rifiutato per i giuramenti traditi e il fratello assassinato. Euron se n’è andato promettendo di tornare con un dono.',
     },
   },
   eurJaime61: {
@@ -3721,7 +3721,7 @@ const kingsLanding7 = {
     type: { en: 'Rival', it: 'Rivale' },
     summary: {
       en: 'Cersei’s brother. Before the throne Jaime doubted Euron’s word; Euron praised his swordsmanship and hinted that a man with one hand was no use in the wars ahead.',
-      it: 'Il fratello di Cersei. Davanti al trono Jaime ha messo in dubbio la parola di Euron; Euron ne ha lodato l’abilità con la spada e ha lasciato intendere che un uomo con una mano sola non serviva nelle guerre a venire.',
+      it: 'Il fratello di Cersei. Davanti al trono Jaime ha messo in dubbio la parola di Euron; Euron ha lodato l’abilità di Jaime con la spada e ha lasciato intendere che un uomo con una mano sola non serviva nelle guerre a venire.',
     },
   },
   eurYara62: {

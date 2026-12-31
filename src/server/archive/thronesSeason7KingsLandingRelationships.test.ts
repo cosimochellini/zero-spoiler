@@ -58,7 +58,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'asks about him, she answers that Tommen betrayed them',
-      it: 'di lui, Cersei risponde che Tommen li ha traditi',
+      it: 'Tommen, Cersei risponde che il figlio li ha traditi',
     },
   },
   {
@@ -334,7 +334,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'Jaime walked away, not knowing what he could say',
-      it: 'è allontanato, senza sapere che cosa avrebbe potuto dirle',
+      it: 'senza sapere che cosa avrebbe potuto dire a Cersei',
     },
   },
   {
@@ -646,7 +646,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'Ellaria would be kept alive to watch her die',
-      it: 'Ellaria sarebbe stata tenuta in vita per guardarla morire',
+      it: 'stata tenuta in vita per guardare morire la figlia',
     },
   },
   {
@@ -706,7 +706,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'He left promising to come back with a gift',
-      it: 'Se n’è andato promettendo di tornare con un dono',
+      it: 'se n’è andato promettendo di tornare con un dono',
     },
   },
   {
