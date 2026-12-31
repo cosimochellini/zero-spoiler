@@ -93,14 +93,15 @@ export interface FogRunOptions {
  * thresholds among them (#1827). "108 more entries later in the story · next
  * at episodes 5, 9, 18". It names only the thresholds the entries' own rows
  * printed before they were collapsed, so it says nothing they did not. With no
- * threshold to name (a filler entry with no number), the count alone.
+ * threshold to name (a filler entry with no number, one no film tells), the
+ * count alone.
  */
 export function fogRun(
   t: Translate,
   { count, mode, series, thresholds }: FogRunOptions,
 ): string {
   const run = count === 1 ? t('fog.runOne') : t('fog.run', { count })
-  const next = [...new Set(thresholds)]
+  const next = [...new Set(thresholds.filter((at) => Number.isFinite(at)))]
     .toSorted((a, b) => a - b)
     .slice(0, NEXT_SHOWN)
   const [first] = next

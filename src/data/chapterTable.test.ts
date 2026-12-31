@@ -92,7 +92,7 @@ function answers(
 function record(
   revealedAtEpisode: number,
   revealedAtChapter: number,
-  extra: Pick<Entity, 'source' | 'unanchored'> = {},
+  extra: Pick<Entity, 'source' | 'unanchored' | 'untold'> = {},
 ): Entity {
   const text = { en: 'x', it: 'x' }
 
@@ -187,6 +187,27 @@ describe('chapterTable', () => {
   ])('answers as one pass per chapter did on %s', (_, source) => {
     expect(answers(chapterTable(source), source)).toStrictEqual(
       answers(reference(source), source),
+    )
+  })
+
+  it('keeps the one source an entry or its record is untold by, and refuses two', () => {
+    const { gateOf } = chapterTable({
+      anchors: [],
+      chapterCeiling: 5,
+      episodeCeiling: 5,
+      records: [],
+    })
+    const plain = record(1, 1)
+    const unshown = record(1, 1, { untold: 'episode' })
+    const entry = { chapter: 2, episode: 2, value: null }
+
+    expect(gateOf(entry, plain).untold).toBeUndefined()
+    expect(gateOf(entry, unshown).untold).toBe('episode')
+    expect(gateOf({ ...entry, untold: 'chapter' }, plain).untold).toBe(
+      'chapter',
+    )
+    expect(() => gateOf({ ...entry, untold: 'chapter' }, unshown)).toThrow(
+      'untold by two different sources',
     )
   })
 

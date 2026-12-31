@@ -3,11 +3,12 @@ import userEvent from '@testing-library/user-event'
 import type { ReactElement } from 'react'
 import { describe, expect, it, vi } from 'vitest'
 
+import { HARRY_POTTER_SERIES } from '~/lib/progress/harryPotterSeries'
 import {
   GAME_OF_THRONES_SERIES,
   HUNTER_X_HUNTER_SERIES,
 } from '~/lib/progress/series'
-import type { CharacterView } from '~/lib/view/records'
+import type { CharacterView, DemoEntry } from '~/lib/view/records'
 import { formProps } from '~/test/bookmarkForm'
 import { at, coveredSlot, peekPending } from '~/test/fixtures'
 import { renderWithProviders } from '~/test/providers'
@@ -15,6 +16,7 @@ import { renderWithProviders } from '~/test/providers'
 import { BookmarkForm } from './BookmarkForm'
 import type { DialPoint } from './dial'
 import { OnboardingControls, OnboardingDial } from './OnboardingDial'
+import { OnboardingLanding } from './OnboardingLanding'
 import { SpoilerVeil } from './SpoilerVeil'
 
 /** Hunter x Hunter's pages, rendered before the series opens (#793). */
@@ -99,5 +101,58 @@ describe('Game of Thrones onboarding', () => {
     const field = screen.getByRole('textbox')
     expect(field).toHaveFocus()
     expect(scroll.mock.contexts).toContain(field.closest('form'))
+  })
+})
+
+/** A demo character told from this film on, or by no film. */
+function demoEntry(name: string, film?: number): DemoEntry {
+  return {
+    id: name.toLowerCase(),
+    kind: 'character',
+    name,
+    revealedAtChapter: 2,
+    revealedAtEpisode: 2,
+    ...(film !== undefined && { revealedAtFilm: film }),
+    affiliation: [],
+    bounty: [],
+    epithet: [],
+  }
+}
+
+describe('the landing dial of a series with films', () => {
+  it('turns to films, opens what film 1 tells and saves the film', async () => {
+    const user = userEvent.setup()
+    const { container } = renderWithProviders(
+      <OnboardingLanding
+        arcs={[]}
+        cast={[
+          demoEntry('Filmed', 1),
+          demoEntry('Later', 2),
+          demoEntry('Unfilmed'),
+        ]}
+        chapterAt={[4, 17]}
+        fogged={0}
+        places={[]}
+        start={null}
+        tail={[]}
+      />,
+      { path: '/harry-potter/en', series: HARRY_POTTER_SERIES },
+    )
+
+    expect(screen.queryByText('Filmed')).not.toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: 'Film' }))
+
+    const slider = screen.getByRole('slider')
+    expect(slider).toHaveAttribute('aria-valuetext', 'Film 1')
+    expect(slider).toBeDisabled()
+    expect(screen.getByText('Filmed')).toBeInTheDocument()
+    expect(screen.queryByText('Later')).not.toBeInTheDocument()
+    expect(screen.queryByText('Unfilmed')).not.toBeInTheDocument()
+    expect(container).not.toHaveTextContent('Infinity')
+
+    await user.click(screen.getByRole('button', { name: 'I’m here' }))
+
+    expect(document.cookie).toContain(`${HARRY_POTTER_SERIES.cookie}=f1`)
   })
 })

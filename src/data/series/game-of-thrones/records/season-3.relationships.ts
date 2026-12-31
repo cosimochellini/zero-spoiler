@@ -6187,6 +6187,76 @@ const dorne6 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 7, the war in the south (#2618): Olenna's season-7 snapshots, the
+ * show's alone. "Stormborn" (62): she sits at Daenerys's council on
+ * Dragonstone, balks with Ellaria at spending her own soldiers on Tyrion's
+ * siege of King's Landing, then counsels Daenerys alone. "The Queen's
+ * Justice" (63): Jaime's army takes Highgarden, and Olenna drinks the poison
+ * Jaime gives her and owns to Joffrey's death; she keeps these cards. Every
+ * fact is from the Game of Thrones Wiki's pages of both episodes and of
+ * Olenna Tyrell, read through its API; chapter 344 only orders each entry.
+ * The inventory is docs/content-provenance/game-of-thrones-season-7-south.md.
+ */
+const south7 = {
+  oleDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen she backs', it: 'Regina che sostiene' },
+    summary: {
+      en: 'The Targaryen queen, whose council Olenna joins on Dragonstone. Olenna warns her that she must be feared as well as loved. Afterwards, alone with her, Olenna doubts that any peace will last, and tells her that the lords are sheep, and she is a dragon.',
+      it: 'La regina Targaryen, al cui consiglio Olenna siede a Roccia del Drago. Olenna l’avverte che deve farsi temere oltre che amare. Poi, da sola con lei, Olenna dubita che una pace possa durare, e le dice che i lord sono pecore, e lei è un drago.',
+    },
+  },
+  oleTyrion62: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand, whose plan sends the Unsullied to Casterly Rock and the Dornish, on Yara’s ships, to besiege King’s Landing. Olenna balks at spending her own soldiers, then agrees. She tells Daenerys she has outlived many clever men by not listening to them.',
+      it: 'Il Primo Cavaliere di Daenerys, il cui piano manda gli Immacolati a Castel Granito e i dorniani, sulle navi di Yara, ad assediare Approdo del Re. Olenna non vuole sacrificare i propri soldati, poi accetta. A Daenerys dice di essere sopravvissuta a molti uomini intelligenti non dando loro ascolto.',
+    },
+  },
+  oleEllaria62: {
+    character: 'ellaria-sand',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Ellaria Sand, who attends Daenerys’s council with her and wants King’s Landing attacked at once. Neither of them wants her own soldiers spent on Tyrion’s siege.',
+      it: 'Ellaria Sand, che partecipa con lei al consiglio di Daenerys e vuole attaccare subito Approdo del Re. Nessuna delle due vuole sacrificare i propri soldati nell’assedio di Tyrion.',
+    },
+  },
+  oleCersei62: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, who had the Great Sept burned with Olenna’s family inside and took the Iron Throne. At Daenerys’s council Olenna recalls how Margaery died there.',
+      it: 'La regina, che ha fatto bruciare il Grande Tempio di Baelor con dentro la famiglia di Olenna ed è salita sul Trono di Spade. Al consiglio di Daenerys Olenna ricorda come vi è morta Margaery.',
+    },
+  },
+  oleJaime63: {
+    character: 'jaime-lannister',
+    type: { en: 'Enemy commander', it: 'Comandante nemico' },
+    summary: {
+      en: 'Cersei’s brother, who leads the army that takes Highgarden. He tells Olenna that Casterly Rock was a trap, then pours poison into her wine and promises it will not hurt. She drinks it, then tells him the truth about Joffrey’s death, for Cersei to hear.',
+      it: 'Il fratello di Cersei, a capo dell’esercito che prende Alto Giardino. Le spiega che Castel Granito era una trappola, poi le versa del veleno nel vino e le promette che non soffrirà. Lei lo beve, poi gli rivela la verità sulla morte di Joffrey, perché la sappia anche Cersei.',
+    },
+  },
+  oleJoffrey63: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Granddaughter’s husband', it: 'Marito della nipote' },
+    summary: {
+      en: 'The king Margaery married, who choked at the wedding feast. After drinking Jaime’s poison, Olenna tells him that she poisoned Joffrey, and that she had never seen that poison work before.',
+      it: 'Il re che Margaery aveva sposato, morto soffocato al banchetto di nozze. Dopo aver bevuto il veleno di Jaime, Olenna gli confessa di aver avvelenato Joffrey, e di non aver mai visto prima quel veleno all’opera.',
+    },
+  },
+  oleCersei63: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen whose army takes Highgarden. Jaime says that Cersei wanted Olenna whipped and beheaded, or flayed alive, and that he talked her out of it. Olenna calls Cersei a monster, and warns Jaime that she will be the end of him.',
+      it: 'La regina il cui esercito prende Alto Giardino. Jaime racconta che Cersei voleva Olenna frustata e decapitata, o scorticata viva, e che lui l’ha dissuasa. Olenna chiama Cersei un mostro, e avverte Jaime che sarà la sua fine.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 7, Dragonstone (#2613): the season-7 snapshots of Missandei and Grey Worm,
  * returning characters of the Dragonstone group. The show only, from
  * "Stormborn" (62) to "The Dragon and the Wolf" (67); chapter 344, the books'
@@ -6273,6 +6343,98 @@ const dragonstone7 = {
     summary: {
       en: 'The ironborn whose fleet comes up behind the Unsullied at Casterly Rock and burns their ships.',
       it: 'L’uomo di ferro la cui flotta sorprende alle spalle gli Immacolati a Castel Granito e dà fuoco alle loro navi.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 7, Beyond the Wall (#2616): the season-7 snapshots of Tormund, a
+ * returning character of the Beyond the Wall group. The show only, from
+ * "Dragonstone" (61) to "The Dragon and the Wolf" (67); chapter 344, the
+ * books' last, only orders each entry. Every fact is from the Game of
+ * Thrones Wiki's pages of episodes 61 to 67 and the characters' own pages;
+ * the inventory is
+ * docs/content-provenance/game-of-thrones-season-7-beyond-the-wall.md.
+ */
+const beyond7 = {
+  toJon61: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, King in the North, who asks the free folk to man the castles on the Wall. He sends Tormund to Eastwatch, the castle nearest Hardhome, and Tormund agrees.',
+      it: 'Jon, Re del Nord, che chiede al popolo libero di presidiare i castelli della Barriera. Manda Tormund al Forte Orientale, il castello più vicino ad Aspra Dimora, e Tormund accetta.',
+    },
+  },
+  toBrienne61: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he admires', it: 'Donna che ammira' },
+    summary: {
+      en: 'Sansa’s sworn sword. At Winterfell Tormund flirts with her while she spars with Podrick.',
+      it: 'La spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre si allena con Podrick.',
+    },
+  },
+  toJon65: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, who comes to Eastwatch to catch a wight beyond the Wall and show it to both queens. Tormund thinks the plan is suicidal, but joins the hunt.',
+      it: 'Jon, che arriva al Forte Orientale per catturare un non morto oltre la Barriera e mostrarlo a entrambe le regine. Tormund pensa che sia un piano suicida, ma si unisce alla caccia.',
+    },
+  },
+  toJorah65: {
+    character: 'jorah-mormont',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Jorah Mormont, of Jon’s party. Learning he is Jeor’s son, Tormund says Jeor hunted the free folk; Jorah answers that the free folk did the same to the Watch.',
+      it: 'Jorah Mormont, del gruppo di Jon. Saputo che è figlio di Jeor, Tormund dice che Jeor dava la caccia al popolo libero; Jorah risponde che il popolo libero faceva lo stesso con i Guardiani della notte.',
+    },
+  },
+  toBeric65: {
+    character: 'beric-dondarrion',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The lord of the Brotherhood, whom Tormund holds in the ice cells of Eastwatch with Thoros and the Hound. Jon frees them, and they join the hunt beyond the Wall.',
+      it: 'Il lord della Fratellanza, che Tormund tiene nelle celle di ghiaccio del Forte Orientale con Thoros e il Mastino. Jon li libera, e si uniscono alla caccia oltre la Barriera.',
+    },
+  },
+  toJon66: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, who tells him beyond the Wall that Daenerys wants Jon to bend the knee. Tormund warns that pride cost Mance and the free folk too many lives.',
+      it: 'Jon, che oltre la Barriera gli racconta che Daenerys vuole che Jon pieghi il ginocchio. Tormund lo avverte che l’orgoglio è costato troppe vite a Mance e al popolo libero.',
+    },
+  },
+  toSandor66: {
+    character: 'sandor-clegane',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The Hound. Tormund asks how he got his burns, and tells him he is taken with Brienne. On the frozen lake the dead drag Tormund toward the water, and Sandor pulls him back.',
+      it: 'Il Mastino. Tormund gli chiede come si è procurato le ustioni, e gli confida di essersi invaghito di Brienne. Sul lago ghiacciato i morti trascinano Tormund verso l’acqua, e Sandor lo tira indietro.',
+    },
+  },
+  toGendry66: {
+    character: 'gendry',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Robert Baratheon’s bastard son, on the hunt for a wight. Tormund tells him how the free folk live in the cold. When Jon sends Gendry back to Eastwatch, Tormund has him leave his hammer.',
+      it: 'Il figlio bastardo di Robert Baratheon, nella caccia al non morto. Tormund gli racconta come vive il popolo libero al freddo. Quando Jon rimanda Gendry al Forte Orientale, Tormund gli fa lasciare il martello.',
+    },
+  },
+  toBeric67: {
+    character: 'beric-dondarrion',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The lord of the Brotherhood, who hunted the wight with him. On top of the Wall at Eastwatch they see the dead arrive, and Viserion, ridden by the Night King, bring down part of the Wall.',
+      it: 'Il lord della Fratellanza, che ha dato la caccia al non morto con lui. In cima alla Barriera al Forte Orientale vedono arrivare i morti, e Viserion, cavalcato dal Re della Notte, abbattere un tratto della Barriera.',
+    },
+  },
+  toNightKing67: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The leader of the White Walkers, whom Tormund saw at Hardhome. He comes to Eastwatch on the dead dragon Viserion, whose fire brings down part of the Wall. Tormund shouts for everyone to run.',
+      it: 'Il capo degli Estranei, che Tormund ha visto ad Aspra Dimora. Arriva al Forte Orientale in groppa al drago morto Viserion, il cui fuoco abbatte un tratto della Barriera. Tormund grida a tutti di scappare.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -7869,6 +8031,34 @@ export const season3Relationships = {
         kingsLanding6.oleLoras326,
       ],
     },
+    // Stage 7, the war in the south (#2618), the show: Daenerys's council in
+    // "Stormborn" (62), and the fall of Highgarden in "The Queen's Justice"
+    // (63), where she dies and keeps these cards. Loras and Mace leave her
+    // page at 62 for the five-card cap; Tyrion and Ellaria leave it at 63.
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.oleDaenerys62,
+        south7.oleTyrion62,
+        south7.oleEllaria62,
+        south7.oleCersei62,
+        kingsLanding6.oleMargaery60,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.oleJaime63,
+        south7.oleJoffrey63,
+        south7.oleCersei63,
+        south7.oleDaenerys62,
+        kingsLanding6.oleMargaery60,
+      ],
+    },
   ],
   // Books only: Sansa I (150), Sansa II (160, the cousins' ranks) and
   // Sansa III (172, the wedding feast). Episodes only order them.
@@ -8706,6 +8896,57 @@ export const season3Relationships = {
         wall6.toDavos59,
         wall6.toSmalljon59,
         wall6.toMance51,
+      ],
+    },
+    // Stage 7, Beyond the Wall (#2616), the show: "Dragonstone" (61),
+    // "Eastwatch" (65), "Beyond the Wall" (66), "The Dragon and the Wolf" (67).
+    // See `beyond7`.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toJon61,
+        beyond7.toBrienne61,
+        wall6.toDavos59,
+        wall6.toSmalljon59,
+        wall6.toMance51,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toJon65,
+        beyond7.toJorah65,
+        beyond7.toBeric65,
+        beyond7.toBrienne61,
+        wall6.toMance51,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toJon66,
+        beyond7.toSandor66,
+        beyond7.toGendry66,
+        beyond7.toBrienne61,
+        beyond7.toBeric65,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toBeric67,
+        beyond7.toNightKing67,
+        beyond7.toSandor66,
+        beyond7.toJon66,
+        beyond7.toBrienne61,
       ],
     },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards

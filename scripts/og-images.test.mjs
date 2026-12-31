@@ -305,8 +305,10 @@ describe('the name on a card', () => {
 /**
  * Every character card of a record both sources tell, in every open series and
  * locale, beside the epithets and roles the reader at the record's episode and
- * the one at its chapter have each reached.
- * @returns {Promise<{ file: string, line?: string, episode: string[], chapter: string[] }[]>} One per card.
+ * the one at its chapter have each reached. A record whose page with no
+ * bookmark is drawn in one medium (`pageSourceOf`, #2599) is held to that
+ * medium's reader alone: its card prints what that page does.
+ * @returns {Promise<{ file: string, line?: string, episode?: string[], chapter?: string[] }[]>} One per card.
  */
 async function sharedCharacterLines() {
   const [
@@ -327,7 +329,8 @@ async function sharedCharacterLines() {
   const lines = []
   for (const { slug } of OPEN_SERIES) {
     const archive = await archiveOf(slug)
-    const told = pagedRecords(withFeatures(archive), hasPage).filter(
+    const readerArchive = withFeatures(archive)
+    const told = pagedRecords(readerArchive, hasPage).filter(
       ({ kind, source }) => kind === 'character' && source === undefined,
     )
     for (const locale of LOCALES) {
@@ -343,16 +346,21 @@ async function sharedCharacterLines() {
       }
       for (const entity of told) {
         const file = `/og/${slug}/${locale}/${entity.id}.png`
+        const drawnIn = readerArchive.pageSourceOf(entity)
         lines.push({
           file,
           line: lineOf(file),
-          episode: reached(entity, {
-            mode: 'episode',
-            episode: entity.revealedAtEpisode,
+          ...(drawnIn !== 'chapter' && {
+            episode: reached(entity, {
+              mode: 'episode',
+              episode: entity.revealedAtEpisode,
+            }),
           }),
-          chapter: reached(entity, {
-            mode: 'chapter',
-            chapter: entity.revealedAtChapter,
+          ...(drawnIn !== 'episode' && {
+            chapter: reached(entity, {
+              mode: 'chapter',
+              chapter: entity.revealedAtChapter,
+            }),
           }),
         })
       }
@@ -370,9 +378,16 @@ describe('the line on a card of a record both sources tell', () => {
       lines.filter(
         ({ line, episode, chapter }) =>
           line !== undefined
-          && (!episode.includes(line) || !chapter.includes(line)),
+          && (episode?.includes(line) === false
+            || chapter?.includes(line) === false),
       ),
     ).toStrictEqual([])
+  })
+
+  it('is the books’ role for a record whose page is drawn in the books', () => {
+    expect(lineOf('/og/game-of-thrones/en/tyene-sand.png')).toBe(
+      'Bastard daughter of Oberyn Martell',
+    )
   })
 
   it('is the role where one medium has reached an epithet the other has not', () => {

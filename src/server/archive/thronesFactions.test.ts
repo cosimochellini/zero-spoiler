@@ -298,7 +298,9 @@ const MEMBERS: Record<string, FactionMember[]> = {
     // show's alone (#2550).
     ['obara-sand', [44, 62], [228]],
     ['nymeria-sand', [], [228]],
-    ['tyene-sand', [], [228]],
+    // Her show side opens at "The Queen's Justice" (63), where Cersei
+    // poisons her and she is filed dead (#2599).
+    ['tyene-sand', [63, 63], [228]],
   ],
   'faith-militant': [
     // Stage 5 (#2030).
@@ -500,7 +502,7 @@ describe('the factions of Game of Thrones', () => {
       'house-martell': '0/6/0',
       'iron-bank': '0/0/0',
       'golden-company': '0/0/0',
-      'sand-snakes': '0/1/0',
+      'sand-snakes': '0/2/0',
       'faith-militant': '0/1/0',
     })
     expect(

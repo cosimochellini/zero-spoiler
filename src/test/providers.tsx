@@ -16,6 +16,7 @@ import type { Locale } from '~/i18n/locales'
 import type { SeriesCopy } from '~/i18n/types'
 import { BookmarkProvider } from '~/lib/progress/BookmarkProvider'
 import type { Bookmark } from '~/lib/progress/episode'
+import { HARRY_POTTER_SERIES } from '~/lib/progress/harryPotterSeries'
 import {
   type BookmarkSeries,
   GAME_OF_THRONES_SERIES,
@@ -51,6 +52,7 @@ function copyAt(
     ONE_PIECE_SERIES,
     HUNTER_X_HUNTER_SERIES,
     GAME_OF_THRONES_SERIES,
+    HARRY_POTTER_SERIES,
   ].find((candidate) => candidate.slug === slug)
   return description === undefined ? undefined : copyOf(description, locale)
 }

@@ -35,6 +35,8 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
     'Una fazione di {series} nominata per la prima volta in {threshold}. Imposta il segnalibro per leggere la pagina.',
   'faction.foggedDescription.chapter':
     'Una fazione di {series} nominata per la prima volta nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'faction.foggedDescription.film':
+    'Una fazione di {series} nominata per la prima volta nel film {threshold}. Imposta il segnalibro per leggere la pagina.',
   'faction.foggedDescription.book':
     'Una fazione di {series} nominata per la prima volta nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'faction.back': 'Tutte le fazioni',
@@ -60,6 +62,8 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
     'Una stagione di {series} che comincia in {threshold}. Imposta il segnalibro per leggere la pagina.',
   'arc.foggedDescription.chapter':
     'Una stagione di {series} che comincia nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.film':
+    'Una stagione di {series} che comincia nel film {threshold}. Imposta il segnalibro per leggere la pagina.',
   'arc.foggedDescription.book':
     'Una stagione di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le stagioni',

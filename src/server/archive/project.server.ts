@@ -1,5 +1,6 @@
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
+import { filmGate } from '~/lib/progress/spoiler'
 import { foldName } from '~/lib/search/fold'
 import type { AbilityView } from '~/lib/view/abilities'
 import type { CharacterFacts, RecordLink } from '~/lib/view/facts'
@@ -72,6 +73,7 @@ export function recordOf(entity: Entity, r: Reader): RecordView {
     visual: drawingOf(entity, r),
     revealedAtEpisode: entity.revealedAtEpisode,
     revealedAtChapter: entity.revealedAtChapter,
+    ...filmGate(entity),
   }
 }
 

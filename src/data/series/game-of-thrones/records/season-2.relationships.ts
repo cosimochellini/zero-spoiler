@@ -12390,6 +12390,57 @@ const dorne6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Season 7's Oldtown and the Citadel (#2617), the show alone, each entry at
+ * chapter 344 only to order it: Gilly in Oldtown from "Dragonstone" (61),
+ * the High Septon's diary and the road out of Oldtown in "Eastwatch" (65),
+ * and Winterfell in "The Dragon and the Wolf" (67). Every fact is from the
+ * Game of Thrones Wiki's pages of Gilly and Samwell Tarly and the episode
+ * pages' "In Oldtown" and "At Winterfell" synopses.
+ */
+const oldtown7 = {
+  // Gilly. "Dragonstone" (61): she plays with her son while Sam reads of the
+  // dragonglass under Dragonstone and says he must tell Jon.
+  giSam61: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, who serves the maesters at the Citadel while she and her son live with him in Oldtown. As she plays with the boy, Sam reads of a mountain of dragonglass under Dragonstone, and says he must tell Jon.',
+      it: 'Il suo amante, che serve i maestri della Cittadella mentre lei e il bambino vivono con lui a Vecchia Città. Mentre lei gioca con il piccolo, Sam legge di una montagna di vetro di drago sotto Roccia del Drago, e dice che deve avvertire Jon.',
+    },
+  },
+  // "Eastwatch" (65): she reads Maynard's diary aloud; Sam, sick of the
+  // maesters, leaves with her and her son, taking books from the library.
+  giSam65: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover. She reads him a High Septon’s diary, which records the annulment of a “Prince Ragger”’s marriage and his wedding in Dorne, but Sam is too angry with the maesters to listen. He gives up his studies and leaves Oldtown with her and her son, taking books from the Citadel.',
+      it: 'Il suo amante. Gilly gli legge il diario di un Alto Septon, che registra l’annullamento del matrimonio di un “principe Ragger” e le sue nozze a Dorne, ma Sam è troppo arrabbiato con i maestri per ascoltarla. Rinuncia agli studi e lascia Vecchia Città con lei e il bambino, portando via libri della Cittadella.',
+    },
+  },
+  // "Eastwatch" (65): Randyll will not kneel, and Drogon burns him at
+  // Daenerys's command (the episode's "In the Reach").
+  giRandyll65: {
+    character: 'randyll-tarly',
+    type: { en: 'Sam’s father', it: 'Padre di Sam' },
+    summary: {
+      en: 'The lord of Horn Hill, who scorned Gilly as a wildling and would have kept her in the kitchens. Taken after the battle in the Reach, Randyll will not bend the knee, and Daenerys has Drogon burn him.',
+      it: 'Il lord di Collina del Corno, che ha disprezzato Gilly perché bruta e l’avrebbe tenuta nelle cucine. Preso prigioniero dopo la battaglia nell’Altopiano, Randyll non piega il ginocchio, e Daenerys lo fa bruciare da Drogon.',
+    },
+  },
+  // "The Dragon and the Wolf" (67): they reach Winterfell, where Sam tells
+  // Bran of the annulment the diary records.
+  giSam67: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, who brings her and her son to Winterfell. There Sam tells Bran of the annulment recorded in the diary she read him.',
+      it: 'Il suo amante, che porta lei e il bambino a Grande Inverno. Lì Sam racconta a Bran dell’annullamento registrato nel diario che lei gli ha letto.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 const riverlands6 = {
   // Dagmer, the show: "The Red Woman" (51), Theon and Luwin typed for the
   // stage, the scenes as at "Mhysa" (30).
@@ -12611,6 +12662,242 @@ const riverlands6 = {
   },
 } satisfies Record<string, Relationship>
 
+// Season 7 at Winterfell and in the North (#2615), the show alone: every
+// snapshot is `source: 'episode'`, its chapter, 344, only ordering it
+// (Game of Thrones Wiki, the synopses of episodes 61 to 67).
+const north7 = {
+  // Brienne, the show: Winterfell in "Dragonstone" (61), "The Spoils of
+  // War" (64) and "Beyond the Wall" (66), and the Dragonpit in "The Dragon
+  // and the Wolf" (67).
+  briSansa61: {
+    character: 'sansa-stark',
+    type: { en: 'Lady she serves', it: 'Lady che serve' },
+    summary: {
+      en: 'The lady she serves, now the Lady of Winterfell. Brienne sees Littlefinger with Sansa and walks over, then asks why he is still at Winterfell.',
+      it: 'La lady che serve, ora lady di Grande Inverno. Brienne vede Ditocorto con Sansa e si avvicina, poi le chiede perché lui sia ancora a Grande Inverno.',
+    },
+  },
+  briPodrick61: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, whom she trains with the sword in Winterfell’s yard. He struggles to keep up.',
+      it: 'Il suo scudiero, che lei addestra con la spada nel cortile di Grande Inverno. Lui fatica a tenere il passo.',
+    },
+  },
+  briPetyr61: {
+    character: 'petyr-baelish',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Littlefinger, who stays on at Winterfell. When Brienne walks over to Sansa, he leaves.',
+      it: 'Ditocorto, che resta a Grande Inverno. Quando Brienne si avvicina a Sansa, lui se ne va.',
+    },
+  },
+  briArya64: {
+    character: 'arya-stark',
+    type: { en: 'Catelyn’s daughter', it: 'Figlia di Catelyn' },
+    summary: {
+      en: 'Catelyn’s younger daughter, home at Winterfell with her sister and brother. Arya asks to spar with her, and the two fight to a draw, each with a blade at the other’s throat.',
+      it: 'La figlia più piccola di Catelyn, tornata a Grande Inverno con la sorella e il fratello. Arya le chiede di battersi con lei, e le due finiscono alla pari, ognuna con una lama alla gola dell’altra.',
+    },
+  },
+  briPodrick64: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire. When they see Catelyn’s three children together, he tells her Catelyn would be proud of her.',
+      it: 'Il suo scudiero. Quando vedono insieme i tre figli di Catelyn, lui le dice che Catelyn sarebbe fiera di lei.',
+    },
+  },
+  briSansa66: {
+    character: 'sansa-stark',
+    type: { en: 'Lady she serves', it: 'Lady che serve' },
+    summary: {
+      en: 'The lady she serves, who sends Brienne to King’s Landing in her place to answer a letter from Cersei. Brienne warns her about Littlefinger and offers to leave Podrick with her; Sansa says she can look after herself.',
+      it: 'La lady che serve, che la manda ad Approdo del Re al posto suo per rispondere a una lettera di Cersei. Brienne la mette in guardia da Ditocorto e le offre di lasciarle Podrick; Sansa risponde che sa badare a sé stessa.',
+    },
+  },
+  briJaime67: {
+    character: 'jaime-lannister',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Jaime, at the meeting in the Dragonpit. When Cersei walks out, Brienne begs him to make her see that the dead matter more than houses and thrones. He does not disagree, but walks away, not knowing what he could say to her.',
+      it: 'Jaime, all’incontro alla Fossa del Drago. Quando Cersei se ne va, Brienne lo supplica di farle capire che i morti contano più delle casate e dei troni. Lui non le dà torto, ma si allontana: non sa che cosa potrebbe dire a Cersei.',
+    },
+  },
+  briSandor67: {
+    character: 'sandor-clegane',
+    type: { en: 'Old opponent', it: 'Vecchio avversario' },
+    summary: {
+      en: 'The Hound, whom she once fought over Arya. At the Dragonpit the two agree that each fought to protect her, and Brienne tells him that Arya no longer needs looking after.',
+      it: 'Il Mastino, contro cui un tempo Brienne si è battuta per Arya. Alla Fossa del Drago i due convengono di essersi battuti entrambi per proteggerla, e Brienne gli dice che Arya non ha più bisogno di essere protetta.',
+    },
+  },
+  briPodrick67: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, who comes with her to King’s Landing for the meeting at the Dragonpit.',
+      it: 'Il suo scudiero, che la accompagna ad Approdo del Re per l’incontro alla Fossa del Drago.',
+    },
+  },
+  // Meera, the show: Castle Black in "Dragonstone" (61), Winterfell in "The
+  // Queen's Justice" (63), her farewell in "The Spoils of War" (64).
+  meBran61: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she protects. Meera brings Bran to the gate of Castle Black, where the Night’s Watch takes them in.',
+      it: 'Il ragazzo che protegge. Meera porta Bran al cancello di Castello Nero, dove i Guardiani della notte li accolgono.',
+    },
+  },
+  meEdd61: {
+    character: 'eddison-tollett',
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
+    summary: {
+      en: 'The head of the Night’s Watch, who asks who they are at the gate. Meera gives their names, and Edd lets them in once Bran speaks of the battles Edd fought.',
+      it: 'Il capo dei Guardiani della notte, che al cancello chiede chi siano. Meera dice i loro nomi, ed Edd li fa entrare quando Bran parla delle battaglie che Edd ha combattuto.',
+    },
+  },
+  meBran63: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she protects. Meera brings him home to Winterfell, where his sister Sansa is waiting.',
+      it: 'Il ragazzo che protegge. Meera lo riporta a casa, a Grande Inverno, dove c’è sua sorella Sansa.',
+    },
+  },
+  meBran64: {
+    character: 'bran-stark',
+    type: { en: 'Former companion', it: 'Ex compagno di viaggio' },
+    summary: {
+      en: 'Bran, safe at Winterfell. Meera comes to say goodbye: she is going home to her family before the dead come. When he only thanks her, she tells him that he died in the cave, and leaves.',
+      it: 'Bran, al sicuro a Grande Inverno. Meera viene a salutarlo: torna dalla sua famiglia prima che arrivino i morti. Quando lui si limita a ringraziarla, lei gli dice che è morto nella grotta, e se ne va.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 7, the war in the south (#2618): Randyll's season-7 snapshots, the
+ * show's alone. "Stormborn" (62): Cersei's court and Jaime's offer.
+ * "The Queen's Justice" (63): he leads the army that takes Highgarden with
+ * Jaime and Bronn. "The Spoils of War" (64): the grain, the stragglers and
+ * the Dothraki charge. "Eastwatch" (65): he will not kneel to Daenerys, and
+ * Drogon burns him with Dickon; he keeps these cards. Every fact is from the
+ * Game of Thrones Wiki's pages of the four episodes and of Randyll Tarly,
+ * read through its API; chapter 344 only orders each entry. No season-7
+ * scene ties him to Sam, so his season-6 card on Sam is carried.
+ */
+const south7 = {
+  raCersei62: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, who calls the lords of the Reach to King’s Landing and asks them not to follow House Tyrell to Daenerys. Randyll points out that Daenerys has three dragons, and Qyburn says he is working on an answer.',
+      it: 'La regina, che convoca ad Approdo del Re i lord dell’Altopiano e chiede loro di non seguire Casa Tyrell al fianco di Daenerys. Randyll le fa notare che Daenerys ha tre draghi, e Qyburn risponde che sta lavorando a una soluzione.',
+    },
+  },
+  raJaime62: {
+    character: 'jaime-lannister',
+    type: { en: 'The queen’s commander', it: 'Comandante della regina' },
+    summary: {
+      en: 'Cersei’s brother, who sees Randyll alone and wants him as his general. Randyll is loath to break his oath to House Tyrell or to trust the Lannisters. Jaime reminds him of his oath to the Iron Throne, and promises that he will be Warden of the South.',
+      it: 'Il fratello di Cersei, che parla in privato con Randyll e lo vuole come suo generale. Randyll è restio a rompere il giuramento a Casa Tyrell e a fidarsi dei Lannister. Jaime gli ricorda il giuramento al Trono di Spade, e gli promette che sarà Protettore del Sud.',
+    },
+  },
+  raOlenna62: {
+    character: 'olenna-tyrell',
+    type: { en: 'Liege lady', it: 'Signora' },
+    summary: {
+      en: 'Olenna Tyrell, to whose house the Tarlys are sworn. She has sided with Daenerys, and Jaime reminds Randyll that she is bringing a foreign army into Westeros.',
+      it: 'Olenna Tyrell, alla cui casata i Tarly hanno giurato fedeltà. Si è schierata con Daenerys, e Jaime ricorda a Randyll che sta portando a Westeros un esercito straniero.',
+    },
+  },
+  raDickon62: {
+    character: 'dickon-tarly',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His younger son, who stands beside him at Cersei’s court in King’s Landing.',
+      it: 'Il figlio minore, al suo fianco alla corte di Cersei ad Approdo del Re.',
+    },
+  },
+  raJaime63: {
+    character: 'jaime-lannister',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'Cersei’s brother, whom Randyll has joined. With Bronn, the two lead the army that takes Highgarden from House Tyrell.',
+      it: 'Il fratello di Cersei, con cui Randyll si è schierato. Con Bronn guidano l’esercito che prende Alto Giardino a Casa Tyrell.',
+    },
+  },
+  raOlenna63: {
+    character: 'olenna-tyrell',
+    type: { en: 'Former liege lady', it: 'Ex signora' },
+    summary: {
+      en: 'Olenna Tyrell, whose bannerman Randyll was. He left her for the queen, and helped lead the army that took Highgarden.',
+      it: 'Olenna Tyrell, di cui Randyll era alfiere. L’ha lasciata per la regina, e ha aiutato a guidare l’esercito che ha preso Alto Giardino.',
+    },
+  },
+  raDickon63: {
+    character: 'dickon-tarly',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His younger son, at his side when Jaime’s army takes Highgarden.',
+      it: 'Il figlio minore, al suo fianco quando l’esercito di Jaime prende Alto Giardino.',
+    },
+  },
+  raJaime64: {
+    character: 'jaime-lannister',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'Cersei’s brother, who leads the army back from Highgarden with its spoils. Randyll wants the grain wagons hurried over the river and the stragglers flogged; Jaime would warn them first. When the Dothraki charge, the two rally the lines.',
+      it: 'Il fratello di Cersei, che riporta da Alto Giardino l’esercito con il bottino. Randyll vuole che i carri di grano attraversino in fretta il fiume e che i ritardatari siano frustati; Jaime preferisce avvertirli prima. Alla carica dei dothraki, i due serrano le file.',
+    },
+  },
+  raDickon64: {
+    character: 'dickon-tarly',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His younger son, who after Highgarden, his first battle, gathers the Reach’s grain with him, and fights the Dothraki when they fall on the army.',
+      it: 'Il figlio minore, che dopo Alto Giardino, la sua prima battaglia, raccoglie con lui il grano dell’Altopiano, e combatte contro i dothraki quando attaccano l’esercito.',
+    },
+  },
+  raDaenerys65: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who sentenced him', it: 'Regina che lo ha condannato' },
+    summary: {
+      en: 'The Targaryen queen whose Dothraki and dragon broke the Lannister army. Randyll will not bend the knee to her, nor go to the Wall as Tyrion proposes, since she is not his queen. She has Drogon burn him and his son.',
+      it: 'La regina Targaryen i cui dothraki e il cui drago hanno travolto l’esercito dei Lannister. Randyll non piega il ginocchio davanti a lei, né accetta la Barriera proposta da Tyrion, perché lei non è la sua regina. Daenerys fa bruciare da Drogon lui e suo figlio.',
+    },
+  },
+  raTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand. He reminds Randyll how recently he swore to Cersei, who destroyed House Tyrell; Randyll calls him a kinslayer who brings savages to Westeros. Tyrion asks that he be sent to the Wall, then that father and son be held in cells.',
+      it: 'Il Primo Cavaliere di Daenerys. Ricorda a Randyll da quanto poco ha giurato fedeltà a Cersei, che ha distrutto Casa Tyrell; Randyll lo chiama parricida e lo accusa di portare selvaggi a Westeros. Tyrion propone di mandarlo alla Barriera, poi di tenere padre e figlio in cella.',
+    },
+  },
+  raDickon65: {
+    character: 'dickon-tarly',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His younger son. Dickon, like him, refuses to kneel, though Randyll tries to silence him and then nods to him to give way. Holding hands, the two are burned by Drogon.',
+      it: 'Il figlio minore. Anche Dickon rifiuta di inginocchiarsi, benché Randyll cerchi di zittirlo e poi con un cenno lo inviti a cedere. Mano nella mano, i due vengono bruciati da Drogon.',
+    },
+  },
+  raCersei65: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he chose over House Tyrell. Before Daenerys, Randyll says that he already has a queen, and that Cersei at least is of Westeros.',
+      it: 'La regina che ha scelto al posto di Casa Tyrell. Davanti a Daenerys, Randyll dice di avere già una regina, e che Cersei almeno è di Westeros.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 /**
  * Stage 7, Dragonstone (#2613): the season-7 snapshots of Melisandre, Davos and Yara,
  * returning characters of the Dragonstone group. The show only, from
@@ -12790,6 +13077,25 @@ const dragonstone7 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 7, Beyond the Wall (#2616): a past-tense card on Benjen for Meera's
+ * page from his death in "Beyond the Wall" (66), where her season-6 card
+ * would carry his intention to go on fighting. The show only; chapter 344
+ * only orders it. From the Game of Thrones Wiki's pages of "The Winds of
+ * Winter" and "Beyond the Wall (episode)"; the inventory is
+ * docs/content-provenance/game-of-thrones-season-7-beyond-the-wall.md.
+ */
+const beyond7 = {
+  meBenjen66: {
+    character: 'benjen-stark',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Bran’s uncle, who saved her and Bran from the dead and brought them to a weirwood near the Wall. Unable to pass the Wall himself, he left them there and rode away.',
+      it: 'Lo zio di Bran, che ha salvato lei e Bran dai morti e li ha portati a un albero-diga vicino alla Barriera. Non potendo passare la Barriera, li ha lasciati lì e se n’è andato a cavallo.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Dorne and the Reach (#1971). The show: "Blood of My Blood" (56), his
   // gate, ordered at 344 as Gilly's is. The books, each ordered at his
@@ -12853,6 +13159,59 @@ export const season2Relationships = {
         dorne6.raStrong344,
         dorne6.raBrienne240,
         dorne6.raSam96,
+      ],
+    },
+    // Stage 7, the war in the south (#2618), the show: "Stormborn" (62),
+    // "The Queen's Justice" (63), "The Spoils of War" (64) and "Eastwatch"
+    // (65), where he dies and keeps these cards. Gilly leaves his page at 62
+    // for the five-card cap; Jaime and Olenna leave it at 65, for the two
+    // who judge him.
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.raCersei62,
+        south7.raJaime62,
+        south7.raOlenna62,
+        south7.raDickon62,
+        dorne6.raSam56,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.raJaime63,
+        south7.raOlenna63,
+        south7.raDickon63,
+        south7.raCersei62,
+        dorne6.raSam56,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.raJaime64,
+        south7.raDickon64,
+        south7.raOlenna63,
+        south7.raCersei62,
+        dorne6.raSam56,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.raDaenerys65,
+        south7.raTyrion65,
+        south7.raDickon65,
+        south7.raCersei65,
+        dorne6.raSam56,
       ],
     },
   ],
@@ -14639,6 +14998,42 @@ export const season2Relationships = {
         wall3.giCraster24,
       ],
     },
+    // Stage 7 (#2617), the show alone: Oldtown ("Dragonstone", 61), the
+    // diary and the road out ("Eastwatch", 65) and Winterfell ("The Dragon
+    // and the Wolf", 67). Randyll dies at 65.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.giSam61,
+        dorne6.giRandyll56,
+        wall5.giAemon47,
+        wall3.giCraster24,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.giSam65,
+        oldtown7.giRandyll65,
+        wall5.giAemon47,
+        wall3.giCraster24,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.giSam67,
+        oldtown7.giRandyll65,
+        wall5.giAemon47,
+        wall3.giCraster24,
+      ],
+    },
     {
       episode: 41,
       chapter: 282,
@@ -15776,6 +16171,58 @@ export const season2Relationships = {
         beyond6.meBran306,
         beyond6.meCrow306,
         beyond6.meHodor285,
+      ],
+    },
+    // Season 7, the show (#2615): Castle Black at 61, Winterfell at 63, her farewell
+    // at 64.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.meBran61,
+        north7.meEdd61,
+        beyond6.meBenjen60,
+        beyond6.meHodor55,
+        wall4.meJojen40,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.meBran63,
+        north7.meEdd61,
+        beyond6.meBenjen60,
+        beyond6.meHodor55,
+        wall4.meJojen40,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.meBran64,
+        north7.meEdd61,
+        beyond6.meBenjen60,
+        beyond6.meHodor55,
+        wall4.meJojen40,
+      ],
+    },
+    // Stage 7, Beyond the Wall (#2616): Benjen dies in "Beyond the Wall"
+    // (66), so his card turns to the past tense. The rest is her 64 page.
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.meBran64,
+        north7.meEdd61,
+        beyond7.meBenjen66,
+        beyond6.meHodor55,
+        wall4.meJojen40,
       ],
     },
   ],
@@ -18911,6 +19358,56 @@ export const season2Relationships = {
         riverlands6.briPodrick320,
         riverlands6.briHyle320,
         riverlands5.briGendry268,
+      ],
+    },
+    // Season 7, the show (#2615): Winterfell at 61, 64 and 66, the Dragonpit
+    // at 67.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.briSansa61,
+        north7.briPodrick61,
+        north7.briPetyr61,
+        riverlands6.briJaime58,
+        riverlands6.briBrynden58,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.briArya64,
+        north7.briPodrick64,
+        north7.briSansa61,
+        north7.briPetyr61,
+        riverlands6.briJaime58,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.briSansa66,
+        north7.briArya64,
+        north7.briPodrick64,
+        north7.briPetyr61,
+        riverlands6.briJaime58,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.briJaime67,
+        north7.briSandor67,
+        north7.briPodrick67,
+        north7.briSansa66,
+        north7.briArya64,
       ],
     },
   ],

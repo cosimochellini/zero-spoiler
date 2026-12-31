@@ -4,7 +4,7 @@ import { isDeepStrictEqual } from 'node:util'
 import { describe, expect, it, vi } from 'vitest'
 
 import { toldIn } from '~/data/reveal'
-import type { Entity, SeriesArchive } from '~/data/types'
+import type { CharacterDossier, Entity, SeriesArchive } from '~/data/types'
 import type { Source } from '~/lib/progress/spoiler'
 import { markedIds } from '~/lib/prose/markers'
 import { FIXTURE_BODY, THRONE } from '~/test/power'
@@ -405,6 +405,25 @@ const GAPS: Partial<Record<string, (filed: Filed) => string[]>> = {
 }
 
 /**
+ * A character's dossier as its arc counts it. The arcs are shelved by
+ * episode, so a story the books alone tell, of a record both media tell,
+ * does not count toward its arc's chronicle (owner, 2026-12-30, #2599).
+ */
+function shownIn(
+  dossier: CharacterDossier | undefined,
+  entity: Entity,
+): CharacterDossier[] {
+  if (dossier?.chronicle === undefined || entity.source !== undefined) {
+    return dossier === undefined ? [] : [dossier]
+  }
+  const chronicle = dossier.chronicle.filter((story) =>
+    toldIn(story, 'episode'),
+  )
+
+  return [{ ...dossier, chronicle }]
+}
+
+/**
  * The arcs of a series with the fields their records hold: the cast by the
  * arc it is first met in, the places by their dossier's `arc` (Game of
  * Thrones' places name none).
@@ -412,7 +431,11 @@ const GAPS: Partial<Record<string, (filed: Filed) => string[]>> = {
 function arcsOf({ archive }: Filed): Arcs[] {
   const cast: Arcs = archive.bookSections.map(({ arc, characters }) => [
     arc.id,
-    heldBy(characters.flatMap((entity) => archive.dossierOf(entity) ?? [])),
+    heldBy(
+      characters.flatMap((entity) =>
+        shownIn(archive.dossierOf(entity), entity),
+      ),
+    ),
   ])
   const dossiers = archive.places.flatMap(
     (entity) => archive.placeDossierOf(entity) ?? [],

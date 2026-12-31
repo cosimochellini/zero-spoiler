@@ -71,6 +71,7 @@ export function keptPayloads(payloads, skip) {
 const BOOKMARK_FIELDS = new Map([
   ['chapter', ['chapter']],
   ['episode', ['episode']],
+  ['film', ['film']],
   ['season', ['episode', 'season']],
 ])
 

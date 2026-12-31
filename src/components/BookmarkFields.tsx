@@ -9,21 +9,16 @@ import { useT } from '~/i18n/LocaleContext'
 import type { Translate, TranslationKey } from '~/i18n/types'
 import { useBookmarkSeries } from '~/lib/progress/BookmarkContext'
 import { bookLength } from '~/lib/progress/books'
-import {
-  type BookmarkMode,
-  type Draft,
-  type DraftProblem,
-  stepperOf,
-} from '~/lib/progress/episode'
+import { type Draft, type DraftProblem, stepperOf } from '~/lib/progress/draft'
+import type { BookmarkMode } from '~/lib/progress/episode'
 import type { Season } from '~/lib/progress/seasons'
-import type { Book } from '~/lib/progress/series'
-
-const MODES: BookmarkMode[] = ['episode', 'season', 'chapter']
+import type { Book, BookmarkSeries } from '~/lib/progress/series'
 
 const FIELD_KEY: Record<BookmarkMode, TranslationKey> = {
   episode: 'dialog.episodeLabel',
   season: 'dialog.seasonEpisodeLabel',
   chapter: 'dialog.chapterLabel',
+  film: 'dialog.filmLabel',
 }
 
 /** One message per way a draft can be unusable. */
@@ -97,12 +92,25 @@ export function UnitFields({
   )
 }
 
-/** Where the marker sits under each unit's segment. */
-const MARKER_AT = {
-  episode: styles.markerAt0,
-  season: styles.markerAt1,
-  chapter: styles.markerAt2,
-} as const
+/** Where the marker sits, by the place of the picked unit's segment. */
+const MARKER_AT = [
+  styles.markerAt0,
+  styles.markerAt1,
+  styles.markerAt2,
+] as const
+
+/**
+ * The units a series is counted in, in the order the control lists them. One
+ * with films has three media, so its show is asked for by season alone.
+ */
+function unitsOf(series: BookmarkSeries): BookmarkMode[] {
+  if (series.films !== undefined) {
+    return ['chapter', 'film', 'season']
+  }
+  return series.seasons.length > 0 ?
+      ['episode', 'season', 'chapter']
+    : ['episode', 'chapter']
+}
 
 /** The unit picked, and what picking another calls. */
 interface ModeChooserProps {
@@ -111,7 +119,7 @@ interface ModeChooserProps {
 }
 
 /**
- * The three units as a segmented control: three radios, each drawn by the
+ * The units as a segmented control: two or three radios, each drawn by the
  * label beside it, so the keyboard and the screen reader get a real radio
  * group and the eye gets one track with a marker that slides to the choice.
  */
@@ -120,11 +128,8 @@ function ModeChooser({ mode, onChoose }: ModeChooserProps): ReactElement {
   const groupId = useId()
   const series = useBookmarkSeries()
   const hasSeasons = series.seasons.length > 0
-  const modes = MODES.filter(
-    (candidate) => candidate !== 'season' || hasSeasons,
-  )
-  const marker =
-    !hasSeasons && mode === 'chapter' ? styles.markerAt1 : MARKER_AT[mode]
+  const modes = unitsOf(series)
+  const marker = MARKER_AT[modes.indexOf(mode)]
 
   return (
     <fieldset {...stylex.props(styles.modes)}>

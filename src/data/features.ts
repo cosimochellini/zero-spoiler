@@ -5,6 +5,7 @@ import type { FillerKind } from '~/lib/view/filler'
 import type { BodyKind } from '~/lib/view/power'
 import type { FruitForm, FruitLook, Stroke } from '~/lib/view/records'
 
+import { soleUntold } from './chapterTable'
 import type {
   Dated,
   Entity,
@@ -289,6 +290,14 @@ export type ReaderArchive<V extends Vocabulary = Vocabulary> = AbilityFeature
   & ShipFeature & {
     bodies: ReaderBody<V>[]
     fruitRedrawn: Record<string, WithGate<FruitRedrawing>[]>
+    /**
+     * The one medium a page drawn with no bookmark tells a record in: its
+     * `source`, or the books for a record both media tell whose log is
+     * each medium's own (`episodeLog`, #2599), so that page is the books'
+     * as it was before the show's side opened. `undefined` for a record
+     * the page draws in both.
+     */
+    pageSourceOf: (entity: Entity) => Source | undefined
     placeDossierOf: (entity: Entity) => ReaderPlaceDossier<V> | undefined
   }
 
@@ -329,13 +338,19 @@ function gateBy(gateOf: SeriesArchive['gateOf']): Gate {
   return (entry, owners, label) => {
     const source = soleSource(label, [entry, ...owners])
     const gates = owners.map((owner) => gateOf(entry, owner))
+    const films = gates.flatMap((gate) => gate.revealedAtFilm ?? [])
+    const untold = soleUntold(label, gates)
 
     return {
       ...entry,
       gate: {
         revealedAtEpisode: Math.max(...gates.map((g) => g.revealedAtEpisode)),
         revealedAtChapter: Math.max(...gates.map((g) => g.revealedAtChapter)),
+        ...(films.length === gates.length && {
+          revealedAtFilm: Math.max(...films),
+        }),
         ...(source !== undefined && { source }),
+        ...(untold !== undefined && { untold }),
       },
     }
   }
@@ -458,6 +473,11 @@ export function withFeatures<V extends Vocabulary>(
     ...core,
     ...fruits,
     fruitRedrawn: gatedRedrawings(fruits, gate),
+    pageSourceOf: (entity) =>
+      entity.source
+      ?? (core.dossierOf(entity)?.episodeLog === undefined ?
+        undefined
+      : 'chapter'),
     placeDossierOf: gatedVisits(placeDossierOf, gate),
     ...(features.ships ?? { getShip: none, shipDossierOf: none, ships: [] }),
     ...(features.filler ?? {

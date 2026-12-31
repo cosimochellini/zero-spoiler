@@ -2,6 +2,7 @@ import { screen } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 
 import type { Locale } from '~/i18n/locales'
+import { HARRY_POTTER_SERIES } from '~/lib/progress/harryPotterSeries'
 import {
   GAME_OF_THRONES_SERIES,
   HUNTER_X_HUNTER_SERIES,
@@ -41,6 +42,11 @@ const PINS: {
     series: GAME_OF_THRONES_SERIES,
     id: 'waymar-royce',
     placeholder: { en: 'Waymar Royce', it: 'Waymar Royce' },
+  },
+  {
+    series: HARRY_POTTER_SERIES,
+    id: 'rubeus-hagrid',
+    placeholder: { en: 'Hagrid', it: 'Hagrid' },
   },
 ]
 

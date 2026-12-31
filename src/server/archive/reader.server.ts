@@ -9,7 +9,13 @@ import type { Entity, SeriesArchive } from '~/data/types'
 import type { Locale } from '~/i18n/locales'
 import { absoluteEpisodeOf, type Bookmark } from '~/lib/progress/episode'
 import type { BookmarkSeries } from '~/lib/progress/series'
-import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
+import {
+  filmGate,
+  type Gated,
+  type Medium,
+  type Source,
+  thresholdIn,
+} from '~/lib/progress/spoiler'
 import type { CoveredRecord, PageUnit, Slot } from '~/lib/view/records'
 
 import { handleOf, markedCopy, markOf } from './handle.server'
@@ -79,17 +85,21 @@ export function coveredOf(
     kind: entity.kind,
     revealedAtEpisode: entity.revealedAtEpisode,
     revealedAtChapter: entity.revealedAtChapter,
+    ...filmGate(entity),
   }
 }
 
-/** Where a reader's bookmark stands in its unit: the chapter, or the episode. */
+/** Where a reader's bookmark stands in its unit: the chapter, film or episode. */
 export function bookmarkPosition(r: Reader): null | number {
   const { bookmark } = r
   if (bookmark === null) {
     return null
   }
-  return bookmark.mode === 'chapter' ?
-      bookmark.chapter
+  if (bookmark.mode === 'chapter') {
+    return bookmark.chapter
+  }
+  return bookmark.mode === 'film' ?
+      bookmark.film
     : absoluteEpisodeOf(bookmark, r.archive.series)
 }
 
@@ -199,7 +209,8 @@ export interface PageReaderOptions {
  * archive is that source's copy with its handles marked (`markedCopy`), so
  * "Show anyway" resolves them in the same copy. An id the series does not
  * file falls back to the plain null reader, under which the page is not
- * found.
+ * found. A record both media tell whose page is drawn in one medium
+ * (`pageSourceOf`, #2599) is drawn the same way, in that medium.
  */
 export function pageReader(
   archive: SeriesArchive,
@@ -215,15 +226,19 @@ export function pageReader(
     return readerFor(archive, null, locale)
   }
 
-  return point.source === undefined ?
+  // One the show has not reached yet is drawn as the books tell it, and one
+  // the books alone lack as the show does.
+  const source = soleTellerOf(point)
+
+  return source === undefined ?
       readerSeeing({
         at: revealAt(point, archive.series),
         bookmark: null,
         locale,
         told: archiveIn(archive, null),
       })
-    : toldBy(archive, point.source, {
-        at: reveal(ownBookmark(point, point.source), archive.series),
+    : toldBy(archive, source, {
+        at: reveal(ownBookmark(point, source), archive.series),
         locale,
       })
 }
@@ -251,8 +266,10 @@ export function debutReader(entity: Entity, r: Reader): Reader {
     })
   }
 
+  // One the other medium has not told yet, or one whose page is one medium's.
+  const drawnIn = soleTellerOf(entity) ?? r.archive.pageSourceOf(entity)
   const sources: [Source, ...Source[]] =
-    entity.source === undefined ? ['episode', 'chapter'] : [entity.source]
+    drawnIn === undefined ? ['episode', 'chapter'] : [drawnIn]
   const unit =
     sources.find((candidate) => {
       const own = arcTableOf(r.archive).at(
@@ -321,14 +338,34 @@ function toldBy(
   })
 }
 
-/** The bookmark of this source at a point's threshold in it. */
+/**
+ * The one of the show and the books that tells a record, if the other does
+ * not: its `source`, or the other of the one that has not told it yet. The
+ * source its page is drawn in with no bookmark.
+ */
+export function soleTellerOf({ source, untold }: Gated): Source | undefined {
+  if (untold === undefined) {
+    return source
+  }
+  return untold === 'chapter' ? 'episode' : 'chapter'
+}
+
+/** The bookmark of this medium at a point's threshold in it. */
 export function ownBookmark(
   point: Gated,
-  source: Source,
+  source: Medium,
 ): NonNullable<Bookmark> {
-  return source === 'episode' ?
-      { mode: 'episode', episode: point.revealedAtEpisode }
-    : { mode: 'chapter', chapter: point.revealedAtChapter }
+  switch (source) {
+    case 'chapter': {
+      return { mode: 'chapter', chapter: point.revealedAtChapter }
+    }
+    case 'episode': {
+      return { mode: 'episode', episode: point.revealedAtEpisode }
+    }
+    case 'film': {
+      return { mode: 'film', film: thresholdIn(point, 'film') }
+    }
+  }
 }
 
 /**
@@ -344,7 +381,9 @@ export function pageUnit(r: Reader): PageUnit {
 /**
  * The point `pageReader` draws a page at for a reader with no bookmark: a
  * record page's record (`id`) at its first appearance, a list at the end of
- * the series' demo. A record of one source only keeps its `source`.
+ * the series' demo. A record of one source only keeps its `source`; one
+ * both media tell whose page is drawn in one medium (`pageSourceOf`, the
+ * books for a record with a log of each medium's own, #2599) is given it.
  * `undefined` for an id the series does not file, whose page is then not
  * found.
  */
@@ -352,16 +391,29 @@ export function pointOf(
   archive: SeriesArchive,
   id?: string,
 ): Gated | undefined {
-  return id === undefined ?
-      demoPoint(archive.series)
-    : recordOf(withFeatures(archive), id)
+  if (id === undefined) {
+    return demoPoint(archive.series)
+  }
+  const reader = withFeatures(archive)
+  const entity = reader.getEntity(id)
+  const source =
+    entity === undefined || entity.source !== undefined ?
+      undefined
+    : reader.pageSourceOf(entity)
+
+  return entity === undefined || source === undefined ?
+      recordOf(reader, id)
+    : { ...entity, source }
 }
 
-/** The end of a series' demo: its last episode and its last chapter. */
+/** The end of a series' demo: its last episode, chapter and film. */
 function demoPoint(series: BookmarkSeries): Gated {
   return {
     revealedAtEpisode: series.demoLastEpisode,
     revealedAtChapter: series.demoLastChapter,
+    ...(series.films !== undefined && {
+      revealedAtFilm: series.films.demoLast,
+    }),
   }
 }
 

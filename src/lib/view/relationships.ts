@@ -6,6 +6,7 @@ export interface RelationshipStageView {
   key: string
   revealedAtChapter: number
   revealedAtEpisode: number
+  revealedAtFilm?: number
   summary: string
   type: string
 }

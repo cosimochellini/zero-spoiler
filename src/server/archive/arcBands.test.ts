@@ -29,11 +29,14 @@ const ONE_PIECE = loadedSeries('one-piece').archive
 const HUNTER = loadedSeries('hunter-x-hunter').archive
 const THRONES = loadedSeries('game-of-thrones').archive
 
-const episode = (count: number): NonNullable<Bookmark> => ({
+type EpisodeBookmark = Extract<Bookmark, { mode: 'episode' }>
+type ChapterBookmark = Extract<Bookmark, { mode: 'chapter' }>
+
+const episode = (count: number): EpisodeBookmark => ({
   mode: 'episode',
   episode: count,
 })
-const chapter = (count: number): NonNullable<Bookmark> => ({
+const chapter = (count: number): ChapterBookmark => ({
   mode: 'chapter',
   chapter: count,
 })

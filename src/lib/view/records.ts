@@ -130,6 +130,7 @@ export interface CoveredRecord {
   kind: EntityKind
   revealedAtChapter: number
   revealedAtEpisode: number
+  revealedAtFilm?: number
 }
 
 /**
@@ -148,6 +149,7 @@ export interface RecordView {
   name: string
   revealedAtChapter: number
   revealedAtEpisode: number
+  revealedAtFilm?: number
   visual: Drawing
 }
 
@@ -218,6 +220,7 @@ export interface ChronicleEntry {
   body: ProseSegment[]
   revealedAtChapter: number
   revealedAtEpisode: number
+  revealedAtFilm?: number
   title: string
 }
 
@@ -551,6 +554,8 @@ export interface HomeView {
 export interface Step<T> {
   revealedAtChapter: number
   revealedAtEpisode: number
+  /** The film too, on a series with films. */
+  revealedAtFilm?: number
   value: T
 }
 
@@ -569,6 +574,7 @@ export interface DemoEntry {
   name: string
   revealedAtChapter: number
   revealedAtEpisode: number
+  revealedAtFilm?: number
   /** A single role, or the steps of one the story changes. */
   role?: Step<string>[] | string
 }
@@ -580,7 +586,7 @@ export type DemoDrawings = Record<string, Step<Drawing>[]>
  * The landing page for a visitor with no bookmark: the demo, which the dial
  * wakes up point by point, and a tail of covered records past it.
  *
- * Nothing in it is past the end of the demo in either unit. The tail says
+ * Nothing in it is past the end of the demo in any unit. The tail says
  * only what a covered record may, and `fogged` is a count.
  */
 export interface OnboardingView {

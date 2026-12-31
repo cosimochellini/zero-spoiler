@@ -160,6 +160,15 @@ describe('the slugs the gate looks for', () => {
     expect(factions?.phrase).toMatch(/^M\d/u)
   })
 
+  it('passes over a record that goes by its series’ own address', () => {
+    const cast = slugCanaries(repositoryRoot, 'harry-potter').find(({ file }) =>
+      file.endsWith('/art/characters.ts'),
+    )
+
+    expect(cast?.phrase).toBeTypeOf('string')
+    expect(cast?.phrase).not.toBe('harry-potter')
+  })
+
   it('covers the slug-keyed modules that live outside the drawings', () => {
     for (const file of [
       'src/data/series/one-piece/fruit-forms.ts',
