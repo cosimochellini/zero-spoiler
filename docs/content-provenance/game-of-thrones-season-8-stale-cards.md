@@ -56,8 +56,12 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
   on these pages: its cards are merged into the sweep's 68 snapshots, and the
   later ones copy its pages. It rewrites Daenerys's card on Jon at 69, and
   rewords its own new cards on Grey Worm's and Podrick's pages at 71 and 73, as
-  this sweep did. The tables below list the season-7 cards as the sweep found
-  them.
+  this sweep did. The aftermath's returning characters (#2658) rewrite the 73
+  snapshots of Jon, Daenerys, Tyrion, Grey Worm, Davos, Bronn, Brienne, Podrick,
+  Sansa, Yara and Tormund: their cards on each other at 73 now tell the finale,
+  and the sweep's 73 cards that told season-7 scenes are gone (see
+  game-of-thrones-season-8-aftermath.md). The tables below list the season-7
+  cards as the sweep found them.
 
 ## arya-stark
 
