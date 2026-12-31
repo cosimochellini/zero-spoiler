@@ -29,7 +29,8 @@ export const HARRY_POTTER_PLACE_WORDS: PlaceWords<PotterVocabulary> = {
     forest: { en: 'Forest', it: 'Foresta' },
     greenhouse: { en: 'Greenhouse', it: 'Serra' },
     hall: { en: 'Hall', it: 'Sala' },
-    house: { en: 'House', it: 'Casa' },
+    // Not "House": that is the word for Gryffindor and the other three.
+    house: { en: 'Family home', it: 'Casa di famiglia' },
     hut: { en: 'Hut', it: 'Capanna' },
     infirmary: { en: 'Hospital wing', it: 'Infermeria' },
     library: { en: 'Library', it: 'Biblioteca' },

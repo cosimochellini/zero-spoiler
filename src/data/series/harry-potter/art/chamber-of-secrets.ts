@@ -56,7 +56,8 @@ export const CHAMBER_OF_SECRETS_DRAWINGS = {
     shadow(80, 192, 44),
   ],
   // The peacock quill he signs his books with, in tint, over a pile of them:
-  // chapter 21, told of no more than his fame.
+  // chapter 27, told of no more than his fame. His own page has a quill for
+  // signing at 21.
   'gilderoy-lockhart': [
     {
       d: `M66 104 Q84 70 98 44 Q104 14 126 10 Q142 24 130 50 Q116 72 66 104 ${ellipse(119, 32, 8, 11)} ${circle(119, 33, 3)}`,
