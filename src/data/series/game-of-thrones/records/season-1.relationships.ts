@@ -38059,8 +38059,8 @@ const oldtown7 = {
     character: 'jorah-mormont',
     type: { en: 'Patient', it: 'Paziente' },
     summary: {
-      en: 'A knight with greyscale in the Citadel’s cells, who asked Sam whether the Dragon Queen had come. The archmaester gives him one more day. He is Jeor Mormont’s son, and that night Sam cuts away the greyscale in secret, with a treatment the Citadel forbids.',
-      it: 'Un cavaliere malato di morbo grigio nelle celle della Cittadella, che ha chiesto a Sam se la regina dei draghi fosse arrivata. L’arcimaestro gli concede un altro giorno. È il figlio di Jeor Mormont, e quella notte Sam gli asporta il morbo grigio di nascosto, con una cura che la Cittadella proibisce.',
+      en: 'A knight with greyscale in the Citadel’s cells, who asked Sam whether the Dragon Queen had come. The archmaester gives him one more day. Jorah is Jeor Mormont’s son, and that night Sam cuts away the greyscale in secret, with a treatment the Citadel forbids.',
+      it: 'Un cavaliere malato di morbo grigio nelle celle della Cittadella, che ha chiesto a Sam se la regina dei draghi fosse arrivata. L’arcimaestro concede a Jorah un altro giorno. Jorah è il figlio di Jeor Mormont, e quella notte Sam gli asporta il morbo grigio di nascosto, con una cura che la Cittadella proibisce.',
     },
   },
   // "The Queen's Justice" (63): the archmaester finds Jorah healed and lets
@@ -38093,15 +38093,15 @@ const oldtown7 = {
     },
   },
   // "Eastwatch" (65): Randyll, taken in the Reach, will not kneel, and
-  // Drogon burns him at Daenerys's command; at the Citadel the archmaester
-  // knows and has not told Sam (the episode's "In the Reach" and "In
-  // Oldtown").
+  // Drogon burns him and Dickon at Daenerys's command; at the Citadel the
+  // archmaester knows, and Sam leaves without being told (the episode's "In
+  // the Reach" and "In Oldtown").
   smRandyll65: {
     character: 'randyll-tarly',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'His father, the lord of Horn Hill, who bade Sam leave for good. Taken after the battle in the Reach, Randyll will not bend the knee, and Daenerys has Drogon burn him. At the Citadel the archmaester knows, but has not told Sam.',
-      it: 'Il padre, lord di Collina del Corno, che ha ordinato a Sam di andarsene per sempre. Preso prigioniero dopo la battaglia nell’Altopiano, Randyll non piega il ginocchio, e Daenerys lo fa bruciare da Drogon. Alla Cittadella l’arcimaestro lo sa, ma non l’ha detto a Sam.',
+      en: 'His father, the lord of Horn Hill, who bade Sam leave for good. Taken after the battle in the Reach, Randyll will not bend the knee, and Daenerys has Drogon burn him, with Sam’s brother Dickon beside him. At the Citadel the archmaester knows, and Sam leaves without being told.',
+      it: 'Il padre, lord di Collina del Corno, che ha ordinato a Sam di andarsene per sempre. Preso prigioniero dopo la battaglia nell’Altopiano, Randyll non piega il ginocchio, e Daenerys lo fa bruciare da Drogon insieme a Dickon, il fratello di Sam. Alla Cittadella l’arcimaestro lo sa, e Sam parte senza che nessuno gliel’abbia detto.',
     },
   },
   // "The Dragon and the Wolf" (67): at Winterfell Bran tells Sam whose son
@@ -38118,8 +38118,8 @@ const oldtown7 = {
     character: 'jon-snow',
     type: { en: 'Friend', it: 'Amico' },
     summary: {
-      en: 'His friend, who left the Watch after the mutiny. At Winterfell Sam learns from Bran that Jon is the son of Rhaegar Targaryen and Lyanna Stark. With Rhaegar’s first marriage annulled, Jon is no bastard.',
-      it: 'Il suo amico, che ha lasciato i Guardiani dopo l’ammutinamento. A Grande Inverno Sam scopre da Bran che Jon è figlio di Rhaegar Targaryen e di Lyanna Stark. Con il primo matrimonio di Rhaegar annullato, Jon non è un bastardo.',
+      en: 'His friend, who left the Watch after the mutiny. At Winterfell Sam learns from Bran that Jon is the son of Rhaegar Targaryen and Lyanna Stark. Rhaegar had his first marriage annulled and wed Lyanna, so Jon is no bastard.',
+      it: 'Il suo amico, che ha lasciato i Guardiani dopo l’ammutinamento. A Grande Inverno Sam scopre da Bran che Jon è figlio di Rhaegar Targaryen e di Lyanna Stark. Rhaegar ha fatto annullare il suo primo matrimonio e ha sposato Lyanna, quindi Jon non è un bastardo.',
     },
   },
   smGilly67: {
@@ -48528,8 +48528,8 @@ export const season1Relationships = {
     // Jorah's cure ("Stormborn", 62, and "The Queen's Justice", 63), Bran's
     // raven and the road out of Oldtown ("Eastwatch", 65), and Winterfell
     // ("The Dragon and the Wolf", 67). Alliser leaves at 62 and Aemon at 65
-    // for the five-card cap. Randyll dies at 65, and his card says that Sam
-    // has not been told.
+    // for the five-card cap. Randyll dies at 65, with Dickon; his card says
+    // that Sam leaves Oldtown without being told.
     {
       episode: 61,
       chapter: 344,

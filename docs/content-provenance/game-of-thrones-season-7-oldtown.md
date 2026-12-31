@@ -106,14 +106,14 @@ come from the Game of Thrones Wiki's pages of Samwell Tarly and Gilly and the
 "In Oldtown" and "At Winterfell" synopses of episodes 61, 62, 63, 65 and 67, all
 pinned in `sources.json`.
 
-| Owner | Snapshot                      | Cards                                                                                                                            |
-| ----- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| Sam   | 61, "Dragonstone"             | Gilly and Jon rewritten (the dragonglass under Dragonstone, the letter to Jon)                                                   |
-| Sam   | 62, "Stormborn"               | Jorah added (Patient: the greyscale he cuts away in secret); Alliser leaves                                                      |
-| Sam   | 63, "The Queen's Justice"     | Jorah rewritten (Man he cured: Jorah thanks him and leaves for Daenerys)                                                         |
-| Sam   | 65, "Eastwatch"               | Bran added (Jon's brother: the raven to the Citadel), Gilly and Randyll rewritten (his death, not yet told to Sam); Aemon leaves |
-| Sam   | 67, "The Dragon and the Wolf" | Bran retyped (Jon's cousin), Jon and Gilly rewritten (Jon's parentage)                                                           |
-| Gilly | 61, 65, 67                    | Sam rewritten each time (Oldtown, the diary and the road out, Winterfell); Randyll rewritten at 65 (his death)                   |
+| Owner | Snapshot                      | Cards                                                                                                                                       |
+| ----- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sam   | 61, "Dragonstone"             | Gilly and Jon rewritten (the dragonglass under Dragonstone, the letter to Jon)                                                              |
+| Sam   | 62, "Stormborn"               | Jorah added (Patient: the greyscale he cuts away in secret); Alliser leaves                                                                 |
+| Sam   | 63, "The Queen's Justice"     | Jorah rewritten (Man he cured: Jorah thanks him and leaves for Daenerys)                                                                    |
+| Sam   | 65, "Eastwatch"               | Bran added (Jon's brother: the raven to the Citadel), Gilly and Randyll rewritten (his and Dickon's death; Sam leaves untold); Aemon leaves |
+| Sam   | 67, "The Dragon and the Wolf" | Bran retyped (Jon's cousin), Jon and Gilly rewritten (Jon's parentage)                                                                      |
+| Gilly | 61, 65, 67                    | Sam rewritten each time (Oldtown, the diary and the road out, Winterfell); Randyll rewritten at 65 (his death)                              |
 
 `STAGE_7_GROUPS` lists both under this group, and
 `thronesSeason7OldtownRelationships.test.ts` checks each card, in both locales,

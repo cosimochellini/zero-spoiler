@@ -101,8 +101,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 65,
     order: 344,
     words: {
-      en: 'the archmaester knows, but has not told Sam',
-      it: 'l’arcimaestro lo sa, ma non l’ha detto a Sam',
+      en: 'the archmaester knows, and Sam leaves without being told',
+      it: 'l’arcimaestro lo sa, e Sam parte senza che nessuno gliel’abbia detto',
     },
   },
   {
@@ -125,8 +125,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 67,
     order: 344,
     words: {
-      en: 'With Rhaegar’s first marriage annulled, Jon is no bastard',
-      it: 'Con il primo matrimonio di Rhaegar annullato, Jon non è un bastardo',
+      en: 'had his first marriage annulled and wed Lyanna, so Jon is no bastard',
+      it: 'ha sposato Lyanna, quindi Jon non è un bastardo',
     },
   },
   {
