@@ -156,6 +156,24 @@ const KALLUTO_FAN: Stroke[] = [
 /** The spider set beside Kalluto's far sleeve, off the garment. */
 const KALLUTO_SPIDER = moved(TROUPE_SPIDER, 'translate(142 26) scale(0.8)')
 
+// Gotoh’s stack and upright coin. Only the coins remain in the woods.
+export const GOTOH_STACK: Stroke[] = [
+  { d: ellipse(76, 130, 37, 12) },
+  { d: 'M39 130 V139 C39 155 113 155 113 139 V130' },
+  { d: ellipse(76, 130, 28, 7), role: 'soft' },
+  { d: 'M40 139 C54 151 99 151 112 138', role: 'soft' },
+  {
+    d: 'M47 141 V145 M57 145 V148 M69 147 V150 M82 148 V151 M95 145 V148 M105 141 V145',
+    role: 'ambient',
+  },
+]
+export const GOTOH_COIN: Stroke[] = [
+  { d: ellipse(82, 74, 21, 30), role: 'accent' },
+  { d: 'M89 45 C119 48 120 95 90 103', role: 'soft' },
+  { d: ellipse(82, 74, 14, 23), role: 'soft' },
+  { d: 'M107 61 L111 64 M108 71 L113 73 M106 83 L111 85', role: 'ambient' },
+]
+
 /** Original objects; the cited episode/chapter references await direct viewing. */
 export const ZOLDYCK_DRAWINGS = {
   // Coco Loo's small tour-guide hat, tilted and seen a little from below:
@@ -265,56 +283,97 @@ export const ZOLDYCK_DRAWINGS = {
   // she stops anyone who crosses it in episode 23 / chapter 41, ahead of
   // her named scene in episode 24 / chapter 42.
   'canary': [
-    { d: 'M45.6 155.7 L107.6 37.6 M54.4 160.4 L116.4 42.4' },
-    { d: 'M45.6 155.7 A5 2.3 28 0 0 54.4 160.4', role: 'soft' },
-    { d: 'M49.7 153.2 L108.6 42.8', role: 'soft' },
-    { d: circle(116, 33, 8), role: 'accent' },
-    { d: 'M107.6 37.6 A5 2 28 0 0 116.4 42.4', role: 'soft' },
-    { d: 'M111 29 Q113 25.5 118 25.5', role: 'soft' },
-    { d: 'M119 38 L122 35 M116 40 L121 35', role: 'ambient' },
+    // Canary’s thick tied bunches above the butler’s collar.
     {
-      d: 'M60.5 140.5 l4 -2 M66.9 128.5 l4 -2 M73.3 116.5 l4 -2 M79.7 104.5 l4 -2',
-      role: 'ambient',
+      d: 'M62 21 Q36 1 11 38 L3 68 L17 57 L12 79 L23 87 L18 92 L25 95 L34 84 L28 79 Q36 52 64 42 Q94 53 103 80 L98 87 L107 92 L117 85 L111 80 L118 62 L125 68 L119 43 Q99 3 62 21 Z',
     },
+    {
+      d: 'M33 70 Q37 98 62 100 Q89 96 98 69 M44 92 L26 107 L18 152 M44 93 L51 121 L63 108 L74 121 L82 94 L94 102 M62 109 L55 122 L59 129 L51 153 M74 122 L68 129 L70 149',
+    },
+    {
+      d: 'M10 55 Q18 18 48 19 M24 71 Q30 33 58 29 M72 27 Q96 29 109 64 M91 21 Q113 32 116 50 M42 98 L63 109 L81 97 M17 79 L28 82 M103 82 L114 79',
+      role: 'soft',
+    },
+    ...moved(
+      [
+        { d: 'M45.6 155.7 L107.6 37.6 M54.4 160.4 L116.4 42.4' },
+        { d: 'M45.6 155.7 A5 2.3 28 0 0 54.4 160.4', role: 'soft' },
+        { d: 'M49.7 153.2 L108.6 42.8', role: 'soft' },
+        { d: circle(116, 33, 8), role: 'accent' },
+        { d: 'M107.6 37.6 A5 2 28 0 0 116.4 42.4', role: 'soft' },
+        { d: 'M111 29 Q113 25.5 118 25.5', role: 'soft' },
+        { d: 'M119 38 L122 35 M116 40 L121 35', role: 'ambient' },
+        {
+          d: 'M60.5 140.5 l4 -2 M66.9 128.5 l4 -2 M73.3 116.5 l4 -2 M79.7 104.5 l4 -2',
+          role: 'ambient',
+        },
+      ],
+      'translate(49 15) scale(0.84 0.9)',
+    ),
     { d: 'M12 160 Q70 156 148 158', role: 'soft' },
-    shadow(86, 164, 44),
+    shadow(82, 178, 59),
   ],
   // Gotoh's unlettered coins, turned edge on and resting in a small stack:
   // named-scene gate episode25 / chapter43; no later Nen attack.
   'gotoh': [
-    { d: ellipse(76, 130, 37, 12) },
-    { d: 'M39 130 V139 C39 155 113 155 113 139 V130' },
-    { d: ellipse(76, 130, 28, 7), role: 'soft' },
-    { d: 'M40 139 C54 151 99 151 112 138', role: 'soft' },
     {
-      d: 'M47 141 V145 M57 145 V148 M69 147 V150 M82 148 V151 M95 145 V148 M105 141 V145',
-      role: 'ambient',
+      d: 'M38 68 L35 35 C37 6 109 4 114 34 L109 66 L100 46 L95 30 Q76 36 52 30 L46 52 Z',
     },
-    { d: ellipse(82, 74, 21, 30), role: 'accent' },
-    { d: 'M89 45 C119 48 120 95 90 103', role: 'soft' },
-    { d: ellipse(82, 74, 14, 23), role: 'soft' },
-    { d: 'M107 61 L111 64 M108 71 L113 73 M106 83 L111 85', role: 'ambient' },
+    {
+      d: 'M29 52 L69 59 Q57 81 39 66 Z M81 59 L121 52 L110 66 Q94 81 81 59 M68 60 Q75 55 82 60',
+    },
+    {
+      d: 'M38 66 L47 89 L74 106 L102 86 L110 66 M60 97 L74 84 L88 96 M31 57 Q15 54 35 81 L43 80 M116 57 Q133 54 114 80 L104 80',
+    },
+    {
+      d: 'M47 89 L39 107 L13 117 L7 157 M100 87 L111 102 L143 116 L152 156 M39 107 L65 126 L74 109 L85 124 L108 101',
+    },
+    {
+      d: 'M50 59 L43 64 M92 63 L101 58 M46 31 L49 23 M103 38 L108 32 M72 97 L78 91',
+      role: 'soft',
+    },
+    ...moved(GOTOH_STACK, 'translate(-4 54) scale(0.74)'),
+    ...moved(GOTOH_COIN, 'translate(46 89) scale(0.72)'),
     shadow(78, 181, 48),
   ],
   // Milluki's whip, the wrapped handle seen from its end and the lash
   // tapering to its tip: he whips the chained Killua in episode 23 /
   // chapter 42.
   'milluki': [
-    { d: 'M53.7 123.5 L29.7 165.5 M62.3 128.5 L38.3 170.5', role: 'accent' },
-    { d: 'M29.7 165.5 A5 2.5 30 1 0 38.3 170.5 A5 2.5 30 1 0 29.7 165.5' },
-    { d: 'M53.7 123.5 A5 2.5 30 0 0 62.3 128.5', role: 'soft' },
+    // Milluki’s centre part and shirt collar above the coiled lash.
     {
-      d: 'M36.7 153.3 L43.3 161.7 M42.7 142.8 L49.3 151.2 M48.7 132.3 L55.3 140.7',
+      d: 'M18 68 C12 26 43 7 70 18 C100 3 135 33 125 68 L117 57 L114 72 L101 50 L106 65 L86 43 L74 33 L68 43 L58 32 L44 56 L40 46 L28 68 L28 55 Z',
+    },
+    {
+      d: 'M21 63 Q10 67 22 82 Q34 105 70 104 Q110 103 120 79 Q134 66 121 62 M30 92 L14 104 L6 148 M29 91 L43 130 L68 109 L81 121 M111 93 L116 102',
+    },
+    {
+      d: 'M27 43 Q40 17 66 24 M78 23 Q107 20 117 45 M38 92 Q69 108 99 92 M51 133 L58 149 M69 112 L66 143',
       role: 'soft',
     },
-    { d: 'M54 122 C48 80 92 38 126 54 C150 66 140 108 114 114' },
-    { d: 'M62 126 C57 86 96 46 124 58 C144 67 136 104 114 114' },
-    {
-      d: 'M114 114 C96 120 86 136 98 150 C110 162 132 158 146 166',
-      role: 'soft',
-    },
-    { d: 'M146 166 L151 164 M146 166 L150 170', role: 'soft' },
-    { d: 'M60 100 L64 98 M66 82 L70 81 M78 66 L81 66', role: 'ambient' },
+    ...moved(
+      [
+        {
+          d: 'M53.7 123.5 L29.7 165.5 M62.3 128.5 L38.3 170.5',
+          role: 'accent',
+        },
+        { d: 'M29.7 165.5 A5 2.5 30 1 0 38.3 170.5 A5 2.5 30 1 0 29.7 165.5' },
+        { d: 'M53.7 123.5 A5 2.5 30 0 0 62.3 128.5', role: 'soft' },
+        {
+          d: 'M36.7 153.3 L43.3 161.7 M42.7 142.8 L49.3 151.2 M48.7 132.3 L55.3 140.7',
+          role: 'soft',
+        },
+        { d: 'M54 122 C48 80 92 38 126 54 C150 66 140 108 114 114' },
+        { d: 'M62 126 C57 86 96 46 124 58 C144 67 136 104 114 114' },
+        {
+          d: 'M114 114 C96 120 86 136 98 150 C110 162 132 158 146 166',
+          role: 'soft',
+        },
+        { d: 'M146 166 L151 164 M146 166 L150 170', role: 'soft' },
+        { d: 'M60 100 L64 98 M66 82 L70 81 M78 66 L81 66', role: 'ambient' },
+      ],
+      'translate(46 63) scale(0.69)',
+    ),
     shadow(84, 186, 50),
   ],
   // Zeno's robe in 3/4 from under its standing collar, the long panel

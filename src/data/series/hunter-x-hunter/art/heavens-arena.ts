@@ -196,28 +196,43 @@ export const HEAVENS_ARENA_DRAWINGS = {
   // knot in tint: the Shingen-ryu pupil who bows and gives his name on the
   // 50th floor, episode 27 / chapter 45.
   'zushi': [
+    // Zushi’s cropped hair and dark turtleneck above the crossed gi.
     {
-      d: 'M62 40 L30 54 L14 102 M34 110 L46 80 L46 158 H114 L114 80 L126 110 M146 102 L130 54 L98 40',
+      d: 'M38 60 L33 45 L37 44 L32 31 L41 33 L42 24 L55 24 L53 17 L66 18 L72 11 L80 15 L90 10 L97 16 L108 15 L109 22 L119 26 L118 32 L128 36 L122 43 L125 51 L118 63 L111 43 Q81 34 49 43 L45 63 Z',
     },
-    { d: 'M14 102 A10.8 4 20 1 0 34 110 A10.8 4 20 1 0 14 102' },
-    { d: 'M146 102 A10.8 4 -20 1 1 126 110 A10.8 4 -20 1 1 146 102' },
-    { d: `${ellipse(80, 38, 14, 4)} M66 38 V44 M94 38 V44`, role: 'soft' },
-    { d: 'M62 40 L94 116 M98 40 L82 78 M70 40 L98 106', role: 'soft' },
     {
-      d: 'M71 48 L76 44 M73 56 L82 48 M77 64 L86 56 M81 72 L89 64 M70 44 l3 -3 M88 46 l4 -3',
-      role: 'ambient',
+      d: 'M42 57 Q24 49 31 68 Q35 76 48 74 Q80 100 113 74 Q135 73 130 58 L121 56 M60 82 L60 91 M100 82 L100 91',
     },
-    { d: 'M46 116 H114 V126 H46 Z', role: 'accent' },
     {
-      d: 'M74 114 L86 114 L88 128 L72 128 Z M76 128 L68 150 M84 128 L94 150',
-      role: 'accent',
+      d: 'M51 31 l6 -5 M65 30 l6 -6 M78 30 l5 -6 M92 31 l7 -6 M106 34 l5 -5 M42 62 l2 6 M119 62 l-2 6',
+      role: 'soft',
     },
-    { d: 'M100 126 L102 158 M36 76 l4 10 M124 76 l-4 10', role: 'soft' },
-    {
-      d: 'M104 134 l7 -5 M104 146 l7 -5 M104 92 l7 -5 M104 104 l7 -5',
-      role: 'ambient',
-    },
-    shadow(80, 176, 46),
+    ...moved(
+      [
+        {
+          d: 'M62 40 L30 54 L14 102 M34 110 L46 80 L46 158 H114 L114 80 L126 110 M146 102 L130 54 L98 40',
+        },
+        { d: 'M14 102 A10.8 4 20 1 0 34 110 A10.8 4 20 1 0 14 102' },
+        { d: 'M146 102 A10.8 4 -20 1 1 126 110 A10.8 4 -20 1 1 146 102' },
+        { d: `${ellipse(80, 38, 14, 4)} M66 38 V44 M94 38 V44`, role: 'soft' },
+        { d: 'M62 40 L94 116 M98 40 L82 78 M70 40 L98 106', role: 'soft' },
+        {
+          d: 'M71 48 L76 44 M73 56 L82 48 M77 64 L86 56 M81 72 L89 64 M70 44 l3 -3 M88 46 l4 -3',
+          role: 'ambient',
+        },
+        {
+          d: 'M46 116 H72 M88 116 H114 V126 H88 M72 126 H46 V116 M74 114 L86 114 L88 128 L72 128 Z M76 128 L68 150 M84 128 L94 150',
+          role: 'accent',
+        },
+        { d: 'M100 126 L102 158 M36 76 l4 10 M124 76 l-4 10', role: 'soft' },
+        {
+          d: 'M104 134 l7 -5 M104 146 l7 -5 M104 92 l7 -5 M104 104 l7 -5',
+          role: 'ambient',
+        },
+      ],
+      'translate(14 55) scale(0.82 0.77)',
+    ),
+    shadow(80, 188, 46),
   ],
   // Wing's light shirt in a 3/4 view, cropped at the hips: the far sleeve
   // turning away and hatched, the near cuff seen open, the belt buckle a

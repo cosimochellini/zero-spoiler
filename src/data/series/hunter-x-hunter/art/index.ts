@@ -901,19 +901,40 @@ export const DRAWINGS = {
   // Tonpa's open juice can, its pull ring in the record's tint: the drink
   // he offers the rookies in episode 3 and chapter 5. No label or lettering.
   'tonpa': [
-    { d: ellipse(80, 68, 28, 9) },
-    { d: 'M52 68 V152 C52 165 108 165 108 152 V68' },
-    { d: 'M52 148 C52 160 108 160 108 148', role: 'soft' },
-    { d: ellipse(80, 68, 23, 6), role: 'soft' },
-    { d: ellipse(73, 67, 8, 3), role: 'accent' },
-    { d: 'M79 67 L88 62 L93 65 L84 70 Z', role: 'accent' },
-    { d: 'M63 81 V137 M67 83 V132', role: 'soft' },
+    // Tonpa’s swept-back hair and broad V-neck behind the can.
     {
-      d: 'M98 85 l5 -3 M98 99 l5 -3 M98 113 l5 -3 M98 127 l5 -3 M98 141 l5 -3',
-      role: 'ambient',
+      d: 'M33 70 L29 40 Q30 12 68 15 Q108 11 109 43 L105 68 L96 55 L94 39 Q68 31 44 39 L42 58 Z',
     },
-    { d: 'M59 152 C66 157 92 157 100 152', role: 'soft' },
-    shadow(80, 182, 36),
+    {
+      d: 'M32 58 Q20 50 25 68 L32 75 Q39 96 67 95 Q98 97 105 74 Q117 61 107 56 M31 72 Q25 100 70 106 Q90 105 101 92',
+    },
+    {
+      d: 'M33 82 Q14 88 5 110 L9 152 L27 147 M31 87 L66 129 L94 95 M17 116 Q32 130 30 166 H96',
+    },
+    {
+      d: 'M39 36 L36 26 M51 33 L47 20 M63 32 L61 18 M76 32 L78 18 M87 34 L94 22 M96 36 L102 30 M49 96 Q68 116 84 100 M41 140 L54 157',
+      role: 'soft',
+    },
+    ...moved(
+      [
+        { d: ellipse(80, 68, 28, 9) },
+        { d: 'M52 68 V152 C52 165 108 165 108 152 V68' },
+        { d: 'M52 148 C52 160 108 160 108 148', role: 'soft' },
+        { d: ellipse(80, 68, 23, 6), role: 'soft' },
+        {
+          d: `${ellipse(73, 67, 8, 3)} M79 67 L88 62 L93 65 L84 70 Z`,
+          role: 'accent',
+        },
+        { d: 'M63 81 V137 M67 83 V132', role: 'soft' },
+        {
+          d: 'M98 85 l5 -3 M98 99 l5 -3 M98 113 l5 -3 M98 127 l5 -3 M98 141 l5 -3',
+          role: 'ambient',
+        },
+        { d: 'M59 152 C66 157 92 157 100 152', role: 'soft' },
+      ],
+      'translate(73 66) scale(0.7)',
+    ),
+    shadow(78, 186, 66),
   ],
 
   // One of the wrestler's knee pads in three-quarter view, the padded cap
@@ -972,31 +993,47 @@ export const DRAWINGS = {
   // Satotz's red tie, knotted at the collar of his dark coat, turned three
   // quarters so the near shoulder is the wider and the far side of the coat
   // shows, hatched: what he wears through the whole exam from episode 3 and
-  // chapter 6. Neither his face nor his moustache is part of the drawing.
+  // chapter 6. His moustache curls up on either side.
   'satotz': [
-    { d: ellipse(88, 46, 14, 5) },
-    { d: 'M74 47 L80 68 L88 60 L96 68 L102 47', role: 'soft' },
+    // Satotz’s centre part, curling side locks and fine moustache.
     {
-      d: 'M74 48 C54 52 36 60 30 74 L26 152 H128 L132 76 C128 62 116 54 102 48',
-    },
-    { d: 'M75 52 L60 88 L72 92 L88 134 L102 92 L110 88 L101 52' },
-    {
-      d: 'M80 63 L95 63 L92 77 L83 77 Z M83 77 L77 114 L87 126 L97 112 L92 77',
-      role: 'accent',
-    },
-    { d: 'M118 68 L120 152 M40 70 L42 152', role: 'soft' },
-    {
-      d: 'M122 84 l7 -5 M122 100 l7 -5 M122 116 l7 -5 M122 132 l7 -5 M104 100 l5 -6 M107 112 l5 -6',
-      role: 'ambient',
+      d: 'M80 31 C69 7 39 5 36 33 Q34 60 14 46 Q22 74 53 55 L57 31 Q66 24 80 37 Q95 23 105 31 L109 56 Q133 71 147 47 Q126 59 125 35 C123 10 95 5 80 31 Z',
     },
     {
-      d: dots([
-        [88, 140],
-        [88, 147],
-      ]),
+      d: 'M53 55 Q60 72 80 91 Q101 75 109 55 M80 65 C68 52 65 83 48 73 C39 66 54 59 53 69 M80 65 C94 53 95 82 113 73 C123 65 107 61 108 69',
+    },
+    {
+      d: 'M77 26 Q56 6 46 37 Q43 54 26 54 M84 26 Q106 6 115 37 Q119 54 136 54 M57 26 Q66 17 76 31 M85 31 Q96 18 105 25',
       role: 'soft',
     },
-    shadow(80, 160, 54),
+    ...moved(
+      [
+        { d: ellipse(88, 46, 14, 5) },
+        { d: 'M74 47 L80 68 L88 60 L96 68 L102 47', role: 'soft' },
+        {
+          d: 'M74 48 C54 52 36 60 30 74 L26 152 H128 L132 76 C128 62 116 54 102 48',
+        },
+        { d: 'M75 52 L60 88 L72 92 L88 134 L102 92 L110 88 L101 52' },
+        {
+          d: 'M80 63 L95 63 L92 77 L83 77 Z M83 77 L77 114 L87 126 L97 112 L92 77',
+          role: 'accent',
+        },
+        { d: 'M118 68 L120 152 M40 70 L42 152', role: 'soft' },
+        {
+          d: 'M122 84 l7 -5 M122 100 l7 -5 M122 116 l7 -5 M122 132 l7 -5 M104 100 l5 -6 M107 112 l5 -6',
+          role: 'ambient',
+        },
+        {
+          d: dots([
+            [88, 140],
+            [88, 147],
+          ]),
+          role: 'soft',
+        },
+      ],
+      'translate(12 57) scale(0.78)',
+    ),
+    shadow(80, 188, 54),
   ],
 
   // Hanzo’s exam clothes, episode 3 / chapter 6, before the hidden blade.
@@ -1615,7 +1652,7 @@ const kakinReturningRedrawn: Redrawings = {
         ...moved(
           [
             ...softened(DRAWINGS.bonolenov),
-            ...moved(BONOLENOV_SPEAR, 'translate(48 0) scale(0.7)'),
+            ...moved(BONOLENOV_SPEAR, 'translate(75 9) scale(0.66)'),
           ],
           'translate(-3 76) scale(0.6)',
         ),

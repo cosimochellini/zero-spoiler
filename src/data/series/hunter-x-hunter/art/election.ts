@@ -7,12 +7,7 @@ import {
 } from '~/data/art/stroke'
 import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 
-import { ZOLDYCK_DRAWINGS } from './zoldyck'
-
-/** Gotoh's coins from his first drawing: the stack, the upright coin, the shadow. */
-const GOTOH_STACK = ZOLDYCK_DRAWINGS.gotoh.slice(0, 5)
-const GOTOH_COIN = ZOLDYCK_DRAWINGS.gotoh.slice(5, 9)
-const GOTOH_SHADOW = ZOLDYCK_DRAWINGS.gotoh.slice(9)
+import { GOTOH_COIN, GOTOH_STACK } from './zoldyck'
 
 /** The ground a fallen object lies on. */
 const GROUND: Stroke = { d: 'M4 150 H156', role: 'ambient', dashed: true }
@@ -859,7 +854,7 @@ export const electionRedrawn: Redrawings = {
           d: `${ellipse(34, 166, 10, 3.5)} ${ellipse(134, 160, 9, 3)}`,
           role: 'soft',
         },
-        ...GOTOH_SHADOW,
+        shadow(78, 181, 48),
       ],
     },
   ],
