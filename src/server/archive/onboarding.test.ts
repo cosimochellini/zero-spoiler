@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { dialSees, latestStep } from '~/components/dial'
 import { sagaArchive } from '~/data/sagaArchive'
 import { HUNTER_X_HUNTER_ARCHIVE } from '~/data/series/hunter-x-hunter/archive'
 import { REDRAWINGS } from '~/data/series/hunter-x-hunter/art'
@@ -8,6 +9,7 @@ import { passedExam } from '~/data/series/hunter-x-hunter/records/saga'
 import { sagas } from '~/data/series/hunter-x-hunter/sagas'
 import type { SeriesArchive } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
+import { filmGate } from '~/lib/progress/spoiler'
 import { LOADED_SERIES, loadedSeries } from '~/test/series'
 
 import { demoDrawingsPage, inDemo, onboardingPage } from './onboarding.server'
@@ -45,6 +47,7 @@ describe('public demo drawings', () => {
             {
               revealedAtChapter: entity.revealedAtChapter,
               revealedAtEpisode: entity.revealedAtEpisode,
+              ...filmGate(entity),
               value: {
                 strokes: archive.drawings[entity.visual.art] ?? [],
                 tint: entity.visual.tint,
@@ -61,6 +64,7 @@ describe('public demo drawings', () => {
               .map(({ gate, value }) => ({
                 revealedAtChapter: gate.revealedAtChapter,
                 revealedAtEpisode: gate.revealedAtEpisode,
+                ...filmGate(gate),
                 value: { strokes: value, tint: entity.visual.tint },
               })),
           ]
@@ -143,5 +147,43 @@ describe('the demo of a series with films', () => {
 
   it('asks no film of a series without them', () => {
     expect(inside('one-piece')).toBe(true)
+  })
+})
+
+describe('the landing dial of Harry Potter, turned to films', () => {
+  const { archive } = loadedSeries('harry-potter')
+  const view = onboardingPage(null, readerFor(archive, null, 'en'))
+  const film = { mode: 'film', value: 1 } as const
+  const records = [...archive.arcs, ...archive.entities]
+
+  it('opens what film 1 tells, and nothing a film reader would not see', () => {
+    const viewer = readerFor(archive, { mode: 'film', film: 1 }, 'en')
+    const entries = [...view.arcs, ...view.cast, ...view.places]
+    const open = entries.filter((entry) => dialSees(film, entry))
+
+    expect(open.map(({ id }) => id)).toContain('harry-potter')
+    expect(open).toHaveLength(entries.length)
+    const seen = new Set(
+      records.filter((record) => viewer.sees(record)).map(({ id }) => id),
+    )
+    expect(open.filter(({ id }) => !seen.has(id))).toStrictEqual([])
+  })
+
+  it('reads each role at the step a film viewer reads', () => {
+    const harry = view.cast.find(({ id }) => id === 'harry-potter')
+    const role = harry?.role
+
+    expect(Array.isArray(role) ? latestStep(role, film) : role).toBe(
+      'First-year at Hogwarts',
+    )
+  })
+
+  it('gives every drawing of the demo its film', () => {
+    const steps = Object.values(
+      demoDrawingsPage(readerFor(archive, null, 'en')),
+    ).flat()
+
+    expect(steps.length).toBeGreaterThan(0)
+    expect(steps.every((step) => dialSees(film, step))).toBe(true)
   })
 })

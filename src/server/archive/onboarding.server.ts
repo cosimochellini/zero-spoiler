@@ -1,7 +1,7 @@
 import { orderByMode } from '~/data/order'
 import type { Entity, Opened } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
-import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
+import { filmGate, type Gated, thresholdIn } from '~/lib/progress/spoiler'
 import type {
   DemoDrawings,
   DemoEntry,
@@ -17,9 +17,10 @@ import { coveredOf, type Reader } from './reader.server'
  *
  * The one page that sends a record the visitor has not reached. It is sent
  * so the dial can wake the demo up in the browser as it moves, and it stops
- * at the demo's last episode and last chapter, in both units at
- * once: a fact past either is left out, so a manga reader's chapter dial and
- * an anime viewer's episode dial read from the same safe set. Past it there
+ * at the demo's last episode, last chapter and, on a series with films, last
+ * film, in every unit at once: a fact past any is left out, so a manga
+ * reader's chapter dial, an anime viewer's episode dial and a film viewer's
+ * read from the same safe set. Past it there
  * are only covered records and a count.
  */
 
@@ -49,6 +50,7 @@ function thresholdsOf(gated: Gated): Gated {
   return {
     revealedAtEpisode: gated.revealedAtEpisode,
     revealedAtChapter: gated.revealedAtChapter,
+    ...filmGate(gated),
   }
 }
 
