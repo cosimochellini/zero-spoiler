@@ -987,7 +987,8 @@ const CARRIED: {
     through: 73,
   },
   { owner: 'cersei-lannister', person: 'euron-greyjoy', from: 72, through: 73 },
-  { owner: 'daenerys-targaryen', person: 'jon-snow', from: 68, through: 73 },
+  // The Winterfell group (#2642) rewrites the card at 69.
+  { owner: 'daenerys-targaryen', person: 'jon-snow', from: 68, through: 68 },
   {
     owner: 'daenerys-targaryen',
     person: 'cersei-lannister',
@@ -1191,30 +1192,48 @@ const STEPS: Record<string, number[]> = {
 }
 
 /**
- * The season-8 snapshots a cast group's child authored on a swept owner's
- * page, as episodes: the Long Night's (#2646) at "The Long Night" (70). Where
- * one falls on a swept episode it merges into the sweep's snapshot, and the
- * sweep's pins still hold there; the page around them is that child's to
- * check, so the sweep's copy checks skip it. A swept snapshot after one copies
- * the group's page.
+ * The season-8 snapshots a cast group's child files on these pages, pinned in
+ * its own test: the Winterfell group's (#2642) at 68 and 69, in
+ * thronesSeason8WinterfellRelationships.test.ts, and the Long Night's (#2646)
+ * at 70, in thronesSeason8LongNightRelationships.test.ts. Each later sweep
+ * snapshot copies the group's page, and a count in STEPS too is a sweep
+ * snapshot the group merged its own cards into, so it is no copy of the page
+ * before.
  */
-const AUTHORED: Record<string, number[]> = {
-  'arya-stark': [70],
+const GROUP_STEPS: Record<string, number[]> = {
+  'arya-stark': [68, 69, 70],
   'beric-dondarrion': [70],
-  'daenerys-targaryen': [70],
+  'bran-stark': [68, 69],
+  'brienne-of-tarth': [69],
+  'daenerys-targaryen': [68, 69, 70],
   'davos-seaworth': [70],
-  'jorah-mormont': [70],
-  'lyanna-mormont': [70],
+  'gendry': [68, 69, 71],
+  'gilly': [69],
+  'grey-worm': [69],
+  'jaime-lannister': [68, 69],
+  'jon-snow': [68, 69],
+  'jorah-mormont': [69, 70],
+  'lyanna-mormont': [69, 70],
   'melisandre': [70],
-  'samwell-tarly': [70],
+  'missandei': [69],
+  'podrick-payne': [69],
+  'samwell-tarly': [68, 69, 70],
   'sandor-clegane': [70],
-  'sansa-stark': [70],
-  'theon-greyjoy': [70],
+  'sansa-stark': [68, 69, 70],
+  'theon-greyjoy': [69, 70],
 }
 
-/** Whether a cast group's child authored the owner's page at `step`. */
-function authoredAt(owner: string, step: number): boolean {
-  return AUTHORED[owner]?.includes(step) ?? false
+/**
+ * Cards a cast group's child retypes inside a sweep snapshot, pinned in its own
+ * test: the Winterfell group (#2642) at Sansa's 73.
+ */
+const GROUP_SWAPS: { at: number; owner: string; person: string }[] = [
+  { owner: 'sansa-stark', person: 'daenerys-targaryen', at: 73 },
+]
+
+/** Whether a cast group's child files `owner`'s snapshot at `step`. */
+function groupStep(owner: string, step: number): boolean {
+  return GROUP_STEPS[owner]?.includes(step) ?? false
 }
 
 /** The show's last episode, and the books' last site chapter. */
@@ -1225,7 +1244,8 @@ const { archive } = loadedSeries('game-of-thrones')
 
 /**
  * An owner's show snapshots from `from` on, as episodes. The sweep's steps
- * are season 8's, except Dickon's at 67, where Jaime leaves Cersei.
+ * are season 8's, except Dickon's at 67, where Jaime leaves Cersei; a cast
+ * group's own snapshots (GROUP_STEPS) are left out.
  */
 function sweptSteps(owner: string, from: number): number[] {
   const entity = archive.getCharacter(owner)
@@ -1240,8 +1260,7 @@ function sweptSteps(owner: string, from: number): number[] {
     .filter((episode) => episode >= from)
     .filter(
       (episode) =>
-        !authoredAt(owner, episode)
-        || (STEPS[owner]?.includes(episode) ?? false),
+        !groupStep(owner, episode) || (STEPS[owner] ?? []).includes(episode),
     )
 }
 
@@ -1259,17 +1278,16 @@ function byId(a: string, b: string): number {
 
 const OWNERS = Object.entries(STEPS).map(([owner, steps]) => ({ owner, steps }))
 
-/** Every swept snapshot, as an owner and its episode. */
+/** Every swept snapshot no cast group merged its cards into, as an owner and its episode. */
 const SNAPSHOTS = OWNERS.flatMap(({ owner, steps }) =>
-  steps.map((step) => ({ owner, step })),
+  steps
+    .filter((step) => !groupStep(owner, step))
+    .map((step) => ({ owner, step })),
 )
 
-/** The swept snapshots no cast group's child authored the page of. */
-const COPIED = SNAPSHOTS.filter(({ owner, step }) => !authoredAt(owner, step))
-
-/** Whether a pin swaps `person`'s card on `owner`'s page at `step`. */
+/** Whether a pin, or a group's swap, changes `person`'s card on `owner`'s page at `step`. */
 function pinnedAt(owner: string, person: string, step: number): boolean {
-  return PINS.some(
+  return [...PINS, ...GROUP_SWAPS].some(
     (pin) => pin.owner === owner && pin.person === person && pin.at === step,
   )
 }
@@ -1375,10 +1393,8 @@ describe.each(LOCALES)(
     it.each(OWNERS)(
       'keeps $owner’s people, in order, at each swept snapshot',
       ({ owner, steps }) => {
-        for (const step of steps) {
-          if (authoredAt(owner, step)) {
-            continue
-          }
+        const copies = steps.filter((at) => !groupStep(owner, at))
+        for (const step of copies) {
           expect(
             people(owner, ['episode', step], locale),
             `episode ${String(step)}`,
@@ -1389,7 +1405,7 @@ describe.each(LOCALES)(
 
     // A snapshot copies the one before it: every card no pin swaps there is
     // the card the page showed the episode before, type and words alike.
-    it.each(COPIED)(
+    it.each(SNAPSHOTS)(
       'copies $owner’s unpinned cards into the episode-$step snapshot',
       ({ owner, step }) => {
         const unpinned = people(owner, ['episode', step], locale)

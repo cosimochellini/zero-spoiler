@@ -8,6 +8,7 @@ import {
   checkPins,
   people,
   type RelationshipPin,
+  SEASON_8_PAGES,
   typeOn,
 } from '~/test/thronesRelationships'
 
@@ -907,7 +908,7 @@ const CARRIED: {
   { owner: 'gendry', person: 'davos-seaworth', from: 66, through: 73 },
   { owner: 'gendry', person: 'tormund', from: 66, through: 73 },
   { owner: 'gendry', person: 'sandor-clegane', from: 66, through: 73 },
-  { owner: 'gendry', person: 'beric-dondarrion', from: 66, through: 73 },
+  { owner: 'gendry', person: 'beric-dondarrion', from: 66, through: 67 },
   { owner: 'benjen-stark', person: 'eddard-stark', from: 9, through: 73 },
   { owner: 'benjen-stark', person: 'three-eyed-crow', from: 56, through: 73 },
   { owner: 'benjen-stark', person: 'meera-reed', from: 60, through: 65 },
@@ -920,16 +921,6 @@ const CARRIED: {
 
 /** The show's last episode, and the books' last site chapter. */
 const SHOW_END = 73
-
-/**
- * The owners whose people a season-8 snapshot of the Long Night (#2646)
- * changes, and the episode it does; their season-7 pages hold until the count
- * before. thronesSeason8LongNightRelationships.test.ts checks them from there.
- */
-const SEASON_8_PAGES: Record<string, number> = {
-  'beric-dondarrion': 70,
-  'sandor-clegane': 70,
-}
 const BOOKS_END = 344
 
 /**

@@ -52,6 +52,12 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
   openers of six new cards that kept a living title, and found three more stale
   cards: Ellaria's on Cersei, and Randyll's and Dickon's on Daenerys. Review
   round 2 retyped Yara's card on Ellaria at 68, when Theon frees her.
+- **Later groups.** The Winterfell group (#2642) builds its 68 and 69 snapshots
+  on these pages: its cards are merged into the sweep's 68 snapshots, and the
+  later ones copy its pages. It rewrites Daenerys's card on Jon at 69, and
+  rewords its own new cards on Grey Worm's and Podrick's pages at 71 and 73, as
+  this sweep did. The tables below list the season-7 cards as the sweep found
+  them.
 
 ## arya-stark
 

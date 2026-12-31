@@ -150,14 +150,22 @@ owner (a card carried from the snapshot before is not listed):
   who died for her"). Jon is no King in the North here.
 - **The giant** who kills Lyanna is no record, so her card on the Night King
   tells it: one of his dead giants, and the Night King raising her.
-- **Left for the five-card cap at 70**: Bran, Brienne and Littlefinger leave
-  Arya's page; Littlefinger leaves Sansa's; Littlefinger, Lyanna Stark and
-  Rhaegar leave Bran's; Daenerys leaves Theon's; Tormund leaves Beric's; Brienne
-  leaves Sandor's; Bran leaves Samwell's; Stannis leaves Melisandre's; Alliser
-  leaves Edd's; Wyman Manderly leaves Lyanna's; the Three-Eyed Raven, Meera and
-  Hodor leave the Night King's. Theon's page has no card on the Night King: his
-  card on Bran tells that the Night King killed him, not the Night King's own
-  death.
+- **Left for the five-card cap at 70**, against the Winterfell group's (#2642)
+  pages at 69: Bran, Sandor and Gendry leave Arya's page; Theon and Jaime leave
+  Sansa's; Sansa and Jaime leave Daenerys's; Lyanna Stark and Jaime leave
+  Bran's; Bran leaves Samwell's; Wyman Manderly leaves Lyanna's; Tormund leaves
+  Beric's; Brienne leaves Sandor's; Stannis leaves Melisandre's; Alliser leaves
+  Edd's; the Three-Eyed Raven, Meera and Hodor leave the Night King's. Theon's
+  and Jorah's pages keep their people: Theon's card on Bran and Jorah's on Sam
+  are rewritten. Theon's page has no card on the Night King: his card on Bran
+  tells that the Night King killed him, not the Night King's own death.
+- **Merged with #2642.** The Winterfell group's 68 and 69 snapshots landed with
+  this group's at 70, so each page here starts from that group's page at 69:
+  Daenerys keeps its card on Jon, Theon its card on Sansa, Samwell its cards on
+  Jon and Gilly, Jorah its card on Lyanna Mormont, Lyanna Mormont its card on
+  Jorah, and Sansa its card on Daenerys. Bran's card on Theon and Theon's on
+  Bran were already on those pages at 69, so the test no longer counts them as
+  added.
 - **Left out**: Jon, Tyrion, Grey Worm, Brienne, Jaime and the others who live
   through the battle get no snapshot at 70: their pages are the Winterfell
   group's (#2642) or keep #2634's carried cards. Alys Karstark, Qhono and the
