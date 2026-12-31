@@ -1,11 +1,13 @@
-/** One medium's count, or `null` where that medium has not told it. */
-type Count = null | number
-
 /**
  * The wizarding world of the second story (#2679), by hand: the chapter, the
- * episode and the film each record opens at.
+ * episode and the film each record opens at, `null` where one has not told it.
  */
-export const WIZARDING_WORLD_RECORDS: [string, number, Count, Count][] = [
+export const WIZARDING_WORLD_RECORDS: [
+  id: string,
+  chapter: number,
+  episode: null | number,
+  film: null | number,
+][] = [
   ['james-potter', 1, 1, 1],
   ['lily-potter', 1, 1, 1],
   ['miranda-goshawk', 5, null, null],
