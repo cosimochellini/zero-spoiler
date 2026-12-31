@@ -103,8 +103,9 @@ Left out:
 - **Jon** on Martha's page: Varys hears of his arrival as she leaves, and no
   page read ties them.
 - **Lyanna Stark**, whose statue Martha hides behind: a statue, not a meeting.
-- **Returning characters' cards on Martha** (Varys's, Daenerys's): #2654's,
-  under Relationships of the returning characters.
+- **Returning characters' cards on Martha**: Varys's is #2654's, under
+  Relationships of the returning characters. Daenerys's was drafted there and
+  dropped at review: she never meets Martha on screen.
 
 ## Relationships of the returning characters (#2654)
 
@@ -116,20 +117,20 @@ Missandei). They are the show's alone (`source: 'episode'`, chapter 344 only
 orders them), and every card stays true through 73. The pins are in
 `thronesSeason8RoadSouthReturningRelationships.test.ts`.
 
-| Owner     | Snapshots  | New cards                                                                               |
-| --------- | ---------- | --------------------------------------------------------------------------------------- |
-| Daenerys  | 71, 72, 73 | Jon (71, 72), Cersei (71, 72), Rhaegal (71), Missandei (71), Tyrion, Varys, Martha (72) |
-| Varys     | 71, 72     | Tyrion (71, 72), Daenerys (71, 72), Jon (72), Martha (72)                               |
-| Tyrion    | 71, 72, 73 | Varys (71, 72), Daenerys (71, 72)                                                       |
-| Jon       | 71, 72, 73 | Daenerys (71, 72), Varys (72)                                                           |
-| Grey Worm | 71, 72, 73 | Missandei, Euron, Cersei (71), Daenerys (72)                                            |
-| Missandei | 71         | Grey Worm, Cersei                                                                       |
-| Drogon    | 71, 72     | Rhaegal (71), Daenerys, Varys (72)                                                      |
-| Rhaegal   | 71         | Daenerys, Euron                                                                         |
-| Arya      | 71, 72     | Gendry (71, carried to 72)                                                              |
-| Sansa     | 71, 73     | Theon (71)                                                                              |
-| Jaime     | 71, 72     | Brienne (71, carried to 72)                                                             |
-| Brienne   | 71, 73     | Jaime (71)                                                                              |
+| Owner     | Snapshots  | New cards                                                                                      |
+| --------- | ---------- | ---------------------------------------------------------------------------------------------- |
+| Daenerys  | 71, 72, 73 | Jon (71, 72), Cersei (71, 72), Rhaegal (71), Missandei (71, carried to 73), Tyrion, Varys (72) |
+| Varys     | 71, 72     | Tyrion (71, 72), Daenerys (71, 72), Jon (72), Martha (72)                                      |
+| Tyrion    | 71, 72, 73 | Varys (71, 72), Daenerys (71, 72)                                                              |
+| Jon       | 71, 72, 73 | Daenerys (71, 72), Varys (72)                                                                  |
+| Grey Worm | 71, 72, 73 | Missandei (71), Euron, Cersei (71, 72), Daenerys (72)                                          |
+| Missandei | 71         | Grey Worm, Cersei                                                                              |
+| Drogon    | 71, 72     | Rhaegal (71), Daenerys, Varys (72)                                                             |
+| Rhaegal   | 71         | Daenerys, Euron                                                                                |
+| Arya      | 71, 72     | Gendry (71, carried to 72)                                                                     |
+| Sansa     | 71, 73     | Theon (71)                                                                                     |
+| Jaime     | 71, 72     | Brienne (71, carried to 72)                                                                    |
+| Brienne   | 71, 73     | Jaime (71)                                                                                     |
 
 - **Sources.** The Game of Thrones Wiki's synopses of "The Last of the Starks"
   (749435: "At the Winterfell feast", "After the feast at Winterfell",
@@ -152,10 +153,10 @@ orders them), and every card stays true through 73. The pins are in
   Jon's on each other, Brienne's on Podrick and Sansa, Sansa's on Daenerys and
   Brienne) are carried as #2634 filed them; the aftermath (#2658) rewrites 73.
 - **The five-card cap.** Cards leave a page to make room: Jorah and Viserion
-  leave Daenerys's at 71, Rhaegal and Missandei at 72; Ellaria and Illyrio leave
-  Varys's at 72; Lyanna Stark leaves Jon's at 72; Daario leaves Grey Worm's at
-  71; Jon leaves Missandei's at 71; Melisandre leaves Arya's at 71 and Beric at
-  72; Tyrion leaves Sansa's at 71.
+  leave Daenerys's at 71, Rhaegal at 72; Ellaria and Illyrio leave Varys's at
+  72; Lyanna Stark leaves Jon's at 72; Daario leaves Grey Worm's at 71; Jon
+  leaves Missandei's at 71; Melisandre leaves Arya's at 71 and Beric at 72;
+  Tyrion leaves Sansa's at 71.
 - **Arya, 71 and 72** (the issue's rulings). Gendry comes back at 71 in place of
   Melisandre, with the proposal and her refusal (`aryGendry71`, beside Gendry's
   own `genArya71`). At 72 the page is Sandor, Gendry, the Night King, Sansa and
@@ -163,8 +164,11 @@ orders them), and every card stays true through 73. The pins are in
   page keeps the tie.
 - **Sansa, 71.** Theon comes back, as Sansa weeps over him at the pyres and pins
   her Stark direwolf on him; Tyrion's card gives way, Brienne's stays.
-- **Daenerys on Martha** tells Martha's report to Varys; Daenerys never meets
-  her on screen, so the type is "Varys's spy".
+- **Martha.** Varys's card on her tells her report at 72. Daenerys's card on her
+  was dropped at review, since they never meet on screen; Missandei's card stays
+  on Daenerys's page at 72 and 73 in its place.
+- **Retyped at a death.** Grey Worm's cards on Cersei and Euron keep their words
+  at 72 and turn "Late enemy", as both die in "The Bells".
 - **Dead owners.** Missandei and Rhaegal die at 71, Varys at 72 and Daenerys at
   73: every card they keep to 73 is in the past tense, with no living title. Jon
   is never King in the North on these cards.

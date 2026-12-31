@@ -13355,7 +13355,7 @@ const roadSouth8 = {
     type: { en: 'Mother', it: 'Madre' },
     summary: {
       en: 'Daenerys Targaryen, who hatched him and brought him to Westeros. At Winterfell she had Jon Snow ride him. Off Dragonstone, as Rhaegal flew beside her and Drogon, bolts from Euron Greyjoy’s fleet brought him down into the sea, where he drowned.',
-      it: 'Daenerys Targaryen, che lo ha fatto schiudere e lo ha portato a Westeros. A Grande Inverno Daenerys ha fatto cavalcare Rhaegal a Jon Snow. Al largo di Roccia del Drago, mentre Rhaegal volava accanto a lei e a Drogon, i dardi della flotta di Euron Greyjoy hanno abbattuto Rhaegal in mare, dove è annegato.',
+      it: 'Daenerys Targaryen, che lo ha fatto schiudere e lo ha portato a Westeros. A Grande Inverno Daenerys ha fatto cavalcare Rhaegal a Jon Snow. Al largo di Roccia del Drago, mentre Rhaegal volava accanto a lei e a Drogon, i dardi della flotta di Euron Greyjoy hanno colpito Rhaegal, che è precipitato in mare ed è annegato.',
     },
   },
   // "The Last of the Starks" (71): bolts in the chest, the wing and the

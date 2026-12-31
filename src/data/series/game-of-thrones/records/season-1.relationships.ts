@@ -41964,8 +41964,8 @@ const roadSouth8 = {
     character: 'jon-snow',
     type: { en: 'Lover and nephew', it: 'Amante e nipote' },
     summary: {
-      en: 'Jon Snow, son of Lyanna Stark and Daenerys’s brother Rhaegar. She begged him to keep his birth a secret, but he told his sisters, and through Sansa and Tyrion it reached Varys. After Varys was burned, Jon told Daenerys that he loved her and that she would always be his queen, but he drew back from her kiss.',
-      it: 'Jon Snow, figlio di Lyanna Stark e di Rhaegar, il fratello di Daenerys. Daenerys lo ha supplicato di tenere segreta la nascita di Jon, ma lui lo ha detto alle sorelle, e tramite Sansa e Tyrion il segreto è arrivato a Varys. Dopo il rogo di Varys, Jon ha detto a Daenerys di amarla e che sarebbe sempre stata la sua regina, ma si è sottratto al bacio di Daenerys.',
+      en: 'Jon Snow, son of Lyanna Stark and Daenerys’s brother Rhaegar. She begged him to keep his birth a secret, but he let Bran tell his sisters, and through Sansa and Tyrion it reached Varys. After Varys was burned, Jon told Daenerys that he loved her and that she would always be his queen, but he drew back from her kiss.',
+      it: 'Jon Snow, figlio di Lyanna Stark e di Rhaegar, il fratello di Daenerys. Daenerys lo ha supplicato di tenere segreta la nascita di Jon, ma Jon ha lasciato che fosse Bran a dirlo alle sorelle, e tramite Sansa e Tyrion il segreto è arrivato a Varys. Dopo il rogo di Varys, Jon ha detto a Daenerys di amarla e che sarebbe sempre stata la sua regina, ma si è sottratto al bacio di Daenerys.',
     },
   },
   // "The Last of the Starks" (71): Euron's fleet kills Rhaegal and takes
@@ -41977,7 +41977,7 @@ const roadSouth8 = {
     type: { en: 'Enemy', it: 'Nemica' },
     summary: {
       en: 'Cersei Lannister, the queen in King’s Landing. Her ally Euron’s fleet killed Rhaegal off Dragonstone and took Missandei captive. At the gates of the city Cersei heard Tyrion out, then had the Mountain behead Missandei.',
-      it: 'Cersei Lannister, la regina di Approdo del Re. La flotta del suo alleato Euron ha ucciso Rhaegal al largo di Roccia del Drago e ha catturato Missandei. Alle porte della città Cersei ha ascoltato Tyrion, poi ha fatto decapitare Missandei dalla Montagna.',
+      it: 'Cersei Lannister, la regina ad Approdo del Re. La flotta del suo alleato Euron ha ucciso Rhaegal al largo di Roccia del Drago e ha catturato Missandei. Alle porte della città Cersei ha ascoltato Tyrion, poi ha fatto decapitare Missandei dalla Montagna.',
     },
   },
   // "The Bells" (72): Cersei dies as the Red Keep caves in. Replaces #2634's
@@ -42008,17 +42008,7 @@ const roadSouth8 = {
     type: { en: 'Traitor she burned', it: 'Traditore fatto bruciare da lei' },
     summary: {
       en: 'Varys, who had served her as master of whisperers. He feared for her state of mind, and wrote letters revealing Jon’s birth. When Tyrion told her, Daenerys had Varys taken to the shore of Dragonstone, and Drogon burned him at her command.',
-      it: 'Varys, che è stato maestro dei sussurri di Daenerys. Temeva per la mente di Daenerys, e scriveva lettere sulla vera nascita di Jon. Quando Tyrion glielo ha rivelato, Daenerys ha fatto portare Varys sulla spiaggia di Roccia del Drago, dove Drogon lo ha bruciato su ordine di Daenerys.',
-    },
-  },
-  // Martha, her gate, "The Bells" (72): one of Varys's spies, who tells him
-  // that Daenerys has not eaten in days and that her soldiers are on alert.
-  daeMartha72: {
-    character: 'martha',
-    type: { en: 'Varys’s spy', it: 'Spia di Varys' },
-    summary: {
-      en: 'A woman who worked in the kitchens of Dragonstone and spied on Daenerys for Varys. She told Varys that Daenerys had not eaten in days, and that Daenerys’s soldiers were always on alert.',
-      it: 'Una donna che lavorava nelle cucine di Roccia del Drago e spiava Daenerys per conto di Varys. Ha riferito a Varys che Daenerys non mangiava da giorni, e che i soldati di Daenerys erano sempre all’erta.',
+      it: 'Varys, che aveva servito Daenerys come maestro dei sussurri. Temeva per la lucidità di Daenerys, e scriveva lettere sulla vera nascita di Jon. Quando Tyrion ha rivelato a Daenerys il tradimento, lei ha fatto portare Varys sulla spiaggia di Roccia del Drago, dove Drogon lo ha bruciato su ordine di Daenerys.',
     },
   },
   // "The Last of the Starks" (71), "Approaching Dragonstone": three scorpion
@@ -42069,8 +42059,8 @@ const roadSouth8 = {
     character: 'daenerys-targaryen',
     type: { en: 'Queen he served', it: 'Regina che serviva' },
     summary: {
-      en: 'The queen he served. Varys feared for her mind, and wrote letters revealing Jon’s birth. Tyrion told her of his treason, and on the shore of Dragonstone, at her command, Drogon burned Varys.',
-      it: 'La regina che serviva. Varys temeva per la mente di Daenerys, e scriveva lettere sulla vera nascita di Jon. Tyrion le ha rivelato il tradimento di Varys, e sulla spiaggia di Roccia del Drago, su ordine di Daenerys, Drogon ha bruciato Varys.',
+      en: 'The queen he served. Varys feared for her mind, and wrote letters revealing Jon’s birth. Tyrion told her of Varys’s treason, and on the shore of Dragonstone, at her command, Drogon burned Varys.',
+      it: 'La regina che serviva. Varys temeva per la lucidità di Daenerys, e scriveva lettere sulla vera nascita di Jon. Tyrion le ha rivelato il tradimento di Varys, e sulla spiaggia di Roccia del Drago, su ordine di Daenerys, Drogon ha bruciato Varys.',
     },
   },
   // "The Bells" (72): Tyrion tells Varys that he was the one who told
@@ -42120,7 +42110,7 @@ const roadSouth8 = {
     type: { en: 'Former ally', it: 'Ex alleato' },
     summary: {
       en: 'The eunuch who served the queen with him. Tyrion passed on to Varys the secret of Jon’s birth, and Varys came to think Jon the better ruler. Tyrion told Daenerys that Varys had betrayed her, and watched as Drogon burned Varys on the shore of Dragonstone.',
-      it: 'L’eunuco che serviva la regina con lui. Tyrion ha confidato a Varys il segreto della nascita di Jon, e Varys si è convinto che Jon sarebbe stato un sovrano migliore. Tyrion ha detto a Daenerys che Varys l’aveva tradita, e ha assistito mentre Drogon bruciava Varys sulla spiaggia di Roccia del Drago.',
+      it: 'L’eunuco che serviva la regina con lui. Tyrion ha confidato a Varys il segreto della nascita di Jon, e Varys si è convinto che Jon sarebbe stato un sovrano migliore. Tyrion ha detto a Daenerys che Varys l’aveva tradita, e ha guardato Drogon bruciare Varys sulla spiaggia di Roccia del Drago.',
     },
   },
   // "The Last of the Starks" (71), "At the Dragonstone council" and "At the
@@ -42152,7 +42142,7 @@ const roadSouth8 = {
     type: { en: 'Lover and aunt', it: 'Amante e zia' },
     summary: {
       en: 'Daenerys Targaryen, the queen he bent the knee to. After the battle she begged Jon to keep his birth a secret, even from his sisters. Jon said that Sansa and Arya were his family, and in the godswood he let Bran tell them.',
-      it: 'Daenerys Targaryen, la regina davanti a cui Jon si è inginocchiato. Dopo la battaglia Daenerys lo ha supplicato di tenere segreta la nascita di Jon, persino con le sorelle. Jon ha risposto che Sansa e Arya erano la sua famiglia, e nel parco degli dei ha lasciato che fosse Bran a dirglielo.',
+      it: 'Daenerys Targaryen, la regina davanti a cui Jon si è inginocchiato. Dopo la battaglia Daenerys lo ha supplicato di non rivelare a nessuno la verità sulla nascita di Jon, nemmeno alle sorelle. Jon ha risposto che Sansa e Arya erano la sua famiglia, e nel parco degli dei ha lasciato che fosse Bran a dirglielo.',
     },
   },
   // "The Bells" (72).
@@ -42160,8 +42150,8 @@ const roadSouth8 = {
     character: 'daenerys-targaryen',
     type: { en: 'Lover and aunt', it: 'Amante e zia' },
     summary: {
-      en: 'Daenerys Targaryen, the queen he bent the knee to. She begged him to keep his birth a secret, but Jon told his sisters, and through Sansa and Tyrion the secret reached Varys. After Varys was burned, Jon told Daenerys that he loved her, but drew back from her kiss. When King’s Landing surrendered, she burned it.',
-      it: 'Daenerys Targaryen, la regina davanti a cui Jon si è inginocchiato. Daenerys lo ha supplicato di tenere segreta la nascita di Jon, ma lui lo ha detto alle sorelle, e tramite Sansa e Tyrion il segreto è arrivato a Varys. Dopo il rogo di Varys, Jon ha detto a Daenerys di amarla, ma si è sottratto al suo bacio. Quando Approdo del Re si è arresa, Daenerys ha bruciato la città.',
+      en: 'Daenerys Targaryen, the queen he bent the knee to. She begged him to keep his birth a secret, but Jon let Bran tell his sisters, and through Sansa and Tyrion the secret reached Varys. After Varys was burned, Jon told Daenerys that he loved her, but drew back from her kiss. When King’s Landing surrendered, she burned it.',
+      it: 'Daenerys Targaryen, la regina davanti a cui Jon si è inginocchiato. Daenerys lo ha supplicato di tenere segreta la nascita di Jon, ma Jon ha lasciato che fosse Bran a dirlo alle sorelle, e tramite Sansa e Tyrion il segreto è arrivato a Varys. Dopo il rogo di Varys, Jon ha detto a Daenerys di amarla, ma si è sottratto al suo bacio. Quando Approdo del Re si è arresa, Daenerys ha bruciato la città.',
     },
   },
   // "The Bells" (72), "On Dragonstone".
@@ -42203,7 +42193,7 @@ const roadSouth8 = {
   // Brienne begs him to stay.
   jaiBrienne71: {
     character: 'brienne-of-tarth',
-    type: { en: 'Lover he left', it: 'Amante che ha lasciato' },
+    type: { en: 'Lover he left', it: 'Amante lasciata da lui' },
     summary: {
       en: 'Brienne, who spoke for him before Daenerys. Jaime knighted her by the fire, and after the battle they became lovers. When word came of the ambush off Dragonstone, Jaime rode south in the night to go back to Cersei. Brienne begged him to stay, and wept as he left.',
       it: 'Brienne, che ha parlato in favore di Jaime davanti a Daenerys. Jaime l’ha nominata cavaliere davanti al fuoco, e dopo la battaglia sono diventati amanti. Quando è arrivata la notizia dell’agguato al largo di Roccia del Drago, Jaime è partito di notte verso sud per tornare da Cersei. Brienne lo ha supplicato di restare, e ha pianto vedendolo partire.',
@@ -42915,9 +42905,8 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
-    // #2654: Varys is burned, Martha reports to him, and Daenerys burns King's
-    // Landing. Built on the page at 71; Rhaegal and Missandei leave it for the
-    // five-card cap.
+    // #2654: Varys is burned, and Daenerys burns King's Landing. Built on the
+    // page at 71; Rhaegal leaves it for the five-card cap.
     {
       episode: 72,
       chapter: 344,
@@ -42927,7 +42916,7 @@ export const season1Relationships = {
         roadSouth8.daeCersei72,
         roadSouth8.daeTyrion72,
         roadSouth8.daeVarys72,
-        roadSouth8.daeMartha72,
+        roadSouth8.daeMissandei71,
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies in the throne
@@ -42942,7 +42931,7 @@ export const season1Relationships = {
         roadSouth8.daeCersei72,
         dragonstone7.daeTyrion73,
         roadSouth8.daeVarys72,
-        roadSouth8.daeMartha72,
+        roadSouth8.daeMissandei71,
       ],
     },
     {

@@ -726,7 +726,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'cersei-lannister',
         'tyrion-lannister',
         'varys',
-        'martha',
+        'missandei',
       ],
     },
     {
@@ -736,7 +736,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'cersei-lannister',
         'tyrion-lannister',
         'varys',
-        'martha',
+        'missandei',
       ],
     },
   ],

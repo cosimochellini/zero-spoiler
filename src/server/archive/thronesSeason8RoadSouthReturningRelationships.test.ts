@@ -99,18 +99,6 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
   {
     owner: 'daenerys-targaryen',
-    person: 'martha',
-    type: { en: 'Varys’s spy', it: 'Spia di Varys' },
-    unit: 'episode',
-    at: 72,
-    order: 344,
-    words: {
-      en: 'spied on Daenerys for Varys',
-      it: 'spiava Daenerys per conto di Varys',
-    },
-  },
-  {
-    owner: 'daenerys-targaryen',
     person: 'rhaegal',
     type: { en: 'Dragon', it: 'Drago' },
     unit: 'episode',
@@ -226,7 +214,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'watched as Drogon burned Varys',
-      it: 'ha assistito mentre Drogon bruciava Varys',
+      it: 'ha guardato Drogon bruciare Varys',
     },
   },
   {
@@ -316,7 +304,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'jaime-lannister',
     person: 'brienne-of-tarth',
-    type: { en: 'Lover he left', it: 'Amante che ha lasciato' },
+    type: { en: 'Lover he left', it: 'Amante lasciata da lui' },
     unit: 'episode',
     at: 71,
     order: 344,
@@ -474,6 +462,30 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
       en: 'Missandei cried “Dracarys”',
       it: 'Missandei ha gridato “Dracarys”',
     },
+  },
+]
+
+/**
+ * Cards retyped at a death with their words unchanged: Cersei and Euron die
+ * in "The Bells" (72), so Grey Worm's cards on them turn "Late" there.
+ */
+const RETYPED: {
+  at: number
+  owner: string
+  person: string
+  type: Record<Locale, string>
+}[] = [
+  {
+    owner: 'grey-worm',
+    person: 'cersei-lannister',
+    at: 72,
+    type: { en: 'Late enemy', it: 'Nemica defunta' },
+  },
+  {
+    owner: 'grey-worm',
+    person: 'euron-greyjoy',
+    at: 72,
+    type: { en: 'Late enemy', it: 'Nemico defunto' },
   },
 ]
 
@@ -644,7 +656,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'cersei-lannister',
         'tyrion-lannister',
         'varys',
-        'martha',
+        'missandei',
       ],
     },
     {
@@ -654,7 +666,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'cersei-lannister',
         'tyrion-lannister',
         'varys',
-        'martha',
+        'missandei',
       ],
     },
   ],
@@ -1049,7 +1061,7 @@ const CARRIED: {
     through: 71,
   },
   { owner: 'daenerys-targaryen', person: 'rhaegal', from: 71, through: 71 },
-  { owner: 'daenerys-targaryen', person: 'missandei', from: 71, through: 71 },
+  { owner: 'daenerys-targaryen', person: 'missandei', from: 71, through: 73 },
   {
     owner: 'daenerys-targaryen',
     person: 'tyrion-lannister',
@@ -1064,7 +1076,6 @@ const CARRIED: {
     through: 73,
   },
   { owner: 'daenerys-targaryen', person: 'varys', from: 72, through: 73 },
-  { owner: 'daenerys-targaryen', person: 'martha', from: 72, through: 73 },
   {
     owner: 'daenerys-targaryen',
     person: 'tyrion-lannister',
@@ -1078,9 +1089,11 @@ const CARRIED: {
   { owner: 'drogon', person: 'varys', from: 72, through: 73 },
   { owner: 'grey-worm', person: 'daenerys-targaryen', from: 62, through: 71 },
   { owner: 'grey-worm', person: 'tyrion-lannister', from: 63, through: 72 },
-  { owner: 'grey-worm', person: 'euron-greyjoy', from: 71, through: 73 },
+  { owner: 'grey-worm', person: 'euron-greyjoy', from: 71, through: 71 },
+  { owner: 'grey-worm', person: 'euron-greyjoy', from: 72, through: 73 },
   { owner: 'grey-worm', person: 'missandei', from: 71, through: 73 },
-  { owner: 'grey-worm', person: 'cersei-lannister', from: 71, through: 73 },
+  { owner: 'grey-worm', person: 'cersei-lannister', from: 71, through: 71 },
+  { owner: 'grey-worm', person: 'cersei-lannister', from: 72, through: 73 },
   { owner: 'grey-worm', person: 'daenerys-targaryen', from: 72, through: 72 },
   { owner: 'grey-worm', person: 'tyrion-lannister', from: 73, through: 73 },
   { owner: 'grey-worm', person: 'daenerys-targaryen', from: 73, through: 73 },
@@ -1328,6 +1341,21 @@ describe.each(LOCALES)(
       'types $owner’s card on $person at $unit $at',
       ({ owner, person, unit, at, type }) => {
         expect(typeOn([owner, person], [unit, at], locale)).toBe(type[locale])
+      },
+    )
+
+    it.each(RETYPED)(
+      'retypes $owner’s card on $person at episode $at, words unchanged',
+      ({ owner, person, at, type }) => {
+        expect(typeOn([owner, person], ['episode', at], locale)).toBe(
+          type[locale],
+        )
+        expect(typeOn([owner, person], ['episode', at - 1], locale)).not.toBe(
+          type[locale],
+        )
+        expect(cardOn([owner, person], ['episode', at], locale)).toBe(
+          cardOn([owner, person], ['episode', at - 1], locale),
+        )
       },
     )
 

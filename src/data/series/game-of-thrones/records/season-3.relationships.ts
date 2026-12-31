@@ -6828,6 +6828,23 @@ const roadSouth8 = {
       it: 'Cersei Lannister, che teneva prigioniera Missandei. Alle porte di Approdo del Re ha concesso a Missandei le ultime parole, poi l’ha fatta decapitare dalla Montagna.',
     },
   },
+  // "The Bells" (72): Cersei and Euron die; the same scenes, retyped.
+  greCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late enemy', it: 'Nemica defunta' },
+    summary: {
+      en: 'Cersei Lannister, who held Missandei captive. At the gates of King’s Landing she let Missandei say her last words, then had the Mountain behead her.',
+      it: 'Cersei Lannister, che teneva prigioniera Missandei. Alle porte di Approdo del Re ha concesso a Missandei le ultime parole, poi l’ha fatta decapitare dalla Montagna.',
+    },
+  },
+  greEuron72: {
+    character: 'euron-greyjoy',
+    type: { en: 'Late enemy', it: 'Nemico defunto' },
+    summary: {
+      en: 'Euron Greyjoy, whose fleet came up behind the Unsullied at Casterly Rock and burned their ships. Off Dragonstone the same fleet ambushed Daenerys’s, killed Rhaegal and took Missandei captive.',
+      it: 'Euron Greyjoy, la cui flotta ha sorpreso alle spalle gli Immacolati a Castel Granito e ha dato fuoco alle loro navi. Al largo di Roccia del Drago la stessa flotta ha teso un agguato a quella di Daenerys, ha ucciso Rhaegal e ha catturato Missandei.',
+    },
+  },
   // "The Bells" (72): Grey Worm and his men arrest Varys; at King's Landing
   // the army charges through the broken gates, and after the bells Grey Worm
   // kills the Lannister captain who surrendered. #2634's card at 73 opens
@@ -7449,10 +7466,10 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         dragonstone7.greTyrion63,
-        roadSouth8.greEuron71,
+        roadSouth8.greEuron72,
         roadSouth8.greMissandei71,
         roadSouth8.greDaenerys72,
-        roadSouth8.greCersei71,
+        roadSouth8.greCersei72,
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies, and Tyrion
@@ -7463,10 +7480,10 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         dragonstone7.greTyrion73,
-        roadSouth8.greEuron71,
+        roadSouth8.greEuron72,
         roadSouth8.greMissandei71,
         dragonstone7.greDaenerys73,
-        roadSouth8.greCersei71,
+        roadSouth8.greCersei72,
       ],
     },
     {
