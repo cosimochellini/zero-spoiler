@@ -72,12 +72,20 @@ const PINS: OlderPin[] = [
     person: 'missandei',
     at: 71,
     type: { en: 'Late interpreter', it: 'Interprete defunta' },
+    words: {
+      en: 'Missandei, then Daenerys’s interpreter,',
+      it: 'Missandei, allora interprete di Daenerys.',
+    },
   },
   {
     owner: 'mero',
     person: 'missandei',
     at: 71,
     type: { en: 'Late interpreter', it: 'Interprete defunta' },
+    words: {
+      en: 'Missandei, then Daenerys’s interpreter,',
+      it: 'Missandei, allora interprete di Daenerys.',
+    },
   },
   {
     owner: 'aeron-greyjoy',
@@ -90,6 +98,7 @@ const PINS: OlderPin[] = [
     person: 'cersei-lannister',
     at: 72,
     type: LATE_QUEEN,
+    words: { en: 'Cersei, then queen,', it: 'Cersei, allora regina,' },
   },
   {
     owner: 'oberyn-martell',
@@ -102,14 +111,31 @@ const PINS: OlderPin[] = [
     person: 'cersei-lannister',
     at: 72,
     type: LATE_QUEEN,
+    words: {
+      en: 'Cersei, then queen mother,',
+      it: 'Cersei, allora regina madre,',
+    },
   },
   {
     owner: 'meryn-trant',
     person: 'cersei-lannister',
     at: 72,
     type: LATE_QUEEN,
+    words: {
+      en: 'Cersei, then queen mother,',
+      it: 'Cersei, allora regina madre,',
+    },
   },
-  { owner: 'pycelle', person: 'cersei-lannister', at: 72, type: LATE_QUEEN },
+  {
+    owner: 'pycelle',
+    person: 'cersei-lannister',
+    at: 72,
+    type: LATE_QUEEN,
+    words: {
+      en: 'Cersei, then queen mother,',
+      it: 'Cersei, allora regina madre,',
+    },
+  },
   {
     owner: 'eddard-stark',
     person: 'cersei-lannister',
@@ -231,14 +257,32 @@ const PINS: OlderPin[] = [
       it: 'La khaleesi che proteggeva.',
     },
   },
-  { owner: 'qotho', person: 'daenerys-targaryen', at: 73, type: LATE_KHALEESI },
+  {
+    owner: 'qotho',
+    person: 'daenerys-targaryen',
+    at: 73,
+    type: LATE_KHALEESI,
+    words: {
+      en: 'Daenerys, then Drogo’s khaleesi.',
+      it: 'Daenerys, allora khaleesi di Drogo.',
+    },
+  },
   {
     owner: 'rakharo',
     person: 'daenerys-targaryen',
     at: 73,
     type: LATE_KHALEESI,
   },
-  { owner: 'mago', person: 'daenerys-targaryen', at: 73, type: LATE_KHALEESI },
+  {
+    owner: 'mago',
+    person: 'daenerys-targaryen',
+    at: 73,
+    type: LATE_KHALEESI,
+    words: {
+      en: 'Daenerys, then Drogo’s khaleesi.',
+      it: 'Daenerys, allora khaleesi di Drogo.',
+    },
+  },
   {
     owner: 'brynden-tully',
     person: 'brienne-of-tarth',
@@ -441,6 +485,16 @@ describe('Game of Thrones older cards season 8 makes untrue', () => {
       ).toStrictEqual([])
     },
   )
+})
+
+// Rakharo's Italian names him where "la sua testa" could point to the
+// khaleesi, on the card the show opens at 12 and on its episode-73 retype.
+describe('Game of Thrones Rakharo’s card on Daenerys, in Italian', () => {
+  it.each([12, 73])('names Rakharo’s head at episode %i', (at) => {
+    expect(
+      cardOn(['rakharo', 'daenerys-targaryen'], ['episode', at], 'it'),
+    ).toContain('con la testa di Rakharo')
+  })
 })
 
 describe.each(LOCALES)(

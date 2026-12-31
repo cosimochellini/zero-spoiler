@@ -184,8 +184,8 @@ const essos = {
     character: 'missandei',
     type: { en: 'Late interpreter', it: 'Interprete defunta' },
     summary: {
-      en: 'Daenerys’s interpreter, who announces him in the queen’s camp.',
-      it: 'L’interprete di Daenerys, che lo annuncia nell’accampamento della regina.',
+      en: 'Missandei, then Daenerys’s interpreter, who announces him in the queen’s camp.',
+      it: 'Missandei, allora interprete di Daenerys. Annuncia Grazdan nell’accampamento della regina.',
     },
   },
   // Grazdan mo Eraz, the books
@@ -235,8 +235,8 @@ const essos = {
     character: 'missandei',
     type: { en: 'Late interpreter', it: 'Interprete defunta' },
     summary: {
-      en: 'Daenerys’s interpreter, whom he gropes at the parley.',
-      it: 'L’interprete di Daenerys, su cui allunga le mani alla trattativa.',
+      en: 'Missandei, then Daenerys’s interpreter, whom he gropes at the parley.',
+      it: 'Missandei, allora interprete di Daenerys. Alla trattativa Mero allunga le mani su Missandei.',
     },
   },
   merGreyWorm: {

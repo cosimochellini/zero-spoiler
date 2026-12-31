@@ -1567,8 +1567,8 @@ const riverlands = {
     character: 'cersei-lannister',
     type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The queen who rejects Robb’s terms and sends him back with her answer.',
-      it: 'La regina che respinge le condizioni di Robb e lo rimanda indietro con la sua risposta.',
+      en: 'Cersei, then queen, who rejects Robb’s terms and sends him back with her answer.',
+      it: 'Cersei, allora regina, che respinge le condizioni di Robb e lo rimanda indietro con la sua risposta.',
     },
   },
 
@@ -9463,8 +9463,8 @@ const kingsLanding6 = {
     character: 'cersei-lannister',
     type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The queen mother, who does not come to her trial.',
-      it: 'La regina madre, che non si presenta al processo.',
+      en: 'Cersei, then queen mother, who does not come to her trial.',
+      it: 'Cersei, allora regina madre, che non si presenta al processo.',
     },
   },
   macMargaery326: {

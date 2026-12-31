@@ -1055,8 +1055,8 @@ const links = {
     character: 'daenerys-targaryen',
     type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
     summary: {
-      en: 'Drogo’s khaleesi. When she lets the godswife work blood magic on Drogo, Qotho turns on her and shoves her aside.',
-      it: 'La khaleesi di Drogo. Quando lei lascia che la sacerdotessa usi la magia del sangue su Drogo, Qotho si rivolta contro di lei e la spinge via.',
+      en: 'Daenerys, then Drogo’s khaleesi. When she lets the godswife work blood magic on Drogo, Qotho turns on her and shoves her aside.',
+      it: 'Daenerys, allora khaleesi di Drogo. Quando lei lascia che la sacerdotessa usi la magia del sangue su Drogo, Qotho si rivolta contro di lei e la spinge via.',
     },
   },
   qotJorah: {
@@ -1339,8 +1339,8 @@ const links = {
     character: 'daenerys-targaryen',
     type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
     summary: {
-      en: 'Drogo’s khaleesi. Mago will not accept her claim on the captive women and insults her before the khal.',
-      it: 'La khaleesi di Drogo. Mago non accetta che lei reclami le prigioniere e la insulta davanti al khal.',
+      en: 'Daenerys, then Drogo’s khaleesi. Mago will not accept her claim on the captive women and insults her before the khal.',
+      it: 'Daenerys, allora khaleesi di Drogo. Mago non accetta che lei reclami le prigioniere e la insulta davanti al khal.',
     },
   },
   // Books only: Daenerys VII and IX, he complains and lives.
@@ -31140,8 +31140,8 @@ const braavos5 = {
     character: 'cersei-lannister',
     type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The queen mother, who sent Meryn to Braavos as Mace Tyrell’s guard.',
-      it: 'La regina madre, che aveva mandato Meryn a Braavos come scorta di Mace Tyrell.',
+      en: 'Cersei, then queen mother, who sent Meryn to Braavos as Mace Tyrell’s guard.',
+      it: 'Cersei, allora regina madre, che aveva mandato Meryn a Braavos come scorta di Mace Tyrell.',
     },
   },
   merArya50: {
@@ -33286,8 +33286,8 @@ const kingsLanding6 = {
     character: 'cersei-lannister',
     type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The queen mother, who walks into the small council with Jaime and the Mountain. Pycelle leaves with the others.',
-      it: 'La regina madre, che entra nel concilio ristretto con Jaime e la Montagna. Pycelle esce con gli altri.',
+      en: 'Cersei, then queen mother, who walks into the small council with Jaime and the Mountain. Pycelle leaves with the others.',
+      it: 'Cersei, allora regina madre, che entra nel concilio ristretto con Jaime e la Montagna. Pycelle esce con gli altri.',
     },
   },
   pycMace53: {

@@ -41,11 +41,15 @@ makes it untrue.
   half-sibling and "Eddard Stark's bastard" wording stays on the pages of owners
   who never learn Jon's parentage, as #2634 kept it on Petyr's, Robett's, Yohn's
   and Wolkan's.
-- **Already stale before season 8.** Five pages call Jon "Lord Commander"
-  (Aemon, Alliser, Janos, Olly, Othell), untrue since he gave up the command at
-  52, and three call Cersei "Queen mother", untrue from 60. Season 8 does not
-  cause the first, so those cards are kept here and left for a follow-up; the
-  second are retyped at 72, where Cersei dies.
+- **Already stale before season 8.** This list is not complete: the sweep looked
+  for what season 8 makes untrue, and the review found the rest by hand. Five
+  pages call Jon "Lord Commander" (Aemon, Alliser, Janos, Olly, Othell), untrue
+  since he gave up the command at 52. Joffrey's card on Sansa says "now his
+  uncle's wife"; Greatjon's, Galbart's and Maege's cards on Robb are typed
+  "King"; Pycelle's card on Kevan is typed "Hand of the King"; and Renly's card
+  on Margaery says "now his widow". Season 8 causes none of these, so they are
+  kept here and left to the follow-up #2709. Three pages call Cersei "Queen
+  mother", untrue from 60; those are retyped at 72, where Cersei dies.
 - **Verifier corrections.** Two independent reads of the branch at 52b230242
   found no P0 or P1. They added seven cards: Loras's and Unella's at 72, and
   Roslin's and Walder's on Edmure, Othell's on Sam, Brynden's on Podrick and
@@ -53,6 +57,10 @@ makes it untrue.
   cards to the past tense, reworded Robert's card on Cersei ("The late queen,
   his wife."), retyped Daario's card on Tyrion to the filed "Former Hand of the
   Queen", and named Wyman and Rakharo in two Italian clauses.
+- **Review round 1.** Mace's, Meryn's and Pycelle's cards on Cersei now open
+  "Cersei, then queen mother"; Alton's "Cersei, then queen"; Grazdan's and
+  Mero's on Missandei "Missandei, then Daenerys's interpreter"; Qotho's and
+  Mago's on Daenerys "Daenerys, then Drogo's khaleesi".
 - **Other open branches.** None of the stale cards found sits on a page that the
   King's Landing branch (#2699) or the aftermath branches (#2654, #2658)
   rewrite, so nothing is handed over.
@@ -167,13 +175,13 @@ makes it untrue.
 
 ## joffrey-baratheon
 
-| Card on          | Type             | Shown | Status | Reason                                                                                                                                                          |
-| ---------------- | ---------------- | ----- | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| margaery-tyrell  | Wife             | 32–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                                       |
-| tyrion-lannister | Uncle            | 32–73 | kept   | Kin type; the person becomes Hand of the King at 73, which the card does not contradict.                                                                        |
-| cersei-lannister | Mother           | 32–73 | kept   | Kin type; the person dies at 72, which the card does not contradict.                                                                                            |
-| tywin-lannister  | Grandfather      | 32–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                                       |
-| sansa-stark      | Former betrothed | 32–73 | kept   | The person becomes Queen in the North at 73; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
+| Card on          | Type             | Shown | Status | Reason                                                                                   |
+| ---------------- | ---------------- | ----- | ------ | ---------------------------------------------------------------------------------------- |
+| margaery-tyrell  | Wife             | 32–73 | kept   | Season 8 changes nothing the card says about this person.                                |
+| tyrion-lannister | Uncle            | 32–73 | kept   | Kin type; the person becomes Hand of the King at 73, which the card does not contradict. |
+| cersei-lannister | Mother           | 32–73 | kept   | Kin type; the person dies at 72, which the card does not contradict.                     |
+| tywin-lannister  | Grandfather      | 32–73 | kept   | Season 8 changes nothing the card says about this person.                                |
+| sansa-stark      | Former betrothed | 32–73 | kept   | "Now his uncle's wife" was untrue before season 8. Left to the follow-up #2709.          |
 
 ## robert-baratheon
 
@@ -314,13 +322,13 @@ makes it untrue.
 
 ## renly-baratheon
 
-| Card on           | Type       | Shown | Status | Reason                                                    |
-| ----------------- | ---------- | ----- | ------ | --------------------------------------------------------- |
-| stannis-baratheon | Brother    | 15–73 | kept   | Season 8 changes nothing the card says about this person. |
-| catelyn-stark     | Envoy      | 15–73 | kept   | Season 8 changes nothing the card says about this person. |
-| brienne-of-tarth  | Kingsguard | 15–73 | kept   | "Kingsguard" is Renly's, and names his death scene.       |
-| loras-tyrell      | Lover      | 15–73 | kept   | Season 8 changes nothing the card says about this person. |
-| margaery-tyrell   | Queen      | 15–73 | kept   | Season 8 changes nothing the card says about this person. |
+| Card on           | Type       | Shown | Status | Reason                                                                   |
+| ----------------- | ---------- | ----- | ------ | ------------------------------------------------------------------------ |
+| stannis-baratheon | Brother    | 15–73 | kept   | Season 8 changes nothing the card says about this person.                |
+| catelyn-stark     | Envoy      | 15–73 | kept   | Season 8 changes nothing the card says about this person.                |
+| brienne-of-tarth  | Kingsguard | 15–73 | kept   | "Kingsguard" is Renly's, and names his death scene.                      |
+| loras-tyrell      | Lover      | 15–73 | kept   | Season 8 changes nothing the card says about this person.                |
+| margaery-tyrell   | Queen      | 15–73 | kept   | "Now his widow" was untrue before season 8. Left to the follow-up #2709. |
 
 ## barristan-selmy
 
@@ -343,13 +351,13 @@ makes it untrue.
 
 ## alliser-thorne
 
-| Card on        | Type            | Shown | Status | Reason                                                                                                             |
-| -------------- | --------------- | ----- | ------ | ------------------------------------------------------------------------------------------------------------------ |
-| tormund        | Enemy           | 52–73 | kept   | Season 8 changes nothing the card says about this person.                                                          |
-| jon-snow       | Lord Commander  | 53–73 | kept   | "Lord Commander" was untrue from 52, not season 8's doing; the text ties it to the stabbing. Left for a follow-up. |
-| olly           | Fellow mutineer | 53–73 | kept   | Season 8 changes nothing the card says about this person.                                                          |
-| othell-yarwyck | Fellow mutineer | 53–73 | kept   | Season 8 changes nothing the card says about this person.                                                          |
-| bowen-marsh    | Fellow mutineer | 53–73 | kept   | Season 8 changes nothing the card says about this person.                                                          |
+| Card on        | Type            | Shown | Status | Reason                                                                                                                    |
+| -------------- | --------------- | ----- | ------ | ------------------------------------------------------------------------------------------------------------------------- |
+| tormund        | Enemy           | 52–73 | kept   | Season 8 changes nothing the card says about this person.                                                                 |
+| jon-snow       | Lord Commander  | 53–73 | kept   | "Lord Commander" was untrue from 52, not season 8's doing; the text ties it to the stabbing. Left to the follow-up #2709. |
+| olly           | Fellow mutineer | 53–73 | kept   | Season 8 changes nothing the card says about this person.                                                                 |
+| othell-yarwyck | Fellow mutineer | 53–73 | kept   | Season 8 changes nothing the card says about this person.                                                                 |
+| bowen-marsh    | Fellow mutineer | 53–73 | kept   | Season 8 changes nothing the card says about this person.                                                                 |
 
 ## grenn
 
@@ -375,9 +383,9 @@ makes it untrue.
 
 | Card on          | Type              | Shown | Status                        | Reason                                                                                                                                    |
 | ---------------- | ----------------- | ----- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| kevan-lannister  | Hand of the King  | 48–73 | kept                          | Season 8 changes nothing the card says about this person.                                                                                 |
+| kevan-lannister  | Hand of the King  | 48–73 | kept                          | "Hand of the King" on Kevan, dead since 60, was untrue before season 8. Left to the follow-up #2709.                                      |
 | gregor-clegane   | Former patient    | 53–73 | kept                          | "Former patient" names the past; no title.                                                                                                |
-| cersei-lannister | Queen mother      | 53–73 | changed at 72 (`pycCersei72`) | Retyped "Late queen": Cersei dies. ("Queen mother" was already past from 60.)                                                             |
+| cersei-lannister | Queen mother      | 53–73 | changed at 72 (`pycCersei72`) | Retyped "Late queen", opening "Cersei, then queen mother": she dies. ("Queen mother" was already past from 60, when she is crowned.)      |
 | mace-tyrell      | Fellow councillor | 53–73 | kept                          | Season 8 changes nothing the card says about this person.                                                                                 |
 | qyburn           | Rival and killer  | 60–73 | kept                          | The person dies at 72; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
 
@@ -387,7 +395,7 @@ makes it untrue.
 | ------------------ | ------------------- | ----- | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | jeor-mormont       | Late Lord Commander | 24–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                                  |
 | daenerys-targaryen | Great-niece         | 45–73 | kept   | Kin type; the person dies at 73, which the card does not contradict.                                                                                       |
-| jon-snow           | Lord Commander      | 45–73 | kept   | Untrue since Jon gave up the command (52), not season 8's doing. Left for a follow-up.                                                                     |
+| jon-snow           | Lord Commander      | 45–73 | kept   | Untrue since Jon gave up the command (52), not season 8's doing. Left to the follow-up #2709.                                                              |
 | samwell-tarly      | Steward             | 47–73 | kept   | The person becomes Grand Maester at 73; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
 | gilly              | Craster’s daughter  | 47–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                                  |
 
@@ -464,7 +472,7 @@ makes it untrue.
 | Card on           | Type                       | Shown | Status | Reason                                                                                                                                                        |
 | ----------------- | -------------------------- | ----- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | tyrion-lannister  | Former Hand who exiled him | 31–73 | kept   | The person becomes Hand of the King at 73; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
-| jon-snow          | Lord Commander             | 43–73 | kept   | "Lord Commander" was untrue from 52, not season 8's doing. Left for a follow-up.                                                                              |
+| jon-snow          | Lord Commander             | 43–73 | kept   | "Lord Commander" was untrue from 52, not season 8's doing. Left to the follow-up #2709.                                                                       |
 | olly              | Steward                    | 43–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                                     |
 | alliser-thorne    | Ally                       | 43–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                                     |
 | stannis-baratheon | King                       | 43–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                                     |
@@ -553,7 +561,7 @@ makes it untrue.
 | Card on            | Type                  | Shown | Status                          | Reason                                                                                                                                    |
 | ------------------ | --------------------- | ----- | ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | drogo              | Khal                  | 6–73  | kept                            | Season 8 changes nothing the card says about this person.                                                                                 |
-| daenerys-targaryen | Khaleesi              | 9–73  | changed at 73 (`qotDaenerys73`) | Retyped "Late khaleesi": she dies.                                                                                                        |
+| daenerys-targaryen | Khaleesi              | 9–73  | changed at 73 (`qotDaenerys73`) | Retyped "Late khaleesi": opening "Daenerys, then Drogo's khaleesi": she dies.                                                             |
 | mirri-maz-duur     | Maegi                 | 9–73  | kept                            | Season 8 changes nothing the card says about this person.                                                                                 |
 | jorah-mormont      | Knight who killed him | 38–73 | kept                            | The person dies at 70; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
 
@@ -658,7 +666,7 @@ makes it untrue.
 | arya-stark        | Girl who kills him | 50–73 | kept                          | The person sails west at 73; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
 | syrio-forel       | Enemy              | 50–73 | kept                          | Season 8 changes nothing the card says about this person.                                                                                       |
 | mace-tyrell       | Lord he guarded    | 50–73 | kept                          | Season 8 changes nothing the card says about this person.                                                                                       |
-| cersei-lannister  | Queen mother       | 50–73 | changed at 72 (`merCersei72`) | Retyped "Late queen": Cersei dies. ("Queen mother" was already past from 60.)                                                                   |
+| cersei-lannister  | Queen mother       | 50–73 | changed at 72 (`merCersei72`) | Retyped "Late queen", opening "Cersei, then queen mother": she dies. ("Queen mother" was already past from 60, when she is crowned.)            |
 
 ## shagga
 
@@ -688,23 +696,23 @@ makes it untrue.
 
 ## greatjon-umber
 
-| Card on    | Type              | Shown | Status | Reason                                                    |
-| ---------- | ----------------- | ----- | ------ | --------------------------------------------------------- |
-| robb-stark | King              | 29–73 | kept   | Season 8 changes nothing the card says about this person. |
-| grey-wind  | Wolf that bit him | 29–73 | kept   | Season 8 changes nothing the card says about this person. |
+| Card on    | Type              | Shown | Status | Reason                                                                                  |
+| ---------- | ----------------- | ----- | ------ | --------------------------------------------------------------------------------------- |
+| robb-stark | King              | 29–73 | kept   | "King" on Robb, dead since 29, was untrue before season 8. Left to the follow-up #2709. |
+| grey-wind  | Wolf that bit him | 29–73 | kept   | Season 8 changes nothing the card says about this person.                               |
 
 ## maege-mormont
 
-| Card on    | Type | Shown | Status | Reason                                                    |
-| ---------- | ---- | ----- | ------ | --------------------------------------------------------- |
-| robb-stark | King | 29–73 | kept   | Season 8 changes nothing the card says about this person. |
+| Card on    | Type | Shown | Status | Reason                                                                                  |
+| ---------- | ---- | ----- | ------ | --------------------------------------------------------------------------------------- |
+| robb-stark | King | 29–73 | kept   | "King" on Robb, dead since 29, was untrue before season 8. Left to the follow-up #2709. |
 
 ## galbart-glover
 
-| Card on        | Type  | Shown | Status | Reason                                                    |
-| -------------- | ----- | ----- | ------ | --------------------------------------------------------- |
-| greatjon-umber | Rival | 8–73  | kept   | Season 8 changes nothing the card says about this person. |
-| robb-stark     | King  | 29–73 | kept   | Season 8 changes nothing the card says about this person. |
+| Card on        | Type  | Shown | Status | Reason                                                                                  |
+| -------------- | ----- | ----- | ------ | --------------------------------------------------------------------------------------- |
+| greatjon-umber | Rival | 8–73  | kept   | Season 8 changes nothing the card says about this person.                               |
+| robb-stark     | King  | 29–73 | kept   | "King" on Robb, dead since 29, was untrue before season 8. Left to the follow-up #2709. |
 
 ## timett
 
@@ -745,10 +753,10 @@ makes it untrue.
 
 ## mago
 
-| Card on            | Type               | Shown | Status                          | Reason                                                    |
-| ------------------ | ------------------ | ----- | ------------------------------- | --------------------------------------------------------- |
-| drogo              | Khal he challenges | 8–73  | kept                            | Season 8 changes nothing the card says about this person. |
-| daenerys-targaryen | Khaleesi           | 8–73  | changed at 73 (`magDaenerys73`) | Retyped "Late khaleesi": she dies.                        |
+| Card on            | Type               | Shown | Status                          | Reason                                                                        |
+| ------------------ | ------------------ | ----- | ------------------------------- | ----------------------------------------------------------------------------- |
+| drogo              | Khal he challenges | 8–73  | kept                            | Season 8 changes nothing the card says about this person.                     |
+| daenerys-targaryen | Khaleesi           | 8–73  | changed at 73 (`magDaenerys73`) | Retyped "Late khaleesi": opening "Daenerys, then Drogo's khaleesi": she dies. |
 
 ## walder-frey
 
@@ -861,7 +869,7 @@ makes it untrue.
 | ---------------- | -------- | ----- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | jaime-lannister  | Cellmate | 17–73 | kept                          | The person dies at 72; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
 | robb-stark       | Captor   | 17–73 | kept                          | Season 8 changes nothing the card says about this person.                                                                                 |
-| cersei-lannister | Queen    | 17–73 | changed at 72 (`altCersei72`) | Retyped "Late queen": Cersei dies.                                                                                                        |
+| cersei-lannister | Queen    | 17–73 | changed at 72 (`altCersei72`) | Retyped "Late queen", opening "Cersei, then queen": she dies.                                                                             |
 
 ## kovarro
 
@@ -1174,7 +1182,7 @@ makes it untrue.
 
 | Card on            | Type            | Shown | Status                           | Reason                                                                                                                                                |
 | ------------------ | --------------- | ----- | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| missandei          | Interpreter     | 27–73 | changed at 71 (`graMissandei71`) | Retyped "Late interpreter": she dies.                                                                                                                 |
+| missandei          | Interpreter     | 27–73 | changed at 71 (`graMissandei71`) | Retyped "Late interpreter", opening "Missandei, then Daenerys's interpreter": she dies.                                                               |
 | tyrion-lannister   | Queen’s adviser | 54–73 | changed at 73 (`graTyrion73`)    | Retyped "Queen's former adviser", opening "Tyrion, then the queen's adviser in Meereen": the queen dies.                                              |
 | daenerys-targaryen | Enemy           | 59–73 | changed at 73 (`graDaenerys73`)  | Opens "Daenerys, then the dragon queen, back in Meereen": she dies. #2634 treated "the dragon queen" on Yara's page as a living title.                |
 | grey-worm          | Killer          | 59–73 | kept                             | The person leaves for Naath at 73; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
@@ -1189,12 +1197,12 @@ makes it untrue.
 
 ## mero
 
-| Card on            | Type                      | Shown | Status                           | Reason                                                                                     |
-| ------------------ | ------------------------- | ----- | -------------------------------- | ------------------------------------------------------------------------------------------ |
-| daenerys-targaryen | Queen he is paid to fight | 28–73 | kept                             | "Queen he is paid to fight" names the past scene, as #2634 kept "Queen who sentenced him". |
-| daario-naharis     | Lieutenant                | 28–73 | kept                             | Season 8 changes nothing the card says about this person.                                  |
-| missandei          | Interpreter               | 28–73 | changed at 71 (`merMissandei71`) | Retyped "Late interpreter", as #2634 did on Davos's page: she dies.                        |
-| grey-worm          | Unsullied commander       | 28–73 | kept                             | Grey Worm still commands the Unsullied at 73.                                              |
+| Card on            | Type                      | Shown | Status                           | Reason                                                                                                                |
+| ------------------ | ------------------------- | ----- | -------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| daenerys-targaryen | Queen he is paid to fight | 28–73 | kept                             | "Queen he is paid to fight" names the past scene, as #2634 kept "Queen who sentenced him".                            |
+| daario-naharis     | Lieutenant                | 28–73 | kept                             | Season 8 changes nothing the card says about this person.                                                             |
+| missandei          | Interpreter               | 28–73 | changed at 71 (`merMissandei71`) | Retyped "Late interpreter", as #2634 did on Davos's page, opening "Missandei, then Daenerys's interpreter": she dies. |
+| grey-worm          | Unsullied commander       | 28–73 | kept                             | Grey Worm still commands the Unsullied at 73.                                                                         |
 
 ## daario-naharis
 
@@ -1236,13 +1244,13 @@ makes it untrue.
 
 ## mace-tyrell
 
-| Card on          | Type         | Shown | Status                        | Reason                                                                                             |
-| ---------------- | ------------ | ----- | ----------------------------- | -------------------------------------------------------------------------------------------------- |
-| olenna-tyrell    | Mother       | 56–73 | kept                          | Season 8 changes nothing the card says about this person.                                          |
-| loras-tyrell     | Son          | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                          |
-| margaery-tyrell  | Daughter     | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                          |
-| high-sparrow     | High Septon  | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                          |
-| cersei-lannister | Queen mother | 60–73 | changed at 72 (`macCersei72`) | Retyped "Late queen": Cersei dies. ("Queen mother" was already past from 60, when she is crowned.) |
+| Card on          | Type         | Shown | Status                        | Reason                                                                                                                               |
+| ---------------- | ------------ | ----- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| olenna-tyrell    | Mother       | 56–73 | kept                          | Season 8 changes nothing the card says about this person.                                                                            |
+| loras-tyrell     | Son          | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                                                            |
+| margaery-tyrell  | Daughter     | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                                                            |
+| high-sparrow     | High Septon  | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                                                            |
+| cersei-lannister | Queen mother | 60–73 | changed at 72 (`macCersei72`) | Retyped "Late queen", opening "Cersei, then queen mother": she dies. ("Queen mother" was already past from 60, when she is crowned.) |
 
 ## karl-tanner
 
@@ -1256,12 +1264,12 @@ makes it untrue.
 
 ## othell-yarwyck
 
-| Card on        | Type            | Shown | Status                    | Reason                                                                                                             |
-| -------------- | --------------- | ----- | ------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| samwell-tarly  | Brother         | 51–73 | changed at 73 (`otSam73`) | Retyped "Former sworn brother": "Brother" means a brother of the Watch, which Sam leaves (#2703).                  |
-| jon-snow       | Lord Commander  | 53–73 | kept                      | "Lord Commander" was untrue from 52, not season 8's doing; the text ties it to the stabbing. Left for a follow-up. |
-| alliser-thorne | Fellow mutineer | 53–73 | kept                      | Season 8 changes nothing the card says about this person.                                                          |
-| olly           | Fellow mutineer | 53–73 | kept                      | Season 8 changes nothing the card says about this person.                                                          |
+| Card on        | Type            | Shown | Status                    | Reason                                                                                                                    |
+| -------------- | --------------- | ----- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| samwell-tarly  | Brother         | 51–73 | changed at 73 (`otSam73`) | Retyped "Former sworn brother": "Brother" means a brother of the Watch, which Sam leaves (#2703).                         |
+| jon-snow       | Lord Commander  | 53–73 | kept                      | "Lord Commander" was untrue from 52, not season 8's doing; the text ties it to the stabbing. Left to the follow-up #2709. |
+| alliser-thorne | Fellow mutineer | 53–73 | kept                      | Season 8 changes nothing the card says about this person.                                                                 |
+| olly           | Fellow mutineer | 53–73 | kept                      | Season 8 changes nothing the card says about this person.                                                                 |
 
 ## yohn-royce
 
@@ -1347,7 +1355,7 @@ makes it untrue.
 | janos-slynt    | Condemned       | 43–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                                  |
 | samwell-tarly  | Jon’s friend    | 51–73 | kept   | The person becomes Grand Maester at 73; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
 | tormund        | Enemy           | 52–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                                  |
-| jon-snow       | Lord Commander  | 53–73 | kept   | "Lord Commander" was untrue from 52, not season 8's doing; the text ties it to the stabbing. Left for a follow-up.                                         |
+| jon-snow       | Lord Commander  | 53–73 | kept   | "Lord Commander" was untrue from 52, not season 8's doing; the text ties it to the stabbing. Left to the follow-up #2709.                                  |
 | alliser-thorne | Fellow mutineer | 53–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                                  |
 
 ## doran-martell
