@@ -148,7 +148,14 @@ const STEPS: Step[] = [
     'Author who took credit for what others did, and lost his memory',
   ],
   ['gilderoy-lockhart', 'affiliation', 21, null, 2, 'Hogwarts'],
-  ['gilderoy-lockhart', 'affiliation', 35, null, 2, 'None. He is in hospital'],
+  [
+    'gilderoy-lockhart',
+    'affiliation',
+    35,
+    null,
+    2,
+    'None. He has left Hogwarts',
+  ],
   ['gilderoy-lockhart', 'status', 20, null, 2, 'alive'],
 ]
 

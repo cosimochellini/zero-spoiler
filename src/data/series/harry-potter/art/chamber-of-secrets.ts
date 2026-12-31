@@ -6,8 +6,8 @@ import type { Stroke } from '~/lib/view/records'
  * Potter Wiki gives them. No frame of a film was viewed.
  */
 export const CHAMBER_OF_SECRETS_DRAWINGS = {
-  // Hedwig's cage at the Dursleys', shut with a padlock in tint, one white
-  // feather on the floor beside it: chapter 18, film 2.
+  // Hedwig's cage at the Dursleys', shut with a padlock in tint:
+  // chapter 18, film 2.
   'the-chamber-of-secrets': [
     { d: 'M34 78 Q34 30 80 26 Q126 30 126 78' },
     { d: `M80 26 V20 ${circle(80, 13, 7)}` },
@@ -25,10 +25,9 @@ export const CHAMBER_OF_SECRETS_DRAWINGS = {
       role: 'accent',
     },
     { d: `${circle(80, 112, 3)} M80 115 V121` },
-    { d: 'M118 186 Q126 172 148 170 Q146 186 126 188 Z M112 192 L140 175' },
     { d: 'M34 154 H126', role: 'soft' },
     { d: 'M100 144 l10 -16 M112 142 l8 -12', role: 'ambient' },
-    shadow(76, 174, 44),
+    shadow(80, 174, 52),
   ],
   // His bat's ears and his long nose, over the old pillowcase he wears, in
   // tint: chapter 19.
@@ -91,10 +90,7 @@ export const DOBBY_SOCK: Stroke[] = [
     role: 'accent',
   },
   { d: 'M68 32 H110 M68 82 Q82 86 84 106 M130 100 Q122 112 128 130' },
-  {
-    d: 'M76 16 V32 M85 16 V32 M94 16 V32 M103 16 V32 M68 48 H110 M68 64 H110',
-    role: 'soft',
-  },
+  { d: 'M76 16 V32 M85 16 V32 M94 16 V32 M103 16 V32', role: 'soft' },
   {
     d: 'M10 196 L24 156 Q14 140 18 126 Q24 122 30 132 L36 144 L40 116 Q46 110 51 118 L52 142 L62 120 Q70 118 70 128 L64 150 L78 138 Q86 138 83 147 L60 172 L52 196',
   },

@@ -28992,6 +28992,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048838",
       "contentSha256": "dc5878137e91dde69cec39d313bdab1103162ae8649650ffc0d1e0a535d9b727"
     },
+    "hp-en-Gilderoy_Lockhart's_Guide_to_Household_Pests-1992887.json": {
+      "locale": "en",
+      "title": "Gilderoy Lockhart's Guide to Household Pests",
+      "revision": 1992887,
+      "revisionDate": "2026-01-02T18:03:25Z",
+      "url": "https://harrypotter.fandom.com/wiki/Gilderoy_Lockhart's_Guide_to_Household_Pests",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1992887",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1992887",
+      "contentSha256": "0d6c94c204a870131eb3a5562a7c8c82b4182f6e8f64de79d208b1692e9466de"
+    },
     "hp-en-Gilderoy_Lockhart-2048810.json": {
       "locale": "en",
       "title": "Gilderoy Lockhart",

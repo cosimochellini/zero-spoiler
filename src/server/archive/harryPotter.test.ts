@@ -177,7 +177,7 @@ describe('the second story of Harry Potter', () => {
     ['dobby', 35, 'Free house-elf'],
     ['gilderoy-lockhart', 21, 'Defence Against'],
     ['gilderoy-lockhart', 33, 'took credit'],
-    ['gilderoy-lockhart', 35, 'in hospital'],
+    ['gilderoy-lockhart', 35, 'left Hogwarts'],
   ])('keeps of %s, until chapter %i: %s', (id, chapter, late) => {
     expect(sent(id, 'chapter', chapter - 1)).not.toContain(late)
     expect(sent(id, 'chapter', chapter)).toContain(late)

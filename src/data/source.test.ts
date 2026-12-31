@@ -170,7 +170,7 @@ describe('a reader’s copy of a renamed native and shelf', () => {
 
 describe('a place that meets a record in one medium', () => {
   const filed = loadedSeries('harry-potter').archive
-  const met = (source: 'chapter' | 'film'): string[] => {
+  const met = (source: 'chapter' | 'episode' | 'film' | null): string[] => {
     const archive: SeriesArchive = {
       ...filed,
       placeDossierOf: (entity) => {
@@ -190,5 +190,7 @@ describe('a place that meets a record in one medium', () => {
   it('files it there for that medium’s readers alone', () => {
     expect(met('film')).toStrictEqual(['severus-snape'])
     expect(met('chapter')).toStrictEqual([])
+    expect(met('episode')).toStrictEqual([])
+    expect(met(null)).toStrictEqual([])
   })
 })
