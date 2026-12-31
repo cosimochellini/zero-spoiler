@@ -1,4 +1,5 @@
 import { screen, within } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import { beforeAll, describe, expect, it } from 'vitest'
 
 import type { Locale } from '~/i18n/locales'
@@ -20,6 +21,11 @@ import { HomeFold } from './HomeFold'
 const NOTE: Record<Locale, string> = {
   en: 'You have reached the end of the show.',
   it: 'Hai raggiunto la fine della serie.',
+}
+// The note within the dialog's description, after the lede.
+const IN_DESCRIPTION: Record<Locale, RegExp> = {
+  en: /\. You have reached the end of the show\.$/u,
+  it: /\. Hai raggiunto la fine della serie\.$/u,
 }
 const ANY_NOTE =
   /^(?:You have reached the end of the show\.|Hai raggiunto la fine della serie\.)$/u
@@ -178,4 +184,53 @@ describe('the note at the end of the show', () => {
       expect(within(dialog).queryByText(ANY_NOTE)).not.toBeInTheDocument()
     },
   )
+
+  // The note is part of what the dialog says about itself (review, #2673).
+  it.each(['en', 'it'] as const)(
+    'is in the dialog’s description at 73 in %s',
+    async (locale) => {
+      const dialog = await dialogAt({
+        bookmark: { mode: 'episode', episode: LAST },
+        locale,
+        series: GAME_OF_THRONES_SERIES,
+      })
+
+      expect(dialog).toHaveAccessibleDescription(IN_DESCRIPTION[locale])
+    },
+  )
+
+  // The dialog speaks of the saved bookmark, not the draft being typed.
+  it('stays away while 73 is only typed over a saved 72', async () => {
+    const user = userEvent.setup()
+    const dialog = await dialogAt({
+      bookmark: { mode: 'episode', episode: LAST - 1 },
+      locale: 'en',
+      series: GAME_OF_THRONES_SERIES,
+    })
+    const field = await within(dialog).findByLabelText(
+      'Last episode you watched',
+    )
+    await user.clear(field)
+    await user.type(field, String(LAST))
+
+    expect(field).toHaveValue(String(LAST))
+    expect(within(dialog).queryByText(ANY_NOTE)).not.toBeInTheDocument()
+  })
+
+  // The QR code view draws its own head, and the note goes with the form's.
+  it('goes with the form when "More devices?" swaps it out', async () => {
+    const user = userEvent.setup()
+    const dialog = await dialogAt({
+      bookmark: { mode: 'episode', episode: LAST },
+      locale: 'en',
+      series: GAME_OF_THRONES_SERIES,
+    })
+    expect(within(dialog).getByText(NOTE.en)).toBeInTheDocument()
+
+    await user.click(
+      await within(dialog).findByRole('button', { name: 'More devices?' }),
+    )
+
+    expect(within(dialog).queryByText(ANY_NOTE)).not.toBeInTheDocument()
+  })
 })

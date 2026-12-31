@@ -41,6 +41,9 @@ export function BookmarkDialog({ onClose }: BookmarkDialogProps): ReactElement {
   const { dialogRef, close } = useModal()
   const titleId = useId()
   const ledeId = useId()
+  // The note at the end of the show, when there is one, is part of what
+  // the dialog says about itself; an id that names nothing is ignored.
+  const noteId = useId()
   const t = useT()
   const { bookmark } = useBookmark()
   // Whether "More devices?" has swapped the form for the QR code. The words
@@ -50,7 +53,7 @@ export function BookmarkDialog({ onClose }: BookmarkDialogProps): ReactElement {
 
   return (
     <dialog
-      aria-describedby={ledeId}
+      aria-describedby={`${ledeId} ${noteId}`}
       aria-labelledby={titleId}
       onClose={onClose}
       ref={dialogRef}
@@ -65,7 +68,12 @@ export function BookmarkDialog({ onClose }: BookmarkDialogProps): ReactElement {
             titleId={titleId}
           />
         )}
-        {!devices && <ShowEndNote bookmark={bookmark} />}
+        {!devices && (
+          <ShowEndNote
+            bookmark={bookmark}
+            id={noteId}
+          />
+        )}
         <FormSlot
           devices={devices}
           ledeId={ledeId}

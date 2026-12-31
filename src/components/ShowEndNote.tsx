@@ -10,7 +10,8 @@ import { color, leading, text } from '~/styles/tokens.stylex'
 export interface ShowEndNoteProps {
   /** The bookmark the surrounding view stands at. */
   bookmark: Bookmark
-  sx?: stylex.StyleXStyles
+  /** For a dialog that names the note in its description. */
+  id?: string
 }
 
 /**
@@ -24,7 +25,7 @@ export interface ShowEndNoteProps {
  */
 export function ShowEndNote({
   bookmark,
-  sx,
+  id,
 }: ShowEndNoteProps): null | ReactElement {
   const t = useSeriesT('game-of-thrones')
   const { series } = useBookmark()
@@ -33,7 +34,14 @@ export function ShowEndNote({
     return null
   }
 
-  return <p {...stylex.props(styles.note, sx)}>{t('showEnd.note')}</p>
+  return (
+    <p
+      id={id}
+      {...stylex.props(styles.note)}
+    >
+      {t('showEnd.note')}
+    </p>
+  )
 }
 
 const styles = stylex.create({
