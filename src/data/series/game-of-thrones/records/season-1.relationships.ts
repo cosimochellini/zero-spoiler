@@ -41266,7 +41266,7 @@ const beyond7 = {
  * "After the ambush", "At the gates of King's Landing") and "The Bells" (72),
  * and its Eddie and Alanna pages, read through its API. A card that replaces
  * one of #2634's keeps that card's opening words and type. Each card stays
- * true through 73: Cersei, Jaime, the Mountain and the Hound die at 72.
+ * true through 73. Cersei, Jaime, Euron, Qyburn, the Mountain and the Hound die at 72.
  */
 const kingsLanding8 = {
   // "Winterfell" (68): Euron brings the Golden Company, 20,000 men and 2,000
@@ -41276,7 +41276,7 @@ const kingsLanding8 = {
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
       en: 'The king of the Iron Islands, back from Essos with the Golden Company: twenty thousand men and two thousand horses, but not the elephants Cersei had been told to expect. As his reward he asked to share her bed, and she accepted, needing every ally she had left.',
-      it: 'Il re delle Isole di Ferro, tornato da Essos con la Compagnia Dorata: ventimila uomini e duemila cavalli, ma non gli elefanti che Cersei si aspettava. Come ricompensa Euron le ha chiesto di dividere il letto con lei, e Cersei ha accettato, perché le servivano tutti gli alleati che le restavano.',
+      it: 'Il re delle Isole di Ferro, tornato da Essos con la Compagnia Dorata: ventimila uomini e duemila cavalli, ma non gli elefanti che le avevano annunciato. Come ricompensa Euron le ha chiesto di dividere il letto con lei, e Cersei ha accettato, perché le servivano tutti gli alleati che le restavano.',
     },
   },
   // "The Last of the Starks" (71), "After the ambush": she tells Euron the
@@ -41307,7 +41307,7 @@ const kingsLanding8 = {
     character: 'missandei',
     type: {
       en: 'Prisoner she had killed',
-      it: 'Prigioniera che ha fatto uccidere',
+      it: 'Prigioniera fatta uccidere da lei',
     },
     summary: {
       en: 'Daenerys’s close adviser, taken captive by Euron and brought before Cersei in chains. At the gates of King’s Landing Cersei stood above the gate with Missandei while Tyrion pleaded below, then told Missandei to say her last words. At Cersei’s nod the Mountain beheaded her.',
@@ -41329,7 +41329,7 @@ const kingsLanding8 = {
     character: 'jaime-lannister',
     type: { en: 'Brother and lover', it: 'Fratello e amante' },
     summary: {
-      en: 'Her twin, who had left her to fight the dead. As the city burned he came back to her in the Red Keep, badly wounded. They went down through the lower chambers toward a boat, found the way blocked, and died in each other’s arms when the ceiling caved in.',
+      en: 'Her twin, who had left her to go and fight the dead. As the city burned he came back to her in the Red Keep, badly wounded. They went down through the lower chambers toward a boat, found the way blocked, and died in each other’s arms when the ceiling caved in.',
       it: 'Il gemello, che l’aveva lasciata per combattere i morti. Mentre la città bruciava Jaime è tornato da lei nella Fortezza Rossa, gravemente ferito. Sono scesi nei sotterranei verso una barca, hanno trovato la strada bloccata, e sono morti abbracciati quando il soffitto è crollato.',
     },
   },
@@ -41352,17 +41352,17 @@ const kingsLanding8 = {
     character: 'tyrion-lannister',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'His brother. Caught by Daenerys’s men on his way back to Cersei, Jaime was held in chains outside King’s Landing until Tyrion smuggled in the key and freed him, to get Cersei to surrender and escape with her by boat to Pentos. Tyrion thanked him for everything, and the two said a tearful goodbye.',
+      en: 'His brother. Caught by Daenerys’s men on his way back to Cersei, Jaime was held in chains outside King’s Landing until Tyrion smuggled in the key and freed him, so that Jaime could get Cersei to surrender and escape with her by boat to Pentos. Tyrion thanked him for everything, and the two said a tearful goodbye.',
       it: 'Il fratello. Catturato dagli uomini di Daenerys mentre tornava da Cersei, Jaime è rimasto in catene fuori Approdo del Re finché Tyrion non ha portato di nascosto la chiave e lo ha liberato, perché convincesse Cersei ad arrendersi e fuggisse con lei in barca verso Pentos. Tyrion lo ha ringraziato per tutto, e i due fratelli si sono detti addio in lacrime.',
     },
   },
   // "The Bells" (72): Jaime meets Euron below the Red Keep and kills him.
   jaiEuron72: {
     character: 'euron-greyjoy',
-    type: { en: 'Rival', it: 'Rivale' },
+    type: { en: 'Rival he killed', it: 'Rivale che ha ucciso' },
     summary: {
       en: 'Euron Greyjoy. Below the Red Keep, as the city burned, Jaime asked him to help save Cersei. Euron said she was lost and fought him, wounding him badly, until Jaime ran him through and went on to find her.',
-      it: 'Euron Greyjoy. Sotto la Fortezza Rossa, mentre la città bruciava, Jaime gli ha chiesto di aiutarlo a salvare Cersei. Euron ha risposto che Cersei era perduta e ha affrontato Jaime, ferendolo gravemente, finché Jaime lo ha trafitto con la spada ed è andato avanti a cercarla.',
+      it: 'Euron Greyjoy. Sotto la Fortezza Rossa, mentre la città bruciava, Jaime gli ha chiesto di aiutarlo a salvare Cersei. Euron ha risposto che Cersei era perduta e ha affrontato Jaime, ferendolo gravemente, finché Jaime lo ha trafitto con la spada ed è andato avanti a cercare Cersei.',
     },
   },
   // "The Last of the Starks" (71), "At the gates of King's Landing": Tyrion
@@ -41390,7 +41390,7 @@ const kingsLanding8 = {
     character: 'jaime-lannister',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'His brother, who believed in the dead but could not move Cersei. Caught by Daenerys’s men on his way back to her, Jaime was chained in a tent outside King’s Landing. Tyrion smuggled in the key and freed him, to get Cersei to surrender and sail with her to Pentos. The brothers said a tearful goodbye.',
+      en: 'His brother, who believed in the dead but could not move Cersei. Caught by Daenerys’s men on his way back to her, Jaime was chained in a tent outside King’s Landing. Tyrion smuggled in the key and freed him, so that Jaime could get her to surrender and sail with her to Pentos. The brothers said a tearful goodbye.',
       it: 'Suo fratello, che credeva ai morti ma non è riuscito a smuovere Cersei. Catturato dagli uomini di Daenerys mentre tornava da Cersei, Jaime era incatenato in una tenda fuori Approdo del Re. Tyrion ha portato di nascosto la chiave e lo ha liberato, perché convincesse Cersei ad arrendersi e salpasse con lei per Pentos. I due fratelli si sono detti addio in lacrime.',
     },
   },
@@ -41400,10 +41400,10 @@ const kingsLanding8 = {
   // the dead in the North.
   brnQyburn68: {
     character: 'qyburn',
-    type: { en: 'Cersei’s envoy', it: 'Inviato di Cersei' },
+    type: { en: 'Envoy who hired him', it: 'Inviato che lo ha ingaggiato' },
     summary: {
-      en: 'Qyburn, who interrupted Bronn and three women in the Red Keep with an offer from Cersei. She would make good the gold, castle and wife Bronn had been promised, and a wagon of gold was waiting. With it Qyburn gave him Joffrey’s crossbow, to kill Tyrion and Jaime if they survived the war against the dead.',
-      it: 'Qyburn, che nella Fortezza Rossa ha interrotto Bronn e tre donne con un’offerta di Cersei: Cersei avrebbe dato a Bronn l’oro, il castello e la moglie che gli erano stati promessi, e un carro d’oro lo aspettava già. Con l’offerta Qyburn gli ha consegnato la balestra di Joffrey, per uccidere Tyrion e Jaime se fossero sopravvissuti alla guerra contro i morti.',
+      en: 'Qyburn, who interrupted Bronn and three women with an offer from Cersei. She would make good the gold, castle and wife Bronn had been promised, and a wagon of gold was waiting. With the offer Qyburn gave him Joffrey’s crossbow, to kill Tyrion and Jaime if they survived the war against the dead.',
+      it: 'Qyburn, che ha interrotto Bronn e tre donne con un’offerta di Cersei: Cersei avrebbe dato a Bronn l’oro, il castello e la moglie che gli erano stati promessi, e un carro d’oro lo aspettava già. Con l’offerta Qyburn gli ha consegnato la balestra di Joffrey, per uccidere Tyrion e Jaime se fossero sopravvissuti alla guerra contro i morti.',
     },
   },
   // "The Last of the Starks" (71): at the gates Cersei nods, and Gregor
@@ -41432,13 +41432,13 @@ const kingsLanding8 = {
     character: 'sandor-clegane',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'His younger brother, who came for him in the burning Red Keep. Gregor turned from Cersei to fight him. Sandor drove a sword into his chest and a knife into his eye, and when neither stopped him, threw them both through a wall into the fire below.',
+      en: 'His younger brother, who came for him in the burning Red Keep. Gregor turned from Cersei to fight him. Sandor drove a sword into his chest and a knife into his eye, and when neither stopped him, tackled Gregor through a wall, and the brothers fell into the fire below.',
       it: 'Il fratello minore, venuto a cercarlo nella Fortezza Rossa in fiamme. Gregor ha lasciato Cersei per battersi con Sandor. Sandor gli ha piantato la spada nel petto e un coltello in un occhio, e quando nessuno dei due colpi lo ha fermato si è gettato con Gregor oltre un muro, nel fuoco di sotto.',
     },
   },
   greQyburn72: {
     character: 'qyburn',
-    type: { en: 'Healer he killed', it: 'Guaritore che ha ucciso' },
+    type: { en: 'Healer he killed', it: 'Guaritore ucciso da lui' },
     summary: {
       en: 'The man who saved him where Pycelle could not, and changed him. In the Red Keep, once Sandor’s taunts had broken Qyburn’s hold on Gregor, the Mountain would not obey. When Qyburn repeated Cersei’s order to protect her, the Mountain smashed Qyburn’s head against a wall.',
       it: 'L’uomo che lo ha salvato quando Pycelle non poteva, e lo ha cambiato. Nella Fortezza Rossa, quando le provocazioni di Sandor avevano spezzato il controllo di Qyburn sulla Montagna, Gregor non ha obbedito. Quando Qyburn ha ripetuto l’ordine di Cersei di proteggerla, la Montagna ha fracassato la testa di Qyburn contro un muro.',
@@ -41450,7 +41450,7 @@ const kingsLanding8 = {
   // vengeance; she calls him by his name for the first time and thanks him.
   sanArya72: {
     character: 'arya-stark',
-    type: { en: 'Companion', it: 'Compagna' },
+    type: { en: 'Former companion', it: 'Ex compagna di viaggio' },
     summary: {
       en: 'Eddard’s daughter, who rode after him when he left Winterfell for the south: he had his brother to settle with, she had Cersei. In the falling Red Keep he urged her to go home and choose life over vengeance. Arya called him by his name for the first time, thanked him, and they went their separate ways.',
       it: 'La figlia di Eddard, che lo ha seguito quando Sandor ha lasciato Grande Inverno per il sud: Sandor aveva un conto in sospeso con il fratello, Arya con Cersei. Nella Fortezza Rossa che crollava Sandor l’ha esortata a tornare a casa e a scegliere la vita invece della vendetta. Arya lo ha chiamato per nome per la prima volta, lo ha ringraziato, e le loro strade si sono divise.',
@@ -41460,7 +41460,7 @@ const kingsLanding8 = {
     character: 'gregor-clegane',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'His older brother, who burned his face when they were boys. In the burning Red Keep Sandor cut down Cersei’s guards and faced him at last. Neither sword nor knife could kill the Mountain, so Sandor threw them both through a wall into the fire below.',
+      en: 'His older brother, who burned his face when they were boys. In the burning Red Keep Sandor cut down Cersei’s guards and faced him at last. Neither sword nor knife could kill the Mountain, so Sandor tackled him through a wall, and the brothers fell into the fire below.',
       it: 'Il fratello maggiore, che da ragazzi gli ha bruciato la faccia. Nella Fortezza Rossa in fiamme Sandor ha abbattuto le guardie di Cersei e ha affrontato finalmente Gregor. Né la spada né il coltello riuscivano a uccidere la Montagna, così Sandor si è gettato con Gregor oltre un muro, nel fuoco di sotto.',
     },
   },
@@ -41489,7 +41489,7 @@ const kingsLanding8 = {
   },
   arySandor72: {
     character: 'sandor-clegane',
-    type: { en: 'Companion', it: 'Compagno' },
+    type: { en: 'Late companion', it: 'Defunto compagno' },
     summary: {
       en: 'The Hound. When he rode south from Winterfell, Arya rode after him: he had his brother to settle with, she had Cersei. In the falling Red Keep he told her to go home and choose life over vengeance. She called him Sandor for the first time, thanked him, and they went their separate ways.',
       it: 'Il Mastino. Quando Sandor è partito da Grande Inverno verso sud, Arya lo ha seguito: Sandor aveva un conto in sospeso con il fratello, Arya con Cersei. Nella Fortezza Rossa che crollava Sandor le ha detto di tornare a casa e di scegliere la vita invece della vendetta. Arya lo ha chiamato per nome per la prima volta, lo ha ringraziato, e le loro strade si sono divise.',

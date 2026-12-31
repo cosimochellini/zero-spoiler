@@ -32,7 +32,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'but not the elephants Cersei had been told to expect',
-      it: 'ma non gli elefanti che Cersei si aspettava',
+      it: 'ma non gli elefanti che le avevano annunciato',
     },
   },
   {
@@ -64,7 +64,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     person: 'missandei',
     type: {
       en: 'Prisoner she had killed',
-      it: 'Prigioniera che ha fatto uccidere',
+      it: 'Prigioniera fatta uccidere da lei',
     },
     unit: 'episode',
     at: 71,
@@ -190,7 +190,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 72,
     order: 344,
     words: {
-      en: 'When Qyburn repeated her order, the Mountain smashed Qyburn’s head',
+      en: 'When Qyburn repeated it, the Mountain smashed Qyburn’s head',
       it: 'Quando Qyburn lo ha ripetuto, la Montagna ha fracassato la testa di Qyburn',
     },
   },
@@ -226,14 +226,14 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 72,
     order: 344,
     words: {
-      en: 'threw them both through a wall into the fire below',
+      en: 'tackled Gregor through a wall, and the brothers fell into the fire below',
       it: 'si è gettato con Gregor oltre un muro, nel fuoco di sotto',
     },
   },
   {
     owner: 'gregor-clegane',
     person: 'qyburn',
-    type: { en: 'Healer he killed', it: 'Guaritore che ha ucciso' },
+    type: { en: 'Healer he killed', it: 'Guaritore ucciso da lui' },
     unit: 'episode',
     at: 72,
     order: 344,
@@ -245,12 +245,12 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'bronn',
     person: 'qyburn',
-    type: { en: 'Cersei’s envoy', it: 'Inviato di Cersei' },
+    type: { en: 'Envoy who hired him', it: 'Inviato che lo ha ingaggiato' },
     unit: 'episode',
     at: 68,
     order: 344,
     words: {
-      en: 'With it Qyburn gave him Joffrey’s crossbow',
+      en: 'With the offer Qyburn gave him Joffrey’s crossbow',
       it: 'Qyburn gli ha consegnato la balestra di Joffrey',
     },
   },
@@ -281,13 +281,13 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'jaime-lannister',
     person: 'euron-greyjoy',
-    type: { en: 'Rival', it: 'Rivale' },
+    type: { en: 'Rival he killed', it: 'Rivale che ha ucciso' },
     unit: 'episode',
     at: 72,
     order: 344,
     words: {
       en: 'until Jaime ran him through and went on to find her',
-      it: 'finché Jaime lo ha trafitto con la spada ed è andato avanti a cercarla',
+      it: 'finché Jaime lo ha trafitto con la spada ed è andato avanti a cercare Cersei',
     },
   },
   {
@@ -341,7 +341,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'arya-stark',
     person: 'sandor-clegane',
-    type: { en: 'Companion', it: 'Compagno' },
+    type: { en: 'Late companion', it: 'Defunto compagno' },
     unit: 'episode',
     at: 72,
     order: 344,
@@ -365,7 +365,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'sandor-clegane',
     person: 'arya-stark',
-    type: { en: 'Companion', it: 'Compagna' },
+    type: { en: 'Former companion', it: 'Ex compagna di viaggio' },
     unit: 'episode',
     at: 72,
     order: 344,

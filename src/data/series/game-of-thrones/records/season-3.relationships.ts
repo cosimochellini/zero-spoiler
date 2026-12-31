@@ -6727,8 +6727,8 @@ const kingsLanding8 = {
     character: 'bronn',
     type: { en: 'Sellsword he hired', it: 'Mercenario da lui ingaggiato' },
     summary: {
-      en: 'The sellsword, whom Qyburn found in the Red Keep with three women. On Cersei’s behalf Qyburn offered him the gold, castle and wife he had once been promised, paid him in advance with a wagon of gold, and gave him Joffrey’s crossbow: Bronn was to kill Tyrion and Jaime if they survived the war against the dead.',
-      it: 'Il mercenario, che Qyburn ha trovato nella Fortezza Rossa con tre donne. A nome di Cersei, Qyburn gli ha offerto l’oro, il castello e la moglie che gli erano stati promessi, lo ha pagato in anticipo con un carro d’oro e gli ha consegnato la balestra di Joffrey: Bronn doveva uccidere Tyrion e Jaime, se fossero sopravvissuti alla guerra contro i morti.',
+      en: 'The sellsword, whom Qyburn found with three women. On Cersei’s behalf Qyburn offered him the gold, castle and wife he had once been promised, paid him in advance with a wagon of gold, and gave him Joffrey’s crossbow: Bronn was to kill Tyrion and Jaime if they survived the war against the dead.',
+      it: 'Il mercenario, che Qyburn ha trovato con tre donne. A nome di Cersei, Qyburn gli ha offerto l’oro, il castello e la moglie che gli erano stati promessi, lo ha pagato in anticipo con un carro d’oro e gli ha consegnato la balestra di Joffrey: Bronn doveva uccidere Tyrion e Jaime, se fossero sopravvissuti alla guerra contro i morti.',
     },
   },
   // "The Last of the Starks" (71), "At the gates of King's Landing".
@@ -6760,7 +6760,7 @@ const kingsLanding8 = {
     character: 'gregor-clegane',
     type: { en: 'Subject', it: 'Soggetto' },
     summary: {
-      en: 'The Mountain, remade by Qyburn’s work into Cersei’s silent guard. In the Red Keep Sandor’s taunts broke their hold on him, and Gregor would not protect Cersei. When Qyburn repeated her order, the Mountain smashed Qyburn’s head against a wall.',
+      en: 'The Mountain, remade by Qyburn’s work into Cersei’s silent guard. In the Red Keep Sandor’s taunts broke the hold Cersei and Qyburn had on Gregor, and Gregor defied Cersei’s order to protect her. When Qyburn repeated it, the Mountain smashed Qyburn’s head against a wall.',
       it: 'La Montagna, trasformata dal lavoro di Qyburn nella guardia silenziosa di Cersei. Nella Fortezza Rossa le provocazioni di Sandor hanno spezzato il controllo che Cersei e Qyburn avevano su Gregor, e Gregor non ha obbedito all’ordine di proteggere Cersei. Quando Qyburn lo ha ripetuto, la Montagna ha fracassato la testa di Qyburn contro un muro.',
     },
   },
