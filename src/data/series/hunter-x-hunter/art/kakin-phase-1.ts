@@ -393,35 +393,29 @@ const TANG_FRAME: Stroke[] = [
   { d: 'M132 78 C138 96 138 120 130 142', role: 'ambient', dashed: true },
 ]
 
-/**
- * Beyond from behind in 3/4: his long black hair hatched, bound by a band
- * in tint at the nape and falling down his back, the collar either side of
- * it, the robe of an ancient commander with its sleeves ending at the
- * elbows, the far side hatched. No scar: it is on his face.
- */
-const BEYOND_BACK: Stroke[] = [
+// Beyond’s crossed scar, swept-back hair and long beard above his robe (chapter 340).
+const BEYOND: Stroke[] = [
   {
-    d: 'M66 60 C64 40 74 28 86 28 C98 28 106 40 104 60 C104 68 100 74 96 78 H74 C70 74 66 68 66 60 Z',
+    d: 'M48 78 Q34 60 41 35 Q51 10 80 20 Q108 9 119 35 Q125 60 112 78 L106 46 Q92 42 80 33 Q69 42 54 46 Z',
   },
-  { d: 'M74 78 Q85 84 96 78 L95 88 Q85 93 75 88 Z', role: 'accent' },
-  { d: 'M74 90 C66 114 70 140 84 166 C98 140 102 114 94 90' },
   {
-    d: 'M72 46 l14 -10 M70 58 l22 -16 M72 70 l26 -20 M76 104 l14 -8 M76 118 l16 -9 M78 132 l14 -8 M82 146 l8 -5',
-    role: 'ambient',
+    d: 'M51 36 Q60 24 74 25 M86 25 Q102 23 111 37 M45 50 L49 42 M111 42 L116 51',
+    role: 'soft',
   },
-  { d: 'M66 84 Q70 92 75 92 M95 92 Q100 92 104 84', role: 'soft' },
+  { d: 'M57 43 L98 92 M103 42 L61 91', role: 'accent' },
   {
-    d: 'M74 84 C52 88 34 98 26 116 L14 154 Q28 162 42 156 L46 122 M96 84 C112 88 124 98 128 114 L136 148 Q126 154 116 150 L114 122',
+    d: 'M49 73 Q54 91 70 95 L80 90 L90 95 Q106 91 111 73 Q115 115 94 147 L93 130 L79 176 L72 144 L65 154 Q48 114 49 73 Z',
   },
-  { d: 'M46 122 C48 144 48 164 46 186 H114 C112 164 112 144 114 122' },
-  { d: 'M60 110 Q64 144 62 182 M102 110 Q100 144 100 182', role: 'soft' },
   {
-    d: 'M24 158 L26 190 M40 158 L38 190 M120 152 L122 186 M132 150 L134 182',
+    d: 'M60 99 Q61 120 70 132 M72 106 L80 149 M99 100 Q96 113 88 122 M84 104 L83 120',
     role: 'soft',
   },
   {
-    d: 'M116 102 l7 -4 M122 120 l7 -4 M124 136 l7 -4 M106 160 l6 -4',
-    role: 'ambient',
+    d: 'M43 69 L29 82 L40 109 L13 119 L5 169 M117 69 L131 82 L120 109 L147 119 L155 169 M30 116 L53 163 L64 184 M130 116 L107 163 L96 184',
+  },
+  {
+    d: 'M16 130 L33 123 M12 143 L39 133 M144 130 L127 123 M148 143 L121 133 M41 84 L46 100 M119 84 L114 100',
+    role: 'soft',
   },
   shadow(80, 192, 60),
 ]
@@ -496,13 +490,27 @@ const NASUBI_HEAD: Stroke[] = [
   shadow(80, 192, 66),
 ]
 
+// The Fourth Prince’s swept-back hair above his collection (chapter 343).
+const TSERRIEDNICH: Stroke[] = [
+  {
+    d: 'M52 97 L28 103 Q43 83 39 55 Q37 10 80 15 Q120 7 121 51 Q117 82 135 99 L112 94 L118 109 Q99 99 104 53 Q92 32 80 42 Q64 31 55 54 Q62 88 44 111 Z',
+  },
+  {
+    d: 'M46 81 Q41 28 75 24 M84 23 Q115 23 113 71 M53 41 Q66 27 81 33 Q98 27 106 41',
+    role: 'soft',
+  },
+  { d: 'M57 62 L63 79 L78 88 L94 79 L103 62 M67 82 L78 96 L90 82' },
+  ...moved(SCARLET_EYES_JAR, 'translate(24 65) scale(0.7)'),
+  shadow(80, 186, 42),
+]
+
 /** The prince’s jar twice, once in the position Theta sees, chapter 385. */
 const LAPLACE_DEVIL: Stroke[] = [
   ...moved(
     SCARLET_EYES_JAR.map((stroke) => ({ ...stroke, role: 'ambient' as const })),
-    'translate(22 -22)',
+    'translate(92 67) scale(0.56)',
   ),
-  ...moved([...SCARLET_EYES_JAR, shadow(80, 166, 40)], 'translate(-12 10)'),
+  ...moved(TSERRIEDNICH, 'translate(-12 10)'),
 ]
 
 export const KAKIN_PHASE_1_DRAWINGS = {
@@ -544,9 +552,9 @@ export const KAKIN_PHASE_1_DRAWINGS = {
     },
   ],
 
-  // Beyond from behind, his hair bound by a band in tint, in the robe of an
+  // Beyond with his crossed scar in tint, in the robe of an
   // ancient commander, as the king's video shows him in chapter 340.
-  'beyond-netero': BEYOND_BACK,
+  'beyond-netero': BEYOND,
 
   // Golem's machine in 3/4: the boxy body with its front, side and top, the
   // small black window in front hatched, the seat at its shoulder, the
@@ -585,7 +593,7 @@ export const KAKIN_PHASE_1_DRAWINGS = {
 
   // The Scarlet Eyes in a jar: Mizaistom shows Kurapika that the Fourth
   // Prince owns a collection of them, chapter 343. Two orbs, no iris.
-  'tserriednich-hui-guo-rou': [...SCARLET_EYES_JAR, shadow(80, 166, 40)],
+  'tserriednich-hui-guo-rou': TSERRIEDNICH,
 
   // Tubeppa's eyeglasses and one of her earrings, which she wears from the
   // roster, chapter 349.
@@ -1041,7 +1049,7 @@ const KAKIN = { episode: 148, source: 'chapter' } as const
 /** The Kakin records of phase 1 whose drawing changes in chapters 340–412 (#1154, #1156, #1333). */
 export const kakinPhase1Redrawn: Redrawings = {
   'beyond-netero': [
-    // The same back view with open lines rising round it: Longhi tells
+    // The same portrait with open lines rising round it: Longhi tells
     // Kurapika that Beyond marked the children he fathered through sham
     // marriages with a Nen curse that made them curse sacrifices, chapter
     // 401. The curse has no object of its own, so it takes no tint.
@@ -1049,7 +1057,7 @@ export const kakinPhase1Redrawn: Redrawings = {
       ...KAKIN,
       chapter: 401,
       value: [
-        ...BEYOND_BACK,
+        ...BEYOND,
         {
           d: 'M10 112 q-4 -8 0 -16 q4 -8 0 -16 q-4 -8 0 -16 M150 108 q4 -8 0 -16 q-4 -8 0 -16 q4 -8 0 -16',
           role: 'ambient',
@@ -1316,7 +1324,7 @@ export const kakinPhase1Beasts: Redrawings = {
       ...KAKIN,
       chapter: 362,
       value: [
-        ...moved([...SCARLET_EYES_JAR, shadow(80, 166, 40)], BESIDE_THE_BEAST),
+        ...moved(TSERRIEDNICH, 'translate(49 110) scale(0.44)'),
         {
           d: 'M58 60 C72 52 104 52 116 62 C122 72 116 84 104 86 H66 C56 84 52 70 58 60 Z',
         },
@@ -1343,10 +1351,9 @@ export const kakinPhase1Beasts: Redrawings = {
       ...KAKIN,
       chapter: 366,
       value: [
-        ...SCARLET_EYES_JAR,
-        shadow(80, 166, 40),
+        ...TSERRIEDNICH,
         {
-          d: 'M36 154 C28 126 42 104 32 76 M124 154 C132 126 118 104 128 76 M62 46 C68 34 60 24 66 12 M98 46 C92 34 100 24 94 12',
+          d: 'M36 154 C28 126 42 104 32 76 M124 154 C132 126 118 104 128 76 M21 73 Q32 42 22 22 M139 73 Q128 42 138 22',
           role: 'ambient',
         },
       ],

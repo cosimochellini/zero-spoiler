@@ -140,6 +140,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     // Stage 2 (#2027).
     ['osha', [16, 54], [124]],
     ['farlen', [], [124, 130]],
+    // Stage 7 (#2573): met dead, the show's alone.
+    ['lyanna-stark', [67, 67], []],
   ],
   'house-baratheon': [
     ['robert-baratheon', [1, 7], [5, 50]],
@@ -191,6 +193,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['daenerys-targaryen', [1, 73], [4]],
     ['viserys-targaryen', [1, 6], [4, 47]],
     ['aemon', [9, 47], [61, 261]],
+    // Stage 7 (#2573): met dead, the show's alone.
+    ['rhaegar-targaryen', [67, 67], []],
   ],
   'kingsguard': [
     ['jaime-lannister', [1, 56], [5]],
@@ -290,10 +294,13 @@ const MEMBERS: Record<string, FactionMember[]> = {
   ],
   'iron-bank': [],
   'sand-snakes': [
-    // Stage 5 (#2030).
-    ['obara-sand', [44], [228]],
+    // Stage 5 (#2030); her death in "Stormborn" (episode 62) ends it, the
+    // show's alone (#2550).
+    ['obara-sand', [44, 62], [228]],
     ['nymeria-sand', [], [228]],
-    ['tyene-sand', [], [228]],
+    // Her show side opens at "The Queen's Justice" (63), where Cersei
+    // poisons her and she is filed dead (#2599).
+    ['tyene-sand', [63, 63], [228]],
   ],
   'faith-militant': [
     // Stage 5 (#2030).
@@ -307,10 +314,11 @@ const MEMBERS: Record<string, FactionMember[]> = {
 
 /**
  * The last episode and the last chapter tagged: the series' ceilings
- * (`src/lib/progress/series.ts`), set by stage 6 (#2031), the last. No
- * affiliation entry is dated past episode 60, so seasons 7 and 8 add no tag:
- * the bound only lets the member pins, the texts checked and the counts run to
- * the end of the show.
+ * (`src/lib/progress/series.ts`), set by stage 6 (#2031), the last. The
+ * affiliation entries dated past episode 60 (#2550) carry the tags of the
+ * entry before them, and season 7's factions child (#2573) tags its new
+ * records: the bound only lets the member pins, the texts checked and the
+ * counts run to the end of the show.
  */
 const TAGGED = { chapter: 344, episode: 73 }
 
@@ -479,10 +487,10 @@ describe('the factions of Game of Thrones', () => {
       countsAt(archive, readerAt('episode', TAGGED.episode)),
     ).toStrictEqual({
       'nights-watch': '6/23/0',
-      'house-stark': '7/12/0',
+      'house-stark': '7/13/0',
       'house-baratheon': '0/9/0',
       'house-lannister': '2/9/0',
-      'house-targaryen': '0/3/0',
+      'house-targaryen': '0/4/0',
       'kingsguard': '1/6/0',
       'house-arryn': '2/2/0',
       'house-greyjoy': '2/4/0',
@@ -494,7 +502,7 @@ describe('the factions of Game of Thrones', () => {
       'house-martell': '0/6/0',
       'iron-bank': '0/0/0',
       'golden-company': '0/0/0',
-      'sand-snakes': '1/0/0',
+      'sand-snakes': '0/2/0',
       'faith-militant': '0/1/0',
     })
     expect(

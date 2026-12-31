@@ -105,13 +105,10 @@ function isADrawing(id: string, strokes: Stroke[]): void {
 
 // Empty seasons have no archive entry for the drawing checks below.
 describe('unfiled Game of Thrones seasons', () => {
-  it.each(['season-7', 'season-8'] as const)(
-    'checks the drawing for %s',
-    (id) => {
-      expect.hasAssertions()
-      isADrawing(`game-of-thrones/${id}@first`, SEASON_DRAWINGS[id])
-    },
-  )
+  it.each(['season-8'] as const)('checks the drawing for %s', (id) => {
+    expect.hasAssertions()
+    isADrawing(`game-of-thrones/${id}@first`, SEASON_DRAWINGS[id])
+  })
 })
 interface StageAtOptions {
   chapter?: number
@@ -681,9 +678,19 @@ describe.each(LOADED_SERIES)(
         expect(chapters, label).toStrictEqual(chapters.toSorted(byNumber()))
         expect(chapters, label).toStrictEqual([...new Set(chapters)])
 
-        for (const { episode } of timeline) {
+        for (const { chapter, episode, source } of timeline) {
           expect(Number.isSafeInteger(episode), label).toBe(true)
-          expect(episode, label).toBeGreaterThanOrEqual(owner.revealedAtEpisode)
+          // An entry the books alone tell, of a record both media tell,
+          // starts from the record's chapter: its episode only orders it
+          // (#2599).
+          const booksOnly = source === 'chapter' && owner.source === undefined
+
+          expect(
+            booksOnly ? (chapter ?? owner.revealedAtChapter) : episode,
+            label,
+          ).toBeGreaterThanOrEqual(
+            booksOnly ? owner.revealedAtChapter : owner.revealedAtEpisode,
+          )
           expect(episode, label).toBeLessThanOrEqual(
             archive.series.episodeCeiling,
           )

@@ -1187,6 +1187,14 @@ const STORIES: Row[] = [
     chapter: 209,
     title: 'The last name',
   },
+  // The farmer's daughter (#2605).
+  {
+    id: 'sally',
+    medium: 'show',
+    episode: 33,
+    chapter: 344,
+    title: 'Rabbit stew',
+  },
   {
     id: 'sandor-clegane',
     medium: 'show',
@@ -2127,6 +2135,8 @@ const FIRST: { chapter: number; episode: number; id: string }[] = [
   { id: 'taena-merryweather', episode: 36, chapter: 210 },
   // The Eyrie (#1773).
   { id: 'oswell-kettleblack', episode: 35, chapter: 212 },
+  // Arya and the Hound (#2605).
+  { id: 'sally', episode: 33, chapter: 344 },
   // Essos and Meereen (#1778).
   { id: 'oznak-zo-pahl', episode: 33, chapter: 201 },
   // The Wall and beyond (#1776).

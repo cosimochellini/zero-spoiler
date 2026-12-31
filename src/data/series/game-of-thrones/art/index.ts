@@ -227,9 +227,14 @@ const GOBLET: Stroke[] = [
  * group (#1959) files no new character, and its sixth-stage stages,
  * Balon's, the Hound's, the Blackfish's and the three Freys', are drawn
  * already, in the files of the casts that first filed them (checked by
- * #1960). So every sixth-stage record has its own drawing and the
- * placeholder bust is gone. The houses and sworn bodies filed as factions
- * (#2024) are drawn in `factions.ts`.
+ * #1960). So every sixth-stage record has its own drawing. The seventh
+ * stage's Winterfell and North cast (#2561) is drawn in `north.ts` by
+ * #2562, its war in the south cast (#2570), Dickon Tarly, in `oldtown.ts`
+ * beside his father by #2571, and its named corpses (#2601), Weyland in
+ * `oldtown.ts` by #2565 and Sally, filed in `season-4.ts`, in
+ * `riverlands.ts` by #2568. So every seventh-stage record has its own
+ * drawing too. The houses and sworn bodies filed as factions (#2024) are
+ * drawn in `factions.ts`.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */

@@ -45,6 +45,7 @@ const RECORDS: {
     source: 'chapter',
     opens: 'captured',
   },
+  // Her book side, this stage's: the show's opens at 63 (#2599).
   {
     id: 'tyene-sand',
     episode: 42,
@@ -217,14 +218,19 @@ const STATUS_STEPS: {
 const UNITS: Unit[] = ['episode', 'chapter']
 
 /**
- * The records with a stage: Doran's pact (`STAGES` below), and the show's
+ * The records with a stage: Doran's pact (`STAGES` below), the show's
  * three deaths in "The Red Woman" (51), the sixth stage's, which
- * `thronesSeason6Dorne.test.ts` pins (#1962).
+ * `thronesSeason6Dorne.test.ts` pins (#1962), Obara's in "Stormborn"
+ * (62), the seventh stage's, which `thronesSeason7Pins.test.ts` pins
+ * (#2550), and Tyene's show drawing at "The Queen's Justice" (63), which
+ * `thronesTyeneShow.test.ts` pins (#2599).
  */
 const STAGED = new Set<string>([
   'doran-martell',
   'areo-hotah',
   'trystane-martell',
+  'obara-sand',
+  'tyene-sand',
 ])
 
 /** The fifth stage's last episode and chapter (#1834). */
@@ -300,7 +306,13 @@ describe('the fifth season’s Dorne cast', () => {
     },
   )
 
-  it.each(RECORDS.filter(({ source }) => source !== undefined))(
+  // Tyene's show side opens past the stage, at "The Queen's Justice" (63,
+  // #2599): `thronesTyeneShow.test.ts` pins it.
+  it.each(
+    RECORDS.filter(
+      ({ id, source }) => source !== undefined && id !== 'tyene-sand',
+    ),
+  )(
     'never opens the one-medium $id to a reader of the other',
     ({ id, source = 'episode' }) => {
       expect(slotOpen(id, otherAtTheEnd(source))).toBe(false)

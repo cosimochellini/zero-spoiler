@@ -375,6 +375,18 @@ export const season6: ThronesSaga = {
             en: 'Maester in House Bolton’s service until its defeat',
           },
         },
+        // Stage 7 (#2550), the show's alone: he brings Jon his letters at
+        // Winterfell, "Dragonstone" (episode 61). Chapter 344 only orders it.
+        // His affiliation stays "Formerly of House Bolton" (#2573).
+        {
+          episode: 61,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Maestro di Grande Inverno, al servizio di Jon Snow',
+            en: 'Maester of Winterfell, serving Jon Snow',
+          },
+        },
       ],
       log: {
         it: 'È il maestro dei Bolton a Grande Inverno. Dopo la morte di Myranda chiede a Ramsay Bolton se seppellirla o bruciarla, ma Ramsay ha altri piani per il corpo.',
@@ -1833,8 +1845,6 @@ export const season6: ThronesSaga = {
       revealedAtEpisode: 57,
       revealedAtChapter: 344,
       name: { it: 'Lyanna Mormont', en: 'Lyanna Mormont' },
-      // Lyanna Stark, Eddard’s late sister, is another woman.
-      shortNames: { drop: ['Lyanna'] },
       summary: {
         it: 'La giovanissima lady dell’Isola dell’Orso.',
         en: 'The young lady of Bear Island.',

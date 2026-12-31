@@ -278,6 +278,18 @@ export const CHIMERA_ANT_PHASE_3_DRAWINGS = {
   // episode 103, before she tells him her name in chapter 257. No
   // lettering on the pieces.
   'komugi': [
+    // Komugi’s star-shaped tufts and two low bunches over the gungi board.
+    {
+      d: 'M47 58 L28 48 L48 46 L33 27 L58 37 L53 15 L72 29 L81 7 L88 28 L108 12 L103 36 L128 24 L112 46 L133 49 L112 58 L102 72 L101 55 L88 62 L80 47 L72 62 L58 54 L56 73 Z',
+    },
+    {
+      d: 'M45 58 C26 47 20 60 6 54 Q6 85 21 86 L20 94 Q40 93 48 70 Z M115 58 C134 47 140 60 154 54 Q154 85 139 86 L140 94 Q120 93 112 70 Z',
+    },
+    {
+      d: 'M21 59 Q18 75 29 85 M34 58 Q29 69 39 78 M139 59 Q142 75 131 85 M126 58 Q131 69 121 78 M60 40 Q80 51 100 40',
+      role: 'soft',
+    },
+
     ...KOMUGI_BOARD,
     {
       d: 'M32 108 L79.4 130.9 M52 102 L70.4 110.9 M106.1 128.1 L110 130 M97.1 108.1 L104.9 111.9 M122 120.2 L130 124 M26.5 121 L70.5 107.8 M97.1 99.8 L106.5 97 M41 128 L73.8 118.2 M97 111.2 L105 108.8 M55.5 135 L79.5 127.8 M102.5 120.9 L109.9 118.7 M131.5 112.2 L135.5 111',

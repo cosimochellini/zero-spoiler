@@ -15,7 +15,9 @@ const { archive } = loadedSeries('game-of-thrones')
  * Every season with records: its heading's drawing and tint, and the last
  * episode and chapter of its stage, where a reader is still in it. Each
  * season draws its own landmark for the home page's frame (#1601); the
- * archive holds a season's drawing once it files a record (#1740).
+ * archive holds a season's drawing once it files a record (#1740). Season 7
+ * is the show's alone (#2548), so it has no chapter: a book reader at 344
+ * is still in season 6.
  */
 const SEASONS = [
   { id: 'season-1', tint: 'ocher', episode: 10, chapter: 73 },
@@ -24,6 +26,7 @@ const SEASONS = [
   { id: 'season-4', tint: 'wine', episode: 40, chapter: 225 },
   { id: 'season-5', tint: 'teal', episode: 50, chapter: 271 },
   { id: 'season-6', tint: 'vermilion', episode: 60, chapter: 344 },
+  { id: 'season-7', tint: 'wine', episode: 67 },
 ] as const
 
 /**
@@ -39,6 +42,7 @@ const OPENINGS = [
   { id: 'season-4', episode: 31, chapter: 197 },
   { id: 'season-5', episode: 41, chapter: 226 },
   { id: 'season-6', episode: 51, chapter: 278 },
+  { id: 'season-7', episode: 61, chapter: 344 },
 ] as const
 
 /** Each season after the first, its first episode and the season before. */
@@ -72,17 +76,26 @@ describe('the seasons’ headings', () => {
   })
 
   it.each(
-    SEASONS.flatMap((season) =>
-      (['episode', 'chapter'] as const).map((unit) => ({ ...season, unit })),
-    ),
-  )('frames a reader at the last $unit of $id in it', (season) => {
-    const { id, tint, unit } = season
+    SEASONS.flatMap((season) => {
+      const { episode, id, tint } = season
 
-    expect(homePage(reader(unit, season[unit])).saga.visual).toStrictEqual({
-      strokes: DRAWINGS[id],
-      tint,
-    })
-  })
+      // A season the show alone tells has no last chapter.
+      return [
+        { count: episode, id, tint, unit: 'episode' as const },
+        ...('chapter' in season ?
+          [{ count: season.chapter, id, tint, unit: 'chapter' as const }]
+        : []),
+      ]
+    }),
+  )(
+    'frames a reader at the last $unit of $id in it',
+    ({ count, id, tint, unit }) => {
+      expect(homePage(reader(unit, count)).saga.visual).toStrictEqual({
+        strokes: DRAWINGS[id],
+        tint,
+      })
+    },
+  )
 
   it('opens each heading at its season’s first episode and its first chapter', () => {
     expect(
@@ -125,31 +138,34 @@ describe('the seasons’ headings', () => {
   })
 })
 
-describe('the seventh season’s heading, before its first record', () => {
-  // Season 7 is the show's alone (#2548) and files no record yet (#2549),
-  // so the archive holds neither its heading nor its drawing, and a reader
-  // anywhere past season 6 is still framed in it. The child that files the
-  // season's first record drops this block; the steps are in
-  // `records/season-7.ts`.
-  it('holds no season-7 heading, page or drawing', () => {
-    expect(archive.arcs.map(({ id }) => id)).not.toContain('season-7')
-    expect(archive.drawings['season-7']).toBeUndefined()
+describe('the seventh season’s heading, the show’s alone', () => {
+  // Season 7 files only show records (#2548), so its heading is the show's:
+  // a book reader at the last chapter is still framed in season 6 and has
+  // no season-7 page (#2551).
+  it('frames a book reader at chapter 344 in season 6, with no season-7 page', () => {
+    const r = reader('chapter', 344)
+
+    expect(homePage(r).saga.visual).toStrictEqual({
+      strokes: DRAWINGS['season-6'],
+      tint: 'vermilion',
+    })
+    expect(arcPage('season-7', r)).toBeUndefined()
   })
 
-  it.each([
-    { unit: 'episode', count: 61 },
-    { unit: 'episode', count: 67 },
-    { unit: 'chapter', count: 344 },
-  ] as const)(
-    'frames a reader at $unit $count in season 6, with no season-7 page',
-    ({ unit, count }) => {
-      const r = reader(unit, count)
-
-      expect(homePage(r).saga.visual).toStrictEqual({
-        strokes: DRAWINGS['season-6'],
-        tint: 'vermilion',
-      })
-      expect(arcPage('season-7', r)).toBeUndefined()
-    },
-  )
+  it('frames a show reader at episode 60 in season 6 and at 61 in season 7', () => {
+    expect(homePage(reader('episode', 60)).saga.visual).toStrictEqual({
+      strokes: DRAWINGS['season-6'],
+      tint: 'vermilion',
+    })
+    expect(homePage(reader('episode', 61)).saga.visual).toStrictEqual({
+      strokes: DRAWINGS['season-7'],
+      tint: 'wine',
+    })
+    expect(
+      arcPage('season-7', reader('episode', 60))?.detail.slot.open,
+    ).not.toBe(true)
+    expect(arcPage('season-7', reader('episode', 61))?.detail.slot.open).toBe(
+      true,
+    )
+  })
 })

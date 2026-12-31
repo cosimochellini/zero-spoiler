@@ -355,26 +355,42 @@ export const GREED_ISLAND_DRAWINGS = {
   // he turns on Jispa in chapter 142 / episode 64. A cross-shaped symbol on
   // the cuff of his white cloak is in tint; the blast is open lines.
   'genthru': [
-    { d: 'M2 170 L34 128 M28 188 L58 150' },
-    { d: 'M34 128 Q52 132 58 150 Q42 148 34 128', role: 'soft' },
+    // Genthru’s high spikes and angular glasses above the open hand.
     {
-      d: 'M23 152 H29 V157 H34 V163 H29 V168 H23 V163 H18 V157 H23 Z',
-      role: 'accent',
+      d: 'M45 68 L34 23 L48 37 L46 12 L60 29 L66 7 L75 26 L88 5 L91 28 L109 10 L106 34 L124 20 L114 67 L106 48 L99 53 L89 44 L82 53 L69 46 L62 54 L54 49 Z',
     },
     {
-      d: 'M40 136 C44 128 46 126 48 126 C44 112 50 98 60 90 Q65 86 69 91 C66 100 66 108 72 110 L92 100',
+      d: 'M40 62 L75 71 L70 83 L48 77 Z M120 62 L85 71 L90 83 L112 77 Z M75 71 Q80 67 85 71',
     },
     {
-      d: 'M92 100 L128 76 Q134 74 135 80 L100 106 L140 88 Q146 87 146 93 L106 114 L142 104 Q147 104 146 109 L108 122 L136 120 Q140 121 138 125 L108 128',
+      d: 'M52 80 L70 101 L86 102 L106 81 M55 70 L63 76 M99 76 L107 69 M64 33 L67 41 M99 32 L95 43',
+      role: 'soft',
     },
-    { d: 'M56 148 Q86 140 108 128' },
-    { d: 'M70 128 Q84 120 98 112 M62 120 Q70 112 78 112', role: 'soft' },
-    {
-      d: 'M84 102 V80 M95 103 L107 86 M73 104 L61 88 M101 111 L119 104 M67 112 L51 106',
-      role: 'ambient',
-    },
-    { d: 'M90 92 l3 -4 M78 93 l-3 -4', role: 'ambient' },
-    { d: 'M10 176 l6 3 M18 166 l6 3', role: 'ambient' },
+    ...moved(
+      [
+        { d: 'M2 170 L34 128 M28 188 L58 150' },
+        { d: 'M34 128 Q52 132 58 150 Q42 148 34 128', role: 'soft' },
+        {
+          d: 'M23 152 H29 V157 H34 V163 H29 V168 H23 V163 H18 V157 H23 Z',
+          role: 'accent',
+        },
+        {
+          d: 'M40 136 C44 128 46 126 48 126 C44 112 50 98 60 90 Q65 86 69 91 C66 100 66 108 72 110 L92 100',
+        },
+        {
+          d: 'M92 100 L128 76 Q134 74 135 80 L100 106 L140 88 Q146 87 146 93 L106 114 L142 104 Q147 104 146 109 L108 122 L136 120 Q140 121 138 125 L108 128',
+        },
+        { d: 'M56 148 Q86 140 108 128' },
+        { d: 'M70 128 Q84 120 98 112 M62 120 Q70 112 78 112', role: 'soft' },
+        {
+          d: 'M84 102 V80 M95 103 L107 86 M73 104 L61 88 M101 111 L119 104 M67 112 L51 106',
+          role: 'ambient',
+        },
+        { d: 'M90 92 l3 -4 M78 93 l-3 -4', role: 'ambient' },
+        { d: 'M10 176 l6 3 M18 166 l6 3', role: 'ambient' },
+      ],
+      'translate(15 43) scale(0.78)',
+    ),
   ],
   // Jispa's black tank top, from his appearance in chapter 131, laid out
   // with its thickness and folds. It is really dark, so its front is

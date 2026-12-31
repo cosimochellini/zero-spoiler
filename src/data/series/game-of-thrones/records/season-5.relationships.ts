@@ -3659,6 +3659,45 @@ const dorne6 = {
   },
 } satisfies Record<string, Relationship>
 
+// The show's Tyene Sand (#2599), whose record opens in "The Queen's
+// Justice" (63): taken at sea in "Stormborn" (62), brought to Cersei, and
+// poisoned in her cell (Game of Thrones Wiki, Tyene Sand and both episodes).
+// The show's alone; chapter 344 only orders it.
+const dorne7 = {
+  tyeEllaria63: {
+    character: 'ellaria-sand',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Her mother, Oberyn’s paramour. Euron takes them both at sea, and Cersei has them chained to facing walls of a cell, too far apart to touch, so that Ellaria must watch her daughter die.',
+      it: 'La madre, l’amante di Oberyn. Euron le cattura entrambe in mare, e Cersei le fa incatenare alle pareti opposte di una cella, troppo lontane per toccarsi, perché Ellaria guardi morire la figlia.',
+    },
+  },
+  tyeOberyn63: {
+    character: 'oberyn-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Prince Oberyn Martell, killed by Ser Gregor Clegane in a trial by combat. In the cell, with the Mountain beside her, Cersei recalls how Oberyn died.',
+      it: 'Il principe Oberyn Martell, ucciso da ser Gregor Clegane in un processo per singolar tenzone. Nella cella, con la Montagna accanto, Cersei ricorda come è morto Oberyn.',
+    },
+  },
+  tyeCersei63: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen in King’s Landing, whose daughter Myrcella Ellaria poisoned with a kiss. Euron brings Tyene to her as a gift, and in the cell Cersei kisses Tyene with the same poison.',
+      it: 'La regina, ad Approdo del Re, la cui figlia Myrcella è stata avvelenata da Ellaria con un bacio. Euron le porta Tyene in dono, e nella cella Cersei bacia Tyene con lo stesso veleno.',
+    },
+  },
+  tyeEuron63: {
+    character: 'euron-greyjoy',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The ironborn whose fleet falls on his niece’s ships at sea. His men overpower Tyene below decks as she defends her mother, and he parades the two through King’s Landing to the Red Keep.',
+      it: 'L’uomo di ferro la cui flotta attacca in mare le navi della nipote. I suoi uomini sopraffanno Tyene sottocoperta mentre difende la madre, e lui le fa sfilare entrambe per Approdo del Re fino alla Fortezza Rossa.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -4659,6 +4698,18 @@ export const season5Relationships = {
         dorne6.tyeNymeria310,
         dorne6.tyeObara310,
         dorne.tyeOberyn228,
+      ],
+    },
+    // The show's, at her gate (#2599): "The Queen's Justice" (63).
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne7.tyeEllaria63,
+        dorne7.tyeOberyn63,
+        dorne7.tyeCersei63,
+        dorne7.tyeEuron63,
       ],
     },
   ],

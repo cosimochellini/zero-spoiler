@@ -747,6 +747,17 @@ export const DRAWINGS = {
   // Gon plays it at the end of episode 37 and of chapter 65; Ging is first
   // drawn in chapter 66.
   'ging-freecss': [
+    // Ging’s low wrapped cap and high scarf above the tape.
+    {
+      d: 'M30 54 Q12 34 36 22 Q69 5 119 23 Q151 35 127 56 L116 68 Q112 49 81 56 L38 71 Z',
+    },
+    {
+      d: 'M27 33 Q53 46 95 33 T134 36 M30 54 Q65 53 89 44 Q119 35 127 56',
+      role: 'soft',
+    },
+    { d: 'M39 69 L35 82 Q63 105 109 98 L128 75 L116 66 M38 79 Q76 90 116 68' },
+    { d: 'M54 91 Q88 97 117 80', role: 'soft' },
+
     { d: 'M26 112 H130 V170 H26 Z' },
     { d: 'M26 112 L36 104 H140 L130 112' },
     { d: 'M130 170 L140 162 V104' },
@@ -1693,7 +1704,7 @@ const kakinReturningRedrawn: Redrawings = {
       ...KAKIN,
       chapter: 347,
       value: [
-        ...DRAWINGS['ging-freecss'],
+        ...moved(DRAWINGS['ging-freecss'], 'translate(32 80) scale(0.6)'),
         { d: 'M10 58 H150', role: 'soft' },
         {
           d: 'M52 96 Q80 82 108 96 M40 84 Q80 62 120 84 M30 70 Q80 42 130 70 M22 54 Q80 22 138 54',

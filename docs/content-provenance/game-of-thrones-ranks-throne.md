@@ -158,3 +158,19 @@ ristretto".
   him to serve as Hand, and he has arrived.
 - No frame or line of any episode was viewed; page numbers of the books were not
   checked.
+
+## Season 7 (#2574)
+
+Episodes 61 to 67, the show's alone, move no seat. Every seat holds what "The
+Winds of Winter" (episode 60) left: Cersei on the throne, Qyburn her Hand and
+master of whisperers, the rest vacant.
+
+| Seat                 | Season 7                                                                       | Holding           | Pages read                                                                                                                                                                                                               |
+| -------------------- | ------------------------------------------------------------------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Monarch              | Cersei reigns through the season                                               | Cersei, unchanged | [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797)                                                                                                                                                 |
+| Hand                 | Qyburn stays her Hand; Tyrion is Daenerys's Hand, not the crown's              | Qyburn, unchanged | [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797), [Hand of the King](https://gameofthrones.fandom.com/index.php?oldid=749790), [Qyburn](https://gameofthrones.fandom.com/index.php?oldid=749126) |
+| Master of Coin       | Cersei names no one; the wiki lists the seat as unknown                        | vacant            | [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797), [Master of Coin](https://gameofthrones.fandom.com/index.php?oldid=743390)                                                                      |
+| Master of Whisperers | Qyburn, with the Hand                                                          | unchanged         | [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797), [Master of Whisperers](https://gameofthrones.fandom.com/index.php?oldid=742174)                                                                |
+| Master of Laws       | No one named                                                                   | vacant            | [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797)                                                                                                                                                 |
+| Master of Ships      | Euron commands Cersei's fleet from "The Queen's Justice" (63), no council seat | vacant            | [Master of Ships](https://gameofthrones.fandom.com/index.php?oldid=748551), [Euron Greyjoy](https://gameofthrones.fandom.com/index.php?oldid=748954), his `role` step at 63                                              |
+| Grand Maester        | No one named after Pycelle                                                     | vacant            | [Grand Maester](https://gameofthrones.fandom.com/index.php?oldid=726973), [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797)                                                                       |

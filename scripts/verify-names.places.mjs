@@ -100,6 +100,8 @@ export const PLACE_ITALIAN_TITLES = {
     'rhoyne': `${PLACES}#Rhoyne`,
     // #1941: the sixth stage's places.
     'chroyane': `${PLACES}#Chroyane`,
+    // #2551: the seventh stage's places.
+    'dragonpit': `${PLACES}#La Fossa del Drago`,
   },
 }
 

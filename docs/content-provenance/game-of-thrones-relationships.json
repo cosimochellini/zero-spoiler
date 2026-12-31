@@ -45,7 +45,13 @@
         "got-en-Blood_of_My_Blood-740222.json",
         "got-en-No_One-740224.json",
         "got-en-Battle_of_the_Bastards-740225.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -170,7 +176,12 @@
         "got-en-Mother's_Mercy-748545.json",
         "got-en-The_Red_Woman-748678.json",
         "got-en-Book_of_the_Stranger-748989.json",
-        "got-en-The_Door-740221.json"
+        "got-en-The_Door-740221.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -480,7 +491,14 @@
         "got-en-The_Door-740221.json",
         "got-en-The_Broken_Man-740223.json",
         "got-en-Battle_of_the_Bastards_(episode)-736907.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -641,7 +659,14 @@
         "got-en-The_Red_Woman-748678.json",
         "got-en-Oathbreaker-740219.json",
         "got-en-Blood_of_My_Blood-740222.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json",
+        "got-en-Gilly-728141.json",
+        "got-en-Jorah_Mormont-748752.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1250,7 +1275,14 @@
         "got-en-The_Broken_Man-740223.json",
         "got-en-Battle_of_the_Bastards_(episode)-736907.json",
         "got-en-The_Winds_of_Winter-748970.json",
-        "got-en-Lyanna_Mormont-748950.json"
+        "got-en-Lyanna_Mormont-748950.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1332,7 +1364,13 @@
         "got-en-The_Broken_Man-740223.json",
         "got-en-No_One-740224.json",
         "got-en-The_Winds_of_Winter-748970.json",
-        "got-en-Lady_Crane-728010.json"
+        "got-en-Lady_Crane-728010.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1401,7 +1439,11 @@
         "got-en-Oathbreaker-740219.json",
         "got-en-The_Door-740221.json",
         "got-en-Blood_of_My_Blood-740222.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1479,7 +1521,8 @@
         "got-en-The_Kingsroad-743072.json",
         "got-en-Arya_Stark-735758.json",
         "got-en-Sansa_Stark-735757.json",
-        "iaf-en-Sansa_I_-_A_Game_of_Thrones-24668.json"
+        "iaf-en-Sansa_I_-_A_Game_of_Thrones-24668.json",
+        "got-en-Stormborn-740228.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1599,7 +1642,10 @@
         "got-en-Book_of_the_Stranger-748989.json",
         "got-en-The_Door-740221.json",
         "got-en-The_Broken_Man-740223.json",
-        "got-en-Battle_of_the_Bastards-740225.json"
+        "got-en-Battle_of_the_Bastards-740225.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1944,7 +1990,11 @@
         "got-en-Robett_Glover-728143.json",
         "iaf-en-Robett_Glover-27280.json",
         "got-en-The_Broken_Man-740223.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Yohn_Royce-748395.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2167,7 +2217,10 @@
         "got-en-The_Red_Woman-748678.json",
         "got-en-Home-740218.json",
         "got-en-Book_of_the_Stranger-748989.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2248,7 +2301,13 @@
         "got-en-No_One-740224.json",
         "got-en-Battle_of_the_Bastards-740225.json",
         "got-en-The_Winds_of_Winter-748970.json",
-        "got-en-Tyrion_Lannister-748952.json"
+        "got-en-Tyrion_Lannister-748952.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2531,7 +2590,9 @@
         "got-en-The_Dance_of_Dragons_(episode)-736904.json",
         "got-en-The_Red_Woman-748678.json",
         "got-en-The_Broken_Man-740223.json",
-        "got-en-No_One-740224.json"
+        "got-en-No_One-740224.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2709,7 +2770,14 @@
         "got-en-Book_of_the_Stranger-748989.json",
         "got-en-The_Door-740221.json",
         "got-en-Battle_of_the_Bastards_(episode)-736907.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2757,7 +2825,10 @@
         "got-en-Oathbreaker-740219.json",
         "got-en-The_Door-740221.json",
         "got-en-No_One-740224.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-Eastwatch-740233.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3402,7 +3473,12 @@
         "got-en-The_Mountain_and_the_Viper-741423.json",
         "got-en-The_Wars_To_Come-740202.json",
         "got-en-Book_of_the_Stranger-748989.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json",
+        "got-en-Yohn_Royce-748395.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3490,7 +3566,11 @@
         "got-en-The_Broken_Man-740223.json",
         "got-en-No_One-740224.json",
         "got-en-The_Red_Woman-748678.json",
-        "got-en-The_Door-740221.json"
+        "got-en-The_Door-740221.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3596,7 +3676,8 @@
         "got-en-Valar_Morghulis-740176.json",
         "got-en-Dark_Wings,_Dark_Words-740180.json",
         "got-en-Walk_of_Punishment_(episode)-737648.json",
-        "got-en-Mockingbird-740196.json"
+        "got-en-Mockingbird-740196.json",
+        "got-en-Stormborn-740228.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3969,7 +4050,11 @@
         "got-en-Mother's_Mercy-748545.json",
         "got-en-Oathbreaker-740219.json",
         "got-en-Blood_of_My_Blood-740222.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Samwell_Tarly-736846.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4120,7 +4205,9 @@
         "got-en-Home-740218.json",
         "got-en-Book_of_the_Stranger-748989.json",
         "got-en-The_Broken_Man-740223.json",
-        "got-en-Battle_of_the_Bastards-740225.json"
+        "got-en-Battle_of_the_Bastards-740225.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4231,7 +4318,10 @@
         "got-en-The_Door-740221.json",
         "got-en-Blood_of_My_Blood-740222.json",
         "got-en-The_Winds_of_Winter-748970.json",
-        "got-en-Meera_Reed-749525.json"
+        "got-en-Meera_Reed-749525.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-The_Queen's_Justice-746359.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4640,7 +4730,9 @@
         "got-en-Oathbreaker-740219.json",
         "got-en-Book_of_the_Stranger-748989.json",
         "got-en-Battle_of_the_Bastards_(episode)-736907.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4693,7 +4785,11 @@
         "got-en-Book_of_the_Stranger-748989.json",
         "got-en-The_Broken_Man-740223.json",
         "got-en-Battle_of_the_Bastards_(episode)-736907.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4827,7 +4923,11 @@
         "got-en-No_One-740224.json",
         "got-en-The_Red_Woman-748678.json",
         "got-en-Book_of_the_Stranger-748989.json",
-        "got-en-The_Door-740221.json"
+        "got-en-The_Door-740221.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4949,7 +5049,9 @@
         "got-en-Book_of_the_Stranger-748989.json",
         "got-en-No_One-740224.json",
         "got-en-Battle_of_the_Bastards-740225.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Spoils_of_War-740232.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4994,7 +5096,9 @@
         "got-en-Book_of_the_Stranger-748989.json",
         "got-en-No_One-740224.json",
         "got-en-Battle_of_the_Bastards-740225.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -5101,7 +5205,9 @@
         "got-en-Blood_of_My_Blood-740222.json",
         "got-en-The_Broken_Man-740223.json",
         "got-en-The_Winds_of_Winter-748970.json",
-        "got-en-Ellaria_Sand-742089.json"
+        "got-en-Ellaria_Sand-742089.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -5999,7 +6105,14 @@
       }
     },
     "tyene-sand": {
-      "sources": ["iaf-en-Tyene_Sand-27059.json"],
+      "sources": [
+        "iaf-en-Tyene_Sand-27059.json",
+        "got-en-Tyene_Sand-736931.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-Ellaria_Sand-742089.json",
+        "got-en-Euron_Greyjoy-748954.json"
+      ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
@@ -6404,7 +6517,11 @@
         "got-en-The_Red_Woman-748678.json",
         "got-en-Home-740218.json",
         "got-en-Battle_of_the_Bastards_(episode)-736907.json",
-        "got-en-Wolkan-728645.json"
+        "got-en-Wolkan-728645.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ]
     },
     "harald-karstark": {
@@ -6419,7 +6536,9 @@
         "got-en-The_Broken_Man-740223.json",
         "got-en-The_Winds_of_Winter-748970.json",
         "got-en-Lyanna_Mormont-748950.json",
-        "got-en-Wyman_Manderly-739879.json"
+        "got-en-Wyman_Manderly-739879.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Stormborn-740228.json"
       ]
     },
     "barbrey-dustin": {
@@ -6506,7 +6625,12 @@
       "sources": [
         "got-en-Blood_of_My_Blood-740222.json",
         "got-en-Randyll_Tarly-731311.json",
-        "iaf-en-Randyll_Tarly-27053.json"
+        "iaf-en-Randyll_Tarly-27053.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Dickon_Tarly-736325.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -6529,10 +6653,48 @@
           "https://awoiaf.westeros.org/index.php/Jack_Bulwer"
         ]
       }
+    },
+    "ned-umber": {
+      "sources": [
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Ned_Umber-743976.json",
+        "got-en-Stormborn-740228.json"
+      ]
+    },
+    "lyanna-stark": {
+      "sources": [
+        "got-en-The_Dragon_and_the_Wolf-748723.json",
+        "got-en-Lyanna_Stark-748777.json",
+        "got-en-Rhaegar_Targaryen-750352.json",
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Winter_Is_Coming-740149.json"
+      ]
+    },
+    "rhaegar-targaryen": {
+      "sources": [
+        "got-en-The_Dragon_and_the_Wolf-748723.json",
+        "got-en-Rhaegar_Targaryen-750352.json",
+        "got-en-Lyanna_Stark-748777.json",
+        "got-en-Winter_Is_Coming-740149.json"
+      ]
+    },
+    "dickon-tarly": {
+      "sources": [
+        "got-en-Dickon_Tarly-736325.json",
+        "got-en-Randyll_Tarly-731311.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Sack_of_Highgarden-733771.json"
+      ]
     }
   },
   "omitted": {
-    "preston-greenfield": "A book-only knight filed for his Kingsguard seat on the ranks page (#2507). He is a guard at court in a few scenes and dies in the riot, so he has no relationships to author."
+    "preston-greenfield": "A book-only knight filed for his Kingsguard seat on the ranks page (#2507). He is a guard at court in a few scenes and dies in the riot, so he has no relationships to author.",
+    "weyland": "A show-only maester filed as a named corpse (#2601). He is seen once, already dead, on the archmaester's table at the Citadel, so he has no relationships to author.",
+    "sally": "A show-only farmer's daughter filed as a named corpse (#2601). She is seen in one scene of season 4, where Arya and Sandor spend a night at her father's farm, and then dead in season 7; her father has no record, so she has no relationships to author."
   },
   "pending": {}
 }

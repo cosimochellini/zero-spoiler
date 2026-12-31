@@ -275,12 +275,15 @@ export function datedArchive({
     // The line under the name: a single role as filed, or the latest step
     // reached, gated like every other entry. A record lifted by hand before
     // the reader reaches it reads its first step, which opens on the record
-    // itself: what a single role would have said.
+    // itself: what a single role would have said, in a medium the reader
+    // has: the first step that medium tells, never one only the other
+    // tells (#2599).
     roleOf: (at, owner) => {
       const role = filed.roleOf(owner)
 
       return Array.isArray(role) ?
-          (latestOf(at, owner, 'role') ?? role[0]?.value)
+          (latestOf(at, owner, 'role')
+            ?? datedOf(owner, 'role').find(({ gate }) => at.has(gate))?.value)
         : role
     },
     nativesOf: (id) => natives.get(id) ?? [],

@@ -209,7 +209,8 @@ export interface PageReaderOptions {
  * archive is that source's copy with its handles marked (`markedCopy`), so
  * "Show anyway" resolves them in the same copy. An id the series does not
  * file falls back to the plain null reader, under which the page is not
- * found.
+ * found. A record both media tell whose page is drawn in one medium
+ * (`pageSourceOf`, #2599) is drawn the same way, in that medium.
  */
 export function pageReader(
   archive: SeriesArchive,
@@ -265,9 +266,10 @@ export function debutReader(entity: Entity, r: Reader): Reader {
     })
   }
 
-  const teller = soleTellerOf(entity)
+  // One the other medium has not told yet, or one whose page is one medium's.
+  const drawnIn = soleTellerOf(entity) ?? r.archive.pageSourceOf(entity)
   const sources: [Source, ...Source[]] =
-    teller === undefined ? ['episode', 'chapter'] : [teller]
+    drawnIn === undefined ? ['episode', 'chapter'] : [drawnIn]
   const unit =
     sources.find((candidate) => {
       const own = arcTableOf(r.archive).at(
@@ -379,7 +381,9 @@ export function pageUnit(r: Reader): PageUnit {
 /**
  * The point `pageReader` draws a page at for a reader with no bookmark: a
  * record page's record (`id`) at its first appearance, a list at the end of
- * the series' demo. A record of one source only keeps its `source`.
+ * the series' demo. A record of one source only keeps its `source`; one
+ * both media tell whose page is drawn in one medium (`pageSourceOf`, the
+ * books for a record with a log of each medium's own, #2599) is given it.
  * `undefined` for an id the series does not file, whose page is then not
  * found.
  */
@@ -387,9 +391,19 @@ export function pointOf(
   archive: SeriesArchive,
   id?: string,
 ): Gated | undefined {
-  return id === undefined ?
-      demoPoint(archive.series)
-    : recordOf(withFeatures(archive), id)
+  if (id === undefined) {
+    return demoPoint(archive.series)
+  }
+  const reader = withFeatures(archive)
+  const entity = reader.getEntity(id)
+  const source =
+    entity === undefined || entity.source !== undefined ?
+      undefined
+    : reader.pageSourceOf(entity)
+
+  return entity === undefined || source === undefined ?
+      recordOf(reader, id)
+    : { ...entity, source }
 }
 
 /** The end of a series' demo: its last episode, chapter and film. */

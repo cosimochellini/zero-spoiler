@@ -222,18 +222,33 @@ function frozenTexts(
   ]
 
   return dossiers.flatMap((dossier) => {
+    const media = logMedia(dossier)
+
     return (
       Object.entries(dossier ?? {})
         // A gated field filed as a single value (a role no story changes) is
         // frozen like any other.
         .filter(([field, value]) => !gated.has(field) || !Array.isArray(value))
         .flatMap(([field, value]) =>
-          textsIn(value, field).map(({ path, text }) =>
-            frozen(owner, path, text),
-          ),
+          textsIn(value, field).map(({ path, text }) => ({
+            ...frozen(owner, path, text),
+            ...(media[field] !== undefined && { source: media[field] }),
+          })),
         )
     )
   })
+}
+
+/**
+ * The one medium each log of a dossier is read in, when it files an
+ * `episodeLog`: that one the show's, its `log` the books' (#2599).
+ */
+function logMedia(
+  dossier: object | undefined,
+): Partial<Record<string, Source>> {
+  return dossier !== undefined && 'episodeLog' in dossier ?
+      { episodeLog: 'episode', log: 'chapter' }
+    : {}
 }
 
 /**

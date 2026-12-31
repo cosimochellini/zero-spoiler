@@ -324,6 +324,14 @@ export interface CharacterDossier<V extends Vocabulary = Vocabulary> {
    */
   chronicle?: Timeline<Story>
   epithet?: Timeline<LocalizedText>
+  /**
+   * The log an episode reader reads in place of `log`, which is then the
+   * chapter reader's alone: for a record both media tell whose two gates
+   * open on scenes the other medium lacks (Tyene Sand, #2599). Frozen at the
+   * record's episode gate, as `log` is at its own. Each copy of the archive
+   * keeps only its reader's (`~/data/source`).
+   */
+  episodeLog?: LocalizedText
   log: LocalizedText
   origin?: Origin[]
   /**
@@ -456,6 +464,14 @@ export interface PlaceDossier<V extends Vocabulary = Vocabulary> {
    * than the place stays under fog on the place's own page.
    */
   filedHere: string[]
+  /**
+   * The one medium a record in `filedHere` is met here in, by its id, when
+   * its record both media tell but only one meets it here: the books meet
+   * Tyene Sand at Sunspear, the show never does (#2599). The other medium's
+   * copy of the archive leaves the record out of `filedHere`
+   * (`~/data/source`).
+   */
+  filedHereIn?: Record<string, Source>
   /**
    * The times the story comes back after the place's own arc: the crew, or
    * one of them, on screen there again, or a scene there that moves the

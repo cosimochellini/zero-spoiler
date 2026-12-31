@@ -7,6 +7,8 @@ import {
 } from '~/data/art/stroke'
 import { circle, dots, ellipse, SEA, shadow } from '~/lib/svg/primitives'
 
+import { DRAGON_SIGIL } from './essos'
+
 /**
  * A riding saddle in 3/4, its seat, pommel and flap, the stirrup hanging
  * from it. The far side of the flap is hatched; the accent is the stirrup.
@@ -923,12 +925,117 @@ const SUNBURST_LETTER: Stroke[] = [
 ]
 
 /**
+ * Ned Umber: a shield in 3/4 with the show's Umber sigil, four manacles
+ * chained to one ring, and below it the sword he draws as he kneels to Jon
+ * and swears fealty to the Starks again in "Dragonstone" (episode 61). The
+ * show's alone. The sigil is the show's, not the books' giant in chains,
+ * and it is not Greatjon's hanging chains: the shield carries it. The sword's
+ * size and shape are drawn by eye. The side that turns away is hatched;
+ * the accent is the ring, enlarged to read at 56 px.
+ */
+const UMBER_OATH: Stroke[] = [
+  { d: 'M40 30 Q80 22 116 30 V84 Q114 114 78 138 Q42 114 40 84 Z' },
+  {
+    d: 'M46 36 Q80 29 110 36 V83 Q108 108 78 130 Q48 108 46 83 Z',
+    role: 'soft',
+  },
+  { d: 'M116 30 L124 35 V87 Q121 118 84 142 L78 138' },
+  {
+    d: 'M118 46 l4 -4 M118 62 l4 -4 M118 78 l4 -4 M116 96 l4 -4 M110 112 l4 -4 M100 126 l4 -4',
+    role: 'ambient',
+  },
+  { d: circle(78, 74, 9), role: 'accent' },
+  {
+    d: `${circle(69, 65, 2.5)} ${circle(64, 60, 2.5)} ${circle(87, 65, 2.5)} ${circle(92, 60, 2.5)} ${circle(69, 83, 2.5)} ${circle(64, 88, 2.5)} ${circle(87, 83, 2.5)} ${circle(92, 88, 2.5)}`,
+  },
+  {
+    d: 'M62 58 a6 6 0 1 0 -8 -8 M94 58 a6 6 0 1 1 8 -8 M62 90 a6 6 0 1 1 -8 8 M94 90 a6 6 0 1 0 8 8',
+  },
+  { d: `${circle(30, 152, 4)} M34 150 H44 M34 154 H44` },
+  { d: 'M45 145 V159' },
+  { d: 'M46 149 H120 L130 152 L120 155 H46', role: 'soft' },
+  { d: 'M48 152 H118' },
+  shadow(80, 162, 54),
+]
+
+/**
+ * Lyanna Stark: the crown of winter roses, "blue with frost", that Rhaegar
+ * lays in her lap at Harrenhal, as Littlefinger tells Sansa beside her
+ * statue in "Sons of the Harpy" (episode 44). The record opens in "The
+ * Dragon and the Wolf" (episode 67), already dead, so the drawing is what
+ * she left. The show's alone. The wreath lies in 3/4, five roses (two at
+ * the back, three in front) with a pair of leaves between each two; eight
+ * smaller ones closed into a ring of beads at 56 px (#2575). The rose
+ * count is drawn by eye. Its far side is hatched; the accent is the curl
+ * at each rose's heart.
+ */
+const WINTER_ROSES: Stroke[] = [
+  {
+    d: 'M120.8 109.1 A48 21 0 0 1 92.9 118.2 M67.1 118.2 A48 21 0 0 1 39.2 109.1 M32.1 99.6 A48 21 0 0 1 44.8 83.7 M59.9 78.9 A48 21 0 0 1 100.1 78.9 M115.2 83.7 A48 21 0 0 1 127.9 99.6',
+  },
+  { d: 'M48.1 94.6 A34 10 0 0 1 111.9 94.6', role: 'soft' },
+  {
+    d: 'M80 108.8 Q89.4 107.9 91.3 115.8 Q95.2 123.2 87 127.3 Q80 132.8 73 127.3 Q64.8 123.2 68.7 115.8 Q70.6 107.9 80 108.8 Z M34.3 95.5 Q42.6 94.7 44.3 101.7 Q47.7 108.2 40.5 111.8 Q34.3 116.6 28.2 111.8 Q21 108.2 24.4 101.7 Q26.1 94.7 34.3 95.5 Z M125.7 95.5 Q133.9 94.7 135.6 101.7 Q139 108.2 131.8 111.8 Q125.7 116.6 119.5 111.8 Q112.3 108.2 115.7 101.7 Q117.4 94.7 125.7 95.5 Z M51.8 73.6 Q58.6 73 59.9 78.7 Q62.7 84.1 56.8 87 Q51.8 90.9 46.8 87 Q40.8 84.1 43.7 78.7 Q45 73 51.8 73.6 Z M108.2 73.6 Q115 73 116.3 78.7 Q119.2 84.1 113.2 87 Q108.2 90.9 103.2 87 Q97.3 84.1 100.1 78.7 Q101.4 73 108.2 73.6 Z',
+  },
+  {
+    d: 'M72.2 119.6 Q80 128.8 87.8 119.6 M27.5 105 Q34.3 113.1 41.2 105 M118.8 105 Q125.7 113.1 132.5 105 M46.2 81.5 Q51.8 88 57.4 81.5 M102.6 81.5 Q108.2 88 113.8 81.5',
+    role: 'soft',
+  },
+  {
+    d: 'M74.8 118.4 a5.2 4.2 0 1 1 5.2 4.2 a2.6 2.1 0 1 1 2.6 -2.1 M29.7 103.9 a4.6 3.7 0 1 1 4.6 3.7 a2.3 1.9 0 1 1 2.3 -1.9 M121 103.9 a4.6 3.7 0 1 1 4.6 3.7 a2.3 1.9 0 1 1 2.3 -1.9 M48 80.6 a3.8 3.1 0 1 1 3.8 3.1 a1.9 1.5 0 1 1 1.9 -1.5 M104.4 80.6 a3.8 3.1 0 1 1 3.8 3.1 a1.9 1.5 0 1 1 1.9 -1.5',
+    role: 'accent',
+  },
+  {
+    d: 'M108.2 115 Q102.3 117.8 102.5 124.4 Q108.5 121.6 108.2 115 M108.2 115 Q111.8 120.5 118.3 119.4 Q114.7 113.9 108.2 115 M51.8 115 Q45.3 113.9 41.7 119.4 Q48.2 120.5 51.8 115 M51.8 115 Q51.5 121.6 57.5 124.4 Q57.7 117.8 51.8 115 M34.3 91.5 Q37.5 85.7 33.4 80.5 Q30.3 86.3 34.3 91.5 M34.3 91.5 Q28.2 89.1 23.6 93.8 Q29.7 96.2 34.3 91.5 M80 77 Q86.5 76.1 88.3 69.7 Q81.8 70.7 80 77 M80 77 Q78.2 70.7 71.7 69.7 Q73.5 76.1 80 77 M125.7 91.5 Q130.3 96.2 136.4 93.8 Q131.8 89.1 125.7 91.5 M125.7 91.5 Q129.7 86.3 126.6 80.5 Q122.5 85.7 125.7 91.5',
+    role: 'soft',
+  },
+  { d: 'M62 85 l4 -4 M76 83 l4 -4 M90 83 l4 -4', role: 'ambient' },
+]
+
+/**
+ * Rhaegar Targaryen: a portrait with no face, the long silver hair parted
+ * at the middle and falling past his shoulders, a high collar and the dragon
+ * of his house on his tunic, as he is seen marrying Lyanna in Bran's
+ * vision in "The Dragon and the Wolf" (episode 67), his first sight.
+ * Littlefinger recalls "that silver hair" in "Sons of the Harpy" (episode
+ * 44). The wiki's note on episode 67 says his costume appears to reuse
+ * Viserys's, sigil included; it is barely visible on screen and shown in
+ * publicity photos. The collar and the centre parting are drawn by eye.
+ * The show's alone. The dark tunic's sides are
+ * hatched; the accent is the dragon, at 0.6 of Viserys's banner's so its
+ * heads and wings separate at 56 px (#2575).
+ */
+const SILVER_HAIR: Stroke[] = [
+  {
+    d: 'M67 44 Q68 32 80 30 Q92 32 93 44 V58 Q92 72 80 78 Q68 72 67 58 Z',
+    role: 'soft',
+  },
+  {
+    d: 'M57 46 Q58 22 80 21 Q102 22 103 46 Q105 80 110 112 L104 107 L100 115 L96 104 M57 46 Q55 80 50 112 L56 107 L60 115 L64 104',
+  },
+  {
+    d: 'M80 21 V28 M80 28 Q68 30 65 44 Q63 76 64 104 M80 28 Q92 30 95 44 Q97 76 96 104 M61 40 Q59 74 57 106 M99 40 Q101 74 103 106',
+    role: 'soft',
+  },
+  { d: 'M70 80 L69 92 Q80 97 91 92 L90 80' },
+  { d: 'M52 102 Q38 106 34 124 L31 150 M108 102 Q122 106 126 124 L129 150' },
+  {
+    d: 'M37 132 l6 -6 M35 144 l6 -6 M123 132 l-6 -6 M125 144 l-6 -6',
+    role: 'ambient',
+  },
+  ...moved(DRAGON_SIGIL, 'translate(80 122) scale(0.6) translate(-80 -92)'),
+  { d: 'M24 150 H136', role: 'ambient' },
+]
+
+/**
  * The first season's northern household and bannermen (#1054), the second
  * stage's Winterfell and northern cast (#1473), the third stage's Myranda
  * (#1649), the fourth stage's Coldhands and three-eyed crow, Bran's road
  * beyond the Wall (#1760), the fifth stage's Walda Frey (#1846, drawn by
  * #1854), the sixth stage's Winterfell and North cast (#1949, drawn by
- * #1950) and its Night King (#1951, drawn by #1952), keyed by record id.
+ * #1950) and its Night King (#1951, drawn by #1952), and the seventh
+ * stage's Winterfell and North cast (#2561, drawn by #2562), keyed by record
+ * id.
  */
 export const NORTH_DRAWINGS = {
   'hullen': HULLEN,
@@ -971,6 +1078,15 @@ export const NORTH_DRAWINGS = {
   'wylla-manderly': GREEN_BRAID,
   'barbrey-dustin': DUSTIN_BANNER,
   'arnolf-karstark': [...SUNBURST_LETTER, shadow(80, 146, 58)],
+  'ned-umber': UMBER_OATH,
+  'lyanna-stark': [
+    ...moved(
+      WINTER_ROSES,
+      'translate(80 104) scale(1.18 1.3) translate(-80 -100)',
+    ),
+    shadow(80, 146, 62),
+  ],
+  'rhaegar-targaryen': SILVER_HAIR,
 } satisfies Drawings
 
 /** The northern household drawn again later in the story. */

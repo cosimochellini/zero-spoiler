@@ -45,7 +45,12 @@ gates.
   manga thresholds. Records exclusive to the other source are absent, including
   from counts and handles. Facts exclusive to it stay closed
   (`src/data/source.ts`). Film bookmarks, on a series with films, read film
-  thresholds; a record or fact with no film number is absent for them.
+  thresholds; a record or fact with no film number is absent for them. On a
+  record both media tell, the episode copy reads `episodeLog` as its `log` and
+  the chapter copy keeps the books' `log`; a place's `filedHereIn` names the one
+  medium it meets such a record in. An entry only the books tell keeps its own
+  episode, which only orders it: the record's show gate does not reach a book
+  reader (`gateOf` in `src/data/chapterTable.ts`).
 - Without a bookmark, `reveal` opens no records. Onboarding receives the series'
   bounded demo, with every record and dated fact inside both limits. Trial
   cookies are restricted to that demo and yield to a saved bookmark. The hub's
@@ -75,10 +80,13 @@ gates.
   resolves a marked handle in the copy it names (`liftReader`); under a bookmark
   a marked handle is no handle and fails closed. A page about a record only the
   manga or the books tell says so (`detail.unit`), and the browser prints its
-  thresholds, and opens the bookmark form, in chapters. Lists keep the null
-  copy. A bookmark or a trial gets its own reader, unchanged. Each such payload
-  says so (`reads: 'page'`, `reads: 'list'` for a list keyed by a word that is
-  no record id, or `reads: 'band'` for an arc's or a faction page's bands, in
+  thresholds, and opens the bookmark form, in chapters. A record both media tell
+  whose log is each medium's own (`episodeLog` beside `log`, #2599) is drawn the
+  same way, in the books (`pageSourceOf` in `src/data/features.ts`): the null
+  copy leaves it out and never serves either log. Lists keep the null copy. A
+  bookmark or a trial gets its own reader, unchanged. Each such payload says so
+  (`reads: 'page'`, `reads: 'list'` for a list keyed by a word that is no record
+  id, or `reads: 'band'` for an arc's or a faction page's bands, in
   `src/server/archive/payloads.server.ts`, hence its `drawnAt`), and the leak
   sweep reads every key of it with no bookmark, in both locales, held to both of
   its points, or, for a record of one source only, to the one bookmark of its
@@ -562,16 +570,16 @@ Ramsay's bed and House Bolton in the show. Ramsay and Theon keep the id and name
 they open with.
 
 The Wall and beyond (#1752) adds Karl Tanner, the show's alone and the stage's
-first record in the show; Coldhands and Cotter Pyke, the books' alone; the
-Three-Eyed Raven, filed under the books' "three-eyed crow" with his show name
-for an episode reader and his book gate in _A Dance with Dragons_ (#852); and
-Mag the Mighty, filed in `records/season-3.ts` because his book gate is stage
-3's. It steps Mance Rayder (captured), Tormund (captured, in the show), Val and
-the Lord of Bones (captured, in the books), Jon Snow (held in an ice cell in the
-books, Lord Commander at site chapter 223 and episode 42), Alliser Thorne
-(acting Lord Commander, in the show), Janos Slynt (a brother at Castle Black),
-Gilly, and Bran's party at Craster's Keep and in the cave. Styr stays the books'
-alone: no line read says his name on screen.
+first record in the show until #2601 filed Sally at 33; Coldhands and Cotter
+Pyke, the books' alone; the Three-Eyed Raven, filed under the books' "three-eyed
+crow" with his show name for an episode reader and his book gate in _A Dance
+with Dragons_ (#852); and Mag the Mighty, filed in `records/season-3.ts` because
+his book gate is stage 3's. It steps Mance Rayder (captured), Tormund (captured,
+in the show), Val and the Lord of Bones (captured, in the books), Jon Snow (held
+in an ice cell in the books, Lord Commander at site chapter 223 and episode 42),
+Alliser Thorne (acting Lord Commander, in the show), Janos Slynt (a brother at
+Castle Black), Gilly, and Bran's party at Craster's Keep and in the cave. Styr
+stays the books' alone: no line read says his name on screen.
 
 The stage's places (#1743) add the Saltpans, where the books' Arya finds her
 ship, and three places both media name and neither visits, each with its own
@@ -602,10 +610,13 @@ Redwyne (242, books only) is filed later with the Iron Throne's ranks (#2506),
 master of ships from 326.
 
 The Dorne group (#1843) files Doran Martell and Obara Sand in both media
-(episode 44, chapter 228) and Areo Hotah (46, 228); Trystane Martell in the show
-alone (46); and Arianne Martell, Nymeria and Tyene Sand (228) and Gerold Dayne
-(247) in the books alone. Its drawings are in `art/dorne.ts` (#1851); its one
-stage is Areo Hotah's show weapon at the show's gate. Its inventory is
+(episode 44, chapter 228), Areo Hotah (46, 228) and Tyene Sand (63 / 228,
+`unanchored`, #2599); Trystane Martell in the show alone (46); and Arianne
+Martell and Nymeria Sand (228) and Gerold Dayne (247) in the books alone. Its
+drawings are in `art/dorne.ts` (#1851). `dorneRedrawn` stages Doran's pact (49 /
+266, the books') and his chair (51, the show's), Areo Hotah's longaxe (51),
+Trystane's sword (51), Obara's spear (62) and Tyene's daggers (63), each show
+stage the show's alone. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-dorne.md`.
 
 The Braavos group (#1844) files Arya's people in the city: the waif (book-only,
@@ -798,7 +809,68 @@ The seventh stage, season 7 (episodes 61–67), is being filed under #2548 in
 books, so every record and step it files is the show's alone
 (`source: 'episode'`), with chapter 344 only to order it, and it has no
 chronicles. The heading's drawing, a ship at sea, is in `art/seasons.ts` and
-stays out of the archive until the season files a record (#2549).
+stayed out of the archive until the season filed its first record (#2549). Every
+record is the show's, so its heading is too: a book reader never meets it, and
+chapter 344 stays season 6's.
+
+The stage's places (#2551) add the one place season 7 first visits and names:
+the Dragonpit, named by a soldier in episode 61 and visited at the summit of
+episode 67, with its own drawing and a point on the map. Casterly Rock,
+Highgarden and Eastwatch, filed as named only, take their first visits (63, 63
+and 65) as show-only `visits` entries. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-places.md`.
+
+Its Dragonstone group (#2555) files no new character. Qhono and Harrag, its only
+unfiled named characters, stay pending: no page read shows either name said
+aloud or in a caption. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-dragonstone.md`.
+
+Its King's Landing group (#2558) files no new character either. Tycho Nestoris,
+its only unfiled named newcomer, stays pending: no page read shows his name said
+aloud or in a caption. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-kings-landing.md`.
+
+Its Oldtown and Citadel group (#2564) files no new character either; Weyland is
+filed later as a named corpse (#2601, below). Ebrose, its only unfiled newcomer
+seen in more than one episode, stays pending: no page read shows his name said
+aloud or in a caption. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-oldtown.md`.
+
+Its Beyond the Wall group (#2567) files no new character. The wight hunt's and
+Eastwatch's named characters, the Night King and Viserion are filed already; the
+garrison, the hunt's captured wight and the White Walkers of 66 and 67 have no
+name of their own. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-beyond-the-wall.md`.
+
+Its Winterfell and North group (#2561) files Ned Umber at 61, where Jon calls
+him forward to swear fealty, and Lyanna Stark and Rhaegar Targaryen at 67, where
+Bran names them both as Jon's parents and sees their wedding. #2562 draws them
+in `art/north.ts`: Ned's shield and sword, Lyanna's crown of winter roses and
+Rhaegar's silver hair. The season has no chronicles, so `coverage.json` waives
+their stories and the season's leads. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-north.md`.
+
+Its war in the south group (#2570) files Dickon Tarly at 62, where he gives
+Jaime his name at Cersei's court, with his death at 65. #2571 draws him in
+`art/oldtown.ts` beside his father: the Tarly standard, burnt from 65. The
+season has no chronicles, so `coverage.json` waives his stories and the leads no
+story names. Harrag and three of the Lannister soldiers Arya meets stay pending.
+Its inventory is `docs/content-provenance/game-of-thrones-season-7-south.md`.
+
+Two named corpses (#2601) follow the owner's ruling that a corpse named on
+screen counts as a character. Weyland, the maester the archmaester names over
+his body at the Citadel, opens dead at 61. Sally, the farmer's daughter Arya and
+the Hound meet in season 4, is filed in `season-4.ts` at 33, where her father
+names her, with her death at 61, where the Brotherhood find her body. #2565
+draws Weyland in `art/oldtown.ts`, his body under a sheet with a maester's
+chain, and #2568 draws Sally in `art/riverlands.ts`, a pot of rabbit stew that
+is cold and empty from 61. With them no record shows the placeholder bust any
+more, and `PERSON` is gone. `coverage.json` waives Weyland's stories under
+#2075; #2605 wrote Sally's season-4 story.
+
+Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
+earlier, with drawing stages for Obara's death (62) and Randyll's (65). The
+stage's factions child (#2573) tags Lyanna and Rhaegar with their birth houses.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -910,12 +982,12 @@ saga's in `<saga>.factions.ts`, as
 [the Whole Cake Island saga's](content-provenance/one-piece-factions-whole-cake.md)
 (#2420). Both open the pages (#2022, #2008). Game of Thrones files eighteen:
 eleven houses, two sworn bodies and five other bodies, with gates and drawings
-and the tags of all six stages
+and the tags of all six stages and season 7
 ([its inventory](content-provenance/game-of-thrones-factions.md), #2024); each
-stage tags their members (#2026 to #2031), and its pages are open (#2032),
-worded "factions" because seven of the eighteen are no house. Filing and opening
-are separate: a series lists `faction` in its `kinds` with its first record, and
-`features.factionPages` opens `/{series}/{locale}/factions` and
+stage tags their members (#2026 to #2031, #2573), and its pages are open
+(#2032), worded "factions" because seven of the eighteen are no house. Filing
+and opening are separate: a series lists `faction` in its `kinds` with its first
+record, and `features.factionPages` opens `/{series}/{locale}/factions` and
 `/{series}/{locale}/factions/{id}`, the link in the bar, the links from a
 character's facts and the sitemap entries. The index sends the open factions and
 one fog block, up to the end of the demo with no bookmark. (`features.factions`
@@ -1385,18 +1457,18 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 493                                                                                     |
-| Characters             | 338                                                                                     |
+| Records                | 500                                                                                     |
+| Characters             | 344                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
-| Places                 | 137                                                                                     |
-| Saga modules           | 6                                                                                       |
-| Line drawings          | 499, one per record and 6 for the seasons' headings, plus 307 redrawings of 218 records |
-| Chronicle stories      | 3091, for 338 characters                                                                |
-| Dated timelines        | 1725                                                                                    |
-| Affiliation steps      | 422                                                                                     |
-| Status steps           | 655                                                                                     |
-| Later visits to places | 50                                                                                      |
+| Places                 | 138                                                                                     |
+| Saga modules           | 7                                                                                       |
+| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 312 redrawings of 223 records |
+| Chronicle stories      | 3092, for 339 characters                                                                |
+| Dated timelines        | 1749                                                                                    |
+| Affiliation steps      | 433                                                                                     |
+| Status steps           | 668                                                                                     |
+| Later visits to places | 53                                                                                      |
 
 ### `harry-potter`
 

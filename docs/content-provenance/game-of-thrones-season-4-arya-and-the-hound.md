@@ -35,16 +35,26 @@ Ternesio Terys and Donnel Waynwood; A Wiki of Ice and Fire's synopses and
 Appearing lists of Chapters 65 and 74; and the Ice and Fire Wiki's pages for
 Arya Stark, Sandor Clegane, Polliver, Rorge, Biter and Ternesio Terys.
 
-Counts: 0 filed, 1 pending, the rest omitted; 2 earlier records stepped or
-checked, 4 checked and not stepped.
+Counts: 1 filed (by #2601, after the stage), 1 pending, the rest omitted; 2
+earlier records stepped or checked, 4 checked and not stepped.
 
 ## Filed
 
-None. Every new name of the pair's scenes is a bit part with one scene in the
-stage, a descriptor, an animal or only mentioned (see Omitted), and the one
-recurring newcomer has no naming signal inside the window (see Pending). The
-group files no season-4 show record, so the season-4 heading frame's episode row
-stays at `season-3` / `ocher`. `arya-stark` and `sandor-clegane` join
+- **Sally** (`sally`, show only), filed by #2601 under the owner's ruling of
+  2026-12-30 that a corpse named on screen counts as a character: she is seen
+  again in season 7, dead. Gate **33**, "Breaker of Chains": the farmer's line
+  at his table, "Sally here makes rabbit stew" (Sally page, quote cited to the
+  episode). The episode's synopsis calls her only his young daughter. Chapter
+  344 only orders her: the books have no Sally. Status `alive` at 33, then
+  `deceased` at 61, "Dragonstone", where the Brotherhood find her and her father
+  dead in their house; that synopsis names her in narration only. Filed in
+  `season-4.ts`. #2568 draws her, a pot of rabbit stew, with a death stage at
+  61, and her season-4 story waits for #2605.
+
+The group's own research filed nobody. Every other new name of the pair's scenes
+is a bit part with one scene in the stage, a descriptor, an animal or only
+mentioned (see Omitted), and the one recurring newcomer has no naming signal
+inside the window (see Pending). `arya-stark` and `sandor-clegane` join
 `leads['season-4']`.
 
 ## Earlier records stepped or checked
@@ -116,12 +126,10 @@ Not stepped:
 - **Bit parts, one scene in the stage:**
   - Lowell (show only, "Two Swords", 31): a Lannister man-at-arms with Polliver
     at the inn, named in Polliver's quoted line ("Lowell there... likes 'em a
-    bit broken in", Lowell page) and killed in the brawl. Owner check: file him
-    if the inn's Lannister men should have a record in the show.
-  - Sally (show only, "Breaker of Chains", 33): the farmer's daughter, named in
-    the farmer's quoted line ("Sally here makes rabbit stew", Sally page). She
-    is next seen, as a corpse, in season 7. Owner check: file her if the
-    farmer's household should have a record.
+    bit broken in", Lowell page) and killed in the brawl. He keeps his omission
+    under the named-corpse ruling of 2026-12-30 (#2601): he is named alive and
+    killed in the same scene, and no later scene shows his body by name. Sally,
+    once omitted here as a bit part, is filed (see Filed).
 - **Descriptors:** the farmer ("Breaker of Chains"), the dying man
   ("Mockingbird"), the innkeeper and his daughter ("Two Swords"), the archer of
   House Piper whom the Hound gives the gift of mercy (Arya XII, 209), the pimply

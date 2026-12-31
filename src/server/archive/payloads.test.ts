@@ -1356,6 +1356,15 @@ function sourcesOf(record: Gated): Source[] {
   return teller === undefined ? ['episode', 'chapter'] : [teller]
 }
 
+/**
+ * The units a record's page is drawn in with no bookmark: its own, or the
+ * one medium a record both media tell is drawn in (`pageSourceOf`, #2599).
+ */
+function drawnInOf(series: ListedSeries, record: Entity): Source[] {
+  const drawnIn = withFeatures(series.archive).pageSourceOf(record)
+  return drawnIn === undefined ? sourcesOf(record) : [drawnIn]
+}
+
 /** What is wrong with a record's debut with no bookmark. */
 function visitorFailures(series: ListedSeries, record: Entity): string[] {
   const debut = debutAt(series, record, null).debut
@@ -1366,7 +1375,7 @@ function visitorFailures(series: ListedSeries, record: Entity): string[] {
   return [
     ...pastPoint(linkedBy(debut, series.archive), {
       point: record,
-      sources: sourcesOf(record),
+      sources: drawnInOf(series, record),
     }).map((past) => `${record.id} with no bookmark names ${past}`),
     ...arcFailures(series, record, { debut, source: debut.unit ?? 'episode' }),
   ]

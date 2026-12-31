@@ -6186,6 +6186,167 @@ const dorne6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 7, the war in the south (#2618): Olenna's season-7 snapshots, the
+ * show's alone. "Stormborn" (62): she sits at Daenerys's council on
+ * Dragonstone, balks with Ellaria at spending her own soldiers on Tyrion's
+ * siege of King's Landing, then counsels Daenerys alone. "The Queen's
+ * Justice" (63): Jaime's army takes Highgarden, and Olenna drinks the poison
+ * Jaime gives her and owns to Joffrey's death; she keeps these cards. Every
+ * fact is from the Game of Thrones Wiki's pages of both episodes and of
+ * Olenna Tyrell, read through its API; chapter 344 only orders each entry.
+ * The inventory is docs/content-provenance/game-of-thrones-season-7-south.md.
+ */
+const south7 = {
+  oleDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen she backs', it: 'Regina che sostiene' },
+    summary: {
+      en: 'The Targaryen queen, whose council Olenna joins on Dragonstone. Olenna warns her that she must be feared as well as loved. Afterwards, alone with her, Olenna doubts that any peace will last, and tells her that the lords are sheep, and she is a dragon.',
+      it: 'La regina Targaryen, al cui consiglio Olenna siede a Roccia del Drago. Olenna l’avverte che deve farsi temere oltre che amare. Poi, da sola con lei, Olenna dubita che una pace possa durare, e le dice che i lord sono pecore, e lei è un drago.',
+    },
+  },
+  oleTyrion62: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand, whose plan sends the Unsullied to Casterly Rock and the Dornish, on Yara’s ships, to besiege King’s Landing. Olenna balks at spending her own soldiers, then agrees. She tells Daenerys she has outlived many clever men by not listening to them.',
+      it: 'Il Primo Cavaliere di Daenerys, il cui piano manda gli Immacolati a Castel Granito e i dorniani, sulle navi di Yara, ad assediare Approdo del Re. Olenna non vuole sacrificare i propri soldati, poi accetta. A Daenerys dice di essere sopravvissuta a molti uomini intelligenti non dando loro ascolto.',
+    },
+  },
+  oleEllaria62: {
+    character: 'ellaria-sand',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Ellaria Sand, who attends Daenerys’s council with her and wants King’s Landing attacked at once. Neither of them wants her own soldiers spent on Tyrion’s siege.',
+      it: 'Ellaria Sand, che partecipa con lei al consiglio di Daenerys e vuole attaccare subito Approdo del Re. Nessuna delle due vuole sacrificare i propri soldati nell’assedio di Tyrion.',
+    },
+  },
+  oleCersei62: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, who had the Great Sept burned with Olenna’s family inside and took the Iron Throne. At Daenerys’s council Olenna recalls how Margaery died there.',
+      it: 'La regina, che ha fatto bruciare il Grande Tempio di Baelor con dentro la famiglia di Olenna ed è salita sul Trono di Spade. Al consiglio di Daenerys Olenna ricorda come vi è morta Margaery.',
+    },
+  },
+  oleJaime63: {
+    character: 'jaime-lannister',
+    type: { en: 'Enemy commander', it: 'Comandante nemico' },
+    summary: {
+      en: 'Cersei’s brother, who leads the army that takes Highgarden. He tells Olenna that Casterly Rock was a trap, then pours poison into her wine and promises it will not hurt. She drinks it, then tells him the truth about Joffrey’s death, for Cersei to hear.',
+      it: 'Il fratello di Cersei, a capo dell’esercito che prende Alto Giardino. Le spiega che Castel Granito era una trappola, poi le versa del veleno nel vino e le promette che non soffrirà. Lei lo beve, poi gli rivela la verità sulla morte di Joffrey, perché la sappia anche Cersei.',
+    },
+  },
+  oleJoffrey63: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Granddaughter’s husband', it: 'Marito della nipote' },
+    summary: {
+      en: 'The king Margaery married, who choked at the wedding feast. After drinking Jaime’s poison, Olenna tells him that she poisoned Joffrey, and that she had never seen that poison work before.',
+      it: 'Il re che Margaery aveva sposato, morto soffocato al banchetto di nozze. Dopo aver bevuto il veleno di Jaime, Olenna gli confessa di aver avvelenato Joffrey, e di non aver mai visto prima quel veleno all’opera.',
+    },
+  },
+  oleCersei63: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen whose army takes Highgarden. Jaime says that Cersei wanted Olenna whipped and beheaded, or flayed alive, and that he talked her out of it. Olenna calls Cersei a monster, and warns Jaime that she will be the end of him.',
+      it: 'La regina il cui esercito prende Alto Giardino. Jaime racconta che Cersei voleva Olenna frustata e decapitata, o scorticata viva, e che lui l’ha dissuasa. Olenna chiama Cersei un mostro, e avverte Jaime che sarà la sua fine.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 7, Dragonstone (#2613): the season-7 snapshots of Missandei and Grey Worm,
+ * returning characters of the Dragonstone group. The show only, from
+ * "Stormborn" (62) to "The Dragon and the Wolf" (67); chapter 344, the books'
+ * last, only orders each entry. Every fact is from the Game of Thrones
+ * Wiki's pages of episodes 61 to 67 (their synopses); the inventory is
+ * docs/content-provenance/game-of-thrones-season-7-dragonstone.md.
+ */
+const dragonstone7 = {
+  misGreyWorm62: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'The Unsullied commander. Before he sails for Casterly Rock he tells her that she is his one weakness, and they spend the night together.',
+      it: 'Il comandante degli Immacolati. Prima di salpare per Castel Granito le dice che lei è la sua unica debolezza, e passano la notte insieme.',
+    },
+  },
+  misDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves. When Melisandre speaks of the prince who was promised, Missandei explains that in High Valyrian the word means a prince or a princess.',
+      it: 'La regina che serve. Quando Melisandre parla del principe promesso, Missandei spiega che in alto valyriano la parola vuol dire principe o principessa.',
+    },
+  },
+  misGreyWorm64: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'The Unsullied commander, who sailed for Casterly Rock. Before any news of him came she worried, and she smiled when the queen asked what had passed between them.',
+      it: 'Il comandante degli Immacolati, salpato per Castel Granito. Prima che arrivassero notizie era in pensiero per lui, e ha sorriso quando la regina le ha chiesto che cosa fosse successo tra loro.',
+    },
+  },
+  misJon64: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, whom she meets on Dragonstone. She asks him why he is called Snow, and he tells her he is a bastard.',
+      it: 'Il Re del Nord, che incontra a Roccia del Drago. Gli chiede perché si chiama Snow, e lui le dice di essere un bastardo.',
+    },
+  },
+  misDavos64: {
+    character: 'davos-seaworth',
+    type: { en: 'Jon’s adviser', it: 'Consigliere di Jon' },
+    summary: {
+      en: 'Jon’s adviser. She tells him that slavers took her from Naath; when he asks if she has only changed masters, she answers that she serves Daenerys by choice.',
+      it: 'Il consigliere di Jon. Gli racconta che i mercanti di schiavi l’hanno portata via da Naath; quando lui le chiede se ha solo cambiato padrone, risponde che serve Daenerys per scelta.',
+    },
+  },
+  greMissandei62: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Daenerys’s interpreter. Before he sails for Casterly Rock he tells her that she is his one weakness, and they spend the night together.',
+      it: 'L’interprete di Daenerys. Prima di salpare per Castel Granito le dice che lei è la sua unica debolezza, e passano la notte insieme.',
+    },
+  },
+  greTyrion62: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s Hand, whose plan sends Grey Worm and the Unsullied to take Casterly Rock.',
+      it: 'Il Primo Cavaliere della regina, il cui piano manda Verme Grigio e gli Immacolati a prendere Castel Granito.',
+    },
+  },
+  greDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves, who has landed on Dragonstone. She accepts Tyrion’s plan to send Grey Worm and the Unsullied to Casterly Rock.',
+      it: 'La regina che serve, sbarcata a Roccia del Drago. Accetta il piano di Tyrion di mandare Verme Grigio e gli Immacolati a Castel Granito.',
+    },
+  },
+  greTyrion63: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s Hand. Through a tunnel Tyrion built, the Unsullied take Casterly Rock, but the castle was left almost empty.',
+      it: 'Il Primo Cavaliere della regina. Da un passaggio costruito da Tyrion, gli Immacolati prendono Castel Granito, ma il castello era stato lasciato quasi vuoto.',
+    },
+  },
+  greEuron63: {
+    character: 'euron-greyjoy',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The ironborn whose fleet comes up behind the Unsullied at Casterly Rock and burns their ships.',
+      it: 'L’uomo di ferro la cui flotta sorprende alle spalle gli Immacolati a Castel Granito e dà fuoco alle loro navi.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -6384,6 +6545,29 @@ export const season3Relationships = {
         meereen6.misDaario60,
         meereen6.misGreyWorm59,
         meereen6.misGrazdan59,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.misGreyWorm62,
+        dragonstone7.misDaenerys62,
+        meereen6.misTyrion60,
+        meereen6.misDaario60,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.misGreyWorm64,
+        dragonstone7.misJon64,
+        dragonstone7.misDavos64,
+        dragonstone7.misDaenerys62,
+        meereen6.misTyrion60,
       ],
     },
     {
@@ -6643,6 +6827,29 @@ export const season3Relationships = {
         meereen6.greDaario60,
         meereen6.greMissandei58,
         meereen6.greGrazdan59,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greMissandei62,
+        dragonstone7.greTyrion62,
+        dragonstone7.greDaenerys62,
+        meereen6.greDaario60,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greTyrion63,
+        dragonstone7.greEuron63,
+        dragonstone7.greMissandei62,
+        dragonstone7.greDaenerys62,
+        meereen6.greDaario60,
       ],
     },
     {
@@ -7730,6 +7937,34 @@ export const season3Relationships = {
         kingsLanding6.oleMace326,
         kingsLanding4.oleJoffreyDead,
         kingsLanding6.oleLoras326,
+      ],
+    },
+    // Stage 7, the war in the south (#2618), the show: Daenerys's council in
+    // "Stormborn" (62), and the fall of Highgarden in "The Queen's Justice"
+    // (63), where she dies and keeps these cards. Loras and Mace leave her
+    // page at 62 for the five-card cap; Tyrion and Ellaria leave it at 63.
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.oleDaenerys62,
+        south7.oleTyrion62,
+        south7.oleEllaria62,
+        south7.oleCersei62,
+        kingsLanding6.oleMargaery60,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.oleJaime63,
+        south7.oleJoffrey63,
+        south7.oleCersei63,
+        south7.oleDaenerys62,
+        kingsLanding6.oleMargaery60,
       ],
     },
   ],

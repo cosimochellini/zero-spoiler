@@ -1112,16 +1112,76 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
 /**
  * The owners each stage-7 relationships child authors (#2554), one row per
  * cast group of #2548: its new characters and the earlier characters it
- * gives a stage-7 snapshot. Each child fills its own row's `owners`. The
- * stage is the show's alone, so its snapshots are all told in episodes.
+ * gives a stage-7 snapshot. Each child fills its own row's `owners`, and the
+ * returning characters' children of #2603 add theirs (Dragonstone, #2613; the
+ * war in the south, #2618). The stage is the show's alone, so its snapshots
+ * are all told in episodes.
  */
 const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
-  { group: 'Dragonstone', issue: '#2557', owners: [] },
+  {
+    group: 'Dragonstone',
+    issue: '#2613',
+    owners: [
+      'asha-greyjoy',
+      'daenerys-targaryen',
+      'davos-seaworth',
+      'grey-worm',
+      'jon-snow',
+      'jorah-mormont',
+      'melisandre',
+      'missandei',
+      'theon-greyjoy',
+      'tyrion-lannister',
+      'varys',
+    ],
+  },
   { group: 'King’s Landing', issue: '#2560', owners: [] },
-  { group: 'Winterfell and the North', issue: '#2563', owners: [] },
-  { group: 'Oldtown and the Citadel', issue: '#2566', owners: [] },
+  {
+    group: 'Winterfell and the North',
+    issue: '#2563',
+    owners: ['lyanna-stark', 'ned-umber', 'rhaegar-targaryen'],
+  },
+  {
+    group: 'Winterfell and the North, returning characters',
+    issue: '#2615',
+    // Jon is the Dragonstone row's (#2613), though his Winterfell steps
+    // (61, 62) and his cards on Sansa, Arya, Bran and his parents are this
+    // group's.
+    owners: [
+      'arya-stark',
+      'bran-stark',
+      'brienne-of-tarth',
+      'hot-pie',
+      'lyanna-mormont',
+      'meera-reed',
+      'nymeria',
+      'petyr-baelish',
+      'podrick-payne',
+      'robett-glover',
+      'sansa-stark',
+      'wolkan',
+      'yohn-royce',
+    ],
+  },
+  {
+    group: 'Oldtown and the Citadel',
+    issue: '#2617',
+    owners: ['gilly', 'samwell-tarly'],
+  },
   { group: 'Beyond the Wall', issue: '#2569', owners: [] },
-  { group: 'The war in the south', issue: '#2572', owners: [] },
+  {
+    group: 'The war in the south',
+    issue: '#2572, #2618',
+    owners: [
+      'bronn',
+      'dickon-tarly',
+      'jaime-lannister',
+      'olenna-tyrell',
+      'randyll-tarly',
+    ],
+  },
+  // A stage-5 record whose show side opens in season 7.
+  { group: 'Tyene Sand’s show side', issue: '#2599', owners: ['tyene-sand'] },
 ]
 
 /** Ids in alphabetical order. */
@@ -13209,7 +13269,8 @@ describe.each(LOCALES)(
       'gerold-dayne',
       'lollys-stokeworth',
       'nymeria-sand',
-      'tyene-sand',
+      // Tyene Sand's show cards open in season 7 (#2599):
+      // `thronesTyeneShow.test.ts` pins them.
     ])('keeps %s off show pages', (owner) => {
       expect(
         projected(owner, ep(archive.series.episodeCeiling), locale),
