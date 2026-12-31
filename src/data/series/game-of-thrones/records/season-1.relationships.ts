@@ -38070,7 +38070,7 @@ const oldtown7 = {
     type: { en: 'Man he cured', it: 'Uomo che ha guarito' },
     summary: {
       en: 'Jeor Mormont’s son, whose greyscale Sam cut away in secret. Healed, Jorah thanks Sam and shakes his hand before he leaves the Citadel to go back to Daenerys.',
-      it: 'Il figlio di Jeor Mormont, a cui Sam ha asportato il morbo grigio di nascosto. Guarito, Jorah ringrazia Sam e gli stringe la mano prima di lasciare la Cittadella per tornare da Daenerys.',
+      it: 'Jorah, figlio di Jeor Mormont: Sam gli ha asportato il morbo grigio di nascosto. Guarito, Jorah ringrazia Sam e gli stringe la mano prima di lasciare la Cittadella per tornare da Daenerys.',
     },
   },
   // "Eastwatch" (65): the Conclave reads Bran's raven and doubts it; Sam
@@ -38081,7 +38081,7 @@ const oldtown7 = {
     type: { en: 'Jon’s brother', it: 'Fratello di Jon' },
     summary: {
       en: 'Jon’s brother, whom Sam led through the Wall at the Nightfort. A raven from Bran warns the Citadel of the army of the dead. Sam vouches for him before the archmaesters, but they doubt the letter.',
-      it: 'Il fratello di Jon, che Sam ha guidato attraverso la Barriera al Forte della Notte. Un corvo di Bran avverte la Cittadella dell’esercito dei morti. Sam garantisce per lui davanti agli arcimaestri, ma loro dubitano della lettera.',
+      it: 'Bran, fratello di Jon: Sam lo ha guidato attraverso la Barriera al Forte della Notte. Un corvo di Bran avverte la Cittadella dell’esercito dei morti. Sam garantisce per lui davanti agli arcimaestri, ma loro dubitano della lettera.',
     },
   },
   smGilly65: {

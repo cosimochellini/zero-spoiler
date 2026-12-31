@@ -103,8 +103,8 @@ snapshots, all `source: 'episode'` at chapter 344. Each sits in an `oldtown7`
 block of the relationships file of the module that first filed its owner: Sam's
 in `season-1.relationships.ts`, Gilly's in `season-2.relationships.ts`. Facts
 come from the Game of Thrones Wiki's pages of Samwell Tarly and Gilly and the
-"In Oldtown" and "At Winterfell" synopses of episodes 61, 62, 63, 65 and 67, all
-pinned in `sources.json`.
+"In Oldtown" and "At Winterfell" synopses of episodes 61, 62, 63, 65 and 67, and
+the "In the Reach" synopsis of episode 65, all pinned in `sources.json`.
 
 | Owner | Snapshot                      | Cards                                                                                                                                       |
 | ----- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -130,6 +130,10 @@ Left out:
   the Dragon Queen; Sam's card on him opens at 62, where Jorah gives his name,
   as Jorah's own card on Sam does (#2613). The 62 card tells the earlier meeting
   in the past tense.
+- **Gilly on Bran at 67**: the synopsis has Gilly arrive at Winterfell with Sam
+  and shows nothing between her and Bran.
+- **Sam on Lyanna and Rhaegar at 67**: Sam never meets them, and his page is at
+  five cards; his cards on Jon and Bran tell the parentage.
 - **Bran's cards on Sam, and Jon's parentage from Bran's side**: Winterfell and
   the North (#2615).
 
