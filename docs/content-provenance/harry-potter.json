@@ -83,6 +83,7 @@
     "unverified": [
       "Book gate: from the Harry Potter Wiki’s chapter summaries and knowledge of the text. The book was not opened for this research.",
       "Show: the page puts the record in episode 1 and quotes no line that says the name.",
+      "Show, relationship card: that Petunia spoils Dudley. The pages read give only the birthday presents and a pet name.",
       "Film, chronicle: that she says she always knew her sister was a witch, and with contempt. The film page has only Hagrid chastising her and Vernon for lying."
     ]
   },
@@ -97,6 +98,7 @@
     "unverified": [
       "Book gate: from the Harry Potter Wiki’s chapter summaries and knowledge of the text. The book was not opened for this research.",
       "Show: the page puts the record in episode 1 and quotes no line that says the name.",
+      "Show, relationship card: that Petunia spoils Dudley. The pages read give only the birthday presents and a pet name.",
       "Film, chronicle: that he sees the snake move and pushes Harry aside. The film page has only the vanished glass and his fall."
     ]
   },
@@ -251,6 +253,7 @@
       "Book gate: from the Harry Potter Wiki’s chapter summaries and knowledge of the text. The book was not opened for this research.",
       "Show: episode 1 has him at breakfast at home, where the page does not say he is named. Episode 2 only lists him in its cast.",
       "Show: filed in Gryffindor at episode 2, with a log that says the twins are hard to tell apart. No page read says either.",
+      "Film, relationship card: that he is Harry’s teammate. The film page read has only “one of the twins” in the match.",
       "Film, chronicle: that he is a Beater. The film page has only “one of the twins” in the match."
     ]
   },
@@ -267,6 +270,7 @@
       "Book gate: from the Harry Potter Wiki’s chapter summaries and knowledge of the text. The book was not opened for this research.",
       "Show: episode 1 has him at breakfast at home, where the page does not say he is named. Episode 2 only lists him in its cast.",
       "Show: filed in Gryffindor at episode 2, with a log that says the twins are hard to tell apart. No page read says either.",
+      "Film, relationship card: that he is Harry’s teammate. The film page read has only “one of the twins” in the match.",
       "Film, chronicle: that he is a Beater. The film page has only “one of the twins” in the match."
     ]
   },
@@ -281,7 +285,8 @@
     "unverified": [
       "Book gate: from the Harry Potter Wiki’s chapter summaries and knowledge of the text. The book was not opened for this research.",
       "Show: the page puts the record in episode 2 and quotes no line that says the name.",
-      "Film: no line of the first film’s dialogue says the name, by an unofficial transcript. It counts from the credits."
+      "Film: no line of the first film’s dialogue says the name, by an unofficial transcript. It counts from the credits.",
+      "Show and film, relationship cards: that she is not at Hogwarts yet. Only the book’s page gives her age as the reason; the others have her at the station with her mother."
     ]
   },
   "severus-snape": {

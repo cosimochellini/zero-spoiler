@@ -4,6 +4,7 @@ import { toldIn } from '~/data/reveal'
 import type { Entity, Opened, Relationship } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { type Medium, thresholdIn } from '~/lib/progress/spoiler'
 import type { RelationshipView } from '~/lib/view/relationships'
 import { withoutDrawings } from '~/test/archive'
 import { leaksOf } from '~/test/fog'
@@ -16,16 +17,19 @@ import { readerFor } from './reader.server'
 // The series whose payload sweep holds both sides of every gate. One Piece's
 // sweep is thin: it relies on the boundary property below asking every
 // relationship entry at gate−1 and gate instead.
-const GATE_SWEPT = new Set(['game-of-thrones', 'hunter-x-hunter'])
+const GATE_SWEPT = new Set([
+  'game-of-thrones',
+  'harry-potter',
+  'hunter-x-hunter',
+])
 
-type Mode = 'chapter' | 'episode'
-const MODES: Mode[] = ['episode', 'chapter']
+const MODES: Medium[] = ['episode', 'chapter', 'film']
 interface BoundaryCase {
   after: Relationship[]
   at: Relationship[]
   before: Relationship[]
   date: number
-  mode: Mode
+  mode: Medium
   owner: string
 }
 interface Card {
@@ -34,23 +38,34 @@ interface Card {
   type: string
 }
 
-const at = (mode: Mode, count: number): Bookmark =>
-  mode === 'episode' ? { mode, episode: count } : { mode, chapter: count }
+function at(mode: Medium, count: number): Bookmark {
+  switch (mode) {
+    case 'chapter': {
+      return { mode, chapter: count }
+    }
+    case 'episode': {
+      return { mode, episode: count }
+    }
+    case 'film': {
+      return { mode, film: count }
+    }
+  }
+}
 
 /** Where an entry opens in one unit: the later of the entry and its owner. */
-function dateOf({ gate }: Opened<Relationship[]>, mode: Mode): number {
-  return mode === 'episode' ? gate.revealedAtEpisode : gate.revealedAtChapter
+function dateOf({ gate }: Opened<Relationship[]>, mode: Medium): number {
+  return thresholdIn(gate, mode)
 }
 
 /** Each source resolves its own selections, in their authored order. */
 function casesOf(
   { archive }: LoadedSeries,
   owner: Entity,
-  mode: Mode,
+  mode: Medium,
 ): BoundaryCase[] {
   const applicable = archive
     .datedOf(owner, 'relationships')
-    .filter((entry) => toldIn(entry, mode))
+    .filter(({ gate }) => toldIn(gate, mode))
   return applicable.map((entry, index) => {
     const date = dateOf(entry, mode)
     const next = applicable[index + 1]
@@ -109,19 +124,30 @@ function cardsOf(sent: RelationshipView[]): Card[] {
 /** Whether every history stage sent has opened by this count. */
 function openedBy(
   sent: RelationshipView[],
-  mode: Mode,
+  mode: Medium,
   count: number,
 ): boolean {
   return sent
     .flatMap(({ history }) => history)
-    .every(
-      (stage) =>
-        (mode === 'episode' ? stage.revealedAtEpisode : stage.revealedAtChapter)
-        <= count,
-    )
+    .every((stage) => thresholdIn(stage, mode) <= count)
 }
 
-/** Every series that files a relationship; Harry Potter has none yet (#2585). */
+/** The last count of a medium in a series. */
+function lastOf({ series }: LoadedSeries['archive'], mode: Medium): number {
+  switch (mode) {
+    case 'chapter': {
+      return series.chapterCeiling
+    }
+    case 'episode': {
+      return series.episodeCeiling
+    }
+    case 'film': {
+      return series.films?.ceiling ?? 0
+    }
+  }
+}
+
+/** Every series that files a relationship. */
 const RELATED = LOADED_SERIES.filter(({ archive }) =>
   archive.characters.some(
     (entity) => archive.datedOf(entity, 'relationships').length > 0,
@@ -232,10 +258,7 @@ describe.each(RELATED)('$slug relationships', (series) => {
     it.each(persistenceCases)(
       'carries $owner’s last $mode selection to the end of the dial',
       ({ owner, mode, date }) => {
-        const ceiling =
-          mode === 'episode' ?
-            archive.series.episodeCeiling
-          : archive.series.chapterCeiling
+        const ceiling = lastOf(archive, mode)
 
         expect(projected(owner, at(mode, ceiling), locale)).toStrictEqual(
           projected(owner, at(mode, date), locale),

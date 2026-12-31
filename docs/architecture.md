@@ -205,10 +205,13 @@ with the issue that will author them
 Thrones inventory accounts for every archived character through authored
 selections or documented deliberate omissions; a character filed later waits
 under `pending` with the issue that will author it
-(`docs/content-provenance/game-of-thrones-relationships.json`). No relationships
-are inferred. Character archive-order navigation and nearby recommendations have
-been retired, and so has the place page's previous and next stop; a place's map
-names the reached places around it instead. The fruit rails remain.
+(`docs/content-provenance/game-of-thrones-relationships.json`). Harry Potter’s
+keeps the same account
+(`docs/content-provenance/harry-potter-relationships.json`); a film reader gets
+only the snapshots that name a film. No relationships are inferred. Character
+archive-order navigation and nearby recommendations have been retired, and so
+has the place page's previous and next stop; a place's map names the reached
+places around it instead. The fruit rails remain.
 
 The authoring contract and provenance requirements are in
 [Contributing](../CONTRIBUTING.md#authoring-relationship-selections). Selection
@@ -388,8 +391,8 @@ safe (`revealedAtFilm`, `film`), and one with no film is never sent to a film
 reader. A thing two of the three media tell names the one that has not told it
 yet (`untold`), and no reader of that medium is sent it. It files the first
 story, headed by its own `heading`: 25 characters, ten places and the four
-houses, as factions. Each character has a chronicle. It files no arc page,
-relationship, rank or map. Its inventory is
+houses, as factions. Every character has relationship cards (#2585) and a
+chronicle (#2586). It files no arc page, rank or map. Its inventory is
 `docs/content-provenance/harry-potter-first-story.md`. The dial of its landing
 page offers films as a third unit.
 
@@ -805,7 +808,7 @@ Snakes and Ser Balon's hunt for Gerold Dayne. The check of the earlier records
 (60), and rewords Myrcella's shared role at 49 / 310. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-dorne-and-the-reach.md`.
 
-The seventh stage, season 7 (episodes 61–67), is being filed under #2548 in
+The seventh stage, season 7 (episodes 61–67), was filed under #2548 in
 `records/season-7.ts` and its `SEASON_7_PLACES`. It is the first stage past the
 books, so every record and step it files is the show's alone
 (`source: 'episode'`), with chapter 344 only to order it, and it has no
@@ -872,6 +875,13 @@ more, and `PERSON` is gone. `coverage.json` waives Weyland's stories under
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). The
 stage's factions child (#2573) tags Lyanna and Rhaegar with their birth houses.
+
+The eighth and last stage, season 8 (episodes 68–73), is being filed under #2631
+in `records/season-8.ts` and its `SEASON_8_PLACES`. Like season 7 it is the
+show's alone (`source: 'episode'`), with chapter 344 only to order it, and it
+has no chronicles. The heading's drawing, snow over Winterfell, is in
+`art/seasons.ts` and stays out of the archive until the season files a record
+(#2632).
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -1482,7 +1492,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules      | 1                                                                                  |
 | Line drawings     | 40, one per record and 1 for the seasons' headings, plus 4 redrawings of 3 records |
 | Chronicle stories | 89, for 25 characters                                                              |
-| Dated timelines   | 85                                                                                 |
+| Dated timelines   | 110                                                                                |
 | Affiliation steps | 27                                                                                 |
 | Status steps      | 27                                                                                 |
 
