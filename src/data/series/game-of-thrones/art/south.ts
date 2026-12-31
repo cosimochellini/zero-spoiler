@@ -526,9 +526,12 @@ const WALKING_STICK: Stroke[] = [
   shadow(80, 160, 63),
 ]
 
+/** The little bird's folded wing, which carries Martha's accent. */
+const LITTLE_WING: Stroke = { d: 'M65 64 C70 40 96 70 113 88 Q78 89 65 64 Z' }
+
 /**
  * A songbird side on, with no eye: one of Varys's little birds. His
- * drawings and Ros's stage share it.
+ * drawings, Ros's stage and Martha's drawing share it.
  */
 const LITTLE_BIRD: Stroke[] = [
   {
@@ -536,7 +539,7 @@ const LITTLE_BIRD: Stroke[] = [
   },
   { d: 'M39 54 L18 55 L44 62' },
   { d: 'M112 94 L137 113 L133 101' },
-  { d: 'M65 64 C70 40 96 70 113 88 Q78 89 65 64 Z' },
+  LITTLE_WING,
   { d: 'M73 63 Q84 76 102 80 M71 72 Q76 82 92 87', role: 'soft' },
   {
     d: 'M68 96 L65 106 L59 110 M65 106 L72 110 M87 99 L84 106 L91 110 M84 106 L79 110',
@@ -632,6 +635,50 @@ const TARGARYEN_PERCH: Stroke[] = [
   { d: 'M86 134 Q95 129 90 121 L96 117 L98 125 L96 124 Q97 137 82 141' },
   { d: ellipse(80, 159, 30, 5), role: 'soft' },
   shadow(80, 169, 32),
+]
+
+/**
+ * Martha (#2651): Varys's songbird, smaller and turned the other way,
+ * perched on a bare winter branch with snow lying along it and falling.
+ * She is one of his little birds, a girl from Winterfell who works in the
+ * kitchens and reports to him on Dragonstone in "The Bells" (episode 72),
+ * where the record opens (Game of Thrones Wiki, Martha). The story gives
+ * her no object of her own, so the bird stands in, as it does on Ros's
+ * bed, and the winter branch for the North she comes from. The branch,
+ * its twigs and the snow are drawn by eye; no frame viewed. The show's
+ * alone. The accent is the bird's wing.
+ */
+const WINTER_BRANCH: Stroke[] = [
+  ...moved(
+    LITTLE_BIRD.map((stroke) => {
+      return stroke === LITTLE_WING ? { ...stroke, role: 'accent' } : stroke
+    }),
+    'translate(136 44) scale(-0.66 0.66)',
+  ),
+  {
+    d: 'M8 104 Q44 110 80 116 Q112 122 146 140 M8 112 Q42 118 78 124 Q108 130 142 146 L146 140',
+  },
+  { d: 'M8 104 Q4 108 8 112', role: 'soft' },
+  {
+    d: 'M40 109 Q32 92 20 86 M112 124 Q122 112 136 110 M120 128 Q124 136 118 146',
+    role: 'soft',
+  },
+  {
+    d: 'M22 105 q7 -6 14 -1 M96 118 q7 -5 14 0 M124 130 q5 -4 10 0',
+    role: 'ambient',
+  },
+  {
+    d: dots([
+      [30, 40],
+      [130, 26],
+      [146, 72],
+      [22, 70],
+      [40, 146],
+      [80, 158],
+      [104, 150],
+    ]),
+    role: 'ambient',
+  },
 ]
 
 /**
@@ -893,7 +940,11 @@ const ROSE: Stroke[] = [
   shadow(78, 169, 32),
 ]
 
-/** The first season's southern cast (#1051), keyed by record id. */
+/**
+ * The first season's southern cast (#1051), keyed by record id, with the
+ * eighth stage's Martha (#2651), one of Varys's little birds, drawn beside
+ * him by #2652.
+ */
 export const SOUTH_DRAWINGS = {
   'cersei-lannister': STANDING_CROWN,
   'jaime-lannister': WHITE_CLOAK,
@@ -920,6 +971,8 @@ export const SOUTH_DRAWINGS = {
   'gendry': BULL_HELM,
   'gregor-clegane': BROKEN_LANCE,
   'loras-tyrell': ROSE,
+  // #2651: the eighth stage's road south and the fall.
+  'martha': WINTER_BRANCH,
 } satisfies Drawings
 
 /** How a fallen object lies on the floor: a dashed line under it. */
