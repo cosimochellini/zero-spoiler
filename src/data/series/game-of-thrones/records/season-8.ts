@@ -54,10 +54,10 @@ export const season8: ThronesSaga = {
     // crypts in "The Long Night" (70; Game of Thrones Wiki, Martha). Varys
     // dies in the same episode, so every text tells her scenes as done.
     martha: {
-      role: { it: 'Spia di Varys', en: 'Varys’s spy' },
+      role: { it: 'Ex spia di Varys', en: 'Former spy for Varys' },
       log: {
-        it: 'È una ragazza di Grande Inverno che faceva la spia per Varys. Durante la battaglia contro i morti si è nascosta con Varys nelle cripte di Grande Inverno. A Roccia del Drago ha lavorato nelle cucine, e ha riferito a Varys che Daenerys Targaryen non mangiava da giorni e che i soldati della regina erano sempre all’erta. Varys le ha detto che avrebbero riprovato a cena.',
-        en: 'She is a girl from Winterfell who spied for Varys. During the battle against the dead she hid with Varys in the crypts of Winterfell. On Dragonstone she worked in the kitchens, and told Varys that Daenerys Targaryen had not eaten in days and that the queen’s soldiers were always on watch. Varys told her they would try again at supper.',
+        it: 'È una ragazza di Grande Inverno che faceva la spia per Varys. Durante la battaglia contro i morti si è nascosta con Varys nelle cripte di Grande Inverno. A Roccia del Drago ha lavorato nelle cucine, e ha riferito a Varys che Daenerys Targaryen non mangiava da giorni. Varys ha risposto che avrebbero riprovato a cena. Martha ha aggiunto che i soldati della regina erano sempre all’erta.',
+        en: 'She is a girl from Winterfell who spied for Varys. During the battle against the dead she hid with Varys in the crypts of Winterfell. On Dragonstone she worked in the kitchens, and told Varys that Daenerys Targaryen had not eaten in days. Varys answered that they would try again at supper. Martha added that the queen’s soldiers were always on alert.',
       },
       status: [
         { episode: 72, chapter: 344, source: 'episode', value: 'alive' },
@@ -67,7 +67,10 @@ export const season8: ThronesSaga = {
           episode: 72,
           chapter: 344,
           source: 'episode',
-          value: { it: 'Uccelletti di Varys', en: 'Varys’s little birds' },
+          value: {
+            it: 'Un tempo tra gli uccelletti di Varys',
+            en: 'Formerly of Varys’s little birds',
+          },
         },
       ],
     },

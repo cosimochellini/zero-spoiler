@@ -60,13 +60,18 @@ leads are King's Landing's PR's to add (#2669).
   She is first seen, unnamed, in the crypts of Winterfell in "The Long Night"
   (70), where she hides with Varys behind Lyanna Stark's statue: a floor, which
   the Long Night group handed over (#2643). The books have no Martha. Status
-  alive, affiliation Varys's little birds, role Varys's spy, all at 72. Her log
-  tells her report on Daenerys's refusal to eat and the guards on alert, and
-  Varys's answer that they will try again at supper, in the past tense: Varys
-  dies in the same episode. The wiki reads the exchange as an attempt to poison
-  Daenerys; no line read says so, so the texts do not. Italian: the name is
-  kept, as Italian Wikipedia's season-8 episode list writes it. She shows the
-  placeholder bust until #2652 draws her, and her relationships are #2653's.
+  alive, affiliation "Formerly of Varys's little birds", role "Former spy for
+  Varys", all at 72: Varys dies at her gate, so both take the archive's "former"
+  form, as Loras's and Brienne's do for Renly. The little birds are kept over
+  House Stark, as the only allegiance a page tells as story. Her log tells, in
+  the past tense, her report that Daenerys has not eaten, Varys's answer that
+  they will try again at supper, and her word that the guards are on alert, in
+  that order. Her page has Varys say "tomorrow"; the synopsis and Behind the
+  scenes have "supper", which the log follows. The wiki reads the exchange as an
+  attempt to poison Daenerys; no line read says so, so the texts do not.
+  Italian: the name is kept, as Italian Wikipedia's season-8 episode list writes
+  it. She shows the placeholder bust until #2652 draws her, and her
+  relationships are #2653's.
 
 ## Pending
 
@@ -111,8 +116,8 @@ Filed already, so no new record here. Their season-8 steps are #2633's.
   bearer, the Unsullied who arrest Varys and guard Jaime's tent, the Northern
   sentry of 72's credits (no page), the Iron Fleet's crews and the Golden
   Company men aboard them, and the Dothraki and Northmen of the march south.
-- **Aberdolf Strongbeard** (71, uncredited). Never named on screen (#2561,
-  #2639).
+- **Aberdolf Strongbeard** (71 and 72, uncredited). Never named on screen
+  (#2561, #2639).
 - **Only mentioned:** Tysha, Alton Lannister, Lann the Clever, Daeron II and his
   nephew, the Prince of Dorne, Yara Greyjoy, Ramsay Bolton, Petyr Baelish and
   the rest of the histories in 71's synopsis and Quotes; Sam and Gilly's unborn

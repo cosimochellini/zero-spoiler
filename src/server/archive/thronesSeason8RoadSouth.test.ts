@@ -43,8 +43,11 @@ const RECORDS: {
     id: 'martha',
     episode: 72,
     opens: 'alive',
-    role: { en: 'Varys’s spy', it: 'Spia di Varys' },
-    affiliation: { en: 'Varys’s little birds', it: 'Uccelletti di Varys' },
+    role: { en: 'Former spy for Varys', it: 'Ex spia di Varys' },
+    affiliation: {
+      en: 'Formerly of Varys’s little birds',
+      it: 'Un tempo tra gli uccelletti di Varys',
+    },
   },
 ]
 
