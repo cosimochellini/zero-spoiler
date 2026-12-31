@@ -38,8 +38,8 @@ const links = {
     character: 'harry-potter',
     type: { en: 'Pupil he watches over', it: 'Allievo su cui veglia' },
     summary: {
-      en: 'Dumbledore finds Harry in front of the Mirror of Erised and asks him not to look for it again. At the end of the year he explains to him why Quirrell could not touch him.',
-      it: 'Silente trova Harry davanti allo Specchio delle Brame e gli chiede di non cercarlo più. Alla fine dell’anno gli spiega perché Raptor non poteva toccarlo.',
+      en: 'Dumbledore finds Harry in front of the Mirror of Erised and asks him not to look for it again. At the end of Harry’s first year he explains to him why Quirrell could not touch him.',
+      it: 'Silente trova Harry davanti allo Specchio delle Brame e gli chiede di non cercarlo più. Alla fine del primo anno gli spiega perché Raptor non poteva toccarlo.',
     },
   },
   dumbledoreMcgonagall: {
@@ -70,8 +70,8 @@ const links = {
     character: 'neville-longbottom',
     type: { en: 'Pupil he rewards', it: 'Allievo che premia' },
     summary: {
-      en: 'At the last feast of Harry’s first year Dumbledore gives Neville ten points for standing up to his friends.',
-      it: 'Al banchetto finale del primo anno di Harry Silente assegna a Neville dieci punti per aver affrontato i suoi amici.',
+      en: 'At the last feast of Harry’s first year, Dumbledore gives Neville ten points for standing up to his friends.',
+      it: 'Al banchetto finale del primo anno di Harry, Silente assegna a Neville dieci punti per aver affrontato i suoi amici.',
     },
   },
   // Minerva McGonagall

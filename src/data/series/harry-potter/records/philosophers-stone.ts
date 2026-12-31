@@ -1,9 +1,31 @@
-import type { PlaceDossier } from '~/data/types'
+import type { LocalizedText, PlaceDossier, Timeline } from '~/data/types'
 
 import { philosophersStoneStudentChronicles } from './philosophers-stone-students.chronicle'
 import { philosophersStoneChronicles } from './philosophers-stone.chronicle'
 import { philosophersStoneRelationships } from './philosophers-stone.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
+
+/** The role of a boy in Harry's year, one step for each school year told. */
+const BOY_AT_HOGWARTS: Timeline<LocalizedText> = [
+  {
+    episode: 2,
+    chapter: 6,
+    film: 1,
+    value: {
+      en: 'First-year at Hogwarts',
+      it: 'Studente del primo anno a Hogwarts',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 22,
+    film: 2,
+    value: {
+      en: 'Second-year at Hogwarts',
+      it: 'Studente del secondo anno a Hogwarts',
+    },
+  },
+]
 
 /**
  * The first story: book 1 (chapters 1 to 17), film 1 and the show's episodes
@@ -947,26 +969,7 @@ export const philosophersStone: PotterSaga = {
     'ron-weasley': {
       chronicle: philosophersStoneStudentChronicles['ron-weasley'],
       relationships: philosophersStoneRelationships['ron-weasley'],
-      role: [
-        {
-          episode: 2,
-          chapter: 6,
-          film: 1,
-          value: {
-            en: 'First-year at Hogwarts',
-            it: 'Studente del primo anno a Hogwarts',
-          },
-        },
-        {
-          ...NOT_SHOWN,
-          chapter: 22,
-          film: 2,
-          value: {
-            en: 'Second-year at Hogwarts',
-            it: 'Studente del secondo anno a Hogwarts',
-          },
-        },
-      ],
+      role: BOY_AT_HOGWARTS,
       affiliation: [
         {
           episode: 2,
@@ -1023,26 +1026,7 @@ export const philosophersStone: PotterSaga = {
     'neville-longbottom': {
       chronicle: philosophersStoneStudentChronicles['neville-longbottom'],
       relationships: philosophersStoneRelationships['neville-longbottom'],
-      role: [
-        {
-          episode: 2,
-          chapter: 6,
-          film: 1,
-          value: {
-            en: 'First-year at Hogwarts',
-            it: 'Studente del primo anno a Hogwarts',
-          },
-        },
-        {
-          ...NOT_SHOWN,
-          chapter: 22,
-          film: 2,
-          value: {
-            en: 'Second-year at Hogwarts',
-            it: 'Studente del secondo anno a Hogwarts',
-          },
-        },
-      ],
+      role: BOY_AT_HOGWARTS,
       affiliation: [
         {
           episode: 2,
@@ -1108,26 +1092,7 @@ export const philosophersStone: PotterSaga = {
     'crabbe': {
       chronicle: philosophersStoneStudentChronicles.crabbe,
       relationships: philosophersStoneRelationships.crabbe,
-      role: [
-        {
-          episode: 2,
-          chapter: 6,
-          film: 1,
-          value: {
-            en: 'First-year at Hogwarts',
-            it: 'Studente del primo anno a Hogwarts',
-          },
-        },
-        {
-          ...NOT_SHOWN,
-          chapter: 22,
-          film: 2,
-          value: {
-            en: 'Second-year at Hogwarts',
-            it: 'Studente del secondo anno a Hogwarts',
-          },
-        },
-      ],
+      role: BOY_AT_HOGWARTS,
       affiliation: [
         {
           episode: 2,
@@ -1146,26 +1111,7 @@ export const philosophersStone: PotterSaga = {
     'goyle': {
       chronicle: philosophersStoneStudentChronicles.goyle,
       relationships: philosophersStoneRelationships.goyle,
-      role: [
-        {
-          episode: 2,
-          chapter: 6,
-          film: 1,
-          value: {
-            en: 'First-year at Hogwarts',
-            it: 'Studente del primo anno a Hogwarts',
-          },
-        },
-        {
-          ...NOT_SHOWN,
-          chapter: 22,
-          film: 2,
-          value: {
-            en: 'Second-year at Hogwarts',
-            it: 'Studente del secondo anno a Hogwarts',
-          },
-        },
-      ],
+      role: BOY_AT_HOGWARTS,
       affiliation: [
         {
           episode: 2,
