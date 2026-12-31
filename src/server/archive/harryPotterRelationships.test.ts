@@ -117,6 +117,24 @@ describe('Harry Potter relationship cards', () => {
     })
   })
 
+  // Late reveals, by the last chapter whose readers must not see the words.
+  it.each([
+    { told: 'the Stone', last: 12, said: /Philosopher|Filosofale/u },
+    {
+      told: 'who the traitor is and that Snape is innocent',
+      last: 16,
+      said: /wrongly|a torto|protects him|lo protegge|sotto la sua protezione|traitor|traditore|serve[ds]? |serviva|turban/iu,
+    },
+  ])('keeps $told out of every card up to chapter $last', ({ last, said }) => {
+    for (const locale of LOCALES) {
+      const early = OWNERS.map((owner) => words(owner, ch(last), locale))
+      const after = OWNERS.map((owner) => words(owner, ch(last + 1), locale))
+
+      expect(early.join('\n')).not.toMatch(said)
+      expect(after.join('\n')).toMatch(said)
+    }
+  })
+
   it('names Hagrid’s hooded stranger to a book reader only', () => {
     expect(people('rubeus-hagrid', ch(17))).toContain('quirrell')
     expect(people('rubeus-hagrid', film(8))).not.toContain('quirrell')

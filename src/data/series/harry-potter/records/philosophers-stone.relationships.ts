@@ -104,7 +104,10 @@ const links = {
   },
   mcgonagallHarrySorting: {
     character: 'harry-potter',
-    type: { en: 'First-year she welcomes', it: 'Studente che accoglie' },
+    type: {
+      en: 'First-year she welcomes',
+      it: 'Studente del primo anno che accoglie',
+    },
     summary: {
       en: 'McGonagall welcomes the first-years to the castle and leads them to the Sorting. Harry is one of them.',
       it: 'La McGranitt accoglie al castello gli studenti del primo anno e li guida allo Smistamento. Harry è uno di loro.',
@@ -359,7 +362,10 @@ const links = {
   },
   harryHermione: {
     character: 'hermione-granger',
-    type: { en: 'First-year in his house', it: 'Compagna di casa' },
+    type: {
+      en: 'First-year in his house',
+      it: 'Studentessa del primo anno della sua casa',
+    },
     summary: {
       en: 'Hermione is a first-year like Harry, and is sorted into Gryffindor too.',
       it: 'Hermione è al primo anno come Harry e viene assegnata anche lei a Grifondoro.',
@@ -727,7 +733,10 @@ const links = {
   },
   hermioneHarry: {
     character: 'harry-potter',
-    type: { en: 'First-year in her house', it: 'Compagno di casa' },
+    type: {
+      en: 'First-year in her house',
+      it: 'Studente del primo anno della sua casa',
+    },
     summary: {
       en: 'Harry is a first-year like Hermione, and is sorted into Gryffindor too.',
       it: 'Harry è al primo anno come Hermione e viene assegnato anche lui a Grifondoro.',
@@ -743,7 +752,10 @@ const links = {
   },
   hermioneRon: {
     character: 'ron-weasley',
-    type: { en: 'First-year in her house', it: 'Compagno di casa' },
+    type: {
+      en: 'First-year in her house',
+      it: 'Studente del primo anno della sua casa',
+    },
     summary: {
       en: 'Ron is a first-year like Hermione, and is sorted into Gryffindor too.',
       it: 'Ron è al primo anno come Hermione e viene assegnato anche lui a Grifondoro.',
@@ -803,7 +815,10 @@ const links = {
   },
   nevilleHarry: {
     character: 'harry-potter',
-    type: { en: 'First-year in his house', it: 'Compagno di casa' },
+    type: {
+      en: 'First-year in his house',
+      it: 'Studente del primo anno della sua casa',
+    },
     summary: {
       en: 'Harry is a first-year like Neville, and is sorted into Gryffindor too.',
       it: 'Harry è al primo anno come Neville e viene assegnato anche lui a Grifondoro.',
@@ -1129,7 +1144,10 @@ const links = {
   // Severus Snape
   snapeHarry: {
     character: 'harry-potter',
-    type: { en: 'First-year he stares at', it: 'Studente che fissa' },
+    type: {
+      en: 'First-year he stares at',
+      it: 'Studente del primo anno che fissa',
+    },
     summary: {
       en: 'At the first feast of the year Snape looks at Harry, whose scar hurts.',
       it: 'Al primo banchetto dell’anno Piton guarda Harry, a cui fa male la cicatrice.',
@@ -1233,7 +1251,10 @@ const links = {
   },
   peevesNeville: {
     character: 'neville-longbottom',
-    type: { en: 'First-year he hits', it: 'Studente che colpisce' },
+    type: {
+      en: 'First-year he hits',
+      it: 'Studente del primo anno che colpisce',
+    },
     summary: {
       en: 'Peeves drops a bundle of walking sticks on Neville’s head.',
       it: 'Pix lascia cadere un fascio di bastoni da passeggio in testa a Neville.',
@@ -1251,8 +1272,8 @@ const links = {
     character: 'harry-potter',
     type: { en: 'Pupil he gives away', it: 'Allievo che fa scoprire' },
     summary: {
-      en: 'Peeves finds Harry and his friends out at night and shouts to give them away.',
-      it: 'Pix trova Harry e i suoi amici in giro di notte e urla per farli scoprire.',
+      en: 'Peeves finds Harry and three other first-years out at night and shouts to give them away.',
+      it: 'Pix trova Harry e altri tre studenti del primo anno in giro di notte e urla per farli scoprire.',
     },
   },
   peevesHarryBaron: {
@@ -1429,6 +1450,8 @@ export const philosophersStoneRelationships = {
         links.hagridDudley,
       ],
     },
+    // Hermione gets him to talk in chapter 14, where the film's shared entry
+    // already sits, so the book's own card waits for 15.
     {
       ...NOT_SHOWN,
       chapter: 15,

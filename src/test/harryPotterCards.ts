@@ -4,11 +4,14 @@ import type { Medium } from '~/lib/progress/spoiler'
 export type CardStep = [count: number, cards: string[]]
 
 /**
- * Every page of cards of Harry Potter's first story, whole, by the count it
- * opens at in each medium. The counts are where the Harry Potter Wiki's
- * chapter, episode and film pages tell the cards (#2585); a medium with no
- * step has not told the owner. Change a row only with the scene that moves
- * it.
+ * Every page of cards of Harry Potter's first story, by the count it opens at
+ * in each medium: who is on it and, in English, as what. The summaries are
+ * not here. The counts are where the Harry Potter Wiki's chapter, episode and
+ * film pages tell the cards (#2585); a medium with no step has not told the
+ * owner. Four are later on purpose: Goyle on Ron (told in chapter 6),
+ * Hagrid on Hermione at 15 (told in 14) and Filch on Peeves at 13 wait behind
+ * an entry the film shares, and McGonagall on Hermione waits for Hermione's
+ * record in episode 2. Change a row only with the scene that moves it.
  */
 export const HARRY_POTTER_CARD_PAGES: Record<
   string,
