@@ -40111,8 +40111,8 @@ const beyond7 = {
     character: 'beric-dondarrion',
     type: { en: 'Brotherhood leader', it: 'Capo della Fratellanza' },
     summary: {
-      en: 'The lord of the Brotherhood, riding north with Sandor. At an abandoned farmhouse Sandor asks why Beric keeps being brought back; Beric says he does not know what the Lord of Light wants of him.',
-      it: 'Il lord della Fratellanza, in viaggio verso nord con Sandor. In una fattoria abbandonata Sandor gli chiede perché continui a essere riportato in vita; Beric risponde che non sa che cosa voglia da lui il Signore della Luce.',
+      en: 'The lord of the Brotherhood. On the way north, at an abandoned farmhouse, Sandor asks why Beric keeps being brought back; Beric says he does not know what the Lord of Light wants of him.',
+      it: 'Il lord della Fratellanza. Sulla strada verso nord, in una fattoria abbandonata, Sandor gli chiede perché continui a essere riportato in vita; Beric risponde che non sa che cosa voglia da lui il Signore della Luce.',
     },
   },
   sanThoros61: {
@@ -40199,8 +40199,8 @@ const beyond7 = {
     character: 'sandor-clegane',
     type: { en: 'Companion', it: 'Compagno' },
     summary: {
-      en: 'The Hound, riding north with the Brotherhood. At a farmhouse he knew, Sandor asks why Beric keeps being brought back, and Beric cannot say. When Sandor sees the dead marching in the fire, Beric asks if he now believes they are there for a reason.',
-      it: 'Il Mastino, in viaggio verso nord con la Fratellanza. In una fattoria che conosceva, Sandor chiede perché Beric continui a essere riportato in vita, e Beric non sa rispondere. Quando Sandor vede i morti in marcia nel fuoco, Beric gli chiede se ora crede che siano lì per una ragione.',
+      en: 'The Hound. On the Brotherhood’s way north, at a farmhouse he knew, Sandor asks why Beric keeps being brought back, and Beric cannot say. When Sandor sees the dead marching in the fire, Beric asks if he now believes that he and the Brotherhood are there for a reason.',
+      it: 'Il Mastino. Sulla strada verso nord, in una fattoria che conosceva, Sandor chiede perché Beric continui a essere riportato in vita, e Beric non sa rispondere. Quando Sandor vede i morti in marcia nel fuoco, Beric gli chiede se ora crede che lui e la Fratellanza siano lì per una ragione.',
     },
   },
   berJon65: {
@@ -40215,8 +40215,8 @@ const beyond7 = {
     character: 'gendry',
     type: { en: 'Smith he sold', it: 'Fabbro che ha venduto' },
     summary: {
-      en: 'The young smith Beric sold to Melisandre. He comes to Eastwatch with Jon, and tells him not to trust the Brotherhood.',
-      it: 'Il giovane fabbro che Beric ha venduto a Melisandre. Arriva al Forte Orientale con Jon, e gli dice di non fidarsi della Fratellanza.',
+      en: 'The young smith Beric sold to Melisandre. He comes to Eastwatch with Jon, and tells Jon not to trust the Brotherhood.',
+      it: 'Il giovane fabbro che Beric ha venduto a Melisandre. Arriva al Forte Orientale con Jon, e dice a Jon di non fidarsi della Fratellanza.',
     },
   },
   berTormund65: {
@@ -40255,24 +40255,24 @@ const beyond7 = {
     character: 'gendry',
     type: { en: 'Smith he sold', it: 'Fabbro che ha venduto' },
     summary: {
-      en: 'The young smith Beric sold to Melisandre. Beyond the Wall Gendry is still angry about it; Beric answers that the Brotherhood was at war and needed the gold.',
-      it: 'Il giovane fabbro che Beric ha venduto a Melisandre. Oltre la Barriera Gendry ce l’ha ancora con loro; Beric risponde che la Fratellanza era in guerra e aveva bisogno dell’oro.',
+      en: 'The young smith Beric sold to Melisandre. Beyond the Wall Gendry is still angry about it; Beric answers that the Brotherhood was at war and needed the money.',
+      it: 'Il giovane fabbro che Beric ha venduto a Melisandre. Oltre la Barriera Gendry ce l’ha ancora con loro; Beric risponde che la Fratellanza era in guerra e aveva bisogno di soldi.',
     },
   },
   berTormund67: {
     character: 'tormund',
     type: { en: 'Companion', it: 'Compagno' },
     summary: {
-      en: 'The wildling who hunted the wight with him. On top of the Wall at Eastwatch they see the dead arrive, and Viserion, ridden by the Night King, bring down part of the Wall. Tormund shouts for everyone to run.',
-      it: 'Il bruto che ha dato la caccia al non morto con lui. In cima alla Barriera al Forte Orientale vedono arrivare i morti, e Viserion, cavalcato dal Re della Notte, abbattere un tratto della Barriera. Tormund grida a tutti di scappare.',
+      en: 'The wildling who hunted the wight with him. On top of the Wall at Eastwatch they see the dead arrive, then Viserion, ridden by the Night King. Tormund shouts for everyone to run, and Viserion brings down part of the Wall.',
+      it: 'Il bruto che ha dato la caccia al non morto con lui. In cima alla Barriera al Forte Orientale vedono arrivare i morti, poi Viserion, cavalcato dal Re della Notte. Tormund grida a tutti di scappare, e Viserion abbatte un tratto della Barriera.',
     },
   },
   thoSandor61: {
     character: 'sandor-clegane',
     type: { en: 'Companion', it: 'Compagno' },
     summary: {
-      en: 'The Hound, riding north with the Brotherhood. Thoros has him look into the fire, and Sandor sees the Wall, a castle by the sea and the dead marching. That night Thoros helps him bury the farmer and his daughter.',
-      it: 'Il Mastino, in viaggio verso nord con la Fratellanza. Thoros lo fa guardare nel fuoco, e Sandor vede la Barriera, un castello sul mare e i morti in marcia. Quella notte Thoros lo aiuta a seppellire il contadino e sua figlia.',
+      en: 'The Hound. On the Brotherhood’s way north, Thoros has him look into the fire, and Sandor sees the Wall, a castle by the sea and the dead marching. That night Thoros helps him bury the farmer and his daughter.',
+      it: 'Il Mastino. Sulla strada verso nord Thoros lo fa guardare nel fuoco, e Sandor vede la Barriera, un castello sul mare e i morti in marcia. Quella notte Thoros lo aiuta a seppellire il contadino e sua figlia.',
     },
   },
   thoJorah65: {
@@ -40319,7 +40319,7 @@ const beyond7 = {
     character: 'jorah-mormont',
     type: { en: 'Old comrade', it: 'Vecchio commilitone' },
     summary: {
-      en: 'Jorah Mormont, who fought beside him at Pyke. Jorah kills the dead bear with dragonglass. He remembers Thoros charging with a flaming sword; Thoros says he was too drunk to remember.',
+      en: 'Jorah Mormont, who fought on the same side at Pyke. Jorah kills the dead bear with dragonglass. He remembers Thoros charging with a flaming sword; Thoros says he was too drunk to remember.',
       it: 'Jorah Mormont, con cui ha combattuto a Pyke. Jorah uccide l’orso morto con il vetro di drago. Ricorda Thoros alla carica con una spada fiammeggiante; Thoros dice che era troppo ubriaco per ricordarlo.',
     },
   },
@@ -40375,7 +40375,7 @@ const beyond7 = {
     character: 'davos-seaworth',
     type: { en: 'Old friend', it: 'Vecchio amico' },
     summary: {
-      en: 'The man who brought him from King’s Landing. Gendry reaches Eastwatch and collapses at the gate; Davos finds him, and Gendry tells him to send a raven.',
+      en: 'The man who brought him from King’s Landing. Gendry reaches Eastwatch and collapses at the gate; Davos comes to his aid, and Gendry tells him to send a raven.',
       it: 'L’uomo che lo ha portato via da Approdo del Re. Gendry arriva al Forte Orientale e crolla al cancello; Davos lo soccorre, e Gendry gli dice di mandare un corvo.',
     },
   },
@@ -40399,16 +40399,24 @@ const beyond7 = {
     character: 'beric-dondarrion',
     type: { en: 'Leader who sold him', it: 'Capo che lo ha venduto' },
     summary: {
-      en: 'The lord who sold him to Melisandre. Beyond the Wall Gendry is still angry; Beric answers that the Brotherhood was at war and needed the gold.',
-      it: 'Il lord che lo ha venduto a Melisandre. Oltre la Barriera Gendry ce l’ha ancora con lui; Beric risponde che la Fratellanza era in guerra e aveva bisogno dell’oro.',
+      en: 'The lord who sold him to Melisandre. Beyond the Wall Gendry is still angry; Beric answers that the Brotherhood was at war and needed the money.',
+      it: 'Il lord che lo ha venduto a Melisandre. Oltre la Barriera Gendry ce l’ha ancora con lui; Beric risponde che la Fratellanza era in guerra e aveva bisogno di soldi.',
     },
   },
   benBran66: {
     character: 'bran-stark',
     type: { en: 'Nephew', it: 'Nipote' },
     summary: {
-      en: 'His brother’s son, whom Benjen saved from the dead and brought with Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, Benjen among them, so he left Bran and Meera there.',
-      it: 'Il figlio di suo fratello, che Benjen ha salvato dai morti e portato con Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, e nemmeno Benjen, che ha lasciato lì Bran e Meera.',
+      en: 'His brother’s son, whom Benjen saved from the dead and brought with Meera to a weirwood near the Wall. The Wall’s old spells kept the dead from passing it, Benjen among them, so he left Bran and Meera there.',
+      it: 'Il figlio di suo fratello, che Benjen ha salvato dai morti e portato con Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciavano passare i morti, e nemmeno Benjen, che ha lasciato lì Bran e Meera.',
+    },
+  },
+  benMeera66: {
+    character: 'meera-reed',
+    type: { en: 'Bran’s protector', it: 'Protettrice di Bran' },
+    summary: {
+      en: 'The Reed girl, whom Benjen saved from the dead with Bran and left with him at the weirwood. Benjen, dead himself, could not pass the Wall.',
+      it: 'La ragazza dei Reed, che Benjen ha salvato dai morti insieme a Bran e ha lasciato con lui all’albero-diga. Benjen, morto anche lui, non poteva passare la Barriera.',
     },
   },
   benJon66: {
@@ -45585,7 +45593,7 @@ export const season1Relationships = {
       value: [
         beyond7.benJon66,
         beyond7.benBran66,
-        beyond6.beMeera60,
+        beyond7.benMeera66,
         beyond6.beCrow56,
         north.benEddardDead,
       ],

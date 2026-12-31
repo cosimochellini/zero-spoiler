@@ -12959,6 +12959,25 @@ const dragonstone7 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 7, Beyond the Wall (#2616): a past-tense card on Benjen for Meera's
+ * page from his death in "Beyond the Wall" (66), where her season-6 card
+ * would carry his intention to go on fighting. The show only; chapter 344
+ * only orders it. From the Game of Thrones Wiki's pages of "The Winds of
+ * Winter" and "Beyond the Wall (episode)"; the inventory is
+ * docs/content-provenance/game-of-thrones-season-7-beyond-the-wall.md.
+ */
+const beyond7 = {
+  meBenjen66: {
+    character: 'benjen-stark',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Bran’s uncle, who saved her and Bran from the dead and brought them to a weirwood near the Wall. Unable to pass the Wall himself, he left them there and rode away.',
+      it: 'Lo zio di Bran, che ha salvato lei e Bran dai morti e li ha portati a un albero-diga vicino alla Barriera. Non potendo passare la Barriera, li ha lasciati lì e se n’è andato a cavallo.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Dorne and the Reach (#1971). The show: "Blood of My Blood" (56), his
   // gate, ordered at 344 as Gilly's is. The books, each ordered at his
@@ -16017,6 +16036,20 @@ export const season2Relationships = {
         north7.meBran64,
         north7.meEdd61,
         beyond6.meBenjen60,
+        beyond6.meHodor55,
+        wall4.meJojen40,
+      ],
+    },
+    // Stage 7, Beyond the Wall (#2616): Benjen dies in "Beyond the Wall"
+    // (66), so his card turns to the past tense. The rest is her 64 page.
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.meBran64,
+        north7.meEdd61,
+        beyond7.meBenjen66,
         beyond6.meHodor55,
         wall4.meJojen40,
       ],

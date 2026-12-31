@@ -6307,8 +6307,8 @@ const beyond7 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'Jon, who comes to Eastwatch to catch a wight beyond the Wall and show it to both queens. Tormund thinks the plan is mad, but joins the hunt.',
-      it: 'Jon, che arriva al Forte Orientale per catturare un non morto oltre la Barriera e mostrarlo a entrambe le regine. Tormund pensa che sia un piano folle, ma si unisce alla caccia.',
+      en: 'Jon, who comes to Eastwatch to catch a wight beyond the Wall and show it to both queens. Tormund thinks the plan is suicidal, but joins the hunt.',
+      it: 'Jon, che arriva al Forte Orientale per catturare un non morto oltre la Barriera e mostrarlo a entrambe le regine. Tormund pensa che sia un piano suicida, ma si unisce alla caccia.',
     },
   },
   toJorah65: {

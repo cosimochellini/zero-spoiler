@@ -133,7 +133,7 @@ episode (a card carried from the snapshot before is not listed):
 | Tormund | 67      | Beric, the Night King                  |
 | Gendry  | 65      | Davos, Jon, Tyrion, Beric              |
 | Gendry  | 66      | Jon, Davos, Tormund, Sandor, Beric     |
-| Benjen  | 66      | Jon, Bran                              |
+| Benjen  | 66      | Jon, Bran, Meera                       |
 
 The Beyond the Wall row of `STAGE_7_GROUPS` lists the six, and
 `thronesSeason7BeyondTheWallRelationships.test.ts` checks each new card, in both
@@ -156,9 +156,16 @@ snapshot leaves the page there. Choices and omissions:
   Tormund's, Yohn Royce at 61, Davos and the Smalljon at 65, Mance and Jorah at
   66 (Jon's card at 66 names Mance), and Gendry at 67; on Gendry's, Stannis and
   Melisandre at 65 and Robert at 66.
-- **Benjen's season-6 card on Bran** said he rode away to go on fighting for the
-  living. He dies at 66, so his 66 snapshot gives Bran a card in the past tense,
-  with no intention left.
+- **Benjen's season-6 cards on Bran and Meera** said he rode away to go on
+  fighting for the living, and that the Wall keeps the dead out. He dies at 66
+  and the dead pass the Wall at 67, so his 66 snapshot gives both new cards in
+  the past tense: the Wall's spells "kept" the dead out, and Benjen, dead
+  himself, "could not pass" it.
+- **Meera's card on Benjen** (her page is the North group's, #2615) carried the
+  same claims to 73 from her last snapshot at 64. A new Meera snapshot at 66
+  copies her 64 page with that one card swapped for `meBenjen66`
+  (`season-2.relationships.ts`, its `beyond7`), in the past tense. Bran's card
+  on Benjen leaves his page at 64, before Benjen's death, so it stays as it is.
 - **Deaths.** Thoros dies at 66 and Benjen at 66; their deaths are told on the
   cards that show them ("dies of his wounds", "the dead overwhelm him"), and no
   type names a fate. The cards of other owners on Thoros carry no living title

@@ -161,8 +161,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 61,
     order: 344,
     words: {
-      en: 'Beric asks if he now believes they are there for a reason',
-      it: 'Beric gli chiede se ora crede che siano lì per una ragione',
+      en: 'Beric asks if he now believes that he and the Brotherhood are there for a reason',
+      it: 'Beric gli chiede se ora crede che lui e la Fratellanza siano lì per una ragione',
     },
   },
   {
@@ -185,8 +185,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 65,
     order: 344,
     words: {
-      en: 'He comes to Eastwatch with Jon, and tells him not to trust the Brotherhood',
-      it: 'Arriva al Forte Orientale con Jon, e gli dice di non fidarsi della Fratellanza',
+      en: 'He comes to Eastwatch with Jon, and tells Jon not to trust the Brotherhood',
+      it: 'Arriva al Forte Orientale con Jon, e dice a Jon di non fidarsi della Fratellanza',
     },
   },
   {
@@ -242,8 +242,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 66,
     order: 344,
     words: {
-      en: 'Beric answers that the Brotherhood was at war and needed the gold',
-      it: 'Beric risponde che la Fratellanza era in guerra e aveva bisogno dell’oro',
+      en: 'Beric answers that the Brotherhood was at war and needed the money',
+      it: 'Beric risponde che la Fratellanza era in guerra e aveva bisogno di soldi',
     },
   },
   {
@@ -386,8 +386,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 65,
     order: 344,
     words: {
-      en: 'Tormund thinks the plan is mad, but joins the hunt',
-      it: 'Tormund pensa che sia un piano folle, ma si unisce alla caccia',
+      en: 'Tormund thinks the plan is suicidal, but joins the hunt',
+      it: 'Tormund pensa che sia un piano suicida, ma si unisce alla caccia',
     },
   },
   {
@@ -572,8 +572,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 66,
     order: 344,
     words: {
-      en: 'Beric answers that the Brotherhood was at war and needed the gold',
-      it: 'Beric risponde che la Fratellanza era in guerra e aveva bisogno dell’oro',
+      en: 'Beric answers that the Brotherhood was at war and needed the money',
+      it: 'Beric risponde che la Fratellanza era in guerra e aveva bisogno di soldi',
     },
   },
   {
@@ -596,8 +596,34 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 66,
     order: 344,
     words: {
-      en: 'so he left Bran and Meera there',
-      it: 'che ha lasciato lì Bran e Meera',
+      en: 'The Wall’s old spells kept the dead from passing it',
+      it: 'Gli antichi incantesimi della Barriera non lasciavano passare i morti',
+    },
+  },
+  {
+    owner: 'benjen-stark',
+    person: 'meera-reed',
+    type: { en: 'Bran’s protector', it: 'Protettrice di Bran' },
+    unit: 'episode',
+    at: 66,
+    order: 344,
+    words: {
+      en: 'Benjen, dead himself, could not pass the Wall',
+      it: 'Benjen, morto anche lui, non poteva passare la Barriera',
+    },
+  },
+  // Meera's page is the North group's (#2615); her season-6 card on Benjen
+  // carried his intention to go on fighting past his death.
+  {
+    owner: 'meera-reed',
+    person: 'benjen-stark',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    unit: 'episode',
+    at: 66,
+    order: 344,
+    words: {
+      en: 'Unable to pass the Wall himself, he left them there and rode away',
+      it: 'Non potendo passare la Barriera, li ha lasciati lì e se n’è andato a cavallo',
     },
   },
 ]
@@ -881,7 +907,8 @@ const CARRIED: {
   { owner: 'gendry', person: 'beric-dondarrion', from: 66, through: 73 },
   { owner: 'benjen-stark', person: 'eddard-stark', from: 9, through: 73 },
   { owner: 'benjen-stark', person: 'three-eyed-crow', from: 56, through: 73 },
-  { owner: 'benjen-stark', person: 'meera-reed', from: 60, through: 73 },
+  { owner: 'benjen-stark', person: 'meera-reed', from: 60, through: 65 },
+  { owner: 'benjen-stark', person: 'meera-reed', from: 66, through: 73 },
   { owner: 'benjen-stark', person: 'jon-snow', from: 66, through: 73 },
   { owner: 'benjen-stark', person: 'bran-stark', from: 66, through: 73 },
 ]
