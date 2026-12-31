@@ -1190,6 +1190,33 @@ const STEPS: Record<string, number[]> = {
   'yohn-royce': [68, 73],
 }
 
+/**
+ * The season-8 snapshots a cast group's child authored on a swept owner's
+ * page, as episodes: the Long Night's (#2646) at "The Long Night" (70). Where
+ * one falls on a swept episode it merges into the sweep's snapshot, and the
+ * sweep's pins still hold there; the page around them is that child's to
+ * check, so the sweep's copy checks skip it. A swept snapshot after one copies
+ * the group's page.
+ */
+const AUTHORED: Record<string, number[]> = {
+  'arya-stark': [70],
+  'beric-dondarrion': [70],
+  'daenerys-targaryen': [70],
+  'davos-seaworth': [70],
+  'jorah-mormont': [70],
+  'lyanna-mormont': [70],
+  'melisandre': [70],
+  'samwell-tarly': [70],
+  'sandor-clegane': [70],
+  'sansa-stark': [70],
+  'theon-greyjoy': [70],
+}
+
+/** Whether a cast group's child authored the owner's page at `step`. */
+function authoredAt(owner: string, step: number): boolean {
+  return AUTHORED[owner]?.includes(step) ?? false
+}
+
 /** The show's last episode, and the books' last site chapter. */
 const SHOW_END = 73
 const BOOKS_END = 344
@@ -1211,6 +1238,11 @@ function sweptSteps(owner: string, from: number): number[] {
     .filter((entry) => toldIn(entry, 'episode'))
     .map(({ episode }) => episode)
     .filter((episode) => episode >= from)
+    .filter(
+      (episode) =>
+        !authoredAt(owner, episode)
+        || (STEPS[owner]?.includes(episode) ?? false),
+    )
 }
 
 /** A card's type and words at an episode, as one text. */
@@ -1231,6 +1263,9 @@ const OWNERS = Object.entries(STEPS).map(([owner, steps]) => ({ owner, steps }))
 const SNAPSHOTS = OWNERS.flatMap(({ owner, steps }) =>
   steps.map((step) => ({ owner, step })),
 )
+
+/** The swept snapshots no cast group's child authored the page of. */
+const COPIED = SNAPSHOTS.filter(({ owner, step }) => !authoredAt(owner, step))
 
 /** Whether a pin swaps `person`'s card on `owner`'s page at `step`. */
 function pinnedAt(owner: string, person: string, step: number): boolean {
@@ -1341,6 +1376,9 @@ describe.each(LOCALES)(
       'keeps $owner’s people, in order, at each swept snapshot',
       ({ owner, steps }) => {
         for (const step of steps) {
+          if (authoredAt(owner, step)) {
+            continue
+          }
           expect(
             people(owner, ['episode', step], locale),
             `episode ${String(step)}`,
@@ -1351,7 +1389,7 @@ describe.each(LOCALES)(
 
     // A snapshot copies the one before it: every card no pin swaps there is
     // the card the page showed the episode before, type and words alike.
-    it.each(SNAPSHOTS)(
+    it.each(COPIED)(
       'copies $owner’s unpinned cards into the episode-$step snapshot',
       ({ owner, step }) => {
         const unpinned = people(owner, ['episode', step], locale)

@@ -857,7 +857,7 @@ const CARRIED: {
     owner: 'sandor-clegane',
     person: 'brienne-of-tarth',
     from: 67,
-    through: 73,
+    through: 69,
   },
   { owner: 'sandor-clegane', person: 'jon-snow', from: 67, through: 67 },
   { owner: 'beric-dondarrion', person: 'thoros-of-myr', from: 25, through: 65 },
@@ -876,10 +876,10 @@ const CARRIED: {
     owner: 'beric-dondarrion',
     person: 'sandor-clegane',
     from: 66,
-    through: 73,
+    through: 69,
   },
   { owner: 'beric-dondarrion', person: 'gendry', from: 66, through: 73 },
-  { owner: 'beric-dondarrion', person: 'tormund', from: 67, through: 73 },
+  { owner: 'beric-dondarrion', person: 'tormund', from: 67, through: 69 },
   { owner: 'thoros-of-myr', person: 'beric-dondarrion', from: 25, through: 65 },
   { owner: 'thoros-of-myr', person: 'arya-stark', from: 27, through: 64 },
   { owner: 'thoros-of-myr', person: 'melisandre', from: 58, through: 64 },
@@ -920,6 +920,16 @@ const CARRIED: {
 
 /** The show's last episode, and the books' last site chapter. */
 const SHOW_END = 73
+
+/**
+ * The owners whose people a season-8 snapshot of the Long Night (#2646)
+ * changes, and the episode it does; their season-7 pages hold until the count
+ * before. thronesSeason8LongNightRelationships.test.ts checks them from there.
+ */
+const SEASON_8_PAGES: Record<string, number> = {
+  'beric-dondarrion': 70,
+  'sandor-clegane': 70,
+}
 const BOOKS_END = 344
 
 /**
@@ -1029,7 +1039,8 @@ describe.each(LOCALES)(
       'shows $owner’s season-7 cards from each snapshot to the next',
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
-          const next = steps[index + 1]?.at ?? SHOW_END + 1
+          const next =
+            steps[index + 1]?.at ?? SEASON_8_PAGES[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(
