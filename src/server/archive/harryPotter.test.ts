@@ -3,9 +3,11 @@ import { describe, expect, it } from 'vitest'
 import { toldIn } from '~/data/reveal'
 import { DRAWINGS, REDRAWINGS } from '~/data/series/harry-potter/art'
 import type { Bookmark } from '~/lib/progress/episode'
+import { WIZARDING_WORLD_RECORDS } from '~/test/harryPotterSecondStory'
 import { loadedSeries } from '~/test/series'
 
 import { characterPage } from './pages.server'
+import { placePage } from './placePage.server'
 import { drawingOf } from './project.server'
 import { type Reader, readerFor } from './reader.server'
 
@@ -64,6 +66,7 @@ const RECORDS: [
   ['forbidden-forest', 15, null, 1],
   ['dobby', 19, null, 2],
   ['gilderoy-lockhart', 20, null, 2],
+  ...WIZARDING_WORLD_RECORDS,
 ]
 
 /** A bookmark at this count of a medium; `null`, nothing read, at 0. */
@@ -120,7 +123,7 @@ describe('the records of Harry Potter', () => {
   it('pins every record filed, once', () => {
     const pinned = RECORDS.map(([id]) => id)
 
-    expect(pinned).toHaveLength(41)
+    expect(pinned).toHaveLength(73)
     expect(new Set(archive.entities.map(({ id }) => id))).toStrictEqual(
       new Set(pinned),
     )
@@ -152,7 +155,7 @@ describe('the second story of Harry Potter', () => {
     )
 
     expect(heading).toMatchObject({
-      revealedAtChapter: 19,
+      revealedAtChapter: 18,
       revealedAtFilm: 2,
       untold: 'episode',
     })
@@ -186,6 +189,13 @@ describe('the second story of Harry Potter', () => {
 
   it.each([
     ['dobby', 35, 'Serviva i Malfoy'],
+    ['albus-dumbledore', 31, 'sospeso'],
+    ['minerva-mcgonagall', 32, 'Preside provvisoria'],
+    ['rubeus-hagrid', 31, 'Prigioniero ad Azkaban'],
+    ['filch', 26, 'senza poteri'],
+    ['draco-malfoy', 24, 'Cercatore di Serpeverde'],
+    ['ron-weasley', 22, 'secondo anno'],
+    ['ginny-weasley', 22, 'Studentessa del primo anno'],
     ['gilderoy-lockhart', 33, 'imprese altrui'],
     ['gilderoy-lockhart', 34, 'perso la memoria'],
     ['gilderoy-lockhart', 35, 'lasciato Hogwarts'],
@@ -198,6 +208,27 @@ describe('the second story of Harry Potter', () => {
 
     expect(page(chapter - 1)).not.toContain(late)
     expect(page(chapter)).toContain(late)
+  })
+})
+
+describe('what the first story says of its own year', () => {
+  it.each([
+    ['quirrell', 'One of the teachers'],
+    ['neville-longbottom', 'A first-year who'],
+  ])('no longer says of %s: %s', (id, stale) => {
+    expect(sent(id, 'chapter', 35)).not.toContain(stale)
+    expect(sent(id, 'film', 2)).not.toContain(stale)
+  })
+
+  it('dates the ban on the third-floor corridor', () => {
+    expect(sent('filch', 'film', 2)).toContain('out of bounds that year')
+
+    const reader = readerFor(archive, bookmarkAt('chapter', 35), 'en')
+    const page = JSON.stringify(placePage('third-floor-corridor', reader))
+
+    expect(page).toContain('closed to students in Harry’s first year')
+    expect(page).toContain('forbidden that year')
+    expect(page).toContain('At the first feast of Harry’s first year')
   })
 })
 

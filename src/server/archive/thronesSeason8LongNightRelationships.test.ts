@@ -380,8 +380,9 @@ const PINS: (RelationshipPin & {
 
 /**
  * Each owner's snapshots from "The Long Night" (70) on: the people the page
- * shows from each count. Those at 71 to 73 are #2634's, which carry this
- * group's cards; the season-8 snapshots before 70 are other groups'.
+ * shows from each count. Those at 71 to 73 are #2634's and King's Landing's
+ * (#2650), built on this group's pages; the season-8 snapshots before 70 are
+ * other groups'.
  */
 const STEPS: Record<string, { at: number; shown: string[] }[]> = {
   'arya-stark': [
@@ -401,6 +402,16 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'night-king',
         'beric-dondarrion',
         'melisandre',
+        'sansa-stark',
+        'jon-snow',
+      ],
+    },
+    {
+      at: 72,
+      shown: [
+        'sandor-clegane',
+        'alanna',
+        'night-king',
         'sansa-stark',
         'jon-snow',
       ],
@@ -577,6 +588,16 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'thoros-of-myr',
       ],
     },
+    {
+      at: 72,
+      shown: [
+        'gregor-clegane',
+        'arya-stark',
+        'jon-snow',
+        'beric-dondarrion',
+        'thoros-of-myr',
+      ],
+    },
   ],
   'sansa-stark': [
     {
@@ -636,8 +657,8 @@ const CARRIED: {
   through: number
 }[] = [
   { owner: 'arya-stark', person: 'jon-snow', from: 68, through: 70 },
-  { owner: 'arya-stark', person: 'beric-dondarrion', from: 70, through: 73 },
-  { owner: 'arya-stark', person: 'melisandre', from: 70, through: 73 },
+  { owner: 'arya-stark', person: 'beric-dondarrion', from: 70, through: 71 },
+  { owner: 'arya-stark', person: 'melisandre', from: 70, through: 71 },
   { owner: 'arya-stark', person: 'night-king', from: 70, through: 73 },
   { owner: 'arya-stark', person: 'sansa-stark', from: 70, through: 73 },
   { owner: 'arya-stark', person: 'jon-snow', from: 71, through: 73 },
@@ -741,14 +762,14 @@ const CARRIED: {
   { owner: 'samwell-tarly', person: 'eddison-tollett', from: 70, through: 73 },
   { owner: 'samwell-tarly', person: 'jorah-mormont', from: 70, through: 73 },
   { owner: 'sandor-clegane', person: 'thoros-of-myr', from: 66, through: 73 },
-  { owner: 'sandor-clegane', person: 'gregor-clegane', from: 67, through: 73 },
-  { owner: 'sandor-clegane', person: 'jon-snow', from: 68, through: 73 },
-  { owner: 'sandor-clegane', person: 'arya-stark', from: 70, through: 73 },
+  { owner: 'sandor-clegane', person: 'gregor-clegane', from: 67, through: 71 },
+  { owner: 'sandor-clegane', person: 'jon-snow', from: 68, through: 71 },
+  { owner: 'sandor-clegane', person: 'arya-stark', from: 70, through: 71 },
   {
     owner: 'sandor-clegane',
     person: 'beric-dondarrion',
     from: 70,
-    through: 73,
+    through: 71,
   },
   { owner: 'sansa-stark', person: 'brienne-of-tarth', from: 66, through: 72 },
   { owner: 'sansa-stark', person: 'jon-snow', from: 68, through: 70 },

@@ -1,3 +1,4 @@
+import { chamberOfSecretsWizardingWorld } from './chamber-of-secrets-wizarding-world'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -49,6 +50,7 @@ export const chamberOfSecrets: PotterSaga = {
       },
       visual: { art: 'gilderoy-lockhart', tint: 'blue' },
     },
+    ...chamberOfSecretsWizardingWorld.entries,
   ],
   dossiers: {
     'dobby': {
@@ -87,7 +89,7 @@ export const chamberOfSecrets: PotterSaga = {
         },
       ],
       log: {
-        en: 'Harry finds him on the bed in his room. He asks Harry not to go back to Hogwarts.',
+        en: 'Harry finds him on the bed in his own room. He asks Harry not to go back to Hogwarts.',
         it: 'Harry lo trova sul letto della propria camera. Chiede a Harry di non tornare a Hogwarts.',
       },
       status: [{ ...NOT_SHOWN, chapter: 19, film: 2, value: 'alive' }],
@@ -152,5 +154,6 @@ export const chamberOfSecrets: PotterSaga = {
       },
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },
+    ...chamberOfSecretsWizardingWorld.dossiers,
   },
 }

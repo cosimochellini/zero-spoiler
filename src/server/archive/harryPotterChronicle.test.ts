@@ -5,6 +5,7 @@ import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Medium } from '~/lib/progress/spoiler'
 import type { ProseSegment } from '~/lib/view/records'
+import { UNWRITTEN } from '~/test/harryPotterSecondStory'
 import { HARRY_POTTER_STORIES, type StoryStep } from '~/test/harryPotterStories'
 import { loadedSeries } from '~/test/series'
 
@@ -88,8 +89,6 @@ function storiesIn(owner: string, medium: Medium): StoryStep[] {
   return steps
 }
 
-// The second story's cards and stories come with #2687 and #2688.
-const UNWRITTEN = new Set(['dobby', 'gilderoy-lockhart'])
 const OWNERS = archive.characters
   .map(({ id }) => id)
   .filter((id) => !UNWRITTEN.has(id))

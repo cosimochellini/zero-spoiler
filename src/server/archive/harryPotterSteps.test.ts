@@ -3,6 +3,10 @@ import { describe, expect, it } from 'vitest'
 import { toldIn } from '~/data/reveal'
 import type { Bookmark } from '~/lib/progress/episode'
 import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
+import {
+  WIZARDING_WORLD_FACTS,
+  WIZARDING_WORLD_RECORDS,
+} from '~/test/harryPotterSecondStory'
 import { loadedSeries } from '~/test/series'
 
 import { readerFor } from './reader.server'
@@ -30,23 +34,59 @@ type Step = [
 const STEPS: Step[] = [
   ['albus-dumbledore', 'role', 1, 1, 1, 'Wizard'],
   ['albus-dumbledore', 'role', 4, 2, 1, 'Headmaster of Hogwarts'],
+  ['albus-dumbledore', 'role', 31, null, 2, 'Suspended headmaster of Hogwarts'],
+  ['albus-dumbledore', 'role', 35, null, 2, 'Headmaster of Hogwarts'],
   ['albus-dumbledore', 'affiliation', 4, 2, 1, 'Hogwarts'],
   ['albus-dumbledore', 'status', 1, 1, 1, 'alive'],
   ['minerva-mcgonagall', 'role', 1, 1, 1, 'Witch'],
   ['minerva-mcgonagall', 'role', 4, 2, 1, 'Deputy headmistress of Hogwarts'],
+  [
+    'minerva-mcgonagall',
+    'role',
+    32,
+    null,
+    null,
+    'Acting headmistress of Hogwarts',
+  ],
+  [
+    'minerva-mcgonagall',
+    'role',
+    35,
+    null,
+    null,
+    'Deputy headmistress of Hogwarts',
+  ],
   ['minerva-mcgonagall', 'affiliation', 4, 1, 1, 'Hogwarts'],
   ['minerva-mcgonagall', 'status', 1, 1, 1, 'alive'],
   ['rubeus-hagrid', 'role', 1, 1, 1, 'Trusted by Albus Dumbledore'],
   ['rubeus-hagrid', 'role', 4, 2, 1, 'Keeper of Keys and Grounds at Hogwarts'],
+  ['rubeus-hagrid', 'role', 31, null, 2, 'Prisoner in Azkaban'],
+  [
+    'rubeus-hagrid',
+    'role',
+    35,
+    null,
+    2,
+    'Keeper of Keys and Grounds at Hogwarts',
+  ],
   ['rubeus-hagrid', 'affiliation', 4, 2, 1, 'Hogwarts'],
   ['rubeus-hagrid', 'status', 1, 1, 1, 'alive'],
   ['harry-potter', 'role', 1, 1, 1, 'The boy who lived'],
   ['harry-potter', 'role', 7, 2, 1, 'First-year at Hogwarts'],
   ['harry-potter', 'role', 9, null, 1, 'First-year and Gryffindor Seeker'],
+  ['harry-potter', 'role', 22, null, 2, 'Second-year and Gryffindor Seeker'],
   ['harry-potter', 'affiliation', 1, 1, 1, 'The Dursley family'],
   ['harry-potter', 'affiliation', 7, 2, 1, 'Gryffindor'],
   ['harry-potter', 'status', 1, 1, 1, 'alive'],
   ['lord-voldemort', 'affiliation', 1, 1, 1, 'None known'],
+  [
+    'lord-voldemort',
+    'affiliation',
+    5,
+    null,
+    2,
+    'None known. At school he was a Slytherin',
+  ],
   ['lord-voldemort', 'status', 1, 1, 1, 'unknown'],
   ['lord-voldemort', 'status', 15, null, 1, 'alive'],
   ['petunia-dursley', 'affiliation', 1, 1, 1, 'The Dursley family'],
@@ -73,16 +113,29 @@ const STEPS: Step[] = [
   ['quirrell', 'status', 17, null, 1, 'deceased'],
   ['quirrell', 'redrawing', 7, null, null, 'art'],
   ['quirrell', 'redrawing', 17, null, 1, 'art'],
+  ['ron-weasley', 'role', 6, 2, 1, 'First-year at Hogwarts'],
+  ['ron-weasley', 'role', 22, null, 2, 'Second-year at Hogwarts'],
   ['ron-weasley', 'affiliation', 7, 2, 1, 'Gryffindor'],
   ['ron-weasley', 'status', 6, 2, 1, 'alive'],
+  ['hermione-granger', 'role', 6, 2, 1, 'First-year at Hogwarts'],
+  ['hermione-granger', 'role', 22, null, 2, 'Second-year at Hogwarts'],
   ['hermione-granger', 'affiliation', 7, 2, 1, 'Gryffindor'],
   ['hermione-granger', 'status', 6, 2, 1, 'alive'],
+  ['neville-longbottom', 'role', 6, 2, 1, 'First-year at Hogwarts'],
+  ['neville-longbottom', 'role', 22, null, 2, 'Second-year at Hogwarts'],
   ['neville-longbottom', 'affiliation', 7, 2, 1, 'Gryffindor'],
   ['neville-longbottom', 'status', 6, 2, 1, 'alive'],
+  ['draco-malfoy', 'role', 6, 2, 1, 'First-year at Hogwarts'],
+  ['draco-malfoy', 'role', 22, null, 2, 'Second-year at Hogwarts'],
+  ['draco-malfoy', 'role', 24, null, 2, 'Second-year and Slytherin Seeker'],
   ['draco-malfoy', 'affiliation', 7, 2, 1, 'Slytherin'],
   ['draco-malfoy', 'status', 6, 2, 1, 'alive'],
+  ['crabbe', 'role', 6, 2, 1, 'First-year at Hogwarts'],
+  ['crabbe', 'role', 22, null, 2, 'Second-year at Hogwarts'],
   ['crabbe', 'affiliation', 7, 2, 1, 'Slytherin'],
   ['crabbe', 'status', 6, 2, 1, 'alive'],
+  ['goyle', 'role', 6, 2, 1, 'First-year at Hogwarts'],
+  ['goyle', 'role', 22, null, 2, 'Second-year at Hogwarts'],
   ['goyle', 'affiliation', 7, 2, 1, 'Slytherin'],
   ['goyle', 'status', 6, 2, 1, 'alive'],
   ['percy-weasley', 'affiliation', 6, 2, 1, 'Gryffindor'],
@@ -91,7 +144,10 @@ const STEPS: Step[] = [
   ['fred-weasley', 'status', 6, 2, 1, 'alive'],
   ['george-weasley', 'affiliation', 6, 2, 1, 'Gryffindor'],
   ['george-weasley', 'status', 6, 2, 1, 'alive'],
+  ['ginny-weasley', 'role', 6, 2, 1, 'Ron’s sister'],
+  ['ginny-weasley', 'role', 22, null, 2, 'First-year at Hogwarts'],
   ['ginny-weasley', 'affiliation', 6, 2, 1, 'The Weasley family'],
+  ['ginny-weasley', 'affiliation', 22, null, 2, 'Gryffindor'],
   ['ginny-weasley', 'status', 6, 2, 1, 'alive'],
   ['severus-snape', 'role', 7, 2, 1, 'Hogwarts teacher'],
   ['severus-snape', 'role', 7, null, 1, 'Potions teacher'],
@@ -105,6 +161,15 @@ const STEPS: Step[] = [
   ],
   ['severus-snape', 'affiliation', 8, 2, 1, 'Slytherin'],
   ['severus-snape', 'status', 7, 2, 1, 'alive'],
+  ['filch', 'role', 7, null, 1, 'Caretaker'],
+  [
+    'filch',
+    'role',
+    26,
+    null,
+    null,
+    'Caretaker, from a family of wizards but without magic',
+  ],
   ['filch', 'affiliation', 7, null, 1, 'Hogwarts'],
   ['filch', 'status', 7, null, 1, 'alive'],
   ['peeves', 'affiliation', 7, null, null, 'Hogwarts'],
@@ -165,6 +230,31 @@ const STEPS: Step[] = [
     'None. He has left Hogwarts',
   ],
   ['gilderoy-lockhart', 'status', 20, null, 2, 'alive'],
+  ['lucius-malfoy', 'role', 20, null, 2, 'Draco’s father'],
+  [
+    'lucius-malfoy',
+    'role',
+    29,
+    null,
+    2,
+    'Draco’s father and a governor of Hogwarts',
+  ],
+  [
+    'lucius-malfoy',
+    'role',
+    35,
+    null,
+    null,
+    'Draco’s father, no longer a governor of Hogwarts',
+  ],
+  ...WIZARDING_WORLD_RECORDS.flatMap(([id, ...gate]): Step[] =>
+    WIZARDING_WORLD_FACTS.filter(([owner]) => owner === id).flatMap(
+      ([, affiliation, status]): Step[] => [
+        [id, 'affiliation', ...gate, affiliation],
+        [id, 'status', ...gate, status],
+      ],
+    ),
+  ),
 ]
 
 const FIELDS: Field[] = ['role', 'affiliation', 'status', 'redrawing']
@@ -224,9 +314,16 @@ const FILED = archive.entities.flatMap((entity) =>
 /** The last count of each medium: a reader who has read or seen it all. */
 const LAST = { chapter: 199, episode: 8, film: 8 } as const
 
+/** The same steps in one order, so that the order they are filed in is free. */
+function inOrder(steps: unknown[]): string[] {
+  return steps
+    .map((step) => JSON.stringify(step))
+    .toSorted((left, right) => left.localeCompare(right))
+}
+
 describe('the dated steps of Harry Potter', () => {
   it('are the ones pinned, at the points pinned', () => {
-    expect(FILED.map(({ step }) => step)).toStrictEqual(STEPS)
+    expect(inOrder(FILED.map(({ step }) => step))).toStrictEqual(inOrder(STEPS))
   })
 
   it.each(FILED)('open where each medium tells them: $label', ({ gate }) => {

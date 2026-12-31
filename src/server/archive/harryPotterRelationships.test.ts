@@ -4,6 +4,7 @@ import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RelationshipView } from '~/lib/view/relationships'
 import { withoutDrawings } from '~/test/archive'
+import { UNWRITTEN } from '~/test/harryPotterSecondStory'
 import { loadedSeries } from '~/test/series'
 
 import { relationshipsPage } from './pages.server'
@@ -33,8 +34,6 @@ const people = (owner: string, bookmark: Bookmark): string[] =>
 const words = (owner: string, bookmark: Bookmark, locale: Locale): string =>
   JSON.stringify(projected(owner, bookmark, locale))
 
-// The second story's cards and stories come with #2687 and #2688.
-const UNWRITTEN = new Set(['dobby', 'gilderoy-lockhart'])
 const OWNERS = archive.characters
   .map(({ id }) => id)
   .filter((id) => !UNWRITTEN.has(id))
