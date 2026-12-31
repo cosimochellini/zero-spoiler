@@ -4191,6 +4191,20 @@ export const season1: ThronesSaga = {
             en: 'House Stark, pledged to Daenerys Targaryen',
           },
         },
+        // Stage 8 (#2659), the show's alone: King Bran sends him to the
+        // Night's Watch, and he arrives at Castle Black and dons the black
+        // cloak again, "The Iron Throne" (episode 73; Game of Thrones Wiki,
+        // Jon Snow). Chapter 344 only orders it. The Night's Watch alone, as
+        // at his first arrival (episode 3): joining the Watch ends his House
+        // Stark membership, and the parentage told at 68 is never tagged
+        // (#2495).
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          factions: ['nights-watch'],
+          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
       ],
     },
     'benjen-stark': {
@@ -5172,6 +5186,17 @@ export const season1: ThronesSaga = {
           chapter: 27,
           factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+        // Stage 8 (#2659), the show's alone: see his role at 73. As Grand
+        // Maester he serves King Bran, and the Game of Thrones Wiki (Samwell
+        // Tarly) gives the Night's Watch as his former side, so his membership
+        // ends here. Chapter 344 only orders it. His seat is the ranks page's
+        // (#2660).
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Al servizio di re Bran', en: 'King Bran’s service' },
         },
       ],
     },
@@ -6345,6 +6370,17 @@ export const season1: ThronesSaga = {
           chapter: 262,
           source: 'chapter',
           value: { it: 'Casa Stokeworth', en: 'House Stokeworth' },
+        },
+        // Stage 8 (#2659), the show's alone: after Bran is chosen king, Bronn
+        // is made Lord of Highgarden and master of coin, and sits at the first
+        // small council, "The Iron Throne" (episode 73; Game of Thrones Wiki,
+        // Bronn). Chapter 344 only orders it. His House Lannister membership
+        // ends here; his seats are the ranks page's (#2660).
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Al servizio di re Bran', en: 'King Bran’s service' },
         },
       ],
       // Log lengthened for #1831 with what both media hold by episode 4 and site
@@ -7554,6 +7590,17 @@ export const season1: ThronesSaga = {
           chapter: 196,
           source: 'episode',
           value: { it: 'Nessuna fedeltà', en: 'No allegiance' },
+        },
+        // Stage 8 (#2659), the show's alone: Daenerys legitimizes him as
+        // Gendry Baratheon, Lord of Storm's End, and he tells Arya so, "The
+        // Last of the Starks" (episode 71; Game of Thrones Wiki, Gendry).
+        // Chapter 344 only orders it. The lordship is the ranks page's.
+        {
+          episode: 71,
+          chapter: 344,
+          source: 'episode',
+          factions: ['house-baratheon'],
+          value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
     },
@@ -10324,6 +10371,17 @@ export const season1: ThronesSaga = {
             it: 'Casa Payne, al servizio di Casa Lannister',
             en: 'House Payne, in House Lannister’s service',
           },
+        },
+        // Stage 8 (#2659), the show's alone: after Bran is chosen king,
+        // Podrick is knighted and made a member of the Kingsguard, "The Iron
+        // Throne" (episode 73; Game of Thrones Wiki, Podrick Payne). Chapter
+        // 344 only orders it. House Payne is no faction.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          factions: ['kingsguard'],
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
     },

@@ -16,7 +16,7 @@ import {
 // Arya, the Hound and Bronn, each the show's alone, at the episodes of their
 // King's Landing scenes. Every row is written from the scene, as the Game of
 // Thrones Wiki's synopses of "Winterfell" (68), "The Last of the Starks" (71)
-// and "The Bells" (72) tell it, with its Eddie and Alanna pages. A card that
+// and "The Bells" (72) tell it, with its Alanna page. A card that
 // replaces one of the season-8 sweep's (#2634) keeps that card's opening
 // words and type, which thronesSeason8StaleCards.test.ts pins; `words` here
 // are the words this issue adds. `order` is chapter 344, the books' last,
@@ -328,18 +328,6 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
   {
     owner: 'arya-stark',
-    person: 'eddie',
-    type: { en: 'Soldier at the campfire', it: 'Soldato al bivacco' },
-    unit: 'episode',
-    at: 68,
-    order: 344,
-    words: {
-      en: 'the singer at the campfire where she stopped in the Riverlands',
-      it: 'quello che cantava al bivacco dove Arya si è fermata nelle Terre dei Fiumi',
-    },
-  },
-  {
-    owner: 'arya-stark',
     person: 'sandor-clegane',
     type: { en: 'Late companion', it: 'Defunto compagno' },
     unit: 'episode',
@@ -560,11 +548,31 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       ],
     },
     {
+      at: 68,
+      shown: [
+        'bran-stark',
+        'brienne-of-tarth',
+        'cersei-lannister',
+        'euron-greyjoy',
+        'tyrion-lannister',
+      ],
+    },
+    {
+      at: 69,
+      shown: [
+        'bran-stark',
+        'brienne-of-tarth',
+        'cersei-lannister',
+        'daenerys-targaryen',
+        'tyrion-lannister',
+      ],
+    },
+    {
       at: 72,
       shown: [
         'brienne-of-tarth',
-        'bronn',
         'cersei-lannister',
+        'daenerys-targaryen',
         'euron-greyjoy',
         'tyrion-lannister',
       ],
@@ -637,19 +645,39 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       at: 68,
       shown: [
         'bran-stark',
-        'brienne-of-tarth',
-        'eddie',
+        'gendry',
         'jon-snow',
+        'sandor-clegane',
+        'sansa-stark',
+      ],
+    },
+    {
+      at: 69,
+      shown: [
+        'bran-stark',
+        'gendry',
+        'jon-snow',
+        'sandor-clegane',
+        'sansa-stark',
+      ],
+    },
+    {
+      at: 70,
+      shown: [
+        'beric-dondarrion',
+        'jon-snow',
+        'melisandre',
+        'night-king',
         'sansa-stark',
       ],
     },
     {
       at: 71,
       shown: [
-        'bran-stark',
-        'brienne-of-tarth',
-        'eddie',
+        'beric-dondarrion',
         'jon-snow',
+        'melisandre',
+        'night-king',
         'sansa-stark',
       ],
     },
@@ -657,8 +685,8 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       at: 72,
       shown: [
         'alanna',
-        'bran-stark',
         'jon-snow',
+        'night-king',
         'sandor-clegane',
         'sansa-stark',
       ],
@@ -688,8 +716,8 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
     {
       at: 70,
       shown: [
+        'arya-stark',
         'beric-dondarrion',
-        'brienne-of-tarth',
         'gregor-clegane',
         'jon-snow',
         'thoros-of-myr',
@@ -700,9 +728,9 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       shown: [
         'arya-stark',
         'beric-dondarrion',
-        'brienne-of-tarth',
         'gregor-clegane',
         'jon-snow',
+        'thoros-of-myr',
       ],
     },
   ],
@@ -870,24 +898,43 @@ const CARRIED: {
   { owner: 'gregor-clegane', person: 'qyburn', from: 72, through: 73 },
   {
     owner: 'jaime-lannister',
-    person: 'cersei-lannister',
-    from: 67,
-    through: 71,
-  },
-  {
-    owner: 'jaime-lannister',
     person: 'tyrion-lannister',
     from: 67,
-    through: 71,
+    through: 68,
   },
-  { owner: 'jaime-lannister', person: 'euron-greyjoy', from: 67, through: 71 },
   {
     owner: 'jaime-lannister',
     person: 'brienne-of-tarth',
     from: 67,
+    through: 68,
+  },
+  { owner: 'jaime-lannister', person: 'euron-greyjoy', from: 67, through: 68 },
+  {
+    owner: 'jaime-lannister',
+    person: 'cersei-lannister',
+    from: 67,
+    through: 71,
+  },
+  { owner: 'jaime-lannister', person: 'bran-stark', from: 68, through: 68 },
+  { owner: 'jaime-lannister', person: 'bran-stark', from: 69, through: 71 },
+  {
+    owner: 'jaime-lannister',
+    person: 'tyrion-lannister',
+    from: 69,
+    through: 71,
+  },
+  {
+    owner: 'jaime-lannister',
+    person: 'brienne-of-tarth',
+    from: 69,
     through: 73,
   },
-  { owner: 'jaime-lannister', person: 'bronn', from: 67, through: 73 },
+  {
+    owner: 'jaime-lannister',
+    person: 'daenerys-targaryen',
+    from: 69,
+    through: 73,
+  },
   {
     owner: 'jaime-lannister',
     person: 'cersei-lannister',
@@ -946,11 +993,16 @@ const CARRIED: {
     from: 73,
     through: 73,
   },
-  { owner: 'arya-stark', person: 'brienne-of-tarth', from: 64, through: 71 },
-  { owner: 'arya-stark', person: 'bran-stark', from: 64, through: 73 },
-  { owner: 'arya-stark', person: 'sansa-stark', from: 67, through: 73 },
+  { owner: 'arya-stark', person: 'bran-stark', from: 64, through: 69 },
+  { owner: 'arya-stark', person: 'sansa-stark', from: 67, through: 69 },
+  { owner: 'arya-stark', person: 'gendry', from: 68, through: 68 },
+  { owner: 'arya-stark', person: 'sandor-clegane', from: 68, through: 69 },
   { owner: 'arya-stark', person: 'jon-snow', from: 68, through: 70 },
-  { owner: 'arya-stark', person: 'eddie', from: 68, through: 71 },
+  { owner: 'arya-stark', person: 'gendry', from: 69, through: 69 },
+  { owner: 'arya-stark', person: 'beric-dondarrion', from: 70, through: 71 },
+  { owner: 'arya-stark', person: 'melisandre', from: 70, through: 71 },
+  { owner: 'arya-stark', person: 'night-king', from: 70, through: 73 },
+  { owner: 'arya-stark', person: 'sansa-stark', from: 70, through: 73 },
   { owner: 'arya-stark', person: 'jon-snow', from: 71, through: 73 },
   { owner: 'arya-stark', person: 'sandor-clegane', from: 72, through: 73 },
   { owner: 'arya-stark', person: 'alanna', from: 72, through: 73 },
@@ -960,15 +1012,16 @@ const CARRIED: {
     from: 66,
     through: 69,
   },
-  { owner: 'sandor-clegane', person: 'thoros-of-myr', from: 66, through: 71 },
-  { owner: 'sandor-clegane', person: 'gregor-clegane', from: 67, through: 71 },
+  { owner: 'sandor-clegane', person: 'thoros-of-myr', from: 66, through: 73 },
   {
     owner: 'sandor-clegane',
     person: 'brienne-of-tarth',
     from: 67,
-    through: 73,
+    through: 69,
   },
+  { owner: 'sandor-clegane', person: 'gregor-clegane', from: 67, through: 71 },
   { owner: 'sandor-clegane', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'sandor-clegane', person: 'arya-stark', from: 70, through: 71 },
   {
     owner: 'sandor-clegane',
     person: 'beric-dondarrion',

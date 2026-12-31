@@ -70,8 +70,40 @@ leads were added by King's Landing's PR (#2669).
   scenes have "supper", which the log follows. The wiki reads the exchange as an
   attempt to poison Daenerys; no line read says so, so the texts do not.
   Italian: the name is kept, as Italian Wikipedia's season-8 episode list writes
-  it. She shows the placeholder bust until #2652 draws her, and her
-  relationships are #2653's.
+  it. #2652 draws her as Varys's songbird on a winter branch, and her
+  relationships are under Relationships below (#2653).
+
+## Relationships (#2653)
+
+Martha gets one snapshot, `source: 'episode'` at chapter 344, in
+`season-8.relationships.ts`:
+
+| Snapshot                          | Cards                                                       |
+| --------------------------------- | ----------------------------------------------------------- |
+| Martha, 72, "The Bells", her gate | Varys (Man she spied for), Daenerys (Woman she reported on) |
+
+The road south's row of `STAGE_8_GROUPS` lists her, and
+`thronesSeason8NewcomersRelationships.test.ts` checks each card, in both
+locales, closed at 71 and open at 72, with its type, kept off the books' pages,
+and unchanged to the end of the show.
+
+- **Martha's Varys card** tells the crypts of "The Long Night" (70), where she
+  hides with Varys (her page), and her report on Dragonstone at 72: Daenerys has
+  not eaten in days, Varys says they will try again at supper and sends her back
+  to the kitchen (the episode's "On Dragonstone"). She is unnamed at 70, so the
+  card opens at her gate. Varys dies at 72, so the card tells it as done and
+  gives him no title. The wiki's reading of a poisoning is no line read, so the
+  card does not say it.
+- **Martha's Daenerys card** tells the same report, and her word that Daenerys's
+  soldiers are always on alert. Daenerys dies at 73, so the card gives her no
+  title.
+
+Left out:
+
+- **Jon** on Martha's page: Varys hears of his arrival as she leaves, and no
+  page read ties them.
+- **Lyanna Stark**, whose statue Martha hides behind: a statue, not a meeting.
+- **Returning characters' cards on Martha** (Varys's, Daenerys's): #2654's.
 
 ## Pending
 

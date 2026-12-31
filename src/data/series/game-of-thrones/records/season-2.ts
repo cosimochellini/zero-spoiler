@@ -2476,6 +2476,18 @@ export const season2: ThronesSaga = {
           chapter: 96,
           value: { it: 'Casa Tarth', en: 'House Tarth' },
         },
+        // Stage 8 (#2659), the show's alone: after Bran is chosen king, she is
+        // made Lady Commander of the Kingsguard, "The Iron Throne" (episode
+        // 73; Game of Thrones Wiki, Brienne of Tarth). Chapter 344 only orders
+        // it. House Tarth is no faction; her command is the ranks page's
+        // (#2660).
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          factions: ['kingsguard'],
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
+        },
       ],
     },
     'margaery-tyrell': {

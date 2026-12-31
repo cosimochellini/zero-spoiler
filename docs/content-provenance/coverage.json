@@ -32,7 +32,8 @@
       "weyland": "ruling:#2075",
       "eddie": "ruling:#2075",
       "alanna": "ruling:#2075",
-      "martha": "ruling:#2075"
+      "martha": "ruling:#2075",
+      "ebrose": "ruling:#2075"
     },
     "arcFields": {
       "season-7:chronicle": "ruling:#2075",
@@ -52,7 +53,9 @@
       "season-8:arya-stark": "ruling:#2075",
       "season-8:night-king": "ruling:#2075",
       "season-8:euron-greyjoy": "ruling:#2075",
-      "season-8:missandei": "ruling:#2075"
+      "season-8:missandei": "ruling:#2075",
+      "season-8:bran-stark": "ruling:#2075",
+      "season-8:sansa-stark": "ruling:#2075"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
@@ -62,5 +65,19 @@
       "nen": "ruling:#921"
     }
   },
-  "harry-potter": { "features": "ruling:#2576" }
+  "harry-potter": {
+    "chronicle": { "dobby": "#2688", "gilderoy-lockhart": "#2688" },
+    "leadsNamed": {
+      "the-chamber-of-secrets:harry-potter": "#2688",
+      "the-chamber-of-secrets:ron-weasley": "#2688",
+      "the-chamber-of-secrets:hermione-granger": "#2688",
+      "the-chamber-of-secrets:albus-dumbledore": "#2688",
+      "the-chamber-of-secrets:rubeus-hagrid": "#2688",
+      "the-chamber-of-secrets:dobby": "#2688",
+      "the-chamber-of-secrets:gilderoy-lockhart": "#2688",
+      "the-chamber-of-secrets:ginny-weasley": "#2688",
+      "the-chamber-of-secrets:draco-malfoy": "#2688"
+    },
+    "features": "ruling:#2576"
+  }
 }

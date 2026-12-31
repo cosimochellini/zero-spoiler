@@ -8,6 +8,7 @@ import {
   checkPins,
   people,
   type RelationshipPin,
+  SEASON_8_PAGES,
   typeOn,
 } from '~/test/thronesRelationships'
 
@@ -851,13 +852,13 @@ const CARRIED: {
     from: 66,
     through: 69,
   },
-  { owner: 'sandor-clegane', person: 'thoros-of-myr', from: 66, through: 71 },
+  { owner: 'sandor-clegane', person: 'thoros-of-myr', from: 66, through: 73 },
   { owner: 'sandor-clegane', person: 'gregor-clegane', from: 67, through: 71 },
   {
     owner: 'sandor-clegane',
     person: 'brienne-of-tarth',
     from: 67,
-    through: 73,
+    through: 69,
   },
   { owner: 'sandor-clegane', person: 'jon-snow', from: 67, through: 67 },
   { owner: 'beric-dondarrion', person: 'thoros-of-myr', from: 25, through: 65 },
@@ -876,10 +877,10 @@ const CARRIED: {
     owner: 'beric-dondarrion',
     person: 'sandor-clegane',
     from: 66,
-    through: 73,
+    through: 69,
   },
   { owner: 'beric-dondarrion', person: 'gendry', from: 66, through: 73 },
-  { owner: 'beric-dondarrion', person: 'tormund', from: 67, through: 73 },
+  { owner: 'beric-dondarrion', person: 'tormund', from: 67, through: 69 },
   { owner: 'thoros-of-myr', person: 'beric-dondarrion', from: 25, through: 65 },
   { owner: 'thoros-of-myr', person: 'arya-stark', from: 27, through: 64 },
   { owner: 'thoros-of-myr', person: 'melisandre', from: 58, through: 64 },
@@ -907,7 +908,7 @@ const CARRIED: {
   { owner: 'gendry', person: 'davos-seaworth', from: 66, through: 73 },
   { owner: 'gendry', person: 'tormund', from: 66, through: 73 },
   { owner: 'gendry', person: 'sandor-clegane', from: 66, through: 73 },
-  { owner: 'gendry', person: 'beric-dondarrion', from: 66, through: 73 },
+  { owner: 'gendry', person: 'beric-dondarrion', from: 66, through: 67 },
   { owner: 'benjen-stark', person: 'eddard-stark', from: 9, through: 73 },
   { owner: 'benjen-stark', person: 'three-eyed-crow', from: 56, through: 73 },
   { owner: 'benjen-stark', person: 'meera-reed', from: 60, through: 65 },
@@ -963,15 +964,6 @@ const BOOK_PAGES: Record<string, string[]> = {
     'arya-stark',
   ],
   'benjen-stark': ['jon-snow', 'eddard-stark', 'tyrion-lannister'],
-}
-
-/**
- * The count from which a season-8 King's Landing snapshot (#2650) changes
- * who the owner's page shows; the page is that test's from there
- * (thronesSeason8KingsLandingReturningRelationships.test.ts).
- */
-const KINGS_LANDING_EIGHT: Partial<Record<string, number>> = {
-  'sandor-clegane': 72,
 }
 
 /** Ids in alphabetical order. */
@@ -1039,7 +1031,7 @@ describe.each(LOCALES)(
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
           const next =
-            steps[index + 1]?.at ?? KINGS_LANDING_EIGHT[owner] ?? SHOW_END + 1
+            steps[index + 1]?.at ?? SEASON_8_PAGES[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(

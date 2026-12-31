@@ -13228,6 +13228,77 @@ const beyond7 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 8, Winterfell before the battle (#2642): the season-8 snapshots of
+ * the group's returning characters, from "Winterfell" (68) and "A Knight of
+ * the Seven Kingdoms" (69). The show only; chapter 344, the books' last, only
+ * orders each entry. Every fact is from the Game of Thrones Wiki's synopses of
+ * the two episodes; the inventory is
+ * docs/content-provenance/game-of-thrones-season-8-winterfell.md. Each card is
+ * worded to stay true through "The Iron Throne" (73).
+ */
+const winterfell8 = {
+  briJaime69: {
+    character: 'jaime-lannister',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Jaime, who came to Winterfell to fight the dead. When Daenerys put him on trial, Brienne vouched for him: she would not be alive without Jaime, and he had sent her to find Sansa. He asked to serve under her command, and by the fire that night he knighted her.',
+      it: 'Jaime, arrivato a Grande Inverno per combattere i morti. Quando Daenerys lo ha messo sotto processo, Brienne ha garantito per lui: senza Jaime lei non sarebbe viva, ed era stato lui a mandarla a cercare Sansa. Jaime ha chiesto di servire sotto il comando di Brienne, e quella sera, davanti al fuoco, l’ha nominata cavaliere.',
+    },
+  },
+  giSam69: {
+    character: 'samwell-tarly',
+    type: { en: 'Partner', it: 'Compagno' },
+    summary: {
+      en: 'Sam, the man she loves, who brought her and her son to Winterfell. On the night before the battle the three of them lay in bed together.',
+      it: 'Sam, l’uomo che ama, che ha portato lei e il bambino a Grande Inverno. La sera prima della battaglia i tre erano stesi a letto insieme.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Season 8, the Long Night (#2646): the snapshots of the returning characters
+ * of the Long Night group, at "The Long Night" (70), the battle of Winterfell.
+ * The show only; chapter 344, the books' last, only orders each entry. Every
+ * fact is from the Game of Thrones Wiki's page for the episode (its synopsis
+ * and Quotes). Each card is worded to stay true through "The Iron Throne"
+ * (73), and the later season-8 snapshots of #2634 carry it.
+ */
+const longNight8 = {
+  mlArya70: {
+    character: 'arya-stark',
+    type: { en: 'Girl of her prophecy', it: 'Ragazza della sua profezia' },
+    summary: {
+      en: 'Arya Stark, whom she met with the Brotherhood and told that they would meet again, and that Arya would shut many eyes, blue ones among them. In the great hall of Winterfell, after Beric died saving Arya, Melisandre reminded her of it and asked what one says to the god of death. Arya answered: “Not today.”',
+      it: 'Arya Stark. Melisandre l’ha incontrata con la Fratellanza senza vessilli e le ha detto che si sarebbero riviste, e che Arya avrebbe chiuso molti occhi, anche azzurri. Nella sala grande di Grande Inverno, dopo che Beric era morto per salvare Arya, Melisandre le ha ricordato la profezia e le ha chiesto che cosa si dice al dio della morte. Arya ha risposto: “Non oggi”.',
+    },
+  },
+  mlDavos70: {
+    character: 'davos-seaworth',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Stannis’s former Hand, who swore to kill her over Shireen. When she came to Winterfell just before the battle with the dead, Davos was about to kill her; she told him not to bother, as she would be dead before dawn. At dawn he followed her out of the gates and watched her crumble to dust.',
+      it: 'L’ex Primo Cavaliere di Stannis, che aveva giurato di ucciderla per Shireen. Quando Melisandre è arrivata a Grande Inverno poco prima della battaglia contro i morti, Davos stava per ucciderla; lei gli ha detto di lasciar perdere, perché sarebbe morta prima dell’alba. All’alba Davos l’ha seguita fuori dalle porte e l’ha vista ridursi in polvere.',
+    },
+  },
+  daMelisandre70: {
+    character: 'melisandre',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The red priestess, who admitted she had Shireen burned. Davos swore to kill her if she came back. She came to Winterfell just before the battle with the dead, and told him she would be dead before dawn. At dawn Davos followed her out of the gates and watched her grow old and crumble to dust.',
+      it: 'La sacerdotessa rossa, che ha ammesso di aver fatto bruciare Shireen. Davos ha giurato di ucciderla se fosse tornata. Melisandre è arrivata a Grande Inverno poco prima della battaglia contro i morti, e gli ha detto che sarebbe morta prima dell’alba. All’alba Davos l’ha seguita fuori dalle porte e l’ha vista invecchiare e ridursi in polvere.',
+    },
+  },
+  edSamwell70: {
+    character: 'samwell-tarly',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'Samwell Tarly, a brother of the Night’s Watch with him at Castle Black. When the dead attacked Winterfell, Edd saved Sam’s life in the retreat, and was stabbed from behind and killed. The Night King raised Edd with the fallen.',
+      it: 'Samwell Tarly, un confratello dei Guardiani della notte con lui a Castello Nero. Quando i morti hanno attaccato Grande Inverno, Edd ha salvato la vita a Sam nella ritirata, ed è stato pugnalato alle spalle e ucciso. Il Re della Notte ha poi rianimato Edd insieme agli altri caduti.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Dorne and the Reach (#1971). The show: "Blood of My Blood" (56), his
   // gate, ordered at 344 as Gilly's is. The books, each ordered at his
@@ -14775,6 +14846,20 @@ export const season2Relationships = {
         wall4.edGrenn39,
       ],
     },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Edd dies saving
+    // Sam; his death snapshot keeps his cards true through 73.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        longNight8.edSamwell70,
+        wall6.edJon55,
+        wall6.edTormund52,
+        wall6.edDavos51,
+        wall4.edGrenn39,
+      ],
+    },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
     // made true for the whole stretch before the next snapshot.
     {
@@ -15188,6 +15273,19 @@ export const season2Relationships = {
       source: 'episode',
       value: [
         oldtown7.giSam67,
+        oldtown7.giRandyll65,
+        wall5.giAemon47,
+        wall3.giCraster24,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Gilly lies with
+    // Sam and her son before the battle.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.giSam69,
         oldtown7.giRandyll65,
         wall5.giAemon47,
         wall3.giCraster24,
@@ -18186,16 +18284,18 @@ export const season2Relationships = {
     },
     // Season 8 (#2634), "The Long Night" (70): Melisandre dies at dawn; her
     // death snapshot keeps her cards, reworded to stay true through 73.
+    // The Long Night (#2646) merges in: Melisandre meets Arya again, and dies
+    // before Davos.
     {
       episode: 70,
       chapter: 344,
       source: 'episode',
       value: [
+        longNight8.mlArya70,
+        longNight8.mlDavos70,
         dragonstone7.mlVarys70,
         dragonstone7.mlDaenerys70,
         dragonstone7.mlJon68,
-        wall6.mlDavos60,
-        wall6.mlStannis53,
       ],
     },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
@@ -18780,6 +18880,20 @@ export const season2Relationships = {
         wall6.daMelisandre60,
       ],
     },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Davos watches
+    // Melisandre die at dawn.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daGendry66,
+        dragonstone7.daJon68,
+        dragonstone7.daTyrion65,
+        dragonstone7.daMissandei64,
+        longNight8.daMelisandre70,
+      ],
+    },
     // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed.
     {
       episode: 71,
@@ -18790,7 +18904,7 @@ export const season2Relationships = {
         dragonstone7.daJon68,
         dragonstone7.daTyrion65,
         dragonstone7.daMissandei71,
-        wall6.daMelisandre60,
+        longNight8.daMelisandre70,
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Tyrion resigns as Hand of the
@@ -18804,7 +18918,7 @@ export const season2Relationships = {
         dragonstone7.daJon68,
         dragonstone7.daTyrion73,
         dragonstone7.daMissandei71,
-        wall6.daMelisandre60,
+        longNight8.daMelisandre70,
       ],
     },
   ],
@@ -19690,6 +19804,20 @@ export const season2Relationships = {
         north7.briArya64,
       ],
     },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Brienne vouches
+    // for Jaime, and Jaime knights her.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.briJaime69,
+        north7.briSandor67,
+        north7.briPodrick67,
+        north7.briSansa66,
+        north7.briArya64,
+      ],
+    },
     // Season 8 (#2634), "The Iron Throne" (73): Brienne leads Bran’s
     // Kingsguard, and Podrick is a knight.
     {
@@ -19697,7 +19825,7 @@ export const season2Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        north7.briJaime67,
+        winterfell8.briJaime69,
         north7.briSandor67,
         north7.briPodrick73,
         north7.briSansa73,

@@ -11,16 +11,29 @@ export interface PotterEntity extends Entity {
 export interface PotterVocabulary extends Vocabulary {
   form:
     | 'bank'
+    | 'bathroom'
+    | 'chamber'
     | 'corridor'
+    | 'dungeon'
     | 'forest'
+    | 'greenhouse'
     | 'hall'
+    | 'house'
+    | 'hut'
+    | 'infirmary'
+    | 'library'
+    | 'office'
+    | 'pitch'
     | 'platform'
     | 'pub'
+    | 'room'
     | 'school'
+    | 'shop'
     | 'station'
     | 'street'
+    | 'tree'
   group: PotterGroup
-  region: 'london' | 'school-grounds' | 'surrey'
+  region: 'devon' | 'london' | 'school-grounds' | 'surrey'
 }
 
 /** One story as a module: a book, its film and its season of the show. */

@@ -127,15 +127,15 @@ are in `thronesSeason8KingsLandingReturningRelationships.test.ts`.
 | Gregor | 71, 72     | Cersei (71, 72), Sandor (72), Qyburn (72)                   |
 | Jaime  | 72         | Cersei, Tyrion, Euron                                       |
 | Tyrion | 71, 72, 73 | Cersei (71, 72), Jaime (72)                                 |
-| Arya   | 68, 71, 72 | Eddie (68), Sandor (72), Alanna (72)                        |
+| Arya   | 72         | Sandor, Alanna                                              |
 | Sandor | 72         | Arya, Gregor                                                |
 | Bronn  | 68, 71, 73 | Qyburn (68)                                                 |
 
 - **Sources.** The Game of Thrones Wiki's synopses of "Winterfell" (729847, "In
   King's Landing"), "The Last of the Starks" (749435, "Departing Winterfell",
   "After the ambush", "At the gates of King's Landing") and "The Bells"
-  (749465), with its Eddie (728049) and Alanna (728560) pages, all pinned in
-  `sources.json`. The episodes were not viewed. No card quotes the episodes.
+  (749465), with its Alanna (728560) page, all pinned in `sources.json`. The
+  episodes were not viewed. No card quotes the episodes.
 - **The sweep's cards.** Where a page already had a snapshot of #2634's at the
   same episode, the new cards merge into it. A card that replaces one of #2634's
   at 72 keeps that card's opening words and type, and the sweep's card is gone:
@@ -143,12 +143,19 @@ are in `thronesSeason8KingsLandingReturningRelationships.test.ts`.
   Jaime's on Cersei, and Tyrion's on Cersei and Jaime.
   `thronesSeason8StaleCards.test.ts` keeps its pins on those words; these nine
   owners leave its snapshot table for the new test's.
+- **Built on the other groups' pages.** Where the Winterfell group (#2642) or
+  the Long Night (#2646) filed an owner's page earlier, each snapshot here
+  starts from that page at the count before and adds the King's Landing cards:
+  Jaime's 72 from his 69, Arya's 72 from her 71, Sandor's 72 from his 70.
+  Sandor's new Arya card replaces the Long Night's at 72 and keeps its fight at
+  Winterfell.
 - **The five-card cap.** Cards leave a page to make room: Jon leaves Cersei's at
-  71, Theon Euron's at 72, Ellaria Qyburn's at 68 and Bronn Qyburn's at 71,
-  Thoros Sandor's at 72, Petyr Arya's at 68, and Eddie and Brienne Arya's at 72.
-- **Arya on Eddie** tells the campfire of "Dragonstone" (61), where he is
-  unnamed, so it opens at his gate, 68. **Arya on Alanna** tells the husband's
-  question at 72; how Alanna dies is not told.
+  71, Theon Euron's at 72, Ellaria Qyburn's at 68 and Bronn Qyburn's at 71, Bran
+  Jaime's at 72, and Beric and Melisandre Arya's at 72.
+- **Arya on Eddie** is not filed: her pages at 68 to 71 are the Winterfell
+  group's and the Long Night's, already five cards each. Eddie's own card on her
+  (#2649) tells the campfire. **Arya on Alanna** tells the husband's question at
+  72; how Alanna dies is not told.
 - **Left to other groups.** Jaime's and Tyrion's Winterfell scenes, Arya's at
   Winterfell and in the Long Night, Bronn's at the Winterfell inn (71), and the
   road south: Missandei's, Varys's, Daenerys's, Jon's, Davos's and Grey Worm's

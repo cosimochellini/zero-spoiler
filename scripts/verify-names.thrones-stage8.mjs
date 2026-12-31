@@ -27,4 +27,8 @@ export const THRONES_STAGE_8_KEPT = {
   // section: Italian Wikipedia's season-8 episode list writes the name as it
   // is.
   martha: 'Martha',
+  // #2655, the eighth stage's aftermath. No Italian page or section: Italian
+  // Wikipedia's cast list and season-8 episode list write the name as it is
+  // ("Arcimaestro Ebrose").
+  ebrose: 'Ebrose',
 }

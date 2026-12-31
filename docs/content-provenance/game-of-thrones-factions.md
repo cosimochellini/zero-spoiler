@@ -10,9 +10,10 @@ Ice and Fire's chapter pages from the shared Firecrawl cache for the books, and
 Italian Wikipedia for the Italian names. No book page and no frame of the show
 was viewed, so every gate rests on a synopsis that reports the line.
 
-Each stage tags its own members (#2026 to #2031, and #2573 for season 7), under
-its own section below, from [Stage 1 tags](#stage-1-tags-2026) on. The faction
-pages open with #2032 ([Opening](#opening-2032)).
+Each stage tags its own members (#2026 to #2031, #2573 for season 7 and #2659
+for season 8), under its own section below, from
+[Stage 1 tags](#stage-1-tags-2026) on. The faction pages open with #2032
+([Opening](#opening-2032)).
 
 ## Owner rulings (2026-12-28, on #2494)
 
@@ -1239,6 +1240,93 @@ none names a new faction.
 ### Deferred
 
 None. No affiliation entry is dated past episode 67.
+
+## Stage 8 tags (#2659)
+
+The members tagged in stage 8: season 8 (episodes 68–73), the last stage. Every
+entry here is the show's alone (`source: 'episode'`), and its chapter, 344, only
+orders it, so the books' counts do not move. The scope is every character filed
+in `src/data/series/game-of-thrones/records/season-8.ts` (#2647, #2651, #2655)
+and the season's changes of side for characters filed earlier, from the hand-off
+of the earlier-records sweep (#2633). Each change was checked against the
+character's Game of Thrones Wiki page, read through its API and pinned in
+`sources.json`. No gate moved.
+
+**Joins.**
+
+- **Eddie**, 68, "House Lannister": a soldier whose text names the house is a
+  member (ruling 6, as Bronn). The tag sits on the entry his record opens with.
+- **Gendry**, 71, a new entry "House Baratheon": Daenerys legitimizes him and
+  makes him Lord of Storm's End in "The Last of the Starks". His earlier "No
+  allegiance" named no faction, so he joins from no list. The lordship is the
+  ranks page's.
+- **Brienne of Tarth** and **Podrick Payne**, 73, a new entry "Kingsguard" each:
+  after Bran is chosen king, Brienne is made Lady Commander of the Kingsguard,
+  and Podrick is knighted and made a member of it, in "The Iron Throne". House
+  Tarth and House Payne are no factions, so the texts name the body alone, as
+  Boros Blount's "Kingsguard" does. Podrick's earlier "House Payne, in House
+  Lannister's service" stays untagged (ruling 6) and stays in `NAMED_ONLY`.
+
+**Changes of side at 73**, each a new entry in "The Iron Throne":
+
+- **Jon Snow**, "Night's Watch": King Bran sends him to the Watch, and he
+  reaches Castle Black and dons the black cloak again. As at his first arrival
+  (3 / 20), the Watch alone: he rejoins the Night's Watch and leaves House
+  Stark, and "pledged to Daenerys Targaryen" ends with it. The parentage told at
+  68 is never tagged (ruling 3).
+- **Samwell Tarly**, "King Bran's service": Bran makes him Grand Maester, and
+  the wiki gives the Night's Watch as his former side, so his membership ends
+  here. House Tarly is no faction.
+- **Bronn**, "King Bran's service": he is made Lord of Highgarden and master of
+  coin, and leaves House Lannister. His books entry, House Stokeworth at 262, is
+  untouched.
+
+The seats these texts imply (the Lord Commander of the Kingsguard, the Grand
+Maester, the master of coin, the Lord of Storm's End and of Highgarden) are the
+ranks page's, and #2660 files them; this stage adds no rank.
+
+**Deaths.** The season's deaths end memberships through their status steps, as
+every death does. `MEMBERS` already pinned them, and
+`src/server/archive/thronesSeason8Factions.test.ts` pins each on both sides:
+Theon Greyjoy off House Greyjoy and Eddison Tollett off the Night's Watch at 70;
+Cersei and Jaime Lannister off House Lannister, Euron Greyjoy off House Greyjoy
+and Gregor Clegane off the Kingsguard at 72; and Daenerys Targaryen off House
+Targaryen at 73. The other deaths end no membership: Jorah Mormont, Lyanna
+Mormont, Beric Dondarrion, Melisandre and the Night King (70), Missandei (71),
+and Qyburn, Sandor Clegane and Varys (72) carry no faction, and Ned Umber (68)
+none either. Rhaegal (71) is named in "House Targaryen" and not tagged, as the
+other dragons.
+
+At episode 73 the counts move to House Stark 6/14/0, House Baratheon 1/9/0,
+House Lannister 2/10/0 and the Kingsguard 3/6/0; the Night's Watch stays 6/23/0,
+as Jon comes back and Samwell leaves. The chapter counts are unchanged, and the
+stage's test reads each change in both locales and at chapter 344.
+
+### Named, not tagged
+
+None new. Eddie's "House Lannister" leaves `NAMED_ONLY`, where his filing put it
+until this stage.
+
+### Not tagged
+
+- **Alanna** ("No house"), **Martha** ("Formerly of Varys's little birds") and
+  **Ebrose** ("The Citadel") name no faction.
+- **Aggo** and **Kovarro**, "Daenerys's khalasar": no faction, and the wiki
+  gives neither a scene in season 8, so nothing changes.
+- **Robin Arryn** stays House Arryn: at 73 he comes to the Dragonpit council
+  with Lord Royce and agrees to Bran as king. "Lord Yohn Royce's ward" (41) is a
+  role step, not an affiliation, so it is left to the ranks and role sweeps.
+- **Tyrion Lannister**'s "King Bran's service, born into House Lannister" at 73
+  was filed by #2633 with its tag; his birth house stays.
+
+### Owner checks
+
+- Samwell leaves the Night's Watch at 73. No scene releases him; the leave rests
+  on his appointment as Grand Maester and the wiki's "formerly".
+
+### Deferred
+
+None.
 
 ## Opening (#2032)
 

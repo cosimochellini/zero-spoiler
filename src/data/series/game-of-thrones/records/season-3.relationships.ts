@@ -6353,14 +6353,6 @@ const dragonstone7 = {
       it: 'L’interprete di Daenerys. Prima di salpare per Castel Granito le dice che lei è la sua unica debolezza, e passano la notte insieme.',
     },
   },
-  greMissandei71: {
-    character: 'missandei',
-    type: { en: 'Beloved', it: 'Amata' },
-    summary: {
-      en: 'Missandei, then Daenerys’s interpreter. Before he sails for Casterly Rock he tells her that she is his one weakness, and they spend the night together.',
-      it: 'Missandei, allora interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le dice che lei è la sua unica debolezza, e passano la notte insieme.',
-    },
-  },
   greTyrion62: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
@@ -6766,6 +6758,42 @@ const kingsLanding8 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 8, Winterfell before the battle (#2642): the season-8 snapshots of
+ * the group's returning characters, from "Winterfell" (68) and "A Knight of
+ * the Seven Kingdoms" (69). The show only; chapter 344, the books' last, only
+ * orders each entry. Every fact is from the Game of Thrones Wiki's synopses of
+ * the two episodes; the inventory is
+ * docs/content-provenance/game-of-thrones-season-8-winterfell.md. Each card is
+ * worded to stay true through "The Iron Throne" (73).
+ */
+const winterfell8 = {
+  greMissandei69: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Daenerys’s interpreter. Before he sailed for Casterly Rock he told her that she was his one weakness. At Winterfell, where the Northerners were hostile to her, he promised to take her home to Naath once the war was done, and to have the Unsullied protect her people.',
+      it: 'L’interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le ha detto che lei era la sua unica debolezza. A Grande Inverno, dove gli uomini del Nord le erano ostili, le ha promesso di riportarla a Naath a guerra finita, e di far proteggere la sua gente dagli Immacolati.',
+    },
+  },
+  greMissandei71: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Missandei, then Daenerys’s interpreter. Before he sailed for Casterly Rock he told her that she was his one weakness. At Winterfell, where the Northerners were hostile to her, he promised to take her home to Naath once the war was done, and to have the Unsullied protect her people.',
+      it: 'Missandei, allora interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le ha detto che lei era la sua unica debolezza. A Grande Inverno, dove gli uomini del Nord le erano ostili, le ha promesso di riportarla a Naath a guerra finita, e di far proteggere la sua gente dagli Immacolati.',
+    },
+  },
+  misGreyWorm69: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'Grey Worm, the Unsullied commander. At Winterfell, where the Northerners were hostile to her, he asked whether she wanted to stay in Westeros. She said she would like to see the beaches of Naath again, and he promised to take her there once the war was done. Before the battle she kissed him goodbye.',
+      it: 'Verme Grigio, il comandante degli Immacolati. A Grande Inverno, dove gli uomini del Nord le erano ostili, Verme Grigio le ha chiesto se voleva restare a Westeros. Missandei ha risposto che le sarebbe piaciuto rivedere le spiagge di Naath, e lui ha promesso di portarla lì a guerra finita. Prima della battaglia lei lo ha salutato con un bacio.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -7003,6 +7031,20 @@ export const season3Relationships = {
         meereen6.misTyrion60,
       ],
     },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Grey Worm
+    // promises to take Missandei home to Naath.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.misGreyWorm69,
+        dragonstone7.misJon68,
+        dragonstone7.misDavos64,
+        dragonstone7.misDaenerys62,
+        meereen6.misTyrion60,
+      ],
+    },
     // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed;
     // her death snapshot keeps her cards, reworded to stay true through 73.
     {
@@ -7010,7 +7052,7 @@ export const season3Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        dragonstone7.misGreyWorm64,
+        winterfell8.misGreyWorm69,
         dragonstone7.misJon68,
         dragonstone7.misDavos71,
         dragonstone7.misDaenerys71,
@@ -7299,6 +7341,20 @@ export const season3Relationships = {
         meereen6.greDaario60,
       ],
     },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Grey Worm
+    // promises to take Missandei home to Naath.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greTyrion63,
+        dragonstone7.greEuron63,
+        winterfell8.greMissandei69,
+        dragonstone7.greDaenerys62,
+        meereen6.greDaario60,
+      ],
+    },
     // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed.
     {
       episode: 71,
@@ -7307,7 +7363,7 @@ export const season3Relationships = {
       value: [
         dragonstone7.greTyrion63,
         dragonstone7.greEuron63,
-        dragonstone7.greMissandei71,
+        winterfell8.greMissandei71,
         dragonstone7.greDaenerys62,
         meereen6.greDaario60,
       ],
@@ -7321,7 +7377,7 @@ export const season3Relationships = {
       value: [
         dragonstone7.greTyrion73,
         dragonstone7.greEuron63,
-        dragonstone7.greMissandei71,
+        winterfell8.greMissandei71,
         dragonstone7.greDaenerys73,
         meereen6.greDaario60,
       ],

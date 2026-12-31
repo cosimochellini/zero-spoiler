@@ -4,12 +4,13 @@ import type { SeriesArchive } from '~/data/types'
 import { HARRY_POTTER_SERIES as SERIES } from '~/lib/progress/harryPotterSeries'
 
 import { DRAWINGS, REDRAWINGS } from './art'
+import { chamberOfSecrets } from './records/chamber-of-secrets'
 import {
   PHILOSOPHERS_STONE_PLACES,
   philosophersStone,
 } from './records/philosophers-stone'
 
-const sagas = [philosophersStone]
+const sagas = [philosophersStone, chamberOfSecrets]
 
 /** The cast at the head of the landing chart and the featured row. */
 const LEADS = [
@@ -49,6 +50,13 @@ export const HARRY_POTTER_ARCHIVE: SeriesArchive = {
       'draco-malfoy',
       'neville-longbottom',
       'minerva-mcgonagall',
+    ],
+    'the-chamber-of-secrets': [
+      ...LEADS,
+      'dobby',
+      'gilderoy-lockhart',
+      'ginny-weasley',
+      'draco-malfoy',
     ],
   },
 }

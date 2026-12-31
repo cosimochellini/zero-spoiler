@@ -8,6 +8,7 @@ import {
   checkPins,
   people,
   type RelationshipPin,
+  SEASON_8_PAGES,
   typeOn,
 } from '~/test/thronesRelationships'
 
@@ -1929,16 +1930,16 @@ const CARRIED: {
     owner: 'daenerys-targaryen',
     person: 'jorah-mormont',
     from: 67,
-    through: 73,
+    through: 67,
   },
-  { owner: 'daenerys-targaryen', person: 'viserion', from: 67, through: 73 },
+  { owner: 'daenerys-targaryen', person: 'viserion', from: 67, through: 67 },
   { owner: 'jon-snow', person: 'tyrion-lannister', from: 63, through: 64 },
   { owner: 'jon-snow', person: 'sansa-stark', from: 62, through: 64 },
   { owner: 'jon-snow', person: 'daenerys-targaryen', from: 67, through: 72 },
   { owner: 'jon-snow', person: 'cersei-lannister', from: 67, through: 71 },
-  { owner: 'jon-snow', person: 'theon-greyjoy', from: 67, through: 73 },
-  { owner: 'jon-snow', person: 'lyanna-stark', from: 67, through: 73 },
-  { owner: 'jon-snow', person: 'rhaegar-targaryen', from: 67, through: 73 },
+  { owner: 'jon-snow', person: 'theon-greyjoy', from: 67, through: 67 },
+  { owner: 'jon-snow', person: 'lyanna-stark', from: 67, through: 68 },
+  { owner: 'jon-snow', person: 'rhaegar-targaryen', from: 67, through: 67 },
   { owner: 'tyrion-lannister', person: 'varys', from: 62, through: 64 },
   { owner: 'tyrion-lannister', person: 'jon-snow', from: 63, through: 64 },
   { owner: 'tyrion-lannister', person: 'grey-worm', from: 63, through: 64 },
@@ -1988,9 +1989,9 @@ const CARRIED: {
     through: 64,
   },
   { owner: 'jorah-mormont', person: 'jeor-mormont', from: 62, through: 65 },
-  { owner: 'jorah-mormont', person: 'samwell-tarly', from: 63, through: 73 },
+  { owner: 'jorah-mormont', person: 'samwell-tarly', from: 63, through: 68 },
   { owner: 'jorah-mormont', person: 'jon-snow', from: 66, through: 67 },
-  { owner: 'jorah-mormont', person: 'thoros-of-myr', from: 66, through: 73 },
+  { owner: 'jorah-mormont', person: 'thoros-of-myr', from: 66, through: 68 },
   { owner: 'jorah-mormont', person: 'jeor-mormont', from: 66, through: 73 },
   {
     owner: 'jorah-mormont',
@@ -2004,17 +2005,17 @@ const CARRIED: {
     owner: 'theon-greyjoy',
     person: 'daenerys-targaryen',
     from: 62,
-    through: 73,
+    through: 68,
   },
-  { owner: 'theon-greyjoy', person: 'sansa-stark', from: 62, through: 73 },
+  { owner: 'theon-greyjoy', person: 'sansa-stark', from: 62, through: 68 },
   { owner: 'theon-greyjoy', person: 'jon-snow', from: 64, through: 66 },
   { owner: 'theon-greyjoy', person: 'jon-snow', from: 67, through: 67 },
   { owner: 'theon-greyjoy', person: 'asha-greyjoy', from: 67, through: 67 },
   { owner: 'theon-greyjoy', person: 'euron-greyjoy', from: 67, through: 67 },
   { owner: 'melisandre', person: 'daenerys-targaryen', from: 62, through: 69 },
   { owner: 'melisandre', person: 'jon-snow', from: 62, through: 67 },
-  { owner: 'melisandre', person: 'davos-seaworth', from: 62, through: 73 },
-  { owner: 'melisandre', person: 'stannis-baratheon', from: 62, through: 73 },
+  { owner: 'melisandre', person: 'davos-seaworth', from: 62, through: 69 },
+  { owner: 'melisandre', person: 'stannis-baratheon', from: 62, through: 69 },
   { owner: 'melisandre', person: 'varys', from: 63, through: 69 },
   {
     owner: 'davos-seaworth',
@@ -2022,7 +2023,7 @@ const CARRIED: {
     from: 63,
     through: 64,
   },
-  { owner: 'davos-seaworth', person: 'melisandre', from: 63, through: 73 },
+  { owner: 'davos-seaworth', person: 'melisandre', from: 63, through: 69 },
   {
     owner: 'davos-seaworth',
     person: 'shireen-baratheon',
@@ -2052,10 +2053,10 @@ const CARRIED: {
   { owner: 'missandei', person: 'daenerys-targaryen', from: 62, through: 70 },
   { owner: 'missandei', person: 'tyrion-lannister', from: 62, through: 70 },
   { owner: 'missandei', person: 'daario-naharis', from: 62, through: 63 },
-  { owner: 'missandei', person: 'grey-worm', from: 64, through: 73 },
+  { owner: 'missandei', person: 'grey-worm', from: 64, through: 68 },
   { owner: 'missandei', person: 'jon-snow', from: 64, through: 67 },
   { owner: 'missandei', person: 'davos-seaworth', from: 64, through: 70 },
-  { owner: 'grey-worm', person: 'missandei', from: 62, through: 70 },
+  { owner: 'grey-worm', person: 'missandei', from: 62, through: 68 },
   { owner: 'grey-worm', person: 'daenerys-targaryen', from: 62, through: 72 },
   { owner: 'grey-worm', person: 'daario-naharis', from: 62, through: 73 },
   { owner: 'grey-worm', person: 'tyrion-lannister', from: 63, through: 72 },
@@ -2129,7 +2130,8 @@ describe.each(LOCALES)(
       'shows $owner’s season-7 cards from each snapshot to the next',
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
-          const next = steps[index + 1]?.at ?? SHOW_END + 1
+          const next =
+            steps[index + 1]?.at ?? SEASON_8_PAGES[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(

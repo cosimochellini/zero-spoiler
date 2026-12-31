@@ -8,6 +8,7 @@ import {
   checkPins,
   people,
   type RelationshipPin,
+  SEASON_8_PAGES,
   typeOn,
 } from '~/test/thronesRelationships'
 
@@ -1228,16 +1229,16 @@ const CARRIED: {
     owner: 'jaime-lannister',
     person: 'tyrion-lannister',
     from: 67,
-    through: 71,
+    through: 68,
   },
   {
     owner: 'jaime-lannister',
     person: 'brienne-of-tarth',
     from: 67,
-    through: 73,
+    through: 68,
   },
-  { owner: 'jaime-lannister', person: 'euron-greyjoy', from: 67, through: 71 },
-  { owner: 'jaime-lannister', person: 'bronn', from: 67, through: 73 },
+  { owner: 'jaime-lannister', person: 'euron-greyjoy', from: 67, through: 68 },
+  { owner: 'jaime-lannister', person: 'bronn', from: 67, through: 67 },
   { owner: 'bronn', person: 'podrick-payne', from: 58, through: 66 },
   { owner: 'bronn', person: 'daenerys-targaryen', from: 64, through: 70 },
   { owner: 'bronn', person: 'jaime-lannister', from: 67, through: 73 },
@@ -1367,18 +1368,6 @@ const BOOK_PAGES: Record<string, string[]> = {
   ],
 }
 
-/**
- * The count from which a season-8 King's Landing snapshot (#2650) changes
- * who the owner's page shows; the page is that test's from there
- * (thronesSeason8KingsLandingReturningRelationships.test.ts).
- */
-const KINGS_LANDING_EIGHT: Partial<Record<string, number>> = {
-  'bronn': 68,
-  'cersei-lannister': 71,
-  'euron-greyjoy': 72,
-  'qyburn': 68,
-}
-
 /** Ids in alphabetical order. */
 function byId(a: string, b: string): number {
   return a.localeCompare(b)
@@ -1466,7 +1455,7 @@ describe.each(LOCALES)(
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
           const next =
-            steps[index + 1]?.at ?? KINGS_LANDING_EIGHT[owner] ?? SHOW_END + 1
+            steps[index + 1]?.at ?? SEASON_8_PAGES[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(

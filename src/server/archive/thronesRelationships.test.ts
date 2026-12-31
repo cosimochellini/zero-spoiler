@@ -1224,29 +1224,69 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
  * show's alone, so its snapshots are all told in episodes.
  */
 const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
-  { group: 'Winterfell before the battle', issue: '#2641, #2642', owners: [] },
-  { group: 'The Long Night', issue: '#2645, #2646', owners: [] },
+  {
+    group: 'Winterfell before the battle',
+    issue: '#2641, #2642',
+    // Arya's, Bran's, Daenerys's, Jorah's, Lyanna Mormont's, Sam's, Sansa's and
+    // Theon's snapshots at "The Long Night" (70) are the Long Night's
+    // (#2646), built on this group's pages at 69.
+    owners: [
+      'arya-stark',
+      'bran-stark',
+      'brienne-of-tarth',
+      'daenerys-targaryen',
+      'gendry',
+      'gilly',
+      'grey-worm',
+      'jaime-lannister',
+      'jon-snow',
+      'jorah-mormont',
+      'lyanna-mormont',
+      'missandei',
+      'podrick-payne',
+      'samwell-tarly',
+      'sansa-stark',
+      'theon-greyjoy',
+    ],
+  },
+  {
+    group: 'The Long Night',
+    issue: '#2645, #2646',
+    // Its returning characters' snapshots at "The Long Night" (70); Jorah's,
+    // Melisandre's and Sandor's merge into #2634's there. The owners it shares
+    // with Winterfell before the battle are filed in that row.
+    owners: [
+      'beric-dondarrion',
+      'davos-seaworth',
+      'eddison-tollett',
+      'melisandre',
+      'night-king',
+      'sandor-clegane',
+    ],
+  },
   {
     group: 'King’s Landing',
     issue: '#2649, #2650',
-    // Arya, Jaime and Tyrion are touched by other groups too; this row holds
-    // them for their King's Landing snapshots (#2650).
+    // Arya's and Jaime's snapshots at "The Bells" (72) are this group's
+    // (#2650), built on their pages in Winterfell before the battle's row,
+    // and the Hound's on his page in the Long Night's.
     owners: [
       'alanna',
-      'arya-stark',
       'bronn',
       'cersei-lannister',
       'eddie',
       'euron-greyjoy',
       'gregor-clegane',
-      'jaime-lannister',
       'qyburn',
-      'sandor-clegane',
       'tyrion-lannister',
     ],
   },
-  { group: 'The road south and the fall', issue: '#2653, #2654', owners: [] },
-  { group: 'The aftermath', issue: '#2657, #2658', owners: [] },
+  {
+    group: 'The road south and the fall',
+    issue: '#2653, #2654',
+    owners: ['martha'],
+  },
+  { group: 'The aftermath', issue: '#2657, #2658', owners: ['ebrose'] },
   // The season-7 pages season 8 makes untrue (#2634), each given only the
   // snapshot that rewords its stale card. A group's child that authors one
   // of these owners moves it into its own row.
@@ -1255,29 +1295,14 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#2634',
     owners: [
       'asha-greyjoy',
-      'beric-dondarrion',
-      'brienne-of-tarth',
-      'daenerys-targaryen',
-      'davos-seaworth',
       'dickon-tarly',
       'ellaria-sand',
-      'gendry',
-      'grey-worm',
-      'jon-snow',
-      'jorah-mormont',
-      'lyanna-mormont',
       'meera-reed',
-      'melisandre',
-      'missandei',
       'ned-umber',
       'olenna-tyrell',
       'petyr-baelish',
-      'podrick-payne',
       'randyll-tarly',
       'robett-glover',
-      'samwell-tarly',
-      'sansa-stark',
-      'theon-greyjoy',
       'thoros-of-myr',
       'tormund',
       'tyene-sand',
