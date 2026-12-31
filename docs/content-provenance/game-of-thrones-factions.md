@@ -1319,6 +1319,11 @@ until this stage.
 - **Tyrion Lannister**'s "King Bran's service, born into House Lannister" at 73
   was filed by #2633 with its tag; his birth house stays.
 
+### Owner checks
+
+- Samwell leaves the Night's Watch at 73. No scene releases him; the leave rests
+  on his appointment as Grand Maester and the wiki's "formerly".
+
 ### Deferred
 
 None.
