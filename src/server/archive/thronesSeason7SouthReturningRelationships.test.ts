@@ -623,7 +623,10 @@ describe.each(LOCALES)(
     it.each(STEPS)(
       'files $owner’s season-7 snapshots at the STEPS counts',
       ({ owner, steps, through }) => {
-        const first = steps[0]?.at ?? 61
+        // Jaime's and Bronn's pages are this group's only from their first
+        // step here; any other owner's stray 61 snapshot still fails.
+        const shared = owner === 'jaime-lannister' || owner === 'bronn'
+        const first = shared ? (steps[0]?.at ?? 61) : 61
 
         expect(
           seasonSevenSteps(owner).filter(

@@ -149,7 +149,7 @@ owner and episode (a card carried from the snapshot before is not listed):
   at 62.
 - **No snapshot** in an episode that changes nothing on the owner's page: Cersei
   at 64 (her scene there is with Tycho Nestoris, who has no record), the
-  Mountain at 62 (silent at court), Qyburn at 61 and 65, and Euron at 64–66.
+  Mountain at 62 (silent at court), Qyburn at 61, 64 and 65, and Euron at 64–66.
   Their cards are carried.
 - **Carried into a later page**: Euron's 61 card on Cersei, his suit and the
   gift he promised, is the fifth card of his 62 page, the night he takes it.

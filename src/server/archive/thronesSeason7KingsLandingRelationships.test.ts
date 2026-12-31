@@ -160,7 +160,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'cersei-lannister',
     person: 'olenna-tyrell',
-    type: { en: 'Enemy', it: 'Nemica' },
+    type: { en: 'Late enemy', it: 'Nemica defunta' },
     unit: 'episode',
     at: 65,
     order: 344,
@@ -1144,6 +1144,46 @@ const CARRIED: {
   person: string
   through: number
 }[] = [
+  {
+    owner: 'jaime-lannister',
+    person: 'cersei-lannister',
+    from: 61,
+    through: 62,
+  },
+  {
+    owner: 'jaime-lannister',
+    person: 'cersei-lannister',
+    from: 63,
+    through: 64,
+  },
+  {
+    owner: 'jaime-lannister',
+    person: 'daenerys-targaryen',
+    from: 64,
+    through: 66,
+  },
+  {
+    owner: 'jaime-lannister',
+    person: 'tommen-baratheon',
+    from: 60,
+    through: 61,
+  },
+  {
+    owner: 'cersei-lannister',
+    person: 'jaime-lannister',
+    from: 61,
+    through: 62,
+  },
+  { owner: 'cersei-lannister', person: 'euron-greyjoy', from: 61, through: 62 },
+  {
+    owner: 'cersei-lannister',
+    person: 'tommen-baratheon',
+    from: 61,
+    through: 62,
+  },
+  { owner: 'cersei-lannister', person: 'qyburn', from: 60, through: 61 },
+  { owner: 'cersei-lannister', person: 'qyburn', from: 62, through: 64 },
+  { owner: 'euron-greyjoy', person: 'cersei-lannister', from: 61, through: 62 },
   {
     owner: 'cersei-lannister',
     person: 'daenerys-targaryen',

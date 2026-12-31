@@ -39577,7 +39577,7 @@ const kingsLanding7 = {
   },
   cerOlenna65: {
     character: 'olenna-tyrell',
-    type: { en: 'Enemy', it: 'Nemica' },
+    type: { en: 'Late enemy', it: 'Nemica defunta' },
     summary: {
       en: 'The Lady of Highgarden, who drank the poison Jaime gave her. Before she died she confessed to poisoning Joffrey. When Jaime told Cersei, she raged that Olenna’s death had been painless.',
       it: 'La signora di Alto Giardino, che ha bevuto il veleno datole da Jaime. Prima di morire ha confessato di aver avvelenato Joffrey. Quando Jaime l’ha riferito, Cersei si è infuriata perché la morte di Olenna era stata indolore.',
