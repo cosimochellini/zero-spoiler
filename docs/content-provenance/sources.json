@@ -21022,6 +21022,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=729922",
       "contentSha256": "a5b468b1a53ee2b1d8eff5dd59edcd30bb5b33d952a92de13a55b57983fe47ec"
     },
+    "got-en-A_Knight_of_the_Seven_Kingdoms_(Game_of_Thrones)/Appearances-723029.json": {
+      "locale": "en",
+      "title": "A Knight of the Seven Kingdoms (Game of Thrones)/Appearances",
+      "revision": 723029,
+      "revisionDate": "2026-01-12T06:22:43Z",
+      "url": "https://gameofthrones.fandom.com/wiki/A_Knight_of_the_Seven_Kingdoms_%28Game_of_Thrones%29/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723029",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723029",
+      "contentSha256": "9462d3fdcf4767c2c81d658c6610d372dc7657a5cfd6ce4cd5c149f37f8a11c2"
+    },
     "got-en-A_Man_Without_Honor-740171.json": {
       "locale": "en",
       "title": "A Man Without Honor",
@@ -23201,6 +23211,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728463",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728463",
       "contentSha256": "0c172376b89d368eb8055cdba3ac3be668995013b6284f46eff653967e758ba4"
+    },
+    "got-en-Haunted_Forest-711827.json": {
+      "locale": "en",
+      "title": "Haunted Forest",
+      "revision": 711827,
+      "revisionDate": "2025-07-23T12:54:41Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Haunted_Forest",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=711827",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=711827",
+      "contentSha256": "59f1c5b7a94550a8553fa0609ab229147e119825c68dafa05aded1c716e655a3"
     },
     "got-en-Hayford-737687.json": {
       "locale": "en",
@@ -26562,6 +26582,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748210",
       "contentSha256": "ea3bdfe80f82366af910da6f2a1ff6e65b9f8e3e0a73cf60b9ee679b58df2c50"
     },
+    "got-en-Sunset_Sea-737535.json": {
+      "locale": "en",
+      "title": "Sunset Sea",
+      "revision": 737535,
+      "revisionDate": "2026-06-19T10:38:50Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Sunset_Sea",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=737535",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=737535",
+      "contentSha256": "2ff2fd8e4a65822227525bc675b649fab937a93c9a7e1e2b33752c58868215ce"
+    },
     "got-en-Sunspear-720211.json": {
       "locale": "en",
       "title": "Sunspear",
@@ -26711,6 +26741,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749465",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749465",
       "contentSha256": "49917a34dfdac3dfdbc7e9f4869ff176a0074bf1a8c85f8645237e4adaecca7f"
+    },
+    "got-en-The_Bells/Appearances-694293.json": {
+      "locale": "en",
+      "title": "The Bells/Appearances",
+      "revision": 694293,
+      "revisionDate": "2024-06-30T12:57:02Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Bells/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=694293",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=694293",
+      "contentSha256": "8becc9017bbe42b5a1c02fcef5ccdee4f9f8844bf5728a59bb155266682d0eed"
     },
     "got-en-The_Bloody_Hand-731090.json": {
       "locale": "en",
@@ -26902,6 +26942,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742992",
       "contentSha256": "d8fdf462146bb634dfd12eccdbb8b1840513253e134bbacca3d75f39bfb0fe6b"
     },
+    "got-en-The_Iron_Throne/Appearances-726948.json": {
+      "locale": "en",
+      "title": "The Iron Throne/Appearances",
+      "revision": 726948,
+      "revisionDate": "2026-02-02T03:56:10Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Iron_Throne/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=726948",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=726948",
+      "contentSha256": "624d62f67aca4abca427d606d4c4b113fd16671d0834b4c7e8e2b456f0d1860d"
+    },
     "got-en-The_Kingsroad-743072.json": {
       "locale": "en",
       "title": "The Kingsroad",
@@ -26921,6 +26971,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749435",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749435",
       "contentSha256": "9a2bb5743eb5c55620dd4fdd2c3f330556dcce114d5d27a8d66b765c500adda7"
+    },
+    "got-en-The_Last_of_the_Starks/Appearances-717349.json": {
+      "locale": "en",
+      "title": "The Last of the Starks/Appearances",
+      "revision": 717349,
+      "revisionDate": "2026-01-01T23:59:33Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Last_of_the_Starks/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717349",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717349",
+      "contentSha256": "1fe8b61319a2b6f0aefbcd229da0466e3417c80af1ec34d24a96c68bb8e08a6a"
     },
     "got-en-The_Laws_of_Gods_and_Men-748947.json": {
       "locale": "en",
@@ -26971,6 +27031,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717684",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717684",
       "contentSha256": "8edc9cdf54f19c12c3b630e842bb99d6a2ad6270fb87a1597400a93c31b782c5"
+    },
+    "got-en-The_Long_Night/Appearances-716879.json": {
+      "locale": "en",
+      "title": "The Long Night/Appearances",
+      "revision": 716879,
+      "revisionDate": "2026-01-01T15:38:04Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Long_Night/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=716879",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=716879",
+      "contentSha256": "1608df3df219ccf6364066885e64ce09c14dce22ce16ff58c9ea05c87ed3f3ed"
     },
     "got-en-The_Mountain_and_the_Viper-741423.json": {
       "locale": "en",
@@ -27922,6 +27992,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728538",
       "contentSha256": "1bcad07d045a911c0023084c97003bc2befe75bf93f3e945163bc241471052ac"
     },
+    "got-en-White_Sword_Tower-719835.json": {
+      "locale": "en",
+      "title": "White Sword Tower",
+      "revision": 719835,
+      "revisionDate": "2026-01-05T09:15:38Z",
+      "url": "https://gameofthrones.fandom.com/wiki/White_Sword_Tower",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=719835",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=719835",
+      "contentSha256": "beebb304e7db073ae33bf6ac6937b7e62c1884b6854c517c78afda7545cfce69"
+    },
     "got-en-White_Walker_(The_Dragon_and_the_Wolf)-708758.json": {
       "locale": "en",
       "title": "White Walker (The Dragon and the Wolf)",
@@ -28041,6 +28121,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=729847",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=729847",
       "contentSha256": "683b2e635018a2c30fbe4b252df6df864049fe213fe029f859313678ef222878"
+    },
+    "got-en-Winterfell_(Game_of_Thrones)/Appearances-724884.json": {
+      "locale": "en",
+      "title": "Winterfell (Game of Thrones)/Appearances",
+      "revision": 724884,
+      "revisionDate": "2026-01-21T16:51:37Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Winterfell_%28Game_of_Thrones%29/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=724884",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=724884",
+      "contentSha256": "a3f3f766e886c34eb54672b10a134d6f3eb27538d87228f0e0c84240b059f9cd"
     },
     "got-en-Winterfell_spy-721717.json": {
       "locale": "en",

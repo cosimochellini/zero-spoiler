@@ -3737,6 +3737,22 @@ export const SEASON_3_PLACES: Record<
     },
     log: { it: 'È un castello del Nord.', en: 'It is a castle in the North.' },
     filedHere: [],
+    // #2635: the first visit, the show's alone, "Winterfell" (episode 68;
+    // Game of Thrones Wiki, the episode's "At Last Hearth" and Last Hearth's
+    // season-8 history). The books never go there, so chapter 344 orders
+    // it. The overrun castle is already a drawing stage at 68 in
+    // `../art/places.ts` (#1667).
+    visits: [
+      {
+        episode: 68,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'Tormund, Beric Dondarrion e i superstiti di Forte Orientale hanno trovato il castello deserto e sporco di sangue, e lì hanno incontrato Eddison Tollett con gli uomini del Castello Nero. Nella sala il corpo di Ned Umber era inchiodato a un muro, al centro di una spirale di arti mozzati. Il corpo si è rialzato come uno dei morti, e Beric lo ha bruciato.',
+          en: 'Tormund, Beric Dondarrion and the survivors of Eastwatch found the castle abandoned and bloodstained, and met Eddison Tollett there with the men of Castle Black. In the hall Ned Umber’s body was pinned to a wall, at the centre of a spiral of severed limbs. The body rose as one of the dead, and Beric burned it.',
+        },
+      },
+    ],
   },
   'mummers-ford': {
     form: 'river',
