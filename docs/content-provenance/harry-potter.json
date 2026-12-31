@@ -563,5 +563,360 @@
       "Film: that his picture is on the cover of one of his books rests on the book in the scene after the credits.",
       "Film: that he has left Hogwarts is inferred from the same scene, which shows him locked in a ward. No page read has the film say it."
     ]
+  },
+  "james-potter": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/James_Potter_(I)",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: that episode 1 says his first name. The wiki has the scene, and no line."
+    ]
+  },
+  "lily-potter": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Lily_Potter_(I)",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: that episode 1 says her first name. The wiki has the scene, and no line."
+    ]
+  },
+  "miranda-goshawk": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Miranda_Goshawk",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The Italian name: not on the Italian Wikipedia pages read.",
+      "Italian: the Italian Fandom page keeps “Miranda Goshawk” and gives “Miranda Gadula” as an alias."
+    ]
+  },
+  "cornelius-fudge": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Cornelius_Fudge",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "madam-malkin": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Malkin",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Luoghi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: that episode 2 says or prints her name."
+    ]
+  },
+  "bill-weasley": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/William_Weasley",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: that the mention in episode 2 says his name."
+    ]
+  },
+  "charlie-weasley": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Charles_Weasley",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: that the mention in episode 2 says his name, and that he works with dragons."
+    ]
+  },
+  "mr-granger": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Tim_Granger",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The name in each medium: no page quotes “Mr Granger”. Chapter 21 is where the page has him, and the later of the show’s two episodes.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "mrs-granger": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Sarah_Granger",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The name in each medium: as for her husband.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "mr-mason": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Mason",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "mrs-mason": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Mason's_wife",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "mafalda-hopkirk": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Mafalda_Hopkirk",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "molly-weasley": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Molly_Weasley",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 2: that the credits or a line give her first name. Transcriptions disagree. Show: whether episodes 1 or 2 name her."
+    ]
+  },
+  "arthur-weasley": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Arthur_Weasley",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "An earlier mention in book 1 and film 1, listed with no scene."
+    ]
+  },
+  "lucius-malfoy": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Lucius_Malfoy",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: whether episode 2 names him."
+    ]
+  },
+  "celestina-warbeck": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Celestina_Warbeck",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "perkins": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Perkins",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://it.wikipedia.org/wiki/Ministero_della_Magia"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "mortlake": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Mortlake",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "mundungus-fletcher": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Mundungus_Fletcher",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "mr-borgin": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Borgin",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Luoghi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 2: the wiki’s cast list credits him though his scenes are cut. It counts as not told."
+    ]
+  },
+  "hetty-bayliss": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Hetty_Bayliss",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 2: that the newspaper can be read.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "angus-fleet": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Angus_Fleet",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 2: that the newspaper can be read.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "ogden": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Ogden",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "gladys-gudgeon": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Gladys_Gudgeon",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "veronica-smethley": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Veronica_Smethley",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: that Harry reads the name aloud. The page only has him writing it.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "madam-nettles": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Z._Nettles",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "warlock-prod": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Demetrius_Prod",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "the-burrow": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/The_Burrow",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Luoghi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: that episode 1 says the name. The wiki lists the house there."
+    ]
+  },
+  "flourish-and-blotts": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Flourish_and_Blotts",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Luoghi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 1: that its sign can be read."
+    ]
+  },
+  "quality-quidditch-supplies": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Quality_Quidditch_Supplies",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: where a character says the name. No page read quotes it, so it opens with the visit. Film 1: that its front shows the name.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "knockturn-alley": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Knockturn_Alley",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Luoghi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "borgin-and-burkes": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Borgin_and_Burkes",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Luoghi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
   }
 }

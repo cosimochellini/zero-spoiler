@@ -26,6 +26,8 @@ repeated.
   The rest, most shops, rooms and offices among them, are this page’s own
   translations, checked when the record is filed.
 - **Not viewed.** Neither the book nor the film was opened.
+- **Filed in #2679**: the first group below, but for Angus. Records the show or
+  the first film has shown sit with the first story, whatever their chapter.
 - **Filed first** (#2677): Dobby and Gilderoy Lockhart, the story's new leads. A
   record whose chapter is 17 or lower goes in `philosophers-stone.ts`, or it
   would open this story's heading there.
@@ -68,7 +70,7 @@ repeated.
 | Veronica Smethley / Veronica Smethley (`veronica-smethley`)                                             | character | mentioned only | 24      | not told | to check  | Harry is writing her address when he hears the voice.                                                                                                                                                                                                              |
 | Madam Z. Nettles / Madama Z. Nettles (`madam-nettles`)                                                  | character | mentioned only | 25      | not told | sure      | Printed in the Kwikspell leaflet in Filch’s office (quoted on her page).                                                                                                                                                                                           |
 | D. J. Prod / D. J. Prod (`warlock-prod`)                                                                | character | mentioned only | 25      | not told | sure      | In an advertisement, told on his page.                                                                                                                                                                                                                             |
-| Angus / Angus (`angus`)                                                                                 | character | film           | none    | 2        | sure      | Credited as “Angus (Diagon Boy)”, a boy at the signing.                                                                                                                                                                                                            |
+| Angus / Angus (`angus`)                                                                                 | character | film           | none    | 2        | sure      | Credited as “Angus (Diagon Boy)”, a boy at the signing. Not filed: a record needs a book or an episode, and only films name him.                                                                                                                                   |
 
 ## Hogwarts’ staff and ghosts (#2680)
 
@@ -132,7 +134,7 @@ repeated.
 | Angelina Johnson / Angelina Johnson (`angelina-johnson`)                   | character | book, film     | 11      | 1        | likely    | Book 1: Lee names her in the match commentary.                                                                                                     |
 | Alicia Spinnet / Alicia Spinnet (`alicia-spinnet`)                         | character | book, film     | 11      | 1        | likely    | Book 1: Lee names her in the match commentary.                                                                                                     |
 | Katie Bell / Katie Bell (`katie-bell`)                                     | character | book, film     | 11      | 1        | likely    | Book 1: Lee names her in the match commentary.                                                                                                     |
-| Marcus Flint / Marcus Flint (`marcus-flint`)                               | character | book, film     | 11      | 1        | likely    | Book 1: the Slytherin captain in Harry’s first match.                                                                                              |
+| Marcus Flint / Marcus Flitt (`marcus-flint`)                               | character | book, film     | 11      | 1        | likely    | Book 1: the Slytherin captain in Harry’s first match.                                                                                              |
 | Adrian Pucey / Adrian Pucey (`adrian-pucey`)                               | character | book, film     | 11      | 1        | to check  | Book 1: Lee names him in the match commentary. The commentary may say the surname alone; film 2 credits the full name.                             |
 | Bletchley / Bletchley (`bletchley`)                                        | character | book 1, film   | 11      | not told | to check  | Lee Jordan names the Slytherin Keeper in his commentary, by surname alone. Not named in book 2, and credited in film 2 only by his role.           |
 | Colin Creevey / Colin Canon (`colin-creevey`)                              | character | book, film     | 23      | 2        | likely    | He introduces himself to Harry and asks for a photo.                                                                                               |
