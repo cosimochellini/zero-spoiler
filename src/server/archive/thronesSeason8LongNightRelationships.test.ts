@@ -40,7 +40,7 @@ const PINS: (RelationshipPin & {
   {
     owner: 'arya-stark',
     person: 'beric-dondarrion',
-    type: { en: 'Protector', it: 'Protettore' },
+    type: { en: 'Late protector', it: 'Defunto protettore' },
     unit: 'episode',
     at: 70,
     order: 344,
@@ -103,7 +103,7 @@ const PINS: (RelationshipPin & {
   {
     owner: 'bran-stark',
     person: 'theon-greyjoy',
-    type: { en: 'Protector', it: 'Protettore' },
+    type: { en: 'Late protector', it: 'Defunto protettore' },
     unit: 'episode',
     at: 70,
     order: 344,
@@ -229,7 +229,7 @@ const PINS: (RelationshipPin & {
   {
     owner: 'samwell-tarly',
     person: 'eddison-tollett',
-    type: { en: 'Fellow brother', it: 'Confratello' },
+    type: { en: 'Late sworn brother', it: 'Defunto confratello' },
     unit: 'episode',
     at: 70,
     order: 344,
@@ -923,6 +923,16 @@ describe.each(LOCALES)(
             ).toStrictEqual(shown.toSorted(byId))
           }
         }
+      },
+    )
+
+    // The order of each page at 70 is this group's, so it is held as written.
+    it.each(OWNERS)(
+      'orders $owner’s cards at episode 70 as STEPS lists them',
+      ({ owner, steps }) => {
+        expect(people(owner, ['episode', LONG_NIGHT], locale)).toStrictEqual(
+          steps.find(({ at }) => at === LONG_NIGHT)?.shown,
+        )
       },
     )
 

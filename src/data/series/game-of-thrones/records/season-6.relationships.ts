@@ -1884,8 +1884,8 @@ const longNight8 = {
     character: 'bran-stark',
     type: { en: 'Marked boy', it: 'Ragazzo marchiato' },
     summary: {
-      en: 'A boy who walked among the army of the dead in a vision; the Night King grabbed his arm, and the mark let the dead into the cave that hid Bran. At Winterfell Bran waited for him in the godswood. The Night King reached Bran and drew his sword, but was killed before he could strike.',
-      it: 'Un ragazzo che è entrato in una visione e ha camminato tra l’esercito dei morti; il Re della Notte gli ha afferrato il braccio, e il segno ha aperto ai morti la grotta che nascondeva Bran. A Grande Inverno Bran lo ha atteso nel parco degli dei. Il Re della Notte ha raggiunto Bran e ha sguainato la spada, ma è stato ucciso prima di poter colpire.',
+      en: 'Bran, who walked among the army of the dead in a vision. The Night King grabbed his arm, and the mark let the dead into the cave that hid him. At Winterfell Bran waited for him in the godswood. The Night King reached Bran and drew his sword, but was killed before he could strike.',
+      it: 'Bran, che in una visione ha camminato tra l’esercito dei morti. Il Re della Notte gli ha afferrato il braccio, e il segno ha aperto ai morti la grotta che lo nascondeva. A Grande Inverno Bran lo ha atteso nel parco degli dei. Il Re della Notte ha raggiunto Bran e ha sguainato la spada, ma è stato ucciso prima di poter colpire.',
     },
   },
   nkTheon70: {

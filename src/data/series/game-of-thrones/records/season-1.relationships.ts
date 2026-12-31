@@ -41316,7 +41316,7 @@ const longNight8 = {
   },
   aryBeric70: {
     character: 'beric-dondarrion',
-    type: { en: 'Protector', it: 'Protettore' },
+    type: { en: 'Late protector', it: 'Defunto protettore' },
     summary: {
       en: 'Beric Dondarrion, of the Brotherhood. Fleeing the dead through Winterfell, Arya ran into Beric and the Hound, and the three fought their way to the great hall. Beric was stabbed many times saving her, and died of his wounds there.',
       it: 'Beric Dondarrion, della Fratellanza senza vessilli. In fuga dai morti per Grande Inverno, Arya si è imbattuta in Beric e nel Mastino, e i tre si sono aperti la strada fino alla sala grande. Beric è stato trafitto più volte per salvare Arya, ed è morto lì delle ferite.',
@@ -41350,15 +41350,15 @@ const longNight8 = {
     character: 'tyrion-lannister',
     type: { en: 'Former husband', it: 'Ex marito' },
     summary: {
-      en: 'Tyrion Lannister, once her husband. In the crypts, while the dead attacked Winterfell, Tyrion wondered whether they should have stayed married. Sansa answered that he was the best of them, but that his loyalty to Daenerys would stand between them.',
-      it: 'Tyrion Lannister, un tempo suo marito. Nelle cripte, mentre i morti attaccavano Grande Inverno, Tyrion si è chiesto se non avrebbero fatto meglio a restare sposati. Sansa ha risposto che Tyrion era stato il migliore di tutti, ma che la sua fedeltà a Daenerys si sarebbe messa tra loro.',
+      en: 'Tyrion Lannister, once her husband. In the crypts, while the dead attacked Winterfell, Tyrion wondered whether they should have stayed married. Sansa answered that he was the best of her husbands, but that his loyalty to Daenerys would stand between them.',
+      it: 'Tyrion Lannister, un tempo suo marito. Nelle cripte, mentre i morti attaccavano Grande Inverno, Tyrion si è chiesto se non avrebbero fatto meglio a restare sposati. Sansa ha risposto che Tyrion era stato il migliore dei suoi mariti, ma che la sua fedeltà a Daenerys si sarebbe messa tra loro.',
     },
   },
   brTheon70: {
     character: 'theon-greyjoy',
-    type: { en: 'Protector', it: 'Protettore' },
+    type: { en: 'Late protector', it: 'Defunto protettore' },
     summary: {
-      en: 'Theon Greyjoy, who once took Winterfell from him. In the godswood Theon guarded Bran against the dead and began to apologise; Bran told him that everything Theon had done had led Theon home. When the Night King came, Bran called Theon a good man, and Theon charged at the Night King, who killed him.',
+      en: 'Theon Greyjoy, who once took Winterfell from him. In the godswood Theon guarded Bran against the dead and began to apologise; Bran told Theon that all he had done had brought him home. When the Night King came, Bran called Theon a good man, and Theon charged at the Night King, who killed him.',
       it: 'Theon Greyjoy, che un tempo gli aveva tolto Grande Inverno. Nel parco degli dei Theon ha difeso Bran dai morti e ha cominciato a chiedergli scusa; Bran ha risposto che Theon era tornato a casa grazie a tutto ciò che aveva fatto. Quando è arrivato il Re della Notte, Bran ha detto a Theon che era un brav’uomo, e Theon si è lanciato contro il Re della Notte, che lo ha ucciso.',
     },
   },
@@ -41382,7 +41382,7 @@ const longNight8 = {
     character: 'bran-stark',
     type: { en: 'Eddard’s son', it: 'Figlio di Eddard' },
     summary: {
-      en: 'Bran, from whom Theon once took Winterfell. In the godswood Theon guarded him against the dead and began to apologise, but Bran told him that everything Theon had done had led Theon home. When the Night King came, Bran called Theon a good man; Theon charged at the Night King, who snapped Theon’s spear and killed him with it.',
+      en: 'Bran, from whom Theon once took Winterfell. In the godswood Theon guarded him against the dead and began to apologise, but Bran told Theon that all he had done had brought him home. When the Night King came, Bran called Theon a good man; Theon charged at the Night King, who snapped Theon’s spear and killed him with it.',
       it: 'Bran, a cui Theon un tempo aveva tolto Grande Inverno. Nel parco degli dei Theon lo ha difeso dai morti e ha cominciato a chiedergli scusa, ma Bran ha risposto che Theon era tornato a casa grazie a tutto ciò che aveva fatto. Quando è arrivato il Re della Notte, Bran ha detto a Theon che era un brav’uomo; Theon si è lanciato contro il Re della Notte, che gli ha spezzato la lancia e lo ha ucciso con quella.',
     },
   },
@@ -41436,7 +41436,7 @@ const longNight8 = {
   },
   smEdd70: {
     character: 'eddison-tollett',
-    type: { en: 'Fellow brother', it: 'Confratello' },
+    type: { en: 'Late sworn brother', it: 'Defunto confratello' },
     summary: {
       en: 'Edd, a brother of the Night’s Watch with him at Castle Black. When the dead attacked Winterfell, Sam was nearly killed in the retreat; Edd saved him, and was stabbed from behind and killed.',
       it: 'Edd, un confratello dei Guardiani della notte con lui a Castello Nero. Quando i morti hanno attaccato Grande Inverno, Sam ha rischiato di morire nella ritirata; Edd lo ha salvato, ed è stato pugnalato alle spalle e ucciso.',
