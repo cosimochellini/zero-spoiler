@@ -115,3 +115,19 @@ which is no seat of the guard or the council; he stays dismissed. No seat
 changes. Pages read:
 [Lord Commander of the Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=744930),
 [Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=748510).
+
+## Season 8 (#2660)
+
+Episodes 68 to 73, the show's alone. Gregor dies at 72, filed before this
+section. In "The Iron Throne" (73) Brienne, the first Lady Commander of King
+Bran's Kingsguard, fills in Jaime's page of the Book of Brothers, and Podrick,
+now a knight, leaves the small council with the king as one of his guard (owner
+ruling, 2026-12-31). Both holdings are `source: 'episode'` at 73, with chapter
+344 only to order them, and match the two's `role` steps and Kingsguard tags
+at 73. Podrick takes the first seat the show left vacant, the one Sandor
+deserted at 19, as Gregor took Meryn's; the seats are not told by name. The wiki
+notes that no one calls Brienne Lord Commander on screen; the owner's ruling
+seats her. Pages read:
+[The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992),
+[Lord Commander of the Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=744930),
+[Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=748510).

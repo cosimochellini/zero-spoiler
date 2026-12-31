@@ -166,3 +166,28 @@ Olenna's death (63), filed above. Every other seat holds what episode 60 left.
   Winterfell from episode 60 and cites it to "Dragonstone" (61). She rules the
   North for Jon, the king, who rules the region from the castle until he leaves
   it, so the seat stays with him, as O3 held at 60.
+
+## Season 8 (#2660)
+
+Episodes 68 to 73, the show's alone, move four seats. Each holding is
+`source: 'episode'`, with chapter 344 only to order it, at the episode whose
+synopsis names it and its holder's `role` step.
+
+| Seat          | Season 8                                                                                                                                     | Holding          | Pages read                                                                                                                                                                                                                       |
+| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Winterfell    | Jon has given up his crown, and the lords rebuke him; Tyrion greets Sansa as Lady of Winterfell ("Winterfell", 68). Queen in the North at 73 | Sansa from 68    | [Lord of Winterfell](https://gameofthrones.fandom.com/index.php?oldid=717470), Sansa's and Jon's `role` steps at 68                                                                                                              |
+| Casterly Rock | The wiki makes Tyrion lord after Cersei's and Jaime's deaths (72), by inference; no episode names him so                                     | vacant           | [Lord of Casterly Rock](https://gameofthrones.fandom.com/index.php?oldid=734894), [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992)                                                                     |
+| Riverrun      | Edmure sits in the Dragonpit (73); the episode names no title, and his `role` step gives none                                                | vacant           | [Lord of Riverrun](https://gameofthrones.fandom.com/index.php?oldid=685699), [Edmure Tully](https://gameofthrones.fandom.com/index.php?oldid=731983), [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992) |
+| The Eyrie     | Robin sits in the Dragonpit (73)                                                                                                             | Robin, unchanged | [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992)                                                                                                                                                       |
+| Highgarden    | Promised the castle at 71, Bronn holds it as master of coin ("The Iron Throne", 73)                                                          | Bronn from 73    | [Lord of Highgarden](https://gameofthrones.fandom.com/index.php?oldid=698156), [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992), his `role` step                                                       |
+| Sunspear      | A new Prince of Dorne, unnamed and unfiled, sits in the Dragonpit (73)                                                                       | vacant           | [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992)                                                                                                                                                       |
+| Pyke          | Yara retakes the Iron Islands (71); Euron dies (72), filed before this section. Her title at 73 comes from the script alone                  | vacant from 72   | [Lord of the Iron Islands](https://gameofthrones.fandom.com/index.php?oldid=672276), [Yara Greyjoy](https://gameofthrones.fandom.com/index.php?oldid=732245), her `role` steps                                                   |
+| Storm's End   | Daenerys legitimizes Gendry and names him Lord of Storm's End ("The Last of the Starks", 71)                                                 | Gendry from 71   | [Lord of Storm's End](https://gameofthrones.fandom.com/index.php?oldid=726972), [The Last of the Starks](https://gameofthrones.fandom.com/index.php?oldid=749435), his `role` step                                               |
+
+### Owner checks
+
+- **O10. Edmure, Yara and Tyrion at 73.** The wiki styles Edmure restored Lord
+  of Riverrun, Yara Lady of the Iron Islands (citing the script) and Tyrion Lord
+  of Casterly Rock (by inference). None of the three titles is spoken in an
+  episode synopsis, and no `role` step gives one, so the seats stay vacant. If
+  the owner rules otherwise, each takes the seat at 73.

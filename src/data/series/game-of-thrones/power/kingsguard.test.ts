@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
 import { BODIES } from '~/data/series/game-of-thrones/power'
+import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { characterPage } from '~/server/archive/pages.server'
 import { powerPage } from '~/server/archive/power.server'
 import { readerFor } from '~/server/archive/reader.server'
-import { seatsOf, U, V } from '~/test/power'
+import { seatsIn, U, V } from '~/test/power'
 import { loadedSeries } from '~/test/series'
 
 import { KINGSGUARD } from './kingsguard'
@@ -12,8 +14,19 @@ import { KINGSGUARD } from './kingsguard'
 const THRONES = loadedSeries('game-of-thrones')
 
 /** The Kingsguard's seats at a bookmark: holder ids, `vacant` or `unknown`. */
-const guardAt = (bookmark: Bookmark): string[] | undefined =>
-  seatsOf(THRONES, 'kingsguard', bookmark)
+const guardAt = (
+  bookmark: Bookmark,
+  locale: Locale = 'en',
+): string[] | undefined => seatsIn(THRONES, 'kingsguard', { bookmark, locale })
+
+/** The seats a character's page links at a bookmark, in English. */
+function seatLinksAt(id: string, bookmark: Bookmark): unknown {
+  const page = characterPage(id, readerFor(THRONES.archive, bookmark, 'en'))
+
+  return page !== undefined && 'detail' in page ?
+      page.detail.facts.seats
+    : undefined
+}
 
 /** Which description version (its index) the page sends at a bookmark. */
 function versionAt(bookmark: Bookmark): number {
@@ -63,6 +76,9 @@ const BRAAVOS = WEDDING.with(2, V)
 const GREAT_SEPT = BRAAVOS.with(0, V)
 const NO_ONE = GREAT_SEPT.with(2, 'gregor-clegane')
 const FALLEN = NO_ONE.with(2, V)
+// King Bran's guard: Brienne commands, and Podrick takes the first seat the
+// show left vacant.
+const BRANS = FALLEN.with(0, 'brienne-of-tarth').with(1, 'podrick-payne')
 
 describe('the Kingsguard', () => {
   it.each([
@@ -128,9 +144,40 @@ describe('the Kingsguard', () => {
     [71, NO_ONE],
     // Past episode 60, only a death changes a seat: Gregor's at 72.
     [72, FALLEN],
-    [73, FALLEN],
+    // King Bran's guard (#2660).
+    [73, BRANS],
   ])('seat at episode %i what the show has told', (episode, seats) => {
     expect(guardAt({ mode: 'episode', episode })).toStrictEqual(seats)
+  })
+
+  // Season 8 (#2660), in both locales: no seat moves before Gregor's death
+  // at 72, King Bran's guard stands at 73, and a book reader at the last
+  // chapter meets none of it.
+  it.each(
+    LOCALES.flatMap((locale) =>
+      (
+        [
+          [{ mode: 'episode', episode: 67 }, NO_ONE],
+          [{ mode: 'episode', episode: 68 }, NO_ONE],
+          [{ mode: 'episode', episode: 72 }, FALLEN],
+          [{ mode: 'episode', episode: 73 }, BRANS],
+          [{ mode: 'chapter', chapter: 344 }, STRONG],
+        ] satisfies [Bookmark, string[]][]
+      ).map(([at, seats]) => ({ at, locale, seats })),
+    ),
+  )('holds its season-8 seats in $locale at $at', ({ at, locale, seats }) => {
+    expect(guardAt(at, locale)).toStrictEqual(seats)
+  })
+
+  it.each([
+    ['brienne-of-tarth', 'Lord Commander'],
+    ['podrick-payne', 'Sworn brother'],
+  ])('links %s’s page to King Bran’s guard at 73 alone', (id, title) => {
+    expect(seatLinksAt(id, { mode: 'episode', episode: 72 })).toBeUndefined()
+    expect(seatLinksAt(id, { mode: 'episode', episode: 73 })).toStrictEqual([
+      { id: 'kingsguard', title },
+    ])
+    expect(seatLinksAt(id, { mode: 'chapter', chapter: 344 })).toBeUndefined()
   })
 
   it.each([

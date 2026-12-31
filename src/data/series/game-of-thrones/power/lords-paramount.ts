@@ -45,6 +45,13 @@ const REWARDED = { episode: 30, chapter: 197 }
  * Unsullied take Casterly Rock and the Lannisters Highgarden, and neither
  * names a lord; Randyll is promised the Wardenship of the South, not the
  * castle; and Littlefinger, Lord Protector of the Vale, rules for Robin.
+ *
+ * Season 8 (#2660) moves four seats: Sansa takes Winterfell at 68, Gendry
+ * Storm's End at 71, Euron's death empties Pyke at 72, and Bronn takes
+ * Highgarden at 73. The Dragonpit names Edmure and Yara with no title the
+ * episode speaks, and the wiki's Tyrion at Casterly Rock is an inference,
+ * so those seats stay vacant, as the unnamed Prince of Dorne leaves
+ * Sunspear.
  */
 export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
   ...NAMED,
@@ -85,6 +92,10 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
         // The northern lords proclaim him King in the North: "The Winds of
         // Winter" (episode 60), his role step.
         { episode: 60, chapter: 344, source: 'episode', value: 'jon-snow' },
+        // The lords rebuke Jon for bending the knee, so he is a former king,
+        // and Sansa is Lady of Winterfell: "Winterfell" (episode 68), both
+        // role steps (#2660). Queen in the North from 73, she keeps it.
+        { episode: 68, chapter: 344, source: 'episode', value: 'sansa-stark' },
       ],
     },
     {
@@ -177,6 +188,9 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
         // alone, her status step in `records/season-3.ts`. No one holds the
         // castle after her within season 7.
         { episode: 63, chapter: 344, source: 'episode', value: null },
+        // Promised the castle by Tyrion at 71, Bronn holds it as King Bran's
+        // master of coin: "The Iron Throne" (episode 73), his role step.
+        { episode: 73, chapter: 344, source: 'episode', value: 'bronn' },
       ],
     },
     {
@@ -246,6 +260,10 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
         // Killed by Brienne: "Mother's Mercy" (episode 50), the show's alone,
         // his status step.
         { episode: 50, chapter: 344, source: 'episode', value: null },
+        // Daenerys legitimizes Gendry as a Baratheon and names him Lord of
+        // Storm's End at the feast: "The Last of the Starks" (episode 71),
+        // the show's alone, his role step.
+        { episode: 71, chapter: 344, source: 'episode', value: 'gendry' },
         // The castle yields to Stannis once Ser Cortnay is dead: Tyrion X of
         // A Clash of Kings (site chapter 118), the books' alone.
         {
