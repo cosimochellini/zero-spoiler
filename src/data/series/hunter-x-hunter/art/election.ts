@@ -166,24 +166,41 @@ export const ELECTION_DRAWINGS = {
   // side hatched, the bow tie in tint: the secretary in the suit he always
   // wears draws the lot for the rules, episode 137 / chapter 319.
   'beans': [
+    // The pear-shaped head and formal bow tie.
     {
-      d: 'M62 66 C44 70 34 90 34 116 C34 140 46 160 64 164 H96 C114 160 126 140 126 116 C126 90 116 70 98 66',
+      d: 'M24 74 C26 45 49 12 79 11 C112 9 132 39 137 74 C141 96 119 110 80 110 C45 110 21 99 24 74 Z',
     },
-    { d: 'M62 66 C66 90 72 108 80 122 C88 108 94 90 98 66' },
-    { d: 'M62 66 Q80 60 98 66 M68 66 L80 72 L92 66', role: 'soft' },
+    { d: 'M35 64 Q42 35 65 25 M39 92 Q49 102 73 103', role: 'soft' },
     {
-      d: `M80 77 L66 69 V85 Z M80 77 L94 69 V85 Z ${ellipse(80, 77, 3.5, 4)}`,
-      role: 'accent',
-    },
-    {
-      d: `M80 122 V164 ${circle(80, 134, 2.5)} M80 92 h0.01 M80 104 h0.01`,
-      role: 'soft',
+      d: 'M47 105 L30 122 L41 121 L38 135 L77 166 M113 105 L130 122 L119 121 L122 135 L83 166',
     },
     {
-      d: 'M104 92 l8 -6 M108 108 l9 -6 M110 124 l9 -6 M110 140 l8 -6 M104 156 l8 -6',
+      d: 'M52 125 l5 -4 M55 132 l7 -6 M60 137 l7 -5 M93 147 l14 -11',
       role: 'ambient',
     },
-    { d: 'M70 80 l3 -4 M70 92 l4 -5 M88 92 l4 -5', role: 'ambient' },
+    ...moved(
+      [
+        {
+          d: 'M62 66 C44 70 34 90 34 116 C34 140 46 160 64 164 H96 C114 160 126 140 126 116 C126 90 116 70 98 66',
+        },
+        { d: 'M62 66 C66 90 72 108 80 122 C88 108 94 90 98 66' },
+        { d: 'M62 66 Q80 60 98 66 M68 66 L80 72 L92 66', role: 'soft' },
+        {
+          d: `M80 77 L66 69 V85 Z M80 77 L94 69 V85 Z ${ellipse(80, 77, 3.5, 4)}`,
+          role: 'accent',
+        },
+        {
+          d: `M80 122 V164 ${circle(80, 134, 2.5)} M80 92 h0.01 M80 104 h0.01`,
+          role: 'soft',
+        },
+        {
+          d: 'M104 92 l8 -6 M108 108 l9 -6 M110 124 l9 -6 M110 140 l8 -6 M104 156 l8 -6',
+          role: 'ambient',
+        },
+        { d: 'M70 80 l3 -4 M70 92 l4 -5 M88 92 l4 -5', role: 'ambient' },
+      ],
+      'translate(14 48) scale(0.82 0.78)',
+    ),
     shadow(80, 182, 46),
   ],
 
@@ -326,19 +343,40 @@ export const ELECTION_DRAWINGS = {
   // the crown and brim: the Ox of the Zodiacs, named at the count in
   // chapter 326 and at the meeting in episode 137.
   'mizaistom-nana': [
-    { d: ellipse(80, 130, 56, 15) },
-    { d: 'M24 130 V134 C40 150 120 150 136 134 V130', role: 'soft' },
-    { d: 'M42 128 C38 90 52 66 80 64 C108 66 122 90 118 128' },
-    { d: 'M43 118 C56 128 104 128 117 118', role: 'soft' },
+    // Spotted coat beneath the wide hat brim.
+    { d: 'M52 97 L56 117 L71 132 L89 132 L104 117 L108 97' },
     {
-      d: 'M56 76 C44 70 38 58 42 46 C50 56 56 62 64 68 M104 76 C116 70 122 58 118 46 C110 56 104 62 96 68',
-      role: 'accent',
+      d: 'M62 120 L62 135 L70 149 L75 144 L81 152 L89 144 L93 148 L100 132 L98 122',
     },
     {
-      d: 'M64 90 c6 -6 16 -2 14 6 c-2 6 -14 6 -14 -6 Z M88 100 c4 -4 12 -2 10 4 c-2 4 -10 4 -10 -4 Z M40 134 c4 -4 12 -2 10 3 c-2 4 -10 3 -10 -3 Z M110 138 c4 -3 10 -1 8 3 c-2 3 -8 2 -8 -3 Z',
+      d: 'M69 121 Q80 114 91 121 M71 130 L74 139 M90 128 L87 139',
       role: 'soft',
     },
-    { d: 'M104 82 l6 -4 M108 96 l6 -4 M110 110 l6 -4', role: 'ambient' },
+    {
+      d: 'M54 111 L28 118 L10 166 M106 111 L132 118 L150 166 M31 118 L43 144 L36 148 L58 171 M130 118 L117 144 L124 148 L102 171',
+    },
+    {
+      d: 'M44 120 Q49 113 55 120 C62 124 55 135 48 132 Z M109 143 Q118 145 114 155 Q106 161 101 153 Z M129 128 L138 137 L132 147 L126 140 Z',
+    },
+    { d: 'M45 124 l6 -4 M48 128 l7 -5 M105 153 l7 -6', role: 'ambient' },
+    ...moved(
+      [
+        { d: ellipse(80, 130, 56, 15) },
+        { d: 'M24 130 V134 C40 150 120 150 136 134 V130', role: 'soft' },
+        { d: 'M42 128 C38 90 52 66 80 64 C108 66 122 90 118 128' },
+        { d: 'M43 118 C56 128 104 128 117 118', role: 'soft' },
+        {
+          d: 'M56 76 C44 70 38 58 42 46 C50 56 56 62 64 68 M104 76 C116 70 122 58 118 46 C110 56 104 62 96 68',
+          role: 'accent',
+        },
+        {
+          d: 'M64 90 c6 -6 16 -2 14 6 c-2 6 -14 6 -14 -6 Z M88 100 c4 -4 12 -2 10 4 c-2 4 -10 4 -10 -4 Z M40 134 c4 -4 12 -2 10 3 c-2 4 -10 3 -10 -3 Z M110 138 c4 -3 10 -1 8 3 c-2 3 -8 2 -8 -3 Z',
+          role: 'soft',
+        },
+        { d: 'M104 82 l6 -4 M108 96 l6 -4 M110 110 l6 -4', role: 'ambient' },
+      ],
+      'translate(0 -32) scale(1 0.9)',
+    ),
     shadow(80, 176, 54),
   ],
 
@@ -639,7 +677,35 @@ export const ELECTION_DRAWINGS = {
   // Tsubone's monocle: she wears it on her right eye when Silva gives her
   // to Killua's escort, episode 140 / chapter 324. No chain, which the
   // sources do not give.
-  'tsubone': [...MONOCLE, shadow(76, 150, 30)],
+  'tsubone': [
+    {
+      d: 'M38 71 C26 29 50 12 78 13 Q123 10 119 72 L109 64 L104 46 Q82 60 59 44 L47 67 Z',
+    },
+    {
+      d: 'M48 53 Q51 22 81 19 M58 33 Q86 18 105 36 M61 39 Q88 30 110 46',
+      role: 'soft',
+    },
+    {
+      d: 'M41 69 Q27 65 41 85 C41 104 61 119 81 118 Q109 118 117 87 Q132 63 116 71',
+    },
+    {
+      d: 'M38 53 Q17 51 20 73 L9 96 L18 92 L12 121 L33 99 L31 106 L40 88 M121 54 Q140 52 140 74 L151 96 L143 92 L149 121 L129 100 L130 107 L120 91',
+    },
+    {
+      d: 'M84 67 Q96 60 105 66 M50 98 L57 88 M98 93 L105 101 M65 105 Q79 114 94 105',
+      role: 'soft',
+    },
+    {
+      d: 'M49 105 L21 120 Q9 134 5 173 M110 105 L139 120 Q150 134 155 173 M49 108 L67 143 L80 120 L94 143 L110 108 M42 114 L34 137 L49 139 L44 151 L68 175 M118 114 L126 137 L111 139 L116 151 L92 175',
+    },
+    { d: 'M73 135 L80 144 L87 135 M80 144 V176' },
+    {
+      d: 'M24 128 L40 118 M20 138 L33 129 M18 147 L35 136 M17 156 L38 142',
+      role: 'ambient',
+    },
+    ...moved(MONOCLE, 'translate(19 34) scale(0.52)'),
+    shadow(80, 184, 64),
+  ],
 
   // A butler's black jacket from the front, the far half hatched, the tie
   // in tint: Amane wears the Zoldyck butlers' suit and tie when Silva

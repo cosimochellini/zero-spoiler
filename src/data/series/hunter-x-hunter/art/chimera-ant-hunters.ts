@@ -264,6 +264,16 @@ const SHOOT_HAND =
  * men carried.
  */
 const GYRO_PISTOL: Stroke[] = [
+  { d: 'M35 90 L38 85 H43 L46 90 M109 90 V85 H119 V90' },
+  {
+    d: 'M36 100 H54 M36 104 H52 M90 99 V109 M94 99 V109 M98 99 V109',
+    role: 'soft',
+  },
+  {
+    d: 'M106 124 l12 -6 M107 132 l12 -6 M109 140 l11 -6 M110 148 l10 -5',
+    role: 'ambient',
+  },
+
   { d: 'M28 96 H122 L124 112 H28 Z', role: 'accent' },
   { d: 'M28 96 L34 90 H126 L122 96 M126 90 L128 106 L124 112' },
   { d: 'M28 96 L22 100 V114 L28 112', role: 'soft' },
@@ -433,7 +443,11 @@ export const CHIMERA_ANT_HUNTERS_DRAWINGS = {
   // slide in tint: the gunmen who shoot down Chimera Ants say their orders
   // come from Gyro, episode 78; chapter 203 names him as the kingpin of NGL,
   // whose men's guns Killua found in chapter 192. No hood and no figure.
-  'gyro': [...GYRO_PISTOL, ...GYRO_CARTRIDGES, shadow(80, 170, 56)],
+  'gyro': [
+    ...moved(GYRO_PISTOL, 'translate(0 -10) rotate(24 80 110)'),
+    ...GYRO_CARTRIDGES,
+    shadow(80, 170, 56),
+  ],
   // A surgical mask in 3/4, pleated, in tint: its near loop open towards
   // the reader, the far loop turning away behind it and hatched, and a
   // scalpel lying below. Dr. Lee, masked, operates on the Queen in chapter
@@ -634,6 +648,13 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
       value: [
         ...moved(GYRO_PISTOL, 'translate(66 74) scale(0.56)'),
         ...moved(GYRO_CARTRIDGES, 'translate(80 64) scale(0.56)'),
+        {
+          d: 'M25 67 Q42 78 59 67 M31 81 L29 139 M53 81 L55 139',
+          role: 'soft',
+        },
+        { d: 'M41 80 V149 M45 82 V149' },
+        { d: 'M18 86 l7 -5 M16 94 l9 -6 M15 102 l9 -6', role: 'ambient' },
+
         {
           d: 'M44 24 Q22 26 20 52 L24 70 Q12 78 10 100 L8 150 Q36 160 76 152 L74 100 Q72 76 62 70 L66 50 Q64 26 44 24 Z',
         },

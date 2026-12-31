@@ -624,27 +624,50 @@ export const CHIMERA_ANT_PHASE_3_DRAWINGS = {
   // hatched: the lobster Squadron Leader seen on the news in chapter 224,
   // drawn as he walks the palace grounds in chapter 246 and episode 104.
   'bloster': [
-    { d: 'M20 170 L40 128 M46 178 L64 138' },
-    { d: 'M40 128 Q52 140 64 138 M34 140 Q46 150 60 148', role: 'soft' },
-    { d: 'M40 128 C30 102 44 74 74 62 L102 48 M64 138 C94 136 118 114 126 86' },
+    // Lobster carapace with a pointed central ridge.
+    { d: 'M13 57 Q15 23 51 9 Q87 22 89 56 L74 66 L58 94 L44 94 L28 66 Z' },
     {
-      d: 'M102 48 C118 38 134 28 150 20 C144 38 132 56 118 68 M126 86 C140 84 152 74 156 58 C144 64 132 72 118 74',
-      role: 'accent',
+      d: 'M33 59 Q29 24 51 25 Q73 26 69 59 L54 87 L51 80 L48 87 Z M13 57 Q24 70 33 59 M69 59 Q78 70 89 56',
     },
     {
-      d: 'M118 68 l4 3 M125 62 l4 3 M132 55 l4 3 M118 74 l3 -3 M127 72 l3 -3 M136 68 l3 -3',
-      role: 'soft',
+      d: 'M18 62 Q-2 76 9 93 L28 80 L38 89 M84 62 Q105 76 93 86 L75 80 L66 90 M9 93 L8 128 L20 112 L30 87 M32 93 L47 105 L62 96 M29 110 L44 121 L58 112',
     },
-    { d: 'M118 68 Q113 71 118 74 M102 48 Q96 72 126 86', role: 'soft' },
     {
-      d: 'M54 86 h0.01 M66 76 h0.01 M52 104 h0.01 M80 70 h0.01 M66 96 h0.01 M88 82 h0.01',
+      d: 'M46 35 L49 70 M55 35 L53 70 M17 54 L24 39 M85 54 L77 39',
       role: 'soft',
     },
     {
-      d: 'M76 130 l6 -6 M88 126 l6 -6 M100 118 l6 -6 M110 108 l5 -5',
+      d: 'M16 78 l8 -6 M14 85 l14 -10 M37 50 l6 -4 M39 57 l6 -4',
       role: 'ambient',
     },
-    { d: 'M4 176 H156', role: 'ambient', dashed: true },
+    ...moved(
+      [
+        { d: 'M20 170 L40 128 M46 178 L64 138' },
+        { d: 'M40 128 Q52 140 64 138 M34 140 Q46 150 60 148', role: 'soft' },
+        {
+          d: 'M40 128 C30 102 44 74 74 62 L102 48 M64 138 C94 136 118 114 126 86',
+        },
+        {
+          d: 'M102 48 C118 38 134 28 150 20 C144 38 132 56 118 68 M126 86 C140 84 152 74 156 58 C144 64 132 72 118 74',
+          role: 'accent',
+        },
+        {
+          d: 'M118 68 l4 3 M125 62 l4 3 M132 55 l4 3 M118 74 l3 -3 M127 72 l3 -3 M136 68 l3 -3',
+          role: 'soft',
+        },
+        { d: 'M118 68 Q113 71 118 74 M102 48 Q96 72 126 86', role: 'soft' },
+        {
+          d: 'M54 86 h0.01 M66 76 h0.01 M52 104 h0.01 M80 70 h0.01 M66 96 h0.01 M88 82 h0.01',
+          role: 'soft',
+        },
+        {
+          d: 'M76 130 l6 -6 M88 126 l6 -6 M100 118 l6 -6 M110 108 l5 -5',
+          role: 'ambient',
+        },
+        { d: 'M4 176 H156', role: 'ambient', dashed: true },
+      ],
+      'translate(44 41) scale(0.72)',
+    ),
     shadow(42, 184, 32),
   ],
   // Bizeff's laptop open on the desk with three pictures on the screen
@@ -798,10 +821,15 @@ export const chimeraAntPhase3Redrawn: Redrawings = {
       chapter: 279,
       value: [
         ...CHIMERA_ANT_PHASE_3_DRAWINGS.bloster,
-        {
-          d: 'M128 62 L140 55 M146 51.6 L158 44.6 M124 67 L134 62 M140 59 L152 53 M158 49 L166 45 M134 55 L142 50 M150 46 L160 40 M136 66 L146 61 M152 58 L162 53',
-          role: 'ambient',
-        },
+        ...moved(
+          [
+            {
+              d: 'M128 62 L140 55 M146 51.6 L158 44.6 M124 67 L134 62 M140 59 L152 53 M158 49 L166 45 M134 55 L142 50 M150 46 L160 40 M136 66 L146 61 M152 58 L162 53',
+              role: 'ambient',
+            },
+          ],
+          'translate(44 41) scale(0.72)',
+        ),
       ],
     },
   ],

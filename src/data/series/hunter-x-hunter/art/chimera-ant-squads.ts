@@ -91,6 +91,30 @@ const HAGYA_FOOT: Stroke[] = [
   { d: 'M96 138 l6 -4 M100 146 l6 -4', role: 'ambient' },
 ]
 
+const LEOL: Stroke[] = [
+  {
+    d: 'M16 87 L6 92 L16 72 L5 76 L15 56 L7 57 L23 39 L14 37 L36 27 L30 19 L51 22 L48 12 L63 18 L70 6 L78 18 L93 10 L91 21 L112 17 L104 26 L123 31 L115 36 L136 53 L126 52 L136 72 L124 66 L132 91 L112 78 L114 103 L97 90 L93 120 L82 92 M54 93 L42 122 L35 92 L21 107 L24 81 Z',
+  },
+  {
+    d: 'M40 60 L33 38 L51 46 Q69 37 88 46 L106 37 L98 59 L96 78 Q69 111 42 79 Z',
+  },
+  {
+    d: 'M42 60 L54 65 L43 64 M43 70 L55 74 L45 75 M96 59 L85 65 L96 63 M95 69 L84 74 L94 74',
+  },
+  {
+    d: 'M23 70 L35 52 M19 52 L38 32 M54 39 L42 27 M64 37 L56 24 M74 38 L79 24 M90 38 L96 29 M105 55 L117 73 M31 72 L28 90 M103 70 L108 90',
+    role: 'soft',
+  },
+  {
+    d: 'M42 119 L56 142 M91 118 L78 142 M57 158 Q45 132 68 132 Q89 134 77 156 L74 157 V164 H59 V158 Z',
+  },
+  {
+    d: 'M63 164 V158 M68 164 V158 M73 164 V158 M59 144 l4 4 M71 148 l4 -4',
+    role: 'soft',
+  },
+  { d: 'M17 88 Q5 105 5 158' },
+]
+
 /**
  * Rental Pod in 3/4 view: a small slab like a music player, its far edge
  * hatched, the receipt it prints, its end torn, in tint, and the display
@@ -99,34 +123,42 @@ const HAGYA_FOOT: Stroke[] = [
  * source read for it describes one.
  */
 const RENTAL_POD: Stroke[] = [
+  ...moved(LEOL, 'translate(0 3) scale(0.75)'),
   ...moved(
     [
-      { d: 'M8 0 H52 Q60 0 60 8 V88 Q60 96 52 96 H8 Q0 96 0 88 V8 Q0 0 8 0 Z' },
-      {
-        d: 'M4 1 L8 -4 Q9 -5 11 -5 H14 M46 -5 H59 Q67 -5 67 3 V83 Q67 87 64 90 L58 94 M58 2 L65 -3',
-      },
-      {
-        d: 'M14 -3 C13 -16 18 -28 14 -43 L19.3 -38 L24.6 -44 L30 -39 L35.3 -45 L40.6 -40 L46 -45 C50 -30 45 -16 46 -3 Z',
-        role: 'accent',
-      },
-      { d: 'M21 -30 H40 M21 -21 H35 M21 -12 H39', role: 'soft' },
-      {
-        d: 'M12 10 H48 Q51 10 51 13 V55 Q51 58 48 58 H12 Q9 58 9 55 V13 Q9 10 12 10 Z',
-      },
-      { d: 'M16 22 H34 M16 34 H38 M16 46 H31', role: 'soft' },
-      {
-        d: dots([
-          [44, 22],
-          [44, 34],
-          [44, 46],
-        ]),
-      },
-      {
-        d: 'M61 24 l5 -5 M61 40 l5 -5 M61 56 l5 -5 M61 72 l5 -5',
-        role: 'ambient',
-      },
+      ...moved(
+        [
+          {
+            d: 'M8 0 H52 Q60 0 60 8 V88 Q60 96 52 96 H8 Q0 96 0 88 V8 Q0 0 8 0 Z',
+          },
+          {
+            d: 'M4 1 L8 -4 Q9 -5 11 -5 H14 M46 -5 H59 Q67 -5 67 3 V83 Q67 87 64 90 L58 94 M58 2 L65 -3',
+          },
+          {
+            d: 'M14 -3 C13 -16 18 -28 14 -43 L19.3 -38 L24.6 -44 L30 -39 L35.3 -45 L40.6 -40 L46 -45 C50 -30 45 -16 46 -3 Z',
+            role: 'accent',
+          },
+          { d: 'M21 -30 H40 M21 -21 H35 M21 -12 H39', role: 'soft' },
+          {
+            d: 'M12 10 H48 Q51 10 51 13 V55 Q51 58 48 58 H12 Q9 58 9 55 V13 Q9 10 12 10 Z',
+          },
+          { d: 'M16 22 H34 M16 34 H38 M16 46 H31', role: 'soft' },
+          {
+            d: dots([
+              [44, 22],
+              [44, 34],
+              [44, 46],
+            ]),
+          },
+          {
+            d: 'M61 24 l5 -5 M61 40 l5 -5 M61 56 l5 -5 M61 72 l5 -5',
+            role: 'ambient',
+          },
+        ],
+        'translate(40 66) rotate(-10) scale(1.15)',
+      ),
     ],
-    'translate(40 66) rotate(-10) scale(1.15)',
+    'translate(61 56) scale(0.68)',
   ),
   shadow(84, 184, 48),
 ]
@@ -163,9 +195,18 @@ export const CHIMERA_ANT_SQUADS_DRAWINGS = {
   // Cheetu reports on, chapter 189, and who stings Pokkle, episode 80. No
   // heart is drawn on the bulb.
   zazan: [
-    ...ZAZAN_TAIL,
-    { d: 'M10 156 Q40 140 74 154', role: 'soft' },
-    { d: 'M4 160 H156', role: 'ambient', dashed: true },
+    {
+      d: 'M56 10 C17 6 36 42 12 50 Q4 56 11 67 Q4 51 24 61 C3 75 29 90 9 111 Q30 104 26 86 Q46 81 39 61 M56 10 Q81 3 90 30 Q94 43 112 39 Q129 36 129 51 Q124 40 112 49 Q99 57 88 44 C86 61 108 59 103 83 Q98 73 90 75 Q74 78 79 56',
+    },
+    {
+      d: 'M39 61 Q31 45 47 28 Q57 36 70 27 Q85 40 79 56 Q59 92 39 61 Z M52 72 L49 83 L21 97 M67 71 L70 82',
+    },
+    { d: 'M55 39 Q59 27 63 39 L59 47 Z M46 36 l2 4 M70 36 l-2 4' },
+    {
+      d: 'M48 17 C30 20 46 51 20 53 M58 16 L57 27 M69 15 C86 21 79 46 100 48 M32 63 Q24 70 30 77 M87 56 Q84 67 95 69',
+      role: 'soft',
+    },
+    ...moved(ZAZAN_TAIL, 'translate(32 58) scale(0.76)'),
     shadow(80, 170, 50),
   ],
   // Pike as a spider seen from behind, hanging from his web on the strand
@@ -225,7 +266,24 @@ export const CHIMERA_ANT_SQUADS_DRAWINGS = {
   // Rammot's feathered forearm in a fist, the arm that fights Gon and
   // Killua over his kill, the officer named at the nest, chapter 192, and
   // told by his Squadron Leader not to eat a child, episode 79.
-  rammot: [...RAMMOT_ARM, shadow(70, 186, 32)],
+  rammot: [
+    { d: 'M51 46 C47 1 112 1 109 46 L103 69 L80 89 L57 69 Z' },
+    {
+      d: 'M53 51 C36 48 13 41 4 28 Q28 26 52 43 M107 51 Q139 48 156 28 Q134 26 108 43',
+    },
+    {
+      d: 'M52 44 Q63 18 80 46 Q96 18 108 44 M57 62 L38 55 M57 67 L38 65 M103 62 L122 55 M103 67 L122 65',
+    },
+    {
+      d: 'M59 29 L65 20 M66 30 L72 18 M76 31 L78 17 M85 32 L90 18 M97 28 L99 23 M16 32 L43 44 M144 32 L117 44',
+      role: 'soft',
+    },
+    {
+      d: 'M61 74 L59 87 L21 103 L9 134 M99 74 L101 87 L139 103 L151 134 M32 99 L40 116 L53 112 M125 99 L119 116 L104 112',
+    },
+    ...moved(RAMMOT_ARM, 'translate(30 61) scale(0.67)'),
+    shadow(80, 186, 45),
+  ],
   // Baital's tail lifting out of a bank of smoke and turning toward the
   // viewer at its end, so its underside shows, hatched; the plume of hair
   // at its tip one tuft in tint, its strands soft; the smoke in open curls:
@@ -259,10 +317,10 @@ export const CHIMERA_ANT_SQUADS_DRAWINGS = {
   // leg rising from it, the sandal's strap in tint, the sole's edge showing
   // its thickness and the far side hatched: the lion-like Squadron Leader,
   // one of the few Ants who wear clothes, who tells another that his squad
-  // kills humans for fun, chapter 192. No face, and no skull necklace.
+  // kills humans for fun, chapter 192.
   hagya: [
-    ...HAGYA_FOOT,
-    { d: 'M4 163 H156', role: 'ambient', dashed: true },
+    ...LEOL,
+    ...moved(HAGYA_FOOT, 'translate(88 87) scale(0.48)'),
     shadow(70, 173, 54),
   ],
 } satisfies Drawings
@@ -365,12 +423,11 @@ export const chimeraAntSquadsRedrawn: Redrawings = {
       episode: 96,
       chapter: 224,
       value: [
-        ...ZAZAN_TAIL,
+        ...CHIMERA_ANT_SQUADS_DRAWINGS.zazan,
         {
-          d: 'M150 64 l8 -5 M152 82 h9 M148 100 l8 5 M130 108 l3 8 M98 122 l-3 7',
+          d: 'M146 106 l8 -5 M147 120 h9 M145 134 l8 5 M130 140 l3 8 M106 150 l-3 7',
           role: 'ambient',
         },
-        ...CHIMERA_ANT_SQUADS_DRAWINGS.zazan.slice(ZAZAN_TAIL.length),
       ],
     },
     // The tail she tears off herself, lying alone on the ground, the

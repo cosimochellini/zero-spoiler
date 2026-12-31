@@ -599,24 +599,49 @@ export const GREED_ISLAND_DRAWINGS = {
   // pockets, the far shoulder and sleeve hatched as they turn away. The
   // wiki names only the style; zip and pockets are a flight suit's usual.
   'tsezguerra': [
-    {
-      d: 'M62 46 L34 58 Q22 64 20 80 L14 150 L32 154 L40 96 L42 168 H112 L114 100 L120 140 L134 136 L128 76 Q126 62 116 56 L100 46',
-    },
-    {
-      d: 'M62 46 L56 66 L76 76 L82 58 M100 46 L106 64 L92 72 L82 58 M62 46 Q82 38 100 46',
-      role: 'accent',
-    },
-    { d: 'M86 70 V168 M82 76 H86 M82 90 H86', role: 'soft' },
-    { d: 'M48 88 H72 V114 H48 Z M48 94 H72', role: 'soft' },
-    { d: 'M96 88 H110 L109 112 H96 Z M96 94 H110', role: 'soft' },
-    { d: 'M16 140 L34 144 M120 132 L133 128', role: 'soft' },
-    { d: 'M40 96 Q41 84 38 72 M114 100 Q114 86 116 74', role: 'soft' },
-    {
-      d: 'M114 112 l5 -3 M114 124 l5 -3 M114 136 l5 -3 M114 148 l5 -3 M114 160 l5 -3',
-      role: 'ambient',
-    },
-    { d: 'M122 92 l5 -3 M123 104 l5 -3 M124 116 l5 -3', role: 'ambient' },
-    { d: 'M42 150 Q78 156 112 150', role: 'soft' },
+    // Receding hairline and pointed beard.
+    ...moved(
+      [
+        {
+          d: 'M43 58 C36 25 51 8 79 8 Q121 7 115 56 L108 50 L102 29 L92 26 L79 34 L64 25 L55 29 L50 54 Z',
+        },
+        {
+          d: 'M47 42 L54 21 M51 27 L62 15 M57 23 L70 12 M67 22 L77 13 M75 26 L85 13 M85 25 L95 15 M96 21 L101 18',
+          role: 'ambient',
+        },
+        {
+          d: 'M44 53 Q30 43 40 66 L48 71 L52 88 L79 112 L105 88 L110 71 Q124 54 115 51 L110 55',
+        },
+        {
+          d: 'M47 63 L59 82 L65 74 L77 72 M81 72 L94 74 L99 82 L111 61 M59 82 L59 94 L70 106 L69 100 L80 114 L89 100 L89 106 L99 94 V82',
+        },
+        { d: 'M70 87 L79 90 L89 87 M73 92 L79 102 L85 92', role: 'soft' },
+      ],
+      'translate(8 0) scale(0.9 0.79)',
+    ),
+    ...moved(
+      [
+        {
+          d: 'M62 46 L34 58 Q22 64 20 80 L14 150 L32 154 L40 96 L42 168 H112 L114 100 L120 140 L134 136 L128 76 Q126 62 116 56 L100 46',
+        },
+        {
+          d: 'M62 46 L56 66 L76 76 L82 58 M100 46 L106 64 L92 72 L82 58 M62 46 Q82 38 100 46',
+          role: 'accent',
+        },
+        { d: 'M86 70 V168 M82 76 H86 M82 90 H86', role: 'soft' },
+        { d: 'M48 88 H72 V114 H48 Z M48 94 H72', role: 'soft' },
+        { d: 'M96 88 H110 L109 112 H96 Z M96 94 H110', role: 'soft' },
+        { d: 'M16 140 L34 144 M120 132 L133 128', role: 'soft' },
+        { d: 'M40 96 Q41 84 38 72 M114 100 Q114 86 116 74', role: 'soft' },
+        {
+          d: 'M114 112 l5 -3 M114 124 l5 -3 M114 136 l5 -3 M114 148 l5 -3 M114 160 l5 -3',
+          role: 'ambient',
+        },
+        { d: 'M122 92 l5 -3 M123 104 l5 -3 M124 116 l5 -3', role: 'ambient' },
+        { d: 'M42 150 Q78 156 112 150', role: 'soft' },
+      ],
+      'translate(8 65) scale(0.9 0.68)',
+    ),
     shadow(78, 184, 46),
   ],
   // Jeitsari's seven Greed Island cartridges, entrusted to the auction in

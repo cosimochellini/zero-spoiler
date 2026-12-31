@@ -2,6 +2,7 @@ import {
   type Drawings,
   moved,
   type Redrawings,
+  softened,
   type Stroke,
 } from '~/data/art/stroke'
 import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
@@ -162,15 +163,17 @@ const QUOROLLE_COAT: Stroke[] = [
  */
 const BORKSEN: Stroke[] = [
   {
-    d: 'M38 104 C40 112 48 112 50 106 C42 70 56 46 80 46 C104 46 114 70 108 106 C110 112 116 112 118 104',
+    d: 'M80 17 C47 13 30 42 34 76 C36 94 29 105 20 95 Q24 117 44 107 Q50 118 62 111 Q79 117 97 111 Q111 118 118 107 Q139 115 141 94 Q130 106 126 82 C132 38 114 15 80 17 Z',
     role: 'accent',
   },
   {
-    d: 'M66 52 C60 70 58 88 60 108 M82 47 C80 70 80 90 82 110 M98 54 C102 70 102 90 100 108',
+    d: 'M43 107 C55 94 30 40 72 23 M62 111 Q54 64 66 40 M97 111 C108 83 92 50 99 40 M118 107 C103 91 132 43 93 24 M58 111 V122 M100 112 V124',
+  },
+  {
+    d: 'M77 26 C69 53 80 73 73 106 M85 32 C93 60 82 93 88 106 M52 101 Q50 71 53 59 M109 54 Q112 78 109 92',
     role: 'soft',
   },
-  { d: 'M50 106 Q79 116 108 106' },
-  TURNED_FAR_SIDE,
+  { d: 'M120 59 l4 -3 M120 70 l4 -3 M119 82 l4 -3', role: 'ambient' },
   { d: TURNED_COLLAR },
   ...TURNED_BODY,
 ]
@@ -1219,7 +1222,7 @@ export const kakinPhase4Redrawn: Redrawings = {
       chapter: 410,
       source: 'chapter',
       value: [
-        ...moved(BORKSEN, BESIDE_THE_BEAST),
+        ...moved(softened(BORKSEN), 'translate(39 98) scale(0.51)'),
         { d: 'M14 64 L48 56 L56 96 L22 104 Z' },
         { d: 'M20 68 L44 62 L50 92 L26 98 Z', role: 'accent' },
         {

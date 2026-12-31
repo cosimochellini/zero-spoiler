@@ -181,7 +181,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'hunter-x-hunter/kurapika@first': [2, OLD],
   'hunter-x-hunter/teradein-neutral@143': [2, OLD],
   'hunter-x-hunter/zhang-lei-hui-guo-rou@c374': [2, OLD],
-  'hunter-x-hunter/borksen@c410': [2, OLD],
   'game-of-thrones/janos-slynt@first': [3, OLD],
   'game-of-thrones/mirri-maz-duur@first': [2, OLD],
   'game-of-thrones/rickard-karstark@first': [2, OLD],

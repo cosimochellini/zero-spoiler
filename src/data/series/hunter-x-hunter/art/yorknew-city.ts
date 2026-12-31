@@ -833,14 +833,38 @@ export const YORKNEW_CITY_DRAWINGS = {
   // writes the haiku that come true in the mansion's test, episode 40 /
   // chapter 68. No words on the sheets.
   'basho': [
-    { d: 'M24 124 L100 104 L140 128 L64 150 Z' },
-    { d: 'M24 124 V132 L64 158 L140 136 V128' },
-    { d: 'M24 128 L64 154 L140 132', role: 'soft' },
+    // Pompadour, hooked forelock and moustache above the brush.
     {
-      d: 'M78 155 l3 -5 M96 150 l3 -5 M114 144 l3 -5 M130 140 l3 -5',
+      d: 'M37 50 C23 22 46 3 79 12 C115 1 136 21 121 51 L108 39 Q96 54 82 48 Q82 58 92 62 Q75 65 71 49 Q59 50 48 40 Z',
+    },
+    {
+      d: 'M40 37 Q36 15 68 18 M50 26 C67 10 80 47 103 29 M85 19 Q116 10 118 36 M55 34 Q66 47 88 41',
+      role: 'soft',
+    },
+    {
+      d: 'M37 50 L44 76 L51 82 L50 51 M121 51 L116 76 L109 82 L109 50 M41 64 Q26 57 40 79 L47 81 L63 103 L77 109 L94 104 L111 82 Q128 78 121 62',
+    },
+    {
+      d: 'M46 86 Q69 73 79 79 Q94 72 113 86 Q93 82 79 87 Q65 83 46 86 Z M78 96 V102',
+    },
+    { d: 'M49 88 L20 104 L7 142 M110 86 L140 103 L154 143' },
+    {
+      d: 'M42 35 l12 -10 M47 39 l10 -8 M55 40 l7 -6 M98 40 l11 -10 M105 40 l9 -7',
       role: 'ambient',
     },
-    ...BASHO_BRUSH,
+    ...moved(
+      [
+        { d: 'M24 124 L100 104 L140 128 L64 150 Z' },
+        { d: 'M24 124 V132 L64 158 L140 136 V128' },
+        { d: 'M24 128 L64 154 L140 132', role: 'soft' },
+        {
+          d: 'M78 155 l3 -5 M96 150 l3 -5 M114 144 l3 -5 M130 140 l3 -5',
+          role: 'ambient',
+        },
+        ...BASHO_BRUSH,
+      ],
+      'translate(30 74) scale(0.64)',
+    ),
     shadow(82, 176, 58),
   ],
   // Baise's lipstick standing open, its cap lying on its side beside it,
@@ -857,7 +881,28 @@ export const YORKNEW_CITY_DRAWINGS = {
   // in tint: he places dogs round the mansion that all follow his orders,
   // episode 40 / chapter 68 (episode 39 shows him among them). No face, no
   // collar and no leash, which neither medium shows.
-  'squala': [...DOG, shadow(86, 160, 54)],
+  'squala': [
+    { d: 'M36 53 Q34 10 73 10 Q111 10 112 56 L101 66 L96 48 L47 47 L42 58 Z' },
+    {
+      d: 'M46 37 Q49 21 71 16 M56 39 Q69 17 90 22 M73 39 Q86 24 99 34',
+      role: 'soft',
+    },
+    {
+      d: 'M39 55 L40 76 L60 100 Q67 107 82 100 L101 82 Q116 82 111 62 Q109 57 101 66 M60 57 a2 2 0 1 0 4 0 a2 2 0 1 0 -4 0',
+    },
+    {
+      d: 'M109 51 Q129 49 127 66 Q144 65 138 83 Q152 85 147 99 Q158 109 146 132 L129 115 Q116 111 120 98 Q106 99 108 81',
+    },
+    {
+      d: 'M46 84 L22 103 L27 105 L14 119 L20 121 L6 150 M87 100 L102 92 L120 110',
+    },
+    {
+      d: 'M114 66 l9 -6 M115 76 l13 -9 M116 86 l17 -12 M120 92 l16 -11 M124 99 l18 -12',
+      role: 'ambient',
+    },
+    ...moved(DOG, 'translate(29 86) scale(0.61)'),
+    shadow(80, 187, 52),
+  ],
   // One of Tocino's figures in black: an empty robe standing with its hood
   // up, the hood's opening dark and no face in it, its far half hatched, a
   // sword raised in its sleeve with the guard in tint. His hooded figures
@@ -1114,20 +1159,42 @@ export const YORKNEW_CITY_DRAWINGS = {
   // far side hatched: the strange vase Zepile outbids Gon and Killua for,
   // episode 48 / chapter 86. No aura.
   'zepile': [
-    { d: ellipse(80, 40, 15, 4) },
+    // Short fringe and long pointed sideburns over the vase.
     {
-      d: 'M65 40 C66 58 60 66 48 80 C30 100 30 140 54 158 H106 C130 140 130 100 112 80 C100 66 94 58 95 40',
+      d: 'M37 57 L32 38 L37 39 L32 29 Q47 7 80 11 Q126 9 126 43 L120 62 L123 93 L109 76 L109 41 L100 31 L99 36 L90 29 L88 34 L80 28 L74 36 L69 29 L60 35 L61 30 L50 40 L48 75 L36 95 Z',
     },
     {
-      d: 'M48 82 C68 92 92 92 112 82 M44 92 C66 102 94 102 116 92',
-      role: 'accent',
+      d: 'M38 55 Q24 44 31 66 L41 74 M120 53 Q136 44 128 67 L119 74 M48 69 Q57 103 78 103 Q102 104 110 70',
     },
     {
-      d: 'M54 158 C70 164 90 164 106 158 M58 158 V164 C72 168 88 168 102 164 V158',
-      role: 'soft',
+      d: 'M50 50 Q55 62 73 60 L73 64 Q53 64 50 50 M108 50 Q103 62 85 60 L85 64 Q105 64 108 50',
     },
-    { d: 'M58 110 C56 124 60 136 66 144', role: 'soft' },
-    { d: 'M104 110 l8 -6 M108 126 l8 -6 M104 142 l8 -6', role: 'ambient' },
+    {
+      d: 'M51 83 L21 111 L6 150 M108 84 L139 111 L154 150 M46 94 L37 123 L54 112 M112 94 L121 123 L105 112',
+    },
+    {
+      d: 'M39 32 l13 -11 M46 32 l16 -13 M56 28 l14 -12 M69 25 l11 -10 M79 24 l9 -8 M90 25 l9 -8',
+      role: 'ambient',
+    },
+    ...moved(
+      [
+        { d: ellipse(80, 40, 15, 4) },
+        {
+          d: 'M65 40 C66 58 60 66 48 80 C30 100 30 140 54 158 H106 C130 140 130 100 112 80 C100 66 94 58 95 40',
+        },
+        {
+          d: 'M48 82 C68 92 92 92 112 82 M44 92 C66 102 94 102 116 92',
+          role: 'accent',
+        },
+        {
+          d: 'M54 158 C70 164 90 164 106 158 M58 158 V164 C72 168 88 168 102 164 V158',
+          role: 'soft',
+        },
+        { d: 'M58 110 C56 124 60 136 66 144', role: 'soft' },
+        { d: 'M104 110 l8 -6 M108 126 l8 -6 M104 142 l8 -6', role: 'ambient' },
+      ],
+      'translate(31 74) scale(0.62)',
+    ),
     shadow(80, 176, 44),
   ],
   // Pakunoda's long dark suit jacket in 3/4, cut low, its lapels in tint,
