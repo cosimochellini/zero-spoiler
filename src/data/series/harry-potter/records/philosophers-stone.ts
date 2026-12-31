@@ -25,7 +25,7 @@ export const philosophersStone: PotterSaga = {
     visual: { art: 'philosophers-stone', tint: 'red' },
   },
   entries: [
-    // Books: he answers McGonagall by his name on the wall of Privet Drive. Show: the same night.
+    // Books: McGonagall says his name in Privet Drive. Show: the same night.
     {
       id: 'albus-dumbledore',
       kind: 'character',
@@ -165,7 +165,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'quirrell', tint: 'violet' },
     },
-    // Books: his mother says his name on the platform. Show: he meets Harry on the train; no source read says he is named at breakfast in episode 1.
+    // Books: he gives his name on the train. Show: he meets Harry on the train; no source read says he is named at breakfast in episode 1.
     {
       id: 'ron-weasley',
       kind: 'character',
@@ -249,7 +249,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'goyle', tint: 'teal' },
     },
-    // Books: his mother sends him through the barrier first. Show: he leads the first-years in episode 2; no source read says he is named at breakfast in episode 1.
+    // Books: the twins tease him by name on the platform. Show: he leads the first-years in episode 2; no source read says he is named at breakfast in episode 1.
     {
       id: 'percy-weasley',
       kind: 'character',
@@ -277,7 +277,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'fred-weasley', tint: 'vermilion' },
     },
-    // Books: he gives his name at the barrier. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.
+    // Books: Fred jokes at the barrier that he is George. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.
     {
       id: 'george-weasley',
       kind: 'character',

@@ -28542,6 +28542,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1807136",
       "contentSha256": "15aa9a8d4e03822cf425d7c35522718f0062d373f210c5b8e2a8f9fc9c7636f5"
     },
+    "hp-en-Animagus-2048844.json": {
+      "locale": "en",
+      "title": "Animagus",
+      "revision": 2048844,
+      "revisionDate": "2026-12-29T23:07:28Z",
+      "url": "https://harrypotter.fandom.com/wiki/Animagus",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048844",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048844",
+      "contentSha256": "68c89085e699c5b405bafa702998ff4a494ed0c5e5b4774229ba1adeccc7014e"
+    },
     "hp-en-Aragog-2036401.json": {
       "locale": "en",
       "title": "Aragog",
@@ -28582,6 +28592,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048802",
       "contentSha256": "5bc3927bf8745080cfe01708e18c60b9a184c3173740a21b55221d32d920c2d8"
     },
+    "hp-en-Augusta_Longbottom-2041529.json": {
+      "locale": "en",
+      "title": "Augusta Longbottom",
+      "revision": 2041529,
+      "revisionDate": "2026-12-03T12:10:54Z",
+      "url": "https://harrypotter.fandom.com/wiki/Augusta_Longbottom",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2041529",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2041529",
+      "contentSha256": "47ade2cba3a5a27fd73ef1a566862ed3fe7eddbac3013e6e7bad9a084b968818"
+    },
     "hp-en-Aurora_Sinistra-2031427.json": {
       "locale": "en",
       "title": "Aurora Sinistra",
@@ -28591,6 +28611,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2031427",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2031427",
       "contentSha256": "9f4555130e455ff5930f77058d536ac37f2ea8de53d7548da3546f1cd18ea849"
+    },
+    "hp-en-Bane-2046879.json": {
+      "locale": "en",
+      "title": "Bane",
+      "revision": 2046879,
+      "revisionDate": "2026-12-27T18:25:01Z",
+      "url": "https://harrypotter.fandom.com/wiki/Bane",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2046879",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2046879",
+      "contentSha256": "27499212a751ba283e7bf71324b5d2f3f9a4f738fd139041e4710357302defe2"
     },
     "hp-en-Bewitched_tea_set-1880811.json": {
       "locale": "en",
@@ -29162,6 +29192,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048986",
       "contentSha256": "85c0fc2c81b378dcc980dacb493148dce413eabe4a170662869f57cc6f7d5fc6"
     },
+    "hp-en-Hogwarts_Express_ticket-1954019.json": {
+      "locale": "en",
+      "title": "Hogwarts Express ticket",
+      "revision": 1954019,
+      "revisionDate": "2025-07-10T21:08:51Z",
+      "url": "https://harrypotter.fandom.com/wiki/Hogwarts_Express_ticket",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1954019",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1954019",
+      "contentSha256": "179fee54485468b32ba29a6f2206eef29331655f87ae8968c18b77a40082e86e"
+    },
     "hp-en-Hogwarts_Library-2043353.json": {
       "locale": "en",
       "title": "Hogwarts Library",
@@ -29181,6 +29221,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2022495",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2022495",
       "contentSha256": "f8460945d843d95e7f1ea9e7a44a44e902230ee8dc2578ebb6623fd74310c104"
+    },
+    "hp-en-Hogwarts_School_of_Witchcraft_and_Wizardry-2048814.json": {
+      "locale": "en",
+      "title": "Hogwarts School of Witchcraft and Wizardry",
+      "revision": 2048814,
+      "revisionDate": "2026-12-29T23:03:42Z",
+      "url": "https://harrypotter.fandom.com/wiki/Hogwarts_School_of_Witchcraft_and_Wizardry",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048814",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048814",
+      "contentSha256": "509a7aaa447f29297129a110fbe75d5a15396a6c4db9d1a76969c72602523227"
     },
     "hp-en-Hospital_Wing-2037682.json": {
       "locale": "en",
@@ -29502,6 +29552,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048873",
       "contentSha256": "3f4fab39769fd55a622fc9a0752802389e6d137f7a10d2db594294831c8b1ba5"
     },
+    "hp-en-Ollivanders-2049444.json": {
+      "locale": "en",
+      "title": "Ollivanders",
+      "revision": 2049444,
+      "revisionDate": "2026-12-30T12:14:17Z",
+      "url": "https://harrypotter.fandom.com/wiki/Ollivanders",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2049444",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049444",
+      "contentSha256": "0007d66398102578c3fcb28aaf730afc302ca56507ba706dfe0e7eb9f2acb35d"
+    },
     "hp-en-Pansy_Parkinson-2049100.json": {
       "locale": "en",
       "title": "Pansy Parkinson",
@@ -29652,6 +29712,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2027285",
       "contentSha256": "718533a90df8f715ff583a5e2bd2801ca5ca9483b43de4159133d6c95fd9d515"
     },
+    "hp-en-Remembrall-2049130.json": {
+      "locale": "en",
+      "title": "Remembrall",
+      "revision": 2049130,
+      "revisionDate": "2026-12-30T04:53:52Z",
+      "url": "https://harrypotter.fandom.com/wiki/Remembrall",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2049130",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049130",
+      "contentSha256": "74205bb8dbffc4f8a3521001de19b5e41400cbc451b138a831b92bba74d5f548"
+    },
     "hp-en-Rolanda_Hooch-2048899.json": {
       "locale": "en",
       "title": "Rolanda Hooch",
@@ -29782,6 +29852,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2028199",
       "contentSha256": "938e03e08df479a1eaeec44df2838c61d65adebcf06476f25c73ea738e66f8c4"
     },
+    "hp-en-Sorting_Ceremony-2049003.json": {
+      "locale": "en",
+      "title": "Sorting Ceremony",
+      "revision": 2049003,
+      "revisionDate": "2026-12-29T23:31:21Z",
+      "url": "https://harrypotter.fandom.com/wiki/Sorting_Ceremony",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2049003",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049003",
+      "contentSha256": "cf06cf5c4d760ccc91b00a88ab4866d320c1897b0106c450a4693d2833c2311e"
+    },
     "hp-en-Sorting_Hat-2048885.json": {
       "locale": "en",
       "title": "Sorting Hat",
@@ -29851,6 +29931,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2049436",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049436",
       "contentSha256": "b72996252271f926cc57eeedb2a55cf174507762b74630e775c27cd930da91ed"
+    },
+    "hp-en-The_Sorting_Hat/Appearances-2048689.json": {
+      "locale": "en",
+      "title": "The Sorting Hat/Appearances",
+      "revision": 2048689,
+      "revisionDate": "2026-12-29T19:45:44Z",
+      "url": "https://harrypotter.fandom.com/wiki/The_Sorting_Hat/Appearances",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048689",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048689",
+      "contentSha256": "c6cccea3818bea6052b9473571dad620ed4b91395f011158779fba92a1265de6"
     },
     "hp-en-Third-floor_corridor-2018138.json": {
       "locale": "en",
