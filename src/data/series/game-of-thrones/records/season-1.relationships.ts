@@ -39367,6 +39367,117 @@ const north7 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 7, the war in the south (#2618): the season-7 snapshots of Jaime and
+ * Bronn in the Reach, the show's alone. "Stormborn" (62): Jaime meets the
+ * Tarlys at Cersei's court. "The Queen's Justice" (63): their army takes
+ * Highgarden, and Jaime sees Olenna die. "The Spoils of War" (64): the
+ * spoils, Dickon's first battle, and the Dothraki and the dragon on the
+ * road. Every fact is from the Game of Thrones Wiki's pages of the three
+ * episodes and of Bronn, read through its API; chapter 344 only orders each
+ * entry. From "Eastwatch" (65) Jaime and Bronn are back in King's Landing,
+ * and their snapshots there, with Jaime's cards on Cersei, are King's
+ * Landing's (#2614): these snapshots carry his season-6 card on Cersei.
+ */
+const south7 = {
+  jaiRandyll62: {
+    character: 'randyll-tarly',
+    type: { en: 'Lord of the Reach', it: 'Lord dell’Altopiano' },
+    summary: {
+      en: 'Lord Randyll Tarly, whom the other lords of the Reach will follow. Jaime sees him alone at court and wants him as his general. Randyll is loath to break faith with House Tyrell; Jaime reminds him of his oath to the Iron Throne, and promises to make him Warden of the South.',
+      it: 'Lord Randyll Tarly, che gli altri lord dell’Altopiano seguiranno. Jaime gli parla in privato a corte e lo vuole come suo generale. Randyll è restio a tradire Casa Tyrell; Jaime gli ricorda il giuramento al Trono di Spade, e promette di farlo Protettore del Sud.',
+    },
+  },
+  jaiDickon62: {
+    character: 'dickon-tarly',
+    type: { en: 'Lord Randyll’s son', it: 'Figlio di lord Randyll' },
+    summary: {
+      en: 'Randyll Tarly’s son, at court with his father. Jaime calls him by the wrong name, and Dickon gives him his own.',
+      it: 'Il figlio di Randyll Tarly, a corte con il padre. Jaime lo chiama con il nome sbagliato, e Dickon gli dice il suo.',
+    },
+  },
+  jaiOlenna63: {
+    character: 'olenna-tyrell',
+    type: { en: 'Late enemy', it: 'Nemica defunta' },
+    summary: {
+      en: 'The Lady of Highgarden, whom Jaime found alone once his army had taken the castle. He told her that Casterly Rock was bait, and gave her a painless poison in her wine instead of the death Cersei wanted. She drank it, then told him that she poisoned Joffrey, and that Cersei should know.',
+      it: 'La signora di Alto Giardino, che Jaime ha trovato da sola dopo che il suo esercito ha preso il castello. Le ha spiegato che Castel Granito era un’esca, e le ha dato nel vino un veleno indolore al posto della morte che voleva Cersei. Lei l’ha bevuto, poi gli ha rivelato di aver avvelenato Joffrey, e che Cersei doveva saperlo.',
+    },
+  },
+  jaiRandyll63: {
+    character: 'randyll-tarly',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Lord Randyll Tarly, who has left House Tyrell for the queen. With Bronn, the two lead the army that takes Highgarden.',
+      it: 'Lord Randyll Tarly, che ha lasciato Casa Tyrell per la regina. Con Bronn guidano l’esercito che prende Alto Giardino.',
+    },
+  },
+  jaiBronn63: {
+    character: 'bronn',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Bronn, who rides at his side. He helps lead the army that takes Highgarden.',
+      it: 'Bronn, che cavalca al suo fianco. Aiuta a guidare l’esercito che prende Alto Giardino.',
+    },
+  },
+  jaiBronn64: {
+    character: 'bronn',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Bronn, paid in Highgarden gold, still wants the castle he was promised; Jaime told him to wait until the war is won. In the battle Bronn wounded the dragon with Qyburn’s scorpion, then saved Jaime from its fire.',
+      it: 'Pagato con l’oro di Alto Giardino, Bronn vuole ancora il castello che gli era stato promesso; Jaime gli ha detto di aspettare la fine della guerra. In battaglia Bronn ha ferito il drago con lo scorpione di Qyburn, poi ha salvato Jaime dal fuoco del drago.',
+    },
+  },
+  jaiDickon64: {
+    character: 'dickon-tarly',
+    type: { en: 'Lord Randyll’s son', it: 'Figlio di lord Randyll' },
+    summary: {
+      en: 'Randyll Tarly’s son. On the road from Highgarden Jaime asked about his first battle, and Dickon owned that he knew some of the men they killed; Jaime laid the blame on Olenna. In the battle Dickon saved him, stabbing from behind a Dothraki who had him at bay.',
+      it: 'Il figlio di Randyll Tarly. Sulla strada da Alto Giardino Jaime gli ha chiesto della sua prima battaglia, e Dickon ha ammesso che tra gli uomini uccisi ce n’erano alcuni che conosceva; Jaime ha dato la colpa a Olenna. In battaglia Dickon lo ha salvato, pugnalando alle spalle un dothraki che lo teneva in scacco.',
+    },
+  },
+  jaiDaenerys64: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy queen', it: 'Regina nemica' },
+    summary: {
+      en: 'The Targaryen queen, whose Dothraki and dragon fell on his army on the road to King’s Landing. When the wounded dragon came down, Jaime charged at her with a spear. As the dragon breathed fire at him, Bronn knocked him into the river.',
+      it: 'La regina Targaryen, i cui dothraki e il cui drago hanno attaccato il suo esercito sulla strada per Approdo del Re. Quando il drago ferito è atterrato, Jaime l’ha caricata con una lancia. Mentre il drago gli sputava fuoco contro, Bronn lo ha spinto nel fiume.',
+    },
+  },
+  brnJaime63: {
+    character: 'jaime-lannister',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Jaime, at whose side Bronn rides. With Randyll Tarly, the two lead the army that takes Highgarden.',
+      it: 'Jaime, al cui fianco Bronn cavalca. Con Randyll Tarly, i due guidano l’esercito che prende Alto Giardino.',
+    },
+  },
+  brnJaime64: {
+    character: 'jaime-lannister',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Jaime, who paid him a bag of Highgarden gold but not the castle and noble wife he was promised, and would not give him Highgarden. When the Dothraki charged, Bronn urged Jaime to ride for King’s Landing, but Jaime stayed. As the dragon’s fire came for Jaime, Bronn knocked him off his horse into the river.',
+      it: 'Jaime, che lo ha pagato con un sacco d’oro di Alto Giardino ma non con il castello e la moglie nobile promessi, e non gli ha concesso Alto Giardino. Alla carica dei dothraki Bronn lo ha esortato a cavalcare verso Approdo del Re, ma Jaime è rimasto. Quando il fuoco del drago stava per investire Jaime, Bronn lo ha gettato giù da cavallo nel fiume.',
+    },
+  },
+  brnDickon64: {
+    character: 'dickon-tarly',
+    type: { en: 'Randyll Tarly’s son', it: 'Figlio di Randyll Tarly' },
+    summary: {
+      en: 'Randyll Tarly’s son, who rode with the army out of Highgarden. Bronn pressed him for his honest view of war, and was amused at how little of it the young lord had seen.',
+      it: 'Il figlio di Randyll Tarly, che ha cavalcato con l’esercito da Alto Giardino. Bronn ha insistito per sapere che cosa pensasse davvero della guerra, e si è divertito per quanto poca ne avesse vista il giovane lord.',
+    },
+  },
+  brnDaenerys64: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy queen', it: 'Regina nemica' },
+    summary: {
+      en: 'The Targaryen queen, who fell on the army with her Dothraki and her dragon. Bronn reached Qyburn’s scorpion, missed once, then put a bolt in the dragon’s shoulder. The dragon burned the weapon, and Bronn jumped clear.',
+      it: 'La regina Targaryen, che ha attaccato l’esercito con i suoi dothraki e il suo drago. Bronn ha raggiunto lo scorpione di Qyburn, ha mancato il primo colpo, poi ha piantato un dardo nella spalla del drago. Il drago ha incenerito l’arma, e Bronn si è messo in salvo con un salto.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 7, Dragonstone (#2613): the season-7 snapshots of Daenerys, Jon, Tyrion, Varys, Jorah and Theon,
  * returning characters of the Dragonstone group. The show only, from
  * "Stormborn" (62) to "The Dragon and the Wolf" (67); chapter 344, the books'
@@ -52502,6 +52613,47 @@ export const season1Relationships = {
         riverlands5.jaiCersei270,
       ],
     },
+    // Stage 7, the war in the south (#2618), the show: "Stormborn" (62),
+    // "The Queen's Justice" (63) and "The Spoils of War" (64). Tommen and
+    // Walder leave his page at 62, Brienne at 63 and Randyll at 64, for the
+    // five-card cap. King's Landing (#2614) writes his snapshots from 65 and
+    // his cards on Cersei.
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.jaiRandyll62,
+        south7.jaiDickon62,
+        riverlands6.jaiCersei60,
+        riverlands6.jaiBronn60,
+        riverlands6.jaiBrienne58,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.jaiOlenna63,
+        south7.jaiRandyll63,
+        south7.jaiBronn63,
+        south7.jaiDickon62,
+        riverlands6.jaiCersei60,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.jaiBronn64,
+        south7.jaiDickon64,
+        south7.jaiDaenerys64,
+        south7.jaiOlenna63,
+        riverlands6.jaiCersei60,
+      ],
+    },
   ],
   'tywin-lannister': [
     {
@@ -53924,6 +54076,26 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [riverlands6.brnJaime60, riverlands6.brnPodrick58],
+    },
+    // Stage 7, the war in the south (#2618), the show: "The Queen's Justice"
+    // (63) and "The Spoils of War" (64). King's Landing (#2614) writes his
+    // snapshots from 65.
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [south7.brnJaime63, riverlands6.brnPodrick58],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.brnJaime64,
+        south7.brnDickon64,
+        south7.brnDaenerys64,
+        riverlands6.brnPodrick58,
+      ],
     },
   ],
   'shae': [
