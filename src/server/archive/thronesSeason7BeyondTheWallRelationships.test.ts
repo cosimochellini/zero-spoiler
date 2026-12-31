@@ -851,8 +851,8 @@ const CARRIED: {
     from: 66,
     through: 69,
   },
-  { owner: 'sandor-clegane', person: 'thoros-of-myr', from: 66, through: 73 },
-  { owner: 'sandor-clegane', person: 'gregor-clegane', from: 67, through: 73 },
+  { owner: 'sandor-clegane', person: 'thoros-of-myr', from: 66, through: 71 },
+  { owner: 'sandor-clegane', person: 'gregor-clegane', from: 67, through: 71 },
   {
     owner: 'sandor-clegane',
     person: 'brienne-of-tarth',
@@ -965,6 +965,15 @@ const BOOK_PAGES: Record<string, string[]> = {
   'benjen-stark': ['jon-snow', 'eddard-stark', 'tyrion-lannister'],
 }
 
+/**
+ * The count from which a season-8 King's Landing snapshot (#2650) changes
+ * who the owner's page shows; the page is that test's from there
+ * (thronesSeason8KingsLandingReturningRelationships.test.ts).
+ */
+const KINGS_LANDING_EIGHT: Partial<Record<string, number>> = {
+  'sandor-clegane': 72,
+}
+
 /** Ids in alphabetical order. */
 function byId(a: string, b: string): number {
   return a.localeCompare(b)
@@ -1029,7 +1038,8 @@ describe.each(LOCALES)(
       'shows $owner’s season-7 cards from each snapshot to the next',
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
-          const next = steps[index + 1]?.at ?? SHOW_END + 1
+          const next =
+            steps[index + 1]?.at ?? KINGS_LANDING_EIGHT[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(

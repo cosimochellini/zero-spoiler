@@ -1195,15 +1195,15 @@ const CARRIED: {
     owner: 'cersei-lannister',
     person: 'jaime-lannister',
     from: 67,
-    through: 73,
+    through: 71,
   },
   {
     owner: 'cersei-lannister',
     person: 'tyrion-lannister',
     from: 67,
-    through: 73,
+    through: 70,
   },
-  { owner: 'cersei-lannister', person: 'euron-greyjoy', from: 67, through: 71 },
+  { owner: 'cersei-lannister', person: 'euron-greyjoy', from: 67, through: 67 },
   {
     owner: 'cersei-lannister',
     person: 'daenerys-targaryen',
@@ -1228,7 +1228,7 @@ const CARRIED: {
     owner: 'jaime-lannister',
     person: 'tyrion-lannister',
     from: 67,
-    through: 73,
+    through: 71,
   },
   {
     owner: 'jaime-lannister',
@@ -1236,7 +1236,7 @@ const CARRIED: {
     from: 67,
     through: 73,
   },
-  { owner: 'jaime-lannister', person: 'euron-greyjoy', from: 67, through: 73 },
+  { owner: 'jaime-lannister', person: 'euron-greyjoy', from: 67, through: 71 },
   { owner: 'jaime-lannister', person: 'bronn', from: 67, through: 73 },
   { owner: 'bronn', person: 'podrick-payne', from: 58, through: 66 },
   { owner: 'bronn', person: 'daenerys-targaryen', from: 64, through: 70 },
@@ -1250,15 +1250,15 @@ const CARRIED: {
     through: 66,
   },
   { owner: 'gregor-clegane', person: 'euron-greyjoy', from: 61, through: 66 },
-  { owner: 'gregor-clegane', person: 'qyburn', from: 52, through: 73 },
+  { owner: 'gregor-clegane', person: 'qyburn', from: 52, through: 71 },
   { owner: 'gregor-clegane', person: 'ellaria-sand', from: 63, through: 66 },
   {
     owner: 'gregor-clegane',
     person: 'cersei-lannister',
     from: 67,
-    through: 71,
+    through: 70,
   },
-  { owner: 'gregor-clegane', person: 'sandor-clegane', from: 67, through: 73 },
+  { owner: 'gregor-clegane', person: 'sandor-clegane', from: 67, through: 71 },
   {
     owner: 'gregor-clegane',
     person: 'tyrion-lannister',
@@ -1268,8 +1268,8 @@ const CARRIED: {
   { owner: 'gregor-clegane', person: 'jaime-lannister', from: 67, through: 71 },
   { owner: 'qyburn', person: 'cersei-lannister', from: 62, through: 66 },
   { owner: 'qyburn', person: 'daenerys-targaryen', from: 62, through: 71 },
-  { owner: 'qyburn', person: 'gregor-clegane', from: 62, through: 73 },
-  { owner: 'qyburn', person: 'ellaria-sand', from: 63, through: 73 },
+  { owner: 'qyburn', person: 'gregor-clegane', from: 62, through: 71 },
+  { owner: 'qyburn', person: 'ellaria-sand', from: 63, through: 67 },
   { owner: 'qyburn', person: 'cersei-lannister', from: 67, through: 71 },
   { owner: 'qyburn', person: 'jon-snow', from: 67, through: 71 },
   { owner: 'ellaria-sand', person: 'cersei-lannister', from: 63, through: 71 },
@@ -1285,8 +1285,8 @@ const CARRIED: {
   { owner: 'euron-greyjoy', person: 'jaime-lannister', from: 63, through: 66 },
   { owner: 'euron-greyjoy', person: 'ellaria-sand', from: 63, through: 66 },
   { owner: 'euron-greyjoy', person: 'tyene-sand', from: 63, through: 66 },
-  { owner: 'euron-greyjoy', person: 'cersei-lannister', from: 67, through: 71 },
-  { owner: 'euron-greyjoy', person: 'theon-greyjoy', from: 67, through: 73 },
+  { owner: 'euron-greyjoy', person: 'cersei-lannister', from: 67, through: 67 },
+  { owner: 'euron-greyjoy', person: 'theon-greyjoy', from: 67, through: 71 },
   { owner: 'euron-greyjoy', person: 'tyrion-lannister', from: 67, through: 71 },
   {
     owner: 'euron-greyjoy',
@@ -1365,6 +1365,18 @@ const BOOK_PAGES: Record<string, string[]> = {
     'pycelle',
     'tywin-lannister',
   ],
+}
+
+/**
+ * The count from which a season-8 King's Landing snapshot (#2650) changes
+ * who the owner's page shows; the page is that test's from there
+ * (thronesSeason8KingsLandingReturningRelationships.test.ts).
+ */
+const KINGS_LANDING_EIGHT: Partial<Record<string, number>> = {
+  'bronn': 68,
+  'cersei-lannister': 71,
+  'euron-greyjoy': 72,
+  'qyburn': 68,
 }
 
 /** Ids in alphabetical order. */
@@ -1453,7 +1465,8 @@ describe.each(LOCALES)(
       'shows $owner’s season-7 cards from each snapshot to the next',
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
-          const next = steps[index + 1]?.at ?? SHOW_END + 1
+          const next =
+            steps[index + 1]?.at ?? KINGS_LANDING_EIGHT[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(

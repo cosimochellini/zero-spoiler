@@ -39770,14 +39770,6 @@ const kingsLanding7 = {
       it: 'Il re delle Isole di Ferro. Alla Fossa del Drago ha visto il non morto e ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
     },
   },
-  cerEuron72: {
-    character: 'euron-greyjoy',
-    type: { en: 'Ally', it: 'Alleato' },
-    summary: {
-      en: 'Euron Greyjoy. At the Dragonpit he saw the wight and announced that he was taking his fleet home. In truth he sailed to Essos for her, to bring back the Golden Company.',
-      it: 'Euron Greyjoy. Alla Fossa del Drago ha visto il non morto e ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
-    },
-  },
   cerDaenerys67: {
     character: 'daenerys-targaryen',
     type: { en: 'Enemy queen', it: 'Regina nemica' },
@@ -39864,14 +39856,6 @@ const kingsLanding7 = {
     summary: {
       en: 'His twin, the queen. After the meeting at the Dragonpit she promised her army for the war against the dead, then told Jaime it was a lie: Euron had gone for the Golden Company. Jaime chose to keep the pledge. The Mountain barred his way, Cersei did not give the order to kill him, and Jaime rode north alone.',
       it: 'La gemella, la regina. Dopo l’incontro alla Fossa del Drago ha promesso il suo esercito per la guerra contro i morti, poi ha detto a Jaime che era una menzogna: Euron era andato a prendere la Compagnia Dorata. Jaime ha scelto di mantenere l’impegno. La Montagna gli ha sbarrato la strada, Cersei non ha dato l’ordine di ucciderlo, e Jaime è partito da solo verso nord.',
-    },
-  },
-  jaiCersei72: {
-    character: 'cersei-lannister',
-    type: { en: 'Sister and lover', it: 'Sorella e amante' },
-    summary: {
-      en: 'His twin. After the meeting at the Dragonpit she promised her army for the war against the dead, then told Jaime it was a lie: Euron had gone for the Golden Company. Jaime chose to keep the pledge. The Mountain barred his way, Cersei did not give the order to kill him, and Jaime rode north alone.',
-      it: 'La gemella. Dopo l’incontro alla Fossa del Drago ha promesso il suo esercito per la guerra contro i morti, poi ha detto a Jaime che era una menzogna: Euron era andato a prendere la Compagnia Dorata. Jaime ha scelto di mantenere l’impegno. La Montagna gli ha sbarrato la strada, Cersei non ha dato l’ordine di ucciderlo, e Jaime è partito da solo verso nord.',
     },
   },
   jaiTyrion67: {
@@ -39992,14 +39976,6 @@ const kingsLanding7 = {
     summary: {
       en: 'The queen, who ordered him to kill Daenerys, Tyrion and Jon if anything went wrong at the Dragonpit. At the meeting he took his place behind her.',
       it: 'La regina, che gli ha ordinato di uccidere Daenerys, Tyrion e Jon se qualcosa fosse andato storto alla Fossa del Drago. All’incontro lui ha preso posto dietro di lei.',
-    },
-  },
-  greCersei72: {
-    character: 'cersei-lannister',
-    type: { en: 'Queen he guarded', it: 'Regina che proteggeva' },
-    summary: {
-      en: 'Cersei, who ordered him to kill Daenerys, Tyrion and Jon if anything went wrong at the Dragonpit. At the meeting he took his place behind her.',
-      it: 'Cersei, che gli ha ordinato di uccidere Daenerys, Tyrion e Jon se qualcosa fosse andato storto alla Fossa del Drago. All’incontro lui ha preso posto dietro di lei.',
     },
   },
   greSandor67: {
@@ -40613,28 +40589,12 @@ const dragonstone7 = {
       it: 'Sua sorella, la regina. Alla Fossa del Drago abbandona la tregua. Tyrion va da lei da solo; potrebbe farlo uccidere e non lo fa, e lui capisce che è incinta. Lei torna e promette il suo esercito.',
     },
   },
-  tyCersei72: {
-    character: 'cersei-lannister',
-    type: { en: 'Sister', it: 'Sorella' },
-    summary: {
-      en: 'His sister, who sat on the Iron Throne. At the Dragonpit she walks out on the truce. Tyrion goes to her alone; she could have him killed and does not, and he sees that she is with child. She comes back to promise her army.',
-      it: 'Sua sorella, che sedeva sul Trono di Spade. Alla Fossa del Drago abbandona la tregua. Tyrion va da lei da solo; potrebbe farlo uccidere e non lo fa, e lui capisce che è incinta. Lei torna e promette il suo esercito.',
-    },
-  },
   tyJaime67: {
     character: 'jaime-lannister',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
       en: 'His brother, who believes in the dead but cannot move Cersei. He wishes Tyrion luck before Tyrion goes in to her alone.',
       it: 'Suo fratello, che crede ai morti ma non riesce a smuovere Cersei. Augura buona fortuna a Tyrion prima che entri da lei da solo.',
-    },
-  },
-  tyJaime72: {
-    character: 'jaime-lannister',
-    type: { en: 'Brother', it: 'Fratello' },
-    summary: {
-      en: 'His brother, who believed in the dead but could not move Cersei. He wished Tyrion luck before Tyrion went in to her alone.',
-      it: 'Suo fratello, che credeva ai morti ma non è riuscito a smuovere Cersei. Ha augurato buona fortuna a Tyrion prima che entrasse da lei da solo.',
     },
   },
   tyDaenerys67: {
@@ -41293,6 +41253,246 @@ const beyond7 = {
     summary: {
       en: 'The boy raised as his brother’s bastard son. Beyond the Wall Benjen rides in as the dead swarm Jon, puts him on his horse and sends him back toward the Wall. Benjen stays behind to hold them off, and the dead overwhelm him.',
       it: 'Il ragazzo cresciuto come figlio bastardo di suo fratello. Oltre la Barriera Benjen arriva a cavallo mentre i morti accerchiano Jon, lo mette sul suo cavallo e lo rimanda verso la Barriera. Benjen resta indietro a trattenerli, e i morti lo travolgono.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 8, King's Landing (#2650): the season-8 snapshots of King's Landing's
+ * returning characters, the show's alone, from "Winterfell" (68) to "The
+ * Bells" (72); chapter 344, the books' last, only orders each entry. Every
+ * fact is from the Game of Thrones Wiki's synopses of "Winterfell" (68, "In
+ * King's Landing"), "The Last of the Starks" (71, "Departing Winterfell",
+ * "After the ambush", "At the gates of King's Landing") and "The Bells" (72),
+ * and its Eddie and Alanna pages, read through its API. A card that replaces
+ * one of #2634's keeps that card's opening words and type. Each card stays
+ * true through 73: Cersei, Jaime, the Mountain and the Hound die at 72.
+ */
+const kingsLanding8 = {
+  // "Winterfell" (68): Euron brings the Golden Company, 20,000 men and 2,000
+  // horses but no elephants, and Cersei accepts him into her bed.
+  cerEuron68: {
+    character: 'euron-greyjoy',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The king of the Iron Islands, back from Essos with the Golden Company: twenty thousand men and two thousand horses, but not the elephants Cersei had been told to expect. As his reward he asked to share her bed, and she accepted, needing every ally she had left.',
+      it: 'Il re delle Isole di Ferro, tornato da Essos con la Compagnia Dorata: ventimila uomini e duemila cavalli, ma non gli elefanti che Cersei si aspettava. Come ricompensa Euron le ha chiesto di dividere il letto con lei, e Cersei ha accettato, perché le servivano tutti gli alleati che le restavano.',
+    },
+  },
+  // "The Last of the Starks" (71), "After the ambush": she tells Euron the
+  // lion will rule the land, the kraken the sea, and their child all of it;
+  // Euron looks to Qyburn, who nods.
+  cerEuron71: {
+    character: 'euron-greyjoy',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The king of the Iron Islands, who brought her the Golden Company and shared her bed. After his attack on Daenerys’s fleet, Cersei told him that the lion would rule the land, the kraken the sea, and their child all of it. Surprised, Euron looked to Qyburn, who nodded.',
+      it: 'Il re delle Isole di Ferro, che le ha portato la Compagnia Dorata e ha diviso il letto con lei. Dopo l’attacco di Euron alla flotta di Daenerys, Cersei gli ha detto che il leone avrebbe regnato sulla terra, il kraken sul mare, e il loro figlio su tutto. Sorpreso, Euron ha guardato Qyburn, che ha annuito.',
+    },
+  },
+  // "The Bells" (72): Cersei dies. #2634's card at 72 opened "Euron
+  // Greyjoy. At the Dragonpit"; this one keeps those words and its type.
+  cerEuron72: {
+    character: 'euron-greyjoy',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Euron Greyjoy. At the Dragonpit he announced that he was taking his fleet home, but in truth he sailed to Essos for her and came back with the Golden Company. Cersei took him into her bed, and later told him that their child would rule the land and the sea.',
+      it: 'Euron Greyjoy. Alla Fossa del Drago ha annunciato che avrebbe riportato a casa la sua flotta, ma in realtà è salpato per Essos per lei ed è tornato con la Compagnia Dorata. Cersei lo ha preso nel suo letto, e più tardi gli ha detto che il loro figlio avrebbe regnato sulla terra e sul mare.',
+    },
+  },
+  // "The Last of the Starks" (71): Euron took Missandei captive in the
+  // attack; at the gates, after Tyrion's plea, Cersei tells Missandei to say
+  // her last words, and at her nod Gregor beheads her.
+  cerMissandei71: {
+    character: 'missandei',
+    type: {
+      en: 'Prisoner she had killed',
+      it: 'Prigioniera che ha fatto uccidere',
+    },
+    summary: {
+      en: 'Daenerys’s close adviser, taken captive by Euron and brought before Cersei in chains. At the gates of King’s Landing Cersei stood above the gate with Missandei while Tyrion pleaded below, then told Missandei to say her last words. At Cersei’s nod the Mountain beheaded her.',
+      it: 'La consigliera fidata di Daenerys, catturata da Euron e portata in catene davanti a Cersei. Alle porte di Approdo del Re Cersei stava in cima alla porta con Missandei mentre Tyrion supplicava dal basso, poi ha detto a Missandei di pronunciare le sue ultime parole. A un cenno di Cersei la Montagna ha decapitato Missandei.',
+    },
+  },
+  // "The Last of the Starks" (71), "At the gates of King's Landing".
+  cerTyrion71: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, who came to the gates of King’s Landing to ask for her surrender. Cersei held back her archers and heard him out as he begged her to think of her unborn child. Then she had Missandei killed.',
+      it: 'Il fratello, venuto alle porte di Approdo del Re a chiederle la resa. Cersei ha fermato gli arcieri e ha ascoltato Tyrion mentre la implorava di pensare al figlio che aspettava. Poi ha fatto uccidere Missandei.',
+    },
+  },
+  // "The Bells" (72): Jaime finds her in the Red Keep; their way to the boat
+  // is blocked, and the ceiling caves in on them as they embrace.
+  cerJaime72: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, who had left her to fight the dead. As the city burned he came back to her in the Red Keep, badly wounded. They went down through the lower chambers toward a boat, found the way blocked, and died in each other’s arms when the ceiling caved in.',
+      it: 'Il gemello, che l’aveva lasciata per combattere i morti. Mentre la città bruciava Jaime è tornato da lei nella Fortezza Rossa, gravemente ferito. Sono scesi nei sotterranei verso una barca, hanno trovato la strada bloccata, e sono morti abbracciati quando il soffitto è crollato.',
+    },
+  },
+  // "The Last of the Starks" (71): Jaime leaves Winterfell to return to
+  // Cersei. "The Bells" (72): he finds her in the Red Keep, and they die
+  // together beneath it. #2634's card opened "His twin. After the meeting";
+  // this one keeps those words and its type.
+  jaiCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin. After the meeting at the Dragonpit she lied about sending her army north, and Jaime rode north alone. Later he left Winterfell to go back to her. He found her in the burning Red Keep and led her down toward a boat, but the way was blocked, and they died in each other’s arms as the ceiling fell.',
+      it: 'La gemella. Dopo l’incontro alla Fossa del Drago Cersei ha mentito sull’esercito da mandare a nord, e Jaime è partito da solo. Più tardi Jaime ha lasciato Grande Inverno per tornare da lei. L’ha trovata nella Fortezza Rossa in fiamme e l’ha condotta nei sotterranei verso una barca, ma la strada era bloccata, e sono morti abbracciati quando il soffitto è crollato.',
+    },
+  },
+  // "The Bells" (72): Daenerys tells Tyrion that her men caught Jaime trying
+  // to pass their lines; Tyrion frees him with a smuggled key, to get Cersei
+  // to surrender and escape by boat to Pentos.
+  jaiTyrion72: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother. Caught by Daenerys’s men on his way back to Cersei, Jaime was held in chains outside King’s Landing until Tyrion smuggled in the key and freed him, to get Cersei to surrender and escape with her by boat to Pentos. Tyrion thanked him for everything, and the two said a tearful goodbye.',
+      it: 'Il fratello. Catturato dagli uomini di Daenerys mentre tornava da Cersei, Jaime è rimasto in catene fuori Approdo del Re finché Tyrion non ha portato di nascosto la chiave e lo ha liberato, perché convincesse Cersei ad arrendersi e fuggisse con lei in barca verso Pentos. Tyrion lo ha ringraziato per tutto, e i due fratelli si sono detti addio in lacrime.',
+    },
+  },
+  // "The Bells" (72): Jaime meets Euron below the Red Keep and kills him.
+  jaiEuron72: {
+    character: 'euron-greyjoy',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Euron Greyjoy. Below the Red Keep, as the city burned, Jaime asked him to help save Cersei. Euron said she was lost and fought him, wounding him badly, until Jaime ran him through and went on to find her.',
+      it: 'Euron Greyjoy. Sotto la Fortezza Rossa, mentre la città bruciava, Jaime gli ha chiesto di aiutarlo a salvare Cersei. Euron ha risposto che Cersei era perduta e ha affrontato Jaime, ferendolo gravemente, finché Jaime lo ha trafitto con la spada ed è andato avanti a cercarla.',
+    },
+  },
+  // "The Last of the Starks" (71), "At the gates of King's Landing": Tyrion
+  // pushes past Qyburn to plead with Cersei, for her unborn child.
+  tyCersei71: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, the queen. At the gates of King’s Landing he pushed past Qyburn to plead with her to surrender, for the sake of her unborn child. She held back her archers and heard him out, then had the Mountain behead Missandei.',
+      it: 'Sua sorella, la regina. Alle porte di Approdo del Re Tyrion ha superato Qyburn per supplicarla di arrendersi, per il bene del figlio che aspettava. Cersei ha fermato gli arcieri e lo ha ascoltato, poi ha fatto decapitare Missandei dalla Montagna.',
+    },
+  },
+  // "The Bells" (72). #2634's cards at 72 opened "His sister, who sat on the
+  // Iron Throne" and held "who believed in the dead but could not move
+  // Cersei"; these keep those words and their types.
+  tyCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who sat on the Iron Throne. At the gates of King’s Landing he pleaded with her to surrender, for the sake of her unborn child; she heard him out, then had Missandei beheaded. Before the battle Tyrion sent Jaime to her, to bring her out of the city alive.',
+      it: 'Sua sorella, che sedeva sul Trono di Spade. Alle porte di Approdo del Re Tyrion l’ha supplicata di arrendersi, per il bene del figlio che aspettava; Cersei lo ha ascoltato, poi ha fatto decapitare Missandei. Prima della battaglia Tyrion le ha mandato Jaime, perché la portasse via viva dalla città.',
+    },
+  },
+  tyJaime72: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who believed in the dead but could not move Cersei. Caught by Daenerys’s men on his way back to her, Jaime was chained in a tent outside King’s Landing. Tyrion smuggled in the key and freed him, to get Cersei to surrender and sail with her to Pentos. The brothers said a tearful goodbye.',
+      it: 'Suo fratello, che credeva ai morti ma non è riuscito a smuovere Cersei. Catturato dagli uomini di Daenerys mentre tornava da Cersei, Jaime era incatenato in una tenda fuori Approdo del Re. Tyrion ha portato di nascosto la chiave e lo ha liberato, perché convincesse Cersei ad arrendersi e salpasse con lei per Pentos. I due fratelli si sono detti addio in lacrime.',
+    },
+  },
+  // "Winterfell" (68): Qyburn interrupts Bronn and three women with Cersei's
+  // commission: the gold, castle and wife he was promised, a wagon of gold in
+  // advance, and Joffrey's crossbow, to kill Tyrion and Jaime if they survive
+  // the dead in the North.
+  brnQyburn68: {
+    character: 'qyburn',
+    type: { en: 'Cersei’s envoy', it: 'Inviato di Cersei' },
+    summary: {
+      en: 'Qyburn, who interrupted Bronn and three women in the Red Keep with an offer from Cersei. She would make good the gold, castle and wife Bronn had been promised, and a wagon of gold was waiting. With it Qyburn gave him Joffrey’s crossbow, to kill Tyrion and Jaime if they survived the war against the dead.',
+      it: 'Qyburn, che nella Fortezza Rossa ha interrotto Bronn e tre donne con un’offerta di Cersei: Cersei avrebbe dato a Bronn l’oro, il castello e la moglie che gli erano stati promessi, e un carro d’oro lo aspettava già. Con l’offerta Qyburn gli ha consegnato la balestra di Joffrey, per uccidere Tyrion e Jaime se fossero sopravvissuti alla guerra contro i morti.',
+    },
+  },
+  // "The Last of the Starks" (71): at the gates Cersei nods, and Gregor
+  // beheads Missandei.
+  greCersei71: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he guards', it: 'Regina che protegge' },
+    summary: {
+      en: 'The queen, who had ordered him to kill Daenerys, Tyrion and Jon if anything went wrong at the Dragonpit. At the gates of King’s Landing, at her nod, the Mountain beheaded Missandei above the gate.',
+      it: 'La regina, che gli aveva ordinato di uccidere Daenerys, Tyrion e Jon se qualcosa fosse andato storto alla Fossa del Drago. Alle porte di Approdo del Re, a un cenno di Cersei, la Montagna ha decapitato Missandei in cima alla porta.',
+    },
+  },
+  // "The Bells" (72): Sandor's taunts break Cersei's and Qyburn's control;
+  // Gregor defies her order, kills Qyburn, and Cersei flees. #2634's card at
+  // 72 opened "Cersei, who ordered him"; this one keeps those words and its
+  // type.
+  greCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he guarded', it: 'Regina che proteggeva' },
+    summary: {
+      en: 'Cersei, who ordered him to kill Daenerys, Tyrion and Jon if anything went wrong at the Dragonpit. At her nod he beheaded Missandei at the gates of King’s Landing. When Sandor came for him in the burning Red Keep, Gregor ignored her order to protect her, and she fled.',
+      it: 'Cersei, che gli ha ordinato di uccidere Daenerys, Tyrion e Jon se qualcosa fosse andato storto alla Fossa del Drago. A un cenno di Cersei la Montagna ha decapitato Missandei alle porte di Approdo del Re. Quando Sandor è venuto a cercare Gregor nella Fortezza Rossa in fiamme, la Montagna ha ignorato l’ordine di Cersei di proteggerla, e Cersei è fuggita.',
+    },
+  },
+  greSandor72: {
+    character: 'sandor-clegane',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His younger brother, who came for him in the burning Red Keep. Gregor turned from Cersei to fight him. Sandor drove a sword into his chest and a knife into his eye, and when neither stopped him, threw them both through a wall into the fire below.',
+      it: 'Il fratello minore, venuto a cercarlo nella Fortezza Rossa in fiamme. Gregor ha lasciato Cersei per battersi con Sandor. Sandor gli ha piantato la spada nel petto e un coltello in un occhio, e quando nessuno dei due colpi lo ha fermato si è gettato con Gregor oltre un muro, nel fuoco di sotto.',
+    },
+  },
+  greQyburn72: {
+    character: 'qyburn',
+    type: { en: 'Healer he killed', it: 'Guaritore che ha ucciso' },
+    summary: {
+      en: 'The man who saved him where Pycelle could not, and changed him. In the Red Keep, once Sandor’s taunts had broken Qyburn’s hold on Gregor, the Mountain would not obey. When Qyburn repeated Cersei’s order to protect her, the Mountain smashed Qyburn’s head against a wall.',
+      it: 'L’uomo che lo ha salvato quando Pycelle non poteva, e lo ha cambiato. Nella Fortezza Rossa, quando le provocazioni di Sandor avevano spezzato il controllo di Qyburn sulla Montagna, Gregor non ha obbedito. Quando Qyburn ha ripetuto l’ordine di Cersei di proteggerla, la Montagna ha fracassato la testa di Qyburn contro un muro.',
+    },
+  },
+  // "The Last of the Starks" (71): Sandor rides south and Arya follows; he
+  // has his brother to settle with, she has Cersei. "The Bells" (72): in
+  // Maegor's Holdfast he urges her to go home and choose life over
+  // vengeance; she calls him by his name for the first time and thanks him.
+  sanArya72: {
+    character: 'arya-stark',
+    type: { en: 'Companion', it: 'Compagna' },
+    summary: {
+      en: 'Eddard’s daughter, who rode after him when he left Winterfell for the south: he had his brother to settle with, she had Cersei. In the falling Red Keep he urged her to go home and choose life over vengeance. Arya called him by his name for the first time, thanked him, and they went their separate ways.',
+      it: 'La figlia di Eddard, che lo ha seguito quando Sandor ha lasciato Grande Inverno per il sud: Sandor aveva un conto in sospeso con il fratello, Arya con Cersei. Nella Fortezza Rossa che crollava Sandor l’ha esortata a tornare a casa e a scegliere la vita invece della vendetta. Arya lo ha chiamato per nome per la prima volta, lo ha ringraziato, e le loro strade si sono divise.',
+    },
+  },
+  sanGregor72: {
+    character: 'gregor-clegane',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His older brother, who burned his face when they were boys. In the burning Red Keep Sandor cut down Cersei’s guards and faced him at last. Neither sword nor knife could kill the Mountain, so Sandor threw them both through a wall into the fire below.',
+      it: 'Il fratello maggiore, che da ragazzi gli ha bruciato la faccia. Nella Fortezza Rossa in fiamme Sandor ha abbattuto le guardie di Cersei e ha affrontato finalmente Gregor. Né la spada né il coltello riuscivano a uccidere la Montagna, così Sandor si è gettato con Gregor oltre un muro, nel fuoco di sotto.',
+    },
+  },
+  // Eddie, his gate, "Winterfell" (68). "Dragonstone" (61): Arya comes upon
+  // the Lannister soldiers' campfire as he leads them in a song; they share
+  // their food and wine, and laugh when she says she will kill Cersei (Game
+  // of Thrones Wiki, Eddie). He is unnamed there, so the card waits for 68.
+  aryEddie68: {
+    character: 'eddie',
+    type: { en: 'Soldier at the campfire', it: 'Soldato al bivacco' },
+    summary: {
+      en: 'A young Lannister soldier, the singer at the campfire where she stopped in the Riverlands. Eddie and his comrades shared their food and wine with Arya, and laughed when she said she was going to King’s Landing to kill Cersei, taking it for a joke.',
+      it: 'Un giovane soldato Lannister, quello che cantava al bivacco dove Arya si è fermata nelle Terre dei Fiumi. Eddie e i compagni hanno diviso con Arya il cibo e il vino, e hanno riso quando Arya ha detto che andava ad Approdo del Re per uccidere Cersei, credendo che scherzasse.',
+    },
+  },
+  // Alanna, her gate and her death, "The Bells" (72): a man shouts for his
+  // wife Alanna and asks Arya whether she has seen her (Alanna). How she dies
+  // is not told.
+  aryAlanna72: {
+    character: 'alanna',
+    type: { en: 'Woman a husband sought', it: 'Donna cercata dal marito' },
+    summary: {
+      en: 'A woman of King’s Landing. During the battle for the city her husband shouted for her and asked Arya if she had seen Alanna.',
+      it: 'Una donna di Approdo del Re. Durante la battaglia per la città il marito ha gridato il nome della moglie e ha chiesto ad Arya se avesse visto Alanna.',
+    },
+  },
+  arySandor72: {
+    character: 'sandor-clegane',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The Hound. When he rode south from Winterfell, Arya rode after him: he had his brother to settle with, she had Cersei. In the falling Red Keep he told her to go home and choose life over vengeance. She called him Sandor for the first time, thanked him, and they went their separate ways.',
+      it: 'Il Mastino. Quando Sandor è partito da Grande Inverno verso sud, Arya lo ha seguito: Sandor aveva un conto in sospeso con il fratello, Arya con Cersei. Nella Fortezza Rossa che crollava Sandor le ha detto di tornare a casa e di scegliere la vita invece della vendetta. Arya lo ha chiamato per nome per la prima volta, lo ha ringraziato, e le loro strade si sono divise.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -46090,12 +46290,13 @@ export const season1Relationships = {
     },
     // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
     // Daenerys.
+    // #2650: Eddie is named; Petyr leaves her page for the five-card cap.
     {
       episode: 68,
       chapter: 344,
       source: 'episode',
       value: [
-        north7.aryPetyr67,
+        kingsLanding8.aryEddie68,
         north7.arySansa67,
         north7.aryBran64,
         north7.aryBrienne64,
@@ -46109,11 +46310,26 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        north7.aryPetyr67,
+        kingsLanding8.aryEddie68,
         north7.arySansa67,
         north7.aryBran64,
         north7.aryBrienne64,
         north7.aryJon71,
+      ],
+    },
+    // Season 8, King's Landing (#2650), "The Bells" (72): she parts from the
+    // Hound, and Alanna's husband asks her for his wife. Eddie and Brienne
+    // leave her page for the five-card cap.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding8.arySandor72,
+        kingsLanding8.aryAlanna72,
+        north7.aryJon71,
+        north7.arySansa67,
+        north7.aryBran64,
       ],
     },
   ],
@@ -52755,15 +52971,30 @@ export const season1Relationships = {
         dragonstone7.tyVarys65,
       ],
     },
+    // Season 8, King's Landing (#2650), "The Last of the Starks" (71): Tyrion
+    // pleads with Cersei at the gates of King's Landing.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding8.tyCersei71,
+        dragonstone7.tyJaime67,
+        dragonstone7.tyDaenerys67,
+        dragonstone7.tyJon68,
+        dragonstone7.tyVarys65,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Varys is burned after Tyrion tells
     // Daenerys of his treason, and Cersei and Jaime die.
+    // #2650: Tyrion frees Jaime and sends him to Cersei.
     {
       episode: 72,
       chapter: 344,
       source: 'episode',
       value: [
-        dragonstone7.tyCersei72,
-        dragonstone7.tyJaime72,
+        kingsLanding8.tyCersei72,
+        kingsLanding8.tyJaime72,
         dragonstone7.tyDaenerys67,
         dragonstone7.tyJon68,
         dragonstone7.tyVarys72,
@@ -52776,8 +53007,8 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        dragonstone7.tyCersei72,
-        dragonstone7.tyJaime72,
+        kingsLanding8.tyCersei72,
+        kingsLanding8.tyJaime72,
         dragonstone7.tyDaenerys73,
         dragonstone7.tyJon68,
         dragonstone7.tyVarys72,
@@ -53378,6 +53609,7 @@ export const season1Relationships = {
     },
     // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
     // Daenerys.
+    // #2650: Euron brings the Golden Company back, and Cersei takes him to bed.
     {
       episode: 68,
       chapter: 344,
@@ -53385,23 +53617,39 @@ export const season1Relationships = {
       value: [
         kingsLanding7.cerJaime67,
         kingsLanding7.cerTyrion67,
-        kingsLanding7.cerEuron67,
+        kingsLanding8.cerEuron68,
         kingsLanding7.cerDaenerys67,
         kingsLanding7.cerJon68,
       ],
     },
+    // Season 8, King's Landing (#2650), "The Last of the Starks" (71): at the
+    // gates Tyrion pleads with her, and she has Missandei killed. Jon leaves
+    // her page for the five-card cap.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding8.cerTyrion71,
+        kingsLanding8.cerMissandei71,
+        kingsLanding8.cerEuron71,
+        kingsLanding7.cerJaime67,
+        kingsLanding7.cerDaenerys67,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep; her
     // death snapshot keeps her cards, reworded to stay true through 73.
+    // #2650: she dies with Jaime beneath the Red Keep.
     {
       episode: 72,
       chapter: 344,
       source: 'episode',
       value: [
-        kingsLanding7.cerJaime67,
-        kingsLanding7.cerTyrion67,
-        kingsLanding7.cerEuron72,
+        kingsLanding8.cerJaime72,
+        kingsLanding8.cerTyrion71,
+        kingsLanding8.cerEuron72,
         kingsLanding7.cerDaenerys72,
-        kingsLanding7.cerJon68,
+        kingsLanding8.cerMissandei71,
       ],
     },
     {
@@ -54166,15 +54414,16 @@ export const season1Relationships = {
     },
     // Season 8 (#2634), "The Bells" (72): Jaime dies with Cersei; his death
     // snapshot keeps his cards, reworded to stay true through 73.
+    // #2650: Tyrion frees him, and he kills Euron on his way to Cersei.
     {
       episode: 72,
       chapter: 344,
       source: 'episode',
       value: [
-        kingsLanding7.jaiCersei72,
-        kingsLanding7.jaiTyrion67,
+        kingsLanding8.jaiCersei72,
+        kingsLanding8.jaiTyrion72,
         kingsLanding7.jaiBrienne67,
-        kingsLanding7.jaiEuron67,
+        kingsLanding8.jaiEuron72,
         kingsLanding7.jaiBronn67,
       ],
     },
@@ -55645,6 +55894,20 @@ export const season1Relationships = {
         south7.brnDaenerys64,
       ],
     },
+    // Season 8, King's Landing (#2650), "Winterfell" (68): Qyburn brings him
+    // Cersei's gold and Joffrey's crossbow.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.brnJaime67,
+        kingsLanding7.brnTyrion67,
+        kingsLanding7.brnPodrick67,
+        south7.brnDaenerys64,
+        kingsLanding8.brnQyburn68,
+      ],
+    },
     // Season 8 (#2634), "The Last of the Starks" (71): Bronn takes Tyrion’s
     // offer of Highgarden, betting on Daenerys’s side.
     {
@@ -55656,6 +55919,7 @@ export const season1Relationships = {
         kingsLanding7.brnTyrion67,
         kingsLanding7.brnPodrick67,
         south7.brnDaenerys71,
+        kingsLanding8.brnQyburn68,
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Tyrion is no longer Daenerys’s
@@ -55669,6 +55933,7 @@ export const season1Relationships = {
         kingsLanding7.brnTyrion73,
         kingsLanding7.brnPodrick73,
         south7.brnDaenerys71,
+        kingsLanding8.brnQyburn68,
       ],
     },
   ],
@@ -57747,6 +58012,21 @@ export const season1Relationships = {
         beyond7.sanThoros66,
       ],
     },
+    // Season 8, King's Landing (#2650), "The Bells" (72): Sandor parts from
+    // Arya in the Red Keep and dies fighting Gregor. Thoros leaves his page
+    // for the five-card cap.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding8.sanGregor72,
+        kingsLanding8.sanArya72,
+        beyond7.sanJon68,
+        beyond7.sanBeric70,
+        beyond7.sanBrienne67,
+      ],
+    },
   ],
   'janos-slynt': [
     { episode: 4, chapter: 28, value: [crown.janNed] },
@@ -58432,18 +58712,33 @@ export const season1Relationships = {
         kingsLanding6.greQyburn52,
       ],
     },
+    // Season 8, King's Landing (#2650), "The Last of the Starks" (71): at
+    // Cersei's nod he beheads Missandei.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding8.greCersei71,
+        kingsLanding7.greSandor67,
+        kingsLanding7.greTyrion67,
+        kingsLanding7.greJaime67,
+        kingsLanding6.greQyburn52,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Gregor dies with Sandor; his death
     // snapshot keeps his cards, reworded to stay true through 73.
+    // #2650: he kills Qyburn and falls with Sandor.
     {
       episode: 72,
       chapter: 344,
       source: 'episode',
       value: [
-        kingsLanding7.greCersei72,
-        kingsLanding7.greSandor67,
+        kingsLanding8.greCersei72,
+        kingsLanding8.greSandor72,
         kingsLanding7.greTyrion72,
         kingsLanding7.greJaime72,
-        kingsLanding6.greQyburn52,
+        kingsLanding8.greQyburn72,
       ],
     },
   ],

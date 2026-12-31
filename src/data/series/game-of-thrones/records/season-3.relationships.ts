@@ -6474,14 +6474,6 @@ const kingsLanding7 = {
       it: 'La regina che serve come Primo Cavaliere. Qyburn l’ha aiutata a organizzare l’incontro alla Fossa del Drago, le ha annunciato l’arrivo della delegazione di Daenerys, e l’ha accompagnata lì.',
     },
   },
-  qybCersei72: {
-    character: 'cersei-lannister',
-    type: { en: 'Queen he served', it: 'Regina che serviva' },
-    summary: {
-      en: 'The queen he served as Hand. Qyburn helped her arrange the meeting at the Dragonpit, told her when Daenerys’s party arrived, and went there with her.',
-      it: 'La regina che serviva come Primo Cavaliere. Qyburn l’ha aiutata a organizzare l’incontro alla Fossa del Drago, le ha annunciato l’arrivo della delegazione di Daenerys, e l’ha accompagnata lì.',
-    },
-  },
   qybJon67: {
     character: 'jon-snow',
     type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
@@ -6716,6 +6708,60 @@ const beyond7 = {
     summary: {
       en: 'He led the White Walkers, and Tormund saw him at Hardhome. He comes to Eastwatch on the dead dragon Viserion, whose fire brings down part of the Wall. Tormund shouts for everyone to run.',
       it: 'Guidava gli Estranei, e Tormund lo ha visto ad Aspra Dimora. Arriva al Forte Orientale in groppa al drago morto Viserion, il cui fuoco abbatte un tratto della Barriera. Tormund grida a tutti di scappare.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 8, King's Landing (#2650): Qyburn's season-8 snapshots, the show's
+ * alone, from "Winterfell" (68) to "The Bells" (72), where the Mountain kills
+ * him; chapter 344 only orders each entry. Every fact is from the Game of
+ * Thrones Wiki's synopses of "Winterfell" (68), "The Last of the Starks" (71)
+ * and "The Bells" (72), read through its API. A card that replaces one of
+ * #2634's keeps that card's opening words and type.
+ */
+const kingsLanding8 = {
+  // "Winterfell" (68): Qyburn brings Bronn Cersei's commission, a wagon of
+  // gold and Joffrey's crossbow, to kill Tyrion and Jaime.
+  qybBronn68: {
+    character: 'bronn',
+    type: { en: 'Sellsword he hired', it: 'Mercenario da lui ingaggiato' },
+    summary: {
+      en: 'The sellsword, whom Qyburn found in the Red Keep with three women. On Cersei’s behalf Qyburn offered him the gold, castle and wife he had once been promised, paid him in advance with a wagon of gold, and gave him Joffrey’s crossbow: Bronn was to kill Tyrion and Jaime if they survived the war against the dead.',
+      it: 'Il mercenario, che Qyburn ha trovato nella Fortezza Rossa con tre donne. A nome di Cersei, Qyburn gli ha offerto l’oro, il castello e la moglie che gli erano stati promessi, lo ha pagato in anticipo con un carro d’oro e gli ha consegnato la balestra di Joffrey: Bronn doveva uccidere Tyrion e Jaime, se fossero sopravvissuti alla guerra contro i morti.',
+    },
+  },
+  // "The Last of the Starks" (71), "At the gates of King's Landing".
+  qybTyrion71: {
+    character: 'tyrion-lannister',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Tyrion Lannister, who came to the gates of King’s Landing to demand Cersei’s surrender. Qyburn went out alone to meet him and asked for Daenerys’s surrender instead, pointing to the city’s new defences. Tyrion walked past him to plead with Cersei herself.',
+      it: 'Tyrion Lannister, venuto alle porte di Approdo del Re a chiedere la resa di Cersei. Qyburn è uscito da solo a incontrarlo e ha chiesto invece la resa di Daenerys, indicando le nuove difese della città. Tyrion lo ha superato per supplicare direttamente Cersei.',
+    },
+  },
+  // "The Last of the Starks" (71): from the Red Keep they watch the refugees
+  // fill the city, Cersei's shields. "The Bells" (72): Qyburn convinces her
+  // that all is lost and leads her out with her Queensguard. #2634's card at
+  // 72 opened "The queen he served as Hand"; this one keeps those words and
+  // its type.
+  qybCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen he served as Hand. From the Red Keep he watched with her as refugees filled the city, her shields against Daenerys. As the city burned he convinced Cersei that all was lost and led her out with her guards, until the Mountain killed him.',
+      it: 'La regina che serviva come Primo Cavaliere. Dalla Fortezza Rossa Qyburn ha guardato con lei i profughi riempire la città, scudi di Cersei contro Daenerys. Mentre la città bruciava Qyburn ha convinto Cersei che era tutto perduto e l’ha condotta fuori con le sue guardie, finché la Montagna non ha ucciso Qyburn.',
+    },
+  },
+  // "The Bells" (72): Sandor's taunts break Cersei's and Qyburn's control of
+  // Gregor; when Qyburn repeats her order, Gregor smashes his head against a
+  // wall.
+  qybGregor72: {
+    character: 'gregor-clegane',
+    type: { en: 'Subject', it: 'Soggetto' },
+    summary: {
+      en: 'The Mountain, remade by Qyburn’s work into Cersei’s silent guard. In the Red Keep Sandor’s taunts broke their hold on him, and Gregor would not protect Cersei. When Qyburn repeated her order, the Mountain smashed Qyburn’s head against a wall.',
+      it: 'La Montagna, trasformata dal lavoro di Qyburn nella guardia silenziosa di Cersei. Nella Fortezza Rossa le provocazioni di Sandor hanno spezzato il controllo che Cersei e Qyburn avevano su Gregor, e Gregor non ha obbedito all’ordine di proteggere Cersei. Quando Qyburn lo ha ripetuto, la Montagna ha fracassato la testa di Qyburn contro un muro.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -10032,18 +10078,47 @@ export const season3Relationships = {
         kingsLanding7.qybGregor62,
       ],
     },
+    // Season 8, King's Landing (#2650), "Winterfell" (68): he brings Bronn
+    // Cersei's commission. Ellaria leaves his page for the five-card cap.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.qybCersei67,
+        kingsLanding7.qybJon67,
+        kingsLanding8.qybBronn68,
+        kingsLanding7.qybDaenerys62,
+        kingsLanding7.qybGregor62,
+      ],
+    },
+    // "The Last of the Starks" (71): he meets Tyrion at the gates. Bronn
+    // leaves his page for the five-card cap.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.qybCersei67,
+        kingsLanding7.qybJon67,
+        kingsLanding8.qybTyrion71,
+        kingsLanding7.qybDaenerys62,
+        kingsLanding7.qybGregor62,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Gregor kills Qyburn; his death
     // snapshot keeps his cards, reworded to stay true through 73.
+    // #2650 adds Tyrion at the gates and the Mountain turning on him.
     {
       episode: 72,
       chapter: 344,
       source: 'episode',
       value: [
-        kingsLanding7.qybCersei72,
+        kingsLanding8.qybCersei72,
         kingsLanding7.qybJon72,
-        kingsLanding7.qybEllaria63,
+        kingsLanding8.qybTyrion71,
         kingsLanding7.qybDaenerys72,
-        kingsLanding7.qybGregor62,
+        kingsLanding8.qybGregor72,
       ],
     },
     {
