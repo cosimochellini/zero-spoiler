@@ -12,8 +12,8 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // Jon has given up his crown; "The Long Night" (70), where the Night King is
 // destroyed and Lyanna Mormont and Melisandre die; "The Last of the Starks"
 // (71), where Missandei dies; "The Bells" (72), where Cersei, Euron and Varys
-// die; and "The Iron Throne" (73), where Daenerys dies and Brienne leads
-// Bran's Kingsguard. Each snapshot copies the one before it with the stale
+// die; and "The Iron Throne" (73), where Daenerys dies, Brienne leads Bran's
+// Kingsguard, Edmure is free and Sam has left the Night's Watch. Each snapshot copies the one before it with the stale
 // card swapped, so the page keeps its people. `words` are new on the card at
 // `at`; `type` is its type there, new at `at` unless `retyped` is false. Every
 // entry is the show's alone, and
@@ -123,7 +123,10 @@ const PINS: OlderPin[] = [
     person: 'cersei-lannister',
     at: 72,
     type: { en: 'Wife', it: 'Moglie' },
-    words: { en: 'His wife and queen.', it: 'Sua moglie e regina.' },
+    words: {
+      en: 'The late queen, his wife.',
+      it: 'La defunta regina, sua moglie.',
+    },
     retyped: false,
   },
   {
@@ -161,7 +164,10 @@ const PINS: OlderPin[] = [
     owner: 'daario-naharis',
     person: 'tyrion-lannister',
     at: 73,
-    type: { en: 'Queen’s former Hand', it: 'Ex Primo Cavaliere della regina' },
+    type: {
+      en: 'Former Hand of the Queen',
+      it: 'Ex Primo Cavaliere della regina',
+    },
     words: {
       en: 'whom the queen named her Hand',
       it: 'che la regina aveva nominato suo Primo Cavaliere',
@@ -184,25 +190,46 @@ const PINS: OlderPin[] = [
     at: 73,
     type: LATE_QUEEN,
   },
-  { owner: 'aggo', person: 'daenerys-targaryen', at: 73, type: LATE_KHALEESI },
+  {
+    owner: 'aggo',
+    person: 'daenerys-targaryen',
+    at: 73,
+    type: LATE_KHALEESI,
+    words: {
+      en: 'The khaleesi he rode for as a bloodrider.',
+      it: 'La khaleesi per cui cavalcava come cavaliere di sangue.',
+    },
+  },
   { owner: 'irri', person: 'daenerys-targaryen', at: 73, type: LATE_KHALEESI },
   {
     owner: 'jhiqui',
     person: 'daenerys-targaryen',
     at: 73,
     type: LATE_KHALEESI,
+    words: {
+      en: 'The khaleesi she served as a handmaiden.',
+      it: 'La khaleesi che serviva come ancella.',
+    },
   },
   {
     owner: 'kovarro',
     person: 'daenerys-targaryen',
     at: 73,
     type: LATE_KHALEESI,
+    words: {
+      en: 'The khaleesi he guarded.',
+      it: 'La khaleesi che proteggeva.',
+    },
   },
   {
     owner: 'malakho',
     person: 'daenerys-targaryen',
     at: 73,
     type: LATE_KHALEESI,
+    words: {
+      en: 'The khaleesi he guarded.',
+      it: 'La khaleesi che proteggeva.',
+    },
   },
   { owner: 'qotho', person: 'daenerys-targaryen', at: 73, type: LATE_KHALEESI },
   {
@@ -220,6 +247,72 @@ const PINS: OlderPin[] = [
     words: {
       en: 'Brienne, then Sansa’s sworn sword.',
       it: 'Brienne, allora spada giurata di Sansa.',
+    },
+  },
+  {
+    owner: 'loras-tyrell',
+    person: 'cersei-lannister',
+    at: 72,
+    type: { en: 'Former intended bride', it: 'Ex promessa sposa' },
+    words: {
+      en: 'Cersei, then queen mother, whom he was to marry.',
+      it: 'Cersei, allora regina madre, che Loras doveva sposare.',
+    },
+    retyped: false,
+  },
+  {
+    owner: 'unella',
+    person: 'gregor-clegane',
+    at: 72,
+    type: { en: 'Torturer', it: 'Torturatore' },
+    words: {
+      en: 'The giant knight who then guarded Cersei.',
+      it: 'Il cavaliere gigantesco che allora faceva da guardia a Cersei.',
+    },
+    retyped: false,
+  },
+  {
+    owner: 'roslin-frey',
+    person: 'edmure-tully',
+    at: 73,
+    type: { en: 'Husband', it: 'Marito' },
+    words: { en: 'and was later freed.', it: 'e in seguito è stato liberato.' },
+    retyped: false,
+  },
+  {
+    owner: 'walder-frey',
+    person: 'edmure-tully',
+    at: 73,
+    type: { en: 'Former prisoner', it: 'Ex prigioniero' },
+    words: {
+      en: 'sent back to the dungeons of the Twins',
+      it: 'rimandato nelle segrete delle Torri Gemelle',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'samwell-tarly',
+    at: 73,
+    type: { en: 'Former sworn brother', it: 'Ex confratello' },
+  },
+  {
+    owner: 'brynden-tully',
+    person: 'podrick-payne',
+    at: 73,
+    type: { en: 'Brienne’s former squire', it: 'Ex scudiero di Brienne' },
+    words: {
+      en: 'Podrick, then Brienne’s squire.',
+      it: 'Podrick, allora scudiero di Brienne.',
+    },
+  },
+  {
+    owner: 'grazdan-mo-eraz',
+    person: 'tyrion-lannister',
+    at: 73,
+    type: { en: 'Queen’s former adviser', it: 'Ex consigliere della regina' },
+    words: {
+      en: 'Tyrion, then the queen’s adviser in Meereen',
+      it: 'Tyrion, allora consigliere della regina a Meereen',
     },
   },
 ]
@@ -254,6 +347,7 @@ const STEPS: Record<string, number[]> = {
   'irri': [73],
   'jhiqui': [73],
   'kovarro': [73],
+  'loras-tyrell': [72],
   'lady-direwolf': [72],
   'mace-tyrell': [72],
   'mago': [73],
@@ -261,12 +355,16 @@ const STEPS: Record<string, number[]> = {
   'mero': [71],
   'meryn-trant': [72],
   'oberyn-martell': [72],
+  'othell-yarwyck': [73],
   'pycelle': [72],
   'qotho': [73],
   'rakharo': [73],
   'robert-baratheon': [72],
+  'roslin-frey': [73],
   'salladhor-saan': [70],
   'three-eyed-crow': [70],
+  'unella': [72],
+  'walder-frey': [73],
   'wyman-manderly': [68, 70],
 }
 

@@ -5202,7 +5202,10 @@ const meereen6 = {
   },
   daaTyrion73: {
     character: 'tyrion-lannister',
-    type: { en: 'Queen’s former Hand', it: 'Ex Primo Cavaliere della regina' },
+    type: {
+      en: 'Former Hand of the Queen',
+      it: 'Ex Primo Cavaliere della regina',
+    },
     summary: {
       en: 'Tyrion Lannister, whom the queen named her Hand. Daario saw that Tyrion had advised her to leave Daario behind.',
       it: 'Tyrion Lannister, che la regina aveva nominato suo Primo Cavaliere. Daario ha capito che era stato Tyrion a consigliare alla regina di lasciare Daario a Meereen.',
@@ -5455,6 +5458,14 @@ const meereen6 = {
     summary: {
       en: 'The queen’s adviser in Meereen, who offered him and the other masters seven years to end slavery, with payment for their losses, if their cities stop funding the Sons of the Harpy.',
       it: 'Il consigliere della regina a Meereen, che a lui e agli altri padroni ha offerto sette anni per mettere fine alla schiavitù, con un compenso per le perdite, se le loro città smettono di finanziare i Figli dell’Arpia.',
+    },
+  },
+  graTyrion73: {
+    character: 'tyrion-lannister',
+    type: { en: 'Queen’s former adviser', it: 'Ex consigliere della regina' },
+    summary: {
+      en: 'Tyrion, then the queen’s adviser in Meereen, who offered him and the other masters seven years to end slavery, with payment for their losses, if their cities stop funding the Sons of the Harpy.',
+      it: 'Tyrion, allora consigliere della regina a Meereen, che a lui e agli altri padroni ha offerto sette anni per mettere fine alla schiavitù, con un compenso per le perdite, se le loro città smettono di finanziare i Figli dell’Arpia.',
     },
   },
   graDaenerys54: {
@@ -5718,6 +5729,14 @@ const riverlands6 = {
     summary: {
       en: 'The lord she married at the Twins, the father of her son. After yielding Riverrun, Edmure is back in the dungeons of the Twins.',
       it: 'Il lord che ha sposato alle Torri Gemelle, padre di suo figlio. Dopo aver ceduto Delta delle Acque, Edmure è di nuovo nelle segrete delle Torri Gemelle.',
+    },
+  },
+  rosEdmure73: {
+    character: 'edmure-tully',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'The lord she married at the Twins, the father of her son. After yielding Riverrun, Edmure went back to the dungeons of the Twins, and was later freed.',
+      it: 'Il lord che ha sposato alle Torri Gemelle, padre di suo figlio. Dopo aver ceduto Delta delle Acque, Edmure è tornato nelle segrete delle Torri Gemelle, e in seguito è stato liberato.',
     },
   },
   rosWalder60: {
@@ -7474,7 +7493,7 @@ export const season3Relationships = {
       value: [
         meereen6.graDaenerys73,
         meereen6.graGreyWorm59,
-        meereen6.graTyrion54,
+        meereen6.graTyrion73,
         essos.graMissandei71,
       ],
     },
@@ -8188,6 +8207,20 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         riverlands6.rosEdmure60,
+        riverlands6.rosWalder60,
+        riverlands.rosRobbShow,
+        riverlands.rosCatelynShow,
+        riverlands.rosTalisa,
+      ],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Edmure, freed, sits on the
+    // Dragonpit council.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.rosEdmure73,
         riverlands6.rosWalder60,
         riverlands.rosRobbShow,
         riverlands.rosCatelynShow,

@@ -89,6 +89,14 @@ const kingsLanding = {
       it: 'Il cavaliere gigantesco che fa da guardia a Cersei. Nella segreta si toglie l’elmo, e Unella urla mentre Cersei li lascia soli.',
     },
   },
+  unGregor72: {
+    character: 'gregor-clegane',
+    type: { en: 'Torturer', it: 'Torturatore' },
+    summary: {
+      en: 'The giant knight who then guarded Cersei. In the dungeon he takes off his helm, and Unella screams as Cersei leaves the two of them alone.',
+      it: 'Il cavaliere gigantesco che allora faceva da guardia a Cersei. Nella segreta si toglie l’elmo, e Unella urla mentre Cersei li lascia soli.',
+    },
+  },
   unHighSparrow60: {
     character: 'high-sparrow',
     type: { en: 'High Septon', it: 'Alto Septon' },
@@ -1978,6 +1986,18 @@ export const season6Relationships = {
       value: [
         kingsLanding.unCersei60,
         kingsLanding.unGregor60,
+        kingsLanding.unHighSparrow60,
+        kingsLanding.unMargaery60,
+      ],
+    },
+    // Season 8 (#2692), "The Bells" (72): Gregor dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding.unCersei60,
+        kingsLanding.unGregor72,
         kingsLanding.unHighSparrow60,
         kingsLanding.unMargaery60,
       ],

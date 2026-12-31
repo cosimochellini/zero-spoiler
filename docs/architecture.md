@@ -931,8 +931,8 @@ The stage's stale-card sweep (#2634) rewords 93 season-7 cards on 39 owners that
 season 8 makes untrue, each in a show-only snapshot at the episode that changes
 it. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-stale-cards.md`. A second
-sweep (#2692) does the same for the cards from before season 7: 29 of them, on
-26 owners. Its inventory is
+sweep (#2692) does the same for the cards from before season 7: 36 of them, on
+31 owners. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-older-cards.md`.
 
 Its aftermath group (#2655), episode 73 ("The Iron Throne"), files Ebrose, show

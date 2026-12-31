@@ -15,20 +15,24 @@ makes it untrue.
   copies that snapshot with the stale card swapped for one that stays true
   through 73. The page keeps its people and its five-card limit. The book
   snapshots are untouched, so a reader of the chapters sees the same cards as
-  before. Pins are in `thronesSeason8OlderCards.test.ts`. 29 cards on 26 owners
-  change: 1 at 68, 3 at 70, 2 at 71, 10 at 72 and 13 at 73.
+  before. Pins are in `thronesSeason8OlderCards.test.ts`. 36 cards on 31 owners
+  change: 1 at 68, 3 at 70, 2 at 71, 12 at 72 and 18 at 73.
 - **What counts as untrue.** The rules #2634 used:
   - a type naming a title the person no longer holds, or a living title after a
     death: King in the North (68), Queen and Khaleesi for Daenerys (73), Queen
-    and Queen mother for Cersei (72), King for Euron (72), Hand of the Queen for
-    Tyrion (73), interpreter for Missandei (71), Sansa's sworn sword for Brienne
-    (73);
+    and Queen mother for Cersei (72), King for Euron (72), Hand of the Queen and
+    the queen's adviser for Tyrion (73), interpreter for Missandei (71), Sansa's
+    sworn sword for Brienne and Brienne's squire for Podrick (73), sworn brother
+    of the Watch for Sam (73), prisoner for Edmure (73);
   - an opener that names a dead person by a living title: "The leader of the
     White Walkers" (70), "The young lady of Bear Island" (70), "The queen." and
     "His wife, the queen" for Cersei (72), "The king's master of whisperers" for
-    Varys (72), "The dragon queen" for Daenerys (73);
+    Varys (72), "The dragon queen" for Daenerys (73), "The queen mother" on
+    Loras's page and "The giant knight who guards Cersei" on Unella's (72);
   - a present state or intention that ends: Daario's "The queen he loves" (73),
-    Salladhor's plan to keep away from Melisandre (70).
+    Salladhor's plan to keep away from Melisandre (70), Edmure "back in the
+    dungeons" (73), and a dead khaleesi her servants still "serve" or "guard"
+    (73).
 - **What stays.** Kin types, vocations (knight, guard, healer, priestess,
   steward) and types that name a past scene ("Queen he is paid to fight",
   "Khaleesi she betrayed", "Queen who doomed her"), as #2634 kept "Queen who
@@ -42,6 +46,13 @@ makes it untrue.
   52, and three call Cersei "Queen mother", untrue from 60. Season 8 does not
   cause the first, so those cards are kept here and left for a follow-up; the
   second are retyped at 72, where Cersei dies.
+- **Verifier corrections.** Two independent reads of the branch at 52b230242
+  found no P0 or P1. They added seven cards: Loras's and Unella's at 72, and
+  Roslin's and Walder's on Edmure, Othell's on Sam, Brynden's on Podrick and
+  Grazdan's on Tyrion at 73. They moved the first sentence of four khaleesi
+  cards to the past tense, reworded Robert's card on Cersei ("The late queen,
+  his wife."), retyped Daario's card on Tyrion to the filed "Former Hand of the
+  Queen", and named Wyman and Rakharo in two Italian clauses.
 - **Other open branches.** None of the stale cards found sits on a page that the
   King's Landing branch (#2699) or the aftermath branches (#2654, #2658)
   rewrite, so nothing is handed over.
@@ -166,13 +177,13 @@ makes it untrue.
 
 ## robert-baratheon
 
-| Card on            | Type       | Shown | Status                        | Reason                                                                    |
-| ------------------ | ---------- | ----- | ----------------------------- | ------------------------------------------------------------------------- |
-| cersei-lannister   | Wife       | 1–73  | changed at 72 (`robCersei72`) | Reads "His wife and queen." in place of "His wife, the queen.": she dies. |
-| eddard-stark       | Old friend | 7–73  | kept                          | Season 8 changes nothing the card says about this person.                 |
-| lancel-lannister   | Squire     | 7–73  | kept                          | Season 8 changes nothing the card says about this person.                 |
-| daenerys-targaryen | Enemy      | 7–73  | kept                          | "The exiled Targaryen princess he wanted dead" names the scene.           |
-| joffrey-baratheon  | Heir       | 32–73 | kept                          | Season 8 changes nothing the card says about this person.                 |
+| Card on            | Type       | Shown | Status                        | Reason                                                                          |
+| ------------------ | ---------- | ----- | ----------------------------- | ------------------------------------------------------------------------------- |
+| cersei-lannister   | Wife       | 1–73  | changed at 72 (`robCersei72`) | Reads "The late queen, his wife." in place of "His wife, the queen.": she dies. |
+| eddard-stark       | Old friend | 7–73  | kept                          | Season 8 changes nothing the card says about this person.                       |
+| lancel-lannister   | Squire     | 7–73  | kept                          | Season 8 changes nothing the card says about this person.                       |
+| daenerys-targaryen | Enemy      | 7–73  | kept                          | "The exiled Targaryen princess he wanted dead" names the scene.                 |
+| joffrey-baratheon  | Heir       | 32–73 | kept                          | Season 8 changes nothing the card says about this person.                       |
 
 ## benjen-stark
 
@@ -257,11 +268,11 @@ makes it untrue.
 
 ## jhiqui
 
-| Card on            | Type              | Shown | Status                          | Reason                                                    |
-| ------------------ | ----------------- | ----- | ------------------------------- | --------------------------------------------------------- |
-| daenerys-targaryen | Khaleesi          | 2–73  | changed at 73 (`jhiDaenerys73`) | Retyped "Late khaleesi": she dies.                        |
-| irri               | Fellow handmaiden | 2–73  | kept                            | Season 8 changes nothing the card says about this person. |
-| doreah             | Fellow handmaiden | 2–73  | kept                            | Season 8 changes nothing the card says about this person. |
+| Card on            | Type              | Shown | Status                          | Reason                                                                           |
+| ------------------ | ----------------- | ----- | ------------------------------- | -------------------------------------------------------------------------------- |
+| daenerys-targaryen | Khaleesi          | 2–73  | changed at 73 (`jhiDaenerys73`) | Retyped "Late khaleesi": she dies. Its opening sentence moves to the past tense. |
+| irri               | Fellow handmaiden | 2–73  | kept                            | Season 8 changes nothing the card says about this person.                        |
+| doreah             | Fellow handmaiden | 2–73  | kept                            | Season 8 changes nothing the card says about this person.                        |
 
 ## ilyn-payne
 
@@ -390,11 +401,11 @@ makes it untrue.
 
 ## rakharo
 
-| Card on            | Type              | Shown | Status                          | Reason                                                    |
-| ------------------ | ----------------- | ----- | ------------------------------- | --------------------------------------------------------- |
-| daenerys-targaryen | Khaleesi          | 12–73 | changed at 73 (`rakDaenerys73`) | Retyped "Late khaleesi": she dies.                        |
-| kovarro            | Fellow bloodrider | 12–73 | kept                            | Season 8 changes nothing the card says about this person. |
-| aggo               | Fellow bloodrider | 12–73 | kept                            | Season 8 changes nothing the card says about this person. |
+| Card on            | Type              | Shown | Status                          | Reason                                                                                                                                   |
+| ------------------ | ----------------- | ----- | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| daenerys-targaryen | Khaleesi          | 12–73 | changed at 73 (`rakDaenerys73`) | Retyped "Late khaleesi": she dies. Its Italian, and the older card's, now name Rakharo where "la sua testa" could point to the khaleesi. |
+| kovarro            | Fellow bloodrider | 12–73 | kept                            | Season 8 changes nothing the card says about this person.                                                                                |
+| aggo               | Fellow bloodrider | 12–73 | kept                            | Season 8 changes nothing the card says about this person.                                                                                |
 
 ## rast
 
@@ -504,13 +515,13 @@ makes it untrue.
 
 ## loras-tyrell
 
-| Card on          | Type                  | Shown | Status | Reason                                                                                                                                    |
-| ---------------- | --------------------- | ----- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| olenna-tyrell    | Grandmother           | 46–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                 |
-| high-sparrow     | Judge                 | 60–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                 |
-| margaery-tyrell  | Sister                | 60–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                 |
-| mace-tyrell      | Father                | 60–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                 |
-| cersei-lannister | Former intended bride | 60–73 | kept   | The person dies at 72; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
+| Card on          | Type                  | Shown | Status                        | Reason                                                                                                |
+| ---------------- | --------------------- | ----- | ----------------------------- | ----------------------------------------------------------------------------------------------------- |
+| olenna-tyrell    | Grandmother           | 46–73 | kept                          | Season 8 changes nothing the card says about this person.                                             |
+| high-sparrow     | Judge                 | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                             |
+| margaery-tyrell  | Sister                | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                             |
+| mace-tyrell      | Father                | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                             |
+| cersei-lannister | Former intended bride | 60–73 | changed at 72 (`lorCersei72`) | Opens "Cersei, then queen mother, whom he was to marry": she dies. The type names the past and stays. |
 
 ## lysa-arryn
 
@@ -741,13 +752,13 @@ makes it untrue.
 
 ## walder-frey
 
-| Card on         | Type     | Shown | Status | Reason                                                                                                                                          |
-| --------------- | -------- | ----- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| jaime-lannister | Guest    | 60–73 | kept   | The person dies at 72; the type and opener name the owner's own past scene with no living title or present state, so the card stays true.       |
-| arya-stark      | Killer   | 60–73 | kept   | The person sails west at 73; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
-| lothar-frey     | Late son | 60–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                       |
-| walder-rivers   | Late son | 60–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                       |
-| edmure-tully    | Prisoner | 60–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                       |
+| Card on         | Type     | Shown | Status                        | Reason                                                                                                                                          |
+| --------------- | -------- | ----- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| jaime-lannister | Guest    | 60–73 | kept                          | The person dies at 72; the type and opener name the owner's own past scene with no living title or present state, so the card stays true.       |
+| arya-stark      | Killer   | 60–73 | kept                          | The person sails west at 73; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
+| lothar-frey     | Late son | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                                                                       |
+| walder-rivers   | Late son | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                                                                       |
+| edmure-tully    | Prisoner | 60–73 | changed at 73 (`walEdmure73`) | Retyped "Former prisoner", in the past tense: Edmure is free and at the Dragonpit.                                                              |
 
 ## stevron-frey
 
@@ -799,11 +810,11 @@ makes it untrue.
 
 ## aggo
 
-| Card on            | Type              | Shown | Status                          | Reason                                                    |
-| ------------------ | ----------------- | ----- | ------------------------------- | --------------------------------------------------------- |
-| daenerys-targaryen | Khaleesi          | 11–73 | changed at 73 (`aggDaenerys73`) | Retyped "Late khaleesi": she dies.                        |
-| rakharo            | Fellow bloodrider | 11–73 | kept                            | Season 8 changes nothing the card says about this person. |
-| kovarro            | Fellow bloodrider | 11–73 | kept                            | Season 8 changes nothing the card says about this person. |
+| Card on            | Type              | Shown | Status                          | Reason                                                                           |
+| ------------------ | ----------------- | ----- | ------------------------------- | -------------------------------------------------------------------------------- |
+| daenerys-targaryen | Khaleesi          | 11–73 | changed at 73 (`aggDaenerys73`) | Retyped "Late khaleesi": she dies. Its opening sentence moves to the past tense. |
+| rakharo            | Fellow bloodrider | 11–73 | kept                            | Season 8 changes nothing the card says about this person.                        |
+| kovarro            | Fellow bloodrider | 11–73 | kept                            | Season 8 changes nothing the card says about this person.                        |
 
 ## stannis-baratheon
 
@@ -858,7 +869,7 @@ makes it untrue.
 | ------------------ | ----------------- | ----- | ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | malakho            | Fellow warrior    | 15–73 | kept                            | Season 8 changes nothing the card says about this person.                                                                                 |
 | rakharo            | Fellow bloodrider | 15–73 | kept                            | Season 8 changes nothing the card says about this person.                                                                                 |
-| daenerys-targaryen | Khaleesi          | 20–73 | changed at 73 (`kovDaenerys73`) | Retyped "Late khaleesi": she dies.                                                                                                        |
+| daenerys-targaryen | Khaleesi          | 20–73 | changed at 73 (`kovDaenerys73`) | Retyped "Late khaleesi": she dies. Its opening sentence moves to the past tense.                                                          |
 | xaro-xhoan-daxos   | Traitor           | 20–73 | kept                            | Season 8 changes nothing the card says about this person.                                                                                 |
 | jorah-mormont      | Exiled knight     | 38–73 | kept                            | The person dies at 70; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
 
@@ -949,11 +960,11 @@ makes it untrue.
 
 ## malakho
 
-| Card on            | Type       | Shown | Status                          | Reason                                                    |
-| ------------------ | ---------- | ----- | ------------------------------- | --------------------------------------------------------- |
-| kovarro            | Bloodrider | 15–73 | kept                            | Season 8 changes nothing the card says about this person. |
-| daenerys-targaryen | Khaleesi   | 20–73 | changed at 73 (`malDaenerys73`) | Retyped "Late khaleesi": she dies.                        |
-| xaro-xhoan-daxos   | Traitor    | 20–73 | kept                            | Season 8 changes nothing the card says about this person. |
+| Card on            | Type       | Shown | Status                          | Reason                                                                           |
+| ------------------ | ---------- | ----- | ------------------------------- | -------------------------------------------------------------------------------- |
+| kovarro            | Bloodrider | 15–73 | kept                            | Season 8 changes nothing the card says about this person.                        |
+| daenerys-targaryen | Khaleesi   | 20–73 | changed at 73 (`malDaenerys73`) | Retyped "Late khaleesi": she dies. Its opening sentence moves to the past tense. |
+| xaro-xhoan-daxos   | Traitor    | 20–73 | kept                            | Season 8 changes nothing the card says about this person.                        |
 
 ## dagmer
 
@@ -1075,13 +1086,13 @@ makes it untrue.
 
 ## brynden-tully
 
-| Card on          | Type                | Shown | Status                         | Reason                                                                                                                                    |
-| ---------------- | ------------------- | ----- | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| brienne-of-tarth | Sansa’s sworn sword | 58–73 | changed at 73 (`bryBrienne73`) | Retyped "Sansa's former sworn sword", opening "Brienne, then Sansa's sworn sword": she leads Bran's Kingsguard.                           |
-| edmure-tully     | Nephew              | 58–73 | kept                           | Season 8 changes nothing the card says about this person.                                                                                 |
-| jaime-lannister  | Enemy               | 58–73 | kept                           | The person dies at 72; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
-| sansa-stark      | Great-niece         | 58–73 | kept                           | Kin type; the person becomes Queen in the North at 73, which the card does not contradict.                                                |
-| podrick-payne    | Brienne’s squire    | 58–73 | kept                           | Season 8 changes nothing the card says about this person.                                                                                 |
+| Card on          | Type                | Shown | Status                         | Reason                                                                                                                                                           |
+| ---------------- | ------------------- | ----- | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| brienne-of-tarth | Sansa’s sworn sword | 58–73 | changed at 73 (`bryBrienne73`) | Retyped "Sansa's former sworn sword", opening "Brienne, then Sansa's sworn sword": she leads Bran's Kingsguard.                                                  |
+| edmure-tully     | Nephew              | 58–73 | kept                           | Season 8 changes nothing the card says about this person.                                                                                                        |
+| jaime-lannister  | Enemy               | 58–73 | kept                           | The person dies at 72; the type and opener name the owner's own past scene with no living title or present state, so the card stays true.                        |
+| sansa-stark      | Great-niece         | 58–73 | kept                           | Kin type; the person becomes Queen in the North at 73, which the card does not contradict.                                                                       |
+| podrick-payne    | Brienne’s squire    | 58–73 | changed at 73 (`bryPodrick73`) | Retyped "Brienne's former squire", opening "Podrick, then Brienne's squire": Brienne leads Bran's Kingsguard at 73, the verifier's finding on Brynden's 73 page. |
 
 ## edmure-tully
 
@@ -1151,20 +1162,20 @@ makes it untrue.
 
 ## roslin-frey
 
-| Card on       | Type             | Shown | Status | Reason                                                    |
-| ------------- | ---------------- | ----- | ------ | --------------------------------------------------------- |
-| robb-stark    | Late king        | 29–73 | kept   | Season 8 changes nothing the card says about this person. |
-| catelyn-stark | Husband’s sister | 29–73 | kept   | Season 8 changes nothing the card says about this person. |
-| talisa-maegyr | Late king’s wife | 29–73 | kept   | Season 8 changes nothing the card says about this person. |
-| edmure-tully  | Husband          | 60–73 | kept   | Season 8 changes nothing the card says about this person. |
-| walder-frey   | Late father      | 60–73 | kept   | Season 8 changes nothing the card says about this person. |
+| Card on       | Type             | Shown | Status                        | Reason                                                                                                     |
+| ------------- | ---------------- | ----- | ----------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| robb-stark    | Late king        | 29–73 | kept                          | Season 8 changes nothing the card says about this person.                                                  |
+| catelyn-stark | Husband’s sister | 29–73 | kept                          | Season 8 changes nothing the card says about this person.                                                  |
+| talisa-maegyr | Late king’s wife | 29–73 | kept                          | Season 8 changes nothing the card says about this person.                                                  |
+| edmure-tully  | Husband          | 60–73 | changed at 73 (`rosEdmure73`) | "Edmure is back in the dungeons" ends: he is free and at the Dragonpit. Past tense, "and was later freed". |
+| walder-frey   | Late father      | 60–73 | kept                          | Season 8 changes nothing the card says about this person.                                                  |
 
 ## grazdan-mo-eraz
 
 | Card on            | Type            | Shown | Status                           | Reason                                                                                                                                                |
 | ------------------ | --------------- | ----- | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | missandei          | Interpreter     | 27–73 | changed at 71 (`graMissandei71`) | Retyped "Late interpreter": she dies.                                                                                                                 |
-| tyrion-lannister   | Queen’s adviser | 54–73 | kept                             | "Queen's adviser" names the Meereen scene; Tyrion is alive.                                                                                           |
+| tyrion-lannister   | Queen’s adviser | 54–73 | changed at 73 (`graTyrion73`)    | Retyped "Queen's former adviser", opening "Tyrion, then the queen's adviser in Meereen": the queen dies.                                              |
 | daenerys-targaryen | Enemy           | 59–73 | changed at 73 (`graDaenerys73`)  | Opens "Daenerys, then the dragon queen, back in Meereen": she dies. #2634 treated "the dragon queen" on Yara's page as a living title.                |
 | grey-worm          | Killer          | 59–73 | kept                             | The person leaves for Naath at 73; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
 
@@ -1187,12 +1198,12 @@ makes it untrue.
 
 ## daario-naharis
 
-| Card on            | Type                   | Shown | Status                          | Reason                                                                                               |
-| ------------------ | ---------------------- | ----- | ------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| jorah-mormont      | Former companion       | 55–73 | kept                            | "Former companion"; "Daenerys's knight, who rode with Daario" names the scene. Knight is a vocation. |
-| daenerys-targaryen | Queen and former lover | 60–73 | changed at 73 (`daaDaenerys73`) | Retyped "Late queen and former lover", in the past tense ("The queen Daario loved"): she dies.       |
-| tyrion-lannister   | Hand of the Queen      | 60–73 | changed at 73 (`daaTyrion73`)   | Retyped "Queen's former Hand", in the past tense: the queen dies, and Tyrion becomes Bran's Hand.    |
-| grey-worm          | Comrade in arms        | 60–73 | kept                            | Grey Worm still commands the Unsullied at 73.                                                        |
+| Card on            | Type                   | Shown | Status                          | Reason                                                                                                                       |
+| ------------------ | ---------------------- | ----- | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| jorah-mormont      | Former companion       | 55–73 | kept                            | "Former companion"; "Daenerys's knight, who rode with Daario" names the scene. Knight is a vocation.                         |
+| daenerys-targaryen | Queen and former lover | 60–73 | changed at 73 (`daaDaenerys73`) | Retyped "Late queen and former lover", in the past tense ("The queen Daario loved"): she dies.                               |
+| tyrion-lannister   | Hand of the Queen      | 60–73 | changed at 73 (`daaTyrion73`)   | Retyped "Former Hand of the Queen", the form #2634 filed, in the past tense: the queen dies, and Tyrion becomes Bran's Hand. |
+| grey-worm          | Comrade in arms        | 60–73 | kept                            | Grey Worm still commands the Unsullied at 73.                                                                                |
 
 ## ramsay-snow
 
@@ -1245,12 +1256,12 @@ makes it untrue.
 
 ## othell-yarwyck
 
-| Card on        | Type            | Shown | Status | Reason                                                                                                             |
-| -------------- | --------------- | ----- | ------ | ------------------------------------------------------------------------------------------------------------------ |
-| samwell-tarly  | Brother         | 51–73 | kept   | Kin type; the person becomes Grand Maester at 73, which the card does not contradict.                              |
-| jon-snow       | Lord Commander  | 53–73 | kept   | "Lord Commander" was untrue from 52, not season 8's doing; the text ties it to the stabbing. Left for a follow-up. |
-| alliser-thorne | Fellow mutineer | 53–73 | kept   | Season 8 changes nothing the card says about this person.                                                          |
-| olly           | Fellow mutineer | 53–73 | kept   | Season 8 changes nothing the card says about this person.                                                          |
+| Card on        | Type            | Shown | Status                    | Reason                                                                                                             |
+| -------------- | --------------- | ----- | ------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| samwell-tarly  | Brother         | 51–73 | changed at 73 (`otSam73`) | Retyped "Former sworn brother": "Brother" means a brother of the Watch, which Sam leaves (#2703).                  |
+| jon-snow       | Lord Commander  | 53–73 | kept                      | "Lord Commander" was untrue from 52, not season 8's doing; the text ties it to the stabbing. Left for a follow-up. |
+| alliser-thorne | Fellow mutineer | 53–73 | kept                      | Season 8 changes nothing the card says about this person.                                                          |
+| olly           | Fellow mutineer | 53–73 | kept                      | Season 8 changes nothing the card says about this person.                                                          |
 
 ## yohn-royce
 
@@ -1399,12 +1410,12 @@ makes it untrue.
 
 ## unella
 
-| Card on          | Type              | Shown | Status | Reason                                                                                                                                    |
-| ---------------- | ----------------- | ----- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| cersei-lannister | Captor            | 60–73 | kept   | The person dies at 72; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
-| gregor-clegane   | Torturer          | 60–73 | kept   | The person dies at 72; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
-| high-sparrow     | High Septon       | 60–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                 |
-| margaery-tyrell  | Queen she watched | 60–73 | kept   | Season 8 changes nothing the card says about this person.                                                                                 |
+| Card on          | Type              | Shown | Status                       | Reason                                                                                                                                    |
+| ---------------- | ----------------- | ----- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| cersei-lannister | Captor            | 60–73 | kept                         | The person dies at 72; the type and opener name the owner's own past scene with no living title or present state, so the card stays true. |
+| gregor-clegane   | Torturer          | 60–73 | changed at 72 (`unGregor72`) | Opens "The giant knight who then guarded Cersei": both die. The type names the dungeon scene and stays.                                   |
+| high-sparrow     | High Septon       | 60–73 | kept                         | Season 8 changes nothing the card says about this person.                                                                                 |
+| margaery-tyrell  | Queen she watched | 60–73 | kept                         | Season 8 changes nothing the card says about this person.                                                                                 |
 
 ## moro
 

@@ -788,8 +788,8 @@ const links = {
     character: 'daenerys-targaryen',
     type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
     summary: {
-      en: 'The khaleesi she serves as a handmaiden.',
-      it: 'La khaleesi che serve come ancella.',
+      en: 'The khaleesi she served as a handmaiden.',
+      it: 'La khaleesi che serviva come ancella.',
     },
   },
   // Books only: Viserys's wedding gift (Daenerys II).
@@ -6885,7 +6885,10 @@ const crown = {
   robCersei72: {
     character: 'cersei-lannister',
     type: { en: 'Wife', it: 'Moglie' },
-    summary: { en: 'His wife and queen.', it: 'Sua moglie e regina.' },
+    summary: {
+      en: 'The late queen, his wife.',
+      it: 'La defunta regina, sua moglie.',
+    },
   },
   robJoffrey: {
     character: 'joffrey-baratheon',
@@ -9435,7 +9438,7 @@ const essos2 = {
     type: { en: 'Khaleesi', it: 'Khaleesi' },
     summary: {
       en: 'The khaleesi he rode for as a bloodrider. She sent him to scout the Red Waste, and only his horse came back, carrying his head.',
-      it: 'La khaleesi per cui cavalcava come cavaliere di sangue. Lo ha mandato in esplorazione nel Deserto Rosso, ed è tornato solo il suo cavallo, con la sua testa.',
+      it: 'La khaleesi per cui cavalcava come cavaliere di sangue. Lo ha mandato in esplorazione nel Deserto Rosso, ed è tornato solo il suo cavallo, con la testa di Rakharo.',
     },
   },
   rakDaenerys73: {
@@ -9443,7 +9446,7 @@ const essos2 = {
     type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
     summary: {
       en: 'The khaleesi he rode for as a bloodrider. She sent him to scout the Red Waste, and only his horse came back, carrying his head.',
-      it: 'La khaleesi per cui cavalcava come cavaliere di sangue. Lo ha mandato in esplorazione nel Deserto Rosso, ed è tornato solo il suo cavallo, con la sua testa.',
+      it: 'La khaleesi per cui cavalcava come cavaliere di sangue. Lo ha mandato in esplorazione nel Deserto Rosso, ed è tornato solo il suo cavallo, con la testa di Rakharo.',
     },
   },
   rakKovarroDead: {
@@ -9566,8 +9569,8 @@ const essos2 = {
     character: 'daenerys-targaryen',
     type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
     summary: {
-      en: 'The khaleesi he rides for as a bloodrider. In the Red Waste she sends him to scout in one direction, and the others in two more.',
-      it: 'La khaleesi per cui cavalca come cavaliere di sangue. Nel Deserto Rosso lo manda in esplorazione in una direzione, e gli altri in altre due.',
+      en: 'The khaleesi he rode for as a bloodrider. In the Red Waste she sends him to scout in one direction, and the others in two more.',
+      it: 'La khaleesi per cui cavalcava come cavaliere di sangue. Nel Deserto Rosso lo manda in esplorazione in una direzione, e gli altri in altre due.',
     },
   },
   aggRakharo: {
@@ -32983,6 +32986,14 @@ const kingsLanding6 = {
       it: 'La regina madre che doveva sposare, da processare lo stesso giorno. Cersei non si presenta, e l’altofuoco sotto il Grande Tempio di Baelor esplode.',
     },
   },
+  lorCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Former intended bride', it: 'Ex promessa sposa' },
+    summary: {
+      en: 'Cersei, then queen mother, whom he was to marry. They were to be tried on the same day. Cersei does not come, and the wildfire under the Great Sept goes up.',
+      it: 'Cersei, allora regina madre, che Loras doveva sposare. Dovevano essere processati lo stesso giorno. Cersei non si presenta, e l’altofuoco sotto il Grande Tempio di Baelor esplode.',
+    },
+  },
   lorMargaery326: {
     character: 'margaery-tyrell',
     type: { en: 'Sister', it: 'Sorella' },
@@ -37269,6 +37280,14 @@ const wall6 = {
       it: 'Il confratello che ha proposto il nome di Jon alla scelta, in cui Othell ha contato i voti. Jon lo ha mandato a sud, alla Cittadella.',
     },
   },
+  otSam73: {
+    character: 'samwell-tarly',
+    type: { en: 'Former sworn brother', it: 'Ex confratello' },
+    summary: {
+      en: 'The brother who put Jon’s name forward at the choosing, where Othell counted the votes. Jon has sent Sam south to the Citadel.',
+      it: 'Il confratello che ha proposto il nome di Jon alla scelta, in cui Othell ha contato i voti. Jon lo ha mandato a sud, alla Cittadella.',
+    },
+  },
   alJon272: {
     character: 'jon-snow',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
@@ -38598,6 +38617,14 @@ const riverlands6 = {
       it: 'Lo scudiero di Brienne, che Brynden fa salire sulla barca con Brienne mentre il castello cade.',
     },
   },
+  bryPodrick73: {
+    character: 'podrick-payne',
+    type: { en: 'Brienne’s former squire', it: 'Ex scudiero di Brienne' },
+    summary: {
+      en: 'Podrick, then Brienne’s squire. Brynden puts him in the boat with Brienne as the castle falls.',
+      it: 'Podrick, allora scudiero di Brienne. Brynden lo fa salire sulla barca con Brienne mentre il castello cade.',
+    },
+  },
   edmWalder56: {
     character: 'walder-frey',
     type: { en: 'Captor', it: 'Carceriere' },
@@ -38748,6 +38775,14 @@ const riverlands6 = {
     summary: {
       en: 'His son-in-law, back in the dungeons of the Twins now that Riverrun has been yielded.',
       it: 'Il genero, di nuovo nelle segrete delle Torri Gemelle ora che Delta delle Acque è stata ceduta.',
+    },
+  },
+  walEdmure73: {
+    character: 'edmure-tully',
+    type: { en: 'Former prisoner', it: 'Ex prigioniero' },
+    summary: {
+      en: 'His son-in-law, sent back to the dungeons of the Twins once Riverrun had been yielded.',
+      it: 'Il genero, rimandato nelle segrete delle Torri Gemelle dopo la resa di Delta delle Acque.',
     },
   },
   sanBeric58: {
@@ -52542,6 +52577,13 @@ export const season1Relationships = {
       source: 'episode',
       value: [wall6.otJon53, wall6.otAlliser53, wall6.otOlly53, wall6.otSam53],
     },
+    // Season 8 (#2692), "The Iron Throne" (73): Sam leaves the Night’s Watch.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.otJon53, wall6.otAlliser53, wall6.otOlly53, wall6.otSam73],
+    },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
     // made true for the whole stretch before the next snapshot.
     {
@@ -56825,6 +56867,20 @@ export const season1Relationships = {
         riverlands6.walEdmure60,
       ],
     },
+    // Season 8 (#2692), "The Iron Throne" (73): Edmure, freed, sits on the
+    // Dragonpit council.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.walJaime60,
+        riverlands6.walArya60,
+        riverlands6.walLothar60,
+        riverlands6.walRivers60,
+        riverlands6.walEdmure73,
+      ],
+    },
   ],
   // Show only, as her record is. Her chapters only order her.
   'ros': [
@@ -59735,6 +59791,19 @@ export const season1Relationships = {
         kingsLanding5.lorOlenna46,
       ],
     },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.lorHighSparrow60,
+        kingsLanding6.lorMargaery60,
+        kingsLanding6.lorMace60,
+        kingsLanding6.lorCersei72,
+        kingsLanding5.lorOlenna46,
+      ],
+    },
     {
       episode: 48,
       chapter: 326,
@@ -61820,7 +61889,7 @@ export const season1Relationships = {
         riverlands6.bryEdmure58,
         riverlands6.bryJaime58,
         riverlands6.brySansa58,
-        riverlands6.bryPodrick58,
+        riverlands6.bryPodrick73,
       ],
     },
   ],

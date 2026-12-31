@@ -79,8 +79,8 @@ const essos = {
     character: 'daenerys-targaryen',
     type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
     summary: {
-      en: 'The khaleesi he guards. He goes with her to the House of the Undying, and stands by her when she punishes Xaro.',
-      it: 'La khaleesi che protegge. La accompagna alla Casa degli Eterni, e le resta accanto quando punisce Xaro.',
+      en: 'The khaleesi he guarded. He goes with her to the House of the Undying, and stands by her when she punishes Xaro.',
+      it: 'La khaleesi che proteggeva. La accompagna alla Casa degli Eterni, e le resta accanto quando punisce Xaro.',
     },
   },
   kovXaroVault: {
@@ -137,8 +137,8 @@ const essos = {
     character: 'daenerys-targaryen',
     type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
     summary: {
-      en: 'The khaleesi he guards. When she learns Xaro betrayed her, she has him locked in his vault.',
-      it: 'La khaleesi che protegge. Quando scopre che Xaro l’ha tradita, lo fa chiudere nella sua camera blindata.',
+      en: 'The khaleesi he guarded. When she learns Xaro betrayed her, she has him locked in his vault.',
+      it: 'La khaleesi che proteggeva. Quando scopre che Xaro l’ha tradita, lo fa chiudere nella sua camera blindata.',
     },
   },
   malXaroVault: {
@@ -10170,7 +10170,7 @@ const north6 = {
     type: { en: 'Accuser', it: 'Accusatrice' },
     summary: {
       en: 'Lyanna Mormont, then the young lady of Bear Island. She shames Wyman for ignoring the Starks’ summons though his son was murdered at the Red Wedding.',
-      it: 'Lyanna Mormont, allora giovane lady dell’Isola dell’Orso. Svergogna Wyman per aver ignorato la chiamata degli Stark anche se suo figlio è stato assassinato alle Nozze Rosse.',
+      it: 'Lyanna Mormont, allora giovane lady dell’Isola dell’Orso. Svergogna Wyman per aver ignorato la chiamata degli Stark anche se il figlio di Wyman è stato assassinato alle Nozze Rosse.',
     },
   },
   wmRobb60: {
