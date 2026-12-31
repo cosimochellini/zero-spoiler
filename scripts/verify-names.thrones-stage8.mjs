@@ -1,0 +1,21 @@
+/**
+ * Game of Thrones' eighth-stage rows (#2631) for `verify-names.mjs`, kept
+ * apart from the earlier stages' modules for the file-length cap. Each cast
+ * group's filing child (#2636) appends its block to both tables, importing
+ * `characters` from `./verify-names.thrones.mjs` as
+ * `./verify-names.thrones-stage6.mjs` does.
+ */
+
+/**
+ * Each eighth-stage character's Italian Wikipedia page, as `Page#Section` for
+ * a section.
+ * @type {Record<string, string>}
+ */
+export const THRONES_STAGE_8_TITLES = {}
+
+/**
+ * Eighth-stage names kept after a hand check found no Italian page; see
+ * `NAMES_KEPT`.
+ * @type {Record<string, string>}
+ */
+export const THRONES_STAGE_8_KEPT = {}

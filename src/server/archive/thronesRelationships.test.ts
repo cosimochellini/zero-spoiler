@@ -64,27 +64,32 @@ function projected(
 /**
  * One stage's edge, its last episode and its last chapter, as pairs of
  * bookmarks: the stage's last number in each unit, and the first past it,
- * the next season's first episode among them.
+ * the next season's first episode among them. The last season has no next
+ * one, so its edge has no season pair.
  */
 function edgeBookmarks(edge: Edge): [Bookmark, Bookmark][] {
-  const season = archive.series.seasons.find(
-    ({ last }) => last === edge.episode,
-  )
+  const { seasons } = archive.series
+  const season = seasons.find(({ last }) => last === edge.episode)
   if (season === undefined) {
     throw new Error(`No season ends at episode ${String(edge.episode)}`)
   }
+  const hasNext = seasons.some(({ number }) => number === season.number + 1)
 
   return [
     [ep(edge.episode), ep(edge.episode + 1)],
     [ch(edge.chapter), ch(edge.chapter + 1)],
-    [
-      {
-        mode: 'season',
-        season: season.number,
-        episode: edge.episode - season.first + 1,
-      },
-      { mode: 'season', season: season.number + 1, episode: 1 },
-    ],
+    ...(hasNext ?
+      [
+        [
+          {
+            mode: 'season',
+            season: season.number,
+            episode: edge.episode - season.first + 1,
+          },
+          { mode: 'season', season: season.number + 1, episode: 1 },
+        ] satisfies [Bookmark, Bookmark],
+      ]
+    : []),
   ]
 }
 
@@ -103,6 +108,7 @@ const STAGES: (Edge & { stage: number })[] = [
   { stage: 5, episode: 50, chapter: 271 },
   { stage: 6, episode: 60, chapter: 344 },
   { stage: 7, episode: 67, chapter: 344 },
+  { stage: 8, episode: 73, chapter: 344 },
 ]
 
 /**
@@ -1211,6 +1217,20 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   { group: 'Tyene Sand’s show side', issue: '#2599', owners: ['tyene-sand'] },
 ]
 
+/**
+ * The owners each stage-8 relationships child authors (#2638), one row per
+ * cast group of #2631: its new characters' child and its returning
+ * characters' child fill the row's `owners` between them. The stage is the
+ * show's alone, so its snapshots are all told in episodes.
+ */
+const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
+  { group: 'Winterfell before the battle', issue: '#2641, #2642', owners: [] },
+  { group: 'The Long Night', issue: '#2645, #2646', owners: [] },
+  { group: 'King’s Landing', issue: '#2649, #2650', owners: [] },
+  { group: 'The road south and the fall', issue: '#2653, #2654', owners: [] },
+  { group: 'The aftermath', issue: '#2657, #2658', owners: [] },
+]
+
 /** Ids in alphabetical order. */
 function byId(a: string, b: string): number {
   return a.localeCompare(b)
@@ -1340,6 +1360,7 @@ describe('Game of Thrones relationship stages', () => {
     { stage: 5, groups: STAGE_5_GROUPS, early: STAGE_5_EARLY },
     { stage: 6, groups: STAGE_6_GROUPS, early: {} },
     { stage: 7, groups: STAGE_7_GROUPS, early: {} },
+    { stage: 8, groups: STAGE_8_GROUPS, early: {} },
   ])(
     'files every stage-$stage owner in exactly one group row',
     ({ stage, groups, early }) => {
@@ -1362,6 +1383,7 @@ describe('Game of Thrones relationship stages', () => {
     ...STAGE_5_GROUPS,
     ...STAGE_6_GROUPS,
     ...STAGE_7_GROUPS,
+    ...STAGE_8_GROUPS,
   ])('moves the $group group ($issue) out of pending', ({ owners: ids }) => {
     for (const id of ids) {
       expect(Object.keys(coverage.authored), id).toContain(id)
@@ -1405,6 +1427,7 @@ describe.each(LOCALES)(
       ...STAGE_5_GROUPS.map((row) => ({ ...row, stage: 5 })),
       ...STAGE_6_GROUPS.map((row) => ({ ...row, stage: 6 })),
       ...STAGE_7_GROUPS.map((row) => ({ ...row, stage: 7 })),
+      ...STAGE_8_GROUPS.map((row) => ({ ...row, stage: 8 })),
     ])(
       'holds the $group selections at the stage-$stage edge',
       ({ owners: ids, stage }) => {

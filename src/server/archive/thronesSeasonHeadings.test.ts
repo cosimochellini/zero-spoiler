@@ -169,3 +169,32 @@ describe('the seventh season’s heading, the show’s alone', () => {
     )
   })
 })
+
+describe('the eighth season’s heading, before its first record', () => {
+  // Season 8 is the show's alone (#2631) and files no record yet (#2632),
+  // so the archive holds neither its heading nor its drawing, and a show
+  // reader past season 7 is still framed in it. The child that files the
+  // season's first record drops this block; the steps are in
+  // `records/season-8.ts`.
+  it('holds no season-8 heading, page or drawing', () => {
+    expect(archive.arcs.map(({ id }) => id)).not.toContain('season-8')
+    expect(archive.drawings['season-8']).toBeUndefined()
+  })
+
+  it.each([
+    { unit: 'episode', count: 68, id: 'season-7', tint: 'wine' },
+    { unit: 'episode', count: 73, id: 'season-7', tint: 'wine' },
+    { unit: 'chapter', count: 344, id: 'season-6', tint: 'vermilion' },
+  ] as const)(
+    'frames a reader at $unit $count in $id, with no season-8 page',
+    ({ unit, count, id, tint }) => {
+      const r = reader(unit, count)
+
+      expect(homePage(r).saga.visual).toStrictEqual({
+        strokes: DRAWINGS[id],
+        tint,
+      })
+      expect(arcPage('season-8', r)).toBeUndefined()
+    },
+  )
+})
