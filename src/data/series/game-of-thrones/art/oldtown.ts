@@ -347,8 +347,8 @@ const SHROUDED_MAESTER: Stroke[] = [
  * Ebrose's history of the wars following the death of King Robert", titled
  * A Song of Ice and Fire (Game of Thrones Wiki, Ebrose and A Song of Ice
  * and Fire (Ebrose)); the book is what the season knows him by. The chain
- * is the Order's, square links as Weyland's, for the archmaester (Order of
- * Maesters). The book's binding and the chain's fall are drawn by eye; no
+ * is the Order's, four spaced square links as Weyland's (owner, #2661),
+ * for the archmaester (Order of Maesters). The book's binding and the chain's fall are drawn by eye; no
  * frame viewed, and no title, as the house style draws no lettering. The
  * show's alone. The spine's underside is hatched; the accent is the chain,
  * in yellow, the Order's gold.
@@ -364,7 +364,7 @@ const CHAINED_HISTORY: Stroke[] = [
   },
   { d: 'M20 120 l5 4 M42 126 l5 4 M64 133 l5 4', role: 'ambient' },
   {
-    d: 'M42 74 h8 v8 h-8 Z M55 80 h8 v8 h-8 Z M68 87 h8 v8 h-8 Z M79 96 h8 v8 h-8 Z M86 109 h8 v8 h-8 Z M88 124 h8 v8 h-8 Z M84 134 h8 v8 h-8 Z',
+    d: 'M42 74 h8 v8 h-8 Z M68 87 h8 v8 h-8 Z M86 109 h8 v8 h-8 Z M84 134 h8 v8 h-8 Z',
     role: 'accent',
   },
   shadow(84, 158, 64),
