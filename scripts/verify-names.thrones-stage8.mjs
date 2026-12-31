@@ -18,4 +18,9 @@ export const THRONES_STAGE_8_TITLES = {}
  * `NAMES_KEPT`.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_8_KEPT = {}
+export const THRONES_STAGE_8_KEPT = {
+  // #2651, the eighth stage's road south and the fall. No Italian page or
+  // section: Italian Wikipedia's season-8 episode list writes the name as it
+  // is.
+  martha: 'Martha',
+}

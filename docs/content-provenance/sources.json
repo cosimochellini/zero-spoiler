@@ -21452,6 +21452,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=722972",
       "contentSha256": "dc3e3735a9b41c285fa9cbf3ca074daf4a7dc08a1df5968b23ed9e0c52b19f98"
     },
+    "got-en-Battle_at_Dragonstone-657570.json": {
+      "locale": "en",
+      "title": "Battle at Dragonstone",
+      "revision": 657570,
+      "revisionDate": "2024-01-04T02:03:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Battle_at_Dragonstone",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=657570",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=657570",
+      "contentSha256": "d2dd46a46b444ae930399eac0489b9fad0e1452c9741ab29b481bd671d46a99b"
+    },
     "got-en-Battle_of_Ashford-734788.json": {
       "locale": "en",
       "title": "Battle of Ashford",
@@ -24152,6 +24162,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=668655",
       "contentSha256": "d14f2a1199bc19fdefa01d705e5731363bbafada93336979c62087a8822b70cd"
     },
+    "got-en-Little_birds-723204.json": {
+      "locale": "en",
+      "title": "Little birds",
+      "revision": 723204,
+      "revisionDate": "2026-01-12T07:46:47Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Little_birds",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723204",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723204",
+      "contentSha256": "f23cb5751ac521acb0cb6c044a5dcb83d54c7fa57294005e26eb208281e42752"
+    },
     "got-en-Loboda-728241.json": {
       "locale": "en",
       "title": "Loboda",
@@ -24601,6 +24621,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735860",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735860",
       "contentSha256": "b1f72c388da8d8e22020d37fb1235f90f49a263196c1a067b30d30f1d2403ca9"
+    },
+    "got-en-Martha-728271.json": {
+      "locale": "en",
+      "title": "Martha",
+      "revision": 728271,
+      "revisionDate": "2026-02-05T07:15:28Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Martha",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728271",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728271",
+      "contentSha256": "89a9d4399442a1d349caed79d729236bec90a3adc56e62f05c3bcf9252409820"
     },
     "got-en-Martyn_Lannister-728225.json": {
       "locale": "en",
@@ -26041,6 +26071,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735757",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735757",
       "contentSha256": "73f1c94c36ee1762b302faf9b1be2684864129cf08da2b6b484c6cf62a3e1fde"
+    },
+    "got-en-Sarra-728419.json": {
+      "locale": "en",
+      "title": "Sarra",
+      "revision": 728419,
+      "revisionDate": "2026-02-05T08:38:19Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Sarra",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728419",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728419",
+      "contentSha256": "bfe9d066d49b4aa475562bb0a0cf30f8a1a98e6e362301f6ff0c758feb1bee7c"
     },
     "got-en-Scolera-728421.json": {
       "locale": "en",
@@ -28072,6 +28112,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717039",
       "contentSha256": "cf3c1e32ff2b4d1c437397659df89902185d2b3eb8385fd3b0a1da2a5daed3d2"
     },
+    "got-en-Willa_(The_Last_of_the_Starks)-721712.json": {
+      "locale": "en",
+      "title": "Willa (The Last of the Starks)",
+      "revision": 721712,
+      "revisionDate": "2026-01-08T02:34:40Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Willa_%28The_Last_of_the_Starks%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=721712",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=721712",
+      "contentSha256": "902389fdbfccd84004260189bda98d53262412134f85c04e38c9843daed1ac16"
+    },
     "got-en-Willem_Lannister-728229.json": {
       "locale": "en",
       "title": "Willem Lannister",
@@ -28161,6 +28211,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=724884",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=724884",
       "contentSha256": "a3f3f766e886c34eb54672b10a134d6f3eb27538d87228f0e0c84240b059f9cd"
+    },
+    "got-en-Winterfell_girl-721715.json": {
+      "locale": "en",
+      "title": "Winterfell girl",
+      "revision": 721715,
+      "revisionDate": "2026-01-08T02:34:51Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Winterfell_girl",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=721715",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=721715",
+      "contentSha256": "cb6d21d22c121478189b06d8d4ea928e2dea6119046f52d684a4c14b993ffd91"
     },
     "got-en-Winterfell_spy-721717.json": {
       "locale": "en",

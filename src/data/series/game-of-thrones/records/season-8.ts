@@ -43,8 +43,63 @@ export const season8: ThronesSaga = {
     },
     visual: { art: 'season-8', tint: 'ice' },
   },
-  dossiers: {},
-  entries: [],
+  dossiers: {
+    // #2651: the road south and the fall. Every fact is the show's alone,
+    // told at the record's gate.
+    // "The Bells" (episode 72): on Dragonstone one of Varys's spies tells him
+    // that Daenerys has not eaten in days and that her soldiers are always
+    // on alert; Varys says they will try again at supper and sends her back
+    // to the kitchen (the episode's "On Dragonstone"). She is the girl from
+    // Winterfell who hid with Varys behind Lyanna Stark's statue in the
+    // crypts in "The Long Night" (70; Game of Thrones Wiki, Martha). Varys
+    // dies in the same episode, so every text tells her scenes as done.
+    martha: {
+      role: { it: 'Spia di Varys', en: 'Varys’s spy' },
+      log: {
+        it: 'È una ragazza di Grande Inverno che faceva la spia per Varys. Durante la battaglia contro i morti si è nascosta con Varys nelle cripte di Grande Inverno. A Roccia del Drago ha lavorato nelle cucine, e ha riferito a Varys che Daenerys Targaryen non mangiava da giorni e che i soldati della regina erano sempre all’erta. Varys le ha detto che avrebbero riprovato a cena.',
+        en: 'She is a girl from Winterfell who spied for Varys. During the battle against the dead she hid with Varys in the crypts of Winterfell. On Dragonstone she worked in the kitchens, and told Varys that Daenerys Targaryen had not eaten in days and that the queen’s soldiers were always on watch. Varys told her they would try again at supper.',
+      },
+      status: [
+        { episode: 72, chapter: 344, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 72,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Uccelletti di Varys', en: 'Varys’s little birds' },
+        },
+      ],
+    },
+    // #2651 end.
+  },
+  entries: [
+    // #2651: the road south and the fall. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-8-road-south.md`.
+    // Each record is the show's alone, and chapter 344 only orders it.
+    //
+    // "The Bells" (episode 72): on Dragonstone Varys asks her "What have I
+    // told you, Martha?" (Game of Thrones Wiki, Martha, the line its
+    // Dialogue quotes from the episode). The episode's synopsis names her
+    // in narration only. She is first seen, unnamed, in the crypts of
+    // Winterfell in "The Long Night" (70), a floor (#2643). The books have
+    // no Martha. Italian: the name is kept, as Italian Wikipedia's season-8
+    // episode list writes it.
+    {
+      id: 'martha',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 72,
+      revealedAtChapter: 344,
+      name: { it: 'Martha', en: 'Martha' },
+      summary: {
+        it: 'Una ragazza di Grande Inverno che faceva la spia per Varys.',
+        en: 'A girl from Winterfell who spied for Varys.',
+      },
+      visual: { art: 'martha', tint: 'teal' },
+    },
+    // #2651 end.
+  ],
 }
 
 /**

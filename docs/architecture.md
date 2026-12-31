@@ -896,6 +896,13 @@ filed place, a road, or never named on screen (the Sunset Sea), so
 visit (68) as a show-only `visits` entry in `season-3.ts`. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-places.md`.
 
+Its road south and the fall group (#2651), episodes 71–72, files Martha, show
+only, at 72 ("The Bells"), where Varys says her name on Dragonstone. She shows
+the placeholder bust (`PERSON` in `art/index.ts`) until #2652 draws her. Willa
+and Sarra, the Winterfell feast's newcomers of 71, stay pending: their names
+come only from the credits. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-road-south.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1481,17 +1488,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 500                                                                                     |
-| Characters             | 344                                                                                     |
+| Records                | 501                                                                                     |
+| Characters             | 345                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
-| Saga modules           | 7                                                                                       |
-| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 312 redrawings of 223 records |
+| Saga modules           | 8                                                                                       |
+| Line drawings          | 509, one per record and 8 for the seasons' headings, plus 312 redrawings of 223 records |
 | Chronicle stories      | 3092, for 339 characters                                                                |
-| Dated timelines        | 1749                                                                                    |
-| Affiliation steps      | 433                                                                                     |
-| Status steps           | 668                                                                                     |
+| Dated timelines        | 1751                                                                                    |
+| Affiliation steps      | 434                                                                                     |
+| Status steps           | 669                                                                                     |
 | Later visits to places | 54                                                                                      |
 
 ### `harry-potter`
