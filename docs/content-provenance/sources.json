@@ -21052,6 +21052,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748537",
       "contentSha256": "518c1d7ba1a3511da6ad3dace1d189915761a6715a63fce0695bcb81c6e834a7"
     },
+    "got-en-A_Song_of_Ice_and_Fire_(Ebrose)-681034.json": {
+      "locale": "en",
+      "title": "A Song of Ice and Fire (Ebrose)",
+      "revision": 681034,
+      "revisionDate": "2024-05-26T05:27:49Z",
+      "url": "https://gameofthrones.fandom.com/wiki/A_Song_of_Ice_and_Fire_%28Ebrose%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=681034",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=681034",
+      "contentSha256": "6c6bfd139c2f851031f5c7c20e44d796aad792a328dc02061ffa8a13789b980d"
+    },
     "got-en-Aberdolf_Strongbeard-728464.json": {
       "locale": "en",
       "title": "Aberdolf Strongbeard",
@@ -22991,6 +23001,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=726973",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=726973",
       "contentSha256": "81eb3a24597eab3d156010c4449b966ffc0461e86f2f60b018861ceab7a85034"
+    },
+    "got-en-Great_Council_in_the_Dragonpit-723162.json": {
+      "locale": "en",
+      "title": "Great Council in the Dragonpit",
+      "revision": 723162,
+      "revisionDate": "2026-01-12T06:48:50Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Great_Council_in_the_Dragonpit",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723162",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723162",
+      "contentSha256": "7d4c66636139c2e9b349062966b86c57d6652f66c48b405c2ae66962d1b53345"
     },
     "got-en-Great_Masters-744838.json": {
       "locale": "en",
@@ -25102,6 +25122,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728327",
       "contentSha256": "8effa480124b85761da7d9fe3132804083a4ed316f379ed90d2fc376a78320fd"
     },
+    "got-en-Nora-728335.json": {
+      "locale": "en",
+      "title": "Nora",
+      "revision": 728335,
+      "revisionDate": "2026-02-05T07:28:53Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Nora",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728335",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728335",
+      "contentSha256": "21e0791188ee85a5fa9f8105e6d6bad5fdfbb51723c7581edc32f243d6326387"
+    },
     "got-en-Ny_Sar-720621.json": {
       "locale": "en",
       "title": "Ny Sar",
@@ -25461,6 +25491,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728149",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728149",
       "contentSha256": "7cf03841243b830f34ce8f21c95d466b19947e0ac6a03905cc34f123ed9e62dd"
+    },
+    "got-en-Prince_of_Dorne_(The_Iron_Throne)-728361.json": {
+      "locale": "en",
+      "title": "Prince of Dorne (The Iron Throne)",
+      "revision": 728361,
+      "revisionDate": "2026-02-05T07:33:30Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Prince_of_Dorne_%28The_Iron_Throne%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728361",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728361",
+      "contentSha256": "9afeeb99a3bd5be82a836ab1705ec329ca9fdacca44dc6be4cd1e8c3438fb993"
     },
     "got-en-Pyat_Pree-732483.json": {
       "locale": "en",
@@ -27651,6 +27691,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=744721",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=744721",
       "contentSha256": "f7a6dcc4626d2c968ffdab24c35e28abec5ee08010dd43a4322b5cdd22dfd357"
+    },
+    "got-en-Une-728519.json": {
+      "locale": "en",
+      "title": "Une",
+      "revision": 728519,
+      "revisionDate": "2026-02-05T09:01:13Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Une",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728519",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728519",
+      "contentSha256": "ec8cf3c280a0506d266f2d16ddfbb129dae3433583848a979fc41995698944c3"
     },
     "got-en-Unella-748023.json": {
       "locale": "en",

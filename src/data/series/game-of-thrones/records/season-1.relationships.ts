@@ -38028,8 +38028,8 @@ const dorne6 = {
  * (65), and Winterfell in "The Dragon and the Wolf" (67). Every fact is from
  * the Game of Thrones Wiki's pages of Samwell Tarly and Gilly and the episode
  * pages' "In Oldtown" and "At Winterfell" synopses. The archmaester who
- * treats Jorah is left unnamed: Ebrose has no record, and no line read says
- * his name (the Oldtown inventory, #2564).
+ * treats Jorah is left unnamed: no line read says his name before Sam's at
+ * 73, where #2655 files Ebrose (the Oldtown inventory, #2564).
  */
 const oldtown7 = {
   // Samwell. "Dragonstone" (61): Sam reads a book from the forbidden section

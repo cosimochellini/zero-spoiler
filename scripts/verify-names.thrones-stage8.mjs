@@ -18,4 +18,9 @@ export const THRONES_STAGE_8_TITLES = {}
  * `NAMES_KEPT`.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_8_KEPT = {}
+export const THRONES_STAGE_8_KEPT = {
+  // #2655, the eighth stage's aftermath. No Italian page or section: Italian
+  // Wikipedia's cast list and season-8 episode list write the name as it is
+  // ("Arcimaestro Ebrose").
+  ebrose: 'Ebrose',
+}

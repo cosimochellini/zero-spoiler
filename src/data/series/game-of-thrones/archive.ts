@@ -288,8 +288,15 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'randyll-tarly',
   ],
   // The eighth stage's cast row (#2631): its filing children (#2636) add
-  // each lead as they file it.
-  'season-8': [],
+  // each lead as they file it. Season 8 has no chronicles (#2075), so a lead
+  // no chapter-344 story names is waived in `coverage.json`'s `leadsNamed`.
+  'season-8': [
+    // The aftermath (#2655): the king the Dragonpit council chooses, the
+    // Hand he names, and the queen of the independent North.
+    'bran-stark',
+    'tyrion-lannister',
+    'sansa-stark',
+  ],
 }
 
 const { core } = sagaArchive({

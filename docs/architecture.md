@@ -902,6 +902,13 @@ south and the fall (#2651) files her. Qhono dies in the battle with his name
 said in no episode, as far as the pages read show. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-long-night.md`.
 
+Its aftermath group (#2655), episode 73 ("The Iron Throne"), files Ebrose, show
+only, at 73, where Sam names the archmaester at the small council; he was seen,
+unnamed, at the Citadel from 61. He shows the placeholder bust (`PERSON` in
+`art/index.ts`) until #2656 draws him. The Prince of Dorne and Lord Une, the
+episode's Firsts, are omitted: the show never says a name for either. Its
+inventory is `docs/content-provenance/game-of-thrones-season-8-aftermath.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1487,17 +1494,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 500                                                                                     |
-| Characters             | 344                                                                                     |
+| Records                | 501                                                                                     |
+| Characters             | 345                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
-| Saga modules           | 7                                                                                       |
-| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 312 redrawings of 223 records |
+| Saga modules           | 8                                                                                       |
+| Line drawings          | 509, one per record and 8 for the seasons' headings, plus 312 redrawings of 223 records |
 | Chronicle stories      | 3092, for 339 characters                                                                |
-| Dated timelines        | 1749                                                                                    |
-| Affiliation steps      | 433                                                                                     |
-| Status steps           | 668                                                                                     |
+| Dated timelines        | 1751                                                                                    |
+| Affiliation steps      | 434                                                                                     |
+| Status steps           | 669                                                                                     |
 | Later visits to places | 54                                                                                      |
 
 ### `harry-potter`
