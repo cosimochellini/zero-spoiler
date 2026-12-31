@@ -478,30 +478,6 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
   {
     owner: 'jon-snow',
-    person: 'tyrion-lannister',
-    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
-    unit: 'episode',
-    at: 65,
-    order: 344,
-    words: {
-      en: 'catch a wight and show it to Cersei to win a truce',
-      it: 'catturare un non morto e mostrarlo a Cersei per ottenere una tregua',
-    },
-  },
-  {
-    owner: 'jon-snow',
-    person: 'davos-seaworth',
-    type: { en: 'Adviser', it: 'Consigliere' },
-    unit: 'episode',
-    at: 65,
-    order: 344,
-    words: {
-      en: 'there, since he thinks he would be a liability beyond the Wall',
-      it: 'resta lì, perché pensa che oltre la Barriera sarebbe solo un peso',
-    },
-  },
-  {
-    owner: 'jon-snow',
     person: 'daenerys-targaryen',
     type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
     unit: 'episode',
@@ -594,18 +570,6 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     words: {
       en: 'both, forgives him what he can, and urges him to save Yara',
       it: 'due, gli perdona ciò che può, e lo spinge a salvare Yara',
-    },
-  },
-  {
-    owner: 'jon-snow',
-    person: 'tyrion-lannister',
-    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
-    unit: 'episode',
-    at: 67,
-    order: 344,
-    words: {
-      en: 'lie a little, then goes alone to Cersei to save the truce',
-      it: 'un po’, poi va da solo da Cersei per salvare la tregua',
     },
   },
   {
@@ -1574,7 +1538,29 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       ],
     },
   ],
+  // Jon's page is one per episode across two groups: Winterfell (61, 62),
+  // Arya and Bran (65) and his parents (67) are the North's (#2615).
   'jon-snow': [
+    {
+      at: 61,
+      shown: [
+        'sansa-stark',
+        'ned-umber',
+        'lyanna-mormont',
+        'davos-seaworth',
+        'tormund',
+      ],
+    },
+    {
+      at: 62,
+      shown: [
+        'sansa-stark',
+        'petyr-baelish',
+        'lyanna-mormont',
+        'davos-seaworth',
+        'tormund',
+      ],
+    },
     {
       at: 63,
       shown: [
@@ -1600,8 +1586,8 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'daenerys-targaryen',
         'jorah-mormont',
         'gendry',
-        'tyrion-lannister',
-        'davos-seaworth',
+        'arya-stark',
+        'bran-stark',
       ],
     },
     {
@@ -1620,7 +1606,8 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'daenerys-targaryen',
         'cersei-lannister',
         'theon-greyjoy',
-        'tyrion-lannister',
+        'lyanna-stark',
+        'rhaegar-targaryen',
       ],
     },
   ],
@@ -1946,11 +1933,12 @@ const CARRIED: {
   },
   { owner: 'daenerys-targaryen', person: 'viserion', from: 67, through: 73 },
   { owner: 'jon-snow', person: 'tyrion-lannister', from: 63, through: 64 },
-  { owner: 'jon-snow', person: 'sansa-stark', from: 63, through: 64 },
+  { owner: 'jon-snow', person: 'sansa-stark', from: 62, through: 64 },
   { owner: 'jon-snow', person: 'daenerys-targaryen', from: 67, through: 73 },
   { owner: 'jon-snow', person: 'cersei-lannister', from: 67, through: 73 },
   { owner: 'jon-snow', person: 'theon-greyjoy', from: 67, through: 73 },
-  { owner: 'jon-snow', person: 'tyrion-lannister', from: 67, through: 73 },
+  { owner: 'jon-snow', person: 'lyanna-stark', from: 67, through: 73 },
+  { owner: 'jon-snow', person: 'rhaegar-targaryen', from: 67, through: 73 },
   { owner: 'tyrion-lannister', person: 'varys', from: 62, through: 64 },
   { owner: 'tyrion-lannister', person: 'jon-snow', from: 63, through: 64 },
   { owner: 'tyrion-lannister', person: 'grey-worm', from: 63, through: 64 },
