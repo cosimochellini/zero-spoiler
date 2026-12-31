@@ -8,11 +8,14 @@ Hound there.
 
 - **Gates.** A character opens at the first explicit naming signal: the name
   said aloud or shown in a caption (`filing-records` §2, owner, 2026-11-26,
-  #1145). Narration, the credits and a synopsis that reports a naming never
+  #1145), including a name in someone's speech that a page reports (Ned Umber's
+  gate in the seventh stage, #2561). Narration alone and the credits never
   count. Each gate cites its naming scene (#1425). A name only a transcript or
-  the subtitles give stays pending (#2631).
-- **Show only.** A record filed here would be `source: 'episode'`, with chapter
-  344 only to order it (#852, #2631).
+  the subtitles give stays pending (#2631). A corpse named on screen is filed
+  (owner, 2026-12-30, #2601).
+- **Show only.** Each record filed here is `source: 'episode'`, with chapter 344
+  only to order it (#852, #2631). They are season 8's first records, so this
+  group also does the season's first-record checklist (#2632).
 - **Earlier records.** The group's returning characters are filed already:
   Cersei, Euron, Qyburn, Gregor Clegane, Bronn, Yara, Theon, Jaime, Tyrion,
   Varys, Missandei, Grey Worm, Jon, Davos, Daenerys and Drogon, Arya, Sandor
@@ -23,11 +26,11 @@ Hound there.
   Thrones Wiki's pages for "Winterfell" (68), "The Last of the Starks" (71) and
   "The Bells" (72): synopses, Firsts, Deaths, Cast, Quotes and each one's
   Appearances subpage. Its Nora, Alanna, Vicky, Dirah, Craya, Marei, Eddie,
-  Archie, William, Harry Strickland, Lead Kingsguard, Boros Blount, Martha,
-  Golden Company, Battle of King's Landing, Qyburn and Euron Greyjoy pages were
-  read too. All were read through its API and pinned in `sources.json`. Each
-  pending candidate's open points are under `unverified` in
-  `game-of-thrones.json`.
+  Archie, William, Harry Strickland, Lead Kingsguard, Boros Blount, Preston
+  Greenfield, Arys Oakheart, Balon Swann, Osmund Kettleblack, Martha, Golden
+  Company, Battle of King's Landing, Qyburn and Euron Greyjoy pages were read
+  too. All were read through its API and pinned in `sources.json`. Each
+  candidate's open points are under `unverified` in `game-of-thrones.json`.
 
 Candidates come from the "In King's Landing" synopsis of 68, the "After the
 ambush" and "At the gates of King's Landing" sections of 71, the "In King's
@@ -35,19 +38,37 @@ Landing" synopsis of 72, the Firsts, Deaths, Cast and Appearances lists of all
 three episodes, and every person those sections link to. "A Knight of the Seven
 Kingdoms" (69) and "The Long Night" (70) have no King's Landing scene.
 
-Counts: 0 filed, 3 newly pending, 1 pending rechecked, 1 earlier record with an
-owner check, the rest omitted or other groups'.
+Counts: 2 filed, 3 pending, 1 earlier record with an owner check, the rest
+omitted or other groups'.
 
-Leads: none are added here. `LEADS_BY_SEASON['season-8']` stays empty until a
-season-8 record is filed. The PR that files the first one adds the Winterfell
-group's leads (#2643's comment) and this group's, Cersei and Euron, each with
-its `leadsNamed` waiver (`ruling:#2075`).
+Leads: this group files season 8's first records, so it fills
+`LEADS_BY_SEASON['season-8']` with every group's leads: Jon, Daenerys, Jaime and
+Brienne (Winterfell, #2639), Arya and the Night King (the Long Night, #2643),
+and this group's own, Cersei and Euron. All eight are returning characters. Each
+has a `leadsNamed` waiver (`ruling:#2075`), except Jaime and Cersei, whom a
+chapter-344 story already names. The season's `relationships` field is waived to
+#2638.
 
 ## Filed
 
-None. No new character seen in King's Landing in season 8 has an explicit naming
-signal on the pages read. The Firsts of these episodes in King's Landing are
-Craya and Dirah (68) and Nora (72); 71 has none there.
+- **Eddie** (`eddie`), show gate **68**, "Winterfell". In King's Landing Craya
+  tells Dirah that a soldier named Eddie survived the battle on the Goldroad,
+  but Drogon burned his face off, leaving him without eyelids (the Craya, Dirah,
+  Eddie and Marei pages, each reporting her speech; no page quotes the line
+  itself). He is not seen at 68 (the episode's Appearances lists him as
+  mentioned). Floor: first seen, unnamed, at 61, "Dragonstone", the singer among
+  the young Lannister soldiers at the campfire where Arya stops in the
+  Riverlands; the seventh stage's south group (#2570) kept him pending, as no
+  page read had his name said there. Alive, House Lannister, at 68.
+- **Alanna** (`alanna`), show gate **72**, "The Bells", her one scene. As King's
+  Landing burns, a man asks Arya "Alanna?! Have you seen my wife?!" (her page's
+  quote, cited to the episode). Her page lists her as a corpse in the episode,
+  played uncredited by Kim Chapman, and the episode lists her among its Deaths.
+  She is filed dead at her gate, as a named corpse (#2601), with no house. How
+  she dies is not told, so no text says it.
+
+The other Firsts of these episodes in King's Landing are Harry Strickland
+(filed, books only), Craya and Dirah (68) and Nora (72); 71 has none there.
 
 ## Pending
 
@@ -61,20 +82,14 @@ episode, show only.
   partial to older men. The synopsis names her only in narration, and neither
   the line her page quotes nor the women's exchange on Dirah's page says her
   name. The name is the credits'.
-- **Dirah** ("Winterfell", 68). The second woman. She asks which of their
-  favourite soldiers the dragon burned. The synopsis names her only in
-  narration, and the exchange her page quotes does not say her name. The name is
-  the credits'.
+- **Dirah** ("Winterfell", 68). The second woman. The three women talk about the
+  soldiers the dragon burned. The synopsis names her only in narration, and the
+  exchange her page quotes does not say her name. The name is the credits'.
 - **Nora** ("The Bells", 72, the episode's only First; her body in 73). The
   mother Arya finds with her young daughter among the women and children
   sheltering in a building as the city burns, and who asks Arya to take the
   girl. The synopsis calls her only "a mother", and the one line her page
   quotes, to Arya, says no name. The name is the credits'.
-- **Eddie** (seen at 61, pending since #2570). In "Winterfell" (68) Craya tells
-  Dirah that a soldier named Eddie came back from the Goldroad with his face
-  burned off, as the Craya and Dirah pages tell it. He is not seen there (the
-  episode's Appearances lists him as mentioned), and no page read quotes the
-  line. He stays pending: see the owner checks.
 
 ## Earlier record, owner check
 
@@ -82,20 +97,23 @@ episode, show only.
   alone, `source: 'chapter'`). The show's Harry Strickland, captain of the
   Golden Company, is seen in 68, where Euron presents him to Cersei in the
   throne room, and in 72, at the gates of King's Landing. The synopses name him
-  only in narration, and his one quoted line of 68 ("We look forward to fighting
-  on your behalf, Your Grace.") says no name. So the show side still has no
-  gate, and nothing here changes the record. The season-6 filing (#1957) left
-  the same check: opening a show side is an owner decision. His season-8 steps,
-  if the show side opens, are #2633's.
+  only in narration, and neither of the quoted passages of 68 (his "We look
+  forward to fighting on your behalf, Your Grace." and his exchange with Cersei
+  about the men and horses) says his name. So the show side still has no gate,
+  and nothing here changes the record. The season-6 filing (#1957) left the same
+  check: opening a show side is an owner decision. His season-8 steps, if the
+  show side opens, are #2633's.
 
 ## For the returning records (#2633)
 
 - **The Queensguard in 72.** The wiki lists Boros Blount, Preston Greenfield,
   Arys Oakheart, Balon Swann and Osmund Kettleblack among the Deaths of "The
-  Bells", but their pages and the Lead Kingsguard's only guess which of the
-  filed knights the unnamed Queensguard the Hound cuts down in the Red Keep are
-  ("killed by Sandor Clegane or crushed by debris"). The synopsis names none of
-  them. Whether any of them takes a death step is #2633's call.
+  Bells". Each knight's page puts him among the guards escorting Cersei, killed
+  by the Hound or crushed by debris (Boros's: "killed by Sandor Clegane or
+  crushed by debris"; Osmund's gives the Queensguard as a whole), and only the
+  Lead Kingsguard page lists them as candidates for an unnamed guard. The
+  synopsis names none of them. Whether any of them takes a death step is #2633's
+  call.
 
 ## Omitted
 
@@ -105,10 +123,8 @@ episode, show only.
   Bronn in 68; the window gives her no first naming, so she is out of the
   group's scope.
 - **Only mentioned, never seen:** Archie and William, the soldiers Craya and
-  Dirah mourn in 68 (#2570 omitted them for the same reason); Alanna, the wife a
-  man shouts for as he asks Arya whether she has seen her in 72 (the episode's
-  Appearances lists her as mentioned); Vicky, whom a commoner shouts for as the
-  Red Keep's gate closes in 72.
+  Dirah mourn in 68 (#2570 omitted them for the same reason); Vicky, whom a
+  commoner shouts for as the Red Keep's gate closes in 72.
 - **Descriptors and collectives:** Nora's daughter (credited as Nora's
   Daughter), the young woman Jon saves from one of his own men, the Lannister
   captain Grey Worm kills after the surrender and the Lannister officer, the

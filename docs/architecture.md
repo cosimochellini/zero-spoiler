@@ -880,8 +880,8 @@ The eighth and last stage, season 8 (episodes 68–73), is being filed under #26
 in `records/season-8.ts` and its `SEASON_8_PLACES`. Like season 7 it is the
 show's alone (`source: 'episode'`), with chapter 344 only to order it, and it
 has no chronicles. The heading's drawing, snow over Winterfell, is in
-`art/seasons.ts` and stays out of the archive until the season files a record
-(#2632).
+`art/seasons.ts` and has been in the archive since the season's first record
+(#2632, #2647).
 
 Its Winterfell group (#2639), Winterfell before the battle (68–70), files no new
 character. Qhono, Teela and Fergus, its only unfiled named newcomers, stay
@@ -896,10 +896,15 @@ filed place, a road, or never named on screen (the Sunset Sea), so
 visit (68) as a show-only `visits` entry in `season-3.ts`. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-places.md`.
 
-Its King's Landing group (#2647), episodes 68–72, files no new character. Craya,
-Dirah and Nora, its only unfiled newcomers seen there, stay pending: no page
-read shows their names said aloud or in a caption, only in narration and the
-credits. Harry Strickland stays the books' record alone. Its inventory is
+Its King's Landing group (#2647), episodes 68–72, files the season's first
+records, and so its heading, page and cast row: Eddie (68), a Lannister soldier
+named in a woman's speech as burned by Drogon, and Alanna (72), a named corpse
+(#2601) whose husband searches for her as the city burns. Each is the show's
+alone, drawn in `art/court.ts`. Craya, Dirah and Nora stay pending: no page read
+shows their names said aloud or in a caption, only in narration and the credits.
+Harry Strickland stays the books' record alone. The cast row
+(`LEADS_BY_SEASON['season-8']`) holds every group's leads, all returning. Its
+inventory is
 `docs/content-provenance/game-of-thrones-season-8-kings-landing.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
@@ -1487,17 +1492,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 500                                                                                     |
-| Characters             | 344                                                                                     |
+| Records                | 502                                                                                     |
+| Characters             | 346                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
-| Saga modules           | 7                                                                                       |
-| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 312 redrawings of 223 records |
+| Saga modules           | 8                                                                                       |
+| Line drawings          | 510, one per record and 8 for the seasons' headings, plus 312 redrawings of 223 records |
 | Chronicle stories      | 3092, for 339 characters                                                                |
-| Dated timelines        | 1749                                                                                    |
-| Affiliation steps      | 433                                                                                     |
-| Status steps           | 668                                                                                     |
+| Dated timelines        | 1753                                                                                    |
+| Affiliation steps      | 435                                                                                     |
+| Status steps           | 670                                                                                     |
 | Later visits to places | 54                                                                                      |
 
 ### `harry-potter`

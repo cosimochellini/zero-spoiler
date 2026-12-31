@@ -21342,6 +21342,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735758",
       "contentSha256": "166602aa8a6dd74d0a81cbbc2f62fe50a56159d181c8547598707622b55b5368"
     },
+    "got-en-Arys_Oakheart-728337.json": {
+      "locale": "en",
+      "title": "Arys Oakheart",
+      "revision": 728337,
+      "revisionDate": "2026-02-05T07:29:29Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Arys_Oakheart",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728337",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728337",
+      "contentSha256": "f0feec2d2e94607b76ae570a6bc346226db94ccdfdaeae5dc269af56ba726823"
+    },
     "got-en-Ash-727941.json": {
       "locale": "en",
       "title": "Ash",
