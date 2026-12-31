@@ -1280,6 +1280,10 @@ character's Game of Thrones Wiki page, read through its API and pinned in
 - **Bronn**, "King Bran's service": he is made Lord of Highgarden and master of
   coin, and leaves House Lannister. His books entry, House Stokeworth at 262, is
   untouched.
+- **Boros Blount**, "Kingsguard" ends: King Bran's Kingsguard is Brienne and
+  Podrick alone (Kingsguard wiki page, rev 748510), so #2660 adds a show-only
+  step with `formerFactions: ['kingsguard']`. No death is filed for him, as the
+  episode does not name him.
 
 The seats these texts imply (the Lord Commander of the Kingsguard, the Grand
 Maester, the master of coin, the Lord of Storm's End and of Highgarden) are the
@@ -1298,9 +1302,10 @@ none either. Rhaegal (71) is named in "House Targaryen" and not tagged, as the
 other dragons.
 
 At episode 73 the counts move to House Stark 6/14/0, House Baratheon 1/9/0,
-House Lannister 2/10/0 and the Kingsguard 3/6/0; the Night's Watch stays 6/23/0,
-as Jon comes back and Samwell leaves. The chapter counts are unchanged, and the
-stage's test reads each change in both locales and at chapter 344.
+House Lannister 2/10/0 and the Kingsguard 2/7/0 (Boros leaves); the Night's
+Watch stays 6/23/0, as Jon comes back and Samwell leaves. The chapter counts are
+unchanged, and the stage's test reads each change in both locales and at
+chapter 344.
 
 ### Named, not tagged
 

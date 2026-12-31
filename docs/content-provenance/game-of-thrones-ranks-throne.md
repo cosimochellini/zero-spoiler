@@ -6,9 +6,10 @@ whisperers, laws and ships, and the Grand Maester. Show facts were read through
 the Game of Thrones Wiki API, and book facts through the A Wiki of Ice and Fire
 chapter pages in the shared Firecrawl cache (`.gate/firecrawl/`), the Ice and
 Fire Wiki API and three A Wiki of Ice and Fire office pages fetched with the
-Firecrawl tool (Small council, Master of ships, Master of laws). Nothing past
-episode 60 or site chapter 344 is filed except deaths, through the status steps
-already filed (Cersei and Qyburn at 72).
+Firecrawl tool (Small council, Master of ships, Master of laws). For seasons
+1–6, nothing past episode 60 or site chapter 344 is filed except deaths, through
+the status steps already filed (Cersei and Qyburn at 72). Season 8's holdings
+are under Season 8 (#2660).
 
 ## Rulings applied
 
@@ -174,3 +175,35 @@ master of whisperers, the rest vacant.
 | Master of Laws       | No one named                                                                   | vacant            | [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797)                                                                                                                                                 |
 | Master of Ships      | Euron commands Cersei's fleet from "The Queen's Justice" (63), no council seat | vacant            | [Master of Ships](https://gameofthrones.fandom.com/index.php?oldid=748551), [Euron Greyjoy](https://gameofthrones.fandom.com/index.php?oldid=748954), his `role` step at 63                                              |
 | Grand Maester        | No one named after Pycelle                                                     | vacant            | [Grand Maester](https://gameofthrones.fandom.com/index.php?oldid=726973), [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797)                                                                       |
+
+## Season 8 (#2660)
+
+Episodes 68 to 73, the show's alone. Cersei and Qyburn hold the throne and the
+Hand until their deaths in "The Bells" (72), through their status steps, filed
+before this section. Daenerys takes the city at 72 but is never crowned, and
+dies at 73: a claimant takes no seat, so the seats stay vacant until King Bran's
+council sits in "The Iron Throne" (73; owner ruling, 2026-12-31). Every holding
+at 73 is `source: 'episode'`, with chapter 344 only to order it, and each
+matches its holder's `role` step at 73.
+
+| Seat                 | Season 8                                                                                                             | Holding                   | Pages read                                                                                                                                                                                                                        |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Monarch              | Cersei dies (72). The lords in the Dragonpit hail Bran king, "Lord of the Six Kingdoms" (73)                         | vacant 72, Bran from 73   | [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992), [King of the Andals and the First Men](https://gameofthrones.fandom.com/index.php?oldid=747938)                                                       |
+| Hand                 | Qyburn dies (72). Tyrion resigns as Daenerys's Hand, and Bran names him his own (73)                                 | vacant 72, Tyrion from 73 | [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992), [Hand of the King](https://gameofthrones.fandom.com/index.php?oldid=749790), [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797) |
+| Master of Coin       | Bronn, now Lord of Highgarden, is master of coin (73)                                                                | Bronn from 73             | [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992), [Master of Coin](https://gameofthrones.fandom.com/index.php?oldid=743390), [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797)   |
+| Master of Whisperers | Varys dies (72), holding no seat. Bran says the council still lacks one (73)                                         | vacant                    | [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992), [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797)                                                                              |
+| Master of Laws       | Bran says the council still lacks one (73)                                                                           | vacant                    | [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992), [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797)                                                                              |
+| Master of Ships      | Davos sits on the council and asks for funds to rebuild the navy (73); the Master of Ships page gives him the office | Davos from 73             | [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992), [Master of Ships](https://gameofthrones.fandom.com/index.php?oldid=748551), [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797)  |
+| Grand Maester        | Sam comes to the council as Grand Maester (73)                                                                       | Sam from 73               | [The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992), [Grand Maester](https://gameofthrones.fandom.com/index.php?oldid=726973), [Small Council](https://gameofthrones.fandom.com/index.php?oldid=749797)    |
+
+The body's description gets a second version at 73: Drogon melts the throne, the
+North leaves the realm, and the lords now choose the king, hailed Lord of the
+Six Kingdoms. Grey Worm's Master of War (73) and Brienne's seat at the council
+table are not among the body's seven seats; Brienne's command is the
+Kingsguard's.
+
+### Owner checks
+
+- **O9. Daenerys at 72.** The wiki lists Daenerys among the monarchs, as one who
+  "briefly seized the capital". She is never crowned on screen, and the body
+  already holds the throne vacant from 72, so it stays so until Bran.

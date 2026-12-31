@@ -209,7 +209,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['barristan-selmy', [3, 8], [16, 58]],
     ['meryn-trant', [8, 50], [30]],
     ['sandor-clegane', [8, 19], [58, 136]],
-    ['boros-blount', [19], [34, 123, 156]],
+    // Stage 8 (#2660): out of King Bran's guard, the show's alone.
+    ['boros-blount', [19, 73], [34, 123, 156]],
     ['mandon-moore', [19, 19], [52, 141]],
     ['arys-oakheart', [], [58, 247]],
     // Stage 2 (#2027).
@@ -502,7 +503,7 @@ describe('the factions of Game of Thrones', () => {
       'house-baratheon': '1/9/0',
       'house-lannister': '2/10/0',
       'house-targaryen': '0/4/0',
-      'kingsguard': '3/6/0',
+      'kingsguard': '2/7/0',
       'house-arryn': '2/2/0',
       'house-greyjoy': '2/4/0',
       'house-tyrell': '0/4/0',

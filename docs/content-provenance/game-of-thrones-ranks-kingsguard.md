@@ -30,11 +30,12 @@ book 5.
   the books takes chapter 344. A books-only change's episode is one the seat's
   order allows, and earlier than the next holding both media tell. It only
   orders the change.
-- **Scope.** Nothing past episode 60 or chapter 344 is filed, except a death
-  through its status step, which ends a holding (epic #2504). Of the holders
-  still seated past 60, only Gregor Clegane dies, at 72 in the show; Jaime's and
-  Sandor's deaths at 72 come after they left their seats, and Boros Blount has
-  no death step.
+- **Scope.** For seasons 1–6, nothing past episode 60 or chapter 344 is filed,
+  except a death through its status step, which ends a holding (epic #2504).
+  Season 8's holdings are under Season 8 (#2660). Of the holders still seated
+  past 60, only Gregor Clegane dies, at 72 in the show; Jaime's and Sandor's
+  deaths at 72 come after they left their seats, and Boros Blount has no death
+  step.
 
 ## Seats and holdings
 
@@ -99,7 +100,6 @@ names no change of holder, which the seats show, and neither names anyone.
 | Robert Strong in the show                                                  | The show never says the name; the giant is Gregor's record.                                                                                                                                                                                           |
 | Duck in Prince Aegon's Kingsguard                                          | A claimant's guard, not the Iron Throne's (factions inventory).                                                                                                                                                                                       |
 | Barristan Selmy's Queensguard                                              | Daenerys's court, not this body.                                                                                                                                                                                                                      |
-| The seasons 7 and 8 holders and deaths                                     | Past episode 60 (epic #2504).                                                                                                                                                                                                                         |
 
 Italian titles: "Lord Comandante", as the records' role steps give Jaime's and
 Barristan's command, and "Confratello giurato", the sworn brother the records
@@ -115,3 +115,32 @@ which is no seat of the guard or the council; he stays dismissed. No seat
 changes. Pages read:
 [Lord Commander of the Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=744930),
 [Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=748510).
+
+## Season 8 (#2660)
+
+Episodes 68 to 73, the show's alone. Gregor dies at 72, filed before this
+section. In "The Iron Throne" (73) Brienne, the first Lady Commander of King
+Bran's Kingsguard, fills in Jaime's page of the Book of Brothers, and Podrick,
+now a knight, leaves the small council with the king as one of his guard (owner
+ruling, 2026-12-31). Both holdings are `source: 'episode'` at 73, with chapter
+344 only to order them, and match the two's `role` steps and Kingsguard tags
+at 73. Podrick takes the first seat the show left vacant, the one Sandor
+deserted at 19, as Gregor took Meryn's; the seats are not told by name. The wiki
+notes that no one calls Brienne Lord Commander on screen; the owner's ruling
+seats her. Pages read:
+[The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992),
+[Lord Commander of the Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=744930),
+[Kingsguard](https://gameofthrones.fandom.com/index.php?oldid=748510).
+
+Bran's guard is Brienne and Podrick alone, as the Kingsguard page lists it under
+Bran I. So at 73 the two seats Cersei's guard still held in the show fall vacant
+too: Boros Blount's, and the one whose knight the show named only in "Two
+Swords" (31). Boros's record gets a show-only step at 73 that takes him out of
+the Kingsguard (`formerFactions`), with a matching `role` step.
+
+### Owner checks
+
+- **O12. Cersei's old guard at 73.** Boros, never dismissed in the show, leaves
+  the Kingsguard at 73 with no death filed: the episode does not name him, and
+  the earlier inventories declined to file one. Bran's guard is Brienne and
+  Podrick alone. If the owner rules otherwise, Boros keeps the seat to the end.

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import { characterPage } from '~/server/archive/pages.server'
 import { powerPage } from '~/server/archive/power.server'
@@ -8,7 +9,7 @@ import {
   bodyGates,
   edges,
   powerLeaks,
-  seatsOf,
+  seatsIn,
   type Steps,
   V,
 } from '~/test/power'
@@ -19,8 +20,11 @@ import { NIGHTS_WATCH } from './nights-watch'
 const THRONES = loadedSeries('game-of-thrones')
 
 /** The officers' seats at a bookmark: holder ids, `vacant` or `unknown`. */
-const seatsAt = (bookmark: Bookmark): string[] | undefined =>
-  seatsOf(THRONES, 'nights-watch', bookmark)
+const seatsAt = (
+  bookmark: Bookmark,
+  locale: Locale = 'en',
+): string[] | undefined =>
+  seatsIn(THRONES, 'nights-watch', { bookmark, locale })
 
 const chapter = (at: number): Bookmark => ({ mode: 'chapter', chapter: at })
 const episode = (at: number): Bookmark => ({ mode: 'episode', episode: at })
@@ -123,6 +127,30 @@ describe('the Night’s Watch officers', () => {
 
   it('seats Edd nowhere as acting Lord Commander', () => {
     expect(seatLinksAt('eddison-tollett', episode(67))).toBeUndefined()
+    expect(seatLinksAt('eddison-tollett', episode(69))).toBeUndefined()
+  })
+
+  // Season 8 (#2660), in both locales, changes no seat: Edd dies at 70
+  // holding none, and Jon goes back to the Watch at 73 as a brother.
+  it.each(
+    LOCALES.flatMap((locale) =>
+      (
+        [
+          [episode(67), EP_HANGED],
+          [episode(68), EP_HANGED],
+          [episode(70), EP_HANGED],
+          [episode(72), EP_HANGED],
+          [episode(73), EP_HANGED],
+          [chapter(344), NO_BULWER],
+        ] as const
+      ).map(([at, seats]) => ({ at, locale, seats })),
+    ),
+  )('holds its season-8 seats in $locale at $at', ({ at, locale, seats }) => {
+    expect(seatsAt(at, locale)).toStrictEqual(seats)
+  })
+
+  it('seats Jon on no officer’s chair when he goes back to the Watch', () => {
+    expect(seatLinksAt('jon-snow', episode(73))).toBeUndefined()
   })
 
   it('names the order and titles every seat in Italian', () => {

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import { characterPage } from '~/server/archive/pages.server'
 import { powerPage } from '~/server/archive/power.server'
@@ -8,7 +9,7 @@ import {
   bodyGates,
   edges,
   powerLeaks,
-  seatsOf,
+  seatsIn,
   type Steps,
   V,
 } from '~/test/power'
@@ -19,8 +20,11 @@ import { LORDS_PARAMOUNT } from './lords-paramount'
 const THRONES = loadedSeries('game-of-thrones')
 
 /** The lords' seats at a bookmark: holder ids, `vacant` or `unknown`. */
-const seatsAt = (bookmark: Bookmark): string[] | undefined =>
-  seatsOf(THRONES, 'lords-paramount', bookmark)
+const seatsAt = (
+  bookmark: Bookmark,
+  locale: Locale = 'en',
+): string[] | undefined =>
+  seatsIn(THRONES, 'lords-paramount', { bookmark, locale })
 
 const chapter = (at: number): Bookmark => ({ mode: 'chapter', chapter: at })
 const episode = (at: number): Bookmark => ({ mode: 'episode', episode: at })
@@ -80,7 +84,8 @@ const CHAPTERS: Steps = [
  * Stannis until his death (50), Edmure is lord at Hoster's funeral (23),
  * Walder holds Riverrun from 30 save between 55 and 58, the season's end
  * hands Winterfell to Jon and Highgarden to Olenna, Highgarden is vacant
- * from her death (63), and Pyke from Euron's (72).
+ * from her death (63), and Pyke from Euron's (72). Season 8 seats Sansa at
+ * Winterfell (68), Gendry at Storm's End (71) and Bronn at Highgarden (73).
  */
 const EP_ROBIN = [...NED, 'robin-arryn']
 const EP_TYWIN = EP_ROBIN.toSpliced(1, 0, 'tywin-lannister')
@@ -104,7 +109,10 @@ const EP_END = EP_NO_RAMSAY.with(0, 'jon-snow')
   .with(2, V)
   .with(4, 'olenna-tyrell')
 const EP_NO_OLENNA = EP_END.with(4, V)
-const EP_NO_EURON = EP_NO_OLENNA.with(6, V)
+const EP_SANSA = EP_NO_OLENNA.with(0, 'sansa-stark')
+const EP_GENDRY = EP_SANSA.with(7, 'gendry')
+const EP_NO_EURON = EP_GENDRY.with(6, V)
+const EP_BRONN = EP_NO_EURON.with(4, 'bronn')
 
 const EPISODES: Steps = [
   [5, EP_ROBIN],
@@ -127,7 +135,10 @@ const EPISODES: Steps = [
   [59, EP_NO_RAMSAY],
   [60, EP_END],
   [63, EP_NO_OLENNA],
+  [68, EP_SANSA],
+  [71, EP_GENDRY],
   [72, EP_NO_EURON],
+  [73, EP_BRONN],
 ]
 
 /** The seats a character's page links at a bookmark, in English. */
@@ -168,7 +179,7 @@ describe('the Lords Paramount', () => {
   // stage, the show to its last episode.
   it.each([
     [chapter(344), EMMON],
-    [episode(73), EP_NO_EURON],
+    [episode(73), EP_BRONN],
   ] as const)('holds its seats at %o', (at, seats) => {
     expect(seatsAt(at)).toStrictEqual(seats)
   })
@@ -194,6 +205,73 @@ describe('the Lords Paramount', () => {
     expect(seatLinksAt('jon-snow', episode(67))).toStrictEqual(seat)
     expect(seatLinksAt('sansa-stark', episode(62))).toBeUndefined()
     expect(seatLinksAt('sansa-stark', episode(67))).toBeUndefined()
+  })
+
+  // Season 8 (#2660), in both locales, each change before and at its
+  // episode; a book reader at the last chapter meets none of it.
+  it.each(
+    LOCALES.flatMap((locale) =>
+      (
+        [
+          [episode(67), EP_NO_OLENNA],
+          [episode(68), EP_SANSA],
+          [episode(70), EP_SANSA],
+          [episode(71), EP_GENDRY],
+          [episode(72), EP_NO_EURON],
+          [episode(73), EP_BRONN],
+          [chapter(344), EMMON],
+        ] as const
+      ).map(([at, seats]) => ({ at, locale, seats })),
+    ),
+  )('holds its season-8 seats in $locale at $at', ({ at, locale, seats }) => {
+    expect(seatsAt(at, locale)).toStrictEqual(seats)
+  })
+
+  it.each(LOCALES)(
+    'describes the Six Kingdoms from 73 alone in %s',
+    (locale) => {
+      const textAt = (at: Bookmark): string | undefined =>
+        powerPage(readerFor(THRONES.archive, at, locale)).bodies.find(
+          ({ id }) => id === 'lords-paramount',
+        )?.description
+      const [seven, six] = LORDS_PARAMOUNT.description
+
+      expect(textAt(episode(72))).toBe(seven.value[locale])
+      expect(textAt(episode(73))).toBe(six?.value[locale])
+      expect(textAt(chapter(344))).toBe(seven.value[locale])
+    },
+  )
+
+  it('moves Winterfell from Jon to Sansa at 68', () => {
+    const seat = [{ id: 'lords-paramount', title: 'Winterfell' }]
+
+    expect(seatLinksAt('jon-snow', episode(68))).toBeUndefined()
+    expect(seatLinksAt('sansa-stark', episode(68))).toStrictEqual(seat)
+    // Queen in the North from 73, she keeps the castle.
+    expect(seatLinksAt('sansa-stark', episode(73))).toStrictEqual(seat)
+    expect(seatLinksAt('sansa-stark', chapter(344))).toBeUndefined()
+  })
+
+  it('links Gendry’s page to Storm’s End from 71, in the show alone', () => {
+    const seat = [{ id: 'lords-paramount', title: 'Storm’s End' }]
+
+    expect(seatLinksAt('gendry', episode(70))).toBeUndefined()
+    expect(seatLinksAt('gendry', episode(71))).toStrictEqual(seat)
+    expect(seatLinksAt('gendry', episode(73))).toStrictEqual(seat)
+    expect(seatLinksAt('gendry', chapter(344))).toBeUndefined()
+  })
+
+  // The Dragonpit names them with no title the episode speaks (#2660).
+  it('seats neither Edmure, Yara nor Tyrion in a castle at 73', () => {
+    expect(seatLinksAt('edmure-tully', episode(73))).toBeUndefined()
+    expect(seatLinksAt('asha-greyjoy', episode(73))).toBeUndefined()
+    expect(seatLinksAt('tyrion-lannister', episode(73))).toStrictEqual([
+      {
+        id: 'iron-throne',
+        body: 'Iron Throne and small council',
+        title: 'Hand',
+      },
+    ])
   })
 
   it('names the body and titles every seat in Italian', () => {

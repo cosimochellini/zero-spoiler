@@ -24472,6 +24472,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=685696",
       "contentSha256": "bf81e7978c9235628c249e1895b9609f479db722c9cbc513ba4d87e0e42cbfe3"
     },
+    "got-en-Lord_of_the_Iron_Islands-672276.json": {
+      "locale": "en",
+      "title": "Lord of the Iron Islands",
+      "revision": 672276,
+      "revisionDate": "2024-03-21T13:31:20Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_of_the_Iron_Islands",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=672276",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=672276",
+      "contentSha256": "02d2068e17133426605a94fcb97ea22be2e22fd3cc442deaf0448fe18678be99"
+    },
     "got-en-Lordsport-724048.json": {
       "locale": "en",
       "title": "Lordsport",
