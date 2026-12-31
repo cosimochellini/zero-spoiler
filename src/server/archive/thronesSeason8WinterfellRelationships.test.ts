@@ -598,7 +598,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       shown: [
         'night-king',
         'beric-dondarrion',
-        'melisandre',
+        'gendry',
         'sansa-stark',
         'jon-snow',
       ],
@@ -607,7 +607,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       at: 72,
       shown: [
         'sandor-clegane',
-        'alanna',
+        'gendry',
         'night-king',
         'sansa-stark',
         'jon-snow',
@@ -649,6 +649,16 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
   'brienne-of-tarth': [
     {
       at: 69,
+      shown: [
+        'jaime-lannister',
+        'sandor-clegane',
+        'podrick-payne',
+        'sansa-stark',
+        'arya-stark',
+      ],
+    },
+    {
+      at: 71,
       shown: [
         'jaime-lannister',
         'sandor-clegane',
@@ -700,13 +710,23 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       ],
     },
     {
+      at: 71,
+      shown: [
+        'jon-snow',
+        'cersei-lannister',
+        'tyrion-lannister',
+        'rhaegal',
+        'missandei',
+      ],
+    },
+    {
       at: 72,
       shown: [
         'jon-snow',
         'cersei-lannister',
         'tyrion-lannister',
-        'jorah-mormont',
-        'viserion',
+        'varys',
+        'missandei',
       ],
     },
     {
@@ -715,8 +735,8 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'jon-snow',
         'cersei-lannister',
         'tyrion-lannister',
-        'jorah-mormont',
-        'viserion',
+        'varys',
+        'missandei',
       ],
     },
   ],
@@ -773,7 +793,17 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'euron-greyjoy',
         'missandei',
         'daenerys-targaryen',
-        'daario-naharis',
+        'cersei-lannister',
+      ],
+    },
+    {
+      at: 72,
+      shown: [
+        'tyrion-lannister',
+        'euron-greyjoy',
+        'missandei',
+        'daenerys-targaryen',
+        'cersei-lannister',
       ],
     },
     {
@@ -783,7 +813,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'euron-greyjoy',
         'missandei',
         'daenerys-targaryen',
-        'daario-naharis',
+        'cersei-lannister',
       ],
     },
   ],
@@ -800,6 +830,16 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
     },
     {
       at: 69,
+      shown: [
+        'cersei-lannister',
+        'daenerys-targaryen',
+        'brienne-of-tarth',
+        'bran-stark',
+        'tyrion-lannister',
+      ],
+    },
+    {
+      at: 71,
       shown: [
         'cersei-lannister',
         'daenerys-targaryen',
@@ -841,7 +881,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       ],
     },
     {
-      at: 72,
+      at: 71,
       shown: [
         'samwell-tarly',
         'arya-stark',
@@ -851,13 +891,23 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       ],
     },
     {
+      at: 72,
+      shown: [
+        'samwell-tarly',
+        'arya-stark',
+        'daenerys-targaryen',
+        'cersei-lannister',
+        'varys',
+      ],
+    },
+    {
       at: 73,
       shown: [
         'samwell-tarly',
         'arya-stark',
         'daenerys-targaryen',
         'cersei-lannister',
-        'lyanna-stark',
+        'varys',
       ],
     },
   ],
@@ -950,7 +1000,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       at: 71,
       shown: [
         'grey-worm',
-        'jon-snow',
+        'cersei-lannister',
         'davos-seaworth',
         'daenerys-targaryen',
         'tyrion-lannister',
@@ -1056,7 +1106,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       at: 71,
       shown: [
         'arya-stark',
-        'tyrion-lannister',
+        'theon-greyjoy',
         'daenerys-targaryen',
         'jon-snow',
         'brienne-of-tarth',
@@ -1066,7 +1116,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       at: 73,
       shown: [
         'arya-stark',
-        'tyrion-lannister',
+        'theon-greyjoy',
         'daenerys-targaryen',
         'jon-snow',
         'brienne-of-tarth',
@@ -1120,7 +1170,7 @@ const CARRIED: {
 }[] = [
   { owner: 'arya-stark', person: 'beric-dondarrion', from: 70, through: 71 },
   { owner: 'arya-stark', person: 'bran-stark', from: 64, through: 69 },
-  { owner: 'arya-stark', person: 'melisandre', from: 70, through: 71 },
+  { owner: 'arya-stark', person: 'melisandre', from: 70, through: 70 },
   { owner: 'arya-stark', person: 'night-king', from: 70, through: 73 },
   { owner: 'arya-stark', person: 'sandor-clegane', from: 68, through: 69 },
   { owner: 'arya-stark', person: 'sansa-stark', from: 70, through: 73 },
@@ -1134,7 +1184,7 @@ const CARRIED: {
     owner: 'brienne-of-tarth',
     person: 'jaime-lannister',
     from: 69,
-    through: 73,
+    through: 70,
   },
   { owner: 'brienne-of-tarth', person: 'podrick-payne', from: 67, through: 72 },
   {
@@ -1148,22 +1198,22 @@ const CARRIED: {
     owner: 'daenerys-targaryen',
     person: 'cersei-lannister',
     from: 67,
-    through: 71,
+    through: 70,
   },
-  { owner: 'daenerys-targaryen', person: 'jon-snow', from: 69, through: 73 },
+  { owner: 'daenerys-targaryen', person: 'jon-snow', from: 69, through: 70 },
   {
     owner: 'daenerys-targaryen',
     person: 'jorah-mormont',
     from: 70,
-    through: 73,
+    through: 70,
   },
   {
     owner: 'daenerys-targaryen',
     person: 'tyrion-lannister',
     from: 67,
-    through: 72,
+    through: 71,
   },
-  { owner: 'daenerys-targaryen', person: 'viserion', from: 70, through: 73 },
+  { owner: 'daenerys-targaryen', person: 'viserion', from: 70, through: 70 },
   { owner: 'gendry', person: 'arya-stark', from: 69, through: 70 },
   { owner: 'gendry', person: 'arya-stark', from: 71, through: 73 },
   { owner: 'gendry', person: 'davos-seaworth', from: 66, through: 73 },
@@ -1175,9 +1225,9 @@ const CARRIED: {
   { owner: 'gilly', person: 'randyll-tarly', from: 65, through: 73 },
   { owner: 'gilly', person: 'samwell-tarly', from: 67, through: 68 },
   { owner: 'gilly', person: 'samwell-tarly', from: 69, through: 73 },
-  { owner: 'grey-worm', person: 'daario-naharis', from: 60, through: 73 },
-  { owner: 'grey-worm', person: 'daenerys-targaryen', from: 62, through: 72 },
-  { owner: 'grey-worm', person: 'euron-greyjoy', from: 63, through: 73 },
+  { owner: 'grey-worm', person: 'daario-naharis', from: 60, through: 70 },
+  { owner: 'grey-worm', person: 'daenerys-targaryen', from: 62, through: 71 },
+  { owner: 'grey-worm', person: 'euron-greyjoy', from: 63, through: 70 },
   { owner: 'grey-worm', person: 'missandei', from: 62, through: 68 },
   { owner: 'grey-worm', person: 'missandei', from: 69, through: 70 },
   { owner: 'grey-worm', person: 'tyrion-lannister', from: 63, through: 72 },
@@ -1186,7 +1236,7 @@ const CARRIED: {
     owner: 'jaime-lannister',
     person: 'brienne-of-tarth',
     from: 69,
-    through: 73,
+    through: 70,
   },
   {
     owner: 'jaime-lannister',
@@ -1208,8 +1258,8 @@ const CARRIED: {
   },
   { owner: 'jon-snow', person: 'arya-stark', from: 68, through: 73 },
   { owner: 'jon-snow', person: 'cersei-lannister', from: 67, through: 71 },
-  { owner: 'jon-snow', person: 'daenerys-targaryen', from: 67, through: 72 },
-  { owner: 'jon-snow', person: 'lyanna-stark', from: 69, through: 73 },
+  { owner: 'jon-snow', person: 'daenerys-targaryen', from: 67, through: 70 },
+  { owner: 'jon-snow', person: 'lyanna-stark', from: 69, through: 71 },
   { owner: 'jon-snow', person: 'samwell-tarly', from: 68, through: 73 },
   {
     owner: 'jorah-mormont',
@@ -1232,8 +1282,8 @@ const CARRIED: {
   { owner: 'missandei', person: 'daenerys-targaryen', from: 62, through: 70 },
   { owner: 'missandei', person: 'davos-seaworth', from: 64, through: 70 },
   { owner: 'missandei', person: 'grey-worm', from: 64, through: 68 },
-  { owner: 'missandei', person: 'grey-worm', from: 69, through: 73 },
-  { owner: 'missandei', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'missandei', person: 'grey-worm', from: 69, through: 70 },
+  { owner: 'missandei', person: 'jon-snow', from: 68, through: 70 },
   { owner: 'missandei', person: 'tyrion-lannister', from: 60, through: 70 },
   { owner: 'podrick-payne', person: 'brienne-of-tarth', from: 69, through: 72 },
   { owner: 'podrick-payne', person: 'bronn', from: 68, through: 73 },
@@ -1251,7 +1301,7 @@ const CARRIED: {
   { owner: 'sansa-stark', person: 'arya-stark', from: 70, through: 73 },
   { owner: 'sansa-stark', person: 'brienne-of-tarth', from: 66, through: 72 },
   { owner: 'sansa-stark', person: 'daenerys-targaryen', from: 69, through: 72 },
-  { owner: 'sansa-stark', person: 'tyrion-lannister', from: 70, through: 73 },
+  { owner: 'sansa-stark', person: 'tyrion-lannister', from: 70, through: 70 },
   { owner: 'theon-greyjoy', person: 'asha-greyjoy', from: 68, through: 73 },
   { owner: 'theon-greyjoy', person: 'bran-stark', from: 70, through: 73 },
   {

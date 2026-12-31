@@ -13363,6 +13363,80 @@ const longNight8 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Season 8, the road south and the fall (#2654): the snapshots of Brienne,
+ * Drogon and Rhaegal at "The Last of the Starks" (71) and "The Bells" (72).
+ * The show only; chapter 344, the books' last, only orders each entry. Every
+ * fact is from the Game of Thrones Wiki's synopses of the two episodes; the
+ * inventory is docs/content-provenance/game-of-thrones-season-8-road-south.md.
+ * Each card is worded to stay true through "The Iron Throne" (73). Rhaegal
+ * dies at 71 and Daenerys at 73, so no card gives either a living title.
+ */
+const roadSouth8 = {
+  // "The Last of the Starks" (71): Brienne and Jaime become lovers after the
+  // feast; when the raven tells of the ambush, Jaime saddles a horse in the
+  // night, and Brienne pleads with him in tears.
+  briJaime71: {
+    character: 'jaime-lannister',
+    type: { en: 'Lover who left her', it: 'Amante che l’ha lasciata' },
+    summary: {
+      en: 'Jaime, who came to Winterfell to fight the dead. Brienne vouched for him, and he knighted her. After the battle they became lovers, but when word came of the ambush off Dragonstone, Jaime saddled a horse in the night to go back to Cersei. Brienne begged him to stay, and wept as he rode away.',
+      it: 'Jaime, arrivato a Grande Inverno per combattere i morti. Brienne ha garantito per lui, e Jaime l’ha nominata cavaliere. Dopo la battaglia sono diventati amanti, ma quando è arrivata la notizia dell’agguato al largo di Roccia del Drago, Jaime ha sellato un cavallo nella notte per tornare da Cersei. Brienne lo ha supplicato di restare, e ha pianto vedendolo partire.',
+    },
+  },
+  // "The Last of the Starks" (71), "Approaching Dragonstone".
+  drgRhaegal71: {
+    character: 'rhaegal',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The green dragon, unchained by Tyrion, who flew with Drogon against the masters’ fleet. Off Dragonstone, as Rhaegal flew beside Drogon, bolts from Euron Greyjoy’s fleet struck him, and he plunged into the sea and drowned.',
+      it: 'Il drago verde, liberato dalle catene da Tyrion, che ha volato con Drogon contro la flotta dei padroni. Al largo di Roccia del Drago, mentre Rhaegal volava accanto a Drogon, i dardi della flotta di Euron Greyjoy lo hanno colpito, e Rhaegal è precipitato in mare ed è annegato.',
+    },
+  },
+  // "The Bells" (72): Drogon burns Varys at Daenerys's command; she rides him
+  // against the Iron Fleet and the gates, and burns the city after the
+  // bells.
+  drgDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Daenerys Targaryen, who sailed from Meereen for Westeros with her three dragons. Riding Drogon, she burned Euron’s fleet in Blackwater Bay and broke through the gates of King’s Landing. When the city’s bells rang in surrender, she burned the city all the same.',
+      it: 'Daenerys Targaryen, salpata da Meereen per Westeros con i suoi tre draghi. In groppa a Drogon ha bruciato la flotta di Euron nella Baia delle Acque Nere e ha sfondato le porte di Approdo del Re. Quando le campane della città hanno suonato la resa, Daenerys ha bruciato lo stesso la città.',
+    },
+  },
+  drgVarys72: {
+    character: 'varys',
+    type: { en: 'Man he burned', it: 'Uomo bruciato da lui' },
+    summary: {
+      en: 'Varys, who had betrayed Daenerys. On the shore of Dragonstone, at her command, Drogon burned him.',
+      it: 'Varys, che aveva tradito Daenerys. Sulla spiaggia di Roccia del Drago, su ordine di Daenerys, Drogon lo ha bruciato.',
+    },
+  },
+  // "The Last of the Starks" (71): Rhaegal flies with Daenerys on Drogon
+  // toward Dragonstone when the bolts strike.
+  rhgDaenerys71: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Daenerys Targaryen, who hatched him and brought him to Westeros. At Winterfell she had Jon Snow ride him. Off Dragonstone, as Rhaegal flew beside her and Drogon, bolts from Euron Greyjoy’s fleet brought him down into the sea, where he drowned.',
+      it: 'Daenerys Targaryen, che lo ha fatto schiudere e lo ha portato a Westeros. A Grande Inverno Daenerys ha fatto cavalcare Rhaegal a Jon Snow. Al largo di Roccia del Drago, mentre Rhaegal volava accanto a lei e a Drogon, i dardi della flotta di Euron Greyjoy hanno colpito Rhaegal, che è precipitato in mare ed è annegato.',
+    },
+  },
+  // "The Last of the Starks" (71): bolts in the chest, the wing and the
+  // throat.
+  rhgEuron71: {
+    character: 'euron-greyjoy',
+    type: {
+      en: 'Man whose fleet killed him',
+      it: 'Uomo la cui flotta lo ha ucciso',
+    },
+    summary: {
+      en: 'Euron Greyjoy, whose ships lay in wait off Dragonstone, armed with giant scorpions. Their bolts struck Rhaegal in the chest, the wing and the throat.',
+      it: 'Euron Greyjoy, le cui navi aspettavano al largo di Roccia del Drago, armate di enormi scorpioni. I loro dardi hanno colpito Rhaegal al petto, a un’ala e alla gola.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Dorne and the Reach (#1971). The show: "Blood of My Blood" (56), his
   // gate, ordered at 344 as Gilly's is. The books, each ordered at his
@@ -14234,6 +14308,30 @@ export const season2Relationships = {
         meereen6.drgViserion59,
       ],
     },
+    // Season 8, the road south (#2654): Rhaegal dies off Dragonstone in "The
+    // Last of the Starks" (71), and Drogon burns Varys and King's Landing in
+    // "The Bells" (72).
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.drgDaenerys60,
+        roadSouth8.drgRhaegal71,
+        meereen6.drgViserion59,
+      ],
+    },
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        roadSouth8.drgDaenerys72,
+        roadSouth8.drgRhaegal71,
+        meereen6.drgViserion59,
+        roadSouth8.drgVarys72,
+      ],
+    },
     {
       episode: 52,
       chapter: 283,
@@ -14363,6 +14461,20 @@ export const season2Relationships = {
       source: 'episode',
       value: [
         meereen6.bothDaenerys60,
+        meereen6.bothDrogon59,
+        meereen6.bothTyrion52,
+        meereen6.rhgViserion52,
+      ],
+    },
+    // Season 8, the road south (#2654), "The Last of the Starks" (71): Euron's
+    // fleet kills Rhaegal off Dragonstone; his death snapshot keeps his cards.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        roadSouth8.rhgDaenerys71,
+        roadSouth8.rhgEuron71,
         meereen6.bothDrogon59,
         meereen6.bothTyrion52,
         meereen6.rhgViserion52,
@@ -19952,6 +20064,20 @@ export const season2Relationships = {
         north7.briArya64,
       ],
     },
+    // Season 8, the road south (#2654), "The Last of the Starks" (71): Jaime
+    // leaves her to go back to Cersei.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        roadSouth8.briJaime71,
+        north7.briSandor67,
+        north7.briPodrick67,
+        north7.briSansa66,
+        north7.briArya64,
+      ],
+    },
     // Season 8 (#2634), "The Iron Throne" (73): Brienne leads Bran’s
     // Kingsguard, and Podrick is a knight.
     {
@@ -19959,7 +20085,7 @@ export const season2Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        winterfell8.briJaime69,
+        roadSouth8.briJaime71,
         north7.briSandor67,
         north7.briPodrick73,
         north7.briSansa73,
