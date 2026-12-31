@@ -1193,36 +1193,41 @@ const STEPS: Record<string, number[]> = {
 
 /**
  * The season-8 snapshots a cast group's child files on these pages, pinned in
- * its own test: the Winterfell group (#2642),
- * thronesSeason8WinterfellRelationships.test.ts. Each later sweep snapshot
- * copies the group's page, and a count in STEPS too is a sweep snapshot the
- * group merged its own cards into, so it is no copy of the page before.
+ * its own test: the Winterfell group's (#2642) at 68 and 69, in
+ * thronesSeason8WinterfellRelationships.test.ts, and the Long Night's (#2646)
+ * at 70, in thronesSeason8LongNightRelationships.test.ts. Each later sweep
+ * snapshot copies the group's page, and a count in STEPS too is a sweep
+ * snapshot the group merged its own cards into, so it is no copy of the page
+ * before.
  */
 const GROUP_STEPS: Record<string, number[]> = {
-  'arya-stark': [68, 69],
+  'arya-stark': [68, 69, 70],
+  'beric-dondarrion': [70],
   'bran-stark': [68, 69],
   'brienne-of-tarth': [69],
-  'daenerys-targaryen': [68, 69],
+  'daenerys-targaryen': [68, 69, 70],
+  'davos-seaworth': [70],
   'gendry': [68, 69, 71],
   'gilly': [69],
   'grey-worm': [69],
   'jaime-lannister': [68, 69],
   'jon-snow': [68, 69],
-  'jorah-mormont': [69],
-  'lyanna-mormont': [69],
+  'jorah-mormont': [69, 70],
+  'lyanna-mormont': [69, 70],
+  'melisandre': [70],
   'missandei': [69],
   'podrick-payne': [69],
-  'samwell-tarly': [68, 69],
-  'sansa-stark': [68, 69],
-  'theon-greyjoy': [69],
+  'samwell-tarly': [68, 69, 70],
+  'sandor-clegane': [70],
+  'sansa-stark': [68, 69, 70],
+  'theon-greyjoy': [69, 70],
 }
 
 /**
  * Cards a cast group's child retypes inside a sweep snapshot, pinned in its own
- * test: the Winterfell group (#2642) at Arya's 71 and Sansa's 73.
+ * test: the Winterfell group (#2642) at Sansa's 73.
  */
 const GROUP_SWAPS: { at: number; owner: string; person: string }[] = [
-  { owner: 'arya-stark', person: 'gendry', at: 71 },
   { owner: 'sansa-stark', person: 'daenerys-targaryen', at: 73 },
 ]
 

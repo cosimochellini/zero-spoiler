@@ -836,8 +836,8 @@ aloud or in a caption. Its inventory is
 
 Its Oldtown and Citadel group (#2564) files no new character either; Weyland is
 filed later as a named corpse (#2601, below). Ebrose, its only unfiled newcomer
-seen in more than one episode, stays pending: no page read shows his name said
-aloud or in a caption. Its inventory is
+seen in more than one episode, stayed pending there; #2655 files him at 73,
+where Sam names him (below). Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-oldtown.md`.
 
 Its Beyond the Wall group (#2567) files no new character. The wight hunt's and
@@ -929,6 +929,14 @@ The stage's stale-card sweep (#2634) rewords 93 season-7 cards on 39 owners that
 season 8 makes untrue, each in a show-only snapshot at the episode that changes
 it. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-stale-cards.md`.
+
+Its aftermath group (#2655), episode 73 ("The Iron Throne"), files Ebrose, show
+only, at 73, where Sam names the archmaester at the small council; he was seen,
+unnamed, at the Citadel from 61. He shows the placeholder bust (`PERSON` in
+`art/index.ts`) until #2656 draws him. The Prince of Dorne and Lord Une, the
+episode's Firsts, are omitted: the show never says a name for either. It adds
+Bran, Tyrion and Sansa to the cast row. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-aftermath.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -1516,17 +1524,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 503                                                                                     |
-| Characters             | 347                                                                                     |
+| Records                | 504                                                                                     |
+| Characters             | 348                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 8                                                                                       |
-| Line drawings          | 511, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
+| Line drawings          | 512, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
 | Chronicle stories      | 3092, for 339 characters                                                                |
-| Dated timelines        | 1760                                                                                    |
-| Affiliation steps      | 437                                                                                     |
-| Status steps           | 676                                                                                     |
+| Dated timelines        | 1762                                                                                    |
+| Affiliation steps      | 438                                                                                     |
+| Status steps           | 677                                                                                     |
 | Later visits to places | 54                                                                                      |
 
 ### `harry-potter`

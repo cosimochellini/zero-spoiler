@@ -121,6 +121,39 @@ export const season8: ThronesSaga = {
       ],
     },
     // #2651 end.
+    // #2655: the aftermath. Every fact is the show's alone, told at the
+    // record's gate, where he is only spoken of.
+    // He is the archmaester Sam serves at the Citadel in season 7: Sam helps
+    // him dissect Weyland's body ("Dragonstone", 61); he judges Jorah's
+    // greyscale too far gone to treat ("Stormborn", 62), finds him cured and
+    // sets Sam to copying old manuscripts ("The Queen's Justice", 63), and
+    // doubts Bran's letter with the Conclave ("Eastwatch", 65). In "The Iron
+    // Throne" (73) Sam hands Tyrion the archmaester's history of the wars
+    // after King Robert's death, and says he helped with its title (Game of
+    // Thrones Wiki, Ebrose and "A Song of Ice and Fire (Ebrose)"). The texts
+    // leave the book's title out: the Italian dub's form was not heard.
+    ebrose: {
+      role: {
+        it: 'Arcimaestro della Cittadella',
+        en: 'Archmaester of the Citadel',
+      },
+      log: {
+        it: 'È un arcimaestro della Cittadella di Vecchia Città. Samwell Tarly lo ha aiutato a sezionare il corpo del maestro Weyland. Ebrose ha giudicato il morbo grigio di Jorah Mormont troppo avanzato per essere curato. Quando ha trovato Jorah guarito, ha capito subito che a curarlo era stato Samwell, e ha messo Samwell a copiare vecchi manoscritti. Al Conclave Ebrose e gli altri arcimaestri hanno dubitato della lettera di Bran Stark sull’esercito dei morti. Ebrose ha poi completato una storia delle guerre seguite alla morte di re Robert, e per il titolo si è fatto aiutare da Samwell.',
+        en: 'He is an archmaester of the Citadel in Oldtown. Samwell Tarly helped him dissect the body of Maester Weyland. Ebrose judged Jorah Mormont’s greyscale too far gone to treat. When he found Jorah cured, he saw at once that Samwell had treated him, and set Samwell to copying old manuscripts. At the Conclave Ebrose and the other archmaesters doubted Bran Stark’s letter about the army of the dead. Ebrose has since finished a history of the wars that followed King Robert’s death, and Samwell helped him with its title.',
+      },
+      status: [
+        { episode: 73, chapter: 344, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Cittadella', en: 'The Citadel' },
+        },
+      ],
+    },
+    // #2655 end.
   },
   entries: [
     // #2647: King's Landing. Each record is the show's alone, and chapter
@@ -193,6 +226,34 @@ export const season8: ThronesSaga = {
       visual: { art: 'martha', tint: 'teal' },
     },
     // #2651 end.
+    // #2655: the aftermath. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-8-aftermath.md`. Each
+    // record is the show's alone, and chapter 344 only orders it.
+    //
+    // "The Iron Throne" (episode 73): at the small council Sam says
+    // "Archmaester Ebrose's history of the wars following the death of King
+    // Robert" (Game of Thrones Wiki, "A Song of Ice and Fire (Ebrose)", the
+    // line its Dialogue quotes from the episode). The episode's synopsis
+    // names him in narration only. He is first seen, unnamed, at the Citadel
+    // in "Dragonstone" (61), a floor; no line read from 60 to 72 says his
+    // name (the Oldtown inventory, #2564). The books only speak of an
+    // Archmaester Ebrose (Game of Thrones Wiki, Ebrose, "In the books"), so
+    // they give him no side of his own. Italian: the name is kept, as Italian Wikipedia writes it
+    // ("Arcimaestro Ebrose"). Yellow, the Order's gold, as Weyland's (#2565).
+    {
+      id: 'ebrose',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 73,
+      revealedAtChapter: 344,
+      name: { it: 'Ebrose', en: 'Ebrose' },
+      summary: {
+        it: 'Un arcimaestro della Cittadella, autore di una storia delle guerre seguite alla morte di re Robert.',
+        en: 'An archmaester of the Citadel, the author of a history of the wars after King Robert’s death.',
+      },
+      visual: { art: 'ebrose', tint: 'yellow' },
+    },
+    // #2655 end.
   ],
 }
 

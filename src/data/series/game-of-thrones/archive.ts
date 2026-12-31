@@ -289,7 +289,7 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   ],
   // The eighth stage's cast row (#2631), added with its first record
   // (#2647). Season 8 has no chronicles (#2075), so each lead is waived in
-  // `coverage.json`'s `leadsNamed`, but Jaime, Cersei and Varys, whom a
+  // `coverage.json`'s `leadsNamed`, but Jaime, Cersei, Varys and Tyrion, whom a
   // chapter-344 story already names.
   'season-8': [
     // Winterfell before the battle (#2639): the two claimants to the throne,
@@ -310,6 +310,11 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     // return the group also tells, is Winterfell's lead (#2639).
     'varys',
     'missandei',
+    // The aftermath (#2655): the king the Dragonpit council chooses, the
+    // Hand he names, and the queen of the independent North.
+    'bran-stark',
+    'tyrion-lannister',
+    'sansa-stark',
   ],
 }
 

@@ -251,8 +251,9 @@ const PERSON: Stroke[] = [
  * `oldtown.ts` by #2565 and Sally, filed in `season-4.ts`, in
  * `riverlands.ts` by #2568. So every seventh-stage record has its own
  * drawing too. The eighth stage's road south and the fall (#2651), Martha,
- * shows `PERSON` until #2652 draws her. The houses and sworn bodies filed
- * as factions (#2024) are drawn in `factions.ts`.
+ * shows `PERSON` until #2652 draws her, and its aftermath (#2655), Ebrose,
+ * until #2656 draws him. The houses and sworn bodies filed as factions
+ * (#2024) are drawn in `factions.ts`.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -282,6 +283,8 @@ export const DRAWINGS = {
   'daenerys-targaryen': DRAGON_EGG,
   // #2651: the eighth stage's road south and the fall, until #2652 draws it.
   'martha': PERSON,
+  // #2655: the eighth stage's aftermath, until #2656 draws it.
+  'ebrose': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

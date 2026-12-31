@@ -101,7 +101,7 @@ Iron Throne" (73). Pins are in `thronesSeason8WinterfellRelationships.test.ts`.
 
 | Owner              | Snapshots  | New cards on                                                     |
 | ------------------ | ---------- | ---------------------------------------------------------------- |
-| arya-stark         | 68, 69     | the Hound (68), Gendry (68, 69, retyped at 71)                   |
+| arya-stark         | 68, 69     | the Hound (68), Gendry (68, 69)                                  |
 | bran-stark         | 68, 69     | Jaime (68, 69), Theon (69)                                       |
 | brienne-of-tarth   | 69         | Jaime                                                            |
 | daenerys-targaryen | 68, 69     | Sansa (68, 69), Sam (68), Jon, Jaime (69)                        |
@@ -127,12 +127,18 @@ Iron Throne" (73). Pins are in `thronesSeason8WinterfellRelationships.test.ts`.
   rewritten at 69, so the sweep's 68 card ends there. Grey Worm's card on
   Missandei (71) and Podrick's on Brienne (73) are the group's own cards
   reworded at the sweep's counts, with the sweep's words.
-- **Retyped cards.** Arya's and Gendry's cards on each other become "Former
-  lover" at 71, after Arya turns down his proposal; Gendry gets a 71 snapshot
-  for it. Sansa's card on Daenerys becomes "Jon’s late beloved" in the sweep's
-  73 snapshot. Jaime's card on Daenerys is typed "Daughter of the king he
-  killed", which stays true through 73. Bran's card on Theon at 70 is the Long
-  Night group's (#2697).
+- **Retyped cards.** Gendry's card on Arya becomes "Former lover" at 71, after
+  Arya turns down his proposal; Gendry gets a 71 snapshot for it. Arya's page
+  drops Gendry at 70 (below). Sansa's card on Daenerys becomes "Jon’s late
+  beloved" in the sweep's 73 snapshot. Jaime's card on Daenerys is typed
+  "Daughter of the king he killed", which stays true through 73.
+- **From 70.** Eight of these pages get the Long Night group's (#2646) snapshots
+  at 70, built on this group's pages at 69: Arya's, Bran's, Daenerys's, Jorah's,
+  Lyanna Mormont's, Samwell's, Sansa's and Theon's. For the five-card cap, the
+  Hound and Gendry leave Arya's page there; Theon and Jaime leave Sansa's; Sansa
+  and Jaime leave Daenerys's; Jaime and Lyanna Stark leave Bran's; Bran leaves
+  Samwell's; and Wyman Manderly leaves Lyanna Mormont's. Bran's card on Theon
+  and Theon's on Bran are rewritten there.
 - **Dropped cards.** A page keeps five cards, so each new card takes the place
   of an older one: Jon's cards on Theon and Rhaegar, Daenerys's on Jorah and
   Viserion, Sansa's on Petyr, Bran and Arya, Arya's on Petyr and Brienne, Bran's

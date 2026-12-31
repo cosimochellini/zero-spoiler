@@ -38028,8 +38028,8 @@ const dorne6 = {
  * (65), and Winterfell in "The Dragon and the Wolf" (67). Every fact is from
  * the Game of Thrones Wiki's pages of Samwell Tarly and Gilly and the episode
  * pages' "In Oldtown" and "At Winterfell" synopses. The archmaester who
- * treats Jorah is left unnamed: Ebrose has no record, and no line read says
- * his name (the Oldtown inventory, #2564).
+ * treats Jorah is left unnamed: no line read says his name before Sam's at
+ * 73, where #2655 files Ebrose (the Oldtown inventory, #2564).
  */
 const oldtown7 = {
   // Samwell. "Dragonstone" (61): Sam reads a book from the forbidden section
@@ -40968,8 +40968,8 @@ const beyond7 = {
       it: 'Defunto capo della Fratellanza',
     },
     summary: {
-      en: 'Beric Dondarrion, who led the Brotherhood. When Thoros dies, Sandor reminds Beric that he is on his last life. At Eastwatch Beric tells Sandor they will meet again; Sandor hopes not.',
-      it: 'Beric Dondarrion, che guidava la Fratellanza. Quando Thoros muore, Sandor ricorda a Beric che questa è la sua ultima vita. Al Forte Orientale Beric gli dice che si rivedranno; Sandor spera di no.',
+      en: 'Beric Dondarrion, who led the Brotherhood. When Thoros dies, Sandor reminds Beric that Beric is now on his last life. At Eastwatch Beric tells Sandor they will meet again; Sandor hopes not.',
+      it: 'Beric Dondarrion, che guidava la Fratellanza. Quando Thoros muore, Sandor ricorda a Beric che a Beric resta solo quell’ultima vita. Al Forte Orientale Beric gli dice che si rivedranno; Sandor spera di no.',
     },
   },
   sanTormund66: {
@@ -41435,14 +41435,6 @@ const winterfell8 = {
       it: 'Gendry, il fabbro che i fuorilegge hanno venduto a Melisandre. A Grande Inverno Arya gli ha chiesto di forgiarle un’arma, e gli ha mostrato come lancia una lama. Gendry gliel’ha portata la sera prima della battaglia, e le ha detto di essere il figlio bastardo di Robert Baratheon. Poiché potevano morire presto, Arya ha voluto sapere com’era, ed è andata a letto con lui.',
     },
   },
-  aryGendry71: {
-    character: 'gendry',
-    type: { en: 'Former lover', it: 'Ex amante' },
-    summary: {
-      en: 'Gendry, the smith the outlaws sold to Melisandre. At Winterfell Arya asked him to forge her a weapon, and showed him how she threw a blade. He brought it to her the night before the battle and told her that he was Robert Baratheon’s bastard son. Since they might soon die, Arya wanted to know what it was like, and slept with him.',
-      it: 'Gendry, il fabbro che i fuorilegge hanno venduto a Melisandre. A Grande Inverno Arya gli ha chiesto di forgiarle un’arma, e gli ha mostrato come lancia una lama. Gendry gliel’ha portata la sera prima della battaglia, e le ha detto di essere il figlio bastardo di Robert Baratheon. Poiché potevano morire presto, Arya ha voluto sapere com’era, ed è andata a letto con lui.',
-    },
-  },
   brJaime68: {
     character: 'jaime-lannister',
     type: { en: 'Man who pushed him', it: 'Uomo che l’ha spinto' },
@@ -41610,6 +41602,161 @@ const winterfell8 = {
     summary: {
       en: 'The woman he squired for. By the fire at Winterfell, when Jaime offered to knight her, Podrick gave her a nod, and Brienne knelt.',
       it: 'La donna di cui era scudiero. Davanti al fuoco a Grande Inverno, quando Jaime si è offerto di nominarla cavaliere, Podrick le ha fatto un cenno, e Brienne si è inginocchiata.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Season 8, the Long Night (#2646): the snapshots of the returning characters
+ * of the Long Night group, at "The Long Night" (70), the battle of Winterfell.
+ * The show only; chapter 344, the books' last, only orders each entry. Every
+ * fact is from the Game of Thrones Wiki's page for the episode (its synopsis
+ * and Quotes). Each card is worded to stay true through "The Iron Throne"
+ * (73), and the later season-8 snapshots of #2634 carry it.
+ */
+const longNight8 = {
+  aryNightKing70: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'He led the White Walkers, and came for Bran in the godswood of Winterfell. As he drew his sword, Arya leapt at him from behind. He caught her by the throat, but she drove the Valyrian steel dagger into his chest, and he shattered.',
+      it: 'Guidava gli Estranei, ed era venuto a prendere Bran nel parco degli dei di Grande Inverno. Mentre sguainava la spada, il Re della Notte è stato assalito alle spalle da Arya. L’ha afferrata per la gola, ma Arya ha piantato il pugnale di acciaio di Valyria nel petto del Re della Notte, che è andato in frantumi.',
+    },
+  },
+  aryBeric70: {
+    character: 'beric-dondarrion',
+    type: { en: 'Late protector', it: 'Defunto protettore' },
+    summary: {
+      en: 'Beric Dondarrion, of the Brotherhood. Fleeing the dead through Winterfell, Arya ran into Beric and the Hound, and the three fought their way to the great hall. Beric was stabbed many times saving her, and died of his wounds there.',
+      it: 'Beric Dondarrion, della Fratellanza senza vessilli. In fuga dai morti per Grande Inverno, Arya si è imbattuta in Beric e nel Mastino, e i tre si sono aperti la strada fino alla sala grande. Beric è stato trafitto più volte per salvare Arya, ed è morto lì delle ferite.',
+    },
+  },
+  aryMelisandre70: {
+    character: 'melisandre',
+    type: { en: 'Red priestess', it: 'Sacerdotessa rossa' },
+    summary: {
+      en: 'The red priestess, who once told Arya that they would meet again, and that Arya would shut many eyes, blue ones among them. In the great hall, after Beric died, Melisandre said that he had served his purpose by saving Arya, and asked what one says to the god of death. Arya answered: “Not today.”',
+      it: 'La sacerdotessa rossa, che una volta aveva detto ad Arya che si sarebbero riviste, e che Arya avrebbe chiuso molti occhi, anche azzurri. Nella sala grande, dopo la morte di Beric, Melisandre ha detto che Beric aveva compiuto il suo scopo salvando Arya, e le ha chiesto che cosa si dice al dio della morte. Arya ha risposto: “Non oggi”.',
+    },
+  },
+  arySansa70: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her elder sister, who turned the trial on Littlefinger with her. As the dead drew near the walls of Winterfell, Arya sent Sansa down to the crypts with a dragonglass dagger, and told her to stick them with the pointy end.',
+      it: 'La sorella maggiore, che con lei ha trasformato il processo in quello di Ditocorto. Quando i morti si sono avvicinati alle mura di Grande Inverno, Arya ha mandato Sansa nelle cripte con un pugnale di vetro di drago, e le ha detto di colpirli con la punta.',
+    },
+  },
+  saArya70: {
+    character: 'arya-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her younger sister, who stood with her at Littlefinger’s trial and carried out the sentence. As the dead drew near the walls, Arya sent Sansa to the crypts with a dragonglass dagger: “stick them with the pointy end”.',
+      it: 'La sorella più piccola, che l’ha affiancata al processo di Ditocorto e ha eseguito la condanna. Quando i morti si sono avvicinati alle mura, Arya ha mandato Sansa nelle cripte con un pugnale di vetro di drago, dicendole di colpirli con la punta.',
+    },
+  },
+  saTyrion70: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former husband', it: 'Ex marito' },
+    summary: {
+      en: 'Tyrion Lannister, once her husband. In the crypts, while the dead attacked Winterfell, Tyrion wondered whether they should have stayed married. Sansa answered that he was the best of her husbands, but that his loyalty to Daenerys would stand between them.',
+      it: 'Tyrion Lannister, un tempo suo marito. Nelle cripte, mentre i morti attaccavano Grande Inverno, Tyrion si è chiesto se non avrebbero fatto meglio a restare sposati. Sansa ha risposto che Tyrion era il migliore dei mariti che avesse avuto, ma che la fedeltà di Tyrion a Daenerys si sarebbe messa tra loro.',
+    },
+  },
+  brTheon70: {
+    character: 'theon-greyjoy',
+    type: { en: 'Late protector', it: 'Defunto protettore' },
+    summary: {
+      en: 'Theon Greyjoy, who once took Winterfell from him. In the godswood Theon guarded Bran against the dead and began to apologise; Bran told Theon that all he had done had brought him home. When the Night King came, Bran called Theon a good man, and Theon charged at the Night King, who killed him.',
+      it: 'Theon Greyjoy, che un tempo gli aveva tolto Grande Inverno. Nel parco degli dei Theon ha difeso Bran dai morti e ha cominciato a chiedergli scusa; Bran ha risposto che Theon era tornato a casa grazie a tutto ciò che aveva fatto. Quando è arrivato il Re della Notte, Bran ha detto a Theon che era un brav’uomo, e Theon si è lanciato contro il Re della Notte, che lo ha ucciso.',
+    },
+  },
+  brNightKing70: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'He led the White Walkers, and marked Bran in a vision. At Winterfell Bran waited for him in the godswood as bait, and through the eyes of ravens saw him riding Viserion. The Night King reached Bran and drew his sword, but Arya killed him before he could strike.',
+      it: 'Guidava gli Estranei, e in una visione ha lasciato un segno su Bran. A Grande Inverno Bran lo ha atteso come esca nel parco degli dei, e con gli occhi dei corvi lo ha visto in groppa a Viserion. Il Re della Notte ha raggiunto Bran e ha sguainato la spada, ma Arya lo ha ucciso prima che potesse colpire.',
+    },
+  },
+  brArya70: {
+    character: 'arya-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister. As the Night King drew his sword on Bran in the godswood, Arya leapt at the Night King and killed him with the Valyrian steel dagger Bran had given her.',
+      it: 'Sua sorella. Mentre il Re della Notte sguainava la spada davanti a Bran nel parco degli dei, Arya ha assalito il Re della Notte e lo ha ucciso con il pugnale di acciaio di Valyria che Bran le aveva regalato.',
+    },
+  },
+  thBran70: {
+    character: 'bran-stark',
+    type: { en: 'Eddard’s son', it: 'Figlio di Eddard' },
+    summary: {
+      en: 'Bran, from whom Theon once took Winterfell. In the godswood Theon guarded him against the dead and began to apologise, but Bran told Theon that all he had done had brought him home. When the Night King came, Bran called Theon a good man; Theon charged at the Night King, who snapped Theon’s spear and killed him with it.',
+      it: 'Bran, a cui Theon un tempo aveva tolto Grande Inverno. Nel parco degli dei Theon lo ha difeso dai morti e ha cominciato a chiedergli scusa, ma Bran ha risposto che Theon era tornato a casa grazie a tutto ciò che aveva fatto. Quando è arrivato il Re della Notte, Bran ha detto a Theon che era un brav’uomo; Theon si è lanciato contro il Re della Notte, che gli ha spezzato la lancia e lo ha ucciso con quella.',
+    },
+  },
+  joSamwell70: {
+    character: 'samwell-tarly',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The Night’s Watch brother who cut away his greyscale at the Citadel. At Winterfell Sam lent Jorah the Tarlys’ Valyrian steel sword, and when the dead attacked, Jorah saved Sam with it.',
+      it: 'Il confratello dei Guardiani della notte che gli ha asportato il morbo grigio alla Cittadella. A Grande Inverno Sam ha prestato a Jorah la spada di acciaio di Valyria dei Tarly, e quando i morti hanno attaccato, Jorah ha salvato Sam con quella spada.',
+    },
+  },
+  daeJorah70: {
+    character: 'jorah-mormont',
+    type: { en: 'Knight who died for her', it: 'Cavaliere morto per lei' },
+    summary: {
+      en: 'Her knight, who warned that the North was not safe for her. When the dead attacked Winterfell and she was thrown from Drogon among them, Jorah helped her fight them off and was mortally wounded defending her. He died in her arms.',
+      it: 'Il suo cavaliere, che l’aveva avvertita che il Nord non era sicuro per lei. Quando i morti hanno attaccato Grande Inverno e Daenerys è stata sbalzata da Drogon in mezzo a loro, Jorah l’ha aiutata a respingerli ed è stato ferito a morte difendendola. È morto tra le braccia di Daenerys.',
+    },
+  },
+  daeViserion70: {
+    character: 'viserion',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'One of the three dragons she hatched, killed beyond the Wall by the Night King, who raised him from the dead and rode him against Winterfell. Drogon brought Viserion down on the castle, and Viserion fell for good when Arya killed the Night King.',
+      it: 'Uno dei tre draghi che ha fatto schiudere, ucciso oltre la Barriera dal Re della Notte, che lo ha riportato in vita dai morti e lo ha cavalcato contro Grande Inverno. Drogon ha abbattuto Viserion sul castello, e Viserion è caduto per sempre quando Arya ha ucciso il Re della Notte.',
+    },
+  },
+  berArya70: {
+    character: 'arya-stark',
+    type: { en: 'Girl he saved', it: 'Ragazza che ha salvato' },
+    summary: {
+      en: 'Arya Stark. When the dead attacked Winterfell and the Hound, frozen by the fire, said that death could not be beaten, Beric pointed at Arya: “Tell her that.” Later, fleeing the dead through the castle, the two of them ran into her, and Beric was stabbed many times saving her. He died of his wounds in the great hall.',
+      it: 'Arya Stark. Quando i morti hanno attaccato Grande Inverno e il Mastino, paralizzato dal fuoco, ha detto che la morte non si può sconfiggere, Beric ha indicato Arya e ha detto al Mastino di dirlo a lei. Più tardi, in fuga dai morti per il castello, i due si sono imbattuti in Arya, e Beric è stato trafitto più volte per salvarla. È morto delle ferite nella sala grande.',
+    },
+  },
+  berSandor70: {
+    character: 'sandor-clegane',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The Hound. When Thoros died, Sandor reminded Beric that Beric was now on his last life. When the dead attacked Winterfell, Beric urged Sandor, frozen by the fire, to keep fighting, and the two fought beside Arya through the castle until Beric, stabbed many times, died in the great hall.',
+      it: 'Il Mastino. Alla morte di Thoros, Sandor ha ricordato a Beric che a Beric restava solo quell’ultima vita. Quando i morti hanno attaccato Grande Inverno, Beric ha spronato Sandor, paralizzato dal fuoco, a continuare a combattere, e i due hanno combattuto accanto ad Arya per il castello finché Beric, trafitto più volte, è morto nella sala grande.',
+    },
+  },
+  sanArya70: {
+    character: 'arya-stark',
+    type: { en: 'Old companion', it: 'Vecchia compagna' },
+    summary: {
+      en: 'Arya Stark, with whom he once travelled. When the dead attacked Winterfell, Sandor froze at the fire until Beric pointed to Arya, who was still fighting. Sandor went to help her, and later he, Arya and Beric fought the dead through the castle to the great hall.',
+      it: 'Arya Stark, con cui un tempo ha viaggiato. Quando i morti hanno attaccato Grande Inverno, Sandor è rimasto paralizzato dal fuoco finché Beric non gli ha indicato Arya, che combatteva ancora. Il Mastino è corso ad aiutarla, e più tardi lui, Arya e Beric hanno combattuto contro i morti per il castello, fino alla sala grande.',
+    },
+  },
+  smEdd70: {
+    character: 'eddison-tollett',
+    type: { en: 'Late sworn brother', it: 'Defunto confratello' },
+    summary: {
+      en: 'Edd, a brother of the Night’s Watch with him at Castle Black. When the dead attacked Winterfell, Sam was nearly killed in the retreat; Edd saved him, and was stabbed from behind and killed.',
+      it: 'Edd, un confratello dei Guardiani della notte con lui a Castello Nero. Quando i morti hanno attaccato Grande Inverno, Sam ha rischiato di morire nella ritirata; Edd lo ha salvato, ed è stato pugnalato alle spalle e ucciso.',
+    },
+  },
+  smJorah70: {
+    character: 'jorah-mormont',
+    type: { en: 'Man he cured', it: 'Uomo che ha guarito' },
+    summary: {
+      en: 'Jeor Mormont’s son, whose greyscale Sam cut away in secret. At Winterfell Sam lent Jorah the Tarlys’ Valyrian steel sword, and when the dead attacked, Jorah saved Sam with it. Jorah died defending Daenerys.',
+      it: 'Jorah, figlio di Jeor Mormont: Sam gli ha asportato il morbo grigio di nascosto. A Grande Inverno Sam ha prestato a Jorah la spada di acciaio di Valyria dei Tarly, e quando i morti hanno attaccato, Jorah ha salvato Sam con quella spada. Jorah è morto difendendo Daenerys.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -42286,6 +42433,21 @@ export const season1Relationships = {
         winterfell8.daeJaime69,
       ],
     },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Jorah dies
+    // defending Daenerys, and Viserion falls with the Night King.
+    // Built on the Winterfell group's (#2642) page at 69.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.daeJon69,
+        dragonstone7.daeCersei67,
+        dragonstone7.daeTyrion67,
+        longNight8.daeJorah70,
+        longNight8.daeViserion70,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
     {
       episode: 72,
@@ -42295,8 +42457,8 @@ export const season1Relationships = {
         winterfell8.daeJon69,
         dragonstone7.daeCersei72,
         dragonstone7.daeTyrion67,
-        winterfell8.daeSansa69,
-        winterfell8.daeJaime69,
+        longNight8.daeJorah70,
+        longNight8.daeViserion70,
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies in the throne
@@ -42310,8 +42472,8 @@ export const season1Relationships = {
         winterfell8.daeJon69,
         dragonstone7.daeCersei72,
         dragonstone7.daeTyrion73,
-        winterfell8.daeSansa69,
-        winterfell8.daeJaime69,
+        longNight8.daeJorah70,
+        longNight8.daeViserion70,
       ],
     },
     {
@@ -43232,6 +43394,8 @@ export const season1Relationships = {
     },
     // Season 8 (#2634), "The Long Night" (70): Jorah dies defending Daenerys;
     // his death snapshot keeps his cards, reworded to stay true through 73.
+    // The Long Night (#2646) merges in: Jorah saves Sam with the Tarly sword.
+    // Built on the Winterfell group's (#2642) page at 69.
     {
       episode: 70,
       chapter: 344,
@@ -43240,7 +43404,7 @@ export const season1Relationships = {
         dragonstone7.joDaenerys70,
         dragonstone7.joJon68,
         winterfell8.joLyanna69,
-        winterfell8.joSamwell69,
+        longNight8.joSamwell70,
         dragonstone7.joJeor66,
       ],
     },
@@ -45689,6 +45853,21 @@ export const season1Relationships = {
         north7.saBrienne66,
       ],
     },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Arya sends Sansa
+    // to the crypts, where she talks with Tyrion.
+    // Built on the Winterfell group's (#2642) page at 69.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        longNight8.saArya70,
+        longNight8.saTyrion70,
+        winterfell8.saDaenerys69,
+        north7.saJon68,
+        north7.saBrienne66,
+      ],
+    },
     // Season 8 (#2634), "The Last of the Starks" (71): Bran tells Sansa and
     // Arya whose son Jon is.
     {
@@ -45696,9 +45875,9 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
+        longNight8.saArya70,
+        longNight8.saTyrion70,
         winterfell8.saDaenerys69,
-        winterfell8.saTheon69,
-        winterfell8.saJaime69,
         north7.saJon71,
         north7.saBrienne66,
       ],
@@ -45710,9 +45889,9 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
+        longNight8.saArya70,
+        longNight8.saTyrion70,
         winterfell8.saDaenerys73,
-        winterfell8.saTheon69,
-        winterfell8.saJaime69,
         north7.saJon71,
         north7.saBrienne73,
       ],
@@ -46476,6 +46655,21 @@ export const season1Relationships = {
         north7.aryJon68,
       ],
     },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Arya kills the
+    // Night King, after Beric dies saving her.
+    // Built on the Winterfell group's (#2642) page at 69.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        longNight8.aryNightKing70,
+        longNight8.aryBeric70,
+        longNight8.aryMelisandre70,
+        longNight8.arySansa70,
+        north7.aryJon68,
+      ],
+    },
     // Season 8 (#2634), "The Last of the Starks" (71): Bran tells Sansa and
     // Arya whose son Jon is.
     {
@@ -46483,10 +46677,10 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        north7.arySansa67,
-        north7.aryBran64,
-        winterfell8.arySandor68,
-        winterfell8.aryGendry71,
+        longNight8.aryNightKing70,
+        longNight8.aryBeric70,
+        longNight8.aryMelisandre70,
+        longNight8.arySansa70,
         north7.aryJon71,
       ],
     },
@@ -46940,6 +47134,21 @@ export const season1Relationships = {
         north7.brSamwell67,
         north7.brLyanna67,
         north7.brJon67,
+      ],
+    },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Theon guards Bran
+    // in the godswood, and Arya kills the Night King.
+    // Built on the Winterfell group's (#2642) page at 69.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        longNight8.brTheon70,
+        longNight8.brNightKing70,
+        longNight8.brArya70,
+        north7.brJon67,
+        north7.brSamwell67,
       ],
     },
   ],
@@ -47841,6 +48050,21 @@ export const season1Relationships = {
         dragonstone7.thEuron68,
         winterfell8.thSansa69,
         winterfell8.thBran69,
+      ],
+    },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Theon dies
+    // defending Bran; his death snapshot keeps his cards true through 73.
+    // Built on the Winterfell group's (#2642) page at 69.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        longNight8.thBran70,
+        dragonstone7.thJon68,
+        dragonstone7.thYara68,
+        dragonstone7.thEuron68,
+        winterfell8.thSansa69,
       ],
     },
   ],
@@ -51452,6 +51676,21 @@ export const season1Relationships = {
         winterfell8.smJon68,
         winterfell8.smGilly69,
         winterfell8.smJorah69,
+        oldtown7.smRandyll68,
+      ],
+    },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Edd saves Sam,
+    // and Jorah saves him with the Tarly sword.
+    // Built on the Winterfell group's (#2642) page at 69.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        longNight8.smEdd70,
+        longNight8.smJorah70,
+        winterfell8.smJon68,
+        winterfell8.smGilly69,
         oldtown7.smRandyll68,
       ],
     },
@@ -58222,13 +58461,14 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "The Long Night" (70): Beric dies saving Arya.
+    // The Long Night (#2646) merges in: Sandor fights beside Arya and Beric.
     {
       episode: 70,
       chapter: 344,
       source: 'episode',
       value: [
+        longNight8.sanArya70,
         beyond7.sanGregor67,
-        beyond7.sanBrienne67,
         beyond7.sanJon68,
         beyond7.sanBeric70,
         beyond7.sanThoros66,
@@ -59890,6 +60130,20 @@ export const season1Relationships = {
         beyond7.berThoros66,
         beyond7.berJon68,
         beyond7.berSandor66,
+        beyond7.berGendry66,
+      ],
+    },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Beric dies
+    // saving Arya; his death snapshot keeps his cards true through 73.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        longNight8.berArya70,
+        longNight8.berSandor70,
+        beyond7.berThoros66,
+        beyond7.berJon68,
         beyond7.berGendry66,
       ],
     },

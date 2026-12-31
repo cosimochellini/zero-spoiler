@@ -109,3 +109,65 @@ below.
 - **Only mentioned:** the King in the North whose statue stands in the crypts
   (unidentified), Shireen (filed), and the God of Death Melisandre and Arya
   speak of.
+
+## Relationships of the returning characters (#2646)
+
+Fourteen characters filed before stage 8 get cards at "The Long Night" (70), all
+`source: 'episode'` at chapter 344, in a `longNight8` block of the module that
+first filed each: Arya, Sansa, Bran, Theon, Jorah, Daenerys, Beric, Sandor and
+Samwell in `season-1.relationships.ts`, Melisandre, Davos and Edd in
+`season-2.relationships.ts`, and Lyanna Mormont and the Night King in
+`season-6.relationships.ts`. Every fact is from the Game of Thrones Wiki's page
+for the episode (717684), its synopsis and Quotes, read through its API and
+pinned in `sources.json`; no transcript. The quotes are the synopsis's: “Not
+today”, “Tell her that” and “stick them with the pointy end”. New cards, by
+owner (a card carried from the snapshot before is not listed):
+
+| Owner      | New cards at 70                                       |
+| ---------- | ----------------------------------------------------- |
+| Arya       | the Night King, Beric, Melisandre, Sansa (the crypts) |
+| Sansa      | Arya (the crypts), Tyrion                             |
+| Bran       | Theon, the Night King, Arya                           |
+| Theon      | Bran                                                  |
+| Jorah      | Sam (the Tarly sword)                                 |
+| Daenerys   | Jorah (his death), Viserion (his fall)                |
+| Beric      | Arya, Sandor                                          |
+| Sandor     | Arya                                                  |
+| Samwell    | Edd, Jorah (the Tarly sword)                          |
+| Melisandre | Arya, Davos (dawn)                                    |
+| Davos      | Melisandre (dawn)                                     |
+| Edd        | Samwell                                               |
+| Lyanna     | the Night King (the giant)                            |
+| Night King | Arya, Bran, Theon, Viserion, Daenerys                 |
+
+- **Merged with #2634.** Jorah's, Melisandre's and Sandor's pages already had a
+  snapshot at 70 that rewords a stale card; these cards join it, and its pins
+  hold. Arya's, Sansa's, Daenerys's and Davos's later #2634 snapshots (71,
+  72, 73) carry this group's cards, with only their own card swapped.
+- **Every card holds through 73.** Theon, Jorah, Beric, Lyanna, Edd, Melisandre
+  and the Night King die at 70; their own pages tell the battle in the past, and
+  no card gives a dead person a living title (Daenerys's knight is the "Knight
+  who died for her"). Jon is no King in the North here.
+- **The giant** who kills Lyanna is no record, so her card on the Night King
+  tells it: one of his dead giants, and the Night King raising her.
+- **Left for the five-card cap at 70**, against the Winterfell group's (#2642)
+  pages at 69: Bran, Sandor and Gendry leave Arya's page; Theon and Jaime leave
+  Sansa's; Sansa and Jaime leave Daenerys's; Lyanna Stark and Jaime leave
+  Bran's; Bran leaves Samwell's; Wyman Manderly leaves Lyanna's; Tormund leaves
+  Beric's; Brienne leaves Sandor's; Stannis leaves Melisandre's; Alliser leaves
+  Edd's; the Three-Eyed Raven, Meera and Hodor leave the Night King's. Theon's
+  and Jorah's pages keep their people: Theon's card on Bran and Jorah's on Sam
+  are rewritten. Theon's page has no card on the Night King: his card on Bran
+  tells that the Night King killed him, not the Night King's own death.
+- **Merged with #2642.** The Winterfell group's 68 and 69 snapshots landed with
+  this group's at 70, so each page here starts from that group's page at 69:
+  Daenerys keeps its card on Jon, Theon its card on Sansa, Samwell its cards on
+  Jon and Gilly, Jorah its card on Lyanna Mormont, Lyanna Mormont its card on
+  Jorah, and Sansa its card on Daenerys. Bran's card on Theon and Theon's on
+  Bran were already on those pages at 69, so the test no longer counts them as
+  added.
+- **Left out**: Jon, Tyrion, Grey Worm, Brienne, Jaime and the others who live
+  through the battle get no snapshot at 70: their pages are the Winterfell
+  group's (#2642) or keep #2634's carried cards. Alys Karstark, Qhono and the
+  unnamed dead have no card. Pins are in
+  `thronesSeason8LongNightRelationships.test.ts`.

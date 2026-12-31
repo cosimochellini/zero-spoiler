@@ -1903,8 +1903,8 @@ const CARRIED: {
   through: number
 }[] = [
   { owner: 'arya-stark', person: 'jon-snow', from: 62, through: 67 },
-  { owner: 'arya-stark', person: 'sansa-stark', from: 67, through: 73 },
-  { owner: 'arya-stark', person: 'bran-stark', from: 64, through: 73 },
+  { owner: 'arya-stark', person: 'sansa-stark', from: 67, through: 69 },
+  { owner: 'arya-stark', person: 'bran-stark', from: 64, through: 69 },
   { owner: 'arya-stark', person: 'brienne-of-tarth', from: 64, through: 67 },
   { owner: 'arya-stark', person: 'petyr-baelish', from: 67, through: 67 },
   { owner: 'bran-stark', person: 'jon-snow', from: 61, through: 66 },
@@ -1912,7 +1912,7 @@ const CARRIED: {
   { owner: 'bran-stark', person: 'sansa-stark', from: 63, through: 66 },
   { owner: 'bran-stark', person: 'petyr-baelish', from: 67, through: 67 },
   { owner: 'bran-stark', person: 'samwell-tarly', from: 67, through: 73 },
-  { owner: 'bran-stark', person: 'lyanna-stark', from: 67, through: 73 },
+  { owner: 'bran-stark', person: 'lyanna-stark', from: 67, through: 69 },
   { owner: 'bran-stark', person: 'rhaegar-targaryen', from: 67, through: 68 },
   { owner: 'brienne-of-tarth', person: 'sansa-stark', from: 61, through: 65 },
   { owner: 'brienne-of-tarth', person: 'sansa-stark', from: 66, through: 72 },
@@ -1944,7 +1944,7 @@ const CARRIED: {
   { owner: 'hot-pie', person: 'thoros-of-myr', from: 61, through: 73 },
   { owner: 'lyanna-mormont', person: 'jon-snow', from: 62, through: 67 },
   { owner: 'lyanna-mormont', person: 'robett-glover', from: 61, through: 73 },
-  { owner: 'lyanna-mormont', person: 'wyman-manderly', from: 61, through: 73 },
+  { owner: 'lyanna-mormont', person: 'wyman-manderly', from: 61, through: 69 },
   { owner: 'lyanna-mormont', person: 'davos-seaworth', from: 61, through: 68 },
   { owner: 'lyanna-mormont', person: 'maege-mormont', from: 61, through: 73 },
   { owner: 'meera-reed', person: 'bran-stark', from: 64, through: 73 },

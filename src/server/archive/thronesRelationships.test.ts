@@ -1227,6 +1227,9 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   {
     group: 'Winterfell before the battle',
     issue: '#2641, #2642',
+    // Arya's, Bran's, Daenerys's, Jorah's, Lyanna Mormont's, Sam's, Sansa's and
+    // Theon's snapshots at "The Long Night" (70) are the Long Night's
+    // (#2646), built on this group's pages at 69.
     owners: [
       'arya-stark',
       'bran-stark',
@@ -1246,7 +1249,21 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'theon-greyjoy',
     ],
   },
-  { group: 'The Long Night', issue: '#2645, #2646', owners: [] },
+  {
+    group: 'The Long Night',
+    issue: '#2645, #2646',
+    // Its returning characters' snapshots at "The Long Night" (70); Jorah's,
+    // Melisandre's and Sandor's merge into #2634's there. The owners it shares
+    // with Winterfell before the battle are filed in that row.
+    owners: [
+      'beric-dondarrion',
+      'davos-seaworth',
+      'eddison-tollett',
+      'melisandre',
+      'night-king',
+      'sandor-clegane',
+    ],
+  },
   {
     group: 'King’s Landing',
     issue: '#2649, #2650',
@@ -1262,23 +1279,19 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#2634',
     owners: [
       'asha-greyjoy',
-      'beric-dondarrion',
       'bronn',
       'cersei-lannister',
-      'davos-seaworth',
       'dickon-tarly',
       'ellaria-sand',
       'euron-greyjoy',
       'gregor-clegane',
       'meera-reed',
-      'melisandre',
       'ned-umber',
       'olenna-tyrell',
       'petyr-baelish',
       'qyburn',
       'randyll-tarly',
       'robett-glover',
-      'sandor-clegane',
       'thoros-of-myr',
       'tormund',
       'tyene-sand',

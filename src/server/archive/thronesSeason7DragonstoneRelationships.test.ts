@@ -2014,8 +2014,8 @@ const CARRIED: {
   { owner: 'theon-greyjoy', person: 'euron-greyjoy', from: 67, through: 67 },
   { owner: 'melisandre', person: 'daenerys-targaryen', from: 62, through: 69 },
   { owner: 'melisandre', person: 'jon-snow', from: 62, through: 67 },
-  { owner: 'melisandre', person: 'davos-seaworth', from: 62, through: 73 },
-  { owner: 'melisandre', person: 'stannis-baratheon', from: 62, through: 73 },
+  { owner: 'melisandre', person: 'davos-seaworth', from: 62, through: 69 },
+  { owner: 'melisandre', person: 'stannis-baratheon', from: 62, through: 69 },
   { owner: 'melisandre', person: 'varys', from: 63, through: 69 },
   {
     owner: 'davos-seaworth',
@@ -2023,7 +2023,7 @@ const CARRIED: {
     from: 63,
     through: 64,
   },
-  { owner: 'davos-seaworth', person: 'melisandre', from: 63, through: 73 },
+  { owner: 'davos-seaworth', person: 'melisandre', from: 63, through: 69 },
   {
     owner: 'davos-seaworth',
     person: 'shireen-baratheon',
