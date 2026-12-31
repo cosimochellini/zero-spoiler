@@ -8,6 +8,7 @@ import {
   checkPins,
   people,
   type RelationshipPin,
+  SEASON_8_PAGES,
   typeOn,
 } from '~/test/thronesRelationships'
 
@@ -1228,16 +1229,16 @@ const CARRIED: {
     owner: 'jaime-lannister',
     person: 'tyrion-lannister',
     from: 67,
-    through: 73,
+    through: 68,
   },
   {
     owner: 'jaime-lannister',
     person: 'brienne-of-tarth',
     from: 67,
-    through: 73,
+    through: 68,
   },
-  { owner: 'jaime-lannister', person: 'euron-greyjoy', from: 67, through: 73 },
-  { owner: 'jaime-lannister', person: 'bronn', from: 67, through: 73 },
+  { owner: 'jaime-lannister', person: 'euron-greyjoy', from: 67, through: 68 },
+  { owner: 'jaime-lannister', person: 'bronn', from: 67, through: 67 },
   { owner: 'bronn', person: 'podrick-payne', from: 58, through: 66 },
   { owner: 'bronn', person: 'daenerys-targaryen', from: 64, through: 70 },
   { owner: 'bronn', person: 'jaime-lannister', from: 67, through: 73 },
@@ -1453,7 +1454,8 @@ describe.each(LOCALES)(
       'shows $owner’s season-7 cards from each snapshot to the next',
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
-          const next = steps[index + 1]?.at ?? SHOW_END + 1
+          const next =
+            steps[index + 1]?.at ?? SEASON_8_PAGES[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(

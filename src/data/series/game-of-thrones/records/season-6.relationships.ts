@@ -1855,6 +1855,26 @@ const north7 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 8, Winterfell before the battle (#2642): the season-8 snapshots of
+ * the group's returning characters, from "Winterfell" (68) and "A Knight of
+ * the Seven Kingdoms" (69). The show only; chapter 344, the books' last, only
+ * orders each entry. Every fact is from the Game of Thrones Wiki's synopses of
+ * the two episodes; the inventory is
+ * docs/content-provenance/game-of-thrones-season-8-winterfell.md. Each card is
+ * worded to stay true through "The Iron Throne" (73).
+ */
+const winterfell8 = {
+  lyJorah69: {
+    character: 'jorah-mormont',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Jorah Mormont, her cousin. Before the battle he urged Lyanna to stay in the crypts, as the future of their house. She refused: she would fight with the rest.',
+      it: 'Jorah Mormont, suo cugino. Prima della battaglia Jorah ha esortato Lyanna a restare nelle cripte, perché era il futuro della loro casata. Lei ha rifiutato: avrebbe combattuto con gli altri.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season6Relationships = {
   // King's Landing (#1963). The show: "The Red Woman" (51), her gate, to
   // "The Winds of Winter" (60). The books: Cersei I (326), her gate, and
@@ -2592,6 +2612,20 @@ export const season6Relationships = {
         north7.lyRobett61,
         north.lyWyman60,
         north.lyDavos57,
+        north.lyMaege57,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Lyanna refuses
+    // Jorah’s counsel to stay in the crypts.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.lyJorah69,
+        north7.lyJon68,
+        north7.lyRobett61,
+        north.lyWyman60,
         north.lyMaege57,
       ],
     },

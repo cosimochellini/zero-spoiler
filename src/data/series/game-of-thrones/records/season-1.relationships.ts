@@ -39317,14 +39317,6 @@ const north7 = {
       it: 'La donna di cui è scudiero, che lo porta con sé ad Approdo del Re per l’incontro alla Fossa del Drago.',
     },
   },
-  podBrienne73: {
-    character: 'brienne-of-tarth',
-    type: { en: 'Lady he squired for', it: 'Lady di cui era scudiero' },
-    summary: {
-      en: 'The woman he squired for, who brings him to King’s Landing for the meeting at the Dragonpit.',
-      it: 'La donna di cui era scudiero, che lo porta con sé ad Approdo del Re per l’incontro alla Fossa del Drago.',
-    },
-  },
   podBronn67: {
     character: 'bronn',
     type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
@@ -41297,6 +41289,304 @@ const beyond7 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 8, Winterfell before the battle (#2642): the season-8 snapshots of
+ * the group's returning characters, from "Winterfell" (68) and "A Knight of
+ * the Seven Kingdoms" (69). The show only; chapter 344, the books' last, only
+ * orders each entry. Every fact is from the Game of Thrones Wiki's synopses of
+ * the two episodes; the inventory is
+ * docs/content-provenance/game-of-thrones-season-8-winterfell.md. Each card is
+ * worded to stay true through "The Iron Throne" (73).
+ */
+const winterfell8 = {
+  jnSamwell68: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend from the Night’s Watch. At Winterfell Sam found Jon in the crypts and told him that Jon was the son of Lyanna Stark and Rhaegar Targaryen, and the true heir to the Iron Throne. Jon would not believe that Eddard had lied to him.',
+      it: 'Il suo amico dei Guardiani della notte. A Grande Inverno Sam ha raggiunto Jon nelle cripte e gli ha rivelato che Jon era figlio di Lyanna Stark e di Rhaegar Targaryen, e il vero erede del Trono di Spade. Jon non voleva credere che Eddard gli avesse mentito.',
+    },
+  },
+  jnArya68: {
+    character: 'arya-stark',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'Raised as his half-sister. In the godswood at Winterfell Arya surprised Jon and asked how he had survived a knife in the heart. They embraced, and she showed him that she still had the sword he gave her. When Jon complained of Sansa, Arya defended her sister, and told him not to forget that he was family too.',
+      it: 'Cresciuta come sua sorellastra. Nel parco degli dei di Grande Inverno Arya ha sorpreso Jon e gli ha chiesto come fosse sopravvissuto a una coltellata al cuore. Si sono abbracciati, e Arya gli ha mostrato di avere ancora la spada che lui le aveva regalato. Quando Jon si è lamentato di Sansa, Arya ha difeso la sorella, e gli ha detto di non dimenticare che anche lui era della famiglia.',
+    },
+  },
+  jnLyanna69: {
+    character: 'lyanna-stark',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Eddard Stark’s sister. At Winterfell Sam told Jon that she was his mother, and that she had married Rhaegar Targaryen in secret. In the crypts, before her statue, Jon told Daenerys the truth of his birth.',
+      it: 'La sorella di Eddard Stark. A Grande Inverno Sam ha rivelato a Jon che Lyanna era sua madre, e che aveva sposato in segreto Rhaegar Targaryen. Nelle cripte, davanti alla statua di Lyanna, Jon ha raccontato a Daenerys la verità sulla propria nascita.',
+    },
+  },
+  daeSansa68: {
+    character: 'sansa-stark',
+    type: { en: 'Jon’s sister', it: 'Sorella di Jon' },
+    summary: {
+      en: 'Sansa Stark, who welcomed her to Winterfell. In the great hall Sansa asked how the North was to feed the Dothraki, the Unsullied and two dragons. Daenerys told Jon that Sansa did not like her.',
+      it: 'Sansa Stark, che l’ha accolta a Grande Inverno. Nella sala grande Sansa ha chiesto come avrebbe fatto il Nord a sfamare i dothraki, gli Immacolati e due draghi. Daenerys ha detto a Jon di non piacere a Sansa.',
+    },
+  },
+  daeSamwell68: {
+    character: 'samwell-tarly',
+    type: { en: 'Jon’s friend', it: 'Amico di Jon' },
+    summary: {
+      en: 'Jon’s friend, who cured Jorah of greyscale. In the library at Winterfell Daenerys thanked him, then told him that she had executed Randyll and Dickon, his father and brother, when they would not bend the knee. Sam left in tears.',
+      it: 'L’amico di Jon, che ha guarito Jorah dal morbo grigio. Nella biblioteca di Grande Inverno Daenerys lo ha ringraziato, poi gli ha detto di aver giustiziato Randyll e Dickon, il padre e il fratello di Sam, che non si erano inginocchiati. Sam se n’è andato in lacrime.',
+    },
+  },
+  daeJon69: {
+    character: 'jon-snow',
+    type: { en: 'Lover and nephew', it: 'Amante e nipote' },
+    summary: {
+      en: 'Jon Snow, who pledged himself to her. At Winterfell she had him ride her dragon Rhaegal. In the crypts Jon told her that his parents were Lyanna Stark and Daenerys’s brother Rhaegar, wed in secret. Daenerys saw that this made him the last male heir of the Targaryens.',
+      it: 'Jon Snow, che si è schierato con lei. A Grande Inverno Daenerys gli ha fatto cavalcare il suo drago Rhaegal. Nelle cripte Jon le ha rivelato di essere figlio di Lyanna Stark e di Rhaegar, il fratello di Daenerys, sposati in segreto. Daenerys ha capito che questo faceva di Jon l’ultimo erede maschio dei Targaryen.',
+    },
+  },
+  daeJaime69: {
+    character: 'jaime-lannister',
+    type: { en: 'Her father’s killer', it: 'Assassino di suo padre' },
+    summary: {
+      en: 'Cersei’s brother, who killed her father. He came to Winterfell alone and told her that Cersei had never meant to send her army north. Daenerys doubted him, but Brienne vouched for him, Jon said they needed every man, and Daenerys let him stay.',
+      it: 'Il fratello di Cersei, che ha ucciso il padre di Daenerys. È arrivato da solo a Grande Inverno e le ha detto che Cersei non aveva mai avuto intenzione di mandare l’esercito a nord. Daenerys dubitava di lui, ma Brienne ha garantito per Jaime, Jon ha detto che serviva ogni uomo, e Daenerys lo ha lasciato restare.',
+    },
+  },
+  daeSansa69: {
+    character: 'sansa-stark',
+    type: { en: 'Jon’s cousin', it: 'Cugina di Jon' },
+    summary: {
+      en: 'Sansa Stark, who welcomed her to Winterfell warily. In the library Daenerys told Sansa that she had come north because she loved Jon, and the two laughed together. Then Sansa asked what would become of the North once Daenerys took the Iron Throne.',
+      it: 'Sansa Stark, che l’ha accolta a Grande Inverno con diffidenza. In biblioteca Daenerys le ha detto di essere venuta a nord perché amava Jon, e le due hanno riso insieme. Poi Sansa le ha chiesto che ne sarebbe stato del Nord, una volta che Daenerys avesse preso il Trono di Spade.',
+    },
+  },
+  saDaenerys68: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Jon’s beloved', it: 'Amata di Jon' },
+    summary: {
+      en: 'Daenerys Targaryen, who came to Winterfell with Jon, bringing armies and dragons. Sansa welcomed her, then asked how the North was to feed them all. Sansa shared Lord Glover’s anger that Jon had bent the knee, and asked him whether he had done it for the North or for love.',
+      it: 'Daenerys Targaryen, che è arrivata a Grande Inverno con Jon, portando eserciti e draghi. Sansa l’ha accolta, poi ha chiesto come avrebbe fatto il Nord a sfamarli tutti. Sansa condivideva la rabbia di lord Glover perché Jon aveva piegato il ginocchio, e gli ha chiesto se lo aveva fatto per il Nord o per amore.',
+    },
+  },
+  saTyrion68: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former husband', it: 'Ex marito' },
+    summary: {
+      en: 'Her former husband, who came north with Daenerys. At Winterfell they met for the first time since Joffrey’s wedding. Sansa told him that she had once thought him the cleverest man she knew, but that he was a fool to trust Cersei.',
+      it: 'Il suo ex marito, arrivato a nord con Daenerys. A Grande Inverno si sono rivisti per la prima volta dalle nozze di Joffrey. Sansa gli ha detto che un tempo lo considerava l’uomo più intelligente che avesse conosciuto, ma che era uno sciocco a fidarsi di Cersei.',
+    },
+  },
+  saDaenerys69: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Jon’s beloved', it: 'Amata di Jon' },
+    summary: {
+      en: 'Daenerys Targaryen. In the library Daenerys told Sansa that she had come north because she loved Jon, and the two laughed together. Then Sansa asked what would become of the North once Daenerys took the Iron Throne, and Theon’s arrival cut the talk short.',
+      it: 'Daenerys Targaryen. In biblioteca Daenerys le ha detto di essere venuta a nord perché amava Jon, e le due hanno riso insieme. Poi Sansa le ha chiesto che ne sarebbe stato del Nord una volta che Daenerys avesse preso il Trono di Spade, e l’arrivo di Theon ha interrotto il discorso.',
+    },
+  },
+  saTheon69: {
+    character: 'theon-greyjoy',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Theon, who once saved her from Ramsay. He came back to Winterfell with a band of ironborn to defend the castle, if Sansa would have him, and she embraced him. Before the battle the two ate together in the courtyard.',
+      it: 'Theon, che un tempo l’ha salvata da Ramsay. È tornato a Grande Inverno con un gruppo di uomini di ferro per difendere il castello, se Sansa lo avesse voluto, e lei lo ha abbracciato. Prima della battaglia i due hanno mangiato insieme nel cortile.',
+    },
+  },
+  saJaime69: {
+    character: 'jaime-lannister',
+    type: { en: 'Former enemy', it: 'Ex nemico' },
+    summary: {
+      en: 'Jaime Lannister, who came to Winterfell to fight the dead. At first Sansa sided with Daenerys against him: Jaime had attacked her father in the streets of King’s Landing. Brienne said that Jaime had sent her to find Sansa, and Sansa agreed to let him stay.',
+      it: 'Jaime Lannister, arrivato a Grande Inverno per combattere i morti. All’inizio Sansa si è schierata con Daenerys contro di lui: Jaime aveva aggredito il padre di Sansa per le strade di Approdo del Re. Brienne ha raccontato che era stato Jaime a mandarla a cercare Sansa, e Sansa ha accettato che Jaime restasse.',
+    },
+  },
+  arySandor68: {
+    character: 'sandor-clegane',
+    type: { en: 'Man she left to die', it: 'Uomo lasciato a morire' },
+    summary: {
+      en: 'The Hound, who rode north with Jon. At Winterfell the two met again in the forge. Sandor reminded her that she had left him to die; Arya answered that she had robbed him first, and he went off on good terms.',
+      it: 'Il Mastino, arrivato a nord con Jon. A Grande Inverno i due si sono ritrovati nella forgia. Sandor le ha ricordato di averlo lasciato a morire; Arya ha risposto che prima lo aveva derubato, e lui se n’è andato in buoni rapporti.',
+    },
+  },
+  aryGendry68: {
+    character: 'gendry',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'The smith the outlaws sold to Melisandre years ago. At Winterfell Arya found him in the forge, where he had just made a dragonglass axe for the Hound, and told him that it was good to see him.',
+      it: 'Il fabbro che anni fa i fuorilegge hanno venduto a Melisandre. A Grande Inverno Arya lo ha trovato nella forgia, dove aveva appena finito un’ascia di vetro di drago per il Mastino, e gli ha detto che era bello rivederlo.',
+    },
+  },
+  aryGendry69: {
+    character: 'gendry',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Gendry, the smith the outlaws sold to Melisandre. At Winterfell Arya asked him to forge her a weapon, and showed him how she threw a blade. He brought it to her the night before the battle and told her that he was Robert Baratheon’s bastard son. Since they might soon die, Arya wanted to know what it was like, and slept with him.',
+      it: 'Gendry, il fabbro che i fuorilegge hanno venduto a Melisandre. A Grande Inverno Arya gli ha chiesto di forgiarle un’arma, e gli ha mostrato come lancia una lama. Gendry gliel’ha portata la sera prima della battaglia, e le ha detto di essere il figlio bastardo di Robert Baratheon. Poiché potevano morire presto, Arya ha voluto sapere com’era, ed è andata a letto con lui.',
+    },
+  },
+  brJaime68: {
+    character: 'jaime-lannister',
+    type: { en: 'Man who pushed him', it: 'Uomo che l’ha spinto' },
+    summary: {
+      en: 'Cersei’s brother, who pushed him from a tower window. At Winterfell Bran sat in the courtyard waiting for an old friend, he told Sam, until Jaime rode in and saw him there.',
+      it: 'Il fratello di Cersei, che lo ha spinto giù dalla finestra di una torre. A Grande Inverno Bran aspettava nel cortile un vecchio amico, come ha detto a Sam, finché Jaime è arrivato a cavallo e lo ha visto.',
+    },
+  },
+  brJaime69: {
+    character: 'jaime-lannister',
+    type: { en: 'Man who pushed him', it: 'Uomo che l’ha spinto' },
+    summary: {
+      en: 'Cersei’s brother, who pushed him from a tower window. In the godswood Jaime told Bran that he was sorry. Bran answered that he was not angry, and that he had kept the truth to himself so that Jaime could help them in the war.',
+      it: 'Il fratello di Cersei, che lo ha spinto giù dalla finestra di una torre. Nel parco degli dei Jaime gli ha detto che gli dispiaceva. Bran ha risposto di non essere arrabbiato, e di aver taciuto la verità perché Jaime potesse aiutarli nella guerra.',
+    },
+  },
+  brTheon69: {
+    character: 'theon-greyjoy',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'The ward Winterfell raised, who once took the castle from Bran. Back at Winterfell, Theon offered to guard Bran in the godswood with his ironborn, to atone for it.',
+      it: 'Il pupillo cresciuto a Grande Inverno, che un tempo ha tolto il castello a Bran. Tornato a Grande Inverno, Theon si è offerto di proteggere Bran nel parco degli dei con i suoi uomini di ferro, per farsi perdonare.',
+    },
+  },
+  jaiBran68: {
+    character: 'bran-stark',
+    type: {
+      en: 'Boy he threw from a tower',
+      it: 'Ragazzo gettato da lui da una torre',
+    },
+    summary: {
+      en: 'Eddard Stark’s son, whom Jaime threw from a tower window. Riding into Winterfell to fight the dead, Jaime found Bran waiting for him in the courtyard.',
+      it: 'Il figlio di Eddard Stark, che Jaime ha gettato dalla finestra di una torre. Arrivato a cavallo a Grande Inverno per combattere i morti, Jaime ha trovato Bran ad aspettarlo nel cortile.',
+    },
+  },
+  jaiBran69: {
+    character: 'bran-stark',
+    type: {
+      en: 'Boy he threw from a tower',
+      it: 'Ragazzo gettato da lui da una torre',
+    },
+    summary: {
+      en: 'Eddard Stark’s son, whom Jaime threw from a tower window. In the godswood Jaime told Bran that he was sorry. Bran said that he was someone else now, that he was not angry, and that he had kept quiet so that Jaime could help them in the war.',
+      it: 'Il figlio di Eddard Stark, che Jaime ha gettato dalla finestra di una torre. Nel parco degli dei Jaime gli ha detto che gli dispiaceva. Bran ha risposto che ora era qualcos’altro, che non era arrabbiato, e che aveva taciuto perché Jaime potesse aiutarli nella guerra.',
+    },
+  },
+  jaiDaenerys69: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Former enemy', it: 'Ex nemica' },
+    summary: {
+      en: 'Daenerys Targaryen, whose father Jaime killed. At Winterfell she put him on trial, and Jaime told her that Cersei had lied about sending her army north. Brienne vouched for him, and Daenerys let him stay and fight the dead.',
+      it: 'Daenerys Targaryen, di cui Jaime ha ucciso il padre. A Grande Inverno lo ha messo sotto processo, e Jaime le ha detto che Cersei aveva mentito sull’invio del suo esercito a nord. Brienne ha garantito per lui, e Daenerys gli ha permesso di restare a combattere i morti.',
+    },
+  },
+  jaiBrienne69: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Knight he made', it: 'Cavaliere da lui investito' },
+    summary: {
+      en: 'Brienne, who spoke for him before Daenerys: Jaime had saved her life and sent her to find Sansa. Jaime asked to serve under her command. By the fire that night he knighted her, a knight of the Seven Kingdoms.',
+      it: 'Brienne, che ha parlato in favore di Jaime davanti a Daenerys: Jaime le aveva salvato la vita e l’aveva mandata a cercare Sansa. Jaime ha chiesto di servire sotto il comando di Brienne. Quella sera, davanti al fuoco, l’ha nominata cavaliere dei Sette Regni.',
+    },
+  },
+  jaiTyrion69: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who tried to speak for him before Daenerys. In the castle grounds Tyrion learned from Jaime that Cersei really was with child. Tyrion said that Jaime had always known what Cersei was, and loved her anyway.',
+      it: 'Il fratello, che ha cercato di difenderlo davanti a Daenerys. Nel castello Tyrion ha saputo da Jaime che Cersei era davvero incinta. Tyrion ha detto che Jaime aveva sempre saputo com’era Cersei, e l’aveva amata lo stesso.',
+    },
+  },
+  smJon68: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend. Bran said that Jon must learn the truth of his birth from Sam, whom Jon trusted most. In the crypts Sam told Jon that Daenerys had executed Sam’s father and brother, and Jon defended her. Sam then told him that Jon was the son of Lyanna and Rhaegar, and the true heir to the Iron Throne.',
+      it: 'Il suo amico. Bran ha detto che Jon doveva sapere la verità sulla propria nascita da Sam, la persona di cui Jon si fidava di più. Nelle cripte Sam ha raccontato a Jon che Daenerys aveva giustiziato il padre e il fratello di Sam, e Jon l’ha difesa. Poi Sam gli ha rivelato che Jon era figlio di Lyanna e di Rhaegar, e il vero erede del Trono di Spade.',
+    },
+  },
+  smGilly69: {
+    character: 'gilly',
+    type: { en: 'Partner', it: 'Compagna' },
+    summary: {
+      en: 'Gilly, the woman he loves, who reached Winterfell with him and her son. On the night before the battle the three of them lay in bed together.',
+      it: 'Gilly, la donna che ama, arrivata a Grande Inverno con lui e con il figlio. La sera prima della battaglia i tre erano stesi a letto insieme.',
+    },
+  },
+  smJorah69: {
+    character: 'jorah-mormont',
+    type: { en: 'Man he cured', it: 'Uomo che ha guarito' },
+    summary: {
+      en: 'Jeor Mormont’s son, whose greyscale Sam cut away. Before the battle Sam gave Jorah the Tarlys’ Valyrian steel sword, in honour of Jeor, who had been more of a father to Sam than Randyll.',
+      it: 'Il figlio di Jeor Mormont, a cui Sam ha asportato il morbo grigio. Prima della battaglia Sam ha dato a Jorah la spada di acciaio di Valyria dei Tarly, in onore di Jeor, che per Sam era stato più un padre di quanto lo fosse stato Randyll.',
+    },
+  },
+  genArya68: {
+    character: 'arya-stark',
+    type: { en: 'Old friend', it: 'Vecchia amica' },
+    summary: {
+      en: 'The girl who protested when the outlaws sold him to Melisandre. At Winterfell she found him in the forge for the first time in years. Gendry was flustered at how she had grown, and Arya told him that it was good to see him.',
+      it: 'La ragazza che ha protestato quando i fuorilegge lo hanno venduto a Melisandre. A Grande Inverno Arya lo ha ritrovato nella forgia dopo anni. Gendry era imbarazzato da quanto era cresciuta, e Arya gli ha detto che era bello rivederlo.',
+    },
+  },
+  genArya69: {
+    character: 'arya-stark',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Arya Stark, who asked him to forge her a weapon and showed him how well she threw a blade. When he brought it to her, the night before the battle, he told her that he was Robert Baratheon’s bastard son, and they slept together.',
+      it: 'Arya Stark, che gli ha chiesto di forgiarle un’arma e gli ha mostrato quanto era brava a lanciare una lama. Quando Gendry gliel’ha portata, la sera prima della battaglia, le ha detto di essere il figlio bastardo di Robert Baratheon, e sono andati a letto insieme.',
+    },
+  },
+  thSansa69: {
+    character: 'sansa-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Eddard’s daughter, whom he saved from Ramsay. Theon came back to Winterfell with his ironborn to defend the castle, if Sansa would have him, and she embraced him. Before the battle they ate together in the courtyard.',
+      it: 'La figlia di Eddard, che lui ha salvato da Ramsay. Theon è tornato a Grande Inverno con i suoi uomini di ferro per difendere il castello, se Sansa lo avesse voluto, e lei lo ha abbracciato. Prima della battaglia hanno mangiato insieme nel cortile.',
+    },
+  },
+  thBran69: {
+    character: 'bran-stark',
+    type: { en: 'Eddard’s son', it: 'Figlio di Eddard' },
+    summary: {
+      en: 'Eddard’s son, whose castle Theon once took. When Bran chose to wait for the Night King in the godswood, Theon offered to guard him there with his men, to atone for taking Winterfell.',
+      it: 'Il figlio di Eddard, a cui Theon un tempo ha tolto il castello. Quando Bran ha deciso di aspettare il Re della Notte nel parco degli dei, Theon si è offerto di proteggerlo lì con i suoi uomini, per farsi perdonare la presa di Grande Inverno.',
+    },
+  },
+  joLyanna69: {
+    character: 'lyanna-mormont',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin Lyanna. Before the battle Jorah urged her to stay in the crypts with the women and children, as the future of House Mormont. She refused, and he let her choose for herself.',
+      it: 'Sua cugina Lyanna. Prima della battaglia Jorah l’ha esortata a restare nelle cripte con le donne e i bambini, perché era il futuro di Casa Mormont. Lei si è rifiutata, e lui l’ha lasciata libera di scegliere.',
+    },
+  },
+  joSamwell69: {
+    character: 'samwell-tarly',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The Night’s Watch brother who cut away his greyscale at the Citadel. Before the battle Sam gave him the Tarlys’ Valyrian steel sword, in honour of Jeor, who had been more of a father to Sam than Randyll. Jorah said he would use it in Jeor’s memory.',
+      it: 'Il confratello dei Guardiani della notte che gli ha asportato il morbo grigio alla Cittadella. Prima della battaglia Sam gli ha dato la spada di acciaio di Valyria dei Tarly, in onore di Jeor, che per Sam era stato più un padre di quanto lo fosse stato Randyll. Jorah ha detto che l’avrebbe usata in memoria di Jeor.',
+    },
+  },
+  podBrienne69: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Lady di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for. By the fire at Winterfell, when Jaime offered to knight her, Podrick gave her a nod, and Brienne knelt.',
+      it: 'La donna di cui è scudiero. Davanti al fuoco a Grande Inverno, quando Jaime si è offerto di nominarla cavaliere, Podrick le ha fatto un cenno, e Brienne si è inginocchiata.',
+    },
+  },
+  podBrienne73: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squired for', it: 'Lady di cui era scudiero' },
+    summary: {
+      en: 'The woman he squired for. By the fire at Winterfell, when Jaime offered to knight her, Podrick gave her a nod, and Brienne knelt.',
+      it: 'La donna di cui era scudiero. Davanti al fuoco a Grande Inverno, quando Jaime si è offerto di nominarla cavaliere, Podrick le ha fatto un cenno, e Brienne si è inginocchiata.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -41942,7 +42232,7 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
-    // Daenerys.
+    // Daenerys. The Winterfell group (#2642) adds Sansa and Sam.
     {
       episode: 68,
       chapter: 344,
@@ -41951,8 +42241,22 @@ export const season1Relationships = {
         dragonstone7.daeJon68,
         dragonstone7.daeCersei67,
         dragonstone7.daeTyrion67,
-        dragonstone7.daeJorah67,
-        dragonstone7.daeViserion67,
+        winterfell8.daeSansa68,
+        winterfell8.daeSamwell68,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Jaime’s trial,
+    // the talk with Sansa, and Jon’s parentage told in the crypts.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.daeJon69,
+        dragonstone7.daeCersei67,
+        dragonstone7.daeTyrion67,
+        winterfell8.daeSansa69,
+        winterfell8.daeJaime69,
       ],
     },
     // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
@@ -41961,11 +42265,11 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        dragonstone7.daeJon68,
+        winterfell8.daeJon69,
         dragonstone7.daeCersei72,
         dragonstone7.daeTyrion67,
-        dragonstone7.daeJorah67,
-        dragonstone7.daeViserion67,
+        winterfell8.daeSansa69,
+        winterfell8.daeJaime69,
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies in the throne
@@ -41976,11 +42280,11 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        dragonstone7.daeJon68,
+        winterfell8.daeJon69,
         dragonstone7.daeCersei72,
         dragonstone7.daeTyrion73,
-        dragonstone7.daeJorah67,
-        dragonstone7.daeViserion67,
+        winterfell8.daeSansa69,
+        winterfell8.daeJaime69,
       ],
     },
     {
@@ -42885,6 +43189,20 @@ export const season1Relationships = {
         dragonstone7.joSamwell63,
       ],
     },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Jorah with his
+    // cousin Lyanna, and Sam’s gift of his family’s sword.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.joDaenerys67,
+        dragonstone7.joJon68,
+        winterfell8.joLyanna69,
+        winterfell8.joSamwell69,
+        dragonstone7.joJeor66,
+      ],
+    },
     // Season 8 (#2634), "The Long Night" (70): Jorah dies defending Daenerys;
     // his death snapshot keeps his cards, reworded to stay true through 73.
     {
@@ -42894,9 +43212,9 @@ export const season1Relationships = {
       value: [
         dragonstone7.joDaenerys70,
         dragonstone7.joJon68,
-        dragonstone7.joThoros66,
+        winterfell8.joLyanna69,
+        winterfell8.joSamwell69,
         dragonstone7.joJeor66,
-        dragonstone7.joSamwell63,
       ],
     },
   ],
@@ -45316,15 +45634,30 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "Winterfell" (68): Jon comes home to Winterfell, having
-    // given up his crown to Daenerys.
+    // given up his crown to Daenerys. The Winterfell group (#2642) adds
+    // Daenerys and Tyrion.
     {
       episode: 68,
       chapter: 344,
       source: 'episode',
       value: [
-        north7.saPetyr67,
+        winterfell8.saDaenerys68,
+        winterfell8.saTyrion68,
         north7.saArya67,
-        north7.saBran67,
+        north7.saJon68,
+        north7.saBrienne66,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Jaime’s trial,
+    // the talk with Daenerys, and Theon’s return.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.saDaenerys69,
+        winterfell8.saTheon69,
+        winterfell8.saJaime69,
         north7.saJon68,
         north7.saBrienne66,
       ],
@@ -45336,9 +45669,9 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        north7.saPetyr67,
-        north7.saArya67,
-        north7.saBran67,
+        winterfell8.saDaenerys69,
+        winterfell8.saTheon69,
+        winterfell8.saJaime69,
         north7.saJon71,
         north7.saBrienne66,
       ],
@@ -45350,9 +45683,9 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        north7.saPetyr67,
-        north7.saArya67,
-        north7.saBran67,
+        winterfell8.saDaenerys69,
+        winterfell8.saTheon69,
+        winterfell8.saJaime69,
         north7.saJon71,
         north7.saBrienne73,
       ],
@@ -46089,16 +46422,30 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
-    // Daenerys.
+    // Daenerys. The Winterfell group (#2642) adds the Hound and Gendry.
     {
       episode: 68,
       chapter: 344,
       source: 'episode',
       value: [
-        north7.aryPetyr67,
         north7.arySansa67,
         north7.aryBran64,
-        north7.aryBrienne64,
+        winterfell8.arySandor68,
+        winterfell8.aryGendry68,
+        north7.aryJon68,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Arya and Gendry
+    // before the battle.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.arySansa67,
+        north7.aryBran64,
+        winterfell8.arySandor68,
+        winterfell8.aryGendry69,
         north7.aryJon68,
       ],
     },
@@ -46109,10 +46456,10 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        north7.aryPetyr67,
         north7.arySansa67,
         north7.aryBran64,
-        north7.aryBrienne64,
+        winterfell8.arySandor68,
+        winterfell8.aryGendry69,
         north7.aryJon71,
       ],
     },
@@ -46537,6 +46884,34 @@ export const season1Relationships = {
         north7.brSamwell67,
         north7.brLyanna67,
         north7.brRhaegar67,
+        north7.brJon67,
+      ],
+    },
+    // Season 8 (#2642), "Winterfell" (68): Bran waits in the courtyard until
+    // Jaime rides in.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.brJaime68,
+        north7.brSamwell67,
+        north7.brLyanna67,
+        north7.brRhaegar67,
+        north7.brJon67,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Jaime speaks
+    // with Bran in the godswood, and Theon offers to guard him.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.brJaime69,
+        winterfell8.brTheon69,
+        north7.brSamwell67,
+        north7.brLyanna67,
         north7.brJon67,
       ],
     },
@@ -47425,6 +47800,20 @@ export const season1Relationships = {
         dragonstone7.thEuron68,
         meereen6.thSansa57,
         meereen6.thDaenerys59,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Theon comes back
+    // to Winterfell and offers to guard Bran.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.thJon68,
+        dragonstone7.thYara68,
+        dragonstone7.thEuron68,
+        winterfell8.thSansa69,
+        winterfell8.thBran69,
       ],
     },
   ],
@@ -49809,17 +50198,45 @@ export const season1Relationships = {
         north7.jnRhaegar67,
       ],
     },
+    // Season 8 (#2642), "Winterfell" (68): Sam tells Jon whose son he is, after
+    // Arya finds him in the godswood.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.jnSamwell68,
+        winterfell8.jnArya68,
+        dragonstone7.jnDaenerys67,
+        dragonstone7.jnCersei67,
+        north7.jnLyanna67,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Jon tells
+    // Daenerys the truth of his birth, by his mother’s statue.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.jnSamwell68,
+        winterfell8.jnArya68,
+        dragonstone7.jnDaenerys67,
+        dragonstone7.jnCersei67,
+        winterfell8.jnLyanna69,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
     {
       episode: 72,
       chapter: 344,
       source: 'episode',
       value: [
+        winterfell8.jnSamwell68,
+        winterfell8.jnArya68,
         dragonstone7.jnDaenerys67,
         dragonstone7.jnCersei72,
-        dragonstone7.jnTheon67,
-        north7.jnLyanna67,
-        north7.jnRhaegar67,
+        winterfell8.jnLyanna69,
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies in the throne
@@ -49829,11 +50246,11 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
+        winterfell8.jnSamwell68,
+        winterfell8.jnArya68,
         dragonstone7.jnDaenerys73,
         dragonstone7.jnCersei72,
-        dragonstone7.jnTheon67,
-        north7.jnLyanna67,
-        north7.jnRhaegar67,
+        winterfell8.jnLyanna69,
       ],
     },
     {
@@ -50983,16 +51400,31 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "Winterfell" (68): Daenerys tells Sam that she executed
-    // his father and brother.
+    // his father and brother. The Winterfell group (#2642) adds Sam’s talk with
+    // Jon in the crypts.
     {
       episode: 68,
       chapter: 344,
       source: 'episode',
       value: [
         oldtown7.smBran67,
-        oldtown7.smJon67,
+        winterfell8.smJon68,
         oldtown7.smGilly67,
         oldtown7.smJorah63,
+        oldtown7.smRandyll68,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Sam gives Jorah
+    // his family’s sword, and lies with Gilly and her son.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.smBran67,
+        winterfell8.smJon68,
+        winterfell8.smGilly69,
+        winterfell8.smJorah69,
         oldtown7.smRandyll68,
       ],
     },
@@ -54164,6 +54596,34 @@ export const season1Relationships = {
         kingsLanding7.jaiBronn67,
       ],
     },
+    // Season 8 (#2642), "Winterfell" (68): Jaime rides into Winterfell and sees
+    // Bran.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.jaiCersei67,
+        winterfell8.jaiBran68,
+        kingsLanding7.jaiTyrion67,
+        kingsLanding7.jaiBrienne67,
+        kingsLanding7.jaiEuron67,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Jaime’s trial,
+    // Bran in the godswood, Tyrion, and the knighting of Brienne.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.jaiCersei67,
+        winterfell8.jaiDaenerys69,
+        winterfell8.jaiBrienne69,
+        winterfell8.jaiBran69,
+        winterfell8.jaiTyrion69,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Jaime dies with Cersei; his death
     // snapshot keeps his cards, reworded to stay true through 73.
     {
@@ -54172,10 +54632,10 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         kingsLanding7.jaiCersei72,
-        kingsLanding7.jaiTyrion67,
-        kingsLanding7.jaiBrienne67,
-        kingsLanding7.jaiEuron67,
-        kingsLanding7.jaiBronn67,
+        winterfell8.jaiDaenerys69,
+        winterfell8.jaiBrienne69,
+        winterfell8.jaiBran69,
+        winterfell8.jaiTyrion69,
       ],
     },
   ],
@@ -58116,17 +58576,31 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
-    // Daenerys.
+    // Daenerys. The Winterfell group (#2642) adds Arya.
     {
       episode: 68,
       chapter: 344,
       source: 'episode',
       value: [
+        winterfell8.genArya68,
         beyond7.genJon68,
         beyond7.genDavos66,
         beyond7.genTormund66,
         beyond7.genSandor66,
-        beyond7.genBeric66,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Arya and Gendry
+    // before the battle.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.genArya69,
+        beyond7.genJon68,
+        beyond7.genDavos66,
+        beyond7.genTormund66,
+        beyond7.genSandor66,
       ],
     },
     {
@@ -60299,6 +60773,20 @@ export const season1Relationships = {
         north7.podTormund61,
       ],
     },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Podrick nods to
+    // Brienne before Jaime knights her.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.podBrienne69,
+        north7.podBronn68,
+        north7.podTyrion67,
+        riverlands6.podSansa58,
+        north7.podTormund61,
+      ],
+    },
     // Season 8 (#2634), "The Iron Throne" (73): Tyrion is no longer Daenerys’s
     // Hand, Podrick is a knight and Brienne leads Bran’s Kingsguard.
     {
@@ -60306,7 +60794,7 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        north7.podBrienne73,
+        winterfell8.podBrienne73,
         north7.podBronn68,
         north7.podTyrion73,
         north7.podSansa73,

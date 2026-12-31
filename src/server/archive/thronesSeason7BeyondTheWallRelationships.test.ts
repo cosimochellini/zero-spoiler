@@ -8,6 +8,7 @@ import {
   checkPins,
   people,
   type RelationshipPin,
+  SEASON_8_PAGES,
   typeOn,
 } from '~/test/thronesRelationships'
 
@@ -907,7 +908,7 @@ const CARRIED: {
   { owner: 'gendry', person: 'davos-seaworth', from: 66, through: 73 },
   { owner: 'gendry', person: 'tormund', from: 66, through: 73 },
   { owner: 'gendry', person: 'sandor-clegane', from: 66, through: 73 },
-  { owner: 'gendry', person: 'beric-dondarrion', from: 66, through: 73 },
+  { owner: 'gendry', person: 'beric-dondarrion', from: 66, through: 67 },
   { owner: 'benjen-stark', person: 'eddard-stark', from: 9, through: 73 },
   { owner: 'benjen-stark', person: 'three-eyed-crow', from: 56, through: 73 },
   { owner: 'benjen-stark', person: 'meera-reed', from: 60, through: 65 },
@@ -1029,7 +1030,8 @@ describe.each(LOCALES)(
       'shows $owner’s season-7 cards from each snapshot to the next',
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
-          const next = steps[index + 1]?.at ?? SHOW_END + 1
+          const next =
+            steps[index + 1]?.at ?? SEASON_8_PAGES[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(

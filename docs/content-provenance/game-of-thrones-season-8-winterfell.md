@@ -90,6 +90,49 @@ episode, show only.
   Young Griff's claim, and the stage-7 group left the name out of every text.
   Whether `jon-snow` takes it is #2633's call.
 
+## Returning characters' relationships (#2642)
+
+Sixteen returning owners get season-8 snapshots at "Winterfell" (68) and "A
+Knight of the Seven Kingdoms" (69), in the `winterfell8` block of the module
+that first filed each one (`season-1`, `season-2`, `season-3` and
+`season-6.relationships.ts`). Each card is the show's alone, gated at the
+episode whose synopsis tells the scene, and worded to stay true through "The
+Iron Throne" (73). Pins are in `thronesSeason8WinterfellRelationships.test.ts`.
+
+| Owner              | Snapshots | New cards on                                      |
+| ------------------ | --------- | ------------------------------------------------- |
+| arya-stark         | 68, 69    | the Hound (68), Gendry (68, 69)                   |
+| bran-stark         | 68, 69    | Jaime (68, 69), Theon (69)                        |
+| brienne-of-tarth   | 69        | Jaime                                             |
+| daenerys-targaryen | 68, 69    | Sansa (68, 69), Sam (68), Jon, Jaime (69)         |
+| gendry             | 68, 69    | Arya (68, 69)                                     |
+| gilly              | 69        | Sam                                               |
+| grey-worm          | 69, 71    | Missandei (69, and the sweep's rewording at 71)   |
+| jaime-lannister    | 68, 69    | Bran (68, 69), Daenerys, Brienne, Tyrion (69)     |
+| jon-snow           | 68, 69    | Sam, Arya (68), Lyanna Stark (69)                 |
+| jorah-mormont      | 69        | Lyanna Mormont, Sam                               |
+| lyanna-mormont     | 69        | Jorah                                             |
+| missandei          | 69        | Grey Worm                                         |
+| podrick-payne      | 69, 73    | Brienne (69, and the sweep's rewording at 73)     |
+| samwell-tarly      | 68, 69    | Jon (68), Gilly, Jorah (69)                       |
+| sansa-stark        | 68, 69    | Daenerys (68, 69), Tyrion (68), Theon, Jaime (69) |
+| theon-greyjoy      | 69        | Sansa, Bran                                       |
+
+- **Owner rulings (#2631).** Jon is no longer King in the North from 68, and no
+  card gives him the name Aegon. Gilly is Sam's partner, "compagna" in Italian,
+  never "amante".
+- **The sweep's snapshots (#2634).** Where a sweep snapshot is filed at 68, the
+  group's cards are merged into it; every later sweep snapshot copies the
+  group's page with its own stale card swapped. Daenerys's card on Jon is
+  rewritten at 69, so the sweep's 68 card ends there. Grey Worm's card on
+  Missandei (71) and Podrick's on Brienne (73) are the group's own cards
+  reworded at the sweep's counts, with the sweep's words.
+- **Dropped cards.** A page keeps five cards, so each new card takes the place
+  of an older one: Jon's cards on Theon and Rhaegar, Daenerys's on Jorah and
+  Viserion, Sansa's on Petyr, Bran and Arya, Arya's on Petyr and Brienne, Bran's
+  on Petyr and Rhaegar, Jaime's on Bronn and Euron, Gendry's on Beric, Theon's
+  on Daenerys, Jorah's on Thoros, and Lyanna Mormont's on Davos.
+
 ## Omitted
 
 - **Descriptors and collectives:** the winter town boy who climbs a tree to see

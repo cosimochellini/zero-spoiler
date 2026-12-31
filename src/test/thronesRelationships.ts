@@ -25,6 +25,25 @@ import { loadedSeries } from '~/test/series'
 
 const { archive } = loadedSeries('game-of-thrones')
 
+/**
+ * The first episode at which a season-8 snapshot changes who an owner's page
+ * shows. A season-7 test checks its last page up to that count, and the
+ * season-8 group's own test pins the page from there: the Winterfell group
+ * (#2642), thronesSeason8WinterfellRelationships.test.ts.
+ */
+export const SEASON_8_PAGES: Record<string, number> = {
+  'arya-stark': 68,
+  'bran-stark': 68,
+  'daenerys-targaryen': 68,
+  'gendry': 68,
+  'jaime-lannister': 68,
+  'jon-snow': 68,
+  'jorah-mormont': 69,
+  'lyanna-mormont': 69,
+  'sansa-stark': 68,
+  'theon-greyjoy': 69,
+}
+
 /** One step of an owner's page: the words new on one person's card. */
 export interface RelationshipPin {
   /** The count the step opens at, in `unit`. */

@@ -247,7 +247,7 @@ const CARRIED: {
 }[] = [
   { owner: 'samwell-tarly', person: 'gilly', from: 61, through: 64 },
   { owner: 'samwell-tarly', person: 'jon-snow', from: 61, through: 66 },
-  { owner: 'samwell-tarly', person: 'jorah-mormont', from: 63, through: 73 },
+  { owner: 'samwell-tarly', person: 'jorah-mormont', from: 63, through: 68 },
   { owner: 'samwell-tarly', person: 'randyll-tarly', from: 56, through: 64 },
   { owner: 'samwell-tarly', person: 'randyll-tarly', from: 65, through: 67 },
   { owner: 'samwell-tarly', person: 'aemon', from: 47, through: 64 },
