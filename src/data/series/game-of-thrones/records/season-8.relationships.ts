@@ -2,7 +2,8 @@ import type { Relationship, Timeline } from '~/data/types'
 
 /**
  * The relationships of the characters season 8 files (#2638), one cast group
- * per child: King's Landing (#2649). The stage is the show's alone, so every
+ * per child: King's Landing (#2649), the road south and the fall (#2653)
+ * and the aftermath (#2657). The stage is the show's alone, so every
  * snapshot is `source: 'episode'`, and its chapter, 344, the books' last site
  * chapter, only orders it (#852). A card opens no earlier than its owner, its
  * person and the fact it states, and stays true through the show's last
@@ -75,6 +76,115 @@ const kingsLanding = {
   },
 } satisfies Record<string, Relationship>
 
+const roadSouth = {
+  // Martha, "The Bells" (72), her gate. On Dragonstone one of Varys's spies
+  // tells him that Daenerys has not eaten in days; he says they will try
+  // again at supper, she adds that Daenerys's soldiers are always on alert,
+  // and he sends her back to the kitchen (the episode's "On Dragonstone").
+  // She is the girl who hid with Varys in the crypts of Winterfell in "The
+  // Long Night" (70; Game of Thrones Wiki, Martha). She is unnamed at 70, so
+  // the card waits for her gate. Varys dies at 72, so the card tells the
+  // scenes as done. The wiki's reading of a poisoning is no line read, so the
+  // card does not say it.
+  maVarys72: {
+    character: 'varys',
+    type: { en: 'Man she spied for', it: 'Uomo per cui faceva la spia' },
+    summary: {
+      en: 'Varys. During the battle against the dead, Martha hid with Varys in the crypts of Winterfell. On Dragonstone she worked in the kitchens, and told Varys that Daenerys had not eaten in days. Varys answered that they would try again at supper, and sent Martha back to the kitchen.',
+      it: 'Varys. Durante la battaglia contro i morti Martha si è nascosta con Varys nelle cripte di Grande Inverno. A Roccia del Drago Martha lavorava nelle cucine, e ha riferito a Varys che Daenerys non mangiava da giorni. Varys ha risposto che avrebbero riprovato a cena, e ha rimandato Martha in cucina.',
+    },
+  },
+  // The same scene (72): Daenerys has not eaten in days, and her soldiers
+  // are always on alert (the episode's "On Dragonstone"). She dies at 73,
+  // so the card gives her no title.
+  maDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Woman she reported on', it: 'Donna su cui riferiva' },
+    summary: {
+      en: 'Daenerys Targaryen. On Dragonstone, Martha told Varys that Daenerys had not eaten in days, and that Daenerys’s soldiers were always on alert.',
+      it: 'Daenerys Targaryen. A Roccia del Drago Martha ha riferito a Varys che Daenerys non mangiava da giorni, e che i soldati di Daenerys erano sempre all’erta.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+const aftermath = {
+  // Ebrose, "The Iron Throne" (73), his gate, where he is only spoken of.
+  // Sam helps him dissect Weyland's body ("Dragonstone", 61); against his
+  // orders Sam treats Jorah's greyscale ("Stormborn", 62); Ebrose sets Sam
+  // to copying old manuscripts ("The Queen's Justice", 63); Sam, now Grand
+  // Maester, says he helped him with the title of his history (73; Game of
+  // Thrones Wiki, Ebrose, Samwell Tarly and "A Song of Ice and Fire
+  // (Ebrose)"). Every season-7 scene is unnamed for him, so the cards wait
+  // for his gate. The book's title is left out, as on his log.
+  ebSamwell73: {
+    character: 'samwell-tarly',
+    type: {
+      en: 'Student who named his history',
+      it: 'Allievo che ha dato il titolo alla sua storia',
+    },
+    summary: {
+      en: 'Samwell Tarly. At the Citadel Sam helped Ebrose dissect Maester Weyland’s body. Against Ebrose’s orders, Sam cured Jorah Mormont’s greyscale, and Ebrose set Sam to copying old manuscripts. Sam later helped Ebrose with the title of Ebrose’s history.',
+      it: 'Samwell Tarly. Alla Cittadella Samwell ha aiutato Ebrose a sezionare il corpo del maestro Weyland. Contro gli ordini di Ebrose, Samwell ha guarito Jorah Mormont dal morbo grigio, ed Ebrose ha messo Samwell a copiare vecchi manoscritti. In seguito Samwell ha aiutato Ebrose a scegliere il titolo della storia scritta da Ebrose.',
+    },
+  },
+  // "Stormborn" (62): Ebrose judges Jorah's greyscale too advanced to treat
+  // and allows him one more night; "The Queen's Justice" (63): in the
+  // morning he finds Jorah cured and sees at once that Sam treated him
+  // (Ebrose, Jorah Mormont). Jorah dies at 70, so the card gives him no
+  // title.
+  ebJorah73: {
+    character: 'jorah-mormont',
+    type: { en: 'Patient he gave up on', it: 'Paziente dato per spacciato' },
+    summary: {
+      en: 'Jorah Mormont. Ebrose judged Jorah’s greyscale too far gone to treat. The next morning Ebrose found Jorah cured, and saw at once that Samwell Tarly had treated Jorah.',
+      it: 'Jorah Mormont. Ebrose ha giudicato il morbo grigio di Jorah troppo avanzato per essere curato. La mattina dopo Ebrose ha trovato Jorah guarito, e ha capito subito che a curare Jorah era stato Samwell Tarly.',
+    },
+  },
+  // "Eastwatch" (65): the Conclave reads Bran's message about the army of
+  // the dead and doubts it, and the archmaesters agree to send a letter to
+  // Winterfell to look into his claims (Ebrose, the episode's synopsis). Bran is king at 73, so the card
+  // names him by his father.
+  ebBran73: {
+    character: 'bran-stark',
+    type: {
+      en: 'Sender of a letter he doubted',
+      it: 'Autore di una lettera di cui ha dubitato',
+    },
+    summary: {
+      en: 'Eddard Stark’s son. At the Conclave, Ebrose and the other archmaesters doubted Bran’s letter about the army of the dead. The archmaesters agreed to send a letter to Winterfell to look into Bran’s claims.',
+      it: 'Il figlio di Eddard Stark. Al Conclave Ebrose e gli altri arcimaestri hanno dubitato della lettera di Bran sull’esercito dei morti. Gli arcimaestri hanno deciso di scrivere a Grande Inverno per verificare le parole di Bran.',
+    },
+  },
+  // "The Iron Throne" (73): at the small council Sam presents Ebrose's
+  // history of the wars after King Robert's death, and tells Tyrion he is
+  // not mentioned in it ("A Song of Ice and Fire (Ebrose)", the episode's
+  // synopsis).
+  ebTyrion73: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Man his history leaves out',
+      it: 'Uomo escluso dalla sua storia',
+    },
+    summary: {
+      en: 'Tywin Lannister’s son. At the small council, Samwell Tarly showed Tyrion Ebrose’s history of the wars that followed King Robert’s death. Samwell said that Tyrion was not mentioned in it.',
+      it: 'Il figlio di Tywin Lannister. Al concilio ristretto Samwell Tarly ha mostrato a Tyrion la storia di Ebrose sulle guerre seguite alla morte di re Robert. Samwell ha detto che nel libro Tyrion non era nominato.',
+    },
+  },
+  // "Dragonstone" (61): Sam assists Ebrose with the autopsy of Maester
+  // Weyland, and Ebrose puts the death down to drink (Ebrose, Weyland).
+  ebWeyland73: {
+    character: 'weyland',
+    type: {
+      en: 'Maester whose body he dissected',
+      it: 'Maestro di cui ha sezionato il corpo',
+    },
+    summary: {
+      en: 'A maester of the Citadel. With Samwell Tarly’s help, Ebrose dissected Weyland’s body, and judged from the liver that Weyland had drunk heavily.',
+      it: 'Un maestro della Cittadella. Con l’aiuto di Samwell Tarly, Ebrose ha sezionato il corpo di Weyland, e dal fegato ha giudicato che Weyland beveva molto.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season8Relationships = {
   // The show only: "Winterfell" (68), his gate (#2649).
   eddie: [
@@ -97,6 +207,32 @@ export const season8Relationships = {
       chapter: 344,
       source: 'episode',
       value: [kingsLanding.alArya72],
+    },
+  ],
+  // The show only: "The Bells" (72), her gate (#2653). Varys dies in the
+  // same episode, so both cards tell his scenes as done.
+  martha: [
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [roadSouth.maVarys72, roadSouth.maDaenerys72],
+    },
+  ],
+  // The show only: "The Iron Throne" (73), his gate, the show's last
+  // episode (#2657).
+  ebrose: [
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        aftermath.ebSamwell73,
+        aftermath.ebJorah73,
+        aftermath.ebBran73,
+        aftermath.ebTyrion73,
+        aftermath.ebWeyland73,
+      ],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>

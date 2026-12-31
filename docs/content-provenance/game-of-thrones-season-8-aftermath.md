@@ -60,6 +60,42 @@ also tells, are the earlier groups' leads.
   "Archmaester Ebrose" under Mentions without the {{Unnamed}} tag; if his name
   is said at 60, the gate moves to 61.
 
+## Relationships (#2657)
+
+Ebrose gets one snapshot, `source: 'episode'` at chapter 344, in
+`season-8.relationships.ts`. It opens at his gate, 73, the show's last episode,
+and tells his season-7 scenes, where he is unnamed:
+
+| Snapshot                                | Cards                                                                                                                                                                                        |
+| --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Ebrose, 73, "The Iron Throne", his gate | Samwell (Student who named his history), Jorah (Patient he gave up on), Bran (Sender of a letter he doubted), Tyrion (Man his history leaves out), Weyland (Maester whose body he dissected) |
+
+The aftermath's row of `STAGE_8_GROUPS` lists him, and
+`thronesSeason8NewcomersRelationships.test.ts` checks each card, in both
+locales, closed at 72 and open at 73, with its type, and kept off the books'
+pages.
+
+- **Samwell**: the dissection of Weyland (61), Sam curing Jorah against his
+  orders (62), the copying he sets Sam (63), and Sam's help with the history's
+  title (73; Ebrose, Samwell Tarly, "A Song of Ice and Fire (Ebrose)").
+- **Jorah**: Ebrose judges the greyscale too far gone (62), and the next morning
+  finds Jorah cured and sees that Sam treated him (63; Ebrose, Jorah Mormont).
+  Jorah dies at 70, so the card gives him no title.
+- **Bran**: the Conclave doubts his message about the army of the dead, and the
+  archmaesters agree to write to Winterfell (65; Ebrose, Eastwatch). Bran is
+  king at 73, so the card names him by his father.
+- **Tyrion**: Sam shows him the history at the small council and says he is not
+  in it (73; the episode's synopsis, "A Song of Ice and Fire (Ebrose)").
+- **Weyland**: Ebrose dissects the body with Sam and puts the death down to
+  drink (61; Ebrose, Weyland).
+- The book's title is left out of every card, as on his log.
+
+Left out:
+
+- **Daenerys** on Ebrose's page: he only speaks of her at the Conclave (65).
+- **Wolkan**: the letter to Winterfell names no maester on Ebrose's page.
+- **Returning characters' cards on Ebrose** (Samwell's, Tyrion's): #2658's.
+
 ## Other groups
 
 - **Nora** (King's Landing, #2647, pending there). Her body is among the
