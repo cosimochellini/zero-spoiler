@@ -6347,6 +6347,98 @@ const dragonstone7 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 7, Beyond the Wall (#2616): the season-7 snapshots of Tormund, a
+ * returning character of the Beyond the Wall group. The show only, from
+ * "Dragonstone" (61) to "The Dragon and the Wolf" (67); chapter 344, the
+ * books' last, only orders each entry. Every fact is from the Game of
+ * Thrones Wiki's pages of episodes 61 to 67 and the characters' own pages;
+ * the inventory is
+ * docs/content-provenance/game-of-thrones-season-7-beyond-the-wall.md.
+ */
+const beyond7 = {
+  toJon61: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, King in the North, who asks the free folk to man the castles on the Wall. He sends Tormund to Eastwatch, the castle nearest Hardhome, and Tormund agrees.',
+      it: 'Jon, Re del Nord, che chiede al popolo libero di presidiare i castelli della Barriera. Manda Tormund al Forte Orientale, il castello più vicino ad Aspra Dimora, e Tormund accetta.',
+    },
+  },
+  toBrienne61: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he admires', it: 'Donna che ammira' },
+    summary: {
+      en: 'Sansa’s sworn sword. At Winterfell Tormund flirts with her while she spars with Podrick.',
+      it: 'La spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre si allena con Podrick.',
+    },
+  },
+  toJon65: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, who comes to Eastwatch to catch a wight beyond the Wall and show it to both queens. Tormund thinks the plan is suicidal, but joins the hunt.',
+      it: 'Jon, che arriva al Forte Orientale per catturare un non morto oltre la Barriera e mostrarlo a entrambe le regine. Tormund pensa che sia un piano suicida, ma si unisce alla caccia.',
+    },
+  },
+  toJorah65: {
+    character: 'jorah-mormont',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Jorah Mormont, of Jon’s party. Learning he is Jeor’s son, Tormund says Jeor hunted the free folk; Jorah answers that the free folk did the same to the Watch.',
+      it: 'Jorah Mormont, del gruppo di Jon. Saputo che è figlio di Jeor, Tormund dice che Jeor dava la caccia al popolo libero; Jorah risponde che il popolo libero faceva lo stesso con i Guardiani della notte.',
+    },
+  },
+  toBeric65: {
+    character: 'beric-dondarrion',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The lord of the Brotherhood, whom Tormund holds in the ice cells of Eastwatch with Thoros and the Hound. Jon frees them, and they join the hunt beyond the Wall.',
+      it: 'Il lord della Fratellanza, che Tormund tiene nelle celle di ghiaccio del Forte Orientale con Thoros e il Mastino. Jon li libera, e si uniscono alla caccia oltre la Barriera.',
+    },
+  },
+  toJon66: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, who tells him beyond the Wall that Daenerys wants Jon to bend the knee. Tormund warns that pride cost Mance and the free folk too many lives.',
+      it: 'Jon, che oltre la Barriera gli racconta che Daenerys vuole che Jon pieghi il ginocchio. Tormund lo avverte che l’orgoglio è costato troppe vite a Mance e al popolo libero.',
+    },
+  },
+  toSandor66: {
+    character: 'sandor-clegane',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The Hound. Tormund asks how he got his burns, and tells him he is taken with Brienne. On the frozen lake the dead drag Tormund toward the water, and Sandor pulls him back.',
+      it: 'Il Mastino. Tormund gli chiede come si è procurato le ustioni, e gli confida di essersi invaghito di Brienne. Sul lago ghiacciato i morti trascinano Tormund verso l’acqua, e Sandor lo tira indietro.',
+    },
+  },
+  toGendry66: {
+    character: 'gendry',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Robert Baratheon’s bastard son, on the hunt for a wight. Tormund tells him how the free folk live in the cold. When Jon sends Gendry back to Eastwatch, Tormund has him leave his hammer.',
+      it: 'Il figlio bastardo di Robert Baratheon, nella caccia al non morto. Tormund gli racconta come vive il popolo libero al freddo. Quando Jon rimanda Gendry al Forte Orientale, Tormund gli fa lasciare il martello.',
+    },
+  },
+  toBeric67: {
+    character: 'beric-dondarrion',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The lord of the Brotherhood, who hunted the wight with him. On top of the Wall at Eastwatch they see the dead arrive, and Viserion, ridden by the Night King, bring down part of the Wall.',
+      it: 'Il lord della Fratellanza, che ha dato la caccia al non morto con lui. In cima alla Barriera al Forte Orientale vedono arrivare i morti, e Viserion, cavalcato dal Re della Notte, abbattere un tratto della Barriera.',
+    },
+  },
+  toNightKing67: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The leader of the White Walkers, whom Tormund saw at Hardhome. He comes to Eastwatch on the dead dragon Viserion, whose fire brings down part of the Wall. Tormund shouts for everyone to run.',
+      it: 'Il capo degli Estranei, che Tormund ha visto ad Aspra Dimora. Arriva al Forte Orientale in groppa al drago morto Viserion, il cui fuoco abbatte un tratto della Barriera. Tormund grida a tutti di scappare.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -8804,6 +8896,57 @@ export const season3Relationships = {
         wall6.toDavos59,
         wall6.toSmalljon59,
         wall6.toMance51,
+      ],
+    },
+    // Stage 7, Beyond the Wall (#2616), the show: "Dragonstone" (61),
+    // "Eastwatch" (65), "Beyond the Wall" (66), "The Dragon and the Wolf" (67).
+    // See `beyond7`.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toJon61,
+        beyond7.toBrienne61,
+        wall6.toDavos59,
+        wall6.toSmalljon59,
+        wall6.toMance51,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toJon65,
+        beyond7.toJorah65,
+        beyond7.toBeric65,
+        beyond7.toBrienne61,
+        wall6.toMance51,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toJon66,
+        beyond7.toSandor66,
+        beyond7.toGendry66,
+        beyond7.toBrienne61,
+        beyond7.toBeric65,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toBeric67,
+        beyond7.toNightKing67,
+        beyond7.toSandor66,
+        beyond7.toJon66,
+        beyond7.toBrienne61,
       ],
     },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards

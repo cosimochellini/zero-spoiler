@@ -1797,6 +1797,19 @@ const SNAPSHOTS: { at: number; owner: string; shown: string[] }[] = [
       'jojen-reed',
     ],
   },
+  // Beyond the Wall (#2616): Benjen's card turns to the past tense at his
+  // death, and the page keeps its people.
+  {
+    owner: 'meera-reed',
+    at: 66,
+    shown: [
+      'bran-stark',
+      'eddison-tollett',
+      'benjen-stark',
+      'hodor',
+      'jojen-reed',
+    ],
+  },
   {
     owner: 'lyanna-mormont',
     at: 61,
@@ -1935,7 +1948,8 @@ const CARRIED: {
   { owner: 'lyanna-mormont', person: 'maege-mormont', from: 61, through: 73 },
   { owner: 'meera-reed', person: 'bran-stark', from: 64, through: 73 },
   { owner: 'meera-reed', person: 'eddison-tollett', from: 61, through: 73 },
-  { owner: 'meera-reed', person: 'benjen-stark', from: 61, through: 73 },
+  { owner: 'meera-reed', person: 'benjen-stark', from: 61, through: 65 },
+  { owner: 'meera-reed', person: 'benjen-stark', from: 66, through: 73 },
   { owner: 'meera-reed', person: 'hodor', from: 61, through: 73 },
   { owner: 'meera-reed', person: 'jojen-reed', from: 61, through: 73 },
   { owner: 'nymeria', person: 'arya-stark', from: 62, through: 73 },
