@@ -17,7 +17,12 @@ import type {
   Visit,
 } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
-import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
+import {
+  type Gated,
+  type Medium,
+  type Source,
+  thresholdIn,
+} from '~/lib/progress/spoiler'
 import { markedIds, tokenize } from '~/lib/prose/markers'
 import { KEYED_SCENES } from '~/test/keyedScenes'
 import { expectedOf, LOADED_SERIES } from '~/test/series'
@@ -192,7 +197,7 @@ function openingOf(
  */
 function oneMediumOf(
   entry: Pick<Gated, 'source'> | undefined,
-  record: Entity,
+  record: Pick<Gated, 'source'>,
 ): Source | undefined {
   return record.source === undefined ? entry?.source : undefined
 }
@@ -222,10 +227,10 @@ interface RoleOpeningOptions {
 /**
  * Where a dated role opens, and where it must: its first step at the
  * record's gate. A record both media tell whose first step one medium alone
- * tells (#2599) opens, in each medium, at the record's gate in that
- * medium's unit.
+ * tells (#2599) opens, in each medium that tells the record, the films
+ * included, at the record's gate in that medium's unit.
  */
-function roleOpening(character: Entity, steps: RoleOpeningOptions[]): Opening {
+function roleOpening(character: Gated, steps: RoleOpeningOptions[]): Opening {
   const [first] = steps
   if (oneMediumOf(first?.gate, character) === undefined) {
     return {
@@ -241,7 +246,9 @@ function roleOpening(character: Entity, steps: RoleOpeningOptions[]): Opening {
       },
     }
   }
-  const units = ['episode', 'chapter'] as const
+  const units = (['episode', 'chapter', 'film'] as const).filter((unit) =>
+    toldIn(character, unit),
+  )
 
   return {
     opens: units.map((unit) =>
@@ -253,12 +260,12 @@ function roleOpening(character: Entity, steps: RoleOpeningOptions[]): Opening {
 
 /** A gate's number in one medium's unit. */
 function unitOf(
-  gate: Pick<Gated, 'revealedAtChapter' | 'revealedAtEpisode'> | undefined,
-  source: Source,
+  gate:
+    | Pick<Gated, 'revealedAtChapter' | 'revealedAtEpisode' | 'revealedAtFilm'>
+    | undefined,
+  unit: Medium,
 ): number | undefined {
-  return source === 'episode' ?
-      gate?.revealedAtEpisode
-    : gate?.revealedAtChapter
+  return gate === undefined ? undefined : thresholdIn(gate, unit)
 }
 
 /**
@@ -415,6 +422,33 @@ function ownedSources(archive: SeriesArchive): OwnedSources[] {
     ...(power?.bodies ?? []).flatMap((body) => bodySources(body)),
   ]
 }
+
+describe('a role each medium opens in its own words', () => {
+  const at = { revealedAtEpisode: 1, revealedAtChapter: 1 }
+
+  it.each([
+    [1, true],
+    [3, false],
+  ])('opens a film 1 record at film 1: film %i, %s', (film, opens) => {
+    const { expected, opens: found } = roleOpening(
+      { ...at, revealedAtFilm: 1 },
+      [
+        { gate: { ...at, source: 'chapter' } },
+        { gate: { ...at, source: 'episode' } },
+        {
+          gate: {
+            revealedAtEpisode: 2,
+            revealedAtChapter: 4,
+            revealedAtFilm: film,
+          },
+        },
+      ],
+    )
+
+    expect(found).toHaveLength(3)
+    expect(JSON.stringify(found) === JSON.stringify(expected)).toBe(opens)
+  })
+})
 
 describe.each(LOADED_SERIES)(
   'the dated facts of $slug',
