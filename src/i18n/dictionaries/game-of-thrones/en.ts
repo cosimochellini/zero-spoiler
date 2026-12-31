@@ -76,6 +76,9 @@ export const gameOfThronesEn = {
   'arc.back': 'All seasons',
   // The home's link to the page of the arc the reader is in (#2003).
   'home.arcLink': 'Season page',
+  // On the home and the bookmark dialog at the show's last episode; the
+  // books are not finished, so a book reader is never told this (#2662).
+  'showEnd.note': 'You have reached the end of the show.',
   'arc.notFoundTitle': 'Season not found',
   'arc.pageTitle': '{name} | {series} | Zero Spoiler',
   'arc.notFoundBody':

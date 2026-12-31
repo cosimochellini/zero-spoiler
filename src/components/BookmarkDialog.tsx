@@ -10,9 +10,11 @@ import {
 } from '~/components/bookmarkFormLoader'
 import { BookmarkSkeleton, LoadFailed } from '~/components/BookmarkSkeleton'
 import { DialogHead } from '~/components/DialogHead'
+import { ShowEndNote } from '~/components/ShowEndNote'
 import { Button } from '~/components/ui/Button'
 import { useModal } from '~/components/useModal'
 import { useT } from '~/i18n/LocaleContext'
+import { useBookmark } from '~/lib/progress/BookmarkContext'
 
 /** The one thing the dialog owes whoever opened it. */
 export interface BookmarkDialogProps {
@@ -40,6 +42,7 @@ export function BookmarkDialog({ onClose }: BookmarkDialogProps): ReactElement {
   const titleId = useId()
   const ledeId = useId()
   const t = useT()
+  const { bookmark } = useBookmark()
   // Whether "More devices?" has swapped the form for the QR code. The words
   // of that view are in the form's chunk, so it draws its own head, under the
   // same two ids.
@@ -62,6 +65,7 @@ export function BookmarkDialog({ onClose }: BookmarkDialogProps): ReactElement {
             titleId={titleId}
           />
         )}
+        {!devices && <ShowEndNote bookmark={bookmark} />}
         <FormSlot
           devices={devices}
           ledeId={ledeId}

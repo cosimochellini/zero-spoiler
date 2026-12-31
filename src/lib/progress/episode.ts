@@ -183,6 +183,24 @@ export function absoluteEpisodeOf(
   }
 }
 
+/**
+ * Whether a bookmark stands at the show's last episode: the last episode of
+ * its last season, once that season has one. A season still airing has no
+ * last episode, so no bookmark is at the end; a chapter or a film bookmark
+ * stands for no episode.
+ */
+export function atLastEpisode(
+  bookmark: Bookmark,
+  series: BookmarkSeries,
+): boolean {
+  const last = series.seasons.at(-1)?.last ?? null
+  return (
+    bookmark !== null
+    && last !== null
+    && absoluteEpisodeOf(bookmark, series) === last
+  )
+}
+
 /** The unit thresholds are read in. With no bookmark, episodes. */
 export function modeOf(bookmark: Bookmark): BookmarkMode {
   return bookmark === null ? 'episode' : bookmark.mode
