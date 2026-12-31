@@ -6348,6 +6348,148 @@ const dragonstone7 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 7, King's Landing (#2614): the season-7 snapshots of Qyburn and
+ * Ellaria, the show's alone. "Stormborn" (62): Qyburn's scorpion, and
+ * Ellaria at Daenerys's council and taken at sea by Euron. "The Queen's
+ * Justice" (63): Ellaria and her daughter in Cersei's cell, where Ellaria's
+ * page ends. "The Dragon and the Wolf" (67): Qyburn at the Dragonpit. Every
+ * fact is from the Game of Thrones Wiki's pages of those episodes and of
+ * Qyburn and Ellaria Sand, read through its API; chapter 344 only orders each
+ * entry. The inventory is
+ * docs/content-provenance/game-of-thrones-season-7-kings-landing.md.
+ */
+const kingsLanding7 = {
+  qybCersei62: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. When the lords of the Reach raised Daenerys’s dragons, Qyburn said he was working on a solution, and beneath the Red Keep he showed Cersei his scorpion: its bolt pierced the skull of the dragon Balerion.',
+      it: 'La regina che serve come Primo Cavaliere. Quando i lord dell’Altopiano hanno citato i draghi di Daenerys, Qyburn ha detto di essere al lavoro su una soluzione, e sotto la Fortezza Rossa ha mostrato a Cersei il suo scorpione: il dardo ha trapassato il teschio del drago Balerion.',
+    },
+  },
+  qybDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy queen', it: 'Regina nemica' },
+    summary: {
+      en: 'The Targaryen queen and her dragons. Qyburn’s spies told him that one of them was wounded by a spear in Meereen, proof that the dragons can be hurt, and he readied a scorpion against them.',
+      it: 'La regina Targaryen e i suoi draghi. Le spie di Qyburn gli hanno riferito che uno di loro è stato ferito da una lancia a Meereen, prova che i draghi si possono ferire, e lui ha preparato uno scorpione contro di loro.',
+    },
+  },
+  qybEllaria63: {
+    character: 'ellaria-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Myrcella’s poisoner, brought to King’s Landing in chains by Euron. Qyburn worked out the poison she used. In the cell, after Cersei kissed Tyene with it, Qyburn gagged the girl again and confirmed that she would die, though not when.',
+      it: 'L’avvelenatrice di Myrcella, portata in catene ad Approdo del Re da Euron. Qyburn ha scoperto quale veleno Ellaria aveva usato. Nella cella, dopo che Cersei ha baciato Tyene con quel veleno, Qyburn ha imbavagliato di nuovo la ragazza e ha confermato che sarebbe morta, senza poter dire quando.',
+    },
+  },
+  qybCersei67: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. Qyburn helped her arrange the meeting at the Dragonpit, told her when Daenerys’s party arrived, and went there with her.',
+      it: 'La regina che serve come Primo Cavaliere. Qyburn l’ha aiutata a organizzare l’incontro alla Fossa del Drago, le ha annunciato l’arrivo della delegazione di Daenerys, e l’ha accompagnata lì.',
+    },
+  },
+  qybJon67: {
+    character: 'jon-snow',
+    type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
+    summary: {
+      en: 'Jon Snow, whose party brought a wight to the Dragonpit. Qyburn examined its severed hand with fascination, then Jon took it and showed how fire and dragonglass destroy the dead.',
+      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Qyburn ne ha esaminato affascinato la mano mozzata, poi Jon l’ha presa e ha mostrato come il fuoco e il vetro di drago distruggono i morti.',
+    },
+  },
+  qybGregor62: {
+    character: 'gregor-clegane',
+    type: { en: 'Subject', it: 'Soggetto' },
+    summary: {
+      en: 'The Mountain, remade by Qyburn’s work into Cersei’s silent guard in her Queensguard.',
+      it: 'La Montagna, trasformata dal lavoro di Qyburn nella guardia silenziosa di Cersei nella Guardia della regina.',
+    },
+  },
+  ellDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen she backs', it: 'Regina che sostiene' },
+    summary: {
+      en: 'The Targaryen queen. At her council on Dragonstone Ellaria urged an attack on King’s Landing, but Daenerys would not lay waste to the city, and told Ellaria to respect her Hand.',
+      it: 'La regina Targaryen. Al suo consiglio a Roccia del Drago Ellaria ha chiesto di attaccare Approdo del Re, ma Daenerys non ha voluto devastare la città, e le ha detto di rispettare il suo Primo Cavaliere.',
+    },
+  },
+  ellTyrion62: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand. When Ellaria mocked his lack of stomach for war, Tyrion answered that her one deed had been to poison his niece Myrcella. She did not deny it, and said she regretted that Oberyn died fighting for him.',
+      it: 'Il Primo Cavaliere di Daenerys. Quando Ellaria lo ha deriso per la sua poca voglia di combattere, Tyrion le ha risposto che l’unica impresa di Ellaria era stata avvelenare Myrcella, la nipote di lui. Lei non lo ha negato, e ha detto di rimpiangere che Oberyn sia morto combattendo per lui.',
+    },
+  },
+  ellYara62: {
+    character: 'asha-greyjoy',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Yara Greyjoy, whose fleet was to carry Ellaria home to Dorne. The two drank and flirted aboard Yara’s ship until Euron’s fleet attacked, and both were taken.',
+      it: 'Yara Greyjoy, la cui flotta doveva riportare Ellaria a Dorne. Le due hanno bevuto e flirtato sulla nave di Yara finché la flotta di Euron non le ha attaccate, e sono state catturate entrambe.',
+    },
+  },
+  ellEuron62: {
+    character: 'euron-greyjoy',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Yara’s uncle. His fleet fell on theirs by night, and Euron killed Obara and one of her sisters. When his men overpowered Ellaria below decks, she asked for a quick death, but they took her prisoner.',
+      it: 'Lo zio di Yara. Di notte la sua flotta ha attaccato la loro, ed Euron ha ucciso Obara e una delle sorelle di lei. Quando i suoi uomini hanno sopraffatto Ellaria sottocoperta, lei ha chiesto una morte rapida, ma l’hanno fatta prigioniera.',
+    },
+  },
+  ellObara62: {
+    character: 'obara-sand',
+    type: { en: 'Oberyn’s daughter', it: 'Figlia di Oberyn' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, sailing with Ellaria on Yara’s fleet. When Euron’s men boarded, Obara fought Euron, and he killed her with her own spear.',
+      it: 'La figlia maggiore di Oberyn, in viaggio con Ellaria sulla flotta di Yara. Quando gli uomini di Euron sono saliti a bordo, Obara ha affrontato Euron, e lui l’ha uccisa con la sua stessa lancia.',
+    },
+  },
+  ellCersei63: {
+    character: 'cersei-lannister',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The queen, whose daughter Myrcella Ellaria poisoned. In the throne room Ellaria spat at her feet. In the cell, where Ellaria and her daughter were chained to opposite walls, Cersei kissed Tyene with the same poison, and said Ellaria would be kept alive to watch her die.',
+      it: 'La regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove Ellaria e la figlia erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardare morire la figlia.',
+    },
+  },
+  ellTyene63: {
+    character: 'tyene-sand',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'Her daughter by Oberyn, taken with her at sea. Cersei poisoned Tyene with a kiss and left the two chained to opposite walls of their cell, too far apart to touch.',
+      it: 'La figlia avuta da Oberyn, catturata con lei in mare. Cersei ha avvelenato Tyene con un bacio e le ha lasciate incatenate alle pareti opposte della cella, troppo lontane per toccarsi.',
+    },
+  },
+  ellEuron63: {
+    character: 'euron-greyjoy',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Yara’s uncle. His men took Ellaria at sea, and Euron paraded her through King’s Landing, pelted by the crowd, then gave her to Cersei as a gift.',
+      it: 'Lo zio di Yara. I suoi uomini hanno catturato Ellaria in mare, ed Euron l’ha fatta sfilare per Approdo del Re, bersagliata dalla folla, poi l’ha data in dono a Cersei.',
+    },
+  },
+  ellGregor63: {
+    character: 'gregor-clegane',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The Mountain, who killed Oberyn and by then guarded Cersei. Ellaria was horrified at the sight of him in the throne room. In the cell Cersei recalled how he crushed Oberyn’s skull, and said she had thought of having him crush Ellaria’s the same way.',
+      it: 'La Montagna, che ha ucciso Oberyn e allora faceva da guardia a Cersei. Nella sala del trono Ellaria è rimasta inorridita alla sua vista. Nella cella Cersei ha ricordato come lui aveva schiacciato il cranio di Oberyn, e ha detto di aver pensato di fargli schiacciare allo stesso modo quello di Ellaria.',
+    },
+  },
+  ellYara63: {
+    character: 'asha-greyjoy',
+    type: { en: 'Captured with her', it: 'Catturata con lei' },
+    summary: {
+      en: 'Yara Greyjoy, taken with her at sea and paraded with her in chains through King’s Landing.',
+      it: 'Yara Greyjoy, catturata con lei in mare e fatta sfilare con lei in catene per Approdo del Re.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 7, Beyond the Wall (#2616): the season-7 snapshots of Tormund, a
  * returning character of the Beyond the Wall group. The show only, from
  * "Dragonstone" (61) to "The Dragon and the Wolf" (67); chapter 344, the
@@ -8364,6 +8506,32 @@ export const season3Relationships = {
         dorne6.ellTrystane51,
       ],
     },
+    // Stage 7, King's Landing (#2614), the show: "Stormborn" (62) and "The
+    // Queen's Justice" (63), her last scene.
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.ellDaenerys62,
+        kingsLanding7.ellTyrion62,
+        kingsLanding7.ellYara62,
+        kingsLanding7.ellEuron62,
+        kingsLanding7.ellObara62,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.ellCersei63,
+        kingsLanding7.ellTyene63,
+        kingsLanding7.ellEuron63,
+        kingsLanding7.ellGregor63,
+        kingsLanding7.ellYara63,
+      ],
+    },
     {
       episode: 51,
       chapter: 272,
@@ -9552,6 +9720,41 @@ export const season3Relationships = {
         kingsLanding6.qybTommen60,
         kingsLanding6.qybLancel60,
         kingsLanding6.qybGregor53,
+      ],
+    },
+    // Stage 7, King's Landing (#2614), the show: "Stormborn" (62), "The
+    // Queen's Justice" (63) and "The Dragon and the Wolf" (67).
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.qybCersei62,
+        kingsLanding7.qybDaenerys62,
+        kingsLanding7.qybGregor62,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.qybEllaria63,
+        kingsLanding7.qybCersei62,
+        kingsLanding7.qybDaenerys62,
+        kingsLanding7.qybGregor62,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.qybCersei67,
+        kingsLanding7.qybJon67,
+        kingsLanding7.qybEllaria63,
+        kingsLanding7.qybDaenerys62,
+        kingsLanding7.qybGregor62,
       ],
     },
     {

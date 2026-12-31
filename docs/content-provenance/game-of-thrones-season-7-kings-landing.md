@@ -83,6 +83,82 @@ episode, show only.
   Lannister, Maron Greyjoy, Aegon I, Rhaenys, Rhaella and Aerys II Targaryen,
   and the rest of the histories in the synopses and notes.
 
+## Relationships of the returning characters (#2614)
+
+Seven characters filed before stage 7 get season-7 cards in King's Landing, all
+`source: 'episode'` at chapter 344, in the relationships file of the module that
+first filed each, in its `kingsLanding7` block: Cersei, Jaime, Bronn and the
+Mountain in `season-1.relationships.ts`, Qyburn and Ellaria in
+`season-3.relationships.ts`, and Euron in `season-5.relationships.ts`. Every
+fact is from the Game of Thrones Wiki's pages of "Dragonstone" (61), "Stormborn"
+(62), "The Queen's Justice" (63), "Eastwatch" (65) and "The Dragon and the Wolf"
+(67), and of Cersei Lannister, Jaime Lannister, Qyburn, Euron Greyjoy, Bronn,
+Ellaria Sand, Gregor Clegane and Tyene Sand, read through its API at the
+revisions pinned in `sources.json`; no transcript, and no quote. New cards, by
+owner and episode (a card carried from the snapshot before is not listed):
+
+| Owner   | Episode | New cards                                         |
+| ------- | ------- | ------------------------------------------------- |
+| Cersei  | 61      | Jaime, Euron (the suit), Tommen, Daenerys         |
+| Cersei  | 62      | Qyburn (the scorpion), Daenerys (the Reach lords) |
+| Cersei  | 63      | Euron (the gift), Ellaria, Jaime                  |
+| Cersei  | 65      | Jaime (the child), Tyrion, Olenna                 |
+| Cersei  | 67      | Jaime, Tyrion, Euron, Daenerys, Jon               |
+| Jaime   | 61      | Cersei, Euron                                     |
+| Jaime   | 63      | Cersei (on the South's snapshot)                  |
+| Jaime   | 65      | Cersei (the child), Bronn, Tyrion                 |
+| Jaime   | 67      | Cersei, Tyrion, Brienne, Euron, Bronn             |
+| Bronn   | 65      | Jaime, Tyrion                                     |
+| Bronn   | 67      | Jaime, Tyrion, Podrick                            |
+| Qyburn  | 62      | Cersei, Daenerys, the Mountain (the Queensguard)  |
+| Qyburn  | 63      | Ellaria                                           |
+| Qyburn  | 67      | Cersei, Jon                                       |
+| Euron   | 61      | Cersei, Jaime                                     |
+| Euron   | 62      | Yara, Theon, Ellaria, Obara                       |
+| Euron   | 63      | Cersei, Jaime, Ellaria, Tyene                     |
+| Euron   | 67      | Cersei, Theon, Tyrion, Daenerys, Jon              |
+| Ellaria | 62      | Daenerys, Tyrion, Yara, Euron, Obara              |
+| Ellaria | 63      | Cersei, Tyene, Euron, the Mountain, Yara          |
+| Gregor  | 61      | Cersei, Euron                                     |
+| Gregor  | 63      | Ellaria                                           |
+| Gregor  | 67      | Cersei, Sandor, Tyrion, Jaime                     |
+
+- **Cersei's pregnancy** is told first in "Eastwatch" (65), where she tells
+  Jaime. Her card on Jaime and his on her say it from 65; Tyrion sees it in 67.
+  Qyburn's page has him tell her of it, but the episode page does not, so no
+  Qyburn card says it.
+- **The hand-off from the war in the south (#2618)**: Jaime's and Bronn's
+  snapshots from 65 are this group's, and so are Jaime's cards on Cersei. Jaime
+  gets a snapshot at 61, and his season-6 card on Cersei, carried to 64, is
+  rewritten at 61 and 63 inside the South's snapshots at 62–64, which keep their
+  people. Dickon, who dies at 65, leaves both pages there. Jaime and Bronn stay
+  in the war in the south's row of `STAGE_7_GROUPS`; the King's Landing row
+  lists the other five.
+- **Ellaria's page ends at 63**, her last scene. Her cards from there are told
+  in the past: what Cersei did in the cell, not what became of Tyene, which no
+  episode shows.
+- **Tyene** is named from 63, where her show side opens (#2621), never on a 62
+  card. Her cards on her mother, Cersei and Euron agree with these.
+- **Nymeria Sand** has no show side, so Euron gets no card on her and Ellaria's
+  card on Euron calls her one of Obara's sisters.
+- **Left for the five-card cap**: Unella and the High Sparrow leave Cersei's
+  page at 61, Tommen at 63, Qyburn at 65. Walder leaves Jaime's at 61. Aeron and
+  Daenerys leave Euron's at 61, Balon at 62. Olenna, Varys, Doran and Trystane
+  leave Ellaria's at 62. The season-6 cards of Unella, Tommen and Lancel leave
+  the Mountain's at 61, and Pycelle's, Tommen's and Lancel's leave Qyburn's
+  at 62.
+- **No snapshot** in an episode that changes nothing on the owner's page: Cersei
+  at 64 (her scene there is with Tycho Nestoris, who has no record), the
+  Mountain at 62 (silent at court), Qyburn at 61, 64 and 65, and Euron at 64–66.
+  Their cards are carried.
+- **Carried into a later page**: Euron's 61 card on Cersei, his suit and the
+  gift he promised, is the fifth card of his 62 page, the night he takes it.
+  Qyburn's season-6 card on the Mountain, which put him in the Kingsguard, is
+  rewritten at 62 for Cersei's Queensguard.
+- **Left out**: Tycho Nestoris, pending, and Bernadette, omitted, get no card.
+  The order in which Cersei names Daenerys, Tyrion and Jon to the Mountain
+  differs between the pages, so the card gives no order.
+
 ## Other groups
 
 - **Dickon Tarly**, seen at Cersei's court in "Stormborn" (62) beside his

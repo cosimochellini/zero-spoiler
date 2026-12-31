@@ -39478,6 +39478,338 @@ const south7 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 7, King's Landing (#2614): the season-7 snapshots of Cersei and the
+ * Mountain, and Jaime's and Bronn's from "Eastwatch" (65), with Jaime's cards
+ * on Cersei from "Dragonstone" (61). The show only, from "Dragonstone" (61)
+ * to "The Dragon and the Wolf" (67); chapter 344, the books' last, only
+ * orders each entry. Every fact is from the Game of Thrones Wiki's pages of
+ * episodes 61 to 67 and of the owners, read through its API; the inventory is
+ * docs/content-provenance/game-of-thrones-season-7-kings-landing.md.
+ */
+const kingsLanding7 = {
+  cerJaime61: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, angry with her since Tommen’s death. Over the map of Westeros she is having painted on a floor, Jaime warns that they are losing the war and need allies, and he distrusts the one she has chosen: Euron Greyjoy.',
+      it: 'Il gemello, in collera con lei dalla morte di Tommen. Sulla mappa di Westeros che Cersei sta facendo dipingere su un pavimento, Jaime la avverte che stanno perdendo la guerra e che servono alleati, e diffida di quello che lei ha scelto: Euron Greyjoy.',
+    },
+  },
+  cerEuron61: {
+    character: 'euron-greyjoy',
+    type: { en: 'Suitor', it: 'Pretendente' },
+    summary: {
+      en: 'The new king of the Iron Islands, who brought his fleet to King’s Landing to offer an alliance and asked for her hand. She refused him for his broken oaths and his murdered brother, and he left promising to come back with a gift.',
+      it: 'Il nuovo re delle Isole di Ferro, che ha portato la sua flotta ad Approdo del Re per offrirle un’alleanza e le ha chiesto la mano. Cersei lo ha rifiutato per i giuramenti traditi e il fratello assassinato, e lui se n’è andato promettendo di tornare con un dono.',
+    },
+  },
+  cerTommen61: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her youngest son, who stepped from a window after the Great Sept burned. When Jaime asks about him, she answers that Tommen betrayed them.',
+      it: 'Il figlio minore, che si è gettato da una finestra dopo l’incendio del Grande Tempio di Baelor. Quando Jaime le chiede di Tommen, Cersei risponde che il figlio li ha traditi.',
+    },
+  },
+  cerDaenerys61: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy queen', it: 'Regina nemica' },
+    summary: {
+      en: 'The Targaryen queen, back in Westeros with Tyrion at the head of an armada. Jaime expects her to land at Dragonstone.',
+      it: 'La regina Targaryen, tornata a Westeros con Tyrion alla testa di una grande flotta. Jaime si aspetta che sbarchi a Roccia del Drago.',
+    },
+  },
+  cerQyburn62: {
+    character: 'qyburn',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Her Hand. When the lords of the Reach raised Daenerys’s dragons, Qyburn told them he was working on a solution. Beneath the Red Keep he showed Cersei a scorpion, and its bolt pierced the skull of the dragon Balerion.',
+      it: 'Il Primo Cavaliere della regina. Quando i lord dell’Altopiano hanno citato i draghi di Daenerys, Qyburn ha detto di essere al lavoro su una soluzione. Sotto la Fortezza Rossa ha mostrato a Cersei uno scorpione: il dardo ha trapassato il teschio del drago Balerion.',
+    },
+  },
+  cerDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy queen', it: 'Regina nemica' },
+    summary: {
+      en: 'The Targaryen queen, come to Westeros with Tyrion and an armada. Cersei warned the lords of the Reach that the queen’s Dothraki and Unsullied would pillage their lands, and asked them not to follow House Tyrell to her.',
+      it: 'La regina Targaryen, venuta a Westeros con Tyrion e una grande flotta. Cersei ha avvertito i lord dell’Altopiano che i dothraki e gli Immacolati della regina avrebbero saccheggiato le loro terre, e ha chiesto loro di non passare con Casa Tyrell dalla parte di Daenerys.',
+    },
+  },
+  cerEuron63: {
+    character: 'euron-greyjoy',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The king of the Iron Islands. His gift to her was Myrcella’s poisoner, Ellaria Sand, with her daughter Tyene. Cersei made him her ally and the commander of her fleet, and promised to marry him once the war was won.',
+      it: 'Il re delle Isole di Ferro. Il suo dono per lei è stato l’avvelenatrice di Myrcella, Ellaria Sand, con la figlia Tyene. Cersei ne ha fatto il suo alleato e il comandante della sua flotta, e ha promesso di sposarlo a guerra vinta.',
+    },
+  },
+  cerEllaria63: {
+    character: 'ellaria-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Myrcella’s poisoner, Oberyn’s paramour. Euron brought her to Cersei in chains with her daughter Tyene. In the cell, where mother and daughter were chained to opposite walls, Cersei kissed Tyene with the same poison, so that Ellaria would watch her daughter die.',
+      it: 'L’avvelenatrice di Myrcella, amante di Oberyn. Euron l’ha portata in catene a Cersei con la figlia Tyene. Nella cella, dove madre e figlia erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, perché Ellaria guardasse morire la figlia.',
+    },
+  },
+  cerJaime63: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, whom she named commander of her armies. She spent the night with him, and the next morning opened the door to a servant with Jaime still in her bed, not caring who knew.',
+      it: 'Il gemello, nominato da lei comandante dei suoi eserciti. Cersei ha passato la notte con lui, e la mattina dopo ha aperto la porta a una serva con Jaime ancora nel suo letto, senza curarsi di chi lo sapesse.',
+    },
+  },
+  cerJaime65: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin. Back from the lost battle, Jaime told her they could not beat Daenerys; Cersei vowed to fight on. Later she told him she was carrying his child, and that he must never betray her again.',
+      it: 'Il gemello. Tornato dalla battaglia perduta, Jaime le ha detto che non potevano battere Daenerys; Cersei ha giurato di combattere fino in fondo. Più tardi gli ha detto di aspettare un figlio da lui, e che non doveva tradirla mai più.',
+    },
+  },
+  cerTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, who serves Daenerys. Jaime told her that Tyrion was innocent of Joffrey’s death, then that he had met Tyrion in secret, and that Daenerys wanted a truce against the army of the dead.',
+      it: 'Il fratello, al servizio di Daenerys. Jaime le ha detto che Tyrion era innocente della morte di Joffrey, poi di averlo incontrato in segreto, e che Daenerys voleva una tregua contro l’esercito dei morti.',
+    },
+  },
+  cerOlenna65: {
+    character: 'olenna-tyrell',
+    type: { en: 'Late enemy', it: 'Nemica defunta' },
+    summary: {
+      en: 'The Lady of Highgarden, who drank the poison Jaime gave her. Before she died she confessed to poisoning Joffrey. When Jaime told Cersei, she raged that Olenna’s death had been painless.',
+      it: 'La signora di Alto Giardino, che ha bevuto il veleno datole da Jaime. Prima di morire Olenna ha confessato di aver avvelenato Joffrey. Quando Jaime l’ha riferito, Cersei si è infuriata perché la morte di Olenna era stata indolore.',
+    },
+  },
+  cerJaime67: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin. As he readied the army to march north, she told him that Euron had gone to bring the Golden Company and that she would send no one. Jaime said he would keep the pledge himself. The Mountain barred his way; Cersei threatened to have him killed as a traitor but gave no order, and Jaime walked out.',
+      it: 'Il gemello. Mentre Jaime preparava l’esercito per marciare a nord, Cersei gli ha detto che Euron era andato a prendere la Compagnia Dorata e che lei non avrebbe mandato nessuno. Jaime ha detto che avrebbe mantenuto l’impegno da solo. La Montagna gli ha sbarrato la strada; Cersei ha minacciato di farlo uccidere come traditore ma non ha dato l’ordine, e Jaime se n’è andato.',
+    },
+  },
+  cerTyrion67: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, who came to her alone after the meeting at the Dragonpit. She blamed him for Tywin’s death and all that followed, but did not order the Mountain to kill him. Tyrion saw that she was with child, and she promised to send her army north, a promise she did not mean to keep.',
+      it: 'Il fratello, venuto da lei da solo dopo l’incontro alla Fossa del Drago. Cersei gli ha dato la colpa della morte di Tywin e di tutto ciò che ne è seguito, ma non ha ordinato alla Montagna di ucciderlo. Tyrion ha capito che era incinta, e lei ha promesso di mandare l’esercito a nord, una promessa che non intendeva mantenere.',
+    },
+  },
+  cerEuron67: {
+    character: 'euron-greyjoy',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The king of the Iron Islands. At the Dragonpit he saw the wight and announced that he was taking his fleet home. In truth he sailed to Essos for her, to bring back the Golden Company.',
+      it: 'Il re delle Isole di Ferro. Alla Fossa del Drago ha visto il non morto e ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
+    },
+  },
+  cerDaenerys67: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy queen', it: 'Regina nemica' },
+    summary: {
+      en: 'The Targaryen queen, who came to the Dragonpit on Drogon for the meeting. Cersei refused to deal with her and walked out. Later she came back and pledged her army against the dead, a pledge she did not mean to keep.',
+      it: 'La regina Targaryen, arrivata alla Fossa del Drago in groppa a Drogon per l’incontro. Cersei si è rifiutata di trattare con lei e se n’è andata. Più tardi è tornata e ha promesso il suo esercito contro i morti, una promessa che non intendeva mantenere.',
+    },
+  },
+  cerJon67: {
+    character: 'jon-snow',
+    type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
+    summary: {
+      en: 'The King in the North. At the Dragonpit his party showed her a wight. She asked him to keep out of her war with Daenerys; he answered that he had already pledged himself to Daenerys, and Cersei walked out.',
+      it: 'Il Re del Nord. Alla Fossa del Drago la sua delegazione le ha mostrato un non morto. Cersei gli ha chiesto di restare fuori dalla sua guerra con Daenerys; lui ha risposto di aver già giurato fedeltà a Daenerys, e Cersei se n’è andata.',
+    },
+  },
+  jaiCersei61: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'His twin, the queen. Over her painted map he told her they were losing the war, with no heir left, and needed allies. She called Tommen a traitor, and sought an alliance with Euron Greyjoy, whom Jaime does not trust.',
+      it: 'La gemella, la regina. Sulla mappa dipinta Jaime le ha detto che stavano perdendo la guerra, senza più eredi, e che servivano alleati. Lei ha chiamato Tommen traditore, e ha cercato l’alleanza di Euron Greyjoy; Jaime non si fida di lui.',
+    },
+  },
+  jaiEuron61: {
+    character: 'euron-greyjoy',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The new king of the Iron Islands, who came to King’s Landing for an alliance with Cersei. He hinted that a man with one hand was no use in the wars ahead, and asked for her hand; she refused him.',
+      it: 'Il nuovo re delle Isole di Ferro, venuto ad Approdo del Re per allearsi con Cersei. Euron ha lasciato intendere che un uomo con una mano sola non serviva nelle guerre a venire, e ha chiesto la mano della regina; lei lo ha rifiutato.',
+    },
+  },
+  jaiCersei63: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'His twin, the queen, who named him commander of her armies and Euron commander of her fleet. She came to Jaime that night, and the next morning opened the door to a servant with him still in her bed.',
+      it: 'La gemella, la regina, che lo ha nominato comandante dei suoi eserciti ed Euron comandante della flotta. Quella notte è venuta da Jaime, e la mattina dopo ha aperto la porta a una serva con lui ancora nel suo letto.',
+    },
+  },
+  jaiCersei65: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'His twin, the queen. Jaime told her they could not beat Daenerys, and that Olenna had poisoned Joffrey; she would fight on. After his meeting with Tyrion, Cersei told him she was carrying his child and would name him as the father. Embracing him, she warned him never to betray her again.',
+      it: 'La gemella, la regina. Jaime le ha detto che non potevano battere Daenerys, e che Joffrey era stato avvelenato da Olenna; lei avrebbe combattuto comunque. Dopo l’incontro di Jaime con Tyrion, Cersei ha detto al gemello di aspettare un figlio da lui e che lo avrebbe indicato come padre. Abbracciandolo, lo ha avvertito di non tradirla mai più.',
+    },
+  },
+  jaiBronn65: {
+    character: 'bronn',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Bronn, who pulled him from the river after the battle: nobody was to kill Jaime before Bronn was paid. In King’s Landing Bronn led him beneath the Red Keep, where Tyrion was waiting.',
+      it: 'Bronn, che lo ha tirato fuori dal fiume dopo la battaglia: nessuno doveva uccidere Jaime prima che Bronn fosse pagato. Ad Approdo del Re Bronn lo ha condotto sotto la Fortezza Rossa, dove lo aspettava Tyrion.',
+    },
+  },
+  jaiTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who killed their father and now serves Daenerys. Tyrion waited for him among the dragon skulls under the Red Keep. Jaime wished him dead for Tywin, but heard him out: Daenerys offered a truce against the army of the dead.',
+      it: 'Il fratello, che ha ucciso il padre e ora serve Daenerys. Tyrion lo ha aspettato tra i teschi di drago sotto la Fortezza Rossa. Jaime gli ha augurato la morte per Tywin, ma lo ha ascoltato: Daenerys offriva una tregua contro l’esercito dei morti.',
+    },
+  },
+  jaiCersei67: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'His twin, the queen. After the meeting at the Dragonpit she promised her army for the war against the dead, then told Jaime it was a lie: Euron had gone for the Golden Company. Jaime chose to keep the pledge. The Mountain barred his way, Cersei did not give the order to kill him, and Jaime rode north alone.',
+      it: 'La gemella, la regina. Dopo l’incontro alla Fossa del Drago ha promesso il suo esercito per la guerra contro i morti, poi ha detto a Jaime che era una menzogna: Euron era andato a prendere la Compagnia Dorata. Jaime ha scelto di mantenere l’impegno. La Montagna gli ha sbarrato la strada, Cersei non ha dato l’ordine di ucciderlo, e Jaime è partito da solo verso nord.',
+    },
+  },
+  jaiTyrion67: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother. After Cersei walked out of the Dragonpit, Jaime could not change her mind. He wished Tyrion luck before Tyrion went in to her alone.',
+      it: 'Il fratello. Dopo che Cersei ha abbandonato la Fossa del Drago, Jaime non è riuscito a farle cambiare idea. Ha augurato buona fortuna a Tyrion prima che entrasse da lei da solo.',
+    },
+  },
+  jaiBrienne67: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Old companion', it: 'Vecchia compagna' },
+    summary: {
+      en: 'Brienne, with the North’s delegation at the Dragonpit. Their eyes met, and Jaime looked away when Cersei noticed. When Cersei walked out, Brienne begged him to make her see reason; Jaime walked away, not knowing what he could say.',
+      it: 'Brienne, nella delegazione del Nord alla Fossa del Drago. I loro sguardi si sono incrociati, e Jaime ha distolto gli occhi quando Cersei se n’è accorta. Quando Cersei se n’è andata, Brienne lo ha implorato di farla ragionare; Jaime si è allontanato, senza sapere che cosa avrebbe potuto dire a Cersei.',
+    },
+  },
+  jaiEuron67: {
+    character: 'euron-greyjoy',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Euron Greyjoy, who mocked Tyrion and Theon at the Dragonpit. Jaime told him to sit down, but Euron obeyed only when Cersei repeated it. He left saying he was taking his fleet home; Jaime later learned from Cersei that Euron had sailed for the Golden Company.',
+      it: 'Euron Greyjoy, che alla Fossa del Drago ha deriso Tyrion e Theon. Jaime gli ha ordinato di sedersi, ma Euron ha obbedito solo quando Cersei lo ha ripetuto. Euron se n’è andato dicendo che avrebbe riportato a casa la flotta; Jaime ha poi saputo da Cersei che Euron era salpato per prendere la Compagnia Dorata.',
+    },
+  },
+  jaiBronn67: {
+    character: 'bronn',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Bronn, with him on the walls as the Unsullied and the Dothraki lined up outside King’s Landing. Bronn could not see what men without their manhood fight for.',
+      it: 'Bronn, con lui sulle mura mentre Immacolati e dothraki si schieravano fuori Approdo del Re. Bronn non capiva per che cosa combattessero uomini senza virilità.',
+    },
+  },
+  brnJaime65: {
+    character: 'jaime-lannister',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Jaime, whom Bronn pulled from the river after the battle: nobody was to kill Jaime before Bronn was paid. In King’s Landing Bronn led him beneath the Red Keep to meet Tyrion in secret.',
+      it: 'Jaime, che Bronn ha tirato fuori dal fiume dopo la battaglia: nessuno doveva uccidere Jaime prima che Bronn fosse pagato. Ad Approdo del Re Bronn lo ha condotto sotto la Fortezza Rossa per incontrare Tyrion in segreto.',
+    },
+  },
+  brnTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'Tyrion, now Daenerys’s Hand. In King’s Landing he reached Bronn, and Bronn set up his secret meeting with Jaime among the dragon skulls beneath the Red Keep.',
+      it: 'Tyrion, ora Primo Cavaliere di Daenerys. Ad Approdo del Re ha contattato Bronn, e Bronn gli ha procurato un incontro segreto con Jaime tra i teschi di drago sotto la Fortezza Rossa.',
+    },
+  },
+  brnJaime67: {
+    character: 'jaime-lannister',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Jaime, with whom Bronn watched from the walls as the Unsullied and the Dothraki lined up outside King’s Landing. Bronn could not see what men without their manhood fight for.',
+      it: 'Jaime, con cui Bronn ha guardato dalle mura gli Immacolati e i dothraki schierarsi fuori Approdo del Re. Bronn non capiva per che cosa combattessero uomini senza virilità.',
+    },
+  },
+  brnTyrion67: {
+    character: 'tyrion-lannister',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'Tyrion, Daenerys’s Hand, whom Bronn met on the way to the Dragonpit. Tyrion said his old offer to double any price still stood, and the two owned that it was good to see each other.',
+      it: 'Tyrion, Primo Cavaliere di Daenerys, incontrato da Bronn sulla strada per la Fossa del Drago. Tyrion gli ha detto che la vecchia offerta di raddoppiare qualunque compenso era ancora valida, e i due hanno ammesso che faceva piacere rivedersi.',
+    },
+  },
+  brnPodrick67: {
+    character: 'podrick-payne',
+    type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
+    summary: {
+      en: 'Brienne’s squire, come to King’s Landing with her. At the Dragonpit Bronn led Podrick away, saying they had no place at the talks.',
+      it: 'Lo scudiero di Brienne, arrivato ad Approdo del Re con lei. Alla Fossa del Drago Bronn ha portato via Podrick, dicendo che all’incontro non c’era posto per loro.',
+    },
+  },
+  greCersei61: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he guards', it: 'Regina che protegge' },
+    summary: {
+      en: 'The queen, whom he guards at court. She was crowned after the Great Sept burned.',
+      it: 'La regina, che lui protegge a corte. È stata incoronata dopo l’incendio del Grande Tempio di Baelor.',
+    },
+  },
+  greEuron61: {
+    character: 'euron-greyjoy',
+    type: { en: 'The queen’s suitor', it: 'Pretendente della regina' },
+    summary: {
+      en: 'The king of the Iron Islands, who came to court to ask for Cersei’s hand. When Euron stepped too close to her throne, the Mountain moved to protect her.',
+      it: 'Il re delle Isole di Ferro, venuto a corte a chiedere la mano di Cersei. Quando Euron si è avvicinato troppo al trono, la Montagna si è mossa per proteggere la regina.',
+    },
+  },
+  greEllaria63: {
+    character: 'ellaria-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Oberyn’s paramour, brought to Cersei in chains with her daughter Tyene. Ellaria was horrified at the sight of the Mountain. In the cell Cersei recalled how he crushed Oberyn’s skull, but did not have him kill Ellaria the same way: she poisoned Tyene instead.',
+      it: 'L’amante di Oberyn, portata in catene a Cersei con la figlia Tyene. Ellaria è rimasta inorridita alla vista della Montagna. Nella cella Cersei ha ricordato come la Montagna aveva schiacciato il cranio di Oberyn, ma non ha fatto uccidere Ellaria allo stesso modo: ha avvelenato Tyene.',
+    },
+  },
+  greCersei67: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he guards', it: 'Regina che protegge' },
+    summary: {
+      en: 'The queen, who ordered him to kill Daenerys, Tyrion and Jon if anything went wrong at the Dragonpit. At the meeting he took his place behind her.',
+      it: 'La regina, che gli ha ordinato di uccidere Daenerys, Tyrion e Jon se qualcosa fosse andato storto alla Fossa del Drago. All’incontro lui ha preso posto dietro di lei.',
+    },
+  },
+  greSandor67: {
+    character: 'sandor-clegane',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His younger brother, come to the Dragonpit with Daenerys’s party. Seeing him for the first time in years, Sandor told Gregor that he was now the uglier of the two, and that this was not how it would end: Sandor was coming for him.',
+      it: 'Il fratello minore, venuto alla Fossa del Drago con la delegazione di Daenerys. Rivedendolo dopo anni, Sandor gli ha detto che ora il più brutto dei due era Gregor, e che non sarebbe finita così: sarebbe venuto a prenderlo.',
+    },
+  },
+  greTyrion67: {
+    character: 'tyrion-lannister',
+    type: { en: 'The queen’s brother', it: 'Fratello della regina' },
+    summary: {
+      en: 'Cersei’s brother. The Mountain escorted him to her chambers. Tyrion told her to have Gregor kill him if she blamed him for Myrcella’s and Tommen’s deaths; the Mountain was ready, but Cersei gave no order.',
+      it: 'Il fratello di Cersei. La Montagna lo ha scortato nelle stanze della regina. Tyrion le ha detto di farlo uccidere da Gregor se lo riteneva colpevole della morte di Myrcella e Tommen; la Montagna era pronta, ma Cersei non ha dato l’ordine.',
+    },
+  },
+  greJaime67: {
+    character: 'jaime-lannister',
+    type: { en: 'The queen’s brother', it: 'Fratello della regina' },
+    summary: {
+      en: 'Cersei’s twin. When Jaime turned to leave and fight the dead, the Mountain barred his way and drew his sword at Cersei’s nod. She gave no order, and Jaime walked past him.',
+      it: 'Il gemello di Cersei. Quando Jaime ha fatto per andarsene a combattere i morti, la Montagna gli ha sbarrato la strada e ha sguainato la spada a un cenno di Cersei. Lei non ha dato l’ordine, e Jaime gli è passato accanto.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 7, Dragonstone (#2613): the season-7 snapshots of Daenerys, Jon, Tyrion, Varys, Jorah and Theon,
  * returning characters of the Dragonstone group. The show only, from
  * "Stormborn" (62) to "The Dragon and the Wolf" (67); chapter 344, the books'
@@ -52280,6 +52612,69 @@ export const season1Relationships = {
         kingsLanding6.cerHighSparrow60,
       ],
     },
+    // Stage 7, King's Landing (#2614), the show: "Dragonstone" (61) to "The
+    // Dragon and the Wolf" (67). Unella and the High Sparrow leave her page
+    // at 61, and Tommen at 63, for the five-card cap.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.cerJaime61,
+        kingsLanding7.cerEuron61,
+        kingsLanding7.cerTommen61,
+        kingsLanding7.cerDaenerys61,
+        kingsLanding6.cerQyburn60,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.cerQyburn62,
+        kingsLanding7.cerDaenerys62,
+        kingsLanding7.cerJaime61,
+        kingsLanding7.cerEuron61,
+        kingsLanding7.cerTommen61,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.cerEuron63,
+        kingsLanding7.cerEllaria63,
+        kingsLanding7.cerJaime63,
+        kingsLanding7.cerQyburn62,
+        kingsLanding7.cerDaenerys62,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.cerJaime65,
+        kingsLanding7.cerTyrion65,
+        kingsLanding7.cerOlenna65,
+        kingsLanding7.cerEuron63,
+        kingsLanding7.cerDaenerys62,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.cerJaime67,
+        kingsLanding7.cerTyrion67,
+        kingsLanding7.cerEuron67,
+        kingsLanding7.cerDaenerys67,
+        kingsLanding7.cerJon67,
+      ],
+    },
     {
       episode: 48,
       chapter: 326,
@@ -52959,6 +53354,20 @@ export const season1Relationships = {
         riverlands5.jaiCersei270,
       ],
     },
+    // Stage 7, King's Landing (#2614), the show: "Dragonstone" (61). Walder
+    // leaves his page, for the five-card cap.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.jaiCersei61,
+        kingsLanding7.jaiEuron61,
+        riverlands6.jaiTommen60,
+        riverlands6.jaiBronn60,
+        riverlands6.jaiBrienne58,
+      ],
+    },
     // Stage 7, the war in the south (#2618), the show: "Stormborn" (62),
     // "The Queen's Justice" (63) and "The Spoils of War" (64). Tommen and
     // Walder leave his page at 62, Brienne at 63 and Randyll at 64, for the
@@ -52971,7 +53380,7 @@ export const season1Relationships = {
       value: [
         south7.jaiRandyll62,
         south7.jaiDickon62,
-        riverlands6.jaiCersei60,
+        kingsLanding7.jaiCersei61,
         riverlands6.jaiBronn60,
         riverlands6.jaiBrienne58,
       ],
@@ -52985,7 +53394,7 @@ export const season1Relationships = {
         south7.jaiRandyll63,
         south7.jaiBronn63,
         south7.jaiDickon62,
-        riverlands6.jaiCersei60,
+        kingsLanding7.jaiCersei63,
       ],
     },
     {
@@ -52997,7 +53406,33 @@ export const season1Relationships = {
         south7.jaiDickon64,
         south7.jaiDaenerys64,
         south7.jaiOlenna63,
-        riverlands6.jaiCersei60,
+        kingsLanding7.jaiCersei63,
+      ],
+    },
+    // Stage 7, King's Landing (#2614), the show: "Eastwatch" (65) and "The
+    // Dragon and the Wolf" (67). Dickon, who dies at 65, leaves his page.
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.jaiCersei65,
+        kingsLanding7.jaiBronn65,
+        kingsLanding7.jaiTyrion65,
+        south7.jaiDaenerys64,
+        south7.jaiOlenna63,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.jaiCersei67,
+        kingsLanding7.jaiTyrion67,
+        kingsLanding7.jaiBrienne67,
+        kingsLanding7.jaiEuron67,
+        kingsLanding7.jaiBronn67,
       ],
     },
   ],
@@ -54441,6 +54876,30 @@ export const season1Relationships = {
         south7.brnDickon64,
         south7.brnDaenerys64,
         riverlands6.brnPodrick58,
+      ],
+    },
+    // Stage 7, King's Landing (#2614), the show: "Eastwatch" (65) and "The
+    // Dragon and the Wolf" (67). Dickon, who dies at 65, leaves his page.
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.brnJaime65,
+        kingsLanding7.brnTyrion65,
+        south7.brnDaenerys64,
+        riverlands6.brnPodrick58,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.brnJaime67,
+        kingsLanding7.brnTyrion67,
+        kingsLanding7.brnPodrick67,
+        south7.brnDaenerys64,
       ],
     },
   ],
@@ -57084,6 +57543,41 @@ export const season1Relationships = {
         kingsLanding6.greTommen60,
         kingsLanding6.greQyburn52,
         kingsLanding6.greLancel58,
+      ],
+    },
+    // Stage 7, King's Landing (#2614), the show: "Dragonstone" (61), "The
+    // Queen's Justice" (63) and "The Dragon and the Wolf" (67).
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.greCersei61,
+        kingsLanding7.greEuron61,
+        kingsLanding6.greQyburn52,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.greEllaria63,
+        kingsLanding7.greCersei61,
+        kingsLanding7.greEuron61,
+        kingsLanding6.greQyburn52,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.greCersei67,
+        kingsLanding7.greSandor67,
+        kingsLanding7.greTyrion67,
+        kingsLanding7.greJaime67,
+        kingsLanding6.greQyburn52,
       ],
     },
   ],
