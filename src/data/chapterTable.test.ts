@@ -211,6 +211,24 @@ describe('chapterTable', () => {
     )
   })
 
+  it('refuses an entry the show has not told that gives no chapter', () => {
+    const { gateOf } = chapterTable({
+      anchors: [],
+      chapterCeiling: 5,
+      episodeCeiling: 5,
+      records: [],
+    })
+    const entry = { episode: 2, untold: 'episode' as const, value: null }
+
+    expect(() => gateOf(entry, record(1, 1))).toThrow('needs its own chapter')
+    expect(() =>
+      gateOf({ episode: 2, value: null }, record(1, 1, { untold: 'episode' })),
+    ).toThrow('needs its own chapter')
+    expect(
+      gateOf({ ...entry, chapter: 3 }, record(1, 1)).revealedAtChapter,
+    ).toBe(3)
+  })
+
   it('answers as one pass per chapter did on random sources', () => {
     // A fixed Lehmer generator (MINSTD), exact in doubles, so a failure
     // replays.

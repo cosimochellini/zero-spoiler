@@ -167,3 +167,30 @@ describe('a reader’s copy of a renamed native and shelf', () => {
     expect(shelfName('chapter')).not.toStrictEqual(ANIME_NAME)
   })
 })
+
+describe('a place that meets a record in one medium', () => {
+  const filed = loadedSeries('harry-potter').archive
+  const met = (source: 'chapter' | 'episode' | 'film' | null): string[] => {
+    const archive: SeriesArchive = {
+      ...filed,
+      placeDossierOf: (entity) => {
+        const dossier = filed.placeDossierOf(entity)
+
+        return dossier === undefined ? undefined : (
+            { ...dossier, filedHereIn: { 'severus-snape': 'film' } }
+          )
+      },
+    }
+    const copy = archiveIn(archive, source)
+    const hall = filed.places.filter(({ id }) => id === 'great-hall')
+
+    return hall.flatMap((place) => copy.placeDossierOf(place)?.filedHere ?? [])
+  }
+
+  it('files it there for that medium’s readers alone', () => {
+    expect(met('film')).toStrictEqual(['severus-snape'])
+    expect(met('chapter')).toStrictEqual([])
+    expect(met('episode')).toStrictEqual([])
+    expect(met(null)).toStrictEqual([])
+  })
+})

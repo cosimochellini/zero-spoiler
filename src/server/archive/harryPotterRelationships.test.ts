@@ -33,7 +33,11 @@ const people = (owner: string, bookmark: Bookmark): string[] =>
 const words = (owner: string, bookmark: Bookmark, locale: Locale): string =>
   JSON.stringify(projected(owner, bookmark, locale))
 
-const OWNERS = archive.characters.map(({ id }) => id)
+// The second story's cards and stories come with #2687 and #2688.
+const UNWRITTEN = new Set(['dobby', 'gilderoy-lockhart'])
+const OWNERS = archive.characters
+  .map(({ id }) => id)
+  .filter((id) => !UNWRITTEN.has(id))
 
 describe('Harry Potter relationship cards', () => {
   it('gives every character cards at the end of the first story', () => {

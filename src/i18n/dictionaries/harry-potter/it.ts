@@ -7,8 +7,8 @@ import type { SeriesWords } from '~/i18n/types'
 export const harryPotterIt: SeriesWords<'harry-potter'> = {
   'characters.bookLede':
     'Tutti i personaggi della wiki, divisi per la storia in cui compaiono per la prima volta.',
-  // Blank: the wiki files one story so far, and the dialog would name it for
-  // every number past it. The line keeps its height.
+  // Blank: the wiki files two stories so far, and the dialog would name the last
+  // for every number past it. The line keeps its height.
   'dialog.saga': '',
   'onboarding.arcs': 'Storie',
   'characters.sectionFogged': 'Storia nella nebbia',
