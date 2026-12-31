@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import type { Locale } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import { factionMembers } from '~/server/archive/factions.server'
 import { readerFor } from '~/server/archive/reader.server'
@@ -10,7 +11,7 @@ import { loadedSeries } from './series'
 
 /**
  * The checks every stage of Game of Thrones' house tags runs on its own pins
- * (#2026 to #2031, #2573): a stage's test lists its tables and calls
+ * (#2026 to #2031, #2573, #2659): a stage's test lists its tables and calls
  * `describeStageTags`, and nothing else. Each row is a member's change of
  * side and the episode and chapter that tell it, from the stage's section of
  * `docs/content-provenance/game-of-thrones-factions.md`, never read from the
@@ -44,11 +45,12 @@ export interface StageTags {
 }
 
 /** Where a member stands on a faction at a bookmark, if anywhere. */
-function standing(
+export function standing(
   { faction, id }: Pick<TagPin, 'faction' | 'id'>,
   bookmark: Bookmark,
+  locale: Locale = 'en',
 ): 'current' | 'former' | null {
-  const reader = readerFor(archive, bookmark, 'en')
+  const reader = readerFor(archive, bookmark, locale)
   const entity = reader.archive.getEntity(faction)
   if (entity === undefined || !reader.sees(entity)) {
     return null
@@ -62,7 +64,7 @@ function standing(
 }
 
 /** Each row at both sides of its pin, in each medium that tells it. */
-function casesOf(pins: TagPin[]): (Side & TagPin)[] {
+export function casesOf(pins: TagPin[]): (Side & TagPin)[] {
   return pins.flatMap((pin) =>
     sidesOf(pin, archive.series).map((side) => ({ ...pin, ...side })),
   )
