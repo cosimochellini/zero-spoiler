@@ -113,16 +113,14 @@ le verifiche svolte, senza stabilire la provenienza di ogni voce storica.
   **CC BY-SA 3.0 Unported** come licenza predefinita, soggetta alle eccezioni
   delle singole pagine e ai diritti sui materiali importati. Non è una licenza
   per ogni immagine, citazione o elemento di One Piece presente nelle wiki.
-- Harry Potter è registrato ma non ancora aperto e contiene la sua prima storia
-  (#2576). Le sue fonti sono la
+- Harry Potter contiene la sua prima storia (#2576). Le sue fonti sono la
   [Harry Potter Wiki](https://harrypotter.fandom.com/), che dichiara la **CC
   BY-SA 3.0 Unported** come licenza predefinita, e
   [Wikipedia in italiano](https://it.wikipedia.org/), **CC BY-SA 4.0**. Harry
   Potter è una serie di libri di J. K. Rowling, adattata in film dalla Warner
   Bros. e in una serie da HBO; la MIT non concede diritti su nessuna di queste
   opere.
-- Il Trono di Spade è registrato ma non ancora aperto e non contiene testi
-  dell’archivio (#849). Le sue fonti sono
+- Il Trono di Spade (#849) ha queste fonti:
   [A Wiki of Ice and Fire](https://awoiaf.westeros.org/) e la
   [Game of Thrones Wiki](https://gameofthrones.fandom.com/), che dichiarano
   entrambe la **CC BY-SA 3.0 Unported** come licenza predefinita, la
