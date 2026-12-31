@@ -3,6 +3,10 @@ import { describe, expect, it } from 'vitest'
 import { toldIn } from '~/data/reveal'
 import type { Bookmark } from '~/lib/progress/episode'
 import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
+import {
+  WIZARDING_WORLD_FACTS,
+  WIZARDING_WORLD_RECORDS,
+} from '~/test/harryPotterSecondStory'
 import { loadedSeries } from '~/test/series'
 
 import { readerFor } from './reader.server'
@@ -226,6 +230,31 @@ const STEPS: Step[] = [
     'None. He has left Hogwarts',
   ],
   ['gilderoy-lockhart', 'status', 20, null, 2, 'alive'],
+  ['lucius-malfoy', 'role', 20, null, 2, 'Draco’s father'],
+  [
+    'lucius-malfoy',
+    'role',
+    29,
+    null,
+    2,
+    'Draco’s father and a governor of Hogwarts',
+  ],
+  [
+    'lucius-malfoy',
+    'role',
+    35,
+    null,
+    null,
+    'Draco’s father, no longer a governor of Hogwarts',
+  ],
+  ...WIZARDING_WORLD_RECORDS.flatMap(([id, ...gate]): Step[] =>
+    WIZARDING_WORLD_FACTS.filter(([owner]) => owner === id).flatMap(
+      ([, affiliation, status]): Step[] => [
+        [id, 'affiliation', ...gate, affiliation],
+        [id, 'status', ...gate, status],
+      ],
+    ),
+  ),
 ]
 
 const FIELDS: Field[] = ['role', 'affiliation', 'status', 'redrawing']
@@ -285,9 +314,16 @@ const FILED = archive.entities.flatMap((entity) =>
 /** The last count of each medium: a reader who has read or seen it all. */
 const LAST = { chapter: 199, episode: 8, film: 8 } as const
 
+/** The same steps in one order, so that the order they are filed in is free. */
+function inOrder(steps: unknown[]): string[] {
+  return steps
+    .map((step) => JSON.stringify(step))
+    .toSorted((left, right) => left.localeCompare(right))
+}
+
 describe('the dated steps of Harry Potter', () => {
   it('are the ones pinned, at the points pinned', () => {
-    expect(FILED.map(({ step }) => step)).toStrictEqual(STEPS)
+    expect(inOrder(FILED.map(({ step }) => step))).toStrictEqual(inOrder(STEPS))
   })
 
   it.each(FILED)('open where each medium tells them: $label', ({ gate }) => {

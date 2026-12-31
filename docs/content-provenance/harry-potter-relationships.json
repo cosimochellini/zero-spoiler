@@ -234,6 +234,36 @@
       ]
     }
   },
-  "pending": { "dobby": "#2687", "gilderoy-lockhart": "#2687" },
+  "pending": {
+    "dobby": "#2687",
+    "gilderoy-lockhart": "#2687",
+    "james-potter": "#2687",
+    "lily-potter": "#2687",
+    "miranda-goshawk": "#2687",
+    "cornelius-fudge": "#2687",
+    "madam-malkin": "#2687",
+    "bill-weasley": "#2687",
+    "charlie-weasley": "#2687",
+    "mr-granger": "#2687",
+    "mrs-granger": "#2687",
+    "mr-mason": "#2687",
+    "mrs-mason": "#2687",
+    "mafalda-hopkirk": "#2687",
+    "molly-weasley": "#2687",
+    "arthur-weasley": "#2687",
+    "lucius-malfoy": "#2687",
+    "celestina-warbeck": "#2687",
+    "perkins": "#2687",
+    "mortlake": "#2687",
+    "mundungus-fletcher": "#2687",
+    "mr-borgin": "#2687",
+    "hetty-bayliss": "#2687",
+    "angus-fleet": "#2687",
+    "ogden": "#2687",
+    "gladys-gudgeon": "#2687",
+    "veronica-smethley": "#2687",
+    "madam-nettles": "#2687",
+    "warlock-prod": "#2687"
+  },
   "omitted": {}
 }
