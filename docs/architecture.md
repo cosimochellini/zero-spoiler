@@ -886,7 +886,7 @@ has no chronicles. The heading's drawing, snow over Winterfell, is in
 Its Winterfell group (#2639), Winterfell before the battle (68–70), files no new
 character. Qhono, Teela and Fergus, its only unfiled named newcomers, stay
 pending: no page read shows their names said aloud or in a caption, and Teela's
-comes from the subtitles alone. Its inventory is
+comes only from the subtitles, transcripts and credits. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-winterfell.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,

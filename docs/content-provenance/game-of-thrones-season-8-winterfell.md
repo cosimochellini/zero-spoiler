@@ -24,8 +24,8 @@ parentage told to Jon, Jaime's trial and the knighting of Brienne.
   (69) and "The Long Night" (70): synopses, Firsts, Deaths, Cast, Quotes and
   Behind the scenes, and each one's Appearances subpage. Its Qhono, Teela,
   Fergus, Winter town boy, Archie, William and Eddie pages were read too. All
-  were read through its API and pinned in `sources.json`. Every open point is
-  under `unverified` in `game-of-thrones.json`.
+  were read through its API and pinned in `sources.json`. Each pending
+  candidate's open points are under `unverified` in `game-of-thrones.json`.
 
 Candidates come from the "At Winterfell" synopsis of 68, the whole synopsis of
 69 (every scene is at Winterfell), the opening of 70 before the charge ("The
@@ -34,6 +34,11 @@ and every person those sections link to.
 
 Counts: 0 filed, 3 pending, 1 earlier record with an owner check, the rest
 omitted or other groups'.
+
+Leads: none are added here. `LEADS_BY_SEASON['season-8']` stays empty until a
+season-8 record is filed, and the PR that files the first one adds this group's
+leads (Jon, Daenerys, Jaime, Brienne) with their `leadsNamed` waivers
+(`ruling:#2075`).
 
 ## Filed
 
@@ -107,7 +112,7 @@ episode, show only.
 - **The battle and the crypts** in "The Long Night" (70), with Martha, its only
   First, the dead and the Night King: the Long Night (#2643).
 - **King's Landing** in 68: Harry Strickland (filed), Marei, Craya, Dirah, and
-  the soldiers they speak of, Archie, William and Eddie (pending since #2570):
-  King's Landing (#2647).
+  the soldiers they speak of: Archie and William (only mentioned, omitted by
+  #2570) and Eddie (pending since #2570): King's Landing (#2647).
 - **Last Hearth** in 68: Tormund, Beric and Edd find Ned Umber's body (all
   filed). Ned's death is #2633's step.
