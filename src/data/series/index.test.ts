@@ -5,7 +5,6 @@ import { describe, expect, it, vi } from 'vitest'
 import type { Redrawings } from '~/data/art/stroke'
 import type { PowerBody } from '~/data/features'
 import { toldIn } from '~/data/reveal'
-import { SEASON_DRAWINGS } from '~/data/series/game-of-thrones/art/seasons'
 import type { Dated, Entity, SeriesArchive, Timeline } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import { FIRST_CHAPTER, FIRST_EPISODE } from '~/lib/progress/bounds'
@@ -103,13 +102,6 @@ function isADrawing(id: string, strokes: Stroke[]): void {
   expect(distinct.size, id).toBe(keys.length)
 }
 
-// Empty seasons have no archive entry for the drawing checks below.
-describe('unfiled Game of Thrones seasons', () => {
-  it.each(['season-8'] as const)('checks the drawing for %s', (id) => {
-    expect.hasAssertions()
-    isADrawing(`game-of-thrones/${id}@first`, SEASON_DRAWINGS[id])
-  })
-})
 interface StageAtOptions {
   chapter?: number
   episode: number

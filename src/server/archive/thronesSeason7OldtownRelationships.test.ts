@@ -249,7 +249,7 @@ const CARRIED: {
   { owner: 'samwell-tarly', person: 'jon-snow', from: 61, through: 66 },
   { owner: 'samwell-tarly', person: 'jorah-mormont', from: 63, through: 73 },
   { owner: 'samwell-tarly', person: 'randyll-tarly', from: 56, through: 64 },
-  { owner: 'samwell-tarly', person: 'randyll-tarly', from: 65, through: 73 },
+  { owner: 'samwell-tarly', person: 'randyll-tarly', from: 65, through: 67 },
   { owner: 'samwell-tarly', person: 'aemon', from: 47, through: 64 },
   { owner: 'samwell-tarly', person: 'alliser-thorne', from: 53, through: 61 },
   { owner: 'gilly', person: 'samwell-tarly', from: 61, through: 64 },
@@ -286,11 +286,14 @@ function seasonSevenSteps(owner: string): number[] {
     throw new Error(`${owner} is not a character`)
   }
 
-  return archive
-    .datedOf(entity, 'relationships')
-    .filter((entry) => toldIn(entry, 'episode'))
-    .map(({ episode }) => episode)
-    .filter((episode) => episode >= 61 && episode <= SHOW_END)
+  return (
+    archive
+      .datedOf(entity, 'relationships')
+      .filter((entry) => toldIn(entry, 'episode'))
+      .map(({ episode }) => episode)
+      // Season 7 alone: season 8 rewords some of these pages (#2634).
+      .filter((episode) => episode >= 61 && episode <= 67)
+  )
 }
 
 const OWNERS = Object.entries(STEPS).map(([owner, steps]) => ({ owner, steps }))

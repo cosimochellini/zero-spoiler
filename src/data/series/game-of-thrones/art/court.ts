@@ -1247,6 +1247,81 @@ const PLUMED_GREATHELM: Stroke[] = [
   shadow(80, 156, 44),
 ]
 
+/**
+ * Eddie (#2647): the campfire in the Riverlands where he leads the
+ * Lannister soldiers in a song and they share their food with Arya, in
+ * "Dragonstone" (episode 61; Game of Thrones Wiki, Eddie), the one scene
+ * he is seen in. His record opens in "Winterfell" (episode 68), where he is
+ * only spoken of: Drogon's fire burned his face away, so the flame carries
+ * the accent. The logs, the stones and the sparks are drawn by eye.
+ */
+const CAMPFIRE: Stroke[] = [
+  {
+    d: 'M34 146 L118 118 Q124 117 126 122 Q127 128 121 130 L38 158 Q32 159 31 153 Q30 148 34 146 Z',
+  },
+  {
+    d: 'M126 146 L104 139 M64 126 L42 118 Q36 117 34 122 Q33 128 39 130 L58 136',
+  },
+  { d: 'M121 130 Q117 126 120 121 M38 158 Q34 153 37 148', role: 'soft' },
+  {
+    d: 'M80 128 Q56 118 60 96 Q62 84 70 76 Q70 90 78 92 Q76 72 90 56 Q90 76 100 86 Q106 96 102 108 Q98 122 80 128 Z',
+    role: 'accent',
+  },
+  {
+    d: 'M80 122 Q68 114 72 102 Q76 108 82 106 Q84 98 90 94 Q96 106 92 114 Q88 120 80 122',
+    role: 'soft',
+  },
+  {
+    d: 'M22 154 Q26 146 34 150 M126 150 Q134 146 138 154 M50 162 Q56 156 64 160 M96 160 Q104 156 110 162',
+    role: 'ambient',
+  },
+  {
+    d: dots([
+      [64, 60],
+      [98, 44],
+      [110, 66],
+      [56, 80],
+      [84, 40],
+    ]),
+    role: 'ambient',
+  },
+  shadow(80, 170, 56),
+]
+
+/**
+ * Alanna (#2647), the named corpse of "The Bells" (episode 72): a doorway
+ * of the burnt city, its door torn off and leaning in the frame, under
+ * falling ash. No page tells where in the city or how she dies, only that
+ * she dies in King's Landing in this episode (Game of Thrones Wiki,
+ * Alanna); the episode's synopsis has the buildings burnt and the debris
+ * falling, so the drawing shows the city, not her. The door carries the
+ * accent; the doorway, its torn-off door and the rubble are drawn by eye.
+ */
+const BURNT_DOORWAY: Stroke[] = [
+  { d: 'M44 150 V58 H116 V150' },
+  { d: 'M36 150 V64 L44 58 M116 58 L124 64 V150', role: 'soft' },
+  { d: 'M54 150 L94 70 L110 78 L72 150 Z', role: 'accent' },
+  { d: 'M63 150 L102 74 M78 106 L92 113', role: 'soft' },
+  {
+    d: 'M54 58 l-6 6 M68 58 l-6 6 M82 58 l-6 6 M96 58 l-6 6 M110 58 l-6 6 M124 84 l-6 6 M124 100 l-6 6 M124 116 l-6 6 M124 132 l-6 6',
+    role: 'ambient',
+  },
+  { d: 'M82 150 Q86 140 94 144 Q98 136 106 142 Q112 140 114 150' },
+  {
+    d: dots([
+      [28, 36],
+      [66, 30],
+      [100, 44],
+      [134, 34],
+      [80, 84],
+      [140, 72],
+      [20, 96],
+    ]),
+    role: 'ambient',
+  },
+  { d: 'M10 150 H150', role: 'ambient', dashed: true },
+]
+
 /** The first season's King's Landing guard and tourney cast (#1056), keyed by record id. */
 export const COURT_DRAWINGS = {
   'meryn-trant': WHITE_HELM,
@@ -1296,6 +1371,9 @@ export const COURT_DRAWINGS = {
   // #1946: the sixth stage's King's Landing cast.
   'unella': SHAME_BELL,
   'robert-strong': PLUMED_GREATHELM,
+  // #2647: the eighth stage's King's Landing cast.
+  'eddie': CAMPFIRE,
+  'alanna': BURNT_DOORWAY,
 } satisfies Drawings
 
 /** The King's Landing cast drawn again later in the story. */

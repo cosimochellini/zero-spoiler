@@ -243,7 +243,7 @@ region route), never with more or less open. See
 
 ## Series and routing
 
-All three series are open to readers. Hunter x Hunter files the verified Hunter
+All four series are open to readers. Hunter x Hunter files the verified Hunter
 Exam coverage through episode 26 / chapter 43, including the manga's chapter-one
 characters introduced later by the anime, the Heavens Arena characters and place
 up to episode 34 / chapter 59 (#896), and Yorknew City through episode 58 /
@@ -384,15 +384,15 @@ Island (#2094), Chimera Ant (#2095, #2146, #2147), Election (#2096) and Kakin
 (#2097, #2162) abilities. The synthetic records in `src/test/abilities.ts` also
 exercise the ability pages and their user gates.
 
-Harry Potter is filed closed (#2576): one wiki with three bookmarks, the seven
-books, the eight films and the HBO show. It is the first series with films
-(`BookmarkSeries.films`): a record or a dated step says after which film it is
-safe (`revealedAtFilm`, `film`), and one with no film is never sent to a film
-reader. A thing two of the three media tell names the one that has not told it
-yet (`untold`), and no reader of that medium is sent it. It files the first
-story, headed by its own `heading`: 25 characters, ten places and the four
-houses, as factions. Every character has relationship cards (#2585) and a
-chronicle (#2586). It files no arc page, rank or map. Its inventory is
+Harry Potter is open to readers (#2588), filed in #2576: one wiki with three
+bookmarks, the seven books, the eight films and the HBO show. It is the first
+series with films (`BookmarkSeries.films`): a record or a dated step says after
+which film it is safe (`revealedAtFilm`, `film`), and one with no film is never
+sent to a film reader. A thing two of the three media tell names the one that
+has not told it yet (`untold`), and no reader of that medium is sent it. It
+files the first story, headed by its own `heading`: 25 characters, ten places
+and the four houses, as factions. Every character has relationship cards (#2585)
+and a chronicle (#2586). It files no arc page, rank or map. Its inventory is
 `docs/content-provenance/harry-potter-first-story.md`. The dial of its landing
 page offers films as a third unit.
 
@@ -868,9 +868,9 @@ the Hound meet in season 4, is filed in `season-4.ts` at 33, where her father
 names her, with her death at 61, where the Brotherhood find her body. #2565
 draws Weyland in `art/oldtown.ts`, his body under a sheet with a maester's
 chain, and #2568 draws Sally in `art/riverlands.ts`, a pot of rabbit stew that
-is cold and empty from 61. With them no record shows the placeholder bust any
-more, and `PERSON` is gone. `coverage.json` waives Weyland's stories under
-#2075; #2605 wrote Sally's season-4 story.
+is cold and empty from 61. With them no record showed the placeholder bust any
+more, and `PERSON` was removed until the eighth stage. `coverage.json` waives
+Weyland's stories under #2075; #2605 wrote Sally's season-4 story.
 
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). The
@@ -880,8 +880,8 @@ The eighth and last stage, season 8 (episodes 68–73), is being filed under #26
 in `records/season-8.ts` and its `SEASON_8_PLACES`. Like season 7 it is the
 show's alone (`source: 'episode'`), with chapter 344 only to order it, and it
 has no chronicles. The heading's drawing, snow over Winterfell, is in
-`art/seasons.ts` and stays out of the archive until the season files a record
-(#2632).
+`art/seasons.ts` and has been in the archive since the season's first record
+(#2632, #2647).
 
 Its Winterfell group (#2639), Winterfell before the battle (68–70), files no new
 character. Qhono, Teela and Fergus, its only unfiled named newcomers, stay
@@ -902,12 +902,41 @@ south and the fall (#2651) files her. Qhono dies in the battle with his name
 said in no episode, as far as the pages read show. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-long-night.md`.
 
+Its King's Landing group (#2647), episodes 68–72, files the season's first
+records, and so its heading, page and cast row: Eddie (68), a Lannister soldier
+named in a woman's speech as burned by Drogon, and Alanna (72), a named corpse
+(#2601) whose husband searches for her during the battle for the city. Each is
+the show's alone, drawn in `art/court.ts`. Craya, Dirah and Nora stay pending:
+no page read shows their names said aloud or in a caption, only in narration and
+the credits. Harry Strickland stays the books' record alone. When filed, the
+cast row (`LEADS_BY_SEASON['season-8']`) held the Winterfell, Long Night and
+King's Landing groups' leads, all returning. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-kings-landing.md`.
+
+Its sweep (#2633) adds season-8 steps, the show's alone, to 29 characters filed
+earlier, with drawing stages for the deaths of Ned Umber (68), Lyanna Mormont
+and the Night King (70). The inventory is
+`docs/content-provenance/game-of-thrones-season-8-earlier-records.md`.
+
+Its road south and the fall group (#2651), episodes 71–72, files Martha, show
+only, at 72 ("The Bells"), where Varys says her name on Dragonstone. She shows
+the placeholder bust (`PERSON` in `art/index.ts`) until #2652 draws her. Willa
+and Sarra, the Winterfell feast's newcomers of 71, stay pending: their names
+come only from the credits. It adds Varys and Missandei to the cast row. Its
+inventory is `docs/content-provenance/game-of-thrones-season-8-road-south.md`.
+
+The stage's stale-card sweep (#2634) rewords 93 season-7 cards on 39 owners that
+season 8 makes untrue, each in a show-only snapshot at the episode that changes
+it. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-stale-cards.md`.
+
 Its aftermath group (#2655), episode 73 ("The Iron Throne"), files Ebrose, show
 only, at 73, where Sam names the archmaester at the small council; he was seen,
 unnamed, at the Citadel from 61. He shows the placeholder bust (`PERSON` in
 `art/index.ts`) until #2656 draws him. The Prince of Dorne and Lord Une, the
-episode's Firsts, are omitted: the show never says a name for either. Its
-inventory is `docs/content-provenance/game-of-thrones-season-8-aftermath.md`.
+episode's Firsts, are omitted: the show never says a name for either. It adds
+Bran, Tyrion and Sansa to the cast row. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-aftermath.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -1495,17 +1524,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 501                                                                                     |
-| Characters             | 345                                                                                     |
+| Records                | 504                                                                                     |
+| Characters             | 348                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 8                                                                                       |
-| Line drawings          | 509, one per record and 8 for the seasons' headings, plus 312 redrawings of 223 records |
+| Line drawings          | 512, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
 | Chronicle stories      | 3092, for 339 characters                                                                |
-| Dated timelines        | 1751                                                                                    |
-| Affiliation steps      | 434                                                                                     |
-| Status steps           | 669                                                                                     |
+| Dated timelines        | 1762                                                                                    |
+| Affiliation steps      | 438                                                                                     |
+| Status steps           | 677                                                                                     |
 | Later visits to places | 54                                                                                      |
 
 ### `harry-potter`

@@ -53,11 +53,12 @@ const RECORDS: {
 ]
 
 /**
- * Every season-8 character, across the cast groups (#2636): the aftermath
- * (#2655). Winterfell before the battle (#2639) and the Long Night (#2643)
- * file none. A group that files a character adds it here.
+ * Every season-8 character, across the cast groups (#2636): King's Landing
+ * (#2647), the road south and the fall (#2651) and the aftermath (#2655).
+ * Winterfell before the battle (#2639) and the Long Night (#2643) file
+ * none. A group that files a character adds it here.
  */
-const SEASON_8_CHARACTERS = ['ebrose']
+const SEASON_8_CHARACTERS = ['alanna', 'ebrose', 'eddie', 'martha']
 
 /** The chapter that only orders every season-8 record (#852, #2631). */
 const ORDER = 344

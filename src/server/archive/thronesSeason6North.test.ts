@@ -705,10 +705,15 @@ describe('the new records’ drawings', () => {
   })
 
   // Only Harald and Arnolf change how they look within the stage (#1950).
+  // Lyanna Mormont's death drawing is season 8's, pinned in
+  // `thronesSeason8Pins.test.ts` (#2633).
   it.each(
     byUnit(
       RECORDS.filter(
-        ({ id }) => id !== 'harald-karstark' && id !== 'arnolf-karstark',
+        ({ id }) =>
+          id !== 'harald-karstark'
+          && id !== 'arnolf-karstark'
+          && id !== 'lyanna-mormont',
       ),
     ),
   )(

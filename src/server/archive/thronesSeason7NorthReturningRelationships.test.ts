@@ -1149,8 +1149,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 61,
     order: 344,
     words: {
-      en: 'warns him not to underestimate Cersei',
-      it: 'lo avverte di non sottovalutare Cersei',
+      en: 'warns Jon not to underestimate Cersei',
+      it: 'avverte Jon di non sottovalutare Cersei',
     },
   },
   {
@@ -1901,7 +1901,7 @@ const CARRIED: {
   person: string
   through: number
 }[] = [
-  { owner: 'arya-stark', person: 'jon-snow', from: 62, through: 73 },
+  { owner: 'arya-stark', person: 'jon-snow', from: 62, through: 67 },
   { owner: 'arya-stark', person: 'sansa-stark', from: 67, through: 73 },
   { owner: 'arya-stark', person: 'bran-stark', from: 64, through: 73 },
   { owner: 'arya-stark', person: 'brienne-of-tarth', from: 64, through: 73 },
@@ -1914,8 +1914,8 @@ const CARRIED: {
   { owner: 'bran-stark', person: 'lyanna-stark', from: 67, through: 73 },
   { owner: 'bran-stark', person: 'rhaegar-targaryen', from: 67, through: 73 },
   { owner: 'brienne-of-tarth', person: 'sansa-stark', from: 61, through: 65 },
-  { owner: 'brienne-of-tarth', person: 'sansa-stark', from: 66, through: 73 },
-  { owner: 'brienne-of-tarth', person: 'podrick-payne', from: 67, through: 73 },
+  { owner: 'brienne-of-tarth', person: 'sansa-stark', from: 66, through: 72 },
+  { owner: 'brienne-of-tarth', person: 'podrick-payne', from: 67, through: 72 },
   { owner: 'brienne-of-tarth', person: 'petyr-baelish', from: 61, through: 66 },
   {
     owner: 'brienne-of-tarth',
@@ -1941,51 +1941,51 @@ const CARRIED: {
   { owner: 'hot-pie', person: 'arya-stark', from: 62, through: 73 },
   { owner: 'hot-pie', person: 'gendry', from: 61, through: 73 },
   { owner: 'hot-pie', person: 'thoros-of-myr', from: 61, through: 73 },
-  { owner: 'lyanna-mormont', person: 'jon-snow', from: 62, through: 73 },
+  { owner: 'lyanna-mormont', person: 'jon-snow', from: 62, through: 67 },
   { owner: 'lyanna-mormont', person: 'robett-glover', from: 61, through: 73 },
   { owner: 'lyanna-mormont', person: 'wyman-manderly', from: 61, through: 73 },
   { owner: 'lyanna-mormont', person: 'davos-seaworth', from: 61, through: 73 },
   { owner: 'lyanna-mormont', person: 'maege-mormont', from: 61, through: 73 },
   { owner: 'meera-reed', person: 'bran-stark', from: 64, through: 73 },
-  { owner: 'meera-reed', person: 'eddison-tollett', from: 61, through: 73 },
+  { owner: 'meera-reed', person: 'eddison-tollett', from: 61, through: 69 },
   { owner: 'meera-reed', person: 'benjen-stark', from: 61, through: 65 },
   { owner: 'meera-reed', person: 'benjen-stark', from: 66, through: 73 },
   { owner: 'meera-reed', person: 'hodor', from: 61, through: 73 },
   { owner: 'meera-reed', person: 'jojen-reed', from: 61, through: 73 },
   { owner: 'nymeria', person: 'arya-stark', from: 62, through: 73 },
   { owner: 'nymeria', person: 'joffrey-baratheon', from: 61, through: 73 },
-  { owner: 'petyr-baelish', person: 'sansa-stark', from: 67, through: 73 },
+  { owner: 'petyr-baelish', person: 'sansa-stark', from: 67, through: 72 },
   { owner: 'petyr-baelish', person: 'brienne-of-tarth', from: 61, through: 66 },
-  { owner: 'petyr-baelish', person: 'jon-snow', from: 62, through: 73 },
+  { owner: 'petyr-baelish', person: 'jon-snow', from: 62, through: 67 },
   { owner: 'petyr-baelish', person: 'yohn-royce', from: 67, through: 73 },
   { owner: 'petyr-baelish', person: 'bran-stark', from: 67, through: 73 },
   { owner: 'petyr-baelish', person: 'arya-stark', from: 67, through: 73 },
-  { owner: 'podrick-payne', person: 'brienne-of-tarth', from: 67, through: 73 },
+  { owner: 'podrick-payne', person: 'brienne-of-tarth', from: 67, through: 72 },
   { owner: 'podrick-payne', person: 'tormund', from: 61, through: 73 },
-  { owner: 'podrick-payne', person: 'sansa-stark', from: 61, through: 73 },
+  { owner: 'podrick-payne', person: 'sansa-stark', from: 61, through: 72 },
   { owner: 'podrick-payne', person: 'bronn', from: 61, through: 66 },
-  { owner: 'podrick-payne', person: 'bronn', from: 67, through: 73 },
+  { owner: 'podrick-payne', person: 'bronn', from: 67, through: 67 },
   { owner: 'podrick-payne', person: 'brynden-tully', from: 61, through: 66 },
-  { owner: 'podrick-payne', person: 'tyrion-lannister', from: 67, through: 73 },
-  { owner: 'robett-glover', person: 'jon-snow', from: 62, through: 73 },
-  { owner: 'robett-glover', person: 'lyanna-mormont', from: 61, through: 73 },
+  { owner: 'podrick-payne', person: 'tyrion-lannister', from: 67, through: 72 },
+  { owner: 'robett-glover', person: 'jon-snow', from: 62, through: 67 },
+  { owner: 'robett-glover', person: 'lyanna-mormont', from: 61, through: 69 },
   { owner: 'robett-glover', person: 'robb-stark', from: 61, through: 73 },
-  { owner: 'robett-glover', person: 'sansa-stark', from: 65, through: 73 },
-  { owner: 'sansa-stark', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'robett-glover', person: 'sansa-stark', from: 65, through: 67 },
+  { owner: 'sansa-stark', person: 'jon-snow', from: 67, through: 67 },
   { owner: 'sansa-stark', person: 'petyr-baelish', from: 67, through: 73 },
   { owner: 'sansa-stark', person: 'brienne-of-tarth', from: 61, through: 65 },
-  { owner: 'sansa-stark', person: 'brienne-of-tarth', from: 66, through: 73 },
+  { owner: 'sansa-stark', person: 'brienne-of-tarth', from: 66, through: 72 },
   { owner: 'sansa-stark', person: 'bran-stark', from: 67, through: 73 },
   { owner: 'sansa-stark', person: 'arya-stark', from: 67, through: 73 },
-  { owner: 'wolkan', person: 'jon-snow', from: 61, through: 73 },
-  { owner: 'wolkan', person: 'sansa-stark', from: 61, through: 73 },
+  { owner: 'wolkan', person: 'jon-snow', from: 61, through: 67 },
+  { owner: 'wolkan', person: 'sansa-stark', from: 61, through: 72 },
   { owner: 'wolkan', person: 'ramsay-snow', from: 61, through: 73 },
   { owner: 'wolkan', person: 'roose-bolton', from: 61, through: 64 },
   { owner: 'wolkan', person: 'bran-stark', from: 65, through: 73 },
   { owner: 'wolkan', person: 'petyr-baelish', from: 67, through: 73 },
   { owner: 'yohn-royce', person: 'sansa-stark', from: 61, through: 64 },
-  { owner: 'yohn-royce', person: 'sansa-stark', from: 65, through: 73 },
-  { owner: 'yohn-royce', person: 'jon-snow', from: 62, through: 73 },
+  { owner: 'yohn-royce', person: 'sansa-stark', from: 65, through: 67 },
+  { owner: 'yohn-royce', person: 'jon-snow', from: 62, through: 67 },
   { owner: 'yohn-royce', person: 'tormund', from: 61, through: 73 },
   { owner: 'yohn-royce', person: 'petyr-baelish', from: 61, through: 66 },
   { owner: 'yohn-royce', person: 'petyr-baelish', from: 67, through: 73 },
@@ -2009,11 +2009,14 @@ function seasonSevenSteps(owner: string): number[] {
     throw new Error(`${owner} is not a character`)
   }
 
-  return archive
-    .datedOf(entity, 'relationships')
-    .filter((entry) => toldIn(entry, 'episode'))
-    .map(({ episode }) => episode)
-    .filter((episode) => episode >= 61 && episode <= SHOW_END)
+  return (
+    archive
+      .datedOf(entity, 'relationships')
+      .filter((entry) => toldIn(entry, 'episode'))
+      .map(({ episode }) => episode)
+      // Season 7 alone: season 8 rewords some of these pages (#2634).
+      .filter((episode) => episode >= 61 && episode <= 67)
+  )
 }
 
 /**

@@ -8,10 +8,10 @@ web
 
 ## Users
 
-Readers partway through One Piece, Hunter x Hunter or Game of Thrones who want
-to look something up without learning what comes later. They watch or read, and
-count their progress in that medium's units. The repository writes down three
-situations:
+Readers partway through One Piece, Hunter x Hunter, Game of Thrones or Harry
+Potter who want to look something up without learning what comes later. They
+watch or read, and count their progress in that medium's units. The repository
+writes down three situations:
 
 - A reader picking a series back up after a pause: the home page with a bookmark
   is built for them (`docs/homepage.md`).
@@ -43,8 +43,9 @@ for this project, and no official artwork is used.
 ## Operating Context
 
 - **The bookmark.** One per series, counted by episode, season and episode, or
-  chapter; Game of Thrones also counts by book. It is saved in a first-party
-  cookie on the device. There are no accounts.
+  chapter; Game of Thrones also counts by book, and Harry Potter by book and by
+  film. It is saved in a first-party cookie on the device. There are no
+  accounts.
 - **Where it is set.** The mark in the site bar of every series page opens the
   bookmark dialog. The landing page's dial saves a point. A shared link
   (`?ep=650`, `?ch=1044`) sets the bookmark too.

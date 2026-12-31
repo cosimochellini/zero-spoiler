@@ -30,12 +30,14 @@
       "rhaegar-targaryen": "ruling:#2075",
       "dickon-tarly": "ruling:#2075",
       "weyland": "ruling:#2075",
+      "eddie": "ruling:#2075",
+      "alanna": "ruling:#2075",
+      "martha": "ruling:#2075",
       "ebrose": "ruling:#2075"
     },
     "arcFields": {
       "season-7:chronicle": "ruling:#2075",
-      "season-8:chronicle": "ruling:#2075",
-      "season-8:relationships": "#2638"
+      "season-8:chronicle": "ruling:#2075"
     },
     "leadsNamed": {
       "season-7:sansa-stark": "ruling:#2075",
@@ -45,6 +47,13 @@
       "season-7:asha-greyjoy": "ruling:#2075",
       "season-7:ellaria-sand": "ruling:#2075",
       "season-7:olenna-tyrell": "ruling:#2075",
+      "season-8:jon-snow": "ruling:#2075",
+      "season-8:daenerys-targaryen": "ruling:#2075",
+      "season-8:brienne-of-tarth": "ruling:#2075",
+      "season-8:arya-stark": "ruling:#2075",
+      "season-8:night-king": "ruling:#2075",
+      "season-8:euron-greyjoy": "ruling:#2075",
+      "season-8:missandei": "ruling:#2075",
       "season-8:bran-stark": "ruling:#2075",
       "season-8:sansa-stark": "ruling:#2075"
     },

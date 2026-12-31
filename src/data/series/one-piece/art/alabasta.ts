@@ -649,18 +649,23 @@ export const alabastaArt = {
     shadow(70, 190, 46),
   ],
 
-  // An open umbrella, the kind that comes down out of the sky.
+  // The patterned hat and earrings at Whisky Peak (66).
   'miss-valentine': [
-    { d: 'M16 104 C20 56 60 30 80 30 C100 30 140 56 144 104', role: 'accent' },
     {
-      d: 'M16 104 q16 16 32 0 q16 16 32 0 q16 16 32 0 q16 16 32 0',
+      d: 'M30 74L19 121L45 112L39 132L65 117M125 68L143 111L120 106L129 127L97 117M41 76Q44 118 80 129Q116 119 120 71M68 125L65 144L32 155L21 174M93 124L96 144L129 154L141 174',
+    },
+    {
+      d: 'M49 89Q60 76 70 86M92 85Q101 74 113 83M53 87L48 83M108 80L110 75M80 89L77 96L82 97M59 101Q80 107 103 97Q82 134 59 101ZM34 111a6 9 0 1 0 12 0a6 9 0 1 0 -12 0M115 108a6 9 0 1 0 12 0a6 9 0 1 0 -12 0',
+    },
+    {
+      d: 'M8 74Q68 30 151 47Q111 71 8 74ZM30 61Q26 20 72 14Q110 9 127 44M44 39a8 7 0 1 0 16 0a8 7 0 1 0 -16 0M79 29a9 8 0 1 0 18 0a9 8 0 1 0 -18 0',
       role: 'accent',
     },
-    { d: 'M80 30 L32 104 M80 30 V104 M80 30 L128 104', role: 'ambient' },
-    { d: 'M80 26 V158' },
-    { d: 'M80 158 q0 14 -14 14 q-12 0 -12 -12' },
-    { d: 'M80 26 V14' },
-    shadow(80, 184, 30),
+    {
+      d: 'M47 70L70 63M73 144L81 155L90 143M40 154L53 174M122 154L108 174',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // At Whiskey Peak (67), the high ponytail and two loose curls above her
@@ -711,24 +716,23 @@ export const alabastaArt = {
   // Number three topknot and narrow glasses (ep. 70).
   'mr-3': [...MR_3_HEAD, shadow(80, 188, 47)],
 
-  // Her wide-brimmed hat in 3/4, the crown standing on the brim and the
-  // checked band round it: what she wears when she is first seen, on
-  // holiday with her partner (70). The apple beret of 1149 is in
-  // `alabastaRedrawn`.
+  // Wide hat and braids on Little Garden (70).
   'miss-goldenweek': [
-    { d: 'M8 122 C14 146 146 146 152 122' },
-    { d: 'M8 122 C10 112 32 106 54 104 M106 104 C128 106 150 112 152 122' },
-    { d: 'M54 116 C54 100 56 86 60 76 Q80 66 100 76 C104 86 106 100 106 116' },
-    { d: 'M60 76 Q80 86 100 76', role: 'soft' },
-    { d: 'M55 102 Q80 112 105 102 M54 114 Q80 124 106 114', role: 'accent' },
     {
-      d: 'M62 106 v10 M71 108 v10 M80 109 v10 M89 108 v10 M98 106 v10',
+      d: 'M41 76L38 102Q44 127 80 128Q117 126 122 102L119 76M41 91L27 107L35 116L22 126L31 136L21 146L34 151L25 167L47 159L40 148L49 137L40 126L49 116M119 91L133 107L125 116L138 126L129 136L139 146L126 151L135 167L113 159L120 148L111 137L120 126L111 116M51 169L60 136H100L110 169',
+    },
+    {
+      d: 'M44 74L52 86L59 73L73 84L80 73L96 84L100 73L113 84L119 75M49 97a9 10 0 1 0 18 0a9 10 0 1 0 -18 0M93 97a9 10 0 1 0 18 0a9 10 0 1 0 -18 0M59 96V101M101 96V101M74 115H86',
+    },
+    {
+      d: 'M8 68C6 46 154 46 152 68C150 79 11 79 8 68ZM34 55Q34 16 80 17Q126 16 126 55M36 42Q80 32 124 42',
       role: 'accent',
     },
-    { d: 'M96 82 l6 -4 M98 94 l6 -4', role: 'ambient' },
-    { d: 'M26 134 l6 4 M120 138 l6 -4 M44 140 l4 4', role: 'ambient' },
-    { d: 'M30 128 Q80 146 130 128', role: 'soft' },
-    shadow(80, 172, 56),
+    {
+      d: 'M48 112a5 4 0 1 0 10 0a5 4 0 1 0 -10 0M102 112a5 4 0 1 0 10 0a5 4 0 1 0 -10 0M62 143Q80 156 98 143',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Dorry. Domed helmet with a long nasal, cascading pointed beard and the sword across his shoulder.
@@ -1224,26 +1228,23 @@ export const alabastaArt = {
     shadow(80, 188, 46),
   ],
 
-  // His massive sword in 3/4, drawn a hand's breadth out of its sheath:
-  // the broad blade with its ridge and its far face hatched, the wide
-  // guard and the long grip he carries at his hip as a royal guard (91).
-  // The jackal's paw joins it from 120, in `alabastaRedrawn`.
+  // The royal guard before the jackal form (100).
   'chaka': [
-    { d: 'M66 124 V176 Q66 190 80 192 Q94 190 94 176 V124' },
-    { d: 'M62 116 H98 V126 H62 Z' },
-    { d: 'M66 146 H94 M66 166 H94', role: 'soft' },
-    { d: 'M70 116 V66 M90 116 V66' },
-    { d: 'M80 68 V116', role: 'soft' },
     {
-      d: 'M84 78 l5 -3 M84 90 l5 -3 M84 102 l5 -3 M84 112 l5 -3',
-      role: 'ambient',
+      d: 'M40 127L19 142L28 82Q17 14 80 17Q137 15 133 80L146 144L114 124M42 76L44 108L64 135L92 138L116 110L120 67Q98 52 84 32Q80 66 35 85L48 61L34 67M58 130L17 153L12 174M101 129L144 153L148 174',
     },
-    { d: 'M44 66 L112 66 L118 60 L50 60 Z', role: 'accent' },
-    { d: 'M74 60 V28 M86 60 V28', role: 'accent' },
-    { d: 'M74 52 l12 -6 M74 42 l12 -6 M74 32 l12 -4', role: 'soft' },
-    { d: ellipse(80, 24, 9, 4), role: 'accent' },
-    { d: 'M94 150 l6 -4 M94 170 l6 -4', role: 'ambient' },
-    shadow(80, 196, 30),
+    {
+      d: 'M49 78L70 83L54 86ZM92 83L113 75L107 85ZM76 77L63 105L79 110L98 104L86 78M62 120L78 117L98 119M74 127H85',
+    },
+    {
+      d: 'M43 139L79 173L119 139M55 133L80 155L106 134M117 93a7 10 0 1 0 14 0a7 10 0 1 0 -14 0',
+      role: 'accent',
+    },
+    {
+      d: 'M57 39L39 55M95 32Q107 38 117 55M52 94L57 93M100 93L106 91M37 151L46 168M122 151L113 168',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // His cowboy hat in 3/4, the crown pinched at the top, the string of beads
@@ -1312,14 +1313,23 @@ export const alabastaArt = {
     shadow(80, 186, 56),
   ],
 
-  // The Spiders Cafe at 103, where she is Paula, its owner: the counter in
-  // 3/4, its front face hatched, her diamond-patterned bandanna laid on it
-  // and hanging over the edge, and a glass of the tea she pours for the
-  // agents as they arrive. The spikes come through the cloth from 117, in
-  // `alabastaRedrawn`.
+  // Paula at the café, before the spikes (103).
   'miss-doublefinger': [
-    ...DOUBLEFINGER_CAFE,
-    { d: DOUBLEFINGER_DIAMONDS, role: 'accent' },
+    {
+      d: 'M46 72C15 95 6 52 26 49C13 26 43 17 54 26C62 3 93 9 98 22C114 7 141 24 133 42C161 50 145 86 124 79L116 59Q91 62 80 39Q68 62 46 72ZM44 73Q47 118 82 128Q116 112 121 73M65 119L61 141L29 155L16 174M97 118L101 141L135 155L146 174',
+    },
+    {
+      d: 'M45 72H72V89H47ZM89 72H115L113 89H89ZM72 75H89M49 76L70 79Q56 92 49 76ZM91 79L112 76Q105 92 91 79ZM78 82L74 95L81 97M64 106L77 102L82 104L87 102L98 105Q81 123 64 106ZM67 106H95',
+    },
+    {
+      d: 'M42 84C17 73 13 111 32 113C9 129 38 151 48 130C64 137 66 116 52 111M121 84C149 78 149 110 131 114C155 129 120 150 113 129Q94 128 108 112M61 140L80 166L102 140',
+      role: 'accent',
+    },
+    {
+      d: 'M26 49Q77 12 133 42M32 63Q81 29 136 57M48 38L62 47L70 30L86 42L99 30L113 48L124 38',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // His four-ton baseball bat in 3/4, lying across the floor and throwing
@@ -1357,14 +1367,23 @@ export const alabastaArt = {
     { d: 'M106 166 q10 4 20 0', role: 'ambient', dashed: true },
   ],
 
-  // Her necktie, cut like a fir tree and dotted with red baubles, turned a
-  // little so the edge of each tier shows its back, and at its foot her
-  // big purple-lensed sunglasses, the lenses hatched (103). The mole's
-  // claws come up beside it from 113, in `alabastaRedrawn`.
+  // Sunglasses and tree tie at the café (103).
   'miss-merry-christmas': [
-    ...MERRY_CHRISTMAS_TIE,
-    { d: MERRY_CHRISTMAS_BAUBLES, role: 'accent' },
-    ...MERRY_CHRISTMAS_GLASSES,
+    {
+      d: 'M31 70Q12 65 23 43L14 30L43 32Q53 10 80 23Q112 9 120 33L147 29L137 46Q150 68 129 71C156 103 126 135 80 134C27 136 6 100 31 70ZM49 130L20 139L9 173M111 130L140 139L151 173',
+    },
+    {
+      d: 'M24 64Q41 52 74 66Q70 98 41 90Q27 87 24 64ZM86 66Q119 52 136 64Q129 94 102 90Q90 88 86 66ZM74 68H86M70 77Q56 102 79 102Q104 100 89 77M55 118Q79 100 107 118',
+    },
+    {
+      d: 'M66 135H94L87 144L97 152L91 154L105 165L98 166L109 176H51L62 166L56 165L69 154L63 152L73 144ZM35 67L45 82M47 67L54 77M99 69L112 82M111 67L120 76',
+      role: 'accent',
+    },
+    {
+      d: 'M44 45L61 54M116 44L99 53M42 134L53 154L66 139M118 134L107 154L94 139',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // His shovel stood in the sand beside the pit he is digging, the walls of
@@ -1629,6 +1648,23 @@ export const alabastaArt = {
     },
   ],
 } satisfies Drawings
+
+const CHAKA_SWORD: Stroke[] = [
+  { d: 'M66 124 V176 Q66 190 80 192 Q94 190 94 176 V124' },
+  { d: 'M62 116 H98 V126 H62 Z' },
+  { d: 'M66 146 H94 M66 166 H94', role: 'soft' },
+  { d: 'M70 116 V66 M90 116 V66' },
+  { d: 'M80 68 V116', role: 'soft' },
+  {
+    d: 'M84 78 l5 -3 M84 90 l5 -3 M84 102 l5 -3 M84 112 l5 -3',
+    role: 'ambient',
+  },
+  { d: 'M44 66 L112 66 L118 60 L50 60 Z', role: 'accent' },
+  { d: 'M74 60 V28 M86 60 V28', role: 'accent' },
+  { d: 'M74 52 l12 -6 M74 42 l12 -6 M74 32 l12 -4', role: 'soft' },
+  { d: ellipse(80, 24, 9, 4), role: 'accent' },
+  { d: 'M94 150 l6 -4 M94 170 l6 -4', role: 'ambient' },
+]
 
 const DALTON_SPADE: Stroke[] = [
   { d: circle(124, 24, 7) },
@@ -2358,7 +2394,7 @@ export const alabastaRedrawn: Redrawings = {
       chapter: 196,
       value: [
         ...moved(
-          alabastaArt.chaka.slice(0, 11),
+          CHAKA_SWORD,
           'translate(44 106) scale(0.82) translate(-80 -106)',
         ),
         ...CHAKA_PAW,

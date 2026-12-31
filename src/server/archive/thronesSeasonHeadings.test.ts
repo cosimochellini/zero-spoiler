@@ -15,9 +15,9 @@ const { archive } = loadedSeries('game-of-thrones')
  * Every season with records: its heading's drawing and tint, and the last
  * episode and chapter of its stage, where a reader is still in it. Each
  * season draws its own landmark for the home page's frame (#1601); the
- * archive holds a season's drawing once it files a record (#1740). Season 7
- * is the show's alone (#2548), so it has no chapter: a book reader at 344
- * is still in season 6.
+ * archive holds a season's drawing once it files a record (#1740). Seasons
+ * 7 and 8 are the show's alone (#2548, #2631), so they have no chapter: a
+ * book reader at 344 is still in season 6.
  */
 const SEASONS = [
   { id: 'season-1', tint: 'ocher', episode: 10, chapter: 73 },
@@ -27,6 +27,7 @@ const SEASONS = [
   { id: 'season-5', tint: 'teal', episode: 50, chapter: 271 },
   { id: 'season-6', tint: 'vermilion', episode: 60, chapter: 344 },
   { id: 'season-7', tint: 'wine', episode: 67 },
+  { id: 'season-8', tint: 'ice', episode: 73 },
 ] as const
 
 /**
@@ -43,6 +44,7 @@ const OPENINGS = [
   { id: 'season-5', episode: 41, chapter: 226 },
   { id: 'season-6', episode: 51, chapter: 278 },
   { id: 'season-7', episode: 61, chapter: 344 },
+  { id: 'season-8', episode: 68, chapter: 344 },
 ] as const
 
 /** Each season after the first, its first episode and the season before. */
@@ -170,31 +172,57 @@ describe('the seventh season’s heading, the show’s alone', () => {
   })
 })
 
-describe('the eighth season’s heading, before its first record', () => {
-  // Season 8 is the show's alone (#2631) and files no record yet (#2632),
-  // so the archive holds neither its heading nor its drawing, and a show
-  // reader past season 7 is still framed in it. The child that files the
-  // season's first record drops this block; the steps are in
-  // `records/season-8.ts`.
-  it('holds no season-8 heading, page or drawing', () => {
-    expect(archive.arcs.map(({ id }) => id)).not.toContain('season-8')
-    expect(archive.drawings['season-8']).toBeUndefined()
+describe('the eighth season’s cast row', () => {
+  // Every season-8 lead, in the order `LEADS_BY_SEASON` files them, pinned
+  // in one place: the Winterfell, Long Night, King's Landing, road south and
+  // aftermath groups' (#2639, #2643, #2647, #2651, #2655).
+  it('lists the leads of every group that has filed', () => {
+    expect(archive.leads['season-8']).toStrictEqual([
+      'jon-snow',
+      'daenerys-targaryen',
+      'jaime-lannister',
+      'brienne-of-tarth',
+      'arya-stark',
+      'night-king',
+      'cersei-lannister',
+      'euron-greyjoy',
+      'varys',
+      'missandei',
+      'bran-stark',
+      'tyrion-lannister',
+      'sansa-stark',
+    ])
+  })
+})
+
+describe('the eighth season’s heading, the show’s alone', () => {
+  // Season 8 files only show records (#2631), so its heading is the show's:
+  // a book reader at the last chapter is still framed in season 6 and has
+  // no season-8 page. Its first record is at episode 68 (#2647).
+  it('frames a book reader at chapter 344 in season 6, with no season-8 page', () => {
+    const r = reader('chapter', 344)
+
+    expect(homePage(r).saga.visual).toStrictEqual({
+      strokes: DRAWINGS['season-6'],
+      tint: 'vermilion',
+    })
+    expect(arcPage('season-8', r)).toBeUndefined()
   })
 
-  it.each([
-    { unit: 'episode', count: 68, id: 'season-7', tint: 'wine' },
-    { unit: 'episode', count: 73, id: 'season-7', tint: 'wine' },
-    { unit: 'chapter', count: 344, id: 'season-6', tint: 'vermilion' },
-  ] as const)(
-    'frames a reader at $unit $count in $id, with no season-8 page',
-    ({ unit, count, id, tint }) => {
-      const r = reader(unit, count)
-
-      expect(homePage(r).saga.visual).toStrictEqual({
-        strokes: DRAWINGS[id],
-        tint,
-      })
-      expect(arcPage('season-8', r)).toBeUndefined()
-    },
-  )
+  it('frames a show reader at episode 67 in season 7 and at 68 in season 8', () => {
+    expect(homePage(reader('episode', 67)).saga.visual).toStrictEqual({
+      strokes: DRAWINGS['season-7'],
+      tint: 'wine',
+    })
+    expect(homePage(reader('episode', 68)).saga.visual).toStrictEqual({
+      strokes: DRAWINGS['season-8'],
+      tint: 'ice',
+    })
+    expect(
+      arcPage('season-8', reader('episode', 67))?.detail.slot.open,
+    ).not.toBe(true)
+    expect(arcPage('season-8', reader('episode', 68))?.detail.slot.open).toBe(
+      true,
+    )
+  })
 })

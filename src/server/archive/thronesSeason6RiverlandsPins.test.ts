@@ -107,7 +107,8 @@ const VISITS: {
 const ENDS: { books: CharacterStatus; id: string; show: CharacterStatus }[] = [
   { id: 'aeron-greyjoy', show: 'alive', books: 'alive' },
   { id: 'brynden-tully', show: 'deceased', books: 'alive' },
-  { id: 'edmure-tully', show: 'captured', books: 'captured' },
+  // #2633: free among the lords in the Dragonpit in "The Iron Throne" (73).
+  { id: 'edmure-tully', show: 'alive', books: 'captured' },
   // #2524: Jaime kills him in "The Bells" (episode 72).
   { id: 'euron-greyjoy', show: 'deceased', books: 'alive' },
   { id: 'lothar-frey', show: 'deceased', books: 'alive' },
@@ -224,6 +225,16 @@ describe.each(ENDS)('$id at the end of each medium', ({ books, id, show }) => {
   it(`is ${show} in the show and ${books} in the books`, () => {
     expect(seen(id, 'status', bookmarksOf('episode').at(-1)!)).toBe(show)
     expect(seen(id, 'status', bookmarksOf('chapter').at(-1)!)).toBe(books)
+  })
+})
+
+// The show keeps Edmure captive to the eve of the finale: his freedom is
+// season 8's last episode alone (#2633).
+describe('edmure-tully on the eve of the finale', () => {
+  it('is still captured in the show at episode 72', () => {
+    expect(
+      seen('edmure-tully', 'status', { mode: 'episode', episode: 72 }),
+    ).toBe('captured')
   })
 })
 
