@@ -105,12 +105,12 @@ describe('the hub tour', () => {
   })
 
   // The payload carries thresholds only, so its own gates cannot tell a
-  // single-source snapshot from one both media tell: read the filed archive,
+  // snapshot one medium lacks from one they all tell: read the filed archive,
   // for every lead of every demo, Gon's source-only snapshots among them.
-  it('drops the relationship snapshots only one medium tells', () => {
+  it('drops the relationship snapshots a medium of the series does not tell', () => {
     let dropped = 0
     for (const { archive } of LOADED_SERIES) {
-      const { demoLastChapter, demoLastEpisode } = archive.series
+      const { demoLastChapter, demoLastEpisode, films } = archive.series
       const r = readerFor(archive, null, 'en')
       const leads = demoCast(demoArcs(r), r)
       for (const lead of leads) {
@@ -121,12 +121,18 @@ describe('the hub tour', () => {
               gate.revealedAtEpisode <= demoLastEpisode
               && gate.revealedAtChapter <= demoLastChapter,
           )
-        const both = filed.filter(({ gate }) => gate.source === undefined)
-        dropped += filed.length - both.length
+        const all = filed.filter(
+          ({ gate }) =>
+            gate.source === undefined
+            && gate.untold === undefined
+            && (films === undefined
+              || (gate.revealedAtFilm ?? Infinity) <= films.demoLast),
+        )
+        dropped += filed.length - all.length
 
         expect(
           bondsOf(lead, r).snapshots.map((snapshot) => thresholdsOf(snapshot)),
-        ).toStrictEqual(both.map(({ gate }) => thresholdsOf(gate)))
+        ).toStrictEqual(all.map(({ gate }) => thresholdsOf(gate)))
       }
     }
 

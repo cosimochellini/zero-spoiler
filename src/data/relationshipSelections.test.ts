@@ -8,7 +8,7 @@ import type {
   SeriesArchive,
   Timeline,
 } from '~/data/types'
-import type { Source } from '~/lib/progress/spoiler'
+import { type Medium, thresholdIn } from '~/lib/progress/spoiler'
 import { relationshipArchive } from '~/test/relationships'
 import { LOADED_SERIES } from '~/test/series'
 
@@ -27,6 +27,37 @@ function validDate(
   )
 }
 
+/** The count an entry opens at in one medium, as it is filed. */
+function dateIn(entry: Selection, medium: Medium): number | undefined {
+  return entry[medium]
+}
+
+/** Whether a medium tells an entry: a film only one that names it. */
+function entryToldIn(entry: Selection, medium: Medium): boolean {
+  return toldIn(
+    {
+      ...entry,
+      ...(entry.film !== undefined && { revealedAtFilm: entry.film }),
+    },
+    medium,
+  )
+}
+
+/** The last count of a medium in a series. */
+function ceilingOf({ series }: SeriesArchive, medium: Medium): number {
+  switch (medium) {
+    case 'chapter': {
+      return series.chapterCeiling
+    }
+    case 'episode': {
+      return series.episodeCeiling
+    }
+    case 'film': {
+      return series.films?.ceiling ?? 0
+    }
+  }
+}
+
 function entryErrors(owner: Entity, entry: Selection): string[] {
   const ids = entry.value.map(({ character }) => character)
   const distinct = new Set(ids)
@@ -40,7 +71,7 @@ function entryErrors(owner: Entity, entry: Selection): string[] {
 function endpointErrors(
   archive: SeriesArchive,
   entry: Selection,
-  source: Source,
+  medium: Medium,
 ): string[] {
   return entry.value
     .map(({ character }) => {
@@ -48,12 +79,8 @@ function endpointErrors(
       if (target?.kind !== 'character') {
         return 'target'
       }
-      const date = source === 'episode' ? entry.episode : entry.chapter
-      const opens =
-        source === 'episode' ?
-          target.revealedAtEpisode
-        : target.revealedAtChapter
-      return !toldIn(target, source) || (date ?? 0) < opens ?
+      const opens = thresholdIn(target, medium)
+      return !toldIn(target, medium) || (dateIn(entry, medium) ?? 0) < opens ?
           'endpoint'
         : undefined
     })
@@ -69,26 +96,25 @@ interface RelationshipTimeline {
 function sourceErrors(
   archive: SeriesArchive,
   { owner, timeline }: RelationshipTimeline,
-  source: Source,
+  medium: Medium,
 ): string[] {
-  if (!toldIn(owner, source)) {
+  if (!toldIn(owner, medium)) {
     return []
   }
-  const applicable = timeline.filter((entry) => toldIn(entry, source))
+  const applicable = timeline.filter((entry) => entryToldIn(entry, medium))
   let previous = 0
   return applicable.flatMap((entry) => {
-    const date = source === 'episode' ? entry.episode : entry.chapter
-    const floor =
-      source === 'episode' ? owner.revealedAtEpisode : owner.revealedAtChapter
-    const ceiling =
-      source === 'episode' ?
-        archive.series.episodeCeiling
-      : archive.series.chapterCeiling
-    const valid = validDate(date, Math.max(floor, previous + 1), ceiling)
+    const date = dateIn(entry, medium)
+    const floor = thresholdIn(owner, medium)
+    const valid = validDate(
+      date,
+      Math.max(floor, previous + 1),
+      ceilingOf(archive, medium),
+    )
     previous = date ?? previous
     return [
       ...(valid ? [] : ['date']),
-      ...endpointErrors(archive, entry, source),
+      ...endpointErrors(archive, entry, medium),
     ]
   })
 }
@@ -116,6 +142,7 @@ function errors(
     ...timeline.flatMap((entry) => entryErrors(owner, entry)),
     ...sourceErrors(archive, { owner, timeline }, 'episode'),
     ...sourceErrors(archive, { owner, timeline }, 'chapter'),
+    ...sourceErrors(archive, { owner, timeline }, 'film'),
   ]
 }
 

@@ -205,10 +205,13 @@ with the issue that will author them
 Thrones inventory accounts for every archived character through authored
 selections or documented deliberate omissions; a character filed later waits
 under `pending` with the issue that will author it
-(`docs/content-provenance/game-of-thrones-relationships.json`). No relationships
-are inferred. Character archive-order navigation and nearby recommendations have
-been retired, and so has the place page's previous and next stop; a place's map
-names the reached places around it instead. The fruit rails remain.
+(`docs/content-provenance/game-of-thrones-relationships.json`). Harry Potter’s
+keeps the same account
+(`docs/content-provenance/harry-potter-relationships.json`); a film reader gets
+only the snapshots that name a film. No relationships are inferred. Character
+archive-order navigation and nearby recommendations have been retired, and so
+has the place page's previous and next stop; a place's map names the reached
+places around it instead. The fruit rails remain.
 
 The authoring contract and provenance requirements are in
 [Contributing](../CONTRIBUTING.md#authoring-relationship-selections). Selection
@@ -388,9 +391,10 @@ safe (`revealedAtFilm`, `film`), and one with no film is never sent to a film
 reader. A thing two of the three media tell names the one that has not told it
 yet (`untold`), and no reader of that medium is sent it. It files the first
 story, headed by its own `heading`: 25 characters, ten places and the four
-houses, as factions. It files no arc page, chronicle, relationship, rank or map.
-Its inventory is `docs/content-provenance/harry-potter-first-story.md`. The dial
-of its landing page offers films as a third unit.
+houses, as factions. Every character has relationship cards (#2585). It files no
+arc page, chronicle, rank or map. Its inventory is
+`docs/content-provenance/harry-potter-first-story.md`. The dial of its landing
+page offers films as a third unit.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -878,6 +882,19 @@ show's alone (`source: 'episode'`), with chapter 344 only to order it, and it
 has no chronicles. The heading's drawing, snow over Winterfell, is in
 `art/seasons.ts` and stays out of the archive until the season files a record
 (#2632).
+
+Its Winterfell group (#2639), Winterfell before the battle (68–70), files no new
+character. Qhono, Teela and Fergus, its only unfiled named newcomers, stay
+pending: no page read shows their names said aloud or in a caption, and Teela's
+comes only from the subtitles, transcripts and credits. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-winterfell.md`.
+
+The stage's places (#2635) file no new place: every place season 8 shows is
+already filed (Last Hearth as named only, the rest visited earlier), inside a
+filed place, a road, or never named on screen (the Sunset Sea), so
+`SEASON_8_PLACES` stays empty. Last Hearth, filed as named only, takes its first
+visit (68) as a show-only `visits` entry in `season-3.ts`. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-places.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -1475,7 +1492,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Dated timelines        | 1749                                                                                    |
 | Affiliation steps      | 433                                                                                     |
 | Status steps           | 668                                                                                     |
-| Later visits to places | 53                                                                                      |
+| Later visits to places | 54                                                                                      |
 
 ### `harry-potter`
 
@@ -1488,7 +1505,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules      | 1                                                                                  |
 | Line drawings     | 40, one per record and 1 for the seasons' headings, plus 4 redrawings of 3 records |
 | Chronicle stories | 0, for 0 characters                                                                |
-| Dated timelines   | 60                                                                                 |
+| Dated timelines   | 85                                                                                 |
 | Affiliation steps | 27                                                                                 |
 | Status steps      | 27                                                                                 |
 
