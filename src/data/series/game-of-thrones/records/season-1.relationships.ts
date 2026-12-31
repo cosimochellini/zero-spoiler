@@ -41430,8 +41430,8 @@ const longNight8 = {
     character: 'arya-stark',
     type: { en: 'Old companion', it: 'Vecchia compagna' },
     summary: {
-      en: 'Arya Stark, with whom he once travelled. When the dead attacked Winterfell, Sandor froze at the fire until Beric pointed to Arya, who was still fighting. He went to help her, and with Beric the two fought the dead through the castle to the great hall.',
-      it: 'Arya Stark, con cui un tempo ha viaggiato. Quando i morti hanno attaccato Grande Inverno, Sandor è rimasto paralizzato dal fuoco finché Beric non gli ha indicato Arya, che combatteva ancora. Il Mastino è corso ad aiutarla, e insieme a Beric i due hanno combattuto contro i morti per il castello, fino alla sala grande.',
+      en: 'Arya Stark, with whom he once travelled. When the dead attacked Winterfell, Sandor froze at the fire until Beric pointed to Arya, who was still fighting. Sandor went to help her, and later he, Arya and Beric fought the dead through the castle to the great hall.',
+      it: 'Arya Stark, con cui un tempo ha viaggiato. Quando i morti hanno attaccato Grande Inverno, Sandor è rimasto paralizzato dal fuoco finché Beric non gli ha indicato Arya, che combatteva ancora. Il Mastino è corso ad aiutarla, e più tardi lui, Arya e Beric hanno combattuto contro i morti per il castello, fino alla sala grande.',
     },
   },
   smEdd70: {

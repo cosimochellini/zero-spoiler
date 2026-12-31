@@ -155,8 +155,9 @@ owner (a card carried from the snapshot before is not listed):
   Rhaegar leave Bran's; Daenerys leaves Theon's; Tormund leaves Beric's; Brienne
   leaves Sandor's; Bran leaves Samwell's; Stannis leaves Melisandre's; Alliser
   leaves Edd's; Wyman Manderly leaves Lyanna's; the Three-Eyed Raven, Meera and
-  Hodor leave the Night King's. The Night King's death is on Theon's card on
-  Bran, not a card of its own.
+  Hodor leave the Night King's. Theon's page has no card on the Night King: his
+  card on Bran tells that the Night King killed him, not the Night King's own
+  death.
 - **Left out**: Jon, Tyrion, Grey Worm, Brienne, Jaime and the others who live
   through the battle get no snapshot at 70: their pages are the Winterfell
   group's (#2642) or keep #2634's carried cards. Alys Karstark, Qhono and the
