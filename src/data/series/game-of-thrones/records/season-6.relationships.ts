@@ -1748,6 +1748,89 @@ const beyondTheWall = {
   },
 } satisfies Record<string, Relationship>
 
+// Season 7 at Winterfell (#2615), the show alone: every snapshot is
+// `source: 'episode'`, its chapter, 344, only ordering it (Game of Thrones
+// Wiki, the synopses of episodes 61, 62, 64, 65 and 67, and the Wolkan page).
+const north7 = {
+  // Lyanna Mormont: Jon's councils in "Dragonstone" (61) and "Stormborn"
+  // (62).
+  lyJon61: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Her king, who orders every man and woman of the North trained to fight the dead. When Lord Glover balks, Lyanna answers that every girl on Bear Island will train beside the boys.',
+      it: 'Il suo re, che ordina che ogni uomo e ogni donna del Nord impari a combattere contro i morti. Quando lord Glover esita, Lyanna risponde che ogni ragazza dell’Isola dell’Orso si addestrerà accanto ai ragazzi.',
+    },
+  },
+  lyRobett61: {
+    character: 'robett-glover',
+    type: { en: 'Northern lord', it: 'Lord del Nord' },
+    summary: {
+      en: 'Lord Glover, who balks at arming his granddaughter until Lyanna speaks up for the girls of Bear Island.',
+      it: 'Lord Glover, che esita ad armare la nipote finché Lyanna non prende la parola per le ragazze dell’Isola dell’Orso.',
+    },
+  },
+  lyJon62: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Her king, who means to sail to Dragonstone and meet Daenerys. Lyanna urges him to stay in the North, but he goes.',
+      it: 'Il suo re, che vuole salpare per Roccia del Drago e incontrare Daenerys. Lyanna lo esorta a restare nel Nord, ma lui parte.',
+    },
+  },
+  // Wolkan: Cersei's letter in "Dragonstone" (61), Bran's chair in "The
+  // Spoils of War" (64), Petyr's letter and Bran's ravens in "Eastwatch"
+  // (65), and Petyr's trial in "The Dragon and the Wolf" (67).
+  woJon61: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North. Wolkan brings him a letter from Cersei, who demands that the North bend the knee to her.',
+      it: 'Il Re del Nord. Wolkan gli porta una lettera di Cersei, che pretende che il Nord si sottometta a lei.',
+    },
+  },
+  woSansa61: {
+    character: 'sansa-stark',
+    type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'Jon’s half-sister, who is with him when Wolkan brings Cersei’s letter, and warns him not to underestimate Cersei.',
+      it: 'La sorellastra di Jon, che è con lui quando Wolkan porta la lettera di Cersei, e lo avverte di non sottovalutare Cersei.',
+    },
+  },
+  woBran64: {
+    character: 'bran-stark',
+    type: { en: 'Sansa’s brother', it: 'Fratello di Sansa' },
+    summary: {
+      en: 'Sansa’s younger brother, home at Winterfell. Wolkan builds him a wheeled chair.',
+      it: 'Il fratello più piccolo di Sansa, tornato a Grande Inverno. Wolkan gli costruisce una sedia a rotelle.',
+    },
+  },
+  woBran65: {
+    character: 'bran-stark',
+    type: { en: 'Sansa’s brother', it: 'Fratello di Sansa' },
+    summary: {
+      en: 'Sansa’s younger brother. After a vision of the army of the dead marching south, Bran tells Wolkan to send ravens at once.',
+      it: 'Il fratello più piccolo di Sansa. Dopo una visione dell’esercito dei morti in marcia verso sud, Bran dice a Wolkan di mandare subito i corvi.',
+    },
+  },
+  woPetyr65: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord Protector', it: 'Lord Protettore' },
+    summary: {
+      en: 'Littlefinger, who asks Wolkan whether what he holds is the only copy. Wolkan assures him that it is.',
+      it: 'Ditocorto, che chiede a Wolkan se ciò che ha in mano sia l’unica copia. Wolkan gli assicura di sì.',
+    },
+  },
+  woPetyr67: {
+    character: 'petyr-baelish',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Littlefinger, on trial in Winterfell’s great hall. Wolkan is there when Sansa sentences him to death and Arya cuts his throat.',
+      it: 'Ditocorto, sotto processo nella sala grande di Grande Inverno. Wolkan è presente quando Sansa lo condanna a morte e Arya gli taglia la gola.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season6Relationships = {
   // King's Landing (#1963). The show: "The Red Woman" (51), her gate, to
   // "The Winds of Winter" (60). The books: Cersei I (326), her gate, and
@@ -2313,6 +2396,56 @@ export const season6Relationships = {
         north.woMyranda51,
       ],
     },
+    // Season 7, the show (#2615): Cersei's letter at 61, Bran's chair at 64,
+    // Petyr's letter and Bran's ravens at 65, Petyr's trial at 67.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.woJon61,
+        north7.woSansa61,
+        north.woRamsay59,
+        north.woRoose52,
+        north.woWalda52,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.woBran64,
+        north7.woJon61,
+        north7.woSansa61,
+        north.woRamsay59,
+        north.woRoose52,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.woPetyr65,
+        north7.woBran65,
+        north7.woJon61,
+        north7.woSansa61,
+        north.woRamsay59,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.woPetyr67,
+        north7.woBran65,
+        north7.woJon61,
+        north7.woSansa61,
+        north.woRamsay59,
+      ],
+    },
   ],
   'harald-karstark': [
     // Show only: "Oathbreaker" (53), his gate, and "Battle of the Bastards"
@@ -2367,6 +2500,31 @@ export const season6Relationships = {
         north.lyJon60,
         north.lyWyman60,
         north.lyRobett60,
+        north.lyDavos57,
+        north.lyMaege57,
+      ],
+    },
+    // Season 7, the show (#2615): Jon's councils at 61 and 62.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.lyJon61,
+        north7.lyRobett61,
+        north.lyWyman60,
+        north.lyDavos57,
+        north.lyMaege57,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.lyJon62,
+        north7.lyRobett61,
+        north.lyWyman60,
         north.lyDavos57,
         north.lyMaege57,
       ],
