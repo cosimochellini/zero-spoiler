@@ -1226,7 +1226,11 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
 const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   { group: 'Winterfell before the battle', issue: '#2641, #2642', owners: [] },
   { group: 'The Long Night', issue: '#2645, #2646', owners: [] },
-  { group: 'King’s Landing', issue: '#2649, #2650', owners: [] },
+  {
+    group: 'King’s Landing',
+    issue: '#2649, #2650',
+    owners: ['alanna', 'eddie'],
+  },
   { group: 'The road south and the fall', issue: '#2653, #2654', owners: [] },
   { group: 'The aftermath', issue: '#2657, #2658', owners: [] },
 ]

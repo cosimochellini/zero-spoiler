@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { season8Relationships } from './season-8.relationships'
 
 /**
  * Season 8 of the show: the eighth and last stage (#2631), episodes 68 to
@@ -58,6 +59,7 @@ export const season8: ThronesSaga = {
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
+      relationships: season8Relationships.eddie, // #2649
     },
     // A named corpse (owner, 2026-12-30, #2601). "The Bells" (episode 72):
     // during the battle for King's Landing, a man shouts for his wife Alanna
@@ -85,6 +87,7 @@ export const season8: ThronesSaga = {
           value: { it: 'Nessuna casata', en: 'No house' },
         },
       ],
+      relationships: season8Relationships.alanna, // #2649
     },
     // #2647 end.
   },
