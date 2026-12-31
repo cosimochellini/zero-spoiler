@@ -28142,6 +28142,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740313",
       "contentSha256": "2de275422b972bf522c1799f7549f146dbc03736ea4be10cdd998df1206d9864"
     },
+    "got-en-Winter_town_boy-721713.json": {
+      "locale": "en",
+      "title": "Winter town boy",
+      "revision": 721713,
+      "revisionDate": "2026-01-08T02:34:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Winter_town_boy",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=721713",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=721713",
+      "contentSha256": "7db0bbea8778f61555a57092e81707e4ad6bd79cb98196beb8f4b2e7b69fd13a"
+    },
     "got-en-Winterfell-736972.json": {
       "locale": "en",
       "title": "Winterfell",
