@@ -25,7 +25,7 @@ const kingsLanding = {
     type: { en: 'Girl at the campfire', it: 'Ragazza al bivacco' },
     summary: {
       en: 'Eddard Stark’s daughter. In the Riverlands she came upon the camp as Eddie led his comrades in a song, and the soldiers shared their food and wine with her. When Arya said she was going to King’s Landing to kill Cersei, he laughed with the others, taking it for a joke.',
-      it: 'La figlia di Eddard Stark. Nelle Terre dei Fiumi è arrivata all’accampamento mentre Eddie cantava una canzone con i compagni, e i soldati hanno diviso con Arya il cibo e il vino. Quando Arya ha detto che andava ad Approdo del Re per uccidere Cersei, Eddie ha riso con gli altri, credendo che scherzasse.',
+      it: 'La figlia di Eddard Stark. Nelle Terre dei Fiumi è arrivata all’accampamento mentre Eddie intonava una canzone con i compagni, e i soldati hanno diviso con Arya il cibo e il vino. Quando Arya ha detto che andava ad Approdo del Re per uccidere Cersei, Eddie ha riso con gli altri, credendo che scherzasse.',
     },
   },
   // "Winterfell" (68): in King's Landing Craya tells Dirah, another of the
