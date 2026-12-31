@@ -19,6 +19,10 @@ export const THRONES_STAGE_8_TITLES = {}
  * @type {Record<string, string>}
  */
 export const THRONES_STAGE_8_KEPT = {
+  // #2647, the eighth stage's King's Landing cast. No Italian page or
+  // section: each name is written as it is.
+  eddie: 'Eddie',
+  alanna: 'Alanna',
   // #2651, the eighth stage's road south and the fall. No Italian page or
   // section: Italian Wikipedia's season-8 episode list writes the name as it
   // is.

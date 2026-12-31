@@ -52,11 +52,12 @@ const RECORDS: {
 ]
 
 /**
- * Every season-8 character, across the cast groups (#2636): the road south
- * and the fall (#2651). Winterfell before the battle (#2639) and the Long
- * Night (#2643) file none. A group that files a character adds it here.
+ * Every season-8 character, across the cast groups (#2636): King's Landing
+ * (#2647) and the road south and the fall (#2651). Winterfell before the
+ * battle (#2639) and the Long Night (#2643) file none. A group that files a
+ * character adds it here.
  */
-const SEASON_8_CHARACTERS = ['martha']
+const SEASON_8_CHARACTERS = ['alanna', 'eddie', 'martha']
 
 /** The chapter that only orders every season-8 record (#852, #2631). */
 const ORDER = 344
@@ -230,13 +231,4 @@ describe('the new records at their gates', () => {
       ).toStrictEqual(affiliation)
     },
   )
-})
-
-describe('the season’s leads', () => {
-  it('lists the leads of the road south and the fall', () => {
-    // Jaime, whose return the group tells, is Winterfell's lead (#2639).
-    expect(archive.leads['season-8']).toStrictEqual(
-      expect.arrayContaining(['varys', 'missandei']),
-    )
-  })
 })

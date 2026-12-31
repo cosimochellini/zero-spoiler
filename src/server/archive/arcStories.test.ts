@@ -608,14 +608,13 @@ function filedCharacter(id: string): Entity {
 }
 
 /** A story at episode 10, chapter 20, as one medium or both tell it. */
-const toldAt = (id: string, source?: 'episode'): FiledStory => ({
+const toldAt = (
+  id: string,
+  gate: Pick<FiledStory['gate'], 'revealedAtFilm' | 'source' | 'untold'> = {},
+): FiledStory => ({
   character: filedCharacter(id),
   episode: 10,
-  gate: {
-    revealedAtEpisode: 10,
-    revealedAtChapter: 20,
-    ...(source !== undefined && { source }),
-  },
+  gate: { revealedAtEpisode: 10, revealedAtChapter: 20, ...gate },
   story: {
     title: { en: 'The same title', it: 'Lo stesso titolo' },
     body: { en: 'A story.', it: 'Una storia.' },
@@ -629,9 +628,24 @@ const subjectIdsOf = (events: ArcEvent[]): string[][] =>
 describe('the events stories gather into', () => {
   it('keeps a story one medium tells apart from one both tell', () => {
     const both = eventsOf([toldAt('nami'), toldAt('usopp')])
-    const apart = eventsOf([toldAt('nami'), toldAt('usopp', 'episode')])
+    const apart = eventsOf([
+      toldAt('nami'),
+      toldAt('usopp', { source: 'episode' }),
+    ])
 
     expect(subjectIdsOf(both)).toStrictEqual([['nami', 'usopp']])
     expect(subjectIdsOf(apart)).toStrictEqual([['nami'], ['usopp']])
   })
+
+  // One reader's copy may hold both, and only one of them reaches the next.
+  it.each([{ revealedAtFilm: 1 }, { untold: 'episode' as const }])(
+    'keeps a story of another gate apart: %j',
+    (gate) => {
+      const same = eventsOf([toldAt('nami', gate), toldAt('usopp', gate)])
+      const apart = eventsOf([toldAt('nami'), toldAt('usopp', gate)])
+
+      expect(subjectIdsOf(same)).toStrictEqual([['nami', 'usopp']])
+      expect(subjectIdsOf(apart)).toStrictEqual([['nami'], ['usopp']])
+    },
+  )
 })

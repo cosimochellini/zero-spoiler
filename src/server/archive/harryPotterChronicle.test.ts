@@ -1,0 +1,211 @@
+import { byNumber } from 'sort-es'
+import { describe, expect, it } from 'vitest'
+
+import { type Locale, LOCALES } from '~/i18n/locales'
+import type { Bookmark } from '~/lib/progress/episode'
+import type { Medium } from '~/lib/progress/spoiler'
+import type { ProseSegment } from '~/lib/view/records'
+import { HARRY_POTTER_STORIES, type StoryStep } from '~/test/harryPotterStories'
+import { loadedSeries } from '~/test/series'
+
+import { chronicleOf, chronicleRestOf } from './chronicle.server'
+import { homePage } from './home.server'
+import { readerFor } from './reader.server'
+
+const { archive } = loadedSeries('harry-potter')
+
+const at: Record<Medium, (count: number) => Bookmark> = {
+  chapter: (chapter) => ({ mode: 'chapter', chapter }),
+  episode: (episode) => ({ mode: 'episode', episode }),
+  film: (film) => ({ mode: 'film', film }),
+}
+
+const LAST: Record<Medium, number> = { chapter: 199, episode: 8, film: 8 }
+
+/** The words of every story an owner's page has reached, in one language. */
+function wordsAt(owner: string, bookmark: Bookmark, locale: Locale): string {
+  const reader = readerFor(archive, bookmark, locale)
+  const entity = reader.archive.getCharacter(owner)
+  return entity === undefined ? '' : (
+      JSON.stringify([
+        chronicleOf(entity, reader).entries,
+        chronicleRestOf(owner, reader),
+      ])
+    )
+}
+
+/** What a reader sees of a piece of prose. */
+const wordsOf = (segment: ProseSegment): string =>
+  segment.kind === 'link' ? segment.name : segment.text
+
+/** Each story an owner's page has reached, as the words a reader sees. */
+function bodiesAt(owner: string, bookmark: Bookmark, locale: Locale): string[] {
+  const reader = readerFor(archive, bookmark, locale)
+  const entity = reader.archive.getCharacter(owner)
+  if (entity === undefined) {
+    return []
+  }
+  return [
+    ...chronicleOf(entity, reader).entries,
+    ...chronicleRestOf(owner, reader),
+  ].map(({ body, title }) =>
+    [
+      entity.name[locale],
+      title,
+      ...body.map((segment) => wordsOf(segment)),
+    ].join(' '),
+  )
+}
+
+/** The titles an owner's page has reached, first told first. */
+function titlesAt(owner: string, bookmark: Bookmark): string[] {
+  const reader = readerFor(archive, bookmark, 'en')
+  const entity = reader.archive.getCharacter(owner)
+  if (entity === undefined || !reader.sees(entity)) {
+    return []
+  }
+  return [
+    ...chronicleOf(entity, reader).entries,
+    ...chronicleRestOf(owner, reader),
+  ]
+    .map(({ title }) => title)
+    .toReversed()
+}
+
+/** Each story of an owner in one medium, with the count it opens at. */
+function storiesIn(owner: string, medium: Medium): StoryStep[] {
+  const steps: StoryStep[] = []
+  let before: string[] = []
+  for (let count = 1; count <= LAST[medium]; count += 1) {
+    const titles = titlesAt(owner, at[medium](count))
+    for (const title of titles) {
+      if (!before.includes(title)) {
+        steps.push([count, title])
+      }
+    }
+    before = titles
+  }
+  return steps
+}
+
+const OWNERS = archive.characters.map(({ id }) => id)
+
+describe('Harry Potter chronicles', () => {
+  it('lists every character', () => {
+    expect(Object.keys(HARRY_POTTER_STORIES)).toStrictEqual(OWNERS)
+  })
+
+  it.each(Object.entries(HARRY_POTTER_STORIES))(
+    'opens each story of %s in the media that tell it, at its count',
+    (owner, stories) => {
+      expect({
+        chapter: storiesIn(owner, 'chapter'),
+        episode: storiesIn(owner, 'episode'),
+        film: storiesIn(owner, 'film'),
+      }).toStrictEqual(stories)
+    },
+  )
+
+  // A film opens the whole story at once, and an episode several chapters: the
+  // home page lists both by chapter, the last first. Stories of one chapter
+  // keep the archive's order.
+  it.each([
+    { bookmark: at.film(1), last: 17 },
+    { bookmark: at.episode(1), last: 4 },
+    { bookmark: at.episode(8), last: 7 },
+    { bookmark: at.chapter(17), last: 17 },
+  ])(
+    'lists the home page’s stories last first at $bookmark',
+    ({ bookmark, last }) => {
+      const { stories } = homePage(readerFor(archive, bookmark, 'en'))
+      const chapters = stories.map(({ revealedAtChapter }) => revealedAtChapter)
+
+      expect(chapters[0]).toBe(last)
+      expect(chapters).toStrictEqual(
+        chapters.toSorted(byNumber({ desc: true })),
+      )
+    },
+  )
+
+  // Late reveals: the last chapter whose readers must not see the words, and
+  // the first at whose end a story says them.
+  it.each([
+    { told: 'Hogwarts', last: 3, first: 4, said: /Hogwarts/u },
+    { told: 'the Stone', last: 12, first: 13, said: /Philosopher|Filosofale/u },
+    {
+      told: 'that Voldemort lives',
+      last: 14,
+      first: 15,
+      said: /never died|mai morto/u,
+    },
+    {
+      told: 'whom Quirrell serves',
+      last: 16,
+      first: 17,
+      said: /serves Voldemort|servire Voldemort/u,
+    },
+    {
+      told: 'that Snape is innocent',
+      last: 16,
+      first: 17,
+      said: /was protecting|stava proteggendo/u,
+    },
+  ])(
+    'keeps $told out of every story up to chapter $last',
+    ({ first, last, said }) => {
+      for (const locale of LOCALES) {
+        const upTo = (chapter: number): string =>
+          OWNERS.map((id) => wordsAt(id, at.chapter(chapter), locale)).join(
+            '\n',
+          )
+
+        expect(upTo(last)).not.toMatch(said)
+        expect(upTo(first)).toMatch(said)
+      }
+    },
+  )
+
+  // A second net under the exact phrases above: no story may put Quirrell
+  // beside these words. A reveal in other words still needs a reader.
+  it.each([at.chapter(16), at.episode(8)])(
+    'ties Quirrell to none of his secrets at %j',
+    (bookmark) => {
+      for (const locale of LOCALES) {
+        const suspect = OWNERS.flatMap((id) => bodiesAt(id, bookmark, locale))
+          .filter((body) => /Quirrell|Raptor/u.test(body))
+          .filter((body) =>
+            /Voldemort|broom|scopa|curse|maledizione|let .{0,30} in\b|fatto entrare/iu.test(
+              body,
+            ),
+          )
+
+        expect(suspect).toStrictEqual([])
+      }
+    },
+  )
+
+  // The same kind of net for Snape: these words only, not every way to clear him.
+  it('uses no word that clears Snape before the last chapter', () => {
+    for (const locale of LOCALES) {
+      const told = OWNERS.flatMap((id) => bodiesAt(id, at.chapter(16), locale))
+        .filter((body) => /Snape|Piton/u.test(body))
+        .filter((body) =>
+          /wrong|innocen|protect|\bsav(?:es?|ing)\b|counter|torto|sbagli|protegg|salv|contro-?maled/iu.test(
+            body,
+          ),
+        )
+
+      expect(told).toStrictEqual([])
+    }
+  })
+
+  it('tells a viewer of the show none of the book’s reveals', () => {
+    for (const locale of LOCALES) {
+      const words = OWNERS.map((id) => wordsAt(id, at.episode(8), locale))
+
+      expect(words.join('\n')).not.toMatch(
+        /Philosopher|Filosofale|serves Voldemort|servire Voldemort|Filch|Gazza|troll/u,
+      )
+    }
+  })
+})

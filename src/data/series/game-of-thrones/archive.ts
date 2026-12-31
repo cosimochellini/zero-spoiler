@@ -287,10 +287,24 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'olenna-tyrell',
     'randyll-tarly',
   ],
-  // The eighth stage's cast row (#2631): its filing children (#2636) add
-  // each lead as they file it. Season 8 has no chronicles (#2075), so a lead
-  // no chapter-344 story names is waived in `coverage.json`'s `leadsNamed`.
+  // The eighth stage's cast row (#2631), added with its first record
+  // (#2647). Season 8 has no chronicles (#2075), so each lead is waived in
+  // `coverage.json`'s `leadsNamed`, but Jaime, Cersei and Varys, whom a
+  // chapter-344 story already names.
   'season-8': [
+    // Winterfell before the battle (#2639): the two claimants to the throne,
+    // and the knight on trial and the knight he makes.
+    'jon-snow',
+    'daenerys-targaryen',
+    'jaime-lannister',
+    'brienne-of-tarth',
+    // The Long Night (#2643): the girl who kills the Night King, and him.
+    'arya-stark',
+    'night-king',
+    // King's Landing (#2647): the queen on the throne and the king of the
+    // Iron Islands at her side.
+    'cersei-lannister',
+    'euron-greyjoy',
     // The road south and the fall (#2651): the master of whisperers and the
     // queen's adviser; a chapter-344 story already names Varys. Jaime, whose
     // return the group also tells, is Winterfell's lead (#2639).
