@@ -29842,6 +29842,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048807",
       "contentSha256": "8c3e488928b711921af7a7f0e321ba36933868267ef0e79650c38917c2130ad0"
     },
+    "hp-en-Sirius_Black's_motorbike-2049218.json": {
+      "locale": "en",
+      "title": "Sirius Black's motorbike",
+      "revision": 2049218,
+      "revisionDate": "2026-12-30T05:19:28Z",
+      "url": "https://harrypotter.fandom.com/wiki/Sirius_Black's_motorbike",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2049218",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049218",
+      "contentSha256": "68be09354eb168e82f5fd32657ad948d5a40e15bc6c26e7c30b6bcad8cfc0174"
+    },
     "hp-en-Slytherin-2042075.json": {
       "locale": "en",
       "title": "Slytherin",

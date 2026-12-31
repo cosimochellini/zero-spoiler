@@ -47,7 +47,7 @@ pinned in `sources.json` under `hp-en-`.
 | Draco Malfoy / Draco Malfoy (`draco-malfoy`)                                                      | character | 6       | 2            | 1        | Books: he gives his name on the train. Show: his father says it on the platform.                                                                                     |
 | Crabbe / Tiger (`crabbe`)                                                                         | character | 6       | 2            | 1        | Books: Draco introduces him on the train. Show: with Draco on the train.                                                                                             |
 | Goyle / Goyle (`goyle`)                                                                           | character | 6       | 2            | 1        | Books: Draco introduces him on the train. Show: Draco calls him on the platform.                                                                                     |
-| Percy Weasley / Percy Weasley (`percy-weasley`)                                                   | character | 6       | 2            | 1        | Books: the twins tease him by name on the platform. Show: he leads the first-years in episode 2; no source read says he is named at breakfast in episode 1.          |
+| Percy Weasley / Percy Weasley (`percy-weasley`)                                                   | character | 6       | 2            | 1        | Books: Ron names him on the train, among his older brothers. Show: he leads the first-years in episode 2; no source read says he is named at breakfast in episode 1. |
 | Fred Weasley / Fred Weasley (`fred-weasley`)                                                      | character | 6       | 2            | 1        | Books: his mother calls him at the barrier. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.                               |
 | George Weasley / George Weasley (`george-weasley`)                                                | character | 6       | 2            | 1        | Books: Fred jokes at the barrier that he is George. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.                       |
 | Ginny Weasley / Ginny Weasley (`ginny-weasley`)                                                   | character | 6       | 2            | 1        | Books: her mother says her name on the platform. Show: with her mother at the station.                                                                               |
@@ -64,7 +64,7 @@ pinned in `sources.json` under `hp-en-`.
 | Hogwarts / Hogwarts (`hogwarts`)                                                                  | place     | 4       | 1            | 1        | Books: Hagrid names it in the hut. Show: Hermione’s parents are told about it, and Harry gets his letter.                                                            |
 | Diagon Alley / Diagon Alley (`diagon-alley`)                                                      | place     | 5       | 2            | 1        | Books: Hagrid welcomes Harry to it. Show: he reaches it at the end of episode 1; its shops are episode 2’s.                                                          |
 | Leaky Cauldron / Paiolo Magico (`leaky-cauldron`)                                                 | place     | 5       | 2            | 1        | Books: Hagrid names it at the door. Show: visited in episode 1, where no source read gives its name.                                                                 |
-| Gringotts / Gringott (`gringotts`)                                                                | place     | 5       | 2            | 1        | Books: Hagrid names it on the way to London. Show: Harry and Hagrid visit it.                                                                                        |
+| Gringotts / Gringott (`gringotts`)                                                                | place     | 5       | 2            | 1        | Books: Hagrid names it in the hut, before they leave for London. Show: Harry and Hagrid visit it.                                                                    |
 | King’s Cross / King’s Cross (`kings-cross`)                                                       | place     | 5       | 2            | 1        | Books: Hagrid names it when he gives Harry the ticket. Show: Vernon drives him there.                                                                                |
 | Platform Nine and Three-Quarters / Binario Nove e Tre Quarti (`platform-nine-and-three-quarters`) | place     | 6       | 2            | 1        | Books: it is on the ticket, and Harry tells Vernon. Show: Harry tells Vernon.                                                                                        |
 | Great Hall / Sala Grande (`great-hall`)                                                           | place     | 7       | 2            | 1        | Books: McGonagall names it before the Sorting. Show: the Sorting of episode 2.                                                                                       |
@@ -115,11 +115,12 @@ book. Each record in `harry-potter.json` lists its pages.
   Vernon, Filch, Flitwick, Gryffindor and Ravenclaw.
   - Chapter 1: McGonagall says Dumbledore's name, he greets her as Professor
     McGonagall and says Voldemort's and Hagrid's, and Vernon says Dudley's.
-  - Chapters 3 to 5: the address on the letters, Hagrid's words in the hut, and
-    his lines in London. Draco names Slytherin and Hufflepuff. Ollivander’s name
-    is on the sign over his door.
-  - Chapter 6: the family's lines on the platform, and the introductions on the
-    train.
+  - Chapters 3 to 5: the address on the letters, Hagrid's words in the hut,
+    Gringotts among them, and his lines in London. Draco names Slytherin and
+    Hufflepuff. Ollivander’s name is on the sign over his door.
+  - Chapter 6: the family's lines on the platform, the introductions on the
+    train, and Ron on his older brothers, a talk the chapter's summary puts
+    there.
   - Chapters 7 to 15: McGonagall's welcome, Dumbledore's notices, the ghosts on
     Peeves, and Bane's words to Firenze. The forest is named from chapter 7, so
     chapter 15 is not early.

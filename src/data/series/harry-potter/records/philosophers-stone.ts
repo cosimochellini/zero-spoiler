@@ -249,7 +249,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'goyle', tint: 'teal' },
     },
-    // Books: the twins tease him by name on the platform. Show: he leads the first-years in episode 2; no source read says he is named at breakfast in episode 1.
+    // Books: Ron names him on the train, among his older brothers. Show: he leads the first-years in episode 2; no source read says he is named at breakfast in episode 1.
     {
       id: 'percy-weasley',
       kind: 'character',
@@ -487,7 +487,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'leaky-cauldron', tint: 'ocher' },
     },
-    // Books: Hagrid names it on the way to London. Show: Harry and Hagrid visit it.
+    // Books: Hagrid names it in the hut, before they leave for London. Show: Harry and Hagrid visit it.
     {
       id: 'gringotts',
       kind: 'place',
