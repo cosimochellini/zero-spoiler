@@ -4,6 +4,8 @@ import { toldIn } from '~/data/reveal'
 import type { Bookmark } from '~/lib/progress/episode'
 import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
 import {
+  HOGWARTS_FACTS,
+  HOGWARTS_RECORDS,
   WIZARDING_WORLD_FACTS,
   WIZARDING_WORLD_RECORDS,
 } from '~/test/harryPotterSecondStory'
@@ -247,13 +249,35 @@ const STEPS: Step[] = [
     null,
     'Draco’s father, no longer a governor of Hogwarts',
   ],
-  ...WIZARDING_WORLD_RECORDS.flatMap(([id, ...gate]): Step[] =>
-    WIZARDING_WORLD_FACTS.filter(([owner]) => owner === id).flatMap(
-      ([, affiliation, status]): Step[] => [
-        [id, 'affiliation', ...gate, affiliation],
-        [id, 'status', ...gate, status],
-      ],
-    ),
+  ['madam-hooch', 'role', 7, null, 1, 'Member of the Hogwarts staff'],
+  ['madam-hooch', 'role', 9, null, 1, 'Flying teacher'],
+  ['nearly-headless-nick', 'role', 7, null, 1, 'Ghost of Gryffindor'],
+  [
+    'nearly-headless-nick',
+    'role',
+    28,
+    null,
+    2,
+    'Ghost of Gryffindor, petrified',
+  ],
+  ['nearly-headless-nick', 'role', 35, null, 2, 'Ghost of Gryffindor'],
+  ['moaning-myrtle', 'role', 25, null, 2, 'Ghost of a Hogwarts bathroom'],
+  [
+    'moaning-myrtle',
+    'role',
+    33,
+    null,
+    2,
+    'Ghost of the girl who died when the Chamber of Secrets was first opened',
+  ],
+  ...[...WIZARDING_WORLD_RECORDS, ...HOGWARTS_RECORDS].flatMap(
+    ([id, ...gate]): Step[] =>
+      [...WIZARDING_WORLD_FACTS, ...HOGWARTS_FACTS]
+        .filter(([owner]) => owner === id)
+        .flatMap(([, affiliation, status]): Step[] => [
+          [id, 'affiliation', ...gate, affiliation],
+          [id, 'status', ...gate, status],
+        ]),
   ),
 ]
 

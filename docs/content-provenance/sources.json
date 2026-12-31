@@ -29602,6 +29602,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2036328",
       "contentSha256": "340d1923ceace2590f32a94de55d3030cad724b10a277673ffbc5c612f8b55d6"
     },
+    "hp-en-Myrtle_Warren-2048816.json": {
+      "locale": "en",
+      "title": "Myrtle Warren",
+      "revision": 2048816,
+      "revisionDate": "2026-12-29T23:03:54Z",
+      "url": "https://harrypotter.fandom.com/wiki/Myrtle_Warren",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048816",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048816",
+      "contentSha256": "9cb4b46684cc2596f2e48111024521dfc5565f3c1e61b45974254f8b22de0824"
+    },
     "hp-en-Neville_Longbottom-2048796.json": {
       "locale": "en",
       "title": "Neville Longbottom",

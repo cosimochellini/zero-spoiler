@@ -392,11 +392,12 @@ sent to a film reader. A thing two of the three media tell names the one that
 has not told it yet (`untold`), and no reader of that medium is sent it. It
 files the first story, headed by its own `heading`: 25 characters, ten places
 and the four houses, as factions. Every one of those characters has relationship
-cards (#2585) and a chronicle (#2586). The people #2679 adds under it have
-neither until #2687 and #2688. The second story (#2674) is being filed, its two
-new leads first (#2677), then its families, shops and officials (#2679), who
-show a placeholder until #2683 draws them. It files no arc page, rank or map.
-Its inventories are `docs/content-provenance/harry-potter-first-story.md` and
+cards (#2585) and a chronicle (#2586). The people #2679 and #2680 add under it
+have neither until #2687 and #2688. The second story (#2674) is being filed, its
+two new leads first (#2677), then its families, shops and officials (#2679) and
+Hogwarts' staff and ghosts (#2680), who show a placeholder until #2683 and #2684
+draw them. It files no arc page, rank or map. Its inventories are
+`docs/content-provenance/harry-potter-first-story.md` and
 `harry-potter-second-story.md` beside it. The dial of its landing page offers
 films as a third unit.
 
@@ -1549,17 +1550,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 ### `harry-potter`
 
-| Thing             | Count                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------- |
-| Records           | 73                                                                                 |
-| Characters        | 54                                                                                 |
-| Factions          | 4                                                                                  |
-| Places            | 15                                                                                 |
-| Saga modules      | 2                                                                                  |
-| Line drawings     | 75, one per record and 2 for the seasons' headings, plus 5 redrawings of 4 records |
-| Chronicle stories | 91, for 25 characters                                                              |
-| Dated timelines   | 180                                                                                |
-| Affiliation steps | 60                                                                                 |
-| Status steps      | 56                                                                                 |
+| Thing             | Count                                                                               |
+| ----------------- | ----------------------------------------------------------------------------------- |
+| Records           | 110                                                                                 |
+| Characters        | 73                                                                                  |
+| Factions          | 4                                                                                   |
+| Places            | 33                                                                                  |
+| Saga modules      | 2                                                                                   |
+| Line drawings     | 112, one per record and 2 for the seasons' headings, plus 5 redrawings of 4 records |
+| Chronicle stories | 91, for 25 characters                                                               |
+| Dated timelines   | 221                                                                                 |
+| Affiliation steps | 79                                                                                  |
+| Status steps      | 75                                                                                  |
 
 <!-- End of the generated counts. -->

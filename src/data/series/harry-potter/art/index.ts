@@ -8,9 +8,9 @@ import { HOUSE_DRAWINGS } from './houses'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
 
 /**
- * What a person of the second story shows until #2683 draws them: a bust with
- * a blank head and no face, as Game of Thrones' new characters showed. It
- * stands for nobody, so it tells a reader nothing.
+ * What a person of the second story shows until its group is drawn (#2683,
+ * #2684): a bust with a blank head and no face, as Game of Thrones' new
+ * characters showed. It stands for nobody, so it tells a reader nothing.
  */
 const PERSON: Stroke[] = [
   { d: circle(80, 58, 19) },
@@ -22,7 +22,7 @@ const PERSON: Stroke[] = [
   shadow(80, 154, 46),
 ]
 
-/** The same for a place, until #2683: a signpost with a blank board. */
+/** The same for a place: a signpost with a blank board. */
 const PLACE: Stroke[] = [
   { d: 'M76 60 V148 M84 60 V148' },
   { d: 'M40 62 H112 L126 78 L112 94 H40 Z', role: 'accent' },
@@ -71,6 +71,44 @@ export const DRAWINGS = {
   'quality-quidditch-supplies': PLACE,
   'knockturn-alley': PLACE,
   'borgin-and-burkes': PLACE,
+  // #2680: the staff, the ghosts and the school, until #2684 draws them.
+  'madam-pomfrey': PERSON,
+  'madam-hooch': PERSON,
+  'nearly-headless-nick': PERSON,
+  'bloody-baron': PERSON,
+  'fat-friar': PERSON,
+  'sorting-hat': PERSON,
+  'professor-sprout': PERSON,
+  'fat-lady': PERSON,
+  'patrick-delaney-podmore': PERSON,
+  'wailing-widow': PERSON,
+  'moaning-myrtle': PERSON,
+  'professor-binns': PERSON,
+  'godric-gryffindor': PERSON,
+  'helga-hufflepuff': PERSON,
+  'rowena-ravenclaw': PERSON,
+  'salazar-slytherin': PERSON,
+  'madam-pince': PERSON,
+  'professor-sinistra': PERSON,
+  'professor-dippet': PERSON,
+  'gryffindor-common-room': PLACE,
+  'hagrids-hut': PLACE,
+  'hospital-wing': PLACE,
+  'trophy-room': PLACE,
+  'dungeons': PLACE,
+  'quidditch-pitch': PLACE,
+  'hogwarts-library': PLACE,
+  'whomping-willow': PLACE,
+  'snapes-office': PLACE,
+  'greenhouse-three': PLACE,
+  'filchs-office': PLACE,
+  'second-floor-corridor': PLACE,
+  'lockharts-office': PLACE,
+  'moaning-myrtles-bathroom': PLACE,
+  'headmasters-office': PLACE,
+  'slytherin-common-room': PLACE,
+  'staff-room': PLACE,
+  'mcgonagalls-office': PLACE,
 } satisfies Drawings
 
 /** The id of a drawing filed here. */

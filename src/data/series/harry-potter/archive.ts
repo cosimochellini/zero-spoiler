@@ -5,11 +5,13 @@ import { HARRY_POTTER_SERIES as SERIES } from '~/lib/progress/harryPotterSeries'
 
 import { DRAWINGS, REDRAWINGS } from './art'
 import { chamberOfSecrets } from './records/chamber-of-secrets'
+import { CHAMBER_OF_SECRETS_HOGWARTS_PLACES } from './records/chamber-of-secrets-hogwarts'
 import { CHAMBER_OF_SECRETS_WORLD_PLACES } from './records/chamber-of-secrets-wizarding-world'
 import {
   PHILOSOPHERS_STONE_PLACES,
   philosophersStone,
 } from './records/philosophers-stone'
+import { PHILOSOPHERS_STONE_HOGWARTS_PLACES } from './records/philosophers-stone-hogwarts'
 import { PHILOSOPHERS_STONE_WORLD_PLACES } from './records/philosophers-stone-wizarding-world'
 
 const sagas = [philosophersStone, chamberOfSecrets]
@@ -28,7 +30,9 @@ const { core } = sagaArchive({
   placeDossiers: {
     ...PHILOSOPHERS_STONE_PLACES,
     ...PHILOSOPHERS_STONE_WORLD_PLACES,
+    ...PHILOSOPHERS_STONE_HOGWARTS_PLACES,
     ...CHAMBER_OF_SECRETS_WORLD_PLACES,
+    ...CHAMBER_OF_SECRETS_HOGWARTS_PLACES,
   },
   redrawings: REDRAWINGS,
   sagas,
