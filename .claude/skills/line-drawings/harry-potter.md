@@ -18,13 +18,15 @@ is copied. A comment above each drawing names the object and its chapter.
   (chapter 3), the front of King's Cross (chapter 6), Neville's Remembrall
   (chapter 9), Fred's bat (chapter 11), Filch's chains (chapter 15) and each
   house's animal.
-- **No pets for people** (requester's rule, #2675). A person is their own
+- **No pets for people** (requester's rule, #2691). A person is their own
   features or an object, never their animal. The exception is an Animagus,
   drawn as the animal they turn into: Professor McGonagall's cat.
 - **No lettering, but for one seal.** The H on Hogwarts' seal is the school's
   emblem. Percy's badge has a star in place of its letter.
 - **One drawing serves three media.** Leave out an object one of them
-  contradicts: Percy has his badge and not his glasses, which the films drop.
+  contradicts: Percy has his badge and not his glasses, which the films drop. A person's own
+  features follow the books, even where an actor differs: Ron's freckles and
+  long nose.
 - **A secret is a stage.** Quirrell's turban, on from chapter 7, comes off at chapter 17 and film 1,
   with `untold: 'episode'` until the show tells it.
 

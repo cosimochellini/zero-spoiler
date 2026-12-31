@@ -3,7 +3,7 @@ import type { Stroke } from '~/lib/view/records'
 
 /**
  * The first story's cast. Each is the object the books give them, or their own
- * features, in the first book, drawn by eye from the Harry Potter Wiki's
+ * features, in the books, drawn by eye from the Harry Potter Wiki's
  * descriptions; no frame of a film or of the show was viewed, and no costume
  * or prop of theirs is copied.
  */
@@ -30,9 +30,9 @@ export const CHARACTER_DRAWINGS = {
     },
     shadow(80, 160, 54),
   ],
-  // Ron himself: red hair in tint, freckles and a long nose, in a jumper. The
-  // hair and the freckles are what Draco knows him by: chapter 6, film 1,
-  // episode 2.
+  // Ron himself, as the books describe him: red hair in tint, freckles and a
+  // long nose, in a jumper. Draco knows him by the hair and the freckles:
+  // chapter 6. The first film's actor has neither the freckles nor the nose.
   'ron-weasley': [
     {
       d: 'M44 88 Q36 66 44 46 L36 42 Q50 22 70 24 L72 14 Q84 18 88 24 Q112 22 122 42 L130 42 Q126 52 122 58 Q124 74 116 88 L110 70 L102 78 L96 58 L84 72 L76 56 L66 74 L58 62 L50 74 Z',
@@ -188,7 +188,7 @@ export const CHARACTER_DRAWINGS = {
   ],
   // The Potters' house, its roof burst open by the flash of green light, in
   // tint. Hagrid says that the house was almost destroyed: chapter 1. Harry
-  // dreams of the light: chapter 2.
+  // remembers the light: chapter 2. In the show he dreams of it: episode 1.
   'lord-voldemort': [
     {
       d: 'M60 84 L26 58 L56 58 L50 22 L74 44 L85 6 L95 44 L121 20 L113 56 L142 56 L108 82',
@@ -212,8 +212,8 @@ export const CHARACTER_DRAWINGS = {
     { d: 'M4 172 H156 M16 182 H64 M82 182 H146', role: 'ambient' },
   ],
   // Draco himself, in profile: a pale, pointed face and sleek white-blond
-  // hair, in tint, over the collar of the robe he is being fitted for:
-  // chapter 5.
+  // hair, in tint, as the wiki describes him from the later books, over the
+  // collar of the robe he is being fitted for: chapter 5.
   'draco-malfoy': [
     {
       d: 'M56 60 Q54 40 72 30 Q100 16 124 36 Q146 58 140 94 Q138 114 130 128 L124 116 L118 124 L112 110 Q116 94 106 82 Q98 72 84 70 Q66 68 56 60 Z',
@@ -449,8 +449,7 @@ export const CHARACTER_DRAWINGS = {
     shadow(82, 172, 54),
   ],
   // The chains he keeps in his office, well oiled, the cuffs in tint. He
-  // tells the first-years of them on the way to a detention: chapter 15,
-  // film 1.
+  // tells the first-years of them on the way to a detention: chapter 15.
   'filch': [
     { d: 'M58 14 H102 V34 H58 Z' },
     { d: `${circle(66, 24, 2)} ${circle(94, 24, 2)}`, role: 'soft' },
