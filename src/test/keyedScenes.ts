@@ -5,6 +5,7 @@
  * `src/data/archive.test.ts` until its texts are read too.
  */
 export const KEYED_SCENES: Record<string, Record<string, string>> = {
+  'harry-potter': { 'fire-to-snapes-robes': 'hermione-granger severus-snape' },
   'one-piece': {
     'the-last-box-of-dog-food': 'chouchou richie',
     'a-toast-for-the-boy-in-the-hat': 'shanks dracule-mihawk',

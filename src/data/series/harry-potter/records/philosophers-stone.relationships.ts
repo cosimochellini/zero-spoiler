@@ -251,8 +251,8 @@ const links = {
       it: 'Mago che ha ucciso i suoi genitori',
     },
     summary: {
-      en: 'Lord Voldemort kills Harry’s parents and tries to kill him too, but the curse fails and leaves him a scar.',
-      it: 'Lord Voldemort uccide i genitori di Harry e cerca di uccidere anche lui, ma la maledizione fallisce e gli lascia una cicatrice.',
+      en: 'Lord Voldemort kills Harry’s parents and tries to kill him too, but the curse fails.',
+      it: 'Lord Voldemort uccide i genitori di Harry e cerca di uccidere anche lui, ma la maledizione fallisce.',
     },
   },
   harryVoldemortStone: {

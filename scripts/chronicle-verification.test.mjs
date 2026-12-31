@@ -23,12 +23,14 @@ import { CHRONICLE_SOURCES } from './chronicle-sources.mjs'
 import {
   DOC_PATH,
   GAME_OF_THRONES_SOURCES,
+  HARRY_POTTER_SOURCES,
   mergeSources,
   ONE_PIECE_SOURCES,
 } from './chronicle-verification.mjs'
 
 const hunter = await filedArchiveOf('hunter-x-hunter')
 const thrones = await filedArchiveOf('game-of-thrones')
+const potter = await filedArchiveOf('harry-potter')
 
 /** The log keeps each series' characters, dossiers and evidence together. */
 const ARCHIVES = {
@@ -47,10 +49,30 @@ const ARCHIVES = {
     dossierOf: thrones.dossierOf,
     sources: GAME_OF_THRONES_SOURCES,
   },
+  'harry-potter': {
+    characters: potter.characters,
+    dossierOf: potter.dossierOf,
+    sources: HARRY_POTTER_SOURCES,
+  },
 }
 
 /** The medium a dated story is told in, as the log prints it. */
 const MEDIA = { chapter: 'books', episode: 'show' }
+
+/** The series whose stories the log dates by chapter too. */
+const DATED_SERIES = new Set(['game-of-thrones', 'harry-potter'])
+
+/**
+ * The media that tell a story, as its date cell names them.
+ * @param {object} story The story.
+ * @returns {string} The media.
+ */
+function mediaOf(story) {
+  const { film, source, untold } = story
+  const told = untold === 'episode' ? 'books' : (MEDIA[source] ?? 'both')
+
+  return film === undefined ? told : `${told}, film`
+}
 
 /** Every story with its series-qualified character id. */
 const STORIES = Object.entries(ARCHIVES).flatMap(([series, archive]) =>
@@ -62,8 +84,8 @@ const STORIES = Object.entries(ARCHIVES).flatMap(([series, archive]) =>
       episode: story.episode,
       medium: story.source,
       dated:
-        series === 'game-of-thrones' ?
-          `${story.chapter} ${MEDIA[story.source] ?? 'both'}`
+        DATED_SERIES.has(series) ?
+          `${story.chapter} ${mediaOf(story)}`
         : undefined,
       title: story.value.title.en,
     })),
@@ -116,8 +138,9 @@ const HEADING =
 /** A date cell that is an episode alone. */
 const EPISODE = /^(?<episode>\d+)$/u
 
-/** A Game of Thrones date cell: an episode, a site chapter and the medium. */
-const DATED = /^(?<episode>\d+) \/ (?<chapter>\d+) (?<medium>show|books|both)$/u
+/** A dated cell: an episode, a chapter, the medium and the film if it tells it. */
+const DATED =
+  /^(?<episode>\d+) \/ (?<chapter>\d+) (?<medium>(?:show|books|both)(?:, film)?)$/u
 
 /**
  * A date cell read back: its episode, and for Game of Thrones its chapter and
@@ -179,6 +202,7 @@ function rowIn(line, section) {
 const WIKI_PAGES = {
   'game-of-thrones':
     /^https:\/\/(?:(?:gameofthrones|iceandfire)\.fandom\.com\/wiki|awoiaf\.westeros\.org\/index\.php)\/\S+$/u,
+  'harry-potter': /^https:\/\/harrypotter\.fandom\.com\/wiki\/\S+$/u,
   'hunter-x-hunter': /^https:\/\/hunterxhunter\.fandom\.com\/wiki\/\S+$/u,
   'one-piece': /^https:\/\/onepiece\.fandom\.com\/wiki\/\S+$/u,
 }
@@ -186,6 +210,7 @@ const WIKI_PAGES = {
 /** The series each top-level heading opens; One Piece needs none. */
 const SERIES_HEADINGS = {
   '# Game of Thrones': 'game-of-thrones',
+  '# Harry Potter': 'harry-potter',
   '# Hunter x Hunter': 'hunter-x-hunter',
 }
 

@@ -6,7 +6,12 @@ import type { Bookmark } from '~/lib/progress/episode'
 import { markedIds } from '~/lib/prose/markers'
 import type { HomeView, LandingView } from '~/lib/view/records'
 
-import { type ArcEvent, arcStoryOf, eventsOf } from './arcs.server'
+import {
+  type ArcEvent,
+  arcStoryOf,
+  eventsOf,
+  inTellingOrder,
+} from './arcs.server'
 import { fillerAheadOf } from './fillerCountdown.server'
 import { onboardingPage } from './onboarding.server'
 import { characterOf, waypointOf } from './project.server'
@@ -69,9 +74,7 @@ export function homePage(r: Reader): HomeView {
     const reached = r.archive.stories.filter(
       (s) => r.sees(s.gate) && r.threshold(s.gate) >= r.threshold(floor),
     )
-    return eventsOf(reached)
-      .toSorted(byValue(({ told }) => r.threshold(told.gate), byNumber()))
-      .toReversed()
+    return inTellingOrder(eventsOf(reached), r).toReversed()
   }
 
   let shown = since(saga)

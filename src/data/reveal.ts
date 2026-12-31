@@ -144,3 +144,16 @@ export function revealAt(point: Gated, series: BookmarkSeries): Reveal {
         || thresholdIn(gated, 'film') <= point.revealedAtFilm),
   }
 }
+
+/**
+ * A whole gate as one string: every number and medium in it, so two entries
+ * share it only when they open together for every reader.
+ */
+export function gateKey(gate: Gated): string {
+  const { revealedAtChapter, revealedAtEpisode, revealedAtFilm } = gate
+  const film =
+    revealedAtFilm === undefined ? '' : `:film-${String(revealedAtFilm)}`
+  const untold = gate.untold === undefined ? '' : `:not-${gate.untold}`
+
+  return `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${gate.source ?? ''}${film}${untold}`
+}
