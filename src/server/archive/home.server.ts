@@ -64,7 +64,8 @@ export function homePage(r: Reader): HomeView {
   if (bookmark === null) {
     throw new Error('A home page requires a bookmark')
   }
-  const [saga, previous] = reachedArcs(r)
+  const [saga, ...earlier] = reachedArcs(r)
+  const previous = earlier[0]
 
   // Floored and ordered in the reader's own unit: a manga reader's arc starts
   // at its chapter, and the stories since are the ones concluded since then.
@@ -77,15 +78,10 @@ export function homePage(r: Reader): HomeView {
     return inTellingOrder(eventsOf(reached), r).toReversed()
   }
 
-  let shown = since(saga)
-  // Nothing concluded here yet: the last stories of the arc before. No upper
-  // bound is needed, because everything reached is below this arc's start.
-  const before = shown.length === 0 && previous !== undefined
-  if (before) {
-    shown = since(previous)
-  }
+  const { shown, told } = latestTold([saga, ...earlier], since)
+  const before = told !== saga
 
-  const named = leadsNamed(shown, before ? previous : saga, r)
+  const named = leadsNamed(shown, told, r)
   const cast = named.length > 0 ? named : newcomersOf(saga, r)
 
   return {
@@ -99,20 +95,47 @@ export function homePage(r: Reader): HomeView {
   }
 }
 
+/** The stories a home page shows, and the arc they are told in. */
+interface LatestToldResult {
+  shown: ArcEvent[]
+  told: Entity
+}
+
+/**
+ * The stories of the latest reached arc that has any, and that arc: the
+ * reader's own, or, while nothing is concluded there yet, the last stories
+ * of the latest arc before it with some, walking back past arcs with none
+ * (Game of Thrones' seasons 7 and 8 have no chronicles, #2075). No upper
+ * bound is needed, because everything reached is below the later arc's
+ * start. With none anywhere, the reader's own arc and no story.
+ */
+function latestTold(
+  arcs: [Entity, ...Entity[]],
+  since: (floor: Entity) => ArcEvent[],
+): LatestToldResult {
+  for (const arc of arcs) {
+    const shown = since(arc)
+    if (shown.length > 0) {
+      return { shown, told: arc }
+    }
+  }
+  return { shown: [], told: arcs[0] }
+}
+
 /**
  * The arcs the reader has reached, last first: the one they are in, then the
- * one before, two that start together ordered as `ArcTable.at` orders them. A
- * bookmark the cookie grammar admits always reaches the first arc; the
+ * ones before, two that start together ordered as `ArcTable.at` orders them.
+ * A bookmark the cookie grammar admits always reaches the first arc; the
  * fallback is for the type, not for a case the route can show.
  */
-function reachedArcs(r: Reader): [Entity, Entity | undefined] {
+function reachedArcs(r: Reader): [Entity, ...Entity[]] {
   const route = arcTableOf(r.archive).route[r.unit]
   const reached = route.filter((arc) => r.sees(arc))
-  const [saga = route[0], previous] = reached.toReversed()
+  const [saga = route[0], ...earlier] = reached.toReversed()
   if (saga === undefined) {
     throw new Error('The archive files no arc')
   }
-  return [saga, previous]
+  return [saga, ...earlier]
 }
 
 /**

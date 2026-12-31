@@ -19,8 +19,9 @@ import { pageReader, type Reader, readerFor } from './reader.server'
  */
 
 /**
- * Game of Thrones, whose seventh season, the show's alone (#2551), puts a
- * tile on the index past the ones that ship their drawings.
+ * Game of Thrones, whose seventh and eighth seasons, the show's alone
+ * (#2551, #2647), put tiles on the index past the ones that ship their
+ * drawings.
  */
 const THRONES = loadedSeries('game-of-thrones').archive
 
@@ -46,74 +47,95 @@ function indexOf(r: Reader): ArcIndexView {
 const tilesOf = (index: ArcIndexView): ArcIndexView['sagas'][number]['arcs'] =>
   index.sagas.flatMap(({ arcs }) => arcs)
 
-/** Season 7's heading, which the archive holds. */
-function seventhHeading(): Entity {
-  const heading = THRONES.arcs.find(({ id }) => id === 'season-7')
+/**
+ * The seasons the show alone tells (#2548, #2631): each one's id, its first
+ * episode in the show's table, and the episode before it.
+ */
+const SHOW_ONLY = [
+  { id: 'season-7', first: 61, before: 60 },
+  { id: 'season-8', first: 68, before: 67 },
+] as const
+
+/** A season's heading, which the archive holds. */
+function headingOf(id: string): Entity {
+  const heading = THRONES.arcs.find((arc) => arc.id === id)
   if (heading === undefined) {
-    throw new Error('no season-7 heading')
+    throw new Error(`no ${id} heading`)
   }
   return heading
 }
 
 describe('a season the show alone tells', () => {
-  it('has a page with no source, open at the season’s first episode', () => {
-    const page = THRONES.seasonPages?.at(-1)
+  it.each(SHOW_ONLY)(
+    'gives $id a page with no source, open at episode $first',
+    ({ id, first }) => {
+      const page = THRONES.seasonPages?.find((season) => season.id === id)
 
-    expect(page?.id).toBe('season-7')
-    expect(page?.source).toBeUndefined()
-    expect(page?.revealedAtEpisode).toBe(61)
-  })
+      expect(page?.source).toBeUndefined()
+      expect(page?.revealedAtEpisode).toBe(first)
+    },
+  )
 
-  it('makes a page at the season’s first episode, with no source, from a show-only heading', () => {
-    // A heading whose first record is at episode 63 and the show's alone.
-    const page = seasonPageOf({
-      ...seventhHeading(),
-      revealedAtEpisode: 63,
-      source: 'episode',
-    })
+  it.each(SHOW_ONLY)(
+    'makes $id a page at episode $first, with no source, from a show-only heading',
+    ({ id, first }) => {
+      // A heading whose first record is two episodes in, the show's alone.
+      const page = seasonPageOf({
+        ...headingOf(id),
+        revealedAtEpisode: first + 2,
+        source: 'episode',
+      })
 
-    expect(page.revealedAtEpisode).toBe(61)
-    expect(page.source).toBeUndefined()
-  })
+      expect(page.revealedAtEpisode).toBe(first)
+      expect(page.source).toBeUndefined()
+    },
+  )
 
-  it('meets a visitor as the six before it: counted, covered, its page drawn', () => {
-    const index = indexOf(pageReader(THRONES, null, { locale: 'en' }))
-    const point = { id: 'season-7', locale: 'en' } as const
-    const r = pageReader(THRONES, null, point)
+  it.each(SHOW_ONLY)(
+    'meets a visitor with $id as with the seasons before it: counted, covered, its page drawn',
+    ({ id }) => {
+      const index = indexOf(pageReader(THRONES, null, { locale: 'en' }))
+      const r = pageReader(THRONES, null, { id, locale: 'en' })
 
-    expect(index.filed).toBe(7)
-    expect(index.covered).toHaveLength(6)
-    // The visitor's own copy, whose handles the index minted: not the
-    // show's marked one, as a record the show alone tells is drawn in.
-    expect(r.archive).toBe(archiveIn(THRONES, null))
-    expect(arcPage('season-7', r)?.detail.slot.open).toBe(true)
-  })
+      expect(index.filed).toBe(8)
+      expect(index.covered).toHaveLength(7)
+      // The visitor's own copy, whose handles the index minted: not the
+      // show's marked one, as a record the show alone tells is drawn in.
+      expect(r.archive).toBe(archiveIn(THRONES, null))
+      expect(arcPage(id, r)?.detail.slot.open).toBe(true)
+    },
+  )
 
-  it('is no page for a book reader', () => {
+  it.each(SHOW_ONLY)('is no page for a book reader: $id', ({ id }) => {
     const books = readerFor(THRONES, chapter(344), 'en')
 
     expect(arcIndex(books)).toBeUndefined()
-    expect(arcPage('season-7', books)).toBeUndefined()
+    expect(arcPage(id, books)).toBeUndefined()
   })
 })
 
 describe('a season tile whose drawing is left behind', () => {
-  it('is drawn by id for a reader who has the season open', () => {
-    const r = readerFor(THRONES, episode(65), 'en')
-    const seventh = tilesOf(indexOf(r)).at(-1)
+  it.each(SHOW_ONLY)(
+    'draws $id by id for a reader who has it open, at $first',
+    ({ id, first }) => {
+      const r = readerFor(THRONES, episode(first), 'en')
+      const tile = tilesOf(indexOf(r)).find((arc) => arc.id === id)
 
-    expect(seventh?.id).toBe('season-7')
-    expect(seventh?.visual.deferred).toBe(true)
-    expect(drawingsFor(['season-7'], r)['season-7']).not.toHaveLength(0)
-  })
+      expect(tile?.visual.deferred).toBe(true)
+      expect(drawingsFor([id], r)[id]).not.toHaveLength(0)
+    },
+  )
 
-  it('is drawn for no reader who has not reached it, nor a book reader', () => {
-    const before = readerFor(THRONES, episode(60), 'en')
-    const books = readerFor(THRONES, chapter(344), 'en')
+  it.each(SHOW_ONLY)(
+    'draws $id for no reader at $before, nor a book reader',
+    ({ id, before }) => {
+      const early = readerFor(THRONES, episode(before), 'en')
+      const books = readerFor(THRONES, chapter(344), 'en')
 
-    expect(drawingsFor(['season-7'], before)).toStrictEqual({})
-    expect(drawingsFor(['season-7'], books)).toStrictEqual({})
-  })
+      expect(drawingsFor([id], early)).toStrictEqual({})
+      expect(drawingsFor([id], books)).toStrictEqual({})
+    },
+  )
 })
 
 /** The arc "you are here" marks on Game of Thrones' index at an episode. */
@@ -128,9 +150,9 @@ describe('the season the bookmark stands in', () => {
     expect(thronesCurrent(67)).toBe('season-7')
   })
 
-  it('is none past the last season with a page', () => {
-    expect(thronesCurrent(68)).toBeUndefined()
-    expect(thronesCurrent(73)).toBeUndefined()
+  it('is the last season to the show’s last episode', () => {
+    expect(thronesCurrent(68)).toBe('season-8')
+    expect(thronesCurrent(73)).toBe('season-8')
   })
 })
 
