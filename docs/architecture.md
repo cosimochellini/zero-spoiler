@@ -598,11 +598,13 @@ Redwyne (242, books only) is filed later with the Iron Throne's ranks (#2506),
 master of ships from 326.
 
 The Dorne group (#1843) files Doran Martell and Obara Sand in both media
-(episode 44, chapter 228) and Areo Hotah (46, 228); Trystane Martell in the show
-alone (46); and Arianne Martell, Nymeria and Tyene Sand (228) and Gerold Dayne
-(247) in the books alone. Tyene's show side opens at 63 (#2599). Its drawings
-are in `art/dorne.ts` (#1851); its one stage is Areo Hotah's show weapon at the
-show's gate. Its inventory is
+(episode 44, chapter 228), Areo Hotah (46, 228) and Tyene Sand (63 / 228,
+`unanchored`, #2599); Trystane Martell in the show alone (46); and Arianne
+Martell and Nymeria Sand (228) and Gerold Dayne (247) in the books alone. Its
+drawings are in `art/dorne.ts` (#1851). `dorneRedrawn` stages Doran's pact (49 /
+266, the books') and his chair (51, the show's), Areo Hotah's longaxe (51),
+Trystane's sword (51), Obara's spear (62) and Tyene's daggers (63), each show
+stage the show's alone. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-dorne.md`.
 
 The Braavos group (#1844) files Arya's people in the city: the waif (book-only,

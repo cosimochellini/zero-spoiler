@@ -410,7 +410,9 @@ export const dorneRedrawn: Redrawings = {
   ],
   'tyene-sand': [
     // Her show side opens here, at her gate (#2599): a stage the show
-    // alone tells may sit at the episode threshold (#1683).
+    // alone tells may sit at the episode threshold (#1683). A show reader
+    // who lifts her before 63 sees the books' drawing (`drawingOf`'s
+    // fallback to the first, in `project.server.ts`).
     { episode: 63, chapter: 344, source: 'episode', value: CROSSED_DAGGERS },
   ],
   'obara-sand': [
