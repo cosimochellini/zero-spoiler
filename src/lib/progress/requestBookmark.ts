@@ -4,9 +4,9 @@ import type { BookmarkSeries } from './series'
 /**
  * A trial point as the onboarding wrote it, or `null`.
  *
- * Only an episode or a chapter inside the series' demo span (through Enies
- * Lobby for One Piece) counts. The dial cannot set anything else, so a trial cookie
- * past it was not written by the site, and reading it as a bookmark would
+ * Only an episode, a chapter or, on a series with films, a film inside the
+ * series' demo span (through Enies Lobby for One Piece) counts. The dial
+ * cannot set anything else, so a trial cookie past it was not written by the site, and reading it as a bookmark would
  * turn a session cookie into a way round the one the reader saves.
  */
 export function parseTrial(
@@ -15,15 +15,23 @@ export function parseTrial(
 ): Bookmark {
   const point = parseBookmark(raw, series)
 
-  switch (point?.mode) {
+  return point !== null && inDemo(point, series) ? point : null
+}
+
+/** Whether a point is one the dial can set: no season is. */
+function inDemo(point: NonNullable<Bookmark>, series: BookmarkSeries): boolean {
+  switch (point.mode) {
     case 'chapter': {
-      return point.chapter <= series.demoLastChapter ? point : null
+      return point.chapter <= series.demoLastChapter
     }
     case 'episode': {
-      return point.episode <= series.demoLastEpisode ? point : null
+      return point.episode <= series.demoLastEpisode
     }
-    default: {
-      return null
+    case 'film': {
+      return point.film <= (series.films?.demoLast ?? 0)
+    }
+    case 'season': {
+      return false
     }
   }
 }

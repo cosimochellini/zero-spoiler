@@ -12,6 +12,7 @@ const HUB_NAME = 'Zero Spoiler'
 const SHORT_NAMES: Partial<Record<string, Record<Locale, string>>> = {
   'hunter-x-hunter': { en: 'HxH', it: 'HxH' },
   'game-of-thrones': { en: 'GoT', it: 'Trono di Spade' },
+  'harry-potter': { en: 'Harry Potter', it: 'Harry Potter' },
 }
 
 /**

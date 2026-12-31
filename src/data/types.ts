@@ -76,6 +76,8 @@ export interface Entity {
   name: LocalizedText
   revealedAtChapter: number
   revealedAtEpisode: number
+  /** The film it opens after, on a series with films (`Gated`). */
+  revealedAtFilm?: number
   /**
    * Set on a record one source alone tells: `episode` for an anime-original
    * character, `chapter` for one the anime never shows. Absent means both. A
@@ -85,6 +87,8 @@ export interface Entity {
    */
   source?: Source
   summary: LocalizedText
+  /** The one source that has not told this record yet (`Gated.untold`). */
+  untold?: Source
   /**
    * Set on a record whose two thresholds are too far out of step to say how
    * far a chapter reaches into the anime: Shiki is episode 425 but chapter
@@ -165,12 +169,19 @@ export interface Dated<T> {
   chapter?: number
   episode: number
   /**
+   * The film that tells the fact, on a series with films. Without it no film
+   * viewer reaches the entry: nothing derives a film from an episode.
+   */
+  film?: number
+  /**
    * Set on a fact of a record both sources tell that one of them alone tells,
    * as on a record (`Entity.source`): its gate carries it, and a reader of
    * the other source never reaches it. On a record of one source only it
    * may only repeat the record's.
    */
   source?: Source
+  /** The one source that has not told this fact yet (`Gated.untold`). */
+  untold?: Source
   value: T
 }
 
@@ -313,6 +324,14 @@ export interface CharacterDossier<V extends Vocabulary = Vocabulary> {
    */
   chronicle?: Timeline<Story>
   epithet?: Timeline<LocalizedText>
+  /**
+   * The log an episode reader reads in place of `log`, which is then the
+   * chapter reader's alone: for a record both media tell whose two gates
+   * open on scenes the other medium lacks (Tyene Sand, #2599). Frozen at the
+   * record's episode gate, as `log` is at its own. Each copy of the archive
+   * keeps only its reader's (`~/data/source`).
+   */
+  episodeLog?: LocalizedText
   log: LocalizedText
   origin?: Origin[]
   /**
@@ -445,6 +464,14 @@ export interface PlaceDossier<V extends Vocabulary = Vocabulary> {
    * than the place stays under fog on the place's own page.
    */
   filedHere: string[]
+  /**
+   * The one medium a record in `filedHere` is met here in, by its id, when
+   * its record both media tell but only one meets it here: the books meet
+   * Tyene Sand at Sunspear, the show never does (#2599). The other medium's
+   * copy of the archive leaves the record out of `filedHere`
+   * (`~/data/source`).
+   */
+  filedHereIn?: Record<string, Source>
   /**
    * The times the story comes back after the place's own arc: the crew, or
    * one of them, on screen there again, or a scene there that moves the

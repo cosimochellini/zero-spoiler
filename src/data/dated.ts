@@ -1,6 +1,6 @@
 import { byNumber, byValue, byValues } from 'sort-es'
 
-import type { Gated } from '~/lib/progress/spoiler'
+import { filmGate, type Gated } from '~/lib/progress/spoiler'
 
 import { type ChapterTable, vouches } from './chapterTable'
 import type { Eater, FeatureTimelines } from './features'
@@ -156,7 +156,7 @@ export function filedTimelines(
  * themselves, which the chapter table is built from (`~/data/chapterTable`).
  */
 export function anchorsOf(
-  owners: Pick<Entity, 'id' | 'source' | 'unanchored'>[],
+  owners: Pick<Entity, 'id' | 'source' | 'unanchored' | 'untold'>[],
   { fields, timelineOf }: Filed,
 ): [number, number][] {
   return owners.flatMap((owner) => {
@@ -179,25 +179,26 @@ export function anchorsOf(
  * alone. With no source on any entry it is the first entry's gate.
  */
 export function earliestOf(gates: Gated[]): Gated {
-  const inEpisodes = gates.find((gate) => toldIn(gate, 'episode'))
-  const inChapters = gates.find((gate) => toldIn(gate, 'chapter'))
-  if (
-    inEpisodes !== undefined
-    && inChapters !== undefined
-    && inEpisodes !== inChapters
-  ) {
-    return {
-      revealedAtEpisode: inEpisodes.revealedAtEpisode,
-      revealedAtChapter: inChapters.revealedAtChapter,
-    }
-  }
-
-  const first = inEpisodes ?? inChapters ?? gates[0]
+  const first = gates[0]
   if (first === undefined) {
     throw new Error('A link is told by at least one entry')
   }
+  const inEpisodes = gates.find((gate) => toldIn(gate, 'episode'))
+  const inChapters = gates.find((gate) => toldIn(gate, 'chapter'))
+  if (inEpisodes === undefined || inChapters === undefined) {
+    return inEpisodes ?? inChapters ?? first
+  }
+  const inFilms = gates.find((gate) => toldIn(gate, 'film'))
 
-  return first
+  const told = new Set([inEpisodes, inChapters, inFilms ?? inChapters])
+
+  return told.size === 1 ?
+      inEpisodes
+    : {
+        revealedAtEpisode: inEpisodes.revealedAtEpisode,
+        revealedAtChapter: inChapters.revealedAtChapter,
+        ...filmGate(inFilms),
+      }
 }
 
 /** What a series' dated facts are derived from. */
@@ -274,12 +275,15 @@ export function datedArchive({
     // The line under the name: a single role as filed, or the latest step
     // reached, gated like every other entry. A record lifted by hand before
     // the reader reaches it reads its first step, which opens on the record
-    // itself: what a single role would have said.
+    // itself: what a single role would have said, in a medium the reader
+    // has: the first step that medium tells, never one only the other
+    // tells (#2599).
     roleOf: (at, owner) => {
       const role = filed.roleOf(owner)
 
       return Array.isArray(role) ?
-          (latestOf(at, owner, 'role') ?? role[0]?.value)
+          (latestOf(at, owner, 'role')
+            ?? datedOf(owner, 'role').find(({ gate }) => at.has(gate))?.value)
         : role
     },
     nativesOf: (id) => natives.get(id) ?? [],

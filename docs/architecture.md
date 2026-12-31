@@ -44,7 +44,13 @@ gates.
 - Episode and season bookmarks read anime thresholds; chapter bookmarks read
   manga thresholds. Records exclusive to the other source are absent, including
   from counts and handles. Facts exclusive to it stay closed
-  (`src/data/source.ts`).
+  (`src/data/source.ts`). Film bookmarks, on a series with films, read film
+  thresholds; a record or fact with no film number is absent for them. On a
+  record both media tell, the episode copy reads `episodeLog` as its `log` and
+  the chapter copy keeps the books' `log`; a place's `filedHereIn` names the one
+  medium it meets such a record in. An entry only the books tell keeps its own
+  episode, which only orders it: the record's show gate does not reach a book
+  reader (`gateOf` in `src/data/chapterTable.ts`).
 - Without a bookmark, `reveal` opens no records. Onboarding receives the series'
   bounded demo, with every record and dated fact inside both limits. Trial
   cookies are restricted to that demo and yield to a saved bookmark. The hub's
@@ -74,10 +80,13 @@ gates.
   resolves a marked handle in the copy it names (`liftReader`); under a bookmark
   a marked handle is no handle and fails closed. A page about a record only the
   manga or the books tell says so (`detail.unit`), and the browser prints its
-  thresholds, and opens the bookmark form, in chapters. Lists keep the null
-  copy. A bookmark or a trial gets its own reader, unchanged. Each such payload
-  says so (`reads: 'page'`, `reads: 'list'` for a list keyed by a word that is
-  no record id, or `reads: 'band'` for an arc's or a faction page's bands, in
+  thresholds, and opens the bookmark form, in chapters. A record both media tell
+  whose log is each medium's own (`episodeLog` beside `log`, #2599) is drawn the
+  same way, in the books (`pageSourceOf` in `src/data/features.ts`): the null
+  copy leaves it out and never serves either log. Lists keep the null copy. A
+  bookmark or a trial gets its own reader, unchanged. Each such payload says so
+  (`reads: 'page'`, `reads: 'list'` for a list keyed by a word that is no record
+  id, or `reads: 'band'` for an arc's or a faction page's bands, in
   `src/server/archive/payloads.server.ts`, hence its `drawnAt`), and the leak
   sweep reads every key of it with no bookmark, in both locales, held to both of
   its points, or, for a record of one source only, to the one bookmark of its
@@ -372,6 +381,17 @@ Island (#2094), Chimera Ant (#2095, #2146, #2147), Election (#2096) and Kakin
 (#2097, #2162) abilities. The synthetic records in `src/test/abilities.ts` also
 exercise the ability pages and their user gates.
 
+Harry Potter is filed closed (#2576): one wiki with three bookmarks, the seven
+books, the eight films and the HBO show. It is the first series with films
+(`BookmarkSeries.films`): a record or a dated step says after which film it is
+safe (`revealedAtFilm`, `film`), and one with no film is never sent to a film
+reader. A thing two of the three media tell names the one that has not told it
+yet (`untold`), and no reader of that medium is sent it. It files the first
+story, headed by its own `heading`: 25 characters, ten places and the four
+houses, as factions. It files no arc page, chronicle, relationship, rank or map.
+Its inventory is `docs/content-provenance/harry-potter-first-story.md`. The dial
+of its landing page offers films as a third unit.
+
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
 red theme and its hub crown (#850). It files no arcs: each season module is
@@ -590,10 +610,13 @@ Redwyne (242, books only) is filed later with the Iron Throne's ranks (#2506),
 master of ships from 326.
 
 The Dorne group (#1843) files Doran Martell and Obara Sand in both media
-(episode 44, chapter 228) and Areo Hotah (46, 228); Trystane Martell in the show
-alone (46); and Arianne Martell, Nymeria and Tyene Sand (228) and Gerold Dayne
-(247) in the books alone. Its drawings are in `art/dorne.ts` (#1851); its one
-stage is Areo Hotah's show weapon at the show's gate. Its inventory is
+(episode 44, chapter 228), Areo Hotah (46, 228) and Tyene Sand (63 / 228,
+`unanchored`, #2599); Trystane Martell in the show alone (46); and Arianne
+Martell and Nymeria Sand (228) and Gerold Dayne (247) in the books alone. Its
+drawings are in `art/dorne.ts` (#1851). `dorneRedrawn` stages Doran's pact (49 /
+266, the books') and his chair (51, the show's), Areo Hotah's longaxe (51),
+Trystane's sword (51), Obara's spear (62) and Tyene's daggers (63), each show
+stage the show's alone. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-dorne.md`.
 
 The Braavos group (#1844) files Arya's people in the city: the waif (book-only,
@@ -1023,12 +1046,13 @@ locale-first content routes redirect under `/one-piece` before bookmark
 parameters are read. `src/start.ts` handles shared-link bookmarks, legacy cookie
 migration and the `/` redirect (cookie, then country, then `Accept-Language`)
 before loaders. A link to a series page sets the bookmark: `?ep=650` for an
-episode, `?s=2&ep=3` for an episode in a season, or `?ch=1044` for a chapter.
-Links on the root, legal and privacy pages set no bookmark. The link replaces
-the bookmark the reader had, so a link from someone further ahead can open
-entries they have not reached. `src/server.ts` is the Worker entry: it adds a
-`Link` header for the stylesheet and the fonts the root route preloads, which
-Cloudflare replays as a `103 Early Hints`.
+episode, `?s=2&ep=3` for an episode in a season, `?ch=1044` for a chapter, or
+`?film=3` for a film on a series that has films. Links on the root, legal and
+privacy pages set no bookmark. The link replaces the bookmark the reader had, so
+a link from someone further ahead can open entries they have not reached.
+`src/server.ts` is the Worker entry: it adds a `Link` header for the stylesheet
+and the fonts the root route preloads, which Cloudflare replays as a
+`103 Early Hints`.
 
 ### Chronicles
 
@@ -1439,11 +1463,26 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 7                                                                                       |
-| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 311 redrawings of 222 records |
+| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 312 redrawings of 223 records |
 | Chronicle stories      | 3092, for 339 characters                                                                |
-| Dated timelines        | 1748                                                                                    |
-| Affiliation steps      | 432                                                                                     |
-| Status steps           | 667                                                                                     |
+| Dated timelines        | 1749                                                                                    |
+| Affiliation steps      | 433                                                                                     |
+| Status steps           | 668                                                                                     |
 | Later visits to places | 53                                                                                      |
+
+### `harry-potter`
+
+| Thing             | Count                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------- |
+| Records           | 39                                                                                 |
+| Characters        | 25                                                                                 |
+| Factions          | 4                                                                                  |
+| Places            | 10                                                                                 |
+| Saga modules      | 1                                                                                  |
+| Line drawings     | 40, one per record and 1 for the seasons' headings, plus 4 redrawings of 3 records |
+| Chronicle stories | 0, for 0 characters                                                                |
+| Dated timelines   | 60                                                                                 |
+| Affiliation steps | 27                                                                                 |
+| Status steps      | 27                                                                                 |
 
 <!-- End of the generated counts. -->

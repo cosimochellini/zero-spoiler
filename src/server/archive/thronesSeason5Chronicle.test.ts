@@ -3315,7 +3315,13 @@ const TOLD_FROM: Partial<Record<string, number>> = {
   'hizdahr-zo-loraq': 274,
 }
 
-const FIRST: { chapter: number; episode: number; id: string }[] = [
+const FIRST: {
+  chapter: number
+  episode: number
+  id: string
+  /** The record's show gate, when its first story is the books' alone and ordered before it. */
+  shownAt?: number
+}[] = [
   // King’s Landing (#1866).
   { id: 'high-sparrow', episode: 43, chapter: 262 },
   { id: 'osney-kettleblack', episode: 42, chapter: 243 },
@@ -3344,7 +3350,9 @@ const FIRST: { chapter: number; episode: number; id: string }[] = [
   { id: 'trystane-martell', episode: 46, chapter: 247 },
   { id: 'obara-sand', episode: 44, chapter: 228 },
   { id: 'nymeria-sand', episode: 42, chapter: 228 },
-  { id: 'tyene-sand', episode: 42, chapter: 228 },
+  // Her show side opens at "The Queen's Justice" (63, #2599); her stories
+  // are the books'.
+  { id: 'tyene-sand', episode: 42, chapter: 228, shownAt: 63 },
   { id: 'arianne-martell', episode: 42, chapter: 228 },
   { id: 'gerold-dayne', episode: 46, chapter: 247 },
   // Braavos (#1868).
@@ -3470,13 +3478,13 @@ describe('the chronicles of the fifth stage', () => {
 
   it.each(FIRST)(
     'opens $id’s chronicle at episode $episode and chapter $chapter',
-    ({ chapter, episode, id }) => {
+    ({ chapter, episode, id, shownAt = episode }) => {
       const owner = recordIn(archive, id)
       const first = archive.dossierOf(owner)?.chronicle?.[0]
 
       expect(first?.episode).toBe(episode)
       expect(first?.chapter).toBe(chapter)
-      expect(owner.revealedAtEpisode).toBe(episode)
+      expect(owner.revealedAtEpisode).toBe(shownAt)
     },
   )
 

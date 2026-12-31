@@ -7,12 +7,12 @@ import { preloadBookmarkForm } from '~/components/bookmarkFormLoader'
 import { CharacterFacts } from '~/components/CharacterFacts'
 import { CharacterGrid } from '~/components/CharacterGrid'
 import { SiteBar } from '~/components/SiteBar'
+import { sourceOf, toldIn } from '~/data/reveal'
 import { filedArchiveOf, SERIES } from '~/data/series'
-import type { SeriesArchive } from '~/data/types'
+import type { Entity, SeriesArchive } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import { SagaTableContext } from '~/lib/progress/sagaLabel'
-import type { Source } from '~/lib/progress/spoiler'
 import { landingPage } from '~/server/archive/home.server'
 import {
   characterPage,
@@ -87,6 +87,7 @@ function optionsFor(
  * last episode is enough here; the payload sweep reads its other bookmarks.
  */
 function bookmarksOf(archive: SeriesArchive): Bookmark[] {
+  const { films } = archive.series
   const last = ep(archive.series.episodeCeiling)
   return archive.series.slug === 'one-piece' ?
       [last]
@@ -96,6 +97,9 @@ function bookmarksOf(archive: SeriesArchive): Bookmark[] {
         { mode: 'chapter', chapter: 1 },
         last,
         { mode: 'chapter', chapter: archive.series.chapterCeiling },
+        ...(films === undefined ?
+          []
+        : [1, films.ceiling].map((film) => ({ mode: 'film' as const, film }))),
       ]
 }
 
@@ -113,13 +117,12 @@ function pagesOf(archive: SeriesArchive, ids: string[]): PageAsk[] {
 }
 
 /**
- * A record of one source only has no page for a reader of the other or with
- * no bookmark; in its own unit, and for every other record, the page must
- * still draw.
+ * A record one medium alone tells, or has not told yet, has no page for a
+ * reader who counts in a medium without it or has no bookmark; for every
+ * other reader the page must still draw.
  */
-function readsIn(source: Source | undefined, bookmark: Bookmark): boolean {
-  const unit = bookmark?.mode === 'chapter' ? 'chapter' : 'episode'
-  return source === undefined || (bookmark !== null && source === unit)
+function readsIn(entity: Entity | undefined, bookmark: Bookmark): boolean {
+  return entity !== undefined && toldIn(entity, sourceOf(bookmark))
 }
 
 interface BandsProps {
@@ -282,7 +285,7 @@ describe.each(LOADED)('every record page of $series.slug', (archive) => {
   it.each(LOCALES)('draws each character’s page in %s', async (locale) => {
     const ids = sample(archive.characters.map((entity) => entity.id))
     const pages = pagesOf(archive, ids).filter(({ bookmark, id }) =>
-      readsIn(archive.getCharacter(id)?.source, bookmark),
+      readsIn(archive.getCharacter(id), bookmark),
     )
     for (const { bookmark, id } of pages) {
       const { unmount } = renderWithProviders(
@@ -339,7 +342,7 @@ describe.each(LOADED)('every record page of $series.slug', (archive) => {
   it.each(LOCALES)('draws each place’s page in %s', async (locale) => {
     const ids = sample(archive.places.map((entity) => entity.id))
     const pages = pagesOf(archive, ids).filter(({ bookmark, id }) =>
-      readsIn(archive.getPlace(id)?.source, bookmark),
+      readsIn(archive.getPlace(id), bookmark),
     )
     for (const { bookmark, id } of pages) {
       const { unmount } = renderWithProviders(

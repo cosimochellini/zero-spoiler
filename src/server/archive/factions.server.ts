@@ -1,5 +1,6 @@
 import { byNumber, byValue } from 'sort-es'
 
+import { toldIn } from '~/data/reveal'
 import type { Entity } from '~/data/types'
 import { hasPage } from '~/lib/progress/series'
 import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
@@ -263,8 +264,7 @@ function homeOf(
   for (const id of groups) {
     const faction = factionOf(id, r)
     const isTold = gatesIn(entity, id).some(
-      ({ source = unit, ...gate }) =>
-        source === unit && thresholdIn(gate, unit) <= opensAt,
+      (gate) => toldIn(gate, unit) && thresholdIn(gate, unit) <= opensAt,
     )
     if (faction !== undefined && isTold) {
       opened.push(faction)
@@ -329,6 +329,9 @@ const SOURCES: Source[] = ['episode', 'chapter']
  * neither may go on in either, so in both.
  */
 function opensWith(gate: Gated, entity: Entity, r: Reader): boolean {
+  if (r.bookmark?.mode === 'film') {
+    return r.has(gate) && r.threshold(gate) <= r.threshold(entity)
+  }
   const own = SOURCES.find((source) => r.has({ ...gate, source }))
   const units = own === undefined ? SOURCES : [own]
 

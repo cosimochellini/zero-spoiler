@@ -569,9 +569,14 @@ describe.each(LOADED_SERIES)(
       // manga-only stage is held in chapters, where the anime has ended and a
       // record filed at its last episode can still change.
       for (const entity of entities) {
-        const stages = archive
-          .datedOf(entity, 'redrawing')
-          .map((stage) => ({ ...stage, told: entity.source ?? stage.source }))
+        const stages = archive.datedOf(entity, 'redrawing').map((stage) => ({
+          ...stage,
+          // One the show has not told yet is walked in chapters too.
+          told:
+            entity.source
+            ?? stage.source
+            ?? (stage.gate.untold === 'episode' ? 'chapter' : undefined),
+        }))
         const episodes = stages
           .filter((stage) => stage.told !== 'chapter')
           .map((stage) => stage.episode)
@@ -673,9 +678,19 @@ describe.each(LOADED_SERIES)(
         expect(chapters, label).toStrictEqual(chapters.toSorted(byNumber()))
         expect(chapters, label).toStrictEqual([...new Set(chapters)])
 
-        for (const { episode } of timeline) {
+        for (const { chapter, episode, source } of timeline) {
           expect(Number.isSafeInteger(episode), label).toBe(true)
-          expect(episode, label).toBeGreaterThanOrEqual(owner.revealedAtEpisode)
+          // An entry the books alone tell, of a record both media tell,
+          // starts from the record's chapter: its episode only orders it
+          // (#2599).
+          const booksOnly = source === 'chapter' && owner.source === undefined
+
+          expect(
+            booksOnly ? (chapter ?? owner.revealedAtChapter) : episode,
+            label,
+          ).toBeGreaterThanOrEqual(
+            booksOnly ? owner.revealedAtChapter : owner.revealedAtEpisode,
+          )
           expect(episode, label).toBeLessThanOrEqual(
             archive.series.episodeCeiling,
           )

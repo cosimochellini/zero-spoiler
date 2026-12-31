@@ -1134,13 +1134,15 @@ const SHOW_DEAD: [string, number][] = [
   ['trystane-martell', 51],
 ]
 
-/** The owners only the books tell. */
+/**
+ * The owners only the books tell. Tyene Sand's show side opens in season 7
+ * (#2599): `thronesTyeneShow.test.ts` pins it.
+ */
 const BOOK_ONLY = [
   'arianne-martell',
   'balon-swann',
   'gerold-dayne',
   'nymeria-sand',
-  'tyene-sand',
 ]
 
 describe('Game of Thrones sixth-stage Dorne and Reach pin table', () => {

@@ -5,8 +5,8 @@ import type { Locale } from '~/i18n/locales'
 import { useLoaded } from '~/lib/useLoaded'
 import type { SkipRange } from '~/lib/view/filler'
 
-import { type Draft, gradeDraft } from './episode'
-import { resolveEpisode } from './seasons'
+import { type Draft, gradeDraft } from './draft'
+import { absoluteEpisodeOf, type Bookmark } from './episode'
 import type { BookmarkSeries } from './series'
 
 /** One saga as the dialog needs it: where it opens, and its name. */
@@ -16,7 +16,7 @@ export interface SagaRow {
 }
 
 /**
- * Every saga's opening in both units, each list in route order for that
+ * Every saga's opening in every unit, each list in route order for that
  * unit, and the runs of pure filler. Names only, in one locale: the dialog
  * shows the saga a number falls in whatever the bookmark (owner, 2026-10-12),
  * so nothing here is gated.
@@ -25,6 +25,8 @@ export interface SagaTable {
   chapter: SagaRow[]
   episode: SagaRow[]
   filler: SkipRange[]
+  /** Sent for a series with films only. */
+  film?: SagaRow[]
 }
 
 /** The saga a number falls in, and whether that episode is filler. */
@@ -49,15 +51,7 @@ export function sagaAt(
     return null
   }
 
-  const [rows, at] =
-    bookmark.mode === 'chapter' ?
-      [table.chapter, bookmark.chapter]
-    : [
-        table.episode,
-        bookmark.mode === 'season' ?
-          resolveEpisode(bookmark.season, bookmark.episode, series)
-        : bookmark.episode,
-      ]
+  const [rows, at] = rowsAt(table, bookmark, series)
   if (at === null) {
     return null
   }
@@ -71,7 +65,28 @@ export function sagaAt(
     name: saga.name,
     filler:
       bookmark.mode !== 'chapter'
+      && bookmark.mode !== 'film'
       && table.filler.some((range) => range.first <= at && at <= range.last),
+  }
+}
+
+/** The rows of the bookmark's unit, and where it stands among them. */
+function rowsAt(
+  table: SagaTable,
+  bookmark: NonNullable<Bookmark>,
+  series: BookmarkSeries,
+): [SagaRow[], null | number] {
+  switch (bookmark.mode) {
+    case 'chapter': {
+      return [table.chapter, bookmark.chapter]
+    }
+    case 'episode':
+    case 'season': {
+      return [table.episode, absoluteEpisodeOf(bookmark, series)]
+    }
+    case 'film': {
+      return [table.film ?? [], bookmark.film]
+    }
   }
 }
 

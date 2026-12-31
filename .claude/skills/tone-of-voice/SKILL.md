@@ -112,6 +112,23 @@ everything.
 - **No nautical imagery.** The fog is still the one image, and nothing
   else from the sea comes with it: no voyage, no course, no port.
 
+### Harry Potter
+
+Its three media are the books, the films and the HBO show, and a reader counts
+in one of them. Its copy is `src/i18n/dictionaries/harry-potter/`.
+
+- **Names.** "Harry Potter" in both languages. Italian names follow the dub of
+  the films (#2576): Silente, McGranitt, Piton, Raptor, Tassorosso, not those of
+  the show's dub. A name the films do not have takes the books' (Pix).
+- **Units.** "the show" / "la serie", "the films" / "i film", "the books" / "i
+  libri". A film counts once it is finished.
+- **Story.** A stretch of the story is a "story" / "storia", the one word that
+  is true of a book, a film and a season. Never "arc", "saga" or "arco".
+- **Shared copy names nothing.** Copy ships with every page, so it says "the
+  school", never the school's name.
+- **No magic imagery.** The fog is still the one image: no spell, no potion, no
+  wink at the reader.
+
 ## Two languages, both native
 
 Each dictionary key means the same thing in `en.ts` and `it.ts`, but neither

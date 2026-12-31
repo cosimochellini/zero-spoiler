@@ -22,6 +22,7 @@ beside this one; read it before you draw, review or audit that series:
 - Game of Thrones (palette, the show as the reference, one-medium stages,
   the world map):
   [`game-of-thrones.md`](game-of-thrones.md).
+- Harry Potter: [`harry-potter.md`](harry-potter.md).
 
 For shared geometry, see Franky in `src/data/series/one-piece/art/water-seven.ts`.
 His angular glasses and riveted nose stay in `FRANKY` while the hair and

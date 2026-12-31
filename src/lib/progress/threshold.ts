@@ -41,6 +41,7 @@ export type ThresholdSentence<S extends SeriesSlug = never> =
   // The sentences of a series' own features, by series.
   | {
       'game-of-thrones': never
+      'harry-potter': never
       'hunter-x-hunter': 'ability.foggedDescription' | 'ability.opensAt'
       'one-piece':
         | 'fruit.foggedDescription'
@@ -142,6 +143,9 @@ export function bookmarkPoint(
     }
     case 'episode': {
       return t('home.point.episode', { threshold: bookmark.episode })
+    }
+    case 'film': {
+      return t('home.point.film', { threshold: bookmark.film })
     }
     case 'season': {
       return t('home.point.season', {

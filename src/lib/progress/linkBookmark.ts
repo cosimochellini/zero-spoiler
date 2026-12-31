@@ -7,6 +7,10 @@ import type { BookmarkSeries } from './series'
 /** The query parameters a shared link can carry a bookmark in. */
 const LINK_PARAMS = ['ep', 's', 'ch'] as const
 
+/** `film` is a bookmark on a series with films, and any other word elsewhere. */
+const paramsOf = (series: BookmarkSeries | null): string[] =>
+  series?.films === undefined ? [...LINK_PARAMS] : [...LINK_PARAMS, 'film']
+
 const DIGITS = /^\d+$/u
 
 /**
@@ -47,9 +51,9 @@ function linkForm(
 
 /**
  * The bookmark a link's query string names: `?ep=650`, `?s=2&ep=3` or
- * `?ch=1044`.
+ * `?ch=1044`, and `?film=3` on a series with films.
  *
- * The three forms are rewritten into the cookie's own grammar and handed to
+ * The forms are rewritten into the cookie's own grammar and handed to
  * `parseBookmark`, so a link can name exactly the bookmarks the dialog can
  * save and nothing else. Anything ambiguous fails closed with `null`.
  */
@@ -57,14 +61,27 @@ export function bookmarkFromSearch(
   search: URLSearchParams,
   series: BookmarkSeries,
 ): Bookmark {
+  if (series.films !== undefined && search.has('film')) {
+    return filmFromSearch(search, series)
+  }
+
   const ep = linkValue(search, 'ep')
   const season = linkValue(search, 's')
   const chapter = linkValue(search, 'ch')
   if (ep === null || season === null || chapter === null) {
     return null
   }
-
   return parseBookmark(linkForm(ep, season, chapter), series)
+}
+
+/** The film a link names, or `null` when it names anything beside it. */
+function filmFromSearch(
+  search: URLSearchParams,
+  series: BookmarkSeries,
+): Bookmark {
+  const film = linkValue(search, 'film') ?? ''
+  const alone = LINK_PARAMS.every((name) => !search.has(name))
+  return alone ? parseBookmark(`f${film}`, series) : null
 }
 
 /**
@@ -93,15 +110,16 @@ export function linkRedirect(
   }
 
   const url = new URL(request.url)
+  const params = paramsOf(series)
   if (
     url.pathname.startsWith(SERVER_FN_BASE)
-    || LINK_PARAMS.every((name) => !url.searchParams.has(name))
+    || params.every((name) => !url.searchParams.has(name))
   ) {
     return undefined
   }
 
   const cookie = cookieFromLink(url, series)
-  for (const name of LINK_PARAMS) {
+  for (const name of params) {
     url.searchParams.delete(name)
   }
 

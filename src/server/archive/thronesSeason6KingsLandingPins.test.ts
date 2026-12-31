@@ -221,9 +221,12 @@ describe.each(
         drawingOf(character(id), readerFor(archive, bookmark, 'en')).strokes,
       )
     const previous: Bookmark =
-      reached.mode === 'chapter' ?
+      'chapter' in reached ?
         { mode: 'chapter', chapter: reached.chapter - 2 }
-      : { mode: 'episode', episode: reached.episode - 2 }
+      : {
+          mode: 'episode',
+          episode: 'episode' in reached ? reached.episode - 2 : 0,
+        }
 
     expect(strokes(before)).toBe(strokes(previous))
     expect(strokes(reached)).not.toBe(strokes(before))

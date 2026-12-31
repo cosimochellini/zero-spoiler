@@ -17,7 +17,12 @@ import type {
   Visit,
 } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
-import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
+import {
+  type Gated,
+  type Medium,
+  type Source,
+  thresholdIn,
+} from '~/lib/progress/spoiler'
 import { markedIds, tokenize } from '~/lib/prose/markers'
 import { KEYED_SCENES } from '~/test/keyedScenes'
 import { expectedOf, LOADED_SERIES } from '~/test/series'
@@ -186,6 +191,84 @@ function openingOf(
 }
 
 /**
+ * The one medium an entry alone tells, when its record is told in both:
+ * its other number only orders it (#2599). `undefined` for an entry told
+ * as its record is.
+ */
+function oneMediumOf(
+  entry: Pick<Gated, 'source'> | undefined,
+  record: Pick<Gated, 'source'>,
+): Source | undefined {
+  return record.source === undefined ? entry?.source : undefined
+}
+
+/** Where something opens, and where it must. */
+interface Opening {
+  expected: unknown
+  opens: unknown
+}
+
+/** Where a chronicle's first story the show tells opens, if it has one. */
+function shownOpening(
+  character: Entity,
+  timeline: Timeline<unknown>,
+): Opening[] {
+  const shown = timeline.find((entry) => toldIn(entry, 'episode'))
+  return shown === undefined ?
+      []
+    : [{ opens: shown.episode, expected: character.revealedAtEpisode }]
+}
+
+/** A dated step, by its gate. */
+interface RoleOpeningOptions {
+  gate: Gated
+}
+
+/**
+ * Where a dated role opens, and where it must: its first step at the
+ * record's gate. A record both media tell whose first step one medium alone
+ * tells (#2599) opens, in each medium that tells the record, the films
+ * included, at the record's gate in that medium's unit.
+ */
+function roleOpening(character: Gated, steps: RoleOpeningOptions[]): Opening {
+  const [first] = steps
+  if (oneMediumOf(first?.gate, character) === undefined) {
+    return {
+      opens: first?.gate,
+      expected: {
+        revealedAtEpisode: character.revealedAtEpisode,
+        revealedAtChapter: character.revealedAtChapter,
+        ...(character.revealedAtFilm !== undefined && {
+          revealedAtFilm: character.revealedAtFilm,
+        }),
+        ...(character.source !== undefined && { source: character.source }),
+        ...(character.untold !== undefined && { untold: character.untold }),
+      },
+    }
+  }
+  const units = (['episode', 'chapter', 'film'] as const).filter((unit) =>
+    toldIn(character, unit),
+  )
+
+  return {
+    opens: units.map((unit) =>
+      unitOf(steps.find(({ gate }) => toldIn(gate, unit))?.gate, unit),
+    ),
+    expected: units.map((unit) => unitOf(character, unit)),
+  }
+}
+
+/** A gate's number in one medium's unit. */
+function unitOf(
+  gate:
+    | Pick<Gated, 'revealedAtChapter' | 'revealedAtEpisode' | 'revealedAtFilm'>
+    | undefined,
+  unit: Medium,
+): number | undefined {
+  return gate === undefined ? undefined : thresholdIn(gate, unit)
+}
+
+/**
  * Every dated entry a chapter reader meets that names an unanchored record
  * before its chapter. An entry the episodes alone tell is never met there
  * (#1984: a show story ordered by a chapter below Hardhome's book gate).
@@ -340,6 +423,33 @@ function ownedSources(archive: SeriesArchive): OwnedSources[] {
   ]
 }
 
+describe('a role each medium opens in its own words', () => {
+  const at = { revealedAtEpisode: 1, revealedAtChapter: 1 }
+
+  it.each([
+    [1, true],
+    [3, false],
+  ])('opens a film 1 record at film 1: film %i, %s', (film, opens) => {
+    const { expected, opens: found } = roleOpening(
+      { ...at, revealedAtFilm: 1 },
+      [
+        { gate: { ...at, source: 'chapter' } },
+        { gate: { ...at, source: 'episode' } },
+        {
+          gate: {
+            revealedAtEpisode: 2,
+            revealedAtChapter: 4,
+            revealedAtFilm: film,
+          },
+        },
+      ],
+    )
+
+    expect(found).toHaveLength(3)
+    expect(JSON.stringify(found) === JSON.stringify(expected)).toBe(opens)
+  })
+})
+
 describe.each(LOADED_SERIES)(
   'the dated facts of $slug',
   ({ archive, slug }) => {
@@ -474,13 +584,11 @@ describe.each(LOADED_SERIES)(
       // A card always prints a role, so the first step is the record's own
       // threshold; a later one waits on its true chapter, not the table.
       for (const { character, label } of ROLES) {
-        const [first, ...changes] = archive.datedOf(character, 'role')
+        const steps = archive.datedOf(character, 'role')
+        const [, ...changes] = steps
+        const { expected, opens } = roleOpening(character, steps)
 
-        expect(first?.gate, label).toStrictEqual({
-          revealedAtEpisode: character.revealedAtEpisode,
-          revealedAtChapter: character.revealedAtChapter,
-          ...(character.source !== undefined && { source: character.source }),
-        })
+        expect(opens, label).toStrictEqual(expected)
         expect(
           changes.filter((step) => step.chapter === undefined),
           label,
@@ -698,6 +806,18 @@ describe.each(LOADED_SERIES)(
       ).map(({ label }) => label)
 
       expect(crossed).toStrictEqual([])
+    })
+
+    it('files no entry for the one source that has not told it', () => {
+      // Such an entry would open to nobody.
+      const unseen = DATED.filter(({ entry, owner }) => {
+        const source = owner.source ?? entry.source
+        const untold = owner.untold ?? entry.untold
+
+        return untold !== undefined && source === untold
+      }).map(({ label }) => label)
+
+      expect(unseen).toStrictEqual([])
     })
 
     it('tells no other dated fact by a source its record does not', () => {
@@ -940,6 +1060,37 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
   // record opens there with no story until the sword at 818.
   const LATER_FIRST_STORY = new Map([['napoleon', 818]])
 
+  /**
+   * Where a chronicle opens, and where it must. A record both media tell
+   * whose chronicle opens on a story the books alone tell, ordered before
+   * the show's gate (#2599), opens at the record's chapter, and its first
+   * story the show tells, if any, at its episode; any other, at its
+   * episode.
+   */
+  function chronicleOpenings(
+    character: Entity,
+    timeline: Timeline<unknown>,
+  ): Opening[] {
+    const [first] = timeline
+    const booksFirst =
+      oneMediumOf(first, character) === 'chapter'
+      && (first?.episode ?? 0) < character.revealedAtEpisode
+    if (!booksFirst) {
+      return [
+        {
+          opens: first?.episode,
+          expected:
+            LATER_FIRST_STORY.get(character.id) ?? character.revealedAtEpisode,
+        },
+      ]
+    }
+
+    return [
+      { opens: first?.chapter, expected: character.revealedAtChapter },
+      ...shownOpening(character, timeline),
+    ]
+  }
+
   it('opens every chronicle at the episode the character is filed at', () => {
     // The band must not be its own spoiler: a chronicle that began at the
     // episode of a defeat would announce it by appearing.
@@ -949,9 +1100,12 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
       (c) => archive.dossierOf(c)?.chronicle,
     )
     for (const { character, label, timeline } of chronicles) {
-      expect(timeline[0]?.episode, label).toBe(
-        LATER_FIRST_STORY.get(character.id) ?? character.revealedAtEpisode,
-      )
+      for (const { expected, opens } of chronicleOpenings(
+        character,
+        timeline,
+      )) {
+        expect(opens, label).toBe(expected)
+      }
     }
   })
 
@@ -987,7 +1141,12 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
 
         expect(linked, where).toBeDefined()
         expect(id, where).not.toBe(character.id)
-        expect(linked?.revealedAtEpisode, where).toBeLessThanOrEqual(episode)
+        // A story the books alone tell is read against the linked record's
+        // chapter alone: its episode only orders it (#2599).
+        expect(
+          source === 'chapter' ? episode : linked?.revealedAtEpisode,
+          where,
+        ).toBeLessThanOrEqual(episode)
         expect(linked?.revealedAtChapter, where).toBeLessThanOrEqual(chapter)
         // A story both sources tell may not link a record one of them does
         // not: an unresolved marker prints its id (`segmentsOf`).
@@ -1005,6 +1164,19 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
       const inItalian = markedIds(story.body.it).toSorted(byString())
 
       expect(inItalian, label).toStrictEqual(inEnglish)
+    }
+  })
+})
+
+describe.each(LOADED_SERIES)('the show logs of $slug', ({ archive }) => {
+  // A log of the show's own stands beside the books' only on a record both
+  // media tell (#2599): one medium's record has a single log, its own.
+  it('files a show log only on a record both media tell', () => {
+    const logged = archive.characters.filter(
+      (character) => archive.dossierOf(character)?.episodeLog !== undefined,
+    )
+    for (const character of logged) {
+      expect(character.source, character.id).toBeUndefined()
     }
   })
 })
@@ -1150,6 +1322,27 @@ describe.each(LOADED_SERIES)('the shelves of $slug', ({ archive }) => {
   })
 })
 
+/** A record a place meets in one medium only. */
+interface MetInOneMediumResult {
+  filed: boolean
+  label: string
+  record: Entity | undefined
+}
+
+/** Every record a place meets in one medium only, and whether it files it. */
+function metInOneMedium(archive: SeriesArchive): MetInOneMediumResult[] {
+  return archive.places.flatMap((place) => {
+    const dossier = archive.placeDossierOf(place)
+    const filed = dossier?.filedHere ?? []
+
+    return Object.keys(dossier?.filedHereIn ?? {}).map((id) => ({
+      filed: filed.includes(id),
+      label: `${place.id} → ${id}`,
+      record: archive.getEntity(id),
+    }))
+  })
+}
+
 /** Every record a place's dossier files there, beside the place's id. */
 function filedHereOf(archive: SeriesArchive): [string, string][] {
   return archive.places.flatMap((place) => {
@@ -1266,6 +1459,16 @@ describe.each(LOADED_SERIES)('the places of $slug', ({ archive }) => {
 
       expect(record, `${place} → ${id}`).toBeDefined()
       expect(record?.kind, `${place} → ${id}`).not.toBe('place')
+    }
+  })
+
+  // A place meets a record both media tell in one medium only by naming it
+  // in `filedHere` too: the key thins that list in one copy (#2599).
+  it('meets in one medium only records it files, both media telling them', () => {
+    for (const { filed, label, record } of metInOneMedium(archive)) {
+      expect(filed, label).toBe(true)
+      expect(record, label).toBeDefined()
+      expect(record?.source, label).toBeUndefined()
     }
   })
 

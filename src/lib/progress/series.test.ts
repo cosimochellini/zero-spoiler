@@ -2,15 +2,8 @@ import { describe, expect, it } from 'vitest'
 
 import { reveal } from '~/data/reveal'
 
-import {
-  absoluteEpisodeOf,
-  ceilingOf,
-  draftOf,
-  episodeValue,
-  gradeDraft,
-  parseBookmark,
-  stepperOf,
-} from './episode'
+import { ceilingOf, draftOf, gradeDraft, stepperOf } from './draft'
+import { absoluteEpisodeOf, episodeValue, parseBookmark } from './episode'
 import {
   bookmarkFromCookies,
   parseTrial,

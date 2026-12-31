@@ -96,6 +96,47 @@ episode, show only.
   (61), Shireen Baratheon, Maester Cressen, Jeor Mormont and Stannis Baratheon,
   already filed.
 
+## Relationships of the returning characters (#2617)
+
+Samwell Tarly and Gilly, the group's two returning owners, get season-7
+snapshots, all `source: 'episode'` at chapter 344. Each sits in an `oldtown7`
+block of the relationships file of the module that first filed its owner: Sam's
+in `season-1.relationships.ts`, Gilly's in `season-2.relationships.ts`. Facts
+come from the Game of Thrones Wiki's pages of Samwell Tarly and Gilly and the
+"In Oldtown" and "At Winterfell" synopses of episodes 61, 62, 63, 65 and 67, and
+the "In the Reach" synopsis of episode 65, all pinned in `sources.json`.
+
+| Owner | Snapshot                      | Cards                                                                                                                                       |
+| ----- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sam   | 61, "Dragonstone"             | Gilly and Jon rewritten (the dragonglass under Dragonstone, the letter to Jon)                                                              |
+| Sam   | 62, "Stormborn"               | Jorah added (Patient: the greyscale he cuts away in secret); Alliser leaves                                                                 |
+| Sam   | 63, "The Queen's Justice"     | Jorah rewritten (Man he cured: Jorah thanks him and leaves for Daenerys)                                                                    |
+| Sam   | 65, "Eastwatch"               | Bran added (Jon's brother: the raven to the Citadel), Gilly and Randyll rewritten (his and Dickon's death; Sam leaves untold); Aemon leaves |
+| Sam   | 67, "The Dragon and the Wolf" | Bran retyped (Jon's cousin), Jon and Gilly rewritten (Jon's parentage)                                                                      |
+| Gilly | 61, 65, 67                    | Sam rewritten each time (Oldtown, the diary and the road out, Winterfell); Randyll rewritten at 65 (his death)                              |
+
+`STAGE_7_GROUPS` lists both under this group, and
+`thronesSeason7OldtownRelationships.test.ts` checks each card, in both locales,
+closed at its episode − 1 and open at it, with its type, each page from snapshot
+to snapshot, and both owners' book pages unchanged.
+
+Left out:
+
+- **Ebrose**: no record (see Pending), so no card on him and no page of his own.
+  The cards say "the archmaester".
+- **Little Sam**: no record (omitted above). The cards say "her son".
+- **Weyland**: Sam only helps dissect his body (61); the wiki shows no tie.
+- **Jorah at 61**: the sick man of the cells is unnamed when he asks Sam about
+  the Dragon Queen; Sam's card on him opens at 62, where Jorah gives his name,
+  as Jorah's own card on Sam does (#2613). The 62 card tells the earlier meeting
+  in the past tense.
+- **Gilly on Bran at 67**: the synopsis has Gilly arrive at Winterfell with Sam
+  and shows nothing between her and Bran.
+- **Sam on Lyanna and Rhaegar at 67**: Sam never meets them, and his page is at
+  five cards; his cards on Jon and Bran tell the parentage.
+- **Bran's cards on Sam, and Jon's parentage from Bran's side**: Winterfell and
+  the North (#2615).
+
 ## Other groups
 
 - **Maester Wolkan**, filed already, sends Bran's letter from Winterfell (65):
