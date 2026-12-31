@@ -77,6 +77,9 @@ and Cersei, seen as corpses. Nothing here steps them.
 
 ## Omitted
 
+- **Balerion**, a long-dead dragon whose broken skull the Appearances list as a
+  corpse. No line of 73 on the pages read names him.
+
 - **The Prince of Dorne** (a First). The council's new prince, in Martell
   colours. His page says the show names him by neither name nor house, and is
   titled by his title. A title is not a name, and Varys only spoke of "the new
