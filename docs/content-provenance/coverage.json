@@ -49,10 +49,5 @@
       "nen": "ruling:#921"
     }
   },
-  "harry-potter": {
-    "chronicle": "#2586",
-    "featured": "#2586",
-    "features": "ruling:#2576",
-    "leadsNamed": "#2586"
-  }
+  "harry-potter": { "features": "ruling:#2576" }
 }
