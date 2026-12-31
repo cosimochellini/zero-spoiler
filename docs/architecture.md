@@ -913,6 +913,11 @@ the credits. Harry Strickland stays the books' record alone. The cast row
 Landing groups' leads, all returning. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-kings-landing.md`.
 
+Its sweep (#2633) adds season-8 steps, the show's alone, to 29 characters filed
+earlier, with drawing stages for the deaths of Ned Umber (68), Lyanna Mormont
+and the Night King (70). The inventory is
+`docs/content-provenance/game-of-thrones-season-8-earlier-records.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1505,11 +1510,11 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 8                                                                                       |
-| Line drawings          | 510, one per record and 8 for the seasons' headings, plus 312 redrawings of 223 records |
+| Line drawings          | 510, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
 | Chronicle stories      | 3092, for 339 characters                                                                |
-| Dated timelines        | 1753                                                                                    |
-| Affiliation steps      | 435                                                                                     |
-| Status steps           | 670                                                                                     |
+| Dated timelines        | 1756                                                                                    |
+| Affiliation steps      | 436                                                                                     |
+| Status steps           | 675                                                                                     |
 | Later visits to places | 54                                                                                      |
 
 ### `harry-potter`

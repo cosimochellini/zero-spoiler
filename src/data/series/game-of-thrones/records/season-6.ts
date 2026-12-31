@@ -387,6 +387,18 @@ export const season6: ThronesSaga = {
             en: 'Maester of Winterfell, serving Jon Snow',
           },
         },
+        // Stage 8 (#2633), the show's alone: he crowns Sansa Queen in the North at
+        // Winterfell, "The Iron Throne" (episode 73; Game of Thrones Wiki, Wolkan).
+        // Chapter 344 only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Maestro di Grande Inverno, al servizio della regina Sansa',
+            en: 'Maester of Winterfell, serving Queen Sansa',
+          },
+        },
       ],
       log: {
         it: 'È il maestro dei Bolton a Grande Inverno. Dopo la morte di Myranda chiede a Ramsay Bolton se seppellirla o bruciarla, ma Ramsay ha altri piani per il corpo.',
@@ -478,6 +490,10 @@ export const season6: ThronesSaga = {
       },
       status: [
         { episode: 57, chapter: 344, source: 'episode', value: 'alive' },
+        // Stage 8 (#2633), the show's alone: a wight giant crushes her as she
+        // stabs it in the eye, "The Long Night" (episode 70). Chapter 344 only
+        // orders it.
+        { episode: 70, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         {
@@ -629,6 +645,10 @@ export const season6: ThronesSaga = {
       },
       status: [
         { episode: 55, chapter: 344, source: 'episode', value: 'alive' },
+        // Stage 8 (#2633), the show's alone: Arya stabs him with her Valyrian
+        // steel dagger and he shatters, "The Long Night" (episode 70). Chapter
+        // 344 only orders it.
+        { episode: 70, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         {

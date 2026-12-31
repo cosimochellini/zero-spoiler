@@ -1965,6 +1965,18 @@ export const season2: ThronesSaga = {
             en: 'Red priestess, banished from the North by Jon Snow',
           },
         },
+        // Stage 8 (#2633), the show's alone: she rides up to the Dothraki before
+        // the battle and lights their arakhs, "The Long Night" (episode 70).
+        // Chapter 344 only orders it.
+        {
+          episode: 70,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Sacerdotessa rossa, tornata a Grande Inverno per la battaglia',
+            en: 'Red priestess, come back to Winterfell for the battle',
+          },
+        },
       ],
       log: {
         it: 'Viene dall’oriente e serve il Signore della Luce. A Roccia del Drago si è guadagnata un posto accanto a Stannis Baratheon.',
@@ -2066,6 +2078,18 @@ export const season2: ThronesSaga = {
           value: {
             it: 'Primo Cavaliere di re Stannis, mandato da lord Wyman Manderly a cercare Rickon Stark',
             en: 'Hand of King Stannis, sent by Lord Wyman Manderly to find Rickon Stark',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he sits on King Bran's small council
+        // and asks it for funds to rebuild the navy, "The Iron Throne" (episode
+        // 73). Chapter 344 only orders it. His seat is the ranks child's (#2660).
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere nel Concilio ristretto di re Bran',
+            en: 'Knight on King Bran’s small council',
           },
         },
       ],
@@ -2369,6 +2393,44 @@ export const season2: ThronesSaga = {
           value: {
             it: 'Spada giurata di Sansa Stark, mandata al suo posto ad Approdo del Re',
             en: 'Sworn sword of Sansa Stark, sent to King’s Landing in her place',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: she comes back to Winterfell with
+        // Jon's and Daenerys's host, "Winterfell" (episode 68; Game of Thrones
+        // Wiki, Brienne of Tarth, and the episode's note that she and Podrick
+        // are in the background). Chapter 344 only orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Spada giurata di Sansa Stark, tornata a Grande Inverno',
+            en: 'Sworn sword of Sansa Stark, back at Winterfell',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: by the fire at Winterfell Jaime
+        // knights her, "A Knight of the Seven Kingdoms" (episode 69). Chapter 344
+        // only orders it.
+        {
+          episode: 69,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Spada giurata di Sansa Stark, nominata cavaliere da Jaime Lannister',
+            en: 'Sworn sword of Sansa Stark, knighted by Jaime Lannister',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: as the Kingsguard's Lady Commander
+        // she completes Jaime's entry in the Book of Brothers, "The Iron Throne"
+        // (episode 73). Chapter 344 only orders it. Her affiliation waits for the
+        // stage's factions child (#2659).
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lady Comandante della Guardia reale di re Bran',
+            en: 'Lady Commander of King Bran’s Kingsguard',
           },
         },
       ],
@@ -3195,6 +3257,29 @@ export const season2: ThronesSaga = {
             en: 'Ironborn captain, her uncle Euron’s captive',
           },
         },
+        // Stage 8 (#2633), the show's alone, with her status: Theon frees her from
+        // Euron's ship, "Winterfell" (episode 68). Chapter 344 only orders both.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capitana degli uomini di ferro, liberata dal fratello Theon',
+            en: 'Ironborn captain, freed by her brother Theon',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: Varys tells the war council that she
+        // has retaken the Iron Islands, "The Last of the Starks" (episode 71).
+        // Chapter 344 only orders it.
+        {
+          episode: 71,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capitana degli uomini di ferro, ha riconquistato le Isole di Ferro',
+            en: 'Ironborn captain who has retaken the Iron Islands',
+          },
+        },
       ],
       log: {
         it: 'Incontra Theon al suo ritorno senza dirgli chi è, e cavalca con lui fino a Pyke. Lì il padre mostra di fidarsi più di lei che del figlio.',
@@ -3207,6 +3292,8 @@ export const season2: ThronesSaga = {
         { episode: 57, chapter: 314, source: 'chapter', value: 'captured' },
         // Stage 7 (#2550), the show's alone: see her role.
         { episode: 62, chapter: 344, source: 'episode', value: 'captured' },
+        // Stage 8 (#2633), the show's alone: see her role.
+        { episode: 68, chapter: 344, source: 'episode', value: 'alive' },
       ],
       affiliation: [
         {
@@ -3967,6 +4054,19 @@ export const season2: ThronesSaga = {
             en: 'Craster’s daughter, at Winterfell with Samwell Tarly',
           },
         },
+        // Stage 8 (#2633), the show's alone: Sam leaves Winterfell for King's
+        // Landing and King Bran's small council, "The Iron Throne" (episode 73),
+        // so "at Winterfell" no longer holds. No synopsis places her. Chapter 344
+        // only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Figlia di Craster, compagna di Samwell Tarly',
+            en: 'Craster’s daughter, Samwell Tarly’s partner',
+          },
+        },
       ],
       log: {
         it: 'È incinta e ha paura di cosa farà Craster se nascerà un maschio. Chiede ai Guardiani della notte di portarla via, ma la spedizione riparte senza di lei.',
@@ -4304,6 +4404,18 @@ export const season2: ThronesSaga = {
           value: {
             it: 'Drago e cavalcatura di Daenerys',
             en: 'Daenerys’s dragon and mount',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he melts the Iron Throne and carries
+        // Daenerys's body away, "The Iron Throne" (episode 73). Chapter 344 only
+        // orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Drago di Daenerys, volato via con il corpo di lei',
+            en: 'Daenerys’s dragon, flown away with her body',
           },
         },
       ],
