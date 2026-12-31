@@ -46,6 +46,10 @@ export const season7: ThronesSaga = {
       },
       status: [
         { episode: 61, chapter: 344, source: 'episode', value: 'alive' },
+        // Stage 8 (#2633), the show's alone: Edd, Tormund and Beric find his
+        // corpse pinned to a wall at Last Hearth, and Beric burns it when it
+        // rises, "Winterfell" (episode 68). Chapter 344 only orders it.
+        { episode: 68, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         {
