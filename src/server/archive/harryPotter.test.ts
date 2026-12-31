@@ -123,6 +123,13 @@ function sent(id: string, medium: Medium, count: number): string {
   return JSON.stringify(characterPage(id, readerAt(medium, count)))
 }
 
+/** What the headmaster's office's page sends a reader, as text. */
+function office(medium: Medium, count: number): string {
+  return JSON.stringify(
+    placePage('headmasters-office', readerAt(medium, count)),
+  )
+}
+
 describe('the records of Harry Potter', () => {
   it('pins every record filed, once', () => {
     const pinned = RECORDS.map(([id]) => id)
@@ -163,6 +170,34 @@ describe('the second story of Harry Potter', () => {
       revealedAtFilm: 2,
       untold: 'episode',
     })
+  })
+
+  // The show has the Sorting and the portrait, and not these two scenes (#2680).
+  it.each([
+    {
+      id: 'sorting-hat',
+      told: 'Harry asks it not to put him in Slytherin',
+      shown: 'It puts Harry, Ron and Hermione in Gryffindor.',
+    },
+    {
+      id: 'fat-lady',
+      told: 'She lets in only those who know the password.',
+      shown: 'She tells Harry that his parents were in Gryffindor too.',
+    },
+  ])('gives the show’s reader a log of its own: $id', ({ id, told, shown }) => {
+    expect(sent(id, 'episode', LAST.episode)).toContain(shown)
+    expect(sent(id, 'episode', LAST.episode)).not.toContain(told)
+
+    for (const medium of ['chapter', 'film'] as const) {
+      expect(sent(id, medium, LAST[medium])).toContain(told)
+      expect(sent(id, medium, LAST[medium])).not.toContain(shown)
+    }
+  })
+
+  it('has Dippet met in the headmaster’s office in the books alone', () => {
+    expect(office('chapter', 30)).toContain('professor-dippet')
+    expect(office('film', 2)).toContain('headmasters-office')
+    expect(office('film', 2)).not.toContain('professor-dippet')
   })
 
   it('heads its cast with the leads', () => {

@@ -110,7 +110,7 @@ export const HOGWARTS_RECORDS: typeof WIZARDING_WORLD_RECORDS = [
   ['moaning-myrtles-bathroom', 27, null, 2],
   ['headmasters-office', 29, null, 2],
   ['slytherin-common-room', 29, null, 2],
-  ['staff-room', 33, null, null],
+  ['staff-room', 16, null, null],
   ['mcgonagalls-office', 34, null, null],
 ]
 

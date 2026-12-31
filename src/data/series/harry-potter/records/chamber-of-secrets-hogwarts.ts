@@ -317,20 +317,6 @@ export const chamberOfSecretsHogwarts: Pick<
       },
       visual: { art: 'slytherin-common-room', tint: 'teal' },
     },
-    // Books: McGonagall calls the teachers here. Films: they meet in a corridor.
-    {
-      id: 'staff-room',
-      kind: 'place',
-      revealedAtEpisode: NOT_SHOWN.episode,
-      revealedAtChapter: 33,
-      untold: NOT_SHOWN.untold,
-      name: { en: 'Staff room', it: 'Sala professori' },
-      summary: {
-        en: 'The room where the Hogwarts teachers meet.',
-        it: 'La stanza dove si riuniscono gli insegnanti di Hogwarts.',
-      },
-      visual: { art: 'staff-room', tint: 'orange' },
-    },
     // Books: after the Chamber. Films: no source read names it in the second one.
     {
       id: 'mcgonagalls-office',
@@ -653,7 +639,8 @@ export const CHAMBER_OF_SECRETS_HOGWARTS_PLACES: Record<
       en: 'McGonagall brings Harry here after two more victims are found.',
       it: 'La McGranitt porta qui Harry dopo che vengono trovate altre due vittime.',
     },
-    filedHere: ['professor-dippet'], // Only the book has the memory start in this room.
+    filedHere: ['professor-dippet'],
+    // Only the book has the memory start in this room.
     filedHereIn: { 'professor-dippet': 'chapter' },
   },
   'slytherin-common-room': {
@@ -663,16 +650,6 @@ export const CHAMBER_OF_SECRETS_HOGWARTS_PLACES: Record<
     log: {
       en: 'Harry and Ron get in with the faces of Goyle and Crabbe.',
       it: 'Harry e Ron ci entrano con le facce di Goyle e Tiger.',
-    },
-    filedHere: [],
-  },
-  'staff-room': {
-    form: 'room',
-    region: 'school-grounds',
-    landmark: { en: 'The wardrobe', it: 'L’armadio' },
-    log: {
-      en: 'Harry and Ron hide here and hear the teachers talk.',
-      it: 'Harry e Ron si nascondono qui e sentono parlare gli insegnanti.',
     },
     filedHere: [],
   },

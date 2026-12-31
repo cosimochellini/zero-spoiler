@@ -236,6 +236,20 @@ export const philosophersStoneHogwarts: Pick<
       },
       visual: { art: 'hogwarts-library', tint: 'ocher' },
     },
+    // Books: Ron says it when they plan to watch Snape. Films: in the second one the teachers meet in a corridor. Show: not in episodes 1 and 2.
+    {
+      id: 'staff-room',
+      kind: 'place',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 16,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Staff room', it: 'Sala professori' },
+      summary: {
+        en: 'The room where the Hogwarts teachers meet.',
+        it: 'La stanza dove si riuniscono gli insegnanti di Hogwarts.',
+      },
+      visual: { art: 'staff-room', tint: 'orange' },
+    },
   ],
   dossiers: {
     'madam-pomfrey': {
@@ -507,5 +521,15 @@ export const PHILOSOPHERS_STONE_HOGWARTS_PLACES: Record<
       it: 'Harry ci viene di notte, nascosto sotto un mantello che lo rende invisibile.',
     },
     filedHere: ['madam-pince'],
+  },
+  'staff-room': {
+    form: 'room',
+    region: 'school-grounds',
+    landmark: { en: 'The door', it: 'La porta' },
+    log: {
+      en: 'Hermione waits outside to keep an eye on Snape.',
+      it: 'Hermione aspetta qui fuori per tenere d’occhio Piton.',
+    },
+    filedHere: [],
   },
 }

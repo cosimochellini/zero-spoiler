@@ -1328,7 +1328,8 @@
       "https://it.wikipedia.org/wiki/Hogwarts"
     ],
     "unverified": [
-      "Neither the book nor the film was opened: every point is the wiki’s."
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 2: the cracked mirror."
     ]
   },
   "headmasters-office": {
@@ -1359,11 +1360,13 @@
   "staff-room": {
     "sources": [
       "https://harrypotter.fandom.com/wiki/Staffroom",
-      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets"
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher's_Stone"
     ],
     "unverified": [
       "Neither the book nor the film was opened: every point is the wiki’s.",
-      "Book: a visit in book 1 (chapter 11), and a line of Ron’s there that says “staff room”, on a page of quotations that gives no chapter. It opens with its scene in book 2.",
+      "Book: the chapter of Ron’s line “wait outside the staff room”. English Wikiquote has it between two page marks, and the wiki has Hermione’s watch in chapter 16. A visit at chapter 11 has no quoted name.",
       "The Italian name: not on the Italian Wikipedia pages read."
     ]
   },
