@@ -183,6 +183,17 @@ function byId(a: string, b: string): number {
 const SHOW_END = 73
 const BOOKS_END = 344
 
+/**
+ * The owners whose cards a season-8 snapshot rewords (#2634), and the last
+ * episode before it; thronesSeason8StaleCards.test.ts pins that snapshot.
+ */
+const REWORDED: Record<string, number> = { 'ned-umber': 67 }
+
+/** The last episode an owner's season-7 cards hold unchanged. */
+function keptThrough(owner: string): number {
+  return REWORDED[owner] ?? SHOW_END
+}
+
 describe.each(LOCALES)(
   'Game of Thrones seventh-stage North relationships in %s',
   (locale) => {
@@ -210,7 +221,7 @@ describe.each(LOCALES)(
     })
 
     it.each(OWNERS)(
-      'keeps $owner’s cards unchanged to the end of the show',
+      'keeps $owner’s cards unchanged to the end of the show or season 8’s rewording',
       ({ owner, gate, shown }) => {
         for (const person of shown) {
           const opened = cardOn([owner, person], ['episode', gate], locale)
@@ -218,7 +229,7 @@ describe.each(LOCALES)(
             (pin) => pin.owner === owner && pin.person === person,
           )?.type[locale]
 
-          for (let count = gate + 1; count <= SHOW_END; count += 1) {
+          for (let count = gate + 1; count <= keptThrough(owner); count += 1) {
             const where = `${person} at episode ${String(count)}`
 
             expect(

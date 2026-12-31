@@ -6206,6 +6206,14 @@ const south7 = {
       it: 'La regina Targaryen, al cui consiglio Olenna siede a Roccia del Drago. Olenna l’avverte che deve farsi temere oltre che amare. Poi, da sola con lei, Olenna dubita che una pace possa durare, e le dice che i lord sono pecore, e lei è un drago.',
     },
   },
+  oleDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen she backed', it: 'Regina che sosteneva' },
+    summary: {
+      en: 'Daenerys Targaryen, whose council Olenna joins on Dragonstone. Olenna warns her that she must be feared as well as loved. Afterwards, alone with her, Olenna doubts that any peace will last, and tells her that the lords are sheep, and she is a dragon.',
+      it: 'Daenerys Targaryen, al cui consiglio Olenna siede a Roccia del Drago. Olenna l’avverte che deve farsi temere oltre che amare. Poi, da sola con lei, Olenna dubita che una pace possa durare, e le dice che i lord sono pecore, e lei è un drago.',
+    },
+  },
   oleTyrion62: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
@@ -6254,6 +6262,14 @@ const south7 = {
       it: 'La regina il cui esercito prende Alto Giardino. Jaime racconta che Cersei voleva Olenna frustata e decapitata, o scorticata viva, e che lui l’ha dissuasa. Olenna chiama Cersei un mostro, e avverte Jaime che sarà la sua fine.',
     },
   },
+  oleCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'Cersei, whose army took Highgarden. Jaime said that Cersei had wanted Olenna whipped and beheaded, or flayed alive, and that he had talked Cersei out of it. Olenna called Cersei a monster, and warned Jaime that Cersei would be the end of him.',
+      it: 'Cersei, il cui esercito ha preso Alto Giardino. Jaime ha raccontato che Cersei voleva Olenna frustata e decapitata, o scorticata viva, e che lui aveva dissuaso Cersei. Olenna ha chiamato Cersei un mostro, e ha avvertito Jaime che Cersei sarebbe stata la sua fine.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 /**
@@ -6281,6 +6297,14 @@ const dragonstone7 = {
       it: 'La regina che serve. Quando Melisandre parla del principe promesso, Missandei spiega che in alto valyriano la parola vuol dire principe o principessa.',
     },
   },
+  misDaenerys71: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen she served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen she served. When Melisandre speaks of the prince who was promised, Missandei explains that in High Valyrian the word means a prince or a princess.',
+      it: 'La regina che serviva. Quando Melisandre parla del principe promesso, Missandei spiega che in alto valyriano la parola vuol dire principe o principessa.',
+    },
+  },
   misGreyWorm64: {
     character: 'grey-worm',
     type: { en: 'Beloved', it: 'Amato' },
@@ -6297,6 +6321,14 @@ const dragonstone7 = {
       it: 'Il Re del Nord, che incontra a Roccia del Drago. Gli chiede perché si chiama Snow, e lui le dice di essere un bastardo.',
     },
   },
+  misJon68: {
+    character: 'jon-snow',
+    type: { en: 'Acquaintance', it: 'Conoscente' },
+    summary: {
+      en: 'Jon Snow, whom she meets on Dragonstone. She asks him why he is called Snow, and he tells her he is a bastard.',
+      it: 'Jon Snow, che Missandei incontra a Roccia del Drago. Gli chiede perché si chiama Snow, e lui le dice di essere un bastardo.',
+    },
+  },
   misDavos64: {
     character: 'davos-seaworth',
     type: { en: 'Jon’s adviser', it: 'Consigliere di Jon' },
@@ -6305,12 +6337,28 @@ const dragonstone7 = {
       it: 'Il consigliere di Jon. Gli racconta che i mercanti di schiavi l’hanno portata via da Naath; quando lui le chiede se ha solo cambiato padrone, risponde che serve Daenerys per scelta.',
     },
   },
+  misDavos71: {
+    character: 'davos-seaworth',
+    type: { en: 'Acquaintance', it: 'Conoscente' },
+    summary: {
+      en: 'Davos Seaworth, then Jon’s adviser. Missandei tells Davos that slavers took her from Naath; when he asks if she has only changed masters, she answers that she serves Daenerys by choice.',
+      it: 'Davos Seaworth, allora consigliere di Jon. Missandei racconta a Davos che i mercanti di schiavi l’hanno portata via da Naath; quando lui le chiede se ha solo cambiato padrone, lei risponde che serve Daenerys per scelta.',
+    },
+  },
   greMissandei62: {
     character: 'missandei',
     type: { en: 'Beloved', it: 'Amata' },
     summary: {
       en: 'Daenerys’s interpreter. Before he sails for Casterly Rock he tells her that she is his one weakness, and they spend the night together.',
       it: 'L’interprete di Daenerys. Prima di salpare per Castel Granito le dice che lei è la sua unica debolezza, e passano la notte insieme.',
+    },
+  },
+  greMissandei71: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Missandei, then Daenerys’s interpreter. Before he sails for Casterly Rock he tells her that she is his one weakness, and they spend the night together.',
+      it: 'Missandei, allora interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le dice che lei è la sua unica debolezza, e passano la notte insieme.',
     },
   },
   greTyrion62: {
@@ -6329,6 +6377,14 @@ const dragonstone7 = {
       it: 'La regina che serve, sbarcata a Roccia del Drago. Accetta il piano di Tyrion di mandare Verme Grigio e gli Immacolati a Castel Granito.',
     },
   },
+  greDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen he served, who landed on Dragonstone. She accepts Tyrion’s plan to send Grey Worm and the Unsullied to Casterly Rock.',
+      it: 'La regina che serviva, sbarcata a Roccia del Drago. Accetta il piano di Tyrion di mandare Verme Grigio e gli Immacolati a Castel Granito.',
+    },
+  },
   greTyrion63: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
@@ -6337,12 +6393,31 @@ const dragonstone7 = {
       it: 'Il Primo Cavaliere della regina. Da un passaggio costruito da Tyrion, gli Immacolati prendono Castel Granito, ma il castello era stato lasciato quasi vuoto.',
     },
   },
+  greTyrion73: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand of the Queen',
+      it: 'Ex Primo Cavaliere della regina',
+    },
+    summary: {
+      en: 'Tyrion, then the queen’s Hand. Through a tunnel Tyrion built, the Unsullied take Casterly Rock, but the castle was left almost empty.',
+      it: 'Tyrion, allora Primo Cavaliere della regina. Da un passaggio costruito da Tyrion, gli Immacolati prendono Castel Granito, ma il castello era stato lasciato quasi vuoto.',
+    },
+  },
   greEuron63: {
     character: 'euron-greyjoy',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'The ironborn whose fleet comes up behind the Unsullied at Casterly Rock and burns their ships.',
       it: 'L’uomo di ferro la cui flotta sorprende alle spalle gli Immacolati a Castel Granito e dà fuoco alle loro navi.',
+    },
+  },
+  misTyrion71: {
+    character: 'tyrion-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Tyrion Lannister, who ruled Meereen with Missandei’s help while the queen was gone, and whom the queen named her Hand.',
+      it: 'Tyrion Lannister, che ha governato Meereen con l’aiuto di Missandei mentre la regina era lontana, e che la regina ha nominato suo Primo Cavaliere.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -6375,6 +6450,14 @@ const kingsLanding7 = {
       it: 'La regina Targaryen e i suoi draghi. Le spie di Qyburn gli hanno riferito che uno di loro è stato ferito da una lancia a Meereen, prova che i draghi si possono ferire, e lui ha preparato uno scorpione contro di loro.',
     },
   },
+  qybDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Daenerys Targaryen and her dragons. Qyburn’s spies told him that one of them was wounded by a spear in Meereen, proof that the dragons can be hurt, and he readied a scorpion against them.',
+      it: 'Daenerys Targaryen e i suoi draghi. Le spie di Qyburn gli hanno riferito che uno di loro è stato ferito da una lancia a Meereen, prova che i draghi si possono ferire, e lui ha preparato uno scorpione contro di loro.',
+    },
+  },
   qybEllaria63: {
     character: 'ellaria-sand',
     type: { en: 'Prisoner', it: 'Prigioniera' },
@@ -6391,9 +6474,25 @@ const kingsLanding7 = {
       it: 'La regina che serve come Primo Cavaliere. Qyburn l’ha aiutata a organizzare l’incontro alla Fossa del Drago, le ha annunciato l’arrivo della delegazione di Daenerys, e l’ha accompagnata lì.',
     },
   },
+  qybCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen he served as Hand. Qyburn helped her arrange the meeting at the Dragonpit, told her when Daenerys’s party arrived, and went there with her.',
+      it: 'La regina che serviva come Primo Cavaliere. Qyburn l’ha aiutata a organizzare l’incontro alla Fossa del Drago, le ha annunciato l’arrivo della delegazione di Daenerys, e l’ha accompagnata lì.',
+    },
+  },
   qybJon67: {
     character: 'jon-snow',
     type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
+    summary: {
+      en: 'Jon Snow, whose party brought a wight to the Dragonpit. Qyburn examined its severed hand with fascination, then Jon took it and showed how fire and dragonglass destroy the dead.',
+      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Qyburn ne ha esaminato affascinato la mano mozzata, poi Jon l’ha presa e ha mostrato come il fuoco e il vetro di drago distruggono i morti.',
+    },
+  },
+  qybJon72: {
+    character: 'jon-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'Jon Snow, whose party brought a wight to the Dragonpit. Qyburn examined its severed hand with fascination, then Jon took it and showed how fire and dragonglass destroy the dead.',
       it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Qyburn ne ha esaminato affascinato la mano mozzata, poi Jon l’ha presa e ha mostrato come il fuoco e il vetro di drago distruggono i morti.',
@@ -6455,6 +6554,14 @@ const kingsLanding7 = {
       it: 'La regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove Ellaria e la figlia erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardare morire la figlia.',
     },
   },
+  ellCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Cersei, then queen, whose daughter Myrcella Ellaria poisoned. In the throne room Ellaria spat at her feet. In the cell, where Ellaria and her daughter were chained to opposite walls, Cersei kissed Tyene with the same poison, and said Ellaria would be kept alive to watch her die.',
+      it: 'Cersei, allora regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove Ellaria e la figlia erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardare morire la figlia.',
+    },
+  },
   ellTyene63: {
     character: 'tyene-sand',
     type: { en: 'Daughter', it: 'Figlia' },
@@ -6512,7 +6619,15 @@ const beyond7 = {
     type: { en: 'Woman he admires', it: 'Donna che ammira' },
     summary: {
       en: 'Sansa’s sworn sword. At Winterfell Tormund flirts with her while she spars with Podrick.',
-      it: 'La spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre si allena con Podrick.',
+      it: 'La spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre lei si allena con Podrick.',
+    },
+  },
+  toBrienne73: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he admires', it: 'Donna che ammira' },
+    summary: {
+      en: 'Brienne, then Sansa’s sworn sword. At Winterfell Tormund flirts with her while she spars with Podrick.',
+      it: 'Brienne, allora spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre lei si allena con Podrick.',
     },
   },
   toJon65: {
@@ -6547,6 +6662,14 @@ const beyond7 = {
       it: 'Jon, che oltre la Barriera gli racconta che Daenerys vuole che Jon pieghi il ginocchio. Tormund lo avverte che l’orgoglio è costato troppe vite a Mance e al popolo libero.',
     },
   },
+  toJon68: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Jon, who tells him beyond the Wall that Daenerys wants Jon to bend the knee. Tormund warns that pride cost Mance and the free folk too many lives.',
+      it: 'Jon, che oltre la Barriera gli racconta che Daenerys vuole che Jon pieghi il ginocchio. Tormund lo avverte che l’orgoglio è costato troppe vite a Mance e al popolo libero.',
+    },
+  },
   toSandor66: {
     character: 'sandor-clegane',
     type: { en: 'Companion', it: 'Compagno' },
@@ -6571,12 +6694,28 @@ const beyond7 = {
       it: 'Il lord della Fratellanza, che ha dato la caccia al non morto con lui. In cima alla Barriera al Forte Orientale vedono arrivare i morti, e Viserion, cavalcato dal Re della Notte, abbattere un tratto della Barriera.',
     },
   },
+  toBeric70: {
+    character: 'beric-dondarrion',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Beric Dondarrion, who led the Brotherhood and hunted the wight with him. On top of the Wall at Eastwatch they see the dead arrive, and Viserion, ridden by the Night King, bring down part of the Wall.',
+      it: 'Beric Dondarrion, che guidava la Fratellanza e ha dato la caccia al non morto con lui. In cima alla Barriera al Forte Orientale vedono arrivare i morti, e Viserion, cavalcato dal Re della Notte, abbattere un tratto della Barriera.',
+    },
+  },
   toNightKing67: {
     character: 'night-king',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'The leader of the White Walkers, whom Tormund saw at Hardhome. He comes to Eastwatch on the dead dragon Viserion, whose fire brings down part of the Wall. Tormund shouts for everyone to run.',
       it: 'Il capo degli Estranei, che Tormund ha visto ad Aspra Dimora. Arriva al Forte Orientale in groppa al drago morto Viserion, il cui fuoco abbatte un tratto della Barriera. Tormund grida a tutti di scappare.',
+    },
+  },
+  toNightKing70: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'He led the White Walkers, and Tormund saw him at Hardhome. He comes to Eastwatch on the dead dragon Viserion, whose fire brings down part of the Wall. Tormund shouts for everyone to run.',
+      it: 'Guidava gli Estranei, e Tormund lo ha visto ad Aspra Dimora. Arriva al Forte Orientale in groppa al drago morto Viserion, il cui fuoco abbatte un tratto della Barriera. Tormund grida a tutti di scappare.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -6802,6 +6941,34 @@ export const season3Relationships = {
         dragonstone7.misDavos64,
         dragonstone7.misDaenerys62,
         meereen6.misTyrion60,
+      ],
+    },
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.misGreyWorm64,
+        dragonstone7.misJon68,
+        dragonstone7.misDavos64,
+        dragonstone7.misDaenerys62,
+        meereen6.misTyrion60,
+      ],
+    },
+    // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed;
+    // her death snapshot keeps her cards, reworded to stay true through 73.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.misGreyWorm64,
+        dragonstone7.misJon68,
+        dragonstone7.misDavos71,
+        dragonstone7.misDaenerys71,
+        dragonstone7.misTyrion71,
       ],
     },
     {
@@ -7083,6 +7250,33 @@ export const season3Relationships = {
         dragonstone7.greEuron63,
         dragonstone7.greMissandei62,
         dragonstone7.greDaenerys62,
+        meereen6.greDaario60,
+      ],
+    },
+    // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greTyrion63,
+        dragonstone7.greEuron63,
+        dragonstone7.greMissandei71,
+        dragonstone7.greDaenerys62,
+        meereen6.greDaario60,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies, and Tyrion
+    // resigns as her Hand.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greTyrion73,
+        dragonstone7.greEuron63,
+        dragonstone7.greMissandei71,
+        dragonstone7.greDaenerys73,
         meereen6.greDaario60,
       ],
     },
@@ -8201,6 +8395,32 @@ export const season3Relationships = {
         kingsLanding6.oleMargaery60,
       ],
     },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.oleJaime63,
+        south7.oleJoffrey63,
+        south7.oleCersei72,
+        south7.oleDaenerys62,
+        kingsLanding6.oleMargaery60,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.oleJaime63,
+        south7.oleJoffrey63,
+        south7.oleCersei72,
+        south7.oleDaenerys73,
+        kingsLanding6.oleMargaery60,
+      ],
+    },
   ],
   // Books only: Sansa I (150), Sansa II (160, the cousins' ranks) and
   // Sansa III (172, the wedding feast). Episodes only order them.
@@ -8526,6 +8746,19 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         kingsLanding7.ellCersei63,
+        kingsLanding7.ellTyene63,
+        kingsLanding7.ellEuron63,
+        kingsLanding7.ellGregor63,
+        kingsLanding7.ellYara63,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.ellCersei72,
         kingsLanding7.ellTyene63,
         kingsLanding7.ellEuron63,
         kingsLanding7.ellGregor63,
@@ -9115,6 +9348,48 @@ export const season3Relationships = {
         beyond7.toSandor66,
         beyond7.toJon66,
         beyond7.toBrienne61,
+      ],
+    },
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toBeric67,
+        beyond7.toNightKing67,
+        beyond7.toSandor66,
+        beyond7.toJon68,
+        beyond7.toBrienne61,
+      ],
+    },
+    // Season 8 (#2634), "The Long Night" (70): Beric dies saving Arya, and the
+    // Night King is destroyed.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toBeric70,
+        beyond7.toNightKing70,
+        beyond7.toSandor66,
+        beyond7.toJon68,
+        beyond7.toBrienne61,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Brienne leads Bran’s
+    // Kingsguard.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toBeric70,
+        beyond7.toNightKing70,
+        beyond7.toSandor66,
+        beyond7.toJon68,
+        beyond7.toBrienne73,
       ],
     },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
@@ -9754,6 +10029,20 @@ export const season3Relationships = {
         kingsLanding7.qybJon67,
         kingsLanding7.qybEllaria63,
         kingsLanding7.qybDaenerys62,
+        kingsLanding7.qybGregor62,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Gregor kills Qyburn; his death
+    // snapshot keeps his cards, reworded to stay true through 73.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.qybCersei72,
+        kingsLanding7.qybJon72,
+        kingsLanding7.qybEllaria63,
+        kingsLanding7.qybDaenerys72,
         kingsLanding7.qybGregor62,
       ],
     },

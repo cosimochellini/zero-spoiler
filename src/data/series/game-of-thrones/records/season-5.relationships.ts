@@ -3688,6 +3688,14 @@ const dorne7 = {
       it: 'La regina, ad Approdo del Re, la cui figlia Myrcella è stata avvelenata da Ellaria con un bacio. Euron le porta Tyene in dono, e nella cella Cersei bacia Tyene con lo stesso veleno.',
     },
   },
+  tyeCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'Cersei, then queen in King’s Landing, whose daughter Myrcella Ellaria poisoned with a kiss. Euron brings Tyene to her as a gift, and in the cell Cersei kisses Tyene with the same poison.',
+      it: 'Cersei, allora regina ad Approdo del Re, la cui figlia Myrcella è stata avvelenata da Ellaria con un bacio. Euron le porta Tyene in dono, e nella cella Cersei bacia Tyene con lo stesso veleno.',
+    },
+  },
   tyeEuron63: {
     character: 'euron-greyjoy',
     type: { en: 'Captor', it: 'Carceriere' },
@@ -3796,6 +3804,14 @@ const kingsLanding7 = {
       it: 'La regina, sua alleata. Alla Fossa del Drago, dopo aver visto il non morto, Euron ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
     },
   },
+  eurCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Cersei, his ally. At the Dragonpit, after seeing the wight, Euron announced that he was taking his fleet home. In truth he sailed to Essos for her, to bring back the Golden Company.',
+      it: 'Cersei, sua alleata. Alla Fossa del Drago, dopo aver visto il non morto, Euron ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
+    },
+  },
   eurTheon67: {
     character: 'theon-greyjoy',
     type: { en: 'Nephew', it: 'Nipote' },
@@ -3812,6 +3828,14 @@ const kingsLanding7 = {
       it: 'Il Primo Cavaliere di Daenerys. Alla Fossa del Drago Euron lo ha deriso per la sua statura: alle Isole di Ferro lo avrebbero ucciso alla nascita. Jaime, poi Cersei, hanno ordinato a Euron di sedersi.',
     },
   },
+  eurTyrion72: {
+    character: 'tyrion-lannister',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Tyrion Lannister, who came to the Dragonpit as Daenerys’s Hand. There Euron mocked him for a dwarf: on the Iron Islands he would have been killed at birth. Jaime, then Cersei, ordered Euron to sit down.',
+      it: 'Tyrion Lannister, venuto alla Fossa del Drago come Primo Cavaliere di Daenerys. Lì Euron lo ha deriso per la sua statura: alle Isole di Ferro lo avrebbero ucciso alla nascita. Jaime, poi Cersei, hanno ordinato a Euron di sedersi.',
+    },
+  },
   eurDaenerys67: {
     character: 'daenerys-targaryen',
     type: { en: 'Enemy queen', it: 'Regina nemica' },
@@ -3820,9 +3844,25 @@ const kingsLanding7 = {
       it: 'La regina dei draghi. Andandosene dalla Fossa del Drago, Euron le ha detto di tornare sulla sua isola e di venirlo a cercare quando fossero rimasti vivi solo loro due.',
     },
   },
+  eurDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Daenerys Targaryen. Leaving the Dragonpit, Euron told her to go back to her island and come find him when they were the last two alive.',
+      it: 'Daenerys Targaryen. Andandosene dalla Fossa del Drago, Euron le ha detto di tornare sulla sua isola e di venirlo a cercare quando fossero rimasti vivi solo loro due.',
+    },
+  },
   eurJon67: {
     character: 'jon-snow',
     type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
+    summary: {
+      en: 'Jon Snow, whose party brought a wight to the Dragonpit. Euron asked him whether the dead can swim; told no, he announced that he was going home.',
+      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Euron gli ha chiesto se i morti sanno nuotare; sentito di no, ha annunciato che sarebbe tornato a casa.',
+    },
+  },
+  eurJon72: {
+    character: 'jon-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'Jon Snow, whose party brought a wight to the Dragonpit. Euron asked him whether the dead can swim; told no, he announced that he was going home.',
       it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Euron gli ha chiesto se i morti sanno nuotare; sentito di no, ha annunciato che sarebbe tornato a casa.',
@@ -4844,6 +4884,18 @@ export const season5Relationships = {
         dorne7.tyeEuron63,
       ],
     },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne7.tyeEllaria63,
+        dorne7.tyeOberyn63,
+        dorne7.tyeCersei72,
+        dorne7.tyeEuron63,
+      ],
+    },
   ],
   // Books only: The Captain of Guards (228), her gate, The Soiled Knight
   // (239), The Queenmaker (247), her capture, and The Princess in the Tower
@@ -5357,6 +5409,20 @@ export const season5Relationships = {
         kingsLanding7.eurTyrion67,
         kingsLanding7.eurDaenerys67,
         kingsLanding7.eurJon67,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Jaime kills Euron; his death snapshot
+    // keeps his cards, reworded to stay true through 73.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.eurCersei72,
+        kingsLanding7.eurTheon67,
+        kingsLanding7.eurTyrion72,
+        kingsLanding7.eurDaenerys72,
+        kingsLanding7.eurJon72,
       ],
     },
   ],

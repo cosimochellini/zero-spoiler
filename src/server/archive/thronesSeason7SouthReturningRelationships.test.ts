@@ -561,7 +561,7 @@ const CARRIED: {
     owner: 'olenna-tyrell',
     person: 'daenerys-targaryen',
     from: 62,
-    through: 73,
+    through: 72,
   },
   { owner: 'randyll-tarly', person: 'samwell-tarly', from: 60, through: 73 },
   { owner: 'randyll-tarly', person: 'cersei-lannister', from: 62, through: 64 },
@@ -578,14 +578,15 @@ const CARRIED: {
   { owner: 'bronn', person: 'podrick-payne', from: 60, through: 64 },
 ]
 
-/** The owners who die in the window, and the count each dies at. */
+/**
+ * The owners who die in the window, the count each dies at, and the last
+ * count before season 8 rewords a card they died with (#2634,
+ * thronesSeason8StaleCards.test.ts).
+ */
 const DEATHS = [
-  { owner: 'olenna-tyrell', at: 63 },
-  { owner: 'randyll-tarly', at: 65 },
+  { owner: 'olenna-tyrell', at: 63, through: 71 },
+  { owner: 'randyll-tarly', at: 65, through: 71 },
 ]
-
-/** The show's last episode. */
-const SHOW_END = 73
 
 /** Ids in alphabetical order. */
 function byId(a: string, b: string): number {
@@ -668,15 +669,15 @@ describe.each(LOCALES)(
     )
 
     it.each(DEATHS)(
-      'keeps the cards $owner died with to the end of the show',
-      ({ owner, at }) => {
+      'keeps the cards $owner died with through episode $through',
+      ({ owner, at, through }) => {
         const shown = people(owner, ['episode', at], locale)
 
         expect(shown).not.toStrictEqual([])
         for (const person of shown) {
           const opened = cardOn([owner, person], ['episode', at], locale)
 
-          for (let count = at + 1; count <= SHOW_END; count += 1) {
+          for (let count = at + 1; count <= through; count += 1) {
             expect(
               cardOn([owner, person], ['episode', count], locale),
               `${person} at episode ${String(count)}`,
