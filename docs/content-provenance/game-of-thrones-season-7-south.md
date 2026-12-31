@@ -136,6 +136,8 @@ episode, show only.
   candidate show gate: #2599. Her show side was never named to episode 60 either
   (the season-6 Dorne and Reach inventory). A show side on her record is a step
   on an earlier record, so it is left to #2550's follow-up, not added here.
+  #2599 opens it at 63 (owner, 2026-12-30), with her death there, her show cards
+  and a show drawing; her book side is unchanged.
 
 ## Relationships (#2572)
 
@@ -177,6 +179,51 @@ Each card opens no earlier than both records and the fact it states. He dies at
 - **Returning characters' cards on Dickon** (Jaime's at 62 and after), and the
   season-7 cards between earlier characters of this group (Yara, Ellaria,
   Olenna, Randyll, Arya's road), are not authored here: #2603 authors those.
+
+## Relationships of the returning characters (#2618)
+
+Four characters filed before stage 7 get season-7 snapshots in the Reach, all
+`source: 'episode'` at chapter 344, in the relationships file of the module that
+first filed each, in its `south7` block: Jaime and Bronn in
+`season-1.relationships.ts`, Randyll in `season-2.relationships.ts` and Olenna
+in `season-3.relationships.ts`. Every fact is from the Game of Thrones Wiki's
+pages of "Stormborn" (62), "The Queen's Justice" (63), "The Spoils of War" (64)
+and "Eastwatch" (65), and of Olenna Tyrell, Randyll Tarly, Dickon Tarly and
+Bronn, read through its API; no transcript, and no quote. New cards, by owner
+and episode (a card carried from the snapshot before is not listed):
+
+| Owner   | Episode | New cards                                 |
+| ------- | ------- | ----------------------------------------- |
+| Olenna  | 62      | Daenerys, Tyrion, Ellaria, Cersei         |
+| Olenna  | 63      | Jaime (the poison), Joffrey, Cersei       |
+| Randyll | 62      | Cersei, Jaime (the offer), Olenna, Dickon |
+| Randyll | 63      | Jaime, Olenna (former liege), Dickon      |
+| Randyll | 64      | Jaime (the stragglers), Dickon            |
+| Randyll | 65      | Daenerys, Tyrion, Dickon, Cersei          |
+| Jaime   | 62      | Randyll, Dickon                           |
+| Jaime   | 63      | Olenna, Randyll, Bronn                    |
+| Jaime   | 64      | Bronn (the scorpion), Dickon, Daenerys    |
+| Bronn   | 63      | Jaime                                     |
+| Bronn   | 64      | Jaime (the river), Dickon, Daenerys       |
+
+- **Olenna and Randyll keep the cards they died with**: Olenna from 63, where
+  she drinks Jaime's poison, and Randyll from 65, where Drogon burns him with
+  Dickon.
+- **Randyll and Sam**: no season-7 scene ties them, so his season-6 card on Sam
+  is carried from 62 to the end.
+- **Left for the five-card cap**: Loras and Mace leave Olenna's page at 62,
+  Tyrion and Ellaria at 63. Gilly leaves Randyll's at 62, Jaime and Olenna
+  at 65. Tommen and Walder leave Jaime's at 62, Brienne at 63 and Randyll at 64.
+- **Where the line is drawn**: Jaime's and Bronn's snapshots stop at 64. From
+  "Eastwatch" (65), where Bronn pulls Jaime from the river, the two are back in
+  King's Landing, and their pages there are King's Landing's (#2614), with
+  Jaime's cards on Cersei. Jaime's 62–64 snapshots carry his season-6 card on
+  Cersei, for that issue to rewrite. Tyrion's cards in the Reach (Jaime at 64,
+  Randyll at 65) are Dragonstone's (#2613), as Olenna's place on Daenerys's page
+  at 62 is.
+- **Left out**: Jaime's sword, the Goldroad and the Blackwater Rush stay
+  unnamed: none has a record or a checked Italian name. The dragon stays unnamed
+  on Jaime's and Bronn's cards, which tell the battle from their side.
 
 ## Other groups
 
