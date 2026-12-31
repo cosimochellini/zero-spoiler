@@ -41432,8 +41432,8 @@ const kingsLanding8 = {
     character: 'qyburn',
     type: { en: 'Healer he killed', it: 'Guaritore ucciso da lui' },
     summary: {
-      en: 'The man who saved him where Pycelle could not, and changed him. In the Red Keep, once Sandor’s taunts had broken Qyburn’s hold on Gregor, the Mountain would not obey. When Qyburn repeated Cersei’s order to protect her, the Mountain smashed Qyburn’s head against a wall.',
-      it: 'L’uomo che lo ha salvato quando Pycelle non poteva, e lo ha cambiato. Nella Fortezza Rossa, quando le provocazioni di Sandor avevano spezzato il controllo di Qyburn sulla Montagna, Gregor non ha obbedito. Quando Qyburn ha ripetuto l’ordine di Cersei di proteggerla, la Montagna ha fracassato la testa di Qyburn contro un muro.',
+      en: 'The man who saved him where Pycelle could not, and changed him. In the Red Keep Sandor’s taunts broke the hold Cersei and Qyburn had on Gregor, and Gregor defied Cersei’s order to protect her. When Qyburn repeated it, the Mountain smashed Qyburn’s head against a wall.',
+      it: 'L’uomo che lo ha salvato quando Pycelle non poteva, e lo ha cambiato. Nella Fortezza Rossa le provocazioni di Sandor hanno spezzato il controllo che Cersei e Qyburn avevano sulla Montagna, e Gregor non ha obbedito all’ordine di Cersei di proteggerla. Quando Qyburn lo ha ripetuto, la Montagna ha fracassato la testa di Qyburn contro un muro.',
     },
   },
   // "The Long Night" (70): they fight the dead together (#2646's card, which
@@ -41448,6 +41448,29 @@ const kingsLanding8 = {
     summary: {
       en: 'Eddard’s daughter, beside whom he fought the dead at Winterfell. She rode after him when he left for the south: he had his brother to settle with, she had Cersei. In the falling Red Keep he urged her to go home and choose life over vengeance. Arya called him by his name for the first time, thanked him, and they went their separate ways.',
       it: 'La figlia di Eddard, al fianco della quale Sandor ha combattuto i morti a Grande Inverno. Arya lo ha seguito quando Sandor è partito per il sud: Sandor aveva un conto in sospeso con il fratello, Arya con Cersei. Nella Fortezza Rossa che crollava Sandor l’ha esortata a tornare a casa e a scegliere la vita invece della vendetta. Arya lo ha chiamato per nome per la prima volta, lo ha ringraziato, e le loro strade si sono divise.',
+    },
+  },
+  // The Hound's card on Jon from 68 retold in the past tense: the voyage to
+  // the Dragonpit (67) is over by "The Bells" (72).
+  sanJon72: {
+    character: 'jon-snow',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Jon Snow, with whom he sailed to King’s Landing. At the Dragonpit Sandor kicked over the crate holding the wight; it ran at Cersei until he pulled it back by its chain and cut it in half.',
+      it: 'Jon Snow, con cui è salpato per Approdo del Re. Alla Fossa del Drago Sandor ha rovesciato con un calcio la cassa del non morto, che si è lanciato su Cersei finché Sandor non lo ha trattenuto per la catena e lo ha tagliato in due.',
+    },
+  },
+  // The season-7 card at 70 retold in the past tense: Beric's last life
+  // ended at Winterfell (70).
+  sanBeric72: {
+    character: 'beric-dondarrion',
+    type: {
+      en: 'Late Brotherhood leader',
+      it: 'Defunto capo della Fratellanza',
+    },
+    summary: {
+      en: 'Beric Dondarrion, who led the Brotherhood. When Thoros died, Sandor reminded Beric that Beric was on his last life. At Eastwatch Beric told Sandor they would meet again; Sandor hoped not.',
+      it: 'Beric Dondarrion, che guidava la Fratellanza. Quando Thoros è morto, Sandor ha ricordato a Beric che a Beric restava solo quell’ultima vita. Al Forte Orientale Beric ha detto a Sandor che si sarebbero rivisti; Sandor sperava di no.',
     },
   },
   sanGregor72: {
@@ -58732,7 +58755,8 @@ export const season1Relationships = {
     },
     // Season 8, King's Landing (#2650), "The Bells" (72): Sandor parts from
     // Arya in the Red Keep and dies fighting Gregor. Built on the page at 70;
-    // the new Arya card takes the Long Night's place.
+    // the new Arya card takes the Long Night's place, and the Jon and Beric
+    // cards are retold in the past tense.
     {
       episode: 72,
       chapter: 344,
@@ -58740,8 +58764,8 @@ export const season1Relationships = {
       value: [
         kingsLanding8.sanGregor72,
         kingsLanding8.sanArya72,
-        beyond7.sanJon68,
-        beyond7.sanBeric70,
+        kingsLanding8.sanJon72,
+        kingsLanding8.sanBeric72,
         beyond7.sanThoros66,
       ],
     },
