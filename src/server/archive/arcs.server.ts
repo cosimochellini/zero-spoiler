@@ -311,8 +311,8 @@ function eventsIn(paged: PagedArc, r: Reader): ArcEvent[] {
 }
 
 /**
- * Stories gathered into events, in the order given: one per gate (source
- * included) and event key, or English title where a story has none, shown as
+ * Stories gathered into events, in the order given: one per gate (its film,
+ * `source` and `untold` included) and event key, or English title where a story has none, shown as
  * the first one filed, its subjects in the order filed. The one rule for what
  * counts as one scene (#2244): the home page gathers its stories and ranks its
  * cast with it too (`./home.server`).
@@ -321,8 +321,9 @@ export function eventsOf(stories: FiledStory[]): ArcEvent[] {
   const events: ArcEvent[] = []
   const byKey = new Map<string, ArcEvent>()
   for (const filed of stories) {
-    const { revealedAtChapter, revealedAtEpisode, source } = filed.gate
-    const key = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${source ?? ''}:${filed.story.event ?? filed.story.title.en}`
+    const { revealedAtChapter, revealedAtEpisode, revealedAtFilm } = filed.gate
+    const { source = '', untold = '' } = filed.gate
+    const key = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${String(revealedAtFilm)}:${source}:${untold}:${filed.story.event ?? filed.story.title.en}`
     const event = byKey.get(key)
     if (event === undefined) {
       const first = { subjects: [filed.character], told: filed }

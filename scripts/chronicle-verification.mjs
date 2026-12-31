@@ -19,6 +19,8 @@ import { GAME_OF_THRONES_STAGE_5_SOURCES } from './chronicle-sources-got-5.mjs'
 import { GAME_OF_THRONES_STAGE_6_SOURCES } from './chronicle-sources-got-6.mjs'
 import { GAME_OF_THRONES_SOURCES as GAME_OF_THRONES_EARLIER } from './chronicle-sources-got.mjs'
 import { HUNTER_X_HUNTER_SOURCES } from './chronicle-sources-hxh.mjs'
+import { HARRY_POTTER_STUDENT_SOURCES } from './chronicle-sources-potter-students.mjs'
+import { HARRY_POTTER_SOURCES as HARRY_POTTER_STAFF } from './chronicle-sources-potter.mjs'
 import { CHRONICLE_SOURCES } from './chronicle-sources.mjs'
 import { isMain } from './is-main.mjs'
 
@@ -61,6 +63,13 @@ export const GAME_OF_THRONES_SOURCES = mergeSources(
   GAME_OF_THRONES_STAGE_6_SOURCES,
 )
 
+/** Every Harry Potter source, from both files. */
+export const HARRY_POTTER_SOURCES = mergeSources(
+  HARRY_POTTER_STAFF,
+  HARRY_POTTER_STUDENT_SOURCES,
+  'Harry Potter',
+)
+
 /** Where the rendered log is written. */
 export const DOC_PATH = path.join(ROOT, 'docs', 'chronicle-verification.md')
 
@@ -71,7 +80,9 @@ const PREAMBLE = `# Chronicle verification
      \`src/data/series/<series>/records/*.chronicle.ts\` and the sources in
      \`scripts/chronicle-sources.mjs\` (One Piece; a character with no key
      there in \`scripts/chronicle-sources-2.mjs\`),
-     \`scripts/chronicle-sources-hxh.mjs\` (Hunter x Hunter) or
+     \`scripts/chronicle-sources-hxh.mjs\` (Hunter x Hunter),
+     \`scripts/chronicle-sources-potter.mjs\` (Harry Potter; the Dursleys and
+     the students in \`scripts/chronicle-sources-potter-students.mjs\`) or
      \`scripts/chronicle-sources-got.mjs\` (Game of Thrones; the fifth stage in
      \`scripts/chronicle-sources-got-5.mjs\`, the sixth in
      \`scripts/chronicle-sources-got-6.mjs\`), then regenerate. -->
@@ -80,12 +91,13 @@ Every story in a character's chronicle (\`chronicle\` in the dossiers, filed in
 \`src/data/series/<series>/records/<saga>.chronicle.ts\`) was checked against the
 series' English wiki (onepiece.fandom.com, hunterxhunter.fandom.com, and for
 Game of Thrones gameofthrones.fandom.com for the show and iceandfire.fandom.com
-for the books) twice: once as it was written and once more by an independent
-pass that re-read every episode against the episode page named in the table,
-whose summary settles whether the event is complete by the end of that episode,
-and against the character's wiki page (One Piece's \`/History\` cites each event
-as \`{{Qref|…|ep=N}}\`). Where the second pass disagreed with the first, the story
-was moved or rewritten; the note says what changed.
+for the books, and harrypotter.fandom.com) twice: once as it was written and
+once more by an independent pass that re-read every episode against the episode
+page named in the table, whose summary settles whether the event is complete by
+the end of that episode, and against the character's wiki page (One Piece's
+\`/History\` cites each event as \`{{Qref|…|ep=N}}\`). Where the second pass
+disagreed with the first, the story was moved or rewritten; the note says what
+changed.
 
 A note says in its own words what the wiki, the manga or the subtitles show. It
 quotes a source only where the exact words prove a name or a threshold, at most
@@ -106,7 +118,8 @@ first season and _A Game of Thrones_ (#1360), was written and re-verified by
 three independent passes on 2026-11-17. A Game of Thrones story is dated by an
 episode and a site chapter: one both media tell holds at both, and one told by a
 single medium (\`source\`) at that medium's number alone, the other only ordering
-it.
+it. A Harry Potter story (#2586) is dated the same way, and says when the first
+film tells it too; one the show has not told sits at its last episode, 8.
 
 The rule is the one the \`status\` field already follows: **the episode filed is
 the first one at whose end the viewer knows everything the story says**, with or
@@ -147,6 +160,18 @@ const NUMERIC = 1
 
 /** The medium a dated story is told in, read off its `source`. */
 const MEDIA = { chapter: 'books', episode: 'show' }
+
+/**
+ * The media that tell a dated story, for its date cell.
+ * @param {object} story The story.
+ * @returns {string} The books, the show or both, then the film if it does.
+ */
+function mediaOf(story) {
+  const { film, source, untold } = story
+  const told = untold === 'episode' ? 'books' : (MEDIA[source] ?? 'both')
+
+  return film === undefined ? told : `${told}, film`
+}
 
 /**
  * One markdown table, its columns padded the way Prettier pads them.
@@ -212,7 +237,7 @@ function sourceFor(sources, story, id) {
 
   if (source === undefined) {
     throw new Error(
-      `No verification source for ${id} at episode ${story.episode}: add it to scripts/chronicle-sources.mjs (One Piece, a character already keyed there) or scripts/chronicle-sources-2.mjs (One Piece, any other), scripts/chronicle-sources-hxh.mjs (Hunter x Hunter) or scripts/chronicle-sources-got-6.mjs (Game of Thrones).`,
+      `No verification source for ${id} at episode ${story.episode}: add it to scripts/chronicle-sources.mjs (One Piece, a character already keyed there) or scripts/chronicle-sources-2.mjs (One Piece, any other), scripts/chronicle-sources-hxh.mjs (Hunter x Hunter), scripts/chronicle-sources-potter.mjs (Harry Potter) or scripts/chronicle-sources-got-6.mjs (Game of Thrones).`,
     )
   }
 
@@ -228,7 +253,7 @@ function sourceFor(sources, story, id) {
  */
 function dateCell(story, dated) {
   return dated ?
-      `${story.episode} / ${story.chapter} ${MEDIA[story.source] ?? 'both'}`
+      `${story.episode} / ${story.chapter} ${mediaOf(story)}`
     : String(story.episode)
 }
 
@@ -265,6 +290,7 @@ async function logs() {
   const { filedArchiveOf } = await importArchive('data/series/index.ts')
   const hunter = await filedArchiveOf('hunter-x-hunter')
   const thrones = await filedArchiveOf('game-of-thrones')
+  const potter = await filedArchiveOf('harry-potter')
 
   return [
     {
@@ -288,6 +314,15 @@ async function logs() {
       dated: true,
       heading: '# Game of Thrones',
       sources: GAME_OF_THRONES_SOURCES,
+    },
+    {
+      archive: {
+        ...potter,
+        featuredIds: potter.featuredCharacters.map(({ id }) => id),
+      },
+      dated: true,
+      heading: '# Harry Potter',
+      sources: HARRY_POTTER_SOURCES,
     },
   ]
 }

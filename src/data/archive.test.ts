@@ -932,6 +932,9 @@ function addTo(
 const severalOf = (sets: Map<string, Set<string>>): string[] =>
   [...sets].filter(([, { size }]) => size > 1).map(([key]) => key)
 
+/** Every medium a reader counts in, and none: the reader with no bookmark. */
+const READERS = ['chapter', 'episode', 'film', null] as const
+
 describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
   const STORIES = archive.characters.flatMap((character) =>
     archive
@@ -940,6 +943,7 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
         chapter: entry.gate.revealedAtChapter,
         character,
         episode: entry.episode,
+        gate: entry.gate,
         label: `${character.id}.chronicle @${String(entry.episode)}`,
         source: entry.gate.source,
         story: entry.value,
@@ -1131,10 +1135,12 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
       chapter,
       character,
       episode,
+      gate,
       label,
       source,
       story,
     } of STORIES) {
+      const readers = READERS.filter((reader) => toldIn(gate, reader))
       for (const id of markedIds(story.body.en)) {
         const linked = archive.getCharacter(id)
         const where = `${label} -> ${id}`
@@ -1148,12 +1154,14 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
           where,
         ).toBeLessThanOrEqual(episode)
         expect(linked?.revealedAtChapter, where).toBeLessThanOrEqual(chapter)
-        // A story both sources tell may not link a record one of them does
-        // not: an unresolved marker prints its id (`segmentsOf`).
+        // Every reader a story reaches must have the record it links: an
+        // unresolved marker prints its id (`segmentsOf`).
         expect(
-          linked !== undefined && toldIn(linked, source ?? null),
+          readers.filter(
+            (reader) => linked === undefined || !toldIn(linked, reader),
+          ),
           where,
-        ).toBe(true)
+        ).toStrictEqual([])
       }
     }
   })

@@ -1,5 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { philosophersStoneStudentChronicles } from './philosophers-stone-students.chronicle'
+import { philosophersStoneChronicles } from './philosophers-stone.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -576,6 +578,7 @@ export const philosophersStone: PotterSaga = {
   ],
   dossiers: {
     'albus-dumbledore': {
+      chronicle: philosophersStoneChronicles['albus-dumbledore'],
       role: [
         {
           episode: 1,
@@ -605,6 +608,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'minerva-mcgonagall': {
+      chronicle: philosophersStoneChronicles['minerva-mcgonagall'],
       role: [
         {
           episode: 1,
@@ -637,6 +641,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'rubeus-hagrid': {
+      chronicle: philosophersStoneChronicles['rubeus-hagrid'],
       role: [
         {
           episode: 1,
@@ -672,6 +677,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'harry-potter': {
+      chronicle: philosophersStoneChronicles['harry-potter'],
       role: [
         {
           episode: 1,
@@ -720,6 +726,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'lord-voldemort': {
+      chronicle: philosophersStoneChronicles['lord-voldemort'],
       role: { en: 'Dark wizard', it: 'Mago oscuro' },
       affiliation: [
         {
@@ -739,6 +746,7 @@ export const philosophersStone: PotterSaga = {
       ],
     },
     'petunia-dursley': {
+      chronicle: philosophersStoneStudentChronicles['petunia-dursley'],
       role: { en: 'Harry Potter’s aunt', it: 'Zia di Harry Potter' },
       affiliation: [
         {
@@ -755,6 +763,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'dudley-dursley': {
+      chronicle: philosophersStoneStudentChronicles['dudley-dursley'],
       role: { en: 'Harry Potter’s cousin', it: 'Cugino di Harry Potter' },
       affiliation: [
         {
@@ -771,6 +780,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'vernon-dursley': {
+      chronicle: philosophersStoneStudentChronicles['vernon-dursley'],
       role: { en: 'Harry Potter’s uncle', it: 'Zio di Harry Potter' },
       affiliation: [
         {
@@ -787,6 +797,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 2, film: 1, value: 'alive' }],
     },
     'ollivander': {
+      chronicle: philosophersStoneChronicles.ollivander,
       role: { en: 'Wandmaker', it: 'Fabbricante di bacchette' },
       affiliation: [
         {
@@ -806,6 +817,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 5, film: 1, value: 'alive' }],
     },
     'quirrell': {
+      chronicle: philosophersStoneChronicles.quirrell,
       role: [
         {
           episode: 2,
@@ -856,6 +868,7 @@ export const philosophersStone: PotterSaga = {
       ],
     },
     'ron-weasley': {
+      chronicle: philosophersStoneStudentChronicles['ron-weasley'],
       role: {
         en: 'First-year at Hogwarts',
         it: 'Studente del primo anno a Hogwarts',
@@ -876,6 +889,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'hermione-granger': {
+      chronicle: philosophersStoneStudentChronicles['hermione-granger'],
       role: {
         en: 'First-year at Hogwarts',
         it: 'Studentessa del primo anno a Hogwarts',
@@ -896,6 +910,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'neville-longbottom': {
+      chronicle: philosophersStoneStudentChronicles['neville-longbottom'],
       role: {
         en: 'First-year at Hogwarts',
         it: 'Studente del primo anno a Hogwarts',
@@ -916,6 +931,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'draco-malfoy': {
+      chronicle: philosophersStoneStudentChronicles['draco-malfoy'],
       role: {
         en: 'First-year at Hogwarts',
         it: 'Studente del primo anno a Hogwarts',
@@ -936,6 +952,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'crabbe': {
+      chronicle: philosophersStoneStudentChronicles.crabbe,
       role: {
         en: 'First-year at Hogwarts',
         it: 'Studente del primo anno a Hogwarts',
@@ -956,6 +973,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'goyle': {
+      chronicle: philosophersStoneStudentChronicles.goyle,
       role: {
         en: 'First-year at Hogwarts',
         it: 'Studente del primo anno a Hogwarts',
@@ -976,6 +994,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'percy-weasley': {
+      chronicle: philosophersStoneStudentChronicles['percy-weasley'],
       role: { en: 'Gryffindor prefect', it: 'Prefetto di Grifondoro' },
       affiliation: [
         {
@@ -993,6 +1012,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'fred-weasley': {
+      chronicle: philosophersStoneStudentChronicles['fred-weasley'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
         {
@@ -1010,6 +1030,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'george-weasley': {
+      chronicle: philosophersStoneStudentChronicles['george-weasley'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
         {
@@ -1027,6 +1048,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'ginny-weasley': {
+      chronicle: philosophersStoneStudentChronicles['ginny-weasley'],
       role: { en: 'Ron’s sister', it: 'Sorella di Ron' },
       affiliation: [
         {
@@ -1043,6 +1065,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'severus-snape': {
+      chronicle: philosophersStoneChronicles['severus-snape'],
       role: [
         {
           episode: 2,
@@ -1082,6 +1105,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 7, film: 1, value: 'alive' }],
     },
     'filch': {
+      chronicle: philosophersStoneChronicles.filch,
       role: { en: 'Caretaker', it: 'Custode' },
       affiliation: [
         {
@@ -1098,6 +1122,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'alive' }],
     },
     'peeves': {
+      chronicle: philosophersStoneChronicles.peeves,
       role: { en: 'Poltergeist', it: 'Poltergeist' },
       affiliation: [
         { ...NOT_SHOWN, chapter: 7, value: { en: 'Hogwarts', it: 'Hogwarts' } },
@@ -1109,6 +1134,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
     },
     'flitwick': {
+      chronicle: philosophersStoneChronicles.flitwick,
       role: [
         {
           ...NOT_SHOWN,
@@ -1138,6 +1164,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 9, film: 1, value: 'alive' }],
     },
     'firenze': {
+      chronicle: philosophersStoneChronicles.firenze,
       role: { en: 'Centaur', it: 'Centauro' },
       affiliation: [
         {
