@@ -1,6 +1,7 @@
 import type { LocalizedText, PlaceDossier, Timeline } from '~/data/types'
 
 import { philosophersStoneHogwarts } from './philosophers-stone-hogwarts'
+import { philosophersStoneStudents } from './philosophers-stone-students'
 import { philosophersStoneStudentChronicles } from './philosophers-stone-students.chronicle'
 import { philosophersStoneWizardingWorld } from './philosophers-stone-wizarding-world'
 import { philosophersStoneChronicles } from './philosophers-stone.chronicle'
@@ -602,6 +603,7 @@ export const philosophersStone: PotterSaga = {
     },
     ...philosophersStoneWizardingWorld.entries,
     ...philosophersStoneHogwarts.entries,
+    ...philosophersStoneStudents.entries,
   ],
   dossiers: {
     'albus-dumbledore': {
@@ -1371,6 +1373,7 @@ export const philosophersStone: PotterSaga = {
     },
     ...philosophersStoneWizardingWorld.dossiers,
     ...philosophersStoneHogwarts.dossiers,
+    ...philosophersStoneStudents.dossiers,
   },
 }
 

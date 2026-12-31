@@ -8,8 +8,8 @@ import { HOUSE_DRAWINGS } from './houses'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
 
 /**
- * What a person of the second story shows until its group is drawn (#2683,
- * #2684): a bust with a blank head and no face, as Game of Thrones' new
+ * What a person of the second story shows until its group is drawn (#2683
+ * to #2685): a bust with a blank head and no face, as Game of Thrones' new
  * characters showed. It stands for nobody, so it tells a reader nothing.
  */
 const PERSON: Stroke[] = [
@@ -109,6 +109,30 @@ export const DRAWINGS = {
   'slytherin-common-room': PLACE,
   'staff-room': PLACE,
   'mcgonagalls-office': PLACE,
+  // #2681: the students, until #2685 draws them.
+  'lee-jordan': PERSON,
+  'seamus-finnigan': PERSON,
+  'lavender-brown': PERSON,
+  'hannah-abbott': PERSON,
+  'susan-bones': PERSON,
+  'justin-finch-fletchley': PERSON,
+  'terry-boot': PERSON,
+  'millicent-bulstrode': PERSON,
+  'oliver-wood': PERSON,
+  'parvati-patil': PERSON,
+  'pansy-parkinson': PERSON,
+  'dean-thomas': PERSON,
+  'angelina-johnson': PERSON,
+  'alicia-spinnet': PERSON,
+  'katie-bell': PERSON,
+  'marcus-flint': PERSON,
+  'adrian-pucey': PERSON,
+  'bletchley': PERSON,
+  'colin-creevey': PERSON,
+  'ernie-macmillan': PERSON,
+  'miss-fawcett': PERSON,
+  'olive-hornby': PERSON,
+  'penelope-clearwater': PERSON,
 } satisfies Drawings
 
 /** The id of a drawing filed here. */

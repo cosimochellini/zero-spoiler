@@ -136,9 +136,64 @@ export const HOGWARTS_FACTS: typeof WIZARDING_WORLD_FACTS = [
   ['professor-dippet', 'Hogwarts', 'unknown'],
 ]
 
+/** The same for the students (#2681). */
+export const STUDENT_RECORDS: typeof WIZARDING_WORLD_RECORDS = [
+  ['lee-jordan', 6, null, 1],
+  ['seamus-finnigan', 7, null, 1],
+  ['lavender-brown', 7, null, null],
+  ['hannah-abbott', 7, null, null],
+  ['susan-bones', 7, null, 1],
+  ['justin-finch-fletchley', 7, null, 2],
+  ['terry-boot', 7, null, null],
+  ['millicent-bulstrode', 7, null, 2],
+  ['oliver-wood', 9, null, 1],
+  ['parvati-patil', 9, null, 1],
+  ['pansy-parkinson', 9, null, null],
+  ['dean-thomas', 11, null, 1],
+  ['angelina-johnson', 11, null, 1],
+  ['alicia-spinnet', 11, null, 1],
+  ['katie-bell', 11, null, 1],
+  ['marcus-flint', 11, null, 1],
+  ['adrian-pucey', 11, null, 1],
+  ['bletchley', 11, null, null],
+  ['colin-creevey', 23, null, 2],
+  ['ernie-macmillan', 28, null, 2],
+  ['miss-fawcett', 28, null, null],
+  ['olive-hornby', 33, null, 2],
+  ['penelope-clearwater', 35, null, null],
+]
+
+export const STUDENT_FACTS: typeof WIZARDING_WORLD_FACTS = [
+  ['lee-jordan', 'Hogwarts', 'alive'],
+  ['seamus-finnigan', 'Gryffindor', 'alive'],
+  ['lavender-brown', 'Gryffindor', 'alive'],
+  ['hannah-abbott', 'Hufflepuff', 'alive'],
+  ['susan-bones', 'Hufflepuff', 'alive'],
+  ['justin-finch-fletchley', 'Hufflepuff', 'alive'],
+  ['terry-boot', 'Ravenclaw', 'alive'],
+  ['millicent-bulstrode', 'Slytherin', 'alive'],
+  ['oliver-wood', 'Gryffindor', 'alive'],
+  ['parvati-patil', 'Gryffindor', 'alive'],
+  ['pansy-parkinson', 'Slytherin', 'alive'],
+  ['dean-thomas', 'Gryffindor', 'alive'],
+  ['angelina-johnson', 'Gryffindor', 'alive'],
+  ['alicia-spinnet', 'Gryffindor', 'alive'],
+  ['katie-bell', 'Gryffindor', 'alive'],
+  ['marcus-flint', 'Slytherin', 'alive'],
+  ['adrian-pucey', 'Slytherin', 'alive'],
+  ['bletchley', 'Slytherin', 'alive'],
+  ['colin-creevey', 'Gryffindor', 'alive'],
+  ['ernie-macmillan', 'Hufflepuff', 'alive'],
+  ['miss-fawcett', 'Hogwarts', 'alive'],
+  ['olive-hornby', 'Hogwarts', 'unknown'],
+  ['penelope-clearwater', 'Ravenclaw', 'alive'],
+]
+
 /** Characters whose cards and stories come with #2687 and #2688. */
 export const UNWRITTEN = new Set([
   'dobby',
   'gilderoy-lockhart',
-  ...[...WIZARDING_WORLD_FACTS, ...HOGWARTS_FACTS].map(([id]) => id),
+  ...[...WIZARDING_WORLD_FACTS, ...HOGWARTS_FACTS, ...STUDENT_FACTS].map(
+    ([id]) => id,
+  ),
 ])
