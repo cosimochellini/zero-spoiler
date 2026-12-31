@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { HARRY_POTTER_SERIES } from '~/lib/progress/harryPotterSeries'
 import {
   GAME_OF_THRONES_SERIES,
   HUNTER_X_HUNTER_SERIES,
@@ -40,6 +41,15 @@ describe('the runtime series registry', () => {
     expect(COMING_SERIES.map(({ slug }) => slug)).not.toContain(
       'game-of-thrones',
     )
+  })
+
+  it('opens Harry Potter to readers and removes its coming announcement', async () => {
+    expect(descriptionOf('harry-potter')).toBe(HARRY_POTTER_SERIES)
+    await expect(archiveOf('harry-potter')).resolves.toMatchObject({
+      series: HARRY_POTTER_SERIES,
+    })
+    expect(OPEN_SERIES.map(({ slug }) => slug)).toContain('harry-potter')
+    expect(COMING_SERIES.map(({ slug }) => slug)).not.toContain('harry-potter')
   })
 
   it('returns public metadata without falling back for an unknown series', () => {

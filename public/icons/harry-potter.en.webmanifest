@@ -1,0 +1,29 @@
+{
+  "id": "/harry-potter/",
+  "name": "Harry Potter · Zero Spoiler",
+  "short_name": "Harry Potter",
+  "lang": "en",
+  "start_url": "/harry-potter/en",
+  "scope": "/harry-potter/",
+  "display": "standalone",
+  "background_color": "#1d1727",
+  "theme_color": "#1d1727",
+  "icons": [
+    {
+      "src": "/icons/harry-potter-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/harry-potter-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/harry-potter-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

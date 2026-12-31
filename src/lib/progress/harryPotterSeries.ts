@@ -28,7 +28,7 @@ const HARRY_POTTER_BOOKMARK: BookmarkSeries = {
 }
 
 /**
- * Harry Potter's public description, filed closed. One wiki with three
+ * Harry Potter's public description. One wiki with three
  * bookmarks: the books, the films and the show. It files characters, places
  * and the four houses as factions, and none of the other series' features.
  */

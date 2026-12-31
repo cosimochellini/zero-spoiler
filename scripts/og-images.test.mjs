@@ -162,7 +162,7 @@ describe('the committed pictures', () => {
       }
     }
 
-    expect(slugs).toHaveLength(4)
+    expect(slugs).toHaveLength(5)
     expect(missing).toStrictEqual([])
   })
 })
@@ -306,7 +306,8 @@ describe('the name on a card', () => {
  * Every character card of a record both sources tell, in every open series and
  * locale, beside the epithets and roles the reader at the record's episode and
  * the one at its chapter have each reached. A record whose page with no
- * bookmark is drawn in one medium (`pageSourceOf`, #2599) is held to that
+ * bookmark is drawn in one medium, because the other has not told it yet
+ * (`soleTellerOf`) or by choice (`pageSourceOf`, #2599), is held to that
  * medium's reader alone: its card prints what that page does.
  * @returns {Promise<{ file: string, line?: string, episode?: string[], chapter?: string[] }[]>} One per card.
  */
@@ -316,7 +317,7 @@ async function sharedCharacterLines() {
     { hasPage },
     { LOCALES },
     { withFeatures },
-    { readerFor },
+    { readerFor, soleTellerOf },
   ] = await Promise.all(
     [
       'data/series/index.ts',
@@ -346,7 +347,8 @@ async function sharedCharacterLines() {
       }
       for (const entity of told) {
         const file = `/og/${slug}/${locale}/${entity.id}.png`
-        const drawnIn = readerArchive.pageSourceOf(entity)
+        const drawnIn =
+          soleTellerOf(entity) ?? readerArchive.pageSourceOf(entity)
         lines.push({
           file,
           line: lineOf(file),

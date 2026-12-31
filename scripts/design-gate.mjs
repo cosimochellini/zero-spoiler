@@ -66,6 +66,7 @@ import * as rules from './design-gate.rules.mjs'
 import { SAMPLES } from './design-gate.samples.mjs'
 import * as pageState from './design-gate.served.mjs'
 import { scanTokens, TOKEN_VIEWPORT } from './design-gate.tokens.mjs'
+import { limiter } from './limiter.mjs'
 
 const EXIT_CLEAN = 0
 const EXIT_FINDINGS = 1
@@ -74,6 +75,8 @@ const EXIT_TOOL_FAILURE = 2
 const SIGNAL_EXITS = { SIGINT: 130, SIGTERM: 143 }
 
 const VIEWPORTS = ['390x844', '1440x900']
+// The detector's own cap on browsers at once (IMPECCABLE_MAX_CONCURRENT_BROWSERS).
+const inTurn = limiter(2)
 const HOST = '127.0.0.1'
 const READY_TIMEOUT_MS = 60_000
 const READY_POLL_MS = 250
@@ -319,8 +322,8 @@ async function detect(viewport, urls, cwd = repositoryRoot) {
   // The engine scans every address in one browser and does not say which one
   // failed in a form worth parsing, so the whole run goes again.
   const label = `${urls.length} page(s) at ${viewport}`
-  const { problem, output } = await rules.detectWithRetry(run, label, (line) =>
-    process.stdout.write(line),
+  const { problem, output } = await inTurn(() =>
+    rules.detectWithRetry(run, label, (line) => process.stdout.write(line)),
   )
   if (problem !== null) {
     fail(
@@ -334,9 +337,8 @@ async function detect(viewport, urls, cwd = repositoryRoot) {
 }
 
 /**
- * Scans every page at every width, each run in a browser of its own, side by
- * side: in sequence they take four times as long. The saved copies get a
- * fifth browser, at one width.
+ * Scans every page at every width, each run in a browser of its own, two side
+ * by side (`inTurn`). The saved copies get a fifth browser, at one width.
  * @param {string} origin The preview server.
  * @param {string} sitemap Its sitemap.
  * @returns {Promise<object[]>} Every raw finding.
