@@ -119,8 +119,8 @@ const aftermath = {
   ebSamwell73: {
     character: 'samwell-tarly',
     type: {
-      en: 'Former student who named his history',
-      it: 'Ex allievo che ha dato il titolo alla storia di Ebrose',
+      en: 'Former student who helped name his history',
+      it: 'Ex allievo che ha aiutato a dare il titolo alla storia di Ebrose',
     },
     summary: {
       en: 'Samwell Tarly. At the Citadel Sam helped Ebrose dissect Maester Weyland’s body. Against Ebrose’s orders, Sam cured Jorah Mormont’s greyscale, and Ebrose set Sam to copying old manuscripts. Sam later helped Ebrose with the title of Ebrose’s history.',

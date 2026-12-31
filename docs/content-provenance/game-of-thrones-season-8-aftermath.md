@@ -66,9 +66,9 @@ Ebrose gets one snapshot, `source: 'episode'` at chapter 344, in
 `season-8.relationships.ts`. It opens at his gate, 73, the show's last episode,
 and tells his season-7 scenes, where he is unnamed:
 
-| Snapshot                                | Cards                                                                                                                                                                                               |
-| --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Ebrose, 73, "The Iron Throne", his gate | Samwell (Former student who named his history), Jorah (Patient he gave up on), Bran (Sender of a letter he doubted), Tyrion (Man his history leaves out), Weyland (Maester whose body he dissected) |
+| Snapshot                                | Cards                                                                                                                                                                                                     |
+| --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Ebrose, 73, "The Iron Throne", his gate | Samwell (Former student who helped name his history), Jorah (Patient he gave up on), Bran (Sender of a letter he doubted), Tyrion (Man his history leaves out), Weyland (Maester whose body he dissected) |
 
 The aftermath's row of `STAGE_8_GROUPS` lists him, and
 `thronesSeason8NewcomersRelationships.test.ts` checks each card, in both

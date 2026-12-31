@@ -49,8 +49,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     owner: 'ebrose',
     person: 'samwell-tarly',
     type: {
-      en: 'Former student who named his history',
-      it: 'Ex allievo che ha dato il titolo alla storia di Ebrose',
+      en: 'Former student who helped name his history',
+      it: 'Ex allievo che ha aiutato a dare il titolo alla storia di Ebrose',
     },
     unit: 'episode',
     at: 73,
