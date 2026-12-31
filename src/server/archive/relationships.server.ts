@@ -23,6 +23,23 @@ function laterFilm(gate: Gated, person: Entity): Pick<Gated, 'revealedAtFilm'> {
 }
 
 /**
+ * What tells one snapshot of a timeline from another. Two of them can share
+ * an episode and a chapter, and differ in the medium or the film that tells
+ * them.
+ */
+function keyOf({ chapter, episode, gate, source }: Snapshots[number]): string {
+  return [
+    episode,
+    chapter ?? gate.revealedAtChapter,
+    source ?? 'both',
+    ...(gate.revealedAtFilm === undefined ?
+      []
+    : [`film-${String(gate.revealedAtFilm)}`]),
+    ...(gate.untold === undefined ? [] : [`not-${gate.untold}`]),
+  ].join(':')
+}
+
+/**
  * A selected person's reached changes, in order. Repeating an unchanged pair
  * while updating someone else does not invent a turning point for this pair.
  */
@@ -32,7 +49,8 @@ function historyOf(
   r: Reader,
 ): RelationshipStageView[] {
   const history: RelationshipStageView[] = []
-  for (const { chapter, episode, gate, source, value } of snapshots) {
+  for (const snapshot of snapshots) {
+    const { gate, value } = snapshot
     const relation = value.find(({ character }) => character === person.id)
     if (relation === undefined) {
       continue
@@ -44,7 +62,7 @@ function historyOf(
       continue
     }
     history.push({
-      key: `${String(episode)}:${String(chapter ?? gate.revealedAtChapter)}:${source ?? 'both'}`,
+      key: keyOf(snapshot),
       revealedAtEpisode: Math.max(
         gate.revealedAtEpisode,
         person.revealedAtEpisode,

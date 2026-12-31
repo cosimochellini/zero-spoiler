@@ -1,31 +1,237 @@
 {
-  "authored": {},
-  "pending": {
-    "albus-dumbledore": "#2585",
-    "minerva-mcgonagall": "#2585",
-    "rubeus-hagrid": "#2585",
-    "harry-potter": "#2585",
-    "lord-voldemort": "#2585",
-    "petunia-dursley": "#2585",
-    "dudley-dursley": "#2585",
-    "vernon-dursley": "#2585",
-    "ollivander": "#2585",
-    "quirrell": "#2585",
-    "ron-weasley": "#2585",
-    "hermione-granger": "#2585",
-    "neville-longbottom": "#2585",
-    "draco-malfoy": "#2585",
-    "crabbe": "#2585",
-    "goyle": "#2585",
-    "percy-weasley": "#2585",
-    "fred-weasley": "#2585",
-    "george-weasley": "#2585",
-    "ginny-weasley": "#2585",
-    "severus-snape": "#2585",
-    "filch": "#2585",
-    "peeves": "#2585",
-    "flitwick": "#2585",
-    "firenze": "#2585"
+  "authored": {
+    "albus-dumbledore": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Albus_Dumbledore-2048948.json"
+      ]
+    },
+    "minerva-mcgonagall": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Minerva_McGonagall-2048806.json"
+      ]
+    },
+    "rubeus-hagrid": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Rubeus_Hagrid-2048809.json",
+        "hp-en-Quirinus_Quirrell-2048811.json"
+      ]
+    },
+    "harry-potter": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Harry_Potter-2048767.json",
+        "hp-en-Ronald_Weasley-2048766.json",
+        "hp-en-Hermione_Granger-2048795.json",
+        "hp-en-Severus_Snape-2048807.json"
+      ]
+    },
+    "lord-voldemort": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Tom_Riddle-2048853.json",
+        "hp-en-Quirinus_Quirrell-2048811.json",
+        "hp-en-Firenze-2018227.json"
+      ]
+    },
+    "petunia-dursley": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Petunia_Dursley-2048869.json"
+      ]
+    },
+    "dudley-dursley": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Dudley_Dursley-2048870.json"
+      ]
+    },
+    "vernon-dursley": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Vernon_Dursley-2048863.json"
+      ]
+    },
+    "ollivander": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Garrick_Ollivander-2048945.json"
+      ]
+    },
+    "quirrell": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Quirinus_Quirrell-2048811.json",
+        "hp-en-Severus_Snape-2048807.json"
+      ]
+    },
+    "ron-weasley": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Ronald_Weasley-2048766.json"
+      ]
+    },
+    "hermione-granger": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Hermione_Granger-2048795.json",
+        "hp-en-Neville_Longbottom-2048796.json"
+      ]
+    },
+    "neville-longbottom": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Neville_Longbottom-2048796.json"
+      ]
+    },
+    "draco-malfoy": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Draco_Malfoy-2048793.json"
+      ]
+    },
+    "crabbe": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Vincent_Crabbe-2048877.json",
+        "hp-en-Neville_Longbottom-2048796.json"
+      ]
+    },
+    "goyle": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Gregory_Goyle-2048878.json",
+        "hp-en-Neville_Longbottom-2048796.json"
+      ]
+    },
+    "percy-weasley": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Percy_Weasley-2048805.json",
+        "hp-en-Ginevra_Weasley-2048801.json"
+      ]
+    },
+    "fred-weasley": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Fred_Weasley-2048837.json",
+        "hp-en-Ginevra_Weasley-2048801.json"
+      ]
+    },
+    "george-weasley": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-George_Weasley-2048838.json",
+        "hp-en-Ginevra_Weasley-2048801.json"
+      ]
+    },
+    "ginny-weasley": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Ginevra_Weasley-2048801.json"
+      ]
+    },
+    "severus-snape": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-The_Boy_Who_Lived-2049348.json",
+        "hp-en-The_Sorting_Hat-2049436.json",
+        "hp-en-Severus_Snape-2048807.json",
+        "hp-en-Argus_Filch-2048808.json"
+      ]
+    },
+    "filch": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-Argus_Filch-2048808.json",
+        "hp-en-Peeves-2046874.json"
+      ]
+    },
+    "peeves": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Peeves-2046874.json"
+      ]
+    },
+    "flitwick": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-Filius_Flitwick-2048812.json"
+      ]
+    },
+    "firenze": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
+        "hp-en-Firenze-2018227.json"
+      ]
+    }
   },
+  "pending": {},
   "omitted": {}
 }
