@@ -184,7 +184,7 @@ export const HARRY_POTTER_SOURCES = {
   'filch': {
     '8:9': {
       source: BOOK,
-      note: `The book page, chapter 9: Filch and Mrs Norris, the flight and the three-headed dog. In the film the three get there while escaping from Filch and his cat (${FILM}, "Differences from the book", section 9). Neville and Malfoy's trick are the book's alone and are left out.`,
+      note: `The book page, chapter 9: Filch and Mrs Norris, the flight and the three-headed dog. In the film the three get there while escaping from Filch and his cat (${FILM}, "Differences from the book", section 9). Neville and Malfoy's trick are the book's alone and are left out. The film page’s “Mistakes” have the three hide from Filch through a door.`,
     },
     '8:15': {
       source: `${WIKI}Argus_Filch`,

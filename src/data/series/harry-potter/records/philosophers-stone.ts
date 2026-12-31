@@ -725,8 +725,8 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'He is a baby when Lord Voldemort attacks his family. It leaves him with a scar shaped like a bolt of lightning.',
-        it: 'È molto piccolo quando Lord Voldemort attacca la sua famiglia. Gli resta una cicatrice a forma di saetta.',
+        en: 'He is a baby when Lord Voldemort attacks his family. His parents die, and he survives.',
+        it: 'È molto piccolo quando Lord Voldemort attacca la sua famiglia. I suoi genitori muoiono, e lui sopravvive.',
       },
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
@@ -1139,8 +1139,8 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'At the first feast Dumbledore passes on a warning from him to the whole school.',
-        it: 'Al primo banchetto Silente riferisce a tutta la scuola un suo avvertimento.',
+        en: 'On the first evening Dumbledore passes on a warning from him to the whole school.',
+        it: 'La prima sera Silente riferisce a tutta la scuola un suo avvertimento.',
       },
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'alive' }],
     },

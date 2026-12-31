@@ -107,7 +107,8 @@ describe('Harry Potter chronicles', () => {
   )
 
   // A film opens the whole story at once, and an episode several chapters: the
-  // home page lists both as the story runs, the last scene first.
+  // home page lists both by chapter, the last first. Stories of one chapter
+  // keep the archive's order.
   it.each([
     { bookmark: at.film(1), last: 17 },
     { bookmark: at.episode(1), last: 4 },
@@ -164,8 +165,8 @@ describe('Harry Potter chronicles', () => {
     },
   )
 
-  // By meaning rather than by phrase: whatever the words, no story may put
-  // Quirrell beside what he hides.
+  // A second net under the exact phrases above: no story may put Quirrell
+  // beside these words. A reveal in other words still needs a reader.
   it.each([at.chapter(16), at.episode(8)])(
     'ties Quirrell to none of his secrets at %j',
     (bookmark) => {
@@ -182,6 +183,18 @@ describe('Harry Potter chronicles', () => {
       }
     },
   )
+
+  it('says nothing for Snape before the last chapter', () => {
+    for (const locale of LOCALES) {
+      const told = OWNERS.flatMap((id) => bodiesAt(id, at.chapter(16), locale))
+        .filter((body) => /Snape|Piton/u.test(body))
+        .filter((body) =>
+          /wrong|innocen|protect|torto|sbagli|protegg/iu.test(body),
+        )
+
+      expect(told).toStrictEqual([])
+    }
+  })
 
   it('tells a viewer of the show none of the book’s reveals', () => {
     for (const locale of LOCALES) {

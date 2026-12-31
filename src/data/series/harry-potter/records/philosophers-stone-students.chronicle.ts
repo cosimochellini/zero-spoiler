@@ -62,8 +62,8 @@ const standsFight: Story = {
  * tell all of it. It has a `film` only where the first film tells all of it
  * too, a `source` where one medium alone tells it, and the numbers of
  * `NOT_SHOWN` where the show has not told it. A story that names Filch, whom
- * the show has not named, is the book's alone for that reason. The page behind each one is in
- * `scripts/chronicle-sources-potter-students.mjs`.
+ * the show has not named, is the book's alone for that reason. The page behind
+ * each one is in `scripts/chronicle-sources-potter-students.mjs`.
  */
 export const philosophersStoneStudentChronicles = {
   // Vernon's name opens a chapter later, so he is her husband here.

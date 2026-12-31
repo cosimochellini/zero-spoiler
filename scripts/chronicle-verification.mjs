@@ -2,7 +2,9 @@
 // story and the row that vouches for it cannot drift apart. The titles and the
 // episodes come from each series' `records/*.chronicle.ts`; the wiki page and
 // the note come from `chronicle-sources.mjs` with `chronicle-sources-2.mjs`
-// (One Piece), `chronicle-sources-hxh.mjs` (Hunter x Hunter) and
+// (One Piece), `chronicle-sources-hxh.mjs` (Hunter x Hunter),
+// `chronicle-sources-potter.mjs` with `chronicle-sources-potter-students.mjs`
+// (Harry Potter) and
 // `chronicle-sources-got.mjs` with `chronicle-sources-got-5.mjs` and
 // `chronicle-sources-got-6.mjs` (Game of Thrones, the fifth and sixth stages),
 // the only part a human keeps.

@@ -282,8 +282,9 @@ export interface ArcEvent {
 
 /**
  * The stories told in an arc's stretch that the reader has reached (#1999),
- * in story order (`inTellingOrder`), each event once. A story's date is its gate, the later of its own and its
- * subject's, so it opens here no sooner than on the character's page.
+ * in story order (`inTellingOrder`), each event once. A story's date is its
+ * gate, the later of its own and its subject's, so it opens here no sooner than
+ * on the character's page.
  *
  * Stories several chronicles file at the same gate under the same event key
  * (`Story.event`, #2046), or without one the same English title, are one event
@@ -311,7 +312,8 @@ function eventsIn(paged: PagedArc, r: Reader): ArcEvent[] {
 /**
  * Events by when the reader reaches them, ties in the order given. A series
  * with films opens many at once, a whole film or an episode that covers
- * several chapters: there the chapter breaks the tie, as the story runs.
+ * several chapters: there the chapter breaks the tie. Stories of one
+ * chapter keep the order given.
  */
 export function inTellingOrder(events: ArcEvent[], r: Reader): ArcEvent[] {
   const byChapter = r.archive.series.films !== undefined
