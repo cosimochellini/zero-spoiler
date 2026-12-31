@@ -28462,6 +28462,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2031427",
       "contentSha256": "9f4555130e455ff5930f77058d536ac37f2ea8de53d7548da3546f1cd18ea849"
     },
+    "hp-en-Bewitched_tea_set-1880811.json": {
+      "locale": "en",
+      "title": "Bewitched tea set",
+      "revision": 1880811,
+      "revisionDate": "2024-12-15T16:37:56Z",
+      "url": "https://harrypotter.fandom.com/wiki/Bewitched_tea_set",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1880811",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1880811",
+      "contentSha256": "950b2994e3185ac7eb8492883fc5f197132b2d5c421281e636cd777a5e64fb0b"
+    },
     "hp-en-Bloody_Baron-2025315.json": {
       "locale": "en",
       "title": "Bloody Baron",
@@ -28731,6 +28741,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2028674",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2028674",
       "contentSha256": "d8966b220516a1ecf85fb62ed4bfbd58952d4d85ac090aea51fd4aee77ff7369"
+    },
+    "hp-en-Flying_Ford_Anglia-2031138.json": {
+      "locale": "en",
+      "title": "Flying Ford Anglia",
+      "revision": 2031138,
+      "revisionDate": "2026-10-01T13:51:02Z",
+      "url": "https://harrypotter.fandom.com/wiki/Flying_Ford_Anglia",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2031138",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2031138",
+      "contentSha256": "5645cfc4601b6eebba5f9478cb5c9de57dc376b9a93991a12a1a5daa1141d42f"
     },
     "hp-en-Forbidden_Forest-2049117.json": {
       "locale": "en",
@@ -29192,16 +29212,6 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048845",
       "contentSha256": "452a8a605694e5659482246f9d7d29adeff4fcfe8aaeea46b7890a96eadabddd"
     },
-    "hp-en-Marvolo_Gaunt-2040612.json": {
-      "locale": "en",
-      "title": "Marvolo Gaunt",
-      "revision": 2040612,
-      "revisionDate": "2026-11-27T18:52:20Z",
-      "url": "https://harrypotter.fandom.com/wiki/Marvolo_Gaunt",
-      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040612",
-      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040612",
-      "contentSha256": "81ec8c15d240375429e3b8a35f926b59c477b8b18779e355717c42da574779fb"
-    },
     "hp-en-Mason's_wife-2009588.json": {
       "locale": "en",
       "title": "Mason's wife",
@@ -29331,16 +29341,6 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2036328",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2036328",
       "contentSha256": "340d1923ceace2590f32a94de55d3030cad724b10a277673ffbc5c612f8b55d6"
-    },
-    "hp-en-Myrtle_Warren-2048816.json": {
-      "locale": "en",
-      "title": "Myrtle Warren",
-      "revision": 2048816,
-      "revisionDate": "2026-12-29T23:03:54Z",
-      "url": "https://harrypotter.fandom.com/wiki/Myrtle_Warren",
-      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048816",
-      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048816",
-      "contentSha256": "9cb4b46684cc2596f2e48111024521dfc5565f3c1e61b45974254f8b22de0824"
     },
     "hp-en-Neville_Longbottom-2048796.json": {
       "locale": "en",
@@ -29612,16 +29612,6 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2026361",
       "contentSha256": "10b6abfc2cba21f8046bc41790ea4729ed2f01d33e2b96af5f4f5a9fd571f35b"
     },
-    "hp-en-Sarah_Granger-2048978.json": {
-      "locale": "en",
-      "title": "Sarah Granger",
-      "revision": 2048978,
-      "revisionDate": "2026-12-29T23:28:40Z",
-      "url": "https://harrypotter.fandom.com/wiki/Sarah_Granger",
-      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048978",
-      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048978",
-      "contentSha256": "40223d274ac8206c5aa0890181c4902ec15165a52fd57722bd649195dce476f4"
-    },
     "hp-en-Seamus_Finnigan-2048798.json": {
       "locale": "en",
       "title": "Seamus Finnigan",
@@ -29761,16 +29751,6 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2018138",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018138",
       "contentSha256": "45ae3a070a469b0cfd58c2c95f95c7157f1377dc1ff9d69209f1a85fbf51afed"
-    },
-    "hp-en-Tim_Granger-2048979.json": {
-      "locale": "en",
-      "title": "Tim Granger",
-      "revision": 2048979,
-      "revisionDate": "2026-12-29T23:28:45Z",
-      "url": "https://harrypotter.fandom.com/wiki/Tim_Granger",
-      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048979",
-      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048979",
-      "contentSha256": "b982c108c8eff57deecfafedb453d8a2c1b1d523650d1acd489c2b453feb35be"
     },
     "hp-en-Tom_Riddle-2048853.json": {
       "locale": "en",
