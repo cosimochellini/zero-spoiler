@@ -6,9 +6,10 @@ whisperers, laws and ships, and the Grand Maester. Show facts were read through
 the Game of Thrones Wiki API, and book facts through the A Wiki of Ice and Fire
 chapter pages in the shared Firecrawl cache (`.gate/firecrawl/`), the Ice and
 Fire Wiki API and three A Wiki of Ice and Fire office pages fetched with the
-Firecrawl tool (Small council, Master of ships, Master of laws). Nothing past
-episode 60 or site chapter 344 is filed except deaths, through the status steps
-already filed (Cersei and Qyburn at 72).
+Firecrawl tool (Small council, Master of ships, Master of laws). For seasons
+1–6, nothing past episode 60 or site chapter 344 is filed except deaths, through
+the status steps already filed (Cersei and Qyburn at 72). Season 8's holdings
+are under Season 8 (#2660).
 
 ## Rulings applied
 

@@ -30,11 +30,12 @@ book 5.
   the books takes chapter 344. A books-only change's episode is one the seat's
   order allows, and earlier than the next holding both media tell. It only
   orders the change.
-- **Scope.** Nothing past episode 60 or chapter 344 is filed, except a death
-  through its status step, which ends a holding (epic #2504). Of the holders
-  still seated past 60, only Gregor Clegane dies, at 72 in the show; Jaime's and
-  Sandor's deaths at 72 come after they left their seats, and Boros Blount has
-  no death step.
+- **Scope.** For seasons 1–6, nothing past episode 60 or chapter 344 is filed,
+  except a death through its status step, which ends a holding (epic #2504).
+  Season 8's holdings are under Season 8 (#2660). Of the holders still seated
+  past 60, only Gregor Clegane dies, at 72 in the show; Jaime's and Sandor's
+  deaths at 72 come after they left their seats, and Boros Blount has no death
+  step.
 
 ## Seats and holdings
 
@@ -99,7 +100,6 @@ names no change of holder, which the seats show, and neither names anyone.
 | Robert Strong in the show                                                  | The show never says the name; the giant is Gregor's record.                                                                                                                                                                                           |
 | Duck in Prince Aegon's Kingsguard                                          | A claimant's guard, not the Iron Throne's (factions inventory).                                                                                                                                                                                       |
 | Barristan Selmy's Queensguard                                              | Daenerys's court, not this body.                                                                                                                                                                                                                      |
-| The seasons 7 and 8 holders and deaths                                     | Past episode 60 (epic #2504).                                                                                                                                                                                                                         |
 
 Italian titles: "Lord Comandante", as the records' role steps give Jaime's and
 Barristan's command, and "Confratello giurato", the sworn brother the records

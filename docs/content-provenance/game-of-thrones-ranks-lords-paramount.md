@@ -8,10 +8,11 @@ Wiki of Ice and Fire chapter pages in the shared Firecrawl cache
 (`.gate/firecrawl/`) and the Ice and Fire Wiki API, at the revisions pinned in
 `sources.json`. Site chapters count every prologue: A Wiki of Ice and Fire's
 "Chapter N" is site N+1 in book 1, 74+N in book 2, 144+N in book 3, 226+N in
-book 4 and 272+N in book 5. Nothing past episode 60 or site chapter 344 is
-filed, save a holder's filed death: the death empties the seat wherever the
-record files it (Olenna at 63, Euron at 72). No record is added: every holder
-the story names in a seat has one.
+book 4 and 272+N in book 5. For seasons 1–6, nothing past episode 60 or site
+chapter 344 is filed, save a holder's filed death (season 8's holdings are under
+Season 8, #2660): the death empties the seat wherever the record files it
+(Olenna at 63, Euron at 72). No record is added: every holder the story names in
+a seat has one.
 
 ## How the seats are told
 

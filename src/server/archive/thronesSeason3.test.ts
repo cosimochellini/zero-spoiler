@@ -229,7 +229,7 @@ describe('the steps one medium alone tells', () => {
 })
 
 describe('Boros Blount’s white cloak', () => {
-  it('stays on him for a viewer, who never sees him dismissed', () => {
+  it('stays on him through episode 72, as the show never dismisses him', () => {
     const owner = character('boros-blount')
     const viewer = reader('episode', 72)
 
