@@ -184,12 +184,15 @@ describe('Harry Potter chronicles', () => {
     },
   )
 
-  it('says nothing for Snape before the last chapter', () => {
+  // The same kind of net for Snape: these words only, not every way to clear him.
+  it('uses no word that clears Snape before the last chapter', () => {
     for (const locale of LOCALES) {
       const told = OWNERS.flatMap((id) => bodiesAt(id, at.chapter(16), locale))
         .filter((body) => /Snape|Piton/u.test(body))
         .filter((body) =>
-          /wrong|innocen|protect|torto|sbagli|protegg/iu.test(body),
+          /wrong|innocen|protect|\bsav(?:es?|ing)\b|counter|torto|sbagli|protegg|salv|contro-?maled/iu.test(
+            body,
+          ),
         )
 
       expect(told).toStrictEqual([])

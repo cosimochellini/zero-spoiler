@@ -61,9 +61,8 @@ const standsFight: Story = {
  * An entry is dated by the show's episode and the book's chapter that both
  * tell all of it. It has a `film` only where the first film tells all of it
  * too, a `source` where one medium alone tells it, and the numbers of
- * `NOT_SHOWN` where the show has not told it. A story that names Filch, whom
- * the show has not named, is the book's alone for that reason. The page behind
- * each one is in `scripts/chronicle-sources-potter-students.mjs`.
+ * `NOT_SHOWN` where the show has not told it. The page behind each one is in
+ * `scripts/chronicle-sources-potter-students.mjs`.
  */
 export const philosophersStoneStudentChronicles = {
   // Vernon's name opens a chapter later, so he is her husband here.
@@ -225,7 +224,7 @@ export const philosophersStoneStudentChronicles = {
       value: {
         title: { it: 'Il morso del drago', en: 'The dragon’s bite' },
         body: {
-          it: 'Ron aiuta [[rubeus-hagrid|Hagrid]] a tenere nascosto un cucciolo di drago, che gli morde la mano. Finisce in infermeria. [[draco-malfoy|Draco]] va a trovarlo e porta via un libro. Dentro c’è la lettera del fratello Charlie, che spiega quando verranno a prendere il drago. [[harry-potter|Harry]] e [[hermione-granger|Hermione]] devono portare il drago sulla torre senza Ron.',
+          it: 'Ron aiuta [[rubeus-hagrid|Hagrid]] a tenere nascosto un cucciolo di drago, che gli morde la mano. Finisce in infermeria. [[draco-malfoy|Draco]] va a trovarlo e porta via un libro. Dentro c’è la lettera di Charlie, il fratello di Ron, che spiega quando verranno a prendere il drago. [[harry-potter|Harry]] e [[hermione-granger|Hermione]] devono portare il drago sulla torre senza Ron.',
           en: 'Ron helps [[rubeus-hagrid|Hagrid]] to hide a baby dragon, and it bites his hand. He ends up in the hospital wing. [[draco-malfoy|Draco]] visits him and goes off with a book. Inside is the letter from Ron’s brother Charlie, which says when the dragon will be collected. [[harry-potter|Harry]] and [[hermione-granger|Hermione]] have to take the dragon up to the tower without Ron.',
         },
       },

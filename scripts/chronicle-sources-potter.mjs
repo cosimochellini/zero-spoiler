@@ -74,7 +74,7 @@ export const HARRY_POTTER_SOURCES = {
       source: EPISODE_ONE,
       note: 'The episode page: the talk about Voldemort’s defeat, Dumbledore’s suggestion that she join the celebrations, and her fear of Death Eaters who would want revenge on Harry.',
     },
-    '1:4': {
+    '1:3': {
       source: EPISODE_ONE,
       note: 'The episode page: McGonagall tells two Muggle parents that their daughter is invited to Hogwarts, and they are reluctant. The daughter is Hermione, whose record opens at episode 2, so the story names neither her nor her parents. The baby’s arrival is dated 1981 and the visit 1991.',
     },

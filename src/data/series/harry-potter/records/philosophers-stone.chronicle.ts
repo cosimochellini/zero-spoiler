@@ -174,7 +174,8 @@ export const philosophersStoneChronicles = {
     },
     {
       episode: 1,
-      chapter: 4,
+      // Before Harry's letters arrive, as the show has it.
+      chapter: 3,
       source: 'episode',
       value: {
         title: {
