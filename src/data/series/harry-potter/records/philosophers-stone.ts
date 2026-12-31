@@ -1,5 +1,6 @@
 import type { LocalizedText, PlaceDossier, Timeline } from '~/data/types'
 
+import { philosophersStoneHogwarts } from './philosophers-stone-hogwarts'
 import { philosophersStoneStudentChronicles } from './philosophers-stone-students.chronicle'
 import { philosophersStoneWizardingWorld } from './philosophers-stone-wizarding-world'
 import { philosophersStoneChronicles } from './philosophers-stone.chronicle'
@@ -600,6 +601,7 @@ export const philosophersStone: PotterSaga = {
       visual: { art: 'forbidden-forest', tint: 'teal' },
     },
     ...philosophersStoneWizardingWorld.entries,
+    ...philosophersStoneHogwarts.entries,
   ],
   dossiers: {
     'albus-dumbledore': {
@@ -1368,6 +1370,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 15, film: 1, value: 'alive' }],
     },
     ...philosophersStoneWizardingWorld.dossiers,
+    ...philosophersStoneHogwarts.dossiers,
   },
 }
 

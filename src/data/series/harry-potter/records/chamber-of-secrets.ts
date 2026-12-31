@@ -1,3 +1,4 @@
+import { chamberOfSecretsHogwarts } from './chamber-of-secrets-hogwarts'
 import { chamberOfSecretsWizardingWorld } from './chamber-of-secrets-wizarding-world'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
@@ -51,6 +52,7 @@ export const chamberOfSecrets: PotterSaga = {
       visual: { art: 'gilderoy-lockhart', tint: 'blue' },
     },
     ...chamberOfSecretsWizardingWorld.entries,
+    ...chamberOfSecretsHogwarts.entries,
   ],
   dossiers: {
     'dobby': {
@@ -155,5 +157,6 @@ export const chamberOfSecrets: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },
     ...chamberOfSecretsWizardingWorld.dossiers,
+    ...chamberOfSecretsHogwarts.dossiers,
   },
 }
