@@ -236,7 +236,7 @@ export const philosophersStoneHogwarts: Pick<
       },
       visual: { art: 'hogwarts-library', tint: 'ocher' },
     },
-    // Books: Ron says it when they plan to watch Snape. Films: in the second one the teachers meet in a corridor. Show: not in episodes 1 and 2.
+    // Books: a quoted line, when the three plan to watch Snape. Films: in the second one the teachers meet in a corridor. Show: not in episodes 1 and 2.
     {
       id: 'staff-room',
       kind: 'place',

@@ -6,6 +6,8 @@ import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
 import {
   HOGWARTS_FACTS,
   HOGWARTS_RECORDS,
+  STUDENT_FACTS,
+  STUDENT_RECORDS,
   WIZARDING_WORLD_FACTS,
   WIZARDING_WORLD_RECORDS,
 } from '~/test/harryPotterSecondStory'
@@ -270,14 +272,34 @@ const STEPS: Step[] = [
     2,
     'Ghost of the girl who died when the Chamber of Secrets was first opened',
   ],
-  ...[...WIZARDING_WORLD_RECORDS, ...HOGWARTS_RECORDS].flatMap(
-    ([id, ...gate]): Step[] =>
-      [...WIZARDING_WORLD_FACTS, ...HOGWARTS_FACTS]
-        .filter(([owner]) => owner === id)
-        .flatMap(([, affiliation, status]): Step[] => [
-          [id, 'affiliation', ...gate, affiliation],
-          [id, 'status', ...gate, status],
-        ]),
+  ['lee-jordan', 'role', 6, null, 1, 'Hogwarts student'],
+  ['lee-jordan', 'role', 11, null, 1, 'Commentator of the Quidditch matches'],
+  ['oliver-wood', 'role', 9, null, 1, 'Captain of Gryffindor'],
+  ['oliver-wood', 'role', 10, null, 1, 'Captain and Keeper of Gryffindor'],
+  ['justin-finch-fletchley', 'role', 7, null, 2, 'Hufflepuff student'],
+  [
+    'justin-finch-fletchley',
+    'role',
+    28,
+    null,
+    2,
+    'Hufflepuff student, petrified',
+  ],
+  ['justin-finch-fletchley', 'role', 35, null, 2, 'Hufflepuff student'],
+  ['colin-creevey', 'role', 23, null, 2, 'Gryffindor student'],
+  ['colin-creevey', 'role', 27, null, 2, 'Gryffindor student, petrified'],
+  ['colin-creevey', 'role', 35, null, 2, 'Gryffindor student'],
+  ...[
+    ...WIZARDING_WORLD_RECORDS,
+    ...HOGWARTS_RECORDS,
+    ...STUDENT_RECORDS,
+  ].flatMap(([id, ...gate]): Step[] =>
+    [...WIZARDING_WORLD_FACTS, ...HOGWARTS_FACTS, ...STUDENT_FACTS]
+      .filter(([owner]) => owner === id)
+      .flatMap(([, affiliation, status]): Step[] => [
+        [id, 'affiliation', ...gate, affiliation],
+        [id, 'status', ...gate, status],
+      ]),
   ),
 ]
 

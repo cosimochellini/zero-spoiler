@@ -5,6 +5,7 @@ import { DRAWINGS, REDRAWINGS } from '~/data/series/harry-potter/art'
 import type { Bookmark } from '~/lib/progress/episode'
 import {
   HOGWARTS_RECORDS,
+  STUDENT_RECORDS,
   WIZARDING_WORLD_RECORDS,
 } from '~/test/harryPotterSecondStory'
 import { loadedSeries } from '~/test/series'
@@ -71,6 +72,7 @@ const RECORDS: [
   ['gilderoy-lockhart', 20, null, 2],
   ...WIZARDING_WORLD_RECORDS,
   ...HOGWARTS_RECORDS,
+  ...STUDENT_RECORDS,
 ]
 
 /** A bookmark at this count of a medium; `null`, nothing read, at 0. */
@@ -134,7 +136,7 @@ describe('the records of Harry Potter', () => {
   it('pins every record filed, once', () => {
     const pinned = RECORDS.map(([id]) => id)
 
-    expect(pinned).toHaveLength(110)
+    expect(pinned).toHaveLength(133)
     expect(new Set(archive.entities.map(({ id }) => id))).toStrictEqual(
       new Set(pinned),
     )

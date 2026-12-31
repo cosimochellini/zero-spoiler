@@ -1,4 +1,5 @@
 import { chamberOfSecretsHogwarts } from './chamber-of-secrets-hogwarts'
+import { chamberOfSecretsStudents } from './chamber-of-secrets-students'
 import { chamberOfSecretsWizardingWorld } from './chamber-of-secrets-wizarding-world'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
@@ -53,6 +54,7 @@ export const chamberOfSecrets: PotterSaga = {
     },
     ...chamberOfSecretsWizardingWorld.entries,
     ...chamberOfSecretsHogwarts.entries,
+    ...chamberOfSecretsStudents.entries,
   ],
   dossiers: {
     'dobby': {
@@ -158,5 +160,6 @@ export const chamberOfSecrets: PotterSaga = {
     },
     ...chamberOfSecretsWizardingWorld.dossiers,
     ...chamberOfSecretsHogwarts.dossiers,
+    ...chamberOfSecretsStudents.dossiers,
   },
 }

@@ -1366,7 +1366,7 @@
     ],
     "unverified": [
       "Neither the book nor the film was opened: every point is the wiki’s.",
-      "Book: the chapter of Ron’s line “wait outside the staff room”. English Wikiquote has it between two page marks, and the wiki has Hermione’s watch in chapter 16. A visit at chapter 11 has no quoted name.",
+      "Book: the chapter and the speaker of the line “wait outside the staff room”. English Wikiquote has it between two page marks, and the wiki has Hermione’s watch in chapter 16. A visit at chapter 11 has no quoted name.",
       "The Italian name: not on the Italian Wikipedia pages read."
     ]
   },
@@ -1379,6 +1379,324 @@
       "Neither the book nor the film was opened: every point is the wiki’s.",
       "Book: a visit in book 1 (chapter 15), with no quoted name. At chapter 34 the page has them outside the door.",
       "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "lee-jordan": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Lee_Jordan",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 1: that he is named outside the cast.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "seamus-finnigan": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Seamus_Finnigan",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 1: that he says who his parents are.",
+      "Book: that a character says the name at this chapter. The page gives the chapter and no line.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "lavender-brown": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Lavender_Brown",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 2: in the cast, but shown in Hufflepuff, so she does not open there.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "hannah-abbott": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Hannah_Abbott",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 2: credited as “Hannah Hufflepuff”, without her surname, so she does not open there.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "susan-bones": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Susan_Bones",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/List_of_characters_in_translations_of_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The Italian name: the first translation has “Susan Hossas”; this is the later one.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "justin-finch-fletchley": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Justin_Finch-Fletchley",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_la_camera_dei_segreti_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 2: his house, his year, and that he is seen cured.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "terry-boot": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Terry_Boot",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://harrypotter.fandom.com/wiki/List_of_characters_in_translations_of_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: that a character says the name at this chapter. The page gives the chapter and no line.",
+      "The Italian name: the first translation has “Terry Steeval”; this is the later one.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "millicent-bulstrode": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Millicent_Bulstrode",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Attori_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 2: her year."
+    ]
+  },
+  "oliver-wood": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Oliver_Wood",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: that a character says the name at this chapter. The page gives the chapter and no line.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "parvati-patil": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Parvati_Patil",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 1: her house and her year. She is only named.",
+      "Book: the surname at this chapter. The quoted line has the first name alone.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "pansy-parkinson": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Pansy_Parkinson",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: that a character says the name at this chapter. The page gives the chapter and no line.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "dean-thomas": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Dean_Thomas",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 1: that he is named outside the cast.",
+      "Book: the surname at this chapter. The quoted line has the first name alone.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "angelina-johnson": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Angelina_Johnson",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "alicia-spinnet": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Alicia_Spinnet",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 1: that she is named outside the cast.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "katie-bell": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Katie_Bell",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 1: that she is named outside the cast.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "marcus-flint": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Marcus_Flint",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://harrypotter.fandom.com/it/wiki/Marcus_Flitt"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: that the commentary says his first name.",
+      "The Italian name: “Flitt” is the Italian Fandom wiki’s; cast lists on Italian Wikipedia have “Flint”.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "adrian-pucey": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Adrian_Pucey",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/Gryffindor_vs_Slytherin_Quidditch_match_(1991)",
+      "https://it.wikipedia.org/wiki/Attori_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 1: that he is named outside the cast."
+    ]
+  },
+  "bletchley": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Miles_Bletchley",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Gryffindor_vs_Slytherin_Quidditch_match_(1991)",
+      "https://it.wikipedia.org/wiki/Attori_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "colin-creevey": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Colin_Creevey",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_la_camera_dei_segreti_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 2: that he is seen cured."
+    ]
+  },
+  "ernie-macmillan": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Ernest_Macmillan",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: his surname at chapter 28; the quoted line has “Ernie” alone. Film 2: that he is named outside the cast, and his year.",
+      "Show: whether episode 2 says the name."
+    ]
+  },
+  "miss-fawcett": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/S._Fawcett",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: that Lockhart says her name. Her page has her at the Duelling Club and quotes no line.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "olive-hornby": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Olive_Hornby",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 2: that Myrtle says why she was teased.",
+      "The Italian name: not on the Italian Wikipedia pages read."
+    ]
+  },
+  "penelope-clearwater": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Penelope_Clearwater",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_la_camera_dei_segreti"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: an earlier naming at chapter 31, listed with no speaker.",
+      "Show: whether episode 2 says the name."
     ]
   }
 }
