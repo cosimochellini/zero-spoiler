@@ -979,7 +979,7 @@ const CARRIED: {
   { owner: 'bronn', person: 'daenerys-targaryen', from: 71, through: 73 },
   { owner: 'bronn', person: 'podrick-payne', from: 73, through: 73 },
   { owner: 'bronn', person: 'tyrion-lannister', from: 73, through: 73 },
-  { owner: 'cersei-lannister', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'cersei-lannister', person: 'jon-snow', from: 68, through: 70 },
   {
     owner: 'cersei-lannister',
     person: 'daenerys-targaryen',
@@ -1099,12 +1099,12 @@ const CARRIED: {
   { owner: 'robett-glover', person: 'lyanna-mormont', from: 70, through: 73 },
   { owner: 'robett-glover', person: 'sansa-stark', from: 73, through: 73 },
   { owner: 'samwell-tarly', person: 'randyll-tarly', from: 68, through: 73 },
-  { owner: 'sandor-clegane', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'sandor-clegane', person: 'jon-snow', from: 68, through: 71 },
   {
     owner: 'sandor-clegane',
     person: 'beric-dondarrion',
     from: 70,
-    through: 73,
+    through: 71,
   },
   { owner: 'sansa-stark', person: 'jon-snow', from: 68, through: 70 },
   { owner: 'sansa-stark', person: 'jon-snow', from: 71, through: 73 },
@@ -1148,23 +1148,22 @@ const CARRIED: {
   { owner: 'yohn-royce', person: 'sansa-stark', from: 73, through: 73 },
 ]
 
-/** Each owner's season-8 snapshots, as episodes. */
+/**
+ * Each owner's season-8 snapshots, as episodes. King's Landing's returning
+ * characters (#2650) merge their own cards into these snapshots and add
+ * more, so their steps are pinned in
+ * thronesSeason8KingsLandingReturningRelationships.test.ts instead.
+ */
 const STEPS: Record<string, number[]> = {
-  'arya-stark': [68, 71],
   'asha-greyjoy': [68, 72, 73],
   'beric-dondarrion': [68],
   'brienne-of-tarth': [73],
-  'bronn': [71, 73],
-  'cersei-lannister': [68, 72],
   'daenerys-targaryen': [68, 72, 73],
   'davos-seaworth': [68, 71, 73],
   'dickon-tarly': [67, 73],
   'ellaria-sand': [72],
-  'euron-greyjoy': [72],
   'gendry': [68],
-  'gregor-clegane': [72],
   'grey-worm': [71, 73],
-  'jaime-lannister': [72],
   'jon-snow': [72, 73],
   'jorah-mormont': [68, 70],
   'lyanna-mormont': [68],
@@ -1175,17 +1174,14 @@ const STEPS: Record<string, number[]> = {
   'olenna-tyrell': [72, 73],
   'petyr-baelish': [68, 73],
   'podrick-payne': [68, 73],
-  'qyburn': [72],
   'randyll-tarly': [72, 73],
   'robett-glover': [68, 70, 73],
   'samwell-tarly': [68],
-  'sandor-clegane': [68, 70],
   'sansa-stark': [68, 71, 73],
   'theon-greyjoy': [68],
   'thoros-of-myr': [68, 70],
   'tormund': [68, 70, 73],
   'tyene-sand': [72],
-  'tyrion-lannister': [68, 72, 73],
   'varys': [72],
   'wolkan': [68, 73],
   'yohn-royce': [68, 73],
