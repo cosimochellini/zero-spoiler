@@ -391,10 +391,12 @@ which film it is safe (`revealedAtFilm`, `film`), and one with no film is never
 sent to a film reader. A thing two of the three media tell names the one that
 has not told it yet (`untold`), and no reader of that medium is sent it. It
 files the first story, headed by its own `heading`: 25 characters, ten places
-and the four houses, as factions. Every character has relationship cards (#2585)
-and a chronicle (#2586). It files no arc page, rank or map. Its inventory is
-`docs/content-provenance/harry-potter-first-story.md`. The dial of its landing
-page offers films as a third unit.
+and the four houses, as factions. Every one of those characters has relationship
+cards (#2585) and a chronicle (#2586). The second story (#2674) is being filed,
+its two new leads first (#2677). It files no arc page, rank or map. Its
+inventories are `docs/content-provenance/harry-potter-first-story.md` and
+`harry-potter-second-story.md` beside it. The dial of its landing page offers
+films as a third unit.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -1542,15 +1544,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing             | Count                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------- |
-| Records           | 39                                                                                 |
-| Characters        | 25                                                                                 |
+| Records           | 41                                                                                 |
+| Characters        | 27                                                                                 |
 | Factions          | 4                                                                                  |
 | Places            | 10                                                                                 |
-| Saga modules      | 1                                                                                  |
-| Line drawings     | 40, one per record and 1 for the seasons' headings, plus 4 redrawings of 3 records |
+| Saga modules      | 2                                                                                  |
+| Line drawings     | 43, one per record and 2 for the seasons' headings, plus 4 redrawings of 3 records |
 | Chronicle stories | 91, for 25 characters                                                              |
-| Dated timelines   | 110                                                                                |
-| Affiliation steps | 27                                                                                 |
-| Status steps      | 27                                                                                 |
+| Dated timelines   | 116                                                                                |
+| Affiliation steps | 30                                                                                 |
+| Status steps      | 29                                                                                 |
 
 <!-- End of the generated counts. -->

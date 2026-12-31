@@ -199,6 +199,16 @@ export function soleUntold(
   return [...untold][0]
 }
 
+/**
+ * Throws for an entry the show has not told that gives no chapter of its own:
+ * its episode only orders it, so no chapter can be read off it.
+ */
+function assertChapter({ chapter, untold }: Dated<unknown>): void {
+  if (untold === 'episode' && chapter === undefined) {
+    throw new Error('An entry the show has not told needs its own chapter')
+  }
+}
+
 /** A series' chapter table, from its records and anchors. */
 export function chapterTable(source: TableSource): ChapterTable {
   const { chapterCeiling } = source
@@ -217,6 +227,7 @@ export function chapterTable(source: TableSource): ChapterTable {
       const told = owner.source ?? entry.source
       const untold = soleUntold('A dated entry', [owner, entry])
       const film = filmOf(owner, entry)
+      assertChapter(entry)
       // An entry the books alone tell, of a record both media tell, keeps
       // its own episode, which only orders it: the record's show gate does
       // not reach a book reader (#2599).

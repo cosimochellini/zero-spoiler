@@ -62,6 +62,8 @@ const RECORDS: [
   ['great-hall', 7, 2, 1],
   ['third-floor-corridor', 7, null, 1],
   ['forbidden-forest', 15, null, 1],
+  ['dobby', 19, null, 2],
+  ['gilderoy-lockhart', 20, null, 2],
 ]
 
 /** A bookmark at this count of a medium; `null`, nothing read, at 0. */
@@ -114,11 +116,11 @@ function sent(id: string, medium: Medium, count: number): string {
   return JSON.stringify(characterPage(id, readerAt(medium, count)))
 }
 
-describe('the first story of Harry Potter', () => {
+describe('the records of Harry Potter', () => {
   it('pins every record filed, once', () => {
     const pinned = RECORDS.map(([id]) => id)
 
-    expect(pinned).toHaveLength(39)
+    expect(pinned).toHaveLength(41)
     expect(new Set(archive.entities.map(({ id }) => id))).toStrictEqual(
       new Set(pinned),
     )
@@ -140,6 +142,44 @@ describe('the first story of Harry Potter', () => {
   it('sends a film reader nothing of a character the films cut', () => {
     expect(characterPage('peeves', readerAt('film', 8))).toBeUndefined()
     expect(sent('peeves', 'chapter', 7)).toContain('Poltergeist')
+  })
+})
+
+describe('the second story of Harry Potter', () => {
+  it('opens its heading with its first record, and never by episode', () => {
+    const heading = archive.arcs.find(
+      ({ id }) => id === 'the-chamber-of-secrets',
+    )
+
+    expect(heading).toMatchObject({
+      revealedAtChapter: 19,
+      revealedAtFilm: 2,
+      untold: 'episode',
+    })
+  })
+
+  it('heads its cast with the leads', () => {
+    expect(archive.leads['the-chamber-of-secrets']).toStrictEqual([
+      'harry-potter',
+      'ron-weasley',
+      'hermione-granger',
+      'albus-dumbledore',
+      'rubeus-hagrid',
+      'dobby',
+      'gilderoy-lockhart',
+      'ginny-weasley',
+      'draco-malfoy',
+    ])
+  })
+
+  it.each([
+    ['dobby', 35, 'Malfoy'],
+    ['dobby', 35, 'Free house-elf'],
+    ['gilderoy-lockhart', 21, 'Defence Against'],
+    ['gilderoy-lockhart', 33, 'took credit'],
+  ])('keeps of %s, until chapter %i: %s', (id, chapter, late) => {
+    expect(sent(id, 'chapter', chapter - 1)).not.toContain(late)
+    expect(sent(id, 'chapter', chapter)).toContain(late)
   })
 })
 

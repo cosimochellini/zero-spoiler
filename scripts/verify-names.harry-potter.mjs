@@ -17,6 +17,8 @@ export const HARRY_POTTER_TITLES = {
   'george-weasley': 'Personaggi di Harry Potter#Fred e George Weasley',
   'filch': 'Personaggi di Harry Potter#Argus Gazza',
   'flitwick': 'Personaggi di Harry Potter#Filius Vitious',
+  'dobby': 'Personaggi di Harry Potter#Dobby',
+  'gilderoy-lockhart': 'Personaggi di Harry Potter#Gilderoy Allock',
   'diagon-alley': 'Luoghi di Harry Potter#Diagon Alley',
   'leaky-cauldron': 'Luoghi di Harry Potter#Il Paiolo Magico',
   'gringotts': 'Luoghi di Harry Potter#Gringott',

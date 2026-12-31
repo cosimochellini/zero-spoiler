@@ -37,10 +37,13 @@ function stepsOf(owner: string, medium: Medium): CardStep[] {
   return steps
 }
 
+// The second story's cards and stories come with #2687 and #2688.
+const UNWRITTEN = new Set(['dobby', 'gilderoy-lockhart'])
+
 describe('Harry Potter card pages', () => {
   it('lists every character', () => {
     expect(Object.keys(HARRY_POTTER_CARD_PAGES)).toStrictEqual(
-      archive.characters.map(({ id }) => id),
+      archive.characters.map(({ id }) => id).filter((id) => !UNWRITTEN.has(id)),
     )
   })
 

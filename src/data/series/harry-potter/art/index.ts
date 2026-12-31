@@ -1,5 +1,6 @@
 import type { Drawings, Redrawings } from '~/data/art/stroke'
 
+import { CHAMBER_OF_SECRETS_DRAWINGS } from './chamber-of-secrets'
 import { CHARACTER_DRAWINGS, TURBAN, TURBAN_UNWOUND } from './characters'
 import { HOUSE_DRAWINGS } from './houses'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
@@ -9,6 +10,7 @@ export const DRAWINGS = {
   ...CHARACTER_DRAWINGS,
   ...HOUSE_DRAWINGS,
   ...PLACE_DRAWINGS,
+  ...CHAMBER_OF_SECRETS_DRAWINGS,
 } satisfies Drawings
 
 /** The id of a drawing filed here. */

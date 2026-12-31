@@ -88,7 +88,11 @@ function storiesIn(owner: string, medium: Medium): StoryStep[] {
   return steps
 }
 
-const OWNERS = archive.characters.map(({ id }) => id)
+// The second story's cards and stories come with #2687 and #2688.
+const UNWRITTEN = new Set(['dobby', 'gilderoy-lockhart'])
+const OWNERS = archive.characters
+  .map(({ id }) => id)
+  .filter((id) => !UNWRITTEN.has(id))
 
 describe('Harry Potter chronicles', () => {
   it('lists every character', () => {
