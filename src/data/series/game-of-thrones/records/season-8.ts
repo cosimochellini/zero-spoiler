@@ -122,6 +122,7 @@ export const season8: ThronesSaga = {
           },
         },
       ],
+      relationships: season8Relationships.martha, // #2653
     },
     // #2651 end.
     // #2655: the aftermath. Every fact is the show's alone, told at the
@@ -155,6 +156,7 @@ export const season8: ThronesSaga = {
           value: { it: 'Cittadella', en: 'The Citadel' },
         },
       ],
+      relationships: season8Relationships.ebrose, // #2657
     },
     // #2655 end.
   },
