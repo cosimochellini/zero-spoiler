@@ -243,7 +243,7 @@ region route), never with more or less open. See
 
 ## Series and routing
 
-All three series are open to readers. Hunter x Hunter files the verified Hunter
+All four series are open to readers. Hunter x Hunter files the verified Hunter
 Exam coverage through episode 26 / chapter 43, including the manga's chapter-one
 characters introduced later by the anime, the Heavens Arena characters and place
 up to episode 34 / chapter 59 (#896), and Yorknew City through episode 58 /
@@ -384,15 +384,15 @@ Island (#2094), Chimera Ant (#2095, #2146, #2147), Election (#2096) and Kakin
 (#2097, #2162) abilities. The synthetic records in `src/test/abilities.ts` also
 exercise the ability pages and their user gates.
 
-Harry Potter is filed closed (#2576): one wiki with three bookmarks, the seven
-books, the eight films and the HBO show. It is the first series with films
-(`BookmarkSeries.films`): a record or a dated step says after which film it is
-safe (`revealedAtFilm`, `film`), and one with no film is never sent to a film
-reader. A thing two of the three media tell names the one that has not told it
-yet (`untold`), and no reader of that medium is sent it. It files the first
-story, headed by its own `heading`: 25 characters, ten places and the four
-houses, as factions. Every character has relationship cards (#2585) and a
-chronicle (#2586). It files no arc page, rank or map. Its inventory is
+Harry Potter is open to readers (#2588), filed in #2576: one wiki with three
+bookmarks, the seven books, the eight films and the HBO show. It is the first
+series with films (`BookmarkSeries.films`): a record or a dated step says after
+which film it is safe (`revealedAtFilm`, `film`), and one with no film is never
+sent to a film reader. A thing two of the three media tell names the one that
+has not told it yet (`untold`), and no reader of that medium is sent it. It
+files the first story, headed by its own `heading`: 25 characters, ten places
+and the four houses, as factions. Every character has relationship cards (#2585)
+and a chronicle (#2586). It files no arc page, rank or map. Its inventory is
 `docs/content-provenance/harry-potter-first-story.md`. The dial of its landing
 page offers films as a third unit.
 
@@ -1517,7 +1517,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 8                                                                                       |
 | Line drawings          | 510, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
 | Chronicle stories      | 3092, for 339 characters                                                                |
-| Dated timelines        | 1756                                                                                    |
+| Dated timelines        | 1758                                                                                    |
 | Affiliation steps      | 436                                                                                     |
 | Status steps           | 675                                                                                     |
 | Later visits to places | 54                                                                                      |

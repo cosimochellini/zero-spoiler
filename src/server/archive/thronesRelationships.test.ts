@@ -1247,7 +1247,11 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'theon-greyjoy',
     ],
   },
-  { group: 'King’s Landing', issue: '#2649, #2650', owners: [] },
+  {
+    group: 'King’s Landing',
+    issue: '#2649, #2650',
+    owners: ['alanna', 'eddie'],
+  },
   { group: 'The road south and the fall', issue: '#2653, #2654', owners: [] },
   { group: 'The aftermath', issue: '#2657, #2658', owners: [] },
   // The season-7 pages season 8 makes untrue (#2634), each given only the
