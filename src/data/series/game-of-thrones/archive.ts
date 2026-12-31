@@ -17,6 +17,7 @@ import { SEASON_4_PLACES } from './records/season-4'
 import { SEASON_5_PLACES } from './records/season-5'
 import { SEASON_6_PLACES } from './records/season-6'
 import { SEASON_7_PLACES } from './records/season-7'
+import { SEASON_8_PLACES } from './records/season-8'
 import { sagas as seasons } from './sagas'
 
 /**
@@ -286,6 +287,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'olenna-tyrell',
     'randyll-tarly',
   ],
+  // The eighth stage's cast row (#2631): its filing children (#2636) add
+  // each lead as they file it.
+  'season-8': [],
 }
 
 const { core } = sagaArchive({
@@ -298,6 +302,7 @@ const { core } = sagaArchive({
     ...SEASON_5_PLACES,
     ...SEASON_6_PLACES,
     ...SEASON_7_PLACES,
+    ...SEASON_8_PLACES,
   },
   redrawings: REDRAWINGS,
   sagas,

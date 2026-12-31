@@ -6,11 +6,7 @@
 import { HARRY_POTTER_TITLES } from './verify-names.harry-potter.mjs'
 import { KAKIN_NAMES_KEPT } from './verify-names.kakin.mjs'
 import * as places from './verify-names.places.mjs'
-import * as stage3 from './verify-names.thrones-stage3.mjs'
-import * as stage4 from './verify-names.thrones-stage4.mjs'
-import * as stage5 from './verify-names.thrones-stage5.mjs'
-import * as stage6 from './verify-names.thrones-stage6.mjs'
-import * as stage7 from './verify-names.thrones-stage7.mjs'
+import * as stages from './verify-names.thrones-stages.mjs'
 import * as thrones from './verify-names.thrones.mjs'
 
 /**
@@ -213,14 +209,11 @@ export const ITALIAN_TITLES = {
   'harry-potter': HARRY_POTTER_TITLES,
   // On Italian Wikipedia, which the Ice and Fire Wiki does not link: every
   // Game of Thrones character's page is named in `./verify-names.thrones.mjs`
-  // or, from the third stage on, its stage's `./verify-names.thrones-stageN.mjs`.
+  // or, from the third stage on, its stage's `./verify-names.thrones-stageN.mjs`,
+  // which `./verify-names.thrones-stages.mjs` merges.
   'game-of-thrones': {
     ...thrones.THRONES_ITALIAN_TITLES,
-    ...stage3.THRONES_STAGE_3_TITLES,
-    ...stage4.THRONES_STAGE_4_TITLES,
-    ...stage5.THRONES_STAGE_5_TITLES,
-    ...stage6.THRONES_STAGE_6_TITLES,
-    ...stage7.THRONES_STAGE_7_TITLES,
+    ...stages.THRONES_STAGES_TITLES,
     ...places.PLACE_ITALIAN_TITLES['game-of-thrones'],
   },
 }
@@ -232,11 +225,7 @@ export const ITALIAN_TITLES = {
  */
 export const NAMES_KEPT = {
   ...thrones.THRONES_NAMES_KEPT,
-  ...stage3.THRONES_STAGE_3_KEPT,
-  ...stage4.THRONES_STAGE_4_KEPT,
-  ...stage5.THRONES_STAGE_5_KEPT,
-  ...stage6.THRONES_STAGE_6_KEPT,
-  ...stage7.THRONES_STAGE_7_KEPT,
+  ...stages.THRONES_STAGES_KEPT,
   ...KAKIN_NAMES_KEPT,
   ...places.PLACE_NAMES_KEPT,
   // His page is titled Kuzan and gives Aokiji as his nickname; the record

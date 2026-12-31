@@ -57,9 +57,9 @@ site.
   characters, places and Nen abilities that first appear in it. Each of about
   ten factions, such as the Phantom Troupe, has a page with its current and
   former members.
-- **Game of Thrones**, the first six seasons and all five books, with the
-  seventh season being filed: about 300 characters and 140 places. Each season
-  of the show has a page with the characters and places that first appear in it.
+- **Game of Thrones**, the first seven seasons and all five books, with the
+  eighth season being filed: about 300 characters and 140 places. Each season of
+  the show has a page with the characters and places that first appear in it.
   Eighteen factions, the great houses and groups such as the Night's Watch, have
   a page with their current and former members, in the show or in the books.
 
