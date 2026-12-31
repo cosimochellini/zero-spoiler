@@ -151,11 +151,11 @@ export const HARRY_POTTER_SOURCES = {
     },
     '8:5': {
       source: `${WIKI}Quirinus_Quirrell`,
-      note: `His page: the meeting in the Leaky Cauldron, the stammer, the subject and the book on vampires. The book page puts it in chapter 5 (${BOOK}). The show has the meeting elsewhere, and no page read gives the film's dialogue, so the story reaches the book alone.`,
+      note: `His page: the meeting in the Leaky Cauldron, the stammer, the subject and the book on vampires. The book page puts it in chapter 5 (${BOOK}). The show has the meeting elsewhere, and the film's dialogue was not read when the story was written, so it reaches the book alone.`,
     },
     '8:10': {
       source: BOOK,
-      note: `The book page, chapter 10: the announcement, the students sent back, and the troll knocked out in the bathroom. The film has the same (${FILM}, plot and "Differences from the book", section 10). That Quirrell let the troll in is told in chapter 17 and is left out, and so is his faint, which no page gives for the film.`,
+      note: `The book page, chapter 10: the announcement, the students sent back, and the troll knocked out in the bathroom. The film has the same (${FILM}, plot and "Differences from the book", section 10). That Quirrell let the troll in is told in chapter 17 and is left out, and so is his faint, which only the film's dialogue on Wikiquote gives for the film.`,
     },
     '8:17': TURBAN,
   },

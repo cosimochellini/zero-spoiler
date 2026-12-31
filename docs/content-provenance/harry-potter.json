@@ -192,7 +192,8 @@
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
       "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
-      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
+      "https://harrypotter.fandom.com/wiki/Vincent_Crabbe"
     ]
   },
   "crabbe": {
@@ -496,6 +497,32 @@
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
       "https://it.wikipedia.org/wiki/Luoghi_di_Harry_Potter"
+    ]
+  },
+  "dobby": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Dobby",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+    ],
+    "unverified": [
+      "The book and the film were not opened: every point is the wiki’s."
+    ]
+  },
+  "gilderoy-lockhart": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Gilderoy_Lockhart",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
+      "https://harrypotter.fandom.com/wiki/Gilderoy_Lockhart's_Guide_to_Household_Pests"
+    ],
+    "unverified": [
+      "The book and the film were not opened: every point is the wiki’s.",
+      "Where he goes at chapter 35: the wiki’s book page says a hospital, his own page the school’s hospital wing. The record says only that he left Hogwarts.",
+      "Film: that his picture is on the cover of one of his books rests on the book in the scene after the credits.",
+      "Film: that he has left Hogwarts is inferred from the same scene, which shows him locked in a ward. No page read has the film say it."
     ]
   }
 }

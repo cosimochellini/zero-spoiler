@@ -26,6 +26,9 @@ repeated.
   The rest, most shops, rooms and offices among them, are this page’s own
   translations, checked when the record is filed.
 - **Not viewed.** Neither the book nor the film was opened.
+- **Filed first** (#2677): Dobby and Gilderoy Lockhart, the story's new leads. A
+  record whose chapter is 17 or lower goes in `philosophers-stone.ts`, or it
+  would open this story's heading there.
 - **Approved** by the requester on 2026-12-31: the names filed here and the
   first 19 left out. The review added the rest of that list.
 

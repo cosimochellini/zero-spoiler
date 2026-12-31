@@ -2,7 +2,7 @@
 
 What Harry Potter adds to the [line-drawings](SKILL.md) rules. Its drawings are
 `DRAWINGS` in `src/data/series/harry-potter/art/index.ts`, spread from
-`characters.ts`, `places.ts` and `houses.ts` beside it. Render them with
+`characters.ts`, `places.ts`, `houses.ts` and `chamber-of-secrets.ts` beside it. Render them with
 `npm run art:sheet -- --series harry-potter <id>`.
 
 ## The books are the reference
@@ -14,8 +14,8 @@ is copied. A comment above each drawing names the object and its chapter.
 - **The object is from the record's own chapter, or tells nothing more.** A few
   are ahead of their record and give away no plot: Harry's glasses, Petunia's
   scissors, Dudley's presents and the green flash over the ruined house
-  (chapter 2 objects, chapter 1 records), the story heading's letter
-  (chapter 3), the front of King's Cross (chapter 6), Neville's Remembrall
+  (chapter 2 objects, chapter 1 records), the first story
+  heading's letter (chapter 3), Lockhart's quill (chapter 27), the front of King's Cross (chapter 6), Neville's Remembrall
   (chapter 9), Fred's bat (chapter 11), Filch's chains (chapter 15) and each
   house's animal.
 - **No pets for people** (requester's rule, #2691). A person is their own

@@ -234,6 +234,6 @@
       ]
     }
   },
-  "pending": {},
+  "pending": { "dobby": "#2687", "gilderoy-lockhart": "#2687" },
   "omitted": {}
 }
