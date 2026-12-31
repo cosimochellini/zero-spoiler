@@ -92,8 +92,8 @@ export const philosophersStoneWizardingWorld: Pick<
       revealedAtChapter: 6,
       name: { en: 'Bill Weasley', it: 'Bill Weasley' },
       summary: {
-        en: 'The oldest of Ron’s brothers.',
-        it: 'Il più grande dei fratelli di Ron.',
+        en: 'One of Ron’s older brothers.',
+        it: 'Uno dei fratelli maggiori di Ron.',
       },
       visual: { art: 'bill-weasley', tint: 'ocher' },
     },
@@ -106,8 +106,8 @@ export const philosophersStoneWizardingWorld: Pick<
       revealedAtFilm: 1,
       name: { en: 'Charlie Weasley', it: 'Charlie Weasley' },
       summary: {
-        en: 'The second of Ron’s older brothers.',
-        it: 'Il secondo dei fratelli maggiori di Ron.',
+        en: 'Another of Ron’s older brothers.',
+        it: 'Un altro dei fratelli maggiori di Ron.',
       },
       visual: { art: 'charlie-weasley', tint: 'orange' },
     },
@@ -215,8 +215,8 @@ export const philosophersStoneWizardingWorld: Pick<
         },
       ],
       log: {
-        en: 'She and her husband die when their son is one year old.',
-        it: 'Lei e il marito muoiono quando il figlio ha un anno.',
+        en: 'She and her husband die when their son is still a baby.',
+        it: 'Lei e il marito muoiono quando il figlio è ancora piccolissimo.',
       },
       status: [{ episode: 1, chapter: 1, film: 1, value: 'deceased' }],
     },
@@ -246,8 +246,8 @@ export const philosophersStoneWizardingWorld: Pick<
         },
       ],
       log: {
-        en: 'His Ministry keeps magic hidden from Muggles.',
-        it: 'Il suo Ministero tiene nascosta la magia ai babbani.',
+        en: 'He works at the Ministry of Magic, which governs the wizards.',
+        it: 'Lavora al Ministero della Magia, che governa i maghi.',
       },
       status: [{ ...NOT_SHOWN, chapter: 5, film: 2, value: 'alive' }],
     },

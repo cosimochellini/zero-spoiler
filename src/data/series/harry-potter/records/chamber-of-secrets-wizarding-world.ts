@@ -22,8 +22,8 @@ export const chamberOfSecretsWizardingWorld: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Mr Mason', it: 'Signor Mason' },
       summary: {
-        en: 'A builder Vernon Dursley invites to dinner.',
-        it: 'Un costruttore che Vernon Dursley invita a cena.',
+        en: 'A client Vernon Dursley invites to dinner.',
+        it: 'Un cliente che Vernon Dursley invita a cena.',
       },
       visual: { art: 'mr-mason', tint: 'ocher' },
     },
@@ -66,8 +66,8 @@ export const chamberOfSecretsWizardingWorld: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Molly Weasley', it: 'Molly Weasley' },
       summary: {
-        en: 'The mother of the seven Weasley children.',
-        it: 'La madre dei sette ragazzi Weasley.',
+        en: 'The mother of Ron and of his brothers and sister.',
+        it: 'La madre di Ron, dei suoi fratelli e di sua sorella.',
       },
       visual: { art: 'molly-weasley', tint: 'vermilion' },
     },
@@ -304,7 +304,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
   ],
   dossiers: {
     'mr-mason': {
-      role: { en: 'Builder', it: 'Costruttore' },
+      role: { en: 'Vernon Dursley’s client', it: 'Cliente di Vernon Dursley' },
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -398,7 +398,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
         },
         {
           ...NOT_SHOWN,
-          chapter: 31,
+          chapter: 29,
           film: 2,
           value: {
             en: 'Draco’s father and a governor of Hogwarts',

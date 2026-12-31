@@ -234,7 +234,7 @@ const STEPS: Step[] = [
   [
     'lucius-malfoy',
     'role',
-    31,
+    29,
     null,
     2,
     'Draco’s father and a governor of Hogwarts',

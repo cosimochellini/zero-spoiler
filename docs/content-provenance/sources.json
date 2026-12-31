@@ -28852,6 +28852,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2029482",
       "contentSha256": "53ed72f59a94df0897a707546598e42f5abb5a186e74acf48590a499cebe2f24"
     },
+    "hp-en-ENQUIRY_AT_THE_MINISTRY_OF_MAGIC-1765081.json": {
+      "locale": "en",
+      "title": "ENQUIRY AT THE MINISTRY OF MAGIC",
+      "revision": 1765081,
+      "revisionDate": "2024-03-04T11:14:30Z",
+      "url": "https://harrypotter.fandom.com/wiki/ENQUIRY_AT_THE_MINISTRY_OF_MAGIC",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1765081",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1765081",
+      "contentSha256": "2dd36f0ef6b2c66b53aac08005b22aa0bfe2d7684e1c51a945e9c2035b397960"
+    },
     "hp-en-Ernest_Macmillan-2048851.json": {
       "locale": "en",
       "title": "Ernest Macmillan",

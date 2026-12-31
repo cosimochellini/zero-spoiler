@@ -392,12 +392,13 @@ sent to a film reader. A thing two of the three media tell names the one that
 has not told it yet (`untold`), and no reader of that medium is sent it. It
 files the first story, headed by its own `heading`: 25 characters, ten places
 and the four houses, as factions. Every one of those characters has relationship
-cards (#2585) and a chronicle (#2586). The second story (#2674) is being filed,
-its two new leads first (#2677), then its families, shops and officials (#2679),
-who show a placeholder until #2683 draws them. It files no arc page, rank or
-map. Its inventories are `docs/content-provenance/harry-potter-first-story.md`
-and `harry-potter-second-story.md` beside it. The dial of its landing page
-offers films as a third unit.
+cards (#2585) and a chronicle (#2586). The people #2679 adds under it have
+neither until #2687 and #2688. The second story (#2674) is being filed, its two
+new leads first (#2677), then its families, shops and officials (#2679), who
+show a placeholder until #2683 draws them. It files no arc page, rank or map.
+Its inventories are `docs/content-provenance/harry-potter-first-story.md` and
+`harry-potter-second-story.md` beside it. The dial of its landing page offers
+films as a third unit.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
