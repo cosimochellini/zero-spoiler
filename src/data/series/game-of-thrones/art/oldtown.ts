@@ -355,7 +355,7 @@ const SHROUDED_MAESTER: Stroke[] = [
  * chain, in yellow, the Order's gold.
  */
 const CHAINED_HISTORY: Stroke[] = [
-  { d: 'M14 96 L100 122 L150 86 L66 64 Z' },
+  { d: 'M86.8 118 L100 122 L150 86 L66 64 L14 96 L82 116.6' },
   { d: 'M14 96 Q6 110 14 124 L100 150 Q108 136 100 122' },
   { d: 'M104 146 L148 114 V89' },
   { d: 'M105 129 L146 99 M105 136 L146 106 M105 142 L146 111', role: 'soft' },
