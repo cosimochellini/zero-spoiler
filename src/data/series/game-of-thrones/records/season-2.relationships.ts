@@ -75,6 +75,14 @@ const essos = {
       it: 'La khaleesi che protegge. La accompagna alla Casa degli Eterni, e le resta accanto quando punisce Xaro.',
     },
   },
+  kovDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
+    summary: {
+      en: 'The khaleesi he guards. He goes with her to the House of the Undying, and stands by her when she punishes Xaro.',
+      it: 'La khaleesi che protegge. La accompagna alla Casa degli Eterni, e le resta accanto quando punisce Xaro.',
+    },
+  },
   kovXaroVault: {
     character: 'xaro-xhoan-daxos',
     type: { en: 'Traitor', it: 'Traditore' },
@@ -120,6 +128,14 @@ const essos = {
   malDaenerysVault: {
     character: 'daenerys-targaryen',
     type: { en: 'Khaleesi', it: 'Khaleesi' },
+    summary: {
+      en: 'The khaleesi he guards. When she learns Xaro betrayed her, she has him locked in his vault.',
+      it: 'La khaleesi che protegge. Quando scopre che Xaro l’ha tradita, lo fa chiudere nella sua camera blindata.',
+    },
+  },
+  malDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
     summary: {
       en: 'The khaleesi he guards. When she learns Xaro betrayed her, she has him locked in his vault.',
       it: 'La khaleesi che protegge. Quando scopre che Xaro l’ha tradita, lo fa chiudere nella sua camera blindata.',
@@ -1542,6 +1558,14 @@ const riverlands = {
   altCersei: {
     character: 'cersei-lannister',
     type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen who rejects Robb’s terms and sends him back with her answer.',
+      it: 'La regina che respinge le condizioni di Robb e lo rimanda indietro con la sua risposta.',
+    },
+  },
+  altCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
       en: 'The queen who rejects Robb’s terms and sends him back with her answer.',
       it: 'La regina che respinge le condizioni di Robb e lo rimanda indietro con la sua risposta.',
@@ -4594,6 +4618,14 @@ const dragonstone3 = {
     summary: {
       en: 'The red priestess who has been burning anyone who speaks against her. Salladhor means to keep well away from her.',
       it: 'La sacerdotessa rossa che fa bruciare chiunque parli contro di lei. Salladhor vuole starle il più lontano possibile.',
+    },
+  },
+  salMelisandre70: {
+    character: 'melisandre',
+    type: { en: 'Red priestess', it: 'Sacerdotessa rossa' },
+    summary: {
+      en: 'The red priestess, who was burning anyone who spoke against her. Salladhor meant to keep well away from her.',
+      it: 'La sacerdotessa rossa, che faceva bruciare chiunque parlasse contro di lei. Salladhor voleva starle il più lontano possibile.',
     },
   },
   salStannisLeft21: {
@@ -9427,6 +9459,14 @@ const kingsLanding6 = {
       it: 'La regina madre, che non si presenta al processo.',
     },
   },
+  macCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'The queen mother, who does not come to her trial.',
+      it: 'La regina madre, che non si presenta al processo.',
+    },
+  },
   macMargaery326: {
     character: 'margaery-tyrell',
     type: { en: 'Daughter', it: 'Figlia' },
@@ -10109,12 +10149,28 @@ const north6 = {
       it: 'Jon, che ha vendicato le Nozze Rosse. Wyman ammette di aver sbagliato a ignorare la chiamata di Jon, poi sguaina la spada e si inginocchia davanti al Lupo Bianco.',
     },
   },
+  wmJon68: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Jon, who has avenged the Red Wedding. Wyman admits he was wrong to ignore Jon’s summons, then draws his sword and kneels to the White Wolf.',
+      it: 'Jon, che ha vendicato le Nozze Rosse. Wyman ammette di aver sbagliato a ignorare la chiamata di Jon, poi sguaina la spada e si inginocchia davanti al Lupo Bianco.',
+    },
+  },
   wmLyanna60: {
     character: 'lyanna-mormont',
     type: { en: 'Accuser', it: 'Accusatrice' },
     summary: {
       en: 'The young lady of Bear Island, who shames him for ignoring the Starks’ summons though his son was murdered at the Red Wedding.',
       it: 'La giovane lady dell’Isola dell’Orso, che lo svergogna per aver ignorato la chiamata degli Stark anche se il figlio di Wyman è stato assassinato alle Nozze Rosse.',
+    },
+  },
+  wmLyanna70: {
+    character: 'lyanna-mormont',
+    type: { en: 'Accuser', it: 'Accusatrice' },
+    summary: {
+      en: 'Lyanna Mormont, then the young lady of Bear Island. She shames Wyman for ignoring the Starks’ summons though his son was murdered at the Red Wedding.',
+      it: 'Lyanna Mormont, allora giovane lady dell’Isola dell’Orso. Svergogna Wyman per aver ignorato la chiamata degli Stark anche se suo figlio è stato assassinato alle Nozze Rosse.',
     },
   },
   wmRobb60: {
@@ -12548,6 +12604,14 @@ const riverlands6 = {
       it: 'Il fratello, che all’acclamazione di re gli uomini di ferro preferiscono a Yara. Aeron porta Euron in mare per annegarlo secondo l’usanza. Quando Euron torna in vita, Aeron lo incorona re.',
     },
   },
+  aerEuron72: {
+    character: 'euron-greyjoy',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'His brother, whom the ironborn choose over Yara at the kingsmoot. Aeron takes Euron into the sea to be drowned by custom. Once Euron revives, Aeron crowns him king.',
+      it: 'Il fratello, che all’acclamazione di re gli uomini di ferro preferiscono a Yara. Aeron porta Euron in mare per annegarlo secondo l’usanza. Quando Euron torna in vita, Aeron lo incorona re.',
+    },
+  },
   aerYara55: {
     character: 'asha-greyjoy',
     type: { en: 'Niece', it: 'Nipote' },
@@ -13821,6 +13885,19 @@ export const season2Relationships = {
         essos.kovRakharoDead,
       ],
     },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        essos.kovDaenerys73,
+        essos.kovXaroVault,
+        followUp4.kovJorahBanished,
+        essos.kovMalakho,
+        essos.kovRakharoDead,
+      ],
+    },
   ],
   'malakho': [
     {
@@ -13834,6 +13911,13 @@ export const season2Relationships = {
       chapter: 137,
       source: 'episode',
       value: [essos.malDaenerysVault, essos.malXaroVault, essos.malKovarro],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [essos.malDaenerys73, essos.malXaroVault, essos.malKovarro],
     },
   ],
   // The show's Xaro steals the dragons with the warlock and dies in his
@@ -16075,6 +16159,18 @@ export const season2Relationships = {
         riverlands6.aerBalon55,
       ],
     },
+    // Season 8 (#2692), "The Bells" (72): Euron dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.aerEuron72,
+        riverlands6.aerYara55,
+        riverlands6.aerTheon55,
+        riverlands6.aerBalon55,
+      ],
+    },
   ],
   'victarion-greyjoy': [
     {
@@ -17058,6 +17154,22 @@ export const season2Relationships = {
       source: 'episode',
       value: [north6.wmJon60, north6.wmLyanna60, north6.wmRobb60],
     },
+    // Season 8 (#2692), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [north6.wmJon68, north6.wmLyanna60, north6.wmRobb60],
+    },
+    // Season 8 (#2692), "The Long Night" (70): Lyanna Mormont dies in the
+    // battle.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [north6.wmJon68, north6.wmLyanna70, north6.wmRobb60],
+    },
     // The books, from the stage's opening (272).
     {
       episode: 60,
@@ -17137,6 +17249,17 @@ export const season2Relationships = {
         riverlands.altJaimeKilled,
         riverlands.altRobbReply,
         riverlands.altCersei,
+      ],
+    },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands.altJaimeKilled,
+        riverlands.altRobbReply,
+        riverlands.altCersei72,
       ],
     },
   ],
@@ -19009,6 +19132,17 @@ export const season2Relationships = {
         dragonstone3.salStannisLeft21,
       ],
     },
+    // Season 8 (#2692), "The Long Night" (70): Melisandre dies.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone3.salDavosRescue21,
+        dragonstone3.salMelisandre70,
+        dragonstone3.salStannisLeft21,
+      ],
+    },
     {
       episode: 21,
       chapter: 154,
@@ -20326,6 +20460,19 @@ export const season2Relationships = {
         kingsLanding6.macMargaery60,
         kingsLanding6.macHighSparrow60,
         kingsLanding6.macCersei60,
+        kingsLanding6.macOlenna56,
+      ],
+    },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.macLoras60,
+        kingsLanding6.macMargaery60,
+        kingsLanding6.macHighSparrow60,
+        kingsLanding6.macCersei72,
         kingsLanding6.macOlenna56,
       ],
     },

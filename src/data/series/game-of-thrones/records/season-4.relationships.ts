@@ -637,6 +637,14 @@ const beyond6 = {
       it: 'Il capo degli Estranei. Il Re della Notte marchia Bran in una visione, guida i morti nella grotta e uccide il vecchio tra le radici.',
     },
   },
+  tcNightKing70: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'He led the White Walkers. The Night King marks Bran in a vision, leads the dead into the cave and kills the old man in the roots.',
+      it: 'Guidava gli Estranei. Il Re della Notte marchia Bran in una visione, guida i morti nella grotta e uccide il vecchio tra le radici.',
+    },
+  },
   tcMeera55: {
     character: 'meera-reed',
     type: { en: 'Bran’s companion', it: 'Compagna di Bran' },
@@ -1040,6 +1048,18 @@ export const season4Relationships = {
       value: [
         beyond6.tcBran55,
         beyond6.tcNightKing55,
+        beyond6.tcMeera55,
+        beyond6.tcHodor55,
+      ],
+    },
+    // Season 8 (#2692), "The Long Night" (70): the Night King is destroyed.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.tcBran55,
+        beyond6.tcNightKing70,
         beyond6.tcMeera55,
         beyond6.tcHodor55,
       ],

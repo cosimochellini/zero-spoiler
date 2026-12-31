@@ -930,7 +930,10 @@ credits. It adds Varys and Missandei to the cast row. Its inventory is
 The stage's stale-card sweep (#2634) rewords 93 season-7 cards on 39 owners that
 season 8 makes untrue, each in a show-only snapshot at the episode that changes
 it. Its inventory is
-`docs/content-provenance/game-of-thrones-season-8-stale-cards.md`.
+`docs/content-provenance/game-of-thrones-season-8-stale-cards.md`. A second
+sweep (#2692) does the same for the cards from before season 7: 29 of them, on
+26 owners. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-older-cards.md`.
 
 Its aftermath group (#2655), episode 73 ("The Iron Throne"), files Ebrose, show
 only, at 73, where Sam names the archmaester at the small council; he was seen,
