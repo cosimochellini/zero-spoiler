@@ -413,17 +413,6 @@ const HITETSU_MASK: Stroke[] = [
   { d: 'M86 116 C94 92 108 66 128 34', role: 'soft' },
 ]
 
-/** Komurasaki's pair of tall geta set down side by side, hatched, with their shadow. */
-const KOMURASAKI_PAIR: Stroke[] = [
-  ...placed(KOMURASAKI_GETA, 'translate(54 112)'),
-  ...placed(KOMURASAKI_GETA, 'translate(106 102) rotate(8)'),
-  {
-    d: 'M41 122 l-4 6 M41 136 l-4 6 M120 114 l-4 6 M118 128 l-4 6',
-    role: 'ambient',
-  },
-  shadow(80, 166, 58),
-]
-
 /** Two of the golden hairpins she wears, laid in front of her geta. */
 const KOMURASAKI_HAIRPINS: Stroke[] = [
   { d: 'M14 186 L86 174 M40 194 L112 186', role: 'accent' },
@@ -653,19 +642,23 @@ export const wanoArt = {
     shadow(80, 188, 47),
   ],
 
-  // His red tengu mask laid flat on its back and seen from the side: the
-  // shell of the mask with its rim's thickness, the long nose rising out of
-  // it in profile as a cone in his colour, its base hatched, no eyes and no
-  // mouth. The sword he draws on Luffy lies in front of it. He wears the
-  // mask from his first scene, at Amigasa (894).
+  // The long-nosed tengu mask at Amigasa (894).
   'tenguyama-hitetsu': [
-    ...HITETSU_MASK,
-    { d: 'M108 112 l8 4 M118 116 l8 5 M128 122 l7 5', role: 'ambient' },
-    { d: 'M44 176 L148 164 L149 171 L45 183 Z' },
-    { d: ellipse(42, 179, 3, 8) },
-    { d: 'M40 176 L14 179 L15 185 L41 183' },
-    { d: 'M20 179 l1 6 M26 178 l1 6 M32 177 l1 6', role: 'soft' },
-    shadow(82, 192, 66),
+    {
+      d: 'M37 145L21 161L24 118L12 130L24 72L13 80Q13 29 52 30L48 13L86 21L106 15L103 35Q130 44 117 74M108 101L104 122L81 144L55 133L40 102L43 66Q62 44 85 48L111 64M53 136L29 168M96 134L132 169M60 140L82 171L103 140',
+    },
+    {
+      d: 'M40 63L56 59L83 79L48 73ZM91 77L110 59L118 68L108 74ZM51 79L75 84Q60 96 51 79ZM101 80L109 77M69 108L91 110L103 106L94 123L78 125ZM75 113H98',
+    },
+    {
+      d: 'M76 94L87 79L143 77Q159 79 150 94L98 99Q82 108 76 94ZM89 87L132 84',
+      role: 'accent',
+    },
+    {
+      d: 'M29 56L48 40M31 88L25 118M112 110L121 139M45 154L53 170M110 151L116 165',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Her straight fringe and kimono at the tea house (899).
@@ -825,10 +818,24 @@ export const wanoArt = {
 
   'king': [...KING_HEAD, shadow(80, 188, 47)],
 
-  // The oiran's tall geta, a pair set down side by side, and two of the golden
-  // hairpins she wears laid in front of them: she parades through the capital
-  // on them at 921.
-  'komurasaki': [...KOMURASAKI_PAIR, ...KOMURASAKI_HAIRPINS],
+  // Flowers and gold pins in the courtesan’s coiffure (921).
+  'komurasaki': [
+    {
+      d: 'M44 120C18 116 11 68 39 52Q13 17 61 29Q80 0 101 29Q146 16 124 54Q152 99 118 121M43 74Q78 69 84 47Q91 67 117 74Q115 119 80 134Q44 119 43 74ZM58 122L57 139L20 154L11 174M103 122L104 139L140 154L149 174M57 139L96 174M104 139L77 174',
+    },
+    {
+      d: 'M48 81L69 89Q52 95 48 81ZM112 81L91 89Q108 95 112 81ZM79 90L76 103L81 104M68 113L79 110L92 113Q80 124 68 113ZM73 114H86',
+    },
+    {
+      d: 'M14 30L42 61M9 49L35 65M145 27L116 59M151 45L122 64M51 46C34 50 30 31 48 37C50 21 66 29 60 41C75 43 67 60 56 52C47 66 37 52 51 46ZM103 44C93 28 113 24 113 39C133 24 133 47 118 46C128 60 105 63 108 49Q88 58 92 42Z',
+      role: 'accent',
+    },
+    {
+      d: 'M31 72Q23 88 34 104M129 72Q138 90 125 106M41 147L68 173M120 147L102 172M67 30Q78 21 90 29',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
 
   // Blunt fringe and wide grin from the soba stand (920).
   'toko': [
@@ -850,25 +857,23 @@ export const wanoArt = {
     shadow(80, 188, 46),
   ],
 
-  // His sword in its sheath, the sheath in his colour, laid in front of his
-  // kimono folded on its side with the circles and targets on it, the
-  // folded edges hatched where they turn away. Both are his from his first
-  // scene as Kyoshiro (909, ch. 919). That he is Denjiro waits for 976, in
-  // `wanoRedrawn`.
+  // The enormous pompadour and high collar in the capital (921).
   'kyoshiro': [
-    { d: 'M18 112 L98 94 L144 116 L64 136 Z' },
-    { d: 'M18 112 V126 L64 150 V136 M64 150 L144 130 V116' },
     {
-      d: 'M24 130 l6 -6 M36 136 l6 -6 M48 142 l6 -6 M84 144 l6 -6 M106 138 l6 -6 M128 132 l6 -6',
-      role: 'ambient',
+      d: 'M36 97Q17 77 30 53C-4 36 23 5 64 16Q152 17 134 63L122 94L113 78L115 53Q79 70 45 52L50 81ZM41 88L58 118L82 140L108 117L118 88M54 113L15 91L30 143L9 163L10 175M106 119L145 90L129 143L151 164L149 176',
     },
-    { d: 'M30 117 L108 99.5 M44 122 L120 105', role: 'soft' },
     {
-      d: `${ellipse(44, 118, 7, 3.6)} ${ellipse(44, 118, 2.6, 1.4)} ${ellipse(74, 126, 7, 3.6)} ${ellipse(74, 126, 2.6, 1.4)} ${ellipse(116, 116, 7, 3.6)} ${ellipse(116, 116, 2.6, 1.4)} ${ellipse(104, 104, 5, 2.6)} ${ellipse(34, 110, 4, 2)}`,
+      d: 'M50 71L71 85L57 82ZM110 71L89 85L103 82ZM79 83L70 101L84 103M56 96Q79 119 105 95Q82 134 56 96ZM65 106Q81 116 96 106',
+    },
+    {
+      d: 'M32 29Q57 47 113 34M30 37Q64 59 123 40M50 23Q87 34 105 26M38 116L80 164L126 113M26 114L44 153L67 173M136 112L116 154L96 174',
+      role: 'accent',
+    },
+    {
+      d: 'M76 126H88M39 62L42 76M123 58L119 76M15 169L41 158M120 158L143 168',
       role: 'soft',
     },
-    ...placed(KYOSHIRO_SWORD, 'translate(50 172) rotate(-9) scale(0.9)'),
-    shadow(82, 188, 70),
+    shadow(80, 188, 46),
   ],
 
   // Tonoyasu’s knotted bandana and stubble in Ebisu Town (922), before the farewell at 940.
@@ -894,53 +899,42 @@ export const wanoArt = {
     shadow(80, 188, 46),
   ],
 
-  // A naginata on the bridge, the stolen swords piled at its foot. The fox
-  // he really is waits for 954, in `wanoRedrawn`.
+  // The monk’s mask-like face and prayer beads on the bridge (934).
   'gyukimaru': [
-    { d: 'M8 148 C40 106 120 106 152 148' },
-    { d: 'M8 158 C40 118 120 118 152 158' },
-    { d: 'M22 118 C52 96 108 96 138 118' },
-    { d: 'M30 130 V116 M56 114 V100 M104 114 V100 M130 130 V116' },
-    { d: 'M34 184 L92 72', role: 'accent' },
     {
-      d: 'M92 72 C104 54 118 40 134 32 C128 50 116 66 100 80 Z',
+      d: 'M33 87Q24 29 68 21Q112 10 126 71L116 109L98 129L64 130L44 111ZM35 77L23 80Q20 106 45 109M124 77L137 80Q140 103 116 108M26 139L7 165M134 139L154 165',
+    },
+    {
+      d: 'M40 65L56 52L75 71L49 62ZM84 71L104 52L121 66L110 62ZM45 72L69 77Q55 89 45 72ZM91 77L116 72Q103 89 91 77ZM74 77L66 91Q78 102 95 92L87 77M56 107L73 100H87L104 107Q82 123 56 107ZM63 107H99',
+    },
+    {
+      d: 'M14 127a11 11 0 1 0 22 0a11 11 0 1 0 -22 0M29 145a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M53 154a13 13 0 1 0 26 0a13 13 0 1 0 -26 0M81 154a13 13 0 1 0 26 0a13 13 0 1 0 -26 0M107 145a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M124 127a11 11 0 1 0 22 0a11 11 0 1 0 -22 0',
       role: 'accent',
     },
-    { d: 'M86 82 l12 6' },
-    { d: 'M108 166 L150 154 M110 178 L148 166 M106 172 L146 184' },
-    { d: 'M4 190 H156', role: 'ambient' },
+    {
+      d: 'M55 43Q72 31 100 40M48 86L55 96M112 87L106 96M72 121H89',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // His left forearm raised, seen from the palm: the index finger up, the
-  // other three folded side by side and the thumb across them. "Only once",
-  // the one chance he gives Robin when his ninja catch her in the castle, as
-  // the ch. 931 panel and the ep. 925 frame show it. The tattoo is the one on
-  // that arm: three of its five ninja stars, the ones on the face we see, in
-  // his colour, over two zigzag stripes that stop where the arm turns away
-  // into the hatching. The earlobes he fights with come much later.
+  // Tall dome, square glasses and pointed beard at the castle (934).
   'fukurokuju': [
-    { d: 'M66 72 V24 Q66 14 72.5 14 Q79 14 79 24 V62' },
-    { d: 'M67 37 q5.5 1.5 11 0 M67 52 q5.5 1.5 11 0', role: 'soft' },
     {
-      d: 'M79 62 Q79 56 85.5 56 Q92 56 92 62 Q92 57 98 57 Q104 57 104 63 Q104 59 108.5 60 Q113 62 112 70 C112 86 109 100 101 110',
+      d: 'M49 89L54 33Q59 7 80 8Q104 8 107 34L112 91L103 112L91 130L80 177L68 130L54 111ZM49 83C22 66 43 165 49 151L53 110M112 84C139 65 117 165 111 149L107 107M40 130L17 148L8 172M120 131L144 150L152 172',
     },
-    { d: 'M92 62 V72 M104 63 V72', role: 'soft' },
     {
-      d: 'M66 72 C62 80 62 92 64 98 C76 88 90 84 102 82 Q108 82 107 88 Q106 93 98 93 C86 94 74 98 66 112',
+      d: 'M79 83L72 101L84 103M58 111L74 105L88 106L104 111L94 116L80 112L66 116ZM73 119H88M61 68L74 71M88 71L101 68',
     },
-    { d: 'M66 112 C63 128 59 144 56 160 C54 172 53 186 53 198' },
-    { d: 'M101 110 C106 126 111 144 114 160 C116 172 117 186 117 198' },
     {
-      d: 'M73.5 110.8 L75.5 116 L80.7 118 L75.5 120 L73.5 125.2 L71.5 120 L66.3 118 L71.5 116 Z M84.5 123.3 L86.5 128.5 L91.7 130.5 L86.5 132.5 L84.5 137.7 L82.5 132.5 L77.3 130.5 L82.5 128.5 Z M95.5 135.8 L97.5 141 L102.7 143 L97.5 145 L95.5 150.2 L93.5 145 L88.3 143 L93.5 141 Z',
+      d: 'M44 75H75V92H46ZM85 75H116L114 92H85ZM75 81H85M53 80L60 87M61 80L67 86M94 79L101 87M102 80L108 86',
       role: 'accent',
     },
     {
-      d: 'M57.8 156 l4.4 -4 l4.4 4 l4.4 -4 l4.4 4 l4.4 -4 l4.4 4 l4.4 -4 l4.4 4 l4.4 -4 M56 164 l4.4 -4 l4.4 4 l4.4 -4 l4.4 4 l4.4 -4 l4.4 4 l4.4 -4 l4.4 4 l4.4 -4 l4.4 4',
+      d: 'M66 54Q80 51 95 54M65 61Q80 58 96 61M68 130L79 154M92 129L86 144M50 142L69 173M109 142L92 172',
+      role: 'soft',
     },
-    {
-      d: 'M97 124 l6 -4 M103 140 l5.5 -4 M104.5 152 l6 -4 M107 166 l6 -4 M108.5 180 l6 -4',
-      role: 'ambient',
-    },
+    shadow(80, 188, 46),
   ],
 
   // Only the captive in shadow behind the bars (936). His hat and sword wait until 948.
@@ -1166,29 +1160,23 @@ export const wanoArt = {
     shadow(80, 188, 47),
   ],
 
-  // Her big long-handled fan, the paper on its ribs left blank, and the
-  // flying squirrel's tail curling up behind it: both are hers from 985.
+  // The single eye on the paper mask at Onigashima (985).
   'bao-huang': [
     {
-      d: 'M70 184 C44 186 22 172 18 150 q-8 -6 -2 -14 q-6 -8 0 -15 q-2 -10 6 -15 q2 -9 12 -10 q6 -7 16 -3 q10 -2 14 8 C68 110 60 118 52 114',
-    },
-    { d: 'M70 184 C54 178 42 162 42 144 C42 128 46 118 52 114', role: 'soft' },
-    {
-      d: 'M26 160 l6 -4 M24 140 l6 -2 M28 120 l5 0 M38 104 l3 3',
-      role: 'soft',
+      d: 'M36 62Q5 48 17 10Q23 39 52 44M124 62Q155 48 143 10Q137 39 108 44M19 112L23 84Q30 29 81 36Q135 31 139 93L144 118L129 109L131 129L109 123M51 123L29 129L32 108ZM56 126L24 147L12 173M105 126L138 148L149 173M47 135L92 174M116 135L73 174',
     },
     {
-      d: 'M44 72 C40 34 70 14 100 18 C132 22 148 50 140 82 C132 110 106 122 82 116 C58 110 46 94 44 72 Z',
+      d: 'M42 54Q80 47 118 54L121 126H108V117H97V126H85V117H74V126H62V117H51V126H39Z',
+    },
+    {
+      d: 'M48 84Q79 49 112 84Q80 115 48 84ZM67 84a13 13 0 1 0 26 0a13 13 0 1 0 -26 0M77 84a3 5 0 1 0 6 0a3 5 0 1 0 -6 0',
       role: 'accent',
     },
     {
-      d: 'M90 112 L52 74 M90 112 L60 40 M90 112 L82 22 M90 112 L108 22 M90 112 L132 42 M90 112 L140 74',
+      d: 'M27 86L31 74M127 71L133 96M44 150L60 163M123 150L103 166',
       role: 'soft',
     },
-    { d: 'M48 94 C60 112 80 120 100 118', role: 'ambient' },
-    { d: 'M86 114 L80 184 M94 114 L88 184 M80 184 H88' },
-    { d: 'M82 160 h7 M81 170 h7', role: 'soft' },
-    shadow(80, 190, 56),
+    shadow(80, 188, 46),
   ],
   // The golden crane she wears in her hair, large, in flight on the end of
   // its pin, no eye; the side-handled pot she brews the cure in stands
@@ -1276,29 +1264,23 @@ export const wanoArt = {
     shadow(84, 172, 72),
   ],
 
-  // A food cart built like a ship on two wheels, a sail on its mast and
-  // produce heaped on deck.
+  // The goggles between the horse ears at Bakura (904).
   'speed': [
-    { d: 'M24 122 H136 L124 148 H36 Z' },
-    { d: circle(52, 156, 12) },
-    { d: circle(108, 156, 12) },
     {
-      d: dots([
-        [52, 156],
-        [108, 156],
-      ]),
+      d: 'M39 60Q6 35 25 9Q47 27 52 44Q80 23 109 43Q116 18 137 9Q152 46 122 60L132 113L118 103L120 128L100 120M42 61L26 119L45 107L41 131L61 119M42 80Q42 121 80 137Q118 121 118 80L102 86L80 72L59 86ZM64 128L14 149L30 154L20 174M97 128L144 149L130 154L141 174',
     },
-    { d: 'M80 122 V36' },
     {
-      d: 'M56 44 H104 C100 62 100 80 104 98 H56 C60 80 60 62 56 44 Z',
+      d: 'M46 91Q60 83 69 94M92 94Q104 83 114 91M74 98L80 101L86 98M54 102Q80 115 106 102Q80 148 54 102ZM63 114Q81 123 97 114M74 109V119M86 109V119',
+    },
+    {
+      d: 'M32 52L54 43L74 52V70L50 76L36 66ZM86 52L106 43L128 52L124 66L110 76L86 70ZM74 59H86M128 35a6 6 0 1 0 12 0a6 6 0 1 0 -12 0',
       role: 'accent',
     },
-    { d: circle(46, 114, 8), role: 'soft' },
-    { d: circle(64, 112, 9), role: 'soft' },
-    { d: circle(98, 112, 9), role: 'soft' },
-    { d: circle(116, 115, 7), role: 'soft' },
-    { d: 'M64 103 l-5 -9 M64 103 l5 -9', role: 'soft' },
-    shadow(80, 174, 58),
+    {
+      d: 'M23 23L32 40M46 60L54 54M95 62L104 54M61 139L82 171L100 139M129 78L126 92',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // The shogun's castle on the large plant at the centre of the capital,
@@ -1401,41 +1383,23 @@ export const wanoArt = {
     shadow(80, 188, 60),
   ],
 
-  // His great belt, still buckled, standing in a hoop as wide as he is, the
-  // inside of the far side hatched, the large round buckle at the front, and
-  // the trunk of the elephant on his chest hanging down over the buckle in
-  // his colour, its wrinkles across it, with no head and no eye. Belt,
-  // buckle and elephant are his from his first scene (929, ch. 934 p. 13;
-  // his record opens later, at 930/935); how far the trunk reaches is not
-  // checked against a frame.
+  // The horned warden with upturned tusks at Udon (930).
   'babanuki': [
     {
-      d: 'M18 118 C18 108.7 40.4 103.3 66.2 101.9 M89.7 101.7 C117.2 102.7 142 108.2 142 118',
-      role: 'soft',
+      d: 'M33 66Q2 50 11 9Q26 39 49 39Q80 17 112 39Q137 39 149 9Q158 49 127 66L143 140L125 129L132 159L111 151L105 171L91 163L81 179L68 163L56 171L48 151L27 159L34 129L16 140ZM35 71Q48 62 63 45L105 49L125 70L116 107L97 131L64 131L41 105Z',
     },
     {
-      d: 'M32 110 l6 8 M48 106 l6 8 M104 106 l6 8 M120 110 l6 8',
-      role: 'ambient',
+      d: 'M46 69L69 76Q50 84 46 69ZM91 76L115 69Q110 84 91 76ZM72 77L64 92L79 96L96 92L89 77M60 113Q81 103 101 113M70 121H90',
     },
     {
-      d: 'M142 118 C142 127.6 118.5 133 92 134.2 M68 134.2 C41.5 133 18 127.6 18 118 V138 C18 148.2 40.4 154.1 66.2 155.6 M111.2 153.8 C128.9 151.1 142 145.8 142 138 V118',
-    },
-    {
-      d: 'M22 128 C25.3 133.7 43.8 137.1 65.2 138.1 M94.8 138.1 C116.2 137.1 134.7 133.7 138 128',
-      role: 'soft',
-    },
-    {
-      d: 'M87.8 132 A16 16 0 0 1 94.5 152.8 M77.5 161.8 A16 16 0 0 1 68.9 134.5',
-    },
-    {
-      d: 'M58 10 C60 50 68 92 70 128 C71 146 74 160 84 166 C96 172 108 164 110 152 L106 150 M100 10 C96 50 88 90 86 126 C86 140 88 150 94 154 C100 158 104 156 106 150',
+      d: 'M55 118Q39 105 43 84L64 111ZM105 118Q121 105 117 84L96 111ZM54 58L71 67M90 67L109 58',
       role: 'accent',
     },
     {
-      d: 'M60 40 Q79 45 97.5 40 M64.5 72 Q79 77 92.5 72 M68.6 104 Q78.5 108 88 104',
+      d: 'M41 125L36 141M119 125L125 139M60 135L66 153M96 133L94 150M72 139L81 166',
       role: 'soft',
     },
-    shadow(80, 182, 64),
+    shadow(80, 188, 46),
   ],
   // His bull-horned headpiece in 3/4, the near horn swept forward and the
   // far one partly behind it, its inside hatched; his long katana lies
@@ -2491,7 +2455,7 @@ export const wanoRedrawn: Redrawings = {
       ],
     },
   ],
-  // The fox he was all along, Onimaru, standing on the same bridge: he
+  // The fox he was all along, Onimaru, standing on the bridge: he
   // turns back into it at 954 (ch. 953). The naginata and the swords are
   // gone with the monk.
   'gyukimaru': [
@@ -2499,9 +2463,12 @@ export const wanoRedrawn: Redrawings = {
       episode: 954,
       chapter: 953,
       value: [
-        ...wanoArt.gyukimaru.slice(0, 4),
+        { d: 'M8 148 C40 106 120 106 152 148' },
+        { d: 'M8 158 C40 118 120 118 152 158' },
+        { d: 'M22 118 C52 96 108 96 138 118' },
+        { d: 'M30 130 V116 M56 114 V100 M104 114 V100 M130 130 V116' },
         ...moved(ONIMARU, 'translate(16 -16) scale(0.78)'),
-        ...wanoArt.gyukimaru.slice(8, 9),
+        { d: 'M4 190 H156', role: 'ambient' },
       ],
     },
   ],

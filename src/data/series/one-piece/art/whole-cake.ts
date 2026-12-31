@@ -5,15 +5,7 @@ import {
   softened,
   type Stroke,
 } from '~/data/art/stroke'
-import {
-  circle,
-  dots,
-  ellipse,
-  polygon,
-  SEA,
-  shadow,
-  wave,
-} from '~/lib/svg/primitives'
+import { circle, dots, ellipse, SEA, shadow, wave } from '~/lib/svg/primitives'
 
 import { KOZUKI_CREST } from './dressrosa'
 import { WORLD_GOVERNMENT_EMBLEM } from './summit-war'
@@ -51,9 +43,6 @@ const PRETZEL_TILT = 'rotate(51.2 118 142)'
 
 /** The tilt of Randolph's spear, drawn level with a blade at each end. */
 const RANDOLPH_SPEAR_TILT = 'rotate(-20 80 142)'
-
-/** The tilt of Flampe's blowgun, drawn level with its muzzle to the right. */
-const FLAMPE_BLOWGUN_TILT = 'rotate(-28 70 150)'
 
 /** The tilt of Mjosgard's club, drawn level with its head to the right. */
 const MJOSGARD_CLUB_TILT = 'rotate(-12 80 150)'
@@ -526,67 +515,42 @@ const NEKOMAMUSHI_HEAD_SMALL = moved(
 
 /** The drawings of the records filed in the whole cake stretch of the route. */
 export const wholeCakeArt = {
-  // The yellow checked kerchief she wears over her braids as a child, off
-  // her head and laid flat, the band still knotted. She wears it as she
-  // runs through the village with little Linlin at 836.
+  // The girl’s checked kerchief over twin braids on Elbaph (836).
   'gerd': [
     {
-      d: 'M18 100 C40 104 120 104 142 100 C130 120 100 150 80 170 C60 150 30 120 18 100 Z',
+      d: 'M34 77Q24 129 79 132Q136 128 126 78L109 72L115 89L86 64L78 79L62 68L46 83L49 67ZM33 98L21 111L29 122L16 134L28 144L21 161L42 154L37 143L47 131L38 119L43 113M127 98L139 111L131 122L144 134L132 144L139 161L118 154L123 143L113 131L122 119L117 113M48 173L54 146L69 132M112 173L106 146L91 132',
     },
-    { d: 'M18 100 C36 86 64 84 74 88 M142 100 C124 86 96 84 86 88' },
     {
-      d: 'M24 98 C46 96 64 94 74 94 M136 98 C114 96 96 94 86 94',
-      role: 'soft',
+      d: 'M48 95a8 9 0 1 0 16 0a8 9 0 1 0 -16 0M96 95a8 9 0 1 0 16 0a8 9 0 1 0 -16 0M57 92V97M103 92V97M66 111Q80 116 94 111Q80 133 66 111Z',
     },
-    { d: 'M30 114 H130 M44 128 H116 M58 142 H102 M70 156 H90', role: 'soft' },
     {
-      d: 'M48 104 V134 M64 104 V152 M80 104 V168 M96 104 V152 M112 104 V134',
-      role: 'soft',
-    },
-    { d: 'M110 120 l10 -6 M104 136 l10 -6 M94 152 l8 -5', role: 'ambient' },
-    {
-      d: 'M72 90 C72 82 88 82 88 90 C88 98 72 98 72 90 Z M74 84 L60 70 L68 66 Z M86 84 L98 68 L92 64 Z',
+      d: 'M23 78Q20 18 80 18Q140 18 137 78Q80 42 23 78ZM29 50Q79 27 131 50M56 23L49 64M80 18V59M104 23L111 64',
       role: 'accent',
     },
-    shadow(80, 184, 60),
+    {
+      d: 'M25 115L39 120M135 115L121 120M64 138Q80 158 96 138M49 111L56 109M111 111L104 109',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // His Viking helmet with its two curved horns, set down beside the dark
-  // feather coat he wears, as the old captain comes for the orphans at 836.
+  // The curved helmet horns and mountain of beard on Elbaph (836).
   'jarul': [
     {
-      d: 'M9 162.6 C10.1 140.2 26.9 127.4 47.1 127.4 C67.3 127.4 84.1 140.2 85.2 162.6 L79.6 156.2 L75.1 165.8 L69.5 157.8 L63.9 167.4 L58.3 159.4 L52.7 169 L47.1 161 L41.5 169 L35.9 159.4 L30.3 167.4 L24.7 157.8 L19.1 165.8 L14.6 156.2 Z',
+      d: 'M37 73Q38 25 80 24Q123 25 123 73M38 76L34 97L13 125L26 122L9 163L36 152L31 170L56 163L80 180L105 163L130 170L124 151L151 163L133 122L147 126L124 96L122 76M48 101Q54 88 71 92L79 98L89 92Q109 88 115 102L127 108Q100 119 80 104Q59 119 33 108Z',
     },
     {
-      d: 'M15.7 151.4 l5.6 -8 M22.5 154.6 l6.7 -11.2 M29.2 156.2 l5.6 -9.6 M58.3 153 l6.7 -11.2 M66.1 154.6 l6.7 -9.6 M72.9 153 l5.6 -8',
-      role: 'ambient',
-    },
-    { d: 'M19.1 145 C35.9 135.4 58.3 135.4 75.1 145', role: 'soft' },
-    {
-      d: 'M88.2 162 C86.8 136.8 96.6 125.6 112 125.6 C127.4 125.6 137.2 136.8 135.8 162',
+      d: 'M48 73L68 78L57 81ZM92 78L112 73L103 81ZM76 73L66 87Q80 98 94 87L85 73M66 117L80 112L94 117M55 114L42 139M69 119L56 150M90 119L102 150M105 114L118 139',
     },
     {
-      d: 'M88.2 162 C98 167.6 126 167.6 135.8 162 M88.2 156.4 C98 162 126 162 135.8 156.4',
-      role: 'soft',
-    },
-    { d: 'M112 125.6 V157.8', role: 'soft' },
-    {
-      d: 'M126 132.6 l5.6 -2.8 M128.8 141 l5.6 -2.8 M130.2 149.4 l4.9 -2.1',
-      role: 'ambient',
-    },
-    {
-      d: 'M89.6 145.2 C77 145.2 67.2 135.4 68.6 115.8 C70 107.4 75.6 101.8 81.2 99 C77 110.2 78.4 122.8 91 136.8',
+      d: 'M39 69C9 65 1 22 25 9Q13 35 43 44M121 69C151 65 159 22 135 9Q147 35 117 44M32 58Q80 49 128 58V70Q80 63 32 70ZM73 25L72 54M87 25L88 54',
       role: 'accent',
     },
     {
-      d: 'M134.4 143.8 C145.6 142.4 152.6 132.6 151.2 114.4 C150.5 107.4 147 103.2 142.8 100.4 C145.6 111.6 142.8 124.2 133 135.4',
-      role: 'accent',
-    },
-    {
-      d: 'M72.8 127 l5.6 -1.4 M71.4 117.2 l5.6 0 M147 124.2 l-4.9 -1.4 M147.7 115.8 l-4.9 0',
+      d: 'M43 62H48M63 60H66M94 60H97M112 62H117M79 125V161M96 151L102 157',
       role: 'soft',
     },
-    shadow(80, 180, 66),
+    shadow(80, 188, 46),
   ],
 
   // Zunesha side on, wading through the sea with its trunk raised and its
@@ -1316,27 +1280,23 @@ export const wholeCakeArt = {
     shadow(80, 188, 46),
   ],
 
-  // The gold crown he wears as king of Goa, in three quarters: tall points
-  // with a diamond set in each, the far points showing between them and the
-  // band's turning side hatched. He wears it on the way to the Reverie at 883.
+  // The crowned bowl cut above a ruff on the way to the Reverie (883).
   'sterry': [
-    { d: 'M28 128 V142 A52 12 0 0 0 132 142 V128' },
-    { d: 'M28 128 A52 12 0 0 1 132 128', role: 'soft' },
-    { d: 'M28 128 A52 12 0 0 0 132 128' },
     {
-      d: 'M32 133 V72 L38 80 L44 70 L50 80 L56 72 V139 M66 140 V58 L72 66 L80 54 L88 66 L94 58 V140 M104 139 V72 L110 80 L116 70 L122 80 L128 72 V133',
+      d: 'M28 93Q19 37 80 37Q140 37 132 93L118 86L115 71Q80 77 45 71L42 86ZM40 87Q42 132 80 134Q118 132 120 86M40 95L12 87L29 132L10 143L45 148L32 167L60 158L79 177L98 158L128 167L115 148L150 143L131 132L148 87L120 95',
+    },
+    {
+      d: 'M49 85L68 88Q58 98 49 85ZM92 88L112 85Q101 98 92 88ZM71 99L88 99M52 105Q81 116 108 105Q79 141 52 105ZM61 114Q80 122 99 114M47 103L51 100M113 103L109 100',
+    },
+    {
+      d: 'M45 52L35 13L62 30L80 8L98 30L125 13L115 52Q80 42 45 52ZM74 33L80 24L86 33L80 41ZM53 37L58 42M107 37L102 42',
       role: 'accent',
     },
     {
-      d: 'M58 116 V88 L62 92 L66 86 V117 M94 117 V86 L98 92 L102 88 V116',
+      d: 'M51 58L48 67M64 54L62 67M95 54L97 67M107 58L110 67M50 135L66 154L80 142L93 154L110 135',
       role: 'soft',
     },
-    {
-      d: `${polygon(44, 104, 6, 4)} ${polygon(80, 94, 7, 4)} ${polygon(116, 104, 6, 4)}`,
-      role: 'soft',
-    },
-    { d: 'M112 148 l8 -6 M122 144 l6 -5', role: 'ambient' },
-    shadow(80, 168, 56),
+    shadow(80, 188, 46),
   ],
 
   // Im on the throne. Only the four long points and the trailing silhouette are visible.
@@ -1672,40 +1632,23 @@ export const wholeCakeArt = {
     shadow(76, 124, 58),
   ],
 
-  // Her silent blowgun in three quarters, slung on its strap, its underside
-  // hatched, with a numbing needle in flight from the muzzle as the accent.
-  // She fires it at Luffy at 867. No gum: that is only in her Vivre Card.
+  // Square bangs and a flower holding the ponytail in the mirror world (867).
   'charlotte-flampe': [
-    { d: 'M12 145 H128 M12 155 H128', transform: FLAMPE_BLOWGUN_TILT },
-    { d: 'M12 145 L4 141 V159 L12 155', transform: FLAMPE_BLOWGUN_TILT },
-    { d: ellipse(128, 150, 3, 5), transform: FLAMPE_BLOWGUN_TILT },
     {
-      d: 'M32 144 h7 v12 h-7 Z M98 144 h7 v12 h-7 Z',
-      role: 'soft',
-      transform: FLAMPE_BLOWGUN_TILT,
+      d: 'M28 95Q25 37 74 34Q125 35 121 93L107 82V68L90 67V80H54V67L45 68L44 83ZM37 91Q45 125 76 129Q109 126 116 91M104 27Q146 0 145 65Q145 103 129 111Q123 131 149 113Q150 139 126 135Q112 130 116 113M53 121L40 134L52 147L42 157L62 162L75 176L90 162L110 158L99 146L110 133L98 121',
     },
     {
-      d: 'M44 155 l4 -6 M58 155 l4 -6 M72 155 l4 -6 M86 155 l4 -6 M114 155 l4 -6',
-      role: 'ambient',
-      transform: FLAMPE_BLOWGUN_TILT,
+      d: 'M46 91Q57 81 68 90Q55 104 46 91ZM84 90Q95 81 106 91Q96 105 84 90ZM57 88V94M95 88V94M67 111Q79 116 97 103M54 132L61 145L75 139L87 145L98 131',
     },
     {
-      d: 'M42 156 C48 170 88 170 94 156',
-      role: 'soft',
-      transform: FLAMPE_BLOWGUN_TILT,
-    },
-    {
-      d: 'M150 150 H172 L166 147 M150 150 l-6 -4 M150 150 l-6 4 M155 150 l-6 -4 M155 150 l-6 4',
+      d: 'M81 26C65 17 81 2 92 17C95 0 115 10 104 25C122 23 119 42 103 36C100 49 83 48 88 34Q68 41 74 27ZM89 25a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M40 134Q15 135 9 170M110 133Q135 136 144 170',
       role: 'accent',
-      transform: FLAMPE_BLOWGUN_TILT,
     },
     {
-      d: 'M134 144 h8 M134 156 h8 M136 150 h6',
+      d: 'M38 60L51 49M60 66V75M77 62V74M21 157a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M118 157a6 6 0 1 0 12 0a6 6 0 1 0 -12 0',
       role: 'soft',
-      dashed: true,
-      transform: FLAMPE_BLOWGUN_TILT,
     },
-    shadow(70, 186, 56),
+    shadow(80, 188, 46),
   ],
 
   // A sheer wall rising out of the sea through the clouds, a palace of domes and spires along its top.
@@ -2575,7 +2518,7 @@ export const wholeCakeRedrawn: Redrawings = {
     { episode: 1151, chapter: 1119, value: KATAKURI_DUEL },
   ],
 
-  // The same helmet set down beside the feather coat, a sword run down
+  // His helmet set down beside the feather coat, a sword run down
   // through the top of it: the wrapped grip and the round, holed pommel
   // stick out to the left. He meets the crew with it there at 1165
   // (ch. 1135).
@@ -2584,7 +2527,39 @@ export const wholeCakeRedrawn: Redrawings = {
       episode: 1165,
       chapter: 1135,
       value: [
-        ...wholeCakeArt.jarul,
+        {
+          d: 'M9 162.6 C10.1 140.2 26.9 127.4 47.1 127.4 C67.3 127.4 84.1 140.2 85.2 162.6 L79.6 156.2 L75.1 165.8 L69.5 157.8 L63.9 167.4 L58.3 159.4 L52.7 169 L47.1 161 L41.5 169 L35.9 159.4 L30.3 167.4 L24.7 157.8 L19.1 165.8 L14.6 156.2 Z',
+        },
+        {
+          d: 'M15.7 151.4 l5.6 -8 M22.5 154.6 l6.7 -11.2 M29.2 156.2 l5.6 -9.6 M58.3 153 l6.7 -11.2 M66.1 154.6 l6.7 -9.6 M72.9 153 l5.6 -8',
+          role: 'ambient',
+        },
+        { d: 'M19.1 145 C35.9 135.4 58.3 135.4 75.1 145', role: 'soft' },
+        {
+          d: 'M88.2 162 C86.8 136.8 96.6 125.6 112 125.6 C127.4 125.6 137.2 136.8 135.8 162',
+        },
+        {
+          d: 'M88.2 162 C98 167.6 126 167.6 135.8 162 M88.2 156.4 C98 162 126 162 135.8 156.4',
+          role: 'soft',
+        },
+        { d: 'M112 125.6 V157.8', role: 'soft' },
+        {
+          d: 'M126 132.6 l5.6 -2.8 M128.8 141 l5.6 -2.8 M130.2 149.4 l4.9 -2.1',
+          role: 'ambient',
+        },
+        {
+          d: 'M89.6 145.2 C77 145.2 67.2 135.4 68.6 115.8 C70 107.4 75.6 101.8 81.2 99 C77 110.2 78.4 122.8 91 136.8',
+          role: 'accent',
+        },
+        {
+          d: 'M134.4 143.8 C145.6 142.4 152.6 132.6 151.2 114.4 C150.5 107.4 147 103.2 142.8 100.4 C145.6 111.6 142.8 124.2 133 135.4',
+          role: 'accent',
+        },
+        {
+          d: 'M72.8 127 l5.6 -1.4 M71.4 117.2 l5.6 0 M147 124.2 l-4.9 -1.4 M147.7 115.8 l-4.9 0',
+          role: 'soft',
+        },
+        shadow(80, 180, 66),
         {
           d: 'M92.4 110.4 L103.4 129.5 M97.6 107.4 L108.6 126.5 M90 108.3 L74.5 81.5 M97 104.3 L81.5 77.5',
         },

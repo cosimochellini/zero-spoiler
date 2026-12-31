@@ -28,8 +28,6 @@ const ZEO_PILL = 'rotate(-12 102 33)'
 const ALADINE_SLANT = 'rotate(14 80 120)'
 /** The slant Bobbin's sword lies at. */
 const BOBBIN_SLANT = 'rotate(40 80 110)'
-/** Wadatsumi's hand, drawn fingers up, laid down flat with the fingers right. */
-const WADATSUMI_HAND = 'translate(-6 4) rotate(66 80 120)'
 
 /**
  * One of Ryuboshi's rapiers, upright in its plain sheath with the hilt at the
@@ -341,26 +339,23 @@ export const fishManIslandArt = {
     shadow(80, 186, 76),
   ],
 
-  // Her crystal ball in her colour, the far side of the glass hatched and a
-  // highlight on the near side, the long thin pipe she smokes lying in front
-  // of it, and a shark's tail behind with its crescent fin, the dark top
-  // hatched. Luffy and Usopp find the ball in her café at 529. It is
-  // broken by 573, in `fishManIslandRedrawn`.
+  // One eye under the fringe at the café (529).
   'shyarly': [
-    { d: circle(62, 112, 36), role: 'accent' },
-    { d: 'M38 98 C42 86 52 80 62 78', role: 'soft' },
-    { d: 'M76 140 l6 -6 M66 145 l9 -8 M84 128 l4 -5', role: 'ambient' },
-    { d: 'M36 136 C46 152 78 152 88 136', role: 'soft' },
-    { d: 'M94 152 C108 146 122 142 134 140 M96 162 C110 160 124 156 134 150' },
     {
-      d: 'M134 140 C140 128 148 116 158 108 C156 124 150 136 144 145 C150 154 156 166 158 182 C148 174 140 162 134 150',
+      d: 'M34 134Q11 105 24 61C31 12 102 4 128 46Q148 74 129 130L111 114L117 76Q96 69 94 43Q78 105 34 134ZM51 118L80 137L106 120L116 98M64 128L57 146L31 164L19 142L12 174M97 126L104 146L132 164L142 142L151 174M59 145L81 171L103 145',
     },
-    { d: 'M136 142 l6 -3 M134 152 l7 -3', role: 'ambient' },
-    { d: 'M110 150 C114 142 120 136 126 134', role: 'soft' },
-    { d: 'M14 186 L92 174 M14 190 L92 178' },
-    { d: 'M8 182 h8 v10 c0 4 -8 4 -8 0 Z' },
-    { d: 'M92 172 l4 1 v6 l-4 -1', role: 'soft' },
-    shadow(62, 154, 30),
+    {
+      d: 'M87 82L112 77Q97 96 87 82ZM99 81V85M84 95L79 103L86 103M65 112L76 109L81 111L88 109L97 113Q81 127 65 112ZM70 114H92',
+    },
+    {
+      d: 'M66 114L18 95L15 100L63 118ZM8 92H20L17 106H10ZM90 75L107 68',
+      role: 'accent',
+    },
+    {
+      d: 'M40 96Q64 73 74 44M39 54Q48 34 67 31M112 42Q132 60 128 80M35 165L48 173',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Fedora and jagged moustache on the wanted poster (529), before the axe at 532.
@@ -827,41 +822,23 @@ export const fishManIslandArt = {
     },
     shadow(80, 192, 40),
   ],
-  // His enormous hand laid flat on the seabed, the webbing between the
-  // fingers in his colour and the edge that turns away hatched, with a ship
-  // in its coating bubble no bigger than a fingertip beside it. He knocks
-  // the anglerfish off the Sunny with that hand at 525.
+  // The broad, gap-toothed smile in the deep sea (526).
   'wadatsumi': [
     {
-      d: 'M56 200 C56 182 52 170 46 162 C36 150 26 140 20 130 C16 122 24 116 30 122 C36 128 42 134 48 136 C46 116 44 96 42 70 C42 60 54 58 56 68 L62 104 C62 84 64 60 66 46 C68 36 80 36 80 46 L80 102 C82 82 86 62 90 52 C94 42 106 46 104 56 L98 106 C102 94 108 84 114 78 C120 72 130 78 126 86 C118 100 112 116 110 136 C108 156 104 176 104 200',
-      transform: WADATSUMI_HAND,
+      d: 'M22 73Q25 38 63 29L80 7L97 30Q135 38 140 74L151 68L145 96L154 106L144 119L150 146L133 143L125 165L104 159L81 176L56 159L33 165L28 144L10 149L16 116L6 108L16 95L8 68ZM21 100Q20 47 81 45Q141 45 139 100Q139 152 81 154Q21 152 21 100Z',
     },
     {
-      d: 'M48 136 C50 124 52 112 52 102 C56 100 60 102 62 104 C64 96 70 90 80 92 C82 94 82 98 80 102 C82 96 88 92 96 94 C98 98 98 102 98 106 C102 100 106 98 110 98 C112 102 112 108 110 116',
+      d: 'M45 76a7 8 0 1 0 14 0a7 8 0 1 0 -14 0M101 76a7 8 0 1 0 14 0a7 8 0 1 0 -14 0M53 75V78M107 75V78M71 83Q79 76 89 83M60 137L63 141M70 140L71 146M81 140V146M91 140L89 146M102 137L99 142',
+    },
+    {
+      d: 'M30 90Q81 103 130 90Q122 136 81 132Q38 136 30 90ZM44 94Q44 116 59 96M72 97Q80 123 88 97M103 96Q118 116 118 93M57 128Q62 111 71 132M89 132Q96 111 104 128',
       role: 'accent',
-      transform: WADATSUMI_HAND,
     },
     {
-      d: 'M58 150 C68 146 88 146 98 152 M64 170 C72 166 86 166 94 170',
-      role: 'soft',
-      transform: WADATSUMI_HAND,
-    },
-    {
-      d: 'M47 76 h6 M68 52 h8 M93 58 h7 M115 84 l6 3',
-      role: 'soft',
-      transform: WADATSUMI_HAND,
-    },
-    {
-      d: 'M100 140 l6 -2 M100 156 l6 -2 M100 172 l6 -2 M102 124 l6 -2',
-      role: 'ambient',
-      transform: WADATSUMI_HAND,
-    },
-    { d: circle(136, 72, 14), role: 'ambient', dashed: true },
-    {
-      d: 'M126 76 H146 L142 81 H130 Z M136 76 V62 M136 64 L143 73 H136',
+      d: 'M38 69L48 61M112 61L122 69M22 120L21 130M137 119L140 130M73 33L80 22',
       role: 'soft',
     },
-    { d: 'M-4 178 C40 170 120 172 164 180', role: 'ambient', dashed: true },
+    shadow(80, 188, 46),
   ],
 
   // The island in its double-layered bubble, two outlines one inside the
@@ -1019,7 +996,14 @@ export const fishManIslandArt = {
 
 /** Shyarly's shark tail behind, drawn a little smaller to make room. */
 const SHYARLY_TAIL = moved(
-  fishManIslandArt.shyarly.slice(4, 8),
+  [
+    { d: 'M94 152 C108 146 122 142 134 140 M96 162 C110 160 124 156 134 150' },
+    {
+      d: 'M134 140 C140 128 148 116 158 108 C156 124 150 136 144 145 C150 154 156 166 158 182 C148 174 140 162 134 150',
+    },
+    { d: 'M136 142 l6 -3 M134 152 l7 -3', role: 'ambient' },
+    { d: 'M110 150 C114 142 120 136 126 134', role: 'soft' },
+  ],
   'translate(158 182) scale(0.85) translate(-158 -182)',
 )
 
@@ -1116,7 +1100,9 @@ export const fishManIslandRedrawn: Redrawings = {
         },
         { d: 'M6 158 H104', role: 'ambient', dashed: true },
         ...SHYARLY_TAIL,
-        ...fishManIslandArt.shyarly.slice(8, 11),
+        { d: 'M14 186 L92 174 M14 190 L92 178' },
+        { d: 'M8 182 h8 v10 c0 4 -8 4 -8 0 Z' },
+        { d: 'M92 172 l4 1 v6 l-4 -1', role: 'soft' },
       ],
     },
   ],
