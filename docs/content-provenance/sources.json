@@ -29082,16 +29082,6 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049196",
       "contentSha256": "16c5fad98c4ca3057fa98e330cf62ef68fa4891b0fa638ebf15215969cb4e2c4"
     },
-    "hp-en-James_Potter_(I)-2048818.json": {
-      "locale": "en",
-      "title": "James Potter (I)",
-      "revision": 2048818,
-      "revisionDate": "2026-12-29T23:04:10Z",
-      "url": "https://harrypotter.fandom.com/wiki/James_Potter_%28I%29",
-      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048818",
-      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048818",
-      "contentSha256": "a3d9b0684c13027c78f8b3da83e198a9fcfab77dbd4bc5cd4a3c6fe2503e3e02"
-    },
     "hp-en-Justin_Finch-Fletchley-2048893.json": {
       "locale": "en",
       "title": "Justin Finch-Fletchley",
@@ -29161,16 +29151,6 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048888",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048888",
       "contentSha256": "d7a62f963f1fe48668f1e2ac1aee5825dd26b454fc0cefb3a03a1978492f1c41"
-    },
-    "hp-en-Lily_Potter_(I)-2048866.json": {
-      "locale": "en",
-      "title": "Lily Potter (I)",
-      "revision": 2048866,
-      "revisionDate": "2026-12-29T23:11:10Z",
-      "url": "https://harrypotter.fandom.com/wiki/Lily_Potter_%28I%29",
-      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048866",
-      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048866",
-      "contentSha256": "be83f1263152baba3c54288eaee5cb2e7ca823edb2ce1424b39ce2af087475fc"
     },
     "hp-en-Lucius_Malfoy-2048847.json": {
       "locale": "en",
