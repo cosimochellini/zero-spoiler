@@ -39652,7 +39652,7 @@ const kingsLanding7 = {
     type: { en: 'Queen', it: 'Regina' },
     summary: {
       en: 'His twin, the queen. Jaime told her they could not beat Daenerys, and that Olenna had poisoned Joffrey; she would fight on. After his meeting with Tyrion, Cersei told him she was carrying his child and would name him as the father. Embracing him, she warned him never to betray her again.',
-      it: 'La gemella, la regina. Jaime le ha detto che non potevano battere Daenerys, e che Joffrey era stato avvelenato da Olenna; lei avrebbe combattuto comunque. Dopo l’incontro di Jaime con Tyrion, Cersei ha detto al fratello di aspettare un figlio da lui e che lo avrebbe indicato come padre. Abbracciandolo, lo ha avvertito di non tradirla mai più.',
+      it: 'La gemella, la regina. Jaime le ha detto che non potevano battere Daenerys, e che Joffrey era stato avvelenato da Olenna; lei avrebbe combattuto comunque. Dopo l’incontro di Jaime con Tyrion, Cersei ha detto al gemello di aspettare un figlio da lui e che lo avrebbe indicato come padre. Abbracciandolo, lo ha avvertito di non tradirla mai più.',
     },
   },
   jaiBronn65: {
