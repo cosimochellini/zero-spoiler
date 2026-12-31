@@ -1655,4 +1655,81 @@ export const northRedrawn: Redrawings = {
       ],
     },
   ],
+  'night-king': [
+    // The falx broken off short below its guard, three crystal shards fallen
+    // on the snow beneath it, their broken edges in the accent: Arya drives
+    // her Valyrian steel dagger into him in Winterfell's godswood and he
+    // shatters into shards of ice, in "The Long Night" (episode 70). The
+    // stub and the shards are drawn by eye; no frame viewed. The show's
+    // alone; chapter 344 only orders it.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...CRYSTAL_FALX.slice(0, 4),
+        { d: 'M47 74 L30 88 L44 96 L65 70' },
+        { d: 'M65 70 L74 84 L44 96' },
+        { d: 'M60 146 L74 128 L86 148 Z M74 128 L76 146' },
+        { d: 'M96 150 L114 136 L120 154 Z' },
+        { d: 'M30 152 L40 140 L50 152 Z' },
+        {
+          d: 'M81 66 L74 84 M114 136 L120 154 M74 128 L86 148',
+          role: 'accent',
+        },
+        {
+          d: 'M9 150 Q32 144 62 151 M132 151 l9 -9 M134 158 l17 -3',
+          role: 'ambient',
+        },
+        shadow(80, 162, 50),
+      ],
+    },
+  ],
+  'lyanna-mormont': [
+    // Her letter torn across, the lower half fallen apart from the upper,
+    // one line of writing left on each: a wight giant crushes her in
+    // Winterfell's courtyard as she drives dragonglass into its eye, in "The
+    // Long Night" (episode 70). The tear stands for her death; neither the
+    // letter nor a tear is in the scene. The tear's line is drawn by eye. The
+    // show's alone; chapter 344 only orders it.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        {
+          d: 'M40 80 L42 112 L60 108 L70 114 L84 104 L96 110 L126 102 L124 72',
+        },
+        ...SHORT_REPLY.slice(1, 3),
+        {
+          d: 'M48 124 L60 120 L70 126 L84 116 L96 122 L128 114 L134 146 L50 154 Z',
+        },
+        { d: 'M56 96 L112 91 M60 136 L100 132', role: 'accent' },
+        ...SHORT_REPLY.slice(5, 6),
+        shadow(86, 162, 56),
+      ],
+    },
+  ],
+  'ned-umber': [
+    // The same shield, its manacles and their ring gone, and in their place
+    // the Night King's spiral of six arms around a small ring: Edd, Tormund
+    // and Beric find his corpse pinned to a wall of Last Hearth's hall inside
+    // a spiral of severed limbs, the Night King's warning, in "Winterfell"
+    // (episode 68). The sword he swore on is gone with him. The spiral's arms
+    // are drawn by eye; no frame viewed. The accent stays the ring at the
+    // centre. The show's alone; chapter 344 only orders it.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...UMBER_OATH.slice(0, 4),
+        { d: circle(78, 74, 7), role: 'accent' },
+        {
+          d: 'M78 62 Q91 51.5 107 66.2 M88.4 68 Q104 74 99.2 95.2 M88.4 80 Q91 96.5 70.2 103 M78 86 Q65 96.5 49 81.8 M67.6 80 Q52 74 56.8 52.8 M67.6 68 Q65 51.5 85.8 45',
+        },
+        shadow(80, 152, 54),
+      ],
+    },
+  ],
 }

@@ -879,6 +879,11 @@ has no chronicles. The heading's drawing, snow over Winterfell, is in
 `art/seasons.ts` and stays out of the archive until the season files a record
 (#2632).
 
+Its sweep (#2633) adds season-8 steps, the show's alone, to 26 characters filed
+earlier, with drawing stages for the deaths of Ned Umber (68), Lyanna Mormont
+and the Night King (70). The inventory is
+`docs/content-provenance/game-of-thrones-season-8-earlier-records.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1470,11 +1475,11 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 7                                                                                       |
-| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 312 redrawings of 223 records |
+| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 315 redrawings of 226 records |
 | Chronicle stories      | 3092, for 339 characters                                                                |
-| Dated timelines        | 1749                                                                                    |
-| Affiliation steps      | 433                                                                                     |
-| Status steps           | 668                                                                                     |
+| Dated timelines        | 1752                                                                                    |
+| Affiliation steps      | 434                                                                                     |
+| Status steps           | 673                                                                                     |
 | Later visits to places | 53                                                                                      |
 
 ### `harry-potter`

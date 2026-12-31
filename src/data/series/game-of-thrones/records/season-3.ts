@@ -223,6 +223,18 @@ export const season3: ThronesSaga = {
             en: 'Commander of the Unsullied, on the council ruling Meereen',
           },
         },
+        // Stage 8 (#2633), the show's alone: after Daenerys's death he sails with
+        // the Unsullied for Naath, "The Iron Throne" (episode 73). Chapter 344
+        // only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Comandante degli Immacolati, salpato per Naath',
+            en: 'Commander of the Unsullied, sailed for Naath',
+          },
+        },
       ],
       log: {
         it: 'Quando Daenerys libera gli Immacolati, loro scelgono i propri ufficiali, e lui è tra questi. Gli schiavisti davano agli Immacolati nomi da schiavi; Daenerys li lascia scegliere, e lui tiene il nome che aveva il giorno in cui lei lo ha liberato.',
@@ -1164,6 +1176,41 @@ export const season3: ThronesSaga = {
           value: {
             it: 'Capo dei bruti, di nuovo sulla Barriera a Forte Orientale',
             en: 'Wildling chief, back on the Wall at Eastwatch',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he leads Eastwatch's survivors south
+        // to Last Hearth, "Winterfell" (episode 68), and on to Winterfell, "A
+        // Knight of the Seven Kingdoms" (episode 69). Chapter 344 only orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, sceso a sud con i superstiti di Forte Orientale',
+            en: 'Wildling chief, come south with Eastwatch’s survivors',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he leaves Winterfell to lead the free
+        // folk back north, "The Last of the Starks" (episode 71), and goes beyond
+        // the Wall with Jon, "The Iron Throne" (episode 73). Chapter 344 only
+        // orders both.
+        {
+          episode: 71,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, diretto con il popolo libero verso casa, oltre la Barriera',
+            en: 'Wildling chief, taking the free folk home beyond the Wall',
+          },
+        },
+        // Stage 8 (#2633), the show's alone, as above.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, andato oltre la Barriera con Jon Snow',
+            en: 'Wildling chief, gone beyond the Wall with Jon Snow',
           },
         },
       ],

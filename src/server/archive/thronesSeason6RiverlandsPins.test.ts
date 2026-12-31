@@ -107,7 +107,8 @@ const VISITS: {
 const ENDS: { books: CharacterStatus; id: string; show: CharacterStatus }[] = [
   { id: 'aeron-greyjoy', show: 'alive', books: 'alive' },
   { id: 'brynden-tully', show: 'deceased', books: 'alive' },
-  { id: 'edmure-tully', show: 'captured', books: 'captured' },
+  // #2633: free among the lords in the Dragonpit in "The Iron Throne" (73).
+  { id: 'edmure-tully', show: 'alive', books: 'captured' },
   // #2524: Jaime kills him in "The Bells" (episode 72).
   { id: 'euron-greyjoy', show: 'deceased', books: 'alive' },
   { id: 'lothar-frey', show: 'deceased', books: 'alive' },

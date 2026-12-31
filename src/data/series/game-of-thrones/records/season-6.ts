@@ -478,6 +478,10 @@ export const season6: ThronesSaga = {
       },
       status: [
         { episode: 57, chapter: 344, source: 'episode', value: 'alive' },
+        // Stage 8 (#2633), the show's alone: a wight giant crushes her as she
+        // stabs it in the eye, "The Long Night" (episode 70). Chapter 344 only
+        // orders it.
+        { episode: 70, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         {
@@ -629,6 +633,10 @@ export const season6: ThronesSaga = {
       },
       status: [
         { episode: 55, chapter: 344, source: 'episode', value: 'alive' },
+        // Stage 8 (#2633), the show's alone: Arya stabs him with her Valyrian
+        // steel dagger and he shatters, "The Long Night" (episode 70). Chapter
+        // 344 only orders it.
+        { episode: 70, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         {

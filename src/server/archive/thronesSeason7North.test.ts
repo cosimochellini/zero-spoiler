@@ -172,6 +172,11 @@ interface WhenOfResult {
   source: undefined | Unit
 }
 
+/** The steps of a timeline told by the stage's edge. */
+function byEdge(steps: undefined | WhenOfResult[]): undefined | WhenOfResult[] {
+  return steps?.filter(({ at }) => at <= EDGE)
+}
+
 /** When each step of a timeline is told. */
 function whenOf(
   timeline: undefined | WhenOfOptions[],
@@ -191,7 +196,8 @@ describe('the new records’ status', () => {
   })
 
   // Each record's status and affiliation open with it: one step each, at
-  // its gate, the show's alone.
+  // its gate, the show's alone, and none after it by the stage's edge. Ned
+  // Umber's death is season 8's (#2633).
   it.each(RECORDS)(
     'files $id’s status and affiliation at its gate',
     ({ id, episode }) => {
@@ -199,8 +205,8 @@ describe('the new records’ status', () => {
       const gate = { at: episode, chapter: ORDER, source: 'episode' }
 
       expect([
-        whenOf(dossier?.status),
-        whenOf(dossier?.affiliation),
+        byEdge(whenOf(dossier?.status)),
+        byEdge(whenOf(dossier?.affiliation)),
       ]).toStrictEqual([[gate], [gate]])
     },
   )
@@ -274,11 +280,13 @@ describe('the new records’ drawings', () => {
   })
 
   // None of them changes how they look by the stage's edge: Ned Umber's
-  // death is season 8's (#2562).
+  // death is season 8's (#2562, #2633).
   it.each(RECORDS)(
     'keeps $id’s first drawing to the stage’s edge',
     ({ id }) => {
-      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(
+        REDRAWINGS[id]?.filter(({ episode }) => episode <= EDGE) ?? [],
+      ).toStrictEqual([])
       expect(
         drawingOf(character(id), reader('episode', EDGE)).strokes,
       ).toStrictEqual(DRAWINGS[id])
