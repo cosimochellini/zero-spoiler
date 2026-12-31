@@ -113,8 +113,7 @@ export function arcIndex(r: Reader): ArcIndexView | undefined {
 
 /**
  * The arc the bookmark stands in: the last open one, unless the bookmark is
- * past its end. A Game of Thrones reader in season 8, which has no page,
- * stands in none; an arc open to the end of the story holds anyone past its
+ * past its end. An arc open to the end of the story holds anyone past its
  * start.
  */
 function currentOf(last: PagedArc | undefined, r: Reader): string | undefined {

@@ -306,7 +306,7 @@ describe('the sitemap', () => {
     }
   })
 
-  it('lists Game of Thrones’ seven seasons with their pictures, show material as it is (#2002, #2038)', () => {
+  it('lists Game of Thrones’ eight seasons with their pictures, show material as it is (#2002, #2038)', () => {
     const entries = document.split('<url>')
     for (const locale of ['en', 'it']) {
       expect(locations()).toContain(
@@ -317,7 +317,7 @@ describe('the sitemap', () => {
       )
 
       expect(pages).toStrictEqual(
-        [1, 2, 3, 4, 5, 6, 7].map(
+        [1, 2, 3, 4, 5, 6, 7, 8].map(
           (season) =>
             `${SITE_ORIGIN}/game-of-thrones/${locale}/arcs/season-${String(season)}`,
         ),
