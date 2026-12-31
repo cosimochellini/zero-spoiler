@@ -1210,7 +1210,7 @@ const CARRIED: {
     from: 67,
     through: 71,
   },
-  { owner: 'cersei-lannister', person: 'jon-snow', from: 67, through: 71 },
+  { owner: 'cersei-lannister', person: 'jon-snow', from: 67, through: 67 },
   {
     owner: 'jaime-lannister',
     person: 'brienne-of-tarth',

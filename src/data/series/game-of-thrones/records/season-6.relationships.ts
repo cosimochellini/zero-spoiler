@@ -1778,7 +1778,7 @@ const north7 = {
       it: 'Il suo re, che vuole salpare per Roccia del Drago e incontrare Daenerys. Lyanna lo esorta a restare nel Nord, ma lui parte.',
     },
   },
-  lyJon70: {
+  lyJon68: {
     character: 'jon-snow',
     type: { en: 'King she hailed', it: 'Re che lei ha acclamato' },
     summary: {
@@ -1797,7 +1797,7 @@ const north7 = {
       it: 'Il Re del Nord. Wolkan gli porta una lettera di Cersei, che pretende che il Nord si sottometta a lei.',
     },
   },
-  woJon73: {
+  woJon68: {
     character: 'jon-snow',
     type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
     summary: {
@@ -2470,8 +2470,22 @@ export const season6Relationships = {
         north.woRamsay59,
       ],
     },
-    // Season 8 (#2634), "The Iron Throne" (73): Jon is sent to the Night’s
-    // Watch, and Sansa is crowned Queen in the North.
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.woPetyr67,
+        north7.woBran65,
+        north7.woJon68,
+        north7.woSansa61,
+        north.woRamsay59,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Sansa is crowned Queen in the
+    // North.
     {
       episode: 73,
       chapter: 344,
@@ -2479,7 +2493,7 @@ export const season6Relationships = {
       value: [
         north7.woPetyr67,
         north7.woBran65,
-        north7.woJon73,
+        north7.woJon68,
         north7.woSansa73,
         north.woRamsay59,
       ],
@@ -2567,14 +2581,14 @@ export const season6Relationships = {
         north.lyMaege57,
       ],
     },
-    // Season 8 (#2634), "The Long Night" (70): Lyanna dies killing the giant;
-    // her death snapshot keeps her cards, reworded to stay true through 73.
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
     {
-      episode: 70,
+      episode: 68,
       chapter: 344,
       source: 'episode',
       value: [
-        north7.lyJon70,
+        north7.lyJon68,
         north7.lyRobett61,
         north.lyWyman60,
         north.lyDavos57,

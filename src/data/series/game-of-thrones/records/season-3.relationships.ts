@@ -6321,7 +6321,7 @@ const dragonstone7 = {
       it: 'Il Re del Nord, che incontra a Roccia del Drago. Gli chiede perché si chiama Snow, e lui le dice di essere un bastardo.',
     },
   },
-  misJon71: {
+  misJon68: {
     character: 'jon-snow',
     type: { en: 'Acquaintance', it: 'Conoscente' },
     summary: {
@@ -6353,6 +6353,14 @@ const dragonstone7 = {
       it: 'L’interprete di Daenerys. Prima di salpare per Castel Granito le dice che lei è la sua unica debolezza, e passano la notte insieme.',
     },
   },
+  greMissandei71: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Missandei, then Daenerys’s interpreter. Before he sails for Casterly Rock he tells her that she is his one weakness, and they spend the night together.',
+      it: 'Missandei, allora interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le dice che lei è la sua unica debolezza, e passano la notte insieme.',
+    },
+  },
   greTyrion62: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
@@ -6373,7 +6381,7 @@ const dragonstone7 = {
     character: 'daenerys-targaryen',
     type: { en: 'Queen he served', it: 'Regina che serviva' },
     summary: {
-      en: 'The queen he served, who has landed on Dragonstone. She accepts Tyrion’s plan to send Grey Worm and the Unsullied to Casterly Rock.',
+      en: 'The queen he served, who landed on Dragonstone. She accepts Tyrion’s plan to send Grey Worm and the Unsullied to Casterly Rock.',
       it: 'La regina che serviva, sbarcata a Roccia del Drago. Accetta il piano di Tyrion di mandare Verme Grigio e gli Immacolati a Castel Granito.',
     },
   },
@@ -6646,7 +6654,7 @@ const beyond7 = {
       it: 'Jon, che oltre la Barriera gli racconta che Daenerys vuole che Jon pieghi il ginocchio. Tormund lo avverte che l’orgoglio è costato troppe vite a Mance e al popolo libero.',
     },
   },
-  toJon73: {
+  toJon68: {
     character: 'jon-snow',
     type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
     summary: {
@@ -6678,12 +6686,28 @@ const beyond7 = {
       it: 'Il lord della Fratellanza, che ha dato la caccia al non morto con lui. In cima alla Barriera al Forte Orientale vedono arrivare i morti, e Viserion, cavalcato dal Re della Notte, abbattere un tratto della Barriera.',
     },
   },
+  toBeric70: {
+    character: 'beric-dondarrion',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Beric Dondarrion, who led the Brotherhood and hunted the wight with him. On top of the Wall at Eastwatch they see the dead arrive, and Viserion, ridden by the Night King, bring down part of the Wall.',
+      it: 'Beric Dondarrion, che guidava la Fratellanza e ha dato la caccia al non morto con lui. In cima alla Barriera al Forte Orientale vedono arrivare i morti, e Viserion, cavalcato dal Re della Notte, abbattere un tratto della Barriera.',
+    },
+  },
   toNightKing67: {
     character: 'night-king',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'The leader of the White Walkers, whom Tormund saw at Hardhome. He comes to Eastwatch on the dead dragon Viserion, whose fire brings down part of the Wall. Tormund shouts for everyone to run.',
       it: 'Il capo degli Estranei, che Tormund ha visto ad Aspra Dimora. Arriva al Forte Orientale in groppa al drago morto Viserion, il cui fuoco abbatte un tratto della Barriera. Tormund grida a tutti di scappare.',
+    },
+  },
+  toNightKing70: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'He led the White Walkers, and Tormund saw him at Hardhome. He comes to Eastwatch on the dead dragon Viserion, whose fire brings down part of the Wall. Tormund shouts for everyone to run.',
+      it: 'Guidava gli Estranei, e Tormund lo ha visto ad Aspra Dimora. Arriva al Forte Orientale in groppa al drago morto Viserion, il cui fuoco abbatte un tratto della Barriera. Tormund grida a tutti di scappare.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -6911,6 +6935,20 @@ export const season3Relationships = {
         meereen6.misTyrion60,
       ],
     },
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.misGreyWorm64,
+        dragonstone7.misJon68,
+        dragonstone7.misDavos64,
+        dragonstone7.misDaenerys62,
+        meereen6.misTyrion60,
+      ],
+    },
     // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed;
     // her death snapshot keeps her cards, reworded to stay true through 73.
     {
@@ -6919,7 +6957,7 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         dragonstone7.misGreyWorm64,
-        dragonstone7.misJon71,
+        dragonstone7.misJon68,
         dragonstone7.misDavos71,
         dragonstone7.misDaenerys71,
         dragonstone7.misTyrion71,
@@ -7207,6 +7245,19 @@ export const season3Relationships = {
         meereen6.greDaario60,
       ],
     },
+    // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greTyrion63,
+        dragonstone7.greEuron63,
+        dragonstone7.greMissandei71,
+        dragonstone7.greDaenerys62,
+        meereen6.greDaario60,
+      ],
+    },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies, and Tyrion
     // resigns as her Hand.
     {
@@ -7216,7 +7267,7 @@ export const season3Relationships = {
       value: [
         dragonstone7.greTyrion73,
         dragonstone7.greEuron63,
-        dragonstone7.greMissandei62,
+        dragonstone7.greMissandei71,
         dragonstone7.greDaenerys73,
         meereen6.greDaario60,
       ],
@@ -9278,17 +9329,45 @@ export const season3Relationships = {
         beyond7.toBrienne61,
       ],
     },
-    // Season 8 (#2634), "The Iron Throne" (73): Jon is sent to the Night’s
-    // Watch, and Brienne leads Bran’s Kingsguard.
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
     {
-      episode: 73,
+      episode: 68,
       chapter: 344,
       source: 'episode',
       value: [
         beyond7.toBeric67,
         beyond7.toNightKing67,
         beyond7.toSandor66,
-        beyond7.toJon73,
+        beyond7.toJon68,
+        beyond7.toBrienne61,
+      ],
+    },
+    // Season 8 (#2634), "The Long Night" (70): Beric dies saving Arya, and the
+    // Night King is destroyed.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toBeric70,
+        beyond7.toNightKing70,
+        beyond7.toSandor66,
+        beyond7.toJon68,
+        beyond7.toBrienne61,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Brienne leads Bran’s
+    // Kingsguard.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toBeric70,
+        beyond7.toNightKing70,
+        beyond7.toSandor66,
+        beyond7.toJon68,
         beyond7.toBrienne73,
       ],
     },

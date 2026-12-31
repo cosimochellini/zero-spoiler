@@ -224,6 +224,14 @@ const south = {
       it: 'Il fratello di Cersei, a capo dei suoi eserciti. Sulla strada da Alto Giardino sbaglia di nuovo il nome di Dickon e gli chiede della sua prima battaglia; Dickon ammette di essere andato a caccia con alcuni degli uomini dei Tyrell che hanno ucciso. Alla carica dei dothraki, Dickon pugnala un guerriero che ha messo Jaime in difficoltà.',
     },
   },
+  dtJaime67: {
+    character: 'jaime-lannister',
+    type: { en: 'Commander he saved', it: 'Comandante da lui salvato' },
+    summary: {
+      en: 'Cersei’s brother, then the leader of her armies. On the road from Highgarden he gets Dickon’s name wrong again and asks about his first battle; Dickon admits he hunted with some of the Tyrell men they killed. When the Dothraki charge, Dickon stabs a warrior who has Jaime in trouble.',
+      it: 'Il fratello di Cersei, allora a capo dei suoi eserciti. Sulla strada da Alto Giardino sbaglia di nuovo il nome di Dickon e gli chiede della sua prima battaglia; Dickon ammette di essere andato a caccia con alcuni degli uomini dei Tyrell che hanno ucciso. Alla carica dei dothraki, Dickon pugnala un guerriero che ha messo Jaime in difficoltà.',
+    },
+  },
   dtBronn64: {
     character: 'bronn',
     type: { en: 'Jaime’s sellsword', it: 'Mercenario di Jaime' },
@@ -373,6 +381,20 @@ export const season7Relationships = {
         south.dtTyrion65,
       ],
     },
+    // Season 8 sweep (#2634), "The Dragon and the Wolf" (67): Jaime leaves
+    // Cersei to fight the dead in the North.
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south.dtRandyll65,
+        south.dtSamwell62,
+        south.dtJaime67,
+        south.dtDaenerys65,
+        south.dtTyrion65,
+      ],
+    },
     // Season 8 (#2634), "The Iron Throne" (73): Tyrion resigns as Hand of the
     // Queen.
     {
@@ -382,7 +404,7 @@ export const season7Relationships = {
       value: [
         south.dtRandyll65,
         south.dtSamwell62,
-        south.dtJaime64,
+        south.dtJaime67,
         south.dtDaenerys65,
         south.dtTyrion73,
       ],

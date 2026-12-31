@@ -12697,8 +12697,8 @@ const north7 = {
     character: 'arya-stark',
     type: { en: 'Catelyn’s daughter', it: 'Figlia di Catelyn' },
     summary: {
-      en: 'Catelyn’s younger daughter, home at Winterfell with her sister and brother. Arya asks to spar with her, and the two fight to a draw, each with a blade at the other’s throat.',
-      it: 'La figlia più piccola di Catelyn, tornata a Grande Inverno con la sorella e il fratello. Arya le chiede di battersi con lei, e le due finiscono alla pari, ognuna con una lama alla gola dell’altra.',
+      en: 'Catelyn’s younger daughter, back at Winterfell when Brienne meets her. Arya asks to spar with her, and the two fight to a draw, each with a blade at the other’s throat.',
+      it: 'La figlia più piccola di Catelyn, che Brienne incontra al suo ritorno a Grande Inverno. Arya le chiede di battersi con lei, e le due finiscono alla pari, ognuna con una lama alla gola dell’altra.',
     },
   },
   briPodrick64: {
@@ -12801,8 +12801,8 @@ const north7 = {
     character: 'bran-stark',
     type: { en: 'Former companion', it: 'Ex compagno di viaggio' },
     summary: {
-      en: 'Bran, safe at Winterfell. Meera comes to say goodbye: she is going home to her family before the dead come. When he only thanks her, she tells him that he died in the cave, and leaves.',
-      it: 'Bran, al sicuro a Grande Inverno. Meera viene a salutarlo: torna dalla sua famiglia prima che arrivino i morti. Quando lui si limita a ringraziarla, lei gli dice che è morto nella grotta, e se ne va.',
+      en: 'Bran, whom she brought safe to Winterfell. Meera comes to say goodbye: she is going home to her family before the dead come. When he only thanks her, she tells him that he died in the cave, and leaves.',
+      it: 'Bran, che Meera ha portato in salvo a Grande Inverno. Meera viene a salutarlo: torna dalla sua famiglia prima che arrivino i morti. Quando lui si limita a ringraziarla, lei gli dice che è morto nella grotta, e se ne va.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -12982,10 +12982,10 @@ const dragonstone7 = {
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
       en: 'Jon, who banished her. On Dragonstone she tells Daenerys that he too has a part to play, and urges her to meet him.',
-      it: 'Jon, che l’ha bandita. A Roccia del Drago dice a Daenerys che anche lui avrà un ruolo, e la esorta a incontrarlo.',
+      it: 'Jon, che l’ha bandita. A Roccia del Drago Melisandre dice a Daenerys che anche Jon avrà un ruolo, e la esorta a incontrarlo.',
     },
   },
-  mlJon70: {
+  mlJon68: {
     character: 'jon-snow',
     type: {
       en: 'Man she brought back',
@@ -12993,7 +12993,7 @@ const dragonstone7 = {
     },
     summary: {
       en: 'Jon, who banished her. On Dragonstone she tells Daenerys that he too has a part to play, and urges her to meet him.',
-      it: 'Jon, che l’ha bandita. A Roccia del Drago dice a Daenerys che anche lui avrà un ruolo, e la esorta a incontrarlo.',
+      it: 'Jon, che l’ha bandita. A Roccia del Drago Melisandre dice a Daenerys che anche Jon avrà un ruolo, e la esorta a incontrarlo.',
     },
   },
   mlVarys63: {
@@ -13052,6 +13052,14 @@ const dragonstone7 = {
       it: 'L’interprete della regina. Gli racconta che i mercanti di schiavi l’hanno portata via da Naath, e che serve Daenerys per scelta.',
     },
   },
+  daMissandei71: {
+    character: 'missandei',
+    type: { en: 'Late interpreter', it: 'Interprete defunta' },
+    summary: {
+      en: 'Missandei, then the queen’s interpreter. She tells him that slavers took her from Naath, and that she serves Daenerys by choice.',
+      it: 'Missandei, allora interprete della regina. Racconta a Davos che i mercanti di schiavi l’hanno portata via da Naath, e che serve Daenerys per scelta.',
+    },
+  },
   daGendry65: {
     character: 'gendry',
     type: { en: 'Old friend', it: 'Vecchio amico' },
@@ -13103,7 +13111,7 @@ const dragonstone7 = {
       it: 'Il suo re, che torna da oltre la Barriera mezzo congelato. Davos lo cura sulla nave.',
     },
   },
-  daJon73: {
+  daJon68: {
     character: 'jon-snow',
     type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
     summary: {
@@ -13141,6 +13149,14 @@ const dragonstone7 = {
     summary: {
       en: 'The dragon queen, whom Yara backs with her ships. At the council on Dragonstone Yara urges an attack on King’s Landing at once; on Tyrion’s plan, her fleet is to take the Dornish home.',
       it: 'La regina dei draghi, che Yara sostiene con le sue navi. Al consiglio a Roccia del Drago Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la sua flotta deve riportare a casa i dorniani.',
+    },
+  },
+  asDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late ally', it: 'Alleata defunta' },
+    summary: {
+      en: 'Daenerys Targaryen, whom Yara backed with her ships. At the council on Dragonstone Yara urges an attack on King’s Landing at once; on Tyrion’s plan, her fleet is to take the Dornish home.',
+      it: 'Daenerys Targaryen, che Yara sosteneva con le sue navi. Al consiglio a Roccia del Drago Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la sua flotta deve riportare a casa i dorniani.',
     },
   },
   asEuron63: {
@@ -15840,6 +15856,19 @@ export const season2Relationships = {
         dragonstone7.asDaenerys62,
       ],
     },
+    // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.asEuron63,
+        dragonstone7.asCersei72,
+        dragonstone7.asEllaria63,
+        dragonstone7.asTheon62,
+        dragonstone7.asDaenerys73,
+      ],
+    },
   ],
   'aeron-greyjoy': [
     {
@@ -18112,6 +18141,20 @@ export const season2Relationships = {
         wall6.mlStannis53,
       ],
     },
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.mlVarys63,
+        dragonstone7.mlDaenerys62,
+        dragonstone7.mlJon68,
+        wall6.mlDavos60,
+        wall6.mlStannis53,
+      ],
+    },
     // Season 8 (#2634), "The Long Night" (70): Melisandre dies at dawn; her
     // death snapshot keeps her cards, reworded to stay true through 73.
     {
@@ -18121,7 +18164,7 @@ export const season2Relationships = {
       value: [
         dragonstone7.mlVarys70,
         dragonstone7.mlDaenerys70,
-        dragonstone7.mlJon70,
+        dragonstone7.mlJon68,
         wall6.mlDavos60,
         wall6.mlStannis53,
       ],
@@ -18694,17 +18737,44 @@ export const season2Relationships = {
         wall6.daMelisandre60,
       ],
     },
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daGendry66,
+        dragonstone7.daJon68,
+        dragonstone7.daTyrion65,
+        dragonstone7.daMissandei64,
+        wall6.daMelisandre60,
+      ],
+    },
+    // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daGendry66,
+        dragonstone7.daJon68,
+        dragonstone7.daTyrion65,
+        dragonstone7.daMissandei71,
+        wall6.daMelisandre60,
+      ],
+    },
     // Season 8 (#2634), "The Iron Throne" (73): Tyrion resigns as Hand of the
-    // Queen, and Jon is sent to the Night’s Watch.
+    // Queen.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
         dragonstone7.daGendry66,
-        dragonstone7.daJon73,
+        dragonstone7.daJon68,
         dragonstone7.daTyrion73,
-        dragonstone7.daMissandei64,
+        dragonstone7.daMissandei71,
         wall6.daMelisandre60,
       ],
     },

@@ -242,10 +242,10 @@ const SHOW_END = 73
 const BOOKS_END = 344
 
 /**
- * The last episode before season 8 rewords Dickon's card on Tyrion, no
- * longer the queen's Hand (#2634, thronesSeason8StaleCards.test.ts).
+ * The last episode before the sweep rewords Dickon's card on Jaime, who
+ * leaves Cersei's armies at 67 (#2634, thronesSeason8StaleCards.test.ts).
  */
-const REWORDED = 72
+const REWORDED = 66
 
 describe.each(LOCALES)(
   'Game of Thrones seventh-stage war in the south relationships in %s',

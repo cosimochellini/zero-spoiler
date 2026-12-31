@@ -9,8 +9,11 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // a season-8 snapshot swaps in for a stale one, at the episode whose synopsis
 // on the Game of Thrones Wiki makes the old card false: "Winterfell" (68),
 // "The Long Night" (70), "The Last of the Starks" (71), "The Bells" (72) and
-// "The Iron Throne" (73). An owner who dies in season 8 gets the snapshot at
-// the death, with every card reworded to stay true through 73. Each
+// "The Iron Throne" (73). Jon has given up his crown by 68, so every card
+// that calls him King in the North changes there. Dickon's card on Jaime
+// changes at "The Dragon and the Wolf" (67), where Jaime leaves Cersei. An
+// owner who dies in season 8 gets the snapshot at the death when a card of
+// theirs needs rewording, worded to stay true through 73. Each
 // snapshot copies the one before it with the stale card swapped, so the page
 // keeps its people. `words` are new on the card at `at`; `type` is its type
 // there, new at `at` unless `retyped` is false. Every entry is the show's
@@ -27,6 +30,113 @@ interface StalePin {
 
 const PINS: StalePin[] = [
   {
+    owner: 'dickon-tarly',
+    person: 'jaime-lannister',
+    at: 67,
+    type: { en: 'Commander he saved', it: 'Comandante da lui salvato' },
+    words: {
+      en: 'then the leader of her armies',
+      it: 'allora a capo dei suoi eserciti',
+    },
+    retyped: false,
+  },
+  {
+    owner: 'arya-stark',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+  },
+  {
+    owner: 'beric-dondarrion',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Companion', it: 'Compagno' },
+    words: {
+      en: 'Jon Snow, brought back from death',
+      it: 'Jon Snow, riportato in vita come Beric',
+    },
+  },
+  {
+    owner: 'cersei-lannister',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Enemy', it: 'Nemico' },
+    words: {
+      en: 'Jon Snow. At the Dragonpit',
+      it: 'Jon Snow. Alla Fossa del Drago',
+    },
+  },
+  {
+    owner: 'daenerys-targaryen',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Lover', it: 'Amante' },
+    words: {
+      en: 'Jon Snow, who tells Cersei',
+      it: 'Jon Snow, che alla Fossa del Drago',
+    },
+    retyped: false,
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    words: {
+      en: 'Jon, who comes back from beyond the Wall',
+      it: 'Jon, che torna da oltre la Barriera',
+    },
+  },
+  {
+    owner: 'gendry',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    words: {
+      en: 'Jon Snow. As the dead close in',
+      it: 'Jon Snow. Mentre oltre la Barriera',
+    },
+  },
+  {
+    owner: 'jorah-mormont',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Companion', it: 'Compagno' },
+    words: {
+      en: 'Jon Snow, named King in the North',
+      it: 'Jon Snow, proclamato Re del Nord',
+    },
+  },
+  {
+    owner: 'lyanna-mormont',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'King she hailed', it: 'Re che lei ha acclamato' },
+    words: {
+      en: 'Jon, whom she hailed as king',
+      it: 'Jon, che lei ha acclamato re',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    at: 68,
+    type: {
+      en: 'Man she brought back',
+      it: 'Uomo che lei ha riportato in vita',
+    },
+  },
+  {
+    owner: 'missandei',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Acquaintance', it: 'Conoscente' },
+    words: {
+      en: 'Jon Snow, whom she meets on Dragonstone',
+      it: 'Jon Snow, che Missandei incontra a Roccia del Drago',
+    },
+  },
+  {
     owner: 'ned-umber',
     person: 'jon-snow',
     at: 68,
@@ -40,13 +150,40 @@ const PINS: StalePin[] = [
     type: { en: 'Lord Eddard’s daughter', it: 'Figlia di lord Eddard' },
   },
   {
+    owner: 'petyr-baelish',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    words: {
+      en: 'Sansa’s half-brother. In the crypts',
+      it: 'Il fratellastro di Sansa. Nelle cripte',
+    },
+  },
+  {
     owner: 'podrick-payne',
     person: 'bronn',
     at: 68,
     type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
     words: {
-      en: 'then a sellsword in Jaime’s service',
+      en: 'still a sellsword in Jaime’s service',
       it: 'quando è ancora un mercenario al servizio di Jaime',
+    },
+    retyped: false,
+  },
+  {
+    owner: 'robett-glover',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+  },
+  {
+    owner: 'robett-glover',
+    person: 'sansa-stark',
+    at: 68,
+    type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    words: {
+      en: 'who ruled in his absence',
+      it: 'che ha governato in sua assenza',
     },
     retyped: false,
   },
@@ -60,6 +197,26 @@ const PINS: StalePin[] = [
       it: 'è Daenerys a dire a Sam di aver giustiziato Randyll e Dickon',
     },
     retyped: false,
+  },
+  {
+    owner: 'sandor-clegane',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Companion', it: 'Compagno' },
+    words: {
+      en: 'Jon Snow, with whom he sails',
+      it: 'Jon Snow, con cui salpa',
+    },
+  },
+  {
+    owner: 'sansa-stark',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+    words: {
+      en: 'Sansa felt betrayed, and Petyr suggested',
+      it: 'Sansa si è sentita tradita, e Petyr ha insinuato',
+    },
   },
   {
     owner: 'theon-greyjoy',
@@ -84,41 +241,76 @@ const PINS: StalePin[] = [
     retyped: false,
   },
   {
-    owner: 'beric-dondarrion',
+    owner: 'theon-greyjoy',
     person: 'jon-snow',
-    at: 70,
-    type: { en: 'Companion', it: 'Compagno' },
+    at: 68,
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
     words: {
-      en: 'Jon Snow, brought back from death',
-      it: 'Jon Snow, riportato in vita come Beric',
+      en: 'and later named King in the North',
+      it: 'e poi proclamato Re del Nord',
     },
+    retyped: false,
+  },
+  {
+    owner: 'thoros-of-myr',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    words: {
+      en: 'Jon Snow, who frees the Brotherhood',
+      it: 'Jon Snow, che libera la Fratellanza',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+  },
+  {
+    owner: 'tyrion-lannister',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Friend', it: 'Amico' },
+    words: {
+      en: 'Jon Snow. At the Dragonpit',
+      it: 'Jon Snow. Alla Fossa del Drago',
+    },
+  },
+  {
+    owner: 'wolkan',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    words: {
+      en: 'Jon Snow. Wolkan brings him',
+      it: 'Jon Snow. Wolkan gli porta',
+    },
+  },
+  {
+    owner: 'yohn-royce',
+    person: 'jon-snow',
+    at: 68,
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    words: { en: 'Jon Snow. At the council', it: 'Jon Snow. Al consiglio' },
+  },
+  {
+    owner: 'yohn-royce',
+    person: 'sansa-stark',
+    at: 68,
+    type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    words: {
+      en: 'who ruled in his absence',
+      it: 'che ha governato in sua assenza',
+    },
+    retyped: false,
   },
   {
     owner: 'jorah-mormont',
     person: 'daenerys-targaryen',
     at: 70,
     type: { en: 'Queen he served', it: 'Regina che serviva' },
-    words: { en: 'The queen he loved', it: 'La regina che amava' },
-  },
-  {
-    owner: 'jorah-mormont',
-    person: 'jon-snow',
-    at: 70,
-    type: { en: 'Companion', it: 'Compagno' },
-    words: {
-      en: 'Jon Snow, named King in the North',
-      it: 'Jon Snow, proclamato Re del Nord',
-    },
-  },
-  {
-    owner: 'lyanna-mormont',
-    person: 'jon-snow',
-    at: 70,
-    type: { en: 'King she hailed', it: 'Re che lei ha acclamato' },
-    words: {
-      en: 'Jon, whom she hailed as king',
-      it: 'Jon, che lei ha acclamato re',
-    },
+    words: { en: 'The queen he loved', it: 'La regina amata da Jorah' },
   },
   {
     owner: 'meera-reed',
@@ -134,15 +326,6 @@ const PINS: StalePin[] = [
     person: 'daenerys-targaryen',
     at: 70,
     type: { en: 'Queen she counselled', it: 'Regina a cui ha dato consigli' },
-  },
-  {
-    owner: 'melisandre',
-    person: 'jon-snow',
-    at: 70,
-    type: {
-      en: 'Man she brought back',
-      it: 'Uomo che lei ha riportato in vita',
-    },
   },
   {
     owner: 'melisandre',
@@ -164,14 +347,44 @@ const PINS: StalePin[] = [
     },
   },
   {
-    owner: 'theon-greyjoy',
-    person: 'jon-snow',
+    owner: 'sandor-clegane',
+    person: 'beric-dondarrion',
     at: 70,
-    type: { en: 'Old companion', it: 'Vecchio compagno' },
-    words: {
-      en: 'and later named King in the North',
-      it: 'e poi proclamato Re del Nord',
+    type: {
+      en: 'Late Brotherhood leader',
+      it: 'Defunto capo della Fratellanza',
     },
+    words: {
+      en: 'Beric Dondarrion, who led the Brotherhood',
+      it: 'Beric Dondarrion, che guidava la Fratellanza',
+    },
+  },
+  {
+    owner: 'thoros-of-myr',
+    person: 'beric-dondarrion',
+    at: 70,
+    type: {
+      en: 'Late Brotherhood leader',
+      it: 'Defunto capo della Fratellanza',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'beric-dondarrion',
+    at: 70,
+    type: { en: 'Companion', it: 'Compagno' },
+    words: {
+      en: 'Beric Dondarrion, who led the Brotherhood',
+      it: 'Beric Dondarrion, che guidava la Fratellanza',
+    },
+    retyped: false,
+  },
+  {
+    owner: 'tormund',
+    person: 'night-king',
+    at: 70,
+    type: { en: 'Enemy', it: 'Nemico' },
+    words: { en: 'He led the White Walkers', it: 'Guidava gli Estranei' },
     retyped: false,
   },
   {
@@ -195,6 +408,27 @@ const PINS: StalePin[] = [
     },
   },
   {
+    owner: 'davos-seaworth',
+    person: 'missandei',
+    at: 71,
+    type: { en: 'Late interpreter', it: 'Interprete defunta' },
+    words: {
+      en: 'Missandei, then the queen’s interpreter',
+      it: 'Missandei, allora interprete della regina',
+    },
+  },
+  {
+    owner: 'grey-worm',
+    person: 'missandei',
+    at: 71,
+    type: { en: 'Beloved', it: 'Amata' },
+    words: {
+      en: 'Missandei, then Daenerys’s interpreter',
+      it: 'Missandei, allora interprete di Daenerys',
+    },
+    retyped: false,
+  },
+  {
     owner: 'missandei',
     person: 'daenerys-targaryen',
     at: 71,
@@ -209,16 +443,6 @@ const PINS: StalePin[] = [
     words: {
       en: 'Davos Seaworth, then Jon’s adviser',
       it: 'Davos Seaworth, allora consigliere di Jon',
-    },
-  },
-  {
-    owner: 'missandei',
-    person: 'jon-snow',
-    at: 71,
-    type: { en: 'Acquaintance', it: 'Conoscente' },
-    words: {
-      en: 'Jon Snow, whom she meets on Dragonstone',
-      it: 'Jon Snow, che Missandei incontra a Roccia del Drago',
     },
   },
   {
@@ -264,16 +488,6 @@ const PINS: StalePin[] = [
       it: 'Euron Greyjoy. Alla Fossa del Drago',
     },
     retyped: false,
-  },
-  {
-    owner: 'cersei-lannister',
-    person: 'jon-snow',
-    at: 72,
-    type: { en: 'Enemy', it: 'Nemico' },
-    words: {
-      en: 'Jon Snow. At the Dragonpit',
-      it: 'Jon Snow. Alla Fossa del Drago',
-    },
   },
   {
     owner: 'daenerys-targaryen',
@@ -332,12 +546,20 @@ const PINS: StalePin[] = [
     person: 'jaime-lannister',
     at: 72,
     type: { en: 'Cersei’s twin', it: 'Gemello di Cersei' },
+    words: {
+      en: 'Jaime Lannister. When Jaime turned',
+      it: 'Jaime Lannister. Quando Jaime',
+    },
   },
   {
     owner: 'gregor-clegane',
     person: 'tyrion-lannister',
     at: 72,
     type: { en: 'Cersei’s brother', it: 'Fratello di Cersei' },
+    words: {
+      en: 'Tyrion, whom the Mountain escorted to Cersei’s chambers',
+      it: 'Tyrion, che la Montagna ha scortato nelle stanze di Cersei',
+    },
   },
   {
     owner: 'jaime-lannister',
@@ -394,16 +616,6 @@ const PINS: StalePin[] = [
     type: { en: 'Late queen', it: 'Regina defunta' },
   },
   {
-    owner: 'sandor-clegane',
-    person: 'jon-snow',
-    at: 72,
-    type: { en: 'Companion', it: 'Compagno' },
-    words: {
-      en: 'Jon Snow, with whom he sails',
-      it: 'Jon Snow, con cui salpa',
-    },
-  },
-  {
     owner: 'tyene-sand',
     person: 'cersei-lannister',
     at: 72,
@@ -417,6 +629,17 @@ const PINS: StalePin[] = [
     words: {
       en: 'His sister, who sat on the Iron Throne',
       it: 'Sua sorella, che sedeva sul Trono di Spade',
+    },
+    retyped: false,
+  },
+  {
+    owner: 'tyrion-lannister',
+    person: 'jaime-lannister',
+    at: 72,
+    type: { en: 'Brother', it: 'Fratello' },
+    words: {
+      en: 'who believed in the dead but could not move Cersei',
+      it: 'che credeva ai morti ma non è riuscito a smuovere Cersei',
     },
     retyped: false,
   },
@@ -444,7 +667,17 @@ const PINS: StalePin[] = [
     type: { en: 'Former ally', it: 'Ex alleato' },
     words: {
       en: 'Tyrion, then the queen’s Hand',
-      it: 'Tyrion, allora Primo Cavaliere',
+      it: 'Tyrion, allora Primo Cavaliere della regina',
+    },
+  },
+  {
+    owner: 'asha-greyjoy',
+    person: 'daenerys-targaryen',
+    at: 73,
+    type: { en: 'Late ally', it: 'Alleata defunta' },
+    words: {
+      en: 'whom Yara backed with her ships',
+      it: 'che Yara sosteneva con le sue navi',
     },
   },
   {
@@ -488,33 +721,12 @@ const PINS: StalePin[] = [
   },
   {
     owner: 'daenerys-targaryen',
-    person: 'jon-snow',
-    at: 73,
-    type: { en: 'Lover', it: 'Amante' },
-    words: {
-      en: 'Jon Snow, who tells Cersei',
-      it: 'Jon Snow, che alla Fossa del Drago',
-    },
-    retyped: false,
-  },
-  {
-    owner: 'daenerys-targaryen',
     person: 'tyrion-lannister',
     at: 73,
     type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
     words: {
       en: 'Tyrion, her Hand until he resigned',
       it: 'Tyrion, suo Primo Cavaliere finché non si è dimesso',
-    },
-  },
-  {
-    owner: 'davos-seaworth',
-    person: 'jon-snow',
-    at: 73,
-    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
-    words: {
-      en: 'Jon, who comes back from beyond the Wall',
-      it: 'Jon, che torna da oltre la Barriera',
     },
   },
   {
@@ -541,16 +753,6 @@ const PINS: StalePin[] = [
     words: {
       en: 'Tyrion, then Daenerys’s Hand',
       it: 'Tyrion, allora Primo Cavaliere di Daenerys',
-    },
-  },
-  {
-    owner: 'gendry',
-    person: 'jon-snow',
-    at: 73,
-    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
-    words: {
-      en: 'Jon Snow. As the dead close in',
-      it: 'Jon Snow. Mentre oltre la Barriera',
     },
   },
   {
@@ -591,19 +793,13 @@ const PINS: StalePin[] = [
   },
   {
     owner: 'petyr-baelish',
-    person: 'jon-snow',
-    at: 73,
-    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
-    words: {
-      en: 'Sansa’s half-brother. In the crypts',
-      it: 'Il fratellastro di Sansa. Nelle cripte',
-    },
-  },
-  {
-    owner: 'petyr-baelish',
     person: 'sansa-stark',
     at: 73,
     type: { en: 'Queen in the North', it: 'Regina del Nord' },
+    words: {
+      en: 'Sansa, then Lady of Winterfell',
+      it: 'Sansa, allora Lady di Grande Inverno',
+    },
   },
   {
     owner: 'podrick-payne',
@@ -628,8 +824,8 @@ const PINS: StalePin[] = [
     at: 73,
     type: { en: 'Former lord', it: 'Ex signore' },
     words: {
-      en: 'then Daenerys’s Hand',
-      it: 'allora Primo Cavaliere di Daenerys',
+      en: 'At the Dragonpit Tyrion, then Daenerys’s Hand, greets him',
+      it: 'Alla Fossa del Drago Tyrion, allora Primo Cavaliere di Daenerys, lo saluta',
     },
     retyped: false,
   },
@@ -648,12 +844,6 @@ const PINS: StalePin[] = [
   },
   {
     owner: 'robett-glover',
-    person: 'jon-snow',
-    at: 73,
-    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
-  },
-  {
-    owner: 'robett-glover',
     person: 'sansa-stark',
     at: 73,
     type: { en: 'Queen in the North', it: 'Regina del Nord' },
@@ -669,16 +859,6 @@ const PINS: StalePin[] = [
     },
   },
   {
-    owner: 'thoros-of-myr',
-    person: 'jon-snow',
-    at: 73,
-    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
-    words: {
-      en: 'Jon Snow, who frees the Brotherhood',
-      it: 'Jon Snow, che libera la Fratellanza',
-    },
-  },
-  {
     owner: 'tormund',
     person: 'brienne-of-tarth',
     at: 73,
@@ -688,12 +868,6 @@ const PINS: StalePin[] = [
       it: 'Brienne, allora spada giurata di Sansa',
     },
     retyped: false,
-  },
-  {
-    owner: 'tormund',
-    person: 'jon-snow',
-    at: 73,
-    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
   },
   {
     owner: 'tyrion-lannister',
@@ -706,37 +880,10 @@ const PINS: StalePin[] = [
     },
   },
   {
-    owner: 'tyrion-lannister',
-    person: 'jon-snow',
-    at: 73,
-    type: { en: 'Friend', it: 'Amico' },
-    words: {
-      en: 'Jon Snow. At the Dragonpit',
-      it: 'Jon Snow. Alla Fossa del Drago',
-    },
-  },
-  {
-    owner: 'wolkan',
-    person: 'jon-snow',
-    at: 73,
-    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
-    words: {
-      en: 'Jon Snow. Wolkan brings him',
-      it: 'Jon Snow. Wolkan gli porta',
-    },
-  },
-  {
     owner: 'wolkan',
     person: 'sansa-stark',
     at: 73,
     type: { en: 'Queen in the North', it: 'Regina del Nord' },
-  },
-  {
-    owner: 'yohn-royce',
-    person: 'jon-snow',
-    at: 73,
-    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
-    words: { en: 'Jon Snow. At the council', it: 'Jon Snow. Al consiglio' },
   },
   {
     owner: 'yohn-royce',
@@ -756,14 +903,22 @@ const CARRIED: {
   person: string
   through: number
 }[] = [
+  { owner: 'arya-stark', person: 'jon-snow', from: 68, through: 70 },
   { owner: 'arya-stark', person: 'jon-snow', from: 71, through: 73 },
   { owner: 'asha-greyjoy', person: 'cersei-lannister', from: 72, through: 73 },
-  { owner: 'beric-dondarrion', person: 'jon-snow', from: 70, through: 73 },
+  {
+    owner: 'asha-greyjoy',
+    person: 'daenerys-targaryen',
+    from: 73,
+    through: 73,
+  },
+  { owner: 'beric-dondarrion', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'brienne-of-tarth', person: 'podrick-payne', from: 73, through: 73 },
   { owner: 'brienne-of-tarth', person: 'sansa-stark', from: 73, through: 73 },
   { owner: 'bronn', person: 'daenerys-targaryen', from: 71, through: 73 },
   { owner: 'bronn', person: 'podrick-payne', from: 73, through: 73 },
   { owner: 'bronn', person: 'tyrion-lannister', from: 73, through: 73 },
+  { owner: 'cersei-lannister', person: 'jon-snow', from: 68, through: 73 },
   {
     owner: 'cersei-lannister',
     person: 'daenerys-targaryen',
@@ -771,27 +926,28 @@ const CARRIED: {
     through: 73,
   },
   { owner: 'cersei-lannister', person: 'euron-greyjoy', from: 72, through: 73 },
-  { owner: 'cersei-lannister', person: 'jon-snow', from: 72, through: 73 },
+  { owner: 'daenerys-targaryen', person: 'jon-snow', from: 68, through: 73 },
   {
     owner: 'daenerys-targaryen',
     person: 'cersei-lannister',
     from: 72,
     through: 73,
   },
-  { owner: 'daenerys-targaryen', person: 'jon-snow', from: 73, through: 73 },
   {
     owner: 'daenerys-targaryen',
     person: 'tyrion-lannister',
     from: 73,
     through: 73,
   },
-  { owner: 'davos-seaworth', person: 'jon-snow', from: 73, through: 73 },
+  { owner: 'davos-seaworth', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'davos-seaworth', person: 'missandei', from: 71, through: 73 },
   {
     owner: 'davos-seaworth',
     person: 'tyrion-lannister',
     from: 73,
     through: 73,
   },
+  { owner: 'dickon-tarly', person: 'jaime-lannister', from: 67, through: 73 },
   { owner: 'dickon-tarly', person: 'tyrion-lannister', from: 73, through: 73 },
   { owner: 'euron-greyjoy', person: 'cersei-lannister', from: 72, through: 73 },
   {
@@ -802,7 +958,7 @@ const CARRIED: {
   },
   { owner: 'euron-greyjoy', person: 'jon-snow', from: 72, through: 73 },
   { owner: 'euron-greyjoy', person: 'tyrion-lannister', from: 72, through: 73 },
-  { owner: 'gendry', person: 'jon-snow', from: 73, through: 73 },
+  { owner: 'gendry', person: 'jon-snow', from: 68, through: 73 },
   {
     owner: 'gregor-clegane',
     person: 'cersei-lannister',
@@ -816,6 +972,7 @@ const CARRIED: {
     from: 72,
     through: 73,
   },
+  { owner: 'grey-worm', person: 'missandei', from: 71, through: 73 },
   { owner: 'grey-worm', person: 'daenerys-targaryen', from: 73, through: 73 },
   { owner: 'grey-worm', person: 'tyrion-lannister', from: 73, through: 73 },
   {
@@ -826,21 +983,21 @@ const CARRIED: {
   },
   { owner: 'jon-snow', person: 'cersei-lannister', from: 72, through: 73 },
   { owner: 'jon-snow', person: 'daenerys-targaryen', from: 73, through: 73 },
+  { owner: 'jorah-mormont', person: 'jon-snow', from: 68, through: 73 },
   {
     owner: 'jorah-mormont',
     person: 'daenerys-targaryen',
     from: 70,
     through: 73,
   },
-  { owner: 'jorah-mormont', person: 'jon-snow', from: 70, through: 73 },
-  { owner: 'lyanna-mormont', person: 'jon-snow', from: 70, through: 73 },
+  { owner: 'lyanna-mormont', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'meera-reed', person: 'eddison-tollett', from: 70, through: 73 },
+  { owner: 'melisandre', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'melisandre', person: 'daenerys-targaryen', from: 70, through: 73 },
-  { owner: 'melisandre', person: 'jon-snow', from: 70, through: 73 },
   { owner: 'melisandre', person: 'varys', from: 70, through: 73 },
+  { owner: 'missandei', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'missandei', person: 'daenerys-targaryen', from: 71, through: 73 },
   { owner: 'missandei', person: 'davos-seaworth', from: 71, through: 73 },
-  { owner: 'missandei', person: 'jon-snow', from: 71, through: 73 },
   { owner: 'missandei', person: 'tyrion-lannister', from: 71, through: 73 },
   { owner: 'ned-umber', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'ned-umber', person: 'sansa-stark', from: 68, through: 73 },
@@ -851,7 +1008,7 @@ const CARRIED: {
     from: 73,
     through: 73,
   },
-  { owner: 'petyr-baelish', person: 'jon-snow', from: 73, through: 73 },
+  { owner: 'petyr-baelish', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'petyr-baelish', person: 'sansa-stark', from: 73, through: 73 },
   { owner: 'podrick-payne', person: 'bronn', from: 68, through: 73 },
   { owner: 'podrick-payne', person: 'brienne-of-tarth', from: 73, through: 73 },
@@ -862,23 +1019,41 @@ const CARRIED: {
   { owner: 'qyburn', person: 'jon-snow', from: 72, through: 73 },
   { owner: 'randyll-tarly', person: 'cersei-lannister', from: 72, through: 73 },
   { owner: 'randyll-tarly', person: 'tyrion-lannister', from: 73, through: 73 },
+  { owner: 'robett-glover', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'robett-glover', person: 'sansa-stark', from: 68, through: 72 },
   { owner: 'robett-glover', person: 'lyanna-mormont', from: 70, through: 73 },
-  { owner: 'robett-glover', person: 'jon-snow', from: 73, through: 73 },
   { owner: 'robett-glover', person: 'sansa-stark', from: 73, through: 73 },
   { owner: 'samwell-tarly', person: 'randyll-tarly', from: 68, through: 73 },
-  { owner: 'sandor-clegane', person: 'jon-snow', from: 72, through: 73 },
+  { owner: 'sandor-clegane', person: 'jon-snow', from: 68, through: 73 },
+  {
+    owner: 'sandor-clegane',
+    person: 'beric-dondarrion',
+    from: 70,
+    through: 73,
+  },
+  { owner: 'sansa-stark', person: 'jon-snow', from: 68, through: 70 },
   { owner: 'sansa-stark', person: 'jon-snow', from: 71, through: 73 },
   { owner: 'sansa-stark', person: 'brienne-of-tarth', from: 73, through: 73 },
   { owner: 'theon-greyjoy', person: 'asha-greyjoy', from: 68, through: 73 },
   { owner: 'theon-greyjoy', person: 'euron-greyjoy', from: 68, through: 73 },
-  { owner: 'theon-greyjoy', person: 'jon-snow', from: 70, through: 73 },
-  { owner: 'thoros-of-myr', person: 'jon-snow', from: 73, through: 73 },
+  { owner: 'theon-greyjoy', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'thoros-of-myr', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'thoros-of-myr', person: 'beric-dondarrion', from: 70, through: 73 },
+  { owner: 'tormund', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'tormund', person: 'beric-dondarrion', from: 70, through: 73 },
+  { owner: 'tormund', person: 'night-king', from: 70, through: 73 },
   { owner: 'tormund', person: 'brienne-of-tarth', from: 73, through: 73 },
-  { owner: 'tormund', person: 'jon-snow', from: 73, through: 73 },
   { owner: 'tyene-sand', person: 'cersei-lannister', from: 72, through: 73 },
+  { owner: 'tyrion-lannister', person: 'jon-snow', from: 68, through: 73 },
   {
     owner: 'tyrion-lannister',
     person: 'cersei-lannister',
+    from: 72,
+    through: 73,
+  },
+  {
+    owner: 'tyrion-lannister',
+    person: 'jaime-lannister',
     from: 72,
     through: 73,
   },
@@ -889,55 +1064,55 @@ const CARRIED: {
     from: 73,
     through: 73,
   },
-  { owner: 'tyrion-lannister', person: 'jon-snow', from: 73, through: 73 },
   { owner: 'varys', person: 'daenerys-targaryen', from: 72, through: 73 },
   { owner: 'varys', person: 'tyrion-lannister', from: 72, through: 73 },
-  { owner: 'wolkan', person: 'jon-snow', from: 73, through: 73 },
+  { owner: 'wolkan', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'wolkan', person: 'sansa-stark', from: 73, through: 73 },
-  { owner: 'yohn-royce', person: 'jon-snow', from: 73, through: 73 },
+  { owner: 'yohn-royce', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'yohn-royce', person: 'sansa-stark', from: 68, through: 72 },
   { owner: 'yohn-royce', person: 'sansa-stark', from: 73, through: 73 },
 ]
 
 /** Each owner's season-8 snapshots, as episodes. */
 const STEPS: Record<string, number[]> = {
-  'arya-stark': [71],
-  'asha-greyjoy': [72],
-  'beric-dondarrion': [70],
+  'arya-stark': [68, 71],
+  'asha-greyjoy': [72, 73],
+  'beric-dondarrion': [68],
   'brienne-of-tarth': [73],
   'bronn': [71, 73],
-  'cersei-lannister': [72],
-  'daenerys-targaryen': [72, 73],
-  'davos-seaworth': [73],
-  'dickon-tarly': [73],
+  'cersei-lannister': [68, 72],
+  'daenerys-targaryen': [68, 72, 73],
+  'davos-seaworth': [68, 71, 73],
+  'dickon-tarly': [67, 73],
   'euron-greyjoy': [72],
-  'gendry': [73],
+  'gendry': [68],
   'gregor-clegane': [72],
-  'grey-worm': [73],
+  'grey-worm': [71, 73],
   'jaime-lannister': [72],
   'jon-snow': [72, 73],
-  'jorah-mormont': [70],
-  'lyanna-mormont': [70],
+  'jorah-mormont': [68, 70],
+  'lyanna-mormont': [68],
   'meera-reed': [70],
-  'melisandre': [70],
-  'missandei': [71],
+  'melisandre': [68, 70],
+  'missandei': [68, 71],
   'ned-umber': [68],
   'olenna-tyrell': [72, 73],
-  'petyr-baelish': [73],
+  'petyr-baelish': [68, 73],
   'podrick-payne': [68, 73],
   'qyburn': [72],
   'randyll-tarly': [72, 73],
-  'robett-glover': [70, 73],
+  'robett-glover': [68, 70, 73],
   'samwell-tarly': [68],
-  'sandor-clegane': [72],
-  'sansa-stark': [71, 73],
-  'theon-greyjoy': [68, 70],
-  'thoros-of-myr': [73],
-  'tormund': [73],
+  'sandor-clegane': [68, 70],
+  'sansa-stark': [68, 71, 73],
+  'theon-greyjoy': [68],
+  'thoros-of-myr': [68, 70],
+  'tormund': [68, 70, 73],
   'tyene-sand': [72],
-  'tyrion-lannister': [72, 73],
+  'tyrion-lannister': [68, 72, 73],
   'varys': [72],
-  'wolkan': [73],
-  'yohn-royce': [73],
+  'wolkan': [68, 73],
+  'yohn-royce': [68, 73],
 }
 
 /** The show's last episode, and the books' last site chapter. */
@@ -946,8 +1121,11 @@ const BOOKS_END = 344
 
 const { archive } = loadedSeries('game-of-thrones')
 
-/** An owner's show snapshots told in season 8, as episodes. */
-function seasonEightSteps(owner: string): number[] {
+/**
+ * An owner's show snapshots from `from` on, as episodes. The sweep's steps
+ * are season 8's, except Dickon's at 67, where Jaime leaves Cersei.
+ */
+function sweptSteps(owner: string, from: number): number[] {
   const entity = archive.getCharacter(owner)
   if (entity === undefined) {
     throw new Error(`${owner} is not a character`)
@@ -957,7 +1135,7 @@ function seasonEightSteps(owner: string): number[] {
     .datedOf(entity, 'relationships')
     .filter((entry) => toldIn(entry, 'episode'))
     .map(({ episode }) => episode)
-    .filter((episode) => episode >= 68)
+    .filter((episode) => episode >= from)
 }
 
 /** A card's type and words at an episode, as one text. */
@@ -1004,6 +1182,19 @@ describe.each(LOCALES)(
         expect(typeOn([owner, person], ['episode', at - 1], locale)).not.toBe(
           type[locale],
         )
+      },
+    )
+
+    // A card with new words is kept out of the books by its words: the books
+    // can share a type, as Sansa's card on Jon shares "Half-brother".
+    it.each(
+      PINS.filter(
+        ({ retyped, words }) =>
+          retyped !== false && words?.[locale] === undefined,
+      ),
+    )(
+      'keeps $owner’s episode-$at type on $person out of the books',
+      ({ owner, person, type }) => {
         expect(
           typeOn([owner, person], ['chapter', BOOKS_END], locale),
         ).not.toBe(type[locale])
@@ -1044,9 +1235,9 @@ describe.each(LOCALES)(
     )
 
     it.each(OWNERS)(
-      'files $owner’s season-8 snapshots at the STEPS counts',
+      'files $owner’s swept snapshots at the STEPS counts',
       ({ owner, steps }) => {
-        expect(seasonEightSteps(owner)).toStrictEqual(steps)
+        expect(sweptSteps(owner, Math.min(68, ...steps))).toStrictEqual(steps)
       },
     )
 

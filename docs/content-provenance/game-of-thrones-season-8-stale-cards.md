@@ -16,48 +16,59 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 - **Changed at N.** A snapshot at N, in the owner's `*7` block, copies the one
   before it with the stale card swapped for one that stays true through 73. The
   page keeps its people and its five-card limit. An owner who dies in season 8
-  gets the snapshot at the death, with each card worded to stay true through 73.
+  gets the snapshot at the death, with each card worded to stay true through 73,
+  when a card needs rewording; an owner whose cards all hold gets no snapshot.
   The new card says only the fact that makes the old one false; what the owner
   does in season 8 is the relationships children's (#2641–#2658). Pins are in
   `thronesSeason8StaleCards.test.ts`.
 - **What counts as untrue.** A type or opener naming a title the person no
   longer holds (King in the North, Queen, Hand of the Queen, Lady of Winterfell,
-  Lord Commander, squire) or a living title after a death; a present-tense state
-  that ends ("who holds Yara", "now Jaime's man", "the queen he serves"); a
-  belief the owner learns is wrong (Sansa's and Arya's "half-brother"). Scene
-  narration in the historical present, kin types and vocations (red priest,
-  interpreter, knight) stay, as stage 7 left them.
+  Lord Commander, Brotherhood leader, interpreter, squire) or a living title
+  after a death; a present-tense state that ends ("who holds Yara", "now Jaime's
+  man", "the queen he serves"); a belief the owner learns is wrong (Sansa's and
+  Arya's "half-brother"). Scene narration in the historical present, kin types
+  and vocations (red priest, knight, smith) stay, as stage 7 left them.
 - **Flagged by stage 7's reviews.** Cersei as "Queen" on Olenna's and Randyll's
   pages (changed at 72); Tyrion as "Hand of the Queen" (changed at 73 on every
   page that carries it); `smRandyll65` (changed at 68); every "King in the
-  North" card (changed at 73, or at the owner's death). Two flags are not
-  carried to 73: Jaime's "Enemy queen" card on Daenerys (`jaiDaenerys64`) and
-  Bronn's promised castle (`jaiBronn64`, `brnJaime64`) leave the page at Jaime's
-  and Bronn's 67 snapshots.
+  North" card (changed at 68, where Jon has given up his crown). Two flags are
+  not carried to 73: Jaime's "Enemy queen" card on Daenerys (`jaiDaenerys64`)
+  and Bronn's promised castle (`jaiBronn64`, `brnJaime64`) leave the page at
+  Jaime's and Bronn's 67 snapshots.
 - **Sources.** The Game of Thrones Wiki's synopses of "Winterfell" (729847), "A
   Knight of the Seven Kingdoms" (729922), "The Long Night" (717684), "The Last
   of the Starks" (749435), "The Bells" (749465) and "The Iron Throne" (742992),
-  read through the wiki's API and pinned in `sources.json`.
+  with "The Dragon and the Wolf" (67) for Jaime leaving Cersei, and the Jon Snow
+  and Robett Glover pages for Jon giving up his crown at 68 ("Jon responds that
+  he gave up his crown"; "After Jon steps down as King in the North"). All were
+  read through the wiki's API and are pinned in `sources.json`.
+- **Verifier corrections.** Two independent reads of the branch moved every
+  "King in the North" card from 73 (or the owner's death) to 68, and found
+  eleven more cards that season 8 makes untrue. Those are Dickon's on Jaime (at
+  67), Yara's on Daenerys, Davos's and Grey Worm's on Missandei, Sandor's,
+  Thoros's and Tormund's on Beric, Tormund's on the Night King, Tyrion's on
+  Jaime, and Robett's and Yohn's on Sansa at 68. Brienne's card on Arya and
+  Meera's on Bran were reworded in place at 64.
 
 ## arya-stark
 
-| Card on          | Opened | Status        | Reason                                                                                                                              |
-| ---------------- | ------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| jon-snow         | 62     | changed at 71 | Bran tells Sansa and Arya whose son Jon is (71): “Her half-brother” ends for her; the new card also drops “King in the North” (73). |
-| bran-stark       | 64     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                                                          |
-| brienne-of-tarth | 64     | still true    | The sparring at 64 is finished.                                                                                                     |
-| petyr-baelish    | 67     | still true    | Petyr’s trial and death are finished (67).                                                                                          |
-| sansa-stark      | 67     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                                                          |
+| Card on          | Opened | Status            | Reason                                                                                                                                                                                                                                                                    |
+| ---------------- | ------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| jon-snow         | 62     | changed at 68, 71 | The “King in the North” type: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. The body is Hot Pie’s news at 62, which stays true. Bran tells Sansa and Arya whose son Jon is (71): “Her half-brother” ends for her. |
+| bran-stark       | 64     | still true        | Kin, and finished scenes; season 8 makes none of it false.                                                                                                                                                                                                                |
+| brienne-of-tarth | 64     | still true        | The sparring at 64 is finished.                                                                                                                                                                                                                                           |
+| petyr-baelish    | 67     | still true        | Petyr’s trial and death are finished (67).                                                                                                                                                                                                                                |
+| sansa-stark      | 67     | still true        | Kin, and finished scenes; season 8 makes none of it false.                                                                                                                                                                                                                |
 
 ## asha-greyjoy
 
-| Card on            | Opened | Status        | Reason                                                                            |
-| ------------------ | ------ | ------------- | --------------------------------------------------------------------------------- |
-| theon-greyjoy      | 62     | still true    | Brother; Theon’s death (70) leaves a kin card true, and the 62 scene is finished. |
-| daenerys-targaryen | 62     | still true    | “Ally”: Yara still takes Daenerys’s side at the Dragonpit council (73).           |
-| euron-greyjoy      | 63     | still true    | “Uncle”; the parade is finished.                                                  |
-| cersei-lannister   | 63     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title.                             |
-| ellaria-sand       | 63     | still true    | “Fellow prisoner”; finished.                                                      |
+| Card on            | Opened | Status        | Reason                                                                                         |
+| ------------------ | ------ | ------------- | ---------------------------------------------------------------------------------------------- |
+| theon-greyjoy      | 62     | still true    | Brother; Theon’s death (70) leaves a kin card true, and the 62 scene is finished.              |
+| daenerys-targaryen | 62     | changed at 73 | Daenerys dies (73): “The dragon queen, whom Yara backs” is a living title and a present state. |
+| euron-greyjoy      | 63     | still true    | “Uncle”; the parade is finished.                                                               |
+| cersei-lannister   | 63     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title.                                          |
+| ellaria-sand       | 63     | still true    | “Fellow prisoner”; finished.                                                                   |
 
 ## benjen-stark
 
@@ -71,13 +82,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## beric-dondarrion
 
-| Card on        | Opened | Status        | Reason                                                                                                                                                       |
-| -------------- | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| thoros-of-myr  | 66     | still true    | “Red priest” is what Thoros was.                                                                                                                             |
-| jon-snow       | 66     | changed at 70 | Beric dies (70); the “King in the North” type and opener: Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| sandor-clegane | 66     | still true    | “Companion”; “they will meet again” is reported speech, and they do (69).                                                                                    |
-| gendry         | 66     | still true    | “Smith he sold”; finished.                                                                                                                                   |
-| tormund        | 67     | still true    | “Companion”; the Eastwatch scene is finished.                                                                                                                |
+| Card on        | Opened | Status        | Reason                                                                                                                                         |
+| -------------- | ------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| thoros-of-myr  | 66     | still true    | “Red priest” is what Thoros was.                                                                                                               |
+| jon-snow       | 66     | changed at 68 | The “King in the North” type and opener: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
+| sandor-clegane | 66     | still true    | “Companion”; “they will meet again” is reported speech, and they do (69).                                                                      |
+| gendry         | 66     | still true    | “Smith he sold”; finished.                                                                                                                     |
+| tormund        | 67     | still true    | “Companion”; the Eastwatch scene is finished.                                                                                                  |
 
 ## bran-stark
 
@@ -91,13 +102,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## brienne-of-tarth
 
-| Card on         | Opened | Status        | Reason                                                        |
-| --------------- | ------ | ------------- | ------------------------------------------------------------- |
-| arya-stark      | 64     | still true    | The sparring at 64 is finished.                               |
-| sansa-stark     | 66     | changed at 73 | Brienne leads Bran’s Kingsguard (73): “Lady she serves” ends. |
-| jaime-lannister | 67     | still true    | “Old companion”; the Dragonpit scene is finished.             |
-| sandor-clegane  | 67     | still true    | “Old opponent”; finished.                                     |
-| podrick-payne   | 67     | changed at 73 | Podrick is a knight (73): “Squire” ends.                      |
+| Card on         | Opened | Status        | Reason                                                                                                                                                               |
+| --------------- | ------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| arya-stark      | 64     | still true    | Reworded in place at 64: “home at Winterfell with her sister and brother” ended when Arya rode south (71). It now reads “back at Winterfell when Brienne meets her”. |
+| sansa-stark     | 66     | changed at 73 | Brienne leads Bran’s Kingsguard (73): “Lady she serves” ends.                                                                                                        |
+| jaime-lannister | 67     | still true    | “Old companion”; the Dragonpit scene is finished.                                                                                                                    |
+| sandor-clegane  | 67     | still true    | “Old opponent”; finished.                                                                                                                                            |
+| podrick-payne   | 67     | changed at 73 | Podrick is a knight (73): “Squire” ends.                                                                                                                             |
 
 ## bronn
 
@@ -110,43 +121,43 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## cersei-lannister
 
-| Card on            | Opened | Status        | Reason                                                                                             |
-| ------------------ | ------ | ------------- | -------------------------------------------------------------------------------------------------- |
-| jaime-lannister    | 67     | still true    | Brother and lover; the 67 scene is finished, and their death together (72) does not contradict it. |
-| tyrion-lannister   | 67     | still true    | Brother; the promise “she did not mean to keep” is what Jaime reveals at 69.                       |
-| euron-greyjoy      | 67     | changed at 72 | Cersei dies (72); “The king of the Iron Islands” is a living title: Euron dies the same night.     |
-| daenerys-targaryen | 67     | changed at 72 | Cersei dies (72); “Enemy queen” is a living title past Daenerys’s death (73).                      |
-| jon-snow           | 67     | changed at 72 | Cersei dies (72); “The King in the North” and “Daenerys’s ally” end at 73.                         |
+| Card on            | Opened | Status        | Reason                                                                                                                         |
+| ------------------ | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| jaime-lannister    | 67     | still true    | Brother and lover; the 67 scene is finished, and their death together (72) does not contradict it.                             |
+| tyrion-lannister   | 67     | still true    | Brother; the promise “she did not mean to keep” is what Jaime reveals at 69.                                                   |
+| euron-greyjoy      | 67     | changed at 72 | Cersei dies (72); “The king of the Iron Islands” is a living title: Euron dies the same night.                                 |
+| daenerys-targaryen | 67     | changed at 72 | Cersei dies (72); “Enemy queen” is a living title past Daenerys’s death (73).                                                  |
+| jon-snow           | 67     | changed at 68 | “The King in the North”: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
 
 ## daenerys-targaryen
 
-| Card on          | Opened | Status        | Reason                                                                                                                                          |
-| ---------------- | ------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| jon-snow         | 67     | changed at 73 | Daenerys dies (73); “The King in the North”: Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| cersei-lannister | 67     | changed at 72 | Cersei dies (72): “The queen who sits on the Iron Throne” ends.                                                                                 |
-| tyrion-lannister | 67     | changed at 73 | Tyrion resigns as her Hand before Daenerys dies (73).                                                                                           |
-| jorah-mormont    | 67     | still true    | “Her knight” and the 67 scene stay true after Jorah dies (70).                                                                                  |
-| viserion         | 67     | still true    | Viserion was killed and raised; his second death (70) does not contradict it.                                                                   |
+| Card on          | Opened | Status        | Reason                                                                                                                                             |
+| ---------------- | ------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| jon-snow         | 67     | changed at 68 | Daenerys dies (73); “The King in the North”: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
+| cersei-lannister | 67     | changed at 72 | Cersei dies (72): “The queen who sits on the Iron Throne” ends.                                                                                    |
+| tyrion-lannister | 67     | changed at 73 | Tyrion resigns as her Hand before Daenerys dies (73).                                                                                              |
+| jorah-mormont    | 67     | still true    | “Her knight” and the 67 scene stay true after Jorah dies (70).                                                                                     |
+| viserion         | 67     | still true    | Viserion was killed and raised; his second death (70) does not contradict it.                                                                      |
 
 ## davos-seaworth
 
-| Card on          | Opened | Status        | Reason                                                                                                         |
-| ---------------- | ------ | ------------- | -------------------------------------------------------------------------------------------------------------- |
-| melisandre       | 60     | still true    | “Enemy”; his oath to kill her is what he moves to keep at 70.                                                  |
-| missandei        | 64     | still true    | “The queen’s interpreter” is what she was; the 64 scene is finished.                                           |
-| tyrion-lannister | 65     | changed at 73 | “Hand of the Queen”: Tyrion resigns as Hand of the Queen (73).                                                 |
-| gendry           | 66     | still true    | “Old friend”; finished.                                                                                        |
-| jon-snow         | 66     | changed at 73 | “His king”: Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
+| Card on          | Opened | Status        | Reason                                                                                                            |
+| ---------------- | ------ | ------------- | ----------------------------------------------------------------------------------------------------------------- |
+| melisandre       | 60     | still true    | “Enemy”; his oath to kill her is what he moves to keep at 70.                                                     |
+| missandei        | 64     | changed at 71 | Missandei is executed (71): “The queen’s interpreter” is a living office.                                         |
+| tyrion-lannister | 65     | changed at 73 | “Hand of the Queen”: Tyrion resigns as Hand of the Queen (73).                                                    |
+| gendry           | 66     | still true    | “Old friend”; finished.                                                                                           |
+| jon-snow         | 66     | changed at 68 | “His king”: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
 
 ## dickon-tarly
 
-| Card on            | Opened | Status        | Reason                                                         |
-| ------------------ | ------ | ------------- | -------------------------------------------------------------- |
-| samwell-tarly      | 62     | still true    | Kin, and finished scenes; season 8 makes none of it false.     |
-| jaime-lannister    | 64     | still true    | “Commander he saved”; the 64 scene is finished.                |
-| randyll-tarly      | 65     | still true    | Kin, and finished scenes; season 8 makes none of it false.     |
-| daenerys-targaryen | 65     | still true    | “Queen who sentenced him” is past.                             |
-| tyrion-lannister   | 65     | changed at 73 | “Hand of the Queen”: Tyrion resigns as Hand of the Queen (73). |
+| Card on            | Opened | Status        | Reason                                                                                |
+| ------------------ | ------ | ------------- | ------------------------------------------------------------------------------------- |
+| samwell-tarly      | 62     | still true    | Kin, and finished scenes; season 8 makes none of it false.                            |
+| jaime-lannister    | 64     | changed at 67 | Jaime leaves Cersei to fight the dead in the North (67): “who leads her armies” ends. |
+| randyll-tarly      | 65     | still true    | Kin, and finished scenes; season 8 makes none of it false.                            |
+| daenerys-targaryen | 65     | still true    | “Queen who sentenced him” is past.                                                    |
+| tyrion-lannister   | 65     | changed at 73 | “Hand of the Queen”: Tyrion resigns as Hand of the Queen (73).                        |
 
 ## ellaria-sand
 
@@ -170,13 +181,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## gendry
 
-| Card on          | Opened | Status        | Reason                                                                                             |
-| ---------------- | ------ | ------------- | -------------------------------------------------------------------------------------------------- |
-| jon-snow         | 66     | changed at 73 | Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| davos-seaworth   | 66     | still true    | “Old friend”; finished.                                                                            |
-| tormund          | 66     | still true    | “Wildling”; finished.                                                                              |
-| sandor-clegane   | 66     | still true    | “Companion”; finished.                                                                             |
-| beric-dondarrion | 66     | still true    | “Leader who sold him”; finished.                                                                   |
+| Card on          | Opened | Status        | Reason                                                                                                |
+| ---------------- | ------ | ------------- | ----------------------------------------------------------------------------------------------------- |
+| jon-snow         | 66     | changed at 68 | Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
+| davos-seaworth   | 66     | still true    | “Old friend”; finished.                                                                               |
+| tormund          | 66     | still true    | “Wildling”; finished.                                                                                 |
+| sandor-clegane   | 66     | still true    | “Companion”; finished.                                                                                |
+| beric-dondarrion | 66     | still true    | “Leader who sold him”; finished.                                                                      |
 
 ## gilly
 
@@ -199,13 +210,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## grey-worm
 
-| Card on            | Opened | Status        | Reason                                                         |
-| ------------------ | ------ | ------------- | -------------------------------------------------------------- |
-| daario-naharis     | 60     | still true    | “Comrade in arms”; Daario is not in season 8.                  |
-| missandei          | 62     | still true    | “Beloved”; Missandei’s death (71) does not contradict it.      |
-| daenerys-targaryen | 62     | changed at 73 | Daenerys dies (73): “Queen” and “the queen he serves” end.     |
-| tyrion-lannister   | 63     | changed at 73 | “Hand of the Queen”: Tyrion resigns as Hand of the Queen (73). |
-| euron-greyjoy      | 63     | still true    | “Enemy”; Casterly Rock is finished.                            |
+| Card on            | Opened | Status        | Reason                                                                              |
+| ------------------ | ------ | ------------- | ----------------------------------------------------------------------------------- |
+| daario-naharis     | 60     | still true    | “Comrade in arms”; Daario is not in season 8.                                       |
+| missandei          | 62     | changed at 71 | Missandei is executed (71): the opener “Daenerys’s interpreter” is a living office. |
+| daenerys-targaryen | 62     | changed at 73 | Daenerys dies (73): “Queen” and “the queen he serves” end.                          |
+| tyrion-lannister   | 63     | changed at 73 | “Hand of the Queen”: Tyrion resigns as Hand of the Queen (73).                      |
+| euron-greyjoy      | 63     | still true    | “Enemy”; Casterly Rock is finished.                                                 |
 
 ## hot-pie
 
@@ -239,23 +250,23 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## jorah-mormont
 
-| Card on            | Opened | Status        | Reason                                                                                                                                                       |
-| ------------------ | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| samwell-tarly      | 63     | still true    | “Healer”; finished.                                                                                                                                          |
-| jon-snow           | 66     | changed at 70 | Jorah dies (70); the “King in the North” type and opener: Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| thoros-of-myr      | 66     | still true    | “Old comrade”; finished.                                                                                                                                     |
-| jeor-mormont       | 66     | still true    | Kin; finished.                                                                                                                                               |
-| daenerys-targaryen | 67     | changed at 70 | Jorah dies (70): “the queen he loves”, and a bare “Queen” past Daenerys’s death (73).                                                                        |
+| Card on            | Opened | Status        | Reason                                                                                                                                         |
+| ------------------ | ------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| samwell-tarly      | 63     | still true    | “Healer”; finished.                                                                                                                            |
+| jon-snow           | 66     | changed at 68 | The “King in the North” type and opener: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
+| thoros-of-myr      | 66     | still true    | “Old comrade”; finished.                                                                                                                       |
+| jeor-mormont       | 66     | still true    | Kin; finished.                                                                                                                                 |
+| daenerys-targaryen | 67     | changed at 70 | Jorah dies (70): “the queen he loves”, and a bare “Queen” past Daenerys’s death (73).                                                          |
 
 ## lyanna-mormont
 
-| Card on        | Opened | Status        | Reason                                                                                                                           |
-| -------------- | ------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| davos-seaworth | 57     | still true    | “Envoy”; the 57 pledge is finished.                                                                                              |
-| maege-mormont  | 57     | still true    | Kin; already past.                                                                                                               |
-| wyman-manderly | 60     | still true    | “Northern lord”; the 60 council is finished.                                                                                     |
-| robett-glover  | 61     | still true    | “Northern lord”; Robett is still Lord of Deepwood Motte (68).                                                                    |
-| jon-snow       | 62     | changed at 70 | Lyanna dies (70); “Her king”: Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
+| Card on        | Opened | Status        | Reason                                                                                                            |
+| -------------- | ------ | ------------- | ----------------------------------------------------------------------------------------------------------------- |
+| davos-seaworth | 57     | still true    | “Envoy”; the 57 pledge is finished.                                                                               |
+| maege-mormont  | 57     | still true    | Kin; already past.                                                                                                |
+| wyman-manderly | 60     | still true    | “Northern lord”; the 60 council is finished.                                                                      |
+| robett-glover  | 61     | still true    | “Northern lord”; Robett is still Lord of Deepwood Motte (68).                                                     |
+| jon-snow       | 62     | changed at 68 | “Her king”: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
 
 ## lyanna-stark
 
@@ -269,40 +280,40 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## meera-reed
 
-| Card on         | Opened | Status        | Reason                                                    |
-| --------------- | ------ | ------------- | --------------------------------------------------------- |
-| jojen-reed      | 40     | still true    | Kin; finished.                                            |
-| hodor           | 55     | still true    | “Former companion”; finished.                             |
-| eddison-tollett | 61     | changed at 70 | Edd dies (70): “Acting Lord Commander” is a living title. |
-| bran-stark      | 64     | still true    | “Former companion”; Meera has no season-8 scene.          |
-| benjen-stark    | 66     | still true    | “Rescuer”; finished.                                      |
+| Card on         | Opened | Status        | Reason                                                                                                                                        |
+| --------------- | ------ | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| jojen-reed      | 40     | still true    | Kin; finished.                                                                                                                                |
+| hodor           | 55     | still true    | “Former companion”; finished.                                                                                                                 |
+| eddison-tollett | 61     | changed at 70 | Edd dies (70): “Acting Lord Commander” is a living title.                                                                                     |
+| bran-stark      | 64     | still true    | Reworded in place at 64: “Bran, safe at Winterfell” ended when Bran left to be king (73). It now reads “whom she brought safe to Winterfell”. |
+| benjen-stark    | 66     | still true    | “Rescuer”; finished.                                                                                                                          |
 
 ## melisandre
 
-| Card on            | Opened | Status        | Reason                                                                                                                                                 |
-| ------------------ | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| stannis-baratheon  | 53     | still true    | “Late king”; already past.                                                                                                                             |
-| davos-seaworth     | 60     | still true    | “Enemy”; the 60 scene is finished.                                                                                                                     |
-| daenerys-targaryen | 62     | changed at 70 | Melisandre dies (70); “Targaryen queen” is a living title past Daenerys’s death (73).                                                                  |
-| jon-snow           | 62     | changed at 70 | Melisandre dies (70); the “King in the North” type: Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| varys              | 63     | changed at 70 | Melisandre dies (70); “who advises the queen” ends when Varys is burned (72).                                                                          |
+| Card on            | Opened | Status        | Reason                                                                                                                              |
+| ------------------ | ------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| stannis-baratheon  | 53     | still true    | “Late king”; already past.                                                                                                          |
+| davos-seaworth     | 60     | still true    | “Enemy”; the 60 scene is finished.                                                                                                  |
+| daenerys-targaryen | 62     | changed at 70 | Melisandre dies (70); “Targaryen queen” is a living title past Daenerys’s death (73).                                               |
+| jon-snow           | 62     | changed at 68 | The “King in the North” type: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
+| varys              | 63     | changed at 70 | Melisandre dies (70); “who advises the queen” ends when Varys is burned (72).                                                       |
 
 ## missandei
 
-| Card on            | Opened | Status        | Reason                                                                                                                                                           |
-| ------------------ | ------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| tyrion-lannister   | 60     | changed at 71 | Missandei dies (71); “Hand of the Queen”: Tyrion resigns as Hand of the Queen (73).                                                                              |
-| daenerys-targaryen | 62     | changed at 71 | Missandei dies (71): “the queen she serves”, and a bare “Queen” past Daenerys’s death (73).                                                                      |
-| grey-worm          | 64     | still true    | “Beloved”; the 64 scene is finished.                                                                                                                             |
-| jon-snow           | 64     | changed at 71 | Missandei dies (71); the “King in the North” type and opener: Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| davos-seaworth     | 64     | changed at 71 | Missandei dies (71); “Jon’s adviser” ends when Jon goes to the Watch (73).                                                                                       |
+| Card on            | Opened | Status        | Reason                                                                                                                                         |
+| ------------------ | ------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| tyrion-lannister   | 60     | changed at 71 | Missandei dies (71); “Hand of the Queen”: Tyrion resigns as Hand of the Queen (73).                                                            |
+| daenerys-targaryen | 62     | changed at 71 | Missandei dies (71): “the queen she serves”, and a bare “Queen” past Daenerys’s death (73).                                                    |
+| grey-worm          | 64     | still true    | “Beloved”; the 64 scene is finished.                                                                                                           |
+| jon-snow           | 64     | changed at 68 | The “King in the North” type and opener: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
+| davos-seaworth     | 64     | changed at 71 | Missandei dies (71); “Jon’s adviser” ends when Jon goes to the Watch (73).                                                                     |
 
 ## ned-umber
 
-| Card on     | Opened | Status        | Reason                                                                                                                                                                |
-| ----------- | ------ | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| jon-snow    | 61     | changed at 68 | Ned Umber dies (68); his death snapshot drops “King in the North”. Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| sansa-stark | 61     | changed at 68 | Ned Umber dies (68); “Lady of House Stark” becomes “Lord Eddard’s daughter”, since Sansa is crowned Queen in the North (73).                                          |
+| Card on     | Opened | Status        | Reason                                                                                                                                                                   |
+| ----------- | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| jon-snow    | 61     | changed at 68 | Ned Umber dies (68); his death snapshot drops “King in the North”. Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
+| sansa-stark | 61     | changed at 68 | Ned Umber dies (68); “Lady of House Stark” becomes “Lord Eddard’s daughter”, since Sansa is crowned Queen in the North (73).                                             |
 
 ## nymeria
 
@@ -323,13 +334,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## petyr-baelish
 
-| Card on     | Opened | Status        | Reason                                                                                             |
-| ----------- | ------ | ------------- | -------------------------------------------------------------------------------------------------- |
-| jon-snow    | 62     | changed at 73 | Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| sansa-stark | 67     | changed at 73 | Sansa is crowned Queen in the North (73): “Lady of Winterfell” ends.                               |
-| arya-stark  | 67     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                         |
-| bran-stark  | 67     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                         |
-| yohn-royce  | 67     | still true    | Yohn is still Lord of Runestone at the Dragonpit council (73).                                     |
+| Card on     | Opened | Status        | Reason                                                                                                                          |
+| ----------- | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| jon-snow    | 62     | changed at 68 | Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there.                           |
+| sansa-stark | 67     | changed at 73 | Sansa is crowned Queen in the North (73): “Lady of Winterfell” ends; the opener dates the scene with “then Lady of Winterfell”. |
+| arya-stark  | 67     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                                                      |
+| bran-stark  | 67     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                                                      |
+| yohn-royce  | 67     | still true    | Yohn is still Lord of Runestone at the Dragonpit council (73).                                                                  |
 
 ## podrick-payne
 
@@ -372,12 +383,12 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## robett-glover
 
-| Card on        | Opened | Status        | Reason                                                                                             |
-| -------------- | ------ | ------------- | -------------------------------------------------------------------------------------------------- |
-| robb-stark     | 57     | still true    | “Late king”; already past.                                                                         |
-| lyanna-mormont | 61     | changed at 70 | Lyanna Mormont dies (70): “Lady of Bear Island” is a living title.                                 |
-| jon-snow       | 62     | changed at 73 | Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| sansa-stark    | 65     | changed at 73 | Sansa is crowned Queen in the North (73): “Lady of Winterfell” ends.                               |
+| Card on        | Opened | Status            | Reason                                                                                                                  |
+| -------------- | ------ | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| robb-stark     | 57     | still true        | “Late king”; already past.                                                                                              |
+| lyanna-mormont | 61     | changed at 70     | Lyanna Mormont dies (70): “Lady of Bear Island” is a living title.                                                      |
+| jon-snow       | 62     | changed at 68     | Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there.                   |
+| sansa-stark    | 65     | changed at 68, 73 | Jon is home (68): “who rules in his absence” ends. Sansa is crowned Queen in the North (73): “Lady of Winterfell” ends. |
 
 ## samwell-tarly
 
@@ -391,53 +402,53 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## sandor-clegane
 
-| Card on          | Opened | Status        | Reason                                                                                                                                                        |
-| ---------------- | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| beric-dondarrion | 66     | still true    | “Brotherhood leader” is what Beric was; “they will meet again” comes true (69).                                                                               |
-| thoros-of-myr    | 66     | still true    | “Red priest” is what Thoros was.                                                                                                                              |
-| gregor-clegane   | 67     | still true    | “he still means to kill him” reports 67; Sandor goes after him at 72, which keeps it true.                                                                    |
-| brienne-of-tarth | 67     | still true    | “Old opponent”; finished.                                                                                                                                     |
-| jon-snow         | 67     | changed at 72 | Sandor dies (72); the “King in the North” type and opener: Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
+| Card on          | Opened | Status        | Reason                                                                                                                                         |
+| ---------------- | ------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| beric-dondarrion | 66     | changed at 70 | Beric dies (70): “Brotherhood leader” and “The lord of the Brotherhood” are living titles.                                                     |
+| thoros-of-myr    | 66     | still true    | “Red priest” is what Thoros was.                                                                                                               |
+| gregor-clegane   | 67     | still true    | “he still means to kill him” reports 67; Sandor goes after him at 72, which keeps it true.                                                     |
+| brienne-of-tarth | 67     | still true    | “Old opponent”; finished.                                                                                                                      |
+| jon-snow         | 67     | changed at 68 | The “King in the North” type and opener: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
 
 ## sansa-stark
 
-| Card on          | Opened | Status        | Reason                                                                                                                              |
-| ---------------- | ------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| brienne-of-tarth | 66     | changed at 73 | Brienne becomes Lady Commander of Bran’s Kingsguard (73): “Sworn sword” ends.                                                       |
-| petyr-baelish    | 67     | still true    | Petyr’s trial and death are finished (67).                                                                                          |
-| arya-stark       | 67     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                                                          |
-| bran-stark       | 67     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                                                          |
-| jon-snow         | 67     | changed at 71 | Bran tells Sansa and Arya whose son Jon is (71): “Her half-brother” ends for her; the new card also drops “King in the North” (73). |
+| Card on          | Opened | Status            | Reason                                                                                                                                                                                                                                                  |
+| ---------------- | ------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| brienne-of-tarth | 66     | changed at 73     | Brienne becomes Lady Commander of Bran’s Kingsguard (73): “Sworn sword” ends.                                                                                                                                                                           |
+| petyr-baelish    | 67     | still true        | Petyr’s trial and death are finished (67).                                                                                                                                                                                                              |
+| arya-stark       | 67     | still true        | Kin, and finished scenes; season 8 makes none of it false.                                                                                                                                                                                              |
+| bran-stark       | 67     | still true        | Kin, and finished scenes; season 8 makes none of it false.                                                                                                                                                                                              |
+| jon-snow         | 67     | changed at 68, 71 | The “King in the North” type: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. The body moves to the past tense. Bran tells Sansa and Arya whose son Jon is (71): “Her half-brother” ends for her. |
 
 ## theon-greyjoy
 
-| Card on            | Opened | Status        | Reason                                                                                                                                       |
-| ------------------ | ------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| sansa-stark        | 57     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                                                                   |
-| daenerys-targaryen | 59     | still true    | “Ally”: the 59 meeting is finished; Theon dies backing her (70).                                                                             |
-| jon-snow           | 67     | changed at 70 | Theon dies (70); “now King in the North”: Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| asha-greyjoy       | 67     | changed at 68 | Theon frees Yara from Euron’s ship (68): “Euron’s prisoner” ends.                                                                            |
-| euron-greyjoy      | 67     | changed at 68 | Theon frees Yara (68): “who holds Yara” ends.                                                                                                |
+| Card on            | Opened | Status        | Reason                                                                                                                         |
+| ------------------ | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| sansa-stark        | 57     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                                                     |
+| daenerys-targaryen | 59     | still true    | “Ally”: the 59 meeting is finished; Theon dies backing her (70).                                                               |
+| jon-snow           | 67     | changed at 68 | “now King in the North”: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
+| asha-greyjoy       | 67     | changed at 68 | Theon frees Yara from Euron’s ship (68): “Euron’s prisoner” ends.                                                              |
+| euron-greyjoy      | 67     | changed at 68 | Theon frees Yara (68): “who holds Yara” ends.                                                                                  |
 
 ## thoros-of-myr
 
-| Card on          | Opened | Status        | Reason                                                                                             |
-| ---------------- | ------ | ------------- | -------------------------------------------------------------------------------------------------- |
-| jon-snow         | 65     | changed at 73 | Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| sandor-clegane   | 66     | still true    | “Companion”; finished.                                                                             |
-| beric-dondarrion | 66     | still true    | “Brotherhood leader” is what Beric was.                                                            |
-| jorah-mormont    | 66     | still true    | “Old comrade”; finished.                                                                           |
-| gendry           | 66     | still true    | “Young smith”; finished.                                                                           |
+| Card on          | Opened | Status        | Reason                                                                                                |
+| ---------------- | ------ | ------------- | ----------------------------------------------------------------------------------------------------- |
+| jon-snow         | 65     | changed at 68 | Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
+| sandor-clegane   | 66     | still true    | “Companion”; finished.                                                                                |
+| beric-dondarrion | 66     | changed at 70 | Beric dies (70): “Brotherhood leader” is a living title.                                              |
+| jorah-mormont    | 66     | still true    | “Old comrade”; finished.                                                                              |
+| gendry           | 66     | still true    | “Young smith” is a vocation, and it stays true after Gendry is made Lord of Storm’s End (71).         |
 
 ## tormund
 
-| Card on          | Opened | Status        | Reason                                                                                             |
-| ---------------- | ------ | ------------- | -------------------------------------------------------------------------------------------------- |
-| brienne-of-tarth | 61     | changed at 73 | Brienne leads Bran’s Kingsguard (73): “Sansa’s sworn sword” ends.                                  |
-| sandor-clegane   | 66     | still true    | “Companion”; finished.                                                                             |
-| jon-snow         | 66     | changed at 73 | Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| beric-dondarrion | 67     | still true    | “Companion”; the Eastwatch scene is finished.                                                      |
-| night-king       | 67     | still true    | “Enemy”; the Eastwatch scene is finished, and the Night King’s end (70) does not contradict it.    |
+| Card on          | Opened | Status        | Reason                                                                                                |
+| ---------------- | ------ | ------------- | ----------------------------------------------------------------------------------------------------- |
+| brienne-of-tarth | 61     | changed at 73 | Brienne leads Bran’s Kingsguard (73): “Sansa’s sworn sword” ends.                                     |
+| sandor-clegane   | 66     | still true    | “Companion”; finished.                                                                                |
+| jon-snow         | 66     | changed at 68 | Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
+| beric-dondarrion | 67     | changed at 70 | Beric dies (70): the opener “The lord of the Brotherhood” is a living title.                          |
+| night-king       | 67     | changed at 70 | The Night King is destroyed (70): “The leader of the White Walkers” ends.                             |
 
 ## tyene-sand
 
@@ -450,13 +461,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## tyrion-lannister
 
-| Card on            | Opened | Status        | Reason                                                                                                                  |
-| ------------------ | ------ | ------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| varys              | 65     | changed at 72 | Varys is burned after Tyrion gives him up (72): “who serves the queen with him” and “Ally” end.                         |
-| cersei-lannister   | 67     | changed at 72 | Cersei dies (72): “His sister, the queen” ends.                                                                         |
-| jaime-lannister    | 67     | still true    | Brother; the 67 scene is finished.                                                                                      |
-| daenerys-targaryen | 67     | changed at 73 | Daenerys dies, after Tyrion resigns (73): “the queen he serves as Hand” ends.                                           |
-| jon-snow           | 67     | changed at 73 | “King in the North”: Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
+| Card on            | Opened | Status        | Reason                                                                                                                     |
+| ------------------ | ------ | ------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| varys              | 65     | changed at 72 | Varys is burned after Tyrion gives him up (72): “who serves the queen with him” and “Ally” end.                            |
+| cersei-lannister   | 67     | changed at 72 | Cersei dies (72): “His sister, the queen” ends.                                                                            |
+| jaime-lannister    | 67     | changed at 72 | Jaime dies (72): “believes in the dead but cannot move Cersei” moves to the past.                                          |
+| daenerys-targaryen | 67     | changed at 73 | Daenerys dies, after Tyrion resigns (73): “the queen he serves as Hand” ends.                                              |
+| jon-snow           | 67     | changed at 68 | “King in the North”: Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
 
 ## varys
 
@@ -470,22 +481,22 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## wolkan
 
-| Card on       | Opened | Status        | Reason                                                                                             |
-| ------------- | ------ | ------------- | -------------------------------------------------------------------------------------------------- |
-| ramsay-snow   | 59     | still true    | “Former liege”; already past.                                                                      |
-| jon-snow      | 61     | changed at 73 | Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| sansa-stark   | 61     | changed at 73 | Sansa is crowned Queen in the North (73): “Lady of Winterfell” ends.                               |
-| bran-stark    | 65     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                         |
-| petyr-baelish | 67     | still true    | Petyr’s trial and death are finished (67).                                                         |
+| Card on       | Opened | Status        | Reason                                                                                                |
+| ------------- | ------ | ------------- | ----------------------------------------------------------------------------------------------------- |
+| ramsay-snow   | 59     | still true    | “Former liege”; already past.                                                                         |
+| jon-snow      | 61     | changed at 68 | Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there. |
+| sansa-stark   | 61     | changed at 73 | Sansa is crowned Queen in the North (73): “Lady of Winterfell” ends.                                  |
+| bran-stark    | 65     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                            |
+| petyr-baelish | 67     | still true    | Petyr’s trial and death are finished (67).                                                            |
 
 ## yohn-royce
 
-| Card on       | Opened | Status        | Reason                                                                                             |
-| ------------- | ------ | ------------- | -------------------------------------------------------------------------------------------------- |
-| robin-arryn   | 54     | still true    | “Ward”; Robin, still Lord of the Vale, sits at the Dragonpit council (73).                         |
-| tormund       | 60     | still true    | “Wildling”; finished.                                                                              |
-| jon-snow      | 62     | changed at 73 | Jon is no longer King in the North once he is sent to the Night’s Watch and Sansa is crowned (73). |
-| sansa-stark   | 65     | changed at 73 | Sansa is crowned Queen in the North (73): “Lady of Winterfell” ends.                               |
-| petyr-baelish | 67     | still true    | Petyr’s trial and death are finished (67).                                                         |
+| Card on       | Opened | Status            | Reason                                                                                                                  |
+| ------------- | ------ | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| robin-arryn   | 54     | still true        | “Ward”; Robin, still Lord of the Vale, sits at the Dragonpit council (73).                                              |
+| tormund       | 60     | still true        | “Wildling”; finished.                                                                                                   |
+| jon-snow      | 62     | changed at 68     | Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there.                   |
+| sansa-stark   | 65     | changed at 68, 73 | Jon is home (68): “who rules in his absence” ends. Sansa is crowned Queen in the North (73): “Lady of Winterfell” ends. |
+| petyr-baelish | 67     | still true        | Petyr’s trial and death are finished (67).                                                                              |
 
-46 owners, 219 cards: 80 changed, 139 still true.
+46 owners, 219 cards: 89 changed, 130 still true.
