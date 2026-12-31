@@ -572,8 +572,8 @@ const links = {
       it: 'Nipote che tiene lontano dalla magia',
     },
     summary: {
-      en: 'Vernon destroys Harry’s letter from Hogwarts, and takes the whole family to a remote house so that no more can reach him.',
-      it: 'Vernon distrugge la lettera di Hogwarts per Harry e porta tutta la famiglia in una casa isolata, perché non ne arrivino altre.',
+      en: 'Vernon destroys a letter addressed to Harry, and takes the whole family to a remote house so that no more can reach him.',
+      it: 'Vernon distrugge una lettera indirizzata a Harry e porta tutta la famiglia in una casa isolata, perché non ne arrivino altre.',
     },
   },
   vernonHagrid: {
