@@ -74,7 +74,7 @@ export const HARRY_POTTER_STUDENT_SOURCES = {
     },
     '1:3': {
       source: BOOK,
-      note: `Chapter 3 has the first letter burned, those that follow and the journey to the hut; episode 1 (${EPISODE_1}) has the blender, the hotel and the hut; ${FILM} has the unsolicited letters and the hut. The film skips the hotel, so it is left out. That Vernon destroys the letter in the film is not on the film page; not viewed.`,
+      note: `Chapter 3 has the first letter burned, those that follow and the journey to the hut; episode 1 (${EPISODE_1}) has the blender, the hotel and the hut; ${FILM} has the unsolicited letters and the hut. The film skips the hotel, so it is left out. That page's “Mistakes” have Vernon ripping up the letters in the film.`,
     },
     '1:4': {
       source: BOOK,
@@ -148,7 +148,7 @@ export const HARRY_POTTER_STUDENT_SOURCES = {
     },
     '8:17': {
       source: BOOK,
-      note: `Chapter 16 has Neville in the way and the Full Body-Bind; chapter 17 has the ten points and the House Cup, so the story is filed there. The plot of ${FILM} has the ten points for standing up to his friends and the Cup; the spell is not on the film page. The show has not told it.`,
+      note: `Chapter 16 has Neville in the way and the Full Body-Bind; chapter 17 has the ten points and the House Cup, so the story is filed there. The plot of ${FILM} has the ten points for standing up to his friends and the Cup; the spell is in the captions of the film image on Neville's and Hermione's pages. The show has not told it.`,
     },
   },
   'draco-malfoy': {

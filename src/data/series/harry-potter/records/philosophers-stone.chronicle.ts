@@ -6,7 +6,7 @@ const DOORSTEP: Story = {
   title: { en: 'A baby on the doorstep', it: 'Un bambino davanti alla porta' },
   body: {
     en: 'Lord Voldemort has killed Harry’s parents. Dumbledore arrives at night in the street where [[petunia-dursley|Petunia]], Harry’s aunt, lives. A tabby cat is there before him, and it turns into [[minerva-mcgonagall|McGonagall]]. Then Hagrid lands on a flying motorbike, bringing Harry, who is asleep. They leave the baby outside the Dursleys’ door.',
-    it: 'Lord Voldemort ha ucciso i genitori di Harry. Silente arriva di notte nella strada dove abita [[petunia-dursley|Petunia]], la zia di Harry. Un gatto soriano è già lì e si trasforma nella professoressa [[minerva-mcgonagall|McGranitt]]. Poi Hagrid atterra su una moto volante e porta Harry, che dorme. Lasciano il bambino davanti alla porta dei Dursley.',
+    it: 'Lord Voldemort ha ucciso i genitori di Harry. Silente arriva di notte nella strada dove abita [[petunia-dursley|Petunia]], la zia di Harry. Un gatto soriano è già lì e si trasforma nella [[minerva-mcgonagall|McGranitt]]. Poi Hagrid atterra su una moto volante e porta Harry, che dorme. Lasciano il bambino davanti alla porta dei Dursley.',
   },
 }
 
@@ -16,13 +16,13 @@ const SEEKER: Story = {
     it: 'Il nuovo Cercatore di Grifondoro',
   },
   body: {
-    en: 'In the first flying lesson [[neville-longbottom|Neville]] gets hurt, and the teacher takes him away. [[draco-malfoy|Draco]] picks up Neville’s Remembrall and flies off with it. Harry, who has never used a broom, goes after him and catches the ball when Draco throws it. McGonagall sees him. Instead of punishing him, she takes him to Oliver Wood, the captain of the Quidditch team, and Harry becomes the Gryffindor Seeker.',
-    it: 'Alla prima lezione di volo [[neville-longbottom|Neville]] si fa male e l’insegnante lo porta via. [[draco-malfoy|Draco]] raccoglie la Ricordella di Neville e vola via. Harry, che non è mai salito su una scopa, lo insegue e afferra la sfera quando Draco la lancia. La professoressa McGranitt lo vede. Invece di punirlo lo porta da Oliver Baston, il capitano della squadra di Quidditch, e Harry diventa il Cercatore di Grifondoro.',
+    en: 'In the first flying lesson [[neville-longbottom|Neville]] gets hurt, and the teacher takes him away. [[draco-malfoy|Draco]] picks up Neville’s Remembrall and flies off with it. Harry, who has never used a broom, goes after him and catches the ball when Draco throws it. McGonagall sees him. Instead of punishing him, she takes him to Oliver Wood, who plays for the Quidditch team, and Harry becomes the Gryffindor Seeker.',
+    it: 'Alla prima lezione di volo [[neville-longbottom|Neville]] si fa male e l’insegnante lo porta via. [[draco-malfoy|Draco]] raccoglie la Ricordella di Neville e vola via. Harry, che non è mai salito su una scopa, lo insegue e afferra la sfera quando Draco la lancia. La McGranitt lo vede. Invece di punirlo lo porta da Oliver Baston, che gioca nella squadra di Quidditch, e Harry diventa il Cercatore di Grifondoro.',
   },
 }
 
 const MIRROR: Story = {
-  title: { en: 'The Mirror of Erised', it: 'Lo Specchio delle Emarb' },
+  title: { en: 'The Mirror of Erised', it: 'Lo Specchio delle Brame' },
   body: {
     en: 'At Christmas Harry receives an Invisibility Cloak that belonged to his father. He uses it to walk around the school at night, and finds a mirror in which he sees his dead parents. He goes back to it, and Dumbledore finds him there. Dumbledore explains that the mirror shows what a person desires most, and that people have wasted their lives in front of it. He is having it moved, and asks Harry not to look for it.',
     it: 'A Natale Harry riceve un Mantello dell’Invisibilità che era di suo padre. Lo usa per girare di notte nella scuola e trova uno specchio in cui vede i genitori morti. Ci torna, e Silente lo trova lì. Silente spiega che lo specchio mostra ciò che una persona desidera di più, e che davanti a quello specchio c’è chi ha sprecato la vita. Lo farà spostare, e chiede a Harry di non cercarlo.',
@@ -32,8 +32,8 @@ const MIRROR: Story = {
 const TURBAN: Story = {
   title: { en: 'The face under the turban', it: 'Il volto sotto il turbante' },
   body: {
-    en: 'Quirrell tells [[harry-potter|Harry]] that he serves Voldemort and wants the Philosopher’s Stone for him. He takes off his turban. Voldemort’s face is on the back of his head, and it demands the Stone. Harry refuses. Quirrell attacks him, but touching Harry burns him. Quirrell dies, and Voldemort leaves his body and escapes without the Stone.',
-    it: 'Raptor rivela a [[harry-potter|Harry]] di servire Voldemort e di volere per lui la Pietra Filosofale. Si toglie il turbante. Sulla sua nuca c’è il volto di Voldemort, che pretende la Pietra. Harry rifiuta. Raptor lo aggredisce, ma toccare Harry lo ustiona. Raptor muore, e Voldemort abbandona il suo corpo e fugge senza la Pietra.',
+    en: 'Quirrell tells [[harry-potter|Harry]] that he serves Voldemort and wants the Philosopher’s Stone for him. He takes off his turban. Voldemort’s face is on the back of his head, and it demands the Stone. Harry refuses. Quirrell attacks him, but touching Harry burns him. Quirrell does not survive. Voldemort abandons his body and escapes without the Stone.',
+    it: 'Raptor rivela a [[harry-potter|Harry]] di servire Voldemort e di volere per lui la Pietra Filosofale. Si toglie il turbante. Sulla sua nuca c’è il volto di Voldemort, che pretende la Pietra. Harry rifiuta. Raptor lo aggredisce, ma toccare Harry lo ustiona. Raptor non sopravvive. Voldemort abbandona il suo corpo e fugge senza la Pietra.',
   },
 }
 
@@ -82,8 +82,8 @@ export const philosophersStoneChronicles = {
       value: {
         title: { en: 'Not Slytherin', it: 'Non Serpeverde' },
         body: {
-          en: 'The new students try on the Sorting Hat, which chooses a house for each of them. Harry knows that [[lord-voldemort|Voldemort]] was in Slytherin. The hat considers that house for him, and Harry begs it not to put him there. The hat puts him in Gryffindor, with [[ron-weasley|Ron]] and [[hermione-granger|Hermione]].',
-          it: 'I nuovi studenti provano il Cappello Parlante, che sceglie la casa di ognuno. Harry sa che [[lord-voldemort|Voldemort]] era un Serpeverde. Il cappello pensa a quella casa anche per lui, e Harry lo supplica di non mandarlo lì. Il cappello lo assegna a Grifondoro, con [[ron-weasley|Ron]] e [[hermione-granger|Hermione]].',
+          en: 'The new students try on the Sorting Hat, which chooses a house for each of them. Harry has heard that Slytherin is the house of wizards who turn bad. When his turn comes, he begs the hat not to put him there. The hat puts him in Gryffindor, with [[ron-weasley|Ron]] and [[hermione-granger|Hermione]].',
+          it: 'I nuovi studenti provano il Cappello Parlante, che sceglie la casa di ognuno. Harry ha sentito dire che da Serpeverde escono i maghi che diventano malvagi. Quando tocca a lui, supplica il cappello di non mandarlo lì. Il cappello lo assegna a Grifondoro, con [[ron-weasley|Ron]] e [[hermione-granger|Hermione]].',
         },
       },
     },
@@ -100,7 +100,7 @@ export const philosophersStoneChronicles = {
         },
         body: {
           en: 'Harry reaches the last room and finds [[quirrell|Quirrell]] there, in front of the Mirror of Erised. Quirrell makes him look into it, and the Philosopher’s Stone ends up in Harry’s pocket. Harry does not hand it over, and loses consciousness after the fight. He wakes up in the hospital wing. [[albus-dumbledore|Dumbledore]] tells him that the Stone has been destroyed. Harry’s mother died to save him, and her love protected him from Quirrell’s hands.',
-          it: 'Harry arriva nell’ultima stanza e trova [[quirrell|Raptor]] davanti allo Specchio delle Emarb. Raptor lo obbliga a guardarci dentro, e la Pietra Filosofale finisce nella tasca di Harry. Harry non la consegna, e dopo lo scontro perde i sensi. Si risveglia in infermeria. [[albus-dumbledore|Silente]] gli dice che la Pietra è stata distrutta. La madre di Harry è morta per salvarlo, e il suo amore lo ha protetto dalle mani di Raptor.',
+          it: 'Harry arriva nell’ultima stanza e trova [[quirrell|Raptor]] davanti allo Specchio delle Brame. Raptor lo obbliga a guardarci dentro, e la Pietra Filosofale finisce nella tasca di Harry. Harry non la consegna, e dopo lo scontro perde i sensi. Si risveglia in infermeria. [[albus-dumbledore|Silente]] gli dice che la Pietra è stata distrutta. La madre di Harry è morta per salvarlo, e il suo amore lo ha protetto dalle mani di Raptor.',
         },
       },
     },
@@ -118,7 +118,7 @@ export const philosophersStoneChronicles = {
         },
         body: {
           en: 'Someone overpowers a goblin and breaks into Gringotts, into the same vault that [[rubeus-hagrid|Hagrid]] and [[harry-potter|Harry]] have just visited. Dumbledore investigates. He asks the goblins how the thief got in, and whether anyone on the staff was away that day. One junior employee was. He then examines the vault with a magnetic instrument, to find out who was there.',
-          it: 'Qualcuno neutralizza un folletto e si introduce alla Gringott, nella stessa camera blindata dove [[rubeus-hagrid|Hagrid]] e [[harry-potter|Harry]] sono appena stati. Silente indaga. Chiede ai folletti come sia entrato il ladro e se quel giorno mancasse qualcuno del personale. Mancava una giovane impiegata. Poi esamina la camera blindata con uno strumento magnetico, per capire chi ci sia stato.',
+          it: 'Qualcuno neutralizza un folletto e si introduce alla Gringott, nella stessa camera blindata dove [[rubeus-hagrid|Hagrid]] e [[harry-potter|Harry]] sono appena stati. Silente indaga. Chiede ai folletti come sia entrato il ladro e se quel giorno mancasse qualcuno del personale. Mancava un’impiegata di grado inferiore. Poi esamina la camera blindata con uno strumento magnetico, per capire chi ci sia stato.',
         },
       },
     },
@@ -166,7 +166,7 @@ export const philosophersStoneChronicles = {
         },
         body: {
           en: 'McGonagall talks with [[albus-dumbledore|Dumbledore]] about the defeat of [[lord-voldemort|Voldemort]], who could not kill a one-year-old child. Dumbledore suggests that she should join the celebrations. She does not feel like it. She thinks that some of Voldemort’s followers are still at large, and that they would want revenge on [[harry-potter|Harry]].',
-          it: 'La professoressa McGranitt parla con [[albus-dumbledore|Silente]] della sconfitta di [[lord-voldemort|Voldemort]], che non è riuscito a uccidere un bambino di un anno. Silente le suggerisce di unirsi ai festeggiamenti. Lei non se la sente. Pensa che alcuni seguaci di Voldemort siano ancora in libertà e che vogliano vendicarsi su [[harry-potter|Harry]].',
+          it: 'La McGranitt parla con [[albus-dumbledore|Silente]] della sconfitta di [[lord-voldemort|Voldemort]], che non è riuscito a uccidere un bambino di un anno. Silente le suggerisce di unirsi ai festeggiamenti. Lei non se la sente. Pensa che alcuni seguaci di Voldemort siano ancora in libertà e che vogliano vendicarsi su [[harry-potter|Harry]].',
         },
       },
     },
@@ -177,11 +177,11 @@ export const philosophersStoneChronicles = {
       value: {
         title: {
           en: 'A visit to two Muggle parents',
-          it: 'Una visita a due genitori Babbani',
+          it: 'Una visita a due genitori babbani',
         },
         body: {
           en: 'Almost ten years after the night she left [[harry-potter|Harry]] with his relatives, McGonagall visits a couple of Muggles, people with no magic. She tells them that their daughter has been invited to Hogwarts, a school of witchcraft and wizardry. The two parents are reluctant to send her there.',
-          it: 'Quasi dieci anni dopo la notte in cui ha lasciato [[harry-potter|Harry]] dai parenti, la professoressa McGranitt fa visita a una coppia di Babbani, cioè persone senza poteri magici. Annuncia che la loro figlia è invitata a Hogwarts, una scuola di magia e stregoneria. I due genitori esitano a mandarla.',
+          it: 'Quasi dieci anni dopo la notte in cui ha lasciato [[harry-potter|Harry]] dai parenti, la McGranitt fa visita a una coppia di babbani, cioè persone senza poteri magici. Annuncia che la loro figlia è invitata a Hogwarts, una scuola di magia e stregoneria. I due genitori esitano a mandarla.',
         },
       },
     },
@@ -196,7 +196,7 @@ export const philosophersStoneChronicles = {
         },
         body: {
           en: 'McGonagall has spent a whole day watching the Dursleys in the shape of a cat. She does not like what she has seen. When [[albus-dumbledore|Dumbledore]] says that [[harry-potter|Harry]] will live with them, she objects that they are the wrong people for him. Dumbledore answers that they are the only family the baby has left.',
-          it: 'La professoressa McGranitt ha passato un giorno intero a osservare i Dursley in forma di gatto. Quello che ha visto non le piace. Quando [[albus-dumbledore|Silente]] dice che [[harry-potter|Harry]] vivrà con loro, lei obietta che non sono le persone adatte. Silente risponde che sono l’unica famiglia rimasta al bambino.',
+          it: 'La McGranitt ha passato un giorno intero a osservare i Dursley in forma di gatto. Quello che ha visto non le piace. Quando [[albus-dumbledore|Silente]] dice che [[harry-potter|Harry]] vivrà con loro, lei obietta che non sono le persone adatte. Silente risponde che sono l’unica famiglia rimasta al bambino.',
         },
       },
     },
@@ -209,7 +209,7 @@ export const philosophersStoneChronicles = {
         title: { en: 'Fifty points each', it: 'Cinquanta punti a testa' },
         body: {
           en: '[[harry-potter|Harry]] and [[hermione-granger|Hermione]] are caught out of bed in the middle of the night. McGonagall is severe with them. She takes fifty points from Gryffindor for each of them, and gives them detention. [[draco-malfoy|Draco]], who was out of bed too, has to serve it with them. The detention is in the Forbidden Forest.',
-          it: '[[harry-potter|Harry]] e [[hermione-granger|Hermione]] vengono sorpresi fuori dal letto in piena notte. La professoressa McGranitt è severa con loro. Toglie a Grifondoro cinquanta punti per ciascuno e li mette in punizione. Con loro ci sarà anche [[draco-malfoy|Draco]], fuori dal letto come loro. La punizione si svolge nella Foresta Proibita.',
+          it: '[[harry-potter|Harry]] e [[hermione-granger|Hermione]] vengono sorpresi fuori dal letto in piena notte. La McGranitt è severa con loro. Toglie a Grifondoro cinquanta punti per ciascuno e li mette in punizione. Con loro ci sarà anche [[draco-malfoy|Draco]], fuori dal letto come loro. La punizione si svolge nella Foresta Proibita.',
         },
       },
     },
@@ -305,8 +305,8 @@ export const philosophersStoneChronicles = {
           it: 'La notte in cui Voldemort scompare',
         },
         body: {
-          en: 'Voldemort goes to the house where [[harry-potter|Harry]] lives with his parents, James and Lily Potter. He kills them both. Then he tries to kill Harry, who is still a baby, and fails. Harry is left with a scar on his forehead. Voldemort disappears that same night.',
-          it: 'Voldemort va nella casa dove [[harry-potter|Harry]] vive con i genitori, James e Lily Potter. Li uccide entrambi. Poi cerca di uccidere anche Harry, che è ancora molto piccolo, e non ci riesce. A Harry resta una cicatrice sulla fronte. Voldemort scompare quella notte stessa.',
+          en: 'Voldemort goes to the house where [[harry-potter|Harry]] lives with his parents, James and Lily Potter. He kills them both. Then he tries to kill Harry, who is still a baby, and fails. Harry survives, but he has lost both his parents. Voldemort disappears that same night.',
+          it: 'Voldemort va nella casa dove [[harry-potter|Harry]] vive con i genitori, James e Lily Potter. Li uccide entrambi. Poi cerca di uccidere anche Harry, che è ancora molto piccolo, e non ci riesce. Harry sopravvive, ma ha perso entrambi i genitori. Voldemort scompare quella notte stessa.',
         },
       },
     },
@@ -335,8 +335,8 @@ export const philosophersStoneChronicles = {
           it: 'Uno sguardo dal tavolo degli insegnanti',
         },
         body: {
-          en: 'It is [[harry-potter|Harry]]’s first evening at Hogwarts, and he has just joined Gryffindor. During the feast Snape stares at him from the teachers’ table. When their eyes meet, the scar on Harry’s forehead starts to hurt. Harry asks who that teacher is, and is told that his name is Snape.',
-          it: 'È la prima sera di [[harry-potter|Harry]] a Hogwarts, ed è appena entrato in Grifondoro. Durante il banchetto Piton lo fissa dal tavolo degli insegnanti. Quando i loro sguardi si incrociano, la cicatrice sulla fronte di Harry comincia a fare male. Harry chiede chi sia quell’insegnante, e scopre che si chiama Piton.',
+          en: 'It is [[harry-potter|Harry]]’s first evening at Hogwarts. In the Great Hall Snape stares at him from the teachers’ table, and the scar on Harry’s forehead starts to hurt. Harry does not know who that teacher is. He soon learns that his name is Snape.',
+          it: 'È la prima sera di [[harry-potter|Harry]] a Hogwarts. Nella Sala Grande Piton lo fissa dal tavolo degli insegnanti, e la cicatrice sulla fronte di Harry comincia a fare male. Harry non sa chi sia quell’insegnante. Poco dopo scopre che si chiama Piton.',
         },
       },
     },
@@ -422,8 +422,8 @@ export const philosophersStoneChronicles = {
           it: 'L’allarme al banchetto di Halloween',
         },
         body: {
-          en: 'During the Hallowe’en feast Quirrell rushes into the Great Hall and says that there is a troll in the dungeons. [[albus-dumbledore|Dumbledore]] sends the students back to their common rooms and goes to look for it with the teachers. The troll is in the girls’ bathroom instead. [[harry-potter|Harry]] and [[ron-weasley|Ron]] knock it out there and save [[hermione-granger|Hermione]].',
-          it: 'Durante il banchetto di Halloween Raptor si precipita nella Sala Grande e annuncia che nei sotterranei c’è un troll. [[albus-dumbledore|Silente]] rimanda gli studenti nelle sale comuni e va a cercarlo con gli insegnanti. Il troll invece è nel bagno delle ragazze. Lì [[harry-potter|Harry]] e [[ron-weasley|Ron]] lo mettono fuori combattimento e salvano [[hermione-granger|Hermione]].',
+          en: 'During the Hallowe’en feast Quirrell rushes into the Great Hall and says that there is a troll in the dungeons. [[albus-dumbledore|Dumbledore]] sends the students back to their common rooms, and the teachers go to look for it. The troll is in the girls’ bathroom instead. [[harry-potter|Harry]] and [[ron-weasley|Ron]] knock it out there and save [[hermione-granger|Hermione]].',
+          it: 'Durante il banchetto di Halloween Raptor si precipita nella Sala Grande e annuncia che nei sotterranei c’è un troll. [[albus-dumbledore|Silente]] rimanda gli studenti nelle sale comuni, e gli insegnanti vanno a cercarlo. Il troll invece è nel bagno delle ragazze. Lì [[harry-potter|Harry]] e [[ron-weasley|Ron]] lo mettono fuori combattimento e salvano [[hermione-granger|Hermione]].',
         },
       },
     },
@@ -482,8 +482,8 @@ export const philosophersStoneChronicles = {
       value: {
         title: { en: 'A centaur saves Harry', it: 'Un centauro salva Harry' },
         body: {
-          en: 'During their detention in the Forbidden Forest, [[harry-potter|Harry]] and [[draco-malfoy|Draco]] find a dead unicorn. A hooded figure is drinking its blood. Draco runs away, and the figure moves towards Harry. Firenze arrives and drives it off. Harry goes back to [[rubeus-hagrid|Hagrid]] unharmed.',
-          it: 'Durante la punizione nella Foresta Proibita, [[harry-potter|Harry]] e [[draco-malfoy|Draco]] trovano un unicorno morto. Una figura incappucciata ne beve il sangue. Draco scappa, e la figura avanza verso Harry. Arriva Fiorenzo e la mette in fuga. Harry torna da [[rubeus-hagrid|Hagrid]] sano e salvo.',
+          en: 'During their detention in the Forbidden Forest, [[harry-potter|Harry]] and [[draco-malfoy|Draco]] find a dead unicorn. A hooded figure is drinking its blood. Draco runs away, and the figure moves towards Harry. Firenze arrives and drives it off. Soon Harry is with [[rubeus-hagrid|Hagrid]] again, unharmed.',
+          it: 'Durante la punizione nella Foresta Proibita, [[harry-potter|Harry]] e [[draco-malfoy|Draco]] trovano un unicorno morto. Una figura incappucciata ne beve il sangue. Draco scappa, e la figura avanza verso Harry. Arriva Fiorenzo e la mette in fuga. Poco dopo Harry è di nuovo con [[rubeus-hagrid|Hagrid]], sano e salvo.',
         },
       },
     },
@@ -499,8 +499,8 @@ export const philosophersStoneChronicles = {
           it: 'Gazza a caccia di studenti',
         },
         body: {
-          en: '[[harry-potter|Harry]], [[ron-weasley|Ron]] and [[hermione-granger|Hermione]] are out of their dormitories after hours. Filch and his cat, Mrs Norris, are close behind them. To escape, the three hide behind a door and find themselves in the third-floor corridor, which is out of bounds. In front of them is a huge dog with three heads. Filch does not catch them.',
-          it: '[[harry-potter|Harry]], [[ron-weasley|Ron]] e [[hermione-granger|Hermione]] sono fuori dai dormitori a tarda ora. Gazza e la sua gatta, Mrs Purr, sono vicinissimi. Per sfuggire a Gazza i tre si nascondono dietro una porta e si ritrovano nel corridoio del terzo piano, che è vietato. Davanti a loro c’è un enorme cane a tre teste. Gazza non li prende.',
+          en: '[[harry-potter|Harry]], [[ron-weasley|Ron]] and [[hermione-granger|Hermione]] are out of their dormitories after hours. Filch and his cat, Mrs Norris, are close behind them. To escape, they hide behind a door and find themselves in the third-floor corridor, which is out of bounds. In front of them is a huge dog with three heads. Filch does not catch them.',
+          it: '[[harry-potter|Harry]], [[ron-weasley|Ron]] e [[hermione-granger|Hermione]] sono fuori dai dormitori a tarda ora. Gazza e la sua gatta, Mrs Purr, sono vicinissimi. Per sfuggire a Gazza si nascondono dietro una porta e si ritrovano nel corridoio del terzo piano, che è vietato. Davanti a loro c’è un enorme cane a tre teste. Gazza non li prende.',
         },
       },
     },

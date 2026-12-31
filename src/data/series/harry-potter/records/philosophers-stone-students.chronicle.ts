@@ -36,8 +36,8 @@ const jumpers: Story = {
 const refusal: Story = {
   title: { it: 'L’amicizia rifiutata', en: 'The refused friendship' },
   body: {
-    it: 'Il giorno in cui cominciano Hogwarts, Draco Malfoy si avvicina a [[harry-potter|Harry]]. Al suo fianco ci sono Tiger e Goyle. Draco tratta male [[ron-weasley|Ron]], che è insieme a Harry. Poi offre a Harry la sua amicizia. Harry preferisce restare con Ron e rifiuta. Draco se ne va con gli altri due.',
-    en: 'On the day they start at Hogwarts, Draco Malfoy goes up to [[harry-potter|Harry]]. Crabbe and Goyle are at his side. Draco is rude to [[ron-weasley|Ron]], who is with Harry. Then he offers Harry his friendship. Harry prefers to stay with Ron, and turns him down. Draco goes away with the other two.',
+    it: 'Il giorno in cui cominciano Hogwarts, Draco Malfoy si avvicina a [[harry-potter|Harry]]. Al suo fianco ci sono Tiger e Goyle. Draco tratta male [[ron-weasley|Ron]], che è insieme a Harry. Poi offre a Harry la sua amicizia. Harry preferisce restare con Ron e rifiuta.',
+    en: 'On the day they start at Hogwarts, Draco Malfoy goes up to [[harry-potter|Harry]]. Crabbe and Goyle are at his side. Draco is rude to [[ron-weasley|Ron]], who is with Harry. Then he offers Harry his friendship. Harry prefers to stay with Ron, and turns him down.',
   },
 }
 
@@ -84,7 +84,7 @@ export const philosophersStoneStudentChronicles = {
       value: {
         title: { it: 'Il taglio di capelli', en: 'The haircut' },
         body: {
-          it: '[[harry-potter|Harry]] cresce in casa di Petunia e dorme nel ripostiglio sotto le scale. Petunia gli taglia i capelli, che sono sempre in disordine. I capelli ricrescono da soli, molto più in fretta del normale. Il giorno dell’undicesimo compleanno di [[dudley-dursley|Dudley]], Harry deve preparare la colazione per tutta la famiglia.',
+          it: '[[harry-potter|Harry]] cresce in casa di Petunia e dorme nel ripostiglio sotto le scale. Petunia gli taglia i capelli, che sono sempre in disordine. I capelli ricrescono da soli, molto più in fretta del normale. La mattina dell’undicesimo compleanno di [[dudley-dursley|Dudley]], Harry deve preparare la colazione per tutta la famiglia.',
           en: '[[harry-potter|Harry]] grows up in Petunia’s house and sleeps in the cupboard under the stairs. Petunia cuts his hair, which is always untidy. It grows back by itself, much faster than hair normally does. On the morning of [[dudley-dursley|Dudley]]’s eleventh birthday, Harry has to make breakfast for the whole family.',
         },
       },
@@ -134,8 +134,8 @@ export const philosophersStoneStudentChronicles = {
       value: {
         title: { it: 'La coda di maiale', en: 'The pig’s tail' },
         body: {
-          it: 'Dudley è con la famiglia in una casa isolata in mezzo al mare quando [[rubeus-hagrid|Hagrid]] butta giù la porta. È venuto a consegnare a [[harry-potter|Harry]] la lettera che i Dursley gli nascondevano. Durante la lite Hagrid sente insultare [[albus-dumbledore|Silente]] e si infuria. Un suo incantesimo colpisce Dudley, a cui spunta una coda di maiale.',
-          en: 'Dudley is with his family in a remote house out at sea when [[rubeus-hagrid|Hagrid]] breaks down the door. He has come to give [[harry-potter|Harry]] the letter that the Dursleys were keeping from him. During the argument Hagrid hears an insult to [[albus-dumbledore|Dumbledore]] and gets angry. A spell of his hits Dudley, who grows a pig’s tail.',
+          it: 'Dudley è con la famiglia in una casa isolata in mezzo al mare quando [[rubeus-hagrid|Hagrid]] butta giù la porta. È venuto a consegnare a [[harry-potter|Harry]] la lettera che i Dursley gli nascondevano. Durante la lite qualcuno insulta [[albus-dumbledore|Silente]], e Hagrid non lascia correre. Un suo incantesimo colpisce Dudley, a cui spunta una coda di maiale.',
+          en: 'Dudley is with his family in a remote house out at sea when [[rubeus-hagrid|Hagrid]] breaks down the door. He has come to give [[harry-potter|Harry]] the letter that the Dursleys were keeping from him. During the argument somebody insults [[albus-dumbledore|Dumbledore]], and Hagrid does not let it pass. A spell of his hits Dudley, who grows a pig’s tail.',
         },
       },
     },
@@ -147,8 +147,8 @@ export const philosophersStoneStudentChronicles = {
       value: {
         title: { it: 'Il gatto con la mappa', en: 'The cat with the map' },
         body: {
-          it: 'Quando [[dudley-dursley|Dudley]] ha un anno, Vernon esce per andare al lavoro e vede un gatto che sembra leggere una mappa. In città nota persone vestite in modo strano, e uno sconosciuto lo abbraccia per strada. Quel giorno sente nominare i Potter. La sera chiede a [[petunia-dursley|Petunia]] come si chiama il nipote. Lei risponde [[harry-potter|Harry]], e Vernon si spaventa.',
-          en: 'When [[dudley-dursley|Dudley]] is one year old, Vernon leaves for work and sees a cat that seems to be reading a map. In town he notices strangely dressed people, and a stranger hugs him in the street. That day he hears the name Potter. In the evening he asks [[petunia-dursley|Petunia]] what their nephew is called. She answers [[harry-potter|Harry]], and Vernon is alarmed.',
+          it: 'Quando [[dudley-dursley|Dudley]] ha un anno, Vernon esce per andare al lavoro e vede un gatto che sembra leggere una mappa. In città nota persone vestite in modo strano, e uno sconosciuto lo abbraccia. Quel giorno sente nominare i Potter. La sera chiede a [[petunia-dursley|Petunia]] come si chiama il nipote. Lei risponde [[harry-potter|Harry]], e Vernon si spaventa.',
+          en: 'When [[dudley-dursley|Dudley]] is one year old, Vernon leaves for work and sees a cat that seems to be reading a map. In town he notices strangely dressed people, and a stranger hugs him. That day he hears the name Potter. In the evening he asks [[petunia-dursley|Petunia]] what their nephew is called. She answers [[harry-potter|Harry]], and Vernon is alarmed.',
         },
       },
     },
@@ -223,8 +223,8 @@ export const philosophersStoneStudentChronicles = {
       value: {
         title: { it: 'Il troll nel bagno', en: 'The troll in the bathroom' },
         body: {
-          it: 'A lezione [[hermione-granger|Hermione]] corregge Ron, e lui dice di lei una cosa cattiva. Hermione lo sente e scappa in lacrime. La sera di Halloween un troll entra nella scuola e arriva nel bagno dove lei si è chiusa. Ron e [[harry-potter|Harry]] corrono ad aiutarla. Ron solleva la clava del troll con l’incantesimo imparato quel giorno, e la clava gli cade sulla testa e lo stende.',
-          en: 'In class [[hermione-granger|Hermione]] corrects Ron, and he says something unkind about her. Hermione hears him and runs off in tears. On the evening of Hallowe’en a troll gets into the school and reaches the bathroom where she is hiding. Ron and [[harry-potter|Harry]] run to help her. Ron lifts the troll’s club with the spell from that day’s lesson, and it falls on the troll’s head and knocks it out.',
+          it: 'A lezione [[hermione-granger|Hermione]] corregge Ron, e lui dice di lei una cosa cattiva. Hermione lo sente e scappa in lacrime. La sera di Halloween un troll entra nella scuola e arriva nel bagno dove si trova lei. Ron e [[harry-potter|Harry]] corrono ad aiutarla. Ron solleva la clava del troll con l’incantesimo imparato quel giorno, e la clava gli cade sulla testa e lo stende.',
+          en: 'In class [[hermione-granger|Hermione]] corrects Ron, and he says something unkind about her. Hermione hears him and runs off in tears. On the evening of Hallowe’en a troll gets into the school and reaches the bathroom where she is. Ron and [[harry-potter|Harry]] run to help her. Ron lifts the troll’s club with the spell from that day’s lesson, and it falls on the troll’s head and knocks it out.',
         },
       },
     },
@@ -260,7 +260,7 @@ export const philosophersStoneStudentChronicles = {
       value: {
         title: { it: 'La ricerca del rospo', en: 'The search for a toad' },
         body: {
-          it: 'Hermione è figlia di babbani, cioè di persone senza poteri magici. Parte per Hogwarts con lo stesso treno di [[harry-potter|Harry]] e [[ron-weasley|Ron]]. Durante il viaggio [[neville-longbottom|Neville]] perde il suo rospo, e Hermione lo aiuta a cercarlo. Gira per il treno e chiede agli altri studenti se lo hanno visto. Sul treno il rospo non si trova.',
+          it: 'Hermione è figlia di babbani, cioè di persone senza poteri magici. Parte per Hogwarts con lo stesso treno di [[harry-potter|Harry]] e [[ron-weasley|Ron]]. Durante il viaggio [[neville-longbottom|Neville]] non trova più il suo rospo, e Hermione lo aiuta a cercarlo. Gira per il treno e chiede agli altri studenti se lo hanno visto. Sul treno il rospo non si trova.',
           en: 'Hermione’s parents are Muggles, people with no magic. She leaves for Hogwarts on the same train as [[harry-potter|Harry]] and [[ron-weasley|Ron]]. During the journey [[neville-longbottom|Neville]] is missing his toad, and Hermione helps him to look for it. She goes through the train and asks the other students whether they have seen it. The toad is not found on the train.',
         },
       },
@@ -429,7 +429,7 @@ export const philosophersStoneStudentChronicles = {
       value: {
         title: { it: 'Fermato da un topo', en: 'Stopped by a rat' },
         body: {
-          it: 'Sul treno per Hogwarts [[harry-potter|Harry]] rifiuta l’amicizia di [[draco-malfoy|Draco]] e lo prende in giro. Draco ordina a Goyle di picchiare [[ron-weasley|Ron]]. Goyle si fa avanti, ma il topo di Ron, Crosta, gli morde un dito prima che possa colpire. Goyle, Draco e [[crabbe|Tiger]] scappano e tornano nel loro scompartimento.',
+          it: 'Sul treno per Hogwarts [[harry-potter|Harry]] rifiuta l’amicizia di [[draco-malfoy|Draco]] e lo prende in giro. Draco ordina a Goyle di affrontare [[ron-weasley|Ron]]. Goyle si fa avanti, ma il topo di Ron, Crosta, gli morde un dito prima che possa fare qualcosa. Goyle, Draco e [[crabbe|Tiger]] scappano e tornano nel loro scompartimento.',
           en: 'On the train to Hogwarts [[harry-potter|Harry]] refuses [[draco-malfoy|Draco]]’s friendship and makes fun of him. Draco orders Goyle to fight [[ron-weasley|Ron]]. Goyle steps forward, but Ron’s rat, Scabbers, bites his finger before he can do anything. Goyle, Draco and [[crabbe|Crabbe]] run off and go back to their own compartment.',
         },
       },
@@ -441,7 +441,7 @@ export const philosophersStoneStudentChronicles = {
       value: {
         title: { it: 'La mano nei dolci', en: 'A hand in the sweets' },
         body: {
-          it: 'Sul treno per Hogwarts [[harry-potter|Harry]] rifiuta l’amicizia di [[draco-malfoy|Draco]]. Sul sedile ci sono i dolci che Harry ha comprato per sé e per [[ron-weasley|Ron]]. Goyle allunga la mano per prenderne qualcuno, e il topo di Ron, Crosta, lo morde. Goyle, Draco e [[crabbe|Tiger]] se ne vanno subito dallo scompartimento.',
+          it: 'Sul treno per Hogwarts [[harry-potter|Harry]] rifiuta l’amicizia di [[draco-malfoy|Draco]]. Nello scompartimento ci sono i dolci che Harry ha comprato per sé e per [[ron-weasley|Ron]]. Goyle allunga la mano per prenderne qualcuno, e il topo di Ron, Crosta, lo morde. Goyle, Draco e [[crabbe|Tiger]] se ne vanno subito.',
           en: 'On the train to Hogwarts [[harry-potter|Harry]] refuses [[draco-malfoy|Draco]]’s friendship. The sweets that Harry has bought to share with [[ron-weasley|Ron]] are in the compartment. Goyle reaches out to take some, and Ron’s rat, Scabbers, bites him. Goyle, Draco and [[crabbe|Crabbe]] leave the compartment at once.',
         },
       },

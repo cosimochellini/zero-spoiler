@@ -44,7 +44,7 @@ export const HARRY_POTTER_SOURCES = {
     },
     '8:7': {
       source: BOOK,
-      note: `The book page, chapter 7: Harry knows that Voldemort was in Slytherin, the hat suggests that house, and he asks not to go there. The film's plot has the same plea and result (${FILM}); there he whispers it, and he hears of Slytherin from Ron, so the story does not say who told him.`,
+      note: `The book page, chapters 5 to 7: Hagrid tells him what Slytherin is known for, and he asks the hat not to send him there. The film's plot has the same plea and result (${FILM}); there he hears it from Ron, so the story does not say who told him. That Voldemort was in Slytherin is said to Harry in the book only, so it is left out.`,
     },
     '8:9': SEEKER,
     '8:12': MIRROR,
@@ -118,7 +118,7 @@ export const HARRY_POTTER_SOURCES = {
   'lord-voldemort': {
     '1:1': {
       source: BOOK,
-      note: `The book page, chapter 1: Dumbledore and McGonagall on the deaths of James and Lily, Harry's survival and Voldemort's fall. Episode 1 shows the attack and has the same talk (${EPISODE_ONE}). The film tells it in the pub, with the scar (${FILM}). The scar on that first night in the book is known from the text; the page names it in chapter 2.`,
+      note: `The book page, chapter 1: Dumbledore and McGonagall on the deaths of James and Lily, Harry's survival and Voldemort's fall. Episode 1 shows the attack and has the same talk (${EPISODE_ONE}). The film tells it in the pub, with the scar (${FILM}). No page has the scar in chapter 1 or episode 1, so it is left out.`,
     },
     '8:15': {
       source: BOOK,
@@ -129,7 +129,7 @@ export const HARRY_POTTER_SOURCES = {
   'severus-snape': {
     '2:7': {
       source: BOOK,
-      note: `The book page, chapter 7: the stare from the teachers' table, the pain in the scar, and Harry asking for the name. Episode 2 has the look, the scar and the question (${EPISODE_TWO}). The film's plot has the look (${FILM}), and Harry's page the scar. Percy answers in the book and Ron in the show, so the story does not say who.`,
+      note: `The book page, chapter 7: the stare from the teachers' table, the pain in the scar, and Harry asking for the name. Episode 2 has the look, the scar and the question (${EPISODE_TWO}). In the film it happens during the Sorting, by a still's caption on Harry's page, so the story names neither the feast nor his house. Percy answers in the book and Ron in the show, so the story does not say who.`,
     },
     '8:8': {
       source: BOOK,
@@ -178,7 +178,7 @@ export const HARRY_POTTER_SOURCES = {
   'firenze': {
     '8:15': {
       source: BOOK,
-      note: `The book page, chapter 15: the dead unicorn, the figure, Malfoy running away, and Firenze saving Harry. The film's plot has the same (${FILM}). The ride on his back and the other centaurs are the book's alone and are left out.`,
+      note: `The book page, chapter 15: the dead unicorn, the figure, Malfoy running away, and Firenze saving Harry. The film's plot has the same (${FILM}), but there Hagrid comes back to find Harry, so the story says only that they meet again. The ride on his back and the other centaurs are the book's alone and are left out.`,
     },
   },
   'filch': {

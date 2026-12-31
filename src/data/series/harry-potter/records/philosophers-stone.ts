@@ -202,7 +202,7 @@ export const philosophersStone: PotterSaga = {
       name: { en: 'Neville Longbottom', it: 'Neville Paciock' },
       summary: {
         en: 'A first-year who loses his toad on the way to Hogwarts.',
-        it: 'Uno studente del primo anno che perde il rospo durante il viaggio per Hogwarts.',
+        it: 'Uno studente del primo anno che perde il rospo mentre va a Hogwarts.',
       },
       visual: { art: 'neville-longbottom', tint: 'sand' },
     },
@@ -1099,8 +1099,8 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'When their eyes meet, Harry’s scar hurts.',
-        it: 'Quando i loro sguardi si incrociano, a Harry fa male la cicatrice.',
+        en: 'He stares at Harry, and Harry’s scar hurts.',
+        it: 'Fissa Harry, e a Harry fa male la cicatrice.',
       },
       status: [{ episode: 2, chapter: 7, film: 1, value: 'alive' }],
     },

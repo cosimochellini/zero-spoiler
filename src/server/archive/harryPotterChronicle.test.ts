@@ -1,0 +1,130 @@
+import { describe, expect, it } from 'vitest'
+
+import { type Locale, LOCALES } from '~/i18n/locales'
+import type { Bookmark } from '~/lib/progress/episode'
+import type { Medium } from '~/lib/progress/spoiler'
+import { HARRY_POTTER_STORIES, type StoryStep } from '~/test/harryPotterStories'
+import { loadedSeries } from '~/test/series'
+
+import { chronicleOf, chronicleRestOf } from './chronicle.server'
+import { readerFor } from './reader.server'
+
+const { archive } = loadedSeries('harry-potter')
+
+const at: Record<Medium, (count: number) => Bookmark> = {
+  chapter: (chapter) => ({ mode: 'chapter', chapter }),
+  episode: (episode) => ({ mode: 'episode', episode }),
+  film: (film) => ({ mode: 'film', film }),
+}
+
+const LAST: Record<Medium, number> = { chapter: 199, episode: 8, film: 8 }
+
+/** The words of every story an owner's page has reached, in one language. */
+function wordsAt(owner: string, bookmark: Bookmark, locale: Locale): string {
+  const reader = readerFor(archive, bookmark, locale)
+  const entity = reader.archive.getCharacter(owner)
+  return entity === undefined ? '' : (
+      JSON.stringify([
+        chronicleOf(entity, reader).entries,
+        chronicleRestOf(owner, reader),
+      ])
+    )
+}
+
+/** The titles an owner's page has reached, first told first. */
+function titlesAt(owner: string, bookmark: Bookmark): string[] {
+  const reader = readerFor(archive, bookmark, 'en')
+  const entity = reader.archive.getCharacter(owner)
+  if (entity === undefined || !reader.sees(entity)) {
+    return []
+  }
+  return [
+    ...chronicleOf(entity, reader).entries,
+    ...chronicleRestOf(owner, reader),
+  ]
+    .map(({ title }) => title)
+    .toReversed()
+}
+
+/** Each story of an owner in one medium, with the count it opens at. */
+function storiesIn(owner: string, medium: Medium): StoryStep[] {
+  const steps: StoryStep[] = []
+  let before: string[] = []
+  for (let count = 1; count <= LAST[medium]; count += 1) {
+    const titles = titlesAt(owner, at[medium](count))
+    for (const title of titles) {
+      if (!before.includes(title)) {
+        steps.push([count, title])
+      }
+    }
+    before = titles
+  }
+  return steps
+}
+
+const OWNERS = archive.characters.map(({ id }) => id)
+
+describe('Harry Potter chronicles', () => {
+  it('lists every character', () => {
+    expect(Object.keys(HARRY_POTTER_STORIES)).toStrictEqual(OWNERS)
+  })
+
+  it.each(Object.entries(HARRY_POTTER_STORIES))(
+    'opens each story of %s in the media that tell it, at its count',
+    (owner, stories) => {
+      expect({
+        chapter: storiesIn(owner, 'chapter'),
+        episode: storiesIn(owner, 'episode'),
+        film: storiesIn(owner, 'film'),
+      }).toStrictEqual(stories)
+    },
+  )
+
+  // Late reveals: the last chapter whose readers must not see the words, and
+  // the first at whose end a story says them.
+  it.each([
+    { told: 'Hogwarts', last: 3, first: 4, said: /Hogwarts/u },
+    { told: 'the Stone', last: 12, first: 15, said: /Philosopher|Filosofale/u },
+    {
+      told: 'that Voldemort lives',
+      last: 14,
+      first: 15,
+      said: /never died|mai morto/u,
+    },
+    {
+      told: 'whom Quirrell serves',
+      last: 16,
+      first: 17,
+      said: /serves Voldemort|servire Voldemort/u,
+    },
+    {
+      told: 'that Snape is innocent',
+      last: 16,
+      first: 17,
+      said: /was protecting|stava proteggendo/u,
+    },
+  ])(
+    'keeps $told out of every story up to chapter $last',
+    ({ first, last, said }) => {
+      for (const locale of LOCALES) {
+        const upTo = (chapter: number): string =>
+          OWNERS.map((id) => wordsAt(id, at.chapter(chapter), locale)).join(
+            '\n',
+          )
+
+        expect(upTo(last)).not.toMatch(said)
+        expect(upTo(first)).toMatch(said)
+      }
+    },
+  )
+
+  it('tells a viewer of the show none of the book’s reveals', () => {
+    for (const locale of LOCALES) {
+      const words = OWNERS.map((id) => wordsAt(id, at.episode(8), locale))
+
+      expect(words.join('\n')).not.toMatch(
+        /Philosopher|Filosofale|serves Voldemort|servire Voldemort|Filch|Gazza|troll/u,
+      )
+    }
+  })
+})
