@@ -26422,6 +26422,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=745076",
       "contentSha256": "d3f5d952c6b646046ef5bc5364a235a83b251c8fb537618b9f21f31b0492948e"
     },
+    "got-en-Stark_(wight)-728438.json": {
+      "locale": "en",
+      "title": "Stark (wight)",
+      "revision": 728438,
+      "revisionDate": "2026-02-05T08:44:09Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Stark_%28wight%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728438",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728438",
+      "contentSha256": "8c974b1504653779d90b40e59dab59af7e060e5f7b6533a0f665fbcd73a96ef3"
+    },
     "got-en-Stark_soldier_(The_Queen's_Justice)-721645.json": {
       "locale": "en",
       "title": "Stark soldier (The Queen's Justice)",

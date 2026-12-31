@@ -2069,6 +2069,26 @@
       "Season 7 steps (#2550), the show's alone, at episode 61 with chapter 344 only ordering them: each from the Game of Thrones Wiki synopsis of its episode, pinned in sources.json. The episodes were not viewed."
     ]
   },
+  "martha": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Martha",
+      "https://gameofthrones.fandom.com/wiki/The_Bells",
+      "https://gameofthrones.fandom.com/wiki/The_Bells/Appearances",
+      "https://gameofthrones.fandom.com/wiki/The_Long_Night",
+      "https://gameofthrones.fandom.com/wiki/The_Long_Night/Appearances",
+      "https://gameofthrones.fandom.com/wiki/The_Iron_Throne/Appearances",
+      "https://gameofthrones.fandom.com/wiki/Varys",
+      "https://gameofthrones.fandom.com/wiki/Little_birds"
+    ],
+    "unverified": [
+      "Show gate 72, \"The Bells\": on Dragonstone Varys asks her \"What have I told you, Martha?\" (her page's Dialogue line, cited to the episode). The episode's synopsis names her only in narration (\"Martha tells Varys...\"). The Long Night group (#2643) handed her over at this line. The episodes were not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2651).",
+      "Floor: first seen, unnamed, in the crypts of Winterfell in \"The Long Night\" (70), the episode's only First, where she hides with Varys behind Lyanna Stark's statue when the dead rise (her page). No page read has her name said there. Show only: the books have no Martha. Chapter 344 only orders the record.",
+      "Log: she tells Varys that Daenerys has not eaten in days and that the queen's soldiers are always on alert, and Varys says they will try again at supper and sends her back to the kitchen (the episode's \"On Dragonstone\"). The wiki reads the exchange as an attempt to poison Daenerys (her page, the episode's Behind the scenes); the texts do not say so, as no line read says it.",
+      "Role and affiliation: one of Varys's spies, his little birds (the synopsis links \"spies\" to the Little birds page, and her page and Little birds list her among them). Status: alive at 72. Her page gives no death, and \"The Iron Throne\" (73) does not list her among its Appearances. Chapter 344 pinned.",
+      "Italian: the name is kept, as Italian Wikipedia's season-8 episode list writes it (the summary and cast of \"Le campane\"). The Italian dub was not heard. \"Uccelletti\" for the little birds is the archive's existing form (the season-1 and season-3 chronicles).",
+      "Drawing: the placeholder bust until #2652 draws her."
+    ]
+  },
   "pycelle": {
     "sources": [
       "https://awoiaf.westeros.org/index.php/Pycelle",
@@ -11580,11 +11600,14 @@
       "https://gameofthrones.fandom.com/wiki/Bloodrider",
       "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)",
       "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)/Appearances",
-      "https://gameofthrones.fandom.com/wiki/A_Knight_of_the_Seven_Kingdoms_(Game_of_Thrones)"
+      "https://gameofthrones.fandom.com/wiki/A_Knight_of_the_Seven_Kingdoms_(Game_of_Thrones)",
+      "https://gameofthrones.fandom.com/wiki/The_Long_Night",
+      "https://gameofthrones.fandom.com/wiki/The_Last_of_the_Starks"
     ],
     "unverified": [
       "Pending, not filed (#2555). Show only: a Dothraki warrior of Daenerys's who is seen from \"The Red Woman\" (51) and, in season 7, on Dragonstone in \"The Queen's Justice\" (63), where Daenerys gives him orders in Dothraki as Jon and Davos are led away, at the Goldroad in \"The Spoils of War\" (64), at the Tarlys' execution in \"Eastwatch\" (65) and at the dragonpit in \"The Dragon and the Wolf\" (67). No page read has his name said aloud or shown on screen: the synopses name him only in narration, and his page quotes no line that says it. Neither the Dothraki (language) nor the Bloodrider page names him. If a line of 61 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed. The books have no Qhono.",
-      "Still pending after the eighth stage's Winterfell group (#2639). In season 8 he rides into Winterfell behind Daenerys and Jon in \"Winterfell\" (68), where the synopsis has \"Dothraki scouts\" tell Daenerys that her dragons are not eating much, and his page has him tell her in Dothraki; he attends the war council in \"A Knight of the Seven Kingdoms\" (69). No page read has his name said aloud or shown on screen in 68 or 69: the synopses name him only in narration (or not at all), the episodes' Quotes sections hold no line that says it, and the Behind the scenes note on his Dothraki line in 68 gives the words, not his name. He rides with the Dothraki at the Battle of Winterfell in \"The Long Night\" (70), which the Long Night group (#2643) checks. If a line of 68 to 73 says the name, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed."
+      "Still pending after the eighth stage's Winterfell group (#2639). In season 8 he rides into Winterfell behind Daenerys and Jon in \"Winterfell\" (68), where the synopsis has \"Dothraki scouts\" tell Daenerys that her dragons are not eating much, and his page has him tell her in Dothraki; he attends the war council in \"A Knight of the Seven Kingdoms\" (69). No page read has his name said aloud or shown on screen in 68 or 69: the synopses name him only in narration (or not at all), the episodes' Quotes sections hold no line that says it, and the Behind the scenes note on his Dothraki line in 68 gives the words, not his name. He rides with the Dothraki at the Battle of Winterfell in \"The Long Night\" (70), which the Long Night group (#2643) checks. If a line of 68 to 73 says the name, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed.",
+      "Not filed after the eighth stage's Long Night group (#2643), and with no later scene to file him at. He rides in the Dothraki charge at the Battle of Winterfell in \"The Long Night\" (70), where the synopsis names him only in narration, dies in it and rises as a wight; his corpse is among those burned in \"The Last of the Starks\" (71). Neither episode's synopsis or Quotes section, nor his page, has a line that says his name, and his page lists no scene after 71. So no episode of 51 to 73 is known to say it: he stays unfiled, his research kept here. The episodes were not viewed."
     ]
   },
   "harrag": {
@@ -11842,26 +11865,6 @@
     "unverified": [
       "Pending, not filed (#2639). Show only: a commoner of Winterfell who, in \"A Knight of the Seven Kingdoms\" (69), tells Davos as he takes his soup that the smallfolk are not soldiers, and is sent to the quartermaster; he later joins the archers on the battlements. The synopsis does not name him, and the line his page quotes does not say his name; Davos's answer, as the page tells it, names nobody. His death in \"The Long Night\" (70) was cut from the episode, his page says, so that episode does not show it. If a line of 68 to 73 says the name, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed. The books have no Fergus.",
       "The name is the credits' (Seamus O'Hara as Fergus)."
-    ]
-  },
-  "martha": {
-    "sources": [
-      "https://gameofthrones.fandom.com/wiki/Martha",
-      "https://gameofthrones.fandom.com/wiki/The_Bells",
-      "https://gameofthrones.fandom.com/wiki/The_Bells/Appearances",
-      "https://gameofthrones.fandom.com/wiki/The_Long_Night",
-      "https://gameofthrones.fandom.com/wiki/The_Long_Night/Appearances",
-      "https://gameofthrones.fandom.com/wiki/The_Iron_Throne/Appearances",
-      "https://gameofthrones.fandom.com/wiki/Varys",
-      "https://gameofthrones.fandom.com/wiki/Little_birds"
-    ],
-    "unverified": [
-      "Show gate 72, \"The Bells\": on Dragonstone Varys asks her \"What have I told you, Martha?\" (her page's Dialogue line, cited to the episode). The episode's synopsis names her only in narration (\"Martha tells Varys...\"). The Long Night group (#2643) handed her over at this line. The episodes were not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2651).",
-      "Floor: first seen, unnamed, in the crypts of Winterfell in \"The Long Night\" (70), the episode's only First, where she hides with Varys behind Lyanna Stark's statue when the dead rise (her page). No page read has her name said there. Show only: the books have no Martha. Chapter 344 only orders the record.",
-      "Log: she tells Varys that Daenerys has not eaten in days and that the queen's soldiers are always on alert, and Varys says they will try again at supper and sends her back to the kitchen (the episode's \"On Dragonstone\"). The wiki reads the exchange as an attempt to poison Daenerys (her page, the episode's Behind the scenes); the texts do not say so, as no line read says it.",
-      "Role and affiliation: one of Varys's spies, his little birds (the synopsis links \"spies\" to the Little birds page, and her page and Little birds list her among them). Status: alive at 72. Her page gives no death, and \"The Iron Throne\" (73) does not list her among its Appearances. Chapter 344 pinned.",
-      "Italian: the name is kept, as Italian Wikipedia's season-8 episode list writes it (the summary and cast of \"Le campane\"). The Italian dub was not heard. \"Uccelletti\" for the little birds is the archive's existing form (the season-1 and season-3 chronicles).",
-      "Drawing: the placeholder bust until #2652 draws her."
     ]
   },
   "willa": {
