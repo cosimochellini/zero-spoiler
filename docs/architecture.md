@@ -909,8 +909,8 @@ named in a woman's speech as burned by Drogon, and Alanna (72), a named corpse
 the show's alone, drawn in `art/court.ts`. Craya, Dirah and Nora stay pending:
 no page read shows their names said aloud or in a caption, only in narration and
 the credits. Harry Strickland stays the books' record alone. The cast row
-(`LEADS_BY_SEASON['season-8']`) holds every group's leads, all returning. Its
-inventory is
+(`LEADS_BY_SEASON['season-8']`) holds the Winterfell, Long Night and King's
+Landing groups' leads, all returning. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-kings-landing.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,

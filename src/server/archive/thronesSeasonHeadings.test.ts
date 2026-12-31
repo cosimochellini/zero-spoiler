@@ -172,6 +172,24 @@ describe('the seventh season’s heading, the show’s alone', () => {
   })
 })
 
+describe('the eighth season’s cast row', () => {
+  // Every season-8 lead, in the order `LEADS_BY_SEASON` files them, pinned
+  // in one place: the Winterfell, Long Night and King's Landing groups'
+  // (#2639, #2643, #2647). A later group adds its own here.
+  it('lists the leads of every group that has filed', () => {
+    expect(archive.leads['season-8']).toStrictEqual([
+      'jon-snow',
+      'daenerys-targaryen',
+      'jaime-lannister',
+      'brienne-of-tarth',
+      'arya-stark',
+      'night-king',
+      'cersei-lannister',
+      'euron-greyjoy',
+    ])
+  })
+})
+
 describe('the eighth season’s heading, the show’s alone', () => {
   // Season 8 files only show records (#2631), so its heading is the show's:
   // a book reader at the last chapter is still framed in season 6 and has

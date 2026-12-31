@@ -233,17 +233,11 @@ describe('the King’s Landing records’ steps', () => {
 })
 
 describe('the season’s leads', () => {
-  it('lists every cast group’s leads, King’s Landing’s last', () => {
-    expect(archive.leads['season-8']).toStrictEqual([
-      'jon-snow',
-      'daenerys-targaryen',
-      'jaime-lannister',
-      'brienne-of-tarth',
-      'arya-stark',
-      'night-king',
-      'cersei-lannister',
-      'euron-greyjoy',
-    ])
+  // The whole row is pinned once, in `thronesSeasonHeadings.test.ts`.
+  it('lists King’s Landing’s leads among them', () => {
+    expect(archive.leads['season-8']).toStrictEqual(
+      expect.arrayContaining(['cersei-lannister', 'euron-greyjoy']),
+    )
   })
 })
 

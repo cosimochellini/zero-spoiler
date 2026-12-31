@@ -42,12 +42,12 @@ Counts: 2 filed, 3 pending, 1 earlier record with an owner check, the rest
 omitted or other groups'.
 
 Leads: this group files season 8's first records, so it fills
-`LEADS_BY_SEASON['season-8']` with every group's leads: Jon, Daenerys, Jaime and
-Brienne (Winterfell, #2639), Arya and the Night King (the Long Night, #2643),
-and this group's own, Cersei and Euron. All eight are returning characters. Each
-has a `leadsNamed` waiver (`ruling:#2075`), except Jaime and Cersei, whom a
-chapter-344 story already names. The season's `relationships` field is waived to
-#2638.
+`LEADS_BY_SEASON['season-8']` with the Winterfell, Long Night and King's Landing
+groups' leads: Jon, Daenerys, Jaime and Brienne (Winterfell, #2639), Arya and
+the Night King (the Long Night, #2643), and this group's own, Cersei and Euron.
+All eight are returning characters. Each has a `leadsNamed` waiver
+(`ruling:#2075`), except Jaime and Cersei, whom a chapter-344 story already
+names. The season's `relationships` field is waived to #2638.
 
 ## Filed
 
