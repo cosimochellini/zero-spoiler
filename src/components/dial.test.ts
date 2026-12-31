@@ -41,34 +41,44 @@ describe('the onboarding dial', () => {
   it('restarts the GoT dial when switching between reordered storylines', () => {
     const chapters = [38, 42]
     expect(
-      switchUnit(
-        { mode: 'episode', value: 1 },
-        chapters,
-        GAME_OF_THRONES_SERIES,
-      ),
+      switchUnit({ mode: 'episode', value: 1 }, 'chapter', {
+        chapterAt: chapters,
+        series: GAME_OF_THRONES_SERIES,
+      }),
     ).toStrictEqual({ mode: 'chapter', value: 1 })
     expect(
-      switchUnit(
-        { mode: 'chapter', value: 42 },
-        chapters,
-        GAME_OF_THRONES_SERIES,
-      ),
+      switchUnit({ mode: 'chapter', value: 42 }, 'episode', {
+        chapterAt: chapters,
+        series: GAME_OF_THRONES_SERIES,
+      }),
     ).toStrictEqual({ mode: 'episode', value: 1 })
   })
 
   it('switches units without moving the story forward', () => {
     expect(
-      switchUnit({ mode: 'episode', value: 3 }, CHAPTER_AT, ONE_PIECE_BOOKMARK),
+      switchUnit({ mode: 'episode', value: 3 }, 'chapter', {
+        chapterAt: CHAPTER_AT,
+        series: ONE_PIECE_BOOKMARK,
+      }),
     ).toStrictEqual({ mode: 'chapter', value: 7 })
     expect(
-      switchUnit({ mode: 'chapter', value: 6 }, CHAPTER_AT, ONE_PIECE_BOOKMARK),
+      switchUnit({ mode: 'chapter', value: 6 }, 'episode', {
+        chapterAt: CHAPTER_AT,
+        series: ONE_PIECE_BOOKMARK,
+      }),
     ).toStrictEqual({ mode: 'episode', value: 2 })
     expect(
-      switchUnit({ mode: 'chapter', value: 1 }, CHAPTER_AT, ONE_PIECE_BOOKMARK),
+      switchUnit({ mode: 'chapter', value: 1 }, 'episode', {
+        chapterAt: CHAPTER_AT,
+        series: ONE_PIECE_BOOKMARK,
+      }),
     ).toStrictEqual({ mode: 'episode', value: 1 })
     // Episodes 3 and 4 both reach chapter 7: a round trip from 3 stays at 3.
     expect(
-      switchUnit({ mode: 'chapter', value: 7 }, CHAPTER_AT, ONE_PIECE_BOOKMARK),
+      switchUnit({ mode: 'chapter', value: 7 }, 'episode', {
+        chapterAt: CHAPTER_AT,
+        series: ONE_PIECE_BOOKMARK,
+      }),
     ).toStrictEqual({ mode: 'episode', value: 3 })
   })
 

@@ -390,7 +390,7 @@ yet (`untold`), and no reader of that medium is sent it. It files the first
 story, headed by its own `heading`: 25 characters, ten places and the four
 houses, as factions. It files no arc page, chronicle, relationship, rank or map.
 Its inventory is `docs/content-provenance/harry-potter-first-story.md`. The dial
-of its landing page does not offer films yet, and must before the wiki opens.
+of its landing page offers films as a third unit.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
