@@ -4054,6 +4054,19 @@ export const season2: ThronesSaga = {
             en: 'Craster’s daughter, at Winterfell with Samwell Tarly',
           },
         },
+        // Stage 8 (#2633), the show's alone: Sam leaves Winterfell for King's
+        // Landing and King Bran's small council, "The Iron Throne" (episode 73),
+        // so "at Winterfell" no longer holds. No synopsis places her. Chapter 344
+        // only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Figlia di Craster, compagna di Samwell Tarly',
+            en: 'Craster’s daughter, Samwell Tarly’s partner',
+          },
+        },
       ],
       log: {
         it: 'È incinta e ha paura di cosa farà Craster se nascerà un maschio. Chiede ai Guardiani della notte di portarla via, ma la spedizione riparte senza di lei.',

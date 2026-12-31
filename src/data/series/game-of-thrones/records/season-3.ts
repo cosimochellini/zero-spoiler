@@ -636,6 +636,19 @@ export const season3: ThronesSaga = {
             en: 'Queen Cersei’s prisoner',
           },
         },
+        // Stage 8 (#2633), the show's alone: Cersei dies in the fall of King's
+        // Landing, "The Bells" (episode 72), so "Queen Cersei's prisoner" no
+        // longer holds. Ellaria's own fate is never told. Chapter 344 only orders
+        // it.
+        {
+          episode: 72,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Fatta prigioniera dalla regina Cersei',
+            en: 'Taken prisoner by Queen Cersei',
+          },
+        },
       ],
       log: {
         it: 'Segue il principe Oberyn ad Approdo del Re per le nozze del re.',

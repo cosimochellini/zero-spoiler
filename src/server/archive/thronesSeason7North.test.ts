@@ -172,9 +172,18 @@ interface WhenOfResult {
   source: undefined | Unit
 }
 
-/** The steps of a timeline told by the stage's edge. */
-function byEdge(steps: undefined | WhenOfResult[]): undefined | WhenOfResult[] {
-  return steps?.filter(({ at }) => at <= EDGE)
+/** The records whose deaths season 8 files after the stage's edge (#2633). */
+const DIE_LATER = new Set<string>(['ned-umber'])
+
+/**
+ * The steps of a timeline that count for this stage: those told by the
+ * stage's edge for a record season 8 kills, every step for the rest.
+ */
+function byEdge(
+  id: string,
+  steps: undefined | WhenOfResult[],
+): undefined | WhenOfResult[] {
+  return DIE_LATER.has(id) ? steps?.filter(({ at }) => at <= EDGE) : steps
 }
 
 /** When each step of a timeline is told. */
@@ -205,8 +214,8 @@ describe('the new records’ status', () => {
       const gate = { at: episode, chapter: ORDER, source: 'episode' }
 
       expect([
-        byEdge(whenOf(dossier?.status)),
-        byEdge(whenOf(dossier?.affiliation)),
+        byEdge(id, whenOf(dossier?.status)),
+        byEdge(id, whenOf(dossier?.affiliation)),
       ]).toStrictEqual([[gate], [gate]])
     },
   )
@@ -285,7 +294,9 @@ describe('the new records’ drawings', () => {
     'keeps $id’s first drawing to the stage’s edge',
     ({ id }) => {
       expect(
-        REDRAWINGS[id]?.filter(({ episode }) => episode <= EDGE) ?? [],
+        (DIE_LATER.has(id) ?
+          REDRAWINGS[id]?.filter(({ episode }) => episode <= EDGE)
+        : REDRAWINGS[id]) ?? [],
       ).toStrictEqual([])
       expect(
         drawingOf(character(id), reader('episode', EDGE)).strokes,

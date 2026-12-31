@@ -902,7 +902,7 @@ south and the fall (#2651) files her. Qhono dies in the battle with his name
 said in no episode, as far as the pages read show. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-long-night.md`.
 
-Its sweep (#2633) adds season-8 steps, the show's alone, to 26 characters filed
+Its sweep (#2633) adds season-8 steps, the show's alone, to 29 characters filed
 earlier, with drawing stages for the deaths of Ned Umber (68), Lyanna Mormont
 and the Night King (70). The inventory is
 `docs/content-provenance/game-of-thrones-season-8-earlier-records.md`.

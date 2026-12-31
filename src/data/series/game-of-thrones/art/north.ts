@@ -1658,10 +1658,10 @@ export const northRedrawn: Redrawings = {
   'night-king': [
     // The falx broken off short below its guard, three crystal shards fallen
     // on the snow beneath it, the stub's break and two shards' edges in the
-    // accent: Arya drives
-    // her Valyrian steel dagger into him in Winterfell's godswood and he
-    // shatters into shards of ice, in "The Long Night" (episode 70). The
-    // stub and the shards are drawn by eye; no frame viewed. The show's
+    // accent: Arya drives her Valyrian steel dagger into him in Winterfell's
+    // godswood and he shatters into shards of ice, in "The Long Night"
+    // (episode 70). The snow line breaks where the left shard stands on it.
+    // The stub and the shards are drawn by eye; no frame viewed. The show's
     // alone; chapter 344 only orders it.
     {
       episode: 70,
@@ -1679,7 +1679,7 @@ export const northRedrawn: Redrawings = {
           role: 'accent',
         },
         {
-          d: 'M9 150 Q32 144 62 151 M132 151 l9 -9 M134 158 l17 -3',
+          d: 'M9 150 Q20 147.1 32.7 147.2 M46.3 148.2 Q53.9 149.1 62 151 M132 151 l9 -9 M134 158 l17 -3',
           role: 'ambient',
         },
         shadow(80, 162, 50),

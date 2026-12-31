@@ -20,7 +20,7 @@ holds the character.
   #2660's. Faction memberships are #2659's: an affiliation text that could only
   change with a new membership is left as it is. Relationship cards are #2634's
   and the relationships children's.
-- **One PR.** The inventory is 43 role and affiliation steps, 5 status steps and
+- **One PR.** The inventory is 46 role and affiliation steps, 5 status steps and
   3 death drawings, under the 60-step split threshold, so it is not split by
   cast group.
 
@@ -57,6 +57,7 @@ holds the character.
 | `jaime-lannister`    | role                             | 71      | Gone from Winterfell to return to Cersei                                    | "The Last of the Starks", After the ambush                                                                   |
 | `sandor-clegane`     | role                             | 71      | Gone south to settle things with his brother Gregor                         | "The Last of the Starks", Departing Winterfell                                                               |
 | `tormund`            | role                             | 71      | Wildling chief, taking the free folk home beyond the Wall                   | "The Last of the Starks", Departing Winterfell                                                               |
+| `ellaria-sand`       | role                             | 72      | Taken prisoner by Queen Cersei                                              | "The Bells", In King's Landing: Cersei dies in the Red Keep                                                  |
 | `arya-stark`         | role                             | 72      | Survivor of the burning of King's Landing                                   | "The Bells", In King's Landing                                                                               |
 | `daenerys-targaryen` | role                             | 72      | Queen who burned King's Landing                                             | "The Bells", In King's Landing                                                                               |
 | `arya-stark`         | role                             | 73      | Sailing west of Westeros                                                    | "The Iron Throne", A dream of spring                                                                         |
@@ -66,6 +67,7 @@ holds the character.
 | `davos-seaworth`     | role                             | 73      | Knight on King Bran's small council                                         | "The Iron Throne", A dream of spring                                                                         |
 | `drogon`             | role                             | 73      | Daenerys's dragon, flown away with her body                                 | "The Iron Throne", Queen of the ashes                                                                        |
 | `edmure-tully`       | role, status `alive`             | 73      | Son of Lord Hoster Tully, among the lords in the Dragonpit                  | "The Iron Throne", The Great Council                                                                         |
+| `gilly`              | role                             | 73      | Craster's daughter, Samwell Tarly's partner                                 | "The Iron Throne", A dream of spring: Sam on the small council in King's Landing                             |
 | `grey-worm`          | role                             | 73      | Commander of the Unsullied, sailed for Naath                                | "The Iron Throne", A dream of spring                                                                         |
 | `jon-snow`           | role                             | 73      | Brother of the Night's Watch again, gone beyond the Wall with the free folk | "The Iron Throne", The Great Council and A dream of spring                                                   |
 | `podrick-payne`      | role                             | 73      | Knight in King Bran's service                                               | "The Iron Throne", A dream of spring                                                                         |
@@ -73,6 +75,7 @@ holds the character.
 | `sansa-stark`        | role                             | 73      | Queen in the North                                                          | "The Iron Throne", A dream of spring                                                                         |
 | `tormund`            | role                             | 73      | Wildling chief, gone beyond the Wall with Jon Snow                          | "The Iron Throne", A dream of spring                                                                         |
 | `tyrion-lannister`   | role, affiliation                | 73      | Hand of the King to Bran; King Bran's service, born into House Lannister    | "The Iron Throne", The Great Council                                                                         |
+| `wolkan`             | role                             | 73      | Maester of Winterfell, serving Queen Sansa                                  | "The Iron Throne": the Wolkan page (he crowns Sansa Queen in the North)                                      |
 
 The Italian of each step is in the records and in
 `src/server/archive/thronesSeason8Pins.test.ts`.
@@ -86,10 +89,10 @@ drawing (70) and Bronn's drawing as Lord of Highgarden (73) were filed too.
 
 ## In season 8, no change to file
 
-- Their texts stay true through 73: Bran until 73, Gilly, Davos until 73, Grey
-  Worm until 73, Missandei, Yohn Royce, Robin Arryn, Wolkan, Lyanna Mormont
-  until 70, Beric ("Leader of the Brotherhood Without Banners"), Edd ("Acting
-  Lord Commander"), Jorah, Cersei, Euron, Qyburn, Gregor, Rhaegal, Viserion.
+- Their texts stay true through 73: Bran until 73, Davos until 73, Grey Worm
+  until 73, Missandei, Yohn Royce, Robin Arryn, Lyanna Mormont until 70, Beric
+  ("Leader of the Brotherhood Without Banners"), Edd ("Acting Lord Commander"),
+  Jorah, Cersei, Euron, Qyburn, Gregor, Rhaegal, Viserion.
 - Ghost: his fixed role, "Jon Snow's direwolf", stays true; his lost ear is a
   state of the body.
 - The dead keep their last role, as every earlier death does.

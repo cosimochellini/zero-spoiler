@@ -1,6 +1,7 @@
 import { byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import type { Entity, LocalizedText } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
@@ -335,6 +336,27 @@ const STEPS: {
     en: 'Hand of the King to Bran',
     it: 'Primo Cavaliere di re Bran',
   },
+  {
+    id: 'ellaria-sand',
+    field: 'role',
+    episode: 72,
+    en: 'Taken prisoner by Queen Cersei',
+    it: 'Fatta prigioniera dalla regina Cersei',
+  },
+  {
+    id: 'gilly',
+    field: 'role',
+    episode: 73,
+    en: 'Craster’s daughter, Samwell Tarly’s partner',
+    it: 'Figlia di Craster, compagna di Samwell Tarly',
+  },
+  {
+    id: 'wolkan',
+    field: 'role',
+    episode: 73,
+    en: 'Maester of Winterfell, serving Queen Sansa',
+    it: 'Maestro di Grande Inverno, al servizio della regina Sansa',
+  },
 ]
 
 /** The status steps, at the episode that tells each. */
@@ -348,7 +370,7 @@ const STATUS_STEPS: { episode: number; id: string; value: CharacterStatus }[] =
   ]
 
 /** The drawings that change with a death, at the death's episode. */
-const STAGES: { episode: number; id: string }[] = [
+const STAGES: { episode: number; id: keyof typeof DRAWINGS }[] = [
   { id: 'ned-umber', episode: 68 },
   { id: 'lyanna-mormont', episode: 70 },
   { id: 'night-king', episode: 70 },
@@ -444,6 +466,18 @@ describe.each(
   })
 })
 
+// Each death adds one stage and no other: the drawing before it is the
+// record's first, and the stage is its only redrawing.
+describe.each(STAGES)('the death drawing of $id', ({ episode, id }) => {
+  it('follows the first drawing, as its only stage', () => {
+    expect(
+      strokesAt(id, { mode: 'episode', episode: episode - 1 }),
+    ).toStrictEqual(JSON.stringify(DRAWINGS[id]))
+    expect(REDRAWINGS[id]).toHaveLength(1)
+    expect(REDRAWINGS[id]?.[0]?.episode).toBe(episode)
+  })
+})
+
 /**
  * Each record's last step of a field in the tables, which nothing later
  * replaces: the card a show reader still sees at the finale, which must
@@ -531,7 +565,7 @@ describe('the season-8 entries of the stepped records', () => {
       ...EARLIER,
     ]
 
-    expect(ids).toHaveLength(26)
+    expect(ids).toHaveLength(29)
     expect(
       ids.flatMap((id) => seasonEightEntries(id)).toSorted(byString()),
     ).toStrictEqual(expected.toSorted(byString()))

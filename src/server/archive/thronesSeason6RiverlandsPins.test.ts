@@ -228,6 +228,16 @@ describe.each(ENDS)('$id at the end of each medium', ({ books, id, show }) => {
   })
 })
 
+// The show keeps Edmure captive to the eve of the finale: his freedom is
+// season 8's last episode alone (#2633).
+describe('edmure-tully on the eve of the finale', () => {
+  it('is still captured in the show at episode 72', () => {
+    expect(
+      seen('edmure-tully', 'status', { mode: 'episode', episode: 72 }),
+    ).toBe('captured')
+  })
+})
+
 describe('the siege of Riverrun', () => {
   it.each(
     VISITS.flatMap((visit) =>
