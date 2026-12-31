@@ -148,7 +148,8 @@ are in `thronesSeason8KingsLandingReturningRelationships.test.ts`.
   starts from that page at the count before and adds the King's Landing cards:
   Jaime's 72 from his 69, Arya's 72 from her 71, Sandor's 72 from his 70.
   Sandor's new Arya card replaces the Long Night's at 72 and keeps its fight at
-  Winterfell.
+  Winterfell, and his Jon and Beric cards are retold there in the past tense
+  (`sanJon72`, `sanBeric72`).
 - **The five-card cap.** Cards leave a page to make room: Jon leaves Cersei's at
   71, Theon Euron's at 72, Ellaria Qyburn's at 68 and Bronn Qyburn's at 71, Bran
   Jaime's at 72, and Beric and Melisandre Arya's at 72.
