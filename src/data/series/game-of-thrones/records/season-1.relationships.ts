@@ -38020,6 +38020,118 @@ const dorne6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Season 7's Oldtown and the Citadel (#2617), the show alone, each entry at
+ * chapter 344 only to order it: Sam at the Citadel from "Dragonstone" (61),
+ * Jorah's cure in "Stormborn" (62) and "The Queen's Justice" (63), Bran's
+ * raven, the High Septon's diary and the road out of Oldtown in "Eastwatch"
+ * (65), and Winterfell in "The Dragon and the Wolf" (67). Every fact is from
+ * the Game of Thrones Wiki's pages of Samwell Tarly and Gilly and the episode
+ * pages' "In Oldtown" and "At Winterfell" synopses. The archmaester who
+ * treats Jorah is left unnamed: Ebrose has no record, and no line read says
+ * his name (the Oldtown inventory, #2564).
+ */
+const oldtown7 = {
+  // Samwell. "Dragonstone" (61): Sam reads a book from the forbidden section
+  // with Gilly and her son at her home, finds the dragonglass under
+  // Dragonstone and writes to Jon.
+  smGilly61: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves, who lives in Oldtown with her son while Sam serves the maesters at the Citadel. She is with him the night he reads, in a book from the forbidden section, of the dragonglass under Dragonstone.',
+      it: 'La donna che ama, che vive a Vecchia Città con il figlio mentre Sam serve i maestri della Cittadella. È con lui la sera in cui legge, in un libro della sezione proibita, del vetro di drago sotto Roccia del Drago.',
+    },
+  },
+  smJon61: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who as Lord Commander let Sam go to Oldtown. Alive again after the mutiny, Jon left the Watch. In a book from the Citadel Sam finds that Dragonstone stands on a mountain of dragonglass, and writes to tell him.',
+      it: 'Il suo amico, che da Lord Comandante ha lasciato partire Sam per Vecchia Città. Tornato in vita dopo l’ammutinamento, Jon ha lasciato i Guardiani. In un libro della Cittadella Sam scopre che Roccia del Drago sorge su una montagna di vetro di drago, e gli scrive per dirglielo.',
+    },
+  },
+  // "Stormborn" (62): the archmaester gives Jorah a day; Jorah tells Sam his
+  // name, and Sam treats him that night against orders. The sick man of the
+  // cells asked after the Dragon Queen in "Dragonstone" (61), unnamed, so
+  // the card opens here, with Jorah's own card on Sam (#2613).
+  smJorah62: {
+    character: 'jorah-mormont',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'A knight with greyscale in the Citadel’s cells, who asked Sam whether the Dragon Queen had come. The archmaester gives him one more day. Jorah is Jeor Mormont’s son, and that night Sam cuts away the greyscale in secret, with a treatment the Citadel forbids.',
+      it: 'Un cavaliere malato di morbo grigio nelle celle della Cittadella, che ha chiesto a Sam se la regina dei draghi fosse arrivata. L’arcimaestro concede a Jorah un altro giorno. Jorah è il figlio di Jeor Mormont, e quella notte Sam gli asporta il morbo grigio di nascosto, con una cura che la Cittadella proibisce.',
+    },
+  },
+  // "The Queen's Justice" (63): the archmaester finds Jorah healed and lets
+  // him go; Jorah thanks Sam and leaves to return to Daenerys.
+  smJorah63: {
+    character: 'jorah-mormont',
+    type: { en: 'Man he cured', it: 'Uomo che ha guarito' },
+    summary: {
+      en: 'Jeor Mormont’s son, whose greyscale Sam cut away in secret. Healed, Jorah thanks Sam and shakes his hand before he leaves the Citadel to go back to Daenerys.',
+      it: 'Jorah, figlio di Jeor Mormont: Sam gli ha asportato il morbo grigio di nascosto. Guarito, Jorah ringrazia Sam e gli stringe la mano prima di lasciare la Cittadella per tornare da Daenerys.',
+    },
+  },
+  // "Eastwatch" (65): the Conclave reads Bran's raven and doubts it; Sam
+  // vouches for Bran. That night Gilly reads him the diary, and he leaves
+  // Oldtown with her and her son, taking books from the library.
+  smBran65: {
+    character: 'bran-stark',
+    type: { en: 'Jon’s brother', it: 'Fratello di Jon' },
+    summary: {
+      en: 'Jon’s brother, whom Sam led through the Wall at the Nightfort. A raven from Bran warns the Citadel of the army of the dead. Sam vouches for him before the archmaesters, but they doubt the letter.',
+      it: 'Bran, fratello di Jon: Sam lo ha guidato attraverso la Barriera al Forte della Notte. Un corvo di Bran avverte la Cittadella dell’esercito dei morti. Sam garantisce per lui davanti agli arcimaestri, ma loro dubitano della lettera.',
+    },
+  },
+  smGilly65: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves. She reads him a High Septon’s diary, which records the annulment of a “Prince Ragger”’s marriage and his wedding in Dorne, but Sam pays it no heed. He gives up the Citadel and leaves Oldtown with Gilly and her son.',
+      it: 'La donna che ama. Gli legge il diario di un Alto Septon, che registra l’annullamento del matrimonio di un “principe Ragger” e le sue nozze a Dorne, ma Sam non ci fa caso. Rinuncia alla Cittadella e lascia Vecchia Città con Gilly e il bambino.',
+    },
+  },
+  // "Eastwatch" (65): Randyll, taken in the Reach, will not kneel, and
+  // Drogon burns him and Dickon at Daenerys's command; at the Citadel the
+  // archmaester knows, and Sam leaves without being told (the episode's "In
+  // the Reach" and "In Oldtown").
+  smRandyll65: {
+    character: 'randyll-tarly',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, the lord of Horn Hill, who bade Sam leave for good. Taken after the battle in the Reach, Randyll will not bend the knee, and Daenerys has Drogon burn him, with Sam’s brother Dickon beside him. At the Citadel the archmaester knows, and Sam leaves without being told.',
+      it: 'Il padre, lord di Collina del Corno, che ha ordinato a Sam di andarsene per sempre. Preso prigioniero dopo la battaglia nell’Altopiano, Randyll non piega il ginocchio, e Daenerys lo fa bruciare da Drogon insieme a Dickon, il fratello di Sam. Alla Cittadella l’arcimaestro lo sa, e Sam parte senza che nessuno gliel’abbia detto.',
+    },
+  },
+  // "The Dragon and the Wolf" (67): at Winterfell Bran tells Sam whose son
+  // Jon is; Sam recalls the annulment, and Bran's vision shows the wedding.
+  smBran67: {
+    character: 'bran-stark',
+    type: { en: 'Jon’s cousin', it: 'Cugino di Jon' },
+    summary: {
+      en: 'Raised as Jon’s brother, Bran is now the Three-Eyed Raven, and greets Sam at Winterfell. He tells Sam that Jon is the son of Rhaegar Targaryen and Lyanna Stark. Sam recalls the annulment in the diary, and Bran’s vision shows Rhaegar marrying Lyanna.',
+      it: 'Cresciuto come fratello di Jon, Bran è ora il Corvo con tre occhi, e accoglie Sam a Grande Inverno. Rivela a Sam che Jon è figlio di Rhaegar Targaryen e di Lyanna Stark. Sam ricorda l’annullamento nel diario, e una visione di Bran mostra le nozze di Rhaegar e Lyanna.',
+    },
+  },
+  smJon67: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who left the Watch after the mutiny. At Winterfell Sam learns from Bran that Jon is the son of Rhaegar Targaryen and Lyanna Stark. Rhaegar had his first marriage annulled and wed Lyanna, so Jon is no bastard.',
+      it: 'Il suo amico, che ha lasciato i Guardiani dopo l’ammutinamento. A Grande Inverno Sam scopre da Bran che Jon è figlio di Rhaegar Targaryen e di Lyanna Stark. Rhaegar ha fatto annullare il suo primo matrimonio e ha sposato Lyanna, quindi Jon non è un bastardo.',
+    },
+  },
+  smGilly67: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves, who reaches Winterfell with Sam and her son. There Sam remembers the diary she read him, and tells Bran of the annulment it records.',
+      it: 'La donna che ama, arrivata a Grande Inverno con Sam e il bambino. Lì Sam ricorda il diario che lei gli ha letto, e racconta a Bran dell’annullamento che vi è registrato.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 const riverlands6 = {
   // Beric and Thoros, the show: "No One" (58), the Gendry scenes in the past.
   berGendry58: {
@@ -49368,6 +49480,72 @@ export const season1Relationships = {
         dorne6.smJon53,
         dorne6.smAlliser53,
         wall5.smAemon47,
+      ],
+    },
+    // Stage 7 (#2617), the show alone: the Citadel ("Dragonstone", 61),
+    // Jorah's cure ("Stormborn", 62, and "The Queen's Justice", 63), Bran's
+    // raven and the road out of Oldtown ("Eastwatch", 65), and Winterfell
+    // ("The Dragon and the Wolf", 67). Alliser leaves at 62 and Aemon at 65
+    // for the five-card cap. Randyll dies at 65, with Dickon; his card says
+    // that Sam leaves Oldtown without being told.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.smGilly61,
+        oldtown7.smJon61,
+        dorne6.smRandyll56,
+        dorne6.smAlliser53,
+        wall5.smAemon47,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.smJorah62,
+        oldtown7.smGilly61,
+        oldtown7.smJon61,
+        dorne6.smRandyll56,
+        wall5.smAemon47,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.smJorah63,
+        oldtown7.smGilly61,
+        oldtown7.smJon61,
+        dorne6.smRandyll56,
+        wall5.smAemon47,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.smBran65,
+        oldtown7.smGilly65,
+        oldtown7.smJon61,
+        oldtown7.smJorah63,
+        oldtown7.smRandyll65,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        oldtown7.smBran67,
+        oldtown7.smJon67,
+        oldtown7.smGilly67,
+        oldtown7.smJorah63,
+        oldtown7.smRandyll65,
       ],
     },
     {
