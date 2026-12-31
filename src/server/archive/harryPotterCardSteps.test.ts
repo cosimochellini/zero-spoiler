@@ -47,6 +47,26 @@ describe('Harry Potter card pages', () => {
     )
   })
 
+  // They are second-years from the second story on.
+  it.each(Object.keys(HARRY_POTTER_CARD_PAGES))(
+    'calls nobody a first-year on the last page of %s',
+    (owner) => {
+      for (const bookmark of [at.chapter(35), at.film(2)]) {
+        for (const locale of ['en', 'it'] as const) {
+          const reader = readerFor(archive, bookmark, locale)
+          const cards = relationshipsPage(owner, reader)
+          const types = cards.map(({ type }) => type)
+          const summaries = cards.map(({ summary }) => summary)
+
+          expect(types.join(', ')).not.toMatch(/first-year|primo anno/iu)
+          expect(summaries.join(' ')).not.toMatch(
+            /is a first-year|è al primo anno/iu,
+          )
+        }
+      }
+    },
+  )
+
   it.each(Object.entries(HARRY_POTTER_CARD_PAGES))(
     'shows %s exactly these cards from exactly these counts',
     (owner, steps) => {

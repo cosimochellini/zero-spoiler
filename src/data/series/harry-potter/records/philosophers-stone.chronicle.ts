@@ -481,8 +481,8 @@ export const philosophersStoneChronicles = {
           it: 'Gazza a caccia di studenti',
         },
         body: {
-          en: '[[harry-potter|Harry]], [[ron-weasley|Ron]] and [[hermione-granger|Hermione]] are out of their dormitories after hours. Filch and his cat, Mrs Norris, are close behind them. To escape, they hide behind a door and find themselves in the third-floor corridor, which is out of bounds. In front of them is a huge dog with three heads. Filch does not catch them.',
-          it: '[[harry-potter|Harry]], [[ron-weasley|Ron]] e [[hermione-granger|Hermione]] sono fuori dai dormitori a tarda ora. Gazza e la sua gatta, Mrs Purr, sono vicinissimi. Per sfuggire a Gazza si nascondono dietro una porta e si ritrovano nel corridoio del terzo piano, che è vietato. Davanti a loro c’è un enorme cane a tre teste. Gazza non li prende.',
+          en: '[[harry-potter|Harry]], [[ron-weasley|Ron]] and [[hermione-granger|Hermione]] are out of their dormitories after hours. Filch and his cat, Mrs Norris, are close behind them. To escape, they hide behind a door and find themselves in the third-floor corridor, which is out of bounds that year. In front of them is a huge dog with three heads. Filch does not catch them.',
+          it: '[[harry-potter|Harry]], [[ron-weasley|Ron]] e [[hermione-granger|Hermione]] sono fuori dai dormitori a tarda ora. Gazza e la sua gatta, Mrs Purr, sono vicinissimi. Per sfuggire a Gazza si nascondono dietro una porta e si ritrovano nel corridoio del terzo piano, che quell’anno è vietato. Davanti a loro c’è un enorme cane a tre teste. Gazza non li prende.',
         },
       },
     },
