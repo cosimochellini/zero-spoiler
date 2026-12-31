@@ -102,6 +102,23 @@ describe('each pair’s reached relationship history', () => {
     ])
   })
 
+  it('keys two stages apart when only the film that tells them differs', () => {
+    const told = relationshipArchive({
+      films: true,
+      snapshots: [
+        { episode: 5, chapter: 7, film: 1, value: [FRIEND] },
+        { episode: 5, chapter: 7, film: 2, value: [ENEMY] },
+      ],
+    })
+    const [target] = page(told, { mode: 'film', film: 2 })
+    const keys = target?.history.map(({ key }) => key)
+
+    const distinct = new Set(keys)
+
+    expect(keys).toHaveLength(2)
+    expect(distinct.size).toBe(2)
+  })
+
   it('does not infer a reciprocal connection from a directed relationship', () => {
     expect(page(archive, ep(8))).toHaveLength(2)
     expect(page(archive, ep(8), { ownerId: 'target' })).toStrictEqual([])

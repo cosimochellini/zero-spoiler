@@ -107,7 +107,7 @@ const EXPECTED: Record<string, Expected> = {
     ],
     namesSaidEarly: true,
   },
-  // Its first story: no chronicle, no relationship and no rank.
+  // Its first story: no chronicle and no rank.
   'harry-potter': {
     kinds: [
       'affiliation',
@@ -118,6 +118,8 @@ const EXPECTED: Record<string, Expected> = {
       'landmark',
       'log',
       'region',
+      'relationships[].summary',
+      'relationships[].type',
       'role',
       'summary',
     ],
