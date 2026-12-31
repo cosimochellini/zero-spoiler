@@ -38666,6 +38666,761 @@ const south7 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 7, Dragonstone (#2613): the season-7 snapshots of Daenerys, Jon, Tyrion, Varys, Jorah and Theon,
+ * returning characters of the Dragonstone group. The show only, from
+ * "Stormborn" (62) to "The Dragon and the Wolf" (67); chapter 344, the books'
+ * last, only orders each entry. Every fact is from the Game of Thrones
+ * Wiki's pages of episodes 61 to 67 (their synopses); the inventory is
+ * docs/content-provenance/game-of-thrones-season-7-dragonstone.md.
+ */
+const dragonstone7 = {
+  daeTyrion62: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Her Hand. At the war council on Dragonstone he warns her against attacking King’s Landing. On his plan, which she takes, the Unsullied are to take Casterly Rock while Yara’s ships carry the Dornish to besiege the city.',
+      it: 'Il suo Primo Cavaliere. Al consiglio di guerra a Roccia del Drago la sconsiglia di attaccare Approdo del Re. Secondo il suo piano, che lei accetta, gli Immacolati devono prendere Castel Granito mentre le navi di Yara devono portare i dorniani ad assediare la città.',
+    },
+  },
+  daeJon62: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North. Melisandre tells Daenerys he has a part to play; Tyrion vouches for him, and Daenerys has Tyrion invite Jon to Dragonstone to bend the knee.',
+      it: 'Il Re del Nord. Melisandre dice a Daenerys che anche lui avrà un ruolo; Tyrion garantisce per lui, e Daenerys gli fa invitare Jon a Roccia del Drago perché pieghi il ginocchio.',
+    },
+  },
+  daeVarys62: {
+    character: 'varys',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'The eunuch who served her father and then Robert. She asks why she should trust him. Varys swears to tell her to her face if she fails the people, and she promises to burn him alive if he betrays her.',
+      it: 'L’eunuco che ha servito suo padre e poi Robert. Lei gli chiede perché dovrebbe fidarsi di lui. Varys giura di dirle in faccia se deluderà il popolo, e lei promette di bruciarlo vivo se la tradirà.',
+    },
+  },
+  daeOlenna62: {
+    character: 'olenna-tyrell',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Lady Olenna Tyrell, who wants revenge on Cersei for her family. Alone with Daenerys after the council, she tells her that the lords are sheep and that Daenerys is a dragon, and should act like one.',
+      it: 'Lady Olenna Tyrell, che vuole vendicarsi di Cersei per la sua famiglia. Rimasta sola con Daenerys dopo il consiglio, le dice che i lord sono pecore e che Daenerys è un drago, e deve comportarsi da drago.',
+    },
+  },
+  daeYara62: {
+    character: 'asha-greyjoy',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Theon’s sister, who sailed to Westeros with her hundred ships. At the war council Yara presses for an attack on King’s Landing at once; on Tyrion’s plan, her fleet is to take Ellaria home to Dorne.',
+      it: 'La sorella di Theon, salpata per Westeros con le sue cento navi. Al consiglio di guerra Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la sua flotta deve riportare Ellaria a Dorne.',
+    },
+  },
+  daeJon63: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, who comes to Dragonstone and will not bend the knee. He asks her to fight the army of the dead. She keeps him on the island, then lets him mine its dragonglass.',
+      it: 'Il Re del Nord, che arriva a Roccia del Drago e non vuole piegare il ginocchio. Le chiede di combattere l’esercito dei morti. Lei lo trattiene sull’isola, poi gli permette di estrarre il vetro di drago.',
+    },
+  },
+  daeTyrion63: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Her Hand, who vouches for Jon and talks her into giving him the dragonglass. He sends the Unsullied into Casterly Rock through a tunnel he built as a young man.',
+      it: 'Il suo Primo Cavaliere, che garantisce per Jon e la convince a dargli il vetro di drago. Manda gli Immacolati dentro Castel Granito da un passaggio che lui stesso costruì da giovane.',
+    },
+  },
+  daeYara63: {
+    character: 'asha-greyjoy',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Theon’s sister, sailing for Dorne with Ellaria. Euron’s fleet falls on hers, and Varys brings Daenerys word that Yara and Ellaria are prisoners.',
+      it: 'La sorella di Theon, in rotta per Dorne con Ellaria. La flotta di Euron attacca la sua, e Varys porta a Daenerys la notizia che Yara ed Ellaria sono prigioniere.',
+    },
+  },
+  daeGreyWorm63: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied. He takes Casterly Rock and finds it almost empty, while Euron’s fleet burns the Unsullied ships behind him.',
+      it: 'Il comandante dei suoi Immacolati. Prende Castel Granito e lo trova quasi vuoto, mentre alle sue spalle la flotta di Euron dà fuoco alle navi degli Immacolati.',
+    },
+  },
+  daeJon64: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North. In the dragonglass caves he shows her old carvings of the White Walkers, left by those who once fought them together. She will fight for the North once he bends the knee. When she thinks of burning the Red Keep, Jon warns her that it would make her no different from the tyrants before her.',
+      it: 'Il Re del Nord. Nelle grotte del vetro di drago le mostra antiche incisioni degli Estranei, lasciate da chi un tempo li combatté insieme. Lei combatterà per il Nord quando lui piegherà il ginocchio. Quando pensa di bruciare la Fortezza Rossa, Jon le dice che così non sarebbe diversa dai tiranni venuti prima di lei.',
+    },
+  },
+  daeTyrion64: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Her Hand. When Highgarden falls, she blames his careful plans for the allies she has lost. He watches from a hill as she burns the Lannister army from Drogon’s back.',
+      it: 'Il suo Primo Cavaliere. Quando Alto Giardino cade, lei dà la colpa ai suoi piani prudenti per gli alleati perduti. Lui guarda da una collina mentre lei brucia l’esercito dei Lannister dalla groppa di Drogon.',
+    },
+  },
+  daeDrogon64: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'Her black dragon, on whose back she burns Jaime’s army on its way back from the Reach. A bolt from a scorpion strikes him in the shoulder, and he comes down hurt.',
+      it: 'Il suo drago nero, in groppa al quale brucia l’esercito di Jaime di ritorno dall’Altopiano. Un dardo di uno scorpione lo colpisce alla spalla, e lui atterra ferito.',
+    },
+  },
+  daeJaime64: {
+    character: 'jaime-lannister',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Cersei’s brother, who leads her army. While Daenerys tries to pull the bolt from Drogon, Jaime charges her with a spear; Bronn knocks him into the river just before Drogon’s fire.',
+      it: 'Il fratello di Cersei, a capo del suo esercito. Mentre Daenerys cerca di estrarre il dardo da Drogon, Jaime la carica con una lancia; Bronn lo butta nel fiume un attimo prima del fuoco di Drogon.',
+    },
+  },
+  daeGreyWorm64: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied, who took Casterly Rock. It was a trap: the castle’s stores were empty, and Jaime’s army had marched on Highgarden instead.',
+      it: 'Il comandante dei suoi Immacolati, che ha preso Castel Granito. Era una trappola: le scorte del castello erano vuote, e l’esercito di Jaime aveva marciato su Alto Giardino.',
+    },
+  },
+  daeJon65: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, who offers to lead a hunt for a wight beyond the Wall. She has not given him leave, but she lets him go, and tells him on the beach that she has grown used to him.',
+      it: 'Il Re del Nord, che si offre di guidare la caccia a un non morto oltre la Barriera. Lei non gliene ha dato il permesso, ma lo lascia partire, e sulla spiaggia gli dice che si è abituata a lui.',
+    },
+  },
+  daeJorah65: {
+    character: 'jorah-mormont',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'The knight she sent to find a cure. He comes back to Dragonstone healed and offers her his service again, and she embraces him. He leaves with Jon to bring back a wight.',
+      it: 'Il cavaliere che aveva mandato a cercare una cura. Torna guarito a Roccia del Drago e le offre di nuovo i suoi servigi, e lei lo abbraccia. Riparte con Jon per catturare un non morto.',
+    },
+  },
+  daeTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Her Hand. Before the prisoners he begs her to spare the Tarlys or hold them in cells, and she will not. Back on Dragonstone he proposes to show Cersei a wight and win a truce.',
+      it: 'Il suo Primo Cavaliere. Davanti ai prigionieri la prega di risparmiare i Tarly o di tenerli in cella, e lei rifiuta. Tornato a Roccia del Drago, propone di mostrare a Cersei un non morto per ottenere una tregua.',
+    },
+  },
+  daeDickon65: {
+    character: 'dickon-tarly',
+    type: { en: 'Enemy prisoner', it: 'Prigioniero nemico' },
+    summary: {
+      en: 'Lord Randyll Tarly’s son, taken after the battle. When his father will not bend the knee, Dickon refuses with him, and Daenerys has Drogon burn them both.',
+      it: 'Il figlio di Lord Randyll Tarly, fatto prigioniero dopo la battaglia. Quando il padre non piega il ginocchio, anche Dickon rifiuta, e Daenerys li fa bruciare entrambi da Drogon.',
+    },
+  },
+  daeDrogon65: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'Her black dragon, wounded by a scorpion bolt in the battle. At her command he burns the prisoners who will not kneel. Back on Dragonstone he lets Jon touch him.',
+      it: 'Il suo drago nero, ferito da un dardo di scorpione in battaglia. Al suo comando brucia i prigionieri che non si inginocchiano. Tornato a Roccia del Drago, si lascia toccare da Jon.',
+    },
+  },
+  daeJon66: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, trapped beyond the Wall with the wight he caught. She flies north and saves his companions. On the ship he calls her his queen, and she takes his hand.',
+      it: 'Il Re del Nord, intrappolato oltre la Barriera con il non morto catturato. Lei vola a nord e salva i suoi compagni. Sulla nave lui la chiama sua regina, e lei gli prende la mano.',
+    },
+  },
+  daeTyrion66: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Her Hand. He warns her not to rule by fear, reminds her of the Tarlys and asks her to think of an heir; she refuses. She flies north against his advice.',
+      it: 'Il suo Primo Cavaliere. La avverte di non governare con la paura, le ricorda i Tarly e le chiede di pensare a un erede; lei rifiuta. Vola a nord contro il suo parere.',
+    },
+  },
+  daeViserion66: {
+    character: 'viserion',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'One of her three dragons, named for her brother Viserys. Beyond the Wall the Night King brings him down with a thrown spear, and he sinks under the ice.',
+      it: 'Uno dei suoi tre draghi, chiamato come suo fratello Viserys. Oltre la Barriera il Re della Notte lo abbatte con una lancia scagliata, e lui affonda sotto il ghiaccio.',
+    },
+  },
+  daeNightKing66: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The leader of the army of the dead. He kills Viserion before her eyes, and she promises Jon that together they will destroy him.',
+      it: 'Il capo dell’esercito dei morti. Uccide Viserion sotto i suoi occhi, e lei promette a Jon che lo distruggeranno insieme.',
+    },
+  },
+  daeJorah66: {
+    character: 'jorah-mormont',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'Her knight, who went beyond the Wall with Jon. He gets away with her on Drogon, and waits with her at Eastwatch for Jon.',
+      it: 'Il suo cavaliere, partito con Jon oltre la Barriera. Fugge con lei in groppa a Drogon, e con lei aspetta Jon al Forte Orientale.',
+    },
+  },
+  daeJon67: {
+    character: 'jon-snow',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The King in the North, who tells Cersei at the Dragonpit that he has pledged himself to Daenerys. She decides to sail north with him, and on the ship they become lovers.',
+      it: 'Il Re del Nord, che alla Fossa del Drago dice a Cersei di essersi schierato con Daenerys. Lei decide di salpare per il Nord con lui, e sulla nave diventano amanti.',
+    },
+  },
+  daeCersei67: {
+    character: 'cersei-lannister',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The queen who sits on the Iron Throne. At the Dragonpit she sees the wight and walks out when Jon will not stay neutral, then comes back to promise her army for the war in the North.',
+      it: 'La regina che siede sul Trono di Spade. Alla Fossa del Drago vede il non morto e se ne va quando Jon rifiuta di restare neutrale, poi torna e promette il suo esercito per la guerra al Nord.',
+    },
+  },
+  daeTyrion67: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Her Hand, who goes alone to Cersei to save the truce and comes back with her promise. On the ship north he sees Jon go into the queen’s cabin.',
+      it: 'Il suo Primo Cavaliere, che va da solo da Cersei per salvare la tregua e torna con la sua promessa. Sulla nave per il Nord vede Jon entrare nella cabina della regina.',
+    },
+  },
+  daeJorah67: {
+    character: 'jorah-mormont',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'Her knight, who warns that the North is not safe for her and urges her to fly. When she chooses to sail with Jon, Jorah gives her a look she avoids.',
+      it: 'Il suo cavaliere, che la avverte che il Nord non è sicuro per lei e le consiglia di volare. Quando lei sceglie di navigare con Jon, Jorah le lancia uno sguardo che lei evita.',
+    },
+  },
+  daeViserion67: {
+    character: 'viserion',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'One of the three dragons she hatched, killed beyond the Wall by the Night King, who raised him from the dead.',
+      it: 'Uno dei tre draghi che ha fatto schiudere, ucciso oltre la Barriera dal Re della Notte, che lo ha riportato in vita dai morti.',
+    },
+  },
+  jnDaenerys63: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'The daughter of the king who killed Jon’s grandfather and uncle. On Dragonstone she asks him to bend the knee, and he refuses. She keeps him on the island, then lets him mine its dragonglass.',
+      it: 'La figlia del re che uccise il nonno e lo zio di Jon. A Roccia del Drago gli chiede di piegare il ginocchio, e lui rifiuta. Lei lo trattiene sull’isola, poi gli permette di estrarre il vetro di drago.',
+    },
+  },
+  jnTyrion63: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'An old acquaintance from Winterfell, now Daenerys’s Hand. He invited Jon to Dragonstone, vouches for him before the queen and wins him the dragonglass.',
+      it: 'Una vecchia conoscenza di Grande Inverno, ora Primo Cavaliere di Daenerys. Ha invitato Jon a Roccia del Drago, garantisce per lui davanti alla regina e gli ottiene il vetro di drago.',
+    },
+  },
+  jnDavos63: {
+    character: 'davos-seaworth',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Stannis’s former Hand, who sails with Jon to Dragonstone. Before the queen he speaks for Jon, and Jon cuts him off when he starts to tell of the mutiny.',
+      it: 'L’ex Primo Cavaliere di Stannis, che salpa con Jon per Roccia del Drago. Davanti alla regina parla in favore di Jon, e Jon lo interrompe quando comincia a raccontare dell’ammutinamento.',
+    },
+  },
+  jnDaenerys64: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'Daenerys Targaryen. In the dragonglass caves Jon shows her old carvings of the White Walkers and asks her to fight them with him. She will, once he bends the knee.',
+      it: 'Daenerys Targaryen. Nelle grotte del vetro di drago Jon le mostra antiche incisioni degli Estranei e le chiede di combatterli con lui. Lei lo farà, quando lui piegherà il ginocchio.',
+    },
+  },
+  jnTheon64: {
+    character: 'theon-greyjoy',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Eddard’s ward at Winterfell, who betrayed the Starks. Theon lands on Dragonstone to ask the queen’s help for Yara. Jon seizes him, and lets him go only because Theon saved Sansa.',
+      it: 'Il pupillo di Eddard a Grande Inverno, che ha tradito gli Stark. Theon sbarca a Roccia del Drago per chiedere aiuto alla regina per Yara. Jon lo afferra, e lo lascia andare solo perché Theon ha salvato Sansa.',
+    },
+  },
+  jnDavos64: {
+    character: 'davos-seaworth',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Stannis’s former Hand, at Jon’s side on Dragonstone. Davos remarks that Jon seems taken with the queen; Jon answers that the North needs her, and that he has no time for that.',
+      it: 'L’ex Primo Cavaliere di Stannis, al fianco di Jon a Roccia del Drago. Davos osserva che la regina sembra piacere a Jon; Jon risponde che il Nord ha bisogno di lei, e che non ha tempo per queste cose.',
+    },
+  },
+  jnDaenerys65: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'Daenerys Targaryen, back from battle on Drogon. Jon offers to lead the hunt for a wight beyond the Wall; she has not given him leave, but lets him go, and says she has grown used to him.',
+      it: 'Daenerys Targaryen, tornata dalla battaglia in groppa a Drogon. Jon si offre di guidare la caccia a un non morto oltre la Barriera; lei non gliene ha dato il permesso, ma lo lascia partire, e gli dice che si è abituata a lui.',
+    },
+  },
+  jnJorah65: {
+    character: 'jorah-mormont',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The son of Jeor Mormont, under whom Jon served in the Night’s Watch. Jorah comes back to the queen and goes north with Jon to catch a wight.',
+      it: 'Il figlio di Jeor Mormont, sotto il quale Jon ha servito nei Guardiani della notte. Jorah torna dalla regina e parte con Jon per catturare un non morto.',
+    },
+  },
+  jnGendry65: {
+    character: 'gendry',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Robert Baratheon’s bastard son, whom Davos brings from King’s Landing. Gendry tells Jon at once who his father was, and joins the hunt beyond the Wall.',
+      it: 'Il figlio bastardo di Robert Baratheon, che Davos porta da Approdo del Re. Gendry dice subito a Jon chi era suo padre, e si unisce alla spedizione oltre la Barriera.',
+    },
+  },
+  jnTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand, who proposes to catch a wight and show it to Cersei to win a truce.',
+      it: 'Il Primo Cavaliere di Daenerys, che propone di catturare un non morto e mostrarlo a Cersei per ottenere una tregua.',
+    },
+  },
+  jnDavos65: {
+    character: 'davos-seaworth',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Stannis’s former Hand. He takes Jon’s party to Eastwatch and stays there, since he thinks he would be a liability beyond the Wall.',
+      it: 'L’ex Primo Cavaliere di Stannis. Accompagna la spedizione di Jon al Forte Orientale e resta lì, perché pensa che oltre la Barriera sarebbe solo un peso.',
+    },
+  },
+  jnDaenerys66: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'Daenerys Targaryen, who flies beyond the Wall with her dragons to save his companions, and loses Viserion. On the ship Jon calls her his queen, and she takes his hand.',
+      it: 'Daenerys Targaryen, che vola oltre la Barriera con i suoi draghi per salvare i compagni di Jon, e perde Viserion. Sulla nave Jon la chiama sua regina, e lei gli prende la mano.',
+    },
+  },
+  jnJorah66: {
+    character: 'jorah-mormont',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Jeor Mormont’s son. Jon offers him Longclaw, his father’s sword. Jorah tells Jon to keep it, and to pass it on to his children.',
+      it: 'Il figlio di Jeor Mormont. Jon gli offre Lungo Artiglio, la spada di suo padre. Jorah gli dice di tenerla, e di lasciarla ai suoi figli.',
+    },
+  },
+  jnBenjen66: {
+    character: 'benjen-stark',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Eddard’s brother, who rides out beyond the Wall as the dead close in on Jon. He puts Jon on his horse and stays behind to hold them off; riding away, Jon sees the dead overwhelm him.',
+      it: 'Il fratello di Eddard, che compare a cavallo oltre la Barriera mentre i morti accerchiano Jon. Lo mette sul suo cavallo e resta indietro a trattenerli; mentre fugge, Jon vede i morti travolgerlo.',
+    },
+  },
+  jnBeric66: {
+    character: 'beric-dondarrion',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The lord of the Brotherhood Without Banners, brought back from death six times. On the hunt for a wight he tells Jon that they were both brought back to fight for the living.',
+      it: 'Il lord della Fratellanza senza Vessilli, riportato in vita sei volte. Durante la caccia a un non morto dice a Jon che sono stati entrambi riportati indietro per combattere per i vivi.',
+    },
+  },
+  jnGendry66: {
+    character: 'gendry',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Robert Baratheon’s bastard son, who joins the hunt. As the dead close in, Jon sends Gendry running back to Eastwatch to call for help.',
+      it: 'Il figlio bastardo di Robert Baratheon, che si unisce alla spedizione. Mentre i morti si avvicinano, Jon manda Gendry di corsa al Forte Orientale a chiamare aiuto.',
+    },
+  },
+  jnDaenerys67: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Daenerys Targaryen, the queen he has pledged himself to. At the Dragonpit he will not lie to Cersei about it. Daenerys sails north with him, and on the ship they become lovers.',
+      it: 'Daenerys Targaryen, la regina con cui si è schierato. Alla Fossa del Drago non vuole mentire a Cersei su questo. Daenerys salpa per il Nord con lui, e sulla nave diventano amanti.',
+    },
+  },
+  jnCersei67: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen on the Iron Throne', it: 'Regina sul Trono di Spade' },
+    summary: {
+      en: 'Cersei Lannister. At the Dragonpit she asks Jon to stay out of her war with Daenerys. When he says that he cannot serve two queens, she walks out, then comes back to promise her army against the dead.',
+      it: 'Cersei Lannister. Alla Fossa del Drago chiede a Jon di restare fuori dalla sua guerra con Daenerys. Quando lui dice che non può servire due regine, lei se ne va, poi torna e promette il suo esercito contro i morti.',
+    },
+  },
+  jnTheon67: {
+    character: 'theon-greyjoy',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Eddard’s ward. On Dragonstone Theon tells Jon he never knew whether he was a Greyjoy or a Stark. Jon tells him he is both, forgives him what he can, and urges him to save Yara.',
+      it: 'Il pupillo di Eddard. A Roccia del Drago Theon dice a Jon di non aver mai saputo se era un Greyjoy o uno Stark. Jon gli dice che è tutti e due, gli perdona ciò che può, e lo spinge a salvare Yara.',
+    },
+  },
+  jnTyrion67: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand, who wishes Jon could lie a little, then goes alone to Cersei to save the truce.',
+      it: 'Il Primo Cavaliere di Daenerys, che vorrebbe Jon capace di mentire un po’, poi va da solo da Cersei per salvare la tregua.',
+    },
+  },
+  tyDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. She takes his plan: the Unsullied will take Casterly Rock, and the Dornish will besiege King’s Landing. On his word she invites Jon Snow to Dragonstone.',
+      it: 'La regina che serve come Primo Cavaliere. Accetta il suo piano: gli Immacolati prenderanno Castel Granito e i dorniani assedieranno Approdo del Re. Su suo consiglio invita Jon Snow a Roccia del Drago.',
+    },
+  },
+  tyJon62: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The bastard he met at Winterfell, now King in the North. Tyrion tells the queen that Jon will make a good ally, and writes to invite him to Dragonstone.',
+      it: 'Il bastardo conosciuto a Grande Inverno, ora Re del Nord. Tyrion dice alla regina che Jon sarà un buon alleato, e gli scrive per invitarlo a Roccia del Drago.',
+    },
+  },
+  tyEllaria62: {
+    character: 'ellaria-sand',
+    type: { en: 'Uneasy ally', it: 'Alleata scomoda' },
+    summary: {
+      en: 'Oberyn’s lover, now allied to the queen. At the council she mocks his caution; he answers that her one deed in the war was poisoning his niece Myrcella.',
+      it: 'L’amante di Oberyn, ora alleata della regina. Al consiglio deride la sua prudenza; lui risponde che la sua sola impresa in guerra è stata avvelenare sua nipote Myrcella.',
+    },
+  },
+  tyGreyWorm62: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of the Unsullied, whom Tyrion’s plan sends to take Casterly Rock, his own family’s seat.',
+      it: 'Il comandante degli Immacolati, che il piano di Tyrion manda a prendere Castel Granito, la sede della sua stessa famiglia.',
+    },
+  },
+  tyVarys62: {
+    character: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The eunuch who serves the queen with him. Varys is with Tyrion and Daenerys on Dragonstone when she questions his loyalty.',
+      it: 'L’eunuco che serve la regina con lui. Varys è con Tyrion e Daenerys a Roccia del Drago quando lei mette in dubbio la sua lealtà.',
+    },
+  },
+  tyJon63: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, who comes to Dragonstone. Tyrion greets him as the bastard of Winterfell, and Jon calls him the dwarf of Casterly Rock. Tyrion believes what Jon says of the dead, and wins him the dragonglass.',
+      it: 'Il Re del Nord, che arriva a Roccia del Drago. Tyrion lo saluta come il bastardo di Grande Inverno, e Jon lo chiama il nano di Castel Granito. Tyrion crede a ciò che Jon dice dei morti, e gli ottiene il vetro di drago.',
+    },
+  },
+  tyDaenerys63: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. He talks her into letting Jon mine the dragonglass, and out of flying against Euron’s fleet.',
+      it: 'La regina che serve come Primo Cavaliere. La convince a lasciare a Jon il vetro di drago, e a non andare in volo contro la flotta di Euron.',
+    },
+  },
+  tyGreyWorm63: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of the Unsullied, who takes Casterly Rock through the tunnel Tyrion built as a young man. He finds the castle almost empty, and Euron’s fleet burns the Unsullied ships.',
+      it: 'Il comandante degli Immacolati, che prende Castel Granito dal passaggio costruito da Tyrion da giovane. Trova il castello quasi vuoto, e la flotta di Euron dà fuoco alle navi degli Immacolati.',
+    },
+  },
+  tyMissandei62: {
+    character: 'missandei',
+    type: { en: 'Queen’s interpreter', it: 'Interprete della regina' },
+    summary: {
+      en: 'The queen’s interpreter, at the war council on Dragonstone. When Melisandre speaks of the prince who was promised, Missandei explains the High Valyrian word.',
+      it: 'L’interprete della regina, al consiglio di guerra a Roccia del Drago. Quando Melisandre parla del principe promesso, Missandei spiega la parola in alto valyriano.',
+    },
+  },
+  tyDaenerys64: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. After Highgarden falls, she blames his careful plans and rides Drogon against the Lannister army, while Tyrion watches from a hill.',
+      it: 'La regina che serve come Primo Cavaliere. Dopo la caduta di Alto Giardino, dà la colpa ai suoi piani prudenti e attacca l’esercito dei Lannister in groppa a Drogon, mentre Tyrion guarda da una collina.',
+    },
+  },
+  tyJaime64: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who leads Cersei’s army. On the battlefield Jaime charges the queen while Drogon is down, and Tyrion, watching, curses him for an idiot.',
+      it: 'Suo fratello, a capo dell’esercito di Cersei. Sul campo di battaglia Jaime carica la regina mentre Drogon è a terra, e Tyrion, che guarda, gli dà dell’idiota.',
+    },
+  },
+  tyDaenerys65: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. She has the Tarlys burned, though he begs her to spare them. Back on Dragonstone he proposes to show Cersei a wight and win a truce.',
+      it: 'La regina che serve come Primo Cavaliere. Fa bruciare i Tarly, anche se lui la prega di risparmiarli. Tornato a Roccia del Drago, propone di mostrare a Cersei un non morto per ottenere una tregua.',
+    },
+  },
+  tyJaime65: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother. Bronn brings Jaime to the dragon skulls under the Red Keep, where Tyrion waits for him in secret and sets out the queen’s terms for a truce.',
+      it: 'Suo fratello. Bronn porta Jaime tra i teschi dei draghi sotto la Fortezza Rossa, dove Tyrion lo aspetta in segreto e gli espone le condizioni della regina per una tregua.',
+    },
+  },
+  tyRandyll65: {
+    character: 'randyll-tarly',
+    type: { en: 'Enemy prisoner', it: 'Prigioniero nemico' },
+    summary: {
+      en: 'The lord of Horn Hill, taken after the battle. He calls Tyrion a kinslayer and will not kneel. Tyrion asks for the Wall instead of death, but Randyll refuses, and burns with his son.',
+      it: 'Il lord di Collina del Corno, fatto prigioniero dopo la battaglia. Chiama Tyrion assassino del suo sangue e non si inginocchia. Tyrion chiede per lui la Barriera invece della morte, ma Randyll rifiuta, e brucia con il figlio.',
+    },
+  },
+  tyVarys65: {
+    character: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The eunuch who serves the queen with him. After the Tarlys burn, Varys tells Tyrion how he looked away while the Mad King burned men alive, and asks him to rein the queen in.',
+      it: 'L’eunuco che serve la regina con lui. Dopo il rogo dei Tarly, Varys racconta a Tyrion di quando voltava lo sguardo mentre il Re Folle bruciava gli uomini vivi, e gli chiede di tenere a freno la regina.',
+    },
+  },
+  tyDavos65: {
+    character: 'davos-seaworth',
+    type: { en: 'Smuggler', it: 'Contrabbandiere' },
+    summary: {
+      en: 'Jon’s adviser, once a smuggler, who takes Tyrion into King’s Landing in secret and back out with Gendry.',
+      it: 'Il consigliere di Jon, un tempo contrabbandiere, che porta Tyrion di nascosto ad Approdo del Re e lo riporta indietro con Gendry.',
+    },
+  },
+  tyDaenerys66: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. He warns her against ruling by fear, reminds her of the Tarlys and asks her to think of an heir. Against his advice, she flies north to save Jon.',
+      it: 'La regina che serve come Primo Cavaliere. La avverte di non governare con la paura, le ricorda i Tarly e le chiede di pensare a un erede. Contro il suo parere, vola a nord a salvare Jon.',
+    },
+  },
+  tyCersei67: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, the queen. At the Dragonpit she walks out on the truce. Tyrion goes to her alone; she could have him killed and does not, and he sees that she is with child. She comes back to promise her army.',
+      it: 'Sua sorella, la regina. Alla Fossa del Drago abbandona la tregua. Tyrion va da lei da solo; potrebbe farlo uccidere e non lo fa, e lui capisce che è incinta. Lei torna e promette il suo esercito.',
+    },
+  },
+  tyJaime67: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who believes in the dead but cannot move Cersei. He wishes Tyrion luck before Tyrion goes in to her alone.',
+      it: 'Suo fratello, che crede ai morti ma non riesce a smuovere Cersei. Augura buona fortuna a Tyrion prima che entri da lei da solo.',
+    },
+  },
+  tyDaenerys67: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. On the ship north, on his way to speak with her, Tyrion sees Jon go into her cabin, and walks away.',
+      it: 'La regina che serve come Primo Cavaliere. Sulla nave per il Nord, mentre va a parlarle, Tyrion vede Jon entrare nella sua cabina, e se ne va.',
+    },
+  },
+  tyJon67: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North. At the Dragonpit Jon tells Cersei that he has pledged himself to Daenerys, and Tyrion tells him to learn to lie a little.',
+      it: 'Il Re del Nord. Alla Fossa del Drago Jon dice a Cersei di essersi schierato con Daenerys, e Tyrion gli dice di imparare a mentire un po’.',
+    },
+  },
+  vaDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. She asks why he hired assassins against her for Robert. He swears to tell her when she fails the people, and she says she will burn him alive if he betrays her.',
+      it: 'La regina che serve. Lei gli chiede perché ha assoldato sicari contro di lei per conto di Robert. Lui giura di dirle quando deluderà il popolo, e lei dice che lo brucerà vivo se la tradirà.',
+    },
+  },
+  vaMelisandre62: {
+    character: 'melisandre',
+    type: { en: 'Red priestess', it: 'Sacerdotessa rossa' },
+    summary: {
+      en: 'The red priestess who served Stannis. She comes to Dragonstone, and Varys questions her about the king she followed.',
+      it: 'La sacerdotessa rossa che ha servito Stannis. Arriva a Roccia del Drago, e Varys la interroga sul re che ha seguito.',
+    },
+  },
+  vaTyrion62: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s Hand, with Varys on Dragonstone. At the war council Tyrion warns the queen against attacking King’s Landing, and she takes his plan.',
+      it: 'Il Primo Cavaliere della regina, con Varys a Roccia del Drago. Al consiglio di guerra Tyrion sconsiglia alla regina di attaccare Approdo del Re, e lei accetta il suo piano.',
+    },
+  },
+  vaMelisandre63: {
+    character: 'melisandre',
+    type: { en: 'Red priestess', it: 'Sacerdotessa rossa' },
+    summary: {
+      en: 'The red priestess who served Stannis. On the cliffs she tells Varys she will keep away from Jon and Davos and leave for Volantis, but will come back to die in Westeros, as Varys will.',
+      it: 'La sacerdotessa rossa che ha servito Stannis. Sulle scogliere dice a Varys che starà lontana da Jon e Davos e partirà per Volantis, ma tornerà a morire a Westeros, come lui.',
+    },
+  },
+  vaEllaria63: {
+    character: 'ellaria-sand',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Ellaria Sand, who allied Dorne with the queen. Varys brings Daenerys word that Euron’s fleet has taken Ellaria and Yara prisoner.',
+      it: 'Ellaria Sand, che ha alleato Dorne alla regina. Varys porta a Daenerys la notizia che la flotta di Euron ha fatto prigioniere Ellaria e Yara.',
+    },
+  },
+  vaDaenerys65: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves, who has the Tarlys burned for refusing to kneel. Varys tells Tyrion how he looked away while her father burned men alive, and fears where her temper may lead.',
+      it: 'La regina che serve, che fa bruciare i Tarly perché non si inginocchiano. Varys racconta a Tyrion di quando voltava lo sguardo mentre il padre di lei bruciava gli uomini vivi, e teme dove possa portarla il suo carattere.',
+    },
+  },
+  vaTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s Hand, whom Varys asks to rein her in. Tyrion plans to show Cersei a wight; Varys calls it suicide to appeal to her.',
+      it: 'Il Primo Cavaliere della regina, a cui Varys chiede di tenerla a freno. Tyrion vuole mostrare a Cersei un non morto; Varys dice che appellarsi a lei è un suicidio.',
+    },
+  },
+  joSamwell62: {
+    character: 'samwell-tarly',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'A Night’s Watch brother at the Citadel, who served under Jorah’s father at the Wall. Told he has one day left, Jorah lets Sam cut away the greyscale in secret.',
+      it: 'Un confratello dei Guardiani della notte alla Cittadella, che ha servito sotto il padre di Jorah alla Barriera. Quando a Jorah resta un solo giorno, Sam gli asporta il morbo grigio di nascosto.',
+    },
+  },
+  joSamwell63: {
+    character: 'samwell-tarly',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The Night’s Watch brother who cut away his greyscale at the Citadel. Healed, Jorah thanks Sam and shakes his hand before he leaves to find the queen.',
+      it: 'Il confratello dei Guardiani della notte che gli ha asportato il morbo grigio alla Cittadella. Guarito, Jorah ringrazia Sam e gli stringe la mano prima di partire per raggiungere la regina.',
+    },
+  },
+  joDaenerys65: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he loves. He comes back to her on Dragonstone healed; she embraces him and takes him into her service again. He goes north with Jon to bring back a wight.',
+      it: 'La regina che ama. Torna da lei a Roccia del Drago guarito; lei lo abbraccia e lo riprende al suo servizio. Lui parte per il Nord con Jon per portarle un non morto.',
+    },
+  },
+  joJon65: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, who served under Jeor in the Night’s Watch. Jorah sails with him to go beyond the Wall and catch a wight.',
+      it: 'Il Re del Nord, che ha servito sotto Jeor nei Guardiani della notte. Jorah salpa con lui per andare oltre la Barriera a catturare un non morto.',
+    },
+  },
+  joThoros65: {
+    character: 'thoros-of-myr',
+    type: { en: 'Old comrade', it: 'Vecchio commilitone' },
+    summary: {
+      en: 'A red priest, held in the cells at Eastwatch with the Brotherhood. He and Jorah fought on the same side at the siege of Pyke, and he joins the hunt for a wight.',
+      it: 'Un prete rosso, rinchiuso nelle celle del Forte Orientale con la Fratellanza. Lui e Jorah hanno combattuto dalla stessa parte all’assedio di Pyke, e si unisce alla caccia al non morto.',
+    },
+  },
+  joDaenerys66: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he loves, who flies beyond the Wall with her dragons to save them. Jorah waits with her at Eastwatch for Jon.',
+      it: 'La regina che ama, che vola oltre la Barriera con i suoi draghi a salvarli. Jorah aspetta Jon con lei al Forte Orientale.',
+    },
+  },
+  joJon66: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North. Jon offers Jorah Longclaw, Jeor’s sword. Jorah will not take it: it is Jon’s, and his children’s after him.',
+      it: 'Il Re del Nord. Jon offre a Jorah Lungo Artiglio, la spada di Jeor. Jorah non la prende: è di Jon, e dopo di lui dei suoi figli.',
+    },
+  },
+  joThoros66: {
+    character: 'thoros-of-myr',
+    type: { en: 'Old comrade', it: 'Vecchio commilitone' },
+    summary: {
+      en: 'A red priest he fought beside at Pyke. A dead bear mauls Thoros until Jorah kills it with dragonglass, and Thoros dies of his wounds on the frozen lake.',
+      it: 'Un prete rosso con cui ha combattuto a Pyke. Un orso morto azzanna Thoros finché Jorah non uccide la bestia con il vetro di drago, e Thoros muore delle ferite sul lago ghiacciato.',
+    },
+  },
+  joJeor66: {
+    character: 'jeor-mormont',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who gave Longclaw to Jon. Jorah tells Jon that he lost the right to the sword when he shamed his house.',
+      it: 'Suo padre, che ha dato Lungo Artiglio a Jon. Jorah dice a Jon di aver perso il diritto alla spada quando ha disonorato la sua casata.',
+    },
+  },
+  joDaenerys67: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he loves. He urges her to fly to Winterfell; when she chooses to sail with Jon, Jorah gives her a look that she avoids.',
+      it: 'La regina che ama. Le consiglia di volare a Grande Inverno; quando lei sceglie di navigare con Jon, Jorah le lancia uno sguardo che lei evita.',
+    },
+  },
+  thYara62: {
+    character: 'asha-greyjoy',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister. When Euron’s fleet attacks at night, Euron takes Yara and dares Theon to save her, and Theon jumps into the sea.',
+      it: 'Sua sorella. Quando la flotta di Euron attacca di notte, Euron cattura Yara e sfida Theon a salvarla, e Theon si getta in mare.',
+    },
+  },
+  thEuron62: {
+    character: 'euron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'His uncle, whose fleet falls on Yara’s by night. Euron boards her ship, takes her prisoner, and laughs as Theon leaps overboard.',
+      it: 'Suo zio, la cui flotta attacca di notte quella di Yara. Euron abborda la sua nave, la fa prigioniera, e ride mentre Theon si butta in mare.',
+    },
+  },
+  thJon64: {
+    character: 'jon-snow',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Eddard’s bastard, raised with him at Winterfell, now King in the North. On Dragonstone Jon seizes Theon for betraying the Starks, but lets him go because Theon saved Sansa.',
+      it: 'Il bastardo di Eddard, cresciuto con lui a Grande Inverno, ora Re del Nord. A Roccia del Drago Jon afferra Theon per il suo tradimento degli Stark, ma lo lascia andare perché Theon ha salvato Sansa.',
+    },
+  },
+  thJon67: {
+    character: 'jon-snow',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Raised with him at Winterfell, now King in the North. Jon tells Theon he is both a Greyjoy and a Stark, forgives him what he can, and tells him to save Yara.',
+      it: 'Cresciuto con lui a Grande Inverno, ora Re del Nord. Jon dice a Theon che è sia un Greyjoy sia uno Stark, gli perdona ciò che può, e gli dice di salvare Yara.',
+    },
+  },
+  thYara67: {
+    character: 'asha-greyjoy',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, Euron’s prisoner. Theon beats the captain who calls him a coward, and the ironborn agree to sail with him to rescue her.',
+      it: 'Sua sorella, prigioniera di Euron. Theon batte il capitano che gli dà del codardo, e gli uomini di ferro accettano di salpare con lui per liberarla.',
+    },
+  },
+  thEuron67: {
+    character: 'euron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'His uncle, who holds Yara. At the Dragonpit Euron threatens to kill her unless Theon yields to him.',
+      it: 'Suo zio, che tiene prigioniera Yara. Alla Fossa del Drago Euron minaccia di ucciderla se Theon non si arrende a lui.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -39236,6 +39991,78 @@ export const season1Relationships = {
         meereen6.daeVarys60,
         meereen6.daeYara59,
         meereen6.daeDrogon60,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daeTyrion62,
+        dragonstone7.daeJon62,
+        dragonstone7.daeVarys62,
+        dragonstone7.daeOlenna62,
+        dragonstone7.daeYara62,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daeJon63,
+        dragonstone7.daeTyrion63,
+        dragonstone7.daeYara63,
+        dragonstone7.daeGreyWorm63,
+        dragonstone7.daeVarys62,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daeJon64,
+        dragonstone7.daeTyrion64,
+        dragonstone7.daeDrogon64,
+        dragonstone7.daeJaime64,
+        dragonstone7.daeGreyWorm64,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daeJon65,
+        dragonstone7.daeJorah65,
+        dragonstone7.daeTyrion65,
+        dragonstone7.daeDickon65,
+        dragonstone7.daeDrogon65,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daeJon66,
+        dragonstone7.daeTyrion66,
+        dragonstone7.daeViserion66,
+        dragonstone7.daeNightKing66,
+        dragonstone7.daeJorah66,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.daeJon67,
+        dragonstone7.daeCersei67,
+        dragonstone7.daeTyrion67,
+        dragonstone7.daeJorah67,
+        dragonstone7.daeViserion67,
       ],
     },
     {
@@ -40076,6 +40903,54 @@ export const season1Relationships = {
         meereen6.joTyrion55,
         meereen6.joGreyWorm55,
         road5.jorJeor46,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [dragonstone7.joSamwell62, meereen6.joDaenerys55, road5.jorJeor46],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [dragonstone7.joSamwell63, meereen6.joDaenerys55, road5.jorJeor46],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.joDaenerys65,
+        dragonstone7.joJon65,
+        dragonstone7.joSamwell63,
+        road5.jorJeor46,
+        dragonstone7.joThoros65,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.joDaenerys66,
+        dragonstone7.joJon66,
+        dragonstone7.joThoros66,
+        dragonstone7.joJeor66,
+        dragonstone7.joSamwell63,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.joDaenerys67,
+        dragonstone7.joJon66,
+        dragonstone7.joThoros66,
+        dragonstone7.joJeor66,
+        dragonstone7.joSamwell63,
       ],
     },
   ],
@@ -44258,6 +45133,41 @@ export const season1Relationships = {
         meereen6.thSansa57,
       ],
     },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.thYara62,
+        dragonstone7.thEuron62,
+        meereen6.thDaenerys59,
+        meereen6.thSansa57,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.thJon64,
+        dragonstone7.thYara62,
+        dragonstone7.thEuron62,
+        meereen6.thSansa57,
+        meereen6.thDaenerys59,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.thJon67,
+        dragonstone7.thYara67,
+        dragonstone7.thEuron67,
+        meereen6.thSansa57,
+        meereen6.thDaenerys59,
+      ],
+    },
   ],
   'luwin': [
     { episode: 1, chapter: 7, value: [north.luwEddard, north.luwCatelyn] },
@@ -46473,6 +47383,64 @@ export const season1Relationships = {
         wall6.jnSansa60,
         wall6.jnLyanna60,
         wall6.jnTormund60,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.jnDaenerys63,
+        dragonstone7.jnTyrion63,
+        dragonstone7.jnDavos63,
+        wall6.jnSansa60,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.jnDaenerys64,
+        dragonstone7.jnTheon64,
+        dragonstone7.jnDavos64,
+        dragonstone7.jnTyrion63,
+        wall6.jnSansa60,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.jnDaenerys65,
+        dragonstone7.jnJorah65,
+        dragonstone7.jnGendry65,
+        dragonstone7.jnTyrion65,
+        dragonstone7.jnDavos65,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.jnDaenerys66,
+        dragonstone7.jnJorah66,
+        dragonstone7.jnBenjen66,
+        dragonstone7.jnBeric66,
+        dragonstone7.jnGendry66,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.jnDaenerys67,
+        dragonstone7.jnCersei67,
+        dragonstone7.jnTheon67,
+        dragonstone7.jnTyrion67,
       ],
     },
     {
@@ -49226,6 +50194,78 @@ export const season1Relationships = {
         meereen6.tyVarys60,
         meereen6.tyGreyWorm59,
         meereen6.tyMissandei60,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.tyDaenerys62,
+        dragonstone7.tyJon62,
+        dragonstone7.tyEllaria62,
+        dragonstone7.tyGreyWorm62,
+        dragonstone7.tyVarys62,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.tyJon63,
+        dragonstone7.tyDaenerys63,
+        dragonstone7.tyGreyWorm63,
+        dragonstone7.tyVarys62,
+        dragonstone7.tyMissandei62,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.tyDaenerys64,
+        dragonstone7.tyJaime64,
+        dragonstone7.tyJon63,
+        dragonstone7.tyGreyWorm63,
+        dragonstone7.tyVarys62,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.tyDaenerys65,
+        dragonstone7.tyJaime65,
+        dragonstone7.tyRandyll65,
+        dragonstone7.tyVarys65,
+        dragonstone7.tyDavos65,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.tyDaenerys66,
+        dragonstone7.tyJaime65,
+        dragonstone7.tyVarys65,
+        dragonstone7.tyDavos65,
+        dragonstone7.tyJon63,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.tyCersei67,
+        dragonstone7.tyJaime67,
+        dragonstone7.tyDaenerys67,
+        dragonstone7.tyJon67,
+        dragonstone7.tyVarys65,
       ],
     },
   ],
@@ -53227,6 +54267,42 @@ export const season1Relationships = {
         meereen6.vaTyrion60,
         meereen6.vaOlenna60,
         meereen6.vaEllaria60,
+        road5.varIllyrio41,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.vaDaenerys62,
+        dragonstone7.vaMelisandre62,
+        dragonstone7.vaTyrion62,
+        meereen6.vaOlenna60,
+        meereen6.vaEllaria60,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.vaMelisandre63,
+        dragonstone7.vaDaenerys62,
+        dragonstone7.vaTyrion62,
+        dragonstone7.vaEllaria63,
+        road5.varIllyrio41,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.vaDaenerys65,
+        dragonstone7.vaTyrion65,
+        dragonstone7.vaMelisandre63,
+        dragonstone7.vaEllaria63,
         road5.varIllyrio41,
       ],
     },
