@@ -155,6 +155,21 @@ const MELEORON_BRANCH: Stroke[] = [
     role: 'soft',
   },
 ]
+
+// The gathered hood and drawstrings above Meleoron’s coiled tail.
+const MELEORON_HOOD: Stroke[] = [
+  {
+    d: 'M29 91 Q17 82 32 70 L43 30 Q47 14 67 10 L91 13 Q107 17 111 36 L122 73 Q135 84 120 94 L94 84 Q75 93 51 84 Z',
+  },
+  { d: 'M42 72 Q50 36 73 33 Q99 35 107 75 Q71 91 42 72 Z' },
+  {
+    d: 'M49 53 L62 48 L80 50 L97 45 M59 51 Q55 64 68 70 L88 66 L95 49 M53 81 L43 103 M92 83 L99 98',
+  },
+  {
+    d: 'M46 35 L55 25 M61 18 L76 21 M101 31 L109 63 M37 78 L46 82 M101 80 L115 83',
+    role: 'soft',
+  },
+]
 const MELEORON_TAIL = 'M60 4 C60 34 62 64 66 96 M76 4 C76 34 78 62 82 92'
 const MELEORON_SHADOW = shadow(84, 180, 32)
 /**
@@ -545,23 +560,29 @@ export const CHIMERA_ANT_PHASE_3_DRAWINGS = {
   // soft and its far side hatched, the curl at its tip turned toward the
   // viewer so the coil shows its underside, the curl alone in tint: the
   // hidden Ant who watches Gon from the trees, episode 98, and follows him
-  // into the desert, chapter 241. Nothing else of him is drawn.
+  // into the desert, chapter 241. His hood sits above the branch.
   'meleoron': [
-    ...MELEORON_BRANCH,
-    { d: MELEORON_TAIL },
-    { d: 'M66 96 C70 108 76 118 80 128 M82 92 C90 106 96 120 96 136' },
-    {
-      d: 'M96 136 C96 156 76 162 66 152 C56 142 62 126 76 126 C86 126 90 136 84 142 C80 146 74 142 76 138',
-      role: 'accent',
-    },
-    {
-      d: 'M90 142 C90 152 78 156 70 149 M70 108 Q78 110 88 105 M75 119 Q84 121 93 116',
-      role: 'soft',
-    },
-    {
-      d: 'M90 116 l5 -4 M93 128 l4 -4 M92 146 l4 -4 M86 154 l4 -4',
-      role: 'ambient',
-    },
+    ...MELEORON_HOOD,
+    ...moved(
+      [
+        ...MELEORON_BRANCH,
+        { d: MELEORON_TAIL },
+        { d: 'M66 96 C70 108 76 118 80 128 M82 92 C90 106 96 120 96 136' },
+        {
+          d: 'M96 136 C96 156 76 162 66 152 C56 142 62 126 76 126 C86 126 90 136 84 142 C80 146 74 142 76 138',
+          role: 'accent',
+        },
+        {
+          d: 'M90 142 C90 152 78 156 70 149 M70 108 Q78 110 88 105 M75 119 Q84 121 93 116',
+          role: 'soft',
+        },
+        {
+          d: 'M90 116 l5 -4 M93 128 l4 -4 M92 146 l4 -4 M86 154 l4 -4',
+          role: 'ambient',
+        },
+      ],
+      'translate(24 86) scale(0.68 0.58)',
+    ),
     MELEORON_SHADOW,
   ],
   // Ikalgo's air rifle, the Fleadom, aimed up and to the right, with an
@@ -570,9 +591,19 @@ export const CHIMERA_ANT_PHASE_3_DRAWINGS = {
   // bullet leaves the muzzle. He shoots Killua from a cliff in chapter 236
   // and points the same rifle at him in the cave, chapter 238.
   'ikalgo': [
-    ...IKALGO_RIFLE,
-    ...IKALGO_TENTACLE,
-    ...IKALGO_FLEA,
+    // Ikalgo’s round mantle and curling arms behind the rifle.
+    { d: 'M42 84 C4 57 29 10 66 13 C103 8 128 52 93 82 Q69 95 42 84 Z' },
+    {
+      d: 'M43 82 Q18 81 13 102 Q9 118 25 115 Q16 106 29 102 Q43 100 50 89 M57 89 Q43 104 56 113 L67 104 L67 90 M93 81 Q102 66 119 64 Q134 62 126 48 C146 54 141 75 123 76 Q107 75 100 89 L88 96',
+    },
+    {
+      d: 'M33 53 Q34 32 53 24 M38 72 Q54 87 79 80 M99 39 l6 -4 M103 50 l6 -4 M100 63 l6 -4 M26 93 L31 90 M112 70 L116 69 M125 69 L129 67',
+      role: 'soft',
+    },
+    ...moved(
+      [...IKALGO_RIFLE, ...IKALGO_TENTACLE, ...IKALGO_FLEA],
+      'translate(27 68) scale(0.65 0.6)',
+    ),
     ...IKALGO_GROUND,
   ],
   // Welfin's blue shirt from behind, his long blond hair falling over the
@@ -659,7 +690,11 @@ const ikalgoDisguised = (...wings: [fore: string, hind: string]): Stroke[] => [
     wings.map((d) => ({ d })),
     'translate(60 116) rotate(-37) scale(0.8 1.5) translate(-80 -137)',
   ),
-  { d: 'M30 140 C18 144 12 158 20 164 C28 168 32 158 26 156', role: 'accent' },
+  {
+    d: 'M30 140 C18 144 12 158 20 164 C28 168 32 158 26 156 Q23 154 23 160 Q18 155 36 147',
+    role: 'accent',
+  },
+  { d: 'M23 148 l3 2 M28 144 l3 2', role: 'soft' },
   ...IKALGO_FLEA,
   ...IKALGO_GROUND,
 ]
@@ -739,7 +774,11 @@ export const chimeraAntPhase3Redrawn: Redrawings = {
     {
       episode: 102,
       chapter: 242,
-      value: [...MELEORON_FADING, MELEORON_SHADOW],
+      value: [
+        ...MELEORON_HOOD,
+        ...moved(MELEORON_FADING, 'translate(24 86) scale(0.68 0.58)'),
+        MELEORON_SHADOW,
+      ],
     },
   ],
   bloster: [

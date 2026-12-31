@@ -2,6 +2,7 @@ import {
   type Drawings,
   moved,
   type Redrawings,
+  softened,
   type Stroke,
 } from '~/data/art/stroke'
 import { circle, ellipse, SEA, shadow, star } from '~/lib/svg/primitives'
@@ -19,25 +20,41 @@ import {
  * buckle in tint: the standard outfit of his private army.
  */
 const BENJAMIN_JACKET: Stroke[] = [
+  // Benjamin’s short spikes and broad, squared jaw above his uniform.
   {
-    d: 'M42 58 Q58 48 68 46 L80 56 L92 46 Q102 48 118 58 L126 132 Q80 142 34 132 Z',
+    d: 'M47 60 L33 33 L43 36 L37 19 L54 26 L53 11 L68 20 L76 5 L85 19 L99 8 L100 23 L119 14 L114 32 L128 26 L113 59 L106 38 L95 42 L79 34 L65 42 L55 37 Z',
   },
-  { d: 'M66 48 L67 36 Q80 31 93 36 L94 48' },
-  { d: 'M80 56 V136', role: 'soft' },
   {
-    d: 'M39 76 Q80 84 121 76 M37 94 Q80 102 123 94 M35 112 Q80 120 125 112',
+    d: 'M45 56 L49 72 L61 81 H98 L111 70 L115 56 M50 70 L50 88 M109 72 L110 88',
+  },
+  {
+    d: 'M51 28 L57 32 M76 17 L81 26 M104 32 L111 26 M53 63 L61 72 M106 62 L99 71',
     role: 'soft',
   },
-  {
-    d: 'M42 58 C30 72 26 98 26 126 L36 128 M118 58 C130 72 134 98 134 126 L124 128',
-  },
-  { d: 'M34 128 Q80 138 126 128 V140 Q80 150 34 140 Z' },
-  {
-    d: 'M40 131 l-4 8 M50 133 l-4 9 M60 134 l-4 10 M98 134 l-4 10 M108 133 l-4 9 M118 131 l-4 8',
-    role: 'ambient',
-  },
-  { d: 'M72 132 H88 V146 H72 Z', role: 'accent' },
-  { d: 'M110 64 l6 -3 M114 84 l6 -3 M116 104 l6 -3', role: 'ambient' },
+  ...moved(
+    [
+      {
+        d: 'M42 58 Q58 48 68 46 L80 56 L92 46 Q102 48 118 58 L126 132 Q80 142 34 132 Z',
+      },
+      { d: 'M66 48 L67 36 Q80 31 93 36 L94 48' },
+      { d: 'M80 56 V136', role: 'soft' },
+      {
+        d: 'M39 76 Q80 84 121 76 M37 94 Q80 102 123 94 M35 112 Q80 120 125 112',
+        role: 'soft',
+      },
+      {
+        d: 'M42 58 C30 72 26 98 26 126 L36 128 M118 58 C130 72 134 98 134 126 L124 128',
+      },
+      { d: 'M34 128 Q80 138 126 128 V140 Q80 150 34 140 Z' },
+      {
+        d: 'M40 131 l-4 8 M50 133 l-4 9 M60 134 l-4 10 M98 134 l-4 10 M108 133 l-4 9 M118 131 l-4 8',
+        role: 'ambient',
+      },
+      { d: 'M72 132 H88 V146 H72 Z', role: 'accent' },
+      { d: 'M110 64 l6 -3 M114 84 l6 -3 M116 104 l6 -3', role: 'ambient' },
+    ],
+    'translate(8 53) scale(0.9 0.83)',
+  ),
 ]
 
 /**
@@ -291,7 +308,21 @@ const HALKENBURG_GUN: Stroke[] = [
   { d: 'M96 124 l18 -8 M94 136 l20 -9 M92 148 l22 -10', role: 'ambient' },
   { d: `M44 88 V84 M126 88 V84 ${circle(132, 100, 1.5)}`, role: 'soft' },
 ]
-const HALKENBURG_PISTOL: Stroke[] = [...HALKENBURG_GUN, shadow(84, 172, 44)]
+const HALKENBURG_PISTOL: Stroke[] = [
+  // Halkenburg’s shaggy fringe and suit above the pistol.
+  {
+    d: 'M44 71 L30 57 L38 51 L24 47 L37 35 L33 23 L49 23 Q58 7 78 15 Q95 6 107 21 L125 18 L119 34 L133 44 L121 47 L128 63 L113 58 L110 76 L98 53 L100 40 L88 55 L81 40 L66 57 L68 37 L52 54 L51 66 Z',
+  },
+  {
+    d: 'M53 61 L58 80 L73 87 H90 L104 77 L106 61 M58 79 L40 88 L48 102 L65 89 L80 100 L96 89 L114 101 L121 89 L104 77',
+  },
+  {
+    d: 'M48 40 Q53 25 72 22 M87 21 Q104 22 111 33 M71 96 L76 106 H84 L90 95',
+    role: 'soft',
+  },
+  ...moved(HALKENBURG_GUN, 'translate(10 42) scale(0.86)'),
+  shadow(84, 192, 46),
+]
 
 /** Woble's cradle, its canopy over the head end hatched. */
 const WOBLE_CRADLE: Stroke[] = [
@@ -581,7 +612,7 @@ export const KAKIN_PHASE_1_DRAWINGS = {
 
   // Benjamin's military puffer jacket, belt and buckle: the outfit of his
   // private army, which he is most often seen in from chapter 358.
-  'benjamin-hui-guo-rou': [...BENJAMIN_JACKET, shadow(80, 162, 54)],
+  'benjamin-hui-guo-rou': [...BENJAMIN_JACKET, shadow(80, 188, 54)],
 
   // Camilla's elaborate updo and her tiara, as the roster of princes shows
   // her in chapter 349.
@@ -1219,7 +1250,7 @@ export const kakinPhase1Beasts: Redrawings = {
       ...KAKIN,
       chapter: 362,
       value: [
-        ...moved(BENJAMIN_JACKET, BESIDE_THE_BEAST),
+        ...moved(BENJAMIN_JACKET, 'translate(46 115) scale(0.43)'),
         { d: 'M70 30 C70 14 90 14 90 30' },
         { d: 'M71 26 L56 18 L68 36 M89 26 L104 18 L92 36', role: 'soft' },
         { d: 'M62 36 C48 52 52 84 80 96 C108 84 112 52 98 36 Z' },
@@ -1245,7 +1276,10 @@ export const kakinPhase1Beasts: Redrawings = {
     {
       ...KAKIN,
       chapter: 373,
-      value: [...moved(BENJAMIN_JACKET, BESIDE_THE_BEAST), ...BENJAMIN_PALM],
+      value: [
+        ...moved(softened(BENJAMIN_JACKET), 'translate(46 113) scale(0.43)'),
+        ...BENJAMIN_PALM,
+      ],
     },
   ],
   'camilla-hui-guo-rou': [
@@ -1476,7 +1510,7 @@ export const kakinPhase1Beasts: Redrawings = {
       ...KAKIN,
       chapter: 361,
       value: [
-        ...moved(HALKENBURG_PISTOL, BESIDE_THE_BEAST),
+        ...moved(HALKENBURG_PISTOL, 'translate(46 110) scale(0.43)'),
         {
           d: 'M52 104 C40 84 44 48 62 38 C72 32 88 32 98 38 C116 48 120 84 108 104',
         },
@@ -1500,7 +1534,10 @@ export const kakinPhase1Beasts: Redrawings = {
     {
       ...KAKIN,
       chapter: 382,
-      value: [...moved(HALKENBURG_PISTOL, BESIDE_THE_BEAST), ...HALKENBURG_BOW],
+      value: [
+        ...moved(HALKENBURG_PISTOL, 'translate(46 110) scale(0.43)'),
+        ...HALKENBURG_BOW,
+      ],
     },
     // The same pistol dropped and lying upside down on the floor, and no
     // bow: his body dies in the Tier 3 hospital and the ship is told,

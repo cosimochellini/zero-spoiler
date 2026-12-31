@@ -2,6 +2,7 @@ import {
   type Drawings,
   moved,
   type Redrawings,
+  softened,
   type Stroke,
 } from '~/data/art/stroke'
 import { circle, ellipse, shadow } from '~/lib/svg/primitives'
@@ -116,6 +117,29 @@ const ALLUKA_LOCK: Stroke[] = [
   },
 ]
 
+// The same headband and tied locks frame Alluka and Nanika.
+const ALLUKA_HAIR: Stroke[] = [
+  // Straight fringe between the two bound locks, loose hair behind them.
+  {
+    d: 'M40 66 Q28 100 24 171 L35 163 L40 175 L44 129 M120 66 Q132 100 136 171 L125 163 L120 175 L116 129',
+  },
+  { d: 'M56 83 L58 101 H71 L74 90 L76 101 H92 L95 92 L96 101 H104 L104 83' },
+  {
+    d: 'M37 99 L31 154 M123 99 L129 154 M51 57 Q63 41 80 43 Q96 43 109 57',
+    role: 'soft',
+  },
+
+  { d: 'M40 64 C40 34 120 34 120 64', role: 'soft' },
+  { d: 'M40 64 V70 C40 86 120 86 120 70 V64 C120 56 40 56 40 64 Z' },
+  {
+    d: `${circle(58, 76, 5)} ${circle(80, 80, 5.5)} ${circle(102, 76, 5)}`,
+    role: 'accent',
+  },
+  ...ALLUKA_LOCK,
+  ...moved(ALLUKA_LOCK, MIRRORED),
+  { d: 'M110 66 l4 -4 M114 74 l3 -3', role: 'ambient' },
+]
+
 /** One of Yasuha's banknotes, its border and the round seal at its middle. */
 const BANKNOTE: Stroke = {
   d: `M-12 -6 H12 V6 H-12 Z ${circle(0, 0, 2.5)}`,
@@ -193,26 +217,43 @@ export const ELECTION_DRAWINGS = {
   ],
 
   // Cheadle's headdress, a close cap with its two drooping dog's ears in
-  // tint and the far side hatched, her round glasses folded in front of
+  // tint and the far side hatched, her round glasses just below
   // it: the Dog of the Zodiacs at the meeting, episode 137 / chapter 319.
   'cheadle-yorkshire': [
-    { d: 'M40 104 C40 64 58 44 82 44 C106 44 122 64 122 104' },
-    { d: 'M40 104 Q81 116 122 104 M42 96 Q81 108 120 96', role: 'soft' },
+    // Cheadle’s layered hair and collar frame the cap and spectacles.
     {
-      d: 'M50 62 C34 66 24 90 28 118 C30 128 40 128 44 118 C48 104 50 90 56 76 M112 62 C128 66 138 90 134 118 C132 128 122 128 118 118 C114 104 112 90 106 76',
-      role: 'accent',
+      d: 'M28 106 L16 147 L34 141 L24 158 L53 151 L63 140 M132 106 L145 148 L126 140 L136 157 L109 151 L97 140',
     },
     {
-      d: 'M36 112 C36 96 42 82 50 72 M126 112 C126 96 120 82 112 72',
+      d: 'M49 91 L55 114 L62 92 L72 109 L84 91 L94 108 L99 91 L111 115 L114 88 M52 138 L71 153 H90 L109 137',
+    },
+    { d: 'M57 150 L48 157 L59 174 L80 158 L101 174 L113 157 L104 148' },
+    {
+      d: 'M38 116 L32 132 M121 116 L128 132 M71 168 L80 177 L89 168',
       role: 'soft',
     },
-    { d: 'M100 60 l6 -4 M106 74 l6 -4 M110 88 l6 -4', role: 'ambient' },
-    { d: `${circle(64, 146, 12)} ${circle(98, 146, 12)}` },
-    {
-      d: 'M76 145 Q81 141 86 145 M52 144 L42 138 M110 144 L120 138',
-      role: 'soft',
-    },
-    shadow(80, 172, 50),
+    ...moved(
+      [
+        { d: 'M40 104 C40 64 58 44 82 44 C106 44 122 64 122 104' },
+        { d: 'M40 104 Q81 116 122 104 M42 96 Q81 108 120 96', role: 'soft' },
+        {
+          d: 'M50 62 C34 66 24 90 28 118 C30 128 40 128 44 118 C48 104 50 90 56 76 M112 62 C128 66 138 90 134 118 C132 128 122 128 118 118 C114 104 112 90 106 76',
+          role: 'accent',
+        },
+        {
+          d: 'M36 112 C36 96 42 82 50 72 M126 112 C126 96 120 82 112 72',
+          role: 'soft',
+        },
+        { d: 'M100 60 l6 -4 M106 74 l6 -4 M110 88 l6 -4', role: 'ambient' },
+        { d: `${circle(64, 146, 12)} ${circle(98, 146, 12)}` },
+        {
+          d: 'M76 145 Q81 141 86 145 M52 144 L42 138 M110 144 L120 138',
+          role: 'soft',
+        },
+      ],
+      'translate(-4 -26) scale(1.05)',
+    ),
+    shadow(80, 190, 56),
   ],
 
   // One of Cluck's pigeons in flight with a folded ballot in its beak, the
@@ -503,47 +544,32 @@ export const ELECTION_DRAWINGS = {
   // Alluka's headband, the charms along it in tint with their faces left
   // off, and the two locks that frame her face, each tied with four bands:
   // Killua's sister in her room, episode 138 / chapter 321. No face.
-  'alluka-zoldyck': [
-    // Straight fringe between the two bound locks, loose hair behind them.
-    {
-      d: 'M40 66 Q28 100 24 171 L35 163 L40 175 L44 129 M120 66 Q132 100 136 171 L125 163 L120 175 L116 129',
-    },
-    { d: 'M56 83 L58 101 H71 L74 90 L76 101 H92 L95 92 L96 101 H104 L104 83' },
-    {
-      d: 'M37 99 L31 154 M123 99 L129 154 M51 57 Q63 41 80 43 Q96 43 109 57',
-      role: 'soft',
-    },
-
-    { d: 'M40 64 C40 34 120 34 120 64', role: 'soft' },
-    { d: 'M40 64 V70 C40 86 120 86 120 70 V64 C120 56 40 56 40 64 Z' },
-    {
-      d: `${circle(58, 76, 5)} ${circle(80, 80, 5.5)} ${circle(102, 76, 5)}`,
-      role: 'accent',
-    },
-    ...ALLUKA_LOCK,
-    ...moved(ALLUKA_LOCK, MIRRORED),
-    { d: 'M110 66 l4 -4 M114 74 l3 -3', role: 'ambient' },
-    shadow(80, 186, 40),
-  ],
+  'alluka-zoldyck': [...ALLUKA_HAIR, shadow(80, 186, 40)],
 
   // Nanika's small hand, in tint, laid on a larger one: it heals only what
   // it touches, as with the injured bird in episode 139 and Tsubone's
   // fingers in chapter 330. No face.
   'nanika': [
-    {
-      d: 'M6 118 H58 C74 118 86 112 102 112 C112 112 114 122 104 124 L88 128 C98 130 100 140 90 142 H58 C40 142 24 144 6 144',
-    },
-    {
-      d: 'M60 120 C63 127 63 135 60 141 M90 114 C92 118 92 122 90 125',
-      role: 'soft',
-    },
-    {
-      d: 'M154 82 H120 C104 82 92 90 84 102 C80 110 86 116 94 112 L104 104 C100 112 102 120 110 118 L118 110 C118 118 124 122 130 116 C136 110 140 102 154 102',
-      role: 'accent',
-    },
-    { d: 'M126 86 C122 92 120 98 120 104', role: 'soft' },
-    { d: 'M10 138 l6 -6 M78 136 l6 -5', role: 'ambient' },
-    shadow(70, 158, 64),
+    ...moved(softened(ALLUKA_HAIR), 'translate(26 -16) scale(0.68)'),
+    ...moved(
+      [
+        {
+          d: 'M6 118 H58 C74 118 86 112 102 112 C112 112 114 122 104 124 L88 128 C98 130 100 140 90 142 H58 C40 142 24 144 6 144',
+        },
+        {
+          d: 'M60 120 C63 127 63 135 60 141 M90 114 C92 118 92 122 90 125',
+          role: 'soft',
+        },
+        {
+          d: 'M154 82 H120 C104 82 92 90 84 102 C80 110 86 116 94 112 L104 104 C100 112 102 120 110 118 L118 110 C118 118 124 122 130 116 C136 110 140 102 154 102',
+          role: 'accent',
+        },
+        { d: 'M126 86 C122 92 120 98 120 104', role: 'soft' },
+        { d: 'M10 138 l6 -6 M78 136 l6 -5', role: 'ambient' },
+      ],
+      'translate(0 42)',
+    ),
+    shadow(80, 194, 64),
   ],
 
   // The stairs of Alluka's playroom in 3/4, the handrail in tint: Mitsuba

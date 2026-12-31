@@ -397,15 +397,28 @@ const BLINKY_HOSE: Stroke[] = [
  * tint, the folded arms crossing behind the clear lenses.
  */
 const SHIZUKU_GLASSES: Stroke[] = [
+  // Shizuku’s layered bob, high neck and cross pendant.
+  {
+    d: 'M35 124 L12 132 L23 119 L11 121 Q23 110 18 78 C12 28 40 14 75 20 C112 8 145 38 137 79 Q132 108 149 119 L132 116 L143 129 L114 121',
+  },
+  {
+    d: 'M26 88 L38 57 L43 80 L55 49 L59 76 L73 43 L79 81 L93 55 L105 77 L109 56 L127 85 M48 121 L58 132 L80 139 L104 119',
+  },
+  {
+    d: 'M29 70 Q26 33 64 28 M83 27 Q120 20 130 60 M22 111 L29 102 M126 104 L134 112',
+    role: 'soft',
+  },
+  {
+    d: 'M49 129 L46 146 L21 155 L10 172 M108 122 L112 144 L139 152 L150 171 M47 143 Q79 161 112 142',
+  },
+  { d: 'M41 148 L80 164 L119 146 M80 163 V181 M73 170 H87' },
+
   {
     d: 'M34 96 Q34 86 44 86 H66 Q74 86 74 96 V108 Q74 118 64 118 H44 Q34 118 34 108 Z M88 92 Q88 84 95 84 H112 Q118 84 118 92 V104 Q118 112 111 112 H95 Q88 112 88 104 Z',
     role: 'accent',
   },
   { d: 'M74 96 Q81 89 88 93' },
-  {
-    d: 'M34 94 L100 98 Q104 98 104 102 M118 90 L56 94 Q52 94 52 98',
-    role: 'soft',
-  },
+  { d: 'M34 94 L24 86 M118 90 L131 82', role: 'soft' },
   { d: 'M40 112 l10 -10 M94 108 l8 -8', role: 'ambient' },
 ]
 
@@ -606,12 +619,28 @@ const LAPTOP: Stroke[] = [
   { d: 'M92 106 l10 -40 M104 110 l8 -32', role: 'ambient' },
 ]
 
+// Shalnark’s rounded crop, notched fringe and high vest collar.
+const SHALNARK_HEAD: Stroke[] = [
+  {
+    d: 'M38 76 C18 43 40 12 70 15 L62 8 L82 14 C118 12 137 46 119 78 L109 48 L102 62 L97 41 L84 67 L82 39 L70 58 L66 44 L52 64 L51 46 Z',
+  },
+  {
+    d: 'M43 65 L52 81 L73 93 H84 L109 78 L116 63 M53 83 L40 87 L46 108 L62 100 L78 112 L96 99 L113 106 L119 86 L104 82',
+  },
+  {
+    d: 'M41 45 Q50 21 75 21 M90 22 Q108 24 116 44 M54 85 L62 100 M103 85 L96 99',
+    role: 'soft',
+  },
+]
+
 /**
  * Shalnark's laptop made smaller, its frame softened, and his phone with
  * Black Voice's arcs standing beside it on the same floor: his two stages
  * keep them.
  */
 const SHALNARK_GEAR: Stroke[] = [
+  ...moved(SHALNARK_HEAD, 'translate(72 5) scale(0.62)'),
+
   ...moved(softened(LAPTOP), 'translate(4 80) scale(0.55)'),
   ...moved(
     [...SHALNARK_PHONE, BLACK_VOICE_ARCS],
@@ -624,16 +653,32 @@ const SHALNARK_GEAR: Stroke[] = [
  * hatched.
  */
 const MELODY_HAT: Stroke[] = [
-  { d: ellipse(80, 130, 58, 16) },
-  { d: 'M22 130 V134 C40 150 120 150 138 134 V130', role: 'soft' },
-  { d: 'M44 128 C40 96 50 66 80 64 C110 66 120 96 116 128' },
-  { d: 'M44 128 C58 138 102 138 116 128' },
+  // Melody’s rounded ears and long hair tucked under the brim.
   {
-    d: 'M45 116 C60 126 100 126 115 116 M44 106 C60 116 100 116 116 106',
-    role: 'accent',
+    d: 'M42 98 Q18 93 23 115 Q27 129 42 124 L29 154 L46 145 L41 164 L60 146 L58 130 M118 98 Q142 93 137 115 Q133 129 118 124 L131 154 L114 145 L119 164 L100 146 L102 130',
   },
-  { d: 'M66 68 C72 76 88 76 94 68', role: 'soft' },
-  { d: 'M104 78 l6 -4 M108 90 l6 -4 M110 100 l5 -3', role: 'ambient' },
+  {
+    d: 'M43 104 Q44 134 80 139 Q116 134 117 104 M59 142 Q80 153 101 142 M47 159 Q64 168 80 173 Q96 168 113 159',
+  },
+  {
+    d: 'M31 112 Q29 103 38 107 M129 112 Q131 103 122 107 M48 120 L48 137 M112 120 L112 137',
+    role: 'soft',
+  },
+  ...moved(
+    [
+      { d: ellipse(80, 130, 58, 16) },
+      { d: 'M22 130 V134 C40 150 120 150 138 134 V130', role: 'soft' },
+      { d: 'M44 128 C40 96 50 66 80 64 C110 66 120 96 116 128' },
+      { d: 'M44 128 C58 138 102 138 116 128' },
+      {
+        d: 'M45 116 C60 126 100 126 115 116 M44 106 C60 116 100 116 116 106',
+        role: 'accent',
+      },
+      { d: 'M66 68 C72 76 88 76 94 68', role: 'soft' },
+      { d: 'M104 78 l6 -4 M108 90 l6 -4 M110 100 l5 -3', role: 'ambient' },
+    ],
+    'translate(-4 -51) scale(1.05)',
+  ),
 ]
 
 /**
@@ -677,6 +722,18 @@ const FEITAN_BANDANA: Stroke[] = [
  * raised at its brow in tint.
  */
 const PHINKS_NEMES: Stroke[] = [
+  // Phinks’s square jaw, broad shoulders and flared collar.
+  {
+    d: 'M65 80 L69 104 L76 111 H87 L94 103 L95 80 M44 117 L18 130 L7 162 M113 113 L144 130 L155 161',
+  },
+  {
+    d: 'M30 126 Q44 162 80 163 Q119 162 132 126 M24 130 Q44 174 80 174 Q120 173 138 130',
+  },
+  {
+    d: 'M40 143 L35 151 M53 154 L49 162 M68 162 L66 170 M91 161 L93 171 M105 155 L111 164 M118 144 L125 151 M54 51 Q60 40 69 40 M91 40 Q102 42 104 52',
+    role: 'soft',
+  },
+
   {
     d: 'M50 52 C52 30 102 28 108 48 L116 104 L106 114 L100 108 L96 68 H64 L60 110 L52 120 L38 108 Z',
   },
@@ -819,7 +876,21 @@ export const YORKNEW_CITY_DRAWINGS = {
   // A pen over a stack of blank sheets, the nib in tint and the stack's
   // edge hatched: Neon writes her fortunes with a hand her power guides,
   // episode 41 / chapter 71. No words on the sheets.
-  'neon-nostrade': [...NEON_SHEETS, ...NEON_PEN, shadow(84, 184, 58)],
+  'neon-nostrade': [
+    // Neon’s ribbon and long straight side locks above the fortune.
+    {
+      d: 'M70 29 L42 23 L29 6 L53 12 L63 7 L76 21 H88 L103 6 L112 13 L137 7 L122 24 L90 30 M76 21 L70 34 H92 L87 21',
+    },
+    {
+      d: 'M24 136 Q34 60 59 39 Q82 26 106 40 Q130 63 142 134 L123 120 L104 60 L103 99 L91 71 L80 88 L75 62 L61 81 L57 56 L41 122 Z',
+    },
+    {
+      d: 'M57 56 L52 88 L48 118 M104 60 L109 83 L115 109 M66 38 Q34 33 13 66 Q33 47 51 49 M101 39 Q130 30 151 70 Q127 48 114 50 M68 45 L65 63 M83 42 L91 56',
+      role: 'soft',
+    },
+    ...moved([...NEON_SHEETS, ...NEON_PEN], 'translate(34 82) scale(0.56)'),
+    shadow(80, 185, 48),
+  ],
   // Ivlenkov's black suit jacket in 3/4, buttoned over a round front, the
   // far sleeve turning away and the far side hatched, the tie in tint: the
   // plump bodyguard Dalzollene sends to bid at the Underground Auction,
@@ -875,14 +946,39 @@ export const YORKNEW_CITY_DRAWINGS = {
   // of the scabbard hatched: it almost never leaves his side, as when a
   // Shadow Beast's cloth traps him, episode 45 / chapter 77.
   'nobunaga': [
-    { d: 'M14 152 L96 84 L102 92 L22 160 C16 162 12 158 14 152 Z' },
-    { d: 'M22 160 L28 166 L106 100 L102 92', role: 'soft' },
-    { d: ellipse(102, 88, 7, 12), role: 'soft' },
-    { d: 'M104 84 L132 60 L138 68 L110 92 Z', role: 'accent' },
-    { d: 'M110 80 l6 6 M116 74 l6 6 M122 70 l6 6 M128 64 l5 5', role: 'soft' },
-    { d: 'M132 60 C138 56 144 62 138 68', role: 'soft' },
-    { d: 'M36 146 l6 6 M54 131 l6 6 M72 116 l6 6', role: 'ambient' },
-    shadow(80, 176, 60),
+    // Nobunaga’s high tied sprig, narrow beard and crossed robe.
+    {
+      d: 'M63 42 Q61 34 66 29 H77 L80 42 M66 29 C56 10 42 17 38 25 Q36 4 63 16 Q74 1 98 15 Q82 13 77 29 M72 24 Q91 8 108 33 Q92 22 80 34',
+    },
+    {
+      d: 'M39 89 Q22 48 63 41 Q105 33 104 77 L98 93 L91 62 Q80 42 54 57 L46 78 L45 93 Z',
+    },
+    {
+      d: 'M47 89 Q55 100 59 100 L61 90 L69 87 L79 91 L83 101 L91 90 L85 105 L70 118 L57 108 Z',
+    },
+    {
+      d: 'M44 62 Q54 45 74 47 M82 46 Q96 51 98 68 M66 99 L70 110 L76 99',
+      role: 'soft',
+    },
+    {
+      d: 'M43 94 L18 109 L10 146 M29 104 L59 130 M41 101 L66 123 M95 94 L78 113',
+    },
+    ...moved(
+      [
+        { d: 'M14 152 L96 84 L102 92 L22 160 C16 162 12 158 14 152 Z' },
+        { d: 'M22 160 L28 166 L106 100 L102 92', role: 'soft' },
+        { d: ellipse(102, 88, 7, 12), role: 'soft' },
+        { d: 'M104 84 L132 60 L138 68 L110 92 Z', role: 'accent' },
+        {
+          d: 'M110 80 l6 6 M116 74 l6 6 M122 70 l6 6 M128 64 l5 5',
+          role: 'soft',
+        },
+        { d: 'M132 60 C138 56 144 62 138 68', role: 'soft' },
+        { d: 'M36 146 l6 6 M54 131 l6 6 M72 116 l6 6', role: 'ambient' },
+      ],
+      'translate(21 44) scale(0.82)',
+    ),
+    shadow(80, 190, 60),
   ],
   // Phinks's pharaoh headdress (nemes) in 3/4, its cloth falling to two
   // lappets over the broad collar of his necklace, the far side hatched,
@@ -890,12 +986,16 @@ export const YORKNEW_CITY_DRAWINGS = {
   // in, as the Troupe frees Uvogin, episode 45 / chapter 78 (owner, #901).
   // No face, no stripes, which the wiki does not give, and no tracksuit,
   // which is later.
-  'phinks': [...PHINKS_NEMES, shadow(80, 164, 44)],
+  'phinks': [...PHINKS_NEMES, shadow(80, 188, 62)],
   // A laptop open in 3/4, the lid's frame in tint, the screen blank but for
   // the glare and the rows of keys on the base: Shalnark uses the computer
   // to look up the Nostrade family on the Hunter website, episode 46 /
   // chapter 79. The computer's shape is not checked against a frame.
-  'shalnark': [...LAPTOP, shadow(84, 178, 60)],
+  'shalnark': [
+    ...moved(SHALNARK_HEAD, 'translate(8 0) scale(0.8)'),
+    ...moved(LAPTOP, 'translate(19 66) scale(0.66)'),
+    shadow(84, 188, 54),
+  ],
   // A mobile phone standing in 3/4 and seen a little from above, its top
   // and its side turned away, the side hatched, its blank screen in tint
   // with the glare across it, the keys below: Light speaks to his
@@ -1245,12 +1345,12 @@ export const YORKNEW_CITY_DRAWINGS = {
     ),
     shadow(80, 186, 40),
   ],
-  // Shizuku's black-framed glasses folded and standing on a table in 3/4,
-  // the far lens foreshortened, the frames in tint, the folded arms seen
-  // through the clear lenses and a glint on each: she wears them when she
+  // Shizuku’s black-framed glasses below her fringe in 3/4,
+  // the far lens foreshortened, the frames in tint, the arms seen
+  // at the temples and a glint on each lens: she wears them when she
   // takes on Gon at arm wrestling, episode 42 / chapter 72. No vacuum
   // cleaner, which she conjures later.
-  'shizuku': [...SHIZUKU_GLASSES, shadow(78, 132, 50)],
+  'shizuku': [...SHIZUKU_GLASSES, shadow(78, 190, 58)],
   // The city's skyline round its tallest stepped tower, and before it the
   // fountain of the crowded square, its water in tint: Gon and Killua walk the
   // city as the auction opens, episode 41 / chapter 70.
@@ -1349,7 +1449,7 @@ export const YORKNEW_CITY_DRAWINGS = {
  */
 export const yorknewCityRedrawn: Redrawings = {
   'melody': [
-    // The same hat made smaller and set down, her flute laid across its
+    // The same portrait made smaller, with her flute below the
     // brim in tint, keys on it, and open lines for the music: she plays it
     // to calm Kurapika and the other bodyguards before Uvogin is taken,
     // episode 44 / chapter 77. Her flute is the medium of her power.
@@ -1357,10 +1457,7 @@ export const yorknewCityRedrawn: Redrawings = {
       episode: 44,
       chapter: 77,
       value: [
-        ...moved(
-          softened(MELODY_HAT),
-          'translate(80 150) scale(0.72) translate(-80 -130)',
-        ),
+        ...moved(softened(MELODY_HAT), 'translate(4 8) scale(0.78)'),
         {
           d: 'M18 160 L140 134 C143.5 133.3 145.5 139.3 142 140 L20 166 C16.5 166.7 14.5 160.7 18 160 Z',
           role: 'accent',
@@ -1376,7 +1473,7 @@ export const yorknewCityRedrawn: Redrawings = {
           role: 'soft',
         },
         {
-          d: 'M96 80 q8 -8 16 0 M106 64 q10 -10 20 0 M116 48 q12 -12 24 0',
+          d: 'M116 106 q8 -8 16 0 M120 87 q10 -10 20 0 M123 66 q12 -12 24 0',
           role: 'ambient',
         },
         shadow(80, 182, 56),
@@ -1446,7 +1543,7 @@ export const yorknewCityRedrawn: Redrawings = {
       value: [
         ...moved(
           PHINKS_NEMES,
-          'translate(46 70) scale(0.55) translate(-80 -88)',
+          'translate(43 58) scale(0.48) translate(-80 -88)',
         ),
         ...PHINKS_FIST,
         {
@@ -1611,9 +1708,9 @@ export const yorknewCityRedrawn: Redrawings = {
       value: [
         ...moved(
           [...BLINKY_CANISTER, ...BLINKY_HOSE],
-          'translate(30 -4) scale(0.8)',
+          'translate(44 -7) scale(0.74)',
         ),
-        ...moved(SHIZUKU_GLASSES, 'translate(-4 96) scale(0.6)'),
+        ...moved(SHIZUKU_GLASSES, 'translate(-1 75) scale(0.53)'),
         shadow(84, 176, 64),
       ],
     },

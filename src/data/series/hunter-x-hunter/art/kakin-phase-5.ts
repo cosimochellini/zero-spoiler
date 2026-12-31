@@ -47,6 +47,20 @@ const MORENA_CROWN: Stroke[] = [
   { d: 'M96 100 l6 -4 M110 102 l6 -4 M64 100 l6 -4', role: 'ambient' },
 ]
 
+// Morena’s long, loose waves falling from the crown of thorns.
+const MORENA_HAIR: Stroke[] = [
+  {
+    d: 'M41 62 C22 83 46 102 24 126 Q10 145 22 167 L27 147 Q28 169 44 179 L41 158 Q53 171 62 170 C33 134 72 94 59 72',
+  },
+  {
+    d: 'M119 62 C141 83 113 108 136 129 Q149 143 139 170 L132 150 Q130 169 111 178 L116 155 L99 170 C123 128 96 108 103 74',
+  },
+  {
+    d: 'M49 73 C39 96 50 112 35 131 L34 144 M111 76 Q120 98 115 114 Q115 128 124 144 M65 78 L58 98 M74 81 L66 106 M93 77 L98 93',
+    role: 'soft',
+  },
+]
+
 /**
  * Contagion, the ability she passes on with a kiss, drawn as open lines of
  * aura round the crown: it has no object of its own.
@@ -468,7 +482,11 @@ export const KAKIN_PHASE_5_DRAWINGS = {
   // Morena's crown of thorns in 3/4, and round it the open lines of
   // Contagion, which she passes on with a kiss, chapter 378: the young
   // head of the Heil-Ly, named in the same chapter.
-  'morena': [...MORENA_CROWN, CONTAGION, shadow(80, 176, 58)],
+  'morena': [
+    ...MORENA_HAIR,
+    ...moved([...MORENA_CROWN, CONTAGION], 'translate(18 -30) scale(0.78)'),
+    shadow(80, 190, 58),
+  ],
 
   // Risnorth's suit in 3/4, the white collar of his polo shirt, and the
   // plaid tie in tint: the murdered charity chairman a newscast remembers,
@@ -742,7 +760,7 @@ export const kakinPhase5Redrawn: Redrawings = {
     },
   ],
   'morena': [
-    // The same crown of thorns and the lines of Contagion made smaller, and
+    // The same crown of thorns and the lines of Contagion, and
     // under the crown the curve of her brow with two parallel scars in
     // tint: the mark every Carnival Orphan is given at birth (no face is
     // drawn; where the marks run is a frame check). She tells Borksen she
@@ -754,16 +772,11 @@ export const kakinPhase5Redrawn: Redrawings = {
       value: [
         ...moved(
           [...softened(MORENA_CROWN), CONTAGION],
-          'translate(80 60) scale(0.72) translate(-80 -110)',
+          'translate(18 -30) scale(0.78)',
         ),
-        {
-          d: 'M40 84 C36 110 44 136 56 150 M120 84 C124 110 116 136 104 150',
-          role: 'soft',
-        },
-        {
-          d: 'M82 84 C88 104 94 122 98 142 M90 82 C96 102 102 120 106 140',
-          role: 'accent',
-        },
+        ...MORENA_HAIR,
+        { d: 'M57 115 Q62 135 80 145 Q97 135 103 115', role: 'soft' },
+        { d: 'M77 84 Q85 108 90 132 M85 83 Q92 103 97 125', role: 'accent' },
         shadow(80, 186, 44),
       ],
     },
