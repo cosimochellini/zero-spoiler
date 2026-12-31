@@ -16,9 +16,9 @@ parentage told to Jon, Jaime's trial and the knighting of Brienne.
   Daenerys, Sansa, Arya, Bran, Tyrion, Varys, Missandei, Grey Worm, Jorah,
   Davos, Samwell, Gilly and little Sam, Gendry, the Hound, Jaime, Brienne,
   Podrick, Theon, Lyanna Mormont, Yohn Royce, Wolkan, Alys Karstark, Tormund,
-  Beric, Edd, the Night King, the dragons and Ghost, and Lyanna Stark and
-  Rhaegar Targaryen, who are spoken of. Their season-8 steps are #2633's.
-  Nothing here steps them.
+  Beric, Edd, Melisandre, the Night King, the dragons and Ghost, and Lyanna
+  Stark and Rhaegar Targaryen, who are spoken of. Their season-8 steps are
+  #2633's. Nothing here steps them.
 - **Not viewed.** The episodes were not viewed. Facts come from the Game of
   Thrones Wiki's pages for "Winterfell" (68), "A Knight of the Seven Kingdoms"
   (69) and "The Long Night" (70): synopses, Firsts, Deaths, Cast, Quotes and
