@@ -98,9 +98,9 @@ owner and episode (a card carried from the snapshot before is not listed):
 | Daenerys   | 67      | Jon (Lover), Cersei, Tyrion, Jorah, Viserion (raised)        |
 | Jon        | 63      | Daenerys, Tyrion, Davos                                      |
 | Jon        | 64      | Daenerys, Theon, Davos                                       |
-| Jon        | 65      | Daenerys, Jorah, Gendry, Tyrion, Davos                       |
+| Jon        | 65      | Daenerys, Jorah, Gendry                                      |
 | Jon        | 66      | Daenerys, Jorah (Longclaw), Benjen, Beric, Gendry            |
-| Jon        | 67      | Daenerys (Lover), Cersei, Theon, Tyrion                      |
+| Jon        | 67      | Daenerys (Lover), Cersei, Theon                              |
 | Tyrion     | 62      | Daenerys, Jon, Ellaria, Grey Worm, Varys                     |
 | Tyrion     | 63      | Jon, Daenerys, Grey Worm, Missandei                          |
 | Tyrion     | 64      | Daenerys, Jaime                                              |
@@ -145,8 +145,9 @@ snapshot leaves the page there. Choices and omissions:
   changes no pair, and Jon's Winterfell council is the North's (#2615).
 - **Jon's cards on Sansa, Arya and Bran** are the North's (#2615), and so are
   Jon's snapshots at Winterfell (61, 62) and his cards on Lyanna and Rhaegar
-  at 67. Jon's Dragonstone snapshots (63 on) carry his season-6 card on Sansa to
-  64, and his 67 snapshot holds four cards, leaving room for the North's.
+  at 67. His 63 and 64 snapshots carry the North's card on Sansa from 62. At 65
+  the North's Arya and Bran take the places of Tyrion and Davos, and at 67
+  Lyanna and Rhaegar take Tyrion's, for the five-card cap.
 - **Olenna** leaves Daenerys's page at 63 and Varys's at 63, where she dies at
   Highgarden; no owner here learns of her death on screen before 64, and no card
   tells it.
