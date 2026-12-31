@@ -103,11 +103,11 @@ export const HARRY_POTTER_NAMES_KEPT = {
   'moaning-myrtles-bathroom': 'Bagno di Mirtilla Malcontenta',
   'headmasters-office': 'Ufficio di Silente',
   'slytherin-common-room': 'Sala comune di Serpeverde',
+  'greenhouse-three': 'Serra numero tre',
+  'staff-room': 'Sala professori',
   // Plain translations.
   'snapes-office': 'Ufficio di Piton',
-  'greenhouse-three': 'Serra numero tre',
   'second-floor-corridor': 'Corridoio del secondo piano',
   'lockharts-office': 'Ufficio di Allock',
-  'staff-room': 'Sala professori',
   'mcgonagalls-office': 'Ufficio della McGranitt',
 }

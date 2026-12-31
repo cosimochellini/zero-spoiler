@@ -137,13 +137,12 @@ export const chamberOfSecretsHogwarts: Pick<
       },
       visual: { art: 'salazar-slytherin', tint: 'acid' },
     },
-    // Books: she hands Hermione the book of potions; the first one names her in narration only. Films: in the cast of the second one.
+    // Books: she hands Hermione the book of potions; the first one names her in narration only. Films: she is in the second one, which does not say who she is.
     {
       id: 'madam-pince',
       kind: 'character',
       revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 27,
-      revealedAtFilm: 2,
       untold: NOT_SHOWN.untold,
       name: { en: 'Madam Pince', it: 'Madama Pince' },
       summary: {
@@ -166,7 +165,7 @@ export const chamberOfSecretsHogwarts: Pick<
       },
       visual: { art: 'professor-sinistra', tint: 'blue' },
     },
-    // Books: Riddle says his name in the memory. Films: the same scene, and in the cast.
+    // Books: Riddle says his name in the memory. Films: glimpsed in the memory, and in the cast.
     {
       id: 'professor-dippet',
       kind: 'character',
@@ -192,7 +191,7 @@ export const chamberOfSecretsHogwarts: Pick<
       name: { en: 'Whomping Willow', it: 'Platano Picchiatore' },
       summary: {
         en: 'A tree in the grounds of Hogwarts that hits whatever comes near.',
-        it: 'Un albero nel parco di Hogwarts che colpisce chiunque si avvicini.',
+        it: 'Un albero nel parco di Hogwarts che colpisce qualunque cosa si avvicini.',
       },
       visual: { art: 'whomping-willow', tint: 'green' },
     },
@@ -504,7 +503,6 @@ export const chamberOfSecretsHogwarts: Pick<
         {
           ...NOT_SHOWN,
           chapter: 27,
-          film: 2,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
         },
       ],
@@ -512,7 +510,7 @@ export const chamberOfSecretsHogwarts: Pick<
         en: 'She keeps a close eye on the books.',
         it: 'Tiene d’occhio i libri con molta attenzione.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 27, film: 2, value: 'alive' }],
+      status: [{ ...NOT_SHOWN, chapter: 27, value: 'alive' }],
     },
     'professor-sinistra': {
       role: { en: 'Astronomy teacher', it: 'Insegnante di Astronomia' },
@@ -599,8 +597,8 @@ export const CHAMBER_OF_SECRETS_HOGWARTS_PLACES: Record<
     form: 'office',
     region: 'school-grounds',
     landmark: {
-      en: 'The drawers full of old punishments',
-      it: 'I cassetti pieni di vecchie punizioni',
+      en: 'The drawers full of notes on badly behaved students',
+      it: 'I cassetti pieni di appunti sugli studenti indisciplinati',
     },
     log: {
       en: 'Harry finds a letter here about a course in magic by post.',
@@ -611,10 +609,7 @@ export const CHAMBER_OF_SECRETS_HOGWARTS_PLACES: Record<
   'second-floor-corridor': {
     form: 'corridor',
     region: 'school-grounds',
-    landmark: {
-      en: 'The red letters on the wall',
-      it: 'Le lettere rosse sul muro',
-    },
+    landmark: { en: 'The words on the wall', it: 'Le parole sul muro' },
     log: {
       en: 'On Halloween night, the message says that the Chamber of Secrets has been opened.',
       it: 'La notte di Halloween, la scritta dice che la Camera dei Segreti è stata aperta.',
@@ -630,14 +625,17 @@ export const CHAMBER_OF_SECRETS_HOGWARTS_PLACES: Record<
     },
     log: {
       en: 'Harry helps him here with letters from his admirers.',
-      it: 'Harry lo aiuta qui con le lettere delle ammiratrici.',
+      it: 'Harry lo aiuta qui con le lettere degli ammiratori.',
     },
     filedHere: [],
   },
   'moaning-myrtles-bathroom': {
     form: 'bathroom',
     region: 'school-grounds',
-    landmark: { en: 'The old sinks', it: 'I vecchi lavandini' },
+    landmark: {
+      en: 'The large cracked mirror',
+      it: 'Il grande specchio crepato',
+    },
     log: {
       en: 'Harry, Ron and Hermione brew a potion here in secret.',
       it: 'Harry, Ron e Hermione preparano qui una pozione di nascosto.',
@@ -648,14 +646,15 @@ export const CHAMBER_OF_SECRETS_HOGWARTS_PLACES: Record<
     form: 'office',
     region: 'school-grounds',
     landmark: {
-      en: 'The stone gargoyle at the entrance',
-      it: 'Il gargoyle di pietra all’ingresso',
+      en: 'The statue at the entrance',
+      it: 'La statua all’ingresso',
     },
     log: {
       en: 'McGonagall brings Harry here after two more victims are found.',
       it: 'La McGranitt porta qui Harry dopo che vengono trovate altre due vittime.',
     },
-    filedHere: ['professor-dippet'],
+    filedHere: ['professor-dippet'], // Only the book has the memory start in this room.
+    filedHereIn: { 'professor-dippet': 'chapter' },
   },
   'slytherin-common-room': {
     form: 'room',
@@ -680,7 +679,7 @@ export const CHAMBER_OF_SECRETS_HOGWARTS_PLACES: Record<
   'mcgonagalls-office': {
     form: 'office',
     region: 'school-grounds',
-    landmark: { en: 'The fireplace', it: 'Il camino' },
+    landmark: { en: 'The door', it: 'La porta' },
     log: {
       en: 'Harry comes here with Ron at the end of a long night.',
       it: 'Harry arriva qui con Ron alla fine di una lunga notte.',

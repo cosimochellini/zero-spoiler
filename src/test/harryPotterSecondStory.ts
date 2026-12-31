@@ -98,7 +98,7 @@ export const HOGWARTS_RECORDS: typeof WIZARDING_WORLD_RECORDS = [
   ['helga-hufflepuff', 26, null, 2],
   ['rowena-ravenclaw', 26, null, 2],
   ['salazar-slytherin', 26, null, 2],
-  ['madam-pince', 27, null, 2],
+  ['madam-pince', 27, null, null],
   ['professor-sinistra', 28, null, null],
   ['professor-dippet', 30, null, 2],
   ['whomping-willow', 22, null, 2],

@@ -281,8 +281,8 @@ export const philosophersStoneHogwarts: Pick<
         },
       ],
       log: {
-        en: 'Students who want to play Quidditch for their house go to her.',
-        it: 'Gli studenti che vogliono giocare a Quidditch per la loro casa si rivolgono a lei.',
+        en: 'New students meet her, or hear about her, in their first weeks at the school.',
+        it: 'I nuovi studenti la incontrano, o ne sentono parlare, nelle prime settimane di scuola.',
       },
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'alive' }],
     },
@@ -320,8 +320,8 @@ export const philosophersStoneHogwarts: Pick<
         },
       ],
       log: {
-        en: 'He shows the new students how his head comes off.',
-        it: 'Mostra ai nuovi studenti come si stacca la sua testa.',
+        en: 'He shows the new students how his head hangs from his neck.',
+        it: 'Mostra ai nuovi studenti come la testa gli penzola dal collo.',
       },
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'deceased' }],
     },
@@ -376,6 +376,11 @@ export const philosophersStoneHogwarts: Pick<
         en: 'Harry asks it not to put him in Slytherin, and it chooses Gryffindor.',
         it: 'Harry gli chiede di non metterlo a Serpeverde, e lui sceglie Grifondoro.',
       },
+      // The show has not told the scene of the log.
+      episodeLog: {
+        en: 'It puts Harry, Ron and Hermione in Gryffindor.',
+        it: 'Assegna Harry, Ron e Hermione a Grifondoro.',
+      },
       status: [{ episode: 2, chapter: 7, film: 1, value: 'unknown' }],
     },
     'professor-sprout': {
@@ -408,6 +413,11 @@ export const philosophersStoneHogwarts: Pick<
       log: {
         en: 'She lets in only those who know the password.',
         it: 'Fa entrare solo chi conosce la parola d’ordine.',
+      },
+      // The show has not told the scene of the log.
+      episodeLog: {
+        en: 'She tells Harry that his parents were in Gryffindor too.',
+        it: 'Dice a Harry che anche i suoi genitori erano Grifondoro.',
       },
       status: [{ episode: 2, chapter: 7, film: 1, value: 'unknown' }],
     },
