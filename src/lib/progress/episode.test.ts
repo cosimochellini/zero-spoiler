@@ -2,21 +2,23 @@ import { describe, expect, it } from 'vitest'
 
 import { FIRST_EPISODE } from './bounds'
 import {
-  absoluteEpisodeOf,
-  type Bookmark,
-  bookmarkValue,
   ceilingOf,
   clampIndex,
   type Draft,
   draftOf,
   gradeDraft,
+  type Stepper,
+  stepperOf,
+  twinDraft,
+} from './draft'
+import {
+  absoluteEpisodeOf,
+  type Bookmark,
+  bookmarkValue,
   modeOf,
   parseBookmark,
   serialiseBookmark,
-  type Stepper,
-  stepperOf,
   thresholdValue,
-  twinDraft,
 } from './episode'
 import { ONE_PIECE_BOOKMARK } from './series'
 

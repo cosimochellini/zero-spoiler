@@ -56,7 +56,8 @@ export function switchUnit(
   series: BookmarkSeries,
 ): DialPoint {
   // The show reorders book events, so the furthest adapted chapter can spoil either direction.
-  if (series.slug === 'game-of-thrones') {
+  // A series with films estimates no medium from another.
+  if (series.slug === 'game-of-thrones' || series.films !== undefined) {
     return { mode: point.mode === 'episode' ? 'chapter' : 'episode', value: 1 }
   }
 

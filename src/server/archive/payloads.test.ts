@@ -45,7 +45,12 @@ import { characterPage } from './pages.server'
 import { ENDPOINTS, type Payload, payloadsFor } from './payloads.server'
 import { inkedOf, placesPage as thronesPlacesPage } from './places.server'
 import { powerPage } from './power.server'
-import { ownBookmark, pageReader, readerFor } from './reader.server'
+import {
+  ownBookmark,
+  pageReader,
+  readerFor,
+  soleTellerOf,
+} from './reader.server'
 import type { RegionPage } from './regionPage.server'
 
 const PAYLOADS = payloadsFor(ONE_PIECE_LOADED.archive)
@@ -120,10 +125,12 @@ function sweepOf(series: ListedSeries): Sweep {
  * unswept; its bookmarks are its own, in the list.
  */
 const SWEEPS: Partial<Record<string, Sweep>> = Object.fromEntries(
-  ['one-piece', 'hunter-x-hunter', 'game-of-thrones'].flatMap((slug) => {
-    const series = SERIES.find((entry) => entry.slug === slug)
-    return series === undefined ? [] : [[slug, sweepOf(series)]]
-  }),
+  ['one-piece', 'hunter-x-hunter', 'game-of-thrones', 'harry-potter'].flatMap(
+    (slug) => {
+      const series = SERIES.find((entry) => entry.slug === slug)
+      return series === undefined ? [] : [[slug, sweepOf(series)]]
+    },
+  ),
 )
 
 const alphabetically = (a: string, b: string): number => a.localeCompare(b)
@@ -360,12 +367,23 @@ function stringsIn(payload: unknown, skip?: string): string[] {
   )
 }
 
-/** Every id and name of every record of every series, as `slug/id`. */
+/** Whether a word is a series' own address or name, public at any bookmark. */
+function isPublic(word: string, { archive, slug }: ListedSeries): boolean {
+  return word === slug || Object.values(archive.series.name).includes(word)
+}
+
+/**
+ * Every id and name of every record of every series, as `slug/id`, less the
+ * series' own public name, which a record may go by (Harry Potter).
+ */
 const RECORD_WORDS = new Map(
-  SERIES.flatMap(({ archive, slug }) =>
-    archive.entities.flatMap((entity) =>
-      [entity.id, ...LOCALES.map((locale) => entity.name[locale])].map(
-        (word) => [word, `${slug}/${entity.id}`] as const,
+  SERIES.flatMap((series) =>
+    series.archive.entities.flatMap((entity) =>
+      [entity.id, ...LOCALES.map((locale) => entity.name[locale])].flatMap(
+        (word) =>
+          isPublic(word, series) ?
+            []
+          : [[word, `${series.slug}/${entity.id}`] as const],
       ),
     ),
   ),
@@ -1333,8 +1351,10 @@ function minusOne(record: Gated, source: Source): Gated {
 }
 
 /** The units a record is told in. */
-const sourcesOf = (record: Gated): Source[] =>
-  record.source === undefined ? ['episode', 'chapter'] : [record.source]
+function sourcesOf(record: Gated): Source[] {
+  const teller = soleTellerOf(record)
+  return teller === undefined ? ['episode', 'chapter'] : [teller]
+}
 
 /**
  * The units a record's page is drawn in with no bookmark: its own, or the

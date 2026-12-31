@@ -9,7 +9,13 @@ import type { Entity, SeriesArchive } from '~/data/types'
 import type { Locale } from '~/i18n/locales'
 import { absoluteEpisodeOf, type Bookmark } from '~/lib/progress/episode'
 import type { BookmarkSeries } from '~/lib/progress/series'
-import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
+import {
+  filmGate,
+  type Gated,
+  type Medium,
+  type Source,
+  thresholdIn,
+} from '~/lib/progress/spoiler'
 import type { CoveredRecord, PageUnit, Slot } from '~/lib/view/records'
 
 import { handleOf, markedCopy, markOf } from './handle.server'
@@ -79,17 +85,21 @@ export function coveredOf(
     kind: entity.kind,
     revealedAtEpisode: entity.revealedAtEpisode,
     revealedAtChapter: entity.revealedAtChapter,
+    ...filmGate(entity),
   }
 }
 
-/** Where a reader's bookmark stands in its unit: the chapter, or the episode. */
+/** Where a reader's bookmark stands in its unit: the chapter, film or episode. */
 export function bookmarkPosition(r: Reader): null | number {
   const { bookmark } = r
   if (bookmark === null) {
     return null
   }
-  return bookmark.mode === 'chapter' ?
-      bookmark.chapter
+  if (bookmark.mode === 'chapter') {
+    return bookmark.chapter
+  }
+  return bookmark.mode === 'film' ?
+      bookmark.film
     : absoluteEpisodeOf(bookmark, r.archive.series)
 }
 
@@ -216,15 +226,19 @@ export function pageReader(
     return readerFor(archive, null, locale)
   }
 
-  return point.source === undefined ?
+  // One the show has not reached yet is drawn as the books tell it, and one
+  // the books alone lack as the show does.
+  const source = soleTellerOf(point)
+
+  return source === undefined ?
       readerSeeing({
         at: revealAt(point, archive.series),
         bookmark: null,
         locale,
         told: archiveIn(archive, null),
       })
-    : toldBy(archive, point.source, {
-        at: reveal(ownBookmark(point, point.source), archive.series),
+    : toldBy(archive, source, {
+        at: reveal(ownBookmark(point, source), archive.series),
         locale,
       })
 }
@@ -252,7 +266,8 @@ export function debutReader(entity: Entity, r: Reader): Reader {
     })
   }
 
-  const drawnIn = r.archive.pageSourceOf(entity)
+  // One the other medium has not told yet, or one whose page is one medium's.
+  const drawnIn = soleTellerOf(entity) ?? r.archive.pageSourceOf(entity)
   const sources: [Source, ...Source[]] =
     drawnIn === undefined ? ['episode', 'chapter'] : [drawnIn]
   const unit =
@@ -323,14 +338,34 @@ function toldBy(
   })
 }
 
-/** The bookmark of this source at a point's threshold in it. */
+/**
+ * The one of the show and the books that tells a record, if the other does
+ * not: its `source`, or the other of the one that has not told it yet. The
+ * source its page is drawn in with no bookmark.
+ */
+export function soleTellerOf({ source, untold }: Gated): Source | undefined {
+  if (untold === undefined) {
+    return source
+  }
+  return untold === 'chapter' ? 'episode' : 'chapter'
+}
+
+/** The bookmark of this medium at a point's threshold in it. */
 export function ownBookmark(
   point: Gated,
-  source: Source,
+  source: Medium,
 ): NonNullable<Bookmark> {
-  return source === 'episode' ?
-      { mode: 'episode', episode: point.revealedAtEpisode }
-    : { mode: 'chapter', chapter: point.revealedAtChapter }
+  switch (source) {
+    case 'chapter': {
+      return { mode: 'chapter', chapter: point.revealedAtChapter }
+    }
+    case 'episode': {
+      return { mode: 'episode', episode: point.revealedAtEpisode }
+    }
+    case 'film': {
+      return { mode: 'film', film: thresholdIn(point, 'film') }
+    }
+  }
 }
 
 /**
@@ -371,11 +406,14 @@ export function pointOf(
     : { ...entity, source }
 }
 
-/** The end of a series' demo: its last episode and its last chapter. */
+/** The end of a series' demo: its last episode, chapter and film. */
 function demoPoint(series: BookmarkSeries): Gated {
   return {
     revealedAtEpisode: series.demoLastEpisode,
     revealedAtChapter: series.demoLastChapter,
+    ...(series.films !== undefined && {
+      revealedAtFilm: series.films.demoLast,
+    }),
   }
 }
 

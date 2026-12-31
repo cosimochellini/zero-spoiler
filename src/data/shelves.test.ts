@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { toldIn } from './reveal'
 import { headingsOf } from './shelves'
 import type { Entity, Saga } from './types'
 
@@ -57,5 +58,35 @@ describe('an arc-less saga’s heading', () => {
       revealedAtEpisode: 41,
       revealedAtChapter: 226,
     })
+  })
+
+  it('is untold by the source that has told none of its records', () => {
+    // The unshown records' episode only orders them, so it opens nothing.
+    const unshown = ENTRIES.map((entry) => ({
+      ...entry,
+      revealedAtFilm: 2,
+      untold: 'episode' as const,
+    }))
+    const [heading = character('none', 0, 0)] = headingsOf([
+      { ...sagaOf(), entries: unshown },
+    ])
+
+    expect(heading).toMatchObject({ revealedAtFilm: 2, untold: 'episode' })
+    expect(toldIn(heading, 'episode')).toBe(false)
+    expect(toldIn(heading, 'chapter')).toBe(true)
+    expect(toldIn(heading, 'film')).toBe(true)
+  })
+
+  it('is told by both when one record is', () => {
+    const [first, ...rest] = ENTRIES.map((entry) => ({
+      ...entry,
+      untold: 'episode' as const,
+    }))
+    const shown = character('shown', 50, 260)
+    const entries = first === undefined ? [] : [first, ...rest, shown]
+    const [heading] = headingsOf([{ ...sagaOf(), entries }])
+
+    expect(heading).toMatchObject({ revealedAtEpisode: 50 })
+    expect(heading).not.toHaveProperty('untold')
   })
 })

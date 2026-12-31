@@ -60,6 +60,20 @@ colors:
   game-of-thrones-glow: 'oklch(62% 0.17 25 / 0.2)'
   game-of-thrones-scrim: 'oklch(13% 0.022 20 / 0.72)'
   game-of-thrones-veil: 'oklch(13% 0.022 20 / 0.88)'
+  harry-potter-paper: 'oklch(13% 0.025 300)'
+  harry-potter-paper2: 'oklch(17% 0.028 300)'
+  harry-potter-paper3: 'oklch(22% 0.032 300)'
+  harry-potter-rule: 'oklch(30% 0.028 300)'
+  harry-potter-rule2: 'oklch(53% 0.03 300)'
+  harry-potter-muted: 'oklch(73% 0.02 300)'
+  harry-potter-ink2: 'oklch(84% 0.015 300)'
+  harry-potter-ink: 'oklch(95% 0.01 300)'
+  harry-potter-accent: 'oklch(78% 0.125 305)'
+  harry-potter-accentInk: 'oklch(16% 0.035 300)'
+  harry-potter-focus: 'oklch(87% 0.07 305)'
+  harry-potter-glow: 'oklch(68% 0.14 305 / 0.2)'
+  harry-potter-scrim: 'oklch(13% 0.025 300 / 0.72)'
+  harry-potter-veil: 'oklch(13% 0.025 300 / 0.88)'
   tint-red: 'oklch(68% 0.2 25)'
   tint-vermilion: 'oklch(70% 0.19 38)'
   tint-orange: 'oklch(76% 0.17 58)'
@@ -176,14 +190,15 @@ the rules and the open points.
 
 Dark neutrals tinted toward one hue per set, with a single accent. Every value
 is OKLCH. The frontmatter lists them, prefixed by set: `blackout-`,
-`one-piece-`, `hunter-x-hunter-`, `game-of-thrones-`, and `tint-`. A theme
-overrides every colour token.
+`one-piece-`, `hunter-x-hunter-`, `game-of-thrones-`, `harry-potter-`, and
+`tint-`. A theme overrides every colour token.
 
 ### Primary
 
 - **Lantern Gold** (`one-piece-accent`): One Piece's theme, "Sea Chart".
 - **Gon's Green** (`hunter-x-hunter-accent`): Hunter x Hunter's theme.
 - **Ember Red** (`game-of-thrones-accent`): Game of Thrones' theme, "Ember".
+- **Candlelit Violet** (`harry-potter-accent`): Harry Potter's theme.
 - **Spotlight White** (`blackout-accent`): the hub and the legal page.
 
 ### Neutral

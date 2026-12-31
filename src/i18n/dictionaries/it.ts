@@ -83,6 +83,7 @@ export const itDictionary: Dictionary = {
     'Stai provando il capitolo {threshold}. Non viene salvato niente.',
   'trial.book':
     'Stai provando il libro {book}, capitolo {chapter}. Non viene salvato niente.',
+  'trial.film': 'Stai provando il film {threshold}. Non viene salvato niente.',
   'trial.save': 'Salva questo punto',
   'trial.leave': 'Esci dalla prova',
 
@@ -114,6 +115,7 @@ export const itDictionary: Dictionary = {
   'home.point.episode': 'Episodio {threshold}',
   'home.point.season': 'Stagione {season} · episodio {episode}',
   'home.point.chapter': 'Capitolo {threshold}',
+  'home.point.film': 'Film {threshold}',
   'home.point.book': 'Libro {book}, capitolo {chapter}',
   'home.recent': 'Appena successo',
   'home.before': 'Poco prima',
@@ -121,6 +123,7 @@ export const itDictionary: Dictionary = {
   'home.storyAt.episode': 'Episodio {threshold}',
   'home.storyAt.season': '{threshold}',
   'home.storyAt.chapter': 'Circa capitolo {threshold}',
+  'home.storyAt.film': 'Circa film {threshold}',
   'home.storyAt.book': 'Circa libro {book}, capitolo {chapter}',
   'home.more': 'Altre storie',
   'home.cast': 'Chi conta adesso',
@@ -131,6 +134,7 @@ export const itDictionary: Dictionary = {
   'mark.episode': 'EP {threshold}',
   'mark.season': '{threshold}',
   'mark.chapter': 'CH {threshold}',
+  'mark.film': 'FILM {threshold}',
   'mark.book': 'L{book} · CH {chapter}',
   'mark.change': 'Cambia segnalibro ({threshold})',
   'mark.trial': 'In prova',
@@ -142,9 +146,11 @@ export const itDictionary: Dictionary = {
   'dialog.modeEpisode': 'Episodio',
   'dialog.modeSeason': 'Stagione',
   'dialog.modeChapter': 'Capitolo',
+  'dialog.modeFilm': 'Film',
   'dialog.modeBook': 'Libro',
   'dialog.episodeLabel': 'Ultimo episodio che hai visto',
   'dialog.chapterLabel': 'Ultimo capitolo che hai letto',
+  'dialog.filmLabel': 'Ultimo film visto',
   'dialog.seasonLabel': 'Stagione',
   'dialog.seasonPlaceholder': 'Scegli una stagione',
   'dialog.seasonOption': 'Stagione {season} · episodi {first}–{last}',
@@ -173,6 +179,7 @@ export const itDictionary: Dictionary = {
   'veil.locked.episode': 'Nella nebbia fino all’episodio {threshold}',
   'veil.locked.season': 'Nella nebbia fino a {threshold}',
   'veil.locked.chapter': 'Nella nebbia fino al capitolo {threshold}',
+  'veil.locked.film': 'Nella nebbia fino al film {threshold}',
   'veil.locked.book': 'Nella nebbia fino al libro {book}, capitolo {chapter}',
   'veil.reveal': 'Mostra comunque',
   'veil.revealShort': 'Mostra',
@@ -187,20 +194,24 @@ export const itDictionary: Dictionary = {
   'fog.next.episode': 'le prossime agli episodi {list}',
   'fog.next.season': 'le prossime a {list}',
   'fog.next.chapter': 'le prossime ai capitoli {list}',
+  'fog.next.film': 'le prossime ai film {list}',
   'fog.next.book': 'le prossime {list}',
   'fog.nextOne.episode': 'la prossima all’episodio {list}',
   'fog.nextOne.season': 'la prossima a {list}',
   'fog.nextOne.chapter': 'la prossima al capitolo {list}',
+  'fog.nextOne.film': 'la prossima al film {list}',
   'fog.nextOne.book': 'la prossima {list}',
   'fog.at.book': 'al libro {book}, capitolo {chapter}',
 
   'chart.opensAt.episode': 'Episodio {threshold}',
   'chart.opensAt.season': '{threshold}',
   'chart.opensAt.chapter': 'Capitolo {threshold}',
+  'chart.opensAt.film': 'Film {threshold}',
   'chart.opensAt.book': 'Libro {book}, capitolo {chapter}',
   'chart.hereSet.episode': 'Sei qui · episodio {threshold}',
   'chart.hereSet.season': 'Sei qui · {threshold}',
   'chart.hereSet.chapter': 'Sei qui · capitolo {threshold}',
+  'chart.hereSet.film': 'Sei qui · film {threshold}',
   'chart.hereSet.book': 'Sei qui · libro {book}, capitolo {chapter}',
   'chart.hereUnset': 'Nessun segnalibro · è tutto nella nebbia',
   'chart.title': 'Mappa dei luoghi',
@@ -266,6 +277,7 @@ export const itDictionary: Dictionary = {
   'characters.sectionOpensAt.episode': 'Dall’episodio {threshold}',
   'characters.sectionOpensAt.season': 'Da {threshold}',
   'characters.sectionOpensAt.chapter': 'Dal capitolo {threshold}',
+  'characters.sectionOpensAt.film': 'Dal film {threshold}',
   'characters.sectionOpensAt.book': 'Dal libro {book}, capitolo {chapter}',
   'characters.sectionCount': '{count} personaggi',
   'characters.sectionCountOne': '1 personaggio',
@@ -275,6 +287,7 @@ export const itDictionary: Dictionary = {
   'character.opensAt.season': 'Compare per la prima volta in {threshold}',
   'character.opensAt.chapter':
     'Compare per la prima volta nel capitolo {threshold}',
+  'character.opensAt.film': 'Compare per la prima volta nel film {threshold}',
   'character.opensAt.book':
     'Compare per la prima volta nel libro {book}, capitolo {chapter}',
   'character.foggedName': 'Un personaggio nella nebbia',
@@ -286,6 +299,8 @@ export const itDictionary: Dictionary = {
     'Un personaggio di {series} che compare per la prima volta in {threshold}. Imposta il segnalibro per leggere la pagina.',
   'character.foggedDescription.chapter':
     'Un personaggio di {series} che compare per la prima volta nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'character.foggedDescription.film':
+    'Un personaggio di {series} che compare per la prima volta nel film {threshold}. Imposta il segnalibro per leggere la pagina.',
   'character.foggedDescription.book':
     'Un personaggio di {series} che compare per la prima volta nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'character.pageTitle': '{name} | {series} | Zero Spoiler',
@@ -294,6 +309,7 @@ export const itDictionary: Dictionary = {
   'character.relationshipHistory': 'Storia del legame',
   'character.relationshipAt.episode': 'Visibile dall’episodio {threshold}',
   'character.relationshipAt.chapter': 'Visibile dal capitolo {threshold}',
+  'character.relationshipAt.film': 'Visibile dal film {threshold}',
   'character.relationshipAt.book':
     'Visibile dal libro {book}, capitolo {chapter}',
   'character.relationshipAt.season': 'Visibile da {threshold}',
@@ -317,6 +333,8 @@ export const itDictionary: Dictionary = {
     'La storia fino a {threshold}, in cui questa voce compare per la prima volta.',
   'debut.lede.chapter':
     'La storia fino al capitolo {threshold}, in cui questa voce compare per la prima volta.',
+  'debut.lede.film':
+    'La storia fino al film {threshold}, in cui questa voce compare per la prima volta.',
   'debut.lede.book':
     'La storia fino al libro {book}, capitolo {chapter}, in cui questa voce compare per la prima volta.',
   'debut.namedTitle': 'Nominato per la prima volta',
@@ -326,6 +344,8 @@ export const itDictionary: Dictionary = {
     'La storia fino a {threshold}, in cui questo frutto viene nominato per la prima volta.',
   'debut.namedLede.chapter':
     'La storia fino al capitolo {threshold}, in cui questo frutto viene nominato per la prima volta.',
+  'debut.namedLede.film':
+    'La storia fino al film {threshold}, in cui questo frutto viene nominato per la prima volta.',
   'debut.namedLede.book':
     'La storia fino al libro {book}, capitolo {chapter}, in cui questo frutto viene nominato per la prima volta.',
   'debut.label': 'Dati della prima apparizione',
@@ -352,6 +372,8 @@ export const itDictionary: Dictionary = {
     'Un luogo di {series} che compare per la prima volta in {threshold}. Imposta il segnalibro per leggerne la voce.',
   'places.foggedDescription.chapter':
     'Un luogo di {series} che compare per la prima volta nel capitolo {threshold}. Imposta il segnalibro per leggerne la voce.',
+  'places.foggedDescription.film':
+    'Un luogo di {series} che compare per la prima volta nel film {threshold}. Imposta il segnalibro per leggerne la voce.',
   'places.foggedDescription.book':
     'Un luogo di {series} che compare per la prima volta nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggerne la voce.',
   'places.firstSeen.episode':
@@ -359,6 +381,7 @@ export const itDictionary: Dictionary = {
   'places.firstSeen.season': 'Compare per la prima volta in {threshold}',
   'places.firstSeen.chapter':
     'Compare per la prima volta nel capitolo {threshold}',
+  'places.firstSeen.film': 'Compare per la prima volta nel film {threshold}',
   'places.firstSeen.book':
     'Compare per la prima volta nel libro {book}, capitolo {chapter}',
   'places.form': 'Tipo',
@@ -397,12 +420,14 @@ export const itDictionary: Dictionary = {
   'arc.opensAt.episode': 'Comincia nell’episodio {threshold}',
   'arc.opensAt.season': 'Comincia in {threshold}',
   'arc.opensAt.chapter': 'Comincia nel capitolo {threshold}',
+  'arc.opensAt.film': 'Comincia nel film {threshold}',
   'arc.opensAt.book': 'Comincia nel libro {book}, capitolo {chapter}',
   'faction.opensAt.episode':
     'Nominata per la prima volta nell’episodio {threshold}',
   'faction.opensAt.season': 'Nominata per la prima volta in {threshold}',
   'faction.opensAt.chapter':
     'Nominata per la prima volta nel capitolo {threshold}',
+  'faction.opensAt.film': 'Nominata per la prima volta nel film {threshold}',
   'faction.opensAt.book':
     'Nominata per la prima volta nel libro {book}, capitolo {chapter}',
   'faction.member': 'Membro',
@@ -415,9 +440,11 @@ export const itDictionary: Dictionary = {
   'arc.span.episode': 'Episodi',
   'arc.span.season': 'Episodi',
   'arc.span.chapter': 'Capitoli',
+  'arc.span.film': 'Film',
   'arc.spanFrom.episode': 'Dall’episodio',
   'arc.spanFrom.season': 'Da',
   'arc.spanFrom.chapter': 'Dal capitolo',
+  'arc.spanFrom.film': 'Dal film',
 
   'form.village': 'Villaggio',
   'form.town': 'Cittadina',

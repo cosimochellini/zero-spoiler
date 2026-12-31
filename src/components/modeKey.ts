@@ -6,6 +6,7 @@ const MODE_KEY: Record<BookmarkMode, TranslationKey> = {
   episode: 'dialog.modeEpisode',
   season: 'dialog.modeSeason',
   chapter: 'dialog.modeChapter',
+  film: 'dialog.modeFilm',
 }
 
 /**

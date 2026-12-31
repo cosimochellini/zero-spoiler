@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { bookLength, getBook, locateChapter } from './books'
-import { draftOf, gradeDraft } from './episode'
+import { draftOf, gradeDraft } from './draft'
 import { type Book, type BookmarkSeries, ONE_PIECE_BOOKMARK } from './series'
 
 // The five books' lengths in publication order: 73, 70, 82, 46 and 73.

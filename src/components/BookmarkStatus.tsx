@@ -14,6 +14,7 @@ import {
 import type { Bookmark } from '~/lib/progress/episode'
 import { useOpenCount } from '~/lib/progress/openEntries'
 import type { Book } from '~/lib/progress/series'
+import { mediumOf } from '~/lib/progress/spoiler'
 import { bookmarkPoint } from '~/lib/progress/threshold'
 
 /** How long the sentence waits for a listing's count before it is said. */
@@ -163,9 +164,7 @@ function changeOf(
 /** Whether two bookmarks count in the same medium; no bookmark fits either. */
 function sameSource(from: Bookmark, to: Bookmark): boolean {
   return (
-    from === null
-    || to === null
-    || (from.mode === 'chapter') === (to.mode === 'chapter')
+    from === null || to === null || mediumOf(from.mode) === mediumOf(to.mode)
   )
 }
 

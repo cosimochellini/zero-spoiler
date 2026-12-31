@@ -28,7 +28,11 @@ const PARAMETERS = new URLSearchParams({
 const QUERY = `?${PARAMETERS.toString()}`
 
 /** What a series' keys start with, before `en-`. */
-const PREFIX = { 'one-piece': '', 'hunter-x-hunter': 'hxh-' }
+const PREFIX = {
+  'one-piece': '',
+  'hunter-x-hunter': 'hxh-',
+  'harry-potter': 'hp-',
+}
 
 /**
  * Game of Thrones' wikis, by `--wiki`: the Game of Thrones Wiki (the show,

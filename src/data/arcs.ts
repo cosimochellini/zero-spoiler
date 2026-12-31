@@ -1,4 +1,4 @@
-import { type Source, thresholdIn } from '~/lib/progress/spoiler'
+import { type Medium, thresholdIn } from '~/lib/progress/spoiler'
 
 import { orderByMode } from './order'
 import { toldIn } from './reveal'
@@ -32,7 +32,7 @@ export interface PagedArc {
    * those first seen in its stretch.
    */
   season?: true
-  stretch: Partial<Record<Source, ArcStretch>>
+  stretch: Partial<Record<Medium, ArcStretch>>
 }
 
 /**
@@ -46,14 +46,14 @@ export interface ArcTable {
    * in route order when two start together. It decides nothing about
    * visibility: the caller gates what it sends.
    */
-  at: (unit: Source, point: number) => Entity | undefined
+  at: (unit: Medium, point: number) => Entity | undefined
   byId: Map<string, PagedArc>
   /**
    * Every arc each unit tells, saga headings included, in that unit's order
    * (`orderByMode`): ties go to the other unit's threshold, then to the
    * archive's order.
    */
-  route: Record<Source, Entity[]>
+  route: Record<Medium, Entity[]>
 }
 
 /** What the table is read from: a copy of an archive, or the whole one. */
@@ -64,7 +64,7 @@ export type ArcSource = Pick<
 
 const tables = new WeakMap<ArcSource, ArcTable>()
 
-const UNITS: Source[] = ['episode', 'chapter']
+const UNITS: Medium[] = ['episode', 'chapter', 'film']
 
 /**
  * The table of a copy of an archive, built on its first ask and kept with
@@ -82,12 +82,16 @@ export function arcTableOf(archive: ArcSource): ArcTable {
     return known
   }
 
-  const routeIn = (unit: Source): Entity[] =>
+  const routeIn = (unit: Medium): Entity[] =>
     orderByMode(
       archive.arcs.filter((arc) => toldIn(arc, unit)),
       unit,
     )
-  const route = { episode: routeIn('episode'), chapter: routeIn('chapter') }
+  const route = {
+    episode: routeIn('episode'),
+    chapter: routeIn('chapter'),
+    film: routeIn('film'),
+  }
   const filed = archive.arcs.filter(
     (arc) => archive.getEntity(arc.id) !== undefined,
   )
@@ -112,7 +116,7 @@ export function arcTableOf(archive: ArcSource): ArcTable {
     ...seasonsOf(archive),
   ]
   const table = {
-    at: (unit: Source, point: number) =>
+    at: (unit: Medium, point: number) =>
       route[unit].findLast((arc) => thresholdIn(arc, unit) <= point),
     arcs,
     byId: new Map(arcs.map((entry) => [entry.arc.id, entry])),
@@ -171,7 +175,7 @@ function stretchesOf(
 function stretchIn(
   arc: Entity,
   next: Entity | undefined,
-  unit: Source,
+  unit: Medium,
 ): ArcStretch {
   const first = thresholdIn(arc, unit)
   return next === undefined ?

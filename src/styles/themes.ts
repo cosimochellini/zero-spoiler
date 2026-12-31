@@ -152,11 +152,54 @@ const GAME_OF_THRONES: Palette = {
 
 const gameOfThrones = stylex.createTheme(color, GAME_OF_THRONES)
 
+/**
+ * Harry Potter, "Candlelit violet". Every colour is OKLCH. The neutrals are
+ * tinted toward a night violet (hue 300), and the one accent is a pale
+ * violet from the same side of the wheel, as Hunter x Hunter's green is. No
+ * house's colour: red is Game of Thrones', green Hunter x Hunter's, and a
+ * page that took one would take a side. No `#000`, no `#fff`.
+ *
+ * Contrast against `paper`, computed from the OKLCH values (WCAG 2.1):
+ *
+ *   ink   17.4:1   ink2  12.3:1   muted  8.4:1   accent  9.7:1   focus  13.3:1
+ *   rule2  3.8:1 (control boundaries)   rule  1.5:1 (decorative hairlines only)
+ *
+ * On `paper3`, the lightest surface, the same values read 15.0 / 10.6 / 7.2 /
+ * 8.3 / 11.5 / 3.3, so a control boundary clears 3:1 on every surface.
+ * `accentInk` on `accent` is 9.3:1.
+ */
+const HARRY_POTTER: Palette = {
+  paper: 'oklch(13% 0.025 300)',
+  paper2: 'oklch(17% 0.028 300)',
+  paper3: 'oklch(22% 0.032 300)',
+  // Decorative hairlines only. A control boundary needs 3:1 and must use
+  // `rule2` or `ink` instead.
+  rule: 'oklch(30% 0.028 300)',
+  rule2: 'oklch(53% 0.03 300)',
+  muted: 'oklch(73% 0.02 300)',
+  ink2: 'oklch(84% 0.015 300)',
+  ink: 'oklch(95% 0.01 300)',
+  // The same jobs as One Piece's gold: the active locale, focus rings, one
+  // verb per veil and the Save button of the bookmark dialog.
+  accent: 'oklch(78% 0.125 305)',
+  // A hard contract. Any surface painted `accent` that carries text sets its
+  // colour to this, never to a hardcoded dark.
+  accentInk: 'oklch(16% 0.035 300)',
+  focus: 'oklch(87% 0.07 305)',
+  // The three overlays, as in One Piece's.
+  glow: 'oklch(68% 0.14 305 / 0.2)',
+  scrim: 'oklch(13% 0.025 300 / 0.72)',
+  veil: 'oklch(13% 0.025 300 / 0.88)',
+}
+
+const harryPotter = stylex.createTheme(color, HARRY_POTTER)
+
 /** Each series theme's values, by the name its description carries. */
 export const PALETTES = {
   'one-piece': ONE_PIECE,
   'hunter-x-hunter': HUNTER_X_HUNTER,
   'game-of-thrones': GAME_OF_THRONES,
+  'harry-potter': HARRY_POTTER,
 }
 
 /** The name a series description gives its theme. */
@@ -170,6 +213,7 @@ export const THEMES: Record<SeriesTheme, typeof onePiece> = {
   'one-piece': onePiece,
   'hunter-x-hunter': hunterXHunter,
   'game-of-thrones': gameOfThrones,
+  'harry-potter': harryPotter,
 }
 
 /** A series, as far as its colours go. */

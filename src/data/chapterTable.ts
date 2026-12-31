@@ -44,9 +44,13 @@ import type { Dated, Entity } from './types'
  * when one source alone tells it, and not when it is marked `unanchored`.
  */
 export function vouches(
-  dated: Pick<Entity, 'unanchored'> & Pick<Gated, 'source'>,
+  dated: Pick<Entity, 'unanchored'> & Pick<Gated, 'source' | 'untold'>,
 ): boolean {
-  return dated.source === undefined && dated.unanchored !== true
+  return (
+    dated.source === undefined
+    && dated.untold === undefined
+    && dated.unanchored !== true
+  )
 }
 
 /** What a series builds its chapter table from. */
@@ -171,6 +175,30 @@ function chaptersAt(
   return chapterAt
 }
 
+/** The later film of an entry and its record; none unless both name one. */
+function filmOf(owner: Gated, entry: Dated<unknown>): number | undefined {
+  return owner.revealedAtFilm === undefined || entry.film === undefined ?
+      undefined
+    : Math.max(owner.revealedAtFilm, entry.film)
+}
+
+/**
+ * The one source that has not told an entry yet, its record's or its own.
+ * Throws when the two differ: a gate holds one, so the other would be lost
+ * and the entry would open to the reader it was kept from.
+ */
+export function soleUntold(
+  label: string,
+  gates: Pick<Gated, 'untold'>[],
+): Gated['untold'] {
+  const untold = new Set(gates.flatMap((gate) => gate.untold ?? []))
+  if (untold.size > 1) {
+    throw new Error(`${label} is untold by two different sources`)
+  }
+
+  return [...untold][0]
+}
+
 /** A series' chapter table, from its records and anchors. */
 export function chapterTable(source: TableSource): ChapterTable {
   const { chapterCeiling } = source
@@ -187,6 +215,8 @@ export function chapterTable(source: TableSource): ChapterTable {
       episodeAt[Math.min(Math.max(chapter, 0), chapterCeiling)] ?? 0,
     gateOf: (entry, owner) => {
       const told = owner.source ?? entry.source
+      const untold = soleUntold('A dated entry', [owner, entry])
+      const film = filmOf(owner, entry)
       // An entry the books alone tell, of a record both media tell, keeps
       // its own episode, which only orders it: the record's show gate does
       // not reach a book reader (#2599).
@@ -201,7 +231,9 @@ export function chapterTable(source: TableSource): ChapterTable {
           owner.revealedAtChapter,
           entry.chapter ?? chapterAtEpisode(revealedAtEpisode),
         ),
+        ...(film !== undefined && { revealedAtFilm: film }),
         ...(told !== undefined && { source: told }),
+        ...(untold !== undefined && { untold }),
       }
     },
   }

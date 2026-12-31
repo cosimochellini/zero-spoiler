@@ -8,9 +8,9 @@ import { passedExam } from '~/data/series/hunter-x-hunter/records/saga'
 import { sagas } from '~/data/series/hunter-x-hunter/sagas'
 import type { SeriesArchive } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
-import { LOADED_SERIES } from '~/test/series'
+import { LOADED_SERIES, loadedSeries } from '~/test/series'
 
-import { demoDrawingsPage, onboardingPage } from './onboarding.server'
+import { demoDrawingsPage, inDemo, onboardingPage } from './onboarding.server'
 import { readerFor } from './reader.server'
 
 describe('public demo drawings', () => {
@@ -124,5 +124,24 @@ describe('a dated role on the demo dial', () => {
       },
       { revealedAtEpisode: 21, revealedAtChapter: 37, value: 'Hunter' },
     ])
+  })
+})
+
+describe('the demo of a series with films', () => {
+  const early = { revealedAtEpisode: 1, revealedAtChapter: 1 }
+  const inside = (slug: 'harry-potter' | 'one-piece', film?: number): boolean =>
+    inDemo(
+      { ...early, ...(film !== undefined && { revealedAtFilm: film }) },
+      readerFor(loadedSeries(slug).archive, null, 'en'),
+    )
+
+  it('ends at its last film too, and holds nothing with no film', () => {
+    expect(inside('harry-potter', 1)).toBe(true)
+    expect(inside('harry-potter', 2)).toBe(false)
+    expect(inside('harry-potter')).toBe(false)
+  })
+
+  it('asks no film of a series without them', () => {
+    expect(inside('one-piece')).toBe(true)
   })
 })

@@ -18,12 +18,14 @@ export async function serverCopies() {
     { SEA_LABELS },
     { HUNTER_X_HUNTER_GROUPS },
     { GAME_OF_THRONES_GROUPS },
+    { HARRY_POTTER_GROUPS },
   ] = await Promise.all([
     importArchive('server/copy.server.ts'),
     importArchive('i18n/dictionaries/one-piece/factions.ts'),
     importArchive('i18n/dictionaries/one-piece/seas.ts'),
     importArchive('i18n/dictionaries/hunter-x-hunter/groups.ts'),
     importArchive('i18n/dictionaries/game-of-thrones/groups.ts'),
+    importArchive('i18n/dictionaries/harry-potter/groups.ts'),
   ])
   return {
     ...COPIES,
@@ -31,5 +33,6 @@ export async function serverCopies() {
     'one-piece/seas': SEA_LABELS,
     'hunter-x-hunter/groups': HUNTER_X_HUNTER_GROUPS,
     'game-of-thrones/groups': GAME_OF_THRONES_GROUPS,
+    'harry-potter/groups': HARRY_POTTER_GROUPS,
   }
 }

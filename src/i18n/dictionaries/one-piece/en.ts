@@ -36,6 +36,8 @@ export const onePieceEn = {
     'A {series} faction first named in {threshold}. Set your bookmark to read this page.',
   'faction.foggedDescription.chapter':
     'A {series} faction first named in chapter {threshold}. Set your bookmark to read this page.',
+  'faction.foggedDescription.film':
+    'A {series} faction first named in film {threshold}. Set your bookmark to read this page.',
   'faction.foggedDescription.book':
     'A {series} faction first named in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'faction.back': 'All factions',
@@ -64,6 +66,8 @@ export const onePieceEn = {
     'A {series} arc that starts in {threshold}. Set your bookmark to read this page.',
   'arc.foggedDescription.chapter':
     'A {series} arc that starts in chapter {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.film':
+    'A {series} arc that starts in film {threshold}. Set your bookmark to read this page.',
   'arc.foggedDescription.book':
     'A {series} arc that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'arc.back': 'All arcs',
@@ -145,6 +149,8 @@ export const onePieceEn = {
     'A One Piece ship, under fog until {threshold}. Set your bookmark to read about it.',
   'ship.foggedDescription.chapter':
     'A One Piece ship, under fog until chapter {threshold}. Set your bookmark to read about it.',
+  'ship.foggedDescription.film':
+    'A One Piece ship, under fog until film {threshold}. Set your bookmark to read about it.',
   'ship.foggedDescription.book':
     'A One Piece ship, under fog until book {book}, chapter {chapter}. Set your bookmark to read about it.',
   'ship.drawingsLede':
@@ -268,6 +274,7 @@ export const onePieceEn = {
   'fruits.lastFruit.season': 'The last one was the {name}, {threshold}.',
   'fruits.lastFruit.chapter':
     'The last one was the {name}, chapter {threshold}.',
+  'fruits.lastFruit.film': 'The last one was the {name}, film {threshold}.',
   'fruits.lastFruit.book':
     'The last one was the {name}, book {book}, chapter {chapter}.',
   'fruits.moreEaters': 'and {count} more characters who ate it',
@@ -276,6 +283,7 @@ export const onePieceEn = {
   'fruit.opensAt.episode': 'First named in episode {threshold}',
   'fruit.opensAt.season': 'First named in {threshold}',
   'fruit.opensAt.chapter': 'First named in chapter {threshold}',
+  'fruit.opensAt.film': 'First named in film {threshold}',
   'fruit.opensAt.book': 'First named in book {book}, chapter {chapter}',
   'fruit.foggedName': 'A fruit under fog',
   'fruit.foggedTitle': 'A fruit under fog | {series} | Zero Spoiler',
@@ -285,6 +293,8 @@ export const onePieceEn = {
     'A One Piece devil fruit first named in {threshold}. Set your bookmark to read this page.',
   'fruit.foggedDescription.chapter':
     'A One Piece devil fruit first named in chapter {threshold}. Set your bookmark to read this page.',
+  'fruit.foggedDescription.film':
+    'A One Piece devil fruit first named in film {threshold}. Set your bookmark to read this page.',
   'fruit.foggedDescription.book':
     'A One Piece devil fruit first named in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'fruit.pageTitle': '{name} | {series} | Zero Spoiler',

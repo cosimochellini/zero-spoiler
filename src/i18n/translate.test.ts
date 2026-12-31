@@ -42,7 +42,10 @@ function entriesOf(
  * line would name the last of them at every later number (#856), and a
  * season at a book's chapter (#1456).
  */
-const BLANK = new Set(['game-of-thrones dialog.saga'])
+const BLANK = new Set([
+  'game-of-thrones dialog.saga',
+  'harry-potter dialog.saga',
+])
 
 describe('the dictionaries', () => {
   it.each(ALL)('translates every key of %s in every locale', (name, copy) => {
@@ -133,6 +136,7 @@ const COMMON = new Set<string>([
   'arc.foggedDescription.book',
   'arc.foggedDescription.chapter',
   'arc.foggedDescription.episode',
+  'arc.foggedDescription.film',
   'arc.foggedDescription.season',
   'arc.foggedName',
   'arc.foggedTitle',
@@ -164,6 +168,7 @@ const COMMON = new Set<string>([
   'faction.foggedDescription.book',
   'faction.foggedDescription.chapter',
   'faction.foggedDescription.episode',
+  'faction.foggedDescription.film',
   'faction.foggedDescription.season',
   'faction.foggedName',
   'faction.foggedTitle',

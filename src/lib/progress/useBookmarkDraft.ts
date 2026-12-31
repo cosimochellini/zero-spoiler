@@ -2,14 +2,13 @@ import { type SyntheticEvent, use, useState } from 'react'
 
 import { PageUnitContext, useBookmarkSeries } from './BookmarkContext'
 import {
-  type Bookmark,
-  type BookmarkMode,
   type Draft,
   draftOf,
   type DraftProblem,
   gradeDraft,
   twinDraft,
-} from './episode'
+} from './draft'
+import type { Bookmark, BookmarkMode } from './episode'
 import type { BookmarkSeries } from './series'
 
 /** A bookmark under edit, and what its fields and its form are handed. */
@@ -36,6 +35,7 @@ type Drafts = Record<BookmarkMode, Draft>
 const EMPTY: Drafts = {
   chapter: { mode: 'chapter', group: '', number: '' },
   episode: { mode: 'episode', group: '', number: '' },
+  film: { mode: 'film', group: '', number: '' },
   season: { mode: 'season', group: '', number: '' },
 }
 

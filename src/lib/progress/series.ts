@@ -3,6 +3,7 @@ import type { EntityKind } from '~/lib/view/records'
 import type { SeriesTheme } from '~/styles/themes'
 
 import type { Bookmark, BookmarkMode } from './episode'
+import { mediumOf } from './spoiler'
 
 /** One season's inclusive absolute episode range. */
 export interface Season {
@@ -41,6 +42,11 @@ export interface BookmarkSeries {
   demoLastChapter: number
   demoLastEpisode: number
   episodeCeiling: number
+  /**
+   * How many films it has, and the last one the demo covers, for a series
+   * read by film as well. Absent, a film bookmark is no bookmark of it.
+   */
+  films?: { ceiling: number; demoLast: number }
   seasons: Season[]
   slug: string
   trialCookie: string
@@ -332,7 +338,10 @@ export function readsPage(
   bookmark: Bookmark,
 ): boolean {
   const showOnly = page === 'arcs' && series.features.arcPages === 'show'
-  return hasPage(series, page) && (!showOnly || bookmark?.mode !== 'chapter')
+  return (
+    hasPage(series, page)
+    && (!showOnly || bookmark === null || mediumOf(bookmark.mode) === 'episode')
+  )
 }
 
 function isSeriesPage(page: string): page is SeriesPage {

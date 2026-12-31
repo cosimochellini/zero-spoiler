@@ -43,4 +43,14 @@ export const EMBLEMS: Partial<Record<string, Stroke[]>> = {
     },
     { d: 'M26 169 Q80 181 134 169', role: 'ambient' },
   ],
+  // Round glasses, taped at the bridge, under a bolt.
+  'harry-potter': [
+    { d: 'M20 124 a28 28 0 1 0 56 0 a28 28 0 1 0 -56 0' },
+    { d: 'M84 124 a28 28 0 1 0 56 0 a28 28 0 1 0 -56 0' },
+    { d: 'M94 34 L66 66 L82 69 L62 100 L102 63 L85 59 Z', role: 'accent' },
+    { d: 'M73 113 L88 113 L89 124 L72 124 Z M77 113 V124 M83 113 V124' },
+    { d: 'M20 120 L8 108 M140 120 L152 108', role: 'soft' },
+    { d: 'M32 114 Q38 104 48 103 M96 114 Q102 104 112 103', role: 'soft' },
+    { d: 'M24 172 Q80 181 136 172', role: 'ambient' },
+  ],
 }

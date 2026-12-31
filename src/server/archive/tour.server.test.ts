@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { toldIn } from '~/data/reveal'
 import type { SeriesArchive } from '~/data/types'
 import type { Gated } from '~/lib/progress/spoiler'
 import type { TourView } from '~/lib/view/tour'
@@ -71,7 +72,13 @@ describe('the hub tour', () => {
           }),
         ),
       ).toStrictEqual(tour.covered)
-      expect(tour.fogged).toBeGreaterThan(0)
+      // A series filed no further than its demo (Harry Potter's first story,
+      // #2582) covers nothing.
+      expect(tour.fogged > 0).toBe(
+        archive.entities.some(
+          (entity) => toldIn(entity, null) && !inDemo(entity),
+        ),
+      )
       expect(tour.fogged).toBeLessThan(archive.entities.length)
     },
   )

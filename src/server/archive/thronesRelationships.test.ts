@@ -1220,8 +1220,8 @@ interface UnitAtResult {
 
 /** The unit a bookmark counts in and its number there, seasons as episodes. */
 function unitAt(bookmark: Bookmark): UnitAtResult {
-  if (bookmark === null) {
-    throw new Error('An edge bookmark is never empty')
+  if (bookmark === null || bookmark.mode === 'film') {
+    throw new Error('An edge bookmark is an episode or a chapter')
   }
   if (bookmark.mode === 'chapter') {
     return { unit: 'chapter', at: bookmark.chapter }
