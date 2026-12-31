@@ -172,6 +172,23 @@ const GOBLET: Stroke[] = [
 ]
 
 /**
+ * What an eighth-stage person shows until its drawing child draws it (#2637,
+ * one drawing child for each cast group): a bust with a blank head and no
+ * face, the collar in the record's tint, as the seventh stage's cast showed
+ * until #2553's children drew it. It stands for nobody, so it tells a reader
+ * nothing.
+ */
+const PERSON: Stroke[] = [
+  { d: circle(80, 58, 19) },
+  { d: 'M72 76 V88 M88 76 V88', role: 'soft' },
+  { d: 'M72 88 Q44 92 38 118 L36 150 M88 88 Q116 92 122 118 L124 150' },
+  { d: 'M64 90 Q80 104 96 90', role: 'accent' },
+  { d: 'M56 112 Q60 130 58 148 M104 112 Q100 130 102 148', role: 'soft' },
+  { d: 'M30 150 H130', role: 'ambient' },
+  shadow(80, 154, 46),
+]
+
+/**
  * Game of Thrones' drawings, keyed by the id of the record each was drawn
  * for. The Winterfell household's are in `winterfell.ts` (#854), the
  * southern cast's in `south.ts` (#1051), the Night's Watch's in `wall.ts`
@@ -233,8 +250,9 @@ const GOBLET: Stroke[] = [
  * beside his father by #2571, and its named corpses (#2601), Weyland in
  * `oldtown.ts` by #2565 and Sally, filed in `season-4.ts`, in
  * `riverlands.ts` by #2568. So every seventh-stage record has its own
- * drawing too. The houses and sworn bodies filed as factions (#2024) are
- * drawn in `factions.ts`.
+ * drawing too. The eighth stage's road south and the fall (#2651), Martha,
+ * shows `PERSON` until #2652 draws her. The houses and sworn bodies filed
+ * as factions (#2024) are drawn in `factions.ts`.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -262,6 +280,8 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
+  // #2651: the eighth stage's road south and the fall, until #2652 draws it.
+  'martha': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

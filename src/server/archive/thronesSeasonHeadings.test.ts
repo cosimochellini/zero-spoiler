@@ -174,8 +174,8 @@ describe('the seventh season’s heading, the show’s alone', () => {
 
 describe('the eighth season’s cast row', () => {
   // Every season-8 lead, in the order `LEADS_BY_SEASON` files them, pinned
-  // in one place: the Winterfell, Long Night and King's Landing groups'
-  // (#2639, #2643, #2647). A later group adds its own here.
+  // in one place: the Winterfell, Long Night, King's Landing and road south
+  // groups' (#2639, #2643, #2647, #2651). A later group adds its own here.
   it('lists the leads of every group that has filed', () => {
     expect(archive.leads['season-8']).toStrictEqual([
       'jon-snow',
@@ -186,6 +186,8 @@ describe('the eighth season’s cast row', () => {
       'night-king',
       'cersei-lannister',
       'euron-greyjoy',
+      'varys',
+      'missandei',
     ])
   })
 })
