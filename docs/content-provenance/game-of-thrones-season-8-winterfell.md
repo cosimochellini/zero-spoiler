@@ -90,6 +90,62 @@ episode, show only.
   Young Griff's claim, and the stage-7 group left the name out of every text.
   Whether `jon-snow` takes it is #2633's call.
 
+## Returning characters' relationships (#2642)
+
+Sixteen returning owners get season-8 snapshots at "Winterfell" (68) and "A
+Knight of the Seven Kingdoms" (69), in the `winterfell8` block of the module
+that first filed each one (`season-1`, `season-2`, `season-3` and
+`season-6.relationships.ts`). Each card is the show's alone, gated at the
+episode whose synopsis tells the scene, and worded to stay true through "The
+Iron Throne" (73). Pins are in `thronesSeason8WinterfellRelationships.test.ts`.
+
+| Owner              | Snapshots  | New cards on                                                     |
+| ------------------ | ---------- | ---------------------------------------------------------------- |
+| arya-stark         | 68, 69     | the Hound (68), Gendry (68, 69)                                  |
+| bran-stark         | 68, 69     | Jaime (68, 69), Theon (69)                                       |
+| brienne-of-tarth   | 69         | Jaime                                                            |
+| daenerys-targaryen | 68, 69     | Sansa (68, 69), Sam (68), Jon, Jaime (69)                        |
+| gendry             | 68, 69, 71 | Arya (68, 69, retyped at 71)                                     |
+| gilly              | 69         | Sam                                                              |
+| grey-worm          | 69, 71     | Missandei (69, and the sweep's rewording at 71)                  |
+| jaime-lannister    | 68, 69     | Bran (68, 69), Daenerys, Brienne, Tyrion (69)                    |
+| jon-snow           | 68, 69     | Sam, Arya (68), Lyanna Stark (69)                                |
+| jorah-mormont      | 69         | Lyanna Mormont, Sam                                              |
+| lyanna-mormont     | 69         | Jorah                                                            |
+| missandei          | 69         | Grey Worm                                                        |
+| podrick-payne      | 69, 73     | Brienne (69, and the sweep's rewording at 73)                    |
+| samwell-tarly      | 68, 69     | Jon (68), Gilly, Jorah (69)                                      |
+| sansa-stark        | 68, 69     | Daenerys (68, 69, retyped at 73), Tyrion (68), Theon, Jaime (69) |
+| theon-greyjoy      | 69         | Sansa, Bran                                                      |
+
+- **Owner rulings (#2631).** Jon is no longer King in the North from 68, and no
+  card gives him the name Aegon. Gilly is Sam's partner, "compagna" in Italian,
+  never "amante".
+- **The sweep's snapshots (#2634).** Where a sweep snapshot is filed at 68, the
+  group's cards are merged into it; every later sweep snapshot copies the
+  group's page with its own stale card swapped. Daenerys's card on Jon is
+  rewritten at 69, so the sweep's 68 card ends there. Grey Worm's card on
+  Missandei (71) and Podrick's on Brienne (73) are the group's own cards
+  reworded at the sweep's counts, with the sweep's words.
+- **Retyped cards.** Gendry's card on Arya becomes "Former lover" at 71, and
+  tells his proposal and Arya's refusal; Gendry gets a 71 snapshot for it.
+  Gendry leaves Arya's page at 70 for the cap; #2654 brings him back at 71 with
+  the proposal. Sansa's card on Daenerys becomes "Jon’s late beloved" in the
+  sweep's 73 snapshot. Jaime's card on Daenerys is typed "Daughter of the king
+  he killed", which stays true through 73.
+- **From 70.** Eight of these pages get the Long Night group's (#2646) snapshots
+  at 70, built on this group's pages at 69: Arya's, Bran's, Daenerys's, Jorah's,
+  Lyanna Mormont's, Samwell's, Sansa's and Theon's. For the five-card cap, the
+  Hound and Gendry leave Arya's page there; Theon and Jaime leave Sansa's; Sansa
+  and Jaime leave Daenerys's; Jaime and Lyanna Stark leave Bran's; Bran leaves
+  Samwell's; and Wyman Manderly leaves Lyanna Mormont's. Bran's card on Theon
+  and Theon's on Bran are rewritten there.
+- **Dropped cards.** A page keeps five cards, so each new card takes the place
+  of an older one: Jon's cards on Theon and Rhaegar, Daenerys's on Jorah and
+  Viserion, Sansa's on Petyr, Bran and Arya, Arya's on Petyr and Brienne, Bran's
+  on Petyr and Rhaegar, Jaime's on Bronn and Euron, Gendry's on Beric, Theon's
+  on Daenerys, Jorah's on Thoros, and Lyanna Mormont's on Davos.
+
 ## Omitted
 
 - **Descriptors and collectives:** the winter town boy who climbs a tree to see

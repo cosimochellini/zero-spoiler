@@ -13229,6 +13229,34 @@ const beyond7 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 8, Winterfell before the battle (#2642): the season-8 snapshots of
+ * the group's returning characters, from "Winterfell" (68) and "A Knight of
+ * the Seven Kingdoms" (69). The show only; chapter 344, the books' last, only
+ * orders each entry. Every fact is from the Game of Thrones Wiki's synopses of
+ * the two episodes; the inventory is
+ * docs/content-provenance/game-of-thrones-season-8-winterfell.md. Each card is
+ * worded to stay true through "The Iron Throne" (73).
+ */
+const winterfell8 = {
+  briJaime69: {
+    character: 'jaime-lannister',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Jaime, who came to Winterfell to fight the dead. When Daenerys put him on trial, Brienne vouched for him: she would not be alive without Jaime, and he had sent her to find Sansa. He asked to serve under her command, and by the fire that night he knighted her.',
+      it: 'Jaime, arrivato a Grande Inverno per combattere i morti. Quando Daenerys lo ha messo sotto processo, Brienne ha garantito per lui: senza Jaime lei non sarebbe viva, ed era stato lui a mandarla a cercare Sansa. Jaime ha chiesto di servire sotto il comando di Brienne, e quella sera, davanti al fuoco, l’ha nominata cavaliere.',
+    },
+  },
+  giSam69: {
+    character: 'samwell-tarly',
+    type: { en: 'Partner', it: 'Compagno' },
+    summary: {
+      en: 'Sam, the man she loves, who brought her and her son to Winterfell. On the night before the battle the three of them lay in bed together.',
+      it: 'Sam, l’uomo che ama, che ha portato lei e il bambino a Grande Inverno. La sera prima della battaglia i tre erano stesi a letto insieme.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Season 8, the Long Night (#2646): the snapshots of the returning characters
  * of the Long Night group, at "The Long Night" (70), the battle of Winterfell.
  * The show only; chapter 344, the books' last, only orders each entry. Every
@@ -15245,6 +15273,19 @@ export const season2Relationships = {
       source: 'episode',
       value: [
         oldtown7.giSam67,
+        oldtown7.giRandyll65,
+        wall5.giAemon47,
+        wall3.giCraster24,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Gilly lies with
+    // Sam and her son before the battle.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.giSam69,
         oldtown7.giRandyll65,
         wall5.giAemon47,
         wall3.giCraster24,
@@ -19763,6 +19804,20 @@ export const season2Relationships = {
         north7.briArya64,
       ],
     },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Brienne vouches
+    // for Jaime, and Jaime knights her.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.briJaime69,
+        north7.briSandor67,
+        north7.briPodrick67,
+        north7.briSansa66,
+        north7.briArya64,
+      ],
+    },
     // Season 8 (#2634), "The Iron Throne" (73): Brienne leads Bran’s
     // Kingsguard, and Podrick is a knight.
     {
@@ -19770,7 +19825,7 @@ export const season2Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        north7.briJaime67,
+        winterfell8.briJaime69,
         north7.briSandor67,
         north7.briPodrick73,
         north7.briSansa73,

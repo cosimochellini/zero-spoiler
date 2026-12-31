@@ -8,6 +8,7 @@ import {
   checkPins,
   people,
   type RelationshipPin,
+  SEASON_8_PAGES,
   typeOn,
 } from '~/test/thronesRelationships'
 
@@ -247,7 +248,7 @@ const CARRIED: {
 }[] = [
   { owner: 'samwell-tarly', person: 'gilly', from: 61, through: 64 },
   { owner: 'samwell-tarly', person: 'jon-snow', from: 61, through: 66 },
-  { owner: 'samwell-tarly', person: 'jorah-mormont', from: 63, through: 69 },
+  { owner: 'samwell-tarly', person: 'jorah-mormont', from: 63, through: 68 },
   { owner: 'samwell-tarly', person: 'randyll-tarly', from: 56, through: 64 },
   { owner: 'samwell-tarly', person: 'randyll-tarly', from: 65, through: 67 },
   { owner: 'samwell-tarly', person: 'aemon', from: 47, through: 64 },
@@ -261,13 +262,6 @@ const CARRIED: {
 
 /** The show's last episode, and the books' last site chapter. */
 const SHOW_END = 73
-
-/**
- * The owners whose people a season-8 snapshot of the Long Night (#2646)
- * changes, and the episode it does; their season-7 pages hold until the count
- * before. thronesSeason8LongNightRelationships.test.ts checks them from there.
- */
-const SEASON_8_PAGES: Record<string, number> = { 'samwell-tarly': 70 }
 const BOOKS_END = 344
 
 /**

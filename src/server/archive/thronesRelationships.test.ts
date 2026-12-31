@@ -1224,27 +1224,44 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
  * show's alone, so its snapshots are all told in episodes.
  */
 const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
-  { group: 'Winterfell before the battle', issue: '#2641, #2642', owners: [] },
+  {
+    group: 'Winterfell before the battle',
+    issue: '#2641, #2642',
+    // Arya's, Bran's, Daenerys's, Jorah's, Lyanna Mormont's, Sam's, Sansa's and
+    // Theon's snapshots at "The Long Night" (70) are the Long Night's
+    // (#2646), built on this group's pages at 69.
+    owners: [
+      'arya-stark',
+      'bran-stark',
+      'brienne-of-tarth',
+      'daenerys-targaryen',
+      'gendry',
+      'gilly',
+      'grey-worm',
+      'jaime-lannister',
+      'jon-snow',
+      'jorah-mormont',
+      'lyanna-mormont',
+      'missandei',
+      'podrick-payne',
+      'samwell-tarly',
+      'sansa-stark',
+      'theon-greyjoy',
+    ],
+  },
   {
     group: 'The Long Night',
     issue: '#2645, #2646',
     // Its returning characters' snapshots at "The Long Night" (70); Jorah's,
-    // Melisandre's and Sandor's merge into #2634's there.
+    // Melisandre's and Sandor's merge into #2634's there. The owners it shares
+    // with Winterfell before the battle are filed in that row.
     owners: [
-      'arya-stark',
       'beric-dondarrion',
-      'bran-stark',
-      'daenerys-targaryen',
       'davos-seaworth',
       'eddison-tollett',
-      'jorah-mormont',
-      'lyanna-mormont',
       'melisandre',
       'night-king',
-      'samwell-tarly',
       'sandor-clegane',
-      'sansa-stark',
-      'theon-greyjoy',
     ],
   },
   {
@@ -1266,23 +1283,16 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#2634',
     owners: [
       'asha-greyjoy',
-      'brienne-of-tarth',
       'bronn',
       'cersei-lannister',
       'dickon-tarly',
       'ellaria-sand',
       'euron-greyjoy',
-      'gendry',
       'gregor-clegane',
-      'grey-worm',
-      'jaime-lannister',
-      'jon-snow',
       'meera-reed',
-      'missandei',
       'ned-umber',
       'olenna-tyrell',
       'petyr-baelish',
-      'podrick-payne',
       'qyburn',
       'randyll-tarly',
       'robett-glover',
