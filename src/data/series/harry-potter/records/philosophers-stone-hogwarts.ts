@@ -464,7 +464,7 @@ export const PHILOSOPHERS_STONE_HOGWARTS_PLACES: Record<
       en: 'It stands in the grounds of the school, near the forest.',
       it: 'Si trova nel parco della scuola, vicino alla foresta.',
     },
-    filedHere: [],
+    filedHere: ['fang'],
   },
   'hospital-wing': {
     form: 'infirmary',

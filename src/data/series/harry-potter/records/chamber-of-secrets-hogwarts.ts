@@ -639,7 +639,7 @@ export const CHAMBER_OF_SECRETS_HOGWARTS_PLACES: Record<
       en: 'McGonagall brings Harry here after two more victims are found.',
       it: 'La McGranitt porta qui Harry dopo che vengono trovate altre due vittime.',
     },
-    filedHere: ['professor-dippet'],
+    filedHere: ['professor-dippet', 'fawkes'],
     // Only the book has the memory start in this room.
     filedHereIn: { 'professor-dippet': 'chapter' },
   },

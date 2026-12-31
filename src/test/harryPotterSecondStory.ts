@@ -189,11 +189,46 @@ export const STUDENT_FACTS: typeof WIZARDING_WORLD_FACTS = [
   ['penelope-clearwater', 'Ravenclaw', 'alive'],
 ]
 
+/** The same for the creatures and the last chapters (#2682). */
+export const CREATURE_RECORDS: typeof WIZARDING_WORLD_RECORDS = [
+  ['scabbers', 6, 2, 1],
+  ['mrs-norris', 8, null, 1],
+  ['fang', 8, null, 1],
+  ['hedwig', 20, 2, 2],
+  ['errol', 20, null, 2],
+  ['fawkes', 29, null, 2],
+  ['tom-riddle', 30, null, 2],
+  ['tom-riddles-father', 30, null, null],
+  ['marvolo', 30, null, null],
+  ['aragog', 32, null, 2],
+  ['mosag', 32, null, null],
+  ['chamber-monster', 33, null, 2],
+  ['chamber-of-secrets', 25, null, 2],
+]
+
+export const CREATURE_FACTS: typeof WIZARDING_WORLD_FACTS = [
+  ['scabbers', 'The Weasley family', 'alive'],
+  ['mrs-norris', 'Hogwarts', 'alive'],
+  ['fang', 'Hogwarts', 'alive'],
+  ['hedwig', 'Harry Potter', 'alive'],
+  ['errol', 'The Weasley family', 'alive'],
+  ['fawkes', 'Hogwarts', 'alive'],
+  ['tom-riddle', 'Hogwarts', 'unknown'],
+  ['tom-riddles-father', 'None known', 'unknown'],
+  ['marvolo', 'None known', 'unknown'],
+  ['aragog', 'None known', 'alive'],
+  ['mosag', 'None known', 'unknown'],
+  ['chamber-monster', 'Salazar Slytherin', 'alive'],
+]
+
 /** Characters whose cards and stories come with #2687 and #2688. */
 export const UNWRITTEN = new Set([
   'dobby',
   'gilderoy-lockhart',
-  ...[...WIZARDING_WORLD_FACTS, ...HOGWARTS_FACTS, ...STUDENT_FACTS].map(
-    ([id]) => id,
-  ),
+  ...[
+    ...WIZARDING_WORLD_FACTS,
+    ...HOGWARTS_FACTS,
+    ...STUDENT_FACTS,
+    ...CREATURE_FACTS,
+  ].map(([id]) => id),
 ])

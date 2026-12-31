@@ -1,5 +1,6 @@
 import type { LocalizedText, PlaceDossier, Timeline } from '~/data/types'
 
+import { philosophersStoneCreatures } from './philosophers-stone-creatures'
 import { philosophersStoneHogwarts } from './philosophers-stone-hogwarts'
 import { philosophersStoneStudents } from './philosophers-stone-students'
 import { philosophersStoneStudentChronicles } from './philosophers-stone-students.chronicle'
@@ -604,6 +605,7 @@ export const philosophersStone: PotterSaga = {
     ...philosophersStoneWizardingWorld.entries,
     ...philosophersStoneHogwarts.entries,
     ...philosophersStoneStudents.entries,
+    ...philosophersStoneCreatures.entries,
   ],
   dossiers: {
     'albus-dumbledore': {
@@ -1374,6 +1376,7 @@ export const philosophersStone: PotterSaga = {
     ...philosophersStoneWizardingWorld.dossiers,
     ...philosophersStoneHogwarts.dossiers,
     ...philosophersStoneStudents.dossiers,
+    ...philosophersStoneCreatures.dossiers,
   },
 }
 
@@ -1526,6 +1529,6 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
       en: 'Harry, Hermione and Draco serve a detention here with Hagrid, who is looking for a wounded unicorn.',
       it: 'Harry, Hermione e Draco scontano qui una punizione con Hagrid, che cerca un unicorno ferito.',
     },
-    filedHere: ['firenze'],
+    filedHere: ['firenze', 'aragog'],
   },
 }

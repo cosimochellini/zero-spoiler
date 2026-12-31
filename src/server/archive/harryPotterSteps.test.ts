@@ -4,6 +4,8 @@ import { toldIn } from '~/data/reveal'
 import type { Bookmark } from '~/lib/progress/episode'
 import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
 import {
+  CREATURE_FACTS,
+  CREATURE_RECORDS,
   HOGWARTS_FACTS,
   HOGWARTS_RECORDS,
   STUDENT_FACTS,
@@ -272,6 +274,13 @@ const STEPS: Step[] = [
     2,
     'Ghost of the girl who died when the Chamber of Secrets was first opened',
   ],
+  ['mrs-norris', 'role', 8, null, 1, 'Filch’s cat'],
+  ['mrs-norris', 'role', 26, null, 2, 'Filch’s cat, petrified'],
+  ['mrs-norris', 'role', 35, null, 2, 'Filch’s cat'],
+  ['tom-riddle', 'role', 30, null, 2, 'Hogwarts student fifty years ago'],
+  ['tom-riddle', 'role', 34, null, 2, 'The young Lord Voldemort'],
+  ['tom-riddle', 'affiliation', 34, null, 2, 'Slytherin'],
+  ['chamber-monster', 'status', 34, null, 2, 'deceased'],
   ['lee-jordan', 'role', 6, null, 1, 'Hogwarts student'],
   ['lee-jordan', 'role', 11, null, 1, 'Commentator of the Quidditch matches'],
   ['oliver-wood', 'role', 9, null, 1, 'Captain of Gryffindor'],
@@ -293,8 +302,14 @@ const STEPS: Step[] = [
     ...WIZARDING_WORLD_RECORDS,
     ...HOGWARTS_RECORDS,
     ...STUDENT_RECORDS,
+    ...CREATURE_RECORDS,
   ].flatMap(([id, ...gate]): Step[] =>
-    [...WIZARDING_WORLD_FACTS, ...HOGWARTS_FACTS, ...STUDENT_FACTS]
+    [
+      ...WIZARDING_WORLD_FACTS,
+      ...HOGWARTS_FACTS,
+      ...STUDENT_FACTS,
+      ...CREATURE_FACTS,
+    ]
       .filter(([owner]) => owner === id)
       .flatMap(([, affiliation, status]): Step[] => [
         [id, 'affiliation', ...gate, affiliation],

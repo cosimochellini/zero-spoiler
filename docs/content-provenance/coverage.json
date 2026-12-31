@@ -137,7 +137,19 @@
       "ernie-macmillan": "#2688",
       "miss-fawcett": "#2688",
       "olive-hornby": "#2688",
-      "penelope-clearwater": "#2688"
+      "penelope-clearwater": "#2688",
+      "scabbers": "#2688",
+      "mrs-norris": "#2688",
+      "fang": "#2688",
+      "hedwig": "#2688",
+      "errol": "#2688",
+      "fawkes": "#2688",
+      "tom-riddle": "#2688",
+      "tom-riddles-father": "#2688",
+      "marvolo": "#2688",
+      "aragog": "#2688",
+      "mosag": "#2688",
+      "chamber-monster": "#2688"
     },
     "leadsNamed": {
       "the-chamber-of-secrets:harry-potter": "#2688",
@@ -150,6 +162,7 @@
       "the-chamber-of-secrets:ginny-weasley": "#2688",
       "the-chamber-of-secrets:draco-malfoy": "#2688"
     },
-    "features": "ruling:#2576"
+    "features": "ruling:#2576",
+    "deathDrawing": { "chamber-monster": "#2686" }
   }
 }
