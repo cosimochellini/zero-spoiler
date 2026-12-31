@@ -890,6 +890,12 @@ filed place, a road, or never named on screen (the Sunset Sea), so
 visit (68) as a show-only `visits` entry in `season-3.ts`. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-places.md`.
 
+Its King's Landing group (#2647), episodes 68–72, files no new character. Craya,
+Dirah and Nora, its only unfiled newcomers seen there, stay pending: no page
+read shows their names said aloud or in a caption, only in narration and the
+credits. Harry Strickland stays the books' record alone. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-kings-landing.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.

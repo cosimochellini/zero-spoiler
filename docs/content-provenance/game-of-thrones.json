@@ -11259,14 +11259,19 @@
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_61",
       "https://awoiaf.westeros.org/index.php/Harry_Strickland",
       "https://gameofthrones.fandom.com/wiki/Harry_Strickland",
-      "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco"
+      "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)/Appearances",
+      "https://gameofthrones.fandom.com/wiki/The_Bells",
+      "https://gameofthrones.fandom.com/wiki/The_Bells/Appearances"
     ],
     "unverified": [
       "Book gate 333 (#1957): The Griffin Reborn, Prince Aegon: \"Harry's an old maid, isn't he?\" (his page, citing Chapter 61). Lower points, owner check: mentioned in Tyrion III (280) and on the page in The Lost Lord (296), in no quote read that names him. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages (#1957).",
       "Books only for now, as Alys Karstark is: the show names a Harry Strickland in season 8, past the stage. Owner check: whether stage 8 opens a show side on this record.",
       "No season-6 episode page lists the chapter in its \"In the books\" section, so 59 is the episode at the same point of the stage; it only orders the record.",
       "Italian: Italian Wikipedia's characters page, section \"Harry Strickland\".",
-      "Drawing (#1958): an elephant, side on and with no eye, its trunk curled down and a tusk out (art/road.ts). A Wiki of Ice and Fire, Harry Strickland (cached), citing The Lost Lord (Chapter 24, site 296, where he is seen before his gate at 333): he is fond of elephants. The accent is the ear, which still reads at 56 px. Owner checks: a beast he likes stands in for him, since no object of his is described beyond his blistered feet; its shape is by eye. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye."
+      "Drawing (#1958): an elephant, side on and with no eye, its trunk curled down and a tusk out (art/road.ts). A Wiki of Ice and Fire, Harry Strickland (cached), citing The Lost Lord (Chapter 24, site 296, where he is seen before his gate at 333): he is fond of elephants. The accent is the ear, which still reads at 56 px. Owner checks: a beast he likes stands in for him, since no object of his is described beyond his blistered feet; its shape is by eye. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye.",
+      "Checked again for the eighth stage (#2647). The show's Harry Strickland, captain of the Golden Company, is seen in \"Winterfell\" (68), where Euron presents him to Cersei in the throne room, and in \"The Bells\" (72), at the gates of King's Landing. The synopses name him only in narration, and his one quoted line of 68 says no name. The record stays the books' alone; opening a show side is still an owner check, and his season-8 steps are the returning records' (#2633)."
     ]
   },
   "penny": {
@@ -11785,11 +11790,52 @@
     "sources": [
       "https://gameofthrones.fandom.com/wiki/Eddie",
       "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)",
-      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)/Appearances"
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)/Appearances",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)/Appearances",
+      "https://gameofthrones.fandom.com/wiki/Craya",
+      "https://gameofthrones.fandom.com/wiki/Dirah"
     ],
     "unverified": [
       "Pending, not filed (#2570). Show only: the singer among the young Lannister soldiers Arya meets at a campfire in the Riverlands in \"Dragonstone\" (61), the episode's Firsts. The synopsis does not name the soldiers, and the line of his that his page quotes does not say his name. If a line of 61 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed.",
-      "His name comes from an outside source (Time, cited by his page), and his page lists him as mentioned in \"Winterfell\" (68), past the window, without quoting the line."
+      "His name comes from an outside source (Time, cited by his page), and his page lists him as mentioned in \"Winterfell\" (68), past the window, without quoting the line.",
+      "Rechecked by the eighth stage's King's Landing group (#2647). In \"Winterfell\" (68) Craya tells Dirah that a soldier named Eddie came back from the Goldroad with his face burned off (the Craya and Dirah pages; the episode's Appearances lists him as mentioned). He is not seen there, and no page read quotes the line, so no page has his name said on screen. Still pending. Owner check: whether a naming in a scene he is absent from would open a record first seen at 61."
+    ]
+  },
+  "craya": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Craya",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)/Appearances"
+    ],
+    "unverified": [
+      "Pending, not filed (#2647). Show only: one of the three women with Bronn in King's Landing in \"Winterfell\" (68), the episode's Firsts, with Marei and Dirah. She mourns the soldiers Drogon burned on the Goldroad, and as she leaves she tells Qyburn she is partial to older men; Qyburn then tells Bronn that a pox will kill her within the year. The synopsis names her only in narration, and neither the line her page quotes nor the women's exchange on Dirah's page says her name. If a line of 68 to 73 says it, she is filed at that episode, show only, with chapter 344 ordering her. The episodes were not viewed. The books have no Craya.",
+      "The name is the credits' (Lucy Aarden as Craya)."
+    ]
+  },
+  "dirah": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Dirah",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)/Appearances"
+    ],
+    "unverified": [
+      "Pending, not filed (#2647). Show only: one of the three women with Bronn in King's Landing in \"Winterfell\" (68), the episode's Firsts, with Marei and Craya. She asks which of their favourite soldiers the dragon burned, and how Eddie sleeps with no eyelids. The synopsis names her only in narration, and the women's exchange her page quotes does not say her name. If a line of 68 to 73 says it, she is filed at that episode, show only, with chapter 344 ordering her. The episodes were not viewed. The books have no Dirah.",
+      "The name is the credits' (Marina Lawrence-Mahrra as Dirah)."
+    ]
+  },
+  "nora": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Nora",
+      "https://gameofthrones.fandom.com/wiki/The_Bells",
+      "https://gameofthrones.fandom.com/wiki/The_Bells/Appearances"
+    ],
+    "unverified": [
+      "Pending, not filed (#2647). Show only: a woman of King's Landing, the only First of \"The Bells\" (72). Arya finds her and her young daughter among the women and children sheltering in a building as the city burns, and the mother asks Arya to take the girl; Arya later finds both of them burned. Her page lists her body in \"The Iron Throne\" (73). The synopsis calls her only a mother, and the one line her page quotes, to Arya, says no name. If a line of 68 to 73 says it, she is filed at that episode, show only, with chapter 344 ordering her. The episodes were not viewed. The books have no Nora.",
+      "The name is the credits' (Laura Elphinstone as Nora; her daughter is credited as Nora's Daughter)."
     ]
   },
   "geoff": {
