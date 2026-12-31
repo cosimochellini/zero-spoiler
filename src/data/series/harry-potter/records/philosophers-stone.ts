@@ -1,5 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { philosophersStoneStudentChronicles } from './philosophers-stone-students.chronicle'
+import { philosophersStoneChronicles } from './philosophers-stone.chronicle'
 import { philosophersStoneRelationships } from './philosophers-stone.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
@@ -201,7 +203,7 @@ export const philosophersStone: PotterSaga = {
       name: { en: 'Neville Longbottom', it: 'Neville Paciock' },
       summary: {
         en: 'A first-year who loses his toad on the way to Hogwarts.',
-        it: 'Uno studente del primo anno che perde il rospo durante il viaggio per Hogwarts.',
+        it: 'Uno studente del primo anno che perde il rospo mentre va a Hogwarts.',
       },
       visual: { art: 'neville-longbottom', tint: 'sand' },
     },
@@ -309,8 +311,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Severus Snape', it: 'Severus Piton' },
       summary: {
-        en: 'A Hogwarts teacher who stares at Harry during the first feast.',
-        it: 'Un insegnante di Hogwarts che fissa Harry durante il primo banchetto.',
+        en: 'A Hogwarts teacher who stares at Harry on his first evening there.',
+        it: 'Un insegnante di Hogwarts che fissa Harry la sera del suo arrivo.',
       },
       visual: { art: 'severus-snape', tint: 'blue' },
     },
@@ -577,6 +579,7 @@ export const philosophersStone: PotterSaga = {
   ],
   dossiers: {
     'albus-dumbledore': {
+      chronicle: philosophersStoneChronicles['albus-dumbledore'],
       relationships: philosophersStoneRelationships['albus-dumbledore'],
       role: [
         {
@@ -607,6 +610,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'minerva-mcgonagall': {
+      chronicle: philosophersStoneChronicles['minerva-mcgonagall'],
       relationships: philosophersStoneRelationships['minerva-mcgonagall'],
       role: [
         {
@@ -640,6 +644,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'rubeus-hagrid': {
+      chronicle: philosophersStoneChronicles['rubeus-hagrid'],
       relationships: philosophersStoneRelationships['rubeus-hagrid'],
       role: [
         {
@@ -676,6 +681,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'harry-potter': {
+      chronicle: philosophersStoneChronicles['harry-potter'],
       relationships: philosophersStoneRelationships['harry-potter'],
       role: [
         {
@@ -719,12 +725,13 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'He is a baby when Lord Voldemort attacks his family. It leaves him with a scar shaped like a bolt of lightning.',
-        it: 'È molto piccolo quando Lord Voldemort attacca la sua famiglia. Gli resta una cicatrice a forma di saetta.',
+        en: 'He is a baby when Lord Voldemort attacks his family. His parents die, and he survives.',
+        it: 'È molto piccolo quando Lord Voldemort attacca la sua famiglia. I suoi genitori muoiono, e lui sopravvive.',
       },
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'lord-voldemort': {
+      chronicle: philosophersStoneChronicles['lord-voldemort'],
       relationships: philosophersStoneRelationships['lord-voldemort'],
       role: { en: 'Dark wizard', it: 'Mago oscuro' },
       affiliation: [
@@ -745,6 +752,7 @@ export const philosophersStone: PotterSaga = {
       ],
     },
     'petunia-dursley': {
+      chronicle: philosophersStoneStudentChronicles['petunia-dursley'],
       relationships: philosophersStoneRelationships['petunia-dursley'],
       role: { en: 'Harry Potter’s aunt', it: 'Zia di Harry Potter' },
       affiliation: [
@@ -762,6 +770,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'dudley-dursley': {
+      chronicle: philosophersStoneStudentChronicles['dudley-dursley'],
       relationships: philosophersStoneRelationships['dudley-dursley'],
       role: { en: 'Harry Potter’s cousin', it: 'Cugino di Harry Potter' },
       affiliation: [
@@ -779,6 +788,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'vernon-dursley': {
+      chronicle: philosophersStoneStudentChronicles['vernon-dursley'],
       relationships: philosophersStoneRelationships['vernon-dursley'],
       role: { en: 'Harry Potter’s uncle', it: 'Zio di Harry Potter' },
       affiliation: [
@@ -796,6 +806,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 2, film: 1, value: 'alive' }],
     },
     'ollivander': {
+      chronicle: philosophersStoneChronicles.ollivander,
       relationships: philosophersStoneRelationships.ollivander,
       role: { en: 'Wandmaker', it: 'Fabbricante di bacchette' },
       affiliation: [
@@ -816,6 +827,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 5, film: 1, value: 'alive' }],
     },
     'quirrell': {
+      chronicle: philosophersStoneChronicles.quirrell,
       relationships: philosophersStoneRelationships.quirrell,
       role: [
         {
@@ -867,6 +879,7 @@ export const philosophersStone: PotterSaga = {
       ],
     },
     'ron-weasley': {
+      chronicle: philosophersStoneStudentChronicles['ron-weasley'],
       relationships: philosophersStoneRelationships['ron-weasley'],
       role: {
         en: 'First-year at Hogwarts',
@@ -888,6 +901,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'hermione-granger': {
+      chronicle: philosophersStoneStudentChronicles['hermione-granger'],
       relationships: philosophersStoneRelationships['hermione-granger'],
       role: {
         en: 'First-year at Hogwarts',
@@ -909,6 +923,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'neville-longbottom': {
+      chronicle: philosophersStoneStudentChronicles['neville-longbottom'],
       relationships: philosophersStoneRelationships['neville-longbottom'],
       role: {
         en: 'First-year at Hogwarts',
@@ -930,6 +945,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'draco-malfoy': {
+      chronicle: philosophersStoneStudentChronicles['draco-malfoy'],
       relationships: philosophersStoneRelationships['draco-malfoy'],
       role: {
         en: 'First-year at Hogwarts',
@@ -951,6 +967,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'crabbe': {
+      chronicle: philosophersStoneStudentChronicles.crabbe,
       relationships: philosophersStoneRelationships.crabbe,
       role: {
         en: 'First-year at Hogwarts',
@@ -972,6 +989,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'goyle': {
+      chronicle: philosophersStoneStudentChronicles.goyle,
       relationships: philosophersStoneRelationships.goyle,
       role: {
         en: 'First-year at Hogwarts',
@@ -993,6 +1011,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'percy-weasley': {
+      chronicle: philosophersStoneStudentChronicles['percy-weasley'],
       relationships: philosophersStoneRelationships['percy-weasley'],
       role: { en: 'Gryffindor prefect', it: 'Prefetto di Grifondoro' },
       affiliation: [
@@ -1011,6 +1030,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'fred-weasley': {
+      chronicle: philosophersStoneStudentChronicles['fred-weasley'],
       relationships: philosophersStoneRelationships['fred-weasley'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -1029,6 +1049,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'george-weasley': {
+      chronicle: philosophersStoneStudentChronicles['george-weasley'],
       relationships: philosophersStoneRelationships['george-weasley'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -1047,6 +1068,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'ginny-weasley': {
+      chronicle: philosophersStoneStudentChronicles['ginny-weasley'],
       relationships: philosophersStoneRelationships['ginny-weasley'],
       role: { en: 'Ron’s sister', it: 'Sorella di Ron' },
       affiliation: [
@@ -1064,6 +1086,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'severus-snape': {
+      chronicle: philosophersStoneChronicles['severus-snape'],
       relationships: philosophersStoneRelationships['severus-snape'],
       role: [
         {
@@ -1098,12 +1121,13 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'When their eyes meet, Harry’s scar hurts.',
-        it: 'Quando i loro sguardi si incrociano, a Harry fa male la cicatrice.',
+        en: 'He stares at Harry, and Harry’s scar hurts.',
+        it: 'Fissa Harry, e a Harry fa male la cicatrice.',
       },
       status: [{ episode: 2, chapter: 7, film: 1, value: 'alive' }],
     },
     'filch': {
+      chronicle: philosophersStoneChronicles.filch,
       relationships: philosophersStoneRelationships.filch,
       role: { en: 'Caretaker', it: 'Custode' },
       affiliation: [
@@ -1115,12 +1139,13 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'At the first feast Dumbledore passes on a warning from him to the whole school.',
-        it: 'Al primo banchetto Silente riferisce a tutta la scuola un suo avvertimento.',
+        en: 'On the first evening Dumbledore passes on a warning from him to the whole school.',
+        it: 'La prima sera Silente riferisce a tutta la scuola un suo avvertimento.',
       },
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'alive' }],
     },
     'peeves': {
+      chronicle: philosophersStoneChronicles.peeves,
       relationships: philosophersStoneRelationships.peeves,
       role: { en: 'Poltergeist', it: 'Poltergeist' },
       affiliation: [
@@ -1133,6 +1158,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
     },
     'flitwick': {
+      chronicle: philosophersStoneChronicles.flitwick,
       relationships: philosophersStoneRelationships.flitwick,
       role: [
         {
@@ -1163,6 +1189,7 @@ export const philosophersStone: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 9, film: 1, value: 'alive' }],
     },
     'firenze': {
+      chronicle: philosophersStoneChronicles.firenze,
       relationships: philosophersStoneRelationships.firenze,
       role: { en: 'Centaur', it: 'Centauro' },
       affiliation: [

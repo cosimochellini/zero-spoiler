@@ -391,8 +391,8 @@ safe (`revealedAtFilm`, `film`), and one with no film is never sent to a film
 reader. A thing two of the three media tell names the one that has not told it
 yet (`untold`), and no reader of that medium is sent it. It files the first
 story, headed by its own `heading`: 25 characters, ten places and the four
-houses, as factions. Every character has relationship cards (#2585). It files no
-arc page, chronicle, rank or map. Its inventory is
+houses, as factions. Every character has relationship cards (#2585) and a
+chronicle (#2586). It files no arc page, rank or map. Its inventory is
 `docs/content-provenance/harry-potter-first-story.md`. The dial of its landing
 page offers films as a third unit.
 
@@ -976,19 +976,20 @@ arc in both units; past the demo, and for an arc one source alone tells, at the
 arc's own first appearance (owner, 2026-12-13, #2043). The banner then says how
 far the bands open (`visitor.arc`). Under the bands come the chronicle stories
 told in the arc (#1999): every story the reader has reached whose gate lies in
-the stretch, in the reader's unit, in story order. Stories several chronicles
-file at the same gate under the same `event` key (#2046), or without one the
-same English title, are one event, sent once with every character whose
-chronicle tells it: the first story filed is the one shown, and the subjects
-stand in the order filed. So stories that share a title and gate must be one
-scene, with one shared text or a group pinned in `SAME_SCENE_GROUPS` in
-`src/data/archive.test.ts` (#2136), and stories that share a key must be one
-scene at one gate. The key never leaves the server. The home page gathers its
-stories, and ranks its cast, by the same rule (`eventsOf`, #2244, #2245).
-Markers resolve as on a character's chronicle. The first five come with the page
-and the rest through `loadArcStories` on the reader's click. A covered story is
-in no list and no count, as on a character's page, so the fog block counts the
-bands alone.
+the stretch, in the reader's unit, in story order; in a series with films, where
+a film or an episode opens several chapters at once, the chapter breaks the tie
+(`inTellingOrder`, #2586). Stories several chronicles file at the same gate
+under the same `event` key (#2046), or without one the same English title, are
+one event, sent once with every character whose chronicle tells it: the first
+story filed is the one shown, and the subjects stand in the order filed. So
+stories that share a title and gate must be one scene, with one shared text or a
+group pinned in `SAME_SCENE_GROUPS` in `src/data/archive.test.ts` (#2136), and
+stories that share a key must be one scene at one gate. The key never leaves the
+server. The home page gathers its stories, and ranks its cast, by the same rule
+(`eventsOf`, #2244, #2245). Markers resolve as on a character's chronicle. The
+first five come with the page and the rest through `loadArcStories` on the
+reader's click. A covered story is in no list and no count, as on a character's
+page, so the fog block counts the bands alone.
 
 Factions (#2005) are records of kind `faction`, whose id is the group's: the one
 its members' affiliation entries tag (`Affiliation.factions`) and its body of
@@ -1517,8 +1518,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Places            | 10                                                                                 |
 | Saga modules      | 1                                                                                  |
 | Line drawings     | 40, one per record and 1 for the seasons' headings, plus 4 redrawings of 3 records |
-| Chronicle stories | 0, for 0 characters                                                                |
-| Dated timelines   | 85                                                                                 |
+| Chronicle stories | 91, for 25 characters                                                              |
+| Dated timelines   | 110                                                                                |
 | Affiliation steps | 27                                                                                 |
 | Status steps      | 27                                                                                 |
 
