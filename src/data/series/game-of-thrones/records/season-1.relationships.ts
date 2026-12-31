@@ -42007,7 +42007,7 @@ const roadSouth8 = {
     character: 'varys',
     type: { en: 'Traitor she burned', it: 'Traditore fatto bruciare da lei' },
     summary: {
-      en: 'Varys, who had served her as master of whisperers. He feared for her state of mind, and wrote letters revealing Jon’s birth. When Tyrion told her, Daenerys had Varys taken to the shore of Dragonstone, and Drogon burned him at her command.',
+      en: 'Varys, who had served her as master of whisperers. He feared for her state of mind, and wrote letters revealing Jon’s birth. When Tyrion told her of the betrayal, Daenerys had Varys taken to the shore of Dragonstone, and Drogon burned him at her command.',
       it: 'Varys, che aveva servito Daenerys come maestro dei sussurri. Temeva per la lucidità di Daenerys, e scriveva lettere sulla vera nascita di Jon. Quando Tyrion ha rivelato a Daenerys il tradimento, lei ha fatto portare Varys sulla spiaggia di Roccia del Drago, dove Drogon lo ha bruciato su ordine di Daenerys.',
     },
   },
