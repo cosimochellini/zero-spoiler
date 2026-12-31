@@ -23,4 +23,8 @@ export const THRONES_STAGE_8_KEPT = {
   // section: each name is written as it is.
   eddie: 'Eddie',
   alanna: 'Alanna',
+  // #2651, the eighth stage's road south and the fall. No Italian page or
+  // section: Italian Wikipedia's season-8 episode list writes the name as it
+  // is.
+  martha: 'Martha',
 }
