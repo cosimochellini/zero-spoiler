@@ -528,7 +528,7 @@
       "Stage 6 (#1947), show only: role \"Former Lord Commander of the Night's Watch\" and affiliation House Stark at 53, \"Oathbreaker\" (he hands Edd his cloak and Castle Black and says his watch is ended); role \"King in the North\" at 60, \"The Winds of Winter\" (the northern lords hail him at Winterfell). No Dance chapter tells either; chapter 344 orders them.",
       "Chronicles (#1973): 7 show stories rest on the Game of Thrones Wiki’s synopses of “Home”, “Oathbreaker”, “Book of the Stranger”, “The Door”, “The Broken Man”, “Battle of the Bastards” and “The Winds of Winter”; the episodes were not viewed; 14 book stories rest on A Wiki of Ice and Fire’s cached synopses of Jon I (Chapter 3, site 275), Jon II (Chapter 7, site 279), Jon III (Chapter 10, site 282), Jon IV (Chapter 17, site 289), Jon V (Chapter 21, site 293), Jon VI (Chapter 28, site 300), Melisandre I (Chapter 31, site 303), Jon VII (Chapter 35, site 307), Jon VIII (Chapter 39, site 311), Jon IX (Chapter 44, site 316), Jon X (Chapter 49, site 321), Jon XI (Chapter 53, site 325), Jon XII (Chapter 58, site 330) and Jon XIII (Chapter 69, site 341) of A Dance with Dragons, and its cached Leathers and Lord of Bones pages; the chapters’ own text was not read. A show story’s chapter and a book story’s episode only order it (#852).",
       "Season 7 steps (#2550), the show's alone, at episode 66 with chapter 344 only ordering them: each from the Game of Thrones Wiki synopsis of its episode, pinned in sources.json. The episodes were not viewed.",
-      "Stage 8 (#2633), the show's alone: role \"Former King in the North, told he is Rhaegar Targaryen’s son\" at 68 (\"Winterfell\": the lords rebuke him for bending the knee to Daenerys although they named him King in the North; Sam tells him in the crypts that Rhaegar was his father) and \"Brother of the Night’s Watch again, gone beyond the Wall with the free folk\" at 73 (\"The Iron Throne\"). His affiliation, still \"pledged to Daenerys Targaryen\", waits for the factions child (#2659): sending him to the Watch is a membership. The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
+      "Stage 8 (#2633), the show's alone: role \"Former King in the North, told he is Rhaegar Targaryen’s son\" at 68 (\"Winterfell\": the lords rebuke him for bending the knee to Daenerys although they named him King in the North; Sam tells him in the crypts that Rhaegar was his father; the Jon Snow page says he gave up his crown). His birth name, Aegon Targaryen, is not filed as a name or epithet, as in stage 7 and \"Brother of the Night’s Watch again, gone beyond the Wall with the free folk\" at 73 (\"The Iron Throne\"). His affiliation, still \"pledged to Daenerys Targaryen\", waits for the factions child (#2659): sending him to the Watch is a membership. The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
     ]
   },
   "benjen-stark": {
@@ -1078,7 +1078,7 @@
       "Chronicles (#1869): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and season-5 character sections; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows (the prologue, Samwell I to V, Cat of the Canals) and its cached Xhondo page; the chapters’ own text was not read. Show stories past site 271 (279 to 344, chapters of A Dance with Dragons) only order the stories (#852).",
       "Stage 6 (#1961), the show's alone, ordered at 344: role, bound for the Citadel with his father's sword at 56 (\"Blood of My Blood\"); admitted to the Citadel's library at 60 (\"The Winds of Winter\", which lists Samwell V, site chapter 271; a step may not come before his step at 56, so it takes 344). \"Oathbreaker\" (53) leaves his role as it is. Neither the episodes nor the books were viewed: show facts come from the Game of Thrones Wiki's episode and character pages, book facts from A Wiki of Ice and Fire's chapter and character pages.",
       "Season 7 steps (#2550), the show's alone, at episodes 65, 67 with chapter 344 only ordering them: each from the Game of Thrones Wiki synopsis of its episode, pinned in sources.json. The episodes were not viewed.",
-      "Stage 8 (#2633), the show's alone: role \"Grand Maester on King Bran’s small council\" at 73 (\"The Iron Throne\": the synopsis says he is \"now appearing to be the Grand Maester\", an owner check). His affiliation waits for #2659. The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
+      "Stage 8 (#2633), the show's alone: role \"Grand Maester on King Bran’s small council\" at 73 (\"The Iron Throne\": the synopsis hedges (\"now appearing to be\"), but his page says Bran chose him as Grand Maester and its Titles field gives it). His affiliation waits for #2659. The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
     ]
   },
   "alliser-thorne": {
@@ -1326,7 +1326,7 @@
       "Chronicles (#1979): 3 show stories rest on the Game of Thrones Wiki’s synopses of “The Broken Man”, “No One” and “The Winds of Winter” and its character pages; the episodes were not viewed. 2 book stories rest on A Wiki of Ice and Fire’s cached synopses of Jaime I (Chapter 48, site 320) and Cersei I (Chapter 54, site 326) of A Dance with Dragons; the chapters’ own text was not read. A show story’s chapter and a book story’s episode only order it (#852).",
       "Birth house (#2026, owner 2026-12-28): House Lannister at 1 / 5, his gate, the queen's twin brother in \"Winter Is Coming\" and Eddard I (Chapter 4).",
       "Season 7 steps (#2550), the show's alone, at episodes 63, 67 with chapter 344 only ordering them: each from the Game of Thrones Wiki synopsis of its episode, pinned in sources.json. The episodes were not viewed.",
-      "Stage 8 (#2633), the show's alone: role \"Come to Winterfell alone to fight the dead\" at 68 (\"Winterfell\"), \"Spared at Winterfell by Daenerys, on Brienne’s word\" at 69 (\"A Knight of the Seven Kingdoms\": Brienne vouches for him) and \"Gone back from Winterfell to Cersei\" at 71 (\"The Last of the Starks\"). His death and drawing at 72 were filed before. The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
+      "Stage 8 (#2633), the show's alone: role \"Come to Winterfell alone to fight the dead\" at 68 (\"Winterfell\"), \"Spared at Winterfell by Daenerys, on Brienne’s word\" at 69 (\"A Knight of the Seven Kingdoms\": Brienne vouches for him) and \"Gone from Winterfell to return to Cersei\" at 71 (\"The Last of the Starks\"). His death and drawing at 72 were filed before. The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
     ]
   },
   "tyrion-lannister": {
@@ -1793,7 +1793,7 @@
       "Stage 6 check (#1990), the books’ alone: affiliation \"House Stokeworth\" at 262, the pin of his role as its lord. Episode 44 only orders it. The chapter was not read.",
       "Chronicles (#1979): 3 show stories rest on the Game of Thrones Wiki’s synopses of “The Broken Man”, “No One” and “The Winds of Winter” and its character pages; the episodes were not viewed. A show story’s chapter and a book story’s episode only order it (#852).",
       "Affiliation (#2027, independent verifier), the show's alone, at his role steps' pins: “House Lannister, commander of the City Watch” at episode 12 (“The Night Lands”, Tyrion gives him the Watch) and “House Lannister” at episode 20 (“Valar Morghulis”, Tywin takes it back). Chapters 82 and 141 only order them. From the episode synopses; not viewed.",
-      "Stage 8 (#2633), the show's alone: role \"Knight hired by Cersei to kill her brothers\" at 68 (\"Winterfell\": Qyburn pays him to kill Tyrion and Jaime), \"Knight promised Highgarden by Tyrion\" at 71 (\"The Last of the Starks\") and \"Lord of Highgarden and Master of Coin\" at 73 (\"The Iron Throne\"). His seat waits for #2660. The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
+      "Stage 8 (#2633), the show's alone: role \"Knight hired by Cersei to kill her brothers\" at 68 (\"Winterfell\": Qyburn pays him to kill Tyrion and Jaime), \"Knight promised Highgarden by Tyrion\" at 71 (\"The Last of the Starks\") and \"Lord of Highgarden and master of coin\" at 73 (\"The Iron Throne\"). His seat waits for #2660. The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
     ]
   },
   "shae": {
@@ -4595,7 +4595,8 @@
       "https://gameofthrones.fandom.com/wiki/Kill_the_Boy",
       "https://gameofthrones.fandom.com/wiki/The_Red_Woman",
       "https://gameofthrones.fandom.com/wiki/The_Door",
-      "https://gameofthrones.fandom.com/wiki/The_Iron_Throne"
+      "https://gameofthrones.fandom.com/wiki/The_Iron_Throne",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)"
     ],
     "unverified": [
       "Drawing (#1290): the spear he kills Mandon Moore with in episode 19 (Fandom ref GOT209) and the wine he pours in episode 12 (GOT202); the book's Pod pushes Mandon into the river without a spear. Episodes not viewed.",
@@ -4613,7 +4614,7 @@
       "Chronicles (#1974): 2 show stories rest on the Game of Thrones Wiki’s synopses of “The Red Woman” and “The Door”; the episodes were not viewed. A show story’s chapter only orders it (#852).",
       "#2391: filed at no place: the books meet him in the camp by the Green Fork (chapter 63), the show at the Tower of the Hand (episode 12).",
       "Chronicles (#1979): 1 show story rests on the Game of Thrones Wiki’s synopsis of “No One” and its character pages; the episodes were not viewed. A show story’s chapter and a book story’s episode only order it (#852).",
-      "Stage 8 (#2633), the show's alone: role \"Knight in King Bran’s service\" at 73 (\"The Iron Throne\": \"now a knight\", he leaves the council with Bran). The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
+      "Stage 8 (#2633), the show's alone: role \"At Winterfell with Brienne of Tarth\" at 68 (\"Winterfell\": in the background with Brienne, per the episode page's notes) and \"Knight in King Bran’s service\" at 73 (\"The Iron Throne\": \"now a knight\", he leaves the council with Bran). The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
     ]
   },
   "stevron-frey": {
@@ -6210,7 +6211,8 @@
       "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)",
       "https://gameofthrones.fandom.com/wiki/Beyond_the_Wall_(episode)",
       "https://gameofthrones.fandom.com/wiki/A_Knight_of_the_Seven_Kingdoms_(Game_of_Thrones)",
-      "https://gameofthrones.fandom.com/wiki/The_Iron_Throne"
+      "https://gameofthrones.fandom.com/wiki/The_Iron_Throne",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)"
     ],
     "unverified": [
       "Show gate 13: she tells Catelyn to call her just \"Brienne\" (Brienne page). Book gate 96 (Catelyn II): Colen tells Catelyn the champion is Brienne of Tarth. Sworn sword of Catelyn: episode 15 (she swears fealty) and Catelyn V (113), where Catelyn takes her as her sworn sword. Neither the episodes nor the books were viewed; book chapters come from A Wiki of Ice and Fire chapter summaries read through the Firecrawl tool.",
@@ -6239,7 +6241,7 @@
       "Chronicles (#1974): 4 show stories rest on the Game of Thrones Wiki’s synopses of “The Red Woman”, “Home”, “Book of the Stranger” and “The Door”; the episodes were not viewed. A show story’s chapter only orders it (#852).",
       "Chronicles (#1979): 1 show story rests on the Game of Thrones Wiki’s synopsis of “No One” and its character pages; the episodes were not viewed. 1 book story rests on A Wiki of Ice and Fire’s cached synopsis of Jaime I (Chapter 48, site 320) of A Dance with Dragons; the chapters’ own text was not read. A show story’s chapter and a book story’s episode only order it (#852).",
       "Season 7 steps (#2550), the show's alone, at episodes 61, 66 with chapter 344 only ordering them: each from the Game of Thrones Wiki synopsis of its episode, pinned in sources.json. The episodes were not viewed.",
-      "Stage 8 (#2633), the show's alone: role \"Sworn sword of Sansa Stark, knighted by Jaime Lannister\" at 69 (\"A Knight of the Seven Kingdoms\") and \"Lady Commander of King Bran’s Kingsguard\" at 73 (\"The Iron Throne\": she completes Jaime's entry in the Book of Brothers). Her affiliation and Kingsguard seat wait for #2659 and #2660. Her card at 67, \"sent to King’s Landing in her place\", is a stage-7 text left as it was. The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
+      "Stage 8 (#2633), the show's alone: role \"Sworn sword of Sansa Stark, back at Winterfell\" at 68 (\"Winterfell\": she returns with Jon's and Daenerys's forces, per the Brienne of Tarth page; the episode page notes her in the background), \"Sworn sword of Sansa Stark, knighted by Jaime Lannister\" at 69 (\"A Knight of the Seven Kingdoms\") and \"Lady Commander of King Bran’s Kingsguard\" at 73 (\"The Iron Throne\": she completes Jaime's entry in the Book of Brothers). Her affiliation and Kingsguard seat wait for #2659 and #2660. The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
     ]
   },
   "margaery-tyrell": {

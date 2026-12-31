@@ -2395,6 +2395,19 @@ export const season2: ThronesSaga = {
             en: 'Sworn sword of Sansa Stark, sent to King’s Landing in her place',
           },
         },
+        // Stage 8 (#2633), the show's alone: she comes back to Winterfell with
+        // Jon's and Daenerys's host, "Winterfell" (episode 68; Game of Thrones
+        // Wiki, Brienne of Tarth, and the episode's note that she and Podrick
+        // are in the background). Chapter 344 only orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Spada giurata di Sansa Stark, tornata a Grande Inverno',
+            en: 'Sworn sword of Sansa Stark, back at Winterfell',
+          },
+        },
         // Stage 8 (#2633), the show's alone: by the fire at Winterfell Jaime
         // knights her, "A Knight of the Seven Kingdoms" (episode 69). Chapter 344
         // only orders it.
@@ -3263,7 +3276,7 @@ export const season2: ThronesSaga = {
           chapter: 344,
           source: 'episode',
           value: {
-            it: 'Capitana degli uomini di ferro, riconquistate le Isole di Ferro',
+            it: 'Capitana degli uomini di ferro, ha riconquistato le Isole di Ferro',
             en: 'Ironborn captain who has retaken the Iron Islands',
           },
         },

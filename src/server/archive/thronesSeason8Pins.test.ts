@@ -49,6 +49,13 @@ const STEPS: {
     it: 'Cavaliere assoldato da Cersei per uccidere i fratelli di lei',
   },
   {
+    id: 'brienne-of-tarth',
+    field: 'role',
+    episode: 68,
+    en: 'Sworn sword of Sansa Stark, back at Winterfell',
+    it: 'Spada giurata di Sansa Stark, tornata a Grande Inverno',
+  },
+  {
     id: 'daenerys-targaryen',
     field: 'role',
     episode: 68,
@@ -68,6 +75,13 @@ const STEPS: {
     episode: 68,
     en: 'Former King in the North, told he is Rhaegar Targaryen’s son',
     it: 'Ex Re del Nord, venuto a sapere di essere figlio di Rhaegar Targaryen',
+  },
+  {
+    id: 'podrick-payne',
+    field: 'role',
+    episode: 68,
+    en: 'At Winterfell with Brienne of Tarth',
+    it: 'A Grande Inverno con Brienne di Tarth',
   },
   {
     id: 'robett-glover',
@@ -158,7 +172,7 @@ const STEPS: {
     field: 'role',
     episode: 71,
     en: 'Ironborn captain who has retaken the Iron Islands',
-    it: 'Capitana degli uomini di ferro, riconquistate le Isole di Ferro',
+    it: 'Capitana degli uomini di ferro, ha riconquistato le Isole di Ferro',
   },
   {
     id: 'bronn',
@@ -185,7 +199,7 @@ const STEPS: {
     id: 'jaime-lannister',
     field: 'role',
     episode: 71,
-    en: 'Gone back from Winterfell to Cersei',
+    en: 'Gone from Winterfell to return to Cersei',
     it: 'Ripartito da Grande Inverno per tornare da Cersei',
   },
   {
@@ -241,8 +255,8 @@ const STEPS: {
     id: 'bronn',
     field: 'role',
     episode: 73,
-    en: 'Lord of Highgarden and Master of Coin',
-    it: 'Lord di Alto Giardino e Maestro del conio',
+    en: 'Lord of Highgarden and master of coin',
+    it: 'Lord di Alto Giardino e maestro del conio',
   },
   {
     id: 'davos-seaworth',

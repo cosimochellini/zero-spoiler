@@ -5604,7 +5604,7 @@ export const season1: ThronesSaga = {
           source: 'episode',
           value: {
             it: 'Ripartito da Grande Inverno per tornare da Cersei',
-            en: 'Gone back from Winterfell to Cersei',
+            en: 'Gone from Winterfell to return to Cersei',
           },
         },
       ],
@@ -6521,8 +6521,8 @@ export const season1: ThronesSaga = {
           chapter: 344,
           source: 'episode',
           value: {
-            it: 'Lord di Alto Giardino e Maestro del conio',
-            en: 'Lord of Highgarden and Master of Coin',
+            it: 'Lord di Alto Giardino e maestro del conio',
+            en: 'Lord of Highgarden and master of coin',
           },
         },
       ],
@@ -10268,6 +10268,18 @@ export const season1: ThronesSaga = {
           value: {
             it: 'In viaggio con Brienne di Tarth',
             en: 'Travelling with Brienne of Tarth',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he comes back to Winterfell with
+        // Brienne, in the background of "Winterfell" (episode 68; Game of
+        // Thrones Wiki, the episode's notes). Chapter 344 only orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'A Grande Inverno con Brienne di Tarth',
+            en: 'At Winterfell with Brienne of Tarth',
           },
         },
         // Stage 8 (#2633), the show's alone: now a knight, he leaves the small

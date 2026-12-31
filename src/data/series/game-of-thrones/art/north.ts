@@ -1657,7 +1657,8 @@ export const northRedrawn: Redrawings = {
   ],
   'night-king': [
     // The falx broken off short below its guard, three crystal shards fallen
-    // on the snow beneath it, their broken edges in the accent: Arya drives
+    // on the snow beneath it, the stub's break and two shards' edges in the
+    // accent: Arya drives
     // her Valyrian steel dagger into him in Winterfell's godswood and he
     // shatters into shards of ice, in "The Long Night" (episode 70). The
     // stub and the shards are drawn by eye; no frame viewed. The show's
