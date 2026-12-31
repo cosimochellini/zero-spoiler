@@ -24,6 +24,17 @@ describe('fogRun', () => {
     ).toBe('108 more entries later in the story · next at episodes 5, 9, 18')
   })
 
+  it('names no film for an entry no film tells', () => {
+    const run = { count: 2, mode: 'film', series: null } as const
+
+    expect(fogRun(en, { ...run, thresholds: [Infinity, 2] })).toBe(
+      '2 more entries later in the story · next at film 2',
+    )
+    expect(fogRun(en, { ...run, thresholds: [Infinity] })).toBe(
+      '2 more entries later in the story',
+    )
+  })
+
   it('says one entry and one threshold in the singular', () => {
     expect(
       fogRun(en, {

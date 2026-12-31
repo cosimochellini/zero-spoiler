@@ -1,7 +1,7 @@
 import { orderByMode } from '~/data/order'
 import type { Entity, Opened } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
-import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
+import { filmGate, type Gated, thresholdIn } from '~/lib/progress/spoiler'
 import type {
   DemoDrawings,
   DemoEntry,
@@ -17,9 +17,10 @@ import { coveredOf, type Reader } from './reader.server'
  *
  * The one page that sends a record the visitor has not reached. It is sent
  * so the dial can wake the demo up in the browser as it moves, and it stops
- * at the demo's last episode and last chapter, in both units at
- * once: a fact past either is left out, so a manga reader's chapter dial and
- * an anime viewer's episode dial read from the same safe set. Past it there
+ * at the demo's last episode, last chapter and, on a series with films, last
+ * film, in every unit at once: a fact past any is left out, so a manga
+ * reader's chapter dial, an anime viewer's episode dial and a film viewer's
+ * read from the same safe set. Past it there
  * are only covered records and a count.
  */
 
@@ -27,10 +28,10 @@ import { coveredOf, type Reader } from './reader.server'
 const TAIL_COUNT = 6
 
 /**
- * Whether a record or a fact is inside the series' demo in both units, and in
- * its films where it has any: one with no film is not inside. One
- * that a single source tells is not, wherever it is filed: the dial moves in
- * either unit, in the browser.
+ * Whether a record or a fact is inside the series' demo in every unit, the
+ * films of a series that has them included: one with no film is not inside.
+ * One that a single source tells is not, wherever it is filed: the dial moves
+ * in any unit, in the browser.
  */
 export function inDemo(gated: Gated, r: Reader): boolean {
   const { demoLastChapter, demoLastEpisode, films } = r.archive.series
@@ -49,6 +50,7 @@ function thresholdsOf(gated: Gated): Gated {
   return {
     revealedAtEpisode: gated.revealedAtEpisode,
     revealedAtChapter: gated.revealedAtChapter,
+    ...filmGate(gated),
   }
 }
 
@@ -124,7 +126,7 @@ export function demoOf(entity: Entity, r: Reader): DemoEntry {
   }
 }
 
-/** The arcs that start inside the demo in both units. */
+/** The arcs that start inside the demo in every unit. */
 export function demoArcs(r: Reader): Entity[] {
   return r.archive.arcs.filter((arc) => inDemo(arc, r))
 }
@@ -152,7 +154,7 @@ function demoPlaces(r: Reader): Entity[] {
 }
 
 /**
- * Deferred demo drawings, bounded by the same membership and two-unit limits
+ * Deferred demo drawings, bounded by the same membership and per-unit limits
  * as onboarding itself. A bookmark never expands this public demonstration.
  */
 export function demoDrawingsPage(r: Reader): DemoDrawings {

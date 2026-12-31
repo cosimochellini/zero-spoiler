@@ -81,6 +81,7 @@ export const enDictionary = {
   'onboarding.dial': 'Point in the story',
   'onboarding.unitEpisode': 'Episode',
   'onboarding.unitChapter': 'Chapter',
+  'onboarding.unitFilm': 'Film',
   'onboarding.unitBook': 'Book {book}, chapter',
   'onboarding.here': 'I’m here',
   'onboarding.further': 'I’m further on',

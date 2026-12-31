@@ -69,6 +69,7 @@ export const itDictionary: Dictionary = {
   'onboarding.dial': 'Punto della storia',
   'onboarding.unitEpisode': 'Episodio',
   'onboarding.unitChapter': 'Capitolo',
+  'onboarding.unitFilm': 'Film',
   'onboarding.unitBook': 'Libro {book}, capitolo',
   'onboarding.here': 'Sono qui',
   'onboarding.further': 'Sono più avanti',
