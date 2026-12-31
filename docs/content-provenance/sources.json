@@ -24602,6 +24602,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735860",
       "contentSha256": "b1f72c388da8d8e22020d37fb1235f90f49a263196c1a067b30d30f1d2403ca9"
     },
+    "got-en-Martha-728271.json": {
+      "locale": "en",
+      "title": "Martha",
+      "revision": 728271,
+      "revisionDate": "2026-02-05T07:15:28Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Martha",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728271",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728271",
+      "contentSha256": "89a9d4399442a1d349caed79d729236bec90a3adc56e62f05c3bcf9252409820"
+    },
     "got-en-Martyn_Lannister-728225.json": {
       "locale": "en",
       "title": "Martyn Lannister",
@@ -26381,6 +26391,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=745076",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=745076",
       "contentSha256": "d3f5d952c6b646046ef5bc5364a235a83b251c8fb537618b9f21f31b0492948e"
+    },
+    "got-en-Stark_(wight)-728438.json": {
+      "locale": "en",
+      "title": "Stark (wight)",
+      "revision": 728438,
+      "revisionDate": "2026-02-05T08:44:09Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Stark_%28wight%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728438",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728438",
+      "contentSha256": "8c974b1504653779d90b40e59dab59af7e060e5f7b6533a0f665fbcd73a96ef3"
     },
     "got-en-Stark_soldier_(The_Queen's_Justice)-721645.json": {
       "locale": "en",
