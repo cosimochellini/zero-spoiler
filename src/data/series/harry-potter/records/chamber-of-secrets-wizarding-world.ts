@@ -66,7 +66,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Molly Weasley', it: 'Molly Weasley' },
       summary: {
-        en: 'The mother of Ron and of his brothers and sister.',
+        en: 'The mother of Ron and his brothers and sister.',
         it: 'La madre di Ron, dei suoi fratelli e di sua sorella.',
       },
       visual: { art: 'molly-weasley', tint: 'vermilion' },

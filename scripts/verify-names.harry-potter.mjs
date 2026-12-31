@@ -51,4 +51,22 @@ export const HARRY_POTTER_NAMES_KEPT = {
   'platform-nine-and-three-quarters': 'Binario Nove e Tre Quarti',
   // Not on the places page nor on Hogwarts': a plain translation.
   'third-floor-corridor': 'Corridoio del terzo piano',
+  // On no Italian Wikipedia page: the Italian Fandom wiki's names (#2679).
+  'miranda-goshawk': 'Miranda Goshawk',
+  'quality-quidditch-supplies': 'Accessori di Prima Qualità per il Quidditch',
+  'mr-mason': 'Signor Mason',
+  'mrs-mason': 'Signora Mason',
+  'mafalda-hopkirk': 'Mafalda Hopkirk',
+  'celestina-warbeck': 'Celestina Warbeck',
+  'mr-borgin': 'Signor Sinister',
+  'gladys-gudgeon': 'Gladys Gudgeon',
+  'veronica-smethley': 'Veronica Smethley',
+  'madam-nettles': 'Madama Z. Nettles',
+  'warlock-prod': 'D. J. Prod',
+  // On no Italian page read: the English name, or a plain translation.
+  'mr-granger': 'Signor Granger',
+  'mrs-granger': 'Signora Granger',
+  'hetty-bayliss': 'Hetty Bayliss',
+  'angus-fleet': 'Angus Fleet',
+  'ogden': 'Ogden',
 }
