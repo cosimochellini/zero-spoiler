@@ -99,24 +99,24 @@ that first filed each one (`season-1`, `season-2`, `season-3` and
 episode whose synopsis tells the scene, and worded to stay true through "The
 Iron Throne" (73). Pins are in `thronesSeason8WinterfellRelationships.test.ts`.
 
-| Owner              | Snapshots | New cards on                                      |
-| ------------------ | --------- | ------------------------------------------------- |
-| arya-stark         | 68, 69    | the Hound (68), Gendry (68, 69)                   |
-| bran-stark         | 68, 69    | Jaime (68, 69), Theon (69)                        |
-| brienne-of-tarth   | 69        | Jaime                                             |
-| daenerys-targaryen | 68, 69    | Sansa (68, 69), Sam (68), Jon, Jaime (69)         |
-| gendry             | 68, 69    | Arya (68, 69)                                     |
-| gilly              | 69        | Sam                                               |
-| grey-worm          | 69, 71    | Missandei (69, and the sweep's rewording at 71)   |
-| jaime-lannister    | 68, 69    | Bran (68, 69), Daenerys, Brienne, Tyrion (69)     |
-| jon-snow           | 68, 69    | Sam, Arya (68), Lyanna Stark (69)                 |
-| jorah-mormont      | 69        | Lyanna Mormont, Sam                               |
-| lyanna-mormont     | 69        | Jorah                                             |
-| missandei          | 69        | Grey Worm                                         |
-| podrick-payne      | 69, 73    | Brienne (69, and the sweep's rewording at 73)     |
-| samwell-tarly      | 68, 69    | Jon (68), Gilly, Jorah (69)                       |
-| sansa-stark        | 68, 69    | Daenerys (68, 69), Tyrion (68), Theon, Jaime (69) |
-| theon-greyjoy      | 69        | Sansa, Bran                                       |
+| Owner              | Snapshots  | New cards on                                                     |
+| ------------------ | ---------- | ---------------------------------------------------------------- |
+| arya-stark         | 68, 69     | the Hound (68), Gendry (68, 69, retyped at 71)                   |
+| bran-stark         | 68, 69     | Jaime (68, 69), Theon (69)                                       |
+| brienne-of-tarth   | 69         | Jaime                                                            |
+| daenerys-targaryen | 68, 69     | Sansa (68, 69), Sam (68), Jon, Jaime (69)                        |
+| gendry             | 68, 69, 71 | Arya (68, 69, retyped at 71)                                     |
+| gilly              | 69         | Sam                                                              |
+| grey-worm          | 69, 71     | Missandei (69, and the sweep's rewording at 71)                  |
+| jaime-lannister    | 68, 69     | Bran (68, 69), Daenerys, Brienne, Tyrion (69)                    |
+| jon-snow           | 68, 69     | Sam, Arya (68), Lyanna Stark (69)                                |
+| jorah-mormont      | 69         | Lyanna Mormont, Sam                                              |
+| lyanna-mormont     | 69         | Jorah                                                            |
+| missandei          | 69         | Grey Worm                                                        |
+| podrick-payne      | 69, 73     | Brienne (69, and the sweep's rewording at 73)                    |
+| samwell-tarly      | 68, 69     | Jon (68), Gilly, Jorah (69)                                      |
+| sansa-stark        | 68, 69     | Daenerys (68, 69, retyped at 73), Tyrion (68), Theon, Jaime (69) |
+| theon-greyjoy      | 69         | Sansa, Bran                                                      |
 
 - **Owner rulings (#2631).** Jon is no longer King in the North from 68, and no
   card gives him the name Aegon. Gilly is Sam's partner, "compagna" in Italian,
@@ -127,6 +127,12 @@ Iron Throne" (73). Pins are in `thronesSeason8WinterfellRelationships.test.ts`.
   rewritten at 69, so the sweep's 68 card ends there. Grey Worm's card on
   Missandei (71) and Podrick's on Brienne (73) are the group's own cards
   reworded at the sweep's counts, with the sweep's words.
+- **Retyped cards.** Arya's and Gendry's cards on each other become "Former
+  lover" at 71, after Arya turns down his proposal; Gendry gets a 71 snapshot
+  for it. Sansa's card on Daenerys becomes "Jon’s late beloved" in the sweep's
+  73 snapshot. Jaime's card on Daenerys is typed "Daughter of the king he
+  killed", which stays true through 73. Bran's card on Theon at 70 is the Long
+  Night group's (#2697).
 - **Dropped cards.** A page keeps five cards, so each new card takes the place
   of an older one: Jon's cards on Theon and Rhaegar, Daenerys's on Jorah and
   Viserion, Sansa's on Petyr, Bran and Arya, Arya's on Petyr and Brienne, Bran's

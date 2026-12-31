@@ -1203,7 +1203,7 @@ const GROUP_STEPS: Record<string, number[]> = {
   'bran-stark': [68, 69],
   'brienne-of-tarth': [69],
   'daenerys-targaryen': [68, 69],
-  'gendry': [68, 69],
+  'gendry': [68, 69, 71],
   'gilly': [69],
   'grey-worm': [69],
   'jaime-lannister': [68, 69],
@@ -1216,6 +1216,15 @@ const GROUP_STEPS: Record<string, number[]> = {
   'sansa-stark': [68, 69],
   'theon-greyjoy': [69],
 }
+
+/**
+ * Cards a cast group's child retypes inside a sweep snapshot, pinned in its own
+ * test: the Winterfell group (#2642) at Arya's 71 and Sansa's 73.
+ */
+const GROUP_SWAPS: { at: number; owner: string; person: string }[] = [
+  { owner: 'arya-stark', person: 'gendry', at: 71 },
+  { owner: 'sansa-stark', person: 'daenerys-targaryen', at: 73 },
+]
 
 /** Whether a cast group's child files `owner`'s snapshot at `step`. */
 function groupStep(owner: string, step: number): boolean {
@@ -1271,9 +1280,9 @@ const SNAPSHOTS = OWNERS.flatMap(({ owner, steps }) =>
     .map((step) => ({ owner, step })),
 )
 
-/** Whether a pin swaps `person`'s card on `owner`'s page at `step`. */
+/** Whether a pin, or a group's swap, changes `person`'s card on `owner`'s page at `step`. */
 function pinnedAt(owner: string, person: string, step: number): boolean {
-  return PINS.some(
+  return [...PINS, ...GROUP_SWAPS].some(
     (pin) => pin.owner === owner && pin.person === person && pin.at === step,
   )
 }

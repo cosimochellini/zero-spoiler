@@ -24,7 +24,9 @@ import {
 // snapshot copies the group's page with its own stale card swapped; STEPS
 // repeats those for the whole page each one shows. Grey Worm's card on
 // Missandei and Podrick's on Brienne are rewritten at the sweep's own counts
-// (71, 73), keeping the sweep's words.
+// (71, 73), keeping the sweep's words. RETYPED holds the cards retyped with
+// their words unchanged: Arya and Gendry after his proposal (71), and Sansa's
+// card on Daenerys in the sweep's last snapshot (73).
 const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'arya-stark',
@@ -41,7 +43,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'arya-stark',
     person: 'sandor-clegane',
-    type: { en: 'Man she left to die', it: 'Uomo lasciato a morire' },
+    type: { en: 'Man she left to die', it: 'Uomo che ha lasciato a morire' },
     unit: 'episode',
     at: 68,
     order: 344,
@@ -190,8 +192,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 69,
     order: 344,
     words: {
-      en: 'Jaime could help them in the war',
-      it: 'verità perché Jaime potesse aiutarli nella guerra',
+      en: 'help in the war against the dead',
+      it: 'potesse aiutare nella guerra contro i morti',
     },
   },
   {
@@ -226,7 +228,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 69,
     order: 344,
     words: {
-      en: 'every man, and Daenerys let him stay',
+      en: 'was needed, and Daenerys let him stay',
       it: 'uomo, e Daenerys lo ha lasciato restare',
     },
   },
@@ -301,14 +303,14 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 69,
     order: 344,
     words: {
-      en: 'Jaime could help them in the war',
-      it: 'taciuto perché Jaime potesse aiutarli nella guerra',
+      en: 'help in the war against the dead',
+      it: 'potesse aiutare nella guerra contro i morti',
     },
   },
   {
     owner: 'jaime-lannister',
     person: 'brienne-of-tarth',
-    type: { en: 'Knight he made', it: 'Cavaliere da lui investito' },
+    type: { en: 'Knight he made', it: 'Cavaliere da lui nominato' },
     unit: 'episode',
     at: 69,
     order: 344,
@@ -320,7 +322,10 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'jaime-lannister',
     person: 'daenerys-targaryen',
-    type: { en: 'Former enemy', it: 'Ex nemica' },
+    type: {
+      en: 'Daughter of the king he killed',
+      it: 'Figlia del re ucciso da lui',
+    },
     unit: 'episode',
     at: 69,
     order: 344,
@@ -523,6 +528,40 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
 ]
 
+/**
+ * A card the group retypes with its words unchanged, after a later scene: its
+ * type before, and from, the count that retypes it.
+ */
+const RETYPED: {
+  at: number
+  before: Record<Locale, string>
+  owner: string
+  person: string
+  type: Record<Locale, string>
+}[] = [
+  {
+    owner: 'arya-stark',
+    person: 'gendry',
+    at: 71,
+    before: { en: 'Lover', it: 'Amante' },
+    type: { en: 'Former lover', it: 'Ex amante' },
+  },
+  {
+    owner: 'gendry',
+    person: 'arya-stark',
+    at: 71,
+    before: { en: 'Lover', it: 'Amante' },
+    type: { en: 'Former lover', it: 'Ex amante' },
+  },
+  {
+    owner: 'sansa-stark',
+    person: 'daenerys-targaryen',
+    at: 73,
+    before: { en: 'Jon’s beloved', it: 'Amata di Jon' },
+    type: { en: 'Jon’s late beloved', it: 'Defunta amata di Jon' },
+  },
+]
+
 /** Each owner's season-8 snapshots: the people the page shows from each count. */
 const STEPS: Record<string, { at: number; shown: string[] }[]> = {
   'arya-stark': [
@@ -656,6 +695,16 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
     },
     {
       at: 69,
+      shown: [
+        'davos-seaworth',
+        'tormund',
+        'sandor-clegane',
+        'jon-snow',
+        'arya-stark',
+      ],
+    },
+    {
+      at: 71,
       shown: [
         'davos-seaworth',
         'tormund',
@@ -948,10 +997,10 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
     {
       at: 73,
       shown: [
-        'daenerys-targaryen',
         'theon-greyjoy',
         'jaime-lannister',
         'jon-snow',
+        'daenerys-targaryen',
         'brienne-of-tarth',
       ],
     },
@@ -992,7 +1041,6 @@ const CARRIED: {
   through: number
 }[] = [
   { owner: 'arya-stark', person: 'bran-stark', from: 64, through: 73 },
-  { owner: 'arya-stark', person: 'gendry', from: 69, through: 73 },
   { owner: 'arya-stark', person: 'sandor-clegane', from: 68, through: 73 },
   { owner: 'arya-stark', person: 'sansa-stark', from: 67, through: 73 },
   { owner: 'bran-stark', person: 'jaime-lannister', from: 69, through: 73 },
@@ -1035,7 +1083,6 @@ const CARRIED: {
     from: 67,
     through: 72,
   },
-  { owner: 'gendry', person: 'arya-stark', from: 69, through: 73 },
   { owner: 'gendry', person: 'davos-seaworth', from: 66, through: 73 },
   { owner: 'gendry', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'gendry', person: 'sandor-clegane', from: 66, through: 73 },
@@ -1114,7 +1161,7 @@ const CARRIED: {
   { owner: 'samwell-tarly', person: 'jorah-mormont', from: 69, through: 73 },
   { owner: 'samwell-tarly', person: 'randyll-tarly', from: 68, through: 73 },
   { owner: 'sansa-stark', person: 'brienne-of-tarth', from: 66, through: 72 },
-  { owner: 'sansa-stark', person: 'daenerys-targaryen', from: 69, through: 73 },
+  { owner: 'sansa-stark', person: 'daenerys-targaryen', from: 69, through: 72 },
   { owner: 'sansa-stark', person: 'jaime-lannister', from: 69, through: 73 },
   { owner: 'sansa-stark', person: 'theon-greyjoy', from: 69, through: 73 },
   { owner: 'theon-greyjoy', person: 'asha-greyjoy', from: 68, through: 73 },
@@ -1265,6 +1312,18 @@ describe.each(LOCALES)(
       'types $owner’s card on $person at $unit $at',
       ({ owner, person, unit, at, type }) => {
         expect(typeOn([owner, person], [unit, at], locale)).toBe(type[locale])
+      },
+    )
+
+    it.each(RETYPED)(
+      'retypes $owner’s card on $person at episode $at',
+      ({ owner, person, at, before, type }) => {
+        expect(typeOn([owner, person], ['episode', at - 1], locale)).toBe(
+          before[locale],
+        )
+        expect(typeOn([owner, person], ['episode', at], locale)).toBe(
+          type[locale],
+        )
       },
     )
 

@@ -41311,8 +41311,8 @@ const winterfell8 = {
     character: 'arya-stark',
     type: { en: 'Cousin', it: 'Cugina' },
     summary: {
-      en: 'Raised as his half-sister. In the godswood at Winterfell Arya surprised Jon and asked how he had survived a knife in the heart. They embraced, and she showed him that she still had the sword he gave her. When Jon complained of Sansa, Arya defended her sister, and told him not to forget that he was family too.',
-      it: 'Cresciuta come sua sorellastra. Nel parco degli dei di Grande Inverno Arya ha sorpreso Jon e gli ha chiesto come fosse sopravvissuto a una coltellata al cuore. Si sono abbracciati, e Arya gli ha mostrato di avere ancora la spada che lui le aveva regalato. Quando Jon si è lamentato di Sansa, Arya ha difeso la sorella, e gli ha detto di non dimenticare che anche lui era della famiglia.',
+      en: 'Raised as his half-sister. In the godswood at Winterfell Arya surprised Jon and asked how he had survived a knife in the heart. They embraced, and Jon noticed that she still had the sword he gave her. When Jon complained of Sansa, Arya defended her sister, and told him not to forget that he was family too.',
+      it: 'Cresciuta come sua sorellastra. Nel parco degli dei di Grande Inverno Arya ha sorpreso Jon e gli ha chiesto come fosse sopravvissuto a una coltellata al cuore. Si sono abbracciati, e Jon ha notato che Arya aveva ancora la spada che lui le aveva regalato. Quando Jon si è lamentato di Sansa, Arya ha difeso la sorella, e gli ha detto di non dimenticare che anche lui era della famiglia.',
     },
   },
   jnLyanna69: {
@@ -41351,8 +41351,8 @@ const winterfell8 = {
     character: 'jaime-lannister',
     type: { en: 'Her father’s killer', it: 'Assassino di suo padre' },
     summary: {
-      en: 'Cersei’s brother, who killed her father. He came to Winterfell alone and told her that Cersei had never meant to send her army north. Daenerys doubted him, but Brienne vouched for him, Jon said they needed every man, and Daenerys let him stay.',
-      it: 'Il fratello di Cersei, che ha ucciso il padre di Daenerys. È arrivato da solo a Grande Inverno e le ha detto che Cersei non aveva mai avuto intenzione di mandare l’esercito a nord. Daenerys dubitava di lui, ma Brienne ha garantito per Jaime, Jon ha detto che serviva ogni uomo, e Daenerys lo ha lasciato restare.',
+      en: 'Jaime Lannister, who killed Daenerys’s father. He came to Winterfell alone and told her that Cersei had never meant to send her army north. Daenerys doubted him, but Brienne vouched for him, Jon said that every man was needed, and Daenerys let him stay.',
+      it: 'Jaime Lannister, che ha ucciso il padre di Daenerys. È arrivato da solo a Grande Inverno e le ha detto che Cersei non aveva mai avuto intenzione di mandare l’esercito a nord. Daenerys dubitava di lui, ma Brienne ha garantito per Jaime, Jon ha detto che serviva ogni uomo, e Daenerys lo ha lasciato restare.',
     },
   },
   daeSansa69: {
@@ -41367,8 +41367,8 @@ const winterfell8 = {
     character: 'daenerys-targaryen',
     type: { en: 'Jon’s beloved', it: 'Amata di Jon' },
     summary: {
-      en: 'Daenerys Targaryen, who came to Winterfell with Jon, bringing armies and dragons. Sansa welcomed her, then asked how the North was to feed them all. Sansa shared Lord Glover’s anger that Jon had bent the knee, and asked him whether he had done it for the North or for love.',
-      it: 'Daenerys Targaryen, che è arrivata a Grande Inverno con Jon, portando eserciti e draghi. Sansa l’ha accolta, poi ha chiesto come avrebbe fatto il Nord a sfamarli tutti. Sansa condivideva la rabbia di lord Glover perché Jon aveva piegato il ginocchio, e gli ha chiesto se lo aveva fatto per il Nord o per amore.',
+      en: 'Daenerys Targaryen, who came to Winterfell with Jon, bringing armies and dragons. Sansa welcomed her, then asked how the North was to feed them all. Sansa shared Lord Glover’s anger that Jon had bent the knee, and asked Jon whether he had done it for the North or for love.',
+      it: 'Daenerys Targaryen, che è arrivata a Grande Inverno con Jon, portando eserciti e draghi. Sansa l’ha accolta, poi ha chiesto come avrebbe fatto il Nord a sfamarli tutti. Sansa condivideva la rabbia di lord Glover perché Jon aveva piegato il ginocchio, e ha chiesto a Jon se lo aveva fatto per il Nord o per amore.',
     },
   },
   saTyrion68: {
@@ -41387,6 +41387,14 @@ const winterfell8 = {
       it: 'Daenerys Targaryen. In biblioteca Daenerys le ha detto di essere venuta a nord perché amava Jon, e le due hanno riso insieme. Poi Sansa le ha chiesto che ne sarebbe stato del Nord una volta che Daenerys avesse preso il Trono di Spade, e l’arrivo di Theon ha interrotto il discorso.',
     },
   },
+  saDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Jon’s late beloved', it: 'Defunta amata di Jon' },
+    summary: {
+      en: 'Daenerys Targaryen. In the library Daenerys told Sansa that she had come north because she loved Jon, and the two laughed together. Then Sansa asked what would become of the North once Daenerys took the Iron Throne, and Theon’s arrival cut the talk short.',
+      it: 'Daenerys Targaryen. In biblioteca Daenerys le ha detto di essere venuta a nord perché amava Jon, e le due hanno riso insieme. Poi Sansa le ha chiesto che ne sarebbe stato del Nord una volta che Daenerys avesse preso il Trono di Spade, e l’arrivo di Theon ha interrotto il discorso.',
+    },
+  },
   saTheon69: {
     character: 'theon-greyjoy',
     type: { en: 'Rescuer', it: 'Salvatore' },
@@ -41399,13 +41407,13 @@ const winterfell8 = {
     character: 'jaime-lannister',
     type: { en: 'Former enemy', it: 'Ex nemico' },
     summary: {
-      en: 'Jaime Lannister, who came to Winterfell to fight the dead. At first Sansa sided with Daenerys against him: Jaime had attacked her father in the streets of King’s Landing. Brienne said that Jaime had sent her to find Sansa, and Sansa agreed to let him stay.',
+      en: 'Jaime Lannister, who came to Winterfell to fight the dead. At first Sansa sided with Daenerys against him: Jaime had attacked Eddard in the streets of King’s Landing. Brienne said that Jaime had sent her to find Sansa, and Sansa agreed to let him stay.',
       it: 'Jaime Lannister, arrivato a Grande Inverno per combattere i morti. All’inizio Sansa si è schierata con Daenerys contro di lui: Jaime aveva aggredito il padre di Sansa per le strade di Approdo del Re. Brienne ha raccontato che era stato Jaime a mandarla a cercare Sansa, e Sansa ha accettato che Jaime restasse.',
     },
   },
   arySandor68: {
     character: 'sandor-clegane',
-    type: { en: 'Man she left to die', it: 'Uomo lasciato a morire' },
+    type: { en: 'Man she left to die', it: 'Uomo che ha lasciato a morire' },
     summary: {
       en: 'The Hound, who rode north with Jon. At Winterfell the two met again in the forge. Sandor reminded her that she had left him to die; Arya answered that she had robbed him first, and he went off on good terms.',
       it: 'Il Mastino, arrivato a nord con Jon. A Grande Inverno i due si sono ritrovati nella forgia. Sandor le ha ricordato di averlo lasciato a morire; Arya ha risposto che prima lo aveva derubato, e lui se n’è andato in buoni rapporti.',
@@ -41427,6 +41435,14 @@ const winterfell8 = {
       it: 'Gendry, il fabbro che i fuorilegge hanno venduto a Melisandre. A Grande Inverno Arya gli ha chiesto di forgiarle un’arma, e gli ha mostrato come lancia una lama. Gendry gliel’ha portata la sera prima della battaglia, e le ha detto di essere il figlio bastardo di Robert Baratheon. Poiché potevano morire presto, Arya ha voluto sapere com’era, ed è andata a letto con lui.',
     },
   },
+  aryGendry71: {
+    character: 'gendry',
+    type: { en: 'Former lover', it: 'Ex amante' },
+    summary: {
+      en: 'Gendry, the smith the outlaws sold to Melisandre. At Winterfell Arya asked him to forge her a weapon, and showed him how she threw a blade. He brought it to her the night before the battle and told her that he was Robert Baratheon’s bastard son. Since they might soon die, Arya wanted to know what it was like, and slept with him.',
+      it: 'Gendry, il fabbro che i fuorilegge hanno venduto a Melisandre. A Grande Inverno Arya gli ha chiesto di forgiarle un’arma, e gli ha mostrato come lancia una lama. Gendry gliel’ha portata la sera prima della battaglia, e le ha detto di essere il figlio bastardo di Robert Baratheon. Poiché potevano morire presto, Arya ha voluto sapere com’era, ed è andata a letto con lui.',
+    },
+  },
   brJaime68: {
     character: 'jaime-lannister',
     type: { en: 'Man who pushed him', it: 'Uomo che l’ha spinto' },
@@ -41439,8 +41455,8 @@ const winterfell8 = {
     character: 'jaime-lannister',
     type: { en: 'Man who pushed him', it: 'Uomo che l’ha spinto' },
     summary: {
-      en: 'Cersei’s brother, who pushed him from a tower window. In the godswood Jaime told Bran that he was sorry. Bran answered that he was not angry, and that he had kept the truth to himself so that Jaime could help them in the war.',
-      it: 'Il fratello di Cersei, che lo ha spinto giù dalla finestra di una torre. Nel parco degli dei Jaime gli ha detto che gli dispiaceva. Bran ha risposto di non essere arrabbiato, e di aver taciuto la verità perché Jaime potesse aiutarli nella guerra.',
+      en: 'Cersei’s brother, who pushed him from a tower window. In the godswood Jaime told Bran that he was sorry. Bran answered that he was not angry, and that he had kept the truth to himself so that Jaime could help in the war against the dead.',
+      it: 'Il fratello di Cersei, che lo ha spinto giù dalla finestra di una torre. Nel parco degli dei Jaime gli ha detto che gli dispiaceva. Bran ha risposto di non essere arrabbiato, e di aver taciuto la verità perché Jaime potesse aiutare nella guerra contro i morti.',
     },
   },
   brTheon69: {
@@ -41469,13 +41485,16 @@ const winterfell8 = {
       it: 'Ragazzo gettato da lui da una torre',
     },
     summary: {
-      en: 'Eddard Stark’s son, whom Jaime threw from a tower window. In the godswood Jaime told Bran that he was sorry. Bran said that he was someone else now, that he was not angry, and that he had kept quiet so that Jaime could help them in the war.',
-      it: 'Il figlio di Eddard Stark, che Jaime ha gettato dalla finestra di una torre. Nel parco degli dei Jaime gli ha detto che gli dispiaceva. Bran ha risposto che ora era qualcos’altro, che non era arrabbiato, e che aveva taciuto perché Jaime potesse aiutarli nella guerra.',
+      en: 'Eddard Stark’s son, whom Jaime threw from a tower window. In the godswood Jaime told Bran that he was sorry. Bran said that he was something else now, that he was not angry, and that he had kept quiet so that Jaime could help in the war against the dead.',
+      it: 'Il figlio di Eddard Stark, che Jaime ha gettato dalla finestra di una torre. Nel parco degli dei Jaime gli ha detto che gli dispiaceva. Bran ha risposto che ora era qualcos’altro, che non era arrabbiato, e che aveva taciuto perché Jaime potesse aiutare nella guerra contro i morti.',
     },
   },
   jaiDaenerys69: {
     character: 'daenerys-targaryen',
-    type: { en: 'Former enemy', it: 'Ex nemica' },
+    type: {
+      en: 'Daughter of the king he killed',
+      it: 'Figlia del re ucciso da lui',
+    },
     summary: {
       en: 'Daenerys Targaryen, whose father Jaime killed. At Winterfell she put him on trial, and Jaime told her that Cersei had lied about sending her army north. Brienne vouched for him, and Daenerys let him stay and fight the dead.',
       it: 'Daenerys Targaryen, di cui Jaime ha ucciso il padre. A Grande Inverno lo ha messo sotto processo, e Jaime le ha detto che Cersei aveva mentito sull’invio del suo esercito a nord. Brienne ha garantito per lui, e Daenerys gli ha permesso di restare a combattere i morti.',
@@ -41483,7 +41502,7 @@ const winterfell8 = {
   },
   jaiBrienne69: {
     character: 'brienne-of-tarth',
-    type: { en: 'Knight he made', it: 'Cavaliere da lui investito' },
+    type: { en: 'Knight he made', it: 'Cavaliere da lui nominato' },
     summary: {
       en: 'Brienne, who spoke for him before Daenerys: Jaime had saved her life and sent her to find Sansa. Jaime asked to serve under her command. By the fire that night he knighted her, a knight of the Seven Kingdoms.',
       it: 'Brienne, che ha parlato in favore di Jaime davanti a Daenerys: Jaime le aveva salvato la vita e l’aveva mandata a cercare Sansa. Jaime ha chiesto di servire sotto il comando di Brienne. Quella sera, davanti al fuoco, l’ha nominata cavaliere dei Sette Regni.',
@@ -41510,7 +41529,7 @@ const winterfell8 = {
     type: { en: 'Partner', it: 'Compagna' },
     summary: {
       en: 'Gilly, the woman he loves, who reached Winterfell with him and her son. On the night before the battle the three of them lay in bed together.',
-      it: 'Gilly, la donna che ama, arrivata a Grande Inverno con lui e con il figlio. La sera prima della battaglia i tre erano stesi a letto insieme.',
+      it: 'Gilly, la donna che ama, arrivata a Grande Inverno con lui e il bambino. La sera prima della battaglia i tre erano stesi a letto insieme.',
     },
   },
   smJorah69: {
@@ -41518,7 +41537,7 @@ const winterfell8 = {
     type: { en: 'Man he cured', it: 'Uomo che ha guarito' },
     summary: {
       en: 'Jeor Mormont’s son, whose greyscale Sam cut away. Before the battle Sam gave Jorah the Tarlys’ Valyrian steel sword, in honour of Jeor, who had been more of a father to Sam than Randyll.',
-      it: 'Il figlio di Jeor Mormont, a cui Sam ha asportato il morbo grigio. Prima della battaglia Sam ha dato a Jorah la spada di acciaio di Valyria dei Tarly, in onore di Jeor, che per Sam era stato più un padre di quanto lo fosse stato Randyll.',
+      it: 'Jorah, figlio di Jeor Mormont: Sam gli ha asportato il morbo grigio. Prima della battaglia Sam ha dato a Jorah la spada di acciaio di Valyria dei Tarly, in onore di Jeor, che per Sam era stato più un padre di quanto lo fosse stato Randyll.',
     },
   },
   genArya68: {
@@ -41532,6 +41551,14 @@ const winterfell8 = {
   genArya69: {
     character: 'arya-stark',
     type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Arya Stark, who asked him to forge her a weapon and showed him how well she threw a blade. When he brought it to her, the night before the battle, he told her that he was Robert Baratheon’s bastard son, and they slept together.',
+      it: 'Arya Stark, che gli ha chiesto di forgiarle un’arma e gli ha mostrato quanto era brava a lanciare una lama. Quando Gendry gliel’ha portata, la sera prima della battaglia, le ha detto di essere il figlio bastardo di Robert Baratheon, e sono andati a letto insieme.',
+    },
+  },
+  genArya71: {
+    character: 'arya-stark',
+    type: { en: 'Former lover', it: 'Ex amante' },
     summary: {
       en: 'Arya Stark, who asked him to forge her a weapon and showed him how well she threw a blade. When he brought it to her, the night before the battle, he told her that he was Robert Baratheon’s bastard son, and they slept together.',
       it: 'Arya Stark, che gli ha chiesto di forgiarle un’arma e gli ha mostrato quanto era brava a lanciare una lama. Quando Gendry gliel’ha portata, la sera prima della battaglia, le ha detto di essere il figlio bastardo di Robert Baratheon, e sono andati a letto insieme.',
@@ -45683,7 +45710,7 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        winterfell8.saDaenerys69,
+        winterfell8.saDaenerys73,
         winterfell8.saTheon69,
         winterfell8.saJaime69,
         north7.saJon71,
@@ -46459,7 +46486,7 @@ export const season1Relationships = {
         north7.arySansa67,
         north7.aryBran64,
         winterfell8.arySandor68,
-        winterfell8.aryGendry69,
+        winterfell8.aryGendry71,
         north7.aryJon71,
       ],
     },
@@ -58597,6 +58624,20 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         winterfell8.genArya69,
+        beyond7.genJon68,
+        beyond7.genDavos66,
+        beyond7.genTormund66,
+        beyond7.genSandor66,
+      ],
+    },
+    // Season 8 (#2642), "The Last of the Starks" (71): Arya turns down
+    // Gendry’s proposal.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.genArya71,
         beyond7.genJon68,
         beyond7.genDavos66,
         beyond7.genTormund66,
