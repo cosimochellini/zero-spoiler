@@ -5,6 +5,7 @@ import type { ReactElement } from 'react'
 import { ChartArt } from '~/components/ChartArt'
 import { EpisodeMark } from '~/components/EpisodeMark'
 import { styles } from '~/components/HomeFold.styles'
+import { ShowEndNote } from '~/components/ShowEndNote'
 import { useReadsPage } from '~/components/useReadsPage'
 import { useSeriesT, useT } from '~/i18n/LocaleContext'
 import {
@@ -71,6 +72,7 @@ export function HomeFold({ band, point, saga }: HomeFoldProps): ReactElement {
           {saga.name}
         </h1>
         <p {...stylex.props(styles.summary)}>{saga.summary}</p>
+        <ShowEndNote bookmark={point} />
 
         <div
           {...stylex.props(

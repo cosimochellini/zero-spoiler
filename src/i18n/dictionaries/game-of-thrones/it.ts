@@ -69,6 +69,7 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'arc.back': 'Tutte le stagioni',
   // The home's link to the page of the arc the reader is in (#2003).
   'home.arcLink': 'Pagina della stagione',
+  'showEnd.note': 'Hai raggiunto la fine della serie.',
   'arc.notFoundTitle': 'Stagione non trovata',
   'arc.pageTitle': '{name} | {series} | Zero Spoiler',
   'arc.notFoundBody':

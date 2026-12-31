@@ -925,6 +925,11 @@ and Sarra, the Winterfell feast's newcomers of 71, stay pending: their names
 come only from the credits. It adds Varys and Missandei to the cast row. Its
 inventory is `docs/content-provenance/game-of-thrones-season-8-road-south.md`.
 
+The stage's stale-card sweep (#2634) rewords 93 season-7 cards on 39 owners that
+season 8 makes untrue, each in a show-only snapshot at the episode that changes
+it. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-stale-cards.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.

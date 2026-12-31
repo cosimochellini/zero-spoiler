@@ -30,9 +30,25 @@ const north = {
       it: 'Il nuovo re, a Grande Inverno. Jon non vuole togliere l’Ultimo Focolare agli Umber per essersi schierati con i Bolton. Chiama Ned davanti a sé, e il ragazzo si inginocchia e giura fedeltà a Casa Stark, ora e per sempre.',
     },
   },
+  nuJon68: {
+    character: 'jon-snow',
+    type: { en: 'King he knelt to', it: 'Re davanti a cui si è inginocchiato' },
+    summary: {
+      en: 'Jon, newly named king, at Winterfell. Jon will not take Last Hearth from the Umbers for siding with the Boltons. He calls Ned before him, and the boy kneels and swears fealty to House Stark, now and always.',
+      it: 'Jon, appena proclamato re, a Grande Inverno. Jon non vuole togliere l’Ultimo Focolare agli Umber per essersi schierati con i Bolton. Chiama Ned davanti a sé, e il ragazzo si inginocchia e giura fedeltà a Casa Stark, ora e per sempre.',
+    },
+  },
   nuSansa61: {
     character: 'sansa-stark',
     type: { en: 'Lady of House Stark', it: 'Lady di Casa Stark' },
+    summary: {
+      en: 'Eddard Stark’s daughter, at Jon’s council in Winterfell. Sansa asks Jon to give Last Hearth to a house that stayed loyal, as punishment for the Umbers siding with the Boltons. Jon refuses, and Ned keeps his castle.',
+      it: 'La figlia di Eddard Stark, al consiglio di Jon a Grande Inverno. Sansa chiede a Jon di dare l’Ultimo Focolare a una casata rimasta fedele, per punire gli Umber che si erano schierati con i Bolton. Jon rifiuta, e Ned conserva il suo castello.',
+    },
+  },
+  nuSansa68: {
+    character: 'sansa-stark',
+    type: { en: 'Lord Eddard’s daughter', it: 'Figlia di lord Eddard' },
     summary: {
       en: 'Eddard Stark’s daughter, at Jon’s council in Winterfell. Sansa asks Jon to give Last Hearth to a house that stayed loyal, as punishment for the Umbers siding with the Boltons. Jon refuses, and Ned keeps his castle.',
       it: 'La figlia di Eddard Stark, al consiglio di Jon a Grande Inverno. Sansa chiede a Jon di dare l’Ultimo Focolare a una casata rimasta fedele, per punire gli Umber che si erano schierati con i Bolton. Jon rifiuta, e Ned conserva il suo castello.',
@@ -208,6 +224,14 @@ const south = {
       it: 'Il fratello di Cersei, a capo dei suoi eserciti. Sulla strada da Alto Giardino sbaglia di nuovo il nome di Dickon e gli chiede della sua prima battaglia; Dickon ammette di essere andato a caccia con alcuni degli uomini dei Tyrell che hanno ucciso. Alla carica dei dothraki, Dickon pugnala un guerriero che ha messo Jaime in difficoltà.',
     },
   },
+  dtJaime67: {
+    character: 'jaime-lannister',
+    type: { en: 'Commander he saved', it: 'Comandante da lui salvato' },
+    summary: {
+      en: 'Cersei’s brother, then the leader of her armies. On the road from Highgarden he gets Dickon’s name wrong again and asks about his first battle; Dickon admits he hunted with some of the Tyrell men they killed. When the Dothraki charge, Dickon stabs a warrior who has Jaime in trouble.',
+      it: 'Il fratello di Cersei, allora a capo dei suoi eserciti. Sulla strada da Alto Giardino sbaglia di nuovo il nome di Dickon e gli chiede della sua prima battaglia; Dickon ammette di essere andato a caccia con alcuni degli uomini dei Tyrell che hanno ucciso. Alla carica dei dothraki, Dickon pugnala un guerriero che ha messo Jaime in difficoltà.',
+    },
+  },
   dtBronn64: {
     character: 'bronn',
     type: { en: 'Jaime’s sellsword', it: 'Mercenario di Jaime' },
@@ -237,12 +261,31 @@ const south = {
       it: 'La regina Targaryen i cui dothraki e il cui drago hanno travolto l’esercito dei Lannister. Offre ai prigionieri una scelta: piegare il ginocchio o morire. Dickon rifiuta con il padre, e lei li fa bruciare entrambi da Drogon.',
     },
   },
+  dtDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who sentenced him', it: 'Regina che lo ha condannato' },
+    summary: {
+      en: 'Daenerys Targaryen, whose Dothraki and dragon broke the Lannister army. She offers the prisoners a choice, to bend the knee or die. Dickon refuses with his father, and she has Drogon burn them both.',
+      it: 'Daenerys Targaryen, i cui dothraki e il cui drago hanno travolto l’esercito dei Lannister. Offre ai prigionieri una scelta: piegare il ginocchio o morire. Dickon rifiuta con il padre, e lei li fa bruciare entrambi da Drogon.',
+    },
+  },
   dtTyrion65: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'Daenerys’s Hand. He tells Dickon that he is the future of House Tarly, reminds him what became of House Tyrell and urges him to kneel. When Dickon will not, Tyrion asks Daenerys to hold the two in cells instead.',
       it: 'Il Primo Cavaliere di Daenerys. Ricorda a Dickon che è il futuro di Casa Tarly e che fine ha fatto Casa Tyrell, e lo esorta a inginocchiarsi. Quando Dickon rifiuta, Tyrion chiede a Daenerys di metterli invece in cella.',
+    },
+  },
+  dtTyrion73: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand of the Queen',
+      it: 'Ex Primo Cavaliere della regina',
+    },
+    summary: {
+      en: 'Tyrion, then Daenerys’s Hand. He tells Dickon that he is the future of House Tarly, reminds him what became of House Tyrell and urges him to kneel. When Dickon will not, Tyrion asks Daenerys to hold the two in cells instead.',
+      it: 'Tyrion, allora Primo Cavaliere di Daenerys. Ricorda a Dickon che è il futuro di Casa Tarly e che fine ha fatto Casa Tyrell, e lo esorta a inginocchiarsi. Quando Dickon rifiuta, Tyrion chiede a Daenerys di metterli invece in cella.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -255,6 +298,15 @@ export const season7Relationships = {
       chapter: 344,
       source: 'episode',
       value: [north.nuJon61, north.nuSansa61],
+    },
+    // Season 8 (#2634), "Winterfell" (68): Ned’s corpse is found at Last
+    // Hearth; his death snapshot keeps his cards, reworded to stay true through
+    // 73.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [north.nuJon68, north.nuSansa68],
     },
   ],
   // The show only: "The Dragon and the Wolf" (67), her gate (#2563). She is
@@ -335,6 +387,34 @@ export const season7Relationships = {
         south.dtJaime64,
         south.dtDaenerys65,
         south.dtTyrion65,
+      ],
+    },
+    // Season 8 sweep (#2634), "The Dragon and the Wolf" (67): Jaime leaves
+    // Cersei to fight the dead in the North.
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south.dtRandyll65,
+        south.dtSamwell62,
+        south.dtJaime67,
+        south.dtDaenerys65,
+        south.dtTyrion65,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Tyrion resigns as Hand of the
+    // Queen, and Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south.dtRandyll65,
+        south.dtSamwell62,
+        south.dtJaime67,
+        south.dtDaenerys73,
+        south.dtTyrion73,
       ],
     },
   ],
