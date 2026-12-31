@@ -39,7 +39,7 @@ const STEPS: Step[] = [
   [
     'minerva-mcgonagall',
     'role',
-    31,
+    32,
     null,
     null,
     'Acting headmistress of Hogwarts',
@@ -78,7 +78,7 @@ const STEPS: Step[] = [
   [
     'lord-voldemort',
     'affiliation',
-    34,
+    7,
     null,
     2,
     'None known. At school he was a Slytherin',

@@ -643,10 +643,10 @@ export const philosophersStone: PotterSaga = {
             it: 'Vicepreside di Hogwarts',
           },
         },
-        // No page read says it of the second film.
+        // Told at 32, though it starts at 31. No page read says it of film 2.
         {
           ...NOT_SHOWN,
-          chapter: 31,
+          chapter: 32,
           value: {
             en: 'Acting headmistress of Hogwarts',
             it: 'Preside provvisoria di Hogwarts',
@@ -797,10 +797,10 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           value: { en: 'None known', it: 'Nessuna nota' },
         },
-        // Tom Riddle says who he became.
+        // Hagrid tells Harry at 5, by the wiki, and Harry knows it at 7.
         {
           ...NOT_SHOWN,
-          chapter: 34,
+          chapter: 7,
           film: 2,
           value: {
             en: 'None known. At school he was a Slytherin',
@@ -1551,8 +1551,8 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
     form: 'corridor',
     region: 'school-grounds',
     landmark: {
-      en: 'The right-hand side, which Dumbledore forbids',
-      it: 'Il lato destro, che Silente vieta',
+      en: 'The right-hand side, forbidden that year',
+      it: 'Il lato destro, vietato quell’anno',
     },
     log: {
       en: 'At the first feast of Harry’s first year, Dumbledore warns the whole school to stay away from it.',

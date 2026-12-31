@@ -77,10 +77,11 @@
       "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
       "https://harrypotter.fandom.com/wiki/Albus_Dumbledore",
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
-      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://harrypotter.fandom.com/wiki/Slytherin"
     ],
     "unverified": [
-      "Film 2: that he was a Slytherin at school. The film page says it of the diary’s owner, a Slytherin prefect."
+      "Show: whether it has told that he was a Slytherin at school. No page read says so."
     ]
   },
   "petunia-dursley": {
@@ -219,7 +220,7 @@
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
     ],
     "unverified": [
-      "Film 2: that he is Seeker. The film page says only that he plays in the match."
+      "Film 2: the word Seeker. The film page has him and Harry chase the Snitch in the match."
     ]
   },
   "crabbe": {
@@ -312,8 +313,7 @@
     "unverified": [
       "Show: the page puts the record in episode 2 and quotes no line that says the name.",
       "Film: no line of the first film’s dialogue says the name, by an unofficial transcript. It counts from the credits.",
-      "Show and film, relationship cards: that she is not at Hogwarts yet. Only the book’s page gives her age as the reason; the others have her at the station with her mother.",
-      "Film 2: that she is in Gryffindor. The film page says only that she starts school."
+      "Show and film, relationship cards: that she is not at Hogwarts yet. Only the book’s page gives her age as the reason; the others have her at the station with her mother."
     ]
   },
   "severus-snape": {

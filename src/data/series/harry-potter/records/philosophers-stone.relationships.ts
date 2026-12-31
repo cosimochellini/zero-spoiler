@@ -1236,10 +1236,7 @@ const links = {
   },
   peevesNeville: {
     character: 'neville-longbottom',
-    type: {
-      en: 'First-year he hits',
-      it: 'Studente del primo anno che colpisce',
-    },
+    type: { en: 'Boy he hits', it: 'Ragazzo che colpisce' },
     summary: {
       en: 'Peeves drops a bundle of walking sticks on Neville’s head.',
       it: 'Pix lascia cadere un fascio di bastoni da passeggio in testa a Neville.',

@@ -186,6 +186,13 @@ describe('the second story of Harry Potter', () => {
 
   it.each([
     ['dobby', 35, 'Serviva i Malfoy'],
+    ['albus-dumbledore', 31, 'sospeso'],
+    ['minerva-mcgonagall', 32, 'Preside provvisoria'],
+    ['rubeus-hagrid', 31, 'Prigioniero ad Azkaban'],
+    ['filch', 26, 'senza poteri'],
+    ['draco-malfoy', 24, 'Cercatore di Serpeverde'],
+    ['ron-weasley', 22, 'secondo anno'],
+    ['ginny-weasley', 22, 'Studentessa del primo anno'],
     ['gilderoy-lockhart', 33, 'imprese altrui'],
     ['gilderoy-lockhart', 34, 'perso la memoria'],
     ['gilderoy-lockhart', 35, 'lasciato Hogwarts'],
