@@ -377,7 +377,10 @@ describe('a season with no stories after another with none', () => {
       expect(home.saga.id).toBe(season)
       expect(home.before).toBe(true)
       expect(titles(home)).toStrictEqual(titles(sixth))
-      expect(home.cast).not.toStrictEqual([])
+      expect(sixth.cast).not.toStrictEqual([])
+      expect(home.cast.map(({ id }) => id)).toStrictEqual(
+        sixth.cast.map(({ id }) => id),
+      )
     },
   )
 })

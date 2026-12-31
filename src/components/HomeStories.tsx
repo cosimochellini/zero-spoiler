@@ -20,9 +20,9 @@ import {
 /** How many stories are shown whole; the rest are closed under their titles. */
 const OPEN_COUNT = 3
 
-/** The stories the reader has reached in the arc, or in the one before. */
+/** The stories the reader has reached in the arc, or in the latest earlier one with any. */
 export interface HomeStoriesProps {
-  /** The stories are the previous arc's, because this one has none yet. */
+  /** The stories are an earlier arc's, the latest that has any, because this one has none yet. */
   before: boolean
   stories: HomeStory[]
 }
