@@ -205,10 +205,13 @@ with the issue that will author them
 Thrones inventory accounts for every archived character through authored
 selections or documented deliberate omissions; a character filed later waits
 under `pending` with the issue that will author it
-(`docs/content-provenance/game-of-thrones-relationships.json`). No relationships
-are inferred. Character archive-order navigation and nearby recommendations have
-been retired, and so has the place page's previous and next stop; a place's map
-names the reached places around it instead. The fruit rails remain.
+(`docs/content-provenance/game-of-thrones-relationships.json`). Harry Potter’s
+keeps the same account
+(`docs/content-provenance/harry-potter-relationships.json`); a film reader gets
+only the snapshots that name a film. No relationships are inferred. Character
+archive-order navigation and nearby recommendations have been retired, and so
+has the place page's previous and next stop; a place's map names the reached
+places around it instead. The fruit rails remain.
 
 The authoring contract and provenance requirements are in
 [Contributing](../CONTRIBUTING.md#authoring-relationship-selections). Selection
@@ -388,9 +391,10 @@ safe (`revealedAtFilm`, `film`), and one with no film is never sent to a film
 reader. A thing two of the three media tell names the one that has not told it
 yet (`untold`), and no reader of that medium is sent it. It files the first
 story, headed by its own `heading`: 25 characters, ten places and the four
-houses, as factions. It files no arc page, chronicle, relationship, rank or map.
-Its inventory is `docs/content-provenance/harry-potter-first-story.md`. The dial
-of its landing page offers films as a third unit.
+houses, as factions. Every character has relationship cards (#2585). It files no
+arc page, chronicle, rank or map. Its inventory is
+`docs/content-provenance/harry-potter-first-story.md`. The dial of its landing
+page offers films as a third unit.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -1494,7 +1498,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules      | 1                                                                                  |
 | Line drawings     | 40, one per record and 1 for the seasons' headings, plus 4 redrawings of 3 records |
 | Chronicle stories | 0, for 0 characters                                                                |
-| Dated timelines   | 60                                                                                 |
+| Dated timelines   | 85                                                                                 |
 | Affiliation steps | 27                                                                                 |
 | Status steps      | 27                                                                                 |
 
