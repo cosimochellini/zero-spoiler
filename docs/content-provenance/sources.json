@@ -22642,6 +22642,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728057",
       "contentSha256": "5911baf140c152732c1989805bd9ba714d32bdd21265cced113772299ba04c87"
     },
+    "got-en-Fergus-728058.json": {
+      "locale": "en",
+      "title": "Fergus",
+      "revision": 728058,
+      "revisionDate": "2026-02-05T04:57:40Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Fergus",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728058",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728058",
+      "contentSha256": "1be699f3f5ef5515c351768b9e465983c55b9afd6224e94d95a631d2be3601eb"
+    },
     "got-en-Fighting_pit-670986.json": {
       "locale": "en",
       "title": "Fighting pit",
@@ -24562,6 +24572,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735860",
       "contentSha256": "b1f72c388da8d8e22020d37fb1235f90f49a263196c1a067b30d30f1d2403ca9"
     },
+    "got-en-Martha-728271.json": {
+      "locale": "en",
+      "title": "Martha",
+      "revision": 728271,
+      "revisionDate": "2026-02-05T07:15:28Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Martha",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728271",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728271",
+      "contentSha256": "89a9d4399442a1d349caed79d729236bec90a3adc56e62f05c3bcf9252409820"
+    },
     "got-en-Martyn_Lannister-728225.json": {
       "locale": "en",
       "title": "Martyn Lannister",
@@ -26342,6 +26362,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=745076",
       "contentSha256": "d3f5d952c6b646046ef5bc5364a235a83b251c8fb537618b9f21f31b0492948e"
     },
+    "got-en-Stark_(wight)-728438.json": {
+      "locale": "en",
+      "title": "Stark (wight)",
+      "revision": 728438,
+      "revisionDate": "2026-02-05T08:44:09Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Stark_%28wight%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728438",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728438",
+      "contentSha256": "8c974b1504653779d90b40e59dab59af7e060e5f7b6533a0f665fbcd73a96ef3"
+    },
     "got-en-Stark_soldier_(The_Queen's_Justice)-721645.json": {
       "locale": "en",
       "title": "Stark soldier (The Queen's Justice)",
@@ -26632,6 +26662,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=732660",
       "contentSha256": "8ba5d30b1001d3e330807ea4f9e83041f206654329cd3bd15d1717d25b6b6b4b"
     },
+    "got-en-Teela-728483.json": {
+      "locale": "en",
+      "title": "Teela",
+      "revision": 728483,
+      "revisionDate": "2026-02-05T08:53:16Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Teela",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728483",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728483",
+      "contentSha256": "cb19c30fe8443aae1d35c642d3deda9eb1e7b4e92d5a0a426d059259f46b2ea6"
+    },
     "got-en-Temple_of_the_Graces-670341.json": {
       "locale": "en",
       "title": "Temple of the Graces",
@@ -26691,6 +26731,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=734072",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=734072",
       "contentSha256": "dd32f750470354f4cfecf3e1f6978bff00f4cb7a58dda9c651e3bc9d8dc797d9"
+    },
+    "got-en-The_Bells-749465.json": {
+      "locale": "en",
+      "title": "The Bells",
+      "revision": 749465,
+      "revisionDate": "2026-11-29T20:02:07Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Bells",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749465",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749465",
+      "contentSha256": "49917a34dfdac3dfdbc7e9f4869ff176a0074bf1a8c85f8645237e4adaecca7f"
     },
     "got-en-The_Bloody_Hand-731090.json": {
       "locale": "en",
@@ -26941,6 +26991,26 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740215",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740215",
       "contentSha256": "b5bd8a01ac7deadcbcec1fad781c60f00367a494e2fe52a6b131c0913ec6f723"
+    },
+    "got-en-The_Long_Night-717684.json": {
+      "locale": "en",
+      "title": "The Long Night",
+      "revision": 717684,
+      "revisionDate": "2026-01-02T05:14:48Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Long_Night",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717684",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717684",
+      "contentSha256": "8edc9cdf54f19c12c3b630e842bb99d6a2ad6270fb87a1597400a93c31b782c5"
+    },
+    "got-en-The_Long_Night/Appearances-716879.json": {
+      "locale": "en",
+      "title": "The Long Night/Appearances",
+      "revision": 716879,
+      "revisionDate": "2026-01-01T15:38:04Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Long_Night/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=716879",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=716879",
+      "contentSha256": "1608df3df219ccf6364066885e64ce09c14dce22ce16ff58c9ea05c87ed3f3ed"
     },
     "got-en-The_Mountain_and_the_Viper-741423.json": {
       "locale": "en",

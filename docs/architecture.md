@@ -883,6 +883,12 @@ has no chronicles. The heading's drawing, snow over Winterfell, is in
 `art/seasons.ts` and stays out of the archive until the season files a record
 (#2632).
 
+Its Long Night group (#2643), the battle of Winterfell (70), files no new
+character. Martha, the episode's only First, is first named in 72, so the road
+south and the fall (#2651) files her. Qhono dies in the battle with his name
+said in no episode, as far as the pages read show. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-long-night.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
