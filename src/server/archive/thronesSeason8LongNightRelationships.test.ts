@@ -96,7 +96,7 @@ const PINS: (RelationshipPin & {
     order: 344,
     words: {
       en: 'his loyalty to Daenerys would stand between them',
-      it: 'la sua fedeltà a Daenerys si sarebbe messa tra loro',
+      it: 'la fedeltà di Tyrion a Daenerys si sarebbe messa tra loro',
     },
     added: true,
   },

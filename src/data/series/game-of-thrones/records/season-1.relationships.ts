@@ -41351,7 +41351,7 @@ const longNight8 = {
     type: { en: 'Former husband', it: 'Ex marito' },
     summary: {
       en: 'Tyrion Lannister, once her husband. In the crypts, while the dead attacked Winterfell, Tyrion wondered whether they should have stayed married. Sansa answered that he was the best of her husbands, but that his loyalty to Daenerys would stand between them.',
-      it: 'Tyrion Lannister, un tempo suo marito. Nelle cripte, mentre i morti attaccavano Grande Inverno, Tyrion si è chiesto se non avrebbero fatto meglio a restare sposati. Sansa ha risposto che Tyrion era stato il migliore dei suoi mariti, ma che la sua fedeltà a Daenerys si sarebbe messa tra loro.',
+      it: 'Tyrion Lannister, un tempo suo marito. Nelle cripte, mentre i morti attaccavano Grande Inverno, Tyrion si è chiesto se non avrebbero fatto meglio a restare sposati. Sansa ha risposto che Tyrion era il migliore dei mariti che avesse avuto, ma che la fedeltà di Tyrion a Daenerys si sarebbe messa tra loro.',
     },
   },
   brTheon70: {
