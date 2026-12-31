@@ -7,14 +7,13 @@ import {
 import { circle } from '~/lib/svg/primitives'
 
 import { CHAPTER_ONE_DRAWINGS, KITE_CAP } from './chapter-one'
-import { zevilArt } from './zevil'
+import { POKKLE_HEAD, PONZU_HAT } from './zevil'
 
 /** Records filed in earlier arcs whose drawing changes in Chimera Ant phase 2 (#1021): their stages only. */
 export const CHIMERA_ANT_RETURNING_DRAWINGS = {} satisfies Drawings
 
-/** Each first drawing without its shadow, to be laid on the ground. */
+/** Kite’s first drawing without its shadow. */
 const KITE = CHAPTER_ONE_DRAWINGS.kite.slice(0, -1)
-const PONZU_HAT = zevilArt.ponzu.slice(0, -1)
 
 const GROUND: Stroke = { d: 'M4 150 H156', role: 'ambient', dashed: true }
 const GROUND_LOW: Stroke = { d: 'M4 176 H156', role: 'ambient', dashed: true }
@@ -87,6 +86,7 @@ export const chimeraAntReturningRedrawn: Redrawings = {
       episode: 79,
       chapter: 190,
       value: [
+        ...moved(POKKLE_HEAD, 'translate(1 5) scale(0.56)'),
         {
           d: 'M31.1 167.4 L52.3 146.2 M34.6 170.9 L55.8 149.7 M57.9 140.5 L79.1 119.3 M61.5 144.1 L82.7 122.9 M84.8 113.7 L104.6 93.9 M88.3 117.2 L108.1 97.4',
           role: 'ambient',

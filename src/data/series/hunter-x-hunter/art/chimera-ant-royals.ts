@@ -132,9 +132,17 @@ const QUEEN_BODY: Stroke[] = [
     d: 'M70 94 C64 88 60 76 58 64 C56 52 44 50 42 60 C40 72 48 88 58 100 C62 104 68 100 70 94 Z',
   },
   { d: 'M60 58 l5 -3 M62 70 l6 -4 M65 82 l5 -3', role: 'ambient' },
-  { d: 'M44 52 C36 50 30 42 34 35 C38 28 50 30 53 38 C55 45 51 51 44 52 Z' },
-  { d: 'M48 31 Q52 16 66 10 M39 31 l-3 -5', role: 'soft' },
-  { d: 'M58 72 L68 82 M65 85 l6 -5', role: 'soft' },
+  {
+    d: 'M44 54 L30 51 L18 37 L25 27 L48 24 L61 34 L56 50 Z M20 39 L11 48 L22 57 L20 47 L29 46 M36 48 L50 31 L57 37 L52 42',
+  },
+  {
+    d: 'M45 24 L56 14 L58 4 M55 15 L69 15 L75 8 M65 15 L72 22 M30 26 L23 17 L22 9 M26 21 L16 20',
+    role: 'soft',
+  },
+  {
+    d: 'M58 72 L68 82 M65 85 l6 -5 M42 63 L58 68 M44 77 L62 82 M24 34 l5 -3 M32 38 l6 -5 M35 30 l4 -2 M56 58 Q79 48 93 69 L88 71',
+    role: 'soft',
+  },
 ]
 const NEST_FLOOR: Stroke = { d: 'M6 158 H156', role: 'ambient' }
 
@@ -309,9 +317,19 @@ export const CHIMERA_ANT_ROYALS_DRAWINGS = {
   // wears, and his speed, both his from his first scene, named in episode
   // 79 / chapter 192. No Nen.
   'cheetu': [
-    ...CHEETU_SHORTS,
-    { d: 'M10 84 H36 M2 98 H28 M8 112 H20', role: 'ambient' },
-    shadow(80, 176, 50),
+    {
+      d: 'M41 43 L34 14 L58 21 Q83 11 100 22 L126 11 L119 42 Q120 74 140 92 L122 87 L126 96 L108 87 L101 94 L94 83 M40 36 Q34 60 19 96 L37 87 L32 98 L54 87 L60 94 L66 86',
+    },
+    {
+      d: 'M41 33 L40 23 L51 26 M111 29 L119 20 L117 36 M39 57 L52 37 L55 56 L69 34 L74 55 L80 38 L103 53 L99 36 L121 57 M51 58 L63 82 L81 91 L98 82 L111 58',
+    },
+    {
+      d: 'M63 61 L69 72 M57 62 L62 74 M95 72 L100 61 M103 72 L107 61 M49 25 L59 32 M72 23 L80 32 M108 57 L117 78',
+      role: 'soft',
+    },
+    ...moved(CHEETU_SHORTS, 'translate(0 53) scale(1 0.83)'),
+    { d: 'M10 118 H36 M2 133 H28 M8 151 H18', role: 'ambient' },
+    shadow(80, 187, 54),
   ],
   // Peggy's coat in 3/4 over the turtleneck, standing empty, his hands half
   // hidden in the sleeves like a penguin's flippers: the analyst named in
@@ -347,15 +365,24 @@ export const CHIMERA_ANT_ROYALS_DRAWINGS = {
   // A white flag on a stick planted in the ground, the cloth in tint with
   // its folds: the flag Colt carries to Morel and Knov to beg them to save
   // the Queen, the scene where Morel asks his name, chapter 214 / episode
-  // 91–92. No wings or face of his.
+  // 91–92. His wings fold behind his segmented chest.
   'colt': [
-    ...COLT_FLAG,
     {
-      d: 'M42 154 Q58 144 76 154 M36 154 l4 -3 l4 3 M80 154 l3 -2 l3 2',
+      d: 'M35 64 L29 45 Q24 24 52 26 Q75 30 84 15 Q90 3 98 11 Q103 20 94 21 Q87 22 91 15 M96 21 Q88 43 75 56 L72 66 L66 44 L58 51 L54 43 L46 51 L39 42 Z',
+    },
+    {
+      d: 'M35 63 L45 76 H65 L76 61 M47 76 L44 83 L29 77 L20 93 L37 103 L54 99 L70 103 L86 90 L77 78 L67 83 L64 75',
+    },
+    {
+      d: 'M27 81 Q4 44 14 35 Q21 52 36 62 M77 71 L95 53 Q98 74 84 91 M32 101 L38 142 L54 151 L75 142 L79 100 M55 101 V148 M35 115 L56 109 L77 115 M36 133 L55 124 L75 133',
+    },
+    {
+      d: 'M18 53 L26 72 M81 77 L89 67 M33 40 Q46 27 73 29 M42 123 L51 119 M63 118 L72 123',
       role: 'soft',
     },
-    { d: 'M4 154 H156', role: 'ambient' },
-    shadow(80, 166, 44),
+    ...moved(COLT_FLAG, 'translate(55 22) scale(0.69 0.88)'),
+    { d: 'M11 157 H154', role: 'ambient' },
+    shadow(80, 172, 54),
   ],
   // The King's helmet-like shell above the curved tail (92 / ch. 215).
   'meruem': [...MERUEM_SHELL, ...MERUEM_TAIL, shadow(80, 191, 62)],
@@ -375,12 +402,17 @@ export const chimeraAntRoyalsRedrawn: Redrawings = {
           QUEEN_ABDOMEN,
           'translate(110 158) scale(1 0.74) translate(-110 -158)',
         ),
-        ...moved(QUEEN_BODY, 'translate(12 50) rotate(-62 70 94)'),
+        ...moved(
+          QUEEN_BODY,
+          'translate(29 126) rotate(-65) scale(0.72) translate(-44 -41)',
+        ),
         {
           d: 'M64 140 l6 -12 l4 10 l6 -14 l5 13 l6 -11 l4 10 l5 -8',
           role: 'soft',
         },
-        { d: 'M44 153 L30 157 L16 152 M58 151 L68 157' },
+        {
+          d: 'M45 131 L37 147 L10 153 M64 136 L54 154 L32 157 M60 144 L75 156 L88 157',
+        },
         NEST_FLOOR,
         shadow(88, 170, 70),
       ],

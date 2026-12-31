@@ -257,27 +257,46 @@ export const KAKIN_PHASE_5_DRAWINGS = {
   // her first scenes, chapter 350. No face, and nothing on who the baby is;
   // the wrap is a convention.
   'oito-hui-guo-rou': [
+    // Oito’s waves pulled back behind her ears above the kimono.
     {
-      d: 'M66 28 C48 32 34 40 30 54 L24 128 Q24 136 32 136 H46 M94 28 C110 32 122 42 126 56 L130 124 Q130 130 124 130 H114',
-    },
-    { d: 'M66 28 Q80 34 94 28 M66 28 L86 72 M94 28 L78 76', role: 'soft' },
-    {
-      d: 'M42 96 C40 82 56 74 78 76 H100 C116 76 126 86 122 100 C118 112 106 116 88 116 H64 C52 116 44 108 42 96 Z',
-      role: 'accent',
+      d: 'M46 61 C30 33 47 7 78 13 C122 1 124 43 114 61 Q105 41 80 28 Q68 44 46 61 Z',
     },
     {
-      d: 'M102 78 C114 82 118 94 112 106 C108 112 102 114 96 114 M52 90 Q72 84 94 94 M54 106 Q72 100 92 108',
+      d: 'M45 52 Q24 69 36 83 Q39 90 23 105 Q43 109 54 88 L65 82 M115 52 Q137 71 125 82 Q119 91 136 104 Q119 108 105 88 L95 80',
+    },
+    {
+      d: 'M51 54 Q39 47 44 63 L54 67 L73 80 H88 L105 67 L114 64 Q121 50 110 53',
+    },
+    {
+      d: 'M48 42 Q56 22 75 20 M86 18 Q106 18 111 42 M43 74 Q48 82 40 95 M114 73 Q110 84 120 96 M64 33 L56 45',
       role: 'soft',
     },
-    {
-      d: 'M46 116 V124 Q80 130 114 122 V114 M46 124 V138 Q80 144 114 136 V122',
-      role: 'soft',
-    },
-    { d: 'M48 138 L50 198 M112 136 L110 198 M90 141 L86 198' },
-    {
-      d: 'M118 70 l8 -6 M122 90 l6 -5 M124 108 l6 -5 M98 156 l8 -6 M98 172 l8 -6 M98 188 l8 -6',
-      role: 'ambient',
-    },
+    ...moved(
+      [
+        {
+          d: 'M66 28 C48 32 34 40 30 54 L24 128 Q24 136 32 136 H46 M94 28 C110 32 122 42 126 56 L130 124 Q130 130 124 130 H114',
+        },
+        { d: 'M66 28 Q80 34 94 28 M66 28 L86 72 M94 28 L78 76', role: 'soft' },
+        {
+          d: 'M42 96 C40 82 56 74 78 76 H100 C116 76 126 86 122 100 C118 112 106 116 88 116 H64 C52 116 44 108 42 96 Z',
+          role: 'accent',
+        },
+        {
+          d: 'M102 78 C114 82 118 94 112 106 C108 112 102 114 96 114 M52 90 Q72 84 94 94 M54 106 Q72 100 92 108',
+          role: 'soft',
+        },
+        {
+          d: 'M46 116 V124 Q80 130 114 122 V114 M46 124 V138 Q80 144 114 136 V122',
+          role: 'soft',
+        },
+        { d: 'M48 138 L50 198 M112 136 L110 198 M90 141 L86 198' },
+        {
+          d: 'M118 70 l8 -6 M122 90 l6 -5 M124 108 l6 -5 M98 156 l8 -6 M98 172 l8 -6 M98 188 l8 -6',
+          role: 'ambient',
+        },
+      ],
+      'translate(15 56) scale(0.82 0.67)',
+    ),
   ],
 
   // Makaha as the flashback shows her, a dark silhouette from behind,
@@ -698,7 +717,10 @@ export const kakinPhase5Redrawn: Redrawings = {
       ...KAKIN,
       chapter: 367,
       value: [
-        ...moved(KAKIN_PHASE_5_DRAWINGS['oito-hui-guo-rou'], BESIDE_THE_BEAST),
+        ...moved(
+          KAKIN_PHASE_5_DRAWINGS['oito-hui-guo-rou'],
+          'translate(46 112) scale(0.43)',
+        ),
         {
           d: `${ellipse(80, 70, 14, 24)} ${ellipse(80, 40, 10, 7)} M74 36 C66 24 54 18 42 18 M86 36 C94 24 106 18 118 18`,
         },

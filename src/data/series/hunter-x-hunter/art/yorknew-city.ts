@@ -933,13 +933,27 @@ export const YORKNEW_CITY_DRAWINGS = {
   'feitan': [...FEITAN_BANDANA, shadow(80, 160, 54)],
   // Franklin's hand from the side, pointing ahead with its fingers spread,
   // the tips separated at the last joint and hanging below on small chains
-  // in tint, bullets of aura streaking on from the cut ends, and one of his
-  // golden earrings beside it: the Double Machine Gun he massacres the
+  // in tint, bullets of aura streaking on from the cut ends, and his long
+  // earlobes and hoops above it: the Double Machine Gun he massacres the
   // auction hall with, episode 43 / chapter 73, the night before he is
   // named. No face.
   'franklin': [
-    ...moved(MACHINE_GUN_HAND, 'translate(70 112) scale(1.05)'),
-    { d: `${circle(32, 50, 11)} ${circle(32, 50, 7)}`, role: 'soft' },
+    {
+      d: 'M45 54 L38 35 L41 18 L57 21 L61 10 L75 16 L90 10 L96 17 L117 13 L119 39 L112 59 L106 34 L89 29 L83 36 L56 29 Z',
+    },
+    {
+      d: 'M44 47 L48 73 L64 88 L100 87 L110 68 L112 48 M45 56 Q24 40 34 66 L28 100 Q33 109 40 100 L46 69 M112 52 Q132 38 124 69 L130 100 Q125 109 119 100 L111 68',
+    },
+    {
+      d: 'M57 39 L102 45 M63 35 L62 42 M74 38 L73 44 M87 39 L85 47 M97 42 L96 49 M48 66 L62 62 L67 68 M99 62 L108 69',
+    },
+    {
+      d: 'M44 85 L16 94 L10 117 M108 82 L138 91 L148 110 M48 86 L63 103 H99 L110 86 M58 26 L61 19 M69 25 L73 19 M98 26 L103 21',
+      role: 'soft',
+    },
+    { d: `${circle(34, 108, 8)} ${circle(125, 108, 8)}` },
+    ...moved(MACHINE_GUN_HAND, 'translate(70 151) scale(0.76)'),
+    shadow(80, 192, 50),
   ],
   // Nobunaga's sheathed sword lying across the frame in 3/4, the round
   // guard seen at an angle and the grip's wrapping in tint, the underside
@@ -1145,22 +1159,41 @@ export const YORKNEW_CITY_DRAWINGS = {
   // copies of the auction items, a porcelain vase among them, episode 53 /
   // chapter 100. The vase is Gallery Fake's own.
   'kortopi': [
-    ...KORTOPI_VASE,
-    ...moved(
-      KORTOPI_VASE.map((stroke) => ({ ...stroke, role: 'accent' as const })),
-      'translate(64 0)',
-    ),
-    VASE_DEPTH,
-    { ...VASE_DEPTH, transform: 'translate(64 0)' },
+    // Kortopi’s tangled curtain of hair above the two identical vases.
     {
-      d: 'M30 100 C42 106 54 106 66 100 M94 100 C106 106 118 106 130 100',
+      d: 'M22 133 Q38 110 30 81 C15 1 98 0 116 29 Q133 45 131 86 Q124 114 143 135 L124 129 L125 138 L110 106 L103 116 L101 97 L90 110 L84 85 L73 104 L67 96 L54 115 L55 89 L40 127 L35 116 Z',
+    },
+    {
+      d: 'M78 15 C40 23 62 75 39 100 M91 18 Q59 37 77 85 M103 24 C116 45 89 68 100 89 M114 41 Q128 63 116 96',
+    },
+    {
+      d: 'M43 40 Q33 63 41 83 M59 37 Q56 73 59 90 M87 41 Q80 56 88 78 M118 95 L127 121',
       role: 'soft',
     },
-    {
-      d: 'M56 86 l6 -4 M60 104 l6 -4 M60 120 l7 -5 M59 136 l6 -4 M120 86 l6 -4 M124 104 l6 -4 M124 120 l7 -5 M123 136 l6 -4',
-      role: 'ambient',
-    },
-    shadow(80, 160, 66),
+    ...moved(
+      [
+        ...KORTOPI_VASE,
+        ...moved(
+          KORTOPI_VASE.map((stroke) => ({
+            ...stroke,
+            role: 'accent' as const,
+          })),
+          'translate(64 0)',
+        ),
+        VASE_DEPTH,
+        { ...VASE_DEPTH, transform: 'translate(64 0)' },
+        {
+          d: 'M30 100 C42 106 54 106 66 100 M94 100 C106 106 118 106 130 100',
+          role: 'soft',
+        },
+        {
+          d: 'M56 86 l6 -4 M60 104 l6 -4 M60 120 l7 -5 M59 136 l6 -4 M120 86 l6 -4 M124 104 l6 -4 M124 120 l7 -5 M123 136 l6 -4',
+          role: 'ambient',
+        },
+      ],
+      'translate(27 80) scale(0.66)',
+    ),
+    shadow(80, 186, 58),
   ],
   // A roll of bandage lying on its side in 3/4, its turns drawn round the
   // core on the near face, the loose end in tint unwinding down onto the
@@ -1168,22 +1201,38 @@ export const YORKNEW_CITY_DRAWINGS = {
   // Bonolenov, covered in bandages, named when the Troupe splits into
   // groups, episode 55 / chapter 108.
   'bonolenov': [
-    { d: ellipse(56, 104, 22, 30) },
-    { d: ellipse(56, 104, 15.5, 21), role: 'soft' },
-    { d: ellipse(56, 104, 7, 10) },
+    // Bonolenov’s layered wrappings continue down his neck and shoulders.
     {
-      d: 'M56 74 L96 66 C106 66 116 80 116 96 C116 112 106 126 96 126 L56 134',
+      d: 'M42 52 Q42 12 77 13 Q118 11 117 54 L110 77 L98 92 L99 101 Q124 104 138 123 L143 151 M42 52 L49 77 L64 92 L63 101 Q30 104 21 128 L17 151',
     },
     {
-      d: 'M98 125 C106 136 106 148 98 156 C94 162 108 166 142 160 L144 168 C104 176 82 168 90 152 C96 144 96 134 92 127',
-      role: 'accent',
+      d: 'M43 42 Q81 52 115 39 M45 33 Q84 34 111 27 M44 58 L114 47 M46 65 Q76 73 114 61 M52 80 L108 71 M64 92 L99 83 M64 94 L99 101',
     },
     {
-      d: 'M68 129 l6 -5 M80 127 l6 -5 M92 124 l6 -5 M106 116 l6 -5',
-      role: 'ambient',
+      d: 'M49 29 L96 17 M63 15 L106 29 M53 48 L80 52 M65 78 L94 84 M70 103 L34 120 M99 101 L130 120 M112 116 L137 130 M22 136 L42 125',
+      role: 'soft',
     },
-    ...BONOLENOV_GLOVE,
-    shadow(82, 180, 66),
+    ...moved(
+      [
+        { d: ellipse(56, 104, 22, 30) },
+        { d: ellipse(56, 104, 15.5, 21), role: 'soft' },
+        { d: ellipse(56, 104, 7, 10) },
+        {
+          d: 'M56 74 L96 66 C106 66 116 80 116 96 C116 112 106 126 96 126 L56 134',
+        },
+        {
+          d: 'M98 125 C106 136 106 148 98 156 C94 162 108 166 142 160 L144 168 C104 176 82 168 90 152 C96 144 96 134 92 127',
+          role: 'accent',
+        },
+        {
+          d: 'M68 129 l6 -5 M80 127 l6 -5 M92 124 l6 -5 M106 116 l6 -5',
+          role: 'ambient',
+        },
+        ...BONOLENOV_GLOVE,
+      ],
+      'translate(23 61) scale(0.68)',
+    ),
+    shadow(82, 188, 66),
   ],
   // Eliza's dark kimono in 3/4, its near sleeve hanging long and the far
   // one swinging back, the collar crossed wearer's left over right, the

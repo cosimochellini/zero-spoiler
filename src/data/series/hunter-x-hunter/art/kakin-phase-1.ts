@@ -326,13 +326,30 @@ const HALKENBURG_PISTOL: Stroke[] = [
 
 /** Woble's cradle, its canopy over the head end hatched. */
 const WOBLE_CRADLE: Stroke[] = [
+  { d: 'M28 96 V89 H133 V96 H126 M39 119 Q74 138 118 123 M33 97 H28' },
+  {
+    d: 'M42 96 Q46 35 93 27 M53 95 Q54 55 79 42 M70 53 Q92 42 116 51 M34 90 L28 96',
+    role: 'soft',
+  },
+
   { d: 'M34 96 H126 C126 128 112 140 80 140 C48 140 34 128 34 96 Z' },
-  { d: 'M34 96 C34 62 60 50 84 52 C70 60 66 78 68 96' },
-  { d: 'M42 66 l10 -8 M38 80 l16 -12 M40 94 l18 -14', role: 'ambient' },
+  { d: 'M34 96 C29 42 61 21 93 27 Q64 50 68 96 M93 27 Q119 31 122 66' },
+  {
+    d: 'M45 51 l10 -8 M40 64 l18 -14 M40 76 l18 -14 M42 89 l15 -13',
+    role: 'ambient',
+  },
 ]
 
 /** The blanket in Woble's cradle, in tint. */
 const WOBLE_BLANKET: Stroke[] = [
+  {
+    d: 'M69 89 L71 78 Q69 64 86 65 Q100 58 110 77 L122 89 M73 80 Q83 73 92 84 L97 89',
+  },
+  {
+    d: 'M73 77 L80 72 L84 78 L90 70 L94 77 L100 74 M90 82 Q98 77 110 80',
+    role: 'soft',
+  },
+
   {
     d: 'M70 104 C86 98 106 100 120 106 C112 116 90 118 70 112 Z',
     role: 'accent',
@@ -378,31 +395,64 @@ const KACHO_HEADPHONES: Stroke[] = [
   { d: 'M130 120 l5 -3 M132 132 l5 -3 M130 144 l5 -3', role: 'ambient' },
 ]
 
+// Kacho’s shoulder-length curls around her earcups, chapter 372.
+const KACHO: Stroke[] = [
+  ...moved(KACHO_HEADPHONES, 'translate(0 -56)'),
+  {
+    d: 'M43 57 C47 32 65 29 79 38 Q108 24 118 58 L104 54 L109 72 Q87 59 83 45 L76 63 L67 49 Q62 70 51 77 L53 52 Z',
+  },
+  {
+    d: 'M23 77 C6 103 29 103 16 127 Q7 142 30 157 L31 142 L44 165 L49 147 Q67 154 61 125 L55 105 M134 70 C152 101 127 110 144 128 Q154 142 130 158 L128 146 L115 166 L111 146 Q99 160 99 129 L106 106',
+  },
+  {
+    d: 'M48 85 Q60 111 79 112 Q98 111 113 86 M68 110 L66 129 L80 143 L94 129 L91 109',
+  },
+  {
+    d: 'M34 97 C19 119 42 122 34 134 M46 94 Q34 112 50 129 M126 94 Q113 103 127 132 M113 103 Q106 116 111 128 M66 130 L56 139 L73 164 H86 L103 141 L94 129',
+    role: 'soft',
+  },
+]
+
 /**
  * Fugetsu's glass harp in 3/4 on its table: three wine glasses, their rims
  * true ellipses and the water in each at its own height, the rim she plays
  * in tint with open lines where it rings, the table's top seen from above.
  */
 const FUGETSU_HARP: Stroke[] = [
+  // Fugetsu’s chin-length bob above the glass harp.
   {
-    d: 'M6 156 L28 134 H154 L134 156 Z M6 156 V162 H134 V156 M134 162 L154 140 V134',
+    d: 'M33 87 Q26 16 65 16 Q114 0 124 46 L128 89 L103 81 L110 68 L104 42 L91 55 L86 35 L69 59 L72 37 L53 56 L56 76 L60 83 Z',
   },
+  { d: 'M54 68 L70 83 H89 L107 67 M57 83 L30 99 M104 82 L131 100' },
   {
-    d: 'M18 98 C18 124 42 124 42 98 M30 120 V146 M68 92 C68 120 94 120 94 92 M81 116 V142 M114 96 C114 122 138 122 138 96 M126 118 V140',
-  },
-  {
-    d: `${ellipse(30, 98, 12, 3.5)} ${ellipse(126, 96, 12, 3.5)} ${ellipse(30, 147, 8, 2.5)} ${ellipse(81, 143, 8, 2.5)} ${ellipse(126, 141, 8, 2.5)}`,
-  },
-  { d: ellipse(81, 92, 13, 4), role: 'accent' },
-  {
-    d: 'M20 108 Q30 112 40 108 M70 100 Q81 104 92 100 M116 112 Q126 116 136 112',
+    d: 'M44 74 Q34 33 63 25 M84 22 Q118 22 117 74 M54 37 L49 45 M90 28 L99 34',
     role: 'soft',
   },
-  {
-    d: 'M64 84 q-4 -6 0 -12 M98 84 q4 -6 0 -12 M58 88 q-6 -10 0 -20',
-    role: 'ambient',
-  },
-  { d: 'M140 142 l6 -4 M132 150 l6 -4', role: 'ambient' },
+  ...moved(
+    [
+      {
+        d: 'M6 156 L28 134 H154 L134 156 Z M6 156 V162 H134 V156 M134 162 L154 140 V134',
+      },
+      {
+        d: 'M18 98 C18 124 42 124 42 98 M30 120 V146 M68 92 C68 120 94 120 94 92 M81 116 V142 M114 96 C114 122 138 122 138 96 M126 118 V140',
+      },
+      {
+        d: `${ellipse(30, 98, 12, 3.5)} ${ellipse(126, 96, 12, 3.5)} ${ellipse(30, 147, 8, 2.5)} ${ellipse(81, 143, 8, 2.5)} ${ellipse(126, 141, 8, 2.5)}`,
+      },
+      { d: ellipse(81, 92, 13, 4), role: 'accent' },
+      {
+        d: 'M20 108 Q30 112 40 108 M70 100 Q81 104 92 100 M116 112 Q126 116 136 112',
+        role: 'soft',
+      },
+      {
+        d: 'M64 84 q-4 -6 0 -12 M98 84 q4 -6 0 -12 M58 88 q-6 -10 0 -20',
+        role: 'ambient',
+      },
+      { d: 'M140 142 l6 -4 M132 150 l6 -4', role: 'ambient' },
+    ],
+    'translate(8 41) scale(0.9)',
+  ),
+  shadow(80, 195, 63),
 ]
 
 /**
@@ -649,7 +699,7 @@ export const KAKIN_PHASE_1_DRAWINGS = {
 
   // Kacho's headphones: she reads a book with music in her ears while her
   // mother is questioned, chapter 372. No cable.
-  'kacho-hui-guo-rou': [...KACHO_HEADPHONES, shadow(80, 162, 52)],
+  'kacho-hui-guo-rou': [...KACHO, shadow(80, 186, 60)],
 
   // Fugetsu's glass harp: kept apart from her sister, she practises it for
   // the twins' performance at the banquet, chapter 381.
@@ -665,7 +715,7 @@ export const KAKIN_PHASE_1_DRAWINGS = {
 
   // Woble's cradle, the canopy over its head end hatched and its blanket in
   // tint, on two rockers: Kurapika senses aura rising from it in chapter
-  // 358. No baby is drawn.
+  // 358. Just a tuft of hair shows above the wrap.
   'woble-hui-guo-rou': [...WOBLE_CRADLE, ...WOBLE_BLANKET, ...WOBLE_ROCKERS],
 
   // Izunavi's light jacket over his undershirt, as he is seen before the
@@ -1174,7 +1224,7 @@ export const kakinPhase1Redrawn: Redrawings = {
   ],
   'kacho-hui-guo-rou': [
     // Her headphones, which stand for her, lying in the lifeboat as it
-    // drifts out to sea, and the same headphones above it in the muted ink, a
+    // drifts out to sea, and her portrait above it in the muted ink, a
     // likeness: she dies in the escape, and her Guardian Spirit Beast takes
     // her form to stay by Fugetsu, chapter 383, the chapter both are shown.
     {
@@ -1186,11 +1236,8 @@ export const kakinPhase1Redrawn: Redrawings = {
           'translate(80 144) scale(0.4) translate(-80 -142)',
         ),
         ...moved(
-          KACHO_HEADPHONES.map((stroke) => ({
-            ...stroke,
-            role: 'ambient' as const,
-          })),
-          'translate(80 92) scale(0.7) translate(-80 -142)',
+          KACHO.map((stroke) => ({ ...stroke, role: 'ambient' as const })),
+          'translate(80 66) scale(0.64) translate(-80 -90)',
         ),
         { d: 'M22 138 H138 L124 156 H36 Z' },
         { d: 'M28 144 H132', role: 'soft' },
@@ -1207,7 +1254,10 @@ export const kakinPhase1Redrawn: Redrawings = {
     {
       ...KAKIN,
       chapter: 374,
-      value: [...moved(FUGETSU_HARP, BESIDE_THE_BEAST), ...FUGETSU_DOOR],
+      value: [
+        ...moved(FUGETSU_HARP, 'translate(46 110) scale(0.43)'),
+        ...FUGETSU_DOOR,
+      ],
     },
   ],
 }
