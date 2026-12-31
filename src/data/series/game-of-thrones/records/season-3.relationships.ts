@@ -6950,7 +6950,7 @@ const aftermath8 = {
     type: { en: 'Queen he served', it: 'Regina che serviva' },
     summary: {
       en: 'The queen he served. After the sack of King’s Landing, Grey Worm executed the Lannister prisoners on her orders, and Daenerys named him commander of all her forces and Master of War. When Jon killed her, Grey Worm demanded justice for her at the Dragonpit.',
-      it: 'La regina che serviva. Dopo la presa di Approdo del Re, Verme Grigio ha giustiziato i prigionieri Lannister per ordine di Daenerys, e Daenerys lo ha nominato comandante di tutte le sue forze e maestro della guerra. Quando Jon ha ucciso Daenerys, alla Fossa del Drago Verme Grigio ha chiesto giustizia per lei.',
+      it: 'La regina che serviva. Dopo il sacco di Approdo del Re, Verme Grigio ha giustiziato i prigionieri Lannister per ordine di Daenerys, e Daenerys lo ha nominato comandante di tutte le sue forze e maestro della guerra. Quando Jon ha ucciso Daenerys, alla Fossa del Drago Verme Grigio ha chiesto giustizia per lei.',
     },
   },
   // "Queen of the ashes": Jon tries to stop the executions; "The Great
@@ -6964,8 +6964,8 @@ const aftermath8 = {
       it: 'Uomo che ha ucciso la sua regina',
     },
     summary: {
-      en: 'Jon Snow. Jon tried to stop Grey Worm from executing the Lannister prisoners, and the Unsullied turned their spears on Jon. After Jon killed Daenerys, the Unsullied held him prisoner, and Grey Worm insisted that Jon could not go free. King Bran sent Jon to the Night’s Watch instead, and their eyes met at the harbour as Grey Worm sailed for Naath.',
-      it: 'Jon Snow. Jon ha cercato di impedire a Verme Grigio di giustiziare i prigionieri Lannister, e gli Immacolati hanno puntato le lance contro Jon. Dopo che Jon ha ucciso Daenerys, gli Immacolati lo hanno tenuto prigioniero, e Verme Grigio ha insistito che Jon non poteva essere lasciato libero. Re Bran ha invece mandato Jon ai Guardiani della notte, e al porto, mentre Verme Grigio salpava per Naath, i loro sguardi si sono incrociati.',
+      en: 'Jon Snow. Jon tried to stop Grey Worm from executing the Lannister prisoners, and the Unsullied turned their spears on Jon. After Jon killed Daenerys, the Unsullied held him prisoner, and Grey Worm insisted that Jon could not go free. King Bran sent Jon to the Night’s Watch instead. At the harbour Jon’s and Grey Worm’s eyes met, before Grey Worm sailed for Naath.',
+      it: 'Jon Snow. Jon ha cercato di impedire a Verme Grigio di giustiziare i prigionieri Lannister, e gli Immacolati hanno puntato le lance contro Jon. Dopo che Jon ha ucciso Daenerys, gli Immacolati lo hanno tenuto prigioniero, e Verme Grigio ha insistito sul fatto che Jon non poteva essere lasciato libero. Re Bran ha invece mandato Jon ai Guardiani della notte. Al porto gli sguardi di Jon e di Verme Grigio si sono incrociati, prima che Verme Grigio salpasse per Naath.',
     },
   },
   // "Queen of the ashes": the Unsullied lead Tyrion away; "The Great
@@ -6998,7 +6998,7 @@ const aftermath8 = {
   // `beyond7.toJon68` from 73.
   toJon73: {
     character: 'jon-snow',
-    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    type: { en: 'Friend', it: 'Amico' },
     summary: {
       en: 'Jon Snow, who once led the Night’s Watch. Sent back to the Watch, Jon reached Castle Black, where Tormund was on the walls. Jon and Tormund led the free folk out through the gate and north, beyond the Wall.',
       it: 'Jon Snow, un tempo lord comandante dei Guardiani della notte. Rimandato ai Guardiani, Jon è arrivato a Castello Nero, dove Tormund era sulle mura. Jon e Tormund hanno guidato insieme il popolo libero fuori dal cancello e a nord, oltre la Barriera.',

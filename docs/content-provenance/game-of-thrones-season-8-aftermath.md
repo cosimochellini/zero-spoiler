@@ -116,7 +116,7 @@ on top. The pins are in `thronesSeason8AftermathReturningRelationships.test.ts`.
 | Tyrion    | 73 (#2634) | Daenerys (Queen he served), Jon (Friend), Jaime (Brother), Bran (King he serves as Hand), Ebrose (Archmaester whose history leaves him out) | Cersei, Varys              |
 | Grey Worm | 73 (#2634) | Daenerys (Queen he served), Jon (Man who killed his queen), Tyrion (Former Hand of the Queen), Missandei (Late beloved)                     | Euron                      |
 | Drogon    | 72         | Daenerys (Mother), Jon (Man he spared)                                                                                                      | none                       |
-| Sansa     | 73 (#2634) | Bran (Brother and king), Jon (Cousin), Arya (Sister)                                                                                        | Brienne                    |
+| Sansa     | 73 (#2634) | Bran (Brother, King of the Six Kingdoms), Jon (Cousin), Arya (Sister)                                                                       | Brienne                    |
 | Arya      | 72         | Jon (Cousin), Sansa (Sister)                                                                                                                | none                       |
 | Bran      | 70         | Tyrion (Hand), Sansa (Sister), Jon (Cousin)                                                                                                 | Theon, Sam                 |
 | Brienne   | 73 (#2634) | Jaime (Late lover), Bran (King she guards), Podrick (Knight of the Kingsguard)                                                              | Arya                       |
@@ -124,7 +124,7 @@ on top. The pins are in `thronesSeason8AftermathReturningRelationships.test.ts`.
 | Bronn     | 73 (#2634) | Tyrion (Old friend)                                                                                                                         | none                       |
 | Davos     | 73 (#2634) | Jon (Former King in the North), Tyrion (Hand of the King)                                                                                   | none                       |
 | Samwell   | 70         | Ebrose (Archmaester he worked under), Bran (King he serves)                                                                                 | Edd, Randyll               |
-| Tormund   | 73 (#2634) | Jon (Former King in the North)                                                                                                              | none                       |
+| Tormund   | 73 (#2634) | Jon (Friend)                                                                                                                                | none                       |
 | Yara      | 73 (#2634) | Daenerys (Late ally)                                                                                                                        | none                       |
 | Edmure    | 60         | Sansa (Niece)                                                                                                                               | Walder Frey                |
 | Ghost     | 52         | Jon (Master)                                                                                                                                | none                       |

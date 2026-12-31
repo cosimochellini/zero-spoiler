@@ -195,7 +195,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     person: 'ebrose',
     type: {
       en: 'Archmaester whose history leaves him out',
-      it: 'Arcimaestro che lo ha escluso dalla sua storia',
+      it: 'Arcimaestro il cui libro non lo nomina',
     },
     unit: 'episode',
     at: 73,
@@ -208,7 +208,10 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'sansa-stark',
     person: 'bran-stark',
-    type: { en: 'Brother and king', it: 'Fratello e re' },
+    type: {
+      en: 'Brother, King of the Six Kingdoms',
+      it: 'Fratello, re dei Sei Regni',
+    },
     unit: 'episode',
     at: 73,
     order: 344,
@@ -468,8 +471,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 73,
     order: 344,
     words: {
-      en: 'asked Tyrion for funds to rebuild the fleet',
-      it: 'i fondi per ricostruire la flotta',
+      en: 'charged Davos, the master of ships, with rebuilding the fleet',
+      it: 'la ricostruzione della flotta, e Davos ha chiesto i fondi',
     },
   },
   {
@@ -507,8 +510,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 73,
     order: 344,
     words: {
-      en: 'their eyes met at the harbour as Grey Worm sailed for Naath',
-      it: 'mentre Verme Grigio salpava per Naath',
+      en: 'before Grey Worm sailed for Naath',
+      it: 'prima che Verme Grigio salpasse per Naath',
     },
   },
   {
@@ -541,7 +544,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'tormund',
     person: 'jon-snow',
-    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    type: { en: 'Friend', it: 'Amico' },
     unit: 'episode',
     at: 73,
     order: 344,

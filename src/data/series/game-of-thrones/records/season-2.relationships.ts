@@ -13473,8 +13473,8 @@ const aftermath8 = {
       it: 'Cavaliere della Guardia reale',
     },
     summary: {
-      en: 'Podrick, once her squire, who came with her to King’s Landing for the meeting at the Dragonpit. Now he is a knight of King Bran’s Kingsguard, which Brienne commands, and he left the small council with the king.',
-      it: 'Podrick, un tempo suo scudiero, venuto con lei ad Approdo del Re per l’incontro alla Fossa del Drago. Ora Podrick è cavaliere della Guardia reale di re Bran, al comando di Brienne, ed è uscito dal concilio ristretto insieme al re.',
+      en: 'Podrick, once her squire, who came with her to King’s Landing for the talks with Cersei at the Dragonpit. Now he is a knight of King Bran’s Kingsguard, which Brienne commands, and he left the small council with the king.',
+      it: 'Podrick, un tempo suo scudiero, venuto con lei ad Approdo del Re per l’incontro con Cersei alla Fossa del Drago. Ora Podrick è cavaliere della Guardia reale di re Bran, al comando di Brienne, ed è uscito dal concilio ristretto insieme al re.',
     },
   },
   // "Queen of the ashes": Davos walks the ashes with Jon and defuses Jon's
@@ -13489,14 +13489,14 @@ const aftermath8 = {
     },
   },
   // "Queen of the ashes": Davos walks the ashes with Tyrion and Jon; "A dream
-  // of spring": on the small council Davos asks Tyrion for funds for the
-  // fleet. Replaces `dragonstone7.daTyrion73`.
+  // of spring": on the small council Tyrion gives Davos the rebuilding of the
+  // fleet, and Davos asks for the funds. Replaces `dragonstone7.daTyrion73`.
   daTyrion73: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
     summary: {
-      en: 'Tyrion, King Bran’s Hand. Davos walked through the ash of King’s Landing with Tyrion and Jon. On King Bran’s small council, where Davos is master of ships, Davos asked Tyrion for funds to rebuild the fleet.',
-      it: 'Tyrion, Primo Cavaliere di re Bran. Davos ha attraversato le ceneri di Approdo del Re con Tyrion e Jon. Nel concilio ristretto di re Bran, dove Davos è maestro delle navi, Davos ha chiesto a Tyrion i fondi per ricostruire la flotta.',
+      en: 'Tyrion, King Bran’s Hand. Davos walked through the ash of King’s Landing with Tyrion and Jon. On King Bran’s small council Tyrion charged Davos, the master of ships, with rebuilding the fleet, and Davos asked for the funds.',
+      it: 'Tyrion, Primo Cavaliere di re Bran. Davos ha attraversato le ceneri di Approdo del Re con Tyrion e Jon. Nel concilio ristretto di re Bran Tyrion ha affidato a Davos, maestro delle navi, la ricostruzione della flotta, e Davos ha chiesto i fondi.',
     },
   },
   // "The Great Council": Yara, sworn to Daenerys, sides with Grey Worm and

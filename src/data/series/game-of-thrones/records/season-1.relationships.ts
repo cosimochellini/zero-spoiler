@@ -42348,7 +42348,7 @@ const aftermath8 = {
     },
     summary: {
       en: 'Grey Worm, who led the Unsullied for her. After the sack of King’s Landing he executed the Lannister prisoners on her orders, and before the army Daenerys named him commander of all her forces and Master of War.',
-      it: 'Verme Grigio, che guidava gli Immacolati per lei. Dopo la presa di Approdo del Re Verme Grigio ha giustiziato i prigionieri Lannister per ordine di Daenerys, e davanti all’esercito Daenerys lo ha nominato comandante di tutte le sue forze e maestro della guerra.',
+      it: 'Verme Grigio, che guidava gli Immacolati per lei. Dopo il sacco di Approdo del Re, Verme Grigio ha giustiziato i prigionieri Lannister per ordine di Daenerys, e davanti all’esercito Daenerys lo ha nominato comandante di tutte le sue forze e maestro della guerra.',
     },
   },
   // "Queen of the ashes": Drogon lands with Daenerys at the gates; after her
@@ -42359,7 +42359,7 @@ const aftermath8 = {
     type: { en: 'Dragon', it: 'Drago' },
     summary: {
       en: 'Drogon, the last of her three dragons. Riding him, Daenerys burned King’s Landing, and he brought her to the city gates to address her army. When Jon killed her, Drogon melted the Iron Throne with his fire and flew away with her body.',
-      it: 'Drogon, l’ultimo dei suoi tre draghi. In groppa a Drogon Daenerys ha bruciato Approdo del Re, e Drogon l’ha portata alle porte della città per parlare all’esercito. Quando Jon ha ucciso Daenerys, Drogon ha fuso il Trono di Spade con il suo fuoco ed è volato via con il corpo di lei.',
+      it: 'Drogon, l’ultimo dei suoi tre draghi. In groppa a Drogon Daenerys ha bruciato Approdo del Re, e Drogon l’ha portata alle porte della città, dove Daenerys ha parlato all’esercito. Quando Jon ha ucciso Daenerys, Drogon ha fuso il Trono di Spade con il suo fuoco ed è volato via con il corpo di lei.',
     },
   },
   // "Queen of the ashes": Tyrion urges Jon to stop Daenerys; in the throne
@@ -42465,7 +42465,7 @@ const aftermath8 = {
     character: 'ebrose',
     type: {
       en: 'Archmaester whose history leaves him out',
-      it: 'Arcimaestro che lo ha escluso dalla sua storia',
+      it: 'Arcimaestro il cui libro non lo nomina',
     },
     summary: {
       en: 'An archmaester of the Citadel. At the small council, Samwell Tarly showed Tyrion Ebrose’s history of the wars that followed King Robert’s death. Tyrion asked how the book told of him, and Samwell said that Tyrion was not in it.',
@@ -42477,7 +42477,10 @@ const aftermath8 = {
   // Winterfell.
   saBran73: {
     character: 'bran-stark',
-    type: { en: 'Brother and king', it: 'Fratello e re' },
+    type: {
+      en: 'Brother, King of the Six Kingdoms',
+      it: 'Fratello, re dei Sei Regni',
+    },
     summary: {
       en: 'Her younger brother. At the Dragonpit the lords and ladies chose Bran as king. Sansa said that Bran would be a good king, but declared that the North would be an independent kingdom again, and Bran agreed. Sansa was crowned Queen in the North at Winterfell.',
       it: 'Suo fratello minore. Alla Fossa del Drago i lord e le lady riuniti hanno scelto Bran come re. Sansa ha detto che Bran sarebbe stato un buon re, ma ha dichiarato che il Nord sarebbe tornato un regno indipendente, e Bran ha acconsentito. Sansa è stata incoronata Regina del Nord a Grande Inverno.',
@@ -42567,7 +42570,7 @@ const aftermath8 = {
       it: 'Tyrion, ormai Primo Cavaliere di re Bran, che aveva promesso Alto Giardino a Bronn. Nel concilio ristretto Bronn, lord di Alto Giardino e maestro del conio, ha accettato di mandare viveri da Alto Giardino. Poi Tyrion ha parlato di fogne e Bronn di bordelli, e i due hanno litigato.',
     },
   },
-  // "Winterfell" (68): the knighting by the fire (the Winterfell group's
+  // "A Knight of the Seven Kingdoms" (69): the knighting by the fire (the Winterfell group's
   // `podBrienne73`, whose words this card keeps); "A dream of spring":
   // Brienne leads King Bran's Kingsguard, and Podrick is a knight in it.
   podBrienne73: {
