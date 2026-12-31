@@ -1113,9 +1113,10 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
  * The owners each stage-7 relationships child authors (#2554), one row per
  * cast group of #2548: its new characters and the earlier characters it
  * gives a stage-7 snapshot. Each child fills its own row's `owners`, and the
- * returning characters' children of #2603 add theirs (Dragonstone, #2613; the
- * war in the south, #2618; King's Landing, #2614). The stage is the show's
- * alone, so its snapshots are all told in episodes.
+ * returning characters' children of #2603 add theirs (Dragonstone, #2613;
+ * Beyond the Wall, #2616; the war in the south, #2618; King's Landing,
+ * #2614). The stage is the show's alone, so its snapshots are all told in
+ * episodes.
  */
 const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   {
@@ -1181,7 +1182,20 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#2617',
     owners: ['gilly', 'samwell-tarly'],
   },
-  { group: 'Beyond the Wall', issue: '#2569', owners: [] },
+  {
+    group: 'Beyond the Wall',
+    issue: '#2616',
+    // Jon and Jorah are the Dragonstone row's (#2613), though the hunt for a
+    // wight is this group's.
+    owners: [
+      'benjen-stark',
+      'beric-dondarrion',
+      'gendry',
+      'sandor-clegane',
+      'thoros-of-myr',
+      'tormund',
+    ],
+  },
   {
     group: 'The war in the south',
     issue: '#2572, #2618',
