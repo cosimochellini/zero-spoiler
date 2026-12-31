@@ -25,7 +25,7 @@ const kingsLanding = {
     type: { en: 'Girl at the campfire', it: 'Ragazza al bivacco' },
     summary: {
       en: 'Eddard Stark’s daughter. In the Riverlands she came upon the camp as Eddie led his comrades in a song, and the soldiers shared their food and wine with her. When Arya said she was going to King’s Landing to kill Cersei, he laughed with the others, taking it for a joke.',
-      it: 'La figlia di Eddard Stark. Nelle Terre dei Fiumi è arrivata all’accampamento mentre Eddie guidava i compagni in una canzone, e i soldati hanno diviso con Arya il cibo e il vino. Quando Arya ha detto che andava ad Approdo del Re per uccidere Cersei, Eddie ha riso con gli altri, credendo che scherzasse.',
+      it: 'La figlia di Eddard Stark. Nelle Terre dei Fiumi è arrivata all’accampamento mentre Eddie cantava una canzone con i compagni, e i soldati hanno diviso con Arya il cibo e il vino. Quando Arya ha detto che andava ad Approdo del Re per uccidere Cersei, Eddie ha riso con gli altri, credendo che scherzasse.',
     },
   },
   // "Winterfell" (68): in King's Landing Craya tells Dirah, another of the
@@ -38,7 +38,7 @@ const kingsLanding = {
     character: 'drogon',
     type: { en: 'Dragon that burned him', it: 'Drago che lo ha bruciato' },
     summary: {
-      en: 'Daenerys’s black dragon. Eddie survived a battle against Daenerys’s army, but Drogon’s fire burned Eddie’s face away and left him without eyelids. In King’s Landing, one of the women with Bronn told another.',
+      en: 'Daenerys’s black dragon. Eddie survived a battle against Daenerys’s army, but Drogon’s fire burned Eddie’s face away and left him without eyelids. In King’s Landing, one of the women with Bronn told another about it.',
       it: 'Il drago nero di Daenerys. Eddie è sopravvissuto a una battaglia contro l’esercito di Daenerys, ma il fuoco di Drogon ha bruciato via il volto di Eddie, lasciandolo senza palpebre. Ad Approdo del Re una delle donne che erano con Bronn lo ha raccontato a un’altra.',
     },
   },
@@ -54,8 +54,8 @@ const kingsLanding = {
       it: 'Regina contro cui ha combattuto',
     },
     summary: {
-      en: 'The Targaryen queen. Eddie fought for the Lannisters in the battle against her army, and survived it. Daenerys rode Drogon in that battle.',
-      it: 'La regina Targaryen. Eddie ha combattuto per i Lannister nella battaglia contro l’esercito di Daenerys, ed è sopravvissuto. In quella battaglia Daenerys cavalcava Drogon.',
+      en: 'Daenerys Targaryen. Eddie fought for the Lannisters in the battle against her army, and survived it. She rode Drogon in that battle.',
+      it: 'Daenerys Targaryen. Eddie ha combattuto per i Lannister nella battaglia contro l’esercito di Daenerys, ed è sopravvissuto. In quella battaglia Daenerys cavalcava Drogon.',
     },
   },
   // Alanna, "The Bells" (72), her gate and her death: during the battle for
@@ -69,7 +69,7 @@ const kingsLanding = {
       it: 'Sconosciuta interpellata dal marito',
     },
     summary: {
-      en: 'Eddard Stark’s daughter. During the battle for King’s Landing, Alanna’s husband shouted for his wife and asked Arya whether Arya had seen her.',
+      en: 'Eddard Stark’s daughter. During the battle for King’s Landing, a man shouted for his wife, Alanna, and asked Arya if she had seen her.',
       it: 'La figlia di Eddard Stark. Durante la battaglia per Approdo del Re, il marito di Alanna ha gridato il nome della moglie e ha chiesto ad Arya se avesse visto Alanna.',
     },
   },

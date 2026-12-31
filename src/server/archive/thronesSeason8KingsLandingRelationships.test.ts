@@ -66,29 +66,23 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 72,
     order: 344,
     words: {
-      en: 'asked Arya whether Arya had seen her',
+      en: 'asked Arya if she had seen her',
       it: 'ha chiesto ad Arya se avesse visto Alanna',
     },
   },
 ]
 
 /**
- * Each owner's page: its gate, the count it dies at when it does, and the
- * people it shows from the gate to the end of the show. Neither page takes a
+ * Each owner's page: its gate, and the people it shows from the gate to the end of the show. Neither page takes a
  * later snapshot, so every card is carried unchanged from the gate.
  */
-const PAGES: {
-  death?: number
-  gate: number
-  owner: string
-  shown: string[]
-}[] = [
+const PAGES: { gate: number; owner: string; shown: string[] }[] = [
   {
     owner: 'eddie',
     gate: 68,
     shown: ['arya-stark', 'drogon', 'daenerys-targaryen'],
   },
-  { owner: 'alanna', gate: 72, death: 72, shown: ['arya-stark'] },
+  { owner: 'alanna', gate: 72, shown: ['arya-stark'] },
 ]
 
 /** Ids in alphabetical order. */
@@ -160,8 +154,7 @@ describe.each(LOCALES)(
       },
     )
 
-    // Every card is carried unchanged from the gate, the cards Alanna dies
-    // with included.
+    // Every card is carried unchanged from the gate.
     it.each(PAGES)(
       'carries $owner’s cards unchanged from episode $gate to the end of the show',
       ({ owner, gate, shown }) => {
