@@ -169,10 +169,10 @@ export async function detectWithRetry(run, label, log) {
   if (problem === null) {
     return { ...first, problem }
   }
-  // ponytail: one retry. It holds while (retries + 1) x DETECT_TIMEOUT_MS
-  // (300 s) plus the build and the other gates stays under the build job's
-  // `timeout-minutes: 15` in .github/workflows/ci.yml; raise the two together
-  // if runners get slower.
+  // ponytail: one retry. The runs queue two at a time, so a retry (up to
+  // DETECT_TIMEOUT_MS, 300 s, more) adds to the gate's total, which has to
+  // stay under the build job's `timeout-minutes: 25` in
+  // .github/workflows/ci.yml; raise the two together if runners get slower.
   const seconds = Math.round((Date.now() - started) / 1000)
   const tail = first.output.stderr.trim().split('\n').slice(-STDERR_TAIL)
   const indented = tail.map((line) => `    ${line}\n`).join('')

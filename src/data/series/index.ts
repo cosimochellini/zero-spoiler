@@ -135,7 +135,7 @@ const GAME_OF_THRONES: ListedSeries = {
 }
 
 /**
- * Filed closed with its first story: book 1, film 1 and episodes 1 and 2 of
+ * Open to readers with its first story: book 1, film 1 and episodes 1 and 2 of
  * the show. Its thresholds are checked on the Harry Potter Wiki, for all
  * three media, and its Italian names, which follow the dub of the films, on
  * Italian Wikipedia.
@@ -144,7 +144,7 @@ const HARRY_POTTER: ListedSeries = {
   description: HARRY_POTTER_SERIES,
   slug: HARRY_POTTER_SERIES.slug,
   folder: 'harry-potter',
-  open: false,
+  open: true,
   groups: HARRY_POTTER_GROUPS,
   placeWords: HARRY_POTTER_PLACE_WORDS,
   wiki: {

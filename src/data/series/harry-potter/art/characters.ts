@@ -32,7 +32,7 @@ export const CHARACTER_DRAWINGS = {
   ],
   // Ron himself, as the books describe him: red hair in tint, freckles and a
   // long nose, in a jumper. Draco knows him by the hair and the freckles:
-  // chapter 6. The first film's actor has neither the freckles nor the nose.
+  // chapter 6. The first film shows neither the freckles nor the nose.
   'ron-weasley': [
     {
       d: 'M44 88 Q36 66 44 46 L36 42 Q50 22 70 24 L72 14 Q84 18 88 24 Q112 22 122 42 L130 42 Q126 52 122 58 Q124 74 116 88 L110 70 L102 78 L96 58 L84 72 L76 56 L66 74 L58 62 L50 74 Z',
@@ -186,8 +186,8 @@ export const CHARACTER_DRAWINGS = {
     { d: 'M94 58 l-14 16 M98 68 l-18 20 M100 80 l-12 12', role: 'ambient' },
     shadow(80, 186, 46),
   ],
-  // The Potters' house, its roof burst open by the flash of green light, in
-  // tint. Hagrid says that the house was almost destroyed: chapter 1. Harry
+  // The Potters' house in ruins, a flash of green light over it, in tint.
+  // Hagrid says that the house was almost destroyed: chapter 1. Harry
   // remembers the light: chapter 2. In the show he dreams of it: episode 1.
   'lord-voldemort': [
     {
@@ -331,8 +331,8 @@ export const CHARACTER_DRAWINGS = {
     },
     { d: 'M8 176 Q80 196 152 176', role: 'ambient', dashed: true },
   ],
-  // The Beater's bat he hits a Bludger with, for Gryffindor, the Bludger in
-  // tint: chapter 11, film 1.
+  // The bat he plays with as a Beater for Gryffindor, and a Bludger, in tint:
+  // chapter 11.
   'fred-weasley': [
     { d: circle(46, 58, 27), role: 'accent' },
     {
