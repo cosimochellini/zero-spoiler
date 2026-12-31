@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { toldIn } from '~/data/reveal'
 import { DRAWINGS, REDRAWINGS } from '~/data/series/harry-potter/art'
 import type { Bookmark } from '~/lib/progress/episode'
+import { WIZARDING_WORLD_RECORDS } from '~/test/harryPotterSecondStory'
 import { loadedSeries } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -65,6 +66,7 @@ const RECORDS: [
   ['forbidden-forest', 15, null, 1],
   ['dobby', 19, null, 2],
   ['gilderoy-lockhart', 20, null, 2],
+  ...WIZARDING_WORLD_RECORDS,
 ]
 
 /** A bookmark at this count of a medium; `null`, nothing read, at 0. */
@@ -121,7 +123,7 @@ describe('the records of Harry Potter', () => {
   it('pins every record filed, once', () => {
     const pinned = RECORDS.map(([id]) => id)
 
-    expect(pinned).toHaveLength(41)
+    expect(pinned).toHaveLength(73)
     expect(new Set(archive.entities.map(({ id }) => id))).toStrictEqual(
       new Set(pinned),
     )
@@ -153,7 +155,7 @@ describe('the second story of Harry Potter', () => {
     )
 
     expect(heading).toMatchObject({
-      revealedAtChapter: 19,
+      revealedAtChapter: 18,
       revealedAtFilm: 2,
       untold: 'episode',
     })

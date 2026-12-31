@@ -28852,6 +28852,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2029482",
       "contentSha256": "53ed72f59a94df0897a707546598e42f5abb5a186e74acf48590a499cebe2f24"
     },
+    "hp-en-ENQUIRY_AT_THE_MINISTRY_OF_MAGIC-1765081.json": {
+      "locale": "en",
+      "title": "ENQUIRY AT THE MINISTRY OF MAGIC",
+      "revision": 1765081,
+      "revisionDate": "2024-03-04T11:14:30Z",
+      "url": "https://harrypotter.fandom.com/wiki/ENQUIRY_AT_THE_MINISTRY_OF_MAGIC",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1765081",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1765081",
+      "contentSha256": "2dd36f0ef6b2c66b53aac08005b22aa0bfe2d7684e1c51a945e9c2035b397960"
+    },
     "hp-en-Ernest_Macmillan-2048851.json": {
       "locale": "en",
       "title": "Ernest Macmillan",
@@ -29332,6 +29342,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049196",
       "contentSha256": "16c5fad98c4ca3057fa98e330cf62ef68fa4891b0fa638ebf15215969cb4e2c4"
     },
+    "hp-en-James_Potter_(I)-2048818.json": {
+      "locale": "en",
+      "title": "James Potter (I)",
+      "revision": 2048818,
+      "revisionDate": "2026-12-29T23:04:10Z",
+      "url": "https://harrypotter.fandom.com/wiki/James_Potter_%28I%29",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048818",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048818",
+      "contentSha256": "a3d9b0684c13027c78f8b3da83e198a9fcfab77dbd4bc5cd4a3c6fe2503e3e02"
+    },
     "hp-en-Justin_Finch-Fletchley-2048893.json": {
       "locale": "en",
       "title": "Justin Finch-Fletchley",
@@ -29401,6 +29421,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048888",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048888",
       "contentSha256": "d7a62f963f1fe48668f1e2ac1aee5825dd26b454fc0cefb3a03a1978492f1c41"
+    },
+    "hp-en-Lily_Potter_(I)-2048866.json": {
+      "locale": "en",
+      "title": "Lily Potter (I)",
+      "revision": 2048866,
+      "revisionDate": "2026-12-29T23:11:10Z",
+      "url": "https://harrypotter.fandom.com/wiki/Lily_Potter_%28I%29",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048866",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048866",
+      "contentSha256": "be83f1263152baba3c54288eaee5cb2e7ca823edb2ce1424b39ce2af087475fc"
     },
     "hp-en-Lucius_Malfoy-2048847.json": {
       "locale": "en",
@@ -29862,6 +29892,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2026361",
       "contentSha256": "10b6abfc2cba21f8046bc41790ea4729ed2f01d33e2b96af5f4f5a9fd571f35b"
     },
+    "hp-en-Sarah_Granger-2048978.json": {
+      "locale": "en",
+      "title": "Sarah Granger",
+      "revision": 2048978,
+      "revisionDate": "2026-12-29T23:28:40Z",
+      "url": "https://harrypotter.fandom.com/wiki/Sarah_Granger",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048978",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048978",
+      "contentSha256": "40223d274ac8206c5aa0890181c4902ec15165a52fd57722bd649195dce476f4"
+    },
     "hp-en-Seamus_Finnigan-2048798.json": {
       "locale": "en",
       "title": "Seamus Finnigan",
@@ -30031,6 +30071,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2018138",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018138",
       "contentSha256": "45ae3a070a469b0cfd58c2c95f95c7157f1377dc1ff9d69209f1a85fbf51afed"
+    },
+    "hp-en-Tim_Granger-2048979.json": {
+      "locale": "en",
+      "title": "Tim Granger",
+      "revision": 2048979,
+      "revisionDate": "2026-12-29T23:28:45Z",
+      "url": "https://harrypotter.fandom.com/wiki/Tim_Granger",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048979",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048979",
+      "contentSha256": "b982c108c8eff57deecfafedb453d8a2c1b1d523650d1acd489c2b453feb35be"
     },
     "hp-en-Tom_Riddle-2048853.json": {
       "locale": "en",
