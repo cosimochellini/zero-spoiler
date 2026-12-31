@@ -603,6 +603,16 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'jon-snow',
       ],
     },
+    {
+      at: 72,
+      shown: [
+        'sandor-clegane',
+        'alanna',
+        'night-king',
+        'sansa-stark',
+        'jon-snow',
+      ],
+    },
   ],
   'bran-stark': [
     {
@@ -802,10 +812,10 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       at: 72,
       shown: [
         'cersei-lannister',
-        'daenerys-targaryen',
-        'brienne-of-tarth',
-        'bran-stark',
         'tyrion-lannister',
+        'brienne-of-tarth',
+        'euron-greyjoy',
+        'daenerys-targaryen',
       ],
     },
   ],
@@ -1108,9 +1118,9 @@ const CARRIED: {
   person: string
   through: number
 }[] = [
-  { owner: 'arya-stark', person: 'beric-dondarrion', from: 70, through: 73 },
+  { owner: 'arya-stark', person: 'beric-dondarrion', from: 70, through: 71 },
   { owner: 'arya-stark', person: 'bran-stark', from: 64, through: 69 },
-  { owner: 'arya-stark', person: 'melisandre', from: 70, through: 73 },
+  { owner: 'arya-stark', person: 'melisandre', from: 70, through: 71 },
   { owner: 'arya-stark', person: 'night-king', from: 70, through: 73 },
   { owner: 'arya-stark', person: 'sandor-clegane', from: 68, through: 69 },
   { owner: 'arya-stark', person: 'sansa-stark', from: 70, through: 73 },
@@ -1171,7 +1181,7 @@ const CARRIED: {
   { owner: 'grey-worm', person: 'missandei', from: 62, through: 68 },
   { owner: 'grey-worm', person: 'missandei', from: 69, through: 70 },
   { owner: 'grey-worm', person: 'tyrion-lannister', from: 63, through: 72 },
-  { owner: 'jaime-lannister', person: 'bran-stark', from: 69, through: 73 },
+  { owner: 'jaime-lannister', person: 'bran-stark', from: 69, through: 71 },
   {
     owner: 'jaime-lannister',
     person: 'brienne-of-tarth',
@@ -1194,7 +1204,7 @@ const CARRIED: {
     owner: 'jaime-lannister',
     person: 'tyrion-lannister',
     from: 69,
-    through: 73,
+    through: 71,
   },
   { owner: 'jon-snow', person: 'arya-stark', from: 68, through: 73 },
   { owner: 'jon-snow', person: 'cersei-lannister', from: 67, through: 71 },

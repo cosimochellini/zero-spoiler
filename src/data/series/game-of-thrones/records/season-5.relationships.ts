@@ -3804,14 +3804,6 @@ const kingsLanding7 = {
       it: 'La regina, sua alleata. Alla Fossa del Drago, dopo aver visto il non morto, Euron ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
     },
   },
-  eurCersei72: {
-    character: 'cersei-lannister',
-    type: { en: 'Ally', it: 'Alleata' },
-    summary: {
-      en: 'Cersei, his ally. At the Dragonpit, after seeing the wight, Euron announced that he was taking his fleet home. In truth he sailed to Essos for her, to bring back the Golden Company.',
-      it: 'Cersei, sua alleata. Alla Fossa del Drago, dopo aver visto il non morto, Euron ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
-    },
-  },
   eurTheon67: {
     character: 'theon-greyjoy',
     type: { en: 'Nephew', it: 'Nipote' },
@@ -3866,6 +3858,58 @@ const kingsLanding7 = {
     summary: {
       en: 'Jon Snow, whose party brought a wight to the Dragonpit. Euron asked him whether the dead can swim; told no, he announced that he was going home.',
       it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Euron gli ha chiesto se i morti sanno nuotare; sentito di no, ha annunciato che sarebbe tornato a casa.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 8, King's Landing (#2650): Euron's season-8 snapshots, the show's
+ * alone, from "Winterfell" (68) to "The Bells" (72), where Jaime kills him;
+ * chapter 344 only orders each entry. Every fact is from the Game of Thrones
+ * Wiki's synopses of "Winterfell" (68), "The Last of the Starks" (71) and
+ * "The Bells" (72), read through its API. A card that replaces one of
+ * #2634's keeps that card's opening words and type.
+ */
+const kingsLanding8 = {
+  // "Winterfell" (68): Euron presents the Golden Company, propositions
+  // Cersei as his reward, asks how he compares with Robert and Jaime, and
+  // leaves boasting that he will give her a prince.
+  eurCersei68: {
+    character: 'cersei-lannister',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The queen, his ally. Euron brought the Golden Company back from Essos for her, and asked to share her bed as his reward; she accepted. Afterwards he asked how he compared with Robert, and with Jaime, and boasted that he would give her a prince.',
+      it: 'La regina, sua alleata. Euron ha riportato per lei da Essos la Compagnia Dorata, e come ricompensa le ha chiesto di dividere il letto con lei; Cersei ha accettato. Poi Euron le ha chiesto un paragone con Robert, e con Jaime, e si è vantato che le avrebbe dato un principe.',
+    },
+  },
+  // "The Last of the Starks" (71), "After the ambush".
+  eurCersei71: {
+    character: 'cersei-lannister',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The queen, his ally, who took him into her bed after he brought back the Golden Company. After his attack on Daenerys’s fleet she told him that the lion would rule the land, the kraken the sea, and their child all of it. Surprised, Euron looked to Qyburn, who nodded.',
+      it: 'La regina, sua alleata, che lo ha preso nel suo letto dopo il ritorno con la Compagnia Dorata. Dopo l’attacco di Euron alla flotta di Daenerys, Cersei gli ha detto che il leone avrebbe regnato sulla terra, il kraken sul mare, e il loro figlio su tutto. Sorpreso, Euron ha guardato Qyburn, che ha annuito.',
+    },
+  },
+  // "The Bells" (72). #2634's card at 72 opened "Cersei, his ally"; this one
+  // keeps those words and its type.
+  eurCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Cersei, his ally. Euron brought the Golden Company back from Essos for her, and she took him into her bed. After his attack on Daenerys’s fleet she told him that the lion would rule the land, the kraken the sea, and their child all of it.',
+      it: 'Cersei, sua alleata. Euron ha riportato per lei da Essos la Compagnia Dorata, e Cersei lo ha preso nel suo letto. Dopo l’attacco di Euron alla flotta di Daenerys, Cersei gli ha detto che il leone avrebbe regnato sulla terra, il kraken sul mare, e il loro figlio su tutto.',
+    },
+  },
+  // "The Bells" (72): Drogon burns the Iron Fleet and Euron jumps into the
+  // sea; below the Red Keep he meets Jaime, refuses to help save Cersei, and
+  // dies of the wound Jaime gives him, claiming to have killed Jaime.
+  eurJaime72: {
+    character: 'jaime-lannister',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Cersei’s brother. Below the Red Keep, as the city burned, Jaime came upon Euron and asked his help to save Cersei. Euron answered that she was lost and fought him, wounding him again and again, until Jaime ran him through. Euron died smiling, claiming to have killed Jaime.',
+      it: 'Il fratello di Cersei. Sotto la Fortezza Rossa, mentre la città bruciava, Jaime si è imbattuto in Euron e gli ha chiesto di aiutarlo a salvare Cersei. Euron ha risposto che Cersei era perduta e ha affrontato Jaime, ferendolo più volte, finché Jaime lo ha trafitto con la spada. Euron è morto sorridendo, sostenendo di aver ucciso Jaime.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -5411,15 +5455,44 @@ export const season5Relationships = {
         kingsLanding7.eurJon67,
       ],
     },
+    // Season 8, King's Landing (#2650), "Winterfell" (68): he brings the
+    // Golden Company to Cersei, and she takes him to bed.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding8.eurCersei68,
+        kingsLanding7.eurTheon67,
+        kingsLanding7.eurTyrion67,
+        kingsLanding7.eurDaenerys67,
+        kingsLanding7.eurJon67,
+      ],
+    },
+    // "The Last of the Starks" (71): Cersei tells him of their child.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding8.eurCersei71,
+        kingsLanding7.eurTheon67,
+        kingsLanding7.eurTyrion67,
+        kingsLanding7.eurDaenerys67,
+        kingsLanding7.eurJon67,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Jaime kills Euron; his death snapshot
     // keeps his cards, reworded to stay true through 73.
+    // #2650: he fights Jaime below the Red Keep. Theon leaves his page for
+    // the five-card cap.
     {
       episode: 72,
       chapter: 344,
       source: 'episode',
       value: [
-        kingsLanding7.eurCersei72,
-        kingsLanding7.eurTheon67,
+        kingsLanding8.eurCersei72,
+        kingsLanding8.eurJaime72,
         kingsLanding7.eurTyrion72,
         kingsLanding7.eurDaenerys72,
         kingsLanding7.eurJon72,

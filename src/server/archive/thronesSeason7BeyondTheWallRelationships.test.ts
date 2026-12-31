@@ -853,7 +853,7 @@ const CARRIED: {
     through: 69,
   },
   { owner: 'sandor-clegane', person: 'thoros-of-myr', from: 66, through: 73 },
-  { owner: 'sandor-clegane', person: 'gregor-clegane', from: 67, through: 73 },
+  { owner: 'sandor-clegane', person: 'gregor-clegane', from: 67, through: 71 },
   {
     owner: 'sandor-clegane',
     person: 'brienne-of-tarth',

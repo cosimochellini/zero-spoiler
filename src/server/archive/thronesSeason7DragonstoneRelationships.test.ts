@@ -1960,7 +1960,7 @@ const CARRIED: {
     owner: 'tyrion-lannister',
     person: 'cersei-lannister',
     from: 67,
-    through: 71,
+    through: 70,
   },
   {
     owner: 'tyrion-lannister',
