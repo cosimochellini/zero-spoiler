@@ -1855,6 +1855,65 @@ const north7 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Season 8, the Long Night (#2646): the snapshots of the returning characters
+ * of the Long Night group, at "The Long Night" (70), the battle of Winterfell.
+ * The show only; chapter 344, the books' last, only orders each entry. Every
+ * fact is from the Game of Thrones Wiki's page for the episode (its synopsis
+ * and Quotes). Each card is worded to stay true through "The Iron Throne"
+ * (73), and the later season-8 snapshots of #2634 carry it.
+ */
+const longNight8 = {
+  lyNightKing70: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The leader of the White Walkers. When the dead attacked Winterfell, one of his dead giants broke through the gate and crushed Lyanna in its hand; she stabbed it in the eye with dragonglass and killed it, then died of her wounds. The Night King raised her with the fallen.',
+      it: 'Il capo degli Estranei. Quando i morti hanno attaccato Grande Inverno, uno dei giganti morti del Re della Notte ha sfondato la porta e ha stritolato Lyanna nel pugno; Lyanna ha piantato il vetro di drago nell’occhio del gigante, uccidendolo, ed è morta delle ferite. Il Re della Notte l’ha rianimata insieme agli altri caduti.',
+    },
+  },
+  nkArya70: {
+    character: 'arya-stark',
+    type: { en: 'Girl who killed him', it: 'Ragazza che lo ha ucciso' },
+    summary: {
+      en: 'Arya Stark. In the godswood of Winterfell, as he drew his sword on Bran, Arya leapt on the Night King from behind. He caught her by the throat, but she dropped the dagger into her free hand and drove it into his chest. He shattered, and the White Walkers and the dead fell with him.',
+      it: 'Arya Stark. Nel parco degli dei di Grande Inverno, mentre sguainava la spada davanti a Bran, il Re della Notte è stato assalito alle spalle da Arya. L’ha afferrata per la gola, ma Arya ha fatto cadere il pugnale nell’altra mano e lo ha piantato nel petto del Re della Notte, che è andato in frantumi; con lui sono caduti gli Estranei e i morti.',
+    },
+  },
+  nkBran70: {
+    character: 'bran-stark',
+    type: { en: 'Marked boy', it: 'Ragazzo marchiato' },
+    summary: {
+      en: 'A boy who walked among the army of the dead in a vision; the Night King grabbed his arm, and the mark let the dead into the cave that hid Bran. At Winterfell Bran waited for him in the godswood. The Night King reached Bran and drew his sword, but was killed before he could strike.',
+      it: 'Un ragazzo che è entrato in una visione e ha camminato tra l’esercito dei morti; il Re della Notte gli ha afferrato il braccio, e il segno ha aperto ai morti la grotta che nascondeva Bran. A Grande Inverno Bran lo ha atteso nel parco degli dei. Il Re della Notte ha raggiunto Bran e ha sguainato la spada, ma è stato ucciso prima di poter colpire.',
+    },
+  },
+  nkTheon70: {
+    character: 'theon-greyjoy',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Theon Greyjoy, the last of Bran’s guards in the godswood of Winterfell. Theon charged the Night King with a spear; the Night King snapped it and killed Theon with one of its halves.',
+      it: 'Theon Greyjoy, l’ultimo rimasto a difendere Bran nel parco degli dei di Grande Inverno. Theon si è lanciato con una lancia contro il Re della Notte, che l’ha spezzata e ha ucciso Theon con uno dei due pezzi.',
+    },
+  },
+  nkViserion70: {
+    character: 'viserion',
+    type: { en: 'Dragon he raised', it: 'Drago che ha rianimato' },
+    summary: {
+      en: 'One of Daenerys’s dragons, whom the Night King killed beyond the Wall and raised from the dead. He rode Viserion against Winterfell, until Drogon struck them and threw him off. Viserion fell for good when the Night King died.',
+      it: 'Uno dei draghi di Daenerys: il Re della Notte lo ha ucciso oltre la Barriera e lo ha riportato in vita. Lo ha cavalcato contro Grande Inverno, finché Drogon non li ha travolti e ha disarcionato il Re della Notte. Viserion è caduto per sempre quando è morto il Re della Notte.',
+    },
+  },
+  nkDaenerys70: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The queen whose dragon he took. Over Winterfell he chased her and Drogon on Viserion; later she had Drogon burn him, and he came out of the fire unharmed.',
+      it: 'La regina a cui ha preso un drago. In groppa a Viserion, il Re della Notte ha inseguito Daenerys e Drogon sopra Grande Inverno; più tardi Daenerys ha ordinato a Drogon di bruciare il Re della Notte, che è uscito illeso dal fuoco.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season6Relationships = {
   // King's Landing (#1963). The show: "The Red Woman" (51), her gate, to
   // "The Winds of Winter" (60). The books: Cersei I (326), her gate, and
@@ -2595,6 +2654,20 @@ export const season6Relationships = {
         north.lyMaege57,
       ],
     },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Lyanna dies
+    // killing a giant; her death snapshot keeps her cards true through 73.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        longNight8.lyNightKing70,
+        north7.lyJon68,
+        north7.lyRobett61,
+        north.lyDavos57,
+        north.lyMaege57,
+      ],
+    },
   ],
   'barbrey-dustin': [
     // Books only: Reek III (304), her gate, The Prince of Winterfell (309),
@@ -2810,6 +2883,20 @@ export const season6Relationships = {
         beyondTheWall.nkCrow55,
         beyondTheWall.nkMeera55,
         beyondTheWall.nkHodor55,
+      ],
+    },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Arya kills the
+    // Night King in the godswood.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        longNight8.nkArya70,
+        longNight8.nkBran70,
+        longNight8.nkTheon70,
+        longNight8.nkViserion70,
+        longNight8.nkDaenerys70,
       ],
     },
   ],
