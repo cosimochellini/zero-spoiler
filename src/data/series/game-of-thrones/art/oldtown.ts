@@ -362,9 +362,9 @@ const CHAINED_HISTORY: Stroke[] = [
     d: 'M34 102 Q27 115 34 130 M56 108.6 Q49 121.6 56 136.6 M78 115.3 Q71 128.3 78 143.3',
     role: 'soft',
   },
-  { d: 'M20 120 l5 4 M42 126 l5 4 M64 133 l5 4 M86 139 l5 4', role: 'ambient' },
+  { d: 'M20 120 l5 4 M42 126 l5 4 M64 133 l5 4', role: 'ambient' },
   {
-    d: 'M42 74 h8 v8 h-8 Z M55 80 h8 v8 h-8 Z M68 87 h8 v8 h-8 Z M79 96 h8 v8 h-8 Z M86 109 h8 v8 h-8 Z M88 124 h8 v8 h-8 Z M82 139 h8 v8 h-8 Z',
+    d: 'M42 74 h8 v8 h-8 Z M55 80 h8 v8 h-8 Z M68 87 h8 v8 h-8 Z M79 96 h8 v8 h-8 Z M86 109 h8 v8 h-8 Z M88 124 h8 v8 h-8 Z M84 134 h8 v8 h-8 Z',
     role: 'accent',
   },
   shadow(84, 158, 64),
