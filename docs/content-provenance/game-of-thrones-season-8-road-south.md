@@ -50,7 +50,7 @@ Leads: `LEADS_BY_SEASON['season-8']` gets this group's two, Varys and Missandei,
 each a returning character. Missandei is waived in `coverage.json`'s
 `leadsNamed` (`ruling:#2075`); a chapter-344 story already names Varys. Jaime,
 whose return the group tells, is the Winterfell group's lead. The other groups'
-leads are King's Landing's PR's to add (#2669).
+leads were added by King's Landing's PR (#2669).
 
 ## Filed
 
