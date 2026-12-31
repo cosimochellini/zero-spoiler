@@ -127,7 +127,7 @@ are in `thronesSeason8KingsLandingReturningRelationships.test.ts`.
 | Gregor | 71, 72     | Cersei (71, 72), Sandor (72), Qyburn (72)                   |
 | Jaime  | 72         | Cersei, Tyrion, Euron                                       |
 | Tyrion | 71, 72, 73 | Cersei (71, 72), Jaime (72)                                 |
-| Arya   | 72         | Sandor, Alanna                                              |
+| Arya   | 72         | Sandor (Alanna's card left at #2654)                        |
 | Sandor | 72         | Arya, Gregor                                                |
 | Bronn  | 68, 71, 73 | Qyburn (68)                                                 |
 
@@ -155,8 +155,9 @@ are in `thronesSeason8KingsLandingReturningRelationships.test.ts`.
   Jaime's at 72, and Beric and Melisandre Arya's at 72.
 - **Arya on Eddie** is not filed: her pages at 68 to 71 are the Winterfell
   group's and the Long Night's, already five cards each. Eddie's own card on her
-  (#2649) tells the campfire. **Arya on Alanna** tells the husband's question at
-  72; how Alanna dies is not told.
+  (#2649) tells the campfire. **Arya on Alanna** told the husband's question at
+  72 until #2654 gave her place to Gendry (Arya never knew Alanna, and Alanna's
+  own page keeps the tie).
 - **Left to other groups.** Jaime's and Tyrion's Winterfell scenes, Arya's at
   Winterfell and in the Long Night, Bronn's at the Winterfell inn (71), and the
   road south: Missandei's, Varys's, Daenerys's, Jon's, Davos's and Grey Worm's

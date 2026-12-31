@@ -1064,7 +1064,7 @@ const CARRIED: {
   { owner: 'melisandre', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'melisandre', person: 'daenerys-targaryen', from: 70, through: 73 },
   { owner: 'melisandre', person: 'varys', from: 70, through: 73 },
-  { owner: 'missandei', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'missandei', person: 'jon-snow', from: 68, through: 70 },
   { owner: 'missandei', person: 'daenerys-targaryen', from: 71, through: 73 },
   { owner: 'missandei', person: 'davos-seaworth', from: 71, through: 73 },
   { owner: 'missandei', person: 'tyrion-lannister', from: 71, through: 73 },
@@ -1191,7 +1191,9 @@ const STEPS: Record<string, number[]> = {
  * The season-8 snapshots a cast group's child files on these pages, pinned in
  * its own test: the Winterfell group's (#2642) at 68 and 69, in
  * thronesSeason8WinterfellRelationships.test.ts, and the Long Night's (#2646)
- * at 70, in thronesSeason8LongNightRelationships.test.ts. Each later sweep
+ * at 70, in thronesSeason8LongNightRelationships.test.ts, and the road
+ * south's (#2654) at 71 and 72, in
+ * thronesSeason8RoadSouthReturningRelationships.test.ts. Each later sweep
  * snapshot copies the group's page, and a count in STEPS too is a sweep
  * snapshot the group merged its own cards into, so it is no copy of the page
  * before.
@@ -1200,23 +1202,24 @@ const GROUP_STEPS: Record<string, number[]> = {
   'arya-stark': [68, 69, 70],
   'beric-dondarrion': [70],
   'bran-stark': [68, 69],
-  'brienne-of-tarth': [69],
-  'daenerys-targaryen': [68, 69, 70],
+  'brienne-of-tarth': [69, 71],
+  'daenerys-targaryen': [68, 69, 70, 71, 72],
   'davos-seaworth': [70],
   'gendry': [68, 69, 71],
   'gilly': [69],
-  'grey-worm': [69],
+  'grey-worm': [69, 71, 72],
   'jaime-lannister': [68, 69],
-  'jon-snow': [68, 69],
+  'jon-snow': [68, 69, 71, 72],
   'jorah-mormont': [69, 70],
   'lyanna-mormont': [69, 70],
   'melisandre': [70],
-  'missandei': [69],
+  'missandei': [69, 71],
   'podrick-payne': [69],
   'samwell-tarly': [68, 69, 70],
   'sandor-clegane': [70],
-  'sansa-stark': [68, 69, 70],
+  'sansa-stark': [68, 69, 70, 71],
   'theon-greyjoy': [69, 70],
+  'varys': [71, 72],
 }
 
 /**

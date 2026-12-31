@@ -6776,20 +6776,90 @@ const winterfell8 = {
       it: 'L’interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le ha detto che lei era la sua unica debolezza. A Grande Inverno, dove gli uomini del Nord le erano ostili, le ha promesso di riportarla a Naath a guerra finita, e di far proteggere la sua gente dagli Immacolati.',
     },
   },
-  greMissandei71: {
-    character: 'missandei',
-    type: { en: 'Beloved', it: 'Amata' },
-    summary: {
-      en: 'Missandei, then Daenerys’s interpreter. Before he sailed for Casterly Rock he told her that she was his one weakness. At Winterfell, where the Northerners were hostile to her, he promised to take her home to Naath once the war was done, and to have the Unsullied protect her people.',
-      it: 'Missandei, allora interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le ha detto che lei era la sua unica debolezza. A Grande Inverno, dove gli uomini del Nord le erano ostili, le ha promesso di riportarla a Naath a guerra finita, e di far proteggere la sua gente dagli Immacolati.',
-    },
-  },
   misGreyWorm69: {
     character: 'grey-worm',
     type: { en: 'Beloved', it: 'Amato' },
     summary: {
       en: 'Grey Worm, the Unsullied commander. At Winterfell, where the Northerners were hostile to her, he asked whether she wanted to stay in Westeros. She said she would like to see the beaches of Naath again, and he promised to take her there once the war was done. Before the battle she kissed him goodbye.',
       it: 'Verme Grigio, il comandante degli Immacolati. A Grande Inverno, dove gli uomini del Nord le erano ostili, Verme Grigio le ha chiesto se voleva restare a Westeros. Missandei ha risposto che le sarebbe piaciuto rivedere le spiagge di Naath, e lui ha promesso di portarla lì a guerra finita. Prima della battaglia lei lo ha salutato con un bacio.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Season 8, the road south and the fall (#2654): the snapshots of Grey Worm
+ * and Missandei at "The Last of the Starks" (71) and "The Bells" (72). The
+ * show only; chapter 344, the books' last, only orders each entry. Every fact
+ * is from the Game of Thrones Wiki's synopses of the two episodes; the
+ * inventory is docs/content-provenance/game-of-thrones-season-8-road-south.md.
+ * Each card is worded to stay true through "The Iron Throne" (73). Missandei
+ * dies at 71, so her cards are in the past tense. A card that replaces one of
+ * the season-8 sweep's (#2634) keeps its id, opening words and type.
+ */
+const roadSouth8 = {
+  // "The Last of the Starks" (71): they hold hands as Dragonstone comes into
+  // view; in the ambush he urges her to the skiff, and they are separated;
+  // at the gates Gregor beheads her. Replaces #2634's card of the same id,
+  // keeping its opening words and type.
+  greMissandei71: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Missandei, then Daenerys’s interpreter. Before he sailed for Casterly Rock he told her that she was his one weakness, and at Winterfell he promised to take her home to Naath. Off Dragonstone, when Euron’s fleet attacked, he urged her to flee in a skiff, and they were separated. At the gates of King’s Landing Cersei had her beheaded before Grey Worm’s eyes.',
+      it: 'Missandei, allora interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le ha detto che lei era la sua unica debolezza, e a Grande Inverno le ha promesso di riportarla a Naath. Al largo di Roccia del Drago, quando la flotta di Euron ha attaccato, Verme Grigio l’ha esortata a fuggire su una scialuppa, e i due sono stati separati. Alle porte di Approdo del Re Cersei l’ha fatta decapitare sotto gli occhi di Verme Grigio.',
+    },
+  },
+  // "The Last of the Starks" (71): Euron's fleet ambushes Daenerys's off
+  // Dragonstone, and takes Missandei.
+  greEuron71: {
+    character: 'euron-greyjoy',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Euron Greyjoy, whose fleet came up behind the Unsullied at Casterly Rock and burned their ships. Off Dragonstone the same fleet ambushed Daenerys’s, killed Rhaegal and took Missandei captive.',
+      it: 'Euron Greyjoy, la cui flotta ha sorpreso alle spalle gli Immacolati a Castel Granito e ha dato fuoco alle loro navi. Al largo di Roccia del Drago la stessa flotta ha teso un agguato a quella di Daenerys, ha ucciso Rhaegal e ha catturato Missandei.',
+    },
+  },
+  // "The Last of the Starks" (71), "At the gates of King's Landing".
+  greCersei71: {
+    character: 'cersei-lannister',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Cersei Lannister, who held Missandei captive. At the gates of King’s Landing she let Missandei say her last words, then had the Mountain behead her.',
+      it: 'Cersei Lannister, che teneva prigioniera Missandei. Alle porte di Approdo del Re ha concesso a Missandei le ultime parole, poi l’ha fatta decapitare dalla Montagna.',
+    },
+  },
+  // "The Bells" (72): Grey Worm and his men arrest Varys; at King's Landing
+  // the army charges through the broken gates, and after the bells Grey Worm
+  // kills the Lannister captain who surrendered. #2634's card at 73 opens
+  // "The queen he served".
+  greDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves. On Dragonstone Grey Worm arrested Varys, and Daenerys had Varys burned. At King’s Landing Grey Worm charged with the army through the broken gates. When the bells rang in surrender, Daenerys burned the city, and Grey Worm killed a Lannister captain who had laid down his arms, starting the slaughter of the soldiers who had surrendered.',
+      it: 'La regina che serve. A Roccia del Drago Verme Grigio ha arrestato Varys, e Daenerys ha fatto bruciare Varys. Ad Approdo del Re Verme Grigio è entrato con l’esercito dalle porte abbattute. Quando le campane hanno suonato la resa, Daenerys ha bruciato la città, e Verme Grigio ha ucciso un capitano Lannister che aveva deposto le armi, dando inizio al massacro dei soldati che si erano arresi.',
+    },
+  },
+  // "The Last of the Starks" (71).
+  misGreyWorm71: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'Grey Worm, the Unsullied commander. At Winterfell he promised to take her home to Naath once the war was done. As they sailed to Dragonstone they held hands; when Euron’s fleet attacked, Grey Worm urged her to flee in a skiff, and they were separated.',
+      it: 'Verme Grigio, il comandante degli Immacolati. A Grande Inverno le ha promesso di riportarla a Naath a guerra finita. Durante la navigazione verso Roccia del Drago si sono tenuti per mano; quando la flotta di Euron ha attaccato, Verme Grigio l’ha esortata a fuggire su una scialuppa, e i due sono stati separati.',
+    },
+  },
+  // "The Last of the Starks" (71), "After the ambush" and "At the gates of
+  // King's Landing": her one word is the episode's.
+  misCersei71: {
+    character: 'cersei-lannister',
+    type: {
+      en: 'Woman who had her killed',
+      it: 'Donna che l’ha fatta uccidere',
+    },
+    summary: {
+      en: 'Cersei Lannister. Taken captive in Euron’s ambush off Dragonstone, Missandei was brought before Cersei in chains. At the gates of King’s Landing Cersei told her to say her last words; Missandei cried “Dracarys”, and at Cersei’s nod the Mountain beheaded her.',
+      it: 'Cersei Lannister. Catturata nell’agguato di Euron al largo di Roccia del Drago, Missandei è stata portata in catene davanti a Cersei. Alle porte di Approdo del Re Cersei le ha concesso le ultime parole; Missandei ha gridato “Dracarys”, e a un cenno di Cersei la Montagna l’ha decapitata.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -7047,13 +7117,14 @@ export const season3Relationships = {
     },
     // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed;
     // her death snapshot keeps her cards, reworded to stay true through 73.
+    // #2654: the ambush, and Cersei. Jon leaves the page for the five-card cap.
     {
       episode: 71,
       chapter: 344,
       source: 'episode',
       value: [
-        winterfell8.misGreyWorm69,
-        dragonstone7.misJon68,
+        roadSouth8.misGreyWorm71,
+        roadSouth8.misCersei71,
         dragonstone7.misDavos71,
         dragonstone7.misDaenerys71,
         dragonstone7.misTyrion71,
@@ -7356,16 +7427,32 @@ export const season3Relationships = {
       ],
     },
     // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed.
+    // #2654: Euron's fleet takes her, and Cersei has her beheaded. Daario
+    // leaves the page for the five-card cap.
     {
       episode: 71,
       chapter: 344,
       source: 'episode',
       value: [
         dragonstone7.greTyrion63,
-        dragonstone7.greEuron63,
-        winterfell8.greMissandei71,
+        roadSouth8.greEuron71,
+        roadSouth8.greMissandei71,
         dragonstone7.greDaenerys62,
-        meereen6.greDaario60,
+        roadSouth8.greCersei71,
+      ],
+    },
+    // Season 8, the road south (#2654), "The Bells" (72): Grey Worm arrests
+    // Varys, and the sack of King's Landing.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greTyrion63,
+        roadSouth8.greEuron71,
+        roadSouth8.greMissandei71,
+        roadSouth8.greDaenerys72,
+        roadSouth8.greCersei71,
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies, and Tyrion
@@ -7376,10 +7463,10 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         dragonstone7.greTyrion73,
-        dragonstone7.greEuron63,
-        winterfell8.greMissandei71,
+        roadSouth8.greEuron71,
+        roadSouth8.greMissandei71,
         dragonstone7.greDaenerys73,
-        meereen6.greDaario60,
+        roadSouth8.greCersei71,
       ],
     },
     {

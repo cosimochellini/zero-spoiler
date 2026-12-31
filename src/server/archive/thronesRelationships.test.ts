@@ -1284,7 +1284,11 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   {
     group: 'The road south and the fall',
     issue: '#2653, #2654',
-    owners: ['martha'],
+    // Arya's, Brienne's, Daenerys's, Grey Worm's, Jaime's, Jon's, Missandei's
+    // and Sansa's snapshots at "The Last of the Starks" (71) and "The Bells"
+    // (72) are this group's (#2654), built on their pages in Winterfell before
+    // the battle's row, and Tyrion's on his page in King's Landing's.
+    owners: ['drogon', 'martha', 'rhaegal', 'varys'],
   },
   { group: 'The aftermath', issue: '#2657, #2658', owners: ['ebrose'] },
   // The season-7 pages season 8 makes untrue (#2634), each given only the
@@ -1306,7 +1310,6 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'thoros-of-myr',
       'tormund',
       'tyene-sand',
-      'varys',
       'wolkan',
       'yohn-royce',
     ],
