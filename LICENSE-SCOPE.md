@@ -37,9 +37,11 @@ checked; they do not establish provenance for every historical entry.
 - Harry Potter holds its first story (#2576). Its sources are the
   [Harry Potter Wiki](https://harrypotter.fandom.com/), which declares **CC
   BY-SA 3.0 Unported** by default, and
-  [Italian Wikipedia](https://it.wikipedia.org/), **CC BY-SA 4.0**. Harry Potter
-  is a series of books by J. K. Rowling, adapted into films by Warner Bros. and
-  into a show by HBO; MIT grants no rights in any of them.
+  [Italian Wikipedia](https://it.wikipedia.org/), **CC BY-SA 4.0**. Some facts
+  were checked on [English Wikiquote](https://en.wikiquote.org/), **CC BY-SA
+  4.0**; no text is taken from it. Harry Potter is a series of books by J. K.
+  Rowling, adapted into films by Warner Bros. and into a show by HBO; MIT grants
+  no rights in any of them.
 - Game of Thrones (#849) has these sources:
   [A Wiki of Ice and Fire](https://awoiaf.westeros.org/) and the
   [Game of Thrones Wiki](https://gameofthrones.fandom.com/), both declaring **CC
@@ -116,10 +118,12 @@ le verifiche svolte, senza stabilire la provenienza di ogni voce storica.
 - Harry Potter contiene la sua prima storia (#2576). Le sue fonti sono la
   [Harry Potter Wiki](https://harrypotter.fandom.com/), che dichiara la **CC
   BY-SA 3.0 Unported** come licenza predefinita, e
-  [Wikipedia in italiano](https://it.wikipedia.org/), **CC BY-SA 4.0**. Harry
-  Potter è una serie di libri di J. K. Rowling, adattata in film dalla Warner
-  Bros. e in una serie da HBO; la MIT non concede diritti su nessuna di queste
-  opere.
+  [Wikipedia in italiano](https://it.wikipedia.org/), **CC BY-SA 4.0**. Alcuni
+  fatti sono stati verificati su
+  [Wikiquote in inglese](https://en.wikiquote.org/), **CC BY-SA 4.0**, da cui
+  non è ripreso alcun testo. Harry Potter è una serie di libri di J. K. Rowling,
+  adattata in film dalla Warner Bros. e in una serie da HBO; la MIT non concede
+  diritti su nessuna di queste opere.
 - Il Trono di Spade (#849) ha queste fonti:
   [A Wiki of Ice and Fire](https://awoiaf.westeros.org/) e la
   [Game of Thrones Wiki](https://gameofthrones.fandom.com/), che dichiarano

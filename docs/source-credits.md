@@ -50,7 +50,8 @@ and per-page evidence remains the dated #719 inventory, with its stated limits.
 Harry Potter (#2576) lists no entry reference. Its notice links the Harry Potter
 Wiki on Fandom (chapters, films and episodes), CC BY-SA 3.0 Unported by default,
 and Italian Wikipedia (names of the films' dub), CC BY-SA 4.0, with Fandom's and
-Wikimedia's terms.
+Wikimedia's terms. English Wikiquote, CC BY-SA 4.0, only served to check facts
+(#2693): no text comes from it, so the notice does not link it.
 
 Game of Thrones (#849) lists no entry reference. Its notice links A Wiki of Ice
 and Fire (book chapters) and the Game of Thrones Wiki on Fandom (episodes), both

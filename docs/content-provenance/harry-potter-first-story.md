@@ -20,9 +20,9 @@ pinned in `sources.json` under `hp-en-`.
   `unverified`, for a hand check.
 - **Checked again** on 2026-12-31 for #2693, against the book lines the Harry
   Potter Wiki quotes and the first film's dialogue on English Wikiquote
-  (revisions 4011107, the film, and 4072622, the book). Of 111 open points, 48
-  are settled, listed in "Points settled". The other 63 stay in
-  `harry-potter.json`.
+  (revisions 4011107, the film, and 4072622, the book). Of 111 open points, 47
+  are settled and the requester decided 4, all listed in "Points settled". The
+  other 60 stay in `harry-potter.json`.
 - **Italian names** follow the dub of the films (requester's choice, #2576). The
   show's Italian dub uses other names for some of the cast. Peeves is not in the
   films, so he has the books' name.
@@ -57,7 +57,7 @@ pinned in `sources.json` under `hp-en-`.
 | Flitwick / Vitious (`flitwick`)                                                                   | character | 9       | not told yet | 1        | Books: McGonagall says his name at his classroom door. Films: the teacher of the feather lesson. Show: seen at the feast in episode 2, not named by any source read. |
 | Firenze / Fiorenzo (`firenze`)                                                                    | character | 15      | not told yet | 1        | Books: another centaur says his name. Films: Hagrid greets him. Show: not in episodes 1 and 2.                                                                       |
 | Slytherin / Serpeverde (`slytherin`)                                                              | faction   | 5       | 2            | 1        | Books and show: Draco names it in the robe shop.                                                                                                                     |
-| Hufflepuff / Tassorosso (`hufflepuff`)                                                            | faction   | 5       | 2            | 1        | Books: Hagrid talks about it in Diagon Alley. Show: Draco names it in the robe shop.                                                                                 |
+| Hufflepuff / Tassorosso (`hufflepuff`)                                                            | faction   | 5       | 2            | 1        | Books and show: Draco names it in the robe shop.                                                                                                                     |
 | Gryffindor / Grifondoro (`gryffindor`)                                                            | faction   | 6       | 2            | 1        | Books: Ron and Hermione name it on the train. Show: Draco names it in the robe shop.                                                                                 |
 | Ravenclaw / Corvonero (`ravenclaw`)                                                               | faction   | 6       | 2            | 1        | Books: Hermione names it on the train. Show: Draco names it in the robe shop.                                                                                        |
 | Privet Drive / Privet Drive (`privet-drive`)                                                      | place     | 3       | 1            | 1        | Books: printed on the letters. Show: the Dursleys’ address, where Harry’s letter comes.                                                                              |
@@ -113,15 +113,13 @@ summary of that chapter.
   - Chapter 1: McGonagall says Dumbledore's name, he greets her as Professor
     McGonagall and says Voldemort's and Hagrid's, and Vernon says Dudley's.
   - Chapters 3 to 5: the address on the letters, Hagrid's words in the hut, and
-    his lines in London. Draco names Slytherin, and Hagrid is quoted on
-    Hufflepuff. Ollivander’s name is on the sign over his door.
+    his lines in London. Draco names Slytherin and Hufflepuff. Ollivander’s name
+    is on the sign over his door.
   - Chapter 6: the family's lines on the platform, and the introductions on the
     train.
   - Chapters 7 to 15: McGonagall's welcome, Dumbledore's notices, the ghosts on
     Peeves, and Bane's words to Firenze. The forest is named from chapter 7, so
     chapter 15 is not early.
-- **Snape's house.** Ron says it at breakfast before the first Potions lesson,
-  chapter 8.
 - **Voldemort alive.** Firenze leads Harry to it, chapter 15 and the first film.
 - **Quirrell's turban.** Chapter 7. The wiki's page on how the show differs from
   the book has it first at the feast, and its film page only after the theft at
@@ -137,7 +135,8 @@ summary of that chapter.
 - **First names.** Four records open with a first name or a surname the books
   give later: Rubeus and Minerva (chapter 4, filed at 1), Longbottom (found from
   chapter 7, filed at 6) and Severus (chapter 13, filed at 7). A record's name
-  has no date, so they stay open in `harry-potter.json` until that is decided.
+  has no date. The requester decided to leave them as they are (#2693): the
+  names tell nothing about the plot.
 
 ## Left out
 

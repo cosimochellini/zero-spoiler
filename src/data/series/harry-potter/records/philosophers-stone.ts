@@ -389,7 +389,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'slytherin', tint: 'green' },
     },
-    // Books: Hagrid talks about it in Diagon Alley. Show: Draco names it in the robe shop.
+    // Books and show: Draco names it in the robe shop.
     {
       id: 'hufflepuff',
       kind: 'faction',
