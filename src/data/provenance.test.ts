@@ -248,7 +248,8 @@ const PROVENANCE: Provenance[] = [
     wikis: { 'hp-': 'harrypotter.fandom.com' },
     records: {
       ledger: potterEvidence,
-      hosts: ['harrypotter.fandom.com', 'it.wikipedia.org'],
+      // Wikiquote only checks facts, the films' dialogue above all (#2693).
+      hosts: ['harrypotter.fandom.com', 'it.wikipedia.org', 'en.wikiquote.org'],
     },
   },
 ]
