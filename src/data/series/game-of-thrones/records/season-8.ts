@@ -50,7 +50,7 @@ export const season8: ThronesSaga = {
 /**
  * The log entry of every season-8 place, by the place's id, in its own words
  * (`../placeWords`), as `SEASON_7_PLACES` has season 7's. Empty: season 8
- * first visits no place that passes the naming rule (#2635). Last Hearth,
+ * shows no unfiled place that passes the naming rule (#2635). Last Hearth,
  * filed as named only, takes its first visit (68) in `season-3.ts`; every
  * other place the season shows is filed and visited earlier, inside a filed
  * place, a road, or never named on screen (the Sunset Sea). The inventory is

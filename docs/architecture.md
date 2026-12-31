@@ -884,10 +884,10 @@ has no chronicles. The heading's drawing, snow over Winterfell, is in
 (#2632).
 
 The stage's places (#2635) file no new place: every place season 8 shows is
-filed and visited earlier, inside a filed place, a road, or never named on
-screen (the Sunset Sea), so `SEASON_8_PLACES` stays empty. Last Hearth, filed as
-named only, takes its first visit (68) as a show-only `visits` entry in
-`season-3.ts`. Its inventory is
+already filed (Last Hearth as named only, the rest visited earlier), inside a
+filed place, a road, or never named on screen (the Sunset Sea), so
+`SEASON_8_PLACES` stays empty. Last Hearth, filed as named only, takes its first
+visit (68) as a show-only `visits` entry in `season-3.ts`. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-places.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
