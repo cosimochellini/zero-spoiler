@@ -61,32 +61,6 @@ const MJOSGARD_CLUB_TILT = 'rotate(-12 80 150)'
 /** The tilt of Lu Feld's cigar, drawn level with its lit end to the left. */
 const LU_FELD_CIGAR_TILT = 'rotate(-30 80 106)'
 
-/**
- * The pink bicorne Big Mom wears, in three quarters: the trim along its
- * crest, the ruffled fastener on its side, the back panel showing past the
- * front. Napoleon is drawn as it, and it crowns her cake.
- */
-const BIG_MOM_BICORNE: Stroke[] = [
-  {
-    d: 'M6 136 C24 130 32 116 38 98 C48 70 62 58 80 58 C98 58 112 70 122 98 C128 116 136 130 154 136 C130 140 108 134 80 134 C52 134 30 140 6 136 Z',
-  },
-  { d: 'M96 58 C112 58 126 70 134 92 C140 110 146 122 158 128', role: 'soft' },
-  { d: 'M128 80 l7 -3 M134 94 l7 -3 M139 108 l8 -3', role: 'ambient' },
-  {
-    d: 'M16 132 C30 124 38 112 44 98 C52 78 64 66 80 66 C96 66 108 78 116 98 C122 112 130 124 144 132',
-    role: 'accent',
-  },
-  { d: 'M34 136 C54 146 108 146 128 136', role: 'soft' },
-  {
-    d: 'M48 138 l4 6 M62 136 l4 8 M76 135 l4 9 M90 135 l4 9 M104 136 l4 8 M116 137 l3 5',
-    role: 'ambient',
-  },
-  {
-    d: 'M124 108 A3.1 3.1 0 0 1 122.1 113.1 A3.1 3.1 0 0 1 117.4 115.9 A3.1 3.1 0 0 1 112 114.9 A3.1 3.1 0 0 1 108.5 110.7 A3.1 3.1 0 0 1 108.5 105.3 A3.1 3.1 0 0 1 112 101.1 A3.1 3.1 0 0 1 117.4 100.1 A3.1 3.1 0 0 1 122.1 102.9 A3.1 3.1 0 0 1 124 108',
-    role: 'soft',
-  },
-]
-
 // The long legs vanish into the sea. The tusks frame the hanging trunk.
 const ZUNESHA_WADING: Stroke[] = [
   {
@@ -1119,57 +1093,42 @@ export const wholeCakeArt = {
     shadow(80, 188, 51),
   ],
 
-  // A genie's lamp in three quarters, the one worked on his belt: the
-  // squat bowl with its lid and foot, hatched underneath, the spout and the
-  // handle, and the smoke his genie comes out of rising off the spout. The
-  // genie forces the chateau gate at 826, and the manga shows it at 864.
+  // The small head between striped shoulder pads (826).
   'charlotte-daifuku': [
     {
-      d: 'M30 128 C30 112 50 104 74 104 C98 104 118 112 118 128 C118 144 98 152 74 152 C50 152 30 144 30 128 Z',
+      d: 'M50 54Q46 20 80 20Q112 20 111 53L107 90L94 111L68 111L53 91ZM50 48L59 36L101 36L111 47M50 66Q35 55 42 79L51 84M111 67Q127 55 118 79L108 84M59 100L61 118L50 132L81 175L111 132L100 118L102 100',
     },
-    { d: ellipse(74, 108, 22, 6) },
-    { d: 'M62 102 C62 94 86 94 86 102 M74 94 V88 M70 88 h8', role: 'soft' },
-    { d: 'M34 136 C50 144 98 144 114 136', role: 'soft' },
     {
-      d: 'M44 146 l6 -6 M58 150 l8 -8 M74 152 l8 -8 M90 150 l8 -8 M104 146 l6 -6',
-      role: 'ambient',
+      d: 'M55 59L72 66L60 68ZM88 66L106 59L100 68ZM77 65L70 79L89 79L84 65M64 89L79 83L96 89L81 88ZM68 96H93M63 52H79M84 52H98',
     },
-    { d: 'M60 152 L56 162 H92 L88 152' },
-    { d: 'M116 124 C128 120 136 112 148 98 L152 102 C142 118 132 132 116 136' },
-    { d: 'M30 122 C14 118 10 136 22 142 C26 144 30 142 32 138', role: 'soft' },
     {
-      d: 'M148 98 C140 86 150 76 142 64 C134 52 144 40 132 32 C122 26 110 30 112 40 C114 46 122 46 124 40 M152 102 C160 88 158 76 156 64 C154 50 160 38 152 28 C146 20 134 18 126 22',
+      d: 'M7 111L30 87L52 94L30 149L7 142ZM153 111L130 87L108 94L130 149L153 142ZM20 98L11 143M32 89L19 146M43 92L26 147M140 98L149 143M128 89L141 146M117 92L134 147',
       role: 'accent',
     },
-    shadow(76, 172, 52),
+    {
+      d: 'M45 113L33 125L41 136L34 151L55 148L56 166L65 163L66 175M115 113L127 125L119 136L126 151L105 148L104 166L95 163L94 175M13 145L8 167M147 145L152 167',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // An open book hovering over a closed one, both off the ground: the open
-  // one fanned in three quarters with lines on its pages, the closed one
-  // floating under it as a foothold, its spine hatched. He stands on flying
-  // books and pulls Luffy into one at 811.
+  // The tall hat over the flared hair and long nose (811).
   'charlotte-mont-dor': [
     {
-      d: 'M80 70 C64 60 40 58 18 64 L26 108 C46 102 66 104 80 114 C94 104 114 102 134 108 L142 64 C120 58 96 60 80 70 Z',
+      d: 'M40 60L34 12Q74 2 116 11L111 58M34 12Q74 24 116 11M20 59Q77 67 139 54Q147 68 108 71L44 76Q21 73 20 59ZM42 75L9 97L32 98L14 119L41 109L28 137L59 118M115 72L151 84L133 94L147 109L122 105L139 130L106 120',
     },
-    { d: 'M80 70 V114' },
     {
-      d: 'M80 70 C66 62 46 60 24 64 M80 70 C94 62 114 60 136 64',
+      d: 'M46 76L57 115L85 146Q112 149 110 129L101 116L111 72M53 84L72 87L61 92ZM88 86L104 80L98 91ZM80 85L37 112L86 103M66 114Q83 108 97 111L86 120ZM60 79L62 99M96 75L98 100M79 132L96 131',
+    },
+    {
+      d: 'M39 44Q73 52 112 42L111 58Q74 66 40 60ZM46 132L14 148L10 172M115 132L144 144L149 172M48 147L68 154M42 157L62 165M113 145L99 154M122 156L106 165',
       role: 'accent',
     },
     {
-      d: 'M34 74 C46 72 58 74 70 80 M34 84 C46 82 58 84 70 90 M90 80 C102 74 114 72 126 74 M90 90 C102 84 114 82 126 84',
+      d: 'M46 25L50 40M21 91L37 85M117 89L136 98M54 129L79 171L112 139',
       role: 'soft',
     },
-    {
-      d: 'M26 108 L24 114 C46 108 66 110 80 120 C94 110 114 108 136 114 L134 108',
-      role: 'soft',
-    },
-    { d: 'M30 140 L50 128 H130 L110 140 Z' },
-    { d: 'M30 140 V152 H110 V140 M110 152 L130 140 V128' },
-    { d: 'M34 146 H106', role: 'soft' },
-    { d: 'M114 144 l12 -8 M116 150 l10 -7', role: 'ambient' },
-    shadow(80, 182, 50),
+    shadow(80, 188, 46),
   ],
 
   // The feathered hat and clover-ended moustache at the wedding cake (827).
@@ -1192,29 +1151,23 @@ export const wholeCakeArt = {
     shadow(80, 188, 50),
   ],
 
-  // Her portrait's frame, stood up in three quarters with its side
-  // hatched, the glass cracked out from where it was struck and shards on
-  // the floor. Big Mom holds the broken picture as she remembers her at
-  // 836. The picture itself is not drawn.
+  // The frilled veil and square jaw in the Elbaph memory (836).
   'carmel': [
-    { d: 'M34 30 L118 42 V152 L34 160 Z' },
-    { d: 'M44 42 L108 51 V143 L44 149 Z', role: 'soft' },
-    { d: 'M118 42 L128 48 V148 L118 152' },
     {
-      d: 'M120 58 l6 -3 M120 74 l6 -3 M120 90 l6 -3 M120 106 l6 -3 M120 122 l6 -3 M120 138 l6 -3',
-      role: 'ambient',
+      d: 'M13 167Q21 129 20 83Q17 12 81 13Q144 13 140 85L145 130M46 63L42 106L57 135L105 134L118 108L115 60M43 58Q23 77 36 100Q20 118 46 151L54 134M117 58Q137 71 125 96M133 120L114 151L106 135M26 170L46 151L80 168L114 151L136 170',
     },
     {
-      d: 'M34 30 l6 6 M118 42 l-6 4 M34 160 l6 -6 M118 152 l-6 -4',
-      role: 'soft',
+      d: 'M49 78L68 82Q59 91 49 78ZM92 82L111 78Q102 91 92 82ZM77 78L70 98L82 100M57 110Q80 99 104 110Q79 130 57 110ZM58 110H103M99 110L148 98L149 104L102 115M140 100L142 105',
     },
     {
-      d: 'M80 92 L62 60 M80 92 L102 66 M80 92 L106 112 M80 92 L90 144 M80 92 L50 128 M80 92 L46 84 M62 60 l-6 -6 M102 66 l6 -4 M50 128 l-4 8',
+      d: 'M29 70Q23 57 36 52Q34 39 48 39Q49 24 65 30Q77 17 91 29Q105 25 110 37Q127 32 127 49Q140 53 131 68Q106 35 81 47Q55 35 29 70Z',
       role: 'accent',
     },
-    { d: 'M70 74 L90 78 L96 98 L86 120 L64 112 L58 92 Z', role: 'accent' },
-    { d: 'M60 176 l8 -6 l6 8 Z M98 178 l10 -4 l-2 8 Z', role: 'soft' },
-    shadow(80, 172, 56),
+    {
+      d: 'M52 72L67 72M94 72L109 70M48 89L56 93M109 88L103 92M61 55Q79 58 99 55M67 61Q80 63 94 60M63 98L55 103M96 98L102 102M73 124H89',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // The great studded club he strikes Charlos down with at 886, lying in
@@ -1287,115 +1240,80 @@ export const wholeCakeArt = {
     ...SEA.slice(1),
   ],
 
-  // Her flag on its pole, the cloth turning over at the fly to show its
-  // back, which is hatched, with no symbol drawn on it. She waves it to
-  // rouse the townspeople at 880.
+  // The horned hat with its plume at Lulusia (880).
   'belo-betty': [
-    { d: 'M38 30 V180 M44 30 V180' },
-    { d: 'M38 30 C38 22 44 22 44 30 M41 23 V16', role: 'soft' },
     {
-      d: 'M44 34 C64 26 84 40 104 34 C112 32 118 30 124 34 C120 50 122 66 128 80 C120 76 112 78 106 82 C86 88 64 74 44 82 Z',
+      d: 'M42 60L35 18Q82 5 122 18L117 59M35 18Q84 28 122 18M41 57Q13 55 16 66Q84 82 143 63Q144 55 118 57M40 71L23 125L59 128L45 81L54 112L80 132L109 111L117 78L104 129L138 122L122 70M67 122L64 144L26 162L22 174M94 122L97 144L135 157L142 174',
     },
     {
-      d: 'M44 34 C64 26 84 40 104 34 C100 50 100 66 106 82 C86 88 64 74 44 82',
+      d: 'M43 81Q54 75 74 82Q71 99 54 97ZM87 82Q103 75 117 81L106 97Q92 100 87 82ZM74 83H87M78 89L74 99L81 100M66 110Q79 114 92 109M89 110L148 134L146 139L87 113',
+    },
+    {
+      d: 'M47 48a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M87 48a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M71 48H87M48 50C18 62 4 25 28 28Q40 30 31 39Q23 43 23 35M110 51C146 56 152 23 133 29Q122 32 130 40Q138 42 137 35',
       role: 'accent',
     },
     {
-      d: 'M104 34 C112 32 118 30 124 34 C120 50 122 66 128 80 C120 76 112 78 106 82',
+      d: 'M117 19Q118 4 132 10Q155 7 151 35L143 46M71 142L89 142L85 152L91 171H70L75 152ZM51 84L58 92M98 85L104 92M54 45L61 41M94 45L101 41',
       role: 'soft',
     },
-    {
-      d: 'M108 44 l10 -6 M106 56 l12 -7 M106 68 l14 -8 M110 78 l12 -7',
-      role: 'ambient',
-    },
-    { d: 'M62 31 C66 48 70 64 80 82 M84 38 C86 50 90 62 96 72', role: 'soft' },
-    shadow(41, 184, 26),
+    shadow(80, 188, 46),
   ],
 
-  // The paved street pushed up off the ground and curling over like
-  // dough, its cobbles following the curl, the turned underside hatched and
-  // loose cobbles flung off it. Morley moves the ground like this against the
-  // Peachbeard Pirates at 880.
+  // The bowler with the frilled goggles at Lulusia (880).
   'morley': [
     {
-      d: 'M-4 150 H30 C44 150 54 138 60 118 C68 90 84 60 112 48 C134 40 152 50 152 66 C152 80 140 86 130 80',
+      d: 'M35 64Q31 15 79 15Q129 15 126 64M33 59Q2 54 15 70Q79 84 146 70Q158 56 127 59M28 75Q7 91 19 118L11 126L24 128L23 144L34 142L38 156L51 154L62 168L70 163L82 175L93 162L103 166L115 151L125 153L131 138L143 137L139 123L149 116L142 105Q151 82 132 75',
     },
     {
-      d: 'M130 80 C138 72 136 62 126 62 C112 62 104 78 104 96 C104 118 112 136 124 150 H164',
+      d: 'M34 88Q46 79 62 89M97 89Q113 79 127 88M48 91V95M112 91V95M66 95Q54 112 81 110Q105 111 94 95M76 112Q39 105 53 150L59 121L76 117ZM85 112Q121 104 108 150L102 121L84 117ZM66 128Q80 138 95 128',
     },
-    { d: 'M60 118 C68 90 84 60 112 48 C134 40 152 50 152 66', role: 'accent' },
     {
-      d: 'M68 122 C76 96 90 72 112 60 C126 54 138 56 142 64 M78 134 C86 110 98 88 114 76 M10 158 H40 C54 158 66 150 74 138',
+      d: 'M39 49L45 42L47 32L58 35L66 32L73 44H87L94 32L103 35L114 32L117 43L122 49L117 57L115 66L104 64L96 67L87 55H73L65 67L55 64L46 66L44 56ZM49 50a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M93 50a9 9 0 1 0 18 0a9 9 0 1 0 -18 0',
+      role: 'accent',
+    },
+    {
+      d: 'M30 108L42 119M39 130L44 137M119 117L130 107M117 136L123 129M70 147L76 154M88 154L94 146',
       role: 'soft',
     },
-    {
-      d: 'M66 104 l9 3 M74 86 l9 4 M86 70 l8 5 M100 58 l6 7 M118 50 l2 8 M136 50 l-2 8 M76 116 l9 3 M84 98 l9 4 M96 82 l8 5 M20 150 v8 M36 150 l-2 8 M52 146 l4 7',
-      role: 'soft',
-    },
-    {
-      d: 'M108 106 l10 -6 M110 120 l12 -7 M114 134 l12 -7 M120 146 l8 -5 M110 92 l8 -5',
-      role: 'ambient',
-    },
-    {
-      d: 'M30 132 h8 v6 h-8 Z M46 114 l7 -2 l2 6 l-7 2 Z M146 128 h8 v6 h-8 Z',
-      role: 'soft',
-    },
-    { d: 'M134 150 l-2 8 M150 150 l-2 8', role: 'soft' },
+    shadow(80, 188, 46),
   ],
 
-  // A crow in flight, its near wing raised with the long feathers spread
-  // and hatched, the far wing low behind it, and two more small in the
-  // distance: the flock he takes shape out of at 880. No eye.
+  // The beaked mask and feather collar at Lulusia (880).
   'karasu': [
     {
-      d: 'M40 104 L28 102 L40 98 C46 92 56 92 64 96 C80 102 96 110 110 120 L132 126 L126 132 L132 140 L110 134 C92 132 72 124 56 116 C48 112 42 110 40 104 Z',
+      d: 'M38 99Q18 89 26 55Q37 10 76 16Q119 20 118 67L96 82L61 92ZM34 93L13 80L19 111L5 104L14 141L7 136L19 170L58 151L70 174M114 126L141 116L132 139L153 128L143 163L111 155L92 174',
     },
     {
-      d: 'M66 100 C72 76 84 54 104 36 L106 46 L114 34 L114 46 L124 38 L120 52 L130 48 L122 62 C110 80 96 96 86 108',
+      d: 'M50 59L77 69L58 70ZM92 67L114 54L109 64ZM46 52L69 56M26 67L47 77L37 88L31 84M46 122L64 143L95 149L107 135M47 130L81 159L99 160',
+    },
+    {
+      d: 'M40 82Q76 86 98 68Q132 68 153 126Q119 102 89 128L54 120ZM92 81Q118 82 135 107M56 96L61 110M65 95L70 111M74 95L78 111M84 94L88 109',
       role: 'accent',
     },
     {
-      d: 'M76 98 l10 -8 M84 88 l12 -10 M92 78 l12 -10 M100 68 l12 -10',
-      role: 'ambient',
-    },
-    {
-      d: 'M60 112 C54 126 50 140 52 152 L60 144 L62 156 L70 142 L76 150 L78 134 C80 126 82 122 84 120',
+      d: 'M23 118L35 134L30 108M19 143L24 154M124 138L111 149M43 44Q52 32 69 29',
       role: 'soft',
     },
-    { d: 'M96 116 l12 4 M110 124 l14 4', role: 'soft' },
-    {
-      d: 'M118 66 L128 58 L134 64 L138 54 L144 52 L142 62 L150 66 M132 64 C136 68 140 68 144 66',
-      role: 'soft',
-    },
-    {
-      d: 'M14 46 L22 38 L28 44 L30 34 L36 32 L36 42 L44 46 M26 44 C30 48 34 48 38 46',
-      role: 'soft',
-    },
+    shadow(80, 188, 46),
   ],
 
-  // His Cool Shooter, side on and turned a little: the tank end hatched
-  // underneath, two grips, the hose that feeds it from his pack, and the cold
-  // it fires bursting from the muzzle. He names it and freezes the Peachbeard
-  // Pirates' guns with it at 880.
+  // Two pairs of goggles and the long whiskers at Lulusia (880).
   'lindbergh': [
-    { d: 'M20 114 H58 M20 142 H58 M20 114 a6 14 0 0 0 0 28' },
-    { d: 'M58 114 a6 14 0 0 1 0 28', role: 'soft' },
-    { d: 'M62 120 H120 M62 136 H120' },
-    { d: 'M78 118 h6 v20 h-6 Z M102 118 h6 v20 h-6 Z', role: 'soft' },
-    { d: 'M120 120 L128 114 V142 L120 136' },
-    { d: 'M128 114 a4 14 0 0 1 0 28', role: 'soft' },
-    { d: 'M36 142 L32 166 H44 L48 142 M90 136 V158 H98 V136' },
-    { d: 'M14 128 C4 130 2 146 10 154 C18 162 12 172 2 176' },
     {
-      d: 'M26 142 l5 -7 M36 142 l5 -7 M46 142 l5 -7 M66 136 l4 -6 M114 136 l4 -6',
-      role: 'ambient',
+      d: 'M40 68L32 16Q80 2 128 16L120 68M32 16Q80 29 128 16M39 64L13 52Q13 75 38 79Q81 69 122 79Q148 74 147 52L121 64M39 80L28 126L41 122L42 133L68 143L82 155L96 143L119 133L119 122L132 126L121 80M50 136L20 154L15 174M110 136L140 154L145 174',
     },
-    { d: 'M134 120 L156 106 M136 128 H158 M134 136 L156 150', role: 'accent' },
     {
-      d: 'M148 88 v12 M142 94 h12 M144 90 l8 8 M152 90 l-8 8 M146 158 v12 M140 164 h12 M142 160 l8 8 M150 160 l-8 8',
+      d: 'M39 96a17 17 0 1 0 34 0a17 17 0 1 0 -34 0M87 96a17 17 0 1 0 34 0a17 17 0 1 0 -34 0M73 94H87M71 112Q80 106 89 112L80 121ZM80 121Q72 135 62 124M80 121Q88 135 98 124M47 117L8 104M49 123L10 131M112 117L152 104M111 123L150 131',
+    },
+    {
+      d: 'M44 50a14 14 0 1 0 28 0a14 14 0 1 0 -28 0M88 50a14 14 0 1 0 28 0a14 14 0 1 0 -28 0M72 48H88M39 45H45M115 45H123M47 91L54 86M95 91L102 86',
       role: 'accent',
     },
-    shadow(80, 178, 60),
+    {
+      d: 'M51 46L57 42M99 46L105 42M53 146L69 170M108 146L92 170M45 145L31 154L42 169M116 145L130 154L118 169',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // The gold crown he wears as king of Goa, in three quarters: tall points
@@ -1643,31 +1561,23 @@ export const wholeCakeArt = {
     { d: wave(168), role: 'ambient', dashed: true },
   ],
 
-  // The hole in a mound of earth he had buried himself in up to the neck,
-  // empty once he is pulled out of it at 797, with clods thrown about and
-  // a crooked tree of the Seducing Woods behind.
+  // Just the head above ground in the Seducing Woods (797).
   'pound': [
-    { d: 'M0 158 H160', role: 'ambient', dashed: true },
-    { d: 'M10 158 C28 126 54 112 80 112 C106 112 132 126 150 158' },
-    { d: ellipse(80, 122, 28, 9), role: 'accent' },
     {
-      d: 'M60 118 l4 7 M69 115 l4 9 M79 114 l4 10 M89 115 l4 9 M98 118 l3 6',
-      role: 'ambient',
+      d: 'M48 77Q46 38 80 38Q115 38 112 77C113 101 150 102 133 145Q85 173 29 145C8 105 49 102 48 77ZM48 59C17 58 38 95 14 102Q4 117 17 141M111 59C148 70 122 90 146 107Q155 121 144 137',
     },
-    { d: 'M54 128 C62 134 98 134 106 128', role: 'soft' },
     {
-      d: 'M30 140 l4 -6 l8 2 l2 6 z M118 136 l6 -5 l7 3 l-1 6 z M46 152 l3 -5 l6 1 l1 4 z M124 152 l4 -4 l6 2 v3 z',
+      d: 'M56 77a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M96 77a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M62 96Q64 78 80 82Q95 77 99 96Q80 113 62 96ZM46 121Q79 109 113 121Q85 160 46 121ZM52 125Q79 130 106 125M70 108Q29 107 9 88M90 108Q129 108 151 87',
+    },
+    {
+      d: 'M66 41Q55 21 84 12Q112 5 124 30L113 29Q129 48 146 38Q139 61 113 51Q96 44 96 29Q78 29 83 38M61 35L89 33',
+      role: 'accent',
+    },
+    {
+      d: 'M51 138L55 143M63 144L66 149M75 146L77 152M87 147L88 152M99 144L101 149M111 139L114 143M9 159L29 149M130 148L152 160M31 167L64 172M107 168L124 163',
       role: 'soft',
     },
-    {
-      d: 'M116 116 C120 92 112 70 120 46 C124 34 118 22 110 14 M132 124 C134 100 130 76 136 54 C140 42 148 32 158 28',
-    },
-    {
-      d: 'M122 70 C112 64 100 64 92 56 M134 60 C142 56 148 50 152 42',
-      role: 'soft',
-    },
-    { d: 'M128 84 l-6 6 M130 98 l-6 6 M130 112 l-5 5', role: 'ambient' },
-    shadow(80, 178, 58),
+    shadow(80, 188, 46),
   ],
 
   // Her enormous hat in three quarters, flowers at its band and the brim's
@@ -1881,29 +1791,40 @@ export const wholeCakeArt = {
     { d: 'M20 186 H140', role: 'ambient', dashed: true },
   ],
 
-  // The sun on Big Mom's right hand: wavy flame rays between short straight
-  // ones, the far limb hatched, no face. He hangs over the sea of the storm
-  // Pound tells of, the one that sank Urouge's ship (806, chapter 843).
+  // The smiling sun above the sea at Whole Cake Island (806).
   'prometheus': [
-    { d: circle(80, 80, 32) },
     {
-      d: 'M80 42 C86 36 74 30 80 22 M106.9 53.1 C115.4 53.1 111.1 40.4 121 39 M118 80 C124 86 130 74 138 80 M106.9 106.9 C106.9 115.4 119.6 111.1 121 121 M80 118 C74 124 86 130 80 138 M53.1 106.9 C44.6 106.9 48.9 119.6 39 121 M42 80 C36 74 30 86 22 80 M53.1 53.1 C53.1 44.6 40.4 48.9 39 39',
+      d: 'M28 94A52 52 0 1 0 132 94A52 52 0 1 0 28 94M63 45L57 22L74 42M109 51L132 33L121 62M132 100L154 106L129 112M94 144L96 170L82 146M38 124L16 139L28 109M31 78L8 62L37 65',
+    },
+    {
+      d: 'M56 81Q64 71 74 82M86 82Q96 71 104 81M74 91Q80 85 86 91M37 89Q79 111 123 89Q81 176 37 89ZM44 100Q80 117 116 100M58 97L61 106M72 100L73 109M88 100L87 109M102 97L99 106',
+    },
+    {
+      d: 'M81 42Q74 27 94 8Q87 26 101 34L100 46M124 66Q149 63 148 45Q160 69 130 84M127 116C147 128 131 140 146 151Q127 150 113 134M71 146Q67 168 39 176Q56 162 48 136M29 104C16 105 12 96 5 100Q12 82 29 84M43 57Q41 35 23 25Q48 23 53 49',
+      role: 'accent',
+    },
+    { d: 'M42 83L46 80M49 85L53 82M109 84L113 81M116 85L120 81', role: 'soft' },
+    shadow(80, 188, 46),
+  ],
+
+  // The face on Big Mom’s bicorne, before the blade (816).
+  'napoleon': [
+    {
+      d: 'M6 138Q32 125 40 77Q50 27 80 27Q112 27 121 77Q137 127 154 138Q82 131 6 138ZM83 27Q119 19 133 72Q145 116 157 128L151 134M28 137Q78 160 136 137M50 92C39 51 115 45 110 92L103 103L102 123H58L57 103Z',
+    },
+    {
+      d: 'M57 82Q66 76 72 87Q68 99 57 82ZM88 87Q95 76 103 82Q93 100 88 87ZM79 88L75 94H84ZM60 111H101M68 109V121M80 108V122M92 109V121M53 95L31 119M57 104L38 124M110 95L131 117M106 102L125 124',
+    },
+    {
+      d: 'M23 128Q44 108 49 77Q53 37 80 37Q106 37 113 78Q122 113 140 128M80 103C61 94 39 112 41 90Q27 113 61 108Q77 106 80 103C93 97 120 111 119 90Q135 113 99 108Q84 106 80 103',
       role: 'accent',
     },
     {
-      d: 'M94.5 44.9 L98.4 35.7 M115.1 65.5 L124.3 61.6 M115.1 94.5 L124.3 98.4 M94.5 115.1 L98.4 124.3 M65.5 115.1 L61.6 124.3 M44.9 94.5 L35.7 98.4 M44.9 65.5 L35.7 61.6 M65.5 44.9 L61.6 35.7',
+      d: 'M54 144L59 148M65 143L72 149M81 143L86 148M97 143L103 147M129 76L136 73M132 86L139 83',
+      role: 'soft',
     },
-    {
-      d: 'M100.5 59.5 L94.1 64.3 M106.9 69.1 L100.5 73.9 M109 80 L102.6 84.8 M106.9 90.9 L100.5 95.7 M100.5 100.5 L94.1 105.3',
-      role: 'ambient',
-    },
-    ...SEA,
+    shadow(80, 188, 46),
   ],
-
-  // The pink bicorne Big Mom wears, in three quarters: the trim along its
-  // crest, the ruffled fastener on its side, the back panel showing past
-  // the front. No skull on it, and no blade. She calls it by name at 816.
-  'napoleon': [...BIG_MOM_BICORNE, shadow(80, 176, 62)],
   // His cigar in three quarters: the lit end turned to the reader, ash at
   // the foot, the wrapper spiralling up to a band, a thread of smoke. He
   // smokes it at the Tea Party gate at 830 (chapter 860). No coins.

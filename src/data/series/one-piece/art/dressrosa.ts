@@ -16,15 +16,6 @@ import {
   star,
 } from '~/lib/svg/primitives'
 
-/**
- * The visible edge of a playing card held behind the next one in Jora's
- * hand: its left side and the corner of its top, pivoting on its foot.
- */
-const JORA_CARD_EDGE = 'M82 150 V70 h17'
-
-/** Gladius's coat laid flat, turned a little on the floor beside his hat. */
-const GLADIUS_COAT = 'translate(-12 -4) rotate(-14 70 100)'
-
 /** Hack's gi laid flat, turned a little on the floor. */
 const HACK_GI = 'rotate(-8 80 110)'
 
@@ -677,38 +668,23 @@ export const dressrosaArt = {
     shadow(80, 184, 52),
   ],
 
-  // A propeller seen from a little above, spinning: four blades round the
-  // hub, foreshortened, the arc they sweep, the gust under it and the gas it
-  // blows off in streaks. He spins himself like one and blows the gas back
-  // off the tanker at 618.
+  // The rotating tufts, buck teeth and fur collar at Punk Hazard (618).
   'buffalo': [
-    { d: ellipse(80, 96, 78, 28), role: 'ambient', dashed: true },
     {
-      d: 'M86 90 C104 74 140 74 156 86 C142 100 108 104 90 100',
+      d: 'M36 85A44 45 0 1 0 124 85A44 45 0 1 0 36 85M65 42L71 10L89 6L92 43M37 66L7 58L11 75L36 88M123 62L153 47L146 68L124 84M72 130L82 166L92 130M45 52L32 25L47 28L57 43M106 48L133 21L134 40L117 59',
+    },
+    {
+      d: 'M47 75Q57 63 68 75M92 75Q103 62 114 74M73 80Q80 74 87 80M43 84Q80 101 117 84Q84 151 43 84ZM62 91L65 111H95L98 91M80 93V111',
+    },
+    {
+      d: 'M36 97L12 109L25 115L7 137L25 135L19 157L43 150L42 170L69 159M124 97L148 109L135 115L153 137L135 135L141 157L117 150L118 170L96 159',
       role: 'accent',
     },
-    { d: 'M74 102 C56 118 20 118 4 106 C18 92 52 88 70 92', role: 'accent' },
     {
-      d: 'M88 104 C98 114 104 128 98 138 C86 136 78 122 78 108',
-      role: 'accent',
-    },
-    { d: 'M72 90 C64 82 62 70 68 62 C78 66 84 76 84 88', role: 'accent' },
-    {
-      d: 'M100 84 C118 80 136 80 148 86 M12 106 C28 110 50 108 66 100',
+      d: 'M80 16L78 36M17 66L29 72M133 66L144 58M34 131L49 143M126 131L111 143',
       role: 'soft',
     },
-    { d: 'M70 94 V108 C70 115 90 115 90 108 V94' },
-    { d: ellipse(80, 94, 10, 4) },
-    { d: 'M84 104 l4 -3 M84 110 l5 -4', role: 'ambient' },
-    {
-      d: 'M30 150 C56 142 104 142 130 150 M46 166 C66 160 94 160 114 166',
-      role: 'ambient',
-      dashed: true,
-    },
-    {
-      d: 'M118 176 c8 -6 16 0 24 -4 c6 -3 8 -10 16 -8 M110 186 c10 -2 18 2 28 -2 M132 158 c6 -4 12 -2 18 -6',
-      role: 'soft',
-    },
+    shadow(80, 188, 46),
   ],
 
   // The Corrida Colosseum on the shore of Acacia, a round amphitheatre in
@@ -829,38 +805,23 @@ export const dressrosaArt = {
     shadow(80, 188, 46),
   ],
 
-  // His boxing glove standing on its cuff in three-quarters, the thumb
-  // toward us and the laces down the palm side, the far side hatched, and a
-  // roll of the bandage he wraps round his calves and feet, its tail
-  // unrolled across the floor. He is in the C Block line-up in episode 639.
-  // No cannon: his punch is not shown, or named, before 645.
+  // The raised elbows framing the boxer in Block C (639).
   'ideo': [
-    { d: 'M44 120 C40 82 56 60 82 60 C106 60 120 80 118 112 L114 132' },
-    { d: 'M44 120 C34 116 26 126 30 136 C34 144 42 144 48 140' },
-    { d: 'M48 140 C70 146 96 144 114 132' },
-    { d: 'M52 140 L50 178 M112 136 L114 176', role: 'accent' },
-    { d: 'M50 178 C68 186 98 186 114 176', role: 'accent' },
-    { d: 'M50 160 C70 166 96 166 113 156', role: 'soft' },
     {
-      d: 'M58 76 C54 90 56 102 64 110 M48 112 C56 116 66 118 76 116',
-      role: 'soft',
+      d: 'M44 77Q35 27 80 27Q128 26 116 78L104 64L97 48L80 63L63 47L54 66ZM44 73L48 105L67 137L82 148L98 137L114 105L116 73M64 31C48 11 97 3 102 19L116 30L101 26L114 44M56 115L48 141L36 155L57 176M106 116L113 143L126 155L100 176',
     },
     {
-      d: 'M100 142 l10 6 M110 142 l-10 6 M100 152 l10 6 M110 152 l-10 6 M100 162 l10 6 M110 162 l-10 6',
-      role: 'soft',
-    },
-    { d: 'M106 72 l6 -4 M110 84 l7 -5 M112 98 l6 -4', role: 'ambient' },
-    { d: circle(136, 168, 13) },
-    {
-      d: 'M136 155 h10 M136 181 h10 M146 155 C154 158 156 178 146 181',
-      role: 'soft',
+      d: 'M50 72L73 80L55 83ZM88 80L111 72L105 83ZM54 82L50 88M60 83L57 90M103 83L107 89M97 83L101 90M79 83L72 99L84 101M62 112L95 111M56 103L66 121L80 126L96 121L105 103L97 131L82 141L68 131Z',
     },
     {
-      d: 'M136 168 C136 164 140 162 142 166 C144 172 136 176 132 170 C128 164 132 158 138 158',
+      d: 'M46 135Q30 94 32 37Q18 7 11 37L9 137L22 169M114 135Q130 94 128 37Q142 7 149 37L151 137L138 169',
+      role: 'accent',
+    },
+    {
+      d: 'M17 56L21 99M144 56L140 99M62 43L80 35M71 45L81 40M63 150L79 166L96 150',
       role: 'soft',
     },
-    { d: 'M126 177 C112 184 92 186 70 190 L72 196 C94 194 116 190 130 182' },
-    shadow(84, 192, 52),
+    shadow(80, 188, 46),
   ],
 
   // His dark long-sleeved jacket laid open on the floor, scattered with the
@@ -891,44 +852,23 @@ export const dressrosaArt = {
     shadow(80, 172, 56),
   ],
 
-  // His gold boxing glove lying on its side, the fist to the left and the
-  // thumb along the top, the cuff open and hatched inside, and his crown on
-  // the floor in front of it: a wide studded ring in three-quarters with
-  // thick crosses on the rim. He wears both from his first scene in the
-  // colosseum, in episode 633.
+  // The crosses on the crown and checked cloak in Block B (633).
   'elizabello-ii': [
     {
-      d: 'M92 106 C84 94 70 90 58 94 C50 84 30 86 20 98 C8 112 8 134 18 146 C28 158 60 160 92 154',
+      d: 'M40 68L45 105L60 135L81 146L102 135L117 107L121 68M37 99L19 104L24 113L6 126L25 131L17 141L39 141L36 153L57 150L57 163L81 156L102 164L104 151L125 153L121 140L143 142L136 131L154 126L136 114L141 103L123 99M20 143L8 171H152L141 142',
     },
     {
-      d: 'M58 94 C62 102 70 108 84 110 M30 104 C24 116 24 132 30 142',
-      role: 'soft',
+      d: 'M47 75L68 80L54 84ZM94 80L113 75L106 84ZM75 78L70 93L88 94L86 78M57 103Q80 99 104 104M56 109L66 128L82 135L98 128L106 109M71 108L92 109',
     },
     {
-      d: 'M92 106 C100 106 104 118 104 130 C104 144 100 154 92 154 M84 108 C80 122 80 140 84 154',
-      role: 'soft',
-    },
-    { d: 'M94 116 l6 -5 M94 128 l8 -7 M94 140 l8 -7', role: 'ambient' },
-    {
-      d: 'M74 150 C74 138 152 138 152 150 L150 170 C150 184 76 184 76 170 Z',
-      role: 'accent',
-    },
-    { d: 'M74 150 C74 160 152 160 152 150', role: 'accent' },
-    {
-      d: 'M82.5 154 v-9 h-6 v-7 h6 v-6 h7 v6 h6 v7 h-6 v9 M109.5 157 v-9 h-6 v-7 h6 v-6 h7 v6 h6 v7 h-6 v9 M136.5 154 v-9 h-6 v-7 h6 v-6 h7 v6 h6 v7 h-6 v9',
+      d: 'M37 68Q78 59 123 68L126 50Q79 40 34 50ZM40 49L28 36L18 40L14 28L24 24L21 14L33 10L37 20L47 17L51 29L41 32L52 47M72 45V31H59V19H72V7H87V19H100V31H87V45M107 47L117 32L107 29L111 17L121 20L125 10L137 14L134 24L144 28L140 40L130 36L120 49',
       role: 'accent',
     },
     {
-      d: dots([
-        [86, 168],
-        [100, 171],
-        [126, 171],
-        [140, 168],
-      ]),
+      d: 'M47 57H51M67 54H71M88 54H92M109 57H113M19 157H48M28 144V171M45 153V171M111 157H141M116 153V171M132 144V171',
       role: 'soft',
     },
-    { d: 'M138 162 l10 -8 M138 174 l10 -8', role: 'ambient' },
-    shadow(82, 190, 72),
+    shadow(80, 188, 46),
   ],
 
   // His metal visor and helmet in Block C (639, ch. 714).
@@ -950,34 +890,23 @@ export const dressrosaArt = {
     shadow(80, 188, 46),
   ],
 
-  // His zanbato driven point first into the ground and leaning: the long
-  // blade with its thickness showing, the back toothed like a saw, the flat
-  // hatched dark, a small oval guard and the long wrapped grip. He has it
-  // outside the colosseum in episode 647. No mask: its eye-holes would make
-  // a face, and it has no shark on it.
+  // The horned iron mask outside the colosseum (647).
   'bastille': [
-    { d: 'M70 54 L60 168 L74 176 L94 58 Z' },
-    { d: 'M94 58 L97 60 L77 177 L74 176' },
     {
-      d: 'M94 58 l-4 8 l3 2 l-4 8 l3 2 l-4 8 l3 2 l-4 8 l3 2 l-4 8 l3 2 l-4 8 l3 2 l-4 8 l3 2 l-4 8 l3 2 l-4 8 l3 2 l-4 8 l3 2',
+      d: 'M37 68Q39 23 80 22Q122 23 123 68L118 108L80 140L42 108ZM80 28V133M34 65Q26 91 33 105L16 152L33 141L36 164L55 120M126 65Q134 91 127 105L144 152L127 141L124 164L105 120M47 145L70 174L80 162L90 174L113 145',
+    },
+    {
+      d: 'M47 60a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M63 59a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M46 78a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M63 77a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M47 96a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M63 95a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M64 113a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M105 60a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M89 59a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M106 78a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M89 77a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M105 96a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M89 95a4 5 0 1 0 8 0a4 5 0 1 0 -8 0 M88 113a4 5 0 1 0 8 0a4 5 0 1 0 -8 0',
+    },
+    {
+      d: 'M39 54Q19 50 14 12Q-1 67 37 78M121 54Q141 50 146 12Q161 67 123 78',
       role: 'accent',
     },
     {
-      d: 'M74 70 l8 -6 M73 84 l9 -7 M71 100 l9 -7 M70 116 l9 -7 M68 132 l9 -7 M67 148 l8 -6 M65 162 l6 -5',
-      role: 'ambient',
-    },
-    { d: ellipse(82, 52, 18, 5) },
-    { d: 'M78 48 L84 6 L92 7 L86 49' },
-    {
-      d: 'M80 40 l10 -6 M81 32 l10 -6 M82 24 l10 -6 M83 16 l10 -6 M80 34 l10 6 M81 26 l10 6 M82 18 l10 6',
+      d: 'M55 43Q78 33 105 43M27 60L34 50M133 60L126 50M68 142L80 162L92 142M58 127L48 150M102 127L112 150',
       role: 'soft',
     },
-    {
-      d: 'M30 172 C50 170 60 174 66 172 M82 176 C96 178 110 174 130 176',
-      role: 'ambient',
-      dashed: true,
-    },
-    { d: 'M58 176 l-8 6 M76 180 l6 6', role: 'ambient' },
+    shadow(80, 188, 46),
   ],
 
   // His cap in three-quarters, the peak to the right and hatched
@@ -1158,220 +1087,118 @@ export const dressrosaArt = {
     shadow(80, 188, 46),
   ],
 
-  // His white cap in three-quarters, turned to the left, the seams of its
-  // crown meeting at the button and the brim hatched underneath, with a
-  // horn coming out of each side and curving up. That is how the
-  // colosseum's screens show him in episode 632. No fish on the front and
-  // no fin.
+  // The peaked brim, fish badge and horns on the colosseum screen (635).
   'dellinger': [
-    { d: 'M46 128 C42 94 58 72 84 72 C108 72 124 92 122 126' },
-    { d: 'M46 128 C66 136 104 136 122 126' },
     {
-      d: 'M84 72 C76 90 70 110 70 133 M84 72 C96 90 104 108 106 131',
-      role: 'soft',
+      d: 'M33 59Q39 13 83 17Q127 21 128 67Q82 42 21 68L10 63Q18 60 33 59ZM33 59Q82 38 128 67M41 65Q42 117 79 131Q112 121 119 72L103 64L108 80L88 60L85 75L73 59L51 79L54 61M63 126L57 145L24 159L18 174M96 124L103 144L137 159L142 174',
     },
-    { d: dot(84, 72) },
-    { d: 'M48 126 C34 126 16 132 14 142 C28 150 52 146 66 134' },
     {
-      d: 'M22 142 l6 -6 M32 143 l7 -7 M42 141 l7 -7 M52 138 l5 -5',
-      role: 'ambient',
+      d: 'M48 85Q58 76 70 84Q57 99 48 85ZM92 86Q101 78 111 86Q102 98 92 86ZM59 84V89M101 85V90M77 91L74 97L81 98M56 102Q77 111 102 101Q80 133 56 102ZM62 108Q81 116 96 107M31 106a6 9 0 1 0 12 0a6 9 0 1 0 -12 0M117 106a6 9 0 1 0 12 0a6 9 0 1 0 -12 0',
     },
-    { d: 'M110 104 l8 -6 M114 116 l8 -6 M116 126 l6 -4', role: 'ambient' },
-    { d: 'M54 92 C40 86 28 72 30 50 C38 64 50 72 62 80', role: 'accent' },
     {
-      d: 'M114 90 C126 82 136 66 132 44 C126 60 114 68 104 76',
+      d: 'M41 38Q21 39 15 13Q7 46 35 51M116 37Q135 38 144 11Q153 45 125 52M65 37Q75 25 89 34L97 29L96 44L88 40Q74 47 65 37ZM74 35L72 27L82 32',
       role: 'accent',
     },
     {
-      d: 'M37 74 l6 -4 M33 64 l5 -3 M124 72 l-5 -4 M129 60 l-5 -2',
+      d: 'M33 69L18 106L28 99L22 137L42 127L51 139L57 118M126 70L142 111L132 99L139 136L119 127L109 139L103 117M55 146L80 164L106 145',
       role: 'soft',
     },
-    shadow(76, 158, 56),
+    shadow(80, 188, 46),
   ],
 
-  // His belt buckled into a ring and standing on its edge in
-  // three-quarters, the inside of the far side hatched, the plain buckle at
-  // the front with its tongue through the keeper and a few holes along it.
-  // He wears it over the blue jumpsuit from his first scene in episode 608.
-  // The letter on the buckle is left out.
+  // The veined dome and arrow on the colosseum screen (635).
   'lao-g': [
-    { d: 'M14 104 C14 86 146 86 146 104 V126 C146 144 14 144 14 126 Z' },
-    { d: 'M14 104 C14 122 146 122 146 104', role: 'soft' },
     {
-      d: 'M24 99 l5 10 M38 95 l5 11 M54 93 l4 11 M106 93 l-4 11 M122 95 l-5 11 M136 99 l-5 10',
-      role: 'ambient',
+      d: 'M38 84C18 1 139 -10 123 82Q141 72 135 97L119 103L102 123L98 139L89 133L79 150L67 132L60 139L53 114L41 103Q19 103 25 81ZM45 113Q32 109 25 121L8 158L36 171L53 147M114 113Q128 109 135 121L152 158L124 171L107 147',
     },
-    { d: 'M62 112 H98 V144 H62 Z', role: 'accent' },
-    { d: 'M69 119 H91 V137 H69 Z', role: 'accent' },
-    { d: 'M98 128 H122 M98 136 H120 C126 136 128 132 122 128', role: 'soft' },
-    { d: 'M106 120 V144 M112 120 V144', role: 'soft' },
     {
-      d: dots([
-        [116, 132],
-        [124, 131],
-        [132, 129],
-      ]),
+      d: 'M41 75L69 81L47 85ZM91 81L120 74L111 85ZM76 80L68 95L80 100L92 94L86 81M58 110Q80 100 102 110L80 117ZM64 65L86 66L97 63M56 53Q77 58 99 52M54 26L57 38L49 44M57 38L69 41M105 28L98 39L108 48M98 39L91 45',
+    },
+    {
+      d: 'M30 123L54 132L42 140L63 150L54 166L80 154L106 166L97 150L118 140L106 132L130 123M66 174L80 161L95 174',
+      role: 'accent',
+    },
+    {
+      d: 'M49 89L56 90M104 90L111 88M61 114L68 123M97 115L93 123M31 151L39 154M120 154L128 151',
       role: 'soft',
     },
-    {
-      d: 'M18 130 C30 140 46 144 62 145 M98 145 C114 144 130 140 142 130',
-      role: 'soft',
-    },
-    { d: 'M128 112 l10 -8 M132 124 l10 -8 M136 134 l8 -6', role: 'ambient' },
-    shadow(80, 166, 64),
+    shadow(80, 188, 46),
   ],
 
-  // His tall red peaked cap in three-quarters: the flat top tilted toward
-  // us, the crown flaring up to it, the band round its base and the short
-  // black peak hatched underneath, its far side hatched too. He wears it
-  // from his first scene in episode 608. No crew mark on the front.
+  // The peaked cap over the dark glasses and beard (635).
   'machvise': [
-    { d: ellipse(92, 60, 36, 11), transform: 'rotate(-8 92 60)' },
-    { d: 'M57 66 L50 128 M128 55 L122 126' },
-    { d: 'M50 128 C64 136 108 136 122 126' },
     {
-      d: 'M51 112 C66 120 106 120 123 110 M50 128 L51 112 M122 126 L123 110',
+      d: 'M39 70Q12 67 20 100Q3 112 18 143L8 161L33 157L41 170L60 153M122 70Q150 68 140 100Q158 112 141 143L152 161L127 157L119 170L100 153M35 83L31 123L47 145L52 139L62 159L69 153L80 172L93 152L100 160L110 139L119 146L129 123L124 83',
+    },
+    {
+      d: 'M35 81Q49 75 74 83Q68 116 35 81ZM86 83Q109 75 125 81Q92 116 86 83ZM74 84H86M72 90Q60 102 80 105Q100 102 88 90M79 105C52 98 58 120 31 109Q46 135 80 116Q109 135 129 109C101 120 107 98 79 105ZM64 124Q80 135 96 124',
+    },
+    {
+      d: 'M37 61L19 29Q81 1 141 29L123 61Q80 49 37 61ZM37 61Q80 80 123 61M65 35A15 15 0 1 0 95 35A15 15 0 1 0 65 35M65 51L96 19M72 35Q80 48 89 35',
       role: 'accent',
     },
-    { d: 'M78 72 L74 116 M104 70 L104 114', role: 'soft' },
-    { d: 'M112 76 l10 -10 M112 92 l11 -11 M112 106 l10 -10', role: 'ambient' },
-    { d: 'M52 124 C36 126 20 134 20 144 C36 150 64 144 80 133' },
     {
-      d: 'M28 145 l6 -6 M38 146 l8 -8 M50 144 l8 -8 M62 140 l7 -7',
-      role: 'ambient',
-    },
-    { d: 'M54 118 C64 128 76 132 86 132', role: 'soft' },
-    shadow(76, 160, 54),
-  ],
-
-  // A hand of playing cards fanned out on the table, their faces blank, the
-  // front card standing a little proud with its edge showing, and her pink
-  // bead necklace lying in a loop at their foot. She is at cards with Lao G
-  // in episodes 608 and 629. No brush: she never holds one.
-  'jora': [
-    { d: JORA_CARD_EDGE, transform: 'rotate(-36 82 150)' },
-    { d: JORA_CARD_EDGE, transform: 'rotate(-24 82 150)' },
-    { d: JORA_CARD_EDGE, transform: 'rotate(-12 82 150)' },
-    { d: JORA_CARD_EDGE },
-    { d: 'M82 150 V70 H134 V150 Z', transform: 'rotate(12 82 150)' },
-    {
-      d: 'M134 70 l4 3 V153 l-4 -3 M82 150 l4 3 H138',
-      transform: 'rotate(12 82 150)',
-    },
-    {
-      d: 'M89 143 V77 H127 V143 Z',
+      d: 'M29 82L26 96M133 84L132 98M49 85L56 91M103 85L109 89M72 141L78 149M87 141L84 147',
       role: 'soft',
-      transform: 'rotate(12 82 150)',
     },
-    {
-      d: (
-        [
-          [118, 166],
-          [115.1, 169.8],
-          [106.9, 173.1],
-          [94.5, 175.2],
-          [80, 176],
-          [65.5, 175.2],
-          [53.1, 173.1],
-          [44.9, 169.8],
-          [42, 166],
-          [44.9, 162.2],
-          [53.1, 158.9],
-          [65.5, 156.8],
-          [80, 156],
-          [94.5, 156.8],
-          [106.9, 158.9],
-          [115.1, 162.2],
-        ] satisfies [number, number][]
-      )
-        .map(([x, y]) => circle(x, y, 4.3))
-        .join(' '),
-      role: 'accent',
-    },
-    shadow(80, 184, 54),
+    shadow(80, 188, 46),
   ],
 
-  // His long naval coat laid open on the floor: the fringed epaulettes on
-  // the shoulders, the edging down both fronts and round the collar, the
-  // buttons, the turned-back cuffs, the far half hatched. He wears it into
-  // the colosseum in episode 633. No ships and no hat: the bicorn carries
-  // a skull, and the fleet is only told about.
+  // Pointed glasses and a twist of hair aboard the Sunny (644).
+  'jora': [
+    {
+      d: 'M36 115Q8 111 19 84Q6 61 36 51Q29 28 62 32Q68 5 88 12L84 25Q105 17 106 39Q139 31 135 57Q156 73 143 96Q153 117 123 119M35 86Q24 124 64 132L81 139L108 129Q137 118 125 86M40 66Q66 64 81 39Q100 65 124 65M64 133Q39 131 15 152L10 173M101 132Q127 134 147 154L152 173',
+    },
+    {
+      d: 'M43 81Q55 73 67 83M94 83Q104 73 117 81M74 85L68 95Q81 102 93 95L86 85M52 112L71 103L81 106L91 103L109 112Q80 136 52 112ZM60 112H101M60 33Q91 32 102 47M77 21L84 26',
+    },
+    {
+      d: 'M21 62Q47 64 73 75Q70 98 44 91ZM88 75Q113 64 141 61L116 91Q90 98 88 75ZM73 78H88',
+      role: 'accent',
+    },
+    {
+      d: 'M41 145a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M56 154a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M74 158a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M92 154a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M107 145a6 6 0 1 0 12 0a6 6 0 1 0 -12 0',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+
+  // Bicorne and four braids in the colosseum (636).
   'orlumbus': [
     {
-      d: 'M58 30 C50 34 42 36 36 40 L22 112 L36 116 L44 74 L36 176 H124 L116 74 L124 116 L138 112 L124 40 C118 36 110 34 102 30',
+      d: 'M11 45Q45 57 53 24Q80 4 109 25Q119 56 149 45L132 75Q77 57 28 75ZM38 72L39 84Q80 74 121 84L122 72M43 85L47 121L60 141L80 148L102 141L113 120L116 85M40 141L12 157L7 174M121 141L148 157L153 174',
     },
     {
-      d: 'M58 30 Q80 40 102 30 M58 30 C62 70 66 120 64 176 M102 30 C98 70 94 120 96 176',
+      d: 'M48 91L70 96L55 100ZM90 96L112 91L104 100ZM76 96L70 110L88 111L85 97M59 128Q80 107 102 128M64 133L66 137M74 136L75 140M87 136L86 140M96 133L94 137M69 42Q69 30 80 30Q92 30 92 42L88 48V54H73V48ZM76 41V43M85 41V43',
+    },
+    {
+      d: 'M18 78l-6 9l8 9l8 -9l-10 -9m0 18l-6 9l8 9l8 -9l-10 -9m0 18l-6 9l8 9l8 -9l-10 -9m0 18l-5 12h11Z M34 78l-6 9l8 9l8 -9l-10 -9m0 18l-6 9l8 9l8 -9l-10 -9m0 18l-6 9l8 9l8 -9l-10 -9m0 18l-6 9l8 9l8 -9l-10 -9m0 18l-5 12h11Z M124 78l-6 9l8 9l8 -9l-10 -9m0 18l-6 9l8 9l8 -9l-10 -9m0 18l-6 9l8 9l8 -9l-10 -9m0 18l-6 9l8 9l8 -9l-10 -9m0 18l-5 12h11Z M140 78l-6 9l8 9l8 -9l-10 -9m0 18l-6 9l8 9l8 -9l-10 -9m0 18l-6 9l8 9l8 -9l-10 -9m0 18l-5 12h11Z',
       role: 'accent',
     },
     {
-      d: 'M34 42 C28 48 28 56 34 58 L50 54 C54 48 50 40 42 40 M126 42 C132 48 132 56 126 58 L110 54 C106 48 110 40 118 40',
-    },
-    {
-      d: 'M32 58 l-2 8 M38 58 l-1 8 M44 57 l0 8 M128 58 l2 8 M122 58 l1 8 M116 57 l0 8',
+      d: 'M46 76H49M60 73H63M76 72H79M92 73H95M109 76H112M51 144L64 171M109 144L96 171',
       role: 'soft',
     },
-    { d: 'M24 102 L38 106 M136 102 L122 106', role: 'soft' },
-    {
-      d: dots([
-        [56, 60],
-        [56, 80],
-        [57, 100],
-        [57, 120],
-        [104, 60],
-        [104, 80],
-        [103, 100],
-        [103, 120],
-      ]),
-    },
-    {
-      d: 'M98 50 l16 -12 M98 74 l16 -12 M96 98 l18 -14 M96 122 l20 -16 M96 146 l22 -18 M100 166 l20 -16',
-      role: 'ambient',
-    },
+    shadow(80, 188, 46),
   ],
 
-  // His long black coat laid flat on the floor, the stand-up collar with its
-  // gold studs at the top, the sleeves out and the far half hatched, and his
-  // black top hat standing beside it, hatched where it turns away. He is
-  // dressed so from his first scene in episode 608. No goggles, and nothing
-  // bursting.
+  // The tall hat and goggles above the studded mask (653).
   'gladius': [
-    { d: 'M50 34 Q70 26 90 34 L88 44 Q70 38 52 44 Z', transform: GLADIUS_COAT },
     {
-      d: (
-        [
-          [54, 40],
-          [61, 37],
-          [68, 35.6],
-          [75, 35.6],
-          [82, 37],
-          [88, 40],
-        ] satisfies [number, number][]
-      )
-        .map(([x, y]) => circle(x, y, 2.4))
-        .join(' '),
+      d: 'M39 59L32 16Q80 2 128 16L121 59M32 16Q80 30 128 16M39 59Q2 54 16 66Q81 78 145 65Q157 55 121 59Q79 67 39 59ZM42 71L42 106L55 133L81 144L106 133L119 105V70M42 102L61 104L81 97L99 104L119 102',
+    },
+    {
+      d: 'M44 111L17 102L24 144L11 159L8 175M116 111L143 102L136 144L149 159L152 175M23 144Q54 142 80 165Q109 142 136 144M77 111L67 127M84 111L75 130M91 111L84 130',
+    },
+    {
+      d: 'M45 87a14 14 0 1 0 28 0a14 14 0 1 0 -28 0M87 87a14 14 0 1 0 28 0a14 14 0 1 0 -28 0M73 87H87M39 49Q80 58 122 49',
       role: 'accent',
-      transform: GLADIUS_COAT,
     },
     {
-      d: 'M52 44 L30 52 L14 108 L26 112 L38 74 L36 170 H104 L102 74 L114 112 L126 108 L110 52 L88 44',
-      transform: GLADIUS_COAT,
-    },
-    {
-      d: 'M70 40 V170 M38 74 C44 70 48 64 52 54 M102 74 C96 70 92 64 88 54',
+      d: 'M54 88L60 81M60 92L66 85M96 88L102 81M102 92L108 85M53 112H56M59 122H62M103 112H106M97 122H100M27 117H30M31 131H34M130 117H133M126 131H129',
       role: 'soft',
-      transform: GLADIUS_COAT,
     },
-    {
-      d: 'M76 60 l10 -10 M76 80 l20 -20 M76 100 l22 -22 M76 120 l22 -22 M76 140 l22 -22 M78 158 l20 -20',
-      role: 'ambient',
-      transform: GLADIUS_COAT,
-    },
-    { d: 'M114 168 L116 120 C116 114 148 114 148 120 L150 168' },
-    { d: ellipse(132, 120, 16, 4.5) },
-    { d: 'M106 168 C106 162 158 162 158 168 C158 174 106 174 106 168 Z' },
-    { d: 'M136 134 l8 -7 M135 148 l11 -10 M138 158 l9 -8', role: 'ambient' },
-    shadow(132, 182, 26),
+    shadow(80, 188, 46),
   ],
 
   // Bent crown point and goggles on Green Bit (641, ch. 711), before his pirate hat at 879.
@@ -2201,7 +2028,14 @@ export const dressrosaArt = {
 } satisfies Drawings
 
 /** The rest of Bastille's zanbato: the guard, the grip and its wrap. */
-const BASTILLE_HILT: Stroke[] = dressrosaArt.bastille.slice(4, 7)
+const BASTILLE_HILT: Stroke[] = [
+  { d: ellipse(82, 52, 18, 5) },
+  { d: 'M78 48 L84 6 L92 7 L86 49' },
+  {
+    d: 'M80 40 l10 -6 M81 32 l10 -6 M82 24 l10 -6 M83 16 l10 -6 M80 34 l10 6 M81 26 l10 6 M82 18 l10 6',
+    role: 'soft',
+  },
+]
 
 const MONET_FEATHERS: Stroke[] = [
   {
