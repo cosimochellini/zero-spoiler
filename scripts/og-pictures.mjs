@@ -253,7 +253,7 @@ const SITE_CHIPS = {
   'one-piece': ['crews', 'relationships'],
   'hunter-x-hunter': ['relationships', 'nen'],
   'game-of-thrones': ['houses', 'relationships'],
-  'harry-potter': ['houses'],
+  'harry-potter': ['houses', 'relationships'],
 }
 
 /** The bookmark: a ribbon hung from the top edge, the open part before it. */

@@ -217,6 +217,26 @@ describe('the sitemap', () => {
     }
   })
 
+  it('lists the opened Harry Potter pages, its houses among them, and no arc', () => {
+    for (const locale of ['en', 'it']) {
+      const root = `${SITE_ORIGIN}/harry-potter/${locale}`
+      for (const path of [
+        '',
+        '/characters',
+        '/places',
+        '/factions',
+        '/characters/harry-potter',
+        '/places/diagon-alley',
+        '/factions/ravenclaw',
+      ]) {
+        expect(locations()).toContain(`${root}${path}`)
+      }
+      for (const path of ['/arcs', '/ranks', '/fruits', '/filler']) {
+        expect(locations()).not.toContain(`${root}${path}`)
+      }
+    }
+  })
+
   it('is a sitemap document with the alternates namespace declared', () => {
     expect(document.startsWith('<?xml version="1.0" encoding="UTF-8"?>')).toBe(
       true,
