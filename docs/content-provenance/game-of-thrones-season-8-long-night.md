@@ -45,7 +45,7 @@ None. The episode's only First is Martha, and no page read has her name said
 in 70. Every other named character in the episode is filed already or omitted
 below.
 
-## Pending
+## Handed over
 
 - **Martha** (`martha`; filed at 72 by #2651, see
   `game-of-thrones-season-8-road-south.md`). The episode's only First: a
@@ -56,7 +56,7 @@ below.
   page's Dialogue line has Varys ask "What have I told you, Martha?". The
   episode's synopsis reports the scene in narration. So she opens at 72, show
   only, with chapter 344 ordering her, in the road south and the fall (#2651),
-  whose window (71–72) holds Varys's last scenes. That group confirms the line.
+  whose window (71–72) holds Varys's last scenes.
 
 ## Not filed, with no later scene
 

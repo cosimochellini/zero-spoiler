@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import type { DRAWINGS } from '~/data/series/game-of-thrones/art'
+import { DRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season8 } from '~/data/series/game-of-thrones/records/season-8'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
@@ -9,7 +9,6 @@ import type { CharacterStatus } from '~/lib/view/records'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
-import { drawingOf } from './project.server'
 import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
@@ -137,9 +136,8 @@ describe('the eighth season’s road south and the fall', () => {
   it.each(GATES)(
     'draws $id at its gate in $locale, and not one episode before',
     ({ id, episode, locale }) => {
-      const strokes = JSON.stringify(
-        drawingOf(character(id), reader('episode', episode, locale)).strokes,
-      )
+      // The drawing made for the record, from the art table, not the record.
+      const strokes = JSON.stringify(DRAWINGS[id])
       const page = (count: number): string =>
         JSON.stringify(
           characterPage(id, reader('episode', count, locale)) ?? null,

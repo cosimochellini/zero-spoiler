@@ -868,9 +868,9 @@ the Hound meet in season 4, is filed in `season-4.ts` at 33, where her father
 names her, with her death at 61, where the Brotherhood find her body. #2565
 draws Weyland in `art/oldtown.ts`, his body under a sheet with a maester's
 chain, and #2568 draws Sally in `art/riverlands.ts`, a pot of rabbit stew that
-is cold and empty from 61. With them no record shows the placeholder bust any
-more, and `PERSON` is gone. `coverage.json` waives Weyland's stories under
-#2075; #2605 wrote Sally's season-4 story.
+is cold and empty from 61. With them no record showed the placeholder bust any
+more, and `PERSON` was removed until the eighth stage. `coverage.json` waives
+Weyland's stories under #2075; #2605 wrote Sally's season-4 story.
 
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). The
@@ -908,9 +908,9 @@ named in a woman's speech as burned by Drogon, and Alanna (72), a named corpse
 (#2601) whose husband searches for her during the battle for the city. Each is
 the show's alone, drawn in `art/court.ts`. Craya, Dirah and Nora stay pending:
 no page read shows their names said aloud or in a caption, only in narration and
-the credits. Harry Strickland stays the books' record alone. The cast row
-(`LEADS_BY_SEASON['season-8']`) holds the Winterfell, Long Night and King's
-Landing groups' leads, all returning. Its inventory is
+the credits. Harry Strickland stays the books' record alone. When filed, the
+cast row (`LEADS_BY_SEASON['season-8']`) held the Winterfell, Long Night and
+King's Landing groups' leads, all returning. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-kings-landing.md`.
 
 Its sweep (#2633) adds season-8 steps, the show's alone, to 29 characters filed
