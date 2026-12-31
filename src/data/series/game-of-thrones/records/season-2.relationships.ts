@@ -13241,7 +13241,7 @@ const longNight8 = {
     character: 'arya-stark',
     type: { en: 'Girl of her prophecy', it: 'Ragazza della sua profezia' },
     summary: {
-      en: 'Arya Stark, whom she met with the Brotherhood and told that they would meet again, and that Arya would shut many eyes, blue ones among them. In the great hall of Winterfell, after Beric died saving Arya, Melisandre reminded her of it and asked what they say to the god of death. Arya answered: “Not today.”',
+      en: 'Arya Stark, whom she met with the Brotherhood and told that they would meet again, and that Arya would shut many eyes, blue ones among them. In the great hall of Winterfell, after Beric died saving Arya, Melisandre reminded her of it and asked what one says to the god of death. Arya answered: “Not today.”',
       it: 'Arya Stark. Melisandre l’ha incontrata con la Fratellanza senza vessilli e le ha detto che si sarebbero riviste, e che Arya avrebbe chiuso molti occhi, anche azzurri. Nella sala grande di Grande Inverno, dopo che Beric era morto per salvare Arya, Melisandre le ha ricordato la profezia e le ha chiesto che cosa si dice al dio della morte. Arya ha risposto: “Non oggi”.',
     },
   },
@@ -13249,16 +13249,16 @@ const longNight8 = {
     character: 'davos-seaworth',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'Stannis’s former Hand, who swore to kill her over Shireen. When she came to Winterfell as the dead attacked, Davos was about to; she told him not to bother, as she would be dead before dawn. At dawn he followed her out of the gates and watched her crumble to dust.',
-      it: 'L’ex Primo Cavaliere di Stannis, che aveva giurato di ucciderla per Shireen. Quando Melisandre è arrivata a Grande Inverno mentre i morti attaccavano, Davos stava per farlo; lei gli ha detto di lasciar perdere, perché sarebbe morta prima dell’alba. All’alba Davos l’ha seguita fuori dalle porte e l’ha vista ridursi in polvere.',
+      en: 'Stannis’s former Hand, who swore to kill her over Shireen. When she came to Winterfell just before the battle with the dead, Davos was about to kill her; she told him not to bother, as she would be dead before dawn. At dawn he followed her out of the gates and watched her crumble to dust.',
+      it: 'L’ex Primo Cavaliere di Stannis, che aveva giurato di ucciderla per Shireen. Quando Melisandre è arrivata a Grande Inverno poco prima della battaglia contro i morti, Davos stava per ucciderla; lei gli ha detto di lasciar perdere, perché sarebbe morta prima dell’alba. All’alba Davos l’ha seguita fuori dalle porte e l’ha vista ridursi in polvere.',
     },
   },
   daMelisandre70: {
     character: 'melisandre',
     type: { en: 'Enemy', it: 'Nemica' },
     summary: {
-      en: 'The red priestess, who admitted she had Shireen burned. Davos swore to kill her if she came back. She came to Winterfell as the dead attacked, and told him she would be dead before dawn. At dawn Davos followed her out of the gates and watched her grow old and crumble to dust.',
-      it: 'La sacerdotessa rossa, che ha ammesso di aver fatto bruciare Shireen. Davos ha giurato di ucciderla se fosse tornata. Melisandre è arrivata a Grande Inverno mentre i morti attaccavano, e gli ha detto che sarebbe morta prima dell’alba. All’alba Davos l’ha seguita fuori dalle porte e l’ha vista invecchiare e ridursi in polvere.',
+      en: 'The red priestess, who admitted she had Shireen burned. Davos swore to kill her if she came back. She came to Winterfell just before the battle with the dead, and told him she would be dead before dawn. At dawn Davos followed her out of the gates and watched her grow old and crumble to dust.',
+      it: 'La sacerdotessa rossa, che ha ammesso di aver fatto bruciare Shireen. Davos ha giurato di ucciderla se fosse tornata. Melisandre è arrivata a Grande Inverno poco prima della battaglia contro i morti, e gli ha detto che sarebbe morta prima dell’alba. All’alba Davos l’ha seguita fuori dalle porte e l’ha vista invecchiare e ridursi in polvere.',
     },
   },
   edSamwell70: {
@@ -13266,7 +13266,7 @@ const longNight8 = {
     type: { en: 'Fellow brother', it: 'Confratello' },
     summary: {
       en: 'Samwell Tarly, a brother of the Night’s Watch with him at Castle Black. When the dead attacked Winterfell, Edd saved Sam’s life in the retreat, and was stabbed from behind and killed. The Night King raised Edd with the fallen.',
-      it: 'Samwell Tarly, un confratello dei Guardiani della notte con lui al Castello Nero. Quando i morti hanno attaccato Grande Inverno, Edd ha salvato la vita a Sam nella ritirata, ed è stato pugnalato alle spalle e ucciso. Il Re della Notte ha poi rianimato Edd insieme agli altri caduti.',
+      it: 'Samwell Tarly, un confratello dei Guardiani della notte con lui a Castello Nero. Quando i morti hanno attaccato Grande Inverno, Edd ha salvato la vita a Sam nella ritirata, ed è stato pugnalato alle spalle e ucciso. Il Re della Notte ha poi rianimato Edd insieme agli altri caduti.',
     },
   },
 } satisfies Record<string, Relationship>

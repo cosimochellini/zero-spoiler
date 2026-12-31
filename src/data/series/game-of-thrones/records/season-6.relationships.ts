@@ -1868,8 +1868,8 @@ const longNight8 = {
     character: 'night-king',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'The leader of the White Walkers. When the dead attacked Winterfell, one of his dead giants broke through the gate and crushed Lyanna in its hand; she stabbed it in the eye with dragonglass and killed it, then died of her wounds. The Night King raised her with the fallen.',
-      it: 'Il capo degli Estranei. Quando i morti hanno attaccato Grande Inverno, uno dei giganti morti del Re della Notte ha sfondato la porta e ha stritolato Lyanna nel pugno; Lyanna ha piantato il vetro di drago nell’occhio del gigante, uccidendolo, ed è morta delle ferite. Il Re della Notte l’ha rianimata insieme agli altri caduti.',
+      en: 'He led the White Walkers. When the dead attacked Winterfell, one of his dead giants broke through the gate and crushed Lyanna in its hand; she stabbed it in the eye with dragonglass and killed it, then died of her wounds. The Night King raised her with the fallen.',
+      it: 'Guidava gli Estranei. Quando i morti hanno attaccato Grande Inverno, uno dei giganti morti del Re della Notte ha sfondato la porta e ha stritolato Lyanna nel pugno; Lyanna ha piantato il vetro di drago nell’occhio del gigante, uccidendolo, ed è morta delle ferite. Il Re della Notte l’ha rianimata insieme agli altri caduti.',
     },
   },
   nkArya70: {
@@ -1908,8 +1908,8 @@ const longNight8 = {
     character: 'daenerys-targaryen',
     type: { en: 'Enemy', it: 'Nemica' },
     summary: {
-      en: 'The queen whose dragon he took. Over Winterfell he chased her and Drogon on Viserion; later she had Drogon burn him, and he came out of the fire unharmed.',
-      it: 'La regina a cui ha preso un drago. In groppa a Viserion, il Re della Notte ha inseguito Daenerys e Drogon sopra Grande Inverno; più tardi Daenerys ha ordinato a Drogon di bruciare il Re della Notte, che è uscito illeso dal fuoco.',
+      en: 'Daenerys, whose dragon he took. Riding Viserion over Winterfell, the Night King chased her and Drogon; later she had Drogon burn him, and he came out of the fire unharmed.',
+      it: 'Daenerys, a cui ha preso un drago. In groppa a Viserion, il Re della Notte ha inseguito Daenerys e Drogon sopra Grande Inverno; più tardi Daenerys ha ordinato a Drogon di bruciare il Re della Notte, che è uscito illeso dal fuoco.',
     },
   },
 } satisfies Record<string, Relationship>

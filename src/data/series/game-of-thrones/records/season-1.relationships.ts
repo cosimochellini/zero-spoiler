@@ -40976,8 +40976,8 @@ const beyond7 = {
       it: 'Defunto capo della Fratellanza',
     },
     summary: {
-      en: 'Beric Dondarrion, who led the Brotherhood. When Thoros dies, Sandor reminds Beric that he is on his last life. At Eastwatch Beric tells Sandor they will meet again; Sandor hopes not.',
-      it: 'Beric Dondarrion, che guidava la Fratellanza. Quando Thoros muore, Sandor ricorda a Beric che questa è la sua ultima vita. Al Forte Orientale Beric gli dice che si rivedranno; Sandor spera di no.',
+      en: 'Beric Dondarrion, who led the Brotherhood. When Thoros dies, Sandor reminds Beric that Beric is now on his last life. At Eastwatch Beric tells Sandor they will meet again; Sandor hopes not.',
+      it: 'Beric Dondarrion, che guidava la Fratellanza. Quando Thoros muore, Sandor ricorda a Beric che a Beric resta solo quell’ultima vita. Al Forte Orientale Beric gli dice che si rivedranno; Sandor spera di no.',
     },
   },
   sanTormund66: {
@@ -41310,8 +41310,8 @@ const longNight8 = {
     character: 'night-king',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'The leader of the White Walkers, who came for Bran in the godswood of Winterfell. As he drew his sword, Arya leapt at him from behind. He caught her by the throat, but she drove the Valyrian steel dagger into his chest, and he shattered.',
-      it: 'Il capo degli Estranei, venuto a prendere Bran nel parco degli dei di Grande Inverno. Mentre sguainava la spada, il Re della Notte è stato assalito alle spalle da Arya. L’ha afferrata per la gola, ma Arya ha piantato il pugnale di acciaio di Valyria nel petto del Re della Notte, che è andato in frantumi.',
+      en: 'He led the White Walkers, and came for Bran in the godswood of Winterfell. As he drew his sword, Arya leapt at him from behind. He caught her by the throat, but she drove the Valyrian steel dagger into his chest, and he shattered.',
+      it: 'Guidava gli Estranei, ed era venuto a prendere Bran nel parco degli dei di Grande Inverno. Mentre sguainava la spada, il Re della Notte è stato assalito alle spalle da Arya. L’ha afferrata per la gola, ma Arya ha piantato il pugnale di acciaio di Valyria nel petto del Re della Notte, che è andato in frantumi.',
     },
   },
   aryBeric70: {
@@ -41326,7 +41326,7 @@ const longNight8 = {
     character: 'melisandre',
     type: { en: 'Red priestess', it: 'Sacerdotessa rossa' },
     summary: {
-      en: 'The red priestess, who once told Arya that they would meet again, and that Arya would shut many eyes, blue ones among them. In the great hall, after Beric died, Melisandre said that he had served his purpose by saving Arya, and asked what they say to the god of death. Arya answered: “Not today.”',
+      en: 'The red priestess, who once told Arya that they would meet again, and that Arya would shut many eyes, blue ones among them. In the great hall, after Beric died, Melisandre said that he had served his purpose by saving Arya, and asked what one says to the god of death. Arya answered: “Not today.”',
       it: 'La sacerdotessa rossa, che una volta aveva detto ad Arya che si sarebbero riviste, e che Arya avrebbe chiuso molti occhi, anche azzurri. Nella sala grande, dopo la morte di Beric, Melisandre ha detto che Beric aveva compiuto il suo scopo salvando Arya, e le ha chiesto che cosa si dice al dio della morte. Arya ha risposto: “Non oggi”.',
     },
   },
@@ -41334,16 +41334,16 @@ const longNight8 = {
     character: 'sansa-stark',
     type: { en: 'Sister', it: 'Sorella' },
     summary: {
-      en: 'Her elder sister, who turned the trial on Littlefinger with her. As the fighting drew near the walls of Winterfell, Arya sent Sansa down to the crypts with a dragonglass dagger, and told her to stick them with the pointy end.',
-      it: 'La sorella maggiore, che con lei ha trasformato il processo in quello di Ditocorto. Quando la battaglia si è avvicinata alle mura di Grande Inverno, Arya ha mandato Sansa nelle cripte con un pugnale di vetro di drago, e le ha detto di colpirli con la punta.',
+      en: 'Her elder sister, who turned the trial on Littlefinger with her. As the dead drew near the walls of Winterfell, Arya sent Sansa down to the crypts with a dragonglass dagger, and told her to stick them with the pointy end.',
+      it: 'La sorella maggiore, che con lei ha trasformato il processo in quello di Ditocorto. Quando i morti si sono avvicinati alle mura di Grande Inverno, Arya ha mandato Sansa nelle cripte con un pugnale di vetro di drago, e le ha detto di colpirli con la punta.',
     },
   },
   saArya70: {
     character: 'arya-stark',
     type: { en: 'Sister', it: 'Sorella' },
     summary: {
-      en: 'Her younger sister, who stood with her at Littlefinger’s trial and carried out the sentence. As the fighting drew near the walls, Arya sent Sansa to the crypts with a dragonglass dagger: “stick them with the pointy end”.',
-      it: 'La sorella più piccola, che l’ha affiancata al processo di Ditocorto e ha eseguito la condanna. Quando la battaglia si è avvicinata alle mura, Arya ha mandato Sansa nelle cripte con un pugnale di vetro di drago, dicendole di colpirli con la punta.',
+      en: 'Her younger sister, who stood with her at Littlefinger’s trial and carried out the sentence. As the dead drew near the walls, Arya sent Sansa to the crypts with a dragonglass dagger: “stick them with the pointy end”.',
+      it: 'La sorella più piccola, che l’ha affiancata al processo di Ditocorto e ha eseguito la condanna. Quando i morti si sono avvicinati alle mura, Arya ha mandato Sansa nelle cripte con un pugnale di vetro di drago, dicendole di colpirli con la punta.',
     },
   },
   saTyrion70: {
@@ -41358,16 +41358,16 @@ const longNight8 = {
     character: 'theon-greyjoy',
     type: { en: 'Protector', it: 'Protettore' },
     summary: {
-      en: 'Theon Greyjoy, who once took Winterfell from him. In the godswood Theon guarded Bran against the dead and began to apologise; Bran told him that everything he had done had led him home. When the Night King came, Bran called Theon a good man, and Theon charged at the Night King, who killed him.',
-      it: 'Theon Greyjoy, che un tempo gli aveva tolto Grande Inverno. Nel parco degli dei Theon ha difeso Bran dai morti e ha cominciato a chiedergli scusa; Bran ha risposto che tutto ciò che Theon aveva fatto lo aveva riportato a casa. Quando è arrivato il Re della Notte, Bran ha detto a Theon che era un brav’uomo, e Theon si è lanciato contro il Re della Notte, che lo ha ucciso.',
+      en: 'Theon Greyjoy, who once took Winterfell from him. In the godswood Theon guarded Bran against the dead and began to apologise; Bran told him that everything Theon had done had led Theon home. When the Night King came, Bran called Theon a good man, and Theon charged at the Night King, who killed him.',
+      it: 'Theon Greyjoy, che un tempo gli aveva tolto Grande Inverno. Nel parco degli dei Theon ha difeso Bran dai morti e ha cominciato a chiedergli scusa; Bran ha risposto che Theon era tornato a casa grazie a tutto ciò che aveva fatto. Quando è arrivato il Re della Notte, Bran ha detto a Theon che era un brav’uomo, e Theon si è lanciato contro il Re della Notte, che lo ha ucciso.',
     },
   },
   brNightKing70: {
     character: 'night-king',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'The leader of the White Walkers, who marked Bran in a vision. At Winterfell Bran waited for him in the godswood as bait, and found him through the eyes of ravens, riding Viserion. The Night King reached Bran and drew his sword, but Arya killed him before he could strike.',
-      it: 'Il capo degli Estranei, che in una visione ha lasciato un segno su Bran. A Grande Inverno Bran lo ha atteso come esca nel parco degli dei, e lo ha trovato con gli occhi dei corvi, in groppa a Viserion. Il Re della Notte ha raggiunto Bran e ha sguainato la spada, ma Arya lo ha ucciso prima che potesse colpire.',
+      en: 'He led the White Walkers, and marked Bran in a vision. At Winterfell Bran waited for him in the godswood as bait, and through the eyes of ravens saw him riding Viserion. The Night King reached Bran and drew his sword, but Arya killed him before he could strike.',
+      it: 'Guidava gli Estranei, e in una visione ha lasciato un segno su Bran. A Grande Inverno Bran lo ha atteso come esca nel parco degli dei, e con gli occhi dei corvi lo ha visto in groppa a Viserion. Il Re della Notte ha raggiunto Bran e ha sguainato la spada, ma Arya lo ha ucciso prima che potesse colpire.',
     },
   },
   brArya70: {
@@ -41382,8 +41382,8 @@ const longNight8 = {
     character: 'bran-stark',
     type: { en: 'Eddard’s son', it: 'Figlio di Eddard' },
     summary: {
-      en: 'Bran, from whom Theon once took Winterfell. In the godswood Theon guarded him against the dead and began to apologise, but Bran told him that everything he had done had led him home. When the Night King came, Bran called Theon a good man; Theon charged at the Night King, who snapped Theon’s spear and killed him with it.',
-      it: 'Bran, a cui Theon un tempo aveva tolto Grande Inverno. Nel parco degli dei Theon lo ha difeso dai morti e ha cominciato a chiedergli scusa, ma Bran ha risposto che tutto ciò che Theon aveva fatto lo aveva riportato a casa. Quando è arrivato il Re della Notte, Bran ha detto a Theon che era un brav’uomo; Theon si è lanciato contro il Re della Notte, che gli ha spezzato la lancia e lo ha ucciso con quella.',
+      en: 'Bran, from whom Theon once took Winterfell. In the godswood Theon guarded him against the dead and began to apologise, but Bran told him that everything Theon had done had led Theon home. When the Night King came, Bran called Theon a good man; Theon charged at the Night King, who snapped Theon’s spear and killed him with it.',
+      it: 'Bran, a cui Theon un tempo aveva tolto Grande Inverno. Nel parco degli dei Theon lo ha difeso dai morti e ha cominciato a chiedergli scusa, ma Bran ha risposto che Theon era tornato a casa grazie a tutto ciò che aveva fatto. Quando è arrivato il Re della Notte, Bran ha detto a Theon che era un brav’uomo; Theon si è lanciato contro il Re della Notte, che gli ha spezzato la lancia e lo ha ucciso con quella.',
     },
   },
   joSamwell70: {
@@ -41406,7 +41406,7 @@ const longNight8 = {
     character: 'viserion',
     type: { en: 'Dragon', it: 'Drago' },
     summary: {
-      en: 'One of the three dragons she hatched, killed beyond the Wall by the Night King, who raised him from the dead and rode him against Winterfell. Drogon brought Viserion down on the castle, and he fell for good when Arya killed the Night King.',
+      en: 'One of the three dragons she hatched, killed beyond the Wall by the Night King, who raised him from the dead and rode him against Winterfell. Drogon brought Viserion down on the castle, and Viserion fell for good when Arya killed the Night King.',
       it: 'Uno dei tre draghi che ha fatto schiudere, ucciso oltre la Barriera dal Re della Notte, che lo ha riportato in vita dai morti e lo ha cavalcato contro Grande Inverno. Drogon ha abbattuto Viserion sul castello, e Viserion è caduto per sempre quando Arya ha ucciso il Re della Notte.',
     },
   },
@@ -41422,16 +41422,16 @@ const longNight8 = {
     character: 'sandor-clegane',
     type: { en: 'Companion', it: 'Compagno' },
     summary: {
-      en: 'The Hound. When Thoros died, Sandor reminded Beric that he was on his last life. When the dead attacked Winterfell, Beric urged Sandor, frozen by the fire, to keep fighting, and the two fought beside Arya through the castle until Beric, stabbed many times, died in the great hall.',
-      it: 'Il Mastino. Alla morte di Thoros, Sandor ha ricordato a Beric che quella era la sua ultima vita. Quando i morti hanno attaccato Grande Inverno, Beric ha spronato Sandor, paralizzato dal fuoco, a continuare a combattere, e i due hanno combattuto accanto ad Arya per il castello finché Beric, trafitto più volte, è morto nella sala grande.',
+      en: 'The Hound. When Thoros died, Sandor reminded Beric that Beric was now on his last life. When the dead attacked Winterfell, Beric urged Sandor, frozen by the fire, to keep fighting, and the two fought beside Arya through the castle until Beric, stabbed many times, died in the great hall.',
+      it: 'Il Mastino. Alla morte di Thoros, Sandor ha ricordato a Beric che a Beric restava solo quell’ultima vita. Quando i morti hanno attaccato Grande Inverno, Beric ha spronato Sandor, paralizzato dal fuoco, a continuare a combattere, e i due hanno combattuto accanto ad Arya per il castello finché Beric, trafitto più volte, è morto nella sala grande.',
     },
   },
   sanArya70: {
     character: 'arya-stark',
     type: { en: 'Old companion', it: 'Vecchia compagna' },
     summary: {
-      en: 'Arya Stark, with whom he once travelled. When the dead attacked Winterfell, Sandor froze at the fire until Beric pointed to her, fighting on. He went to help her, and with Beric the two fought the dead through the castle to the great hall.',
-      it: 'Arya Stark, con cui un tempo ha viaggiato. Quando i morti hanno attaccato Grande Inverno, Sandor è rimasto paralizzato dal fuoco finché Beric non ha indicato Arya a Sandor. Il Mastino è corso ad aiutarla, e insieme a Beric i due hanno combattuto contro i morti per il castello, fino alla sala grande.',
+      en: 'Arya Stark, with whom he once travelled. When the dead attacked Winterfell, Sandor froze at the fire until Beric pointed to Arya, who was still fighting. He went to help her, and with Beric the two fought the dead through the castle to the great hall.',
+      it: 'Arya Stark, con cui un tempo ha viaggiato. Quando i morti hanno attaccato Grande Inverno, Sandor è rimasto paralizzato dal fuoco finché Beric non gli ha indicato Arya, che combatteva ancora. Il Mastino è corso ad aiutarla, e insieme a Beric i due hanno combattuto contro i morti per il castello, fino alla sala grande.',
     },
   },
   smEdd70: {
@@ -41439,7 +41439,7 @@ const longNight8 = {
     type: { en: 'Fellow brother', it: 'Confratello' },
     summary: {
       en: 'Edd, a brother of the Night’s Watch with him at Castle Black. When the dead attacked Winterfell, Sam was nearly killed in the retreat; Edd saved him, and was stabbed from behind and killed.',
-      it: 'Edd, un confratello dei Guardiani della notte con lui al Castello Nero. Quando i morti hanno attaccato Grande Inverno, Sam ha rischiato di morire nella ritirata; Edd lo ha salvato, ed è stato pugnalato alle spalle e ucciso.',
+      it: 'Edd, un confratello dei Guardiani della notte con lui a Castello Nero. Quando i morti hanno attaccato Grande Inverno, Sam ha rischiato di morire nella ritirata; Edd lo ha salvato, ed è stato pugnalato alle spalle e ucciso.',
     },
   },
   smJorah70: {

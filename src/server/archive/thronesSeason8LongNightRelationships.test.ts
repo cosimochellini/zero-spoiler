@@ -121,8 +121,8 @@ const PINS: (RelationshipPin & {
     at: 70,
     order: 344,
     words: {
-      en: 'found him through the eyes of ravens',
-      it: 'lo ha trovato con gli occhi dei corvi',
+      en: 'through the eyes of ravens saw him riding Viserion',
+      it: 'con gli occhi dei corvi lo ha visto in groppa a Viserion',
     },
     added: true,
   },
@@ -221,8 +221,8 @@ const PINS: (RelationshipPin & {
     at: 70,
     order: 344,
     words: {
-      en: 'until Beric pointed to her, fighting on',
-      it: 'finché Beric non ha indicato Arya a Sandor',
+      en: 'until Beric pointed to Arya, who was still fighting',
+      it: 'finché Beric non gli ha indicato Arya, che combatteva ancora',
     },
     added: true,
   },
