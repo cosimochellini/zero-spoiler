@@ -39180,8 +39180,8 @@ const north7 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'Jon, who means to meet Daenerys at Dragonstone. Robett warns that a Targaryen cannot be trusted, after what her father did.',
-      it: 'Jon, che vuole incontrare Daenerys a Roccia del Drago. Robett avverte che di una Targaryen non ci si può fidare, dopo ciò che ha fatto suo padre.',
+      en: 'Jon. At the council where Jon decided to meet Daenerys, Robett warned that a Targaryen cannot be trusted, after what her father did.',
+      it: 'Jon. Al consiglio in cui Jon ha deciso di incontrare Daenerys, Robett ha avvertito che di una Targaryen non ci si può fidare, dopo ciò che ha fatto suo padre.',
     },
   },
   rgSansa65: {
@@ -39215,8 +39215,8 @@ const north7 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'The King in the North, who means to meet Daenerys at Dragonstone. Yohn warns that a Targaryen cannot be trusted, after what her father did.',
-      it: 'Il Re del Nord, che vuole incontrare Daenerys a Roccia del Drago. Yohn avverte che di una Targaryen non ci si può fidare, dopo ciò che ha fatto suo padre.',
+      en: 'The King in the North. At the council where Jon decided to meet Daenerys, Yohn warned that a Targaryen cannot be trusted, after what her father did.',
+      it: 'Il Re del Nord. Al consiglio in cui Jon ha deciso di incontrare Daenerys, Yohn ha avvertito che di una Targaryen non ci si può fidare, dopo ciò che ha fatto suo padre.',
     },
   },
   yrSansa65: {

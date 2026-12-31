@@ -1750,7 +1750,7 @@ const beyondTheWall = {
 
 // Season 7 at Winterfell (#2615), the show alone: every snapshot is
 // `source: 'episode'`, its chapter, 344, only ordering it (Game of Thrones
-// Wiki, the synopses of episodes 61, 62, 64 and 65).
+// Wiki, the synopses of episodes 61, 62, 64, 65 and 67, and the Wolkan page).
 const north7 = {
   // Lyanna Mormont: Jon's councils in "Dragonstone" (61) and "Stormborn"
   // (62).
@@ -1779,8 +1779,8 @@ const north7 = {
     },
   },
   // Wolkan: Cersei's letter in "Dragonstone" (61), Bran's chair in "The
-  // Spoils of War" (64), and Petyr's letter and Bran's ravens in
-  // "Eastwatch" (65).
+  // Spoils of War" (64), Petyr's letter and Bran's ravens in "Eastwatch"
+  // (65), and Petyr's trial in "The Dragon and the Wolf" (67).
   woJon61: {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
