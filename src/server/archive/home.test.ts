@@ -346,3 +346,41 @@ function planted(id: string, title: string, body: string): FiledStory {
     story: { title: { en: title, it: title }, body: { en: body, it: body } },
   }
 }
+
+/** The titles of a home page's stories, in order. */
+const titles = (home: HomeView): string[] =>
+  home.stories.map(({ title }) => title)
+
+// Game of Thrones' seasons 7 and 8 have no chronicles (#2075), so a show
+// reader in either reads the latest season that has stories, season 6, and
+// its leads (#2647). At 68 the home page used to fall back one season only,
+// to season 7, and show no story and no cast.
+describe('a season with no stories after another with none', () => {
+  const thrones = loadedSeries('game-of-thrones').archive
+  const homeAt = (episode: number): HomeView =>
+    homePage(readerFor(thrones, { mode: 'episode', episode }, 'en'))
+  // Season 6's last episode, where its stories are the reader's own.
+  const sixth = homeAt(60)
+
+  it.each([
+    { episode: 61, season: 'season-7' },
+    { episode: 67, season: 'season-7' },
+    { episode: 68, season: 'season-8' },
+    { episode: 73, season: 'season-8' },
+  ])(
+    'reads season 6’s stories and leads at episode $episode, in $season',
+    ({ episode, season }) => {
+      const home = homeAt(episode)
+
+      expect(sixth.before).toBe(false)
+      expect(titles(sixth)).not.toStrictEqual([])
+      expect(home.saga.id).toBe(season)
+      expect(home.before).toBe(true)
+      expect(titles(home)).toStrictEqual(titles(sixth))
+      expect(sixth.cast).not.toStrictEqual([])
+      expect(home.cast.map(({ id }) => id)).toStrictEqual(
+        sixth.cast.map(({ id }) => id),
+      )
+    },
+  )
+})

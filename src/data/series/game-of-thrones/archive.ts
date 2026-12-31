@@ -287,9 +287,25 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'olenna-tyrell',
     'randyll-tarly',
   ],
-  // The eighth stage's cast row (#2631): its filing children (#2636) add
-  // each lead as they file it.
-  'season-8': [],
+  // The eighth stage's cast row (#2631), added with its first record
+  // (#2647). Season 8 has no chronicles (#2075), so each lead is waived in
+  // `coverage.json`'s `leadsNamed`, but Jaime and Cersei, whom a chapter-344
+  // story already names.
+  'season-8': [
+    // Winterfell before the battle (#2639): the two claimants to the throne,
+    // and the knight on trial and the knight he makes.
+    'jon-snow',
+    'daenerys-targaryen',
+    'jaime-lannister',
+    'brienne-of-tarth',
+    // The Long Night (#2643): the girl who kills the Night King, and him.
+    'arya-stark',
+    'night-king',
+    // King's Landing (#2647): the queen on the throne and the king of the
+    // Iron Islands at her side.
+    'cersei-lannister',
+    'euron-greyjoy',
+  ],
 }
 
 const { core } = sagaArchive({

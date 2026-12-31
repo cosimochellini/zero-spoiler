@@ -378,6 +378,8 @@ const NAMED_ONLY = [
   // claim told as his own account is no membership.
   'duck: Prince Aegon’s Kingsguard',
   'young-griff: House Targaryen, by his own account',
+  // Stage 8 (#2647): filed before the stage's factions child (#2659) tags it.
+  'eddie: House Lannister',
 ]
 
 /** The factions a text names, and the ones its entry tags, each sorted. */
