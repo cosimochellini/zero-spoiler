@@ -34,14 +34,14 @@ checked; they do not establish provenance for every historical entry.
   default **CC BY-SA 3.0 Unported**, subject to page-specific exceptions and
   separately owned imported material. It is not a license for every image,
   quotation or underlying One Piece element on a wiki page.
-- Harry Potter is filed but not yet open and holds its first story (#2576). Its
-  sources are the [Harry Potter Wiki](https://harrypotter.fandom.com/), which
-  declares **CC BY-SA 3.0 Unported** by default, and
+- Harry Potter holds its first story (#2576). Its sources are the
+  [Harry Potter Wiki](https://harrypotter.fandom.com/), which declares **CC
+  BY-SA 3.0 Unported** by default, and
   [Italian Wikipedia](https://it.wikipedia.org/), **CC BY-SA 4.0**. Harry Potter
   is a series of books by J. K. Rowling, adapted into films by Warner Bros. and
   into a show by HBO; MIT grants no rights in any of them.
-- Game of Thrones is filed but not yet open and holds no archive text (#849).
-  Its sources are [A Wiki of Ice and Fire](https://awoiaf.westeros.org/) and the
+- Game of Thrones (#849) has these sources:
+  [A Wiki of Ice and Fire](https://awoiaf.westeros.org/) and the
   [Game of Thrones Wiki](https://gameofthrones.fandom.com/), both declaring **CC
   BY-SA 3.0 Unported** by default, the
   [Ice and Fire Wiki](https://iceandfire.fandom.com/) for book facts, under
@@ -113,16 +113,14 @@ le verifiche svolte, senza stabilire la provenienza di ogni voce storica.
   **CC BY-SA 3.0 Unported** come licenza predefinita, soggetta alle eccezioni
   delle singole pagine e ai diritti sui materiali importati. Non è una licenza
   per ogni immagine, citazione o elemento di One Piece presente nelle wiki.
-- Harry Potter è registrato ma non ancora aperto e contiene la sua prima storia
-  (#2576). Le sue fonti sono la
+- Harry Potter contiene la sua prima storia (#2576). Le sue fonti sono la
   [Harry Potter Wiki](https://harrypotter.fandom.com/), che dichiara la **CC
   BY-SA 3.0 Unported** come licenza predefinita, e
   [Wikipedia in italiano](https://it.wikipedia.org/), **CC BY-SA 4.0**. Harry
   Potter è una serie di libri di J. K. Rowling, adattata in film dalla Warner
   Bros. e in una serie da HBO; la MIT non concede diritti su nessuna di queste
   opere.
-- Il Trono di Spade è registrato ma non ancora aperto e non contiene testi
-  dell’archivio (#849). Le sue fonti sono
+- Il Trono di Spade (#849) ha queste fonti:
   [A Wiki of Ice and Fire](https://awoiaf.westeros.org/) e la
   [Game of Thrones Wiki](https://gameofthrones.fandom.com/), che dichiarano
   entrambe la **CC BY-SA 3.0 Unported** come licenza predefinita, la

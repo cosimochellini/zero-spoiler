@@ -200,7 +200,7 @@ jobs:
     runs-on: ubuntu-latest
     # Holds the design gate's retry: see detectWithRetry in
     # scripts/design-gate.rules.mjs before lowering it.
-    timeout-minutes: 15
+    timeout-minutes: 25
 
     steps:
       - name: Checkout

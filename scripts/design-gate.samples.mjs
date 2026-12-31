@@ -41,6 +41,13 @@ export const SAMPLES = {
     // Named at ep 136, so its page is the one under fog (#2022).
     pages: ['factions/zodiacs'],
   },
+  'harry-potter': {
+    // The last episode told: what the show has not told yet is under fog.
+    ep: 2,
+    characters: 'harry-potter',
+    places: 'hogwarts',
+    factions: 'slytherin',
+  },
   'game-of-thrones': {
     ep: 35,
     characters: 'jon-snow',
