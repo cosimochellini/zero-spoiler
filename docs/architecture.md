@@ -879,6 +879,12 @@ has no chronicles. The heading's drawing, snow over Winterfell, is in
 `art/seasons.ts` and stays out of the archive until the season files a record
 (#2632).
 
+Its Winterfell group (#2639), Winterfell before the battle (68–70), files no new
+character. Qhono, Teela and Fergus, its only unfiled named newcomers, stay
+pending: no page read shows their names said aloud or in a caption, and Teela's
+comes from the subtitles alone. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-winterfell.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.

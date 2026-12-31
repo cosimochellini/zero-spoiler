@@ -1,0 +1,113 @@
+# Game of Thrones, season 8 characters: Winterfell before the battle
+
+Research for #2639, the first cast group of the eighth stage (#2631, #2636): HBO
+season 8, episodes 68–73. The books do not reach it. The group is Winterfell
+before the battle, episodes 68 to 70: the armies' arrival, Jon and Daenerys, the
+parentage told to Jon, Jaime's trial and the knighting of Brienne.
+
+- **Gates.** A character opens at the first explicit naming signal: the name
+  said aloud or shown in a caption (`filing-records` §2, owner, 2026-11-26,
+  #1145). Narration, the credits and a synopsis that reports a naming never
+  count. Each gate cites its naming scene (#1425). A name only a transcript or
+  the subtitles give stays pending (#2631).
+- **Show only.** A record filed here would be `source: 'episode'`, with chapter
+  344 only to order it (#852, #2631).
+- **Earlier records.** The group's returning characters are filed already: Jon,
+  Daenerys, Sansa, Arya, Bran, Tyrion, Varys, Missandei, Grey Worm, Jorah,
+  Davos, Samwell, Gilly and little Sam, Gendry, the Hound, Jaime, Brienne,
+  Podrick, Theon, Lyanna Mormont, Yohn Royce, Wolkan, Alys Karstark, Tormund,
+  Beric, Edd, the Night King, the dragons and Ghost, and Lyanna Stark and
+  Rhaegar Targaryen, who are spoken of. Their season-8 steps are #2633's.
+  Nothing here steps them.
+- **Not viewed.** The episodes were not viewed. Facts come from the Game of
+  Thrones Wiki's pages for "Winterfell" (68), "A Knight of the Seven Kingdoms"
+  (69) and "The Long Night" (70): synopses, Firsts, Deaths, Cast, Quotes and
+  Behind the scenes, and each one's Appearances subpage. Its Qhono, Teela,
+  Fergus, Winter town boy, Archie, William and Eddie pages were read too. All
+  were read through its API and pinned in `sources.json`. Every open point is
+  under `unverified` in `game-of-thrones.json`.
+
+Candidates come from the "At Winterfell" synopsis of 68, the whole synopsis of
+69 (every scene is at Winterfell), the opening of 70 before the charge ("The
+cavalry charge"), the Firsts, Cast and Appearances lists of all three episodes,
+and every person those sections link to.
+
+Counts: 0 filed, 3 pending, 1 earlier record with an owner check, the rest
+omitted or other groups'.
+
+## Filed
+
+None. No new character seen at Winterfell before the battle has an explicit
+naming signal on the pages read. The only Firsts of 68 (Harry Strickland, Craya,
+Dirah) are King's Landing's, and 69 lists none.
+
+## Pending
+
+Each keeps its research in `game-of-thrones.json` with `pending: true`. If a
+line of 68 to 73 is found that says the name, the character is filed at that
+episode, show only.
+
+- **Qhono** (seen from 51, pending since #1955 and #2555). He rides into
+  Winterfell behind Daenerys and Jon in "Winterfell" (68), tells her in Dothraki
+  that her dragons are hardly eating (the synopsis has "Dothraki scouts"), and
+  attends the war council in "A Knight of the Seven Kingdoms" (69). The synopses
+  name him only in narration, or not at all, and neither episode's Quotes
+  section holds a line that says his name. He rides with the Dothraki in "The
+  Long Night" (70), which the Long Night group (#2643) checks.
+- **Teela** ("A Knight of the Seven Kingdoms", 69, and in the crypts in 70). The
+  girl who tells Davos, as he serves stew, that she wants to fight, and whom
+  Gilly asks down to the crypts. Her page says the name comes from the subtitles
+  and transcripts and is not said on screen. A name only a transcript gives
+  stays pending (#2631).
+- **Fergus** ("A Knight of the Seven Kingdoms", 69). The commoner who tells
+  Davos that the smallfolk are not soldiers, and is sent to the quartermaster.
+  The synopsis does not name him, the line his page quotes does not say his
+  name, and the credits are the only source of it. His death in 70 was cut from
+  the episode, his page says.
+
+## Earlier record, owner check
+
+- **Alys Karstark** (`alys-karstark`, filed in season 6 as the books' alone,
+  `source: 'chapter'`). The show's Alys is at Winterfell in 68 and 69, and in
+  the godswood with Theon in 70. The pages read name her only in narration and
+  the credits, so the show side still has no gate, and nothing here changes the
+  record. The stage-7 Winterfell group (#2561) left the same check: the record
+  is one person in the books and another in the show, so opening a show side is
+  an owner decision.
+
+## For the returning records (#2633)
+
+- **"Aegon Targaryen" for Jon Snow.** In the crypts in "Winterfell" (68) Sam
+  tells Jon "You're Aegon Targaryen, true heir to the Iron Throne" (the
+  episode's Quotes), and Jon tells Daenerys the same name in 69. It is a real
+  name that says who Jon is, so the leak scan's short names may need it
+  (`filing-records` §2, Joker for Doflamingo). The books' Aegon Targaryen is
+  Young Griff's claim, and the stage-7 group left the name out of every text.
+  Whether `jon-snow` takes it is #2633's call.
+
+## Omitted
+
+- **Descriptors and collectives:** the winter town boy who climbs a tree to see
+  the army (68; his page is titled by a description), the village and winter
+  town women, the Stark soldier who spits near the Lannister brothers (69), the
+  Stark guards, archers and bannermen, the Knights of the Vale, the Unsullied,
+  the Dothraki scouts, the Night's Watch and Eastwatch survivors, and the
+  ironborn with Theon.
+- **Unnamed in the credits:** the two guest actors of 68 and the five of 69
+  credited with no role.
+- **Aberdolf Strongbeard** (68, 69, uncredited). His page says the name was
+  never said on screen (#2561).
+- **Only mentioned at Winterfell:** Jenny of Oldstones, of Podrick's song (69);
+  the Thenn Sam once killed (69); Locke, Viserys, Aerys II, Drogo, Jeor Mormont,
+  Grenn, Pypar, Thoros, Tywin, Robert, Catelyn and the rest of the histories in
+  the synopses and Quotes. Each is filed already or only spoken of.
+
+## Other groups
+
+- **The battle and the crypts** in "The Long Night" (70), with Martha, its only
+  First, the dead and the Night King: the Long Night (#2643).
+- **King's Landing** in 68: Harry Strickland (filed), Marei, Craya, Dirah, and
+  the soldiers they speak of, Archie, William and Eddie (pending since #2570):
+  King's Landing (#2647).
+- **Last Hearth** in 68: Tormund, Beric and Edd find Ned Umber's body (all
+  filed). Ned's death is #2633's step.
