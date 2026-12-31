@@ -64,7 +64,7 @@ site.
   a page with their current and former members, in the show or in the books.
 - **Harry Potter**, the first story: book 1, film 1 and the first two episodes
   of the HBO show. The second story, book 2 and film 2, is being filed. So far
-  there are 96 characters, 33 places and the four houses. You can set your
+  there are 108 characters, 34 places and the four houses. You can set your
   bookmark by book, by film or by episode, and an entry your version has not
   told stays hidden.
 

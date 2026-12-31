@@ -9,7 +9,7 @@ import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
 
 /**
  * What a person of the second story shows until its group is drawn (#2683
- * to #2685): a bust with a blank head and no face, as Game of Thrones' new
+ * to #2686): a bust with a blank head and no face, as Game of Thrones' new
  * characters showed. It stands for nobody, so it tells a reader nothing.
  */
 const PERSON: Stroke[] = [
@@ -20,6 +20,16 @@ const PERSON: Stroke[] = [
   { d: 'M56 112 Q60 130 58 148 M104 112 Q100 130 102 148', role: 'soft' },
   { d: 'M30 150 H130', role: 'ambient' },
   shadow(80, 154, 46),
+]
+
+/** The same for a creature: a collar with a blank tag, whatever it is. */
+const CREATURE: Stroke[] = [
+  { d: 'M38 62 Q80 28 122 62 Q132 92 96 98 M64 98 Q28 92 38 62' },
+  { d: 'M48 66 Q80 42 112 66 Q118 84 94 88 M66 88 Q42 84 48 66', role: 'soft' },
+  { d: circle(80, 98, 7) },
+  { d: circle(80, 126, 21), role: 'accent' },
+  { d: 'M68 122 Q72 113 80 112', role: 'ambient' },
+  shadow(80, 154, 34),
 ]
 
 /** The same for a place: a signpost with a blank board. */
@@ -133,6 +143,20 @@ export const DRAWINGS = {
   'miss-fawcett': PERSON,
   'olive-hornby': PERSON,
   'penelope-clearwater': PERSON,
+  // #2682: the creatures and the last chapters, until #2686 draws them.
+  'scabbers': CREATURE,
+  'mrs-norris': CREATURE,
+  'fang': CREATURE,
+  'hedwig': CREATURE,
+  'errol': CREATURE,
+  'fawkes': CREATURE,
+  'tom-riddle': PERSON,
+  'tom-riddles-father': PERSON,
+  'marvolo': PERSON,
+  'aragog': CREATURE,
+  'mosag': CREATURE,
+  'chamber-monster': CREATURE,
+  'chamber-of-secrets': PLACE,
 } satisfies Drawings
 
 /** The id of a drawing filed here. */

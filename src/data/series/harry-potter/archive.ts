@@ -5,6 +5,7 @@ import { HARRY_POTTER_SERIES as SERIES } from '~/lib/progress/harryPotterSeries'
 
 import { DRAWINGS, REDRAWINGS } from './art'
 import { chamberOfSecrets } from './records/chamber-of-secrets'
+import { CHAMBER_OF_SECRETS_CREATURES_PLACES } from './records/chamber-of-secrets-creatures'
 import { CHAMBER_OF_SECRETS_HOGWARTS_PLACES } from './records/chamber-of-secrets-hogwarts'
 import { CHAMBER_OF_SECRETS_WORLD_PLACES } from './records/chamber-of-secrets-wizarding-world'
 import {
@@ -33,6 +34,7 @@ const { core } = sagaArchive({
     ...PHILOSOPHERS_STONE_HOGWARTS_PLACES,
     ...CHAMBER_OF_SECRETS_WORLD_PLACES,
     ...CHAMBER_OF_SECRETS_HOGWARTS_PLACES,
+    ...CHAMBER_OF_SECRETS_CREATURES_PLACES,
   },
   redrawings: REDRAWINGS,
   sagas,
