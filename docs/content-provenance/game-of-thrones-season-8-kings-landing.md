@@ -47,7 +47,8 @@ groups' leads: Jon, Daenerys, Jaime and Brienne (Winterfell, #2639), Arya and
 the Night King (the Long Night, #2643), and this group's own, Cersei and Euron.
 All eight are returning characters. Each has a `leadsNamed` waiver
 (`ruling:#2075`), except Jaime and Cersei, whom a chapter-344 story already
-names. The season's `relationships` field is waived to #2638.
+names. The season's `relationships` field was waived to #2638 until #2649
+authored this group's cards.
 
 ## Filed
 
@@ -72,6 +73,43 @@ names. The season's `relationships` field is waived to #2638.
 
 The other Firsts of these episodes in King's Landing are Harry Strickland
 (filed, books only), Craya and Dirah (68) and Nora (72); 71 has none there.
+
+## Relationships (#2649)
+
+Each owner filed above gets one snapshot, `source: 'episode'` at chapter 344, in
+`season-8.relationships.ts`:
+
+| Snapshot                           | Cards                                                                                            |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------ |
+| Eddie, 68, "Winterfell", his gate  | Arya (Girl at the campfire), Drogon (Dragon that burned him), Daenerys (Queen he fought against) |
+| Alanna, 72, "The Bells", her death | Arya (Stranger her husband asked)                                                                |
+
+The King's Landing row of `STAGE_8_GROUPS` lists them, and
+`thronesSeason8KingsLandingRelationships.test.ts` checks each card, in both
+locales, closed at its episode − 1 and open at it, with its type, kept off the
+books' pages, and unchanged to the end of the show.
+
+- **Eddie's Arya card** tells the campfire of "Dragonstone" (61): the song, the
+  food and wine shared, and his laugh when she says she will kill Cersei (his
+  page, citing the episode). He is unnamed there, so the card opens at his gate.
+- **Eddie's Drogon card** tells the burns as Craya reports them to Dirah at 68
+  (the Eddie and Craya pages), without naming the women, who have no record.
+- **Eddie's Daenerys card** tells only the battle: he fights in it (Eddie), and
+  she rides Drogon there (Battle of the Goldroad, citing "The Spoils of War",
+  64, and that episode's page). She never meets him. The battle has no record
+  and no checked Italian name, so the cards leave it unnamed, as Dickon Tarly's
+  do.
+- **Alanna's Arya card** is her husband's question (her page's quote, cited to
+  the episode), retold without the quote. How she dies is not told, so no card
+  says it.
+
+Left out:
+
+- **Craya, Dirah and Marei** on Eddie's page, and **Alanna's husband** on hers:
+  the women are pending or out of the window's scope, and the husband has no
+  record.
+- **Jon** on Eddie's page: no page read ties them.
+- **Returning characters' cards on Eddie and Alanna** (Arya's): #2650's.
 
 ## Pending
 
