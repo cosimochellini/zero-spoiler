@@ -1,7 +1,7 @@
 import { orderByMode } from '~/data/order'
 import type { Entity, Opened } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
-import type { Gated } from '~/lib/progress/spoiler'
+import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
 import type {
   DemoDrawings,
   DemoEntry,
@@ -27,15 +27,20 @@ import { coveredOf, type Reader } from './reader.server'
 const TAIL_COUNT = 6
 
 /**
- * Whether a record or a fact is inside the series' demo in both units. One
+ * Whether a record or a fact is inside the series' demo in both units, and in
+ * its films where it has any: one with no film is not inside. One
  * that a single source tells is not, wherever it is filed: the dial moves in
  * either unit, in the browser.
  */
 export function inDemo(gated: Gated, r: Reader): boolean {
+  const { demoLastChapter, demoLastEpisode, films } = r.archive.series
+
   return (
     gated.source === undefined
-    && gated.revealedAtEpisode <= r.archive.series.demoLastEpisode
-    && gated.revealedAtChapter <= r.archive.series.demoLastChapter
+    && gated.untold === undefined
+    && gated.revealedAtEpisode <= demoLastEpisode
+    && gated.revealedAtChapter <= demoLastChapter
+    && (films === undefined || thresholdIn(gated, 'film') <= films.demoLast)
   )
 }
 

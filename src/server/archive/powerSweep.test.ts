@@ -250,7 +250,8 @@ function sweepPower(series: LoadedSeries): void {
     body: PowerBody,
     version: PowerBody['description'][number],
   ): boolean {
-    if (bookmark === null) {
+    // No series with films has bodies of power.
+    if (bookmark === null || bookmark.mode === 'film') {
       return false
     }
     if (bookmark.mode === 'chapter') {
@@ -329,7 +330,7 @@ function sweepPower(series: LoadedSeries): void {
 
   /** A bookmark's count in its own unit, 0 for none. */
   function countOf(point: Bookmark): number {
-    if (point === null) {
+    if (point === null || point.mode === 'film') {
       return 0
     }
     return point.mode === 'chapter' ? point.chapter : point.episode

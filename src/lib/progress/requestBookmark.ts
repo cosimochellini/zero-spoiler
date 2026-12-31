@@ -15,15 +15,23 @@ export function parseTrial(
 ): Bookmark {
   const point = parseBookmark(raw, series)
 
-  switch (point?.mode) {
+  return point !== null && inDemo(point, series) ? point : null
+}
+
+/** Whether a point is one the dial can set: no season is. */
+function inDemo(point: NonNullable<Bookmark>, series: BookmarkSeries): boolean {
+  switch (point.mode) {
     case 'chapter': {
-      return point.chapter <= series.demoLastChapter ? point : null
+      return point.chapter <= series.demoLastChapter
     }
     case 'episode': {
-      return point.episode <= series.demoLastEpisode ? point : null
+      return point.episode <= series.demoLastEpisode
     }
-    default: {
-      return null
+    case 'film': {
+      return point.film <= (series.films?.demoLast ?? 0)
+    }
+    case 'season': {
+      return false
     }
   }
 }

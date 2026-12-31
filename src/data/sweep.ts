@@ -2,7 +2,7 @@ import { byNumber } from 'sort-es'
 
 import type { Bookmark } from '~/lib/progress/episode'
 import type { BookmarkSeries } from '~/lib/progress/series'
-import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
+import { type Gated, type Medium, thresholdIn } from '~/lib/progress/spoiler'
 
 import { toldIn } from './reveal'
 import { headingsOf } from './shelves'
@@ -46,6 +46,9 @@ export function sweepOf(
     ...seasons,
     { mode: 'episode', episode: series.episodeCeiling },
     { mode: 'chapter', chapter: series.chapterCeiling },
+    ...(series.films === undefined ?
+      []
+    : [{ mode: 'film' as const, film: series.films.ceiling }]),
   ]
   const keys = all.map((bookmark) => JSON.stringify(bookmark))
 
@@ -80,14 +83,19 @@ export function gatesOf({
 
 /**
  * Both sides of every gate in each unit that tells it (`toldIn`): episodes,
- * then chapters, each ascending and once, and none past the series' ceiling
+ * then chapters, then films, each ascending and once, and none past the series' ceiling
  * in that unit.
  */
 export function aroundGates(
   gates: Gated[],
   series: BookmarkSeries,
 ): Bookmark[] {
-  const around = (source: Source): number[] => {
+  const ceilings: Record<Medium, number> = {
+    chapter: series.chapterCeiling,
+    episode: series.episodeCeiling,
+    film: series.films?.ceiling ?? 0,
+  }
+  const around = (source: Medium): number[] => {
     const counts = new Set<number>()
     for (const gate of gates) {
       if (!toldIn(gate, source)) {
@@ -96,10 +104,8 @@ export function aroundGates(
       const at = thresholdIn(gate, source)
       counts.add(at - 1).add(at)
     }
-    const ceiling =
-      source === 'episode' ? series.episodeCeiling : series.chapterCeiling
     return [...counts]
-      .filter((count) => count > 0 && count <= ceiling)
+      .filter((count) => count > 0 && count <= ceilings[source])
       .sort(byNumber())
   }
 
@@ -112,5 +118,6 @@ export function aroundGates(
       mode: 'chapter',
       chapter,
     })),
+    ...around('film').map((film): Bookmark => ({ mode: 'film', film })),
   ]
 }

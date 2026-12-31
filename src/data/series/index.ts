@@ -1,8 +1,10 @@
 import type { PlaceWords, SeriesArchive } from '~/data/types'
 import { GAME_OF_THRONES_GROUPS } from '~/i18n/dictionaries/game-of-thrones/groups'
+import { HARRY_POTTER_GROUPS } from '~/i18n/dictionaries/harry-potter/groups'
 import { HUNTER_X_HUNTER_GROUPS } from '~/i18n/dictionaries/hunter-x-hunter/groups'
 import { FACTION_LABELS } from '~/i18n/dictionaries/one-piece/factions'
 import type { Locale } from '~/i18n/locales'
+import { HARRY_POTTER_SERIES } from '~/lib/progress/harryPotterSeries'
 import {
   GAME_OF_THRONES_SERIES,
   HUNTER_X_HUNTER_SERIES,
@@ -12,6 +14,7 @@ import {
 import type { ComingSeries } from '~/lib/view/hub'
 
 import { GAME_OF_THRONES_PLACE_WORDS } from './game-of-thrones/placeWords'
+import { HARRY_POTTER_PLACE_WORDS } from './harry-potter/placeWords'
 import { HUNTER_X_HUNTER_PLACE_WORDS } from './hunter-x-hunter/placeWords'
 import { ONE_PIECE_PLACE_WORDS } from './one-piece/placeWords'
 
@@ -132,6 +135,29 @@ const GAME_OF_THRONES: ListedSeries = {
 }
 
 /**
+ * Filed closed with its first story: book 1, film 1 and episodes 1 and 2 of
+ * the show. Its thresholds are checked on the Harry Potter Wiki, for all
+ * three media, and its Italian names, which follow the dub of the films, on
+ * Italian Wikipedia.
+ */
+const HARRY_POTTER: ListedSeries = {
+  description: HARRY_POTTER_SERIES,
+  slug: HARRY_POTTER_SERIES.slug,
+  folder: 'harry-potter',
+  open: false,
+  groups: HARRY_POTTER_GROUPS,
+  placeWords: HARRY_POTTER_PLACE_WORDS,
+  wiki: {
+    en: 'https://harrypotter.fandom.com/api.php',
+    it: 'https://it.wikipedia.org/w/api.php',
+  },
+  load: async () => {
+    const { HARRY_POTTER_ARCHIVE } = await import('./harry-potter/archive')
+    return HARRY_POTTER_ARCHIVE
+  },
+}
+
+/**
  * Every series filed: what the gates, the tests and the scripts go through.
  * Nothing a reader reaches imports it (ESLint `no-restricted-imports`).
  */
@@ -139,6 +165,7 @@ export const SERIES: ListedSeries[] = [
   ONE_PIECE,
   HUNTER_X_HUNTER,
   GAME_OF_THRONES,
+  HARRY_POTTER,
 ]
 
 /** The series readers can reach: what every page and the sitemap go through. */

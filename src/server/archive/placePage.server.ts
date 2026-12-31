@@ -1,4 +1,5 @@
 import type { Entity } from '~/data/types'
+import { filmGate } from '~/lib/progress/spoiler'
 import { sailedBy } from '~/lib/view/chart'
 import {
   cornersOf,
@@ -305,6 +306,7 @@ function drawingsOf(entity: Entity, r: Reader): PlaceDrawing[] {
       strokes: r.archive.drawings[entity.visual.art] ?? [],
       revealedAtEpisode: entity.revealedAtEpisode,
       revealedAtChapter: entity.revealedAtChapter,
+      ...filmGate(entity),
     },
     ...reached.map(({ gate, value }) => ({ strokes: value, ...gate })),
   ].toSorted((a, b) => r.threshold(a) - r.threshold(b))

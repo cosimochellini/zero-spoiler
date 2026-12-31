@@ -73,6 +73,7 @@ export const hunterXHunterEn = {
   'ability.opensAt.episode': 'First shown in episode {threshold}',
   'ability.opensAt.season': 'First shown in {threshold}',
   'ability.opensAt.chapter': 'First shown in chapter {threshold}',
+  'ability.opensAt.film': 'First shown in film {threshold}',
   'ability.opensAt.book': 'First shown in book {book}, chapter {chapter}',
   'ability.foggedName': 'An ability under fog',
   'ability.foggedTitle': 'An ability under fog | {series} | Zero Spoiler',
@@ -82,6 +83,8 @@ export const hunterXHunterEn = {
     'A Hunter x Hunter Nen ability first shown in {threshold}. Set your bookmark to read this page.',
   'ability.foggedDescription.chapter':
     'A Hunter x Hunter Nen ability first shown in chapter {threshold}. Set your bookmark to read this page.',
+  'ability.foggedDescription.film':
+    'A Hunter x Hunter Nen ability first shown in film {threshold}. Set your bookmark to read this page.',
   'ability.foggedDescription.book':
     'A Hunter x Hunter Nen ability first shown in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'ability.pageTitle': '{name} | {series} | Zero Spoiler',
@@ -120,6 +123,8 @@ export const hunterXHunterEn = {
     'A {series} faction first named in {threshold}. Set your bookmark to read this page.',
   'faction.foggedDescription.chapter':
     'A {series} faction first named in chapter {threshold}. Set your bookmark to read this page.',
+  'faction.foggedDescription.film':
+    'A {series} faction first named in film {threshold}. Set your bookmark to read this page.',
   'faction.foggedDescription.book':
     'A {series} faction first named in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'faction.back': 'All factions',
@@ -145,6 +150,8 @@ export const hunterXHunterEn = {
     'A {series} arc that starts in {threshold}. Set your bookmark to read this page.',
   'arc.foggedDescription.chapter':
     'A {series} arc that starts in chapter {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.film':
+    'A {series} arc that starts in film {threshold}. Set your bookmark to read this page.',
   'arc.foggedDescription.book':
     'A {series} arc that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'arc.back': 'All arcs',

@@ -1,6 +1,7 @@
 import { byNumber, byValue } from 'sort-es'
 
 import type { Entity, Opened, Relationship } from '~/data/types'
+import type { Gated } from '~/lib/progress/spoiler'
 import type {
   RelationshipStageView,
   RelationshipView,
@@ -11,6 +12,15 @@ import type { Reader } from './reader.server'
 
 /** Reached snapshots in the unit the reader uses for their history. */
 type Snapshots = Opened<Relationship[]>[]
+
+/** The later film of a snapshot and its person; none unless both name one. */
+function laterFilm(gate: Gated, person: Entity): Pick<Gated, 'revealedAtFilm'> {
+  return (
+      gate.revealedAtFilm === undefined || person.revealedAtFilm === undefined
+    ) ?
+      {}
+    : { revealedAtFilm: Math.max(gate.revealedAtFilm, person.revealedAtFilm) }
+}
 
 /**
  * A selected person's reached changes, in order. Repeating an unchanged pair
@@ -43,6 +53,7 @@ function historyOf(
         gate.revealedAtChapter,
         person.revealedAtChapter,
       ),
+      ...laterFilm(gate, person),
       summary,
       type,
     })

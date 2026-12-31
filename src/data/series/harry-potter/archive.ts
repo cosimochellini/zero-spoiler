@@ -1,0 +1,54 @@
+import { sagaArchive } from '~/data/sagaArchive'
+import { aroundGates, gatesOf, sweepOf } from '~/data/sweep'
+import type { SeriesArchive } from '~/data/types'
+import { HARRY_POTTER_SERIES as SERIES } from '~/lib/progress/harryPotterSeries'
+
+import { DRAWINGS, REDRAWINGS } from './art'
+import {
+  PHILOSOPHERS_STONE_PLACES,
+  philosophersStone,
+} from './records/philosophers-stone'
+
+const sagas = [philosophersStone]
+
+/** The cast at the head of the landing chart and the featured row. */
+const LEADS = [
+  'harry-potter',
+  'ron-weasley',
+  'hermione-granger',
+  'albus-dumbledore',
+  'rubeus-hagrid',
+]
+
+const { core } = sagaArchive({
+  featured: LEADS,
+  placeDossiers: PHILOSOPHERS_STONE_PLACES,
+  redrawings: REDRAWINGS,
+  sagas,
+  series: SERIES,
+})
+
+/** One dynamically loaded archive; its public description contains no records. */
+export const HARRY_POTTER_ARCHIVE: SeriesArchive = {
+  series: SERIES,
+  // Both sides of every gate, then the first point past each medium's demo.
+  bookmarks: sweepOf(sagas, SERIES, [
+    ...aroundGates(gatesOf(core), SERIES),
+    { mode: 'season', season: 1, episode: 2 },
+    { mode: 'season', season: 1, episode: 3 },
+    { mode: 'chapter', chapter: 18 },
+    { mode: 'film', film: 2 },
+  ]),
+  drawings: DRAWINGS,
+  ...core,
+  leads: {
+    'philosophers-stone': [
+      ...LEADS,
+      'severus-snape',
+      'quirrell',
+      'draco-malfoy',
+      'neville-longbottom',
+      'minerva-mcgonagall',
+    ],
+  },
+}

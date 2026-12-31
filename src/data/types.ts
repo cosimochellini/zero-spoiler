@@ -76,6 +76,8 @@ export interface Entity {
   name: LocalizedText
   revealedAtChapter: number
   revealedAtEpisode: number
+  /** The film it opens after, on a series with films (`Gated`). */
+  revealedAtFilm?: number
   /**
    * Set on a record one source alone tells: `episode` for an anime-original
    * character, `chapter` for one the anime never shows. Absent means both. A
@@ -85,6 +87,8 @@ export interface Entity {
    */
   source?: Source
   summary: LocalizedText
+  /** The one source that has not told this record yet (`Gated.untold`). */
+  untold?: Source
   /**
    * Set on a record whose two thresholds are too far out of step to say how
    * far a chapter reaches into the anime: Shiki is episode 425 but chapter
@@ -165,12 +169,19 @@ export interface Dated<T> {
   chapter?: number
   episode: number
   /**
+   * The film that tells the fact, on a series with films. Without it no film
+   * viewer reaches the entry: nothing derives a film from an episode.
+   */
+  film?: number
+  /**
    * Set on a fact of a record both sources tell that one of them alone tells,
    * as on a record (`Entity.source`): its gate carries it, and a reader of
    * the other source never reaches it. On a record of one source only it
    * may only repeat the record's.
    */
   source?: Source
+  /** The one source that has not told this fact yet (`Gated.untold`). */
+  untold?: Source
   value: T
 }
 

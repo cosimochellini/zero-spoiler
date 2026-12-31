@@ -9,6 +9,7 @@ import { describe, expect, it, vi } from 'vitest'
 import { SERIES } from '~/data/series'
 import type { Locale } from '~/i18n/locales'
 import type { SeriesCopy } from '~/i18n/types'
+import { HARRY_POTTER_SERIES } from '~/lib/progress/harryPotterSeries'
 import {
   GAME_OF_THRONES_SERIES,
   hasPage,
@@ -241,7 +242,7 @@ describe('the pages a series declares', () => {
     )
   })
 
-  it('gives the arc pages to every series, seasons for Game of Thrones', () => {
+  it('gives the arc pages to every series but Harry Potter, seasons for Game of Thrones', () => {
     expect(
       Object.fromEntries(
         SERIES.map(({ description }) => [
@@ -251,12 +252,18 @@ describe('the pages a series declares', () => {
       ),
     ).toStrictEqual({
       'game-of-thrones': true,
+      'harry-potter': false,
       'hunter-x-hunter': true,
       'one-piece': true,
     })
   })
 
-  it.each([HUNTER_X_HUNTER_SERIES, ONE_PIECE_SERIES, GAME_OF_THRONES_SERIES])(
+  it.each([
+    HUNTER_X_HUNTER_SERIES,
+    ONE_PIECE_SERIES,
+    GAME_OF_THRONES_SERIES,
+    HARRY_POTTER_SERIES,
+  ])(
     'gives the faction pages to $slug (#2008, #2022, #2032)',
     async (opened) => {
       vi.mocked(seriesDescription).mockResolvedValue(opened)
@@ -276,7 +283,12 @@ describe('the pages a series declares', () => {
       SERIES.map(({ description }) => description)
         .filter((description) => hasPage(description, 'factions'))
         .map(({ slug }) => slug),
-    ).toStrictEqual(['one-piece', 'hunter-x-hunter', 'game-of-thrones'])
+    ).toStrictEqual([
+      'one-piece',
+      'hunter-x-hunter',
+      'game-of-thrones',
+      'harry-potter',
+    ])
   })
 
   it('gives the abilities page to a series that files the kind', () => {

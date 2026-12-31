@@ -40,6 +40,8 @@ export const gameOfThronesEn = {
     'A {series} faction first named in {threshold}. Set your bookmark to read this page.',
   'faction.foggedDescription.chapter':
     'A {series} faction first named in chapter {threshold}. Set your bookmark to read this page.',
+  'faction.foggedDescription.film':
+    'A {series} faction first named in film {threshold}. Set your bookmark to read this page.',
   'faction.foggedDescription.book':
     'A {series} faction first named in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'faction.back': 'All factions',
@@ -67,6 +69,8 @@ export const gameOfThronesEn = {
     'A {series} season that starts in {threshold}. Set your bookmark to read this page.',
   'arc.foggedDescription.chapter':
     'A {series} season that starts in chapter {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.film':
+    'A {series} season that starts in film {threshold}. Set your bookmark to read this page.',
   'arc.foggedDescription.book':
     'A {series} season that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'arc.back': 'All seasons',

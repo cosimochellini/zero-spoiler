@@ -9,7 +9,7 @@ import type {
 } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import type { Source } from '~/lib/progress/spoiler'
+import type { Medium } from '~/lib/progress/spoiler'
 import { foldName } from '~/lib/search/fold'
 import type { Stroke } from '~/lib/view/records'
 import {
@@ -199,7 +199,7 @@ const ALIASES_KEPT: Kept<string[]> = {
 function fogOf(
   bookmark: Bookmark,
   { entities, series }: SeriesArchive,
-  source: null | Source,
+  source: Medium | null,
 ): Map<string, Entity[]> {
   const at = reveal(bookmark, series)
   const namings = namingsIn(entities, source)
@@ -230,7 +230,7 @@ interface Naming {
 }
 
 /** Every naming of every record, in the copy of this source. */
-function namingsIn(entities: Entity[], source: null | Source): Naming[] {
+function namingsIn(entities: Entity[], source: Medium | null): Naming[] {
   return entities.flatMap((entity) =>
     namingsOf(entity, source).map((naming) => ({ entity, naming })),
   )
@@ -284,7 +284,7 @@ export function laterNameOf(entity: Entity): Entity | undefined {
  * payload of an episode reader's copy never says that one (`~/data/source`):
  * the sweep holds the rule both ways. A copy of no source, every name.
  */
-function namingsOf(entity: Entity, source: null | Source = null): Entity[] {
+function namingsOf(entity: Entity, source: Medium | null = null): Entity[] {
   const later = laterNameOf(entity)
   if (later === undefined) {
     return [entity]
@@ -305,7 +305,7 @@ function namingsOf(entity: Entity, source: null | Source = null): Entity[] {
 function foldedFogOf(
   bookmark: Bookmark,
   { entities, series }: SeriesArchive,
-  source: null | Source,
+  source: Medium | null,
 ): Map<string, Entity[]> {
   const at = reveal(bookmark, series)
   const folded = (naming: Entity): string[] =>
@@ -575,19 +575,49 @@ function wordsOf(
 }
 
 /** What a series' records go by: ids, names, folded names, drawings. */
-function goesBy(series: ListedSeries): Foreign {
+function goesBy(
+  series: ListedSeries,
+  names: (entity: Entity) => boolean = () => true,
+): Foreign {
   const nobody = reveal(null, series.archive.series)
 
   return {
     drawn: wordsOf(series, (entity) =>
       drawingsOf(entity, nobody, series.archive).map(({ key }) => key),
     ),
-    folded: wordsOf(series, fold),
+    folded: wordsOf(series, (entity) => (names(entity) ? fold(entity) : [])),
     plain: wordsOf(series, (entity) => [
       entity.id,
-      ...LOCALES.map((locale) => entity.name[locale]),
+      ...(names(entity) ? LOCALES.map((locale) => entity.name[locale]) : []),
     ]),
   }
+}
+
+/**
+ * Whether a record goes by its series' own name (Harry Potter), which is
+ * public: the hub, the address and the credits say it at every bookmark.
+ */
+function isNamesake(entity: Entity, { archive }: ListedSeries): boolean {
+  return LOCALES.every(
+    (locale) => entity.name[locale] === archive.series.name[locale],
+  )
+}
+
+/**
+ * Records whose name is another thing's in another series, as `slug/id`.
+ * Crabbe is "Tiger" in Italian: a Zodiac's codename in Hunter x Hunter, and
+ * part of Fisher Tiger's name in One Piece. His id and drawing still count.
+ */
+const HOMONYMS = new Set(['harry-potter/crabbe'])
+
+/**
+ * Whether another series' page that says this record's name says the record:
+ * not when the name is its series' own, nor when it is a homonym.
+ */
+function namesAbroad(entity: Entity, series: ListedSeries): boolean {
+  return (
+    !isNamesake(entity, series) && !HOMONYMS.has(`${series.slug}/${entity.id}`)
+  )
 }
 
 /**
@@ -599,7 +629,7 @@ function foreignTo(series: ListedSeries, list: ListedSeries[]): Foreign {
   const own = goesBy(series)
   const theirs = list
     .filter(({ slug }) => slug !== series.slug)
-    .map((other) => goesBy(other))
+    .map((other) => goesBy(other, (entity) => namesAbroad(entity, other)))
   const kept = (kind: keyof Fog): Map<string, string[]> => {
     const all = new Map<string, string[]>()
     const entries = theirs.flatMap((words) => [...words[kind]])
@@ -638,7 +668,7 @@ interface Fogged {
 function foggedAt(
   series: ListedSeries,
   bookmark: Bookmark,
-  source: null | Source,
+  source: Medium | null,
 ): Fogged {
   return {
     fog: {
@@ -720,7 +750,13 @@ export function leaksOf(
       const theirs = foreign[kind]
       const crossed = [...words[kind]].flatMap((word) => theirs.get(word) ?? [])
       const ids = [
-        ...leakedIn(words[kind], fog[kind], excusable).map(({ id }) => id),
+        ...leakedIn(
+          words[kind],
+          fog[kind],
+          (entity) =>
+            excusable(entity)
+            || (kind !== 'drawn' && isNamesake(entity, series)),
+        ).map(({ id }) => id),
         ...crossed,
       ]
       for (const id of ids) {

@@ -1,6 +1,8 @@
 // The places' rows of `./verify-names.tables.mjs`, which spreads them: kept
 // apart for the file-length cap (#1244).
 
+import { HARRY_POTTER_NAMES_KEPT } from './verify-names.harry-potter.mjs'
+
 /** Italian Wikipedia's list of Hunter x Hunter's places. */
 const GEOGRAPHY = 'Geografia di Hunter × Hunter'
 
@@ -109,6 +111,7 @@ export const PLACE_ITALIAN_TITLES = {
  * @type {Record<string, string>}
  */
 export const PLACE_NAMES_KEPT = {
+  ...HARRY_POTTER_NAMES_KEPT,
   // Hunter x Hunter. No section of their own in the Italian
   // geography page; dub unviewed (#1021).
   'doli-city': 'Doli City',

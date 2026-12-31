@@ -44,12 +44,13 @@ gates.
 - Episode and season bookmarks read anime thresholds; chapter bookmarks read
   manga thresholds. Records exclusive to the other source are absent, including
   from counts and handles. Facts exclusive to it stay closed
-  (`src/data/source.ts`). On a record both media tell, the episode copy reads
-  `episodeLog` as its `log` and the chapter copy keeps the books' `log`; a
-  place's `filedHereIn` names the one medium it meets such a record in. An entry
-  only the books tell keeps its own episode, which only orders it: the record's
-  show gate does not reach a book reader (`gateOf` in
-  `src/data/chapterTable.ts`).
+  (`src/data/source.ts`). Film bookmarks, on a series with films, read film
+  thresholds; a record or fact with no film number is absent for them. On a
+  record both media tell, the episode copy reads `episodeLog` as its `log` and
+  the chapter copy keeps the books' `log`; a place's `filedHereIn` names the one
+  medium it meets such a record in. An entry only the books tell keeps its own
+  episode, which only orders it: the record's show gate does not reach a book
+  reader (`gateOf` in `src/data/chapterTable.ts`).
 - Without a bookmark, `reveal` opens no records. Onboarding receives the series'
   bounded demo, with every record and dated fact inside both limits. Trial
   cookies are restricted to that demo and yield to a saved bookmark. The hub's
@@ -379,6 +380,17 @@ Hunter declares the kind for its Heavens Arena, Yorknew City (#924), Greed
 Island (#2094), Chimera Ant (#2095, #2146, #2147), Election (#2096) and Kakin
 (#2097, #2162) abilities. The synthetic records in `src/test/abilities.ts` also
 exercise the ability pages and their user gates.
+
+Harry Potter is filed closed (#2576): one wiki with three bookmarks, the seven
+books, the eight films and the HBO show. It is the first series with films
+(`BookmarkSeries.films`): a record or a dated step says after which film it is
+safe (`revealedAtFilm`, `film`), and one with no film is never sent to a film
+reader. A thing two of the three media tell names the one that has not told it
+yet (`untold`), and no reader of that medium is sent it. It files the first
+story, headed by its own `heading`: 25 characters, ten places and the four
+houses, as factions. It files no arc page, chronicle, relationship, rank or map.
+Its inventory is `docs/content-provenance/harry-potter-first-story.md`. The dial
+of its landing page does not offer films yet, and must before the wiki opens.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -1034,12 +1046,13 @@ locale-first content routes redirect under `/one-piece` before bookmark
 parameters are read. `src/start.ts` handles shared-link bookmarks, legacy cookie
 migration and the `/` redirect (cookie, then country, then `Accept-Language`)
 before loaders. A link to a series page sets the bookmark: `?ep=650` for an
-episode, `?s=2&ep=3` for an episode in a season, or `?ch=1044` for a chapter.
-Links on the root, legal and privacy pages set no bookmark. The link replaces
-the bookmark the reader had, so a link from someone further ahead can open
-entries they have not reached. `src/server.ts` is the Worker entry: it adds a
-`Link` header for the stylesheet and the fonts the root route preloads, which
-Cloudflare replays as a `103 Early Hints`.
+episode, `?s=2&ep=3` for an episode in a season, `?ch=1044` for a chapter, or
+`?film=3` for a film on a series that has films. Links on the root, legal and
+privacy pages set no bookmark. The link replaces the bookmark the reader had, so
+a link from someone further ahead can open entries they have not reached.
+`src/server.ts` is the Worker entry: it adds a `Link` header for the stylesheet
+and the fonts the root route preloads, which Cloudflare replays as a
+`103 Early Hints`.
 
 ### Chronicles
 
@@ -1456,5 +1469,20 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Affiliation steps      | 433                                                                                     |
 | Status steps           | 668                                                                                     |
 | Later visits to places | 53                                                                                      |
+
+### `harry-potter`
+
+| Thing             | Count                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------- |
+| Records           | 39                                                                                 |
+| Characters        | 25                                                                                 |
+| Factions          | 4                                                                                  |
+| Places            | 10                                                                                 |
+| Saga modules      | 1                                                                                  |
+| Line drawings     | 40, one per record and 1 for the seasons' headings, plus 4 redrawings of 3 records |
+| Chronicle stories | 0, for 0 characters                                                                |
+| Dated timelines   | 60                                                                                 |
+| Affiliation steps | 27                                                                                 |
+| Status steps      | 27                                                                                 |
 
 <!-- End of the generated counts. -->

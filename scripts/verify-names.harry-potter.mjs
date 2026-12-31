@@ -1,0 +1,38 @@
+/**
+ * Harry Potter's rows (#2576) for `verify-names.mjs`, kept apart from the
+ * other series' for the file-length cap: each record's Italian Wikipedia
+ * page, as `Page#Section` for a section.
+ * @type {Record<string, string>}
+ */
+export const HARRY_POTTER_TITLES = {
+  'minerva-mcgonagall': 'Personaggi di Harry Potter#Minerva McGranitt',
+  'petunia-dursley': 'Personaggi di Harry Potter#Petunia Dursley',
+  'dudley-dursley': 'Personaggi di Harry Potter#Dudley Dursley',
+  'vernon-dursley': 'Personaggi di Harry Potter#Vernon Dursley',
+  'ollivander': 'Personaggi di Harry Potter#Garrick Olivander',
+  'quirrell': 'Personaggi di Harry Potter#Quirinus Raptor',
+  'crabbe': 'Personaggi di Harry Potter#Tiger e Goyle',
+  'percy-weasley': 'Personaggi di Harry Potter#Percy Weasley',
+  'fred-weasley': 'Personaggi di Harry Potter#Fred e George Weasley',
+  'george-weasley': 'Personaggi di Harry Potter#Fred e George Weasley',
+  'filch': 'Personaggi di Harry Potter#Argus Gazza',
+  'flitwick': 'Personaggi di Harry Potter#Filius Vitious',
+  'diagon-alley': 'Luoghi di Harry Potter#Diagon Alley',
+  'leaky-cauldron': 'Luoghi di Harry Potter#Il Paiolo Magico',
+  'gringotts': 'Luoghi di Harry Potter#Gringott',
+  'great-hall': 'Hogwarts#Sala grande',
+  'forbidden-forest': 'Hogwarts#Foresta proibita',
+}
+
+/**
+ * Names kept after a hand check found no section to read them from (#2583).
+ * @type {Record<string, string>}
+ */
+export const HARRY_POTTER_NAMES_KEPT = {
+  // Named in the prose of the Little Whinging section.
+  'privet-drive': 'Privet Drive',
+  // The King's Cross section writes it in figures, "binario 9 ¾".
+  'platform-nine-and-three-quarters': 'Binario Nove e Tre Quarti',
+  // Not on the places page nor on Hogwarts': a plain translation.
+  'third-floor-corridor': 'Corridoio del terzo piano',
+}
