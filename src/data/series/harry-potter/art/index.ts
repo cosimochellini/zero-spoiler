@@ -6,9 +6,10 @@ import { CHAMBER_OF_SECRETS_DRAWINGS, DOBBY_SOCK } from './chamber-of-secrets'
 import { CHARACTER_DRAWINGS, TURBAN, TURBAN_UNWOUND } from './characters'
 import { HOUSE_DRAWINGS } from './houses'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
+import { WIZARDING_WORLD_DRAWINGS } from './wizarding-world'
 
 /**
- * What a person of the second story shows until its group is drawn (#2683
+ * What a person of the second story shows until its group is drawn (#2684
  * to #2686): a bust with a blank head and no face, as Game of Thrones' new
  * characters showed. It stands for nobody, so it tells a reader nothing.
  */
@@ -48,39 +49,7 @@ export const DRAWINGS = {
   ...HOUSE_DRAWINGS,
   ...PLACE_DRAWINGS,
   ...CHAMBER_OF_SECRETS_DRAWINGS,
-  // #2679: the wizarding world, until #2683 draws it.
-  'james-potter': PERSON,
-  'lily-potter': PERSON,
-  'miranda-goshawk': PERSON,
-  'cornelius-fudge': PERSON,
-  'madam-malkin': PERSON,
-  'bill-weasley': PERSON,
-  'charlie-weasley': PERSON,
-  'mr-granger': PERSON,
-  'mrs-granger': PERSON,
-  'mr-mason': PERSON,
-  'mrs-mason': PERSON,
-  'mafalda-hopkirk': PERSON,
-  'molly-weasley': PERSON,
-  'arthur-weasley': PERSON,
-  'lucius-malfoy': PERSON,
-  'celestina-warbeck': PERSON,
-  'perkins': PERSON,
-  'mortlake': PERSON,
-  'mundungus-fletcher': PERSON,
-  'mr-borgin': PERSON,
-  'hetty-bayliss': PERSON,
-  'angus-fleet': PERSON,
-  'ogden': PERSON,
-  'gladys-gudgeon': PERSON,
-  'veronica-smethley': PERSON,
-  'madam-nettles': PERSON,
-  'warlock-prod': PERSON,
-  'the-burrow': PLACE,
-  'flourish-and-blotts': PLACE,
-  'quality-quidditch-supplies': PLACE,
-  'knockturn-alley': PLACE,
-  'borgin-and-burkes': PLACE,
+  ...WIZARDING_WORLD_DRAWINGS,
   // #2680: the staff, the ghosts and the school, until #2684 draws them.
   'madam-pomfrey': PERSON,
   'madam-hooch': PERSON,
