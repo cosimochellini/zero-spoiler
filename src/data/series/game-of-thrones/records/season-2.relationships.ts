@@ -12781,6 +12781,124 @@ const north7 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 7, the war in the south (#2618): Randyll's season-7 snapshots, the
+ * show's alone. "Stormborn" (62): Cersei's court and Jaime's offer.
+ * "The Queen's Justice" (63): he leads the army that takes Highgarden with
+ * Jaime and Bronn. "The Spoils of War" (64): the grain, the stragglers and
+ * the Dothraki charge. "Eastwatch" (65): he will not kneel to Daenerys, and
+ * Drogon burns him with Dickon; he keeps these cards. Every fact is from the
+ * Game of Thrones Wiki's pages of the four episodes and of Randyll Tarly,
+ * read through its API; chapter 344 only orders each entry. No season-7
+ * scene ties him to Sam, so his season-6 card on Sam is carried.
+ */
+const south7 = {
+  raCersei62: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, who calls the lords of the Reach to King’s Landing and asks them not to follow House Tyrell to Daenerys. Randyll points out that Daenerys has three dragons, and Qyburn says he is working on an answer.',
+      it: 'La regina, che convoca ad Approdo del Re i lord dell’Altopiano e chiede loro di non seguire Casa Tyrell al fianco di Daenerys. Randyll le fa notare che Daenerys ha tre draghi, e Qyburn risponde che sta lavorando a una soluzione.',
+    },
+  },
+  raJaime62: {
+    character: 'jaime-lannister',
+    type: { en: 'The queen’s commander', it: 'Comandante della regina' },
+    summary: {
+      en: 'Cersei’s brother, who sees Randyll alone and wants him as his general. Randyll is loath to break his oath to House Tyrell or to trust the Lannisters. Jaime reminds him of his oath to the Iron Throne, and promises that he will be Warden of the South.',
+      it: 'Il fratello di Cersei, che parla in privato con Randyll e lo vuole come suo generale. Randyll è restio a rompere il giuramento a Casa Tyrell e a fidarsi dei Lannister. Jaime gli ricorda il giuramento al Trono di Spade, e gli promette che sarà Protettore del Sud.',
+    },
+  },
+  raOlenna62: {
+    character: 'olenna-tyrell',
+    type: { en: 'Liege lady', it: 'Signora' },
+    summary: {
+      en: 'Olenna Tyrell, to whose house the Tarlys are sworn. She has sided with Daenerys, and Jaime reminds Randyll that she is bringing a foreign army into Westeros.',
+      it: 'Olenna Tyrell, alla cui casata i Tarly hanno giurato fedeltà. Si è schierata con Daenerys, e Jaime ricorda a Randyll che sta portando a Westeros un esercito straniero.',
+    },
+  },
+  raDickon62: {
+    character: 'dickon-tarly',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His younger son, who stands beside him at Cersei’s court in King’s Landing.',
+      it: 'Il figlio minore, al suo fianco alla corte di Cersei ad Approdo del Re.',
+    },
+  },
+  raJaime63: {
+    character: 'jaime-lannister',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'Cersei’s brother, whom Randyll has joined. With Bronn, the two lead the army that takes Highgarden from House Tyrell.',
+      it: 'Il fratello di Cersei, con cui Randyll si è schierato. Con Bronn guidano l’esercito che prende Alto Giardino a Casa Tyrell.',
+    },
+  },
+  raOlenna63: {
+    character: 'olenna-tyrell',
+    type: { en: 'Former liege lady', it: 'Ex signora' },
+    summary: {
+      en: 'Olenna Tyrell, whose bannerman Randyll was. He left her for the queen, and helped lead the army that took Highgarden.',
+      it: 'Olenna Tyrell, di cui Randyll era alfiere. L’ha lasciata per la regina, e ha aiutato a guidare l’esercito che ha preso Alto Giardino.',
+    },
+  },
+  raDickon63: {
+    character: 'dickon-tarly',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His younger son, at his side when Jaime’s army takes Highgarden.',
+      it: 'Il figlio minore, al suo fianco quando l’esercito di Jaime prende Alto Giardino.',
+    },
+  },
+  raJaime64: {
+    character: 'jaime-lannister',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'Cersei’s brother, who leads the army back from Highgarden with its spoils. Randyll wants the grain wagons hurried over the river and the stragglers flogged; Jaime would warn them first. When the Dothraki charge, the two rally the lines.',
+      it: 'Il fratello di Cersei, che riporta da Alto Giardino l’esercito con il bottino. Randyll vuole che i carri di grano attraversino in fretta il fiume e che i ritardatari siano frustati; Jaime preferisce avvertirli prima. Alla carica dei dothraki, i due serrano le file.',
+    },
+  },
+  raDickon64: {
+    character: 'dickon-tarly',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His younger son, who after Highgarden, his first battle, gathers the Reach’s grain with him, and fights the Dothraki when they fall on the army.',
+      it: 'Il figlio minore, che dopo Alto Giardino, la sua prima battaglia, raccoglie con lui il grano dell’Altopiano, e combatte contro i dothraki quando attaccano l’esercito.',
+    },
+  },
+  raDaenerys65: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who sentenced him', it: 'Regina che lo ha condannato' },
+    summary: {
+      en: 'The Targaryen queen whose Dothraki and dragon broke the Lannister army. Randyll will not bend the knee to her, nor go to the Wall as Tyrion proposes, since she is not his queen. She has Drogon burn him and his son.',
+      it: 'La regina Targaryen i cui dothraki e il cui drago hanno travolto l’esercito dei Lannister. Randyll non piega il ginocchio davanti a lei, né accetta la Barriera proposta da Tyrion, perché lei non è la sua regina. Daenerys fa bruciare da Drogon lui e suo figlio.',
+    },
+  },
+  raTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand. He reminds Randyll how recently he swore to Cersei, who destroyed House Tyrell; Randyll calls him a kinslayer who brings savages to Westeros. Tyrion asks that he be sent to the Wall, then that father and son be held in cells.',
+      it: 'Il Primo Cavaliere di Daenerys. Ricorda a Randyll da quanto poco ha giurato fedeltà a Cersei, che ha distrutto Casa Tyrell; Randyll lo chiama parricida e lo accusa di portare selvaggi a Westeros. Tyrion propone di mandarlo alla Barriera, poi di tenere padre e figlio in cella.',
+    },
+  },
+  raDickon65: {
+    character: 'dickon-tarly',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His younger son. Dickon, like him, refuses to kneel, though Randyll tries to silence him and then nods to him to give way. Holding hands, the two are burned by Drogon.',
+      it: 'Il figlio minore. Anche Dickon rifiuta di inginocchiarsi, benché Randyll cerchi di zittirlo e poi con un cenno lo inviti a cedere. Mano nella mano, i due vengono bruciati da Drogon.',
+    },
+  },
+  raCersei65: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he chose over House Tyrell. Before Daenerys, Randyll says that he already has a queen, and that Cersei at least is of Westeros.',
+      it: 'La regina che ha scelto al posto di Casa Tyrell. Davanti a Daenerys, Randyll dice di avere già una regina, e che Cersei almeno è di Westeros.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 7, Dragonstone (#2613): the season-7 snapshots of Melisandre, Davos and Yara,
  * returning characters of the Dragonstone group. The show only, from
  * "Stormborn" (62) to "The Dragon and the Wolf" (67); chapter 344, the books'
@@ -13022,6 +13140,59 @@ export const season2Relationships = {
         dorne6.raStrong344,
         dorne6.raBrienne240,
         dorne6.raSam96,
+      ],
+    },
+    // Stage 7, the war in the south (#2618), the show: "Stormborn" (62),
+    // "The Queen's Justice" (63), "The Spoils of War" (64) and "Eastwatch"
+    // (65), where he dies and keeps these cards. Gilly leaves his page at 62
+    // for the five-card cap; Jaime and Olenna leave it at 65, for the two
+    // who judge him.
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.raCersei62,
+        south7.raJaime62,
+        south7.raOlenna62,
+        south7.raDickon62,
+        dorne6.raSam56,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.raJaime63,
+        south7.raOlenna63,
+        south7.raDickon63,
+        south7.raCersei62,
+        dorne6.raSam56,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.raJaime64,
+        south7.raDickon64,
+        south7.raOlenna63,
+        south7.raCersei62,
+        dorne6.raSam56,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.raDaenerys65,
+        south7.raTyrion65,
+        south7.raDickon65,
+        south7.raCersei65,
+        dorne6.raSam56,
       ],
     },
   ],

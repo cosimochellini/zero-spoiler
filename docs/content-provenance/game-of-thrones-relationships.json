@@ -2217,7 +2217,10 @@
         "got-en-The_Red_Woman-748678.json",
         "got-en-Home-740218.json",
         "got-en-Book_of_the_Stranger-748989.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2587,7 +2590,9 @@
         "got-en-The_Dance_of_Dragons_(episode)-736904.json",
         "got-en-The_Red_Woman-748678.json",
         "got-en-The_Broken_Man-740223.json",
-        "got-en-No_One-740224.json"
+        "got-en-No_One-740224.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -5200,7 +5205,9 @@
         "got-en-Blood_of_My_Blood-740222.json",
         "got-en-The_Broken_Man-740223.json",
         "got-en-The_Winds_of_Winter-748970.json",
-        "got-en-Ellaria_Sand-742089.json"
+        "got-en-Ellaria_Sand-742089.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -6618,7 +6625,12 @@
       "sources": [
         "got-en-Blood_of_My_Blood-740222.json",
         "got-en-Randyll_Tarly-731311.json",
-        "iaf-en-Randyll_Tarly-27053.json"
+        "iaf-en-Randyll_Tarly-27053.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-The_Spoils_of_War-740232.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Dickon_Tarly-736325.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
