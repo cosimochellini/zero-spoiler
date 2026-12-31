@@ -40,7 +40,7 @@ const STEPS: Step[] = [
   ['rubeus-hagrid', 'role', 4, 2, 1, 'Keeper of Keys and Grounds at Hogwarts'],
   ['rubeus-hagrid', 'affiliation', 4, 2, 1, 'Hogwarts'],
   ['rubeus-hagrid', 'status', 1, 1, 1, 'alive'],
-  ['harry-potter', 'role', 1, 1, 1, 'The boy who survived'],
+  ['harry-potter', 'role', 1, 1, 1, 'The boy who lived'],
   ['harry-potter', 'role', 7, 2, 1, 'First-year at Hogwarts'],
   ['harry-potter', 'role', 9, null, 1, 'First-year and Gryffindor Seeker'],
   ['harry-potter', 'affiliation', 1, 1, 1, 'The Dursley family'],

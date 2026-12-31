@@ -339,13 +339,46 @@ const SHROUDED_MAESTER: Stroke[] = [
 ]
 
 /**
+ * Ebrose (#2655): a thick history lying shut in 3/4, its rounded spine
+ * towards the viewer with raised bands across it and the head's pages to
+ * the right, a maester's chain of square links laid across the board and
+ * hanging down over the spine. His record opens at the small council in
+ * "The Iron Throne" (episode 73), where Samwell gives Tyrion "Archmaester
+ * Ebrose's history of the wars following the death of King Robert", titled
+ * A Song of Ice and Fire (Game of Thrones Wiki, Ebrose and A Song of Ice
+ * and Fire (Ebrose)); the book is what the season knows him by. The chain
+ * is the Order's, square links as Weyland's, for the archmaester (Order of
+ * Maesters). The book's binding and the chain's fall are drawn by eye; no
+ * frame viewed, and no title, as the house style draws no lettering. The
+ * show's alone. The spine's underside is hatched; the accent is the chain,
+ * in yellow, the Order's gold.
+ */
+const CHAINED_HISTORY: Stroke[] = [
+  { d: 'M14 96 L100 122 L150 86 L66 64 Z' },
+  { d: 'M14 96 Q6 110 14 124 L100 150 Q108 136 100 122' },
+  { d: 'M104 146 L148 114 V89' },
+  { d: 'M105 129 L146 99 M105 136 L146 106 M105 142 L146 111', role: 'soft' },
+  {
+    d: 'M34 102 Q27 115 34 130 M56 108.6 Q49 121.6 56 136.6 M78 115.3 Q71 128.3 78 143.3',
+    role: 'soft',
+  },
+  { d: 'M20 120 l5 4 M42 126 l5 4 M64 133 l5 4', role: 'ambient' },
+  {
+    d: 'M42 74 h8 v8 h-8 Z M55 80 h8 v8 h-8 Z M68 87 h8 v8 h-8 Z M79 96 h8 v8 h-8 Z M86 109 h8 v8 h-8 Z M88 124 h8 v8 h-8 Z M84 134 h8 v8 h-8 Z',
+    role: 'accent',
+  },
+  shadow(84, 158, 64),
+]
+
+/**
  * The fifth stage's people of Sam's road to Oldtown (#1845), all the
  * books': the Summer Islander who pulls him from a canal in Braavos, and
  * the Citadel's novice, archmaester and acolyte (#1853); the sixth
  * stage's Randyll Tarly (#1961), his father at Horn Hill on the road
  * (#1962); and the seventh stage's Dickon Tarly (#2570, drawn by #2571)
- * and Weyland, the named corpse of the Citadel (#2601, drawn by #2565).
- * Keyed by record id.
+ * and Weyland, the named corpse of the Citadel (#2601, drawn by #2565);
+ * and the eighth stage's Ebrose, the Citadel's archmaester (#2655, drawn
+ * by #2656). Keyed by record id.
  */
 export const OLDTOWN_DRAWINGS = {
   'xhondo': FEATHER_CLOAK,
@@ -355,6 +388,8 @@ export const OLDTOWN_DRAWINGS = {
   'randyll-tarly': HEARTSBANE,
   'dickon-tarly': TARLY_STANDARD,
   'weyland': SHROUDED_MAESTER,
+  // #2655: the eighth stage's aftermath.
+  'ebrose': CHAINED_HISTORY,
 } satisfies Drawings
 
 /** Sam's road to Oldtown drawn again later in the story. */
