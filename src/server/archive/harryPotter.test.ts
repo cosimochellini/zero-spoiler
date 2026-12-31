@@ -177,6 +177,7 @@ describe('the second story of Harry Potter', () => {
     ['dobby', 35, 'Free house-elf'],
     ['gilderoy-lockhart', 21, 'Defence Against'],
     ['gilderoy-lockhart', 33, 'took credit'],
+    ['gilderoy-lockhart', 35, 'in hospital'],
   ])('keeps of %s, until chapter %i: %s', (id, chapter, late) => {
     expect(sent(id, 'chapter', chapter - 1)).not.toContain(late)
     expect(sent(id, 'chapter', chapter)).toContain(late)
@@ -220,6 +221,7 @@ describe('what the first story keeps for its end', () => {
     ['hogwarts', 'chapter', 6],
     ['hogwarts', 'episode', 2],
     ['third-floor-corridor', 'chapter', 9],
+    ['dobby', 'chapter', 35],
   ] as const)('redraws %s at %s %i, not before', (id, medium, at) => {
     const strokes = (count: number): unknown =>
       drawingOf(entityOf(id), readerAt(medium, count)).strokes

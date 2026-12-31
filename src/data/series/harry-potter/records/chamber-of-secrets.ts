@@ -16,7 +16,7 @@ export const chamberOfSecrets: PotterSaga = {
       en: 'The second story: the second book and the second film.',
       it: 'La seconda storia: il secondo libro e il secondo film.',
     },
-    visual: { art: 'the-chamber-of-secrets', tint: 'green' },
+    visual: { art: 'the-chamber-of-secrets', tint: 'yellow' },
   },
   entries: [
     // Books: he gives Harry his name in the bedroom. Films: the same scene.
@@ -114,8 +114,8 @@ export const chamberOfSecrets: PotterSaga = {
           chapter: 33,
           film: 2,
           value: {
-            en: 'Author who took credit for what others did',
-            it: 'Scrittore che si prendeva il merito delle imprese altrui',
+            en: 'Author who took credit for what others did, and lost his memory',
+            it: 'Scrittore che si prendeva il merito delle imprese altrui e ha perso la memoria',
           },
         },
       ],
@@ -126,10 +126,19 @@ export const chamberOfSecrets: PotterSaga = {
           film: 2,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 35,
+          film: 2,
+          value: {
+            en: 'None. He is in hospital',
+            it: 'Nessuna. È in ospedale',
+          },
+        },
       ],
       log: {
-        en: 'Molly Weasley has his book on household pests.',
-        it: 'Molly Weasley ha il suo libro sui parassiti della casa.',
+        en: 'His books are popular with witches and wizards.',
+        it: 'I suoi libri piacciono molto a streghe e maghi.',
       },
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },

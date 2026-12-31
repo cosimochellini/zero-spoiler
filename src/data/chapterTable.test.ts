@@ -221,6 +221,9 @@ describe('chapterTable', () => {
     const entry = { episode: 2, untold: 'episode' as const, value: null }
 
     expect(() => gateOf(entry, record(1, 1))).toThrow('needs its own chapter')
+    expect(() =>
+      gateOf({ episode: 2, value: null }, record(1, 1, { untold: 'episode' })),
+    ).toThrow('needs its own chapter')
     expect(
       gateOf({ ...entry, chapter: 3 }, record(1, 1)).revealedAtChapter,
     ).toBe(3)

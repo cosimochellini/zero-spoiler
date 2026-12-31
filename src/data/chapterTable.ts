@@ -1,4 +1,4 @@
-import type { Gated } from '~/lib/progress/spoiler'
+import type { Gated, Source } from '~/lib/progress/spoiler'
 
 import type { Dated, Entity } from './types'
 
@@ -200,10 +200,13 @@ export function soleUntold(
 }
 
 /**
- * Throws for an entry the show has not told that gives no chapter of its own:
+ * Throws for an entry the show has not told, by its own mark or its record's, that gives no chapter of its own:
  * its episode only orders it, so no chapter can be read off it.
  */
-function assertChapter({ chapter, untold }: Dated<unknown>): void {
+function assertChapter(
+  { chapter }: Dated<unknown>,
+  untold: Source | undefined,
+): void {
   if (untold === 'episode' && chapter === undefined) {
     throw new Error('An entry the show has not told needs its own chapter')
   }
@@ -227,7 +230,7 @@ export function chapterTable(source: TableSource): ChapterTable {
       const told = owner.source ?? entry.source
       const untold = soleUntold('A dated entry', [owner, entry])
       const film = filmOf(owner, entry)
-      assertChapter(entry)
+      assertChapter(entry, untold)
       // An entry the books alone tell, of a record both media tell, keeps
       // its own episode, which only orders it: the record's show gate does
       // not reach a book reader (#2599).

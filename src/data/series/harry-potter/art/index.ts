@@ -1,6 +1,6 @@
 import type { Drawings, Redrawings } from '~/data/art/stroke'
 
-import { CHAMBER_OF_SECRETS_DRAWINGS } from './chamber-of-secrets'
+import { CHAMBER_OF_SECRETS_DRAWINGS, DOBBY_SOCK } from './chamber-of-secrets'
 import { CHARACTER_DRAWINGS, TURBAN, TURBAN_UNWOUND } from './characters'
 import { HOUSE_DRAWINGS } from './houses'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
@@ -18,6 +18,10 @@ export type ArtId = keyof typeof DRAWINGS
 
 /** Later stages of a drawing. */
 export const REDRAWINGS: Redrawings = {
+  // Harry tricks his master into freeing him.
+  'dobby': [
+    { episode: 8, chapter: 35, film: 2, untold: 'episode', value: DOBBY_SOCK },
+  ],
   // The first-years see it from the lake.
   'hogwarts': [{ episode: 2, chapter: 6, film: 1, value: HOGWARTS_CASTLE }],
   // Harry and his friends find the door.

@@ -129,6 +129,7 @@ const STEPS: Step[] = [
   ['dobby', 'affiliation', 19, null, 2, 'A family of wizards he does not name'],
   ['dobby', 'affiliation', 35, null, 2, 'None. He served the Malfoys'],
   ['dobby', 'status', 19, null, 2, 'alive'],
+  ['dobby', 'redrawing', 35, null, 2, 'art'],
   ['gilderoy-lockhart', 'role', 20, null, 2, 'Author'],
   [
     'gilderoy-lockhart',
@@ -144,9 +145,10 @@ const STEPS: Step[] = [
     33,
     null,
     2,
-    'Author who took credit for what others did',
+    'Author who took credit for what others did, and lost his memory',
   ],
   ['gilderoy-lockhart', 'affiliation', 21, null, 2, 'Hogwarts'],
+  ['gilderoy-lockhart', 'affiliation', 35, null, 2, 'None. He is in hospital'],
   ['gilderoy-lockhart', 'status', 20, null, 2, 'alive'],
 ]
 

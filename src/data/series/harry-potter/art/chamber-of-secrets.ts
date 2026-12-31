@@ -6,34 +6,32 @@ import type { Stroke } from '~/lib/view/records'
  * Potter Wiki gives them. No frame of a film was viewed.
  */
 export const CHAMBER_OF_SECRETS_DRAWINGS = {
-  // The hedge of Privet Drive, and the two huge eyes Harry sees in it on his
-  // birthday, in tint: chapter 18.
+  // Hedwig's cage at the Dursleys', shut with a padlock in tint, one white
+  // feather on the floor beside it: chapter 18, film 2.
   'the-chamber-of-secrets': [
+    { d: 'M34 78 Q34 30 80 26 Q126 30 126 78' },
+    { d: `M80 26 V20 ${circle(80, 13, 7)}` },
+    { d: 'M34 78 H126 M34 78 V148 M126 78 V148' },
+    { d: 'M28 148 H132 V160 H28 Z' },
     {
-      d: 'M12 150 V76 Q10 58 26 56 Q32 40 50 46 Q62 32 80 42 Q98 32 110 46 Q128 40 134 56 Q150 58 148 76 V150',
-    },
-    { d: 'M8 150 H152' },
-    { d: `${circle(60, 98, 14)} ${circle(100, 98, 14)}`, role: 'accent' },
-    { d: `${circle(62, 99, 5)} ${circle(98, 99, 5)}` },
-    {
-      d: 'M36 92 Q42 74 58 76 Q70 74 80 86 Q90 74 102 76 Q118 74 124 92 M38 108 Q44 122 60 120 Q72 122 80 112 Q88 122 100 120 Q116 122 122 108',
+      d: 'M50 78 V148 M66 78 V94 M66 128 V148 M80 78 V90 M80 128 V148 M94 78 V94 M94 128 V148 M110 78 V148',
     },
     {
-      d: 'M28 72 q8 -8 14 0 q-6 6 -14 0 M64 58 q8 -8 14 0 q-6 6 -14 0 M100 60 q8 -8 14 0 q-6 6 -14 0 M120 74 q8 -8 14 0 q-6 6 -14 0',
+      d: 'M50 78 Q50 42 80 26 M66 78 Q66 46 80 26 M80 78 V26 M94 78 Q94 46 80 26 M110 78 Q110 42 80 26',
       role: 'soft',
     },
     {
-      d: 'M22 116 q8 -8 14 0 q-6 6 -14 0 M44 136 q8 -8 14 0 q-6 6 -14 0 M74 134 q8 -8 14 0 q-6 6 -14 0 M104 138 q8 -8 14 0 q-6 6 -14 0 M126 118 q8 -8 14 0 q-6 6 -14 0',
-      role: 'soft',
+      d: 'M64 102 H96 V128 H64 Z M71 102 V96 Q71 87 80 87 Q89 87 89 96 V102',
+      role: 'accent',
     },
-    {
-      d: 'M16 158 l3 -8 M30 160 l2 -8 M58 158 l3 -8 M92 160 l2 -8 M122 158 l3 -8 M142 160 l2 -8',
-      role: 'ambient',
-    },
-    shadow(80, 170, 62),
+    { d: `${circle(80, 112, 3)} M80 115 V121` },
+    { d: 'M118 186 Q126 172 148 170 Q146 186 126 188 Z M112 192 L140 175' },
+    { d: 'M34 154 H126', role: 'soft' },
+    { d: 'M100 144 l10 -16 M112 142 l8 -12', role: 'ambient' },
+    shadow(76, 174, 44),
   ],
-  // His bat's ears, his long nose and his huge eyes, in tint, over the old
-  // pillowcase he wears: chapter 19.
+  // His bat's ears and his long nose, over the old pillowcase he wears, in
+  // tint: chapter 19.
   'dobby': [
     {
       d: 'M50 68 Q52 38 80 36 Q108 38 110 68 Q110 100 92 116 Q80 124 68 116 Q50 100 50 68',
@@ -45,21 +43,17 @@ export const CHAMBER_OF_SECRETS_DRAWINGS = {
       d: 'M44 70 Q30 56 16 54 Q22 72 40 80 M116 70 Q130 56 144 54 Q138 72 120 80',
       role: 'soft',
     },
-    { d: `${circle(65, 72, 12)} ${circle(95, 72, 12)}`, role: 'accent' },
-    { d: `${circle(67, 73, 4)} ${circle(93, 73, 4)}` },
-    { d: 'M78 78 L76 100 Q80 106 84 100 L82 78' },
-    { d: 'M68 110 Q80 116 92 110' },
+    { d: 'M76 66 L72 100 Q80 110 88 100 L84 66' },
+    { d: 'M68 46 Q80 42 92 46 M66 53 Q80 49 94 53', role: 'soft' },
     { d: 'M74 119 V130 M86 119 V130' },
     {
       d: 'M52 134 Q66 126 74 130 Q80 138 86 130 Q94 126 108 134 L114 184 H46 Z',
+      role: 'accent',
     },
     { d: 'M52 134 Q38 146 38 172 M108 134 Q122 146 122 172' },
-    {
-      d: 'M58 146 L62 178 M80 144 V180 M102 146 L98 178 M46 176 H114',
-      role: 'soft',
-    },
-    { d: 'M56 52 Q66 46 74 52 M86 52 Q94 46 104 52', role: 'soft' },
-    { d: 'M92 160 l10 -12 M94 170 l12 -14', role: 'ambient' },
+    { d: 'M58 146 L62 172 M80 144 V172 M102 146 L98 172', role: 'soft' },
+    { d: 'M48 176 H112', role: 'soft' },
+    { d: 'M88 160 l10 -12 M90 170 l12 -14', role: 'ambient' },
     shadow(80, 192, 44),
   ],
   // The peacock quill he signs his books with, in tint, over a pile of them:
@@ -89,3 +83,22 @@ export const CHAMBER_OF_SECRETS_DRAWINGS = {
     shadow(78, 196, 60),
   ],
 } satisfies Record<string, Stroke[]>
+
+/** The sock that frees him, in tint, over his hand: chapter 35, film 2. */
+export const DOBBY_SOCK: Stroke[] = [
+  {
+    d: 'M68 16 H110 V82 Q112 96 130 100 Q150 106 146 120 Q142 132 120 130 Q82 128 70 106 Q64 94 68 82 Z',
+    role: 'accent',
+  },
+  { d: 'M68 32 H110 M68 82 Q82 86 84 106 M130 100 Q122 112 128 130' },
+  {
+    d: 'M76 16 V32 M85 16 V32 M94 16 V32 M103 16 V32 M68 48 H110 M68 64 H110',
+    role: 'soft',
+  },
+  {
+    d: 'M10 196 L24 156 Q14 140 18 126 Q24 122 30 132 L36 144 L40 116 Q46 110 51 118 L52 142 L62 120 Q70 118 70 128 L64 150 L78 138 Q86 138 83 147 L60 172 L52 196',
+  },
+  { d: 'M30 156 Q40 150 52 158 M26 176 H54', role: 'soft' },
+  { d: 'M92 60 l10 -14 M96 72 l10 -14 M114 122 l10 -12', role: 'ambient' },
+  shadow(104, 184, 34),
+]
