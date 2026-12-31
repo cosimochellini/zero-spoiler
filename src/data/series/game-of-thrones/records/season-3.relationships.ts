@@ -180,6 +180,14 @@ const essos = {
       it: 'L’interprete di Daenerys, che lo annuncia nell’accampamento della regina.',
     },
   },
+  graMissandei71: {
+    character: 'missandei',
+    type: { en: 'Late interpreter', it: 'Interprete defunta' },
+    summary: {
+      en: 'Missandei, then Daenerys’s interpreter, who announces him in the queen’s camp.',
+      it: 'Missandei, allora interprete di Daenerys. Annuncia Grazdan nell’accampamento della regina.',
+    },
+  },
   // Grazdan mo Eraz, the books
   graDaenerysBooks: {
     character: 'daenerys-targaryen',
@@ -221,6 +229,14 @@ const essos = {
     summary: {
       en: 'Daenerys’s interpreter, whom he gropes at the parley.',
       it: 'L’interprete di Daenerys, su cui allunga le mani alla trattativa.',
+    },
+  },
+  merMissandei71: {
+    character: 'missandei',
+    type: { en: 'Late interpreter', it: 'Interprete defunta' },
+    summary: {
+      en: 'Missandei, then Daenerys’s interpreter, whom he gropes at the parley.',
+      it: 'Missandei, allora interprete di Daenerys. Alla trattativa Mero allunga le mani su Missandei.',
     },
   },
   merGreyWorm: {
@@ -2829,6 +2845,14 @@ const dorne4 = {
       it: 'La figlia di Tywin, che ha scelto la Montagna come suo campione contro Tyrion.',
     },
   },
+  obeCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'Tywin’s daughter, who chose the Mountain as her champion against Tyrion.',
+      it: 'La figlia di Tywin, che ha scelto la Montagna come suo campione contro Tyrion.',
+    },
+  },
 
   // Ellaria, the show
   ellOberynShow: {
@@ -5157,12 +5181,34 @@ const meereen6 = {
       it: 'La regina che ama, che lascia Daario e i Secondi Figli a mantenere la pace a Meereen mentre lei salpa per Westeros. Daario la supplica di portarlo con sé, e capisce che è stato Tyrion a consigliarla.',
     },
   },
+  daaDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: {
+      en: 'Late queen and former lover',
+      it: 'Regina defunta ed ex amante',
+    },
+    summary: {
+      en: 'The queen Daario loved. When Daenerys sailed for Westeros, she left him and the Second Sons to keep the peace in Meereen. Daario begged to come, and saw that Tyrion had advised her.',
+      it: 'La regina amata da Daario. Quando è salpata per Westeros, Daenerys ha lasciato lui e i Secondi Figli a mantenere la pace a Meereen. Daario l’ha supplicata di portarlo con sé, e ha capito che era stato Tyrion a consigliare la regina.',
+    },
+  },
   daaTyrion60: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'Tyrion Lannister, whom the queen has named her Hand. Daario sees that Tyrion advised her to leave Daario behind.',
       it: 'Tyrion Lannister, che la regina ha nominato suo Primo Cavaliere. Daario capisce che è stato Tyrion a consigliarle di lasciare Daario a Meereen.',
+    },
+  },
+  daaTyrion73: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand of the Queen',
+      it: 'Ex Primo Cavaliere della regina',
+    },
+    summary: {
+      en: 'Tyrion Lannister, whom the queen named her Hand. Daario saw that Tyrion had advised her to leave Daario behind.',
+      it: 'Tyrion Lannister, che la regina aveva nominato suo Primo Cavaliere. Daario ha capito che era stato Tyrion a consigliare alla regina di lasciare Daario a Meereen.',
     },
   },
   daaGreyWorm60: {
@@ -5414,6 +5460,14 @@ const meereen6 = {
       it: 'Il consigliere della regina a Meereen, che a lui e agli altri padroni ha offerto sette anni per mettere fine alla schiavitù, con un compenso per le perdite, se le loro città smettono di finanziare i Figli dell’Arpia.',
     },
   },
+  graTyrion73: {
+    character: 'tyrion-lannister',
+    type: { en: 'Queen’s former adviser', it: 'Ex consigliere della regina' },
+    summary: {
+      en: 'Tyrion, then the queen’s adviser in Meereen, who offered him and the other masters seven years to end slavery, with payment for their losses, if their cities stop funding the Sons of the Harpy.',
+      it: 'Tyrion, allora consigliere della regina a Meereen, che a lui e agli altri padroni ha offerto sette anni per mettere fine alla schiavitù, con un compenso per le perdite, se le loro città smettono di finanziare i Figli dell’Arpia.',
+    },
+  },
   graDaenerys54: {
     character: 'daenerys-targaryen',
     type: { en: 'Invader', it: 'Invasora' },
@@ -5428,6 +5482,14 @@ const meereen6 = {
     summary: {
       en: 'The dragon queen, back in Meereen. When he offered to let her leave if she gave up her Unsullied, her interpreter and her dragons, she rode Drogon against the masters’ fleet. After the battle Grey Worm cut his throat.',
       it: 'La regina dei draghi, tornata a Meereen. Quando lui le ha offerto di lasciarla andare se rinunciava agli Immacolati, alla sua interprete e ai draghi, lei ha cavalcato Drogon contro la flotta dei padroni. Dopo la battaglia Verme Grigio gli ha tagliato la gola.',
+    },
+  },
+  graDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Daenerys, then the dragon queen, back in Meereen. When he offered to let her leave if she gave up her Unsullied, her interpreter and her dragons, she rode Drogon against the masters’ fleet. After the battle Grey Worm cut his throat.',
+      it: 'Daenerys, allora regina dei draghi, tornata a Meereen. Quando lui le ha offerto di lasciarla andare se rinunciava agli Immacolati, alla sua interprete e ai draghi, lei ha cavalcato Drogon contro la flotta dei padroni. Dopo la battaglia Verme Grigio gli ha tagliato la gola.',
     },
   },
   graGreyWorm59: {
@@ -5667,6 +5729,14 @@ const riverlands6 = {
     summary: {
       en: 'The lord she married at the Twins, the father of her son. After yielding Riverrun, Edmure is back in the dungeons of the Twins.',
       it: 'Il lord che ha sposato alle Torri Gemelle, padre di suo figlio. Dopo aver ceduto Delta delle Acque, Edmure è di nuovo nelle segrete delle Torri Gemelle.',
+    },
+  },
+  rosEdmure73: {
+    character: 'edmure-tully',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'The lord she married at the Twins, the father of her son. After yielding Riverrun, Edmure went back to the dungeons of the Twins, and was later freed.',
+      it: 'Il lord che ha sposato alle Torri Gemelle, padre di suo figlio. Dopo aver ceduto Delta delle Acque, Edmure è tornato nelle segrete delle Torri Gemelle, e in seguito è stato liberato.',
     },
   },
   rosWalder60: {
@@ -7449,6 +7519,30 @@ export const season3Relationships = {
         essos.graMissandei,
       ],
     },
+    // Season 8 (#2692), "The Last of the Starks" (71): Missandei dies.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.graDaenerys59,
+        meereen6.graGreyWorm59,
+        meereen6.graTyrion54,
+        essos.graMissandei71,
+      ],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.graDaenerys73,
+        meereen6.graGreyWorm59,
+        meereen6.graTyrion73,
+        essos.graMissandei71,
+      ],
+    },
     // The books: Dance tells nothing of him, so an opening at 272 only
     // moves the queen out of her camp outside Yunkai.
     {
@@ -7469,6 +7563,18 @@ export const season3Relationships = {
         essos.merDaenerysShow,
         essos.merDaario,
         essos.merMissandei,
+        essos.merGreyWorm,
+      ],
+    },
+    // Season 8 (#2692), "The Last of the Starks" (71): Missandei dies.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        essos.merDaenerysShow,
+        essos.merDaario,
+        essos.merMissandei71,
         essos.merGreyWorm,
       ],
     },
@@ -7719,6 +7825,19 @@ export const season3Relationships = {
       value: [
         meereen6.daaDaenerys60,
         meereen6.daaTyrion60,
+        meereen6.daaGreyWorm60,
+        meereen6.daaJorah55,
+      ],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies, and Tyrion is no
+    // longer her Hand.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.daaDaenerys73,
+        meereen6.daaTyrion73,
         meereen6.daaGreyWorm60,
         meereen6.daaJorah55,
       ],
@@ -8134,6 +8253,20 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         riverlands6.rosEdmure60,
+        riverlands6.rosWalder60,
+        riverlands.rosRobbShow,
+        riverlands.rosCatelynShow,
+        riverlands.rosTalisa,
+      ],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Edmure, freed, sits on the
+    // Dragonpit council.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.rosEdmure73,
         riverlands6.rosWalder60,
         riverlands.rosRobbShow,
         riverlands.rosCatelynShow,
@@ -8690,6 +8823,19 @@ export const season3Relationships = {
         dorne4.obeEllariaWatched,
         dorne4.obeTywinBlamed,
         dorne4.obeCerseiChampion,
+      ],
+    },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne4.obeGregorKiller,
+        dorne4.obeTyrionFought,
+        dorne4.obeEllariaWatched,
+        dorne4.obeTywinBlamed,
+        dorne4.obeCersei72,
       ],
     },
   ],

@@ -690,6 +690,14 @@ const links = {
       it: 'Il maestro dei sussurri del re. Illyrio lo incontra in segreto, e parlano dell’esercito di Drogo e del tempo che serve loro.',
     },
   },
+  ilyVarys72: {
+    character: 'varys',
+    type: { en: 'Late ally', it: 'Alleato defunto' },
+    summary: {
+      en: 'Varys, then the king’s master of whisperers. Illyrio meets him in secret, and they talk of Drogo’s army and of the time they need.',
+      it: 'Varys, allora maestro dei sussurri del re. Illyrio lo incontra in segreto, e parlano dell’esercito di Drogo e del tempo che serve loro.',
+    },
+  },
   ilyViserysDead: {
     character: 'viserys-targaryen',
     type: { en: 'Guest', it: 'Ospite' },
@@ -774,6 +782,14 @@ const links = {
     summary: {
       en: 'The khaleesi she serves as a handmaiden.',
       it: 'La khaleesi che serve come ancella.',
+    },
+  },
+  jhiDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
+    summary: {
+      en: 'The khaleesi she served as a handmaiden.',
+      it: 'La khaleesi che serviva come ancella.',
     },
   },
   // Books only: Viserys's wedding gift (Daenerys II).
@@ -1033,6 +1049,14 @@ const links = {
     summary: {
       en: 'Drogo’s khaleesi. When she lets the godswife work blood magic on Drogo, Qotho turns on her and shoves her aside.',
       it: 'La khaleesi di Drogo. Quando lei lascia che la sacerdotessa usi la magia del sangue su Drogo, Qotho si rivolta contro di lei e la spinge via.',
+    },
+  },
+  qotDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
+    summary: {
+      en: 'Daenerys, then Drogo’s khaleesi. When she lets the godswife work blood magic on Drogo, Qotho turns on her and shoves her aside.',
+      it: 'Daenerys, allora khaleesi di Drogo. Quando lei lascia che la sacerdotessa usi la magia del sangue su Drogo, Qotho si rivolta contro di lei e la spinge via.',
     },
   },
   qotJorah: {
@@ -1309,6 +1333,14 @@ const links = {
     summary: {
       en: 'Drogo’s khaleesi. Mago will not accept her claim on the captive women and insults her before the khal.',
       it: 'La khaleesi di Drogo. Mago non accetta che lei reclami le prigioniere e la insulta davanti al khal.',
+    },
+  },
+  magDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
+    summary: {
+      en: 'Daenerys, then Drogo’s khaleesi. Mago will not accept her claim on the captive women and insults her before the khal.',
+      it: 'Daenerys, allora khaleesi di Drogo. Mago non accetta che lei reclami le prigioniere e la insulta davanti al khal.',
     },
   },
   // Books only: Daenerys VII and IX, he complains and lives.
@@ -2866,6 +2898,14 @@ const north = {
       it: 'La regina. Le aveva detto di sapere che i suoi figli non erano di Robert, e lei lo ha fatto arrestare dopo la morte del re.',
     },
   },
+  nedCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Cersei, then queen. He told her he knew her children were not Robert’s, and she had him seized after the king’s death.',
+      it: 'Cersei, allora regina. Le aveva detto di sapere che i suoi figli non erano di Robert, e lei lo ha fatto arrestare dopo la morte del re.',
+    },
+  },
 
   // Catelyn
   catEddard: {
@@ -3889,6 +3929,14 @@ const north = {
     summary: {
       en: 'The queen. With Arya’s wolf gone, she demanded that Lady die in its place.',
       it: 'La regina. Sparita la lupa di Arya, ha preteso che Lady morisse al suo posto.',
+    },
+  },
+  ladyCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen who doomed her', it: 'Regina che l’ha condannata' },
+    summary: {
+      en: 'Cersei, then queen. With Arya’s wolf gone, she demanded that Lady die in its place.',
+      it: 'Cersei, allora regina. Sparita la lupa di Arya, ha preteso che Lady morisse al suo posto.',
     },
   },
   nymArya: {
@@ -6834,6 +6882,14 @@ const crown = {
     type: { en: 'Wife', it: 'Moglie' },
     summary: { en: 'His wife, the queen.', it: 'Sua moglie, la regina.' },
   },
+  robCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'The late queen, his wife.',
+      it: 'La defunta regina, sua moglie.',
+    },
+  },
   robJoffrey: {
     character: 'joffrey-baratheon',
     type: { en: 'Son', it: 'Figlio' },
@@ -9219,6 +9275,14 @@ const essos2 = {
       it: 'La khaleesi che serviva e che la chiamava amica. Irri è stata strangolata nella casa di Xaro la notte del furto dei draghi.',
     },
   },
+  irrDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
+    summary: {
+      en: 'The khaleesi she served, who called her a friend. Irri was strangled in Xaro’s house the night the dragons were stolen.',
+      it: 'La khaleesi che serviva e che la chiamava amica. Irri è stata strangolata nella casa di Xaro la notte del furto dei draghi.',
+    },
+  },
   irrDoreahGone: {
     character: 'doreah',
     type: { en: 'Fellow handmaiden', it: 'Altra ancella' },
@@ -9374,7 +9438,15 @@ const essos2 = {
     type: { en: 'Khaleesi', it: 'Khaleesi' },
     summary: {
       en: 'The khaleesi he rode for as a bloodrider. She sent him to scout the Red Waste, and only his horse came back, carrying his head.',
-      it: 'La khaleesi per cui cavalcava come cavaliere di sangue. Lo ha mandato in esplorazione nel Deserto Rosso, ed è tornato solo il suo cavallo, con la sua testa.',
+      it: 'La khaleesi per cui cavalcava come cavaliere di sangue. Lo ha mandato in esplorazione nel Deserto Rosso, ed è tornato solo il suo cavallo, con la testa di Rakharo.',
+    },
+  },
+  rakDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
+    summary: {
+      en: 'The khaleesi he rode for as a bloodrider. She sent him to scout the Red Waste, and only his horse came back, carrying his head.',
+      it: 'La khaleesi per cui cavalcava come cavaliere di sangue. Lo ha mandato in esplorazione nel Deserto Rosso, ed è tornato solo il suo cavallo, con la testa di Rakharo.',
     },
   },
   rakKovarroDead: {
@@ -9491,6 +9563,14 @@ const essos2 = {
     summary: {
       en: 'The khaleesi he rides for as a bloodrider. In the Red Waste she sends him to scout in one direction, and the others in two more.',
       it: 'La khaleesi per cui cavalca come cavaliere di sangue. Nel Deserto Rosso lo manda in esplorazione in una direzione, e gli altri in altre due.',
+    },
+  },
+  aggDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late khaleesi', it: 'Khaleesi defunta' },
+    summary: {
+      en: 'The khaleesi he rode for as a bloodrider. In the Red Waste she sends him to scout in one direction, and the others in two more.',
+      it: 'La khaleesi per cui cavalcava come cavaliere di sangue. Nel Deserto Rosso lo manda in esplorazione in una direzione, e gli altri in altre due.',
     },
   },
   aggRakharo: {
@@ -31056,6 +31136,14 @@ const braavos5 = {
       it: 'La regina madre, che aveva mandato Meryn a Braavos come scorta di Mace Tyrell.',
     },
   },
+  merCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'Cersei, then queen mother, who sent Meryn to Braavos as Mace Tyrell’s guard.',
+      it: 'Cersei, allora regina madre, che aveva mandato Meryn a Braavos come scorta di Mace Tyrell.',
+    },
+  },
   merArya50: {
     character: 'arya-stark',
     type: { en: 'Girl who kills him', it: 'Ragazza che lo uccide' },
@@ -31667,6 +31755,14 @@ const meereen5 = {
   barDaenerys44: {
     character: 'daenerys-targaryen',
     type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he served. He told her that Rhaegar liked to sing for coins in the streets of King’s Landing, and she gave Barristan the day off. In the city he died fighting the Sons of the Harpy.',
+      it: 'La regina che serviva. Le ha raccontato che Rhaegar amava cantare per qualche moneta nelle strade di Approdo del Re, e lei ha dato a Barristan il giorno libero. In città è morto combattendo i Figli dell’Arpia.',
+    },
+  },
+  barDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
       en: 'The queen he served. He told her that Rhaegar liked to sing for coins in the streets of King’s Landing, and she gave Barristan the day off. In the city he died fighting the Sons of the Harpy.',
       it: 'La regina che serviva. Le ha raccontato che Rhaegar amava cantare per qualche moneta nelle strade di Approdo del Re, e lei ha dato a Barristan il giorno libero. In città è morto combattendo i Figli dell’Arpia.',
@@ -32890,6 +32986,14 @@ const kingsLanding6 = {
       it: 'La regina madre che doveva sposare, da processare lo stesso giorno. Cersei non si presenta, e l’altofuoco sotto il Grande Tempio di Baelor esplode.',
     },
   },
+  lorCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Former intended bride', it: 'Ex promessa sposa' },
+    summary: {
+      en: 'Cersei, then queen mother, whom he was to marry. They were to be tried on the same day. Cersei does not come, and the wildfire under the Great Sept goes up.',
+      it: 'Cersei, allora regina madre, che Loras doveva sposare. Dovevano essere processati lo stesso giorno. Cersei non si presenta, e l’altofuoco sotto il Grande Tempio di Baelor esplode.',
+    },
+  },
   lorMargaery326: {
     character: 'margaery-tyrell',
     type: { en: 'Sister', it: 'Sorella' },
@@ -33176,6 +33280,14 @@ const kingsLanding6 = {
     summary: {
       en: 'The queen mother, who walks into the small council with Jaime and the Mountain. Pycelle leaves with the others.',
       it: 'La regina madre, che entra nel concilio ristretto con Jaime e la Montagna. Pycelle esce con gli altri.',
+    },
+  },
+  pycCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'Cersei, then queen mother, who walks into the small council with Jaime and the Mountain. Pycelle leaves with the others.',
+      it: 'Cersei, allora regina madre, che entra nel concilio ristretto con Jaime e la Montagna. Pycelle esce con gli altri.',
     },
   },
   pycMace53: {
@@ -37168,6 +37280,14 @@ const wall6 = {
       it: 'Il confratello che ha proposto il nome di Jon alla scelta, in cui Othell ha contato i voti. Jon lo ha mandato a sud, alla Cittadella.',
     },
   },
+  otSam73: {
+    character: 'samwell-tarly',
+    type: { en: 'Former sworn brother', it: 'Ex confratello' },
+    summary: {
+      en: 'The brother who put Jon’s name forward at the choosing, where Othell counted the votes. Jon has sent Sam south to the Citadel.',
+      it: 'Il confratello che ha proposto il nome di Jon alla scelta, in cui Othell ha contato i voti. Jon lo ha mandato a sud, alla Cittadella.',
+    },
+  },
   alJon272: {
     character: 'jon-snow',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
@@ -38457,6 +38577,14 @@ const riverlands6 = {
       it: 'La spada giurata di Sansa, che porta la lettera con cui Sansa chiede aiuto a Brynden nel Nord. Brynden non vuole lasciare Delta delle Acque. Quando il castello cade, fa salire Brienne e Podrick su una barca e resta a combattere.',
     },
   },
+  bryBrienne73: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sansa’s former sworn sword', it: 'Ex spada giurata di Sansa' },
+    summary: {
+      en: 'Brienne, then Sansa’s sworn sword. She brings a letter in which Sansa asks Brynden for help in the North. Brynden will not leave Riverrun. When the castle falls, he puts Brienne and Podrick in a boat and stays behind to fight.',
+      it: 'Brienne, allora spada giurata di Sansa. Porta la lettera con cui Sansa chiede aiuto a Brynden nel Nord. Brynden non vuole lasciare Delta delle Acque. Quando il castello cade, fa salire Brienne e Podrick su una barca e resta a combattere.',
+    },
+  },
   bryEdmure58: {
     character: 'edmure-tully',
     type: { en: 'Nephew', it: 'Nipote' },
@@ -38487,6 +38615,14 @@ const riverlands6 = {
     summary: {
       en: 'Brienne’s squire, whom Brynden puts in the boat with Brienne as the castle falls.',
       it: 'Lo scudiero di Brienne, che Brynden fa salire sulla barca con Brienne mentre il castello cade.',
+    },
+  },
+  bryPodrick73: {
+    character: 'podrick-payne',
+    type: { en: 'Brienne’s former squire', it: 'Ex scudiero di Brienne' },
+    summary: {
+      en: 'Podrick, then Brienne’s squire. Brynden puts him in the boat with Brienne as the castle falls.',
+      it: 'Podrick, allora scudiero di Brienne. Brynden lo fa salire sulla barca con Brienne mentre il castello cade.',
     },
   },
   edmWalder56: {
@@ -38639,6 +38775,14 @@ const riverlands6 = {
     summary: {
       en: 'His son-in-law, back in the dungeons of the Twins now that Riverrun has been yielded.',
       it: 'Il genero, di nuovo nelle segrete delle Torri Gemelle ora che Delta delle Acque è stata ceduta.',
+    },
+  },
+  walEdmure73: {
+    character: 'edmure-tully',
+    type: { en: 'Former prisoner', it: 'Ex prigioniero' },
+    summary: {
+      en: 'His son-in-law, sent back to the dungeons of the Twins once Riverrun had been yielded.',
+      it: 'Il genero, rimandato nelle segrete delle Torri Gemelle dopo la resa di Delta delle Acque.',
     },
   },
   sanBeric58: {
@@ -43673,6 +43817,18 @@ export const season1Relationships = {
         links.ilyVarys,
       ],
     },
+    // Season 8 (#2692), "The Bells" (72): Varys dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        links.ilyDaenerysEggs,
+        links.ilyViserysDead,
+        links.ilyDrogoDead,
+        links.ilyVarys72,
+      ],
+    },
     {
       episode: 10,
       chapter: 69,
@@ -43794,6 +43950,13 @@ export const season1Relationships = {
       source: 'episode',
       value: [essos2.irrDaenerysDead, essos2.irrDoreahGone],
     },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [essos2.irrDaenerys73, essos2.irrDoreahGone],
+    },
     // The books: Daenerys I.
     {
       episode: 11,
@@ -43823,6 +43986,13 @@ export const season1Relationships = {
       chapter: 12,
       source: 'episode',
       value: [links.jhiDaenerys, links.jhiIrriStory, links.jhiDoreahStory],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [links.jhiDaenerys73, links.jhiIrriStory, links.jhiDoreahStory],
     },
     {
       episode: 2,
@@ -44028,6 +44198,13 @@ export const season1Relationships = {
         essos2.rakAggoDead,
       ],
     },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [essos2.rakDaenerys73, essos2.rakKovarroDead, essos2.rakAggoDead],
+    },
     // The books: Daenerys I.
     {
       episode: 11,
@@ -44124,6 +44301,18 @@ export const season1Relationships = {
       value: [
         links.qotDrogo,
         links.qotDaenerys,
+        links.qotMirriRite,
+        followUp4.qotJorahBanished,
+      ],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        links.qotDrogo,
+        links.qotDaenerys73,
         links.qotMirriRite,
         followUp4.qotJorahBanished,
       ],
@@ -44328,6 +44517,13 @@ export const season1Relationships = {
       source: 'episode',
       value: [essos2.aggDaenerysScout, essos2.aggRakharo, essos2.aggKovarro],
     },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [essos2.aggDaenerys73, essos2.aggRakharo, essos2.aggKovarro],
+    },
     // The books: Daenerys I.
     {
       episode: 11,
@@ -44376,6 +44572,13 @@ export const season1Relationships = {
       chapter: 62,
       source: 'episode',
       value: [links.magDrogoEpisode, links.magDaenerysEpisode],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [links.magDrogoEpisode, links.magDaenerys73],
     },
     {
       episode: 8,
@@ -44513,6 +44716,19 @@ export const season1Relationships = {
         north.nedSansaExecution,
         north.nedAryaCrowd,
         north.nedCerseiDead,
+        north.nedRobertDead,
+      ],
+    },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north.nedJoffreyExecution,
+        north.nedSansaExecution,
+        north.nedAryaCrowd,
+        north.nedCersei72,
         north.nedRobertDead,
       ],
     },
@@ -47497,6 +47713,13 @@ export const season1Relationships = {
       episode: 2,
       chapter: 17,
       value: [north.ladySansaDead, north.ladyEddard, north.ladyCersei],
+    },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [north.ladySansaDead, north.ladyEddard, north.ladyCersei72],
     },
   ],
   // The show names her in "The Kingsroad", the episode of the bite, and Arya
@@ -52582,6 +52805,13 @@ export const season1Relationships = {
       source: 'episode',
       value: [wall6.otJon53, wall6.otAlliser53, wall6.otOlly53, wall6.otSam53],
     },
+    // Season 8 (#2692), "The Iron Throne" (73): Sam leaves the Night’s Watch.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.otJon53, wall6.otAlliser53, wall6.otOlly53, wall6.otSam73],
+    },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
     // made true for the whole stretch before the next snapshot.
     {
@@ -56050,6 +56280,19 @@ export const season1Relationships = {
         crown.robDaenerysRecall,
       ],
     },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        crown.robNedProtector,
+        crown.robLancel,
+        followUp4.robJoffreyDead,
+        crown.robCersei72,
+        crown.robDaenerysRecall,
+      ],
+    },
   ],
   'renly-baratheon': [
     { episode: 3, chapter: 21, value: [crown.renRobert, crown.renNed] },
@@ -56903,6 +57146,20 @@ export const season1Relationships = {
         riverlands6.walEdmure60,
       ],
     },
+    // Season 8 (#2692), "The Iron Throne" (73): Edmure, freed, sits on the
+    // Dragonpit council.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.walJaime60,
+        riverlands6.walArya60,
+        riverlands6.walLothar60,
+        riverlands6.walRivers60,
+        riverlands6.walEdmure73,
+      ],
+    },
   ],
   // Show only, as her record is. Her chapters only order her.
   'ros': [
@@ -57187,6 +57444,18 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         meereen5.barDaenerys44,
+        meereen5.barGreyWorm44,
+        meereen5.barDaario44,
+        essos4.barJorah38,
+      ],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen5.barDaenerys73,
         meereen5.barGreyWorm44,
         meereen5.barDaario44,
         essos4.barJorah38,
@@ -58399,6 +58668,19 @@ export const season1Relationships = {
         kingsLanding6.pycQyburn60,
         kingsLanding6.pycGregor53,
         kingsLanding6.pycCersei53,
+        kingsLanding5.pycKevan48,
+        kingsLanding6.pycMace53,
+      ],
+    },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.pycQyburn60,
+        kingsLanding6.pycGregor53,
+        kingsLanding6.pycCersei72,
         kingsLanding5.pycKevan48,
         kingsLanding6.pycMace53,
       ],
@@ -59819,6 +60101,19 @@ export const season1Relationships = {
         kingsLanding5.lorOlenna46,
       ],
     },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.lorHighSparrow60,
+        kingsLanding6.lorMargaery60,
+        kingsLanding6.lorMace60,
+        kingsLanding6.lorCersei72,
+        kingsLanding5.lorOlenna46,
+      ],
+    },
     {
       episode: 48,
       chapter: 326,
@@ -59885,6 +60180,19 @@ export const season1Relationships = {
         braavos5.merSyrio50,
         braavos5.merMace50,
         braavos5.merCersei50,
+        kingsLanding4.merJoffreyDead,
+      ],
+    },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos5.merArya50,
+        braavos5.merSyrio50,
+        braavos5.merMace50,
+        braavos5.merCersei72,
         kingsLanding4.merJoffreyDead,
       ],
     },
@@ -61878,6 +62186,20 @@ export const season1Relationships = {
         riverlands6.bryJaime58,
         riverlands6.brySansa58,
         riverlands6.bryPodrick58,
+      ],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Brienne leaves Sansa’s service
+    // to lead Bran’s Kingsguard.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.bryBrienne73,
+        riverlands6.bryEdmure58,
+        riverlands6.bryJaime58,
+        riverlands6.brySansa58,
+        riverlands6.bryPodrick73,
       ],
     },
   ],

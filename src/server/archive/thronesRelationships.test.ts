@@ -1311,6 +1311,45 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'yohn-royce',
     ],
   },
+  // The pages from before season 7 that season 8 makes untrue (#2692), each
+  // given only the snapshot that rewords its stale card.
+  {
+    group: 'Older cards season 8 makes untrue',
+    issue: '#2692',
+    owners: [
+      'aeron-greyjoy',
+      'aggo',
+      'alton-lannister',
+      'barristan-selmy',
+      'brynden-tully',
+      'daario-naharis',
+      'eddard-stark',
+      'grazdan-mo-eraz',
+      'illyrio-mopatis',
+      'irri',
+      'jhiqui',
+      'kovarro',
+      'lady-direwolf',
+      'loras-tyrell',
+      'mace-tyrell',
+      'mago',
+      'malakho',
+      'mero',
+      'meryn-trant',
+      'oberyn-martell',
+      'othell-yarwyck',
+      'pycelle',
+      'qotho',
+      'rakharo',
+      'robert-baratheon',
+      'roslin-frey',
+      'salladhor-saan',
+      'three-eyed-crow',
+      'unella',
+      'walder-frey',
+      'wyman-manderly',
+    ],
+  },
 ]
 
 /** Ids in alphabetical order. */
@@ -15709,10 +15748,12 @@ describe.each(LOCALES)(
       }
     })
 
+    // Season 8 retypes Meryn's card on Cersei at her death, "The Bells" (72),
+    // in thronesSeason8OlderCards.test.ts (#2692).
     it('keeps the cards Meryn died with in the show', () => {
-      expect(
-        projected('meryn-trant', ep(archive.series.episodeCeiling), locale),
-      ).toStrictEqual(projected('meryn-trant', ep(50), locale))
+      expect(projected('meryn-trant', ep(71), locale)).toStrictEqual(
+        projected('meryn-trant', ep(50), locale),
+      )
     })
 
     // The books' Meryn stays at court, and the books' Arya kills Dareon
@@ -17171,10 +17212,12 @@ describe.each(LOCALES)(
       )
     })
 
+    // Season 8 retypes Barristan's card on Daenerys at her death, "The Iron
+    // Throne" (73), in thronesSeason8OlderCards.test.ts (#2692).
     it('keeps the cards Barristan and Hizdahr die with', () => {
       const end = ep(archive.series.episodeCeiling)
 
-      expect(projected('barristan-selmy', end, locale)).toStrictEqual(
+      expect(projected('barristan-selmy', ep(72), locale)).toStrictEqual(
         projected('barristan-selmy', ep(44), locale),
       )
       expect(projected('hizdahr-zo-loraq', end, locale)).toStrictEqual(
