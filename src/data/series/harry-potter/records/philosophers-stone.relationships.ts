@@ -362,13 +362,10 @@ const links = {
   },
   harryHermione: {
     character: 'hermione-granger',
-    type: {
-      en: 'First-year in his house',
-      it: 'Studentessa del primo anno della sua casa',
-    },
+    type: { en: 'Student in his house', it: 'Studentessa della sua casa' },
     summary: {
-      en: 'Hermione is a first-year like Harry, and is sorted into Gryffindor too.',
-      it: 'Hermione è al primo anno come Harry e viene assegnata anche lei a Grifondoro.',
+      en: 'Hermione starts at Hogwarts with Harry, and is sorted into Gryffindor too.',
+      it: 'Hermione comincia Hogwarts insieme a Harry e viene assegnata anche lei a Grifondoro.',
     },
   },
   harryHermioneTroll: {
@@ -710,8 +707,8 @@ const links = {
     character: 'ginny-weasley',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
-      en: 'Ginny is not at Hogwarts yet when Ron leaves.',
-      it: 'Ginny non va ancora a Hogwarts quando Ron parte.',
+      en: 'Ginny is not at Hogwarts yet when Ron leaves for his first year.',
+      it: 'Ginny non va ancora a Hogwarts quando Ron parte per il primo anno.',
     },
   },
   // Hermione Granger
@@ -733,13 +730,10 @@ const links = {
   },
   hermioneHarry: {
     character: 'harry-potter',
-    type: {
-      en: 'First-year in her house',
-      it: 'Studente del primo anno della sua casa',
-    },
+    type: { en: 'Student in her house', it: 'Studente della sua casa' },
     summary: {
-      en: 'Harry is a first-year like Hermione, and is sorted into Gryffindor too.',
-      it: 'Harry è al primo anno come Hermione e viene assegnato anche lui a Grifondoro.',
+      en: 'Harry starts at Hogwarts with Hermione, and is sorted into Gryffindor too.',
+      it: 'Harry comincia Hogwarts insieme a Hermione e viene assegnato anche lui a Grifondoro.',
     },
   },
   hermioneHarryFriend: {
@@ -752,13 +746,10 @@ const links = {
   },
   hermioneRon: {
     character: 'ron-weasley',
-    type: {
-      en: 'First-year in her house',
-      it: 'Studente del primo anno della sua casa',
-    },
+    type: { en: 'Student in her house', it: 'Studente della sua casa' },
     summary: {
-      en: 'Ron is a first-year like Hermione, and is sorted into Gryffindor too.',
-      it: 'Ron è al primo anno come Hermione e viene assegnato anche lui a Grifondoro.',
+      en: 'Ron starts at Hogwarts with Hermione, and is sorted into Gryffindor too.',
+      it: 'Ron comincia Hogwarts insieme a Hermione e viene assegnato anche lui a Grifondoro.',
     },
   },
   hermioneRonFriend: {
@@ -815,13 +806,10 @@ const links = {
   },
   nevilleHarry: {
     character: 'harry-potter',
-    type: {
-      en: 'First-year in his house',
-      it: 'Studente del primo anno della sua casa',
-    },
+    type: { en: 'Student in his house', it: 'Studente della sua casa' },
     summary: {
-      en: 'Harry is a first-year like Neville, and is sorted into Gryffindor too.',
-      it: 'Harry è al primo anno come Neville e viene assegnato anche lui a Grifondoro.',
+      en: 'Harry starts at Hogwarts with Neville, and is sorted into Gryffindor too.',
+      it: 'Harry comincia Hogwarts insieme a Neville e viene assegnato anche lui a Grifondoro.',
     },
   },
   nevilleHarryBall: {
@@ -1000,19 +988,16 @@ const links = {
     character: 'ginny-weasley',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
-      en: 'Ginny is not at Hogwarts yet when Percy is a prefect.',
-      it: 'Ginny non va ancora a Hogwarts quando Percy è prefetto.',
+      en: 'Ginny is not at Hogwarts yet when Percy becomes a prefect.',
+      it: 'Ginny non va ancora a Hogwarts quando Percy diventa prefetto.',
     },
   },
   percyHarry: {
     character: 'harry-potter',
-    type: {
-      en: 'First-year in his house',
-      it: 'Studente del primo anno della sua casa',
-    },
+    type: { en: 'Student in his house', it: 'Studente della sua casa' },
     summary: {
-      en: 'Percy is the prefect who leads Harry and the other first-years to the Gryffindor common room.',
-      it: 'Percy è il prefetto che guida Harry e gli altri del primo anno alla sala comune di Grifondoro.',
+      en: 'Percy is the prefect who leads Harry and the other new students to the Gryffindor common room.',
+      it: 'Percy è il prefetto che guida Harry e gli altri nuovi studenti alla sala comune di Grifondoro.',
     },
   },
   // Fred Weasley
@@ -1044,8 +1029,8 @@ const links = {
     character: 'ginny-weasley',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
-      en: 'Ginny is not at Hogwarts yet when Fred and the others leave.',
-      it: 'Ginny non va ancora a Hogwarts quando Fred e gli altri partono.',
+      en: 'Ginny is not at Hogwarts yet when Fred and the others leave for Ron’s first year.',
+      it: 'Ginny non va ancora a Hogwarts quando Fred e gli altri partono per il primo anno di Ron.',
     },
   },
   fredHarry: {
@@ -1085,8 +1070,8 @@ const links = {
     character: 'ginny-weasley',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
-      en: 'Ginny is not at Hogwarts yet when George and the others leave.',
-      it: 'Ginny non va ancora a Hogwarts quando George e gli altri partono.',
+      en: 'Ginny is not at Hogwarts yet when George and the others leave for Ron’s first year.',
+      it: 'Ginny non va ancora a Hogwarts quando George e gli altri partono per il primo anno di Ron.',
     },
   },
   georgeHarry: {
@@ -1110,8 +1095,8 @@ const links = {
     character: 'percy-weasley',
     type: { en: 'Older brother', it: 'Fratello maggiore' },
     summary: {
-      en: 'Percy is a prefect when Ginny is not at Hogwarts yet.',
-      it: 'Percy è prefetto quando Ginny non va ancora a Hogwarts.',
+      en: 'Percy becomes a prefect when Ginny is not at Hogwarts yet.',
+      it: 'Percy diventa prefetto quando Ginny non va ancora a Hogwarts.',
     },
   },
   ginnyFred: {

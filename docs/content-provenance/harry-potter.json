@@ -6,7 +6,10 @@
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
       "https://harrypotter.fandom.com/wiki/The_Boy_Who_Lived",
       "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
-      "https://harrypotter.fandom.com/wiki/4_Privet_Drive"
+      "https://harrypotter.fandom.com/wiki/4_Privet_Drive",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+      "https://harrypotter.fandom.com/wiki/Hogwarts_Headmaster"
     ],
     "unverified": [
       "Show: the page puts the record in episode 1 and quotes no line that says the name.",
@@ -22,13 +25,15 @@
       "https://harrypotter.fandom.com/wiki/The_Boy_Who_Lived",
       "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
       "https://harrypotter.fandom.com/wiki/Animagus",
-      "https://harrypotter.fandom.com/wiki/Hogwarts_acceptance_letter"
+      "https://harrypotter.fandom.com/wiki/Hogwarts_acceptance_letter",
+      "https://harrypotter.fandom.com/wiki/Hogwarts_Headmaster"
     ],
     "unverified": [
       "Show: the page puts the record in episode 1 and quotes no line that says the name.",
       "Show: filed as deputy headmistress at episode 2. The episode pages do not say when the show tells the post.",
       "Film: whether the first film tells that she is the deputy headmistress.",
-      "Film, chronicle: that Draco throws the Remembrall and Harry catches it. The film page has only Harry defending Neville."
+      "Film, chronicle: that Draco throws the Remembrall and Harry catches it. The film page has only Harry defending Neville.",
+      "Film 2: that she stands in for Dumbledore. No page read says so, so the step waits for a source."
     ]
   },
   "rubeus-hagrid": {
@@ -38,7 +43,9 @@
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
       "https://harrypotter.fandom.com/wiki/The_Boy_Who_Lived",
       "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
-      "https://harrypotter.fandom.com/wiki/Sirius_Black's_motorbike"
+      "https://harrypotter.fandom.com/wiki/Sirius_Black's_motorbike",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
     ],
     "unverified": [
       "Show: the page puts the record in episode 1 and quotes no line that says the name.",
@@ -52,7 +59,9 @@
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
       "https://harrypotter.fandom.com/wiki/The_Boy_Who_Lived",
-      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
     ],
     "unverified": [
       "Film, chronicle: that Draco throws the Remembrall and Harry catches it. The film page has only Harry defending Neville."
@@ -66,7 +75,12 @@
       "https://harrypotter.fandom.com/wiki/The_Boy_Who_Lived",
       "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
       "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
-      "https://harrypotter.fandom.com/wiki/Albus_Dumbledore"
+      "https://harrypotter.fandom.com/wiki/Albus_Dumbledore",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+    ],
+    "unverified": [
+      "Film 2: that he was a Slytherin at school. The film page says it of the diary’s owner, a Slytherin prefect."
     ]
   },
   "petunia-dursley": {
@@ -148,7 +162,9 @@
       "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
       "https://harrypotter.fandom.com/wiki/The_Boy_Who_Lived",
       "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
-      "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)"
+      "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
     ],
     "unverified": [
       "Show: episode 1 has him at breakfast at home, where the page does not say he is named."
@@ -162,7 +178,9 @@
       "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
       "https://harrypotter.fandom.com/wiki/The_Boy_Who_Lived",
       "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
-      "https://harrypotter.fandom.com/wiki/Ronald_Weasley"
+      "https://harrypotter.fandom.com/wiki/Ronald_Weasley",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
     ],
     "unverified": [
       "Show: episode 1 has Professor McGonagall visit her parents, where the page does not say she is named.",
@@ -178,12 +196,15 @@
       "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
       "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
       "https://harrypotter.fandom.com/wiki/Augusta_Longbottom",
-      "https://harrypotter.fandom.com/wiki/Remembrall"
+      "https://harrypotter.fandom.com/wiki/Remembrall",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
     ],
     "unverified": [
       "Show: the page puts the record in episode 2 and quotes no line that says the name.",
       "Film, chronicle: that he finds the toad after the journey, that Draco throws the Remembrall and Harry catches it, and why he stands in his friends’ way. The film page tells none of the three.",
-      "Film, chronicle: that he meets Hermione on the train, that she offers to help him look, and that the toad is not found there. The film page has only Hermione asking after it and Neville losing it."
+      "Film, chronicle: that he meets Hermione on the train, that she offers to help him look, and that the toad is not found there. The film page has only Hermione asking after it and Neville losing it.",
+      "Second-year, from chapter 22 and film 2: the pages date the school year, and none quotes a line that says it of this student."
     ]
   },
   "draco-malfoy": {
@@ -193,7 +214,12 @@
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
       "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
       "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
-      "https://harrypotter.fandom.com/wiki/Vincent_Crabbe"
+      "https://harrypotter.fandom.com/wiki/Vincent_Crabbe",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+    ],
+    "unverified": [
+      "Film 2: that he is Seeker. The film page says only that he plays in the match."
     ]
   },
   "crabbe": {
@@ -202,10 +228,13 @@
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
       "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
-      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
     ],
     "unverified": [
-      "Show: the page puts the record in episode 2 and quotes no line that says the name."
+      "Show: the page puts the record in episode 2 and quotes no line that says the name.",
+      "Second-year, from chapter 22 and film 2: the pages date the school year, and none quotes a line that says it of this student."
     ]
   },
   "goyle": {
@@ -215,7 +244,12 @@
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
       "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
       "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
-      "https://harrypotter.fandom.com/wiki/Vincent_Crabbe"
+      "https://harrypotter.fandom.com/wiki/Vincent_Crabbe",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+    ],
+    "unverified": [
+      "Second-year, from chapter 22 and film 2: the pages date the school year, and none quotes a line that says it of this student."
     ]
   },
   "percy-weasley": {
@@ -271,12 +305,15 @@
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
       "https://harrypotter.fandom.com/wiki/The_Sorting_Hat",
-      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
     ],
     "unverified": [
       "Show: the page puts the record in episode 2 and quotes no line that says the name.",
       "Film: no line of the first film’s dialogue says the name, by an unofficial transcript. It counts from the credits.",
-      "Show and film, relationship cards: that she is not at Hogwarts yet. Only the book’s page gives her age as the reason; the others have her at the station with her mother."
+      "Show and film, relationship cards: that she is not at Hogwarts yet. Only the book’s page gives her age as the reason; the others have her at the station with her mother.",
+      "Film 2: that she is in Gryffindor. The film page says only that she starts school."
     ]
   },
   "severus-snape": {
@@ -297,7 +334,9 @@
       "https://harrypotter.fandom.com/wiki/Argus_Filch",
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
       "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
-      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter"
+      "https://it.wikipedia.org/wiki/Personaggi_di_Harry_Potter",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
     ],
     "unverified": [
       "Book gate: from the Harry Potter Wiki’s chapter summaries and knowledge of the text. The book was not opened for this research.",
