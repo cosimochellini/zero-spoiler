@@ -1,6 +1,13 @@
 import { describe, expect, it } from 'vitest'
 
-import { switchUnit } from '~/components/dial'
+import {
+  dialBookmark,
+  dialLast,
+  dialSees,
+  dialStart,
+  dialUnits,
+  switchUnit,
+} from '~/components/dial'
 import { reveal, revealAt, toldIn } from '~/data/reveal'
 import { aroundGates } from '~/data/sweep'
 
@@ -164,8 +171,29 @@ describe('a page with no bookmark on a series with films', () => {
 describe('what films share with no other medium', () => {
   it('starts the dial over instead of converting a point', () => {
     expect(
-      switchUnit({ mode: 'episode', value: 2 }, [5, 9], FILMED),
+      switchUnit({ mode: 'episode', value: 2 }, 'chapter', {
+        chapterAt: [5, 9],
+        series: FILMED,
+      }),
     ).toStrictEqual({ mode: 'chapter', value: 1 })
+  })
+
+  it('is a unit of the dial, and only on a series with films', () => {
+    expect(dialUnits(FILMED)).toStrictEqual(['episode', 'chapter', 'film'])
+    expect(dialUnits(ONE_PIECE_BOOKMARK)).toStrictEqual(['episode', 'chapter'])
+    expect(dialLast('film', FILMED)).toBe(1)
+
+    const point = switchUnit({ mode: 'chapter', value: 9 }, 'film', {
+      chapterAt: [5, 9],
+      series: FILMED,
+    })
+
+    expect(point).toStrictEqual({ mode: 'film', value: 1 })
+    expect(dialBookmark(point)).toStrictEqual(film(1))
+    expect(dialStart(film(1))).toStrictEqual(point)
+    expect(dialSees(point, { ...ALL, revealedAtFilm: 1 })).toBe(true)
+    expect(dialSees(point, ALL)).toBe(false)
+    expect(dialSees(point, NOT_FILMED)).toBe(false)
   })
 
   it('has none of the pages of the show alone', () => {

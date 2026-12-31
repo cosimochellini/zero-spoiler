@@ -6,17 +6,19 @@ import {
   dialBookmark,
   dialLast,
   type DialPoint,
+  dialUnits,
   switchUnit,
 } from '~/components/dial'
 import { modeKey } from '~/components/modeKey'
 import { styles } from '~/components/Onboarding.styles'
 import { Button } from '~/components/ui/Button'
 import { useT } from '~/i18n/LocaleContext'
-import type { Translate } from '~/i18n/types'
+import type { Translate, TranslationKey } from '~/i18n/types'
 import { useBookmark, useBookmarkSeries } from '~/lib/progress/BookmarkContext'
 import { locateChapter } from '~/lib/progress/books'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Book } from '~/lib/progress/series'
+import type { Medium } from '~/lib/progress/spoiler'
 import { useBookmarkDraft } from '~/lib/progress/useBookmarkDraft'
 import { markWelcome } from '~/lib/progress/welcome'
 import { stickyStyles } from '~/styles/sticky'
@@ -28,6 +30,12 @@ export interface OnboardingDialProps {
   chapterAt: number[]
   onPoint: (next: DialPoint) => void
   point: DialPoint
+}
+
+const UNIT_KEY: Record<Medium, TranslationKey> = {
+  chapter: 'onboarding.unitChapter',
+  episode: 'onboarding.unitEpisode',
+  film: 'onboarding.unitFilm',
 }
 
 interface ReadingOfResult {
@@ -54,14 +62,7 @@ function readingOf(
     }
   }
 
-  return {
-    unit: t(
-      point.mode === 'chapter' ?
-        'onboarding.unitChapter'
-      : 'onboarding.unitEpisode',
-    ),
-    value: point.value,
-  }
+  return { unit: t(UNIT_KEY[point.mode]), value: point.value }
 }
 
 /**
@@ -75,6 +76,7 @@ function readingOf(
  * Where the row has no room for a usable range beside the numeral and the
  * button, as on a 320px phone or with large text, the range takes a line of
  * its own and the numeral and the button go under it.
+ * A demo one film long has one point: its range is shown and cannot be moved.
  * The fold is the sticky offset alone, so nothing moves, nothing is
  * animated, and the range keeps its name, its value text and its keys.
  */
@@ -110,10 +112,11 @@ export function OnboardingDial({
           {...stylex.props(styles.scale)}
         >
           <span>{edge(1)}</span>
-          <span>{widest}</span>
+          {last > 1 && <span>{widest}</span>}
         </div>
         <input
           aria-valuetext={`${reading.unit} ${String(reading.value)}`}
+          disabled={last === 1}
           id={id}
           max={last}
           min={1}
@@ -250,7 +253,7 @@ export function OnboardingControls({
   )
 }
 
-/** Switch between episodes and chapters. */
+/** Switch between episodes, chapters and, where there are any, films. */
 function UnitSwitch({
   chapterAt,
   onPoint,
@@ -265,14 +268,14 @@ function UnitSwitch({
       role="group"
       {...stylex.props(styles.units)}
     >
-      {(['episode', 'chapter'] as const).map((mode) => {
+      {dialUnits(series).map((mode) => {
         return (
           <Button
             key={mode}
             aria-pressed={point.mode === mode}
             onClick={() => {
               if (point.mode !== mode) {
-                onPoint(switchUnit(point, chapterAt, series))
+                onPoint(switchUnit(point, mode, { chapterAt, series }))
               }
             }}
             sx={[styles.clearsDial, point.mode === mode && styles.unitOn]}
