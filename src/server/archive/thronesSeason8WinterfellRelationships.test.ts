@@ -25,8 +25,8 @@ import {
 // repeats those for the whole page each one shows. Grey Worm's card on
 // Missandei and Podrick's on Brienne are rewritten at the sweep's own counts
 // (71, 73), keeping the sweep's words. RETYPED holds the cards retyped with
-// their words unchanged: Gendry's card on Arya after his proposal (71), and
-// Sansa's card on Daenerys in the sweep's last snapshot (73). From "The Long
+// their words unchanged: Sansa's card on Daenerys in the sweep's last
+// snapshot (73). From "The Long
 // Night" (70) eight of these pages are the Long Night group's (#2646,
 // thronesSeason8LongNightRelationships.test.ts), built on this group's pages
 // at 69; STEPS and CARRIED follow them to the show's end.
@@ -506,6 +506,15 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     },
   },
   {
+    owner: 'gendry',
+    person: 'arya-stark',
+    type: { en: 'Former lover', it: 'Ex amante' },
+    unit: 'episode',
+    at: 71,
+    order: 344,
+    words: { en: 'she was not a lady', it: 'non era una lady' },
+  },
+  {
     owner: 'grey-worm',
     person: 'missandei',
     type: { en: 'Beloved', it: 'Amata' },
@@ -542,13 +551,6 @@ const RETYPED: {
   person: string
   type: Record<Locale, string>
 }[] = [
-  {
-    owner: 'gendry',
-    person: 'arya-stark',
-    at: 71,
-    before: { en: 'Lover', it: 'Amante' },
-    type: { en: 'Former lover', it: 'Ex amante' },
-  },
   {
     owner: 'sansa-stark',
     person: 'daenerys-targaryen',
@@ -1110,6 +1112,7 @@ const CARRIED: {
   { owner: 'arya-stark', person: 'bran-stark', from: 64, through: 69 },
   { owner: 'arya-stark', person: 'melisandre', from: 70, through: 73 },
   { owner: 'arya-stark', person: 'night-king', from: 70, through: 73 },
+  { owner: 'arya-stark', person: 'sandor-clegane', from: 68, through: 69 },
   { owner: 'arya-stark', person: 'sansa-stark', from: 70, through: 73 },
   { owner: 'bran-stark', person: 'arya-stark', from: 70, through: 73 },
   { owner: 'bran-stark', person: 'jon-snow', from: 67, through: 73 },
@@ -1151,6 +1154,8 @@ const CARRIED: {
     through: 72,
   },
   { owner: 'daenerys-targaryen', person: 'viserion', from: 70, through: 73 },
+  { owner: 'gendry', person: 'arya-stark', from: 69, through: 70 },
+  { owner: 'gendry', person: 'arya-stark', from: 71, through: 73 },
   { owner: 'gendry', person: 'davos-seaworth', from: 66, through: 73 },
   { owner: 'gendry', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'gendry', person: 'sandor-clegane', from: 66, through: 73 },
@@ -1158,11 +1163,13 @@ const CARRIED: {
   { owner: 'gilly', person: 'aemon', from: 47, through: 73 },
   { owner: 'gilly', person: 'craster', from: 24, through: 73 },
   { owner: 'gilly', person: 'randyll-tarly', from: 65, through: 73 },
+  { owner: 'gilly', person: 'samwell-tarly', from: 67, through: 68 },
   { owner: 'gilly', person: 'samwell-tarly', from: 69, through: 73 },
   { owner: 'grey-worm', person: 'daario-naharis', from: 60, through: 73 },
   { owner: 'grey-worm', person: 'daenerys-targaryen', from: 62, through: 72 },
   { owner: 'grey-worm', person: 'euron-greyjoy', from: 63, through: 73 },
   { owner: 'grey-worm', person: 'missandei', from: 62, through: 68 },
+  { owner: 'grey-worm', person: 'missandei', from: 69, through: 70 },
   { owner: 'grey-worm', person: 'tyrion-lannister', from: 63, through: 72 },
   { owner: 'jaime-lannister', person: 'bran-stark', from: 69, through: 73 },
   {
@@ -1223,7 +1230,9 @@ const CARRIED: {
   { owner: 'podrick-payne', person: 'sansa-stark', from: 58, through: 72 },
   { owner: 'podrick-payne', person: 'tormund', from: 61, through: 73 },
   { owner: 'podrick-payne', person: 'tyrion-lannister', from: 67, through: 72 },
+  { owner: 'samwell-tarly', person: 'bran-stark', from: 67, through: 69 },
   { owner: 'samwell-tarly', person: 'eddison-tollett', from: 70, through: 73 },
+  { owner: 'samwell-tarly', person: 'gilly', from: 67, through: 68 },
   { owner: 'samwell-tarly', person: 'gilly', from: 69, through: 73 },
   { owner: 'samwell-tarly', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'samwell-tarly', person: 'jorah-mormont', from: 63, through: 68 },

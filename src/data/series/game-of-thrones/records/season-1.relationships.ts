@@ -41552,8 +41552,8 @@ const winterfell8 = {
     character: 'arya-stark',
     type: { en: 'Former lover', it: 'Ex amante' },
     summary: {
-      en: 'Arya Stark, who asked him to forge her a weapon and showed him how well she threw a blade. When he brought it to her, the night before the battle, he told her that he was Robert Baratheon’s bastard son, and they slept together.',
-      it: 'Arya Stark, che gli ha chiesto di forgiarle un’arma e gli ha mostrato quanto era brava a lanciare una lama. Quando Gendry gliel’ha portata, la sera prima della battaglia, le ha detto di essere il figlio bastardo di Robert Baratheon, e sono andati a letto insieme.',
+      en: 'Arya Stark, who asked him to forge her a weapon and showed him how well she threw a blade. When he brought it to her, the night before the battle, he told her that he was Robert Baratheon’s bastard son, and they slept together. After the battle he asked her to marry him, and she refused: she was not a lady.',
+      it: 'Arya Stark, che gli ha chiesto di forgiarle un’arma e gli ha mostrato quanto era brava a lanciare una lama. Quando Gendry gliel’ha portata, la sera prima della battaglia, le ha detto di essere il figlio bastardo di Robert Baratheon, e sono andati a letto insieme. Dopo la battaglia Gendry le ha chiesto di sposarlo, e lei ha rifiutato: non era una lady.',
     },
   },
   thSansa69: {
