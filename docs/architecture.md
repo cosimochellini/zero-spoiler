@@ -868,9 +868,9 @@ the Hound meet in season 4, is filed in `season-4.ts` at 33, where her father
 names her, with her death at 61, where the Brotherhood find her body. #2565
 draws Weyland in `art/oldtown.ts`, his body under a sheet with a maester's
 chain, and #2568 draws Sally in `art/riverlands.ts`, a pot of rabbit stew that
-is cold and empty from 61. With them no record shows the placeholder bust any
-more, and `PERSON` is gone. `coverage.json` waives Weyland's stories under
-#2075; #2605 wrote Sally's season-4 story.
+is cold and empty from 61. With them no record showed the placeholder bust any
+more, and `PERSON` was removed until the eighth stage. `coverage.json` waives
+Weyland's stories under #2075; #2605 wrote Sally's season-4 story.
 
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). The
@@ -908,15 +908,22 @@ named in a woman's speech as burned by Drogon, and Alanna (72), a named corpse
 (#2601) whose husband searches for her during the battle for the city. Each is
 the show's alone, drawn in `art/court.ts`. Craya, Dirah and Nora stay pending:
 no page read shows their names said aloud or in a caption, only in narration and
-the credits. Harry Strickland stays the books' record alone. The cast row
-(`LEADS_BY_SEASON['season-8']`) holds the Winterfell, Long Night and King's
-Landing groups' leads, all returning. Its inventory is
+the credits. Harry Strickland stays the books' record alone. When filed, the
+cast row (`LEADS_BY_SEASON['season-8']`) held the Winterfell, Long Night and
+King's Landing groups' leads, all returning. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-kings-landing.md`.
 
 Its sweep (#2633) adds season-8 steps, the show's alone, to 29 characters filed
 earlier, with drawing stages for the deaths of Ned Umber (68), Lyanna Mormont
 and the Night King (70). The inventory is
 `docs/content-provenance/game-of-thrones-season-8-earlier-records.md`.
+
+Its road south and the fall group (#2651), episodes 71–72, files Martha, show
+only, at 72 ("The Bells"), where Varys says her name on Dragonstone. She shows
+the placeholder bust (`PERSON` in `art/index.ts`) until #2652 draws her. Willa
+and Sarra, the Winterfell feast's newcomers of 71, stay pending: their names
+come only from the credits. It adds Varys and Missandei to the cast row. Its
+inventory is `docs/content-provenance/game-of-thrones-season-8-road-south.md`.
 
 The stage's stale-card sweep (#2634) rewords 93 season-7 cards on 39 owners that
 season 8 makes untrue, each in a show-only snapshot at the episode that changes
@@ -1509,17 +1516,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 502                                                                                     |
-| Characters             | 346                                                                                     |
+| Records                | 503                                                                                     |
+| Characters             | 347                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 8                                                                                       |
-| Line drawings          | 510, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
+| Line drawings          | 511, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
 | Chronicle stories      | 3092, for 339 characters                                                                |
-| Dated timelines        | 1758                                                                                    |
-| Affiliation steps      | 436                                                                                     |
-| Status steps           | 675                                                                                     |
+| Dated timelines        | 1760                                                                                    |
+| Affiliation steps      | 437                                                                                     |
+| Status steps           | 676                                                                                     |
 | Later visits to places | 54                                                                                      |
 
 ### `harry-potter`

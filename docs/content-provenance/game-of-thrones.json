@@ -2101,17 +2101,23 @@
     ]
   },
   "martha": {
-    "pending": true,
     "sources": [
       "https://gameofthrones.fandom.com/wiki/Martha",
+      "https://gameofthrones.fandom.com/wiki/The_Bells",
+      "https://gameofthrones.fandom.com/wiki/The_Bells/Appearances",
       "https://gameofthrones.fandom.com/wiki/The_Long_Night",
       "https://gameofthrones.fandom.com/wiki/The_Long_Night/Appearances",
-      "https://gameofthrones.fandom.com/wiki/The_Bells"
+      "https://gameofthrones.fandom.com/wiki/The_Iron_Throne/Appearances",
+      "https://gameofthrones.fandom.com/wiki/Varys",
+      "https://gameofthrones.fandom.com/wiki/Little_birds"
     ],
     "unverified": [
-      "Pending, not filed (#2643). Show only: a Winterfell girl who hides with Varys in the crypts during the Battle of Winterfell in \"The Long Night\" (70), the episode's only First. No page read has her name said aloud or shown on screen there: the synopsis does not name her, and the episode's Quotes section holds no line of hers. The credits are the only source of her name in 70.",
-      "Her first naming signal on the pages read is in \"The Bells\" (72), on Dragonstone: her page's Dialogue line has Varys ask \"What have I told you, Martha?\" (the episode's synopsis has her report to Varys in narration). So she opens at 72, show only, with chapter 344 ordering her, and the road south and the fall (#2651), whose window holds Varys's last scenes, files her. The episodes were not viewed.",
-      "The books have no Martha."
+      "Show gate 72, \"The Bells\": on Dragonstone Varys asks her \"What have I told you, Martha?\" (her page's Dialogue line, cited to the episode). The episode's synopsis names her only in narration (\"Martha tells Varys...\"). The Long Night group (#2643) handed her over at this line. The episodes were not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2651).",
+      "Floor: first seen, unnamed, in the crypts of Winterfell in \"The Long Night\" (70), the episode's only First, where she hides with Varys behind Lyanna Stark's statue when the dead rise (her page). No page read has her name said there. Show only: the books have no Martha. Chapter 344 only orders the record.",
+      "Log: she tells Varys that Daenerys has not eaten in days and that the queen's soldiers are always on alert, and Varys says they will try again at supper and sends her back to the kitchen (the episode's \"On Dragonstone\"). The wiki reads the exchange as an attempt to poison Daenerys (her page, the episode's Behind the scenes); the texts do not say so, as no line read says it. Her page has Varys say \"tomorrow\"; the episode's synopsis and Behind the scenes both have \"supper\", which the log follows.",
+      "Role and affiliation: one of Varys's spies, his little birds (the synopsis links \"spies\" to the Little birds page, and her page and Little birds list her among them). Status: alive at 72. Her page gives no death, and \"The Iron Throne\" (73) does not list her among its Appearances. Chapter 344 pinned.",
+      "Italian: the name is kept, as Italian Wikipedia's season-8 episode list writes it (the summary and cast of \"Le campane\"). The Italian dub was not heard. \"Uccelletti\" for the little birds is the archive's existing form (the season-1 and season-3 chronicles).",
+      "Drawing: the placeholder bust until #2652 draws her."
     ]
   },
   "pycelle": {
@@ -12001,6 +12007,30 @@
     "unverified": [
       "Pending, not filed (#2639). Show only: a commoner of Winterfell who, in \"A Knight of the Seven Kingdoms\" (69), tells Davos as he takes his soup that the smallfolk are not soldiers, and is sent to the quartermaster; he later joins the archers on the battlements. The synopsis does not name him, and the line his page quotes does not say his name; Davos's answer, as the page tells it, names nobody. His death in \"The Long Night\" (70) was cut from the episode, his page says, so that episode does not show it. If a line of 68 to 73 says the name, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed. The books have no Fergus.",
       "The name is the credits' (Seamus O'Hara as Fergus)."
+    ]
+  },
+  "willa": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Willa_(The_Last_of_the_Starks)",
+      "https://gameofthrones.fandom.com/wiki/The_Last_of_the_Starks",
+      "https://gameofthrones.fandom.com/wiki/The_Last_of_the_Starks/Appearances"
+    ],
+    "unverified": [
+      "Pending, not filed (#2651). Show only: a serving girl at Winterfell who, at the feast after the battle in \"The Last of the Starks\" (71), the episode's Firsts, takes Tormund out of the great hall. The synopsis does not name her (\"Northern serving girls\"), and the line her page quotes does not say her name. If a line of 71 to 73 says it, she is filed at that episode, show only, with chapter 344 ordering her. The episodes were not viewed. Her page lists no other episode.",
+      "The name is the credits' (Alice Nokes as Willa). The books' Willas are other women."
+    ]
+  },
+  "sarra": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Sarra",
+      "https://gameofthrones.fandom.com/wiki/The_Last_of_the_Starks",
+      "https://gameofthrones.fandom.com/wiki/The_Last_of_the_Starks/Appearances"
+    ],
+    "unverified": [
+      "Pending, not filed (#2651). Show only: a woman at the Winterfell feast in \"The Last of the Starks\" (71), the episode's Firsts, who sits with Sandor Clegane, is turned away, and leaves the hall with Podrick Payne. The synopsis does not name her (\"another serving girl\"), and the exchange her page quotes does not say her name. If a line of 71 to 73 says it, she is filed at that episode, show only, with chapter 344 ordering her. The episodes were not viewed. Her page lists no other episode.",
+      "The name is the credits' (Danielle Galligan as Sarra). The books' Sarra Frey is another woman."
     ]
   }
 }
