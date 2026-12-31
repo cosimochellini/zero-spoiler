@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Medium } from '~/lib/progress/spoiler'
+import type { ProseSegment } from '~/lib/view/records'
 import { HARRY_POTTER_STORIES, type StoryStep } from '~/test/harryPotterStories'
 import { loadedSeries } from '~/test/series'
 
@@ -31,6 +32,29 @@ function wordsAt(owner: string, bookmark: Bookmark, locale: Locale): string {
         chronicleRestOf(owner, reader),
       ])
     )
+}
+
+/** What a reader sees of a piece of prose. */
+const wordsOf = (segment: ProseSegment): string =>
+  segment.kind === 'link' ? segment.name : segment.text
+
+/** Each story an owner's page has reached, as the words a reader sees. */
+function bodiesAt(owner: string, bookmark: Bookmark, locale: Locale): string[] {
+  const reader = readerFor(archive, bookmark, locale)
+  const entity = reader.archive.getCharacter(owner)
+  if (entity === undefined) {
+    return []
+  }
+  return [
+    ...chronicleOf(entity, reader).entries,
+    ...chronicleRestOf(owner, reader),
+  ].map(({ body, title }) =>
+    [
+      entity.name[locale],
+      title,
+      ...body.map((segment) => wordsOf(segment)),
+    ].join(' '),
+  )
 }
 
 /** The titles an owner's page has reached, first told first. */
@@ -136,6 +160,25 @@ describe('Harry Potter chronicles', () => {
 
         expect(upTo(last)).not.toMatch(said)
         expect(upTo(first)).toMatch(said)
+      }
+    },
+  )
+
+  // By meaning rather than by phrase: whatever the words, no story may put
+  // Quirrell beside what he hides.
+  it.each([at.chapter(16), at.episode(8)])(
+    'ties Quirrell to none of his secrets at %j',
+    (bookmark) => {
+      for (const locale of LOCALES) {
+        const suspect = OWNERS.flatMap((id) => bodiesAt(id, bookmark, locale))
+          .filter((body) => /Quirrell|Raptor/u.test(body))
+          .filter((body) =>
+            /Voldemort|broom|scopa|curse|maledizione|let .{0,30} in\b|fatto entrare/iu.test(
+              body,
+            ),
+          )
+
+        expect(suspect).toStrictEqual([])
       }
     },
   )

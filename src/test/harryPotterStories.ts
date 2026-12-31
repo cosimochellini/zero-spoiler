@@ -123,15 +123,15 @@ export const HARRY_POTTER_STORIES: Record<
     chapter: [
       [2, 'A birthday at the zoo'],
       [3, 'The second bedroom'],
-      [4, 'The pig’s tail'],
+      [4, 'The umbrella and the tail'],
     ],
     episode: [
       [1, 'A birthday at the zoo'],
-      [1, 'The pig’s tail'],
+      [1, 'A spell that goes astray'],
     ],
     film: [
       [1, 'A birthday at the zoo'],
-      [1, 'The pig’s tail'],
+      [1, 'The umbrella and the tail'],
     ],
   },
   'vernon-dursley': {

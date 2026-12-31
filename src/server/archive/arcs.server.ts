@@ -282,8 +282,7 @@ export interface ArcEvent {
 
 /**
  * The stories told in an arc's stretch that the reader has reached (#1999),
- * in story order (the reader's unit, ties in the archive's order), each
- * event once. A story's date is its gate, the later of its own and its
+ * in story order (`inTellingOrder`), each event once. A story's date is its gate, the later of its own and its
  * subject's, so it opens here no sooner than on the character's page.
  *
  * Stories several chronicles file at the same gate under the same event key
@@ -329,8 +328,8 @@ export function inTellingOrder(events: ArcEvent[], r: Reader): ArcEvent[] {
  * Stories gathered into events, in the order given: one per gate (its film,
  * `source` and `untold` included) and event key, or English title where a
  * story has none, shown as the first one filed, its subjects in the order
- * filed. The one rule for what counts as one scene (#2244): the home page gathers its stories and ranks its
- * cast with it too (`./home.server`).
+ * filed. The one rule for what counts as one scene (#2244): the home page
+ * gathers its stories and ranks its cast with it too (`./home.server`).
  */
 export function eventsOf(stories: FiledStory[]): ArcEvent[] {
   const events: ArcEvent[] = []

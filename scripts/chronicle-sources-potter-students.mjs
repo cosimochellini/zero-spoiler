@@ -63,8 +63,12 @@ export const HARRY_POTTER_STUDENT_SOURCES = {
       note: `Book only: Dudley's page and chapter 3 of ${BOOK} have the letter, the two boys sent out of the kitchen, the second bedroom given to Harry and the tantrum. In the film Harry gets the room only in the second one (${FILM}, “Differences from the book”, chapter 3), and the episode page does not mention it.`,
     },
     '1:4': {
+      source: EPISODE_1,
+      note: 'Show: Hagrid breaks the door down, Petunia speaks with contempt, and his spell is deflected onto Dudley. Shared with Hagrid, so it links neither.',
+    },
+    '8:4': {
       source: BOOK,
-      note: `Chapter 4, episode 1 (${EPISODE_1}) and ${FILM} have the door broken down, the insult to Dumbledore and the tail. Vernon insults him in the book and the film, Petunia in the show, and there the spell reaches Dudley by deflection, so the story names neither the speaker nor the aim.`,
+      note: `Chapter 4: the bent gun, the insult to Dumbledore, the umbrella and the tail. Film: ${FILM} has the same scene, though Hagrid keeps his temper, so the story does not say he is angry. Shared with Hagrid, so it links neither.`,
     },
   },
   'vernon-dursley': {

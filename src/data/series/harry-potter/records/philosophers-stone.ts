@@ -311,8 +311,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Severus Snape', it: 'Severus Piton' },
       summary: {
-        en: 'A Hogwarts teacher who stares at Harry during the first feast.',
-        it: 'Un insegnante di Hogwarts che fissa Harry durante il primo banchetto.',
+        en: 'A Hogwarts teacher who stares at Harry on his first evening there.',
+        it: 'Un insegnante di Hogwarts che fissa Harry la sera del suo arrivo.',
       },
       visual: { art: 'severus-snape', tint: 'blue' },
     },

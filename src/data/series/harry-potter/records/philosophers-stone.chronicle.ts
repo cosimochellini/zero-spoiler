@@ -1,5 +1,6 @@
 import type { Story, Timeline } from '~/data/types'
 
+import { SPELL_ASTRAY, UMBRELLA } from './philosophers-stone.scenes'
 import { NOT_SHOWN } from './saga'
 
 const DOORSTEP: Story = {
@@ -109,7 +110,8 @@ export const philosophersStoneChronicles = {
     { episode: 1, chapter: 1, film: 1, value: DOORSTEP },
     {
       episode: 2,
-      chapter: 7,
+      // After Harry's shopping and before the train, as the show has it.
+      chapter: 6,
       source: 'episode',
       value: {
         title: {
@@ -216,18 +218,7 @@ export const philosophersStoneChronicles = {
   ],
   'rubeus-hagrid': [
     { episode: 1, chapter: 1, film: 1, value: DOORSTEP },
-    {
-      episode: 1,
-      chapter: 4,
-      source: 'episode',
-      value: {
-        title: { en: 'A spell that goes astray', it: 'Un incantesimo deviato' },
-        body: {
-          en: 'Hagrid breaks down the door of the hut where the Dursleys are hiding with [[harry-potter|Harry]]. [[petunia-dursley|Petunia]] speaks with contempt of Harry’s parents, and then of [[albus-dumbledore|Dumbledore]]. Hagrid gets angry and casts a spell towards the Dursleys. It is deflected and hits [[dudley-dursley|Dudley]], who grows a pig’s tail. Hagrid and Harry leave by boat.',
-          it: 'Hagrid butta giù la porta della capanna dove i Dursley si nascondono con [[harry-potter|Harry]]. [[petunia-dursley|Petunia]] parla con disprezzo dei genitori di Harry e poi di [[albus-dumbledore|Silente]]. Hagrid si arrabbia e lancia un incantesimo verso i Dursley. Il colpo viene deviato e raggiunge [[dudley-dursley|Dudley]], a cui spunta una coda di maiale. Hagrid e Harry se ne vanno in barca.',
-        },
-      },
-    },
+    { episode: 1, chapter: 4, source: 'episode', value: SPELL_ASTRAY },
     {
       episode: 2,
       chapter: 5,
@@ -242,18 +233,7 @@ export const philosophersStoneChronicles = {
         },
       },
     },
-    {
-      ...NOT_SHOWN,
-      chapter: 4,
-      film: 1,
-      value: {
-        title: { en: 'The umbrella and the tail', it: 'L’ombrello e la coda' },
-        body: {
-          en: '[[vernon-dursley|Vernon]] meets Hagrid with a gun, and Hagrid bends it with his hands. Vernon says that [[harry-potter|Harry]] will not go to Hogwarts, and insults [[albus-dumbledore|Dumbledore]]. Hagrid points his umbrella at [[dudley-dursley|Dudley]], who grows a pig’s tail. Then he asks Harry not to talk about it, because he is not allowed to do magic.',
-          it: '[[vernon-dursley|Vernon]] accoglie Hagrid con un fucile, e Hagrid lo piega con le mani. Vernon dice che [[harry-potter|Harry]] non andrà a Hogwarts, e insulta [[albus-dumbledore|Silente]]. Hagrid punta l’ombrello contro [[dudley-dursley|Dudley]], a cui spunta una coda di maiale. Poi chiede a Harry di non parlarne, perché non ha il permesso di fare magie.',
-        },
-      },
-    },
+    { ...NOT_SHOWN, chapter: 4, film: 1, value: UMBRELLA },
     {
       ...NOT_SHOWN,
       chapter: 11,

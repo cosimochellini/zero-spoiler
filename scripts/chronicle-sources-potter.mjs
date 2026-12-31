@@ -55,7 +55,7 @@ export const HARRY_POTTER_SOURCES = {
   },
   'albus-dumbledore': {
     '1:1': DOORSTEP,
-    '2:7': {
+    '2:6': {
       source: EPISODE_TWO,
       note: 'The episode page: the figure who incapacitates a goblin, the vault Hagrid and Harry had just visited, and Dumbledore’s questions and magnetic instrument. The junior employee is Inga; she has no record, so the story gives her no name. The book only reports the break-in, in chapter 8. The chapter here only orders the entry.',
     },

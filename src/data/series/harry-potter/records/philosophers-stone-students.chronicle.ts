@@ -1,5 +1,6 @@
 import type { Story, Timeline } from '~/data/types'
 
+import { SPELL_ASTRAY, UMBRELLA } from './philosophers-stone.scenes'
 import { NOT_SHOWN } from './saga'
 
 /**
@@ -127,18 +128,8 @@ export const philosophersStoneStudentChronicles = {
         },
       },
     },
-    {
-      episode: 1,
-      chapter: 4,
-      film: 1,
-      value: {
-        title: { it: 'La coda di maiale', en: 'The pig’s tail' },
-        body: {
-          it: 'Dudley è con la famiglia in una casa isolata in mezzo al mare quando [[rubeus-hagrid|Hagrid]] butta giù la porta. È venuto a consegnare a [[harry-potter|Harry]] la lettera che i Dursley gli nascondevano. Durante la lite qualcuno insulta [[albus-dumbledore|Silente]], e Hagrid non lascia correre. Un suo incantesimo colpisce Dudley, a cui spunta una coda di maiale.',
-          en: 'Dudley is with his family in a remote house out at sea when [[rubeus-hagrid|Hagrid]] breaks down the door. He has come to give [[harry-potter|Harry]] the letter that the Dursleys were keeping from him. During the argument somebody insults [[albus-dumbledore|Dumbledore]], and Hagrid does not let it pass. A spell of his hits Dudley, who grows a pig’s tail.',
-        },
-      },
-    },
+    { episode: 1, chapter: 4, source: 'episode', value: SPELL_ASTRAY },
+    { ...NOT_SHOWN, chapter: 4, film: 1, value: UMBRELLA },
   ],
   'vernon-dursley': [
     {
@@ -330,7 +321,7 @@ export const philosophersStoneStudentChronicles = {
       value: {
         title: { it: 'Chi è Nicolas Flamel', en: 'Who Nicolas Flamel is' },
         body: {
-          it: 'Hermione, [[harry-potter|Harry]] e [[ron-weasley|Ron]] cercano da tempo di sapere chi è Nicolas Flamel. La risposta è in un libro che Hermione ha preso in biblioteca. Flamel è l’unico ad aver creato la Pietra Filosofale. Dalla Pietra si ottiene l’Elisir di Lunga Vita, che rende immortale chi lo beve. I tre capiscono che è questo che il cane a tre teste sorveglia.',
+          it: 'Hermione, [[harry-potter|Harry]] e [[ron-weasley|Ron]] cercano da tempo di sapere chi è Nicolas Flamel. La risposta è in un libro che Hermione ha preso in biblioteca. Flamel è l’unico creatore conosciuto della Pietra Filosofale. Dalla Pietra si ottiene l’Elisir di Lunga Vita, che rende immortale chi lo beve. I tre capiscono che è questo che il cane a tre teste sorveglia.',
           en: 'Hermione, [[harry-potter|Harry]] and [[ron-weasley|Ron]] have been trying to find out who Nicolas Flamel is. The answer is in a book that Hermione has taken from the library. Flamel is the only known maker of the Philosopher’s Stone. The Stone produces the Elixir of Life, which makes the drinker immortal. The three understand that this is what the three-headed dog is guarding.',
         },
       },
@@ -432,7 +423,8 @@ export const philosophersStoneStudentChronicles = {
   ],
   // The rat bites him for a different reason in the show and in the book, and
   // not at all in the film. No chronicle tells two stories at one gate, so
-  // the show's is ordered after the refusal and the book's after both.
+  // the show's is ordered after the refusal and the book's after both: the
+  // show's home page therefore lists it after the Sorting.
   'goyle': [
     { episode: 2, chapter: 6, film: 1, value: refusal },
     {
