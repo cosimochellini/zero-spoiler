@@ -107,11 +107,12 @@ const EXPECTED: Record<string, Expected> = {
     ],
     namesSaidEarly: true,
   },
-  // Its first story: no chronicle and no rank.
+  // Its first story: no rank.
   'harry-potter': {
     kinds: [
       'affiliation',
       'allRegions',
+      'chronicle',
       'copy',
       'faction',
       'form',
