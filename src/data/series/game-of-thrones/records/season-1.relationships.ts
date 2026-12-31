@@ -40737,8 +40737,8 @@ const dragonstone7 = {
     character: 'tyrion-lannister',
     type: { en: 'Former ally', it: 'Ex alleato' },
     summary: {
-      en: 'Tyrion, then the queen’s Hand. Varys asks him to rein her in. Tyrion plans to show Cersei a wight; Varys calls it suicide to appeal to her.',
-      it: 'Tyrion, allora Primo Cavaliere della regina. Varys gli chiede di tenerla a freno. Tyrion vuole mostrare a Cersei un non morto; Varys dice che appellarsi a lei è un suicidio.',
+      en: 'Tyrion, the queen’s Hand when Varys asked him to rein her in. Tyrion planned to show Cersei a wight; Varys called it suicide to appeal to her.',
+      it: 'Tyrion, Primo Cavaliere della regina quando Varys gli ha chiesto di tenerla a freno. Tyrion voleva mostrare a Cersei un non morto; Varys ha detto che appellarsi a lei era un suicidio.',
     },
   },
   joSamwell62: {

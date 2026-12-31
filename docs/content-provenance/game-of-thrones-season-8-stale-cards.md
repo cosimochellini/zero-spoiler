@@ -50,7 +50,8 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
   Jaime, and Robett's and Yohn's on Sansa at 68. Brienne's card on Arya and
   Meera's on Bran were reworded in place at 64. Review round 1 renamed the
   openers of six new cards that kept a living title, and found three more stale
-  cards: Ellaria's on Cersei, and Randyll's and Dickon's on Daenerys.
+  cards: Ellaria's on Cersei, and Randyll's and Dickon's on Daenerys. Review
+  round 2 retyped Yara's card on Ellaria at 68, when Theon frees her.
 
 ## arya-stark
 
@@ -64,13 +65,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## asha-greyjoy
 
-| Card on            | Opened | Status        | Reason                                                                                                             |
-| ------------------ | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------ |
-| theon-greyjoy      | 62     | still true    | Brother; Theon’s death (70) leaves a kin card true, and the 62 scene is finished.                                  |
-| daenerys-targaryen | 62     | changed at 73 | Daenerys dies (73): “The dragon queen, whom Yara backs” is a living title and a present state.                     |
-| euron-greyjoy      | 63     | still true    | “Uncle”; the parade is finished.                                                                                   |
-| cersei-lannister   | 63     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title. The opener now reads “Cersei, then queen in King’s Landing”. |
-| ellaria-sand       | 63     | still true    | “Fellow prisoner”; finished.                                                                                       |
+| Card on            | Opened | Status        | Reason                                                                                                                            |
+| ------------------ | ------ | ------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| theon-greyjoy      | 62     | still true    | Brother; Theon’s death (70) leaves a kin card true, and the 62 scene is finished.                                                 |
+| daenerys-targaryen | 62     | changed at 73 | Daenerys dies (73): “The dragon queen, whom Yara backs” is a living title and a present state.                                    |
+| euron-greyjoy      | 63     | still true    | “Uncle”; the parade is finished.                                                                                                  |
+| cersei-lannister   | 63     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title. The opener now reads “Cersei, then queen in King’s Landing”.                |
+| ellaria-sand       | 63     | changed at 68 | Theon frees Yara from Euron’s ship (68): “Fellow prisoner” ends. It is retyped “Captured with her”, as on Ellaria’s card on Yara. |
 
 ## benjen-stark
 
@@ -173,13 +174,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## euron-greyjoy
 
-| Card on            | Opened | Status        | Reason                                                                                              |
-| ------------------ | ------ | ------------- | --------------------------------------------------------------------------------------------------- |
-| cersei-lannister   | 67     | changed at 72 | Euron dies (72): “The queen, his ally” after Cersei’s death.                                        |
-| theon-greyjoy      | 67     | still true    | “Nephew”; the Dragonpit scene is finished.                                                          |
-| tyrion-lannister   | 67     | changed at 72 | Euron dies (72); “Daenerys’s Hand”: Tyrion resigns as Hand of the Queen (73).                       |
-| daenerys-targaryen | 67     | changed at 72 | Euron dies (72); “Enemy queen” and “The dragon queen” are living titles past Daenerys’s death (73). |
-| jon-snow           | 67     | changed at 72 | Euron dies (72); “Daenerys’s ally” ends when Jon kills her (73).                                    |
+| Card on            | Opened | Status        | Reason                                                                                                                                                                          |
+| ------------------ | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| cersei-lannister   | 67     | changed at 72 | Euron dies (72): “The queen, his ally” after Cersei’s death.                                                                                                                    |
+| theon-greyjoy      | 67     | still true    | “Nephew”; the Dragonpit scene is finished.                                                                                                                                      |
+| tyrion-lannister   | 67     | changed at 72 | Euron dies (72); the opener “Daenerys’s Hand” ends at 73 (Tyrion resigns as Hand of the Queen), so it now names the past scene: “who came to the Dragonpit as Daenerys’s Hand”. |
+| daenerys-targaryen | 67     | changed at 72 | Euron dies (72); “Enemy queen” and “The dragon queen” are living titles past Daenerys’s death (73).                                                                             |
+| jon-snow           | 67     | changed at 72 | Euron dies (72); “Daenerys’s ally” ends when Jon kills her (73).                                                                                                                |
 
 ## gendry
 
@@ -473,13 +474,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## varys
 
-| Card on            | Opened | Status        | Reason                                                                                                 |
-| ------------------ | ------ | ------------- | ------------------------------------------------------------------------------------------------------ |
-| melisandre         | 63     | still true    | Her prophecy that both will die in Westeros comes true (70, 72).                                       |
-| ellaria-sand       | 63     | still true    | Ellaria’s capture is finished; season 8 does not name her.                                             |
-| illyrio-mopatis    | 63     | still true    | A finished conversation; Illyrio has no season-8 scene.                                                |
-| daenerys-targaryen | 65     | changed at 72 | Varys dies (72): “the queen he serves” ends.                                                           |
-| tyrion-lannister   | 65     | changed at 72 | Varys dies (72); Tyrion gave him up, and “The queen’s Hand”: Tyrion resigns as Hand of the Queen (73). |
+| Card on            | Opened | Status        | Reason                                                                                                                                                                                                                               |
+| ------------------ | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| melisandre         | 63     | still true    | Her prophecy that both will die in Westeros comes true (70, 72).                                                                                                                                                                     |
+| ellaria-sand       | 63     | still true    | Ellaria’s capture is finished; season 8 does not name her.                                                                                                                                                                           |
+| illyrio-mopatis    | 63     | still true    | A finished conversation; Illyrio has no season-8 scene.                                                                                                                                                                              |
+| daenerys-targaryen | 65     | changed at 72 | Varys dies (72): “the queen he serves” ends.                                                                                                                                                                                         |
+| tyrion-lannister   | 65     | changed at 72 | Varys dies (72), after Tyrion gives him up: “Ally” ends, and the opener “The queen’s Hand” ends at 73 (Tyrion resigns as Hand of the Queen), so it now names the past scene: “the queen’s Hand when Varys asked him to rein her in”. |
 
 ## wolkan
 
@@ -501,4 +502,4 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 | sansa-stark   | 65     | changed at 68, 73 | Jon is home (68): “who rules in his absence” ends. Sansa is crowned Queen in the North (73): “Lady of Winterfell” ends. |
 | petyr-baelish | 67     | still true        | Petyr’s trial and death are finished (67).                                                                              |
 
-46 owners, 219 cards: 92 changed, 127 still true.
+46 owners, 219 cards: 93 changed, 126 still true.

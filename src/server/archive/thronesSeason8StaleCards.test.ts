@@ -47,6 +47,12 @@ const PINS: StalePin[] = [
     type: { en: 'Half-brother', it: 'Fratellastro' },
   },
   {
+    owner: 'asha-greyjoy',
+    person: 'ellaria-sand',
+    at: 68,
+    type: { en: 'Captured with her', it: 'Catturata con lei' },
+  },
+  {
     owner: 'beric-dondarrion',
     person: 'jon-snow',
     at: 68,
@@ -549,8 +555,8 @@ const PINS: StalePin[] = [
     at: 72,
     type: { en: 'Enemy', it: 'Nemico' },
     words: {
-      en: 'Tyrion Lannister, then Daenerys’s Hand',
-      it: 'Tyrion Lannister, allora Primo Cavaliere di Daenerys',
+      en: 'who came to the Dragonpit as Daenerys’s Hand',
+      it: 'venuto alla Fossa del Drago come Primo Cavaliere di Daenerys',
     },
     retyped: false,
   },
@@ -694,8 +700,8 @@ const PINS: StalePin[] = [
     at: 72,
     type: { en: 'Former ally', it: 'Ex alleato' },
     words: {
-      en: 'Tyrion, then the queen’s Hand',
-      it: 'Tyrion, allora Primo Cavaliere della regina',
+      en: 'the queen’s Hand when Varys asked him to rein her in',
+      it: 'Primo Cavaliere della regina quando Varys gli ha chiesto di tenerla a freno',
     },
   },
   {
@@ -959,6 +965,7 @@ const CARRIED: {
 }[] = [
   { owner: 'arya-stark', person: 'jon-snow', from: 68, through: 70 },
   { owner: 'arya-stark', person: 'jon-snow', from: 71, through: 73 },
+  { owner: 'asha-greyjoy', person: 'ellaria-sand', from: 68, through: 73 },
   { owner: 'asha-greyjoy', person: 'cersei-lannister', from: 72, through: 73 },
   {
     owner: 'asha-greyjoy',
@@ -1143,7 +1150,7 @@ const CARRIED: {
 /** Each owner's season-8 snapshots, as episodes. */
 const STEPS: Record<string, number[]> = {
   'arya-stark': [68, 71],
-  'asha-greyjoy': [72, 73],
+  'asha-greyjoy': [68, 72, 73],
   'beric-dondarrion': [68],
   'brienne-of-tarth': [73],
   'bronn': [71, 73],
@@ -1322,15 +1329,13 @@ describe.each(LOCALES)(
     )
 
     it.each(OWNERS)(
-      'keeps $owner’s people at each season-8 snapshot',
+      'keeps $owner’s people, in order, at each swept snapshot',
       ({ owner, steps }) => {
         for (const step of steps) {
           expect(
-            people(owner, ['episode', step], locale).toSorted(byId),
+            people(owner, ['episode', step], locale),
             `episode ${String(step)}`,
-          ).toStrictEqual(
-            people(owner, ['episode', step - 1], locale).toSorted(byId),
-          )
+          ).toStrictEqual(people(owner, ['episode', step - 1], locale))
         }
       },
     )

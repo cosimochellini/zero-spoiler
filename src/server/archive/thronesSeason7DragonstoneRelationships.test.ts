@@ -2047,7 +2047,7 @@ const CARRIED: {
   },
   { owner: 'asha-greyjoy', person: 'euron-greyjoy', from: 63, through: 73 },
   { owner: 'asha-greyjoy', person: 'cersei-lannister', from: 63, through: 71 },
-  { owner: 'asha-greyjoy', person: 'ellaria-sand', from: 63, through: 73 },
+  { owner: 'asha-greyjoy', person: 'ellaria-sand', from: 63, through: 67 },
   { owner: 'missandei', person: 'grey-worm', from: 62, through: 63 },
   { owner: 'missandei', person: 'daenerys-targaryen', from: 62, through: 70 },
   { owner: 'missandei', person: 'tyrion-lannister', from: 62, through: 70 },

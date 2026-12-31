@@ -13199,6 +13199,14 @@ const dragonstone7 = {
       it: 'Ellaria Sand, catturata con lei e fatta sfilare per le strade di Approdo del Re.',
     },
   },
+  asEllaria68: {
+    character: 'ellaria-sand',
+    type: { en: 'Captured with her', it: 'Catturata con lei' },
+    summary: {
+      en: 'Ellaria Sand, taken with her and paraded through the streets of King’s Landing.',
+      it: 'Ellaria Sand, catturata con lei e fatta sfilare per le strade di Approdo del Re.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 /**
@@ -15851,6 +15859,19 @@ export const season2Relationships = {
         dragonstone7.asDaenerys62,
       ],
     },
+    // Season 8 (#2634), "Winterfell" (68): Theon frees Yara from Euron’s ship.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.asEuron63,
+        dragonstone7.asCersei63,
+        dragonstone7.asEllaria68,
+        dragonstone7.asTheon62,
+        dragonstone7.asDaenerys62,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
     {
       episode: 72,
@@ -15859,7 +15880,7 @@ export const season2Relationships = {
       value: [
         dragonstone7.asEuron63,
         dragonstone7.asCersei72,
-        dragonstone7.asEllaria63,
+        dragonstone7.asEllaria68,
         dragonstone7.asTheon62,
         dragonstone7.asDaenerys62,
       ],
@@ -15872,7 +15893,7 @@ export const season2Relationships = {
       value: [
         dragonstone7.asEuron63,
         dragonstone7.asCersei72,
-        dragonstone7.asEllaria63,
+        dragonstone7.asEllaria68,
         dragonstone7.asTheon62,
         dragonstone7.asDaenerys73,
       ],

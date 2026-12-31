@@ -3832,8 +3832,8 @@ const kingsLanding7 = {
     character: 'tyrion-lannister',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'Tyrion Lannister, then Daenerys’s Hand. At the Dragonpit Euron mocked him for a dwarf: on the Iron Islands he would have been killed at birth. Jaime, then Cersei, ordered Euron to sit down.',
-      it: 'Tyrion Lannister, allora Primo Cavaliere di Daenerys. Alla Fossa del Drago Euron lo ha deriso per la sua statura: alle Isole di Ferro lo avrebbero ucciso alla nascita. Jaime, poi Cersei, hanno ordinato a Euron di sedersi.',
+      en: 'Tyrion Lannister, who came to the Dragonpit as Daenerys’s Hand. There Euron mocked him for a dwarf: on the Iron Islands he would have been killed at birth. Jaime, then Cersei, ordered Euron to sit down.',
+      it: 'Tyrion Lannister, venuto alla Fossa del Drago come Primo Cavaliere di Daenerys. Lì Euron lo ha deriso per la sua statura: alle Isole di Ferro lo avrebbero ucciso alla nascita. Jaime, poi Cersei, hanno ordinato a Euron di sedersi.',
     },
   },
   eurDaenerys67: {

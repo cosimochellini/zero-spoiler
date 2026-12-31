@@ -902,7 +902,7 @@ south and the fall (#2651) files her. Qhono dies in the battle with his name
 said in no episode, as far as the pages read show. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-long-night.md`.
 
-The stage's stale-card sweep (#2634) rewords 92 season-7 cards on 39 owners that
+The stage's stale-card sweep (#2634) rewords 93 season-7 cards on 39 owners that
 season 8 makes untrue, each in a show-only snapshot at the episode that changes
 it. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-stale-cards.md`.
