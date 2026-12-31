@@ -919,11 +919,11 @@ and the Night King (70). The inventory is
 `docs/content-provenance/game-of-thrones-season-8-earlier-records.md`.
 
 Its road south and the fall group (#2651), episodes 71–72, files Martha, show
-only, at 72 ("The Bells"), where Varys says her name on Dragonstone. She shows
-the placeholder bust (`PERSON` in `art/index.ts`) until #2652 draws her. Willa
-and Sarra, the Winterfell feast's newcomers of 71, stay pending: their names
-come only from the credits. It adds Varys and Missandei to the cast row. Its
-inventory is `docs/content-provenance/game-of-thrones-season-8-road-south.md`.
+only, at 72 ("The Bells"), where Varys says her name on Dragonstone. #2652 draws
+her in `art/south.ts`, Varys's songbird on a winter branch. Willa and Sarra, the
+Winterfell feast's newcomers of 71, stay pending: their names come only from the
+credits. It adds Varys and Missandei to the cast row. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-road-south.md`.
 
 The stage's stale-card sweep (#2634) rewords 93 season-7 cards on 39 owners that
 season 8 makes untrue, each in a show-only snapshot at the episode that changes
@@ -932,10 +932,11 @@ it. Its inventory is
 
 Its aftermath group (#2655), episode 73 ("The Iron Throne"), files Ebrose, show
 only, at 73, where Sam names the archmaester at the small council; he was seen,
-unnamed, at the Citadel from 61. He shows the placeholder bust (`PERSON` in
-`art/index.ts`) until #2656 draws him. The Prince of Dorne and Lord Une, the
-episode's Firsts, are omitted: the show never says a name for either. It adds
-Bran, Tyrion and Sansa to the cast row. Its inventory is
+unnamed, at the Citadel from 61. #2656 draws him in `art/oldtown.ts`, his
+history shut under a maester's chain; with Martha drawn, no record shows the
+placeholder bust, and `PERSON` is gone from `art/index.ts`. The Prince of Dorne
+and Lord Une, the episode's Firsts, are omitted: the show never says a name for
+either. It adds Bran, Tyrion and Sansa to the cast row. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-aftermath.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,

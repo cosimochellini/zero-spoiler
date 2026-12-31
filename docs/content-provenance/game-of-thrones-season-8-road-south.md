@@ -70,7 +70,7 @@ leads were added by King's Landing's PR (#2669).
   scenes have "supper", which the log follows. The wiki reads the exchange as an
   attempt to poison Daenerys; no line read says so, so the texts do not.
   Italian: the name is kept, as Italian Wikipedia's season-8 episode list writes
-  it. She shows the placeholder bust until #2652 draws her, and her
+  it. #2652 draws her as Varys's songbird on a winter branch, and her
   relationships are under Relationships below (#2653).
 
 ## Relationships (#2653)
