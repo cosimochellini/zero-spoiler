@@ -25,7 +25,10 @@ const links = {
   },
   dumbledoreHarryMirror: {
     character: 'harry-potter',
-    type: { en: 'Pupil he watches over', it: 'Allievo su cui veglia' },
+    type: {
+      en: 'Pupil he finds at the mirror',
+      it: 'Allievo che trova davanti allo specchio',
+    },
     summary: {
       en: 'Dumbledore finds Harry in front of the Mirror of Erised and asks him not to look for it again.',
       it: 'Silente trova Harry davanti allo Specchio delle Brame e gli chiede di non cercarlo più.',
@@ -215,7 +218,7 @@ const links = {
   },
   hagridHermione: {
     character: 'hermione-granger',
-    type: { en: 'Friend', it: 'Amica' },
+    type: { en: 'Friend who gets him to talk', it: 'Amica che lo fa parlare' },
     summary: {
       en: 'Hermione gets Hagrid to talk about what protects the Philosopher’s Stone.',
       it: 'Hermione riesce a far parlare Hagrid delle protezioni della Pietra Filosofale.',
@@ -409,7 +412,7 @@ const links = {
     character: 'severus-snape',
     type: {
       en: 'Teacher he suspects wrongly',
-      it: 'Insegnante che sospetta a torto',
+      it: 'Insegnante di cui sospetta a torto',
     },
     summary: {
       en: 'Harry believes that Snape wants to steal the Philosopher’s Stone. Then he learns from Quirrell that Snape was protecting him.',
@@ -439,12 +442,12 @@ const links = {
   voldemortQuirrell: {
     character: 'quirrell',
     type: {
-      en: 'Servant whose body he shares',
-      it: 'Servo di cui condivide il corpo',
+      en: 'Servant whose body he shared',
+      it: 'Servo di cui condivideva il corpo',
     },
     summary: {
-      en: 'Quirrell serves Voldemort and carries his face on the back of his own head.',
-      it: 'Raptor serve Voldemort e porta il volto di lui sulla propria nuca.',
+      en: 'Quirrell served Voldemort and carried his face on the back of his own head.',
+      it: 'Raptor serviva Voldemort e ne portava il volto sulla nuca.',
     },
   },
   voldemortFirenze: {
@@ -623,18 +626,21 @@ const links = {
   },
   quirrellSnapeTruth: {
     character: 'severus-snape',
-    type: { en: 'Colleague who suspects him', it: 'Collega che lo sospetta' },
+    type: {
+      en: 'Colleague who suspected him',
+      it: 'Collega che sospettava di lui',
+    },
     summary: {
-      en: 'Snape suspects Quirrell and tries to stop him from reaching the Philosopher’s Stone.',
-      it: 'Piton sospetta di Raptor e cerca di impedirgli di arrivare alla Pietra Filosofale.',
+      en: 'Snape suspected Quirrell and tried to stop him from reaching the Philosopher’s Stone.',
+      it: 'Piton sospettava di Raptor e ha cercato di impedirgli di arrivare alla Pietra Filosofale.',
     },
   },
   quirrellVoldemort: {
     character: 'lord-voldemort',
     type: { en: 'Master', it: 'Padrone' },
     summary: {
-      en: 'Quirrell serves Voldemort and hides his face under the turban.',
-      it: 'Raptor serve Voldemort e ne nasconde il volto sotto il turbante.',
+      en: 'Quirrell served Voldemort and hid his face under the turban.',
+      it: 'Raptor serviva Voldemort e ne nascondeva il volto sotto il turbante.',
     },
   },
   // Ron Weasley
@@ -753,21 +759,21 @@ const links = {
   },
   hermioneSnape: {
     character: 'severus-snape',
-    type: { en: 'Teacher she suspects', it: 'Insegnante che sospetta' },
+    type: { en: 'Teacher she suspects', it: 'Insegnante di cui sospetta' },
     summary: {
       en: 'Hermione thinks that Snape is cursing Harry’s broom during a match, and sets fire to his robes.',
-      it: 'Hermione crede che Piton stia stregando la scopa di Harry durante una partita, e gli dà fuoco alla veste.',
+      it: 'Hermione crede che Piton stia stregando la scopa di Harry durante una partita, e dà fuoco alla veste di Piton.',
     },
   },
   hermioneSnapeTruth: {
     character: 'severus-snape',
     type: {
       en: 'Teacher she suspects wrongly',
-      it: 'Insegnante che sospetta a torto',
+      it: 'Insegnante di cui sospetta a torto',
     },
     summary: {
       en: 'Hermione thinks that Snape is cursing Harry’s broom, and sets fire to his robes. The culprit was Quirrell.',
-      it: 'Hermione crede che Piton stia stregando la scopa di Harry e gli dà fuoco alla veste. Il colpevole era Raptor.',
+      it: 'Hermione crede che Piton stia stregando la scopa di Harry e dà fuoco alla veste di Piton. Il colpevole era Raptor.',
     },
   },
   hermioneHagrid: {
@@ -1139,7 +1145,7 @@ const links = {
   },
   snapeHarryTruth: {
     character: 'harry-potter',
-    type: { en: 'Pupil he protects', it: 'Allievo che protegge' },
+    type: { en: 'Pupil he protects', it: 'Allievo sotto la sua protezione' },
     summary: {
       en: 'Snape humiliates Harry in class, but all year he protects him from Quirrell.',
       it: 'Piton umilia Harry in classe, ma per tutto l’anno lo protegge da Raptor.',
@@ -1153,7 +1159,7 @@ const links = {
     },
     summary: {
       en: 'Hermione thinks that Snape is cursing Harry’s broom, and sets fire to his robes to stop him.',
-      it: 'Hermione crede che Piton stia stregando la scopa di Harry e gli dà fuoco alla veste per fermarlo.',
+      it: 'Hermione crede che Piton stia stregando la scopa di Harry e, per fermarlo, dà fuoco alla veste di Piton.',
     },
   },
   snapeQuirrell: {
@@ -1166,10 +1172,10 @@ const links = {
   },
   snapeQuirrellTruth: {
     character: 'quirrell',
-    type: { en: 'Colleague he suspects', it: 'Collega che sospetta' },
+    type: { en: 'Colleague he suspected', it: 'Collega di cui sospettava' },
     summary: {
-      en: 'Snape suspects Quirrell and tries to stop him from reaching the Philosopher’s Stone.',
-      it: 'Piton sospetta di Raptor e cerca di impedirgli di arrivare alla Pietra Filosofale.',
+      en: 'Snape suspected Quirrell and tried to stop him from reaching the Philosopher’s Stone.',
+      it: 'Piton sospettava di Raptor e ha cercato di impedirgli di arrivare alla Pietra Filosofale.',
     },
   },
   snapeFilch: {
@@ -1243,7 +1249,7 @@ const links = {
   },
   peevesHarry: {
     character: 'harry-potter',
-    type: { en: 'Pupil he gives away', it: 'Allievo che tradisce' },
+    type: { en: 'Pupil he gives away', it: 'Allievo che fa scoprire' },
     summary: {
       en: 'Peeves finds Harry and his friends out at night and shouts to give them away.',
       it: 'Pix trova Harry e i suoi amici in giro di notte e urla per farli scoprire.',
@@ -1419,6 +1425,17 @@ export const philosophersStoneRelationships = {
         links.hagridHarryFriend,
         links.hagridRon,
         links.hagridHermioneDragon,
+        links.hagridDumbledore,
+        links.hagridDudley,
+      ],
+    },
+    {
+      ...NOT_SHOWN,
+      chapter: 15,
+      value: [
+        links.hagridHarryFriend,
+        links.hagridRon,
+        links.hagridHermione,
         links.hagridDumbledore,
         links.hagridDudley,
       ],
@@ -1841,7 +1858,7 @@ export const philosophersStoneRelationships = {
     },
   ],
   // Ron's rat bites him in the book and the show, not in the film. The film's
-  // entry is the book's at chapter 6, so the book's own card waits for 13.
+  // entry is the book's at chapter 6, so the book's own card waits for 7.
   'goyle': [
     {
       ...NOT_SHOWN,
@@ -1853,6 +1870,12 @@ export const philosophersStoneRelationships = {
       episode: 2,
       chapter: 6,
       source: 'episode',
+      value: [links.goyleDraco, links.goyleCrabbe, links.goyleRon],
+    },
+    {
+      episode: 8,
+      chapter: 7,
+      source: 'chapter',
       value: [links.goyleDraco, links.goyleCrabbe, links.goyleRon],
     },
     {
@@ -1998,6 +2021,12 @@ export const philosophersStoneRelationships = {
       chapter: 12,
       film: 1,
       value: [links.filchHarry, links.filchSnape],
+    },
+    {
+      episode: 8,
+      chapter: 13,
+      source: 'chapter',
+      value: [links.filchHarry, links.filchSnape, links.filchPeeves],
     },
     {
       episode: 8,
