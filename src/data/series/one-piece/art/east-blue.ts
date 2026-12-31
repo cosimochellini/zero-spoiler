@@ -8,7 +8,6 @@ import {
 import {
   BLADE,
   circle,
-  dot,
   dots,
   ellipse,
   house,
@@ -1205,110 +1204,79 @@ export const eastBlueArt = {
     ...SEA.slice(2),
   ],
 
-  // Mohji's hair in Orange Town, from behind so no face shows: a round mop
-  // shaped like a teddy bear's head with the two round ears on top, its fur
-  // edge, strands falling from the crown, the far side hatched, and his nape and
-  // shoulders below. Episode 6 (chapter 12).
+  // The two tufts above the fur collar (6).
   'mohji': [
     {
-      d: 'M111.2 75.9 A8.9 8.9 0 0 1 119 88.5 A8.9 8.9 0 0 1 122 103 A8.9 8.9 0 0 1 119.7 117.6 A8.9 8.9 0 0 1 112.5 130.6 A8.9 8.9 0 0 1 101.3 140.2 A8.9 8.9 0 0 1 87.4 145.3 A8.9 8.9 0 0 1 72.6 145.3 A8.9 8.9 0 0 1 58.7 140.2 A8.9 8.9 0 0 1 47.5 130.6 A8.9 8.9 0 0 1 40.3 117.6 A8.9 8.9 0 0 1 38 103 A8.9 8.9 0 0 1 41 88.5 A8.9 8.9 0 0 1 48.8 75.9',
+      d: 'M36 94Q8 71 26 44C-2 12 49 1 50 31Q80 13 111 30C119 1 159 17 135 45Q151 74 124 96L118 62L96 55L80 61L58 54L41 65ZM36 87Q42 132 80 136Q118 132 124 87',
     },
     {
-      d: 'M65.6 64.5 A5.9 5.9 0 0 1 75.1 62.3 A5.9 5.9 0 0 1 84.9 62.3 A5.9 5.9 0 0 1 94.4 64.5',
+      d: 'M46 69L68 78L49 79M113 69L91 78L111 79M74 83L68 94L86 94M57 110Q61 99 80 105Q99 99 104 110Q82 132 57 110ZM58 110H103',
     },
     {
-      d: 'M48.8 75.9 A14 14 0 1 1 65.6 64.5 M94.4 64.5 A14 14 0 1 1 111.2 75.9',
+      d: 'M40 107L18 104L24 118L8 126L24 136L13 152L47 149L43 165L79 149L111 167L111 152L148 155L138 137L152 125L132 119L142 102L120 109',
       role: 'accent',
     },
     {
-      d: 'M48.8 75.9 A42 42 0 0 1 65.6 64.5 M94.4 64.5 A42 42 0 0 1 111.2 75.9',
+      d: 'M30 33Q24 19 39 28M120 30Q136 18 130 35M32 133L40 138M126 130L119 140',
       role: 'soft',
     },
-    { d: 'M74 70 Q60 86 57 108', role: 'soft' },
-    { d: 'M66 84 Q52 100 52 122', role: 'soft' },
-    { d: 'M84 74 Q74 100 78 134', role: 'soft' },
-    { d: 'M95 82 Q92 100 96 120', role: 'soft' },
-    {
-      d: 'M108 92 l7 -5 M110 106 l8 -6 M108 120 l8 -7 M100 134 l8 -7',
-      role: 'ambient',
-    },
-    {
-      d: 'M68 144 V154 M92 144 V154 M38 168 Q48 154 68 154 M92 154 Q112 154 122 168',
-      role: 'soft',
-    },
+    shadow(80, 188, 46),
   ],
 
-  // The pet-food shop he guards, shut and still standing: the long plank sign
-  // across the front with nothing written on it, the arched double door, a
-  // window either side, the hanging sign on its bracket, the side wall in shade
-  // and the step. He sits in front of it in episode 6 (chapter 12). Burnt from
-  // 7, in `eastBlueRedrawn`.
+  // At the pet shop, before the fire (6).
   'chouchou': [
-    { d: 'M28 150 V64 M112 150 V64 M28 150 H112' },
-    { d: 'M112 150 L134 138 V58 L124 58' },
     {
-      d: 'M114.1 81 L121.2 68.6 M114 93.1 L131.3 63.2 M114.1 105 L132 74 M114 117.1 L131.9 86.1 M114.1 128.9 L132 98 M114.1 141 L131.9 110.1 M119.7 143.2 L132 121.9 M129.9 137.5 L131.9 134',
-      role: 'ambient',
+      d: 'M39 76Q24 66 31 33Q34 24 51 58Q80 43 108 58Q125 21 129 35Q136 62 121 78L128 102L121 99Q123 122 81 127Q35 123 38 100L31 105ZM54 124Q40 144 47 171H70L73 147M106 124Q119 141 113 171H90L87 147M70 167H90',
     },
-    { d: 'M20 64 H120 V38 H20 Z', role: 'accent' },
-    { d: 'M20 38 L28 32 H128 V58 L120 64 M120 38 L128 32', role: 'accent' },
-    { d: 'M20 47 H120 M20 55.5 H120', role: 'soft' },
-    { d: 'M56 150 V110 A14 14 0 0 1 84 110 V150' },
-    { d: `M70 96 V150 ${dot(75, 128)}`, role: 'soft' },
-    { d: 'M34 102 H50 V130 H34 Z M90 102 H106 V130 H90 Z' },
-    { d: 'M42 102 V130 M34 116 H50 M98 102 V130 M90 116 H106', role: 'soft' },
-    { d: 'M28 78 H12 M14 78 v4 M24 78 v4 M10 82 H28 V96 H10 Z' },
-    { d: 'M50 150 L46 156 H94 L90 150', role: 'soft' },
-    { d: 'M2 156 H42 M98 156 H158', role: 'ambient', dashed: true },
-  ],
-
-  // The iron cage his bite broke open: the box seen from a corner, the far
-  // edges showing through the bars, the side hatched, and the two middle bars
-  // of the front bitten through and splayed, in his colour. He breaks it
-  // attacking Luffy in episode 6.
-  'richie': [
-    { d: 'M30 58 H114 L140 40 H56 Z' },
-    { d: 'M30 160 H114 L140 142' },
-    { d: 'M30 58 V160 M114 58 V160 M140 40 V142' },
-    { d: 'M122.7 52 V154 M131.3 46 V148', role: 'soft' },
     {
-      d: 'M118 72 l18 -12.4 M118 92 l18 -12.4 M118 112 l18 -12.4 M118 132 l18 -12.4',
-      role: 'ambient',
+      d: 'M56 81a3 4 0 1 0 6 0a3 4 0 1 0 -6 0M98 81a3 4 0 1 0 6 0a3 4 0 1 0 -6 0M71 94Q79 90 89 94Q81 111 71 94ZM80 101V108Q68 116 61 106M80 108Q91 117 99 106',
     },
-    { d: 'M47 58 V160 M97 58 V160' },
     {
-      d: 'M64 58 V76 L52 92 M80 58 V76 L92 92 M64 160 V140 L53 126 M80 160 V140 L91 126',
+      d: 'M48 118Q80 135 112 118L110 129Q80 146 50 129ZM74 137L80 147L86 137',
       role: 'accent',
     },
-    { d: 'M56 40 V142 H140 M30 160 L56 142', role: 'soft' },
-    shadow(84, 176, 58),
-  ],
-  // A unicycle and a sabre: the wheel turned a little, with the tyre's
-  // thickness on its far side, the spokes, the hub and the cranks, the saddle
-  // with its underside in shade, and the curved sabre leant behind it. He
-  // fights Zoro on it in episode 7 (chapter 16).
-  'cabaji': [
-    { d: 'M124 66 C121 106 112 142 98 176 C118 150 134 110 136 68' },
-    { d: 'M130 72 C128 106 120 138 106 164', role: 'soft' },
-    { d: 'M116 64 C118 58 140 60 142 67 C140 72 118 70 116 64 Z' },
-    { d: 'M126 62 L128 42 M134 63 L135 43 M128 42 C129 37 134 38 135 43' },
-    { d: 'M127.4 48 l7.4 0.8 M127 54 l7.6 0.8', role: 'soft' },
-    { d: ellipse(66, 130, 27, 38), role: 'accent' },
-    { d: 'M69 92 C104 93 104 167 69 168' },
-    { d: ellipse(66, 130, 21.5, 31) },
     {
-      d: 'M70.5 130 L87.5 130 M69.2 134.2 L81.2 151.9 M66 136 L66 161 M62.8 134.2 L50.8 151.9 M61.5 130 L44.5 130 M62.8 125.8 L50.8 108.1 M66 124 L66 99 M69.2 125.8 L81.2 108.1',
+      d: 'M36 44L41 64M124 44L119 65M54 165V170M61 165V170M99 164V170M106 165V170M46 150Q20 134 27 119Q8 149 45 162',
       role: 'soft',
     },
-    { d: ellipse(66, 130, 4.5, 6) },
-    { d: 'M60 130 L57 84 M72 130 L69 84 M55 84 H71 M62 84 V68' },
+    shadow(80, 188, 46),
+  ],
+
+  // Buggy’s lion in Orange Town (6).
+  'richie': [
     {
-      d: 'M46 64 C46 56 60 54 70 58 L86 62 C90 64 88 68 84 68 L64 69 C52 71 46 69 46 64 Z',
+      d: 'M33 53L20 33L46 32L40 15L71 22L83 9L101 24L128 19L122 39L148 45L134 65L154 81L139 97L151 126L129 125L124 151L105 143L82 177L57 146L34 156L32 132L10 138L21 110L6 95L23 77L11 61ZM38 77C12 54 42 39 55 60Q79 47 105 60C122 37 147 61 122 78L118 102M38 77L43 102',
     },
-    { d: 'M47.4 67.6 C50 72.6 58 73.4 64 72.6 L84 71', role: 'soft' },
-    { d: 'M51 71 l1.2 2.4 M57 72.4 l0.8 2.4', role: 'ambient' },
-    { d: 'M66 130 L80 148 M76 149 h10 M66 130 L53 114 M49 113 h8' },
-    shadow(80, 176, 44),
+    {
+      d: 'M44 110C34 89 68 87 80 102C98 83 126 95 116 111Q100 128 80 112Q59 128 44 110ZM80 102V112M50 115Q80 160 110 115M56 118L64 134L69 119M92 118L98 134L105 118',
+    },
+    {
+      d: 'M45 70L70 83Q47 92 45 70ZM114 70L91 83Q111 92 114 70ZM68 91Q80 84 92 91L80 102Z',
+      role: 'accent',
+    },
+    {
+      d: 'M52 102H56M60 107H64M98 103H102M106 107H110M32 91L16 84M127 94L142 88',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // Half-hidden face and checkered scarf (7).
+  'cabaji': [
+    {
+      d: 'M29 101Q8 31 60 23L52 13L86 21L109 12L103 26Q143 33 130 102L118 82L108 108Q65 82 66 44L42 78L41 103M41 83L52 110L61 115',
+    },
+    {
+      d: 'M44 69L66 74M47 74Q56 88 64 76M56 77V80M72 85L66 95L75 97M62 105Q76 110 91 99',
+    },
+    {
+      d: 'M25 100Q65 128 134 99L144 119L128 135L140 153Q89 184 20 154L32 131ZM32 131Q81 151 139 116M44 110L53 159M68 116L76 163M94 114L98 161M119 106L120 155',
+      role: 'accent',
+    },
+    {
+      d: 'M80 34Q82 59 103 83M94 32L118 63M24 161L12 175M134 160L149 175',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // The leather armour he puts on to face the pirates alone: the chestplate
@@ -1552,32 +1520,23 @@ export const eastBlueArt = {
   // refitted and burned in `eastBlueRedrawn`.
   'going-merry': GOING_MERRY,
 
-  // The treasure chest he has been stuck in for twenty years, closed, in
-  // 3/4: the curved lid and the iron bands over it, the planks, the far side
-  // hatched, and the lock plate in his colour, lock and bands as the show
-  // draws them. He keeps guard over the island of rare animals in it in
-  // episode 18.
+  // Peering over the rim of the chest (18).
   'gaimon': [
-    { d: 'M30 112 V170 H110 V112' },
-    { d: 'M110 170 L136 156 V98' },
-    { d: 'M30 112 C28 92 38 80 52 78 L126 78 C134 80 138 88 136 98' },
-    { d: 'M30 112 H110 C108 92 116 80 126 78' },
     {
-      d: 'M46 112 V170 M94 112 V170 M46 112 C45 94 52 82 66 79 M94 112 C93 94 100 82 114 79',
+      d: 'M41 103C14 118 3 98 18 83C-3 72 8 49 24 52C7 38 26 17 45 29C42 6 69 5 80 19C94 1 121 12 117 29C141 17 157 39 137 52C160 55 157 80 143 84C158 106 133 117 119 103M54 55Q79 37 106 55C98 80 151 97 108 118H52C12 94 62 81 54 55Z',
     },
     {
-      d: 'M30 132 H46 M30 152 H46 M94 132 H110 M94 152 H110 M46 132 H62 M78 132 H94 M46 152 H94 M110 132 L136 118 M110 152 L136 138 M34 96 C40 88 46 84 54 82',
-      role: 'soft',
+      d: 'M55 65Q66 57 80 66Q92 57 105 65M62 71V76M97 71V76M71 80Q80 71 89 80Q91 91 71 87ZM53 101Q79 90 107 102L96 111L80 106L63 112Z',
     },
     {
-      d: `M62 104 H78 V126 H62 Z ${circle(70, 112, 2.6)} M70 114.6 V120`,
+      d: 'M18 118H142L136 173H24ZM20 132H67M93 132H140M67 124H93V150H67ZM80 134V142M38 119L42 172M122 119L118 172',
       role: 'accent',
     },
     {
-      d: 'M114 120 l16 -9 M114 134 l18 -10 M114 148 l18 -10 M116 162 l14 -8 M116 100 l12 -8',
-      role: 'ambient',
+      d: 'M26 73Q20 57 39 57M91 33Q101 23 107 36M48 143H58M101 159H129',
+      role: 'soft',
     },
-    shadow(84, 178, 58),
+    shadow(80, 188, 46),
   ],
   'kuina': [
     {
@@ -1596,61 +1555,41 @@ export const eastBlueArt = {
     },
     shadow(80, 188, 46),
   ],
-  // One of the two Nakiri swords, laid on the diagonal: the broad blade
-  // widening to its squared tip, the spine side hatched, the bevel along the
-  // edge, the round guard in his colour seen in 3/4, the wrapped grip and its
-  // cap. It has no sheath. He storms the ship with it in episode 19.
+  // Dark glasses and cheek tattoo (19).
   'johnny': [
     {
-      d: 'M58.4 116.7 L137.1 68.9 Q144 64.9 148.5 72.7 L155.7 87.1 L63.9 126.2 Z',
-    },
-    { d: 'M64.9 119.9 L150.1 83.4', role: 'soft' },
-    {
-      d: 'M69.1 111.1 L75.7 112.5 M84.4 101.7 L91.3 103.5 M99.8 92.2 L106.8 94.5 M115.1 82.8 L122.4 85.5 M130.4 73.4 L138 76.5',
-      role: 'ambient',
+      d: 'M39 78L23 48L36 51L28 30L48 35L46 15L67 26L84 10L95 27L122 16L117 35L139 32L124 74L115 49L90 55L65 46L46 55ZM38 77L48 116L78 139L112 117L124 74M63 128L57 146L18 157L12 174M99 127L104 146L142 157L148 174',
     },
     {
-      d: 'M54.5 124.8 A3.5 14 -30 1 0 60.5 121.3 A3.5 14 -30 1 0 54.5 124.8',
+      d: 'M36 69Q53 64 74 71L71 88Q43 101 36 69ZM86 71Q108 64 124 69Q118 100 89 88ZM74 74H86M78 83L71 98L82 100M62 112Q76 117 92 109',
+    },
+    {
+      d: 'M44 74L50 84M51 73L58 85M95 74L102 85M102 73L109 84M94 97L97 99M94 104L96 106M101 99L112 96L105 104L110 107L99 110',
       role: 'accent',
     },
-    { d: 'M54.5 124.8 Q47.6 114.9 48.8 111.9', role: 'accent' },
-    { d: 'M52.9 121 L20.8 139.5 M56.9 128 L24.8 146.5' },
-    { d: 'M18.9 145.3 A2.5 5 -30 1 0 23.3 142.8 A2.5 5 -30 1 0 18.9 145.3' },
     {
-      d: 'M50.3 122.5 L49.1 132.5 L39.9 128.5 L38.7 138.5 L29.5 134.5 L28.3 144.5',
+      d: 'M55 148L80 173L104 148M49 148L46 161L64 171M111 148L114 161L96 171',
       role: 'soft',
     },
-    shadow(82, 172, 54),
+    shadow(80, 188, 46),
   ],
-  // The barrel of limes the crew cures his scurvy with: the barrel in 3/4
-  // with its staves and hoops and its far side hatched, the limes heaped over
-  // its rim, a loose one on the deck, and a squeezed half in his colour, still
-  // dripping. The barrel is the one in the episode 20 frame of the cure.
+  // Knotted headgear and open coat (20).
   'yosaku': [
-    { d: ellipse(70, 98, 32, 9) },
     {
-      d: 'M38 98 C33 118 33 142 40 162 Q70 174 100 162 C107 142 107 118 102 98',
-    },
-    { d: 'M37 114 Q70 126 103 114 M36 148 Q70 160 104 148' },
-    {
-      d: 'M56 107 C54 126 54 146 56 168 M84 107 C86 126 86 146 84 168',
-      role: 'soft',
+      d: 'M38 66L41 95L50 117L80 134L110 116L120 91L122 66M41 94Q22 86 31 71L38 75M121 93Q137 89 130 71L122 76M53 119L27 113L36 145L14 150L7 174M106 119L136 111L124 145L148 152L154 174M58 123L55 146L79 173L108 145L103 122',
     },
     {
-      d: 'M41 97 C41 87 59 87 59 97 M59 93 C59 83 77 83 77 93 M77 96 C77 86 95 86 95 96 M51 85 C51 75 67 75 67 85 M69 83 C69 73 85 73 85 83 M77 73 l1 -3',
+      d: 'M46 69L68 76L47 80ZM113 69L91 76L112 80ZM78 79L71 91L82 94M53 98Q79 110 107 97Q87 131 53 98ZM60 106Q81 115 100 105',
     },
-    { d: 'M95 124 l8 -5 M96 136 l8 -5 M96 158 l6 -4', role: 'ambient' },
-    { d: 'M114 166 C114 180 142 180 142 166' },
     {
-      d: `${ellipse(128, 166, 14, 5)} M128 166 L117 164.5 M128 166 L128 161 M128 166 L139 164.5 M128 166 L120 169.5 M128 166 L136 169.5`,
+      d: 'M33 67Q32 17 77 17Q128 11 128 67Q81 54 33 67ZM35 53Q79 40 127 53M37 50Q11 19 10 29L15 51L30 55L9 73L28 79L35 64',
       role: 'accent',
     },
     {
-      d: 'M128 144 q-3 6 0 7 q3 -1 0 -7 M122 152 q-2 4 0 5 q2 -1 0 -5',
+      d: 'M57 37L74 21M71 39L95 21M39 133L60 161M123 130L101 163M74 123H86',
       role: 'soft',
     },
-    { d: 'M12 172 C12 165 28 165 28 172 C28 179 12 179 12 172 M28 172 l3 0' },
-    shadow(76, 182, 56),
+    shadow(80, 188, 46),
   ],
   // The restaurant ship with its fish figurehead and striped sails (episode 20).
   'baratie-arc': [
@@ -1786,29 +1725,23 @@ export const eastBlueArt = {
     shadow(125, 180, 22),
   ],
 
-  // The chair he breaks with one blow while Gin is still sitting in it: the
-  // seat split in two and sagging, the break in his colour, the backrest
-  // leaning off one half, the legs splayed and splinters flying. Episode 21.
+  // The Baratie cook’s headband and curled beard (21).
   'patty': [
-    { d: 'M30 124 L54 108 L84 120 L64 138 Z' },
-    { d: 'M30 124 V130 L64 144 V138' },
-    { d: 'M54 108 L48 52 M68 114 L64 58 M48 52 Q56 48 64 58' },
-    { d: 'M50 70 L65 74 M51 84 L66 88', role: 'soft' },
-    { d: 'M92 122 L124 108 L132 122 L100 140 Z' },
-    { d: 'M100 140 V146 L132 128 V122' },
     {
-      d: 'M84 120 L80 124 L83 127 L77 131 L80 134 L64 138 M92 122 L96 126 L92 130 L98 134 L94 137 L100 140',
+      d: 'M31 67Q29 19 80 18Q130 16 129 68L136 64Q149 88 128 93L123 123L101 139H58L34 121L30 92Q10 82 24 64ZM59 138C25 148 24 119 45 129Q38 141 61 131L80 143L100 131Q122 141 115 129C136 119 135 148 101 138L80 158Z',
+    },
+    {
+      d: 'M43 69L70 79Q49 87 43 69ZM117 69L90 79Q110 87 117 69ZM70 83L64 94Q80 101 96 94L89 83M47 110Q63 98 80 106Q96 98 113 110Q81 143 47 110ZM48 110H112',
+    },
+    {
+      d: 'M27 44Q80 33 133 44L131 64Q80 53 29 64ZM130 42L148 24L144 54L154 69L133 58',
       role: 'accent',
     },
     {
-      d: 'M33 130 L22 174 M62 144 L66 178 M128 128 L140 172 M106 142 L104 178 M120 112 L124 150',
-    },
-    {
-      d: 'M86 112 l-4 -8 M90 112 l3 -9 M88 140 l-3 8 M94 142 l4 6',
+      d: 'M42 146L14 156L8 175M118 146L146 156L152 175M52 151L63 171H97L108 151M39 52L69 48',
       role: 'soft',
     },
-    { d: 'M106 144 l-1 30 M135 132 l10 36', role: 'ambient' },
-    shadow(82, 184, 64),
+    shadow(80, 188, 46),
   ],
   // The bandaged head and gold pauldrons at the Baratie.
   'don-krieg': [

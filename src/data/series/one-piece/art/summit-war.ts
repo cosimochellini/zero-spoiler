@@ -94,10 +94,6 @@ const AMAZON_LILY_RIGHT_SNAKE =
 /** A Marine warship side on, one sail showing. */
 const WARSHIP = 'M0 0 H36 L29 9 H7 Z M17 0 V-17 L31 -5 H17'
 
-/** The slant Squard's katana lies at, centred in the box. */
-const SQUARD_KATANA =
-  'translate(80 104) rotate(-34) scale(1.2) translate(-77 -100)'
-
 // Jinbe's swept hair, curled sideburns and upward-pointing lower fangs.
 const JINBE_SIDE: Stroke[] = [
   {
@@ -1048,64 +1044,42 @@ export const summitWarArt = {
     shadow(80, 188, 46),
   ],
 
-  // Her snake bow standing on its tail: the snake's body bent into the stave,
-  // its outer side in her colour, bands across it, the head at the top with
-  // the tongue out, the string behind and an arrow nocked. The Kuja first
-  // draw their snakes as bows in episode 409.
+  // The short, tousled crop on Amazon Lily (409).
   'marguerite': [
-    { d: 'M98 20 C40 54 40 148 98 182', role: 'accent' },
-    { d: 'M104 28 C52 60 52 142 104 174 C106 178 102 182 98 182' },
     {
-      d: 'M98 20 C100 12 110 6 122 8 C130 10 128 18 120 20 C114 22 108 24 104 28',
-    },
-    { d: 'M128 13 l7 -1 M135 12 l3 -4 M135 12 l3 3', role: 'soft' },
-    {
-      d: 'M66 48 l7 6 M54 74 l8 4 M50 101 h9 M54 128 l8 -4 M66 154 l7 -6',
-      role: 'soft',
-    },
-    { d: 'M104 30 L104 170', role: 'soft' },
-    { d: 'M108 100 H22 M22 100 l9 -5 M22 100 l9 5' },
-    { d: 'M108 100 l8 -6 h8 l-8 6 M108 100 l8 6 h8 l-8 -6', role: 'soft' },
-    {
-      d: 'M60 86 l5 -3 M58 116 l5 3 M66 60 l4 -3 M66 142 l4 3',
-      role: 'ambient',
-    },
-    shadow(80, 186, 34),
-  ],
-
-  // The newspaper she asks the returning pirates for, folded and lying in
-  // three-quarters with a blank masthead band and its columns, and beside it her snake staff standing
-  // on its tail, the upper body coiled three times round in her colour and
-  // the head turned over, tongue out. She is handed the paper in episode 411.
-  'nyon': [
-    { d: 'M6 158 L36 130 H108 L78 158 Z' },
-    { d: 'M6 158 V164 H78 L108 136 V130' },
-    { d: 'M57 130 L27 158', role: 'soft' },
-    {
-      d: 'M33 133 H105 M38 137 h20 M32 143 h20 M26 149 h20 M62 137 h32 M56 143 h32 M50 149 h32',
-      role: 'soft',
-    },
-    { d: 'M82 162 l8 -7 M92 152 l8 -7', role: 'ambient' },
-    {
-      d: 'M122 174 C120 140 120 110 120 76 M130 172 C130 140 130 110 130 76 M122 174 C124 176 128 176 130 172',
+      d: 'M37 106L15 115L26 86L13 91L29 54L17 59L44 33L33 27L66 25L82 9L85 24L118 15L111 33L143 36L131 51L148 84L137 80L146 115L119 105L127 128L99 117M60 119L34 130L39 108M39 89Q47 119 80 135Q112 122 122 89L105 52L107 77L80 49L84 72L66 57L42 85L43 62L32 84',
     },
     {
-      d: 'M120 96 l10 -3 M120 116 l10 -3 M120 136 l10 -3 M121 156 l9 -3',
-      role: 'soft',
+      d: 'M49 86Q60 78 71 86Q58 103 49 86ZM90 86Q101 78 112 86Q101 103 90 86ZM60 85V91M101 85V91M79 92L76 102L82 103M69 112Q80 117 93 111M67 129L63 147L21 164L19 175M94 128L99 147L141 164L143 175',
     },
     {
-      d: 'M106 76 C106 86 144 86 144 76 M108 62 C108 71 142 71 142 62 M110 48 C110 56 140 56 140 48',
+      d: 'M51 152L79 173L111 152M59 149L80 163L103 149M39 95L32 105L40 114L47 104ZM121 95L113 104L120 114L128 105Z',
       role: 'accent',
     },
     {
-      d: 'M106 76 C106 68 128 66 142 62 M108 62 C108 54 126 52 140 48',
+      d: 'M53 43L75 30M112 44L127 63M47 160L37 173M114 160L124 174',
       role: 'soft',
     },
+    shadow(80, 188, 46),
+  ],
+
+  // The elder’s flower and long locks (412).
+  'nyon': [
     {
-      d: 'M114 48 C112 40 112 34 106 30 M136 46 C134 34 126 24 114 22 M106 30 C98 32 88 30 86 26 C86 20 100 18 114 22',
+      d: 'M34 153C3 148 28 116 19 91Q7 39 52 32Q84 7 110 38M137 62C151 92 127 119 149 143L126 155M40 85Q80 71 81 43Q84 71 119 81C142 142 30 157 40 85ZM59 133L33 150L16 175M100 133L127 150L145 175',
     },
-    { d: 'M86 26 h-7 M79 26 l-3 -3 M79 26 l-3 3', role: 'soft' },
-    shadow(72, 178, 66),
+    {
+      d: 'M47 86L69 89Q59 99 47 86ZM91 89L114 84Q103 99 91 89ZM76 85Q55 109 84 105L91 100M53 115Q65 106 80 112Q97 105 108 115Q80 139 53 115ZM55 115H105M57 77L68 75M92 75L102 77',
+    },
+    {
+      d: 'M113 43C88 33 103 10 119 27C122 2 146 17 133 35C158 27 156 56 135 49C149 68 122 78 122 54C110 74 91 52 113 43ZM117 41a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M52 142Q80 171 107 142M43 150Q80 187 117 150',
+      role: 'accent',
+    },
+    {
+      d: 'M29 81Q24 57 50 47M129 80Q122 113 132 131M47 96L55 100M109 97L115 93M72 69H89M70 64H87',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   'magellan': [...MAGELLAN_HEAD, shadow(80, 188, 47)],
@@ -1387,37 +1361,23 @@ export const summitWarArt = {
     shadow(80, 188, 46),
   ],
 
-  // His katana, sheathed, on the slant: the dark scabbard with its slight
-  // curve and its far face hatched, the collar at its mouth, the big round
-  // guard as the accent, the wrapped grip and its cap. The guard and the
-  // grip are the ones he wears at his hip when he sends his crew into the
-  // bay in episode 462, and holds as he leaps in at ch. 553 pp. 12-13.
+  // Spider mark and pointed teeth at Marineford (462).
   'squard': [
     {
-      d: 'M90 95 Q50 92 12 94 Q6 100 12 106 Q50 105 90 105 Z',
-      transform: SQUARD_KATANA,
+      d: 'M39 92Q28 19 80 15Q132 19 121 92L110 124L82 142L52 122ZM38 58C0 77 41 103 12 119Q38 116 13 153Q38 160 49 129M123 58C158 78 121 99 150 120Q127 116 149 154Q117 157 112 128M58 127L48 147L16 166L12 175M103 130L113 147L143 161L150 175',
     },
-    { d: 'M86 99 Q50 97 16 98', role: 'soft', transform: SQUARD_KATANA },
     {
-      d: 'M24 99 l-5 6 M33 99 l-5 6 M42 99 l-5 6 M51 99 l-5 6 M60 99 l-5 6 M69 99 l-5 6 M78 99 l-5 6 M87 99 l-5 6',
-      role: 'ambient',
-      transform: SQUARD_KATANA,
+      d: 'M44 71L69 79L51 82ZM92 78L116 69L107 81ZM78 78L70 95L83 97M49 91Q78 116 112 89L98 117L82 127L61 115ZM55 96L64 110L68 101L77 115L83 102L92 112L99 98',
     },
-    { d: 'M90 94 h4 v12 h-4', transform: SQUARD_KATANA },
-    { d: ellipse(98, 100, 4.5, 16), role: 'accent', transform: SQUARD_KATANA },
     {
-      d: 'M98 84 h4 M98 116 h4 M102 84 a4.5 16 0 0 1 0 32',
+      d: 'M78 42a6 7 0 1 0 12 0a6 7 0 1 0 -12 0M78 41L70 35L69 25M78 45L65 43L59 34M89 39L97 33L96 25M89 44L101 42L106 32M37 63L122 46L124 55L38 71ZM79 112Q98 109 100 135Q94 151 86 136Z',
       role: 'accent',
-      transform: SQUARD_KATANA,
     },
-    { d: 'M106 95 H140 M106 105 H140', transform: SQUARD_KATANA },
     {
-      d: 'M109 95 l5 10 M116 95 l5 10 M123 95 l5 10 M130 95 l5 10 M114 105 l5 -10 M121 105 l5 -10 M128 105 l5 -10',
+      d: 'M30 80Q20 88 30 101M132 80Q146 97 135 109M51 144L79 170L109 146',
       role: 'soft',
-      transform: SQUARD_KATANA,
     },
-    { d: 'M140 94 h4 q4 6 0 12 h-4 z', transform: SQUARD_KATANA },
-    shadow(80, 164, 56),
+    shadow(80, 188, 46),
   ],
 
   // The kasa Ace made for him, a wide cone of woven straw, its brim in his
