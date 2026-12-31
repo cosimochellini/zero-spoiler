@@ -17,8 +17,9 @@ import {
 // Thrones Wiki's synopses of "Stormborn" (62), "The Queen's Justice" (63),
 // "The Spoils of War" (64) and "Eastwatch" (65) tell it. `order` is chapter
 // 344, the books' last, which only orders a show entry. `type` is the card's
-// type from that scene. Jaime's and Bronn's pages from 65 on, and Jaime's
-// cards on Cersei, are King's Landing's (#2614); Dickon's own cards are
+// type from that scene. Jaime's and Bronn's pages from 65 on, Jaime's at 61,
+// and his cards on Cersei are King's Landing's (#2614,
+// thronesSeason7KingsLandingRelationships.test.ts); Dickon's own cards are
 // thronesSeason7SouthRelationships.test.ts.
 const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
@@ -409,8 +410,9 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
 
 /**
  * Each owner's season-7 snapshots: the people the page shows from each
- * count. `through` is the last count this group answers for: Jaime's and
- * Bronn's pages from 65 on are King's Landing's (#2614).
+ * count. This group answers for the counts from its first step through
+ * `through`: Jaime's page at 61, and Jaime's and Bronn's from 65 on, are King's
+ * Landing's (#2614).
  */
 const STEPS: {
   owner: string
@@ -566,12 +568,6 @@ const CARRIED: {
   { owner: 'randyll-tarly', person: 'olenna-tyrell', from: 63, through: 64 },
   {
     owner: 'jaime-lannister',
-    person: 'cersei-lannister',
-    from: 60,
-    through: 64,
-  },
-  {
-    owner: 'jaime-lannister',
     person: 'brienne-of-tarth',
     from: 60,
     through: 62,
@@ -626,8 +622,14 @@ describe.each(LOCALES)(
 
     it.each(STEPS)(
       'files $owner’s season-7 snapshots at the STEPS counts',
-      ({ owner, steps }) => {
-        expect(seasonSevenSteps(owner)).toStrictEqual(steps.map(({ at }) => at))
+      ({ owner, steps, through }) => {
+        const first = steps[0]?.at ?? 61
+
+        expect(
+          seasonSevenSteps(owner).filter(
+            (episode) => episode >= first && episode <= through,
+          ),
+        ).toStrictEqual(steps.map(({ at }) => at))
       },
     )
 

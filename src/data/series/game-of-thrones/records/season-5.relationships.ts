@@ -3698,6 +3698,138 @@ const dorne7 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 7, King's Landing (#2614): Euron's season-7 snapshots, the show's
+ * alone. "Dragonstone" (61): his suit to Cersei. "Stormborn" (62): his fleet
+ * falls on Yara's. "The Queen's Justice" (63): his gift to Cersei. "The Dragon
+ * and the Wolf" (67): the Dragonpit. Every fact is from the Game of Thrones
+ * Wiki's pages of those episodes and of Euron Greyjoy, read through its API;
+ * chapter 344 only orders each entry. The inventory is
+ * docs/content-provenance/game-of-thrones-season-7-kings-landing.md.
+ */
+const kingsLanding7 = {
+  eurCersei61: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he courts', it: 'Regina che corteggia' },
+    summary: {
+      en: 'The queen in King’s Landing, who invited him to an alliance. Euron offered her his fleet and asked for her hand; she refused him for his broken oaths and his murdered brother. He left promising to come back with a gift.',
+      it: 'La regina di Approdo del Re, che lo ha invitato ad allearsi. Euron le ha offerto la sua flotta e le ha chiesto la mano; lei lo ha rifiutato per i giuramenti traditi e il fratello assassinato. Se n’è andato promettendo di tornare con un dono.',
+    },
+  },
+  eurJaime61: {
+    character: 'jaime-lannister',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Cersei’s brother. Before the throne Jaime doubted Euron’s word; Euron praised his swordsmanship and hinted that a man with one hand was no use in the wars ahead.',
+      it: 'Il fratello di Cersei. Davanti al trono Jaime ha messo in dubbio la parola di Euron; Euron ne ha lodato l’abilità con la spada e ha lasciato intendere che un uomo con una mano sola non serviva nelle guerre a venire.',
+    },
+  },
+  eurYara62: {
+    character: 'asha-greyjoy',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s daughter. By night Euron’s fleet ambushed hers; he boarded her ship, beat her in a fight with axes and took her prisoner.',
+      it: 'La figlia di Balon. Di notte la flotta di Euron ha teso un’imboscata alla sua; lui è salito sulla sua nave, l’ha battuta in un duello d’asce e l’ha fatta prigioniera.',
+    },
+  },
+  eurTheon62: {
+    character: 'theon-greyjoy',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s son, aboard his sister’s ship. Holding Yara, Euron goaded him to come and save her; Theon leapt overboard instead, and Euron laughed.',
+      it: 'Il figlio di Balon, sulla nave della sorella. Tenendo Yara in pugno, Euron lo ha sfidato a venire a salvarla; Theon invece si è gettato in mare, ed Euron ha riso.',
+    },
+  },
+  eurEllaria62: {
+    character: 'ellaria-sand',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Oberyn’s paramour, sailing with Yara’s fleet. Euron’s men overpowered her below decks; she asked for a quick death, and they took her prisoner instead.',
+      it: 'L’amante di Oberyn, in viaggio con la flotta di Yara. Gli uomini di Euron l’hanno sopraffatta sottocoperta; lei ha chiesto una morte rapida, ma l’hanno fatta prigioniera.',
+    },
+  },
+  eurObara62: {
+    character: 'obara-sand',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Oberyn’s eldest daughter. On Yara’s ship she fought Euron; he broke her spear and killed her with it, then displayed her body on his ship’s prow.',
+      it: 'La figlia maggiore di Oberyn. Sulla nave di Yara ha affrontato Euron; lui le ha spezzato la lancia e l’ha uccisa con quella, poi ne ha esposto il corpo sulla prua della sua nave.',
+    },
+  },
+  eurCersei63: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he courts', it: 'Regina che corteggia' },
+    summary: {
+      en: 'The queen, to whom Euron brought his gift: Ellaria Sand and her daughter Tyene, paraded through King’s Landing. Cersei made him commander of her fleet, and promised to marry him once the war was won.',
+      it: 'La regina, a cui Euron ha portato il suo dono: Ellaria Sand e la figlia Tyene, fatte sfilare per Approdo del Re. Cersei lo ha nominato comandante della sua flotta, e ha promesso di sposarlo a guerra vinta.',
+    },
+  },
+  eurJaime63: {
+    character: 'jaime-lannister',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Cersei’s brother. Jaime muttered that Euron’s head belonged on a spike; Euron answered by asking him what Cersei likes in bed.',
+      it: 'Il fratello di Cersei. Jaime ha mormorato che la testa di Euron starebbe bene su una picca; Euron gli ha risposto chiedendogli che cosa piace a Cersei a letto.',
+    },
+  },
+  eurEllaria63: {
+    character: 'ellaria-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Oberyn’s paramour, taken at sea. Euron paraded her through King’s Landing in chains and gave her to Cersei, the gift he had promised.',
+      it: 'L’amante di Oberyn, catturata in mare. Euron l’ha fatta sfilare in catene per Approdo del Re e l’ha data a Cersei, il dono che le aveva promesso.',
+    },
+  },
+  eurTyene63: {
+    character: 'tyene-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Ellaria’s daughter, taken with her mother at sea. Euron paraded the two through King’s Landing and gave them to Cersei.',
+      it: 'La figlia di Ellaria, catturata in mare con la madre. Euron le ha fatte sfilare entrambe per Approdo del Re e le ha date a Cersei.',
+    },
+  },
+  eurCersei67: {
+    character: 'cersei-lannister',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The queen, his ally. At the Dragonpit, after seeing the wight, Euron announced that he was taking his fleet home. In truth he sailed to Essos for her, to bring back the Golden Company.',
+      it: 'La regina, sua alleata. Alla Fossa del Drago, dopo aver visto il non morto, Euron ha annunciato di riportare a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
+    },
+  },
+  eurTheon67: {
+    character: 'theon-greyjoy',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s son, at the Dragonpit with Daenerys’s party. Euron threatened to kill Yara unless Theon yielded to him, and Theon answered his taunts.',
+      it: 'Il figlio di Balon, alla Fossa del Drago con la delegazione di Daenerys. Euron ha minacciato di uccidere Yara se Theon non si fosse arreso a lui, e Theon ha risposto alle sue provocazioni.',
+    },
+  },
+  eurTyrion67: {
+    character: 'tyrion-lannister',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Daenerys’s Hand. At the Dragonpit Euron mocked him for a dwarf: on the Iron Islands he would have been killed at birth. Jaime, then Cersei, ordered Euron to sit down.',
+      it: 'Il Primo Cavaliere di Daenerys. Alla Fossa del Drago Euron lo ha deriso per la sua statura: alle Isole di Ferro lo avrebbero ucciso alla nascita. Jaime, poi Cersei, hanno ordinato a Euron di sedersi.',
+    },
+  },
+  eurDaenerys67: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy queen', it: 'Regina nemica' },
+    summary: {
+      en: 'The dragon queen. Leaving the Dragonpit, Euron told her to go back to her island and come find him when they were the last two alive.',
+      it: 'La regina dei draghi. Andandosene dalla Fossa del Drago, Euron le ha detto di tornare sulla sua isola e di venirlo a cercare quando fossero rimasti vivi solo loro due.',
+    },
+  },
+  eurJon67: {
+    character: 'jon-snow',
+    type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
+    summary: {
+      en: 'Jon Snow, whose party brought a wight to the Dragonpit. Euron asked him whether the dead can swim; told no, he announced that he was going home.',
+      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Euron gli ha chiesto se i morti sanno nuotare; sentito di no, ha annunciato di tornare a casa.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -5175,6 +5307,55 @@ export const season5Relationships = {
         riverlands6.eurTheon55,
         riverlands6.eurAeron55,
         riverlands6.eurDaenerys55,
+      ],
+    },
+    // Stage 7, King's Landing (#2614), the show: "Dragonstone" (61) to "The
+    // Dragon and the Wolf" (67).
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.eurCersei61,
+        kingsLanding7.eurJaime61,
+        riverlands6.eurYara55,
+        riverlands6.eurTheon55,
+        riverlands6.eurBalon55,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.eurYara62,
+        kingsLanding7.eurTheon62,
+        kingsLanding7.eurEllaria62,
+        kingsLanding7.eurObara62,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.eurCersei63,
+        kingsLanding7.eurJaime63,
+        kingsLanding7.eurEllaria63,
+        kingsLanding7.eurTyene63,
+        kingsLanding7.eurYara62,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.eurCersei67,
+        kingsLanding7.eurTheon67,
+        kingsLanding7.eurTyrion67,
+        kingsLanding7.eurDaenerys67,
+        kingsLanding7.eurJon67,
       ],
     },
   ],

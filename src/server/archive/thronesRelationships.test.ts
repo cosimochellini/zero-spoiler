@@ -1114,8 +1114,8 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
  * cast group of #2548: its new characters and the earlier characters it
  * gives a stage-7 snapshot. Each child fills its own row's `owners`, and the
  * returning characters' children of #2603 add theirs (Dragonstone, #2613; the
- * war in the south, #2618). The stage is the show's alone, so its snapshots
- * are all told in episodes.
+ * war in the south, #2618; King's Landing, #2614). The stage is the show's
+ * alone, so its snapshots are all told in episodes.
  */
 const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   {
@@ -1135,7 +1135,20 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'varys',
     ],
   },
-  { group: 'King’s Landing', issue: '#2560', owners: [] },
+  {
+    group: 'King’s Landing',
+    issue: '#2560, #2614',
+    // Jaime and Bronn are the war in the south's row (#2618), though their
+    // snapshots from 65, Jaime's at 61 and his cards on Cersei are this
+    // group's.
+    owners: [
+      'cersei-lannister',
+      'ellaria-sand',
+      'euron-greyjoy',
+      'gregor-clegane',
+      'qyburn',
+    ],
+  },
   {
     group: 'Winterfell and the North',
     issue: '#2563',
