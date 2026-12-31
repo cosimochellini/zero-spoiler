@@ -408,8 +408,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 71,
     order: 344,
     words: {
-      en: 'Cersei had her beheaded before Grey Worm’s eyes',
-      it: 'sotto gli occhi di Verme Grigio',
+      en: 'Grey Worm was there when Cersei had her beheaded',
+      it: 'Verme Grigio era presente quando Cersei l’ha fatta decapitare',
     },
   },
   {

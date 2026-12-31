@@ -6805,8 +6805,8 @@ const roadSouth8 = {
     character: 'missandei',
     type: { en: 'Beloved', it: 'Amata' },
     summary: {
-      en: 'Missandei, then Daenerys’s interpreter. Before he sailed for Casterly Rock he told her that she was his one weakness, and at Winterfell he promised to take her home to Naath. Off Dragonstone, when Euron’s fleet attacked, he urged her to flee in a skiff, and they were separated. At the gates of King’s Landing Cersei had her beheaded before Grey Worm’s eyes.',
-      it: 'Missandei, allora interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le ha detto che lei era la sua unica debolezza, e a Grande Inverno le ha promesso di riportarla a Naath. Al largo di Roccia del Drago, quando la flotta di Euron ha attaccato, Verme Grigio l’ha esortata a fuggire su una scialuppa, e i due sono stati separati. Alle porte di Approdo del Re Cersei l’ha fatta decapitare sotto gli occhi di Verme Grigio.',
+      en: 'Missandei, then Daenerys’s interpreter. Before he sailed for Casterly Rock he told her that she was his one weakness, and at Winterfell he promised to take her home to Naath. Off Dragonstone, when Euron’s fleet attacked, he urged her to flee in a skiff, and they were separated. Grey Worm was there when Cersei had her beheaded at the gates of King’s Landing.',
+      it: 'Missandei, allora interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le ha detto che lei era la sua unica debolezza, e a Grande Inverno le ha promesso di riportarla a Naath. Al largo di Roccia del Drago, quando la flotta di Euron ha attaccato, Verme Grigio l’ha esortata a fuggire su una scialuppa, e i due sono stati separati. Verme Grigio era presente quando Cersei l’ha fatta decapitare alle porte di Approdo del Re.',
     },
   },
   // "The Last of the Starks" (71): Euron's fleet ambushes Daenerys's off
