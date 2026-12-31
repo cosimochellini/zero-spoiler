@@ -938,6 +938,11 @@ episode's Firsts, are omitted: the show never says a name for either. It adds
 Bran, Tyrion and Sansa to the cast row. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-aftermath.md`.
 
+The stage's factions child (#2659) tags Eddie with House Lannister, and adds the
+season's changes of side for returning characters: Gendry joins House Baratheon
+(71); at 73 Brienne and Podrick join the Kingsguard, Jon goes back to the
+Night's Watch, and Samwell and Bronn leave their sides for King Bran's service.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1049,9 +1054,9 @@ saga's in `<saga>.factions.ts`, as
 [the Whole Cake Island saga's](content-provenance/one-piece-factions-whole-cake.md)
 (#2420). Both open the pages (#2022, #2008). Game of Thrones files eighteen:
 eleven houses, two sworn bodies and five other bodies, with gates and drawings
-and the tags of all six stages and season 7
+and the tags of all six stages and seasons 7 and 8
 ([its inventory](content-provenance/game-of-thrones-factions.md), #2024); each
-stage tags their members (#2026 to #2031, #2573), and its pages are open
+stage tags their members (#2026 to #2031, #2573, #2659), and its pages are open
 (#2032), worded "factions" because seven of the eighteen are no house. Filing
 and opening are separate: a series lists `faction` in its `kinds` with its first
 record, and `features.factionPages` opens `/{series}/{locale}/factions` and
@@ -1533,7 +1538,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Line drawings          | 512, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
 | Chronicle stories      | 3092, for 339 characters                                                                |
 | Dated timelines        | 1762                                                                                    |
-| Affiliation steps      | 438                                                                                     |
+| Affiliation steps      | 444                                                                                     |
 | Status steps           | 677                                                                                     |
 | Later visits to places | 54                                                                                      |
 

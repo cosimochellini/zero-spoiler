@@ -51,11 +51,14 @@ export const season8: ThronesSaga = {
       status: [
         { episode: 68, chapter: 344, source: 'episode', value: 'alive' },
       ],
+      // A soldier whose text names House Lannister is a member, as Bronn is
+      // (#2495, ruling 6), from his gate (#2659).
       affiliation: [
         {
           episode: 68,
           chapter: 344,
           source: 'episode',
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],

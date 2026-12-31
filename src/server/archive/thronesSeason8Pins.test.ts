@@ -535,6 +535,19 @@ const EARLIER = [
   'bronn redrawing 73',
 ]
 
+/**
+ * Season-8 affiliation entries the stage's factions child (#2659) filed after
+ * this sweep, each pinned on both sides in `thronesSeason8Factions.test.ts`.
+ */
+const FACTIONS = [
+  'gendry affiliation 71',
+  'brienne-of-tarth affiliation 73',
+  'bronn affiliation 73',
+  'jon-snow affiliation 73',
+  'podrick-payne affiliation 73',
+  'samwell-tarly affiliation 73',
+]
+
 /** The fields the reverse check reads. */
 const FIELDS = ['role', 'affiliation', 'status', 'redrawing'] as const
 
@@ -550,7 +563,7 @@ function seasonEightEntries(id: string): string[] {
 }
 
 describe('the season-8 entries of the stepped records', () => {
-  it('are exactly the tables, and the entries filed before them', () => {
+  it('are exactly the tables, and the entries filed before and after them', () => {
     const ids = [
       ...new Set([...STEPS, ...STATUS_STEPS, ...STAGES].map(({ id }) => id)),
     ]
@@ -563,6 +576,7 @@ describe('the season-8 entries of the stepped records', () => {
       ),
       ...STAGES.map(({ episode, id }) => `${id} redrawing ${String(episode)}`),
       ...EARLIER,
+      ...FACTIONS,
     ]
 
     expect(ids).toHaveLength(29)
