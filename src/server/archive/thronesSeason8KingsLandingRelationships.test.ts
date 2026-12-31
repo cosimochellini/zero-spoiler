@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 
+import { toldIn } from '~/data/reveal'
 import { type Locale, LOCALES } from '~/i18n/locales'
+import { loadedSeries } from '~/test/series'
 import {
   cardOn,
   checkPins,
@@ -98,6 +100,25 @@ function byId(a: string, b: string): number {
 const SHOW_END = 73
 const BOOKS_END = 344
 
+const { archive } = loadedSeries('game-of-thrones')
+
+/**
+ * An owner's snapshots, as the episodes that tell them. A page opens no
+ * earlier than its owner, so a snapshot moved below the gate would still
+ * show at the gate: this reads the filed counts themselves.
+ */
+function snapshotEpisodes(owner: string): number[] {
+  const entity = archive.getCharacter(owner)
+  if (entity === undefined) {
+    throw new Error(`${owner} is not a character`)
+  }
+
+  return archive
+    .datedOf(entity, 'relationships')
+    .filter((entry) => toldIn(entry, 'episode'))
+    .map(({ episode }) => episode)
+}
+
 describe.each(LOCALES)(
   'Game of Thrones eighth-stage King’s Landing relationships in %s',
   (locale) => {
@@ -107,6 +128,13 @@ describe.each(LOCALES)(
       'types $owner’s card on $person at $unit $at',
       ({ owner, person, unit, at, type }) => {
         expect(typeOn([owner, person], [unit, at], locale)).toBe(type[locale])
+      },
+    )
+
+    it.each(PAGES)(
+      'files $owner’s one snapshot at episode $gate',
+      ({ owner, gate }) => {
+        expect(snapshotEpisodes(owner)).toStrictEqual([gate])
       },
     )
 
