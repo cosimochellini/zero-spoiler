@@ -348,7 +348,8 @@ const SHROUDED_MAESTER: Stroke[] = [
  * A Song of Ice and Fire (Game of Thrones Wiki, Ebrose and A Song of Ice
  * and Fire (Ebrose)); the book is what the season knows him by. The chain
  * is the Order's, four spaced square links as Weyland's (owner, #2661),
- * for the archmaester (Order of Maesters). The book's binding and the chain's fall are drawn by eye; no
+ * for the archmaester (Order of Maesters). The book's binding and the
+ * chain's fall are drawn by eye; no
  * frame viewed, and no title, as the house style draws no lettering. The
  * show's alone. The spine's underside is hatched; the accent is the chain,
  * in yellow, the Order's gold.
