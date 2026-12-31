@@ -896,6 +896,12 @@ filed place, a road, or never named on screen (the Sunset Sea), so
 visit (68) as a show-only `visits` entry in `season-3.ts`. Its inventory is
 `docs/content-provenance/game-of-thrones-season-8-places.md`.
 
+Its Long Night group (#2643), the battle of Winterfell (70), files no new
+character. Martha, the episode's only First, is first named in 72, so the road
+south and the fall (#2651) files her. Qhono dies in the battle with his name
+said in no episode, as far as the pages read show. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-long-night.md`.
+
 Its King's Landing group (#2647), episodes 68–72, files the season's first
 records, and so its heading, page and cast row: Eddie (68), a Lannister soldier
 named in a woman's speech as burned by Drogon, and Alanna (72), a named corpse
