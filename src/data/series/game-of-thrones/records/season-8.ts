@@ -109,7 +109,7 @@ export const season8: ThronesSaga = {
       revealedAtChapter: 344,
       name: { it: 'Eddie', en: 'Eddie' },
       summary: {
-        it: 'Un soldato dei Lannister a cui il fuoco di Drogon ha bruciato via il volto.',
+        it: 'Soldato dei Lannister. Il fuoco di Drogon gli ha bruciato via il volto.',
         en: 'A Lannister soldier whose face Drogon’s fire burned away.',
       },
       visual: { art: 'eddie', tint: 'ocher' },
