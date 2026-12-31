@@ -21142,6 +21142,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=727931",
       "contentSha256": "b6849cd76d5a64809af0bca14c729e5b0867a7e4e0cff4f0ffb0dd7b3e074227"
     },
+    "got-en-Alanna-728560.json": {
+      "locale": "en",
+      "title": "Alanna",
+      "revision": 728560,
+      "revisionDate": "2026-02-05T12:30:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Alanna",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728560",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728560",
+      "contentSha256": "dcda0884a1d044b9c36618bd857bf053c7887c8bc5a7964226f82a6eed1f83a7"
+    },
     "got-en-Alchemists'_Guild-705997.json": {
       "locale": "en",
       "title": "Alchemists' Guild",
@@ -21332,6 +21342,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735758",
       "contentSha256": "166602aa8a6dd74d0a81cbbc2f62fe50a56159d181c8547598707622b55b5368"
     },
+    "got-en-Arys_Oakheart-728337.json": {
+      "locale": "en",
+      "title": "Arys Oakheart",
+      "revision": 728337,
+      "revisionDate": "2026-02-05T07:29:29Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Arys_Oakheart",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728337",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728337",
+      "contentSha256": "f0feec2d2e94607b76ae570a6bc346226db94ccdfdaeae5dc269af56ba726823"
+    },
     "got-en-Ash-727941.json": {
       "locale": "en",
       "title": "Ash",
@@ -21461,6 +21481,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=734788",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=734788",
       "contentSha256": "6206fb83ecb058d6965b77ac79aad6e3306f6e8940037eef03025b093b844371"
+    },
+    "got-en-Battle_of_King's_Landing-733447.json": {
+      "locale": "en",
+      "title": "Battle of King's Landing",
+      "revision": 733447,
+      "revisionDate": "2026-03-18T03:27:38Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Battle_of_King's_Landing",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=733447",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=733447",
+      "contentSha256": "456efc1850690238c0103431ea3d07cb4368863ea55c4dea53331ed41ab48365"
     },
     "got-en-Battle_of_the_Bastards-740225.json": {
       "locale": "en",
@@ -22142,6 +22172,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728011",
       "contentSha256": "b1cbf64b4093ed00858038bf0238d94cfc3e8c34214598053ac3e97e592406d2"
     },
+    "got-en-Craya-728013.json": {
+      "locale": "en",
+      "title": "Craya",
+      "revision": 728013,
+      "revisionDate": "2026-02-05T04:47:48Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Craya",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728013",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728013",
+      "contentSha256": "7dfdaec3d6fdef142748389c2aed1cd8a7f741ad1e8a505ed2116b58763d3d11"
+    },
     "got-en-Cressen-736923.json": {
       "locale": "en",
       "title": "Cressen",
@@ -22301,6 +22341,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742950",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742950",
       "contentSha256": "c7c8be2aa2e9974ec169930b5c1a6000e22153286bf3afef2294431824347268"
+    },
+    "got-en-Dirah-728026.json": {
+      "locale": "en",
+      "title": "Dirah",
+      "revision": 728026,
+      "revisionDate": "2026-02-05T04:50:09Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Dirah",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728026",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728026",
+      "contentSha256": "3221a93f0b18adb807a3de0117401d2c013edf49c90ec2272ca45525220f9452"
     },
     "got-en-Disputed_Lands-720704.json": {
       "locale": "en",
@@ -24102,6 +24152,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728231",
       "contentSha256": "4cd1d82f8411ba87c65b93c55bd89b3dc7857329943031d21a9f4592311f7262"
     },
+    "got-en-Lead_Kingsguard-742430.json": {
+      "locale": "en",
+      "title": "Lead Kingsguard",
+      "revision": 742430,
+      "revisionDate": "2026-07-06T07:33:00Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lead_Kingsguard",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742430",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742430",
+      "contentSha256": "b8a4d7bd1aad477eeee1d3cbb63f1ff6b84334b56487936894cf7bf26ecee2d5"
+    },
     "got-en-Leaf-749165.json": {
       "locale": "en",
       "title": "Leaf",
@@ -25101,6 +25161,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728327",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728327",
       "contentSha256": "8effa480124b85761da7d9fe3132804083a4ed316f379ed90d2fc376a78320fd"
+    },
+    "got-en-Nora-728335.json": {
+      "locale": "en",
+      "title": "Nora",
+      "revision": 728335,
+      "revisionDate": "2026-02-05T07:28:53Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Nora",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728335",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728335",
+      "contentSha256": "21e0791188ee85a5fa9f8105e6d6bad5fdfbb51723c7581edc32f243d6326387"
     },
     "got-en-Ny_Sar-720621.json": {
       "locale": "en",
@@ -27761,6 +27831,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728358",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728358",
       "contentSha256": "325975277469ebd989f9c0cffd9e93746f4d1e45512d8bbe0119326f2665840b"
+    },
+    "got-en-Vicky-729337.json": {
+      "locale": "en",
+      "title": "Vicky",
+      "revision": 729337,
+      "revisionDate": "2026-02-09T01:43:01Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Vicky",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=729337",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=729337",
+      "contentSha256": "1d2b08c56f709b67df8f034624b23fad48e4d5d106ad04f1c4fe0b627d7ff012"
     },
     "got-en-Victarion_Greyjoy-741636.json": {
       "locale": "en",
