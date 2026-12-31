@@ -209,6 +209,47 @@ const EMBROIDERY: Stroke[] = [
   shadow(78, 156, 56),
 ]
 
+/** One of Tyene's long daggers, point to the right: pommel, grip, guard. */
+const DAGGER_HILT: Stroke[] = [
+  { d: circle(28, 100, 4.5) },
+  { d: 'M32.5 97 H50 V103 H32.5 Z' },
+  { d: 'M38 97 l-2 6 M44 97 l-2 6', role: 'soft' },
+  { d: 'M50 90 Q54 89 55 92 V108 Q54 111 50 110 Z' },
+]
+/** How the front dagger lies, and the back one, its mirror. */
+const FRONT_DAGGER = 'translate(0 20) rotate(-28 80 100)'
+const BACK_DAGGER = 'translate(160 20) scale(-1 1) rotate(-28 80 100)'
+
+/**
+ * The show's Tyene: her pair of long daggers crossed on the ground, the
+ * pommels resting on it. The Game of Thrones Wiki (Tyene Sand) has her
+ * fight with a pair of long daggers. Her show record opens in "The
+ * Queen's Justice" (63), where Cersei poisons her in a cell and she is
+ * filed dead, so the daggers lie on the ground, by eye; how she dies is
+ * not drawn. The show's
+ * alone (#2599): the books keep the needle and embroidery, and chapter
+ * 344, their last, only orders it. The back blade breaks where the front
+ * one crosses it; the accent is the front blade. The blades' shape and
+ * their crossing are drawn by eye.
+ */
+const CROSSED_DAGGERS: Stroke[] = [
+  ...moved(DAGGER_HILT, BACK_DAGGER),
+  {
+    d: 'M55 96 H74 M86 96 H122 L138 100 L122 104 H86 M74 104 H55',
+    transform: BACK_DAGGER,
+  },
+  { d: 'M60 100 H74 M86 100 H118', role: 'soft', transform: BACK_DAGGER },
+  ...moved(DAGGER_HILT, FRONT_DAGGER),
+  {
+    d: 'M55 96 H122 L138 100 L122 104 H55',
+    role: 'accent',
+    transform: FRONT_DAGGER,
+  },
+  { d: 'M60 100 H118', role: 'soft', transform: FRONT_DAGGER },
+  GROUND,
+  shadow(80, 156, 64),
+]
+
 /** A small sun on Arianne's headband: a disc and four short rays. */
 function sun(x: number, y: number, r: number): string {
   const reach = r + 2
@@ -366,6 +407,13 @@ export const dorneRedrawn: Redrawings = {
         shadow(80, 156, 66),
       ],
     },
+  ],
+  'tyene-sand': [
+    // Her show side opens here, at her gate (#2599): a stage the show
+    // alone tells may sit at the episode threshold (#1683). A show reader
+    // who lifts her before 63 sees the books' drawing (`drawingOf`'s
+    // fallback to the first, in `project.server.ts`).
+    { episode: 63, chapter: 344, source: 'episode', value: CROSSED_DAGGERS },
   ],
   'obara-sand': [
     // Her spear fallen on the ground: Euron kills her with it when he

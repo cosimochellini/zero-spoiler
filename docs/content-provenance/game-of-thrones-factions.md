@@ -979,7 +979,8 @@ The owner approved every check the stage raised, as applied here:
 
 - **The Sand Snakes' texts are reworded** to "Sand Snakes, House Martell", so
   that the faction has members: no text named it before. Their logs name the
-  Sand Snakes at each gate. Nymeria's and Tyene's records are the books' alone.
+  Sand Snakes at each gate. Nymeria's and Tyene's records are the books' alone
+  (Tyene's show side opens at 63, #2599).
 - **Varys and Doran, supporters of House Targaryen,** are not tagged with it, as
   Walder Frey and Roose Bolton, allied with House Lannister, are not.
 - **Areo Hotah** is captain of Prince Doran's guards. His text says "House
@@ -1209,9 +1210,9 @@ house have no faction, Thoros of Myr (66) and Petyr Baelish (67) carry none,
 Viserion (66) is named and not tagged, and Weyland and Sally (61) are met dead
 with no faction. Nor is any filed Frey killed at the feast of 61: Walder, Lothar
 and Walder Rivers die at 60, and the Game of Thrones Wiki gives the show's
-Stevron no death. Nymeria Sand (62) and Tyene Sand (63) die in the show too, but
-their records are the books' alone, so no show membership ends; Tyene's show
-side is #2599.
+Stevron no death. Nymeria Sand (62) dies in the show too, but her record is the
+books' alone, so no show membership ends. Tyene Sand's show side opens at 63
+with her death there (#2599), tagged Sand Snakes.
 
 **Offices.** The Hand, the small council and the Lords Paramount are seats on
 the ranks page, not factions; their season-7 changes are #2574's. No Kingsguard,

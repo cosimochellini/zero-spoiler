@@ -6105,7 +6105,14 @@
       }
     },
     "tyene-sand": {
-      "sources": ["iaf-en-Tyene_Sand-27059.json"],
+      "sources": [
+        "iaf-en-Tyene_Sand-27059.json",
+        "got-en-Tyene_Sand-736931.json",
+        "got-en-Stormborn-740228.json",
+        "got-en-The_Queen's_Justice-746359.json",
+        "got-en-Ellaria_Sand-742089.json",
+        "got-en-Euron_Greyjoy-748954.json"
+      ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
