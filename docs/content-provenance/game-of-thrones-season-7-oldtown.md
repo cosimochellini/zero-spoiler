@@ -35,7 +35,8 @@ every person those sections link to. Historical figures linked only in the
 episodes' commentary (Behind the scenes, In the books) are not listed, unless
 the commentary says the name is shown on screen.
 
-Counts: 1 filed (by #2601), 1 pending, the rest omitted or other groups'.
+Counts: 1 filed (by #2601), 1 pending here, since filed at 73 by #2655, the rest
+omitted or other groups'.
 
 ## Filed
 
@@ -58,19 +59,23 @@ Its research is kept in `game-of-thrones.json` with `pending: true`. If a line
 of the window is found that says the name, the character is filed at that
 episode, show only.
 
-- **Ebrose** (first seen in "Dragonstone", 61; also 62, 63 and 65). The
-  Archmaester who has Sam help with a dissection (61), judges Jorah's greyscale
-  beyond cure (62), finds him cured and sets Sam to copying old manuscripts
-  (63), and speaks at the Conclave about Bran's letter (65). The synopses name
-  him only in narration ("Samwell helps Archmaester Ebrose to dissect a corpse",
-  61), and the credits list him. No line quoted on his page or on the four
-  episode pages says his name, his own included. In one he calls Sam "Tarly"
-  (62). The wiki lists him as mentioned in "The Winds of Winter" (60); no line
-  read there says his name. "Dragonstone" lists him among its Firsts, which is a
-  floor, not a gate. The pages read for season 8 name him in narration only.
-  Owner check: whether Sam, Jorah or another archmaester says "Ebrose" in 60,
-  61, 62, 63 or 65. A naming at 60 would gate him at his first sight, 61, as
-  Wolkan's at 45 gates him at 51.
+- **Ebrose** (filed at 73 by #2655, see `game-of-thrones-season-8-aftermath.md`,
+  where Sam names him at the small council; first seen in "Dragonstone", 61;
+  also 62, 63 and 65). The Archmaester who has Sam help with a dissection (61),
+  judges Jorah's greyscale beyond cure (62), finds him cured and sets Sam to
+  copying old manuscripts (63), and speaks at the Conclave about Bran's letter
+  (65). The synopses name him only in narration ("Samwell helps Archmaester
+  Ebrose to dissect a corpse", 61), and the credits list him. No line quoted on
+  his page or on the four episode pages says his name, his own included. In one
+  he calls Sam "Tarly" (62). The wiki lists him as mentioned in "The Winds of
+  Winter" (60); no line read there says his name. "Dragonstone" lists him among
+  its Firsts, which is a floor, not a gate. Of the pages read for season 8, only
+  "A Song of Ice and Fire (Ebrose)" quotes a line that says his name, Sam's
+  at 73. Owner check: whether Sam, Jorah or another archmaester says "Ebrose" in
+  60, 61, 62, 63 or 65. A naming at 60 would gate him at his first sight, 61, as
+  Wolkan's at 45 gates him at 51. The Appearances subpage of 60 lists
+  "Archmaester Ebrose" under Mentions without the {{Unnamed}} tag; if his name
+  is said at 60, the gate moves to 61.
 
 ## Omitted
 
@@ -122,8 +127,8 @@ to snapshot, and both owners' book pages unchanged.
 
 Left out:
 
-- **Ebrose**: no record (see Pending), so no card on him and no page of his own.
-  The cards say "the archmaester".
+- **Ebrose**: no record in season 7 (see Pending; #2655 files him at 73), so no
+  card on him. The season-7 cards say "the archmaester".
 - **Little Sam**: no record (omitted above). The cards say "her son".
 - **Weyland**: Sam only helps dissect his body (61); the wiki shows no tie.
 - **Jorah at 61**: the sick man of the cells is unnamed when he asks Sam about
