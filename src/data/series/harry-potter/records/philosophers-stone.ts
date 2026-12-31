@@ -137,7 +137,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'vernon-dursley', tint: 'wine' },
     },
-    // Books: Hagrid names the only place for wands. Show: Harry buys his wand.
+    // Books: his name is on the sign of his shop. Show: Harry buys his wand.
     {
       id: 'ollivander',
       kind: 'character',
@@ -331,7 +331,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'filch', tint: 'sand' },
     },
-    // Books: Percy says his name on the way to the common room. Films: cut from the first one. Show: the wiki lists a mention in episode 2, which no page read describes.
+    // Books: the ghosts say his name before the Sorting. Films: cut from the first one. Show: the wiki lists a mention in episode 2, which no page read describes.
     {
       id: 'peeves',
       kind: 'character',
@@ -389,7 +389,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'slytherin', tint: 'green' },
     },
-    // Books and show: Draco names it in the robe shop.
+    // Books: Hagrid talks about it in Diagon Alley. Show: Draco names it in the robe shop.
     {
       id: 'hufflepuff',
       kind: 'faction',
