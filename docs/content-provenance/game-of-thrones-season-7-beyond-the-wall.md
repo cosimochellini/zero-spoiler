@@ -100,3 +100,74 @@ None.
   group's (#2561).
 - **Arya's road** in 61 (the Lannister soldiers Eddie, Geoff and Theo) is the
   war in the south's (#2570).
+
+## Relationships of the returning characters (#2616)
+
+Six characters filed before stage 7 get season-7 snapshots, all
+`source: 'episode'` at chapter 344, in the relationships file of the module that
+first filed each: Sandor Clegane, Beric Dondarrion, Thoros of Myr, Gendry and
+Benjen Stark in `season-1.relationships.ts`, and Tormund in
+`season-3.relationships.ts` (each file's `beyond7`). Every fact is from the Game
+of Thrones Wiki's episode pages of "Dragonstone" (61), "Eastwatch" (65), "Beyond
+the Wall" (66) and "The Dragon and the Wolf" (67), and from the season-7
+sections of the six characters' own pages, read through its API at the revisions
+pinned in `sources.json`; no transcript, and no quote. New cards, by owner and
+episode (a card carried from the snapshot before is not listed):
+
+| Owner   | Episode | New cards                              |
+| ------- | ------- | -------------------------------------- |
+| Sandor  | 61      | Beric, Thoros (the vision), Sally      |
+| Sandor  | 65      | Jon                                    |
+| Sandor  | 66      | Thoros (the bear), Beric, Tormund, Jon |
+| Sandor  | 67      | Gregor, Brienne, Jon (the Dragonpit)   |
+| Beric   | 61      | Sandor                                 |
+| Beric   | 65      | Jon, Gendry, Tormund                   |
+| Beric   | 66      | Thoros, Jon, Sandor, Gendry            |
+| Beric   | 67      | Tormund (the Wall falls)               |
+| Thoros  | 61      | Sandor                                 |
+| Thoros  | 65      | Jorah, Jon, Gendry                     |
+| Thoros  | 66      | Sandor, Beric, Jorah, Gendry           |
+| Tormund | 61      | Jon (Eastwatch), Brienne               |
+| Tormund | 65      | Jon, Jorah, Beric                      |
+| Tormund | 66      | Jon, Sandor, Gendry                    |
+| Tormund | 67      | Beric, the Night King                  |
+| Gendry  | 65      | Davos, Jon, Tyrion, Beric              |
+| Gendry  | 66      | Jon, Davos, Tormund, Sandor, Beric     |
+| Benjen  | 66      | Jon, Bran                              |
+
+The Beyond the Wall row of `STAGE_7_GROUPS` lists the six, and
+`thronesSeason7BeyondTheWallRelationships.test.ts` checks each new card, in both
+locales, closed at its episode − 1 and open at it, with its type, kept off the
+books' pages, and every page's people from each snapshot to the next. A book
+reader sees none of it.
+
+Each card opens no earlier than both records and the fact it states, and none is
+later than 67. A snapshot is the whole page, so a card left out of a later
+snapshot leaves the page there. Choices and omissions:
+
+- **Jon and Jorah** are the Dragonstone row's (#2613), which already gives them
+  their cards on the hunt (Jon on Gendry, Beric and Benjen; Jorah on Thoros).
+  Each owner is in one row, so neither is listed here.
+- **Episodes 62 to 64** add no card: none of the six is on screen in them.
+- **The five-card cap** drops, on Sandor's page, Brienne at 61 (back at 67, at
+  the Dragonpit), Sally at 65, Gregor at 66 (back at 67) and Arya at 67
+  (Brienne's card at 67 tells what Brienne says of her); on Beric's and
+  Thoros's, Arya and Melisandre at 65 (the Gendry cards tell the sale); on
+  Tormund's, Yohn Royce at 61, Davos and the Smalljon at 65, Mance and Jorah at
+  66 (Jon's card at 66 names Mance), and Gendry at 67; on Gendry's, Stannis and
+  Melisandre at 65 and Robert at 66.
+- **Benjen's season-6 card on Bran** said he rode away to go on fighting for the
+  living. He dies at 66, so his 66 snapshot gives Bran a card in the past tense,
+  with no intention left.
+- **Deaths.** Thoros dies at 66 and Benjen at 66; their deaths are told on the
+  cards that show them ("dies of his wounds", "the dead overwhelm him"), and no
+  type names a fate. The cards of other owners on Thoros carry no living title
+  past 66: Beric's and Sandor's type him "Red priest", not "Priest who revives
+  him".
+- **Tormund and Beric at the Wall's fall** (67): the cards tell what they see
+  and that Tormund shouts for everyone to run, and nothing of whether they live.
+- **The captured wight, the snow bear and the White Walkers** of 66 have no
+  record, so no card names them; the cards say "a wight", "a dead bear".
+- **Gendry's card on Jon** at 65 reports that Gendry says their fathers were
+  friends; it is gone from his page at 66, before Bran's revelation at 67.
+- **Quotes.** None. "Lucky man", "hope not" and the like are paraphrased.

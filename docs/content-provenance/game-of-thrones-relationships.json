@@ -1448,7 +1448,8 @@
         "iaf-en-Jon_I_-_A_Game_of_Thrones-25477.json",
         "got-en-Home-740218.json",
         "got-en-Blood_of_My_Blood-740222.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2868,7 +2869,11 @@
         "got-en-The_Mountain_and_the_Viper-741423.json",
         "got-en-The_Children-740200.json",
         "iaf-en-Polliver-15135.json",
-        "got-en-No_One-740224.json"
+        "got-en-No_One-740224.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2936,7 +2941,9 @@
         "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
         "got-en-Second_Sons_(episode)-740340.json",
         "got-en-Mhysa-740189.json",
-        "got-en-No_One-740224.json"
+        "got-en-No_One-740224.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3363,7 +3370,11 @@
         "got-en-Kissed_by_Fire-740183.json",
         "got-en-The_Climb-740184.json",
         "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
-        "got-en-No_One-740224.json"
+        "got-en-No_One-740224.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3387,7 +3398,10 @@
         "got-en-Thoros-744840.json",
         "got-en-Anguy-735803.json",
         "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
-        "got-en-No_One-740224.json"
+        "got-en-No_One-740224.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -5452,7 +5466,11 @@
         "got-en-Book_of_the_Stranger-748989.json",
         "got-en-The_Broken_Man-740223.json",
         "got-en-Battle_of_the_Bastards_(episode)-736907.json",
-        "got-en-The_Winds_of_Winter-748970.json"
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Eastwatch-740233.json",
+        "got-en-Beyond_the_Wall_(episode)-749411.json",
+        "got-en-The_Dragon_and_the_Wolf-748723.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",

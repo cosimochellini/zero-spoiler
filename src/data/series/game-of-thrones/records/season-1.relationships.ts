@@ -39310,6 +39310,330 @@ const dragonstone7 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 7, Beyond the Wall (#2616): the season-7 snapshots of Sandor, Beric, Thoros, Gendry and Benjen,
+ * returning characters of the Beyond the Wall group. The show only, from
+ * "Dragonstone" (61) to "The Dragon and the Wolf" (67); chapter 344, the
+ * books' last, only orders each entry. Every fact is from the Game of
+ * Thrones Wiki's pages of episodes 61 to 67 and the characters' own pages;
+ * the inventory is
+ * docs/content-provenance/game-of-thrones-season-7-beyond-the-wall.md.
+ */
+const beyond7 = {
+  sanBeric61: {
+    character: 'beric-dondarrion',
+    type: { en: 'Brotherhood leader', it: 'Capo della Fratellanza' },
+    summary: {
+      en: 'The lord of the Brotherhood, riding north with Sandor. At an abandoned farmhouse Sandor asks why Beric keeps being brought back; Beric says he does not know what the Lord of Light wants of him.',
+      it: 'Il lord della Fratellanza, in viaggio verso nord con Sandor. In una fattoria abbandonata Sandor gli chiede perché continui a essere riportato in vita; Beric risponde che non sa che cosa voglia da lui il Signore della Luce.',
+    },
+  },
+  sanThoros61: {
+    character: 'thoros-of-myr',
+    type: { en: 'Red priest', it: 'Prete rosso' },
+    summary: {
+      en: 'The Brotherhood’s red priest. He has Sandor look into the fire, where Sandor sees the Wall, a castle where it meets the sea, a mountain shaped like an arrowhead and the dead marching. That night Thoros helps him bury the farmer and his daughter.',
+      it: 'Il prete rosso della Fratellanza. Fa guardare Sandor nel fuoco, dove Sandor vede la Barriera, un castello dove la Barriera incontra il mare, una montagna a forma di punta di freccia e i morti in marcia. Quella notte Thoros lo aiuta a seppellire il contadino e sua figlia.',
+    },
+  },
+  sanSally61: {
+    character: 'sally',
+    type: { en: 'Farmer’s daughter', it: 'Figlia del contadino' },
+    summary: {
+      en: 'The farmer’s daughter at whose farm he and Arya once spent a night. Riding north, the Brotherhood shelters in the farmhouse, and Sandor finds her and her father dead inside. That night he buries them.',
+      it: 'La figlia del contadino nella cui fattoria lui e Arya hanno passato una notte. In viaggio verso nord la Fratellanza si ripara nella fattoria, e Sandor vi trova lei e il padre morti. Quella notte li seppellisce.',
+    },
+  },
+  sanJon65: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, who knows Sandor from his visit to Winterfell years ago. At Eastwatch Jon frees Sandor and the Brotherhood from the ice cells to join his hunt for a wight beyond the Wall.',
+      it: 'Il Re del Nord, che conosce Sandor dalla sua visita a Grande Inverno di anni prima. Al Forte Orientale Jon libera Sandor e la Fratellanza dalle celle di ghiaccio perché si uniscano alla sua caccia a un non morto oltre la Barriera.',
+    },
+  },
+  sanThoros66: {
+    character: 'thoros-of-myr',
+    type: { en: 'Red priest', it: 'Prete rosso' },
+    summary: {
+      en: 'The Brotherhood’s red priest. Beyond the Wall a dead bear in flames goes for Sandor, who freezes at the fire; Thoros steps into its path and is mauled. He dies of his wounds on the frozen lake, and his body is burned.',
+      it: 'Il prete rosso della Fratellanza. Oltre la Barriera un orso morto in fiamme si avventa su Sandor, che resta paralizzato davanti al fuoco; Thoros si mette in mezzo e viene azzannato. Muore delle ferite sul lago ghiacciato, e il suo corpo viene bruciato.',
+    },
+  },
+  sanBeric66: {
+    character: 'beric-dondarrion',
+    type: { en: 'Brotherhood leader', it: 'Capo della Fratellanza' },
+    summary: {
+      en: 'The lord of the Brotherhood. When Thoros dies, Sandor reminds Beric that he is on his last life. At Eastwatch Beric tells Sandor they will meet again; Sandor hopes not.',
+      it: 'Il lord della Fratellanza. Quando Thoros muore, Sandor ricorda a Beric che questa è la sua ultima vita. Al Forte Orientale Beric gli dice che si rivedranno; Sandor spera di no.',
+    },
+  },
+  sanTormund66: {
+    character: 'tormund',
+    type: { en: 'Wildling', it: 'Bruto' },
+    summary: {
+      en: 'A wildling on the hunt for a wight. Tormund asks how Sandor got his burns, and tells him he is taken with Brienne. On the frozen lake the dead drag Tormund toward the water, and Sandor pulls him back.',
+      it: 'Un bruto della caccia al non morto. Tormund chiede a Sandor come si è procurato le ustioni, e gli confida di essersi invaghito di Brienne. Sul lago ghiacciato i morti trascinano Tormund verso l’acqua, e Sandor lo tira indietro.',
+    },
+  },
+  sanJon66: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North. Beyond the Wall Sandor sees the mountain from his vision, and Jon’s party heads for it. Sandor carries the wight they catch, and at Eastwatch loads it into a boat.',
+      it: 'Il Re del Nord. Oltre la Barriera Sandor riconosce la montagna della sua visione, e il gruppo di Jon si dirige lì. Sandor porta il non morto che catturano, e al Forte Orientale lo carica su una barca.',
+    },
+  },
+  sanGregor67: {
+    character: 'gregor-clegane',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His older brother, who burned his face when they were boys. At the Dragonpit Sandor faces him for the first time in years, and tells him he still means to kill him.',
+      it: 'Il fratello maggiore, che da ragazzi gli ha bruciato la faccia. Alla Fossa del Drago Sandor se lo trova davanti per la prima volta dopo anni, e gli dice che ha ancora intenzione di ucciderlo.',
+    },
+  },
+  sanBrienne67: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Old opponent', it: 'Vecchia avversaria' },
+    summary: {
+      en: 'The woman who beat him when they fought over Arya. In King’s Landing they agree that each of them fought to protect her; Brienne tells him Arya needs no one looking out for her now.',
+      it: 'La donna che lo ha sconfitto quando si sono battuti per Arya. Ad Approdo del Re ammettono di aver combattuto entrambi per proteggerla; Brienne gli dice che ormai Arya non ha bisogno che qualcuno badi a lei.',
+    },
+  },
+  sanJon67: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, with whom he sails to King’s Landing. At the Dragonpit Sandor kicks over the crate holding the wight; it runs at Cersei until he pulls it back by its chain and cuts it in half.',
+      it: 'Il Re del Nord, con cui salpa per Approdo del Re. Alla Fossa del Drago Sandor rovescia con un calcio la cassa del non morto, che si lancia su Cersei finché lui non lo trattiene per la catena e lo taglia in due.',
+    },
+  },
+  berSandor61: {
+    character: 'sandor-clegane',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The Hound, riding north with the Brotherhood. At a farmhouse he knew, Sandor asks why Beric keeps being brought back, and Beric cannot say. When Sandor sees the dead marching in the fire, Beric asks if he now believes they are there for a reason.',
+      it: 'Il Mastino, in viaggio verso nord con la Fratellanza. In una fattoria che conosceva, Sandor chiede perché Beric continui a essere riportato in vita, e Beric non sa rispondere. Quando Sandor vede i morti in marcia nel fuoco, Beric gli chiede se ora crede che siano lì per una ragione.',
+    },
+  },
+  berJon65: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, who comes to Eastwatch to catch a wight beyond the Wall. He frees Beric, Thoros and the Hound from the ice cells, and they join his hunt.',
+      it: 'Il Re del Nord, che arriva al Forte Orientale per catturare un non morto oltre la Barriera. Libera Beric, Thoros e il Mastino dalle celle di ghiaccio, e loro si uniscono alla sua caccia.',
+    },
+  },
+  berGendry65: {
+    character: 'gendry',
+    type: { en: 'Smith he sold', it: 'Fabbro che ha venduto' },
+    summary: {
+      en: 'The young smith Beric sold to Melisandre. He comes to Eastwatch with Jon, and tells him not to trust the Brotherhood.',
+      it: 'Il giovane fabbro che Beric ha venduto a Melisandre. Arriva al Forte Orientale con Jon, e gli dice di non fidarsi della Fratellanza.',
+    },
+  },
+  berTormund65: {
+    character: 'tormund',
+    type: { en: 'Wildling', it: 'Bruto' },
+    summary: {
+      en: 'The wildling who holds Beric, Thoros and the Hound in the ice cells of Eastwatch, until Jon frees them. Tormund joins the hunt beyond the Wall with them.',
+      it: 'Il bruto che tiene Beric, Thoros e il Mastino nelle celle di ghiaccio del Forte Orientale, finché Jon non li libera. Tormund si unisce con loro alla caccia oltre la Barriera.',
+    },
+  },
+  berThoros66: {
+    character: 'thoros-of-myr',
+    type: { en: 'Red priest', it: 'Prete rosso' },
+    summary: {
+      en: 'The red priest who brought him back six times. Beyond the Wall a dead bear mauls Thoros, and Beric seals his wounds with his flaming sword. Thoros dies on the frozen lake; Beric prays over him and burns his body.',
+      it: 'Il prete rosso che lo ha riportato in vita sei volte. Oltre la Barriera un orso morto azzanna Thoros, e Beric gli cauterizza le ferite con la spada fiammeggiante. Thoros muore sul lago ghiacciato; Beric prega per lui e brucia il suo corpo.',
+    },
+  },
+  berJon66: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, brought back from death as Beric was. Beric tells him Eddard once sent him after the Mountain, and that they must both fight death. On the lake Beric wants to kill the Night King; Jon will not risk it.',
+      it: 'Il Re del Nord, riportato in vita come Beric. Beric gli racconta che un tempo Eddard lo mandò a dare la caccia alla Montagna, e che entrambi devono combattere la morte. Sul lago Beric vuole uccidere il Re della Notte; Jon non vuole rischiare.',
+    },
+  },
+  berSandor66: {
+    character: 'sandor-clegane',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The Hound. When Thoros dies, Sandor reminds Beric that he is on his last life. At Eastwatch they part; Beric tells him they will meet again, and Sandor hopes not.',
+      it: 'Il Mastino. Quando Thoros muore, Sandor ricorda a Beric che questa è la sua ultima vita. Al Forte Orientale si separano; Beric gli dice che si rivedranno, e Sandor spera di no.',
+    },
+  },
+  berGendry66: {
+    character: 'gendry',
+    type: { en: 'Smith he sold', it: 'Fabbro che ha venduto' },
+    summary: {
+      en: 'The young smith Beric sold to Melisandre. Beyond the Wall Gendry is still angry about it; Beric answers that the Brotherhood was at war and needed the gold.',
+      it: 'Il giovane fabbro che Beric ha venduto a Melisandre. Oltre la Barriera Gendry ce l’ha ancora con loro; Beric risponde che la Fratellanza era in guerra e aveva bisogno dell’oro.',
+    },
+  },
+  berTormund67: {
+    character: 'tormund',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The wildling who hunted the wight with him. On top of the Wall at Eastwatch they see the dead arrive, and Viserion, ridden by the Night King, bring down part of the Wall. Tormund shouts for everyone to run.',
+      it: 'Il bruto che ha dato la caccia al non morto con lui. In cima alla Barriera al Forte Orientale vedono arrivare i morti, e Viserion, cavalcato dal Re della Notte, abbattere un tratto della Barriera. Tormund grida a tutti di scappare.',
+    },
+  },
+  thoSandor61: {
+    character: 'sandor-clegane',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The Hound, riding north with the Brotherhood. Thoros has him look into the fire, and Sandor sees the Wall, a castle by the sea and the dead marching. That night Thoros helps him bury the farmer and his daughter.',
+      it: 'Il Mastino, in viaggio verso nord con la Fratellanza. Thoros lo fa guardare nel fuoco, e Sandor vede la Barriera, un castello sul mare e i morti in marcia. Quella notte Thoros lo aiuta a seppellire il contadino e sua figlia.',
+    },
+  },
+  thoJorah65: {
+    character: 'jorah-mormont',
+    type: { en: 'Old comrade', it: 'Vecchio commilitone' },
+    summary: {
+      en: 'Jorah Mormont, who comes to Eastwatch with Jon. He and Thoros fought on the same side at the siege of Pyke.',
+      it: 'Jorah Mormont, che arriva al Forte Orientale con Jon. Lui e Thoros hanno combattuto dalla stessa parte all’assedio di Pyke.',
+    },
+  },
+  thoJon65: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North, who frees the Brotherhood from the ice cells at Eastwatch to join his hunt for a wight beyond the Wall.',
+      it: 'Il Re del Nord, che libera la Fratellanza dalle celle di ghiaccio del Forte Orientale perché si unisca alla sua caccia a un non morto oltre la Barriera.',
+    },
+  },
+  thoGendry65: {
+    character: 'gendry',
+    type: { en: 'Young smith', it: 'Giovane fabbro' },
+    summary: {
+      en: 'The young smith the Brotherhood sold to Melisandre. At Eastwatch Gendry tells Jon not to trust Thoros.',
+      it: 'Il giovane fabbro che la Fratellanza ha venduto a Melisandre. Al Forte Orientale Gendry dice a Jon di non fidarsi di Thoros.',
+    },
+  },
+  thoSandor66: {
+    character: 'sandor-clegane',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The Hound. Beyond the Wall a dead bear in flames goes for Sandor, who freezes at the fire. Thoros steps into its path, and the bear mauls him.',
+      it: 'Il Mastino. Oltre la Barriera un orso morto in fiamme si avventa su Sandor, che resta paralizzato davanti al fuoco. Thoros si mette in mezzo, e l’orso lo azzanna.',
+    },
+  },
+  thoBeric66: {
+    character: 'beric-dondarrion',
+    type: { en: 'Brotherhood leader', it: 'Capo della Fratellanza' },
+    summary: {
+      en: 'The lord Thoros brought back six times. After the bear, Beric seals Thoros’s wounds with his flaming sword. When Thoros dies on the frozen lake, Beric prays over him and burns his body.',
+      it: 'Il lord che Thoros ha riportato in vita sei volte. Dopo l’orso, Beric gli cauterizza le ferite con la spada fiammeggiante. Quando Thoros muore sul lago ghiacciato, Beric prega per lui e brucia il suo corpo.',
+    },
+  },
+  thoJorah66: {
+    character: 'jorah-mormont',
+    type: { en: 'Old comrade', it: 'Vecchio commilitone' },
+    summary: {
+      en: 'Jorah Mormont, who fought beside him at Pyke. Jorah kills the dead bear with dragonglass. He remembers Thoros charging with a flaming sword; Thoros says he was too drunk to remember.',
+      it: 'Jorah Mormont, con cui ha combattuto a Pyke. Jorah uccide l’orso morto con il vetro di drago. Ricorda Thoros alla carica con una spada fiammeggiante; Thoros dice che era troppo ubriaco per ricordarlo.',
+    },
+  },
+  thoGendry66: {
+    character: 'gendry',
+    type: { en: 'Young smith', it: 'Giovane fabbro' },
+    summary: {
+      en: 'The young smith the Brotherhood sold to Melisandre. Beyond the Wall Thoros asks if Gendry is still angry about it; Gendry says he is, and Thoros offers him a drink.',
+      it: 'Il giovane fabbro che la Fratellanza ha venduto a Melisandre. Oltre la Barriera Thoros gli chiede se ce l’ha ancora con loro; Gendry risponde di sì, e Thoros gli offre da bere.',
+    },
+  },
+  genDavos65: {
+    character: 'davos-seaworth',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'The man who set him free in a rowboat years before. Davos finds him at a smithy in King’s Landing, and Gendry leaves with him, taking his war hammer.',
+      it: 'L’uomo che anni prima lo ha liberato su una barca a remi. Davos lo ritrova nella bottega di un fabbro ad Approdo del Re, e Gendry parte con lui, portando con sé il suo martello da guerra.',
+    },
+  },
+  genTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand, whom Davos smuggled into King’s Landing. On the shore two gold cloaks recognise Tyrion, and Gendry kills them both with his hammer.',
+      it: 'Il Primo Cavaliere di Daenerys, che Davos ha portato di nascosto ad Approdo del Re. Sulla riva due cappe dorate riconoscono Tyrion, e Gendry li uccide entrambi con il martello.',
+    },
+  },
+  genJon65: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North. On Dragonstone Gendry tells him at once that he is Robert’s bastard, and that their fathers were friends. He offers to go with Jon to catch a wight beyond the Wall.',
+      it: 'Il Re del Nord. A Roccia del Drago Gendry gli dice subito di essere il bastardo di Robert, e che i loro padri erano amici. Si offre di andare con Jon a catturare un non morto oltre la Barriera.',
+    },
+  },
+  genBeric65: {
+    character: 'beric-dondarrion',
+    type: { en: 'Leader who sold him', it: 'Capo che lo ha venduto' },
+    summary: {
+      en: 'The lord of the Brotherhood, held in the ice cells at Eastwatch. Gendry tells Jon not to trust the Brotherhood, who sold him to Melisandre; Jon frees them anyway.',
+      it: 'Il lord della Fratellanza, rinchiuso nelle celle di ghiaccio del Forte Orientale. Gendry dice a Jon di non fidarsi della Fratellanza, che lo ha venduto a Melisandre; Jon li libera comunque.',
+    },
+  },
+  genJon66: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North. As the dead close in beyond the Wall, Jon sends Gendry running back to Eastwatch to have a raven sent to Daenerys. On the ship Gendry helps Davos tend him.',
+      it: 'Il Re del Nord. Mentre oltre la Barriera i morti si avvicinano, Jon manda Gendry di corsa al Forte Orientale a far mandare un corvo a Daenerys. Sulla nave Gendry aiuta Davos a curarlo.',
+    },
+  },
+  genDavos66: {
+    character: 'davos-seaworth',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'The man who brought him from King’s Landing. Gendry reaches Eastwatch and collapses at the gate; Davos finds him, and Gendry tells him to send a raven.',
+      it: 'L’uomo che lo ha portato via da Approdo del Re. Gendry arriva al Forte Orientale e crolla al cancello; Davos lo soccorre, e Gendry gli dice di mandare un corvo.',
+    },
+  },
+  genTormund66: {
+    character: 'tormund',
+    type: { en: 'Wildling', it: 'Bruto' },
+    summary: {
+      en: 'The wildling who tells him how the free folk live in the cold. When Jon sends Gendry back, Tormund has him leave his hammer behind.',
+      it: 'Il bruto che gli racconta come vive il popolo libero al freddo. Quando Jon lo rimanda indietro, Tormund gli fa lasciare il martello.',
+    },
+  },
+  genSandor66: {
+    character: 'sandor-clegane',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The Hound, who tells Gendry to stop complaining about being sold: Beric has died six times and never complains. Sandor takes up Gendry’s hammer when Gendry runs back.',
+      it: 'Il Mastino, che dice a Gendry di smetterla di lamentarsi di essere stato venduto: Beric è morto sei volte e non si lamenta mai. Quando Gendry torna indietro, Sandor prende il suo martello.',
+    },
+  },
+  genBeric66: {
+    character: 'beric-dondarrion',
+    type: { en: 'Leader who sold him', it: 'Capo che lo ha venduto' },
+    summary: {
+      en: 'The lord who sold him to Melisandre. Beyond the Wall Gendry is still angry; Beric answers that the Brotherhood was at war and needed the gold.',
+      it: 'Il lord che lo ha venduto a Melisandre. Oltre la Barriera Gendry ce l’ha ancora con lui; Beric risponde che la Fratellanza era in guerra e aveva bisogno dell’oro.',
+    },
+  },
+  benBran66: {
+    character: 'bran-stark',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His brother’s son, whom Benjen saved from the dead and brought with Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, Benjen among them, so he left Bran and Meera there.',
+      it: 'Il figlio di suo fratello, che Benjen ha salvato dai morti e portato con Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, e nemmeno Benjen, che ha lasciato lì Bran e Meera.',
+    },
+  },
+  benJon66: {
+    character: 'jon-snow',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'The boy raised as his brother’s bastard son. Beyond the Wall Benjen rides in as the dead swarm Jon, puts him on his horse and sends him back toward the Wall. Benjen stays behind to hold them off, and the dead overwhelm him.',
+      it: 'Il ragazzo cresciuto come figlio bastardo di suo fratello. Oltre la Barriera Benjen arriva a cavallo mentre i morti accerchiano Jon, lo mette sul suo cavallo e lo rimanda verso la Barriera. Benjen resta indietro a trattenerli, e i morti lo travolgono.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -44253,6 +44577,20 @@ export const season1Relationships = {
         beyond6.beBran60,
         beyond6.beMeera60,
         beyond6.beJon60,
+        beyond6.beCrow56,
+        north.benEddardDead,
+      ],
+    },
+    // Stage 7, Beyond the Wall (#2616), the show: "Beyond the Wall" (66). See
+    // `beyond7`.
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.benJon66,
+        beyond7.benBran66,
+        beyond6.beMeera60,
         beyond6.beCrow56,
         north.benEddardDead,
       ],
@@ -54659,6 +54997,57 @@ export const season1Relationships = {
         arya4.sanGregor37,
       ],
     },
+    // Stage 7, Beyond the Wall (#2616), the show: "Dragonstone" (61),
+    // "Eastwatch" (65), "Beyond the Wall" (66), "The Dragon and the Wolf" (67).
+    // See `beyond7`.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.sanBeric61,
+        beyond7.sanThoros61,
+        beyond7.sanSally61,
+        arya4.sanArya40,
+        arya4.sanGregor37,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.sanJon65,
+        beyond7.sanBeric61,
+        beyond7.sanThoros61,
+        arya4.sanArya40,
+        arya4.sanGregor37,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.sanThoros66,
+        beyond7.sanBeric66,
+        beyond7.sanTormund66,
+        beyond7.sanJon66,
+        arya4.sanArya40,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.sanGregor67,
+        beyond7.sanBrienne67,
+        beyond7.sanJon67,
+        beyond7.sanBeric66,
+        beyond7.sanThoros66,
+      ],
+    },
   ],
   'janos-slynt': [
     { episode: 4, chapter: 28, value: [crown.janNed] },
@@ -54999,6 +55388,32 @@ export const season1Relationships = {
         brotherhood3.genStannis30,
         brotherhood3.genMelisandre30,
         brotherhood3.genRobert27,
+      ],
+    },
+    // Stage 7, Beyond the Wall (#2616), the show: "Eastwatch" (65), "Beyond the
+    // Wall" (66). See `beyond7`.
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.genDavos65,
+        beyond7.genJon65,
+        beyond7.genTyrion65,
+        beyond7.genBeric65,
+        brotherhood3.genRobert27,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.genJon66,
+        beyond7.genDavos66,
+        beyond7.genTormund66,
+        beyond7.genSandor66,
+        beyond7.genBeric66,
       ],
     },
     {
@@ -56136,6 +56551,57 @@ export const season1Relationships = {
         riverlands6.berMelisandre58,
       ],
     },
+    // Stage 7, Beyond the Wall (#2616), the show: "Dragonstone" (61),
+    // "Eastwatch" (65), "Beyond the Wall" (66), "The Dragon and the Wolf" (67).
+    // See `beyond7`.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.berSandor61,
+        brotherhood3.berThoros25,
+        riverlands6.berArya58,
+        riverlands6.berGendry58,
+        riverlands6.berMelisandre58,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.berJon65,
+        beyond7.berGendry65,
+        beyond7.berTormund65,
+        beyond7.berSandor61,
+        brotherhood3.berThoros25,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.berThoros66,
+        beyond7.berJon66,
+        beyond7.berSandor66,
+        beyond7.berGendry66,
+        beyond7.berTormund65,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.berTormund67,
+        beyond7.berThoros66,
+        beyond7.berJon66,
+        beyond7.berSandor66,
+        beyond7.berGendry66,
+      ],
+    },
   ],
   'thoros-of-myr': [
     {
@@ -56238,6 +56704,44 @@ export const season1Relationships = {
         riverlands6.thoMelisandre58,
         riverlands6.thoGendry58,
         followUp4.thoArya27,
+      ],
+    },
+    // Stage 7, Beyond the Wall (#2616), the show: "Dragonstone" (61),
+    // "Eastwatch" (65), "Beyond the Wall" (66). See `beyond7`.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.thoSandor61,
+        brotherhood3.thoBeric25,
+        riverlands6.thoMelisandre58,
+        riverlands6.thoGendry58,
+        followUp4.thoArya27,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.thoJorah65,
+        beyond7.thoJon65,
+        beyond7.thoGendry65,
+        beyond7.thoSandor61,
+        brotherhood3.thoBeric25,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.thoSandor66,
+        beyond7.thoBeric66,
+        beyond7.thoJorah66,
+        beyond7.thoGendry66,
+        beyond7.thoJon65,
       ],
     },
   ],
