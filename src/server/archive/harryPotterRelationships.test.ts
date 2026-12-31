@@ -73,6 +73,12 @@ describe('Harry Potter relationship cards', () => {
       at: ch(2),
       person: 'vernon-dursley',
     },
+    {
+      owner: 'hermione-granger',
+      before: ch(13),
+      at: ch(14),
+      person: 'rubeus-hagrid',
+    },
     { owner: 'severus-snape', before: ch(11), at: ch(12), person: 'filch' },
     {
       owner: 'draco-malfoy',
@@ -109,6 +115,12 @@ describe('Harry Potter relationship cards', () => {
       expect(people('quirrell', film(1))).toContain('lord-voldemort')
       expect(words('lord-voldemort', film(1), locale)).toContain(quirrell)
     })
+  })
+
+  it('names Hagrid’s hooded stranger to a book reader only', () => {
+    expect(people('rubeus-hagrid', ch(17))).toContain('quirrell')
+    expect(people('rubeus-hagrid', film(8))).not.toContain('quirrell')
+    expect(people('quirrell', film(8))).not.toContain('rubeus-hagrid')
   })
 
   it('sends a film reader one state per card, and no show or book stage', () => {

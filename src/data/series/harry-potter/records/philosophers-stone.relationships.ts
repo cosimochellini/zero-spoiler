@@ -23,6 +23,14 @@ const links = {
       it: 'Silente lascia il piccolo Harry davanti alla porta dei Dursley, perché cresca con la sorella di sua madre.',
     },
   },
+  dumbledoreHarryMirror: {
+    character: 'harry-potter',
+    type: { en: 'Pupil he watches over', it: 'Allievo su cui veglia' },
+    summary: {
+      en: 'Dumbledore finds Harry in front of the Mirror of Erised and asks him not to look for it again.',
+      it: 'Silente trova Harry davanti allo Specchio delle Brame e gli chiede di non cercarlo più.',
+    },
+  },
   dumbledoreHarryPupil: {
     character: 'harry-potter',
     type: { en: 'Pupil he watches over', it: 'Allievo su cui veglia' },
@@ -171,8 +179,8 @@ const links = {
     character: 'harry-potter',
     type: { en: 'Friend', it: 'Amico' },
     summary: {
-      en: 'Hagrid is the one who told Harry that he is a wizard. At Hogwarts, Harry and his friends convince him to give up his baby dragon.',
-      it: 'È stato Hagrid a dire a Harry che è un mago. A Hogwarts, Harry e i suoi amici lo convincono a separarsi dal suo cucciolo di drago.',
+      en: 'Hagrid is the one who told Harry that he is a wizard. At Hogwarts, Harry and his friends are with him when his dragon hatches.',
+      it: 'È stato Hagrid a dire a Harry che è un mago. A Hogwarts, Harry e i suoi amici sono con lui quando il suo drago esce dall’uovo.',
     },
   },
   hagridVernon: {
@@ -201,8 +209,8 @@ const links = {
     character: 'ron-weasley',
     type: { en: 'Friend', it: 'Amico' },
     summary: {
-      en: 'Ron and his friends learn from Hagrid that the three-headed dog is his. They also help him with the dragon.',
-      it: 'Ron e i suoi amici scoprono da Hagrid che il cane a tre teste è suo. Lo aiutano anche con il drago.',
+      en: 'Ron and his friends learn from Hagrid that the three-headed dog is his. They are also there when his dragon hatches.',
+      it: 'Ron e i suoi amici scoprono da Hagrid che il cane a tre teste è suo. Sono con lui anche quando il suo drago esce dall’uovo.',
     },
   },
   hagridHermione: {
@@ -217,8 +225,8 @@ const links = {
     character: 'hermione-granger',
     type: { en: 'Friend', it: 'Amica' },
     summary: {
-      en: 'Hermione is there when Hagrid’s dragon hatches, and helps to convince him to send it away.',
-      it: 'Hermione è presente quando il drago di Hagrid esce dall’uovo, e aiuta a convincerlo a mandarlo via.',
+      en: 'Hermione is there when Hagrid’s dragon hatches in his hut.',
+      it: 'Hermione è presente quando il drago di Hagrid esce dall’uovo, nella sua capanna.',
     },
   },
   hagridQuirrell: {
@@ -265,7 +273,7 @@ const links = {
     },
     summary: {
       en: 'Petunia always knew that Harry was a wizard, as her sister was a witch, and never told him.',
-      it: 'Petunia sapeva da sempre che Harry era un mago, come sua sorella era una strega, e non glielo ha mai detto.',
+      it: 'Petunia ha sempre saputo che Harry era un mago, perché sua sorella era una strega, e non glielo ha mai detto.',
     },
   },
   harryVernon: {
@@ -322,12 +330,12 @@ const links = {
   harryHagrid: {
     character: 'rubeus-hagrid',
     type: {
-      en: 'Man who takes him to Hogwarts',
-      it: 'Uomo che lo porta a Hogwarts',
+      en: 'Man who tells him he is a wizard',
+      it: 'Uomo che gli rivela che è un mago',
     },
     summary: {
-      en: 'Hagrid gives Harry his letter on his eleventh birthday, tells him that he is a wizard and takes him away from the Dursleys.',
-      it: 'Hagrid dà a Harry la lettera il giorno del suo undicesimo compleanno, gli dice che è un mago e lo porta via dai Dursley.',
+      en: 'Hagrid gives Harry his letter from Hogwarts on his eleventh birthday, and tells him how his parents really died.',
+      it: 'Hagrid dà a Harry la lettera di Hogwarts il giorno del suo undicesimo compleanno e gli dice come sono morti davvero i suoi genitori.',
     },
   },
   harryRon: {
@@ -389,6 +397,14 @@ const links = {
       it: 'Alla prima lezione di Pozioni Piton fa a Harry domande a cui non sa rispondere. Harry è sicuro che Piton lo odi.',
     },
   },
+  harrySnapeSuspect: {
+    character: 'severus-snape',
+    type: { en: 'Teacher he suspects', it: 'Insegnante di cui sospetta' },
+    summary: {
+      en: 'Harry believes that Snape wants to steal the Philosopher’s Stone.',
+      it: 'Harry crede che Piton voglia rubare la Pietra Filosofale.',
+    },
+  },
   harrySnapeTruth: {
     character: 'severus-snape',
     type: {
@@ -438,8 +454,8 @@ const links = {
       it: 'Centauro che lo mette in fuga',
     },
     summary: {
-      en: 'Voldemort is drinking the blood of a unicorn in the Forbidden Forest when Firenze arrives and drives him away from Harry.',
-      it: 'Voldemort sta bevendo il sangue di un unicorno nella Foresta Proibita quando Fiorenzo arriva e lo allontana da Harry.',
+      en: 'Voldemort drinks the blood of a unicorn in the Forbidden Forest, then comes towards Harry. Firenze arrives and drives him away.',
+      it: 'Voldemort beve il sangue di un unicorno nella Foresta Proibita, poi si avvicina a Harry. Fiorenzo arriva e lo mette in fuga.',
     },
   },
   // Petunia Dursley
@@ -464,7 +480,7 @@ const links = {
     },
     summary: {
       en: 'Petunia knows that Harry is a wizard, as his mother was a witch, and hides it from him until Hagrid arrives.',
-      it: 'Petunia sa che Harry è un mago, come sua madre era una strega, e glielo nasconde finché non arriva Hagrid.',
+      it: 'Petunia sa che Harry è un mago, perché sua madre era una strega, e glielo nasconde finché non arriva Hagrid.',
     },
   },
   petuniaVernon: {
@@ -567,8 +583,8 @@ const links = {
       it: 'Visitatore che non riesce a fermare',
     },
     summary: {
-      en: 'Hagrid breaks down the door, gives Harry his letter and takes him away.',
-      it: 'Hagrid butta giù la porta, dà a Harry la lettera e lo porta via.',
+      en: 'Hagrid breaks down the door, gives Harry his letter and tells him that he is a wizard.',
+      it: 'Hagrid butta giù la porta, dà a Harry la lettera e gli dice che è un mago.',
     },
   },
   // Ollivander
@@ -621,14 +637,6 @@ const links = {
       it: 'Raptor serve Voldemort e ne nasconde il volto sotto il turbante.',
     },
   },
-  quirrellHagrid: {
-    character: 'rubeus-hagrid',
-    type: { en: 'Man he tricks', it: 'Uomo che inganna' },
-    summary: {
-      en: 'Under a hood, Quirrell gets Hagrid to say how to calm the three-headed dog.',
-      it: 'Nascosto da un cappuccio, Raptor si fa dire da Hagrid come si calma il cane a tre teste.',
-    },
-  },
   // Ron Weasley
   ronHarry: {
     character: 'harry-potter',
@@ -667,7 +675,7 @@ const links = {
     type: { en: 'Older brother', it: 'Fratello maggiore' },
     summary: {
       en: 'Percy is a prefect when Ron starts at Hogwarts.',
-      it: 'Percy è prefetto quando Ron inizia Hogwarts.',
+      it: 'Percy è prefetto quando Ron comincia la scuola a Hogwarts.',
     },
   },
   ronFred: {
@@ -690,8 +698,8 @@ const links = {
     character: 'ginny-weasley',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
-      en: 'Ginny is still too young for Hogwarts when Ron leaves.',
-      it: 'Ginny è ancora troppo piccola per Hogwarts quando Ron parte.',
+      en: 'Ginny is not at Hogwarts yet when Ron leaves.',
+      it: 'Ginny non va ancora a Hogwarts quando Ron parte.',
     },
   },
   // Hermione Granger
@@ -766,8 +774,8 @@ const links = {
     character: 'rubeus-hagrid',
     type: { en: 'Friend', it: 'Amico' },
     summary: {
-      en: 'Hermione is there when Hagrid’s dragon hatches, and helps to convince him to send it away.',
-      it: 'Hermione è presente quando il drago di Hagrid esce dall’uovo, e aiuta a convincerlo a mandarlo via.',
+      en: 'Hermione is there when Hagrid’s dragon hatches in his hut.',
+      it: 'Hermione è presente quando il drago di Hagrid esce dall’uovo, nella sua capanna.',
     },
   },
   // Neville Longbottom
@@ -930,8 +938,8 @@ const links = {
     character: 'ron-weasley',
     type: { en: 'Boy whose rat bites him', it: 'Ragazzo il cui topo lo morde' },
     summary: {
-      en: 'Goyle is about to fight Ron on the train when Ron’s rat bites his finger.',
-      it: 'Sul treno Goyle sta per battersi con Ron quando il topo di Ron gli morde un dito.',
+      en: 'On the train Ron’s rat bites Goyle’s finger, and Goyle runs off with Draco and Crabbe.',
+      it: 'Sul treno il topo di Ron morde un dito a Goyle, che scappa con Draco e Tiger.',
     },
   },
   goyleNeville: {
@@ -948,7 +956,7 @@ const links = {
     type: { en: 'Younger brother', it: 'Fratello minore' },
     summary: {
       en: 'Percy is a prefect when Ron starts at Hogwarts.',
-      it: 'Percy è prefetto quando Ron inizia Hogwarts.',
+      it: 'Percy è prefetto quando Ron comincia la scuola a Hogwarts.',
     },
   },
   percyFred: {
@@ -971,13 +979,16 @@ const links = {
     character: 'ginny-weasley',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
-      en: 'Ginny is the only one of the five who is not at Hogwarts yet.',
-      it: 'Ginny è l’unica dei cinque che non va ancora a Hogwarts.',
+      en: 'Ginny is not at Hogwarts yet when Percy is a prefect.',
+      it: 'Ginny non va ancora a Hogwarts quando Percy è prefetto.',
     },
   },
   percyHarry: {
     character: 'harry-potter',
-    type: { en: 'First-year in his house', it: 'Studente della sua casa' },
+    type: {
+      en: 'First-year in his house',
+      it: 'Studente del primo anno della sua casa',
+    },
     summary: {
       en: 'Percy is the prefect who leads Harry and the other first-years to the Gryffindor common room.',
       it: 'Percy è il prefetto che guida Harry e gli altri del primo anno alla sala comune di Grifondoro.',
@@ -997,7 +1008,7 @@ const links = {
     type: { en: 'Younger brother', it: 'Fratello minore' },
     summary: {
       en: 'Ron starts at Hogwarts when Fred is already there.',
-      it: 'Ron inizia Hogwarts quando Fred ci va già.',
+      it: 'Ron comincia la scuola a Hogwarts quando Fred ci va già.',
     },
   },
   fredPercy: {
@@ -1038,7 +1049,7 @@ const links = {
     type: { en: 'Younger brother', it: 'Fratello minore' },
     summary: {
       en: 'Ron starts at Hogwarts when George is already there.',
-      it: 'Ron inizia Hogwarts quando George ci va già.',
+      it: 'Ron comincia la scuola a Hogwarts quando George ci va già.',
     },
   },
   georgePercy: {
@@ -1078,8 +1089,8 @@ const links = {
     character: 'percy-weasley',
     type: { en: 'Older brother', it: 'Fratello maggiore' },
     summary: {
-      en: 'Percy is a prefect when Ginny is still too young for Hogwarts.',
-      it: 'Percy è prefetto quando Ginny è ancora troppo piccola per Hogwarts.',
+      en: 'Percy is a prefect when Ginny is not at Hogwarts yet.',
+      it: 'Percy è prefetto quando Ginny non va ancora a Hogwarts.',
     },
   },
   ginnyFred: {
@@ -1201,8 +1212,8 @@ const links = {
     character: 'hermione-granger',
     type: { en: 'Pupil he catches', it: 'Allieva che sorprende' },
     summary: {
-      en: 'Filch catches Hermione and Harry at the foot of the tower and takes them to McGonagall.',
-      it: 'Gazza sorprende Hermione e Harry ai piedi della torre e li porta dalla McGranitt.',
+      en: 'Filch catches Hermione and Harry at the foot of the tower, at night.',
+      it: 'Gazza sorprende Hermione e Harry ai piedi della torre, di notte.',
     },
   },
   // Peeves
@@ -1270,8 +1281,8 @@ const links = {
     character: 'harry-potter',
     type: { en: 'Pupil', it: 'Allievo' },
     summary: {
-      en: 'Harry is in Flitwick’s Charms class, with Ron and Hermione.',
-      it: 'Harry segue le lezioni di Incantesimi di Vitious con Ron e Hermione.',
+      en: 'Harry is in the same lesson, with Ron and Hermione.',
+      it: 'Harry è alla stessa lezione, con Ron e Hermione.',
     },
   },
   // Firenze
@@ -1279,8 +1290,8 @@ const links = {
     character: 'harry-potter',
     type: { en: 'Boy he saves', it: 'Ragazzo che salva' },
     summary: {
-      en: 'Firenze saves Harry from a hooded figure that is drinking the blood of a unicorn in the Forbidden Forest.',
-      it: 'Fiorenzo salva Harry da una figura incappucciata che beve il sangue di un unicorno nella Foresta Proibita.',
+      en: 'Firenze saves Harry from a hooded figure that was drinking the blood of a unicorn in the Forbidden Forest.',
+      it: 'Fiorenzo salva Harry da una figura incappucciata che beveva il sangue di un unicorno nella Foresta Proibita.',
     },
   },
   firenzeVoldemort: {
@@ -1309,6 +1320,15 @@ export const philosophersStoneRelationships = {
       chapter: 4,
       value: [
         links.dumbledoreHarry,
+        links.dumbledoreMcgonagallDeputy,
+        links.dumbledoreHagrid,
+      ],
+    },
+    {
+      ...NOT_SHOWN,
+      chapter: 12,
+      value: [
+        links.dumbledoreHarryMirror,
         links.dumbledoreMcgonagallDeputy,
         links.dumbledoreHagrid,
       ],
@@ -1389,13 +1409,16 @@ export const philosophersStoneRelationships = {
         links.hagridDudley,
       ],
     },
+    // The wiki names the stranger of chapter 17 for the book alone, so the film's
+    // entry is this one.
     {
       ...NOT_SHOWN,
       chapter: 14,
+      film: 1,
       value: [
         links.hagridHarryFriend,
         links.hagridRon,
-        links.hagridHermione,
+        links.hagridHermioneDragon,
         links.hagridDumbledore,
         links.hagridDudley,
       ],
@@ -1403,11 +1426,10 @@ export const philosophersStoneRelationships = {
     {
       ...NOT_SHOWN,
       chapter: 17,
-      film: 1,
       value: [
         links.hagridHarryFriend,
         links.hagridRon,
-        links.hagridHermioneDragon,
+        links.hagridHermione,
         links.hagridDumbledore,
         links.hagridQuirrell,
       ],
@@ -1468,6 +1490,17 @@ export const philosophersStoneRelationships = {
         links.harryHagrid,
         links.harryDraco,
         links.harrySnapeClass,
+      ],
+    },
+    {
+      ...NOT_SHOWN,
+      chapter: 13,
+      value: [
+        links.harryRon,
+        links.harryHermioneTroll,
+        links.harryHagrid,
+        links.harryDraco,
+        links.harrySnapeSuspect,
       ],
     },
     {
@@ -1560,6 +1593,16 @@ export const philosophersStoneRelationships = {
     },
     {
       episode: 1,
+      chapter: 3,
+      source: 'chapter',
+      value: [
+        links.vernonPetunia,
+        links.vernonDudley,
+        links.vernonHarryLetters,
+      ],
+    },
+    {
+      episode: 1,
       chapter: 4,
       film: 1,
       value: [
@@ -1588,7 +1631,6 @@ export const philosophersStoneRelationships = {
         links.quirrellVoldemort,
         links.quirrellHarryKill,
         links.quirrellSnapeTruth,
-        links.quirrellHagrid,
       ],
     },
   ],
@@ -1661,6 +1703,17 @@ export const philosophersStoneRelationships = {
     },
     {
       ...NOT_SHOWN,
+      chapter: 14,
+      value: [
+        links.hermioneHarryFriend,
+        links.hermioneRonFriend,
+        links.hermioneNeville,
+        links.hermioneSnape,
+        links.hermioneHagrid,
+      ],
+    },
+    {
+      ...NOT_SHOWN,
       chapter: 16,
       value: [
         links.hermioneHarryFriend,
@@ -1709,6 +1762,17 @@ export const philosophersStoneRelationships = {
       chapter: 13,
       value: [
         links.nevilleHermione,
+        links.nevilleHarryBall,
+        links.nevilleDraco,
+        links.nevilleCrabbe,
+        links.nevilleGoyle,
+      ],
+    },
+    {
+      ...NOT_SHOWN,
+      chapter: 16,
+      value: [
+        links.nevilleHermioneSpell,
         links.nevilleHarryBall,
         links.nevilleDraco,
         links.nevilleCrabbe,
