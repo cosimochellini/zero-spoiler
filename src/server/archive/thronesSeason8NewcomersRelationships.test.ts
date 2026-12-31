@@ -49,8 +49,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     owner: 'ebrose',
     person: 'samwell-tarly',
     type: {
-      en: 'Student who named his history',
-      it: 'Allievo che ha dato il titolo alla sua storia',
+      en: 'Former student who named his history',
+      it: 'Ex allievo che ha dato il titolo alla storia di Ebrose',
     },
     unit: 'episode',
     at: 73,
@@ -77,7 +77,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     person: 'bran-stark',
     type: {
       en: 'Sender of a letter he doubted',
-      it: 'Autore di una lettera di cui ha dubitato',
+      it: 'Autore di una lettera messa in dubbio da Ebrose',
     },
     unit: 'episode',
     at: 73,
@@ -92,7 +92,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     person: 'tyrion-lannister',
     type: {
       en: 'Man his history leaves out',
-      it: 'Uomo escluso dalla sua storia',
+      it: 'Uomo escluso dalla storia di Ebrose',
     },
     unit: 'episode',
     at: 73,
@@ -120,8 +120,9 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
 ]
 
 /**
- * Each owner's page: its gate, and the people it shows from the gate to the end of the show. Neither page takes a
- * later snapshot, so every card is carried unchanged from the gate.
+ * Each owner's page: its gate, and the people it shows from the gate to the
+ * end of the show. Neither page takes a later snapshot, so every card is
+ * carried unchanged from the gate.
  */
 const PAGES: { gate: number; owner: string; shown: string[] }[] = [
   { owner: 'martha', gate: 72, shown: ['varys', 'daenerys-targaryen'] },

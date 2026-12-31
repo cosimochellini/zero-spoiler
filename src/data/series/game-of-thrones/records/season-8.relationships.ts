@@ -119,8 +119,8 @@ const aftermath = {
   ebSamwell73: {
     character: 'samwell-tarly',
     type: {
-      en: 'Student who named his history',
-      it: 'Allievo che ha dato il titolo alla sua storia',
+      en: 'Former student who named his history',
+      it: 'Ex allievo che ha dato il titolo alla storia di Ebrose',
     },
     summary: {
       en: 'Samwell Tarly. At the Citadel Sam helped Ebrose dissect Maester Weyland’s body. Against Ebrose’s orders, Sam cured Jorah Mormont’s greyscale, and Ebrose set Sam to copying old manuscripts. Sam later helped Ebrose with the title of Ebrose’s history.',
@@ -142,13 +142,13 @@ const aftermath = {
   },
   // "Eastwatch" (65): the Conclave reads Bran's message about the army of
   // the dead and doubts it, and the archmaesters agree to send a letter to
-  // Winterfell to look into his claims (Ebrose, the episode's synopsis). Bran is king at 73, so the card
-  // names him by his father.
+  // Winterfell to look into his claims (Ebrose, the episode's synopsis).
+  // Bran is king at 73, so the card names him by his father.
   ebBran73: {
     character: 'bran-stark',
     type: {
       en: 'Sender of a letter he doubted',
-      it: 'Autore di una lettera di cui ha dubitato',
+      it: 'Autore di una lettera messa in dubbio da Ebrose',
     },
     summary: {
       en: 'Eddard Stark’s son. At the Conclave, Ebrose and the other archmaesters doubted Bran’s letter about the army of the dead. The archmaesters agreed to send a letter to Winterfell to look into Bran’s claims.',
@@ -163,7 +163,7 @@ const aftermath = {
     character: 'tyrion-lannister',
     type: {
       en: 'Man his history leaves out',
-      it: 'Uomo escluso dalla sua storia',
+      it: 'Uomo escluso dalla storia di Ebrose',
     },
     summary: {
       en: 'Tywin Lannister’s son. At the small council, Samwell Tarly showed Tyrion Ebrose’s history of the wars that followed King Robert’s death. Samwell said that Tyrion was not mentioned in it.',
@@ -179,8 +179,8 @@ const aftermath = {
       it: 'Maestro di cui ha sezionato il corpo',
     },
     summary: {
-      en: 'A maester of the Citadel. With Samwell Tarly’s help, Ebrose dissected Weyland’s body, and judged from the liver that Weyland had drunk heavily.',
-      it: 'Un maestro della Cittadella. Con l’aiuto di Samwell Tarly, Ebrose ha sezionato il corpo di Weyland, e dal fegato ha giudicato che Weyland beveva molto.',
+      en: 'A maester who had died at the Citadel. With Samwell Tarly’s help, Ebrose dissected Weyland’s body, and judged from the liver that Weyland had drunk heavily.',
+      it: 'Un maestro morto alla Cittadella. Con l’aiuto di Samwell Tarly, Ebrose ha sezionato il corpo di Weyland, e dal fegato ha giudicato che Weyland beveva molto.',
     },
   },
 } satisfies Record<string, Relationship>
