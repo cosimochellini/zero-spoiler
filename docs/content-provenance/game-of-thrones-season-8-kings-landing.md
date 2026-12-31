@@ -47,7 +47,8 @@ groups' leads: Jon, Daenerys, Jaime and Brienne (Winterfell, #2639), Arya and
 the Night King (the Long Night, #2643), and this group's own, Cersei and Euron.
 All eight are returning characters. Each has a `leadsNamed` waiver
 (`ruling:#2075`), except Jaime and Cersei, whom a chapter-344 story already
-names. The season's `relationships` field is waived to #2638.
+names. The season's `relationships` field was waived to #2638 until #2649
+authored this group's cards.
 
 ## Filed
 
@@ -72,6 +73,86 @@ names. The season's `relationships` field is waived to #2638.
 
 The other Firsts of these episodes in King's Landing are Harry Strickland
 (filed, books only), Craya and Dirah (68) and Nora (72); 71 has none there.
+
+## Relationships (#2649)
+
+Each owner filed above gets one snapshot, `source: 'episode'` at chapter 344, in
+`season-8.relationships.ts`:
+
+| Snapshot                           | Cards                                                                                            |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------ |
+| Eddie, 68, "Winterfell", his gate  | Arya (Girl at the campfire), Drogon (Dragon that burned him), Daenerys (Queen he fought against) |
+| Alanna, 72, "The Bells", her death | Arya (Stranger her husband asked)                                                                |
+
+The King's Landing row of `STAGE_8_GROUPS` lists them, and
+`thronesSeason8KingsLandingRelationships.test.ts` checks each card, in both
+locales, closed at its episode − 1 and open at it, with its type, kept off the
+books' pages, and unchanged to the end of the show.
+
+- **Eddie's Arya card** tells the campfire of "Dragonstone" (61): the song, the
+  food and wine shared, and his laugh when she says she will kill Cersei (his
+  page, citing the episode). He is unnamed there, so the card opens at his gate.
+- **Eddie's Drogon card** tells the burns as Craya reports them to Dirah at 68
+  (the Eddie and Craya pages), without naming the women, who have no record.
+- **Eddie's Daenerys card** tells only the battle: he fights in it (Eddie), and
+  she rides Drogon there (Battle of the Goldroad, citing "The Spoils of War",
+  64, and that episode's page). She never meets him. The battle has no record
+  and no checked Italian name, so the cards leave it unnamed, as Dickon Tarly's
+  do.
+- **Alanna's Arya card** is her husband's question (her page's quote, cited to
+  the episode), retold without the quote. How she dies is not told, so no card
+  says it.
+
+Left out:
+
+- **Craya, Dirah and Marei** on Eddie's page, and **Alanna's husband** on hers:
+  the women are pending or out of the window's scope, and the husband has no
+  record.
+- **Jon** on Eddie's page: no page read ties them.
+- **Returning characters' cards on Eddie and Alanna** (Arya's): #2650's.
+
+## Relationships of the returning characters (#2650)
+
+Season-8 snapshots for nine returning owners, in a `kingsLanding8` block of the
+module that first filed each one (`season-1`, `season-3` and
+`season-5.relationships.ts`). They are the show's alone, at the episodes of the
+owners' King's Landing scenes, and every card stays true through 73. The pins
+are in `thronesSeason8KingsLandingReturningRelationships.test.ts`.
+
+| Owner  | Snapshots  | New cards                                                   |
+| ------ | ---------- | ----------------------------------------------------------- |
+| Cersei | 68, 71, 72 | Euron (68, 71, 72), Tyrion (71), Missandei (71), Jaime (72) |
+| Euron  | 68, 71, 72 | Cersei (68, 71, 72), Jaime (72)                             |
+| Qyburn | 68, 71, 72 | Bronn (68), Tyrion (71), Cersei (72), the Mountain (72)     |
+| Gregor | 71, 72     | Cersei (71, 72), Sandor (72), Qyburn (72)                   |
+| Jaime  | 72         | Cersei, Tyrion, Euron                                       |
+| Tyrion | 71, 72, 73 | Cersei (71, 72), Jaime (72)                                 |
+| Arya   | 68, 71, 72 | Eddie (68), Sandor (72), Alanna (72)                        |
+| Sandor | 72         | Arya, Gregor                                                |
+| Bronn  | 68, 71, 73 | Qyburn (68)                                                 |
+
+- **Sources.** The Game of Thrones Wiki's synopses of "Winterfell" (729847, "In
+  King's Landing"), "The Last of the Starks" (749435, "Departing Winterfell",
+  "After the ambush", "At the gates of King's Landing") and "The Bells"
+  (749465), with its Eddie (728049) and Alanna (728560) pages, all pinned in
+  `sources.json`. The episodes were not viewed. No card quotes the episodes.
+- **The sweep's cards.** Where a page already had a snapshot of #2634's at the
+  same episode, the new cards merge into it. A card that replaces one of #2634's
+  at 72 keeps that card's opening words and type, and the sweep's card is gone:
+  Cersei's on Euron, Euron's and Qyburn's on Cersei, the Mountain's on Cersei,
+  Jaime's on Cersei, and Tyrion's on Cersei and Jaime.
+  `thronesSeason8StaleCards.test.ts` keeps its pins on those words; these nine
+  owners leave its snapshot table for the new test's.
+- **The five-card cap.** Cards leave a page to make room: Jon leaves Cersei's at
+  71, Theon Euron's at 72, Ellaria Qyburn's at 68 and Bronn Qyburn's at 71,
+  Thoros Sandor's at 72, Petyr Arya's at 68, and Eddie and Brienne Arya's at 72.
+- **Arya on Eddie** tells the campfire of "Dragonstone" (61), where he is
+  unnamed, so it opens at his gate, 68. **Arya on Alanna** tells the husband's
+  question at 72; how Alanna dies is not told.
+- **Left to other groups.** Jaime's and Tyrion's Winterfell scenes, Arya's at
+  Winterfell and in the Long Night, Bronn's at the Winterfell inn (71), and the
+  road south: Missandei's, Varys's, Daenerys's, Jon's, Davos's and Grey Worm's
+  pages. Harry Strickland's show side has no gate, so no card names him.
 
 ## Pending
 
@@ -152,46 +233,3 @@ episode, show only.
   #2643).
 - **The aftermath in King's Landing** in "The Iron Throne" (73): the aftermath
   (#2655).
-
-## Relationships of the returning characters (#2650)
-
-Season-8 snapshots for nine returning owners, in a `kingsLanding8` block of the
-module that first filed each one (`season-1`, `season-3` and
-`season-5.relationships.ts`). They are the show's alone, at the episodes of the
-owners' King's Landing scenes, and every card stays true through 73. The pins
-are in `thronesSeason8KingsLandingReturningRelationships.test.ts`.
-
-| Owner  | Snapshots  | New cards                                                   |
-| ------ | ---------- | ----------------------------------------------------------- |
-| Cersei | 68, 71, 72 | Euron (68, 71, 72), Tyrion (71), Missandei (71), Jaime (72) |
-| Euron  | 68, 71, 72 | Cersei (68, 71, 72), Jaime (72)                             |
-| Qyburn | 68, 71, 72 | Bronn (68), Tyrion (71), Cersei (72), the Mountain (72)     |
-| Gregor | 71, 72     | Cersei (71, 72), Sandor (72), Qyburn (72)                   |
-| Jaime  | 72         | Cersei, Tyrion, Euron                                       |
-| Tyrion | 71, 72, 73 | Cersei (71, 72), Jaime (72)                                 |
-| Arya   | 68, 71, 72 | Eddie (68), Sandor (72), Alanna (72)                        |
-| Sandor | 72         | Arya, Gregor                                                |
-| Bronn  | 68, 71, 73 | Qyburn (68)                                                 |
-
-- **Sources.** The Game of Thrones Wiki's synopses of "Winterfell" (729847, "In
-  King's Landing"), "The Last of the Starks" (749435, "Departing Winterfell",
-  "After the ambush", "At the gates of King's Landing") and "The Bells"
-  (749465), with its Eddie (728049) and Alanna (728560) pages, all pinned in
-  `sources.json`. The episodes were not viewed. No card quotes the episodes.
-- **The sweep's cards.** Where a page already had a snapshot of #2634's at the
-  same episode, the new cards merge into it. A card that replaces one of #2634's
-  at 72 keeps that card's opening words and type, and the sweep's card is gone:
-  Cersei's on Euron, Euron's and Qyburn's on Cersei, the Mountain's on Cersei,
-  Jaime's on Cersei, and Tyrion's on Cersei and Jaime.
-  `thronesSeason8StaleCards.test.ts` keeps its pins on those words; these nine
-  owners leave its snapshot table for the new test's.
-- **The five-card cap.** Cards leave a page to make room: Jon leaves Cersei's at
-  71, Theon Euron's at 72, Ellaria Qyburn's at 68 and Bronn Qyburn's at 71,
-  Thoros Sandor's at 72, Petyr Arya's at 68, and Eddie and Brienne Arya's at 72.
-- **Arya on Eddie** tells the campfire of "Dragonstone" (61), where he is
-  unnamed, so it opens at his gate, 68. **Arya on Alanna** tells the husband's
-  question at 72; how Alanna dies is not told.
-- **Left to other groups.** Jaime's and Tyrion's Winterfell scenes, Arya's at
-  Winterfell and in the Long Night, Bronn's at the Winterfell inn (71), and the
-  road south: Missandei's, Varys's, Daenerys's, Jon's, Davos's and Grey Worm's
-  pages. Harry Strickland's show side has no gate, so no card names him.

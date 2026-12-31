@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { season8Relationships } from './season-8.relationships'
 
 /**
  * Season 8 of the show: the eighth and last stage (#2631), episodes 68 to
@@ -44,7 +45,7 @@ export const season8: ThronesSaga = {
     eddie: {
       role: { it: 'Soldato dei Lannister', en: 'Lannister soldier' },
       log: {
-        it: 'È un soldato dei Lannister. Nelle Terre dei Fiumi ha guidato i compagni in una canzone attorno al fuoco, e insieme hanno diviso il cibo con Arya Stark. È sopravvissuto a una battaglia contro l’esercito di Daenerys, ma il fuoco di Drogon ha bruciato via il volto di Eddie. Ad Approdo del Re una delle donne che erano con Bronn ne ha parlato a un’altra.',
+        it: 'È un soldato dei Lannister. Nelle Terre dei Fiumi ha intonato una canzone con i compagni attorno al fuoco, e insieme hanno diviso il cibo con Arya Stark. È sopravvissuto a una battaglia contro l’esercito di Daenerys, ma il fuoco di Drogon ha bruciato via il volto di Eddie. Ad Approdo del Re una delle donne che erano con Bronn ne ha parlato a un’altra.',
         en: 'He is a Lannister soldier. In the Riverlands he led his comrades in a song by their campfire, and they shared their food with Arya Stark. He survived a battle against Daenerys’s army, but Drogon’s fire burned his face away. In King’s Landing one of the women with Bronn told another about it.',
       },
       status: [
@@ -58,6 +59,7 @@ export const season8: ThronesSaga = {
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
+      relationships: season8Relationships.eddie, // #2649
     },
     // A named corpse (owner, 2026-12-30, #2601). "The Bells" (episode 72):
     // during the battle for King's Landing, a man shouts for his wife Alanna
@@ -85,8 +87,40 @@ export const season8: ThronesSaga = {
           value: { it: 'Nessuna casata', en: 'No house' },
         },
       ],
+      relationships: season8Relationships.alanna, // #2649
     },
     // #2647 end.
+    // #2651: the road south and the fall. Every fact is the show's alone,
+    // told at the record's gate.
+    // "The Bells" (episode 72): on Dragonstone one of Varys's spies tells him
+    // that Daenerys has not eaten in days and that her soldiers are always
+    // on alert; Varys says they will try again at supper and sends her back
+    // to the kitchen (the episode's "On Dragonstone"). She is the girl from
+    // Winterfell who hid with Varys behind Lyanna Stark's statue in the
+    // crypts in "The Long Night" (70; Game of Thrones Wiki, Martha). Varys
+    // dies in the same episode, so every text tells her scenes as done.
+    martha: {
+      role: { it: 'Ex spia di Varys', en: 'Former spy for Varys' },
+      log: {
+        it: 'È una ragazza di Grande Inverno che faceva la spia per Varys. Durante la battaglia contro i morti si è nascosta con Varys nelle cripte di Grande Inverno. A Roccia del Drago ha lavorato nelle cucine, e ha riferito a Varys che Daenerys Targaryen non mangiava da giorni. Varys ha risposto che avrebbero riprovato a cena. Martha ha aggiunto che i soldati della regina erano sempre all’erta.',
+        en: 'She is a girl from Winterfell who spied for Varys. During the battle against the dead she hid with Varys in the crypts of Winterfell. On Dragonstone she worked in the kitchens, and told Varys that Daenerys Targaryen had not eaten in days. Varys answered that they would try again at supper. Martha added that the queen’s soldiers were always on alert.',
+      },
+      status: [
+        { episode: 72, chapter: 344, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 72,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Un tempo tra gli uccelletti di Varys',
+            en: 'Formerly of Varys’s little birds',
+          },
+        },
+      ],
+    },
+    // #2651 end.
   },
   entries: [
     // #2647: King's Landing. Each record is the show's alone, and chapter
@@ -134,6 +168,31 @@ export const season8: ThronesSaga = {
       visual: { art: 'alanna', tint: 'sand' },
     },
     // #2647 end.
+    // #2651: the road south and the fall. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-8-road-south.md`.
+    // Each record is the show's alone, and chapter 344 only orders it.
+    //
+    // "The Bells" (episode 72): on Dragonstone Varys asks her "What have I
+    // told you, Martha?" (Game of Thrones Wiki, Martha, the line its
+    // Dialogue quotes from the episode). The episode's synopsis names her
+    // in narration only. She is first seen, unnamed, in the crypts of
+    // Winterfell in "The Long Night" (70), a floor (#2643). The books have
+    // no Martha. Italian: the name is kept, as Italian Wikipedia's season-8
+    // episode list writes it.
+    {
+      id: 'martha',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 72,
+      revealedAtChapter: 344,
+      name: { it: 'Martha', en: 'Martha' },
+      summary: {
+        it: 'Una ragazza di Grande Inverno che faceva la spia per Varys.',
+        en: 'A girl from Winterfell who spied for Varys.',
+      },
+      visual: { art: 'martha', tint: 'teal' },
+    },
+    // #2651 end.
   ],
 }
 

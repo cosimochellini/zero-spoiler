@@ -6757,6 +6757,19 @@
         "got-en-Eastwatch-740233.json",
         "got-en-Sack_of_Highgarden-733771.json"
       ]
+    },
+    "eddie": {
+      "sources": [
+        "got-en-Eddie-728049.json",
+        "got-en-Dragonstone_(episode)-739572.json",
+        "got-en-Winterfell_(Game_of_Thrones)-729847.json",
+        "got-en-Craya-728013.json",
+        "got-en-Battle_of_the_Goldroad-732886.json",
+        "got-en-The_Spoils_of_War-740232.json"
+      ]
+    },
+    "alanna": {
+      "sources": ["got-en-Alanna-728560.json", "got-en-The_Bells-749465.json"]
     }
   },
   "omitted": {
@@ -6764,5 +6777,5 @@
     "weyland": "A show-only maester filed as a named corpse (#2601). He is seen once, already dead, on the archmaester's table at the Citadel, so he has no relationships to author.",
     "sally": "A show-only farmer's daughter filed as a named corpse (#2601). She is seen in one scene of season 4, where Arya and Sandor spend a night at her father's farm, and then dead in season 7; her father has no record, so she has no relationships to author."
   },
-  "pending": { "eddie": "#2649", "alanna": "#2649" }
+  "pending": { "martha": "#2653" }
 }

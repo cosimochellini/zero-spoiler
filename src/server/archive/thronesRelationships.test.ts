@@ -1232,9 +1232,11 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     // Arya, Jaime and Tyrion are touched by other groups too; this row holds
     // them for their King's Landing snapshots (#2650).
     owners: [
+      'alanna',
       'arya-stark',
       'bronn',
       'cersei-lannister',
+      'eddie',
       'euron-greyjoy',
       'gregor-clegane',
       'jaime-lannister',
