@@ -38586,10 +38586,10 @@ const south7 = {
   },
   jaiOlenna63: {
     character: 'olenna-tyrell',
-    type: { en: 'Enemy', it: 'Nemica' },
+    type: { en: 'Late enemy', it: 'Nemica defunta' },
     summary: {
-      en: 'The Lady of Highgarden, whom Jaime finds alone once his army has taken the castle. He tells her that Casterly Rock was bait, and gives her a painless poison in her wine instead of the death Cersei wanted. She drinks it, then tells him that she poisoned Joffrey, and that Cersei should know.',
-      it: 'La signora di Alto Giardino, che Jaime trova da sola dopo che il suo esercito ha preso il castello. Le spiega che Castel Granito era un’esca, e le dà nel vino un veleno indolore al posto della morte che voleva Cersei. Lei lo beve, poi gli rivela di aver avvelenato Joffrey, e che Cersei deve saperlo.',
+      en: 'The Lady of Highgarden, whom Jaime found alone once his army had taken the castle. He told her that Casterly Rock was bait, and gave her a painless poison in her wine instead of the death Cersei wanted. She drank it, then told him that she poisoned Joffrey, and that Cersei should know.',
+      it: 'La signora di Alto Giardino, che Jaime ha trovato da sola dopo che il suo esercito ha preso il castello. Le ha spiegato che Castel Granito era un’esca, e le ha dato nel vino un veleno indolore al posto della morte che voleva Cersei. Lei l’ha bevuto, poi gli ha rivelato di aver avvelenato Joffrey, e che Cersei doveva saperlo.',
     },
   },
   jaiRandyll63: {
@@ -38612,24 +38612,24 @@ const south7 = {
     character: 'bronn',
     type: { en: 'Friend', it: 'Amico' },
     summary: {
-      en: 'Bronn, paid in Highgarden gold, still wants the castle he was promised; Jaime tells him to wait until the war is won. In the battle Bronn wounds the dragon with Qyburn’s scorpion, then saves Jaime from its fire.',
-      it: 'Pagato con l’oro di Alto Giardino, Bronn vuole ancora il castello che gli era stato promesso; Jaime gli dice di aspettare la fine della guerra. In battaglia Bronn ferisce il drago con lo scorpione di Qyburn, poi salva Jaime dal suo fuoco.',
+      en: 'Bronn, paid in Highgarden gold, still wants the castle he was promised; Jaime told him to wait until the war is won. In the battle Bronn wounded the dragon with Qyburn’s scorpion, then saved Jaime from its fire.',
+      it: 'Pagato con l’oro di Alto Giardino, Bronn vuole ancora il castello che gli era stato promesso; Jaime gli ha detto di aspettare la fine della guerra. In battaglia Bronn ha ferito il drago con lo scorpione di Qyburn, poi ha salvato Jaime dal fuoco del drago.',
     },
   },
   jaiDickon64: {
     character: 'dickon-tarly',
     type: { en: 'Lord Randyll’s son', it: 'Figlio di lord Randyll' },
     summary: {
-      en: 'Randyll Tarly’s son. On the road from Highgarden Jaime asks about his first battle, and Dickon owns that he knew men they killed; Jaime lays the blame on Olenna. In the battle Dickon saves him, stabbing from behind a Dothraki who has him at bay.',
-      it: 'Il figlio di Randyll Tarly. Sulla strada da Alto Giardino Jaime gli chiede della sua prima battaglia, e Dickon ammette di conoscere uomini che hanno ucciso; Jaime dà la colpa a Olenna. In battaglia Dickon lo salva, pugnalando alle spalle un dothraki che lo tiene in scacco.',
+      en: 'Randyll Tarly’s son. On the road from Highgarden Jaime asked about his first battle, and Dickon owned that he knew some of the men they killed; Jaime laid the blame on Olenna. In the battle Dickon saved him, stabbing from behind a Dothraki who had him at bay.',
+      it: 'Il figlio di Randyll Tarly. Sulla strada da Alto Giardino Jaime gli ha chiesto della sua prima battaglia, e Dickon ha ammesso che tra gli uomini uccisi ce n’erano alcuni che conosceva; Jaime ha dato la colpa a Olenna. In battaglia Dickon lo ha salvato, pugnalando alle spalle un dothraki che lo teneva in scacco.',
     },
   },
   jaiDaenerys64: {
     character: 'daenerys-targaryen',
     type: { en: 'Enemy queen', it: 'Regina nemica' },
     summary: {
-      en: 'The Targaryen queen, whose Dothraki and dragon fall on his army on the road to King’s Landing. When the wounded dragon comes down, Jaime charges at her with a spear. As the dragon breathes fire at him, Bronn knocks him into the river.',
-      it: 'La regina Targaryen, i cui dothraki e il cui drago attaccano il suo esercito sulla strada per Approdo del Re. Quando il drago ferito atterra, Jaime la carica con una lancia. Mentre il drago gli sputa fuoco contro, Bronn lo spinge nel fiume.',
+      en: 'The Targaryen queen, whose Dothraki and dragon fell on his army on the road to King’s Landing. When the wounded dragon came down, Jaime charged at her with a spear. As the dragon breathed fire at him, Bronn knocked him into the river.',
+      it: 'La regina Targaryen, i cui dothraki e il cui drago hanno attaccato il suo esercito sulla strada per Approdo del Re. Quando il drago ferito è atterrato, Jaime l’ha caricata con una lancia. Mentre il drago gli sputava fuoco contro, Bronn lo ha spinto nel fiume.',
     },
   },
   brnJaime63: {
@@ -38644,24 +38644,24 @@ const south7 = {
     character: 'jaime-lannister',
     type: { en: 'Friend', it: 'Amico' },
     summary: {
-      en: 'Jaime, who pays him a bag of Highgarden gold but not the castle and noble wife he was promised, and will not give him Highgarden. When the Dothraki charge, Bronn urges Jaime to ride for King’s Landing, but Jaime stays. As the dragon’s fire comes for Jaime, Bronn knocks him off his horse into the river.',
-      it: 'Jaime, che lo paga con un sacco d’oro di Alto Giardino ma non con il castello e la moglie nobile promessi, e non gli concede Alto Giardino. Alla carica dei dothraki Bronn lo esorta a cavalcare verso Approdo del Re, ma Jaime resta. Quando il fuoco del drago sta per investire Jaime, Bronn lo getta giù da cavallo nel fiume.',
+      en: 'Jaime, who paid him a bag of Highgarden gold but not the castle and noble wife he was promised, and would not give him Highgarden. When the Dothraki charged, Bronn urged Jaime to ride for King’s Landing, but Jaime stayed. As the dragon’s fire came for Jaime, Bronn knocked him off his horse into the river.',
+      it: 'Jaime, che lo ha pagato con un sacco d’oro di Alto Giardino ma non con il castello e la moglie nobile promessi, e non gli ha concesso Alto Giardino. Alla carica dei dothraki Bronn lo ha esortato a cavalcare verso Approdo del Re, ma Jaime è rimasto. Quando il fuoco del drago stava per investire Jaime, Bronn lo ha gettato giù da cavallo nel fiume.',
     },
   },
   brnDickon64: {
     character: 'dickon-tarly',
     type: { en: 'Randyll Tarly’s son', it: 'Figlio di Randyll Tarly' },
     summary: {
-      en: 'Randyll Tarly’s son, who rides with the army out of Highgarden. Bronn presses him for his honest view of war, and is amused at how little of it the young lord had seen.',
-      it: 'Il figlio di Randyll Tarly, che cavalca con l’esercito da Alto Giardino. Bronn insiste per sapere che cosa pensi davvero della guerra, e si diverte per quanto poca ne abbia vista il giovane lord.',
+      en: 'Randyll Tarly’s son, who rode with the army out of Highgarden. Bronn pressed him for his honest view of war, and was amused at how little of it the young lord had seen.',
+      it: 'Il figlio di Randyll Tarly, che ha cavalcato con l’esercito da Alto Giardino. Bronn ha insistito per sapere che cosa pensasse davvero della guerra, e si è divertito per quanto poca ne avesse vista il giovane lord.',
     },
   },
   brnDaenerys64: {
     character: 'daenerys-targaryen',
     type: { en: 'Enemy queen', it: 'Regina nemica' },
     summary: {
-      en: 'The Targaryen queen, who falls on the army with her Dothraki and her dragon. Bronn reaches Qyburn’s scorpion, misses once, then puts a bolt in the dragon’s shoulder. The dragon burns the weapon, and Bronn jumps clear.',
-      it: 'La regina Targaryen, che attacca l’esercito con i suoi dothraki e il suo drago. Bronn raggiunge lo scorpione di Qyburn, manca il primo colpo, poi pianta un dardo nella spalla del drago. Il drago incenerisce l’arma, e Bronn si mette in salvo con un salto.',
+      en: 'The Targaryen queen, who fell on the army with her Dothraki and her dragon. Bronn reached Qyburn’s scorpion, missed once, then put a bolt in the dragon’s shoulder. The dragon burned the weapon, and Bronn jumped clear.',
+      it: 'La regina Targaryen, che ha attaccato l’esercito con i suoi dothraki e il suo drago. Bronn ha raggiunto lo scorpione di Qyburn, ha mancato il primo colpo, poi ha piantato un dardo nella spalla del drago. Il drago ha incenerito l’arma, e Bronn si è messo in salvo con un salto.',
     },
   },
 } satisfies Record<string, Relationship>

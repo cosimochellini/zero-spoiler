@@ -288,13 +288,13 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'jaime-lannister',
     person: 'olenna-tyrell',
-    type: { en: 'Enemy', it: 'Nemica' },
+    type: { en: 'Late enemy', it: 'Nemica defunta' },
     unit: 'episode',
     at: 63,
     order: 344,
     words: {
       en: 'him that she poisoned Joffrey, and that Cersei should know',
-      it: 'rivela di aver avvelenato Joffrey, e che Cersei deve saperlo',
+      it: 'rivelato di aver avvelenato Joffrey, e che Cersei doveva saperlo',
     },
   },
   {
@@ -329,8 +329,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 64,
     order: 344,
     words: {
-      en: 'dragon with Qyburn’s scorpion, then saves Jaime from its fire',
-      it: 'lo scorpione di Qyburn, poi salva Jaime dal suo fuoco',
+      en: 'dragon with Qyburn’s scorpion, then saved Jaime from its fire',
+      it: 'di Qyburn, poi ha salvato Jaime dal fuoco del drago',
     },
   },
   {
@@ -341,8 +341,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 64,
     order: 344,
     words: {
-      en: 'stabbing from behind a Dothraki who has him at bay',
-      it: 'pugnalando alle spalle un dothraki che lo tiene in scacco',
+      en: 'stabbing from behind a Dothraki who had him at bay',
+      it: 'pugnalando alle spalle un dothraki che lo teneva in scacco',
     },
   },
   {
@@ -353,8 +353,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 64,
     order: 344,
     words: {
-      en: 'breathes fire at him, Bronn knocks him into the river',
-      it: 'drago gli sputa fuoco contro, Bronn lo spinge nel fiume',
+      en: 'breathed fire at him, Bronn knocked him into the river',
+      it: 'gli sputava fuoco contro, Bronn lo ha spinto nel fiume',
     },
   },
   {
@@ -377,8 +377,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 64,
     order: 344,
     words: {
-      en: 'Jaime, Bronn knocks him off his horse into the river',
-      it: 'investire Jaime, Bronn lo getta giù da cavallo nel fiume',
+      en: 'Jaime, Bronn knocked him off his horse into the river',
+      it: 'Jaime, Bronn lo ha gettato giù da cavallo nel fiume',
     },
   },
   {
@@ -390,7 +390,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'at how little of it the young lord had seen',
-      it: 'diverte per quanto poca ne abbia vista il giovane lord',
+      it: 'divertito per quanto poca ne avesse vista il giovane lord',
     },
   },
   {
@@ -401,8 +401,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 64,
     order: 344,
     words: {
-      en: 'The dragon burns the weapon, and Bronn jumps clear',
-      it: 'l’arma, e Bronn si mette in salvo con un salto',
+      en: 'The dragon burned the weapon, and Bronn jumped clear',
+      it: 'e Bronn si è messo in salvo con un salto',
     },
   },
 ]
@@ -545,8 +545,8 @@ const STEPS: {
 
 /**
  * A card carried unchanged from one count through a later one: from the
- * snapshot that opens it, or the first season-7 snapshot that carries it, to
- * the count before the snapshot that drops or rewrites it, or the show's end.
+ * snapshot that opens it, or the season-6 count it is pinned at, to the count
+ * before the snapshot that drops or rewrites it, or the show's end.
  */
 const CARRIED: {
   from: number
@@ -554,25 +554,32 @@ const CARRIED: {
   person: string
   through: number
 }[] = [
-  { owner: 'olenna-tyrell', person: 'margaery-tyrell', from: 62, through: 73 },
+  { owner: 'olenna-tyrell', person: 'margaery-tyrell', from: 60, through: 73 },
   {
     owner: 'olenna-tyrell',
     person: 'daenerys-targaryen',
     from: 62,
     through: 73,
   },
-  { owner: 'randyll-tarly', person: 'samwell-tarly', from: 62, through: 73 },
+  { owner: 'randyll-tarly', person: 'samwell-tarly', from: 60, through: 73 },
   { owner: 'randyll-tarly', person: 'cersei-lannister', from: 62, through: 64 },
   { owner: 'randyll-tarly', person: 'olenna-tyrell', from: 63, through: 64 },
   {
     owner: 'jaime-lannister',
     person: 'cersei-lannister',
-    from: 62,
+    from: 60,
     through: 64,
   },
+  {
+    owner: 'jaime-lannister',
+    person: 'brienne-of-tarth',
+    from: 60,
+    through: 62,
+  },
+  { owner: 'jaime-lannister', person: 'bronn', from: 60, through: 62 },
   { owner: 'jaime-lannister', person: 'dickon-tarly', from: 62, through: 63 },
   { owner: 'jaime-lannister', person: 'olenna-tyrell', from: 63, through: 64 },
-  { owner: 'bronn', person: 'podrick-payne', from: 63, through: 64 },
+  { owner: 'bronn', person: 'podrick-payne', from: 60, through: 64 },
 ]
 
 /** The owners who die in the window, and the count each dies at. */
