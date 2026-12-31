@@ -1929,9 +1929,9 @@ const CARRIED: {
     owner: 'daenerys-targaryen',
     person: 'jorah-mormont',
     from: 67,
-    through: 73,
+    through: 69,
   },
-  { owner: 'daenerys-targaryen', person: 'viserion', from: 67, through: 73 },
+  { owner: 'daenerys-targaryen', person: 'viserion', from: 67, through: 69 },
   { owner: 'jon-snow', person: 'tyrion-lannister', from: 63, through: 64 },
   { owner: 'jon-snow', person: 'sansa-stark', from: 62, through: 64 },
   { owner: 'jon-snow', person: 'daenerys-targaryen', from: 67, through: 72 },
@@ -1988,7 +1988,7 @@ const CARRIED: {
     through: 64,
   },
   { owner: 'jorah-mormont', person: 'jeor-mormont', from: 62, through: 65 },
-  { owner: 'jorah-mormont', person: 'samwell-tarly', from: 63, through: 73 },
+  { owner: 'jorah-mormont', person: 'samwell-tarly', from: 63, through: 69 },
   { owner: 'jorah-mormont', person: 'jon-snow', from: 66, through: 67 },
   { owner: 'jorah-mormont', person: 'thoros-of-myr', from: 66, through: 73 },
   { owner: 'jorah-mormont', person: 'jeor-mormont', from: 66, through: 73 },
@@ -2004,7 +2004,7 @@ const CARRIED: {
     owner: 'theon-greyjoy',
     person: 'daenerys-targaryen',
     from: 62,
-    through: 73,
+    through: 69,
   },
   { owner: 'theon-greyjoy', person: 'sansa-stark', from: 62, through: 73 },
   { owner: 'theon-greyjoy', person: 'jon-snow', from: 64, through: 66 },
@@ -2013,8 +2013,8 @@ const CARRIED: {
   { owner: 'theon-greyjoy', person: 'euron-greyjoy', from: 67, through: 67 },
   { owner: 'melisandre', person: 'daenerys-targaryen', from: 62, through: 69 },
   { owner: 'melisandre', person: 'jon-snow', from: 62, through: 67 },
-  { owner: 'melisandre', person: 'davos-seaworth', from: 62, through: 73 },
-  { owner: 'melisandre', person: 'stannis-baratheon', from: 62, through: 73 },
+  { owner: 'melisandre', person: 'davos-seaworth', from: 62, through: 69 },
+  { owner: 'melisandre', person: 'stannis-baratheon', from: 62, through: 69 },
   { owner: 'melisandre', person: 'varys', from: 63, through: 69 },
   {
     owner: 'davos-seaworth',
@@ -2022,7 +2022,7 @@ const CARRIED: {
     from: 63,
     through: 64,
   },
-  { owner: 'davos-seaworth', person: 'melisandre', from: 63, through: 73 },
+  { owner: 'davos-seaworth', person: 'melisandre', from: 63, through: 69 },
   {
     owner: 'davos-seaworth',
     person: 'shireen-baratheon',
@@ -2064,6 +2064,16 @@ const CARRIED: {
 
 /** The show's last episode. */
 const SHOW_END = 73
+
+/**
+ * The owners whose people a season-8 snapshot of the Long Night (#2646)
+ * changes, and the episode it does; their season-7 pages hold until the count
+ * before. thronesSeason8LongNightRelationships.test.ts checks them from there.
+ */
+const SEASON_8_PAGES: Record<string, number> = {
+  'melisandre': 70,
+  'theon-greyjoy': 70,
+}
 
 /** Ids in alphabetical order. */
 function byId(a: string, b: string): number {
@@ -2129,7 +2139,8 @@ describe.each(LOCALES)(
       'shows $owner’s season-7 cards from each snapshot to the next',
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
-          const next = steps[index + 1]?.at ?? SHOW_END + 1
+          const next =
+            steps[index + 1]?.at ?? SEASON_8_PAGES[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(
