@@ -162,7 +162,7 @@ export const styles = stylex.create({
     gridColumn: '2',
     gridRow: '3',
     accentColor: color.accent,
-    cursor: 'pointer',
+    cursor: { 'default': 'pointer', ':disabled': 'not-allowed' },
     flexBasis: '100%',
     outlineColor: { 'default': 'transparent', ':focus-visible': color.focus },
     outlineOffset: space.xs3,

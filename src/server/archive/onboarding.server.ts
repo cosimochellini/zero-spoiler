@@ -28,10 +28,10 @@ import { coveredOf, type Reader } from './reader.server'
 const TAIL_COUNT = 6
 
 /**
- * Whether a record or a fact is inside the series' demo in both units, and in
- * its films where it has any: one with no film is not inside. One
- * that a single source tells is not, wherever it is filed: the dial moves in
- * either unit, in the browser.
+ * Whether a record or a fact is inside the series' demo in every unit, the
+ * films of a series that has them included: one with no film is not inside.
+ * One that a single source tells is not, wherever it is filed: the dial moves
+ * in any unit, in the browser.
  */
 export function inDemo(gated: Gated, r: Reader): boolean {
   const { demoLastChapter, demoLastEpisode, films } = r.archive.series
@@ -126,7 +126,7 @@ export function demoOf(entity: Entity, r: Reader): DemoEntry {
   }
 }
 
-/** The arcs that start inside the demo in both units. */
+/** The arcs that start inside the demo in every unit. */
 export function demoArcs(r: Reader): Entity[] {
   return r.archive.arcs.filter((arc) => inDemo(arc, r))
 }
@@ -154,7 +154,7 @@ function demoPlaces(r: Reader): Entity[] {
 }
 
 /**
- * Deferred demo drawings, bounded by the same membership and two-unit limits
+ * Deferred demo drawings, bounded by the same membership and per-unit limits
  * as onboarding itself. A bookmark never expands this public demonstration.
  */
 export function demoDrawingsPage(r: Reader): DemoDrawings {

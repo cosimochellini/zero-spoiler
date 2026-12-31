@@ -169,7 +169,7 @@ describe('the landing dial of Harry Potter, turned to films', () => {
     expect(open.filter(({ id }) => !seen.has(id))).toStrictEqual([])
   })
 
-  it('reads each role at the step a film viewer reads', () => {
+  it('reads Harry’s role at the last demo step film 1 reaches', () => {
     const harry = view.cast.find(({ id }) => id === 'harry-potter')
     const role = harry?.role
 
