@@ -110,7 +110,7 @@ owner and episode (a card carried from the snapshot before is not listed):
 | Jaime   | 67      | Cersei, Tyrion, Brienne, Euron, Bronn             |
 | Bronn   | 65      | Jaime, Tyrion                                     |
 | Bronn   | 67      | Jaime, Tyrion, Podrick                            |
-| Qyburn  | 62      | Cersei, Daenerys                                  |
+| Qyburn  | 62      | Cersei, Daenerys, the Mountain (the Queensguard)  |
 | Qyburn  | 63      | Ellaria                                           |
 | Qyburn  | 67      | Cersei, Jon                                       |
 | Euron   | 61      | Cersei, Jaime                                     |
@@ -151,6 +151,10 @@ owner and episode (a card carried from the snapshot before is not listed):
   at 64 (her scene there is with Tycho Nestoris, who has no record), the
   Mountain at 62 (silent at court), Qyburn at 61 and 65, and Euron at 64–66.
   Their cards are carried.
+- **Carried into a later page**: Euron's 61 card on Cersei, his suit and the
+  gift he promised, is the fifth card of his 62 page, the night he takes it.
+  Qyburn's season-6 card on the Mountain, which put him in the Kingsguard, is
+  rewritten at 62 for Cersei's Queensguard.
 - **Left out**: Tycho Nestoris, pending, and Bernadette, omitted, get no card.
   The order in which Cersei names Daenerys, Tyrion and Jon to the Mountain
   differs between the pages, so the card gives no order.

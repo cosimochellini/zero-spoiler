@@ -3793,7 +3793,7 @@ const kingsLanding7 = {
     type: { en: 'Ally', it: 'Alleata' },
     summary: {
       en: 'The queen, his ally. At the Dragonpit, after seeing the wight, Euron announced that he was taking his fleet home. In truth he sailed to Essos for her, to bring back the Golden Company.',
-      it: 'La regina, sua alleata. Alla Fossa del Drago, dopo aver visto il non morto, Euron ha annunciato di riportare a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
+      it: 'La regina, sua alleata. Alla Fossa del Drago, dopo aver visto il non morto, Euron ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
     },
   },
   eurTheon67: {
@@ -3825,7 +3825,7 @@ const kingsLanding7 = {
     type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
     summary: {
       en: 'Jon Snow, whose party brought a wight to the Dragonpit. Euron asked him whether the dead can swim; told no, he announced that he was going home.',
-      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Euron gli ha chiesto se i morti sanno nuotare; sentito di no, ha annunciato di tornare a casa.',
+      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Euron gli ha chiesto se i morti sanno nuotare; sentito di no, ha annunciato che sarebbe tornato a casa.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -5332,6 +5332,7 @@ export const season5Relationships = {
         kingsLanding7.eurTheon62,
         kingsLanding7.eurEllaria62,
         kingsLanding7.eurObara62,
+        kingsLanding7.eurCersei61,
       ],
     },
     {

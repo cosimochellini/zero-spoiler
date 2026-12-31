@@ -94,7 +94,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'asked them not to follow House Tyrell to her',
-      it: 'loro di non seguire Casa Tyrell dalla sua parte',
+      it: 'non passare con Casa Tyrell dalla parte di Daenerys',
     },
   },
   {
@@ -117,8 +117,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 63,
     order: 344,
     words: {
-      en: 'chained across from her daughter, to watch her die',
-      it: 'Ellaria di fronte alla figlia, perché la guardasse morire',
+      en: 'poison, so that Ellaria would watch her daughter die',
+      it: 'lo stesso veleno, perché Ellaria guardasse morire la figlia',
     },
   },
   {
@@ -213,8 +213,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 67,
     order: 344,
     words: {
-      en: 'Cersei refused to deal with her and walked out',
-      it: 'rifiutata di trattare con lei e se n’è andata',
+      en: 'dead, a pledge she did not mean to keep',
+      it: 'contro i morti, una promessa che non intendeva mantenere',
     },
   },
   {
@@ -309,8 +309,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 67,
     order: 344,
     words: {
-      en: 'not give the order, and Jaime rode north alone',
-      it: 'l’ordine, e Jaime è partito da solo verso nord',
+      en: 'order to kill him, and Jaime rode north alone',
+      it: 'ucciderlo, e Jaime è partito da solo verso nord',
     },
   },
   {
@@ -358,7 +358,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'not see what men without their manhood fight for',
-      it: 'non capiva per che cosa combattano uomini senza virilità',
+      it: 'non capiva per che cosa combattessero uomini senza virilità',
     },
   },
   {
@@ -394,7 +394,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'not see what men without their manhood fight for',
-      it: 'non capiva per che cosa combattano uomini senza virilità',
+      it: 'non capiva per che cosa combattessero uomini senza virilità',
     },
   },
   {
@@ -466,7 +466,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'At the meeting he took his place behind her',
-      it: 'del Drago. All’incontro ha preso posto alle sue spalle',
+      it: 'Drago. All’incontro lui ha preso posto dietro di lei',
     },
   },
   {
@@ -531,6 +531,18 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
   {
     owner: 'qyburn',
+    person: 'gregor-clegane',
+    type: { en: 'Subject', it: 'Soggetto' },
+    unit: 'episode',
+    at: 62,
+    order: 344,
+    words: {
+      en: 'Qyburn’s work into Cersei’s silent guard in her Queensguard',
+      it: 'nella guardia silenziosa di Cersei nella Guardia della regina',
+    },
+  },
+  {
+    owner: 'qyburn',
     person: 'ellaria-sand',
     type: { en: 'Prisoner', it: 'Prigioniera' },
     unit: 'episode',
@@ -561,7 +573,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 67,
     order: 344,
     words: {
-      en: 'Jon showed how fire and dragonglass destroy the dead',
+      en: 'and showed how fire and dragonglass destroy the dead',
       it: 'fuoco e il vetro di drago distruggono i morti',
     },
   },
@@ -633,8 +645,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 63,
     order: 344,
     words: {
-      en: 'daughter, to be kept alive to watch her die',
-      it: 'alla figlia, perché restasse in vita a guardarla morire',
+      en: 'Ellaria would be kept alive to watch her die',
+      it: 'Ellaria sarebbe stata tenuta in vita per guardarla morire',
     },
   },
   {
@@ -676,7 +688,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'ellaria-sand',
     person: 'asha-greyjoy',
-    type: { en: 'Fellow prisoner', it: 'Compagna di prigionia' },
+    type: { en: 'Captured with her', it: 'Catturata con lei' },
     unit: 'episode',
     at: 63,
     order: 344,
@@ -862,7 +874,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'told no, he announced that he was going home',
-      it: 'sentito di no, ha annunciato di tornare a casa',
+      it: 'di no, ha annunciato che sarebbe tornato a casa',
     },
   },
 ]
@@ -1090,7 +1102,13 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
     },
     {
       at: 62,
-      shown: ['asha-greyjoy', 'theon-greyjoy', 'ellaria-sand', 'obara-sand'],
+      shown: [
+        'asha-greyjoy',
+        'theon-greyjoy',
+        'ellaria-sand',
+        'obara-sand',
+        'cersei-lannister',
+      ],
     },
     {
       at: 63,
@@ -1210,7 +1228,7 @@ const CARRIED: {
   { owner: 'gregor-clegane', person: 'jaime-lannister', from: 67, through: 73 },
   { owner: 'qyburn', person: 'cersei-lannister', from: 62, through: 66 },
   { owner: 'qyburn', person: 'daenerys-targaryen', from: 62, through: 73 },
-  { owner: 'qyburn', person: 'gregor-clegane', from: 53, through: 73 },
+  { owner: 'qyburn', person: 'gregor-clegane', from: 62, through: 73 },
   { owner: 'qyburn', person: 'ellaria-sand', from: 63, through: 73 },
   { owner: 'qyburn', person: 'cersei-lannister', from: 67, through: 73 },
   { owner: 'qyburn', person: 'jon-snow', from: 67, through: 73 },
@@ -1237,6 +1255,7 @@ const CARRIED: {
     through: 73,
   },
   { owner: 'euron-greyjoy', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'qyburn', person: 'gregor-clegane', from: 53, through: 61 },
   { owner: 'ellaria-sand', person: 'obara-sand', from: 51, through: 61 },
   { owner: 'ellaria-sand', person: 'doran-martell', from: 51, through: 61 },
   { owner: 'ellaria-sand', person: 'trystane-martell', from: 51, through: 61 },

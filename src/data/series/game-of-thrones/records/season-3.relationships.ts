@@ -6371,8 +6371,8 @@ const kingsLanding7 = {
     character: 'daenerys-targaryen',
     type: { en: 'Enemy queen', it: 'Regina nemica' },
     summary: {
-      en: 'The Targaryen queen and her three dragons. Qyburn’s spies told him that one of them was wounded by a spear in Meereen, proof that the dragons can be hurt, and he readied a scorpion against them.',
-      it: 'La regina Targaryen e i suoi tre draghi. Le spie di Qyburn gli hanno riferito che uno di loro è stato ferito da una lancia a Meereen, prova che i draghi si possono ferire, e lui ha preparato uno scorpione contro di loro.',
+      en: 'The Targaryen queen and her dragons. Qyburn’s spies told him that one of them was wounded by a spear in Meereen, proof that the dragons can be hurt, and he readied a scorpion against them.',
+      it: 'La regina Targaryen e i suoi draghi. Le spie di Qyburn gli hanno riferito che uno di loro è stato ferito da una lancia a Meereen, prova che i draghi si possono ferire, e lui ha preparato uno scorpione contro di loro.',
     },
   },
   qybEllaria63: {
@@ -6395,8 +6395,16 @@ const kingsLanding7 = {
     character: 'jon-snow',
     type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
     summary: {
-      en: 'Jon Snow, whose party brought a wight to the Dragonpit. Qyburn studied the creature with fascination before Jon showed how fire and dragonglass destroy the dead.',
-      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Qyburn ha esaminato la creatura affascinato, prima che Jon mostrasse come il fuoco e il vetro di drago distruggono i morti.',
+      en: 'Jon Snow, whose party brought a wight to the Dragonpit. Qyburn examined its severed hand with fascination, then Jon took it and showed how fire and dragonglass destroy the dead.',
+      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Qyburn ne ha esaminato affascinato la mano mozzata, poi Jon l’ha presa e ha mostrato come il fuoco e il vetro di drago distruggono i morti.',
+    },
+  },
+  qybGregor62: {
+    character: 'gregor-clegane',
+    type: { en: 'Subject', it: 'Soggetto' },
+    summary: {
+      en: 'The Mountain, remade by Qyburn’s work into Cersei’s silent guard in her Queensguard.',
+      it: 'La Montagna, trasformata dal lavoro di Qyburn nella guardia silenziosa di Cersei nella Guardia della regina.',
     },
   },
   ellDaenerys62: {
@@ -6412,7 +6420,7 @@ const kingsLanding7 = {
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'Daenerys’s Hand. When Ellaria mocked his lack of stomach for war, Tyrion answered that her one deed had been to poison his niece Myrcella. She did not deny it, and said she regretted that Oberyn died fighting for him.',
-      it: 'Il Primo Cavaliere di Daenerys. Quando Ellaria lo ha deriso per la sua poca voglia di combattere, Tyrion le ha risposto che la sua unica impresa è stata avvelenare la nipote Myrcella. Lei non lo ha negato, e ha detto di rimpiangere che Oberyn sia morto combattendo per lui.',
+      it: 'Il Primo Cavaliere di Daenerys. Quando Ellaria lo ha deriso per la sua poca voglia di combattere, Tyrion le ha risposto che la sua unica impresa è stata avvelenare Myrcella, la nipote di lui. Lei non lo ha negato, e ha detto di rimpiangere che Oberyn sia morto combattendo per lui.',
     },
   },
   ellYara62: {
@@ -6428,7 +6436,7 @@ const kingsLanding7 = {
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'Yara’s uncle. His fleet fell on theirs by night, and Euron killed Obara and one of her sisters. When his men overpowered Ellaria below decks, she asked for a quick death, but they took her prisoner.',
-      it: 'Lo zio di Yara. Di notte la sua flotta ha attaccato la loro, ed Euron ha ucciso Obara e una delle sue sorelle. Quando i suoi uomini hanno sopraffatto Ellaria sottocoperta, lei ha chiesto una morte rapida, ma l’hanno fatta prigioniera.',
+      it: 'Lo zio di Yara. Di notte la sua flotta ha attaccato la loro, ed Euron ha ucciso Obara e una delle sorelle di lei. Quando i suoi uomini hanno sopraffatto Ellaria sottocoperta, lei ha chiesto una morte rapida, ma l’hanno fatta prigioniera.',
     },
   },
   ellObara62: {
@@ -6443,8 +6451,8 @@ const kingsLanding7 = {
     character: 'cersei-lannister',
     type: { en: 'Enemy', it: 'Nemica' },
     summary: {
-      en: 'The queen, whose daughter Myrcella Ellaria poisoned. In the throne room Ellaria spat at her feet. In the cell Cersei kissed Tyene with the same poison, and had Ellaria chained across from her daughter, to be kept alive to watch her die.',
-      it: 'La regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella Cersei ha baciato Tyene con lo stesso veleno, e ha fatto incatenare Ellaria di fronte alla figlia, perché restasse in vita a guardarla morire.',
+      en: 'The queen, whose daughter Myrcella Ellaria poisoned. In the throne room Ellaria spat at her feet. In the cell, where the two were chained to opposite walls, Cersei kissed Tyene with the same poison, and said Ellaria would be kept alive to watch her die.',
+      it: 'La regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove le due erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardarla morire.',
     },
   },
   ellTyene63: {
@@ -6467,13 +6475,13 @@ const kingsLanding7 = {
     character: 'gregor-clegane',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'The Mountain, who killed Oberyn, now Cersei’s guard. Ellaria was horrified at the sight of him in the throne room. In the cell Cersei recalled how he crushed Oberyn’s skull, and said she had thought of having him crush Ellaria’s the same way.',
-      it: 'La Montagna, che ha ucciso Oberyn, ora guardia di Cersei. Nella sala del trono Ellaria è rimasta inorridita alla sua vista. Nella cella Cersei ha ricordato come aveva schiacciato il cranio di Oberyn, e ha detto di aver pensato di fargli schiacciare allo stesso modo quello di Ellaria.',
+      en: 'The Mountain, who killed Oberyn and by then guarded Cersei. Ellaria was horrified at the sight of him in the throne room. In the cell Cersei recalled how he crushed Oberyn’s skull, and said she had thought of having him crush Ellaria’s the same way.',
+      it: 'La Montagna, che ha ucciso Oberyn e allora faceva da guardia a Cersei. Nella sala del trono Ellaria è rimasta inorridita alla sua vista. Nella cella Cersei ha ricordato come aveva schiacciato il cranio di Oberyn, e ha detto di aver pensato di fargli schiacciare allo stesso modo quello di Ellaria.',
     },
   },
   ellYara63: {
     character: 'asha-greyjoy',
-    type: { en: 'Fellow prisoner', it: 'Compagna di prigionia' },
+    type: { en: 'Captured with her', it: 'Catturata con lei' },
     summary: {
       en: 'Yara Greyjoy, taken with her at sea and paraded with her in chains through King’s Landing.',
       it: 'Yara Greyjoy, catturata con lei in mare e fatta sfilare con lei in catene per Approdo del Re.',
@@ -9723,7 +9731,7 @@ export const season3Relationships = {
       value: [
         kingsLanding7.qybCersei62,
         kingsLanding7.qybDaenerys62,
-        kingsLanding6.qybGregor53,
+        kingsLanding7.qybGregor62,
       ],
     },
     {
@@ -9734,7 +9742,7 @@ export const season3Relationships = {
         kingsLanding7.qybEllaria63,
         kingsLanding7.qybCersei62,
         kingsLanding7.qybDaenerys62,
-        kingsLanding6.qybGregor53,
+        kingsLanding7.qybGregor62,
       ],
     },
     {
@@ -9746,7 +9754,7 @@ export const season3Relationships = {
         kingsLanding7.qybJon67,
         kingsLanding7.qybEllaria63,
         kingsLanding7.qybDaenerys62,
-        kingsLanding6.qybGregor53,
+        kingsLanding7.qybGregor62,
       ],
     },
     {

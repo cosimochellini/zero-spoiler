@@ -39516,7 +39516,7 @@ const kingsLanding7 = {
     type: { en: 'Enemy queen', it: 'Regina nemica' },
     summary: {
       en: 'The Targaryen queen, back in Westeros with Tyrion at the head of an armada. Jaime expects her to land at Dragonstone.',
-      it: 'La regina Targaryen, tornata a Westeros con Tyrion alla testa di un’armata. Jaime si aspetta che sbarchi a Roccia del Drago.',
+      it: 'La regina Targaryen, tornata a Westeros con Tyrion alla testa di una grande flotta. Jaime si aspetta che sbarchi a Roccia del Drago.',
     },
   },
   cerQyburn62: {
@@ -39532,7 +39532,7 @@ const kingsLanding7 = {
     type: { en: 'Enemy queen', it: 'Regina nemica' },
     summary: {
       en: 'The Targaryen queen, come to Westeros with Tyrion and an armada. Cersei warned the lords of the Reach that the queen’s Dothraki and Unsullied would pillage their lands, and asked them not to follow House Tyrell to her.',
-      it: 'La regina Targaryen, venuta a Westeros con Tyrion e un’armata. Cersei ha avvertito i lord dell’Altopiano che i dothraki e gli Immacolati della regina avrebbero saccheggiato le loro terre, e ha chiesto loro di non seguire Casa Tyrell dalla sua parte.',
+      it: 'La regina Targaryen, venuta a Westeros con Tyrion e una grande flotta. Cersei ha avvertito i lord dell’Altopiano che i dothraki e gli Immacolati della regina avrebbero saccheggiato le loro terre, e ha chiesto loro di non passare con Casa Tyrell dalla parte di Daenerys.',
     },
   },
   cerEuron63: {
@@ -39547,8 +39547,8 @@ const kingsLanding7 = {
     character: 'ellaria-sand',
     type: { en: 'Prisoner', it: 'Prigioniera' },
     summary: {
-      en: 'Myrcella’s poisoner, Oberyn’s paramour. Euron brought her to Cersei in chains with her daughter Tyene. In the cell Cersei kissed Tyene with the same poison, and had Ellaria chained across from her daughter, to watch her die.',
-      it: 'L’avvelenatrice di Myrcella, amante di Oberyn. Euron l’ha portata in catene a Cersei con la figlia Tyene. Nella cella Cersei ha baciato Tyene con lo stesso veleno, e ha fatto incatenare Ellaria di fronte alla figlia, perché la guardasse morire.',
+      en: 'Myrcella’s poisoner, Oberyn’s paramour. Euron brought her to Cersei in chains with her daughter Tyene. In the cell, where mother and daughter were chained to opposite walls, Cersei kissed Tyene with the same poison, so that Ellaria would watch her daughter die.',
+      it: 'L’avvelenatrice di Myrcella, amante di Oberyn. Euron l’ha portata in catene a Cersei con la figlia Tyene. Nella cella, dove madre e figlia erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, perché Ellaria guardasse morire la figlia.',
     },
   },
   cerJaime63: {
@@ -39587,8 +39587,8 @@ const kingsLanding7 = {
     character: 'jaime-lannister',
     type: { en: 'Brother and lover', it: 'Fratello e amante' },
     summary: {
-      en: 'Her twin. As he readied the army to march north, she told him that Euron had gone to bring the Golden Company and that she would send no one. Jaime said he would keep the pledge himself. The Mountain barred his way; Cersei threatened him as a traitor but gave no order, and Jaime walked out.',
-      it: 'Il gemello. Mentre Jaime preparava l’esercito per marciare a nord, Cersei gli ha detto che Euron era andato a prendere la Compagnia Dorata e che lei non avrebbe mandato nessuno. Jaime ha detto che avrebbe mantenuto l’impegno da solo. La Montagna gli ha sbarrato la strada; Cersei lo ha minacciato come traditore ma non ha dato l’ordine, e Jaime se n’è andato.',
+      en: 'Her twin. As he readied the army to march north, she told him that Euron had gone to bring the Golden Company and that she would send no one. Jaime said he would keep the pledge himself. The Mountain barred his way; Cersei threatened to have him killed as a traitor but gave no order, and Jaime walked out.',
+      it: 'Il gemello. Mentre Jaime preparava l’esercito per marciare a nord, Cersei gli ha detto che Euron era andato a prendere la Compagnia Dorata e che lei non avrebbe mandato nessuno. Jaime ha detto che avrebbe mantenuto l’impegno da solo. La Montagna gli ha sbarrato la strada; Cersei ha minacciato di farlo uccidere come traditore ma non ha dato l’ordine, e Jaime se n’è andato.',
     },
   },
   cerTyrion67: {
@@ -39604,23 +39604,23 @@ const kingsLanding7 = {
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
       en: 'The king of the Iron Islands. At the Dragonpit he saw the wight and announced that he was taking his fleet home. In truth he sailed to Essos for her, to bring back the Golden Company.',
-      it: 'Il re delle Isole di Ferro. Alla Fossa del Drago ha visto il non morto e ha annunciato di riportare a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
+      it: 'Il re delle Isole di Ferro. Alla Fossa del Drago ha visto il non morto e ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
     },
   },
   cerDaenerys67: {
     character: 'daenerys-targaryen',
     type: { en: 'Enemy queen', it: 'Regina nemica' },
     summary: {
-      en: 'The Targaryen queen, who came to the Dragonpit on Drogon for the meeting. Cersei refused to deal with her and walked out.',
-      it: 'La regina Targaryen, arrivata alla Fossa del Drago in groppa a Drogon per l’incontro. Cersei si è rifiutata di trattare con lei e se n’è andata.',
+      en: 'The Targaryen queen, who came to the Dragonpit on Drogon for the meeting. Cersei refused to deal with her and walked out. Later she came back and pledged her army against the dead, a pledge she did not mean to keep.',
+      it: 'La regina Targaryen, arrivata alla Fossa del Drago in groppa a Drogon per l’incontro. Cersei si è rifiutata di trattare con lei e se n’è andata. Più tardi è tornata e ha promesso il suo esercito contro i morti, una promessa che non intendeva mantenere.',
     },
   },
   cerJon67: {
     character: 'jon-snow',
     type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
     summary: {
-      en: 'Eddard Stark’s son. At the Dragonpit he showed her a wight. She asked him to keep out of her war with Daenerys; he answered that he had already pledged himself to Daenerys, and Cersei walked out.',
-      it: 'Il figlio di Eddard Stark. Alla Fossa del Drago le ha mostrato un non morto. Cersei gli ha chiesto di restare fuori dalla sua guerra con Daenerys; lui ha risposto di aver già giurato fedeltà a Daenerys, e Cersei se n’è andata.',
+      en: 'The King in the North. At the Dragonpit his party showed her a wight. She asked him to keep out of her war with Daenerys; he answered that he had already pledged himself to Daenerys, and Cersei walked out.',
+      it: 'Il Re del Nord. Alla Fossa del Drago la sua delegazione le ha mostrato un non morto. Cersei gli ha chiesto di restare fuori dalla sua guerra con Daenerys; lui ha risposto di aver già giurato fedeltà a Daenerys, e Cersei se n’è andata.',
     },
   },
   jaiCersei61: {
@@ -39675,8 +39675,8 @@ const kingsLanding7 = {
     character: 'cersei-lannister',
     type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'His twin, the queen. After the meeting at the Dragonpit she promised her army for the war against the dead, then told Jaime it was a lie: Euron had gone for the Golden Company. Jaime chose to keep the pledge. The Mountain barred his way, Cersei did not give the order, and Jaime rode north alone.',
-      it: 'La gemella, la regina. Dopo l’incontro alla Fossa del Drago ha promesso il suo esercito per la guerra contro i morti, poi ha detto a Jaime che era una menzogna: Euron era andato a prendere la Compagnia Dorata. Jaime ha scelto di mantenere l’impegno. La Montagna gli ha sbarrato la strada, Cersei non ha dato l’ordine, e Jaime è partito da solo verso nord.',
+      en: 'His twin, the queen. After the meeting at the Dragonpit she promised her army for the war against the dead, then told Jaime it was a lie: Euron had gone for the Golden Company. Jaime chose to keep the pledge. The Mountain barred his way, Cersei did not give the order to kill him, and Jaime rode north alone.',
+      it: 'La gemella, la regina. Dopo l’incontro alla Fossa del Drago ha promesso il suo esercito per la guerra contro i morti, poi ha detto a Jaime che era una menzogna: Euron era andato a prendere la Compagnia Dorata. Jaime ha scelto di mantenere l’impegno. La Montagna gli ha sbarrato la strada, Cersei non ha dato l’ordine di ucciderlo, e Jaime è partito da solo verso nord.',
     },
   },
   jaiTyrion67: {
@@ -39699,8 +39699,8 @@ const kingsLanding7 = {
     character: 'euron-greyjoy',
     type: { en: 'Rival', it: 'Rivale' },
     summary: {
-      en: 'Euron Greyjoy, who mocked Tyrion and Theon at the Dragonpit until Jaime told him to sit down. He left saying he was taking his fleet home; Jaime later learned from Cersei that Euron had sailed for the Golden Company.',
-      it: 'Euron Greyjoy, che alla Fossa del Drago ha deriso Tyrion e Theon finché Jaime non gli ha ordinato di sedersi. Se n’è andato dicendo di riportare a casa la flotta; Jaime ha poi saputo da Cersei che Euron era salpato per prendere la Compagnia Dorata.',
+      en: 'Euron Greyjoy, who mocked Tyrion and Theon at the Dragonpit. Jaime told him to sit down, but Euron obeyed only when Cersei repeated it. He left saying he was taking his fleet home; Jaime later learned from Cersei that Euron had sailed for the Golden Company.',
+      it: 'Euron Greyjoy, che alla Fossa del Drago ha deriso Tyrion e Theon. Jaime gli ha ordinato di sedersi, ma Euron ha obbedito solo quando Cersei lo ha ripetuto. Se n’è andato dicendo che avrebbe riportato a casa la flotta; Jaime ha poi saputo da Cersei che Euron era salpato per prendere la Compagnia Dorata.',
     },
   },
   jaiBronn67: {
@@ -39708,7 +39708,7 @@ const kingsLanding7 = {
     type: { en: 'Friend', it: 'Amico' },
     summary: {
       en: 'Bronn, with him on the walls as the Unsullied and the Dothraki lined up outside King’s Landing. Bronn could not see what men without their manhood fight for.',
-      it: 'Bronn, con lui sulle mura mentre Immacolati e dothraki si schieravano fuori Approdo del Re. Bronn non capiva per che cosa combattano uomini senza virilità.',
+      it: 'Bronn, con lui sulle mura mentre Immacolati e dothraki si schieravano fuori Approdo del Re. Bronn non capiva per che cosa combattessero uomini senza virilità.',
     },
   },
   brnJaime65: {
@@ -39732,7 +39732,7 @@ const kingsLanding7 = {
     type: { en: 'Friend', it: 'Amico' },
     summary: {
       en: 'Jaime, with whom Bronn watched from the walls as the Unsullied and the Dothraki lined up outside King’s Landing. Bronn could not see what men without their manhood fight for.',
-      it: 'Jaime, con cui Bronn ha guardato dalle mura gli Immacolati e i dothraki schierarsi fuori Approdo del Re. Bronn non capiva per che cosa combattano uomini senza virilità.',
+      it: 'Jaime, con cui Bronn ha guardato dalle mura gli Immacolati e i dothraki schierarsi fuori Approdo del Re. Bronn non capiva per che cosa combattessero uomini senza virilità.',
     },
   },
   brnTyrion67: {
@@ -39780,14 +39780,14 @@ const kingsLanding7 = {
     type: { en: 'Queen he guards', it: 'Regina che protegge' },
     summary: {
       en: 'The queen, who ordered him to kill Daenerys, Tyrion and Jon if anything went wrong at the Dragonpit. At the meeting he took his place behind her.',
-      it: 'La regina, che gli ha ordinato di uccidere Daenerys, Tyrion e Jon se qualcosa fosse andato storto alla Fossa del Drago. All’incontro ha preso posto alle sue spalle.',
+      it: 'La regina, che gli ha ordinato di uccidere Daenerys, Tyrion e Jon se qualcosa fosse andato storto alla Fossa del Drago. All’incontro lui ha preso posto dietro di lei.',
     },
   },
   greSandor67: {
     character: 'sandor-clegane',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'His younger brother, come to the Dragonpit with Daenerys’s party. Seeing him for the first time in years, Sandor told him he was uglier now, and that this was not how it would end: Sandor was coming for him.',
+      en: 'His younger brother, come to the Dragonpit with Daenerys’s party. Seeing him for the first time in years, Sandor told Gregor that he was now the uglier of the two, and that this was not how it would end: Sandor was coming for him.',
       it: 'Il fratello minore, venuto alla Fossa del Drago con la delegazione di Daenerys. Rivedendolo dopo anni, Sandor gli ha detto che ora era più brutto di lui, e che non sarebbe finita così: sarebbe venuto a prenderlo.',
     },
   },
