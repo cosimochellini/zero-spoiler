@@ -12785,8 +12785,8 @@ const north7 = {
       it: 'Defunto Lord Comandante facente funzione',
     },
     summary: {
-      en: 'The head of the Night’s Watch, who asks who they are at the gate. Meera gives their names, and Edd lets them in once Bran speaks of the battles Edd fought.',
-      it: 'Il capo dei Guardiani della notte, che al cancello chiede chi siano. Meera dice i loro nomi, ed Edd li fa entrare quando Bran parla delle battaglie che Edd ha combattuto.',
+      en: 'Edd, then head of the Night’s Watch, who asks who they are at the gate. Meera gives their names, and Edd lets them in once Bran speaks of the battles Edd fought.',
+      it: 'Edd, allora capo dei Guardiani della notte, che al cancello chiede chi siano. Meera dice i loro nomi, ed Edd li fa entrare quando Bran parla delle battaglie che Edd ha combattuto.',
     },
   },
   meBran63: {
@@ -12899,6 +12899,14 @@ const south7 = {
       it: 'La regina Targaryen i cui dothraki e il cui drago hanno travolto l’esercito dei Lannister. Randyll non piega il ginocchio davanti a lei, né accetta la Barriera proposta da Tyrion, perché lei non è la sua regina. Daenerys fa bruciare da Drogon lui e suo figlio.',
     },
   },
+  raDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who sentenced him', it: 'Regina che lo ha condannato' },
+    summary: {
+      en: 'Daenerys Targaryen, whose Dothraki and dragon broke the Lannister army. Randyll will not bend the knee to her, nor go to the Wall as Tyrion proposes, since she is not his queen. She has Drogon burn him and his son.',
+      it: 'Daenerys Targaryen, i cui dothraki e il cui drago hanno travolto l’esercito dei Lannister. Randyll non piega il ginocchio davanti a lei, né accetta la Barriera proposta da Tyrion, perché lei non è la sua regina. Daenerys fa bruciare da Drogon lui e suo figlio.',
+    },
+  },
   raTyrion65: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
@@ -13008,8 +13016,8 @@ const dragonstone7 = {
     character: 'varys',
     type: { en: 'Eunuch', it: 'Eunuco' },
     summary: {
-      en: 'The eunuch who advised the queen. As Jon and Davos arrive, she tells Varys she will keep away from them and leave for Volantis, and that she will come back to Westeros to die, as Varys will.',
-      it: 'L’eunuco che consigliava la regina. Mentre arrivano Jon e Davos, gli dice che starà lontana da loro e partirà per Volantis, e che tornerà a Westeros a morire, come lui.',
+      en: 'The eunuch who advised the queen. As Jon and Davos arrive, Melisandre tells Varys she will keep away from them and leave for Volantis, and that she will come back to Westeros to die, as Varys will.',
+      it: 'L’eunuco che consigliava la regina. Mentre arrivano Jon e Davos, Melisandre dice a Varys che starà lontana da loro e partirà per Volantis, e che tornerà a Westeros a morire, come Varys.',
     },
   },
   daJon63: {
@@ -13179,8 +13187,8 @@ const dragonstone7 = {
     character: 'cersei-lannister',
     type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The queen in King’s Landing, before whom Euron brings Yara and his other captives. She agrees to an alliance with him.',
-      it: 'La regina ad Approdo del Re, davanti a cui Euron porta Yara e le altre prigioniere. Accetta un’alleanza con lui.',
+      en: 'Cersei, then queen in King’s Landing, before whom Euron brings Yara and his other captives. She agrees to an alliance with him.',
+      it: 'Cersei, allora regina ad Approdo del Re, davanti a cui Euron porta Yara e le altre prigioniere. Accetta un’alleanza con lui.',
     },
   },
   asEllaria63: {
@@ -13344,13 +13352,13 @@ export const season2Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Tyrion resigns as Hand of the
-    // Queen.
+    // Queen, and Daenerys dies.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
-        south7.raDaenerys65,
+        south7.raDaenerys73,
         south7.raTyrion73,
         south7.raDickon65,
         south7.raCersei72,

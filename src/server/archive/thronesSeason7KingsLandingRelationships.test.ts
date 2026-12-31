@@ -1272,7 +1272,7 @@ const CARRIED: {
   { owner: 'qyburn', person: 'ellaria-sand', from: 63, through: 73 },
   { owner: 'qyburn', person: 'cersei-lannister', from: 67, through: 71 },
   { owner: 'qyburn', person: 'jon-snow', from: 67, through: 71 },
-  { owner: 'ellaria-sand', person: 'cersei-lannister', from: 63, through: 73 },
+  { owner: 'ellaria-sand', person: 'cersei-lannister', from: 63, through: 71 },
   { owner: 'ellaria-sand', person: 'tyene-sand', from: 63, through: 73 },
   { owner: 'ellaria-sand', person: 'euron-greyjoy', from: 63, through: 73 },
   { owner: 'ellaria-sand', person: 'gregor-clegane', from: 63, through: 73 },
@@ -1427,8 +1427,19 @@ describe.each(LOCALES)(
       },
     )
 
-    it.each(CARRIED.filter(({ through }) => through < SHOW_END))(
+    it.each(CARRIED.filter(({ through }) => through < 67))(
       'changes or drops $owner’s card on $person after episode $through',
+      ({ owner, person, from, through }) => {
+        expect(
+          cardOn([owner, person], ['episode', through + 1], locale),
+        ).not.toBe(cardOn([owner, person], ['episode', from], locale))
+      },
+    )
+
+    it.each(
+      CARRIED.filter(({ through }) => through >= 67 && through < SHOW_END),
+    )(
+      'changes or retypes $owner’s card on $person after episode $through',
       ({ owner, person, from, through }) => {
         // A season-8 step may retype a card and keep its words (#2634).
         const card = (count: number): string =>

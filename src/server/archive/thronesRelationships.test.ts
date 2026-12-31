@@ -1245,6 +1245,7 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'daenerys-targaryen',
       'davos-seaworth',
       'dickon-tarly',
+      'ellaria-sand',
       'euron-greyjoy',
       'gendry',
       'gregor-clegane',

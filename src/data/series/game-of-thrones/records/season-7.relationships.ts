@@ -261,6 +261,14 @@ const south = {
       it: 'La regina Targaryen i cui dothraki e il cui drago hanno travolto l’esercito dei Lannister. Offre ai prigionieri una scelta: piegare il ginocchio o morire. Dickon rifiuta con il padre, e lei li fa bruciare entrambi da Drogon.',
     },
   },
+  dtDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who sentenced him', it: 'Regina che lo ha condannato' },
+    summary: {
+      en: 'Daenerys Targaryen, whose Dothraki and dragon broke the Lannister army. She offers the prisoners a choice, to bend the knee or die. Dickon refuses with his father, and she has Drogon burn them both.',
+      it: 'Daenerys Targaryen, i cui dothraki e il cui drago hanno travolto l’esercito dei Lannister. Offre ai prigionieri una scelta: piegare il ginocchio o morire. Dickon rifiuta con il padre, e lei li fa bruciare entrambi da Drogon.',
+    },
+  },
   dtTyrion65: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
@@ -396,7 +404,7 @@ export const season7Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Tyrion resigns as Hand of the
-    // Queen.
+    // Queen, and Daenerys dies.
     {
       episode: 73,
       chapter: 344,
@@ -405,7 +413,7 @@ export const season7Relationships = {
         south.dtRandyll65,
         south.dtSamwell62,
         south.dtJaime67,
-        south.dtDaenerys65,
+        south.dtDaenerys73,
         south.dtTyrion73,
       ],
     },

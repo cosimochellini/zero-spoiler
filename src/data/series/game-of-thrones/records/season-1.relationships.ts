@@ -39383,8 +39383,8 @@ const north7 = {
       it: 'Defunta lady dell’Isola dell’Orso',
     },
     summary: {
-      en: 'The young lady of Bear Island, who answers his doubts by promising that every girl on her island will train beside the boys.',
-      it: 'La giovane lady dell’Isola dell’Orso, che risponde ai suoi dubbi promettendo che ogni ragazza della sua isola si addestrerà accanto ai ragazzi.',
+      en: 'Lyanna Mormont, then the young lady of Bear Island, who answers his doubts by promising that every girl on her island will train beside the boys.',
+      it: 'Lyanna Mormont, allora giovane lady dell’Isola dell’Orso, che risponde ai suoi dubbi promettendo che ogni ragazza della sua isola si addestrerà accanto ai ragazzi.',
     },
   },
   rgJon62: {

@@ -320,6 +320,10 @@ const PINS: StalePin[] = [
       en: 'Late acting Lord Commander',
       it: 'Defunto Lord Comandante facente funzione',
     },
+    words: {
+      en: 'Edd, then head of the Night’s Watch',
+      it: 'Edd, allora capo dei Guardiani della notte',
+    },
   },
   {
     owner: 'melisandre',
@@ -344,6 +348,10 @@ const PINS: StalePin[] = [
     type: {
       en: 'Late Lady of Bear Island',
       it: 'Defunta lady dell’Isola dell’Orso',
+    },
+    words: {
+      en: 'Lyanna Mormont, then the young lady of Bear Island',
+      it: 'Lyanna Mormont, allora giovane lady dell’Isola dell’Orso',
     },
   },
   {
@@ -467,6 +475,10 @@ const PINS: StalePin[] = [
     person: 'cersei-lannister',
     at: 72,
     type: { en: 'Late queen', it: 'Regina defunta' },
+    words: {
+      en: 'Cersei, then queen in King’s Landing',
+      it: 'Cersei, allora regina ad Approdo del Re',
+    },
   },
   {
     owner: 'cersei-lannister',
@@ -498,6 +510,14 @@ const PINS: StalePin[] = [
       en: 'The queen who sat on the Iron Throne',
       it: 'La regina che sedeva sul Trono di Spade',
     },
+  },
+  {
+    owner: 'ellaria-sand',
+    person: 'cersei-lannister',
+    at: 72,
+    type: { en: 'Enemy', it: 'Nemica' },
+    words: { en: 'Cersei, then queen', it: 'Cersei, allora regina' },
+    retyped: false,
   },
   {
     owner: 'euron-greyjoy',
@@ -582,6 +602,10 @@ const PINS: StalePin[] = [
     person: 'cersei-lannister',
     at: 72,
     type: { en: 'Late queen', it: 'Regina defunta' },
+    words: {
+      en: 'Cersei, whose army took Highgarden',
+      it: 'Cersei, il cui esercito ha preso Alto Giardino',
+    },
   },
   {
     owner: 'qyburn',
@@ -620,6 +644,10 @@ const PINS: StalePin[] = [
     person: 'cersei-lannister',
     at: 72,
     type: { en: 'Late queen', it: 'Regina defunta' },
+    words: {
+      en: 'Cersei, then queen in King’s Landing',
+      it: 'Cersei, allora regina ad Approdo del Re',
+    },
   },
   {
     owner: 'tyrion-lannister',
@@ -744,6 +772,17 @@ const PINS: StalePin[] = [
   },
   {
     owner: 'dickon-tarly',
+    person: 'daenerys-targaryen',
+    at: 73,
+    type: { en: 'Queen who sentenced him', it: 'Regina che lo ha condannato' },
+    words: {
+      en: 'Daenerys Targaryen, whose Dothraki',
+      it: 'Daenerys Targaryen, i cui dothraki',
+    },
+    retyped: false,
+  },
+  {
+    owner: 'dickon-tarly',
     person: 'tyrion-lannister',
     at: 73,
     type: {
@@ -790,6 +829,10 @@ const PINS: StalePin[] = [
     person: 'daenerys-targaryen',
     at: 73,
     type: { en: 'Queen she backed', it: 'Regina che sosteneva' },
+    words: {
+      en: 'Daenerys Targaryen, whose council',
+      it: 'Daenerys Targaryen, al cui consiglio',
+    },
   },
   {
     owner: 'petyr-baelish',
@@ -826,6 +869,17 @@ const PINS: StalePin[] = [
     words: {
       en: 'At the Dragonpit Tyrion, then Daenerys’s Hand, greets him',
       it: 'Alla Fossa del Drago Tyrion, allora Primo Cavaliere di Daenerys, lo saluta',
+    },
+    retyped: false,
+  },
+  {
+    owner: 'randyll-tarly',
+    person: 'daenerys-targaryen',
+    at: 73,
+    type: { en: 'Queen who sentenced him', it: 'Regina che lo ha condannato' },
+    words: {
+      en: 'Daenerys Targaryen, whose Dothraki',
+      it: 'Daenerys Targaryen, i cui dothraki',
     },
     retyped: false,
   },
@@ -948,7 +1002,14 @@ const CARRIED: {
     through: 73,
   },
   { owner: 'dickon-tarly', person: 'jaime-lannister', from: 67, through: 73 },
+  {
+    owner: 'dickon-tarly',
+    person: 'daenerys-targaryen',
+    from: 73,
+    through: 73,
+  },
   { owner: 'dickon-tarly', person: 'tyrion-lannister', from: 73, through: 73 },
+  { owner: 'ellaria-sand', person: 'cersei-lannister', from: 72, through: 73 },
   { owner: 'euron-greyjoy', person: 'cersei-lannister', from: 72, through: 73 },
   {
     owner: 'euron-greyjoy',
@@ -1018,6 +1079,12 @@ const CARRIED: {
   { owner: 'qyburn', person: 'daenerys-targaryen', from: 72, through: 73 },
   { owner: 'qyburn', person: 'jon-snow', from: 72, through: 73 },
   { owner: 'randyll-tarly', person: 'cersei-lannister', from: 72, through: 73 },
+  {
+    owner: 'randyll-tarly',
+    person: 'daenerys-targaryen',
+    from: 73,
+    through: 73,
+  },
   { owner: 'randyll-tarly', person: 'tyrion-lannister', from: 73, through: 73 },
   { owner: 'robett-glover', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'robett-glover', person: 'sansa-stark', from: 68, through: 72 },
@@ -1084,6 +1151,7 @@ const STEPS: Record<string, number[]> = {
   'daenerys-targaryen': [68, 72, 73],
   'davos-seaworth': [68, 71, 73],
   'dickon-tarly': [67, 73],
+  'ellaria-sand': [72],
   'euron-greyjoy': [72],
   'gendry': [68],
   'gregor-clegane': [72],
@@ -1151,6 +1219,18 @@ function byId(a: string, b: string): number {
 }
 
 const OWNERS = Object.entries(STEPS).map(([owner, steps]) => ({ owner, steps }))
+
+/** Every swept snapshot, as an owner and its episode. */
+const SNAPSHOTS = OWNERS.flatMap(({ owner, steps }) =>
+  steps.map((step) => ({ owner, step })),
+)
+
+/** Whether a pin swaps `person`'s card on `owner`'s page at `step`. */
+function pinnedAt(owner: string, person: string, step: number): boolean {
+  return PINS.some(
+    (pin) => pin.owner === owner && pin.person === person && pin.at === step,
+  )
+}
 
 describe.each(LOCALES)(
   'Game of Thrones season-7 cards season 8 makes untrue, in %s',
@@ -1252,6 +1332,23 @@ describe.each(LOCALES)(
             people(owner, ['episode', step - 1], locale).toSorted(byId),
           )
         }
+      },
+    )
+
+    // A snapshot copies the one before it: every card no pin swaps there is
+    // the card the page showed the episode before, type and words alike.
+    it.each(SNAPSHOTS)(
+      'copies $owner’s unpinned cards into the episode-$step snapshot',
+      ({ owner, step }) => {
+        const unpinned = people(owner, ['episode', step], locale)
+          .filter((person) => !pinnedAt(owner, person, step))
+          .toSorted(byId)
+        const at = (count: number): string[] =>
+          unpinned.map(
+            (person) => `${person}: ${cardAt([owner, person], count, locale)}`,
+          )
+
+        expect(at(step)).toStrictEqual(at(step - 1))
       },
     )
   },

@@ -48,7 +48,9 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
   67), Yara's on Daenerys, Davos's and Grey Worm's on Missandei, Sandor's,
   Thoros's and Tormund's on Beric, Tormund's on the Night King, Tyrion's on
   Jaime, and Robett's and Yohn's on Sansa at 68. Brienne's card on Arya and
-  Meera's on Bran were reworded in place at 64.
+  Meera's on Bran were reworded in place at 64. Review round 1 renamed the
+  openers of six new cards that kept a living title, and found three more stale
+  cards: Ellaria's on Cersei, and Randyll's and Dickon's on Daenerys.
 
 ## arya-stark
 
@@ -62,13 +64,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## asha-greyjoy
 
-| Card on            | Opened | Status        | Reason                                                                                         |
-| ------------------ | ------ | ------------- | ---------------------------------------------------------------------------------------------- |
-| theon-greyjoy      | 62     | still true    | Brother; Theon’s death (70) leaves a kin card true, and the 62 scene is finished.              |
-| daenerys-targaryen | 62     | changed at 73 | Daenerys dies (73): “The dragon queen, whom Yara backs” is a living title and a present state. |
-| euron-greyjoy      | 63     | still true    | “Uncle”; the parade is finished.                                                               |
-| cersei-lannister   | 63     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title.                                          |
-| ellaria-sand       | 63     | still true    | “Fellow prisoner”; finished.                                                                   |
+| Card on            | Opened | Status        | Reason                                                                                                             |
+| ------------------ | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------ |
+| theon-greyjoy      | 62     | still true    | Brother; Theon’s death (70) leaves a kin card true, and the 62 scene is finished.                                  |
+| daenerys-targaryen | 62     | changed at 73 | Daenerys dies (73): “The dragon queen, whom Yara backs” is a living title and a present state.                     |
+| euron-greyjoy      | 63     | still true    | “Uncle”; the parade is finished.                                                                                   |
+| cersei-lannister   | 63     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title. The opener now reads “Cersei, then queen in King’s Landing”. |
+| ellaria-sand       | 63     | still true    | “Fellow prisoner”; finished.                                                                                       |
 
 ## benjen-stark
 
@@ -156,18 +158,18 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 | samwell-tarly      | 62     | still true    | Kin, and finished scenes; season 8 makes none of it false.                            |
 | jaime-lannister    | 64     | changed at 67 | Jaime leaves Cersei to fight the dead in the North (67): “who leads her armies” ends. |
 | randyll-tarly      | 65     | still true    | Kin, and finished scenes; season 8 makes none of it false.                            |
-| daenerys-targaryen | 65     | still true    | “Queen who sentenced him” is past.                                                    |
+| daenerys-targaryen | 65     | changed at 73 | Daenerys dies (73): the opener “The Targaryen queen” is a living title.               |
 | tyrion-lannister   | 65     | changed at 73 | “Hand of the Queen”: Tyrion resigns as Hand of the Queen (73).                        |
 
 ## ellaria-sand
 
-| Card on          | Opened | Status     | Reason                               |
-| ---------------- | ------ | ---------- | ------------------------------------ |
-| cersei-lannister | 63     | still true | “Enemy”; the cell scene is finished. |
-| tyene-sand       | 63     | still true | Kin; finished.                       |
-| euron-greyjoy    | 63     | still true | “Captor”; the parade is finished.    |
-| gregor-clegane   | 63     | still true | “Enemy”; the cell scene is finished. |
-| asha-greyjoy     | 63     | still true | “Captured with her”; finished.       |
+| Card on          | Opened | Status        | Reason                                                      |
+| ---------------- | ------ | ------------- | ----------------------------------------------------------- |
+| cersei-lannister | 63     | changed at 72 | Cersei dies (72): the opener “The queen” is a living title. |
+| tyene-sand       | 63     | still true    | Kin; finished.                                              |
+| euron-greyjoy    | 63     | still true    | “Captor”; the parade is finished.                           |
+| gregor-clegane   | 63     | still true    | “Enemy”; the cell scene is finished.                        |
+| asha-greyjoy     | 63     | still true    | “Captured with her”; finished.                              |
 
 ## euron-greyjoy
 
@@ -284,7 +286,7 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 | --------------- | ------ | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | jojen-reed      | 40     | still true    | Kin; finished.                                                                                                                                |
 | hodor           | 55     | still true    | “Former companion”; finished.                                                                                                                 |
-| eddison-tollett | 61     | changed at 70 | Edd dies (70): “Acting Lord Commander” is a living title.                                                                                     |
+| eddison-tollett | 61     | changed at 70 | Edd dies (70): “Acting Lord Commander” and “The head of the Night’s Watch” are living titles.                                                 |
 | bran-stark      | 64     | still true    | Reworded in place at 64: “Bran, safe at Winterfell” ended when Bran left to be king (73). It now reads “whom she brought safe to Winterfell”. |
 | benjen-stark    | 66     | still true    | “Rescuer”; finished.                                                                                                                          |
 
@@ -324,13 +326,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## olenna-tyrell
 
-| Card on            | Opened | Status        | Reason                                                |
-| ------------------ | ------ | ------------- | ----------------------------------------------------- |
-| margaery-tyrell    | 60     | still true    | Kin; already past.                                    |
-| daenerys-targaryen | 62     | changed at 73 | Daenerys dies (73): “Queen she backs” ends.           |
-| jaime-lannister    | 63     | still true    | “Enemy commander”; the Highgarden scene is finished.  |
-| joffrey-baratheon  | 63     | still true    | Kin by marriage; already past.                        |
-| cersei-lannister   | 63     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title. |
+| Card on            | Opened | Status        | Reason                                                                                                                              |
+| ------------------ | ------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| margaery-tyrell    | 60     | still true    | Kin; already past.                                                                                                                  |
+| daenerys-targaryen | 62     | changed at 73 | Daenerys dies (73): “Queen she backs” and the opener “The Targaryen queen” end.                                                     |
+| jaime-lannister    | 63     | still true    | “Enemy commander”; the Highgarden scene is finished.                                                                                |
+| joffrey-baratheon  | 63     | still true    | Kin by marriage; already past.                                                                                                      |
+| cersei-lannister   | 63     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title. The opener now reads “Cersei, whose army took Highgarden”, in the past tense. |
 
 ## petyr-baelish
 
@@ -364,13 +366,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## randyll-tarly
 
-| Card on            | Opened | Status        | Reason                                                         |
-| ------------------ | ------ | ------------- | -------------------------------------------------------------- |
-| samwell-tarly      | 56     | still true    | Kin, and finished scenes; season 8 makes none of it false.     |
-| daenerys-targaryen | 65     | still true    | “Queen who sentenced him” is past.                             |
-| tyrion-lannister   | 65     | changed at 73 | “Hand of the Queen”: Tyrion resigns as Hand of the Queen (73). |
-| dickon-tarly       | 65     | still true    | Kin, and finished scenes; season 8 makes none of it false.     |
-| cersei-lannister   | 65     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title.          |
+| Card on            | Opened | Status        | Reason                                                                  |
+| ------------------ | ------ | ------------- | ----------------------------------------------------------------------- |
+| samwell-tarly      | 56     | still true    | Kin, and finished scenes; season 8 makes none of it false.              |
+| daenerys-targaryen | 65     | changed at 73 | Daenerys dies (73): the opener “The Targaryen queen” is a living title. |
+| tyrion-lannister   | 65     | changed at 73 | “Hand of the Queen”: Tyrion resigns as Hand of the Queen (73).          |
+| dickon-tarly       | 65     | still true    | Kin, and finished scenes; season 8 makes none of it false.              |
+| cersei-lannister   | 65     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title.                   |
 
 ## rhaegar-targaryen
 
@@ -386,7 +388,7 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 | Card on        | Opened | Status            | Reason                                                                                                                  |
 | -------------- | ------ | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | robb-stark     | 57     | still true        | “Late king”; already past.                                                                                              |
-| lyanna-mormont | 61     | changed at 70     | Lyanna Mormont dies (70): “Lady of Bear Island” is a living title.                                                      |
+| lyanna-mormont | 61     | changed at 70     | Lyanna Mormont dies (70): “Lady of Bear Island” and “The young lady of Bear Island” are living titles.                  |
 | jon-snow       | 62     | changed at 68     | Jon has given up his crown to Daenerys by “Winterfell” (68), and is called Warden of the North there.                   |
 | sansa-stark    | 65     | changed at 68, 73 | Jon is home (68): “who rules in his absence” ends. Sansa is crowned Queen in the North (73): “Lady of Winterfell” ends. |
 
@@ -452,12 +454,12 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## tyene-sand
 
-| Card on          | Opened | Status        | Reason                                                     |
-| ---------------- | ------ | ------------- | ---------------------------------------------------------- |
-| ellaria-sand     | 63     | still true    | Kin, and finished scenes; season 8 makes none of it false. |
-| oberyn-martell   | 63     | still true    | Kin, and finished scenes; season 8 makes none of it false. |
-| cersei-lannister | 63     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title.      |
-| euron-greyjoy    | 63     | still true    | “Captor”; the parade is finished.                          |
+| Card on          | Opened | Status        | Reason                                                                                                             |
+| ---------------- | ------ | ------------- | ------------------------------------------------------------------------------------------------------------------ |
+| ellaria-sand     | 63     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                                         |
+| oberyn-martell   | 63     | still true    | Kin, and finished scenes; season 8 makes none of it false.                                                         |
+| cersei-lannister | 63     | changed at 72 | Cersei dies (72): the bare “Queen” is a living title. The opener now reads “Cersei, then queen in King’s Landing”. |
+| euron-greyjoy    | 63     | still true    | “Captor”; the parade is finished.                                                                                  |
 
 ## tyrion-lannister
 
@@ -499,4 +501,4 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 | sansa-stark   | 65     | changed at 68, 73 | Jon is home (68): “who rules in his absence” ends. Sansa is crowned Queen in the North (73): “Lady of Winterfell” ends. |
 | petyr-baelish | 67     | still true        | Petyr’s trial and death are finished (67).                                                                              |
 
-46 owners, 219 cards: 89 changed, 130 still true.
+46 owners, 219 cards: 92 changed, 127 still true.

@@ -32,6 +32,12 @@ const GATE: Record<Unit, number> = { episode: 63, chapter: 228 }
 /** The show's last episode, and the books' last site chapter. */
 const END: Record<Unit, number> = { episode: 73, chapter: 344 }
 
+/**
+ * The last episode each card keeps its gate wording, where season 8 rewords
+ * it: Cersei is named "then queen" from her death at 72 (#2634).
+ */
+const REWORDED: Partial<Record<string, number>> = { 'cersei-lannister': 71 }
+
 /** Her show steps at her gate, each the show's alone. */
 const SHOW_ROLE = {
   en: 'Sand Snake, Queen Cersei’s prisoner',
@@ -209,7 +215,9 @@ describe.each(LOCALES)('Tyene Sand’s show side in %s', (locale) => {
       ).toStrictEqual(shown)
     }
     for (const { person } of PINS) {
-      expect(cardOn([ID, person], ['episode', END.episode], locale)).toBe(
+      const kept = REWORDED[person] ?? END.episode
+
+      expect(cardOn([ID, person], ['episode', kept], locale)).toBe(
         cardOn([ID, person], ['episode', GATE.episode], locale),
       )
     }

@@ -3692,8 +3692,8 @@ const dorne7 = {
     character: 'cersei-lannister',
     type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The queen in King’s Landing, whose daughter Myrcella Ellaria poisoned with a kiss. Euron brings Tyene to her as a gift, and in the cell Cersei kisses Tyene with the same poison.',
-      it: 'La regina, ad Approdo del Re, la cui figlia Myrcella è stata avvelenata da Ellaria con un bacio. Euron le porta Tyene in dono, e nella cella Cersei bacia Tyene con lo stesso veleno.',
+      en: 'Cersei, then queen in King’s Landing, whose daughter Myrcella Ellaria poisoned with a kiss. Euron brings Tyene to her as a gift, and in the cell Cersei kisses Tyene with the same poison.',
+      it: 'Cersei, allora regina ad Approdo del Re, la cui figlia Myrcella è stata avvelenata da Ellaria con un bacio. Euron le porta Tyene in dono, e nella cella Cersei bacia Tyene con lo stesso veleno.',
     },
   },
   tyeEuron63: {

@@ -6210,8 +6210,8 @@ const south7 = {
     character: 'daenerys-targaryen',
     type: { en: 'Queen she backed', it: 'Regina che sosteneva' },
     summary: {
-      en: 'The Targaryen queen, whose council Olenna joins on Dragonstone. Olenna warns her that she must be feared as well as loved. Afterwards, alone with her, Olenna doubts that any peace will last, and tells her that the lords are sheep, and she is a dragon.',
-      it: 'La regina Targaryen, al cui consiglio Olenna siede a Roccia del Drago. Olenna l’avverte che deve farsi temere oltre che amare. Poi, da sola con lei, Olenna dubita che una pace possa durare, e le dice che i lord sono pecore, e lei è un drago.',
+      en: 'Daenerys Targaryen, whose council Olenna joins on Dragonstone. Olenna warns her that she must be feared as well as loved. Afterwards, alone with her, Olenna doubts that any peace will last, and tells her that the lords are sheep, and she is a dragon.',
+      it: 'Daenerys Targaryen, al cui consiglio Olenna siede a Roccia del Drago. Olenna l’avverte che deve farsi temere oltre che amare. Poi, da sola con lei, Olenna dubita che una pace possa durare, e le dice che i lord sono pecore, e lei è un drago.',
     },
   },
   oleTyrion62: {
@@ -6266,8 +6266,8 @@ const south7 = {
     character: 'cersei-lannister',
     type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The queen whose army takes Highgarden. Jaime says that Cersei wanted Olenna whipped and beheaded, or flayed alive, and that he talked her out of it. Olenna calls Cersei a monster, and warns Jaime that she will be the end of him.',
-      it: 'La regina il cui esercito prende Alto Giardino. Jaime racconta che Cersei voleva Olenna frustata e decapitata, o scorticata viva, e che lui l’ha dissuasa. Olenna chiama Cersei un mostro, e avverte Jaime che sarà la sua fine.',
+      en: 'Cersei, whose army took Highgarden. Jaime said that Cersei had wanted Olenna whipped and beheaded, or flayed alive, and that he had talked Cersei out of it. Olenna called Cersei a monster, and warned Jaime that Cersei would be the end of him.',
+      it: 'Cersei, il cui esercito ha preso Alto Giardino. Jaime ha raccontato che Cersei voleva Olenna frustata e decapitata, o scorticata viva, e che lui aveva dissuaso Cersei. Olenna ha chiamato Cersei un mostro, e ha avvertito Jaime che Cersei sarebbe stata la sua fine.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -6341,8 +6341,8 @@ const dragonstone7 = {
     character: 'davos-seaworth',
     type: { en: 'Acquaintance', it: 'Conoscente' },
     summary: {
-      en: 'Davos Seaworth, then Jon’s adviser. She tells him that slavers took her from Naath; when he asks if she has only changed masters, she answers that she serves Daenerys by choice.',
-      it: 'Davos Seaworth, allora consigliere di Jon. Gli racconta che i mercanti di schiavi l’hanno portata via da Naath; quando Davos le chiede se ha solo cambiato padrone, Missandei risponde che serve Daenerys per scelta.',
+      en: 'Davos Seaworth, then Jon’s adviser. Missandei tells Davos that slavers took her from Naath; when he asks if she has only changed masters, she answers that she serves Daenerys by choice.',
+      it: 'Davos Seaworth, allora consigliere di Jon. Missandei racconta a Davos che i mercanti di schiavi l’hanno portata via da Naath; quando lui le chiede se ha solo cambiato padrone, lei risponde che serve Daenerys per scelta.',
     },
   },
   greMissandei62: {
@@ -6552,6 +6552,14 @@ const kingsLanding7 = {
     summary: {
       en: 'The queen, whose daughter Myrcella Ellaria poisoned. In the throne room Ellaria spat at her feet. In the cell, where Ellaria and her daughter were chained to opposite walls, Cersei kissed Tyene with the same poison, and said Ellaria would be kept alive to watch her die.',
       it: 'La regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove Ellaria e la figlia erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardare morire la figlia.',
+    },
+  },
+  ellCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Cersei, then queen, whose daughter Myrcella Ellaria poisoned. In the throne room Ellaria spat at her feet. In the cell, where Ellaria and her daughter were chained to opposite walls, Cersei kissed Tyene with the same poison, and said Ellaria would be kept alive to watch her die.',
+      it: 'Cersei, allora regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove Ellaria e la figlia erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardare morire la figlia.',
     },
   },
   ellTyene63: {
@@ -8738,6 +8746,19 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         kingsLanding7.ellCersei63,
+        kingsLanding7.ellTyene63,
+        kingsLanding7.ellEuron63,
+        kingsLanding7.ellGregor63,
+        kingsLanding7.ellYara63,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.ellCersei72,
         kingsLanding7.ellTyene63,
         kingsLanding7.ellEuron63,
         kingsLanding7.ellGregor63,
