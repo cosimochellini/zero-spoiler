@@ -1141,6 +1141,28 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     owners: ['lyanna-stark', 'ned-umber', 'rhaegar-targaryen'],
   },
   {
+    group: 'Winterfell and the North, returning characters',
+    issue: '#2615',
+    // Jon is the Dragonstone row's (#2613), though his Winterfell steps
+    // (61, 62) and his cards on Sansa, Arya, Bran and his parents are this
+    // group's.
+    owners: [
+      'arya-stark',
+      'bran-stark',
+      'brienne-of-tarth',
+      'hot-pie',
+      'lyanna-mormont',
+      'meera-reed',
+      'nymeria',
+      'petyr-baelish',
+      'podrick-payne',
+      'robett-glover',
+      'sansa-stark',
+      'wolkan',
+      'yohn-royce',
+    ],
+  },
+  {
     group: 'Oldtown and the Citadel',
     issue: '#2617',
     owners: ['gilly', 'samwell-tarly'],

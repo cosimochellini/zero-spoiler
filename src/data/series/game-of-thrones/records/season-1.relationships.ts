@@ -38667,6 +38667,705 @@ const riverlands6 = {
   },
 } satisfies Record<string, Relationship>
 
+// Season 7 at Winterfell and in the North (#2615), the show alone: every
+// snapshot is `source: 'episode'`, its chapter, 344, the books' last, only
+// ordering it. Facts are from the Game of Thrones Wiki's synopses of
+// "Dragonstone" (61), "Stormborn" (62), "The Queen's Justice" (63), "The
+// Spoils of War" (64), "Eastwatch" (65), "Beyond the Wall" (66) and "The
+// Dragon and the Wolf" (67). Jon's cards on Daenerys, Davos, Tyrion and
+// Jorah are the Dragonstone group's (#2613).
+const north7 = {
+  // Jon, the show. "Dragonstone" (61): his first council at Winterfell, Ned
+  // Umber's oath, and the talk with Sansa after it; "Stormborn" (62): he
+  // leaves Sansa to rule and Petyr in the crypts; "Eastwatch" (65): he
+  // tells Daenerys that Bran and Arya are home; "The Dragon and the Wolf"
+  // (67): Bran and Sam learn whose son he is.
+  jnSansa61: {
+    character: 'sansa-stark',
+    type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'His sister, the Lady of Winterfell. At his first council she asks him to take Last Hearth and Karhold from the Umbers and the Karstarks, and he refuses. In private he tells her not to question him before the lords, and she warns him not to underestimate Cersei.',
+      it: 'Sua sorella, lady di Grande Inverno. Al suo primo consiglio gli chiede di togliere l’Ultimo Focolare e Karhold agli Umber e ai Karstark, e lui rifiuta. In privato le dice di non contraddirlo davanti ai lord, e lei lo avverte di non sottovalutare Cersei.',
+    },
+  },
+  jnNedUmber61: {
+    character: 'ned-umber',
+    type: { en: 'Bannerman', it: 'Alfiere' },
+    summary: {
+      en: 'The boy at the head of House Umber, which sided with the Boltons. Jon will not punish a son for his father: he lets Ned keep Last Hearth, and the boy kneels and swears fealty to House Stark.',
+      it: 'Il ragazzo a capo di Casa Umber, che si era schierata con i Bolton. Jon non punisce un figlio per le colpe del padre: lascia a Ned l’Ultimo Focolare, e il ragazzo si inginocchia e giura fedeltà a Casa Stark.',
+    },
+  },
+  jnLyanna61: {
+    character: 'lyanna-mormont',
+    type: { en: 'Lady of Bear Island', it: 'Lady dell’Isola dell’Orso' },
+    summary: {
+      en: 'The young lady of Bear Island. Jon orders every man and woman of the North trained to fight the dead, and when Lord Glover balks at arming his granddaughter, Lyanna answers that every girl on Bear Island will train beside the boys.',
+      it: 'La giovane lady dell’Isola dell’Orso. Jon ordina che ogni uomo e ogni donna del Nord impari a combattere contro i morti, e quando lord Glover esita ad armare la nipote, Lyanna risponde che ogni ragazza dell’Isola dell’Orso si addestrerà accanto ai ragazzi.',
+    },
+  },
+  jnSansa62: {
+    character: 'sansa-stark',
+    type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'His sister, the Lady of Winterfell, who thinks it too great a risk for him to go to Dragonstone. Jon goes all the same, leaves her to rule the North until he returns, and the two say goodbye.',
+      it: 'Sua sorella, lady di Grande Inverno, che ritiene troppo rischioso per lui andare a Roccia del Drago. Jon parte lo stesso, le lascia il governo del Nord fino al suo ritorno, e i due si salutano.',
+    },
+  },
+  jnPetyr62: {
+    character: 'petyr-baelish',
+    type: {
+      en: 'Lord Protector of the Vale',
+      it: 'Lord Protettore della Valle',
+    },
+    summary: {
+      en: 'Littlefinger, whose knights of the Vale saved Jon’s army. In the crypts Petyr tells Jon that he loves Sansa as he loved her mother. Jon slams him against a wall by the throat and warns him to keep away from her.',
+      it: 'Ditocorto, i cui cavalieri della Valle hanno salvato l’esercito di Jon. Nelle cripte Petyr dice a Jon di amare Sansa come amava sua madre. Jon lo sbatte contro un muro prendendolo per la gola e lo avverte di starle lontano.',
+    },
+  },
+  jnLyanna62: {
+    character: 'lyanna-mormont',
+    type: { en: 'Lady of Bear Island', it: 'Lady dell’Isola dell’Orso' },
+    summary: {
+      en: 'The young lady of Bear Island, who urges him to stay in the North when he means to sail to Dragonstone and meet Daenerys.',
+      it: 'La giovane lady dell’Isola dell’Orso, che lo esorta a restare nel Nord quando lui decide di salpare per Roccia del Drago e incontrare Daenerys.',
+    },
+  },
+  jnArya65: {
+    character: 'arya-stark',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'His younger half-sister, home at Winterfell again. Word of her return reaches Jon on Dragonstone, and he tells Daenerys.',
+      it: 'La sorellastra più piccola, di nuovo a Grande Inverno. La notizia del suo ritorno raggiunge Jon a Roccia del Drago, e lui ne parla a Daenerys.',
+    },
+  },
+  jnBran65: {
+    character: 'bran-stark',
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+    summary: {
+      en: 'His younger half-brother, home at Winterfell again. Bran has seen the army of the dead marching south, and Jon wants to go home.',
+      it: 'Il fratellastro più piccolo, di nuovo a Grande Inverno. Bran ha visto l’esercito dei morti marciare verso sud, e Jon vuole tornare a casa.',
+    },
+  },
+  jnLyanna67: {
+    character: 'lyanna-stark',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Eddard Stark’s sister. Far from Jon, Bran tells Sam that she is his mother: she gave birth to Jon in a tower in Dorne. Then, in a vision, Bran sees that she had married Rhaegar Targaryen in secret.',
+      it: 'La sorella di Eddard Stark. Lontano da Jon, Bran rivela a Sam che è sua madre: ha dato alla luce Jon in una torre a Dorne. Poi, in una visione, Bran vede che aveva sposato in segreto Rhaegar Targaryen.',
+    },
+  },
+  jnRhaegar67: {
+    character: 'rhaegar-targaryen',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Daenerys’s elder brother. His first marriage was annulled before he married Lyanna Stark, so Jon is his trueborn son, not Eddard Stark’s bastard.',
+      it: 'Il fratello maggiore di Daenerys. Il suo primo matrimonio era stato annullato prima che sposasse Lyanna Stark, quindi Jon è suo figlio legittimo, non il bastardo di Eddard Stark.',
+    },
+  },
+  // Sansa, the show: from "Dragonstone" (61) to "The Dragon and the Wolf"
+  // (67), every episode but "Eastwatch" (65)'s Dragonstone scenes.
+  saJon61: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Her half-brother, the new king. At his first council she asks him to take Last Hearth and Karhold from the Umbers and the Karstarks, and Jon refuses. In private he tells her not to question him before the lords, and she warns him not to underestimate Cersei.',
+      it: 'Il suo fratellastro, il nuovo re. Al suo primo consiglio gli chiede di togliere l’Ultimo Focolare e Karhold agli Umber e ai Karstark, e Jon rifiuta. In privato lui le dice di non contraddirlo davanti ai lord, e lei lo avverte di non sottovalutare Cersei.',
+    },
+  },
+  saNedUmber61: {
+    character: 'ned-umber',
+    type: { en: 'Bannerman', it: 'Alfiere' },
+    summary: {
+      en: 'The boy at the head of House Umber, which sided with the Boltons. Sansa wants Last Hearth given to a loyal house, but Jon lets Ned keep it, and the boy kneels and swears fealty to House Stark.',
+      it: 'Il ragazzo a capo di Casa Umber, che si era schierata con i Bolton. Sansa vuole dare l’Ultimo Focolare a una casata fedele, ma Jon lo lascia a Ned, e il ragazzo si inginocchia e giura fedeltà a Casa Stark.',
+    },
+  },
+  saPetyr61: {
+    character: 'petyr-baelish',
+    type: { en: 'Suitor', it: 'Pretendente' },
+    summary: {
+      en: 'Littlefinger, who stays on at Winterfell. As they watch Brienne train Podrick, Sansa tells him she is safe there and wants only peace and quiet. When Brienne walks over, he leaves.',
+      it: 'Ditocorto, che resta a Grande Inverno. Mentre guardano Brienne addestrare Podrick, Sansa gli dice che lì è al sicuro e che vuole solo un po’ di pace. Quando Brienne si avvicina, lui se ne va.',
+    },
+  },
+  saBrienne61: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sworn sword', it: 'Spada giurata' },
+    summary: {
+      en: 'Her sworn sword, who asks why Littlefinger is still at Winterfell. His knights of the Vale won them the battle, Sansa answers, and she knows what he wants.',
+      it: 'La sua spada giurata, che le chiede perché Ditocorto sia ancora a Grande Inverno. I suoi cavalieri della Valle hanno vinto la battaglia per loro, risponde Sansa, e lei sa che cosa vuole.',
+    },
+  },
+  saJon62: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Her half-brother, who means to sail to Dragonstone and meet Daenerys. Sansa argues against it, but he goes, and leaves her to rule the North until he returns.',
+      it: 'Il suo fratellastro, che vuole salpare per Roccia del Drago e incontrare Daenerys. Sansa si oppone, ma lui parte e le lascia il governo del Nord fino al suo ritorno.',
+    },
+  },
+  saBran63: {
+    character: 'bran-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her younger brother, who comes home to Winterfell with Meera Reed. He is the rightful lord, Sansa tells him, but Bran refuses: he is the Three-Eyed Raven now. He speaks of her wedding night with Ramsay, and she leaves in tears.',
+      it: 'Il fratello più piccolo, che torna a Grande Inverno con Meera Reed. Sansa gli dice che il lord legittimo è lui, ma Bran rifiuta: ora è il Corvo con tre occhi. Le parla della sua prima notte di nozze con Ramsay, e lei se ne va in lacrime.',
+    },
+  },
+  saPetyr63: {
+    character: 'petyr-baelish',
+    type: { en: 'Suitor', it: 'Pretendente' },
+    summary: {
+      en: 'Littlefinger, at her side as she plans for the winter. He advises her to treat every quarrel as a battle and to look for threats on every side.',
+      it: 'Ditocorto, al suo fianco mentre lei si prepara all’inverno. Le consiglia di trattare ogni contrasto come una battaglia e di cercare minacce da ogni parte.',
+    },
+  },
+  saArya64: {
+    character: 'arya-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her younger sister, home at last. Sansa finds Arya in the crypts by their father’s tomb, and the two embrace. Later Sansa watches Arya fight Brienne to a draw.',
+      it: 'La sorella più piccola, finalmente a casa. Sansa trova Arya nelle cripte, davanti alla tomba del padre, e le due si abbracciano. Più tardi Sansa guarda Arya battersi con Brienne fino a un pareggio.',
+    },
+  },
+  saBran64: {
+    character: 'bran-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her younger brother, the Three-Eyed Raven. Littlefinger has given him the Valyrian steel dagger a cutthroat once used against him, and Bran hands it to Arya. Sansa says that Littlefinger gives nothing without wanting something back.',
+      it: 'Il fratello più piccolo, il Corvo con tre occhi. Ditocorto gli ha regalato il pugnale di acciaio di Valyria con cui un sicario un tempo tentò di ucciderlo, e Bran lo dà ad Arya. Sansa dice che Ditocorto non regala niente senza volere qualcosa in cambio.',
+    },
+  },
+  saArya65: {
+    character: 'arya-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her younger sister. After a council where lords speak against Jon, Arya says Sansa should not let them, and suggests that Sansa wants to rule the North herself.',
+      it: 'La sorella più piccola. Dopo un consiglio in cui alcuni lord parlano contro Jon, Arya dice che Sansa non dovrebbe permetterlo, e insinua che Sansa voglia governare il Nord al posto suo.',
+    },
+  },
+  saJon65: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Her half-brother, away from Winterfell. When Lord Glover and Lord Royce say the King in the North should be in the North, Sansa answers that Jon is their king and that she rules in his name.',
+      it: 'Il suo fratellastro, lontano da Grande Inverno. Quando lord Glover e lord Royce dicono che il Re del Nord dovrebbe stare nel Nord, Sansa risponde che il loro re è Jon e che lei governa in suo nome.',
+    },
+  },
+  saJon67: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Her half-brother, who has pledged himself to Daenerys. Sansa feels betrayed, and Petyr suggests that she would rule better than Jon.',
+      it: 'Il suo fratellastro, che si è schierato con Daenerys. Sansa si sente tradita, e Petyr insinua che lei governerebbe meglio di Jon.',
+    },
+  },
+  saArya66: {
+    character: 'arya-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her younger sister, who has found a letter Sansa wrote as a girl, urging Robb to bend the knee to Joffrey. Sansa says that Cersei made her write it. Later Sansa finds the faces Arya brought from Braavos; Arya speaks of taking Sansa’s face, then leaves her alone with the dagger.',
+      it: 'La sorella più piccola, che ha trovato una lettera scritta da Sansa da ragazzina per esortare Robb a piegare il ginocchio davanti a Joffrey. Sansa dice che è stata Cersei a fargliela scrivere. Più tardi Sansa trova i volti che Arya ha portato da Braavos; Arya parla di prendere il volto di Sansa, poi la lascia sola con il pugnale.',
+    },
+  },
+  saPetyr66: {
+    character: 'petyr-baelish',
+    type: { en: 'Suitor', it: 'Pretendente' },
+    summary: {
+      en: 'Littlefinger, whom she asks where Arya found the letter, afraid that the lords will turn on her. He advises her to turn to Brienne, who swore to protect both of Catelyn’s daughters.',
+      it: 'Ditocorto, a cui chiede dove Arya abbia trovato la lettera, temendo che i lord le si rivoltino contro. Lui le consiglia di rivolgersi a Brienne, che ha giurato di proteggere entrambe le figlie di Catelyn.',
+    },
+  },
+  saBrienne66: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sworn sword', it: 'Spada giurata' },
+    summary: {
+      en: 'Her sworn sword. When a letter comes from Cersei, Sansa sends Brienne to King’s Landing in her place. Brienne warns her about Littlefinger and offers to leave Podrick with her; Sansa says she can look after herself.',
+      it: 'La sua spada giurata. Quando arriva una lettera di Cersei, Sansa manda Brienne ad Approdo del Re al posto suo. Brienne la mette in guardia da Ditocorto e le offre di lasciarle Podrick; Sansa risponde che sa badare a sé stessa.',
+    },
+  },
+  saPetyr67: {
+    character: 'petyr-baelish',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Littlefinger, who urges her to think the worst of Arya. Sansa calls Arya to the great hall, then charges Petyr instead: with Lysa’s murder and her husband’s, and with setting the Starks against the Lannisters. She sentences him to death, and Arya cuts his throat.',
+      it: 'Ditocorto, che la spinge a pensare il peggio di Arya. Sansa convoca Arya nella sala grande, ma poi accusa Petyr: dell’omicidio di Lysa e di suo marito, e di aver messo gli Stark contro i Lannister. Lo condanna a morte, e Arya gli taglia la gola.',
+    },
+  },
+  saArya67: {
+    character: 'arya-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her younger sister, who stands with her at Littlefinger’s trial and carries out the sentence. On the battlements the two recall their father’s words: the lone wolf dies, but the pack survives.',
+      it: 'La sorella più piccola, che la affianca al processo di Ditocorto ed esegue la condanna. Sugli spalti le due ricordano le parole del padre: il lupo solitario muore, ma il branco sopravvive.',
+    },
+  },
+  saBran67: {
+    character: 'bran-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her younger brother, who repeats at the trial the words Littlefinger spoke to their father while holding a knife to his throat.',
+      it: 'Il fratello più piccolo, che al processo ripete le parole dette da Ditocorto al loro padre mentre gli puntava un coltello alla gola.',
+    },
+  },
+  // Arya, the show: the Freys' feast in "Dragonstone" (61), the road north
+  // in "Stormborn" (62), Winterfell from "The Spoils of War" (64).
+  aryWalder61: {
+    character: 'walder-frey',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The lord of the Twins, who had Robb and Catelyn killed at the Red Wedding. Arya killed him, and wearing his face she gathers the men of House Frey at a feast and poisons them all.',
+      it: 'Il lord delle Torri Gemelle, che ha fatto uccidere Robb e Catelyn alle Nozze Rosse. Arya lo ha ucciso, e con il suo volto raduna a un banchetto gli uomini di Casa Frey e li avvelena tutti.',
+    },
+  },
+  aryHotPie62: {
+    character: 'hot-pie',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Her friend from the road north, now baking pies at the Inn at the Crossroads. He tells her the Boltons are dead and Jon is King in the North, and will not take her money.',
+      it: 'Il suo amico del viaggio verso nord, che ora sforna pasticci alla Locanda all’Incrocio. Le racconta che i Bolton sono morti e che Jon è Re del Nord, e non vuole i suoi soldi.',
+    },
+  },
+  aryNymeria62: {
+    character: 'nymeria',
+    type: { en: 'Direwolf', it: 'Meta-lupa' },
+    summary: {
+      en: 'Her direwolf, grown, at the head of a pack of wolves. Nymeria knows her, but will not come home with her, and leaves with the pack.',
+      it: 'La sua meta-lupa, ormai adulta, a capo di un branco di lupi. Nymeria la riconosce, ma non torna a casa con lei e se ne va con il branco.',
+    },
+  },
+  aryJon62: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Her half-brother, who has beaten the Boltons and been named King in the North, as Hot Pie tells her. Arya gives up the road to King’s Landing and turns north for home.',
+      it: 'Il suo fratellastro, che ha sconfitto i Bolton ed è stato proclamato Re del Nord, come le racconta Frittella. Arya rinuncia alla strada per Approdo del Re e si dirige a nord, verso casa.',
+    },
+  },
+  arySansa64: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her elder sister, the Lady of Winterfell, who finds Arya in the crypts by their father’s tomb. The two embrace, and Sansa takes her to Bran.',
+      it: 'La sorella maggiore, lady di Grande Inverno, che trova Arya nelle cripte davanti alla tomba del padre. Le due si abbracciano, e Sansa la porta da Bran.',
+    },
+  },
+  aryBran64: {
+    character: 'bran-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, who says he saw her at the Crossroads and knows that Cersei is on her list. He gives her the Valyrian steel dagger Littlefinger brought him.',
+      it: 'Suo fratello, che dice di averla vista all’Incrocio e sa che Cersei è sulla sua lista. Le regala il pugnale di acciaio di Valyria che gli ha portato Ditocorto.',
+    },
+  },
+  aryBrienne64: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sparring partner', it: 'Avversaria di allenamento' },
+    summary: {
+      en: 'The woman who fought the Hound. Arya asks to spar with her, and the two fight to a draw, each with a blade at the other’s throat.',
+      it: 'La donna che ha combattuto contro il Mastino. Arya le chiede di battersi con lei, e le due finiscono alla pari, ognuna con una lama alla gola dell’altra.',
+    },
+  },
+  aryPetyr64: {
+    character: 'petyr-baelish',
+    type: { en: 'Sansa’s adviser', it: 'Consigliere di Sansa' },
+    summary: {
+      en: 'Littlefinger, who watches from above as she spars with Brienne. Arya looks up at him with distrust.',
+      it: 'Ditocorto, che la guarda dall’alto mentre si allena con Brienne. Arya alza gli occhi su di lui, diffidente.',
+    },
+  },
+  arySansa65: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her elder sister, who rules Winterfell while Jon is away. Arya tells her not to let lords speak against Jon, and suggests that Sansa wants to rule the North herself.',
+      it: 'La sorella maggiore, che governa Grande Inverno in assenza di Jon. Arya le dice di non permettere ai lord di parlare contro Jon, e insinua che Sansa voglia governare il Nord al posto suo.',
+    },
+  },
+  aryPetyr65: {
+    character: 'petyr-baelish',
+    type: { en: 'Sansa’s adviser', it: 'Consigliere di Sansa' },
+    summary: {
+      en: 'Littlefinger. Arya follows him through Winterfell and searches his room, where she finds a letter Sansa wrote as a girl, urging Robb to bend the knee to Joffrey. Petyr watches her leave with it.',
+      it: 'Ditocorto. Arya lo segue per Grande Inverno e fruga nella sua stanza, dove trova una lettera scritta da Sansa da ragazzina per esortare Robb a piegare il ginocchio davanti a Joffrey. Petyr la guarda andare via con la lettera.',
+    },
+  },
+  arySansa66: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her elder sister. Arya confronts her with the letter, and Sansa says that Cersei made her write it. When Sansa finds the faces Arya brought from Braavos, Arya speaks of taking Sansa’s face, then leaves her alone with the dagger.',
+      it: 'La sorella maggiore. Arya la affronta con la lettera, e Sansa dice che è stata Cersei a fargliela scrivere. Quando Sansa trova i volti che Arya ha portato da Braavos, Arya parla di prendere il volto di Sansa, poi la lascia sola con il pugnale.',
+    },
+  },
+  aryPetyr67: {
+    character: 'petyr-baelish',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Littlefinger. Sansa calls Arya to the great hall as if to try her, then charges Petyr with his crimes against House Stark. Sansa sentences him to death, and Arya cuts his throat with the Valyrian steel dagger.',
+      it: 'Ditocorto. Sansa convoca Arya nella sala grande come per processarla, ma poi accusa Petyr dei suoi crimini contro Casa Stark. Sansa lo condanna a morte, e Arya gli taglia la gola con il pugnale di acciaio di Valyria.',
+    },
+  },
+  arySansa67: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her elder sister, who turns the trial on Littlefinger with her. On the battlements the two recall their father’s words: the lone wolf dies, but the pack survives.',
+      it: 'La sorella maggiore, che con lei trasforma il processo in quello di Ditocorto. Sugli spalti le due ricordano le parole del padre: il lupo solitario muore, ma il branco sopravvive.',
+    },
+  },
+  // Bran, the show: Castle Black in "Dragonstone" (61), Winterfell from
+  // "The Queen's Justice" (63), and the trial and the talk with Sam in "The
+  // Dragon and the Wolf" (67).
+  brEdd61: {
+    character: 'eddison-tollett',
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
+    summary: {
+      en: 'The head of the Night’s Watch at Castle Black. When Bran and Meera reach the gate, Bran tells Edd that he saw him at the Fist of the First Men and at Hardhome, and Edd lets them in.',
+      it: 'Il capo dei Guardiani della notte a Castello Nero. Quando Bran e Meera arrivano al cancello, Bran dice a Edd di averlo visto al Pugno dei Primi Uomini e ad Aspra Dimora, ed Edd li fa entrare.',
+    },
+  },
+  brMeera61: {
+    character: 'meera-reed',
+    type: { en: 'Protector', it: 'Protettrice' },
+    summary: {
+      en: 'The Reed girl, who brings him to the gate of Castle Black and gives their names to the Night’s Watch.',
+      it: 'La ragazza dei Reed, che lo porta al cancello di Castello Nero e dice i loro nomi ai Guardiani della notte.',
+    },
+  },
+  brSansa63: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His elder sister, the Lady of Winterfell. Sansa says that he is the rightful lord, but Bran refuses: he is the Three-Eyed Raven now. To show her, he speaks of her wedding night with Ramsay.',
+      it: 'La sorella maggiore, lady di Grande Inverno. Sansa gli dice che il lord legittimo è lui, ma Bran rifiuta: ora è il Corvo con tre occhi. Per dimostrarglielo, le parla della sua prima notte di nozze con Ramsay.',
+    },
+  },
+  brPetyr64: {
+    character: 'petyr-baelish',
+    type: {
+      en: 'Lord Protector of the Vale',
+      it: 'Lord Protettore della Valle',
+    },
+    summary: {
+      en: 'Littlefinger, who gives him the Valyrian steel dagger a cutthroat once used against him. Bran answers with words Petyr once said in King’s Landing, where Bran was not, and Petyr leaves him.',
+      it: 'Ditocorto, che gli regala il pugnale di acciaio di Valyria con cui un sicario un tempo tentò di ucciderlo. Bran gli risponde con parole che Petyr disse un tempo ad Approdo del Re, dove Bran non c’era, e Petyr lo lascia.',
+    },
+  },
+  brMeera64: {
+    character: 'meera-reed',
+    type: { en: 'Protector', it: 'Protettrice' },
+    summary: {
+      en: 'The Reed girl, who leaves Winterfell to be with her family when the dead come. Bran only thanks her, and says he is not really Bran Stark any more. Meera answers that he died in the cave, and goes.',
+      it: 'La ragazza dei Reed, che lascia Grande Inverno per stare con la sua famiglia quando arriveranno i morti. Bran si limita a ringraziarla e dice di non essere più davvero Bran Stark. Meera risponde che è morto nella grotta, e se ne va.',
+    },
+  },
+  brArya64: {
+    character: 'arya-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, home at last. Bran says he saw her at the Crossroads, and gives her the dagger Littlefinger brought him.',
+      it: 'Sua sorella, finalmente a casa. Bran le dice di averla vista all’Incrocio, e le regala il pugnale che gli ha portato Ditocorto.',
+    },
+  },
+  brPetyr67: {
+    character: 'petyr-baelish',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Littlefinger, on trial in the great hall. Bran repeats the words Petyr spoke to Eddard while holding a knife to his throat. Sansa sentences Petyr to death, and Arya carries out the sentence.',
+      it: 'Ditocorto, sotto processo nella sala grande. Bran ripete le parole che Petyr disse a Eddard mentre gli puntava un coltello alla gola. Sansa condanna Petyr a morte, e Arya esegue la condanna.',
+    },
+  },
+  brSamwell67: {
+    character: 'samwell-tarly',
+    type: { en: 'Jon’s friend', it: 'Amico di Jon' },
+    summary: {
+      en: 'Jon’s friend from the Night’s Watch, who comes to Winterfell with Gilly. Bran tells him whose son Jon is. Sam recalls a journal that records the annulment of Rhaegar’s first marriage, and asks Bran to look.',
+      it: 'L’amico di Jon dei Guardiani della notte, che arriva a Grande Inverno con Gilly. Bran gli rivela di chi è figlio Jon. Sam ricorda un diario che registra l’annullamento del primo matrimonio di Rhaegar, e chiede a Bran di guardare.',
+    },
+  },
+  brLyanna67: {
+    character: 'lyanna-stark',
+    type: { en: 'Aunt', it: 'Zia' },
+    summary: {
+      en: 'His father’s sister. In a vision Bran sees her marry Rhaegar before a heart tree, and hears her last words in the tower. Rhaegar did not kidnap her, Bran says: she loved him.',
+      it: 'La sorella di suo padre. In una visione Bran la vede sposare Rhaegar davanti a un albero del cuore, e sente le sue ultime parole nella torre. Rhaegar non l’ha rapita, dice Bran: lei lo amava.',
+    },
+  },
+  brRhaegar67: {
+    character: 'rhaegar-targaryen',
+    type: { en: 'Jon’s father', it: 'Padre di Jon' },
+    summary: {
+      en: 'The Targaryen prince who married Lyanna in secret, once his first marriage was annulled. Bran sees the wedding in a vision.',
+      it: 'Il principe Targaryen che sposò Lyanna in segreto, dopo l’annullamento del suo primo matrimonio. Bran vede le nozze in una visione.',
+    },
+  },
+  brJon67: {
+    character: 'jon-snow',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Raised as his half-brother. Jon is the son of Lyanna and Rhaegar, Bran tells Sam, and with Rhaegar’s first marriage annulled he is no bastard.',
+      it: 'Cresciuto come suo fratellastro. Jon è figlio di Lyanna e di Rhaegar, rivela Bran a Sam, e con il primo matrimonio di Rhaegar annullato non è un bastardo.',
+    },
+  },
+  // Petyr, the show: Winterfell from "Dragonstone" (61) to his trial in
+  // "The Dragon and the Wolf" (67).
+  pbSansa61: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'Sansa, the Lady of Winterfell. As they watch Brienne train Podrick, she tells him she is safe there and wants only peace and quiet. He leaves when Brienne walks over.',
+      it: 'Sansa, lady di Grande Inverno. Mentre guardano Brienne addestrare Podrick, lei gli dice che lì è al sicuro e che vuole solo un po’ di pace. Lui se ne va quando Brienne si avvicina.',
+    },
+  },
+  pbBrienne61: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sansa’s sworn sword', it: 'Spada giurata di Sansa' },
+    summary: {
+      en: 'Sansa’s sworn sword, who walks over when she sees him with Sansa.',
+      it: 'La spada giurata di Sansa, che si avvicina quando lo vede con Sansa.',
+    },
+  },
+  pbJon62: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Sansa’s half-brother, the King in the North. In the crypts Petyr tells Jon that he loves Sansa as he loved her mother. Jon slams him against a wall by the throat and warns him to keep away from her.',
+      it: 'Il fratellastro di Sansa, Re del Nord. Nelle cripte Petyr dice a Jon di amare Sansa come amava sua madre. Jon lo sbatte contro un muro prendendolo per la gola e lo avverte di starle lontano.',
+    },
+  },
+  pbSansa63: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'Sansa, who rules Winterfell while Jon is away. He advises her to treat every quarrel as a battle and to look for threats on every side, until word comes that her brother Bran is home.',
+      it: 'Sansa, che governa Grande Inverno in assenza di Jon. Lui le consiglia di trattare ogni contrasto come una battaglia e di cercare minacce da ogni parte, finché non arriva la notizia che suo fratello Bran è tornato.',
+    },
+  },
+  pbBran64: {
+    character: 'bran-stark',
+    type: { en: 'Sansa’s brother', it: 'Fratello di Sansa' },
+    summary: {
+      en: 'Sansa’s younger brother. Petyr gives him the Valyrian steel dagger a cutthroat once used against him. Bran answers with words Petyr said years ago in King’s Landing, and Petyr leaves.',
+      it: 'Il fratello più piccolo di Sansa. Petyr gli regala il pugnale di acciaio di Valyria con cui un sicario un tempo tentò di ucciderlo. Bran gli risponde con parole che Petyr disse anni prima ad Approdo del Re, e Petyr se ne va.',
+    },
+  },
+  pbArya64: {
+    character: 'arya-stark',
+    type: { en: 'Sansa’s sister', it: 'Sorella di Sansa' },
+    summary: {
+      en: 'Sansa’s younger sister, back at Winterfell. Petyr watches her fight Brienne to a draw, and Arya looks up at him with distrust.',
+      it: 'La sorella più piccola di Sansa, tornata a Grande Inverno. Petyr la guarda battersi con Brienne fino a un pareggio, e Arya alza gli occhi su di lui, diffidente.',
+    },
+  },
+  pbArya65: {
+    character: 'arya-stark',
+    type: { en: 'Sansa’s sister', it: 'Sorella di Sansa' },
+    summary: {
+      en: 'Sansa’s younger sister, who follows him through Winterfell. Petyr asks Maester Wolkan whether what he holds is the only copy, then leaves his room. Arya searches it and finds a letter Sansa wrote to Robb as a girl, and Petyr watches her leave with it.',
+      it: 'La sorella più piccola di Sansa, che lo segue per Grande Inverno. Petyr chiede al maestro Wolkan se ciò che ha in mano sia l’unica copia, poi lascia la sua stanza. Arya la perquisisce e trova una lettera scritta da Sansa a Robb da ragazzina, e Petyr la guarda andare via con la lettera.',
+    },
+  },
+  pbSansa66: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'Sansa, who asks him where Arya found the letter, afraid that the lords will turn on her. He advises her to turn to Brienne, who swore to protect both of Catelyn’s daughters.',
+      it: 'Sansa, che gli chiede dove Arya abbia trovato la lettera, temendo che i lord le si rivoltino contro. Lui le consiglia di rivolgersi a Brienne, che ha giurato di proteggere entrambe le figlie di Catelyn.',
+    },
+  },
+  pbSansa67: {
+    character: 'sansa-stark',
+    type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'Sansa, whom he urges to think the worst of Arya. In the great hall she charges him instead: with Lysa’s murder and her husband’s, and with setting the Starks against the Lannisters. She sentences him to death.',
+      it: 'Sansa, che lui spinge a pensare il peggio di Arya. Nella sala grande è lui che lei accusa: dell’omicidio di Lysa e di suo marito, e di aver messo gli Stark contro i Lannister. Lo condanna a morte.',
+    },
+  },
+  pbArya67: {
+    character: 'arya-stark',
+    type: { en: 'Sansa’s sister', it: 'Sorella di Sansa' },
+    summary: {
+      en: 'Sansa’s younger sister, brought to the great hall as if on trial. When Sansa sentences Petyr, Arya cuts his throat with the Valyrian steel dagger.',
+      it: 'La sorella più piccola di Sansa, convocata nella sala grande come per un processo. Quando Sansa condanna Petyr, Arya gli taglia la gola con il pugnale di acciaio di Valyria.',
+    },
+  },
+  pbBran67: {
+    character: 'bran-stark',
+    type: { en: 'Sansa’s brother', it: 'Fratello di Sansa' },
+    summary: {
+      en: 'Sansa’s younger brother, who repeats the words Petyr spoke to Eddard Stark while holding a knife to his throat.',
+      it: 'Il fratello più piccolo di Sansa, che ripete le parole dette da Petyr a Eddard Stark mentre gli puntava un coltello alla gola.',
+    },
+  },
+  pbYohn67: {
+    character: 'yohn-royce',
+    type: { en: 'Lord of Runestone', it: 'Lord di Runestone' },
+    summary: {
+      en: 'Lord Royce, whom Petyr orders to take him to safety. Yohn refuses.',
+      it: 'Lord Royce, a cui Petyr ordina di portarlo al sicuro. Yohn rifiuta.',
+    },
+  },
+  // Podrick, the show: Winterfell's yard in "Dragonstone" (61) and "The
+  // Spoils of War" (64), Brienne's errand in "Beyond the Wall" (66), and
+  // the Dragonpit in "The Dragon and the Wolf" (67).
+  podBrienne61: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Lady di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for, who trains him with the sword in Winterfell’s yard. He struggles to keep up.',
+      it: 'La donna di cui è scudiero, che lo addestra con la spada nel cortile di Grande Inverno. Lui fatica a tenere il passo.',
+    },
+  },
+  podTormund61: {
+    character: 'tormund',
+    type: { en: 'Wildling', it: 'Bruto' },
+    summary: {
+      en: 'The wildling chief, who watches Podrick struggle against Brienne and tells him he has a long way to go.',
+      it: 'Il capo dei bruti, che guarda Podrick in difficoltà contro Brienne e gli dice che ha ancora molta strada da fare.',
+    },
+  },
+  podBrienne64: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Lady di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for. When they see Catelyn’s three children together, he tells her Catelyn would be proud of her.',
+      it: 'La donna di cui è scudiero. Quando vedono insieme i tre figli di Catelyn, lui le dice che Catelyn sarebbe fiera di lei.',
+    },
+  },
+  podBrienne66: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Lady di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for, whom Sansa sends to King’s Landing. Brienne offers to leave him to guard Sansa, saying his sword work has improved, but Sansa says she can look after herself.',
+      it: 'La donna di cui è scudiero, che Sansa manda ad Approdo del Re. Brienne propone di lasciarlo a proteggere Sansa, dicendo che con la spada è migliorato, ma Sansa risponde che sa badare a sé stessa.',
+    },
+  },
+  podBrienne67: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Lady di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for, who brings him to King’s Landing for the meeting at the Dragonpit.',
+      it: 'La donna di cui è scudiero, che lo porta con sé ad Approdo del Re per l’incontro alla Fossa del Drago.',
+    },
+  },
+  podBronn67: {
+    character: 'bronn',
+    type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
+    summary: {
+      en: 'The sellsword, now Jaime’s man, whom he meets again in King’s Landing. At the Dragonpit Podrick goes off with Bronn.',
+      it: 'Il mercenario, ora uomo di Jaime, che ritrova ad Approdo del Re. Alla Fossa del Drago Podrick si allontana con Bronn.',
+    },
+  },
+  podTyrion67: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former lord', it: 'Ex signore' },
+    summary: {
+      en: 'The Lannister he once squired for, now Daenerys’s Hand. Tyrion greets him at the Dragonpit.',
+      it: 'Il Lannister di cui un tempo era scudiero, ora Primo Cavaliere di Daenerys. Tyrion lo saluta alla Fossa del Drago.',
+    },
+  },
+  // Robett Glover and Yohn Royce, the show: Jon's councils in "Dragonstone"
+  // (61) and "Stormborn" (62), Sansa's in "Eastwatch" (65), and Petyr's
+  // trial in "The Dragon and the Wolf" (67), where Yohn stands in the hall.
+  rgJon61: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, who orders every man and woman of the North trained to fight the dead. Robett balks at arming his granddaughter.',
+      it: 'Jon, che ordina che ogni uomo e ogni donna del Nord impari a combattere contro i morti. Robett esita ad armare la nipote.',
+    },
+  },
+  rgLyanna61: {
+    character: 'lyanna-mormont',
+    type: { en: 'Lady of Bear Island', it: 'Lady dell’Isola dell’Orso' },
+    summary: {
+      en: 'The young lady of Bear Island, who answers his doubts by promising that every girl on her island will train beside the boys.',
+      it: 'La giovane lady dell’Isola dell’Orso, che risponde ai suoi dubbi promettendo che ogni ragazza della sua isola si addestrerà accanto ai ragazzi.',
+    },
+  },
+  rgJon62: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon. At the council where Jon decided to meet Daenerys, Robett warned that a Targaryen cannot be trusted, after what her father did.',
+      it: 'Jon. Al consiglio in cui Jon ha deciso di incontrare Daenerys, Robett ha avvertito che di una Targaryen non ci si può fidare, dopo ciò che ha fatto suo padre.',
+    },
+  },
+  rgSansa65: {
+    character: 'sansa-stark',
+    type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'Jon’s half-sister, who rules in his absence. At her council Robett says the King in the North should be in the North, as if Sansa should rule instead. She answers that Jon is their king.',
+      it: 'La sorellastra di Jon, che governa in sua assenza. Al suo consiglio Robett dice che il Re del Nord dovrebbe stare nel Nord, come se a governare dovesse essere Sansa. Lei risponde che il loro re è Jon.',
+    },
+  },
+  rgPetyr65: {
+    character: 'petyr-baelish',
+    type: {
+      en: 'Lord Protector of the Vale',
+      it: 'Lord Protettore della Valle',
+    },
+    summary: {
+      en: 'Littlefinger, who speaks in private with Robett and Lord Royce while Arya watches.',
+      it: 'Ditocorto, che parla in privato con Robett e lord Royce mentre Arya li osserva.',
+    },
+  },
+  yrSansa61: {
+    character: 'sansa-stark',
+    type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'Jon’s half-sister. At Jon’s council Yohn would tear down the castles of the Umbers and the Karstarks, and Sansa would give them to loyal houses. Jon refuses both.',
+      it: 'La sorellastra di Jon. Al consiglio di Jon, Yohn vorrebbe abbattere i castelli degli Umber e dei Karstark, e Sansa darli a casate fedeli. Jon rifiuta entrambe le proposte.',
+    },
+  },
+  yrJon62: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The King in the North. At the council where Jon decided to meet Daenerys, Yohn warned that a Targaryen cannot be trusted, after what her father did.',
+      it: 'Il Re del Nord. Al consiglio in cui Jon ha deciso di incontrare Daenerys, Yohn ha avvertito che di una Targaryen non ci si può fidare, dopo ciò che ha fatto suo padre.',
+    },
+  },
+  yrSansa65: {
+    character: 'sansa-stark',
+    type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'Jon’s half-sister, who rules in his absence. Yohn and Lord Glover suggest that the North needs a ruler who stays in it, but Sansa answers that Jon is their king.',
+      it: 'La sorellastra di Jon, che governa in sua assenza. Yohn e lord Glover lasciano intendere che il Nord abbia bisogno di qualcuno che governi restando lì, ma Sansa risponde che il loro re è Jon.',
+    },
+  },
+  yrPetyr67: {
+    character: 'petyr-baelish',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Littlefinger, on trial in Winterfell’s great hall. Petyr orders Yohn to take him to safety, and Yohn refuses, then watches him die.',
+      it: 'Ditocorto, sotto processo nella sala grande di Grande Inverno. Petyr ordina a Yohn di portarlo al sicuro, e Yohn rifiuta, poi lo guarda morire.',
+    },
+  },
+  // Hot Pie and Nymeria, the show: Arya's road north in "Stormborn" (62).
+  hotArya62: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl he fled Harrenhal with, who walks into the inn at the Crossroads where he bakes. He tells her that the Boltons are dead and Jon is King in the North, and will not take her money for the meal.',
+      it: 'La ragazza con cui è fuggito da Harrenhal, che entra nella locanda all’Incrocio dove lui lavora. Le racconta che i Bolton sono morti e che Jon è Re del Nord, e non vuole i suoi soldi per il pasto.',
+    },
+  },
+  nymArya62: {
+    character: 'arya-stark',
+    type: { en: 'Mistress', it: 'Padrona' },
+    summary: {
+      en: 'The girl who raised her. Years later Arya finds her at the head of a wolf pack and asks her to come home. Nymeria knows her, but turns away and leaves with the pack.',
+      it: 'La ragazza che l’ha cresciuta. Anni dopo Arya la ritrova a capo di un branco di lupi e le chiede di tornare a casa con lei. Nymeria la riconosce, ma si volta e se ne va con il branco.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 /**
  * Stage 7, Dragonstone (#2613): the season-7 snapshots of Daenerys, Jon, Tyrion, Varys, Jorah and Theon,
  * returning characters of the Dragonstone group. The show only, from
@@ -38980,22 +39679,6 @@ const dragonstone7 = {
       it: 'Il figlio bastardo di Robert Baratheon, che Davos porta da Approdo del Re. Gendry dice subito a Jon chi era suo padre, e si unisce alla spedizione oltre la Barriera.',
     },
   },
-  jnTyrion65: {
-    character: 'tyrion-lannister',
-    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
-    summary: {
-      en: 'Daenerys’s Hand, who proposes to catch a wight and show it to Cersei to win a truce.',
-      it: 'Il Primo Cavaliere di Daenerys, che propone di catturare un non morto e mostrarlo a Cersei per ottenere una tregua.',
-    },
-  },
-  jnDavos65: {
-    character: 'davos-seaworth',
-    type: { en: 'Adviser', it: 'Consigliere' },
-    summary: {
-      en: 'Stannis’s former Hand. He takes Jon’s party to Eastwatch and stays there, since he thinks he would be a liability beyond the Wall.',
-      it: 'L’ex Primo Cavaliere di Stannis. Accompagna la spedizione di Jon al Forte Orientale e resta lì, perché pensa che oltre la Barriera sarebbe solo un peso.',
-    },
-  },
   jnDaenerys66: {
     character: 'daenerys-targaryen',
     type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
@@ -39058,14 +39741,6 @@ const dragonstone7 = {
     summary: {
       en: 'Eddard’s ward. On Dragonstone Theon tells Jon he never knew whether he was a Greyjoy or a Stark. Jon tells him he is both, forgives him what he can, and urges him to save Yara.',
       it: 'Il pupillo di Eddard. A Roccia del Drago Theon dice a Jon di non aver mai saputo se era un Greyjoy o uno Stark. Jon gli dice che è tutti e due, gli perdona ciò che può, e lo spinge a salvare Yara.',
-    },
-  },
-  jnTyrion67: {
-    character: 'tyrion-lannister',
-    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
-    summary: {
-      en: 'Daenerys’s Hand, who wishes Jon could lie a little, then goes alone to Cersei to save the truce.',
-      it: 'Il Primo Cavaliere di Daenerys, che vorrebbe Jon capace di mentire un po’, poi va da solo da Cersei per salvare la tregua.',
     },
   },
   tyDaenerys62: {
@@ -43285,6 +43960,91 @@ export const season1Relationships = {
         north6.saRickon59,
       ],
     },
+    // Season 7, the show (#2615): Winterfell, 61 to 67.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.saJon61,
+        north7.saNedUmber61,
+        north7.saPetyr61,
+        north7.saBrienne61,
+        north6.saRamsay59,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.saJon62,
+        north7.saNedUmber61,
+        north7.saPetyr61,
+        north7.saBrienne61,
+        north6.saRamsay59,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.saBran63,
+        north7.saPetyr63,
+        north7.saJon62,
+        north7.saBrienne61,
+        north6.saRamsay59,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.saArya64,
+        north7.saBran64,
+        north7.saPetyr63,
+        north7.saJon62,
+        north7.saBrienne61,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.saArya65,
+        north7.saJon65,
+        north7.saBran64,
+        north7.saPetyr63,
+        north7.saBrienne61,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.saArya66,
+        north7.saPetyr66,
+        north7.saBrienne66,
+        north7.saJon65,
+        north7.saBran64,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.saPetyr67,
+        north7.saArya67,
+        north7.saBran67,
+        north7.saJon67,
+        north7.saBrienne66,
+      ],
+    },
   ],
   'arya-stark': [
     {
@@ -43942,6 +44702,80 @@ export const season1Relationships = {
         braavos6.aryCatelyn317,
       ],
     },
+    // Season 7, the show (#2615): the Twins at 61, the road north at 62,
+    // Winterfell from 64.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.aryWalder61,
+        braavos6.aryJaqen58,
+        braavos6.aryLadyCrane58,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.aryJon62,
+        north7.aryHotPie62,
+        north7.aryNymeria62,
+        north7.aryWalder61,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.arySansa64,
+        north7.aryBran64,
+        north7.aryBrienne64,
+        north7.aryPetyr64,
+        north7.aryJon62,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.arySansa65,
+        north7.aryPetyr65,
+        north7.aryBran64,
+        north7.aryBrienne64,
+        north7.aryJon62,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.arySansa66,
+        north7.aryPetyr65,
+        north7.aryBran64,
+        north7.aryBrienne64,
+        north7.aryJon62,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.aryPetyr67,
+        north7.arySansa67,
+        north7.aryBran64,
+        north7.aryBrienne64,
+        north7.aryJon62,
+      ],
+    },
   ],
   // The show has Jaime push him at the end of episode 1, his gate; the
   // book does it in Bran II (chapter 9).
@@ -44317,6 +45151,55 @@ export const season1Relationships = {
         beyond6.brJojen306,
       ],
     },
+    // Season 7, the show (#2615): Castle Black at 61, Winterfell from 63.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.brEdd61,
+        north7.brMeera61,
+        beyond6.brJon60,
+        beyond6.brEddard60,
+        beyond6.brBenjen60,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.brSansa63,
+        north7.brMeera61,
+        beyond6.brJon60,
+        beyond6.brEddard60,
+        beyond6.brBenjen60,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.brPetyr64,
+        north7.brMeera64,
+        north7.brArya64,
+        north7.brSansa63,
+        beyond6.brJon60,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.brPetyr67,
+        north7.brSamwell67,
+        north7.brLyanna67,
+        north7.brRhaegar67,
+        north7.brJon67,
+      ],
+    },
   ],
   'benjen-stark': [
     { episode: 1, chapter: 6, value: [north.benJon, north.benEddard] },
@@ -44439,6 +45322,13 @@ export const season1Relationships = {
       chapter: 17,
       source: 'chapter',
       value: [north.nymAryaGone, north.nymJoffrey],
+    },
+    // Season 7, the show (#2615): Arya finds her in "Stormborn" (62).
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [north7.nymArya62, north.nymJoffrey],
     },
   ],
   'summer-direwolf': [
@@ -46459,6 +47349,43 @@ export const season1Relationships = {
         north6.rgTheon301,
       ],
     },
+    // Season 7, the show (#2615): Jon's councils at 61 and 62, Sansa's at 65;
+    // Petyr's card leaves the page at 67, his trial.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [north7.rgJon61, north7.rgLyanna61, north6.rgRobb57],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [north7.rgJon62, north7.rgLyanna61, north6.rgRobb57],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.rgSansa65,
+        north7.rgPetyr65,
+        north7.rgJon62,
+        north7.rgLyanna61,
+        north6.rgRobb57,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.rgSansa65,
+        north7.rgJon62,
+        north7.rgLyanna61,
+        north6.rgRobb57,
+      ],
+    },
   ],
   // Dacey is the book's alone (Catelyn X). Both media have Maege at the
   // proclamation: "Fire and Blood" and Catelyn XI.
@@ -47386,6 +48313,36 @@ export const season1Relationships = {
         wall6.jnTormund60,
       ],
     },
+    // Season 7, the show: one page per episode from two groups. Winterfell
+    // at 61 and 62, word of Arya and Bran at 65, and his parents at 67 are
+    // the North's (#2615, `north7`); Dragonstone, the hunt beyond the Wall
+    // and the Dragonpit are #2613's (`dragonstone7`). At 65 and 67 the two
+    // groups' new cards pass five, so Tyrion's and Davos's at 65 and
+    // Tyrion's at 67 give way.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.jnSansa61,
+        north7.jnNedUmber61,
+        north7.jnLyanna61,
+        wall6.jnDavos60,
+        wall6.jnTormund60,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.jnSansa62,
+        north7.jnPetyr62,
+        north7.jnLyanna62,
+        wall6.jnDavos60,
+        wall6.jnTormund60,
+      ],
+    },
     {
       episode: 63,
       chapter: 344,
@@ -47394,7 +48351,7 @@ export const season1Relationships = {
         dragonstone7.jnDaenerys63,
         dragonstone7.jnTyrion63,
         dragonstone7.jnDavos63,
-        wall6.jnSansa60,
+        north7.jnSansa62,
       ],
     },
     {
@@ -47406,7 +48363,7 @@ export const season1Relationships = {
         dragonstone7.jnTheon64,
         dragonstone7.jnDavos64,
         dragonstone7.jnTyrion63,
-        wall6.jnSansa60,
+        north7.jnSansa62,
       ],
     },
     {
@@ -47417,8 +48374,8 @@ export const season1Relationships = {
         dragonstone7.jnDaenerys65,
         dragonstone7.jnJorah65,
         dragonstone7.jnGendry65,
-        dragonstone7.jnTyrion65,
-        dragonstone7.jnDavos65,
+        north7.jnArya65,
+        north7.jnBran65,
       ],
     },
     {
@@ -47441,7 +48398,8 @@ export const season1Relationships = {
         dragonstone7.jnDaenerys67,
         dragonstone7.jnCersei67,
         dragonstone7.jnTheon67,
-        dragonstone7.jnTyrion67,
+        north7.jnLyanna67,
+        north7.jnRhaegar67,
       ],
     },
     {
@@ -53967,6 +54925,92 @@ export const season1Relationships = {
         north6.pbYohn272,
       ],
     },
+    // Season 7, the show (#2615): Winterfell, 61 to his trial at 67, where he
+    // dies and keeps these cards.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.pbSansa61,
+        north7.pbBrienne61,
+        north6.pbJon60,
+        north6.pbYohn60,
+        north6.pbRobin54,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.pbSansa61,
+        north7.pbJon62,
+        north7.pbBrienne61,
+        north6.pbYohn60,
+        north6.pbRobin54,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.pbSansa63,
+        north7.pbJon62,
+        north7.pbBrienne61,
+        north6.pbYohn60,
+        north6.pbRobin54,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.pbBran64,
+        north7.pbArya64,
+        north7.pbSansa63,
+        north7.pbJon62,
+        north7.pbBrienne61,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.pbArya65,
+        north7.pbBran64,
+        north7.pbSansa63,
+        north7.pbJon62,
+        north7.pbBrienne61,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.pbSansa66,
+        north7.pbArya65,
+        north7.pbBran64,
+        north7.pbJon62,
+        north7.pbBrienne61,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.pbSansa67,
+        north7.pbArya67,
+        north7.pbBran67,
+        north7.pbYohn67,
+        north7.pbJon62,
+      ],
+    },
   ],
   // The show's Varys meets Illyrio and hears from Jorah; the books never
   // name the man Arya overhears and bring Jorah's reports to the council in
@@ -56529,6 +57573,56 @@ export const season1Relationships = {
         north6.yrRobin54,
       ],
     },
+    // Season 7, the show (#2615): Jon's councils at 61 and 62, Sansa's at 65,
+    // Petyr's trial at 67.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.yrSansa61,
+        north6.yrJon60,
+        north6.yrTormund60,
+        north6.yrPetyr54,
+        north6.yrRobin54,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.yrJon62,
+        north7.yrSansa61,
+        north6.yrTormund60,
+        north6.yrPetyr54,
+        north6.yrRobin54,
+      ],
+    },
+    {
+      episode: 65,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.yrSansa65,
+        north7.yrJon62,
+        north6.yrTormund60,
+        north6.yrPetyr54,
+        north6.yrRobin54,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.yrPetyr67,
+        north7.yrSansa65,
+        north7.yrJon62,
+        north6.yrTormund60,
+        north6.yrRobin54,
+      ],
+    },
   ],
   'stiv': [
     {
@@ -57026,6 +58120,56 @@ export const season1Relationships = {
         riverlands6.podBronn58,
         riverlands6.podBrynden58,
         riverlands6.podSansa58,
+      ],
+    },
+    // Season 7, the show (#2615): Winterfell at 61, 64 and 66, the Dragonpit
+    // at 67.
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.podBrienne61,
+        north7.podTormund61,
+        riverlands6.podSansa58,
+        riverlands6.podBronn58,
+        riverlands6.podBrynden58,
+      ],
+    },
+    {
+      episode: 64,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.podBrienne64,
+        north7.podTormund61,
+        riverlands6.podSansa58,
+        riverlands6.podBronn58,
+        riverlands6.podBrynden58,
+      ],
+    },
+    {
+      episode: 66,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.podBrienne66,
+        north7.podTormund61,
+        riverlands6.podSansa58,
+        riverlands6.podBronn58,
+        riverlands6.podBrynden58,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.podBrienne67,
+        north7.podBronn67,
+        north7.podTyrion67,
+        riverlands6.podSansa58,
+        north7.podTormund61,
       ],
     },
   ],
@@ -57594,6 +58738,19 @@ export const season1Relationships = {
         brotherhood3.hotAnguy157,
         brotherhood3.hotArya157,
         brotherhood3.hotGendry157,
+      ],
+    },
+    // Season 7, the show (#2615): Arya at his inn in "Stormborn" (62).
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.hotArya62,
+        road4.hotBrienne37,
+        road4.hotPodrick37,
+        brotherhood3.hotGendry23,
+        brotherhood3.hotThoros23,
       ],
     },
   ],
