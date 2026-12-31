@@ -35,7 +35,8 @@ every person those sections link to. Historical figures linked only in the
 episodes' commentary (Behind the scenes, In the books) are not listed, unless
 the commentary says the name is shown on screen.
 
-Counts: 1 filed (by #2601), 1 pending, the rest omitted or other groups'.
+Counts: 1 filed (by #2601), 1 pending here, since filed at 73 by #2655, the rest
+omitted or other groups'.
 
 ## Filed
 
@@ -68,10 +69,13 @@ episode, show only.
   his page or on the four episode pages says his name, his own included. In one
   he calls Sam "Tarly" (62). The wiki lists him as mentioned in "The Winds of
   Winter" (60); no line read there says his name. "Dragonstone" lists him among
-  its Firsts, which is a floor, not a gate. The pages read for season 8 name him
-  in narration only. Owner check: whether Sam, Jorah or another archmaester says
-  "Ebrose" in 60, 61, 62, 63 or 65. A naming at 60 would gate him at his first
-  sight, 61, as Wolkan's at 45 gates him at 51.
+  its Firsts, which is a floor, not a gate. Of the pages read for season 8, only
+  "A Song of Ice and Fire (Ebrose)" quotes a line that says his name, Sam's
+  at 73. Owner check: whether Sam, Jorah or another archmaester says "Ebrose" in
+  60, 61, 62, 63 or 65. A naming at 60 would gate him at his first sight, 61, as
+  Wolkan's at 45 gates him at 51. The Appearances subpage of 60 lists
+  "Archmaester Ebrose" under Mentions without the {{Unnamed}} tag; if his name
+  is said at 60, the gate moves to 61.
 
 ## Omitted
 

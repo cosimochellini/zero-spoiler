@@ -54,7 +54,11 @@ also tells, are the earlier groups' leads.
   his page, and the history Sam presents. The book's title is left out: the
   Italian dub's form was not heard. The books only speak of an Archmaester
   Ebrose (his page's "In the books"), so chapter 344 only orders the record. He
-  shows the placeholder bust until #2656 draws him.
+  shows the placeholder bust until #2656 draws him. Owner check, as the Oldtown
+  inventory left it: whether a line of 60, 61, 62, 63 or 65 says "Ebrose"; a
+  naming there would move the gate to it. The Appearances subpage of 60 lists
+  "Archmaester Ebrose" under Mentions without the {{Unnamed}} tag; if his name
+  is said at 60, the gate moves to 61.
 
 ## Other groups
 
@@ -78,8 +82,8 @@ and Cersei, seen as corpses. Nothing here steps them.
   titled by his title. A title is not a name, and Varys only spoke of "the new
   Prince of Dorne" in 71.
 - **Lord Une** (a First). A stormlands lord at the council beside Gendry, who
-  says only "Aye". His page says the name is not said in the show; it comes from
-  the cast list and the actor's CV. The credits never count.
+  says only "Aye". His page says the name is given neither in the show nor in
+  the credits; it comes from the actor's CV.
 - **Descriptors and collectives:** the Unsullied captain, Lord 1 and Lord 2, the
   Northern lord, the Crying Man, Villager 1 and the Old Man of the credits,
   Sansa's handmaiden (uncredited), the Lannister prisoners Grey Worm executes,
@@ -92,4 +96,6 @@ and Cersei, seen as corpses. Nothing here steps them.
   Joffrey, Eddard and the rest of the histories in the synopsis; and the knights
   of the Book of Brothers on the pages Brienne writes in (Duncan the Tall, Arlan
   of Pennytree, Lucas Inchfield, Symon Gaunt, Harlan Grandison, Lyonel Selmy and
-  the rest). Each is filed already or only spoken of, never seen.
+  the rest). Each is filed already or only spoken of, never seen, except Ser
+  Gerold Hightower, seen at 53 and omitted there because no line names him; 73
+  does not name him either.
