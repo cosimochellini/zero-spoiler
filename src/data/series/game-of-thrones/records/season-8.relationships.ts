@@ -28,9 +28,9 @@ const kingsLanding = {
       it: 'La figlia di Eddard Stark. Nelle Terre dei Fiumi è arrivata all’accampamento mentre Eddie guidava i compagni in una canzone, e i soldati hanno diviso con Arya il cibo e il vino. Quando Arya ha detto che andava ad Approdo del Re per uccidere Cersei, Eddie ha riso con gli altri, credendo che scherzasse.',
     },
   },
-  // "Winterfell" (68): in King's Landing Craya tells the other women with
-  // Bronn that Eddie survived the battle on the Goldroad, but Drogon burned
-  // his face off, leaving him without eyelids (Eddie, Craya; the episode's
+  // "Winterfell" (68): in King's Landing Craya tells Dirah, another of the
+  // women with Bronn, that Eddie survived the battle on the Goldroad, but
+  // Drogon burned his face off, leaving him without eyelids (Eddie, Craya; the episode's
   // "In King's Landing" has the women talk of the Lannister men the
   // Targaryen dragon burned in that battle). The women have no record, so
   // no card names them, and the battle, with no record, stays unnamed.
@@ -38,13 +38,14 @@ const kingsLanding = {
     character: 'drogon',
     type: { en: 'Dragon that burned him', it: 'Drago che lo ha bruciato' },
     summary: {
-      en: 'Daenerys’s black dragon. Eddie survived a battle against Daenerys’s army, but Drogon’s fire burned Eddie’s face away and left him without eyelids. In King’s Landing, one of the women with Bronn told the others.',
-      it: 'Il drago nero di Daenerys. Eddie è sopravvissuto a una battaglia contro l’esercito di Daenerys, ma il fuoco di Drogon ha bruciato via il volto di Eddie, lasciandolo senza palpebre. Ad Approdo del Re una delle donne che erano con Bronn lo ha raccontato alle altre.',
+      en: 'Daenerys’s black dragon. Eddie survived a battle against Daenerys’s army, but Drogon’s fire burned Eddie’s face away and left him without eyelids. In King’s Landing, one of the women with Bronn told another.',
+      it: 'Il drago nero di Daenerys. Eddie è sopravvissuto a una battaglia contro l’esercito di Daenerys, ma il fuoco di Drogon ha bruciato via il volto di Eddie, lasciandolo senza palpebre. Ad Approdo del Re una delle donne che erano con Bronn lo ha raccontato a un’altra.',
     },
   },
   // Eddie fights in the battle on the Goldroad (Eddie), where Daenerys's
   // Dothraki ambush the Lannister army and she rides Drogon in combat
-  // (Battle of the Goldroad, citing "The Spoils of War", 64). She never meets
+  // (Battle of the Goldroad, citing "The Spoils of War", 64, and that
+  // episode's page). She never meets
   // him, so the card tells only the battle.
   edDaenerys68: {
     character: 'daenerys-targaryen',

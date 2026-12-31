@@ -92,12 +92,13 @@ books' pages, and unchanged to the end of the show.
 - **Eddie's Arya card** tells the campfire of "Dragonstone" (61): the song, the
   food and wine shared, and his laugh when she says she will kill Cersei (his
   page, citing the episode). He is unnamed there, so the card opens at his gate.
-- **Eddie's Drogon card** tells the burns as Craya reports them at 68 (the Eddie
-  and Craya pages), without naming the women, who have no record.
+- **Eddie's Drogon card** tells the burns as Craya reports them to Dirah at 68
+  (the Eddie and Craya pages), without naming the women, who have no record.
 - **Eddie's Daenerys card** tells only the battle: he fights in it (Eddie), and
   she rides Drogon there (Battle of the Goldroad, citing "The Spoils of War",
-  64). She never meets him. The battle has no record and no checked Italian
-  name, so the cards leave it unnamed, as Dickon Tarly's do.
+  64, and that episode's page). She never meets him. The battle has no record
+  and no checked Italian name, so the cards leave it unnamed, as Dickon Tarly's
+  do.
 - **Alanna's Arya card** is her husband's question (her page's quote, cited to
   the episode), retold without the quote. How she dies is not told, so no card
   says it.
