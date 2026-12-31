@@ -78,8 +78,10 @@ below.
 - **Fergus** (pending, #2639). His death in 70 was cut from the episode, his
   page says, so 70 shows him nowhere.
 - **Alys Karstark** (`alys-karstark`, the books' alone). She is in the godswood
-  with Theon and dies there; the synopsis names her in narration only. Her show
-  side is the owner check the Winterfell group left (#2561, #2639).
+  with Theon. The synopsis, in narration only, and her page have her die there,
+  but the episode page's Behind the scenes says the aired episode never shows
+  her dead. Her show side is the owner check the Winterfell group left (#2561,
+  #2639).
 - **The returning dead and the living** are filed already: Theon, Jorah, Lyanna
   Mormont, Beric, Edd, Melisandre, the Night King and Viserion die, and Arya,
   Jon, Daenerys, Sansa, Bran, Tyrion, Varys, Missandei, Grey Worm, Davos,
