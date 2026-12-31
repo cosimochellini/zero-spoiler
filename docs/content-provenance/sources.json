@@ -22662,6 +22662,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728057",
       "contentSha256": "5911baf140c152732c1989805bd9ba714d32bdd21265cced113772299ba04c87"
     },
+    "got-en-Fergus-728058.json": {
+      "locale": "en",
+      "title": "Fergus",
+      "revision": 728058,
+      "revisionDate": "2026-02-05T04:57:40Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Fergus",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728058",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728058",
+      "contentSha256": "1be699f3f5ef5515c351768b9e465983c55b9afd6224e94d95a631d2be3601eb"
+    },
     "got-en-Fighting_pit-670986.json": {
       "locale": "en",
       "title": "Fighting pit",
@@ -24592,6 +24602,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735860",
       "contentSha256": "b1f72c388da8d8e22020d37fb1235f90f49a263196c1a067b30d30f1d2403ca9"
     },
+    "got-en-Martha-728271.json": {
+      "locale": "en",
+      "title": "Martha",
+      "revision": 728271,
+      "revisionDate": "2026-02-05T07:15:28Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Martha",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728271",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728271",
+      "contentSha256": "89a9d4399442a1d349caed79d729236bec90a3adc56e62f05c3bcf9252409820"
+    },
     "got-en-Martyn_Lannister-728225.json": {
       "locale": "en",
       "title": "Martyn Lannister",
@@ -26372,6 +26392,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=745076",
       "contentSha256": "d3f5d952c6b646046ef5bc5364a235a83b251c8fb537618b9f21f31b0492948e"
     },
+    "got-en-Stark_(wight)-728438.json": {
+      "locale": "en",
+      "title": "Stark (wight)",
+      "revision": 728438,
+      "revisionDate": "2026-02-05T08:44:09Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Stark_%28wight%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728438",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728438",
+      "contentSha256": "8c974b1504653779d90b40e59dab59af7e060e5f7b6533a0f665fbcd73a96ef3"
+    },
     "got-en-Stark_soldier_(The_Queen's_Justice)-721645.json": {
       "locale": "en",
       "title": "Stark soldier (The Queen's Justice)",
@@ -26671,6 +26701,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=732660",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=732660",
       "contentSha256": "8ba5d30b1001d3e330807ea4f9e83041f206654329cd3bd15d1717d25b6b6b4b"
+    },
+    "got-en-Teela-728483.json": {
+      "locale": "en",
+      "title": "Teela",
+      "revision": 728483,
+      "revisionDate": "2026-02-05T08:53:16Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Teela",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728483",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728483",
+      "contentSha256": "cb19c30fe8443aae1d35c642d3deda9eb1e7b4e92d5a0a426d059259f46b2ea6"
     },
     "got-en-Temple_of_the_Graces-670341.json": {
       "locale": "en",
@@ -28101,6 +28141,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740313",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740313",
       "contentSha256": "2de275422b972bf522c1799f7549f146dbc03736ea4be10cdd998df1206d9864"
+    },
+    "got-en-Winter_town_boy-721713.json": {
+      "locale": "en",
+      "title": "Winter town boy",
+      "revision": 721713,
+      "revisionDate": "2026-01-08T02:34:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Winter_town_boy",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=721713",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=721713",
+      "contentSha256": "7db0bbea8778f61555a57092e81707e4ad6bd79cb98196beb8f4b2e7b69fd13a"
     },
     "got-en-Winterfell-736972.json": {
       "locale": "en",

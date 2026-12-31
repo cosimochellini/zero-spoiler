@@ -2100,6 +2100,20 @@
       "Stage 8 (#2633), the show's alone: role \"Adviser to Daenerys\" at 68 (\"Winterfell\": he is at Winterfell with Daenerys, so \"on Dragonstone\" no longer holds). His death and drawing at 72 were filed before. The episodes were not viewed; every step rests on the Game of Thrones Wiki's episode synopses, read through its API and pinned in sources.json. Chapter 344 only orders each step."
     ]
   },
+  "martha": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Martha",
+      "https://gameofthrones.fandom.com/wiki/The_Long_Night",
+      "https://gameofthrones.fandom.com/wiki/The_Long_Night/Appearances",
+      "https://gameofthrones.fandom.com/wiki/The_Bells"
+    ],
+    "unverified": [
+      "Pending, not filed (#2643). Show only: a Winterfell girl who hides with Varys in the crypts during the Battle of Winterfell in \"The Long Night\" (70), the episode's only First. No page read has her name said aloud or shown on screen there: the synopsis does not name her, and the episode's Quotes section holds no line of hers. The credits are the only source of her name in 70.",
+      "Her first naming signal on the pages read is in \"The Bells\" (72), on Dragonstone: her page's Dialogue line has Varys ask \"What have I told you, Martha?\" (the episode's synopsis has her report to Varys in narration). So she opens at 72, show only, with chapter 344 ordering her, and the road south and the fall (#2651), whose window holds Varys's last scenes, files her. The episodes were not viewed.",
+      "The books have no Martha."
+    ]
+  },
   "pycelle": {
     "sources": [
       "https://awoiaf.westeros.org/index.php/Pycelle",
@@ -11648,10 +11662,17 @@
       "https://gameofthrones.fandom.com/wiki/Eastwatch",
       "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf",
       "https://gameofthrones.fandom.com/wiki/Dothraki_(language)",
-      "https://gameofthrones.fandom.com/wiki/Bloodrider"
+      "https://gameofthrones.fandom.com/wiki/Bloodrider",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)",
+      "https://gameofthrones.fandom.com/wiki/Winterfell_(Game_of_Thrones)/Appearances",
+      "https://gameofthrones.fandom.com/wiki/A_Knight_of_the_Seven_Kingdoms_(Game_of_Thrones)",
+      "https://gameofthrones.fandom.com/wiki/The_Long_Night",
+      "https://gameofthrones.fandom.com/wiki/The_Last_of_the_Starks"
     ],
     "unverified": [
-      "Pending, not filed (#2555). Show only: a Dothraki warrior of Daenerys's who is seen from \"The Red Woman\" (51) and, in season 7, on Dragonstone in \"The Queen's Justice\" (63), where Daenerys gives him orders in Dothraki as Jon and Davos are led away, at the Goldroad in \"The Spoils of War\" (64), at the Tarlys' execution in \"Eastwatch\" (65) and at the dragonpit in \"The Dragon and the Wolf\" (67). No page read has his name said aloud or shown on screen: the synopses name him only in narration, and his page quotes no line that says it. Neither the Dothraki (language) nor the Bloodrider page names him. If a line of 61 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed. The books have no Qhono."
+      "Pending, not filed (#2555). Show only: a Dothraki warrior of Daenerys's who is seen from \"The Red Woman\" (51) and, in season 7, on Dragonstone in \"The Queen's Justice\" (63), where Daenerys gives him orders in Dothraki as Jon and Davos are led away, at the Goldroad in \"The Spoils of War\" (64), at the Tarlys' execution in \"Eastwatch\" (65) and at the dragonpit in \"The Dragon and the Wolf\" (67). No page read has his name said aloud or shown on screen: the synopses name him only in narration, and his page quotes no line that says it. Neither the Dothraki (language) nor the Bloodrider page names him. If a line of 61 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed. The books have no Qhono.",
+      "Still pending after the eighth stage's Winterfell group (#2639). In season 8 he rides into Winterfell behind Daenerys and Jon in \"Winterfell\" (68), where the synopsis has \"Dothraki scouts\" tell Daenerys that her dragons are not eating much, and his page has him tell her in Dothraki; he attends the war council in \"A Knight of the Seven Kingdoms\" (69). No page read has his name said aloud or shown on screen in 68 or 69: the synopses name him only in narration (or not at all), the episodes' Quotes sections hold no line that says it, and the Behind the scenes note on his Dothraki line in 68 gives the words, not his name. He rides with the Dothraki at the Battle of Winterfell in \"The Long Night\" (70), which the Long Night group (#2643) checks. If a line of 68 to 73 says the name, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed.",
+      "Not filed after the eighth stage's Long Night group (#2643), and with no later scene to file him at. He rides in the Dothraki charge at the Battle of Winterfell in \"The Long Night\" (70), where the synopsis names him only in narration, dies in it and rises as a wight; his corpse is among those burned in \"The Last of the Starks\" (71). Neither episode's synopsis or Quotes section, nor his page, has a line that says his name, and his page lists no scene after 71. So no episode of 51 to 73 is known to say it: he stays unfiled, his research kept here. The episodes were not viewed."
     ]
   },
   "harrag": {
@@ -11887,6 +11908,30 @@
     "unverified": [
       "Pending, not filed (#2570). Show only: one of the young Lannister soldiers Arya meets at a campfire in the Riverlands in \"Dragonstone\" (61), the episode's Firsts. The synopsis does not name the soldiers, and the line of his that his page quotes does not say his name. If a line of 61 to 67 says it, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed.",
       "The name is the credits' (William Postlethwaite as Theo)."
+    ]
+  },
+  "teela": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Teela",
+      "https://gameofthrones.fandom.com/wiki/A_Knight_of_the_Seven_Kingdoms_(Game_of_Thrones)",
+      "https://gameofthrones.fandom.com/wiki/A_Knight_of_the_Seven_Kingdoms_(Game_of_Thrones)/Appearances",
+      "https://gameofthrones.fandom.com/wiki/The_Long_Night/Appearances"
+    ],
+    "unverified": [
+      "Pending, not filed (#2639). Show only: a girl of Winterfell who, in \"A Knight of the Seven Kingdoms\" (69), tells Davos as he serves stew that she wants to fight, and whom Gilly asks to come down to the crypts with her; she is in the crypts in \"The Long Night\" (70). Her page says the name comes from the episode's subtitles and transcripts and is not said on screen, and the line it quotes does not say it. A name only a transcript gives stays pending (#2631). If a line of 68 to 73 says it, she is filed at that episode, show only, with chapter 344 ordering her. The episodes were not viewed. The books have no Teela.",
+      "The name is the subtitles' and the credits' (Bea Glancy as Teela)."
+    ]
+  },
+  "fergus": {
+    "pending": true,
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Fergus",
+      "https://gameofthrones.fandom.com/wiki/A_Knight_of_the_Seven_Kingdoms_(Game_of_Thrones)"
+    ],
+    "unverified": [
+      "Pending, not filed (#2639). Show only: a commoner of Winterfell who, in \"A Knight of the Seven Kingdoms\" (69), tells Davos as he takes his soup that the smallfolk are not soldiers, and is sent to the quartermaster; he later joins the archers on the battlements. The synopsis does not name him, and the line his page quotes does not say his name; Davos's answer, as the page tells it, names nobody. His death in \"The Long Night\" (70) was cut from the episode, his page says, so that episode does not show it. If a line of 68 to 73 says the name, he is filed at that episode, show only, with chapter 344 ordering him. The episodes were not viewed. The books have no Fergus.",
+      "The name is the credits' (Seamus O'Hara as Fergus)."
     ]
   }
 }
