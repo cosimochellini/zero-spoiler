@@ -54,9 +54,14 @@ describe('Harry Potter card pages', () => {
       for (const bookmark of [at.chapter(35), at.film(2)]) {
         for (const locale of ['en', 'it'] as const) {
           const reader = readerFor(archive, bookmark, locale)
-          const types = relationshipsPage(owner, reader).map(({ type }) => type)
+          const cards = relationshipsPage(owner, reader)
+          const types = cards.map(({ type }) => type)
+          const summaries = cards.map(({ summary }) => summary)
 
           expect(types.join(', ')).not.toMatch(/first-year|primo anno/iu)
+          expect(summaries.join(' ')).not.toMatch(
+            /is a first-year|è al primo anno/iu,
+          )
         }
       }
     },

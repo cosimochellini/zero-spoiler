@@ -78,7 +78,7 @@ const STEPS: Step[] = [
   [
     'lord-voldemort',
     'affiliation',
-    7,
+    5,
     null,
     2,
     'None known. At school he was a Slytherin',

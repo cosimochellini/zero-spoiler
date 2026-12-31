@@ -70,8 +70,8 @@ const links = {
     character: 'neville-longbottom',
     type: { en: 'Pupil he rewards', it: 'Allievo che premia' },
     summary: {
-      en: 'At the last feast of the year Dumbledore gives Neville ten points for standing up to his friends.',
-      it: 'Al banchetto di fine anno Silente assegna a Neville dieci punti per aver affrontato i suoi amici.',
+      en: 'At the last feast of Harry’s first year Dumbledore gives Neville ten points for standing up to his friends.',
+      it: 'Al banchetto finale del primo anno di Harry Silente assegna a Neville dieci punti per aver affrontato i suoi amici.',
     },
   },
   // Minerva McGonagall
@@ -988,8 +988,8 @@ const links = {
     character: 'ginny-weasley',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
-      en: 'Ginny is not at Hogwarts yet when Percy becomes a prefect.',
-      it: 'Ginny non va ancora a Hogwarts quando Percy diventa prefetto.',
+      en: 'Ginny is not at Hogwarts yet when Percy is a prefect in Ron’s first year.',
+      it: 'Ginny non va ancora a Hogwarts quando Percy è prefetto, al primo anno di Ron.',
     },
   },
   percyHarry: {
@@ -1095,8 +1095,8 @@ const links = {
     character: 'percy-weasley',
     type: { en: 'Older brother', it: 'Fratello maggiore' },
     summary: {
-      en: 'Percy becomes a prefect when Ginny is not at Hogwarts yet.',
-      it: 'Percy diventa prefetto quando Ginny non va ancora a Hogwarts.',
+      en: 'Percy is a prefect in Ron’s first year, when Ginny is not at Hogwarts yet.',
+      it: 'Percy è prefetto al primo anno di Ron, quando Ginny non va ancora a Hogwarts.',
     },
   },
   ginnyFred: {
@@ -1150,8 +1150,8 @@ const links = {
     character: 'harry-potter',
     type: { en: 'Pupil he protects', it: 'Allievo sotto la sua protezione' },
     summary: {
-      en: 'Snape humiliates Harry in class, but all year he protects him from Quirrell.',
-      it: 'Piton umilia Harry in classe, ma per tutto l’anno lo protegge da Raptor.',
+      en: 'Snape humiliates Harry in class, but for the whole of Harry’s first year he protects him from Quirrell.',
+      it: 'Piton umilia Harry in classe, ma per tutto il primo anno lo protegge da Raptor.',
     },
   },
   snapeHermione: {

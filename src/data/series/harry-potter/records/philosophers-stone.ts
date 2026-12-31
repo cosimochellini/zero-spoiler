@@ -160,8 +160,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Quirrell', it: 'Raptor' },
       summary: {
-        en: 'One of the teachers at Hogwarts.',
-        it: 'Uno degli insegnanti di Hogwarts.',
+        en: 'A teacher Harry meets before his first year at Hogwarts.',
+        it: 'Un insegnante che Harry incontra prima del suo primo anno a Hogwarts.',
       },
       visual: { art: 'quirrell', tint: 'violet' },
     },
@@ -797,10 +797,10 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           value: { en: 'None known', it: 'Nessuna nota' },
         },
-        // Hagrid tells Harry at 5, by the wiki, and Harry knows it at 7.
+        // Hagrid tells Harry, in the second film the diary’s owner does.
         {
           ...NOT_SHOWN,
-          chapter: 7,
+          chapter: 5,
           film: 2,
           value: {
             en: 'None known. At school he was a Slytherin',

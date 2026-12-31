@@ -6,6 +6,7 @@ import type { Bookmark } from '~/lib/progress/episode'
 import { loadedSeries } from '~/test/series'
 
 import { characterPage } from './pages.server'
+import { placePage } from './placePage.server'
 import { drawingOf } from './project.server'
 import { type Reader, readerFor } from './reader.server'
 
@@ -205,6 +206,27 @@ describe('the second story of Harry Potter', () => {
 
     expect(page(chapter - 1)).not.toContain(late)
     expect(page(chapter)).toContain(late)
+  })
+})
+
+describe('what the first story says of its own year', () => {
+  it.each([
+    ['quirrell', 'One of the teachers'],
+    ['neville-longbottom', 'A first-year who'],
+  ])('no longer says of %s: %s', (id, stale) => {
+    expect(sent(id, 'chapter', 35)).not.toContain(stale)
+    expect(sent(id, 'film', 2)).not.toContain(stale)
+  })
+
+  it('dates the ban on the third-floor corridor', () => {
+    expect(sent('filch', 'film', 2)).toContain('out of bounds that year')
+
+    const reader = readerFor(archive, bookmarkAt('chapter', 35), 'en')
+    const page = JSON.stringify(placePage('third-floor-corridor', reader))
+
+    expect(page).toContain('closed to students in Harry’s first year')
+    expect(page).toContain('forbidden that year')
+    expect(page).toContain('At the first feast of Harry’s first year')
   })
 })
 
