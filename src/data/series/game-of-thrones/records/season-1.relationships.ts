@@ -39643,8 +39643,8 @@ const kingsLanding7 = {
     character: 'cersei-lannister',
     type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'His twin, the queen, who named him commander of her armies and Euron commander of her fleet. She came to him that night, and the next morning opened the door to a servant with Jaime still in her bed.',
-      it: 'La gemella, la regina, che lo ha nominato comandante dei suoi eserciti ed Euron comandante della flotta. Quella notte è venuta da lui, e la mattina dopo ha aperto la porta a una serva con Jaime ancora nel suo letto.',
+      en: 'His twin, the queen, who named him commander of her armies and Euron commander of her fleet. She came to Jaime that night, and the next morning opened the door to a servant with him still in her bed.',
+      it: 'La gemella, la regina, che lo ha nominato comandante dei suoi eserciti ed Euron comandante della flotta. Quella notte è venuta da Jaime, e la mattina dopo ha aperto la porta a una serva con lui ancora nel suo letto.',
     },
   },
   jaiCersei65: {
@@ -39652,7 +39652,7 @@ const kingsLanding7 = {
     type: { en: 'Queen', it: 'Regina' },
     summary: {
       en: 'His twin, the queen. Jaime told her they could not beat Daenerys, and that Olenna had poisoned Joffrey; she would fight on. After his meeting with Tyrion, Cersei told him she was carrying his child and would name him as the father. Embracing him, she warned him never to betray her again.',
-      it: 'La gemella, la regina. Jaime le ha detto che non potevano battere Daenerys, e che Joffrey era stato avvelenato da Olenna; lei avrebbe combattuto comunque. Dopo l’incontro con Tyrion, Cersei ha detto a Jaime di aspettare un figlio da lui e che lo avrebbe indicato come padre. Abbracciandolo, lo ha avvertito di non tradirla mai più.',
+      it: 'La gemella, la regina. Jaime le ha detto che non potevano battere Daenerys, e che Joffrey era stato avvelenato da Olenna; lei avrebbe combattuto comunque. Dopo l’incontro di Jaime con Tyrion, Cersei ha detto al fratello di aspettare un figlio da lui e che lo avrebbe indicato come padre. Abbracciandolo, lo ha avvertito di non tradirla mai più.',
     },
   },
   jaiBronn65: {
@@ -39772,7 +39772,7 @@ const kingsLanding7 = {
     type: { en: 'Prisoner', it: 'Prigioniera' },
     summary: {
       en: 'Oberyn’s paramour, brought to Cersei in chains with her daughter Tyene. Ellaria was horrified at the sight of the Mountain. In the cell Cersei recalled how he crushed Oberyn’s skull, but did not have him kill Ellaria the same way: she poisoned Tyene instead.',
-      it: 'L’amante di Oberyn, portata in catene a Cersei con la figlia Tyene. Ellaria è rimasta inorridita alla vista della Montagna. Nella cella Cersei ha ricordato come la Montagna aveva schiacciato il cranio di Oberyn, ma non gli ha fatto uccidere Ellaria allo stesso modo: ha avvelenato Tyene.',
+      it: 'L’amante di Oberyn, portata in catene a Cersei con la figlia Tyene. Ellaria è rimasta inorridita alla vista della Montagna. Nella cella Cersei ha ricordato come la Montagna aveva schiacciato il cranio di Oberyn, ma non ha fatto uccidere Ellaria allo stesso modo: ha avvelenato Tyene.',
     },
   },
   greCersei67: {

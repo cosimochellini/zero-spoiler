@@ -6420,7 +6420,7 @@ const kingsLanding7 = {
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'Daenerys’s Hand. When Ellaria mocked his lack of stomach for war, Tyrion answered that her one deed had been to poison his niece Myrcella. She did not deny it, and said she regretted that Oberyn died fighting for him.',
-      it: 'Il Primo Cavaliere di Daenerys. Quando Ellaria lo ha deriso per la sua poca voglia di combattere, Tyrion le ha risposto che la sua unica impresa è stata avvelenare Myrcella, la nipote di lui. Lei non lo ha negato, e ha detto di rimpiangere che Oberyn sia morto combattendo per lui.',
+      it: 'Il Primo Cavaliere di Daenerys. Quando Ellaria lo ha deriso per la sua poca voglia di combattere, Tyrion le ha risposto che l’unica impresa di Ellaria era stata avvelenare Myrcella, la nipote di lui. Lei non lo ha negato, e ha detto di rimpiangere che Oberyn sia morto combattendo per lui.',
     },
   },
   ellYara62: {
@@ -6451,8 +6451,8 @@ const kingsLanding7 = {
     character: 'cersei-lannister',
     type: { en: 'Enemy', it: 'Nemica' },
     summary: {
-      en: 'The queen, whose daughter Myrcella Ellaria poisoned. In the throne room Ellaria spat at her feet. In the cell, where the two were chained to opposite walls, Cersei kissed Tyene with the same poison, and said Ellaria would be kept alive to watch her die.',
-      it: 'La regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove le due erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardare morire la figlia.',
+      en: 'The queen, whose daughter Myrcella Ellaria poisoned. In the throne room Ellaria spat at her feet. In the cell, where Ellaria and her daughter were chained to opposite walls, Cersei kissed Tyene with the same poison, and said Ellaria would be kept alive to watch her die.',
+      it: 'La regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove Ellaria e la figlia erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardare morire la figlia.',
     },
   },
   ellTyene63: {

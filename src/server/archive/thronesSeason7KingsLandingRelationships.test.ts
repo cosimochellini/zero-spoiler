@@ -261,8 +261,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 63,
     order: 344,
     words: {
-      en: 'to a servant with Jaime still in her bed',
-      it: 'a una serva con Jaime ancora nel suo letto',
+      en: 'to a servant with him still in her bed',
+      it: 'a una serva con lui ancora nel suo letto',
     },
   },
   {

@@ -3729,7 +3729,7 @@ const kingsLanding7 = {
     type: { en: 'Niece', it: 'Nipote' },
     summary: {
       en: 'Balon’s daughter. By night Euron’s fleet ambushed hers; he boarded her ship, beat her in a fight with axes and took her prisoner.',
-      it: 'La figlia di Balon. Di notte la flotta di Euron ha teso un’imboscata alla sua; lui è salito sulla sua nave, l’ha battuta in un duello d’asce e l’ha fatta prigioniera.',
+      it: 'La figlia di Balon. Di notte la flotta di Euron ha teso un’imboscata alla sua; Euron è salito sulla nave di Yara, l’ha battuta in un duello d’asce e l’ha fatta prigioniera.',
     },
   },
   eurTheon62: {
