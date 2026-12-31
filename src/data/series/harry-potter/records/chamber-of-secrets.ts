@@ -114,6 +114,16 @@ export const chamberOfSecrets: PotterSaga = {
           chapter: 33,
           film: 2,
           value: {
+            en: 'Author who took credit for what others did',
+            it: 'Scrittore che si prendeva il merito delle imprese altrui',
+          },
+        },
+        // The spell backfires at 33; that his memory is gone is told at 34.
+        {
+          ...NOT_SHOWN,
+          chapter: 34,
+          film: 2,
+          value: {
             en: 'Author who took credit for what others did, and lost his memory',
             it: 'Scrittore che si prendeva il merito delle imprese altrui e ha perso la memoria',
           },
@@ -137,8 +147,8 @@ export const chamberOfSecrets: PotterSaga = {
         },
       ],
       log: {
-        en: 'His picture is on the cover of his books.',
-        it: 'C’è la sua foto sulla copertina dei suoi libri.',
+        en: 'His picture is on the cover of one of his books.',
+        it: 'C’è la sua foto sulla copertina di un suo libro.',
       },
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },

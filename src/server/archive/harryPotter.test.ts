@@ -177,10 +177,27 @@ describe('the second story of Harry Potter', () => {
     ['dobby', 35, 'Free house-elf'],
     ['gilderoy-lockhart', 21, 'Defence Against'],
     ['gilderoy-lockhart', 33, 'took credit'],
+    ['gilderoy-lockhart', 34, 'lost his memory'],
     ['gilderoy-lockhart', 35, 'left Hogwarts'],
   ])('keeps of %s, until chapter %i: %s', (id, chapter, late) => {
     expect(sent(id, 'chapter', chapter - 1)).not.toContain(late)
     expect(sent(id, 'chapter', chapter)).toContain(late)
+  })
+
+  it.each([
+    ['dobby', 35, 'Serviva i Malfoy'],
+    ['gilderoy-lockhart', 33, 'imprese altrui'],
+    ['gilderoy-lockhart', 34, 'perso la memoria'],
+    ['gilderoy-lockhart', 35, 'lasciato Hogwarts'],
+  ])('keeps of %s in Italian, until chapter %i: %s', (id, chapter, late) => {
+    const page = (count: number): string => {
+      const reader = readerFor(archive, bookmarkAt('chapter', count), 'it')
+
+      return JSON.stringify(characterPage(id, reader))
+    }
+
+    expect(page(chapter - 1)).not.toContain(late)
+    expect(page(chapter)).toContain(late)
   })
 })
 
