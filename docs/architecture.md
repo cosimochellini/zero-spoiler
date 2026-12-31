@@ -905,10 +905,10 @@ said in no episode, as far as the pages read show. Its inventory is
 Its King's Landing group (#2647), episodes 68–72, files the season's first
 records, and so its heading, page and cast row: Eddie (68), a Lannister soldier
 named in a woman's speech as burned by Drogon, and Alanna (72), a named corpse
-(#2601) whose husband searches for her as the city burns. Each is the show's
-alone, drawn in `art/court.ts`. Craya, Dirah and Nora stay pending: no page read
-shows their names said aloud or in a caption, only in narration and the credits.
-Harry Strickland stays the books' record alone. The cast row
+(#2601) whose husband searches for her during the battle for the city. Each is
+the show's alone, drawn in `art/court.ts`. Craya, Dirah and Nora stay pending:
+no page read shows their names said aloud or in a caption, only in narration and
+the credits. Harry Strickland stays the books' record alone. The cast row
 (`LEADS_BY_SEASON['season-8']`) holds every group's leads, all returning. Its
 inventory is
 `docs/content-provenance/game-of-thrones-season-8-kings-landing.md`.

@@ -60,12 +60,15 @@ chapter-344 story already names. The season's `relationships` field is waived to
   the young Lannister soldiers at the campfire where Arya stops in the
   Riverlands; the seventh stage's south group (#2570) kept him pending, as no
   page read had his name said there. Alive, House Lannister, at 68.
-- **Alanna** (`alanna`), show gate **72**, "The Bells", her one scene. As King's
-  Landing burns, a man asks Arya "Alanna?! Have you seen my wife?!" (her page's
-  quote, cited to the episode). Her page lists her as a corpse in the episode,
-  played uncredited by Kim Chapman, and the episode lists her among its Deaths.
-  She is filed dead at her gate, as a named corpse (#2601), with no house. How
-  she dies is not told, so no text says it.
+- **Alanna** (`alanna`), show gate **72**, "The Bells", her one scene. During
+  the battle for King's Landing, a man asks Arya "Alanna?! Have you seen my
+  wife?!" (her page's quote, cited to the episode). Her page lists her as a
+  corpse in the episode, played uncredited by Kim Chapman, and the episode lists
+  her among its Deaths. She is filed dead at her gate, as a named corpse
+  (#2601), with no house. How she dies is not told, so no text says it. The
+  Appearances subpage lists her under Mentions. No page says the body is named
+  on screen; that the body is hers is her page's and the uncredited cast's
+  account: owner check.
 
 The other Firsts of these episodes in King's Landing are Harry Strickland
 (filed, books only), Craya and Dirah (68) and Nora (72); 71 has none there.
@@ -125,6 +128,8 @@ episode, show only.
 - **Only mentioned, never seen:** Archie and William, the soldiers Craya and
   Dirah mourn in 68 (#2570 omitted them for the same reason); Vicky, whom a
   commoner shouts for as the Red Keep's gate closes in 72.
+- **Aberdolf Strongbeard** (72, uncredited). Never named on screen (#2561,
+  #2639).
 - **Descriptors and collectives:** Nora's daughter (credited as Nora's
   Daughter), the young woman Jon saves from one of his own men, the Lannister
   captain Grey Worm kills after the surrender and the Lannister officer, the

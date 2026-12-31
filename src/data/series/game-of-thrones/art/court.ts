@@ -1291,11 +1291,11 @@ const CAMPFIRE: Stroke[] = [
 /**
  * Alanna (#2647), the named corpse of "The Bells" (episode 72): a doorway
  * of the burnt city, its door torn off and leaning in the frame, under
- * falling ash. No page tells where or how she dies, only that she dies in
- * King's Landing as Daenerys burns it (Game of Thrones Wiki, Alanna, and
- * the episode, whose synopsis has the buildings burnt and the debris
- * falling), so the drawing shows the city, not her. The door carries the
- * accent; the house and the rubble are drawn by eye.
+ * falling ash. No page tells where in the city or how she dies, only that
+ * she dies in King's Landing in this episode (Game of Thrones Wiki,
+ * Alanna); the episode's synopsis has the buildings burnt and the debris
+ * falling, so the drawing shows the city, not her. The door carries the
+ * accent; the doorway, its torn-off door and the rubble are drawn by eye.
  */
 const BURNT_DOORWAY: Stroke[] = [
   { d: 'M44 150 V58 H116 V150' },

@@ -44,7 +44,7 @@ export const season8: ThronesSaga = {
     eddie: {
       role: { it: 'Soldato dei Lannister', en: 'Lannister soldier' },
       log: {
-        it: 'È un soldato dei Lannister. Nelle Terre dei Fiumi ha guidato i compagni in una canzone attorno al fuoco, e insieme hanno diviso il cibo con Arya Stark. È sopravvissuto a una battaglia contro l’esercito di Daenerys, ma il volto di Eddie è stato bruciato dal fuoco di Drogon. Ad Approdo del Re una delle donne che erano con Bronn ne ha parlato a un’altra.',
+        it: 'È un soldato dei Lannister. Nelle Terre dei Fiumi ha guidato i compagni in una canzone attorno al fuoco, e insieme hanno diviso il cibo con Arya Stark. È sopravvissuto a una battaglia contro l’esercito di Daenerys, ma il fuoco di Drogon ha bruciato via il volto di Eddie. Ad Approdo del Re una delle donne che erano con Bronn ne ha parlato a un’altra.',
         en: 'He is a Lannister soldier. In the Riverlands he led his comrades in a song by their campfire, and they shared their food with Arya Stark. He survived a battle against Daenerys’s army, but Drogon’s fire burned his face away. In King’s Landing one of the women with Bronn told another about it.',
       },
       status: [
@@ -60,9 +60,9 @@ export const season8: ThronesSaga = {
       ],
     },
     // A named corpse (owner, 2026-12-30, #2601). "The Bells" (episode 72):
-    // as King's Landing burns, a man shouts for his wife Alanna and asks
-    // Arya whether she has seen her; her page lists her body in the episode
-    // and her death in the city (Game of Thrones Wiki, Alanna, and the
+    // during the battle for King's Landing, a man shouts for his wife Alanna
+    // and asks Arya whether she has seen her; her page lists her body in the
+    // episode and her death in the city (Game of Thrones Wiki, Alanna, and the
     // episode's Deaths). How she dies is not told.
     alanna: {
       role: {
@@ -70,8 +70,8 @@ export const season8: ThronesSaga = {
         en: 'Commoner of King’s Landing',
       },
       log: {
-        it: 'Era una popolana di Approdo del Re. Mentre la città bruciava, suo marito l’ha chiamata gridando e ha chiesto ad Arya Stark se l’avesse vista. Alanna è morta in città quel giorno.',
-        en: 'She was a commoner of King’s Landing. As the city burned, her husband shouted her name and asked Arya Stark whether she had seen her. Alanna died in the city that day.',
+        it: 'Era una popolana di Approdo del Re. Durante la battaglia per la città, suo marito l’ha chiamata gridando e ha chiesto ad Arya Stark se l’avesse vista. Alanna è morta in città quel giorno.',
+        en: 'She was a commoner of King’s Landing. During the battle for the city, her husband shouted her name and asked Arya Stark if Arya had seen her. Alanna died in the city that day.',
       },
       status: [
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
@@ -109,7 +109,7 @@ export const season8: ThronesSaga = {
       revealedAtChapter: 344,
       name: { it: 'Eddie', en: 'Eddie' },
       summary: {
-        it: 'Un soldato dei Lannister, ustionato al volto dal fuoco di Drogon.',
+        it: 'Un soldato dei Lannister a cui il fuoco di Drogon ha bruciato via il volto.',
         en: 'A Lannister soldier whose face Drogon’s fire burned away.',
       },
       visual: { art: 'eddie', tint: 'ocher' },
@@ -128,8 +128,8 @@ export const season8: ThronesSaga = {
       revealedAtChapter: 344,
       name: { it: 'Alanna', en: 'Alanna' },
       summary: {
-        it: 'Una donna di Approdo del Re, cercata dal marito mentre la città bruciava.',
-        en: 'A woman of King’s Landing whose husband searched for her as the city burned.',
+        it: 'Una donna di Approdo del Re, cercata dal marito durante la battaglia per la città.',
+        en: 'A woman of King’s Landing whose husband searched for her during the battle for the city.',
       },
       visual: { art: 'alanna', tint: 'sand' },
     },
