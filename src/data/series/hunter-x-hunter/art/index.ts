@@ -361,6 +361,37 @@ const MENCHI_KNIFE: Stroke[] = [
   { d: 'M-22 7 h0.01 M-10 7 h0.01', role: 'soft' },
 ]
 
+// Hanzo’s shaved head, with the exam scarf or his later suit.
+const HANZO_HEAD: Stroke[] = [
+  { d: 'M47 61 C38 1 118 1 111 61 L105 80 L89 94 H70 L53 80 Z' },
+  { d: 'M46 57 Q32 47 40 68 L51 74 M111 57 Q124 48 118 67 L107 75' },
+  {
+    d: 'M54 38 Q57 25 72 22 M103 35 l4 -3 M104 44 l5 -3 M104 53 l5 -3',
+    role: 'soft',
+  },
+]
+
+// The folded red bandana wraps high around his neck.
+const HANZO_BANDANA: Stroke[] = [
+  ...HANZO_HEAD,
+  {
+    d: 'M51 74 L36 79 L40 99 L28 103 L31 119 Q50 143 80 159 Q110 146 132 115 L125 99 L117 101 L121 78 L108 75',
+  },
+  {
+    d: 'M38 85 Q76 132 119 86 M39 101 Q68 122 95 117 L118 101 M32 112 Q76 157 128 107',
+    role: 'accent',
+  },
+  {
+    d: 'M30 117 L10 130 L4 164 M132 117 L150 128 L157 164 M19 125 L73 170 M143 124 L87 170',
+  },
+  { d: 'M54 98 L67 104 M106 128 L121 117', role: 'soft' },
+]
+
+const HANZO_GUARD: Stroke[] = [
+  ...moved(HANZO_HEAD, 'translate(18 0) scale(0.76)'),
+  ...moved(HANZO_SUIT, 'translate(21 53) scale(0.79 0.7)'),
+]
+
 /**
  * Every Hunter x Hunter line drawing, one per record, keyed by the record's
  * id, in the house style of One Piece's (`~/data/series/one-piece/art`): the
@@ -370,25 +401,6 @@ const MENCHI_KNIFE: Stroke[] = [
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * ids and a record cannot name a drawing that is not here.
  */
-/** Hanzo's bandana knotted into a loop, his first drawing without its shadow. */
-const HANZO_BANDANA: Stroke[] = [
-  { d: 'M40.4 83.8 A42 22 -8 1 0 123.6 72.2 A42 22 -8 1 0 40.4 83.8' },
-  { d: 'M40.4 83.8 V92 A42 22 -8 0 0 123.6 80.4 V72.2' },
-  {
-    d: 'M52.3 78.2 A30 13 -8 1 1 111.7 69.8 A30 13 -8 1 1 52.3 78.2',
-    role: 'soft',
-  },
-  { d: 'M60 67 l2 6 M72 63 l2 6 M86 62 l2 6 M100 63 l1 6', role: 'ambient' },
-  { d: 'M48 92 q4 -4 2 -10 M112 90 q-3 -4 0 -10', role: 'soft' },
-  { d: 'M74 98 L92 94 L98 106 L86 115 L74 109 Z', role: 'accent' },
-  {
-    d: 'M76 109 C66 124 52 138 34 152 C52 150 68 138 84 115 M92 108 C104 124 116 140 134 156 C118 152 102 138 90 113',
-    role: 'accent',
-  },
-  { d: 'M72 124 L52 144 M98 126 L118 148', role: 'soft' },
-  { d: 'M80 101 l8 8', role: 'soft' },
-]
-
 export const DRAWINGS = {
   ...ZOLDYCK_DRAWINGS,
   ...CHAPTER_ONE_DRAWINGS,
@@ -645,23 +657,39 @@ export const DRAWINGS = {
   // fish is the deal that opens episode 1 and chapter 1, and she signs.
   // No writing on the card.
   'mito-freecss': [
-    { d: 'M18 112 L112 92 L144 132 L48 156 Z' },
-    { d: 'M18 112 V117 L48 161 L144 137 V132' },
-    { d: 'M24 125 l2 3 M32 137 l2 3 M40 149 l2 3', role: 'ambient' },
+    // Mito’s swept hair, open collar and necklace over the exam form.
     {
-      d: 'M38.3 122.8 L85.3 112.8 M42.8 129.4 L89.8 119.4 M47.3 136 L78.3 129.4',
+      d: 'M47 84 Q25 69 34 39 Q44 12 70 16 Q91 4 117 28 L128 48 L110 43 L115 74 L104 53 L99 39 Q73 45 60 33 L64 47 L53 42 L49 64 Z',
+    },
+    {
+      d: 'M52 62 L67 82 H91 L106 67 M49 80 L31 75 L38 104 L56 96 M107 75 L124 77 L115 105 L97 96 M54 76 L57 90 L79 100 L103 88 V72',
+    },
+    {
+      d: 'M39 54 Q38 34 57 26 M56 21 Q77 35 96 32 M76 19 L91 29 M99 20 L108 32 M72 98 Q79 109 86 98',
       role: 'soft',
     },
-    { d: 'M94.3 137.1 L129.1 129.7', role: 'soft' },
-    {
-      d: 'M100 123 L55.2 63.6 M93.6 127.8 L48.8 68.4 M55.2 63.6 A4 2 -37 1 0 48.8 68.4 A4 2 -37 1 0 55.2 63.6',
-      role: 'accent',
-    },
-    { d: 'M100 123 L104 135 L93.6 127.8' },
-    { d: 'M95.2 116.6 L88.8 121.4 M91.5 111.8 L85.2 116.6', role: 'soft' },
-    { d: 'M57.6 66.8 L72.4 83.2', role: 'soft' },
-    { d: 'M98 134 L60 82', role: 'ambient', dashed: true },
-    shadow(80, 172, 62),
+    ...moved(
+      [
+        { d: 'M18 112 L112 92 L144 132 L48 156 Z' },
+        { d: 'M18 112 V117 L48 161 L144 137 V132' },
+        { d: 'M24 125 l2 3 M32 137 l2 3 M40 149 l2 3', role: 'ambient' },
+        {
+          d: 'M38.3 122.8 L85.3 112.8 M42.8 129.4 L89.8 119.4 M47.3 136 L78.3 129.4',
+          role: 'soft',
+        },
+        { d: 'M94.3 137.1 L129.1 129.7', role: 'soft' },
+        {
+          d: 'M100 123 L55.2 63.6 M93.6 127.8 L48.8 68.4 M55.2 63.6 A4 2 -37 1 0 48.8 68.4 A4 2 -37 1 0 55.2 63.6',
+          role: 'accent',
+        },
+        { d: 'M100 123 L104 135 L93.6 127.8' },
+        { d: 'M95.2 116.6 L88.8 121.4 M91.5 111.8 L85.2 116.6', role: 'soft' },
+        { d: 'M57.6 66.8 L72.4 83.2', role: 'soft' },
+        { d: 'M98 134 L60 82', role: 'ambient', dashed: true },
+      ],
+      'translate(25 66) scale(0.7)',
+    ),
+    shadow(80, 188, 54),
   ],
 
   // The suit and briefcase he brings aboard the ship (episode 1, chapter 2).
@@ -971,12 +999,7 @@ export const DRAWINGS = {
     shadow(80, 160, 54),
   ],
 
-  // Hanzo's red bandana, knotted into a loop as he wears it at his neck,
-  // seen from its knot in three-quarter view: the cloth band with its
-  // folds, the inside of the loop hatched, the knot and its two pointed
-  // tails in the record's tint. His exam clothes in episode 3 and
-  // chapter 6. His hidden blade is first shown in episode 19 and chapter
-  // 34, after his threshold, so it is not drawn.
+  // Hanzo’s exam clothes, episode 3 / chapter 6, before the hidden blade.
   'hanzo': [...HANZO_BANDANA, shadow(82, 178, 56)],
 
   // Nicholas's notebook computer, open on its hinge, the empty screen in
@@ -1770,7 +1793,7 @@ const kakinReturningRedrawn: Redrawings = {
     // His Kakin look: the black suit and tie of a prince's bodyguard, the
     // tie in tint, from chapter 361, where the wiki first describes it. It
     // stays for the rest of the voyage, so there is no exit.
-    { ...KAKIN, chapter: 361, value: HANZO_SUIT },
+    { ...KAKIN, chapter: 361, value: HANZO_GUARD },
     // The same suit, and a smaller copy of it in the muted ink beside it:
     // Hanzo Skill 4, the double of himself he sends out while his body
     // sleeps, the first ability he shows, chapter 372.
@@ -1779,13 +1802,13 @@ const kakinReturningRedrawn: Redrawings = {
       chapter: 372,
       value: [
         ...moved(
-          HANZO_SUIT.slice(0, 4).map((stroke) => ({
+          HANZO_GUARD.map((stroke) => ({
             ...stroke,
             role: 'ambient' as const,
           })),
-          'translate(92 4) scale(0.42)',
+          'translate(98 0) scale(0.38)',
         ),
-        ...moved(HANZO_SUIT, 'translate(-2 20) scale(0.88)'),
+        ...moved(HANZO_GUARD, 'translate(-4 21) scale(0.88)'),
       ],
     },
   ],

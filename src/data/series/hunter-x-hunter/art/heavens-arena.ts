@@ -224,33 +224,50 @@ export const HEAVENS_ARENA_DRAWINGS = {
   // small block, and on the near side the shirttail hanging out over the
   // belt in tint while the far side is tucked in. Zushi points the shirttail
   // out as his teacher arrives and gives his name, episode 27 / chapter 45.
-  // No glasses or face.
+  // The loose fringe falls over his wire frames.
   'wing': [
-    { d: 'M60 34 L68 50 L84 42 L92 50 L102 32 Q82 40 60 34' },
+    // Wing’s untidy hair and wide wire frames.
     {
-      d: 'M60 34 L30 46 L18 112 M34 118 L42 74 L44 122 M102 32 L122 42 L132 106 M120 110 L116 74 L114 120',
+      d: 'M43 66 L34 45 L21 48 L35 33 L19 35 L43 20 Q55 8 79 16 L88 8 L88 14 Q114 10 126 29 L145 40 L126 40 L136 53 L116 47 L113 65 L103 41 L91 39 L92 56 L83 38 L69 38 L62 52 L62 37 L52 40 Z',
     },
-    { d: 'M18 112 A9 4 20 1 0 34 118 A9 4 20 1 0 18 112', role: 'soft' },
     {
-      d: 'M84 42 Q86 84 86 124 M85 58 h0.01 M85.6 74 h0.01 M86 90 h0.01 M86 106 h0.01',
+      d: 'M36 59 Q53 53 73 59 Q77 77 55 74 Q40 73 36 59 Z M86 59 Q102 54 123 59 Q119 76 101 74 Q86 74 86 59 Z M73 61 Q80 57 86 61',
+    },
+    {
+      d: 'M48 73 L68 87 H90 L110 73 M42 32 Q60 19 75 22 M92 21 Q108 22 117 32',
       role: 'soft',
     },
-    {
-      d: 'M120 110 L132 106 L133 112 L121 116 Z M122 50 l6 4 M124 62 l7 4 M126 74 l7 4 M128 86 l6 4 M129 98 l5 3',
-      role: 'ambient',
-    },
-    {
-      d: 'M86 126 L114 122 M86 136 L114 132 M90 122 h10 v15 h-10 Z M100 122 l3 -2 v15 l-3 2',
-    },
-    {
-      d: 'M44 120 C40 134 36 148 38 160 C54 154 72 158 88 164 V126',
-      role: 'accent',
-    },
-    {
-      d: 'M56 128 l-4 26 M70 128 l-1 28 M48 60 l4 10 M98 60 l3 14',
-      role: 'soft',
-    },
-    { d: 'M42 160 L43 170 M88 164 V170 M114 132 L115 170', role: 'soft' },
+    ...moved(
+      [
+        { d: 'M60 34 L68 50 L84 42 L92 50 L102 32 Q82 40 60 34' },
+        {
+          d: 'M60 34 L30 46 L18 112 M34 118 L42 74 L44 122 M102 32 L122 42 L132 106 M120 110 L116 74 L114 120',
+        },
+        { d: 'M18 112 A9 4 20 1 0 34 118 A9 4 20 1 0 18 112', role: 'soft' },
+        {
+          d: 'M84 42 Q86 84 86 124 M85 58 h0.01 M85.6 74 h0.01 M86 90 h0.01 M86 106 h0.01',
+          role: 'soft',
+        },
+        {
+          d: 'M120 110 L132 106 L133 112 L121 116 Z M122 50 l6 4 M124 62 l7 4 M126 74 l7 4 M128 86 l6 4 M129 98 l5 3',
+          role: 'ambient',
+        },
+        {
+          d: 'M86 126 L114 122 M86 136 L114 132 M90 122 h10 v15 h-10 Z M100 122 l3 -2 v15 l-3 2',
+        },
+        {
+          d: 'M44 120 C40 134 36 148 38 160 C54 154 72 158 88 164 V126',
+          role: 'accent',
+        },
+        {
+          d: 'M56 128 l-4 26 M70 128 l-1 28 M48 60 l4 10 M98 60 l3 14',
+          role: 'soft',
+        },
+        { d: 'M42 160 L43 170 M88 164 V170 M114 132 L115 170', role: 'soft' },
+      ],
+      'translate(14 65) scale(0.8 0.68)',
+    ),
+    shadow(80, 192, 50),
   ],
   // One of Gido's spinning tops on its point, seen a little from above, the
   // band round its widest part in tint and the turn drawn as open lines; his

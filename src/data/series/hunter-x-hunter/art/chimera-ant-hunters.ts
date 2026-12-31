@@ -241,6 +241,19 @@ const SHOOT_ROBE: Stroke[] = [
   },
 ]
 
+// Shoot’s braided crest and long ponytail tied high on one side.
+const SHOOT_HEAD: Stroke[] = [
+  { d: 'M40 51 Q36 17 70 15 L90 13 L94 28 L85 36 L83 56 L72 73 H57 L44 57 Z' },
+  {
+    d: 'M42 39 Q52 25 86 31 M49 31 L61 17 M58 29 L72 15 M68 28 L81 15 M77 29 L88 17',
+  },
+  { d: 'M92 11 L101 8 L108 23 L96 28 Z M100 9 Q153 16 117 89 Q122 40 105 24' },
+  {
+    d: 'M110 16 Q132 31 126 58 M96 17 L103 14 M48 65 L38 68 L48 82 H78 L90 64 L80 60 M48 71 L78 75',
+    role: 'soft',
+  },
+]
+
 /** One of Shoot's floating hands, open, its fingers up, at 0 0. */
 const SHOOT_HAND =
   'M-7 8 Q-9 -2 -7 -8 Q-5 -10 -4 -6 V-14 Q-2 -16 0 -14 V-7 V-15 Q2 -17 4 -15 V-6 Q6 -12 8 -10 Q9 -2 6 8 Z'
@@ -303,6 +316,24 @@ const KNOV_JACKET: Stroke[] = [
 const KNOV_TIE =
   'M70 40 L77 40 L76 47 L72 47 Z M72 47 L69 86 L74 94 L78 86 L76 47'
 
+// Knov’s neat part and narrow glasses over the suit.
+const KNOV: Stroke[] = [
+  {
+    d: 'M43 57 Q24 23 54 12 Q72 4 82 12 Q103 7 110 30 Q114 41 102 59 L96 37 L83 21 Q68 40 47 44 Z',
+  },
+  {
+    d: 'M45 47 L68 49 Q69 62 52 57 Z M78 49 L101 45 L96 56 Q79 61 78 49 M68 50 H78',
+  },
+  {
+    d: 'M49 58 L65 74 H80 L96 57 M47 35 Q64 31 76 16 M86 17 L102 34',
+    role: 'soft',
+  },
+  ...moved(
+    [...KNOV_JACKET, { d: KNOV_TIE, role: 'accent' }],
+    'translate(17 53) scale(0.75 0.66)',
+  ),
+]
+
 /**
  * A portal of Knov's Hide and Seek on the ground: symbols drawn in a circle,
  * its edge in tint and the opening hatched. Shared by his portal stage and
@@ -359,12 +390,8 @@ export const CHIMERA_ANT_HUNTERS_DRAWINGS = {
   ],
   // Knov's black suit jacket in 3/4, its blue tie in tint between the
   // lapels: the suit he wears beside Netero from chapter 199 / episode 85.
-  // The portals of his Nen are a later stage. No glasses or face.
-  'knov': [
-    ...KNOV_JACKET,
-    { d: KNOV_TIE, role: 'accent' },
-    shadow(62, 146, 40),
-  ],
+  // The portals of his Nen are a later stage.
+  'knov': [...KNOV, shadow(72, 152, 44)],
   // Morel's man-sized pipe lying on the table, the bowl's rim in tint, its
   // smoke rising, and his pince-nez sunglasses beside it, smaller: Knov
   // draws the pipe out of a portal for him, episode 86 / chapter 202. The
@@ -386,15 +413,21 @@ export const CHIMERA_ANT_HUNTERS_DRAWINGS = {
   // 86 / chapter 200. The floating hands and the cage are his Nen, shown in
   // chapter 211.
   'shoot-mcmahon': [
-    ...SHOOT_ROBE,
-    {
-      d: `M106 52 C128 54 140 74 140 100 C140 120 146 136 150 148 M106 64 C112 96 112 130 118 154 ${ellipse(134, 152, 17, 8)}`,
-      role: 'accent',
-    },
-    { d: ellipse(134, 152, 11, 4.5), role: 'soft' },
-    { d: 'M126 152 l5 -3 M132 154 l6 -4 M140 153 l4 -3', role: 'ambient' },
-    { d: 'M120 70 C128 96 126 120 130 140', role: 'soft' },
-    shadow(80, 178, 56),
+    ...SHOOT_HEAD,
+    ...moved(
+      [
+        ...SHOOT_ROBE,
+        {
+          d: `M106 52 C128 54 140 74 140 100 C140 120 146 136 150 148 M106 64 C112 96 112 130 118 154 ${ellipse(134, 152, 17, 8)}`,
+          role: 'accent',
+        },
+        { d: ellipse(134, 152, 11, 4.5), role: 'soft' },
+        { d: 'M126 152 l5 -3 M132 154 l6 -4 M140 153 l4 -3', role: 'ambient' },
+        { d: 'M120 70 C128 96 126 120 130 140', role: 'soft' },
+      ],
+      'translate(8 57) scale(0.88 0.75)',
+    ),
+    shadow(80, 186, 56),
   ],
   // A pistol lying on its side with two cartridges standing beside it, the
   // slide in tint: the gunmen who shoot down Chimera Ants say their orders
@@ -443,9 +476,8 @@ const MOREL_RABBITS: Stroke[] = [
  * he opens one to hand Morel his pipe, episode 86 / chapter 202.
  */
 const KNOV_PORTAL_OPEN: Stroke[] = [
-  ...KNOV_JACKET,
-  { d: KNOV_TIE, role: 'soft' },
-  shadow(62, 146, 40),
+  ...softened(KNOV),
+  shadow(72, 152, 44),
   ...KNOV_PORTAL,
 ]
 
@@ -533,7 +565,7 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
     // The portal, in each medium from its own showing. Episode 86, the
     // record's own, shows it (chapter 202, pages 2-10), so an episode
     // reader has it from the start; the manga opens Knov at chapter 200 and
-    // shows it only at chapter 202, so a chapter reader keeps the suit alone
+    // shows it only at chapter 202, so readers see the portrait
     // until then.
     { episode: 86, chapter: 202, source: 'episode', value: KNOV_PORTAL_OPEN },
     { episode: 86, chapter: 202, source: 'chapter', value: KNOV_PORTAL_OPEN },
@@ -569,8 +601,14 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
       episode: 90,
       chapter: 211,
       value: [
-        ...SHOOT_ROBE,
-        { d: 'M106 52 Q114 54 112 66 L106 70', role: 'soft' },
+        ...moved(SHOOT_HEAD, 'translate(3 3) scale(0.82)'),
+        ...moved(
+          [
+            ...SHOOT_ROBE,
+            { d: 'M106 52 Q114 54 112 66 L106 70', role: 'soft' },
+          ],
+          'translate(0 47) scale(0.89 0.74)',
+        ),
         { d: SHOOT_HAND, transform: 'translate(130 40) scale(1.4)' },
         { d: SHOOT_HAND, transform: 'translate(140 76) rotate(20) scale(1.4)' },
         {

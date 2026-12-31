@@ -50,7 +50,21 @@ const RAZOR_AURA_BALL: Stroke[] = [
     d: 'M118 136 Q114 156 98 162 M84 166 Q66 168 52 158 M124 116 Q126 104 122 94',
     role: 'ambient',
   },
-  { d: 'M10 54 L32 76 M6 82 L24 94 M28 36 L46 58', role: 'ambient' },
+  { d: 'M14 87 L37 105 M6 108 L30 122 M21 73 L43 93', role: 'ambient' },
+]
+
+// Razor’s tall spikes, square jaw and broad jersey collar.
+const RAZOR_HEAD: Stroke[] = [
+  {
+    d: 'M48 61 L38 35 L49 39 L47 15 L58 27 L66 8 L71 24 L86 4 L86 21 L104 8 L101 27 L117 17 L111 40 L122 35 L112 61 L105 42 L91 47 L82 41 L75 47 L62 42 L53 49 Z',
+  },
+  {
+    d: 'M48 60 L53 74 L69 85 H92 L107 73 L112 58 M53 73 Q39 77 23 91 L14 111 M107 73 Q135 78 147 106',
+  },
+  {
+    d: 'M60 33 L65 39 M79 29 L76 37 M103 31 L97 39 M48 78 L61 87 M114 78 L101 87',
+    role: 'soft',
+  },
 ]
 
 /**
@@ -411,7 +425,14 @@ export const GREED_ISLAND_DRAWINGS = {
   ],
   // The ball of Razor's dodgeball match, wrapped in open aura lines for the
   // aura ball he spikes into the Troupe's boat in chapter 145 / episode 65.
-  'razor': [...RAZOR_BALL, ...RAZOR_AURA_BALL, shadow(80, 182, 32)],
+  'razor': [
+    ...RAZOR_HEAD,
+    ...moved(
+      [...RAZOR_BALL, ...RAZOR_AURA_BALL],
+      'translate(10 27) scale(0.88)',
+    ),
+    shadow(80, 188, 46),
+  ],
   // The city of gambling: its round tower with two flagged turrets, the
   // battlements in tint, half-timbered houses and palms at its foot: episode
   // 66 / chapter 151.
@@ -825,7 +846,15 @@ export const greedIslandRedrawn: Redrawings = {
       // Episode 69 / chapter 161: one of the 14 Devils he summons for the
       // dodgeball match holds the same ball: a domed head set with small
       // balls, shoulders and two white hands. No number and no face.
-      value: [...RAZOR_BALL, ...RAZOR_AURA_BALL, ...DEVIL, shadow(80, 176, 40)],
+      value: [
+        ...moved(RAZOR_HEAD, 'translate(-4 2) scale(0.63)'),
+        ...moved(DEVIL, 'translate(67 0) scale(0.68)'),
+        ...moved(
+          [...RAZOR_BALL, ...RAZOR_AURA_BALL],
+          'translate(5 18) scale(0.94)',
+        ),
+        shadow(80, 188, 54),
+      ],
     },
   ],
   'puhat': [
