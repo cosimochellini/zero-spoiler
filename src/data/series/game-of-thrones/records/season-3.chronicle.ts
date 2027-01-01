@@ -2264,6 +2264,39 @@ export const season3Chronicles = {
         en: 'Tormund plans the rescue of the free folk stranded at Hardhome with [[jon-snow|Jon]], who means to lead it himself. Then a letter comes from [[ramsay-snow|Ramsay]], and Jon changes his plans. Having heard the letter, Tormund agrees to lead the ranging to Hardhome himself, while Jon goes to Winterfell to make Ramsay answer for his words. When Jon asks who will ride with him, the free folk in the hall roar their support.',
       },
     ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [61, 344],
+      { it: 'I bruti a Forte Orientale', en: 'The free folk at Eastwatch' },
+      {
+        it: 'Al consiglio di Grande Inverno, [[jon-snow|Jon]] chiede a Tormund e al popolo libero di presidiare Forte Orientale, il castello più vicino ad Aspra Dimora, dove hanno visto il [[night-king|Re della Notte]]. Tormund accetta di difenderlo. Più tardi, nel cortile, Tormund guarda [[brienne-of-tarth|Brienne]] che si allena con [[podrick-payne|Podrick]], e dice a Podrick che ha ancora molta strada da fare. Tormund non stacca gli occhi da Brienne, e quando Brienne manda a terra Podrick, Tormund dice che Podrick è un uomo fortunato.',
+        en: 'At the council in Winterfell, [[jon-snow|Jon]] asks Tormund and the free folk to man Eastwatch, the castle closest to Hardhome, where they saw the [[night-king|Night King]]. Tormund agrees to hold it. Later, in the yard, Tormund watches [[brienne-of-tarth|Brienne]] spar with [[podrick-payne|Podrick]], and tells Podrick that he still has a long way to go. Tormund cannot take his eyes off Brienne, and when Brienne knocks Podrick down, Tormund calls Podrick a lucky man.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Le celle di ghiaccio', en: 'The ice cells' },
+      {
+        it: 'A Forte Orientale Tormund accoglie [[jon-snow|Jon]], [[jorah-mormont|Jorah]], [[gendry|Gendry]] e [[davos-seaworth|Davos]], e giudica un suicidio il loro piano di catturare un non morto da mostrare alle due regine. Tormund dice che non sono i primi ad avere quell’idea, e porta Jon alle celle di ghiaccio, dove i bruti tengono [[sandor-clegane|Sandor]], [[beric-dondarrion|Beric]] e [[thoros-of-myr|Thoros]]. Sentito il nome di Jorah, Tormund ricorda che [[jeor-mormont|Jeor]], il padre di Jorah, dava la caccia al popolo libero; Jorah ribatte che i bruti facevano lo stesso con i Guardiani della notte. Alla fine partono tutti insieme oltre la Barriera.',
+        en: 'At Eastwatch Tormund greets [[jon-snow|Jon]], [[jorah-mormont|Jorah]], [[gendry|Gendry]] and [[davos-seaworth|Davos]], and calls their plan to catch a wight to show the two queens suicide. Tormund says they are not the first to have that idea, and leads Jon to the ice cells, where the wildlings hold [[sandor-clegane|Sandor]], [[beric-dondarrion|Beric]] and [[thoros-of-myr|Thoros]]. On hearing Jorah’s name, Tormund recalls that Jorah’s father, [[jeor-mormont|Jeor]], hunted the free folk; Jorah replies that the free folk hunted the Watch just as hard. In the end they all set out beyond the Wall together.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'Salvato dall’acqua', en: 'Pulled from the water' },
+      {
+        it: 'Oltre la Barriera, Tormund avverte [[jon-snow|Jon]] che l’orgoglio può costare troppe vite, come accadde a [[mance-rayder|Mance]], e confida a [[sandor-clegane|Sandor]] la sua passione per [[brienne-of-tarth|Brienne]], tra lo sconcerto di Sandor. Quando [[gendry|Gendry]] torna di corsa a Forte Orientale, Tormund gli fa lasciare indietro il martello. Bloccato con gli altri su un’isola nel lago ghiacciato, Tormund respinge i morti finché due non morti lo trascinano verso l’acqua, e Sandor tira indietro Tormund. [[daenerys-targaryen|Daenerys]] e i suoi draghi portano via i superstiti. A Forte Orientale Tormund aiuta Sandor a caricare il non morto su una barca.',
+        en: 'Beyond the Wall, Tormund warns [[jon-snow|Jon]] that pride can cost too many lives, pointing to [[mance-rayder|Mance]], and confides to [[sandor-clegane|Sandor]] his passion for [[brienne-of-tarth|Brienne]], to Sandor’s bewilderment. When [[gendry|Gendry]] runs back to Eastwatch, Tormund makes Gendry leave the hammer behind. Stranded with the others on an island in the frozen lake, Tormund fights off the dead until two wights drag him towards the water, and Sandor pulls Tormund back. [[daenerys-targaryen|Daenerys]] and her dragons carry the survivors away. At Eastwatch Tormund helps Sandor load the wight onto a boat.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'In cima alla Barriera', en: 'On top of the Wall' },
+      {
+        it: 'Tormund e [[beric-dondarrion|Beric]] ispezionano le difese in cima alla Barriera a Forte Orientale; Tormund ammette che all’altezza non si è ancora abituato. L’esercito dei morti esce dalla foresta e si ferma ai piedi del muro, e Tormund è sollevato, perché i morti non hanno modo di superare la Barriera. Poi arriva il [[night-king|Re della Notte]] in groppa a [[viserion|Viserion]], ormai morto, e il fuoco azzurro del drago si abbatte sulla Barriera. Tormund urla a tutti di scappare, e con Beric vede l’estremità orientale della Barriera crollare in mare.',
+        en: 'Tormund and [[beric-dondarrion|Beric]] inspect the defences on top of the Wall at Eastwatch; Tormund admits that he is not yet used to the height. The army of the dead comes out of the forest and halts below, and Tormund is relieved, since the dead have no way over the Wall. Then the [[night-king|Night King]] arrives on the dead [[viserion|Viserion]], and the dragon’s blue fire pours onto the Wall. Tormund shouts at everyone to run, and with Beric sees the eastern end of the Wall fall into the sea.',
+      },
+    ),
   ],
   'orell': [
     onScreen(
