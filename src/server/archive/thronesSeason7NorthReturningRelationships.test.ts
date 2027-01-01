@@ -206,7 +206,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 63,
     order: 344,
     words: {
-      en: 'look for threats on every side',
+      en: 'watch for danger on every side',
       it: 'di cercare minacce da ogni parte',
     },
   },
@@ -1067,8 +1067,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 61,
     order: 344,
     words: {
-      en: 'speaks of the battles Edd fought',
-      it: 'delle battaglie che Edd ha combattuto',
+      en: 'speaks of the battles Edd lived through',
+      it: 'delle battaglie a cui Edd è sopravvissuto',
     },
   },
   {

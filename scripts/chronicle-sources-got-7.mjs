@@ -189,6 +189,14 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
   },
   'jon-snow': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At Winterfell synopsis (GOT701): Jon’s council, the maesters set to search for dragonglass, Tormund and the wildlings asked to man Eastwatch, every man and boy from 10 to 60 trained and every woman and girl as well; Sansa urging him to strip the Umbers and Karstarks of Last Hearth and Karhold for siding with the Boltons, Jon refusing to punish children for their fathers’ crimes, and Ned Umber and Alys Karstark kneeling to reaffirm their loyalty (Alys is left unnamed: her name is said in narration only, and her record is the books’); Jon chiding Sansa in private for questioning him before the lords; Wolkan’s message from Cersei demanding their submission. No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the At Winterfell synopsis (GOT702): Tyrion’s letter, Jon confirming it from the line Tyrion told him when they first met, Sansa’s view that it is too big a risk; Wolkan bringing Sam’s message from the Citadel of dragonglass beneath Dragonstone, Jon announcing to the lords that he will travel with Davos to White Harbor and sail to Dragonstone, Royce and Glover on Targaryens not being trusted, Lyanna urging the king to stay, Sansa appointed to rule in his absence; in the crypts Petyr’s declaration that he loves Sansa as he loved Catelyn, Jon seizing him by the throat and threatening to kill him if he touches her, and Jon riding south. Jon’s parentage stays out of every season-7 story. No book tells the season, so 344 orders it.',
+    },
     '63:344': {
       source: EPISODE_63,
       note: 'Show: the On Dragonstone synopsis (GOT703): Jon and Davos greeted by Tyrion and Missandei, the weapons handed over, Drogon and Viserion flying low over the causeway and Jon and Davos diving to the ground, Daenerys’s demand to bend the knee and Torrhen Stark’s oath to Aegon, Jon’s refusal and the Mad King burning his grandfather Rickard and uncle Brandon, the army of the dead as the true enemy, Jon cutting Davos off before the Mutiny at Castle Black, Jon kept on the island (“not yet” a prisoner), and Daenerys allowing him to mine the dragonglass with men and equipment. Chapter 344 only orders it.',
@@ -314,6 +322,229 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the King’s Landing synopsis (GOT707): Euron at the Dragonpit among those representing the Iron Throne, threatening to kill Yara unless Theon yields to him and deriding Tyrion’s dwarfism, Jaime ordering him to sit and Cersei repeating it before he obeys; after the wight, his question whether the dead can swim, Jon’s no, his announced withdrawal of his fleet to the Iron Islands, nothing having terrified him until now, and his parting words to Daenerys to find him when they are the only two left alive; Cersei later telling Jaime that Euron has gone to Essos to ferry the Golden Company back. No book tells the season, so 344 orders it.',
+    },
+  },
+  // Winterfell and the North (#2767).
+  'sansa-stark': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At Winterfell synopsis (GOT701): Sansa urging Jon to strip the Umbers and Karstarks of their castles (the Ned Umber page, season 7: she suggests giving Last Hearth to an ally of Jon), Jon’s refusal, his rebuke in private that questioning him before the lords undermines him, her wish that he be smarter than their father and Robb, her warning not to underestimate Cersei; Brienne and Podrick sparring, Petyr asking whether she is happy, her answer that she is safe at Winterfell with Brienne as her sworn shield and wants only peace and quiet, Petyr leaving as Brienne comes over, and her reply that the Knights of the Vale turned the battle and that she knows what Petyr wants. No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the At Winterfell synopsis (GOT702): Tyrion’s letter, Sansa remembering that Tyrion was kind to her, wondering whether it is truly from him and calling it too big a risk; her renewed objection at the lords’ meeting, Jon appointing her to rule the North in his absence and her acceptance; their farewell, Sansa watching from the battlements as Jon and Davos ride south, and Petyr gazing at her as he comes out of the catacombs. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the At Winterfell synopsis (GOT703): Wolkan’s count of about 4,000 bushels of wheat, Sansa seeing that there is not enough for the winter and calling for granaries, her order to Yohn Royce to have the armour outfitted with leather for warmth, Petyr urging her to fight every battle and look for threats in every corner, the guard announcing a visitor, Bran with Meera Reed, the reunion, the godswood, Sansa calling Bran the rightful Lord of Winterfell, his refusal as the Three-Eyed Raven, his recall of her wedding night with Ramsay and Sansa walking away in tears. No book tells the season, so 344 orders it.',
+    },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the At Winterfell synopsis (GOT704): the guards reporting to Sansa that the girl asked for Luwin and Rodrik Cassel, Sansa knowing where Arya has gone, the crypts and their father’s statue, the embrace, Joffrey (Sansa did not kill him but wished she had), Arya’s list, Rickon’s death understood from Sansa’s silence; Bran handing Arya the dagger Petyr gave him, Sansa saying Petyr never gives anything without expecting something in return; Sansa and Petyr watching from the walkway as Arya and Brienne spar to a stalemate, Sansa baffled and concerned at her sister’s skill. No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Winterfell synopsis (GOT705): the council where Robett Glover and Yohn Royce imply that the lords chose wrong and that Sansa should take over, Sansa insisting that Jon is their true ruler and she his regent; Arya’s reproach that she should not let the lords insult Jon, her hint at killing them, her point that Sansa uses their parents’ chambers and may want the North for herself, and Sansa, hurt, ending with “work to do”. No book tells the season, so 344 orders it.',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the At Winterfell synopsis (GOT706): Arya with the letter to Robb urging him to bend the knee to Joffrey, Sansa’s answer that Cersei forced her and that Arya did nothing to stop the execution either, her fear that the northern lords will turn on her; Sansa asking Petyr where Arya found it (unaware that he orchestrated it), his reminder that Brienne swore to protect both of Catelyn’s daughters; Wolkan’s news of Cersei’s letter, Brienne sent as Sansa’s representative (the Brienne of Tarth page, season 7: to the parley with Cersei), Brienne’s offer to leave Podrick refused; the case of faces in Arya’s room, the Faceless Men, Arya musing about Sansa’s face, and (the Arya Stark page, season 7) Arya handing her the dagger and heading out. No book tells the season, so 344 orders it.',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the At Winterfell synopsis (GOT707): Petyr telling Sansa to ask herself Arya’s worst possible motive, Arya brought to the great hall before Stark and Arryn men, Sansa’s charges against Petyr (Lysa’s murder, his use of Lysa to murder Jon Arryn, the betrayal of Eddard), Bran recalling Petyr’s words with the knife at Ned’s throat, Royce refusing to take Petyr to safety, Petyr pleading on his knees, Sansa sentencing him, Arya slitting his throat with the Valyrian steel dagger; on the battlements their father’s saying about lone wolves and the pack. Petyr’s death is his status step at 67. Jon’s parentage, told at Winterfell in the same episode, stays out. No book tells the season, so 344 orders it.',
+    },
+  },
+  'arya-stark': {
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the At Winterfell synopsis (GOT704): the guards refusing to believe her, her asking for Luwin and Rodrik Cassel, then Jon, and hearing that Lady Stark is in charge, slipping away from the courtyard, Sansa finding her at their father’s statue in the crypts, the list; in the godswood Bran having seen her at the Crossroads and knowing Cersei is on her list, then giving her the dagger; the sparring with Brienne, Needle knocked away, the stalemate with each blade at the other’s throat, her answer “no one”, and her distrustful look up at Littlefinger. Arya’s road at 61 and 62 is the war in the south’s (#2770). No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Winterfell synopsis (GOT705): Arya watching the council, her reproach to Sansa and hint at killing the lords, her suggestion that Sansa may want the North; Arya stalking Littlefinger, the servant, Wolkan at Petyr’s door and the “only copy”, her search of his chamber, the scroll under the mattress (Sansa’s letter to Robb urging him to yield to Joffrey), and Littlefinger watching, grinning, as she leaves. No book tells the season, so 344 orders it.',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the At Winterfell synopsis (GOT706): Bran’s bow, practising until she hit the bullseye, Eddard watching and applauding; the letter, Sansa’s answer that Cersei forced her, Arya’s that she was not tortured and that she saw Sansa at the execution, Arya preferring anger to fear; Sansa in Arya’s quarters with the case of faces, Walder Frey’s among them, the Faceless Men, Arya toying with taking Sansa’s face and approaching with her dagger; the Arya Stark page (season 7) for Arya handing Sansa the dagger and heading out. No book tells the season, so 344 orders it.',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the At Winterfell synopsis (GOT707): Arya brought to the great hall, Sansa turning to Petyr with the charges, Bran using the Sight, Petyr pleading, Sansa’s sentence and Arya slitting his throat with the Valyrian steel dagger; the Petyr Baelish and Arya Stark pages (season 7) for Arya reminding him that he told their mother the dagger was Tyrion’s; on the battlements Arya telling Sansa she could not have survived what Sansa did, Sansa calling her the strongest person she knows, and their father’s saying about lone wolves and the pack. Petyr’s death is his status step at 67. No book tells the season, so 344 orders it.',
+    },
+  },
+  'bran-stark': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At the Wall synopsis (GOT701): Bran and Meera Reed at the gate beneath Castle Black, Acting Lord Commander Eddison Tollett and armed black brothers asking whether they are wildlings, Meera introducing them, Edd asking for proof, Bran recognising Edd from the Fist of the First Men and Hardhome and observing that he has seen the army of the dead, and Edd bringing them inside. His role step at 61 has him at Castle Black with Meera. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the At Winterfell synopsis (GOT703): Bran’s arrival with Meera, the tearful reunion, the godswood, Sansa wishing Jon were there and Bran needing to speak to him, Sansa calling him the rightful Lord of Winterfell as Ned’s last trueborn son, his refusal as the Three-Eyed Raven, his recall of her wedding night with Ramsay (the Bran Stark page, season 7: her white wedding dress), and Sansa walking away in tears. No book tells the season, so 344 orders it.',
+    },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the At Winterfell synopsis (GOT704): Littlefinger’s gift of the Valyrian steel dagger the cutthroat used, Bran asking who it belonged to, the question that started the war, “Chaos is a ladder” (Littlefinger’s words to Varys), Petyr leaving as Meera enters; Meera going back to her family, Bran only thanking her, her anger that Hodor, Summer and Jojen died for him, Bran no longer Bran Stark, her tears and departure; in the godswood Bran having seen Arya at the Crossroads and giving her the dagger. No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Winterfell synopsis (GOT705): Bran warging into a flock of ravens over the Wall, the army of the dead led by the White Walkers and the Night King travelling toward Eastwatch, the Night King seeing the ravens, Bran severing the connection and telling Wolkan to send ravens at once. No book tells the season, so 344 orders it.',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the At Winterfell synopsis (GOT707): Sansa and Bran seated at the great table, Arya brought in, the charges turned on Petyr, Bran recalling Petyr’s words as he held the knife to Ned’s throat, Sansa’s sentence and Arya slitting Petyr’s throat. Bran’s talk with Sam and the vision of the wedding, in the same episode, stay out: Jon’s parentage is told in no season-7 story. No book tells the season, so 344 orders it.',
+    },
+  },
+  'petyr-baelish': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At Winterfell synopsis (GOT701): Petyr watching as Jon has Ned Umber and Alys Karstark (left unnamed) reaffirm their loyalty; Brienne and Podrick sparring, Petyr and Sansa watching, his probing whether she is happy, her answer that she is safe with Brienne as her sworn shield and wants only peace and quiet, and Petyr leaving as Brienne comes over. No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the At Winterfell synopsis (GOT702): Petyr finding Jon at his father’s tomb in the crypts, vouching for Tyrion, reminding Jon that he was saved from Ramsay, declaring that he loves Sansa as he loved Catelyn, Jon seizing him by the throat and slamming him into a wall with his threat, and Petyr gazing at Sansa as he comes out of the catacombs while Jon leaves. The Petyr Baelish page (season 7) has him in the Great Hall as Jon leaves Sansa in charge. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the At Winterfell synopsis (GOT703): Wolkan’s count of the wheat with Sansa and Petyr, the two walking and talking of Cersei’s threat, Petyr urging her to fight every battle and look for threats in every corner, and the guard interrupting with word of a visitor, who is Bran. No book tells the season, so 344 orders it.',
+    },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the At Winterfell synopsis (GOT704): the dagger given to Bran, the question that started the war, Petyr remarking on the chaos Bran lived through, “Chaos is a ladder”, Petyr unnerved, startled by Meera and taking his leave with “Lord Stark”; Petyr watching Arya spar with Brienne, and Arya’s distrustful look. The Petyr Baelish page (season 7) has him bow from the walls and walk away. No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Winterfell synopsis (GOT705): Arya stalking Littlefinger, his talk with a servant, Wolkan at his door, the “only copy”, Petyr entering and leaving his room, Arya finding under the mattress the scroll Sansa wrote to Robb urging him to yield to Joffrey, and Petyr watching, grinning, from behind a wall. No book tells the season, so 344 orders it.',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the At Winterfell synopsis (GOT706): Sansa asking Petyr where Arya got the letter, unaware that he orchestrated it, her 20,000 men who answer to Jon and not to her, his reply that they will trust her because she can rule, her fear that the letter will turn them, her trouble with Arya, and his suggestion that she talk to Brienne, sworn to protect both of Catelyn’s daughters. No book tells the season, so 344 orders it.',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the At Winterfell synopsis (GOT707): Petyr telling Sansa to ask what Arya’s worst possible motive is, the great hall, his smile, Sansa asking how he answers the charges, Lysa, Jon Arryn, Eddard, his denial, Bran’s recall, Petyr demanding that Royce take him to safety (the Petyr Baelish page, season 7: back to the Eyrie) and the refusal, his plea on his knees of his love for Catelyn and Sansa, the sentence and Arya slitting his throat with the Valyrian steel dagger. His death is his status step at 67. No book tells the season, so 344 orders it.',
+    },
+  },
+  'brienne-of-tarth': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At Winterfell synopsis (GOT701) for the sparring, Petyr leaving as Brienne comes over, Brienne asking why he is still at Winterfell and Sansa’s answer; the Brienne of Tarth page (season 7) for her smile at Lyanna Mormont’s eagerness, and for Tormund distracting her, Podrick striking her and Brienne punching him to the ground. Her role step at 61 makes her Sansa’s sworn sword at Winterfell. No book tells the season, so 344 orders it.',
+    },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the At Winterfell synopsis (GOT704): Brienne and Podrick seeing Catelyn’s three surviving children together, Pod’s compliment, her answer that she did next to nothing and her thanks; the practice with Podrick, Arya asking to spar with the woman who beat the Hound, Brienne going easy then in earnest, Needle knocked from Arya’s hand, the Valyrian steel dagger, the stalemate with a blade at each throat, and Arya’s answer “no one”. No book tells the season, so 344 orders it.',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the At Winterfell synopsis (GOT706): Wolkan’s news of Cersei’s letter, Brienne advising Sansa not to leave Winterfell, Sansa sending Brienne as her representative since she could reason with Jaime, Brienne’s warning about leaving Sansa alone with Petyr, who might be bribing her men, her offer to leave Podrick, whose swordsmanship has improved, and Sansa’s refusal. The Brienne of Tarth page (season 7) gives the parley with Cersei; her role step at 66 sends her to King’s Landing in Sansa’s place. No book tells the season, so 344 orders it.',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the In King’s Landing synopsis (GOT707): Podrick arrived earlier with Brienne, Brienne and Sandor agreeing that they fought only to protect Arya and her answer that Arya needs no looking out for, only whoever stands in her way; Brienne among those representing the North; Cersei storming out, Brienne begging Jaime to reconsider since this goes beyond houses, honour and thrones, and Jaime walking away, not knowing what he could say to his sister. The Brienne of Tarth page (season 7) has her stand with Jon’s party. No book tells the season, so 344 orders it.',
+    },
+  },
+  'podrick-payne': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the Podrick Payne page, season 7 (GOT701): Podrick witnessing Jon’s pardon of Houses Umber and Karstark in return for their fealty, training with Brienne in the courtyard and unable to best her, Tormund distracting her, Podrick striking her and being punched to the ground, and Tormund’s quip that he is a lucky man. the At Winterfell synopsis (GOT701) has Brienne and Podrick sparring and Tormund watching. No book tells the season, so 344 orders it.',
+    },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the At Winterfell synopsis (GOT704): Podrick and Brienne seeing Catelyn’s surviving children together, Pod’s word that Catelyn would be proud of her, his disagreement, “my lady”, Brienne starting to correct him and thanking him; Brienne knocking him down when he overextends himself, and Arya asking to spar with Brienne. No book tells the season, so 344 orders it.',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the In King’s Landing synopsis (GOT707): Podrick arrived earlier with Brienne, Tyrion and Bronn greeting him, and Pod going off with Bronn; the Podrick Payne page (season 7) for his being glad to see his former lord again, not attending the discussions, and leaving with Bronn with Brienne’s approval. No book tells the season, so 344 orders it.',
+    },
+  },
+  'meera-reed': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At the Wall synopsis (GOT701): Meera and Bran at the gate beneath Castle Black, Edd and the armed brothers asking if they are wildlings, Meera introducing herself and Bran, Edd asking for proof, Bran recognising Edd from the Fist of the First Men and Hardhome, and Edd bringing them inside. The Meera Reed page (season 7) has her introduce herself as Howland Reed’s daughter. No book tells the season, so 344 orders it.',
+    },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the At Winterfell synopsis (GOT704): Meera noticing Bran’s new wheelchair, telling him she is leaving to be with her family in the Neck when the White Walkers come, Bran only thanking her, her anger that Hodor, Summer and her brother Jojen died for him, Bran saying he is not really Bran Stark any more but the Three-Eyed Raven, and Meera crying that he died in the cave and leaving. No book tells the season, so 344 orders it.',
+    },
+  },
+  'eddison-tollett': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At the Wall synopsis (GOT701): Acting Lord Commander Eddison Tollett and several armed black brothers greeting Bran and Meera at the gate beneath Castle Black, Edd asking if they are wildlings and for proof, Bran recognising him from the Fist of the First Men and Hardhome and observing that he has seen the army of the dead, and Edd bringing them inside, glancing nervously at the lands beyond the Wall. Bran’s 61 relationship card names Edd the acting Lord Commander. No book tells the season, so 344 orders it.',
+    },
+  },
+  'lyanna-mormont': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At Winterfell synopsis (GOT701): Jon ordering men and boys from 10 to 60, and women and girls as well, trained; Robett Glover balking at arming his young granddaughter; Lyanna volunteering, with every girl on Bear Island trained alongside the boys, and the older lords agreeing. The Lyanna Mormont page (season 7) has her refuse to sit by her fire knitting while men fight, and Glover withdraw his complaint. No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the At Winterfell synopsis (GOT702): Jon announcing to the lords that he will sail to Dragonstone to meet Daenerys, Lyanna urging the King in the North to stay at home, Jon’s answer that the fight against the White Walkers needs Daenerys’s aid if the North is to be saved, and Sansa left to rule. The Lyanna Mormont page (season 7) has her say that with winter here the North needs its king. No book tells the season, so 344 orders it.',
+    },
+  },
+  'yohn-royce': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At Winterfell synopsis (GOT701): Yohn Royce opining that Last Hearth and Karhold should be demolished for their lords’ treachery, Sansa answering that the castles committed no crimes and urging Jon to strip the Umbers and Karstarks of them, Jon refusing to punish the children, and Ned Umber and Alys Karstark (left unnamed) kneeling to reaffirm their loyalty. The Ned Umber page (season 7) has Sansa suggest giving Last Hearth to an ally of Jon. No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the At Winterfell synopsis (GOT702): Jon’s announcement in the main hall that he will go to Dragonstone to meet Daenerys, Royce and Glover voicing that a Targaryen cannot be trusted, citing the atrocities of Daenerys’s father, and Jon leaving Sansa to rule. No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Winterfell synopsis (GOT705): Sansa presiding over the northern lords, Glover and Royce saying that the King in the North should stay in the north, implying that they chose the wrong ruler and that she take over in Jon’s absence, and Sansa insisting that Jon is their true ruler and she his regent. No book tells the season, so 344 orders it.',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the At Winterfell synopsis (GOT707): Royce among the lords in the great hall lined with Stark and Arryn men, Sansa’s charges against Petyr, the murder of Lysa first among them, Petyr demanding that Lord Royce take him, the Lord Protector of the Vale, to safety, Royce’s “I think not”, Petyr on his knees, Sansa’s sentence, Arya slitting his throat, and the Vale and northern men watching. The Yohn Royce page (season 7) has him watch the execution. No book tells the season, so 344 orders it.',
+    },
+  },
+  'robett-glover': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At Winterfell synopsis (GOT701): Jon’s order that women and girls train too, Robett Glover balking at arming his young granddaughter, Lyanna Mormont’s answer that every girl on Bear Island will be trained. The Robett Glover page (season 7) has him come round after Lyanna speaks and support Jon’s pardon of Alys Karstark (left unnamed) and Ned Umber. No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the At Winterfell synopsis (GOT702): Jon telling the lords that Sam’s letter reveals dragonglass beneath Dragonstone and that he will travel there to meet Daenerys, Royce and Glover saying that a Targaryen cannot be trusted, and Sansa left to rule the North in Jon’s absence. No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Winterfell synopsis (GOT705): Arya watching Sansa preside over the council, Glover and Royce saying that the King in the North should stay in the north and implying that she take over, Sansa insisting that Jon is their true ruler and she his regent; Arya’s view that she should not let the lords insult Jon. No book tells the season, so 344 orders it.',
+    },
+  },
+  'wolkan': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At Winterfell synopsis (GOT701): Maester Wolkan delivering Cersei’s message demanding that they submit to her authority, Jon preoccupied with the Night King and Sansa warning him not to underestimate her. The Wolkan page (season 7) has him now serving House Stark; his role step at 61 makes him Winterfell’s maester under Jon. No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the At Winterfell synopsis (GOT702): Maester Wolkan bringing Jon a message from Sam at the Citadel, Jon gathering the lords in the main hall, the vein of dragonglass beneath Dragonstone, Jon’s decision to sail to Dragonstone to meet Daenerys, and Sansa appointed to rule the North in his absence. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the At Winterfell synopsis (GOT703): Sansa and Petyr learning from Wolkan of about 4,000 bushels of wheat, not enough for the winter, and the granaries. The Wolkan page (season 7) has him agree that there is not enough food and promise to consult Maester Luwin’s notes on the longest winter of the past century. No book tells the season, so 344 orders it.',
+    },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the Wolkan page, season 7 (GOT704): Wolkan builds a wheelchair for the returned Bran so that he can move around Winterfell more easily, and Meera asks about it and calls it a good idea. The At Winterfell synopsis (GOT704) has Meera notice the new wheelchair and Bran explain that Maester Wolkan built it for him. No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Winterfell synopsis (GOT705): Bran, back from warging into the ravens and seeing the army of the dead, telling Wolkan that they need to send ravens at once; Petyr at his quarters asking Wolkan whether this is the only copy and Wolkan assuring him, Arya eavesdropping, and the scroll she finds in Petyr’s chamber, Sansa’s old letter to Robb. No book tells the season, so 344 orders it.',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the At Winterfell synopsis (GOT706): the following morning Wolkan informing Sansa of a letter from Cersei, Sansa sending Brienne as her representative, Brienne’s warning about Petyr and Sansa’s insistence that she can take care of herself. Brienne’s role step at 66 sends her to King’s Landing. No book tells the season, so 344 orders it.',
+    },
+  },
+  'ned-umber': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At Winterfell synopsis (GOT701): the council, the Umbers and Karstarks who fought alongside the Boltons, Sansa’s proposal, Jon refusing to punish children for their fathers’ crimes, Ned Umber and Alys Karstark (left unnamed: her record is the books’, and her name is said in narration only) summoned, terrified, asked to reaffirm their loyalty and kneeling. The Ned Umber page (season 7) for Sansa suggesting Last Hearth go to an ally of Jon, his fear, the two swearing fealty, and his keeping Last Hearth. His record opens at 61. No book tells the season, so 344 orders it.',
     },
   },
 }
