@@ -42,8 +42,8 @@ const ENDING_SCENES = {
   PAGE: {
     title: { en: 'The page in her hand', it: 'La pagina nella sua mano' },
     body: {
-      en: '[[harry-potter|Harry]] and [[ron-weasley|Ron]] find a page from a library book in Hermione’s closed hand. The monster is a Basilisk, a giant snake. Whoever looks it in the eye dies. The victims only saw it reflected, or through something, and so were petrified. That is why only Harry could hear its voice. On the page Hermione has written one word: pipes.',
-      it: '[[harry-potter|Harry]] e [[ron-weasley|Ron]] trovano nella mano chiusa di Hermione la pagina di un libro della biblioteca. Il mostro è un Basilisco, un serpente gigantesco. Chi lo guarda negli occhi muore. Le vittime l’hanno visto solo riflesso, o attraverso qualcosa, e per questo sono rimaste pietrificate. Ecco perché solo Harry ne sentiva la voce. Sulla pagina Hermione ha scritto una parola: tubature.',
+      en: '[[harry-potter|Harry]] and [[ron-weasley|Ron]] find a page from a library book in Hermione’s closed hand. The monster is a Basilisk, a giant snake. Whoever looks it in the eye dies. The victims only saw it reflected, or through something, and so were petrified. Harry understands snakes, and so only he could hear its voice. On the page Hermione has written one word: pipes.',
+      it: '[[harry-potter|Harry]] e [[ron-weasley|Ron]] trovano nella mano chiusa di Hermione la pagina di un libro della biblioteca. Il mostro è un Basilisco, un serpente gigantesco. Chi lo guarda negli occhi muore. Le vittime l’hanno visto solo riflesso, o attraverso qualcosa, e per questo sono rimaste pietrificate. Harry capisce i serpenti, e per questo solo lui ne sentiva la voce. Sulla pagina Hermione ha scritto una parola: tubature.',
     },
   },
   MYRTLE: {
@@ -70,8 +70,8 @@ const ENDING_SCENES = {
   HEIR: {
     title: { en: 'The boy from the diary', it: 'Il ragazzo del diario' },
     body: {
-      en: '[[harry-potter|Harry]] finds Ginny unconscious in the Chamber, with Tom Riddle beside her. Riddle is a memory kept in the diary. Ginny wrote in it all year, and he took control of her: it was she who opened the Chamber, without knowing what she was doing. Now he is growing stronger as she grows weaker. He writes his full name in the air and moves the letters. Tom Riddle is Lord Voldemort.',
-      it: '[[harry-potter|Harry]] trova Ginny priva di sensi nella Camera, con Tom Riddle accanto. Riddle è un ricordo conservato nel diario. Ginny ci ha scritto per tutto l’anno, e lui ha preso il controllo su di lei: è stata lei ad aprire la Camera, senza sapere che cosa faceva. Ora lui diventa più forte mentre lei si indebolisce. Scrive nell’aria il proprio nome completo e ne sposta le lettere. Tom Riddle è Lord Voldemort.',
+      en: '[[harry-potter|Harry]] finds Ginny unconscious in the Chamber, with Tom Riddle beside her. Riddle is a memory kept in the diary. Ginny wrote in it for months, and he took control of her: it was she who opened the Chamber, without knowing what she was doing. Now he is growing stronger as she grows weaker. He writes his full name in the air and moves the letters. Tom Riddle is Lord Voldemort.',
+      it: '[[harry-potter|Harry]] trova Ginny priva di sensi nella Camera, con Tom Riddle accanto. Riddle è un ricordo conservato nel diario. Ginny ci ha scritto per mesi, e lui ha preso il controllo su di lei: è stata lei ad aprire la Camera, senza sapere che cosa faceva. Ora lui diventa più forte mentre lei si indebolisce. Scrive nell’aria il proprio nome completo e ne sposta le lettere. Tom Riddle è Lord Voldemort.',
     },
   },
   NAME: {
@@ -84,22 +84,36 @@ const ENDING_SCENES = {
   FANG34: {
     title: { en: 'The fight in the Chamber', it: 'Lo scontro nella Camera' },
     body: {
-      en: '[[tom-riddle|Riddle]] calls the Basilisk. Fawkes flies in with the Sorting Hat and blinds the snake with his claws and beak. Harry pulls a sword out of the hat and drives it through the Basilisk’s mouth. One of its teeth goes into his arm, and its poison is killing him. Fawkes cries on the wound and heals it. Harry stabs the diary with the tooth. Riddle disappears, and [[ginny-weasley|Ginny]] wakes up.',
-      it: '[[tom-riddle|Riddle]] chiama il Basilisco. Fanny arriva in volo con il Cappello Parlante e acceca il serpente con gli artigli e il becco. Harry estrae una spada dal cappello e la conficca nella bocca del Basilisco. Un dente gli entra nel braccio, e il veleno lo sta uccidendo. Fanny piange sulla ferita e la guarisce. Harry trafigge il diario con il dente. Riddle scompare, e [[ginny-weasley|Ginny]] si sveglia.',
+      en: 'Fawkes flies into the Chamber and brings Harry the Sorting Hat. [[tom-riddle|Riddle]] calls the Basilisk, and Fawkes blinds it. Harry pulls a sword out of the hat and drives it through the roof of the snake’s mouth. The Basilisk dies, but one of its teeth has gone into his arm, and the poison is deadly. Fawkes’s tears heal the wound. It is with that tooth that Harry destroys the diary. Riddle disappears, and [[ginny-weasley|Ginny]] wakes up.',
+      it: 'Fanny entra in volo nella Camera e porta a Harry il Cappello Parlante. [[tom-riddle|Riddle]] chiama il Basilisco, e Fanny lo acceca. Harry estrae una spada dal cappello e la conficca nel palato del serpente. Il Basilisco muore, ma un suo dente è entrato nel braccio di Harry, e il veleno è mortale. Le lacrime di Fanny guariscono la ferita. È con quel dente che Harry distrugge il diario. Riddle scompare, e [[ginny-weasley|Ginny]] si sveglia.',
+    },
+  },
+  FORGETS: {
+    title: { en: 'Lockhart forgets', it: 'Allock dimentica' },
+    body: {
+      en: 'The spell that Lockhart cast with [[ron-weasley|Ron]]’s broken wand was meant to take away the boys’ memories. It has taken his own. He does not know who he is or where he is, and he asks Ron if he lives down there in the tunnel. Ron tells him that he does not.',
+      it: 'L’incantesimo che Allock ha lanciato con la bacchetta rotta di [[ron-weasley|Ron]] doveva cancellare la memoria ai due ragazzi. Ha cancellato la sua. Non sa chi è né dove si trova, e chiede a Ron se abita laggiù, nella galleria. Ron gli risponde di no.',
+    },
+  },
+  WAKES: {
+    title: { en: 'Out of the Chamber', it: 'Fuori dalla Camera' },
+    body: {
+      en: '[[harry-potter|Harry]] has destroyed the diary, and Riddle has vanished with it. Ginny wakes up on the floor of the Chamber. She is frightened, and tells Harry that she never meant to do what she did. He takes her back to [[ron-weasley|Ron]], who is waiting in the tunnel. Then [[fawkes|Fawkes]] carries them all up to the school.',
+      it: '[[harry-potter|Harry]] ha distrutto il diario, e Riddle è svanito insieme a quello. Ginny si sveglia sul pavimento della Camera. È spaventata, e dice a Harry che non voleva fare quello che ha fatto. Lui la riporta da [[ron-weasley|Ron]], che aspetta nella galleria. Poi [[fawkes|Fanny]] li riporta tutti in volo nella scuola.',
     },
   },
   SWORD: {
     title: { en: 'The name on the sword', it: 'Il nome sulla spada' },
     body: {
-      en: 'Harry is afraid that he belongs in Slytherin, because he is like [[tom-riddle|Riddle]] in many ways. Dumbledore reminds him that he asked the hat not to put him there. It is our choices, he says, that show who we are. He makes Harry look at the sword. Godric Gryffindor’s name is engraved on it, and only a true Gryffindor could have pulled it out of the hat.',
-      it: 'Harry teme che il suo posto sia a Serpeverde, perché somiglia a [[tom-riddle|Riddle]] in molte cose. Silente gli ricorda che ha chiesto al cappello di non mandarlo lì. Sono le nostre scelte, dice, a mostrare chi siamo. Gli fa guardare la spada. C’è inciso il nome di Godric Grifondoro, e solo un vero Grifondoro poteva estrarla dal cappello.',
+      en: 'Harry is afraid that he belongs in Slytherin, because he is like [[tom-riddle|Riddle]] in many ways. Dumbledore reminds him that he asked the hat not to put him there. He tells him that what people choose counts for more than what they can do. He makes Harry look at the sword. Godric Gryffindor’s name is engraved on it, and the hat gives it only to someone who belongs in his house.',
+      it: 'Harry teme che il suo posto sia a Serpeverde, perché somiglia a [[tom-riddle|Riddle]] in molte cose. Silente gli ricorda che ha chiesto al cappello di non mandarlo lì. Gli dice che le scelte di una persona contano più delle sue capacità. Gli fa guardare la spada. C’è inciso il nome di Godric Grifondoro, e il cappello la dà solo a chi appartiene alla sua casa.',
     },
   },
   SOCK: {
     title: { en: 'Dobby’s sock', it: 'Il calzino di Dobby' },
     body: {
-      en: 'Lucius storms into the headmaster’s office with Dobby, who is his servant. [[harry-potter|Harry]] has understood that Lucius put the diary among [[ginny-weasley|Ginny]]’s books in the shop. He puts his sock inside the diary and gives it back. Lucius throws it away, and Dobby catches the sock. A house-elf whose master gives him clothes is free. Lucius goes for Harry, and Dobby throws him back.',
-      it: 'Lucius piomba nell’ufficio del preside con Dobby, che è il suo servo. [[harry-potter|Harry]] ha capito che è stato Lucius a mettere il diario tra i libri di [[ginny-weasley|Ginny]], in libreria. Infila il proprio calzino nel diario e glielo restituisce. Lucius lo getta via, e Dobby prende il calzino. Un elfo domestico a cui il padrone dà un indumento è libero. Lucius si avventa su Harry, e Dobby lo respinge.',
+      en: 'Lucius storms in while [[harry-potter|Harry]] is with [[albus-dumbledore|Dumbledore]]. Dobby is with him, because Dobby is his servant. Harry has understood that Lucius put the diary among [[ginny-weasley|Ginny]]’s things in the bookshop. He hands the diary back to him together with one of his own socks. Without meaning to, Lucius passes the sock on to Dobby. A house-elf whose master gives him clothes is free. Lucius goes for Harry, and Dobby throws him back.',
+      it: 'Lucius irrompe mentre [[harry-potter|Harry]] è con [[albus-dumbledore|Silente]]. Con lui c’è Dobby, che è il suo servo. Harry ha capito che è stato Lucius a mettere il diario tra le cose di [[ginny-weasley|Ginny]], in libreria. Glielo restituisce insieme a uno dei propri calzini. Senza volerlo, Lucius fa arrivare il calzino a Dobby. Un elfo domestico a cui il padrone dà un indumento è libero. Lucius si avventa su Harry, e Dobby lo respinge.',
     },
   },
   RETURN: {
@@ -344,6 +358,7 @@ export const chamberOfSecretsChronicles = {
     { ...NOT_SHOWN, chapter: 30, value: ATTACKS_SCENES.VALENTINE },
     { ...NOT_SHOWN, chapter: 33, film: 2, value: ENDING_SCENES.TAKEN },
     { ...NOT_SHOWN, chapter: 34, film: 2, value: ENDING_SCENES.HEIR },
+    { ...NOT_SHOWN, chapter: 35, film: 2, value: ENDING_SCENES.WAKES },
   ],
   'perkins': [{ ...NOT_SHOWN, chapter: 20, value: OPENING_SCENES.RAIDS }],
   'mundungus-fletcher': [
@@ -370,6 +385,7 @@ export const chamberOfSecretsChronicles = {
     { ...NOT_SHOWN, chapter: 28, film: 2, value: ATTACKS_SCENES.DUEL },
     { ...NOT_SHOWN, chapter: 30, value: ATTACKS_SCENES.VALENTINE },
     { ...NOT_SHOWN, chapter: 33, film: 2, value: ENDING_SCENES.FRAUD },
+    { ...NOT_SHOWN, chapter: 34, film: 2, value: ENDING_SCENES.FORGETS },
   ],
   'lucius-malfoy': [
     { ...NOT_SHOWN, chapter: 21, film: 2, value: OPENING_SCENES.BOOKSHOP },
@@ -468,6 +484,7 @@ export const chamberOfSecretsChronicles = {
   'tom-riddle': [
     { ...NOT_SHOWN, chapter: 30, film: 2, value: ATTACKS_SCENES.DIARY },
     { ...NOT_SHOWN, chapter: 34, film: 2, value: ENDING_SCENES.HEIR },
+    { ...NOT_SHOWN, chapter: 35, film: 2, value: ENDING_SCENES.WAKES },
   ],
   'professor-dippet': [
     { ...NOT_SHOWN, chapter: 30, film: 2, value: ATTACKS_SCENES.DIARY },

@@ -207,13 +207,13 @@ export const SECOND_STORIES: Record<string, Record<Medium, StoryStep[]>> = {
     chapter: [
       [9, 'A Seeker for Gryffindor'],
       [11, 'Gryffindor against Slytherin'],
-      [24, 'The insult on the pitch'],
+      [24, 'Slytherin’s new Seeker'],
     ],
     episode: [],
     film: [
       [1, 'A Seeker for Gryffindor'],
       [1, 'Gryffindor against Slytherin'],
-      [2, 'The insult on the pitch'],
+      [2, 'Slytherin’s new Seeker'],
     ],
   },
   'angelina-johnson': {
@@ -234,12 +234,12 @@ export const SECOND_STORIES: Record<string, Record<Medium, StoryStep[]>> = {
   'marcus-flint': {
     chapter: [
       [11, 'Gryffindor against Slytherin'],
-      [24, 'The insult on the pitch'],
+      [24, 'Slytherin’s new Seeker'],
     ],
     episode: [],
     film: [
       [1, 'Gryffindor against Slytherin'],
-      [2, 'The insult on the pitch'],
+      [2, 'Slytherin’s new Seeker'],
     ],
   },
   'adrian-pucey': {
@@ -331,7 +331,7 @@ export const SECOND_STORIES: Record<string, Record<Medium, StoryStep[]>> = {
     chapter: [
       [20, 'The car at the window'],
       [22, 'A car in the sky'],
-      [24, 'The insult on the pitch'],
+      [24, 'Slytherin’s new Seeker'],
       [29, 'An hour as someone else'],
       [32, 'Following the spiders'],
     ],
@@ -339,7 +339,7 @@ export const SECOND_STORIES: Record<string, Record<Medium, StoryStep[]>> = {
     film: [
       [2, 'The car at the window'],
       [2, 'A car in the sky'],
-      [2, 'The insult on the pitch'],
+      [2, 'Slytherin’s new Seeker'],
       [2, 'An hour as someone else'],
       [2, 'Following the spiders'],
     ],
@@ -382,12 +382,14 @@ export const SECOND_STORIES: Record<string, Record<Medium, StoryStep[]>> = {
       [30, 'Valentine’s Day'],
       [33, 'The second message'],
       [34, 'The boy from the diary'],
+      [35, 'Out of the Chamber'],
     ],
     episode: [],
     film: [
       [2, 'Harry at the Burrow'],
       [2, 'The second message'],
       [2, 'The boy from the diary'],
+      [2, 'Out of the Chamber'],
     ],
   },
   'perkins': { chapter: [[20, 'A night of raids']], episode: [], film: [] },
@@ -418,13 +420,13 @@ export const SECOND_STORIES: Record<string, Record<Medium, StoryStep[]>> = {
   'draco-malfoy': {
     chapter: [
       [21, 'The shop in Knockturn Alley'],
-      [24, 'The insult on the pitch'],
+      [24, 'Slytherin’s new Seeker'],
       [28, 'The Duelling Club'],
       [29, 'An hour as someone else'],
     ],
     episode: [],
     film: [
-      [2, 'The insult on the pitch'],
+      [2, 'Slytherin’s new Seeker'],
       [2, 'The Duelling Club'],
       [2, 'An hour as someone else'],
     ],
@@ -436,6 +438,7 @@ export const SECOND_STORIES: Record<string, Record<Medium, StoryStep[]>> = {
       [28, 'The Duelling Club'],
       [30, 'Valentine’s Day'],
       [33, 'The truth about Lockhart'],
+      [34, 'Lockhart forgets'],
     ],
     episode: [],
     film: [
@@ -443,6 +446,7 @@ export const SECOND_STORIES: Record<string, Record<Medium, StoryStep[]>> = {
       [2, 'The first lesson'],
       [2, 'The Duelling Club'],
       [2, 'The truth about Lockhart'],
+      [2, 'Lockhart forgets'],
     ],
   },
   'lucius-malfoy': {
@@ -484,14 +488,14 @@ export const SECOND_STORIES: Record<string, Record<Medium, StoryStep[]>> = {
   },
   'hermione-granger': {
     chapter: [
-      [24, 'The insult on the pitch'],
+      [24, 'Slytherin’s new Seeker'],
       [29, 'An hour as someone else'],
       [31, 'Found with a mirror'],
       [33, 'The page in her hand'],
     ],
     episode: [],
     film: [
-      [2, 'The insult on the pitch'],
+      [2, 'Slytherin’s new Seeker'],
       [2, 'An hour as someone else'],
       [2, 'Found with a mirror'],
       [2, 'The page in her hand'],
@@ -638,11 +642,13 @@ export const SECOND_STORIES: Record<string, Record<Medium, StoryStep[]>> = {
     chapter: [
       [30, 'A diary that answers'],
       [34, 'The boy from the diary'],
+      [35, 'Out of the Chamber'],
     ],
     episode: [],
     film: [
       [2, 'A diary that answers'],
       [2, 'The boy from the diary'],
+      [2, 'Out of the Chamber'],
     ],
   },
   'professor-dippet': {

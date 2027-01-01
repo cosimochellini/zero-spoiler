@@ -12,8 +12,8 @@ export const FIRST_STORY_SCENES = {
       it: 'La notte in cui muoiono i Potter',
     },
     body: {
-      en: 'Lord Voldemort kills James and Lily Potter in their home. He tries to kill their baby son [[harry-potter|Harry]] too, but the curse fails and Voldemort disappears. Harry is left with a scar on his forehead. He is taken to [[petunia-dursley|Petunia]], Lily’s sister, who has not seen the Potters for years.',
-      it: 'Lord Voldemort uccide James e Lily Potter in casa loro. Cerca di uccidere anche il loro bambino, [[harry-potter|Harry]], ma la maledizione fallisce e Voldemort scompare. A Harry resta una cicatrice sulla fronte. Il bambino viene portato da [[petunia-dursley|Petunia]], la sorella di Lily, che non vede i Potter da anni.',
+      en: 'Lord Voldemort kills James and Lily Potter in their home. He tries to kill their baby son [[harry-potter|Harry]] too, but the curse fails and Voldemort disappears. Harry is left with a scar on his forehead. He is taken to [[petunia-dursley|Petunia]], Lily’s sister.',
+      it: 'Lord Voldemort uccide James e Lily Potter in casa loro. Cerca di uccidere anche il loro bambino, [[harry-potter|Harry]], ma la maledizione fallisce e Voldemort scompare. A Harry resta una cicatrice sulla fronte. Il bambino viene portato da [[petunia-dursley|Petunia]], la sorella di Lily.',
     },
   },
   LOVE: {
@@ -50,8 +50,8 @@ export const FIRST_STORY_SCENES = {
       it: 'I fratelli che non sono a scuola',
     },
     body: {
-      en: '[[ron-weasley|Ron]] starts at Hogwarts, where three of his brothers already are: [[percy-weasley|Percy]], [[fred-weasley|Fred]] and [[george-weasley|George]]. Bill and Charlie, two more older brothers, are only mentioned. In the evening Percy leads Ron and the other new Gryffindors to the common room, and Ron says that it will soon feel like home.',
-      it: '[[ron-weasley|Ron]] comincia Hogwarts, dove ci sono già tre dei suoi fratelli: [[percy-weasley|Percy]], [[fred-weasley|Fred]] e [[george-weasley|George]]. Bill e Charlie, altri due fratelli maggiori, vengono solo nominati. La sera Percy accompagna Ron e gli altri nuovi Grifondoro alla sala comune, e Ron dice che presto si sentiranno a casa.',
+      en: '[[ron-weasley|Ron]] starts at Hogwarts, where three of his brothers already are: [[percy-weasley|Percy]], [[fred-weasley|Fred]] and [[george-weasley|George]]. He has two more older brothers, Bill and Charlie, who are not there. In the evening Percy leads Ron and the other new Gryffindors to the common room, and Ron says that it will soon feel like home.',
+      it: '[[ron-weasley|Ron]] comincia Hogwarts, dove ci sono già tre dei suoi fratelli: [[percy-weasley|Percy]], [[fred-weasley|Fred]] e [[george-weasley|George]]. Ha altri due fratelli maggiori, Bill e Charlie, che non sono lì. La sera Percy accompagna Ron e gli altri nuovi Grifondoro alla sala comune, e Ron dice che presto si sentiranno a casa.',
     },
   },
   SORTING_SHOW: {
@@ -74,8 +74,8 @@ export const FIRST_STORY_SCENES = {
       it: 'I fratelli che hanno finito la scuola',
     },
     body: {
-      en: 'On the train to Hogwarts [[ron-weasley|Ron]] tells [[harry-potter|Harry]] about his older brothers. Bill was head boy, and Charlie was captain of the Quidditch team. Both have left the school. Charlie is in Romania studying dragons, and Bill is in Africa working for Gringotts, the wizards’ bank. Ron feels that he has a lot to live up to.',
-      it: 'Sul treno per Hogwarts [[ron-weasley|Ron]] parla a [[harry-potter|Harry]] dei suoi fratelli maggiori. Bill era caposcuola, e Charlie capitano della squadra di Quidditch. Hanno finito tutti e due la scuola. Charlie è in Romania a studiare i draghi, e Bill è in Africa a lavorare per la Gringott, la banca dei maghi. Ron sente di dover essere alla loro altezza.',
+      en: 'On the train to Hogwarts [[ron-weasley|Ron]] tells [[harry-potter|Harry]] about his older brothers. Bill was head boy, and Charlie was captain of the Quidditch team. Both have left the school. Charlie is in Romania studying dragons, and Bill is in Africa working for Gringotts, the wizards’ bank. Ron worries that he will not do as well as they did.',
+      it: 'Sul treno per Hogwarts [[ron-weasley|Ron]] parla a [[harry-potter|Harry]] dei suoi fratelli maggiori. Bill era caposcuola, e Charlie capitano della squadra di Quidditch. Hanno finito tutti e due la scuola. Charlie è in Romania a studiare i draghi, e Bill è in Africa a lavorare per la Gringott, la banca dei maghi. Ron teme di non riuscire a fare bene come loro.',
     },
   },
   RAT: {
@@ -105,8 +105,8 @@ export const FIRST_STORY_SCENES = {
   GHOSTS: {
     title: { en: 'The ghosts of Hogwarts', it: 'I fantasmi di Hogwarts' },
     body: {
-      en: 'The new students are waiting for the Sorting when about twenty ghosts come through the wall. The Fat Friar is saying that Peeves, the school’s poltergeist, should have a second chance. Nearly Headless Nick does not agree. At the feast Nick sits with the Gryffindors and shows them how his head hangs by a strip of skin. The Bloody Baron, covered in blood, sits with the Slytherins. He is the only one who can keep Peeves in order.',
-      it: 'I nuovi studenti aspettano lo Smistamento quando una ventina di fantasmi attraversa il muro. Il Frate Grasso dice che Pix, il poltergeist della scuola, merita una seconda possibilità. Nick-Quasi-Senza-Testa non è d’accordo. Al banchetto Nick siede con i Grifondoro e mostra loro che la sua testa è attaccata solo per un lembo di pelle. Il Barone Sanguinario, coperto di sangue, siede con i Serpeverde. È l’unico che riesce a tenere a bada Pix.',
+      en: 'The new students are waiting for the Sorting when about twenty ghosts come through the wall. The Fat Friar is saying that Peeves, the school’s poltergeist, should have a second chance. Nearly Headless Nick does not agree. At the feast Nick sits with the Gryffindors and shows them that his head was never cut off completely. The Bloody Baron, covered in blood, sits with the Slytherins. He is the only one who can keep Peeves in order.',
+      it: 'I nuovi studenti aspettano lo Smistamento quando una ventina di fantasmi attraversa il muro. Il Frate Grasso dice che Pix, il poltergeist della scuola, merita una seconda possibilità. Nick-Quasi-Senza-Testa non è d’accordo. Al banchetto Nick siede con i Grifondoro e mostra loro che la sua testa non è mai stata tagliata del tutto. Il Barone Sanguinario, coperto di sangue, siede con i Serpeverde. È l’unico che riesce a tenere a bada Pix.',
     },
   },
   PASSWORD: {
@@ -115,15 +115,15 @@ export const FIRST_STORY_SCENES = {
       it: 'Il ritratto che chiede la parola d’ordine',
     },
     body: {
-      en: 'After the first feast [[percy-weasley|Percy]] leads the new Gryffindors up to their common room. The way in is behind the portrait of a fat lady in a pink dress. She asks for the password. Percy gives it, and the portrait swings open.',
-      it: 'Dopo il primo banchetto [[percy-weasley|Percy]] accompagna i nuovi Grifondoro alla loro sala comune. L’ingresso si trova dietro il ritratto di una signora grassa vestita di rosa. Lei chiede a tutti la parola d’ordine. Percy gliela dice, e il ritratto si apre.',
+      en: 'After the first feast [[percy-weasley|Percy]] leads the new Gryffindors up to their common room. The way in is behind the portrait of a fat lady in a pink dress. She asks for the password at once. Percy gives it, and the portrait swings open.',
+      it: 'Dopo il primo banchetto [[percy-weasley|Percy]] accompagna i nuovi Grifondoro alla loro sala comune. L’ingresso si trova dietro il ritratto di una signora grassa vestita di rosa. Lei chiede subito la parola d’ordine. Percy gliela dice, e il ritratto si apre.',
     },
   },
   LOCKEDOUT: {
     title: { en: 'Out after dark', it: 'Fuori di notte' },
     body: {
-      en: '[[harry-potter|Harry]] and [[ron-weasley|Ron]] leave the common room at midnight for a duel, and [[hermione-granger|Hermione]] follows them to stop them. When she wants to go back, the Fat Lady has left her portrait, and nobody can get in. [[neville-longbottom|Neville]] is outside too, because he has forgotten the password. Nobody comes to the duel. Instead [[filch|Filch]] arrives with Mrs Norris, whom he tells to sniff around for students, and the four have to run.',
-      it: '[[harry-potter|Harry]] e [[ron-weasley|Ron]] escono dalla sala comune a mezzanotte per un duello, e [[hermione-granger|Hermione]] li segue per fermarli. Quando vuole tornare indietro, la Signora Grassa non è nel suo ritratto, e nessuno può entrare. È rimasto fuori anche [[neville-longbottom|Neville]], che ha dimenticato la parola d’ordine. Al duello non viene nessuno. Arriva invece [[filch|Gazza]] con Mrs Purr, a cui dice di annusare in giro in cerca di studenti, e i quattro devono scappare.',
+      en: '[[harry-potter|Harry]] and [[ron-weasley|Ron]] leave the common room late in the evening for a duel at midnight, and [[hermione-granger|Hermione]] follows them to stop them. When she wants to go back, the Fat Lady has left her portrait, and nobody can get in. [[neville-longbottom|Neville]] is outside too, because he has forgotten the password. Nobody comes to the duel. Instead [[filch|Filch]] arrives with Mrs Norris, whom he tells to sniff around for students, and the four have to run.',
+      it: '[[harry-potter|Harry]] e [[ron-weasley|Ron]] escono dalla sala comune a tarda sera per un duello a mezzanotte, e [[hermione-granger|Hermione]] li segue per fermarli. Quando vuole tornare indietro, la Signora Grassa non è nel suo ritratto, e nessuno può entrare. È rimasto fuori anche [[neville-longbottom|Neville]], che ha dimenticato la parola d’ordine. Al duello non viene nessuno. Arriva invece [[filch|Gazza]] con Mrs Purr, a cui dice di annusare in giro in cerca di studenti, e i quattro devono scappare.',
     },
   },
   FLYING: {
@@ -136,22 +136,22 @@ export const FIRST_STORY_SCENES = {
   TAUNTS: {
     title: { en: 'Words on the grass', it: 'Parole sul prato' },
     body: {
-      en: '[[neville-longbottom|Neville]] has fallen off his broom and been taken away. [[draco-malfoy|Draco]] makes fun of his face, and the other Slytherins laugh. Parvati tells him to shut up. Pansy mocks her for it: she would never have thought that Parvati liked fat crybabies.',
-      it: '[[neville-longbottom|Neville]] è caduto dalla scopa ed è stato portato via. [[draco-malfoy|Draco]] prende in giro la sua faccia, e gli altri Serpeverde ridono. Parvati gli dice di stare zitto. Pansy la deride: non avrebbe mai pensato che a Parvati piacessero i piagnucoloni grassi.',
+      en: '[[neville-longbottom|Neville]] has fallen off his broom and been taken away. [[draco-malfoy|Draco]] makes fun of his face, and the other Slytherins laugh. Parvati tells him to shut up. Pansy mocks her for it, and says she is surprised that Parvati takes the side of a boy like that.',
+      it: '[[neville-longbottom|Neville]] è caduto dalla scopa ed è stato portato via. [[draco-malfoy|Draco]] prende in giro la sua faccia, e gli altri Serpeverde ridono. Parvati gli dice di stare zitto. Pansy la deride, e si dice sorpresa che Parvati prenda le parti di uno così.',
     },
   },
   WRIST: {
     title: { en: 'A broken wrist', it: 'Un polso rotto' },
     body: {
-      en: '[[neville-longbottom|Neville]] falls off his broom in the first flying lesson and breaks his wrist. He is taken to the hospital wing, where Madam Pomfrey looks after the students. She mends the wrist in about a minute. By dinner Neville is back at the table with the others.',
-      it: '[[neville-longbottom|Neville]] cade dalla scopa alla prima lezione di volo e si rompe il polso. Lo portano in infermeria, dove Madama Chips si prende cura degli studenti. Lei gli guarisce il polso in circa un minuto. Per cena Neville è di nuovo a tavola con gli altri.',
+      en: '[[neville-longbottom|Neville]] falls off his broom in the first flying lesson and breaks his wrist. He is taken to the hospital wing, where Madam Pomfrey looks after the students. She mends the wrist in about a minute. That same night Neville is already out in the corridors with [[harry-potter|Harry]], [[ron-weasley|Ron]] and [[hermione-granger|Hermione]].',
+      it: '[[neville-longbottom|Neville]] cade dalla scopa alla prima lezione di volo e si rompe il polso. Lo portano in infermeria, dove Madama Chips si prende cura degli studenti. Lei gli guarisce il polso in circa un minuto. Quella stessa notte Neville è già in giro per i corridoi con [[harry-potter|Harry]], [[ron-weasley|Ron]] e [[hermione-granger|Hermione]].',
     },
   },
   NEWSEEKER: {
     title: { en: 'A Seeker for Gryffindor', it: 'Un Cercatore per Grifondoro' },
     body: {
-      en: '[[minerva-mcgonagall|McGonagall]] calls Wood out of a lesson. With her is [[harry-potter|Harry]], who has just caught a small glass ball in a steep dive on a broom, on his first day of flying. She tells Wood that she has found him a Seeker.',
-      it: 'La [[minerva-mcgonagall|McGranitt]] fa uscire Baston da una lezione. Con lei c’è [[harry-potter|Harry]], che al suo primo giorno di volo ha appena afferrato al volo una piccola sfera di vetro. La McGranitt dice a Baston che gli ha trovato un Cercatore.',
+      en: '[[minerva-mcgonagall|McGonagall]] calls Wood out of a lesson. With her is [[harry-potter|Harry]]. It is his first day of flying, and he has just caught in the air a small glass ball that [[draco-malfoy|Draco]] had thrown. She tells Wood that she has found him a Seeker.',
+      it: 'La [[minerva-mcgonagall|McGranitt]] fa uscire Baston da una lezione. Con lei c’è [[harry-potter|Harry]]. È il suo primo giorno di volo, e ha appena preso in aria una piccola sfera di vetro lanciata da [[draco-malfoy|Draco]]. La McGranitt dice a Baston che gli ha trovato un Cercatore.',
     },
   },
   CRYING: {
@@ -178,7 +178,7 @@ export const FIRST_STORY_SCENES = {
     title: { en: 'The match from the stands', it: 'La partita dagli spalti' },
     body: {
       en: 'Lee does the commentary for the match between Gryffindor and Slytherin, with [[minerva-mcgonagall|McGonagall]] beside him to keep him fair. [[angelina-johnson|Angelina]] gets past Bletchley, the Slytherin Keeper, and scores. In the stands Dean and Seamus hold up a banner they have made for [[harry-potter|Harry]]. When [[marcus-flint|Flint]] fouls Harry, Dean shouts for a red card, and has to be told that this is not football.',
-      it: 'Lee fa la telecronaca della partita tra Grifondoro e Serpeverde, con la [[minerva-mcgonagall|McGranitt]] accanto perché sia imparziale. [[angelina-johnson|Angelina]] supera Bletchley, il Portiere di Serpeverde, e segna. Sugli spalti Dean e Seamus reggono uno striscione che hanno preparato per [[harry-potter|Harry]]. Quando [[marcus-flint|Flitt]] commette un fallo su Harry, Dean chiede il cartellino rosso, e devono spiegargli che questo non è calcio.',
+      it: 'Lee fa la cronaca della partita tra Grifondoro e Serpeverde, con la [[minerva-mcgonagall|McGranitt]] accanto perché sia imparziale. [[angelina-johnson|Angelina]] supera Bletchley, il Portiere di Serpeverde, e segna. Sugli spalti Dean e Seamus reggono uno striscione che hanno preparato per [[harry-potter|Harry]]. Quando [[marcus-flint|Flitt]] commette un fallo su Harry, Dean chiede il cartellino rosso, e devono spiegargli che questo non è calcio.',
     },
   },
   DRAGON: {

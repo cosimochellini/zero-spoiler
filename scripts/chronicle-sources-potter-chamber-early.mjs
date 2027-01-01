@@ -20,7 +20,7 @@ const WILLIAM_WEASLEY = `${WIKI}William_Weasley`
 export const EARLY_SCENES = {
   POTTERS: {
     source: BOOK_1,
-    note: 'Book 1. Chapter 1 has the deaths, the failed curse, the scar and the aunt who pretends to have no sister. Episode 1 and the film tell the same through Dumbledore, McGonagall and Hagrid.',
+    note: 'Book 1. Chapter 1 has the deaths, the failed curse, the scar and the aunt. Episode 1 and the film tell the same through Dumbledore, McGonagall and Hagrid.',
   },
   LOVE: {
     source: BOOK_1,
@@ -100,7 +100,7 @@ export const EARLY_SCENES = {
   },
   NEWSEEKER: {
     source: OLIVER_WOOD,
-    note: "Book 1. Chapter 9 and the first film both have McGonagall fetch Wood from Quirrell's class and give him a Seeker.",
+    note: 'Book 1. Chapter 9 and the first film both have McGonagall fetch Wood from a lesson and give him a Seeker.',
   },
   CRYING: {
     source: PARVATI_PATIL,

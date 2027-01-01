@@ -23,15 +23,15 @@ export const OPENING_SCENES = {
   WARNING: {
     title: { en: 'A visitor on the bed', it: 'Un ospite sul letto' },
     body: {
-      en: 'On the evening of his twelfth birthday Harry finds a house-elf sitting on his bed. Dobby has come to tell him that he must not go back to Hogwarts, because terrible things are about to happen there. He cannot say what, and hits himself whenever he says too much. He has kept the letters that Harry’s friends wrote to him. Harry will not promise to stay away, so Dobby goes downstairs and makes a pudding fly through the Dursleys’ dinner party.',
-      it: 'La sera del suo dodicesimo compleanno Harry trova un elfo domestico seduto sul suo letto. Dobby è venuto a dirgli che non deve tornare a Hogwarts, perché lì stanno per succedere cose terribili. Non può dire quali, e si picchia ogni volta che dice troppo. Ha tenuto per sé le lettere che gli amici hanno scritto a Harry. Harry non vuole promettere di restare a casa, così Dobby scende al piano di sotto e fa volare un dolce in mezzo alla cena dei Dursley.',
+      en: 'On the evening of his twelfth birthday Harry finds a house-elf on his bed. Dobby has come to tell him that he must not go back to Hogwarts, because terrible things are about to happen there. He cannot say what, and hits himself whenever he says too much. He has kept the letters that Harry’s friends wrote to him. Harry will not promise to stay away, so Dobby goes downstairs, lifts Petunia’s pudding into the air by magic and lets it fall.',
+      it: 'La sera del suo dodicesimo compleanno Harry trova un elfo domestico sul suo letto. Dobby è venuto a dirgli che non deve tornare a Hogwarts, perché lì stanno per succedere cose terribili. Non può dire quali, e si picchia ogni volta che dice troppo. Ha tenuto per sé le lettere che gli amici hanno scritto a Harry. Harry non vuole promettere di restare a casa, così Dobby scende al piano di sotto, solleva in aria con la magia il dolce di Petunia e lo lascia cadere.',
     },
   },
   DINNER: {
     title: { en: 'A dinner that goes wrong', it: 'Una cena andata male' },
     body: {
-      en: 'Vernon and Petunia have Mr and Mrs Mason to dinner. Vernon hopes to do business with Mr Mason, and everything has been rehearsed. [[harry-potter|Harry]] has to stay in his room and pretend that he is not there. Noises come from upstairs, and then a pudding falls and ruins the evening. Vernon blames Harry, and locks him in his room with bars on the window.',
-      it: 'Vernon e Petunia hanno a cena il signore e la signora Mason. Vernon spera di fare affari con il signor Mason, e tutto è stato provato prima. [[harry-potter|Harry]] deve restare in camera e fingere di non esserci. Dal piano di sopra arrivano dei rumori, poi un dolce cade e rovina la serata. Vernon dà la colpa a Harry, e lo chiude in camera con le sbarre alla finestra.',
+      en: 'Vernon and Petunia have Mr and Mrs Mason to dinner. Vernon hopes to do business with Mr Mason, and everything has been rehearsed. [[harry-potter|Harry]] has to stay in his room and pretend that he is not there. Noises come from upstairs, then a pudding falls, and the evening ends badly. Vernon blames Harry, and locks him in his room with bars on the window.',
+      it: 'Vernon e Petunia hanno a cena il signore e la signora Mason. Vernon spera di fare affari con il signor Mason, e tutto è stato provato prima. [[harry-potter|Harry]] deve restare in camera e fingere di non esserci. Dal piano di sopra arrivano dei rumori, poi un dolce cade, e la serata finisce male. Vernon dà la colpa a Harry, e lo chiude in camera con le sbarre alla finestra.',
     },
   },
   NOTICE: {
@@ -44,22 +44,22 @@ export const OPENING_SCENES = {
   RESCUE: {
     title: { en: 'The car at the window', it: 'L’auto alla finestra' },
     body: {
-      en: 'Ron, Fred and George have not heard from [[harry-potter|Harry]] all summer. They fly to the Dursleys’ house at night in their father’s car, and pull the bars off Harry’s window. He puts his trunk in the car, and Hedwig in her cage. [[vernon-dursley|Vernon]] wakes up and grabs Harry by the leg, but the car gets away.',
+      en: 'Ron, Fred and George have not heard from [[harry-potter|Harry]] all summer. They fly to the Dursleys’ house at night in their father’s car, and pull the bars off Harry’s window. He loads his trunk into the car, and Hedwig’s cage with her inside. [[vernon-dursley|Vernon]] wakes up and grabs Harry by the leg, but the car gets away.',
       it: 'Ron, Fred e George non hanno notizie di [[harry-potter|Harry]] da tutta l’estate. Di notte volano fino a casa dei Dursley con l’auto del padre, e strappano le sbarre dalla finestra di Harry. Lui carica il baule, ed Edvige nella sua gabbia. [[vernon-dursley|Vernon]] si sveglia e afferra Harry per una gamba, ma l’auto riesce a ripartire.',
     },
   },
   BURROW: {
     title: { en: 'Harry at the Burrow', it: 'Harry alla Tana' },
     body: {
-      en: 'Molly is waiting when the car comes back in the morning. She shouts at her sons for taking it, and then gives [[harry-potter|Harry]] breakfast. Ginny comes down, sees Harry, and runs off again. When Arthur gets home from work he is delighted to meet Harry. He wants to know how the car flew, until he sees Molly’s face.',
-      it: 'Molly è lì che aspetta quando al mattino l’auto ritorna. Sgrida i figli per averla presa, poi dà la colazione a [[harry-potter|Harry]]. Ginny scende, vede Harry e scappa via. Quando Arthur torna dal lavoro è felice di conoscere Harry. Vuole sapere come ha volato l’auto, finché non vede la faccia di Molly.',
+      en: 'Molly catches her sons when they come back with the car in the morning. She shouts at them for taking it, and then gives [[harry-potter|Harry]] breakfast. Ginny comes down, sees Harry, and runs off again. When Arthur gets home from work he is delighted to meet Harry. He wants to know how the car flew, until he sees Molly’s face.',
+      it: 'Al mattino Molly sorprende i figli che tornano con l’auto. Li sgrida per averla presa, poi dà la colazione a [[harry-potter|Harry]]. Ginny scende, vede Harry e scappa via. Quando Arthur torna dal lavoro è felice di conoscere Harry. Vuole sapere come ha volato l’auto, finché non vede la faccia di Molly.',
     },
   },
   RAIDS: {
     title: { en: 'A night of raids', it: 'Una notte di perquisizioni' },
     body: {
-      en: '[[arthur-weasley|Arthur]] comes home after nine raids in one night for the Ministry of Magic. His office looks for Muggle objects that someone has put a spell on. Mundungus Fletcher tried to put a hex on him when his back was turned. Mortlake was taken away to be questioned about some very odd ferrets, but that is another office’s business. Perkins, an old wizard, is the only other person in Arthur’s office.',
-      it: '[[arthur-weasley|Arthur]] torna a casa dopo nove perquisizioni in una notte per il Ministero della Magia. Il suo ufficio cerca oggetti Babbani incantati da qualcuno. Mundungus Fletcher ha cercato di lanciargli una fattura mentre era girato. Mortlake è stato portato via per rispondere di certi furetti molto strani, ma di quello si occupa un altro ufficio. Nell’ufficio di Arthur, oltre a lui, c’è solo Perkins, un vecchio mago.',
+      en: '[[arthur-weasley|Arthur]] comes home after nine raids in one night for the Ministry of Magic. His office looks for Muggle objects that someone has put a spell on. One wizard, Mundungus Fletcher, attacked him from behind with a spell. Another, Mortlake, has to explain some strange ferrets, but that is another office’s business. Perkins, an old wizard, is the only other person in Arthur’s office.',
+      it: '[[arthur-weasley|Arthur]] torna a casa dopo nove perquisizioni in una notte per il Ministero della Magia. Il suo ufficio cerca oggetti Babbani incantati da qualcuno. Un mago, Mundungus Fletcher, lo ha attaccato alle spalle con un incantesimo. Un altro, Mortlake, deve spiegare certi furetti strani, ma di quello si occupa un altro ufficio. Nell’ufficio di Arthur, oltre a lui, c’è solo Perkins, un vecchio mago.',
     },
   },
   RADIO: {
@@ -79,7 +79,7 @@ export const OPENING_SCENES = {
   KNOCKTURN: {
     title: {
       en: 'The shop in Knockturn Alley',
-      it: 'Il negozio di Nocturn Alley',
+      it: 'Il negozio di Notturn Alley',
     },
     body: {
       en: '[[harry-potter|Harry]] comes out of the wrong fireplace, in a shop full of Dark objects, and hides. Draco comes in with his father, [[lucius-malfoy|Lucius]], who wants to sell Mr Borgin some things before the Ministry of Magic finds them. Draco looks at a withered hand that gives light only to the one who holds it. Mr Borgin bows to Lucius, and curses him under his breath once he has gone.',
@@ -89,7 +89,7 @@ export const OPENING_SCENES = {
   BOOKSHOP: {
     title: { en: 'The quarrel in the bookshop', it: 'La lite in libreria' },
     body: {
-      en: 'Lockhart is signing his books in Diagon Alley. He sees [[harry-potter|Harry]] in the crowd and has his photograph taken with him. Mr and Mrs Granger are there with [[hermione-granger|Hermione]], and Arthur is delighted to talk to two Muggles. Then Lucius comes in. He looks at the second-hand books of Arthur’s daughter, [[ginny-weasley|Ginny]], and tells Arthur that he is a disgrace to the name of wizard. The two men quarrel.',
+      en: 'Lockhart is signing his books in Diagon Alley. He sees [[harry-potter|Harry]] in the crowd and has his photograph taken with him. Mr and Mrs Granger are there with [[hermione-granger|Hermione]], and Arthur is delighted to talk to two Muggles. Then Lucius comes in. He looks at the second-hand books of Arthur’s daughter, [[ginny-weasley|Ginny]], and tells Arthur that he brings shame on wizards. The two men quarrel.',
       it: 'Allock firma i suoi libri a Diagon Alley. Vede [[harry-potter|Harry]] tra la folla e si fa fotografare con lui. Ci sono anche il signore e la signora Granger con [[hermione-granger|Hermione]], e Arthur è entusiasta di parlare con due Babbani. Poi entra Lucius. Guarda i libri di seconda mano della figlia di Arthur, [[ginny-weasley|Ginny]], e dice ad Arthur che è una vergogna per i maghi. I due litigano.',
     },
   },
@@ -103,15 +103,15 @@ export const OPENING_SCENES = {
   HOWLER: {
     title: { en: 'The letter that shouts', it: 'La lettera che urla' },
     body: {
-      en: 'Errol crashes into the table with a red envelope for [[ron-weasley|Ron]]. It is a Howler. When Ron opens it, Molly’s voice fills the Great Hall. She is furious about the stolen car. If Ron puts another foot wrong, she will bring him straight home.',
-      it: 'Errol piomba sul tavolo con una busta rossa per [[ron-weasley|Ron]]. È una Strillettera. Quando Ron la apre, la voce di Molly riempie la Sala Grande, davanti a tutta la scuola. È furiosa per l’auto rubata. Se Ron fa un altro passo falso, lo riporterà subito a casa.',
+      en: 'Errol crashes into the table with a red envelope for [[ron-weasley|Ron]]. It is a Howler. When Ron opens it, Molly’s voice fills the Great Hall. She is furious about the stolen car. If Ron causes any more trouble this year, he will have to leave the school and come home.',
+      it: 'Errol piomba sul tavolo con una busta rossa per [[ron-weasley|Ron]]. È una Strillettera. Quando Ron la apre, la voce di Molly riempie la Sala Grande. È furiosa per l’auto rubata. Se quest’anno Ron combina altri guai, dovrà lasciare la scuola e tornare a casa.',
     },
   },
   MANDRAKES: {
     title: { en: 'The plants that scream', it: 'Le piante che urlano' },
     body: {
-      en: 'Professor Sprout’s class has to move young Mandrakes into bigger pots. [[hermione-granger|Hermione]] explains that the plant brings back people who have been transformed or cursed, and that its cry can kill. These are still young, so their cry would only knock the class out. Everybody puts on earmuffs, and Professor Sprout pulls the first one out of the soil.',
-      it: 'La classe della professoressa Sprite deve spostare delle giovani mandragole in vasi più grandi. [[hermione-granger|Hermione]] spiega che la pianta fa tornare come prima chi è stato trasformato o maledetto, e che il suo urlo può uccidere. Queste sono ancora giovani, e il loro urlo farebbe solo svenire la classe. Tutti si mettono i paraorecchie, e la professoressa Sprite tira fuori la prima dalla terra.',
+      en: 'Professor Sprout’s class has to move young Mandrakes into bigger pots. [[hermione-granger|Hermione]] explains that the plant can cure people who have been changed by magic, and that its cry can kill. These are still young, so their cry would only knock the class out. Everybody puts on earmuffs, and Professor Sprout pulls the first one out of the soil.',
+      it: 'La classe della professoressa Sprite deve spostare delle giovani mandragole in vasi più grandi. [[hermione-granger|Hermione]] spiega che la pianta può guarire chi è stato trasformato da una magia, e che il suo urlo può uccidere. Queste sono ancora giovani, e il loro urlo farebbe solo svenire la classe. Tutti si mettono i paraorecchie, e la professoressa Sprite tira fuori la prima dalla terra.',
     },
   },
   HERBOLOGY: {
@@ -124,14 +124,14 @@ export const OPENING_SCENES = {
   PIXIES: {
     title: { en: 'The first lesson', it: 'La prima lezione' },
     body: {
-      en: 'Lockhart is the new teacher of Defence Against the Dark Arts. In his first lesson he opens a cage of Cornish pixies. They throw ink and books, and hang [[neville-longbottom|Neville]] from the chandelier. Lockhart’s spell does nothing. He leaves [[harry-potter|Harry]], [[ron-weasley|Ron]] and [[hermione-granger|Hermione]] to put the pixies back.',
-      it: 'Allock è il nuovo insegnante di Difesa contro le Arti Oscure. Alla prima lezione apre una gabbia di folletti della Cornovaglia. I folletti lanciano inchiostro e libri, e appendono [[neville-longbottom|Neville]] al lampadario. L’incantesimo di Allock non ha effetto. Lui lascia a [[harry-potter|Harry]], [[ron-weasley|Ron]] e [[hermione-granger|Hermione]] il compito di rimetterli in gabbia.',
+      en: 'Lockhart is the new teacher of Defence Against the Dark Arts. In his first lesson he opens a cage of Cornish pixies. They throw books around, and hang [[neville-longbottom|Neville]] from the chandelier. Lockhart’s spell does nothing. He leaves [[harry-potter|Harry]], [[ron-weasley|Ron]] and [[hermione-granger|Hermione]] to put the pixies back.',
+      it: 'Allock è il nuovo insegnante di Difesa contro le Arti Oscure. Alla prima lezione apre una gabbia di folletti della Cornovaglia. I folletti lanciano libri dappertutto, e appendono [[neville-longbottom|Neville]] al lampadario. L’incantesimo di Allock non ha effetto. Lui lascia a [[harry-potter|Harry]], [[ron-weasley|Ron]] e [[hermione-granger|Hermione]] il compito di rimetterli in gabbia.',
     },
   },
   WHISKY: {
     title: { en: 'A birthday present', it: 'Un regalo di compleanno' },
     body: {
-      en: '[[gilderoy-lockhart|Lockhart]] tests his class on what they know about him. One question is about the best present for his birthday. He would like harmony between all peoples, he says, but he would not say no to a large bottle of Ogden’s whisky.',
+      en: 'In his first lesson [[gilderoy-lockhart|Lockhart]] tests his class on what they know about him. One question is about the best present for his birthday. He would like harmony between all peoples, he says, but he would not say no to a large bottle of Ogden’s whisky.',
       it: 'Alla prima lezione [[gilderoy-lockhart|Allock]] interroga la classe su quello che sanno di lui. Una delle domande riguarda il regalo ideale per il suo compleanno. Lui dice che vorrebbe l’armonia tra tutti i popoli, ma che non rifiuterebbe una grossa bottiglia di whisky Ogden.',
     },
   },
@@ -146,10 +146,13 @@ export const OPENING_SCENES = {
     },
   },
   SLUGS: {
-    title: { en: 'The insult on the pitch', it: 'L’insulto sul campo' },
+    title: {
+      en: 'Slytherin’s new Seeker',
+      it: 'Il nuovo Cercatore di Serpeverde',
+    },
     body: {
-      en: 'Wood’s team is about to train when Flint arrives with the Slytherins. They have new brooms, a present from Draco’s father, and Draco is their new Seeker. Hermione says that nobody had to buy a place in the Gryffindor team. Draco calls her a Mudblood, an insult for those with Muggle parents. Ron tries to put a curse on him, but his broken wand turns it back, and Ron starts to bring up slugs.',
-      it: 'La squadra di Baston sta per allenarsi quando arriva Flitt con i Serpeverde. Hanno scope nuove, un regalo del padre di Draco, e Draco è il loro nuovo Cercatore. Hermione dice che nella squadra di Grifondoro nessuno ha dovuto comprarsi il posto. Draco la chiama Mezzosangue, un insulto per chi ha genitori Babbani. Ron cerca di colpirlo con una maledizione, ma la sua bacchetta rotta gliela ritorce contro, e Ron comincia a vomitare lumache.',
+      en: 'Wood’s team is out to train when Flint arrives with the Slytherins. They have new brooms, a present from Draco’s father, and Draco is their new Seeker. Hermione says that nobody had to buy a place in the Gryffindor team. Draco calls her a Mudblood, an insult for those with Muggle parents. Ron tries to put a curse on him, but his broken wand turns it back, and Ron starts to bring up slugs.',
+      it: 'La squadra di Baston è uscita per allenarsi quando arriva Flitt con i Serpeverde. Hanno scope nuove, un regalo del padre di Draco, e Draco è il loro nuovo Cercatore. Hermione dice che nella squadra di Grifondoro nessuno ha dovuto comprarsi il posto. Draco la chiama Mezzosangue, un insulto per chi ha genitori Babbani. Ron cerca di colpirlo con una maledizione, ma la sua bacchetta rotta gliela ritorce contro, e Ron comincia a vomitare lumache.',
     },
   },
   FANMAIL: {
@@ -187,7 +190,7 @@ export const OPENING_SCENES = {
     title: { en: 'The quarrel of the founders', it: 'La lite dei fondatori' },
     body: {
       en: 'The students ask what the Chamber of Secrets is, and are told an old legend. Godric Gryffindor, Helga Hufflepuff, Rowena Ravenclaw and Salazar Slytherin founded Hogwarts together. Slytherin wanted to teach only children from all-magic families. The others did not agree, and he left the school. It is said that he built a hidden chamber, which only his heir can open, and that there is a monster inside.',
-      it: 'Gli studenti chiedono che cosa sia la Camera dei Segreti, e viene raccontata loro una vecchia leggenda. Godric Grifondoro, Helga Tassorosso, Rowena Corvonero e Salazar Serpeverde fondarono insieme Hogwarts. Serpeverde voleva insegnare solo a ragazzi di famiglie tutte magiche. Gli altri non erano d’accordo, e lui lasciò la scuola. Si dice che abbia costruito una camera nascosta, che solo il suo erede può aprire, e che dentro ci sia un mostro.',
+      it: 'Gli studenti chiedono che cosa sia la Camera dei Segreti, e viene raccontata loro una vecchia leggenda. Godric Grifondoro, Tosca Tassorosso, Cosetta Corvonero e Salazar Serpeverde fondarono insieme Hogwarts. Serpeverde voleva insegnare solo a ragazzi di famiglie tutte magiche. Gli altri non erano d’accordo, e lui lasciò la scuola. Si dice che abbia costruito una camera nascosta, che solo il suo erede può aprire, e che dentro ci sia un mostro.',
     },
   },
   BINNS: {

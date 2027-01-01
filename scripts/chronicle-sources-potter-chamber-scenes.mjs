@@ -39,11 +39,11 @@ const Z_NETTLES = `${WIKI}Z._Nettles`
 export const CHAMBER_SCENES = {
   WARNING: {
     source: BOOK_2,
-    note: 'Book 2. Chapter 2 and the second film both have the visit, the letters and the pudding.',
+    note: 'Book 2. Chapter 2 and the second film both have the visit, the letters and the pudding. He sits on the bed in the book and jumps on it in the film; the pudding falls in the kitchen in the book and on the guest in the film.',
   },
   DINNER: {
     source: BOOK_2,
-    note: "Book 2. Chapters 1 and 2 and the second film both have the dinner, the noises, the pudding and the bars. The owl and the order lost are the book's; the pudding lands in different places.",
+    note: "Book 2. Chapters 1 and 2 and the second film both have the dinner, the noises, the pudding and the bars. In the book it is the Ministry's owl that ends the evening, so the story does not say what does; the pudding lands in different places.",
   },
   NOTICE: {
     source: MAFALDA_HOPKIRK,
@@ -95,7 +95,7 @@ export const CHAMBER_SCENES = {
   },
   PIXIES: {
     source: GILDEROY_LOCKHART,
-    note: 'Book 2. Chapter 6 and the second film both have the lesson with the pixies, Neville on the chandelier and the three left to clear up.',
+    note: "Book 2. Chapter 6 and the second film both have the lesson with the pixies, Neville on the chandelier and the three left to clear up. The ink is the book's alone and is left out.",
   },
   WHISKY: {
     source: OGDEN,
@@ -140,7 +140,7 @@ export const CHAMBER_SCENES = {
   },
   COLIN: {
     source: COLIN_CREEVEY,
-    note: 'Book 2. Chapter 10 and the second film both have Colin brought in and the burnt film.',
+    note: 'Book 2. Chapter 10 and the second film both have Colin brought in and the camera that saved no picture; how it was ruined differs.',
   },
   DUEL: {
     source: BOOK_2,
@@ -225,7 +225,15 @@ export const CHAMBER_SCENES = {
   NAME: { source: TOM_RIDDLE, note: 'Book 2. Book only: chapter 17.' },
   FANG34: {
     source: BOOK_2,
-    note: 'Book 2. Chapter 17 and the second film both have the hat, the blinding, the sword, the tooth, the tears and the diary.',
+    note: 'Book 2. Chapter 17 and the second film both have the hat, the blinding, the sword, the tooth, the tears and the diary. The film destroys the diary before the tears and the book after them, so the story gives no order.',
+  },
+  FORGETS: {
+    source: GILDEROY_LOCKHART,
+    note: "Book 2. Chapter 17 and the second film both have his question and Ron's answer. The book tells it after the fight and the film before it.",
+  },
+  WAKES: {
+    source: GINEVRA_WEASLEY,
+    note: 'Book 2. Chapter 17 and the second film both have Riddle gone, Ginny awake and sorry, and the phoenix carrying them out. Filed with the last chapter, after the scene in which Riddle says who he is.',
   },
   SWORD: {
     source: GODRIC_GRYFFINDOR,
@@ -233,7 +241,7 @@ export const CHAMBER_SCENES = {
   },
   SOCK: {
     source: DOBBY,
-    note: 'Book 2. Chapter 18 and the second film both have the diary returned with the sock, the freedom and Lucius thrown back.',
+    note: 'Book 2. Chapter 18 and the second film both have the diary returned with the sock, the freedom and Lucius thrown back. The room, and whether the sock is in the diary or around it, differ and are left out.',
   },
   RETURN: {
     source: RUBEUS_HAGRID,
