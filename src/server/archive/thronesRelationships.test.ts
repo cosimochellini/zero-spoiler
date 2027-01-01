@@ -5768,8 +5768,8 @@ describe.each(LOCALES)(
     )
 
     // The show's cards name Joffrey as the king he then was (#2717), so each
-    // medium tells his death on a card of its own; the books' words are held
-    // in thronesOlderStaleCrown1.test.ts, which pins the show's.
+    // medium tells his death on a card of its own; the show's new words are
+    // kept off the books in thronesOlderStaleCrown1.test.ts.
     it.each([
       { owner: 'tyrion-lannister', person: 'joffrey-baratheon' },
       { owner: 'cersei-lannister', person: 'joffrey-baratheon' },
@@ -5780,9 +5780,12 @@ describe.each(LOCALES)(
       ({ owner, person }) => {
         const shown = said(owner, person, ep(32))
         const told = said(owner, person, ch(204))
+        const death = { en: /\bdie[sd]\b/u, it: /\b(?:muore|morto)\b/u }[locale]
 
         expect(shown).toBeDefined()
         expect(told).toBeDefined()
+        expect(shown).toMatch(death)
+        expect(told).toMatch(death)
         expect(shown).not.toBe(told)
         expect(said(owner, person, ep(31))).not.toBe(shown)
         expect(said(owner, person, ch(203))).not.toBe(told)

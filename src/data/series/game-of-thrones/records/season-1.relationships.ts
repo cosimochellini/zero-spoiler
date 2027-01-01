@@ -7392,8 +7392,8 @@ const crown = {
       it: 'Cantore ridotto al silenzio da lui',
     },
     summary: {
-      en: 'A singer whose tongue he cuts out on Joffrey’s order, for a song about the late king and the queen.',
-      it: 'Un cantore a cui taglia la lingua per ordine di Joffrey, per una canzone sul re defunto e sulla regina.',
+      en: 'A singer whose tongue he cuts out on Joffrey’s order, for a song about King Robert and Cersei.',
+      it: 'Un cantore a cui taglia la lingua per ordine di Joffrey, per una canzone su re Robert e su Cersei.',
     },
   },
   // Barristan
@@ -8685,8 +8685,8 @@ const crown = {
     character: 'joffrey-baratheon',
     type: { en: 'King who punished him', it: 'Re che lo ha punito' },
     summary: {
-      en: 'Joffrey, then the young king, who punishes him for a song about the late king and the queen.',
-      it: 'Joffrey, allora giovane re, che lo punisce per una canzone sul re defunto e sulla regina.',
+      en: 'Joffrey, then the young king, who punishes him for a song about King Robert and Cersei.',
+      it: 'Joffrey, allora giovane re, che lo punisce per una canzone su re Robert e su Cersei.',
     },
   },
   marIlyn: {
@@ -46640,7 +46640,7 @@ export const season1Relationships = {
         kingsLanding3.sanCatelynDead,
       ],
     },
-    // Both media: the escape, "Breaker of Chains" (33) and Sansa V (205).
+    // The escape, "Breaker of Chains" (33) and Sansa V (205).
     {
       episode: 33,
       chapter: 205,
@@ -55043,8 +55043,8 @@ export const season1Relationships = {
       ],
     },
     // Stage 4 (#1763). The royal wedding, "The Lion and the Rose" (32) and
-    // Tyrion VIII (204): the same cards in both media, with each medium's
-    // own father and twin.
+    // Tyrion VIII (204): the same cards in both media but for Joffrey’s,
+    // with each medium's own father and twin.
     {
       episode: 32,
       chapter: 204,
@@ -56925,7 +56925,7 @@ export const season1Relationships = {
       ],
     },
     // Stage 4 (#1763, round 2): his brother's death, "The Lion and the
-    // Rose" (32) and Tyrion VIII (204). Both media.
+    // Rose" (32) and Tyrion VIII (204).
     {
       episode: 32,
       chapter: 204,
@@ -61190,7 +61190,7 @@ export const season1Relationships = {
       value: [crown.merSansa, crown.merJoffrey, crown.merArya, crown.merSyrio],
     },
     // Stage 4 (#1763, round 1): the king dies at his wedding feast, "The
-    // Lion and the Rose" (32) and Tyrion VIII (204). Both media.
+    // Lion and the Rose" (32) and Tyrion VIII (204).
     {
       episode: 32,
       chapter: 204,
@@ -61575,7 +61575,7 @@ export const season1Relationships = {
       value: [crown.donSansa, kingsLanding4.donJoffreyDead],
     },
     // Stage 4 (#1763): his death on Petyr's ship, "Breaker of Chains" (33)
-    // and Sansa V (205). Both media tell these cards.
+    // and Sansa V (205).
     {
       episode: 33,
       chapter: 205,

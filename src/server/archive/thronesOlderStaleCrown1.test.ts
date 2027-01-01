@@ -474,6 +474,19 @@ function snapshotEpisodes(
     .map(({ episode }) => episode)
 }
 
+/** The media of an owner's relationship entries at an episode. */
+function sourcesAt(owner: string, episode: number): string[] {
+  const entity = archive.getCharacter(owner)
+  if (entity === undefined) {
+    throw new Error(`${owner} is not a character`)
+  }
+
+  return archive
+    .datedOf(entity, 'relationships')
+    .filter((entry) => entry.episode === episode)
+    .map(({ source }) => source ?? 'both')
+}
+
 /** A card's type and words at a count, as one text. */
 function cardAt(
   pair: [string, string],
@@ -503,8 +516,11 @@ describe('Game of Thrones older stale cards on the crown, part 1', () => {
     'splits $owner’s page at episode $episode between the media',
     ({ owner, episode }) => {
       const shown = snapshotEpisodes(owner, 'episode')
+      const sources = sourcesAt(owner, episode)
 
       expect(shown.filter((at) => at === episode)).toHaveLength(1)
+      // No page both media share at that episode: an unsplit one fails.
+      expect(sources.toSorted(byId)).toStrictEqual(['chapter', 'episode'])
     },
   )
 })
