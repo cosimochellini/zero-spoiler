@@ -826,11 +826,11 @@ Snakes and Ser Balon's hunt for Gerold Dayne. The check of the earlier records
 The seventh stage, season 7 (episodes 61–67), was filed under #2548 in
 `records/season-7.ts` and its `SEASON_7_PLACES`. It is the first stage past the
 books, so every record and step it files is the show's alone
-(`source: 'episode'`), with chapter 344 only to order it, and it has no
-chronicles. The heading's drawing, a ship at sea, is in `art/seasons.ts` and
-stayed out of the archive until the season filed its first record (#2549). Every
-record is the show's, so its heading is too: a book reader never meets it, and
-chapter 344 stays season 6's.
+(`source: 'episode'`), with chapter 344 only to order it, and so are its
+chronicles (#2763). The heading's drawing, a ship at sea, is in `art/seasons.ts`
+and stayed out of the archive until the season filed its first record (#2549).
+Every record is the show's, so its heading is too: a book reader never meets it,
+and chapter 344 stays season 6's.
 
 The stage's places (#2551) add the one place season 7 first visits and names:
 the Dragonpit, named by a soldier in episode 61 and visited at the summit of
