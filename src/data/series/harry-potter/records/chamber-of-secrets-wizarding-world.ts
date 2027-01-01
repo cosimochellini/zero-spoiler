@@ -48,17 +48,18 @@ export const chamberOfSecretsWizardingWorld: Pick<
       },
       visual: { art: 'mrs-mason', tint: 'pink' },
     },
-    // Books: her signature is on the letter. Films: the letter is cut.
+    // Books: her signature is on the letter. Films: the letter of the second is cut; her voice reads another in the fifth.
     {
       id: 'mafalda-hopkirk',
       kind: 'character',
       revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 19,
+      revealedAtFilm: 5,
       untold: NOT_SHOWN.untold,
       name: { en: 'Mafalda Hopkirk', it: 'Mafalda Hopkirk' },
       summary: {
-        en: 'The witch who signs a warning from the Ministry of Magic to Harry.',
-        it: 'La strega che firma un avvertimento del Ministero della Magia a Harry.',
+        en: 'A witch who writes to Harry for the Ministry of Magic.',
+        it: 'Una strega che scrive a Harry per conto del Ministero della Magia.',
       },
       visual: { art: 'mafalda-hopkirk', tint: 'violet' },
     },
@@ -356,14 +357,15 @@ export const chamberOfSecretsWizardingWorld: Pick<
         {
           ...NOT_SHOWN,
           chapter: 19,
+          film: 5,
           value: { en: 'Ministry of Magic', it: 'Ministero della Magia' },
         },
       ],
       log: {
-        en: 'Her letter blames Harry for a spell that Dobby cast.',
-        it: 'La sua lettera accusa Harry di un incantesimo fatto da Dobby.',
+        en: 'Her letter accuses Harry of using magic outside school.',
+        it: 'La sua lettera accusa Harry di aver usato la magia fuori dalla scuola.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 19, value: 'alive' }],
+      status: [{ ...NOT_SHOWN, chapter: 19, film: 5, value: 'alive' }],
     },
     'molly-weasley': {
       chronicle: [
@@ -382,6 +384,15 @@ export const chamberOfSecretsWizardingWorld: Pick<
           chapter: 20,
           film: 2,
           value: { en: 'The Weasley family', it: 'Famiglia Weasley' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          film: 5,
+          value: {
+            en: 'The Weasley family, and the Order of the Phoenix',
+            it: 'Famiglia Weasley e Ordine della Fenice',
+          },
         },
       ],
       log: {
@@ -411,6 +422,15 @@ export const chamberOfSecretsWizardingWorld: Pick<
           chapter: 20,
           film: 2,
           value: { en: 'Ministry of Magic', it: 'Ministero della Magia' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          film: 5,
+          value: {
+            en: 'Ministry of Magic, and the Order of the Phoenix',
+            it: 'Ministero della Magia e Ordine della Fenice',
+          },
         },
       ],
       log: {
@@ -461,6 +481,22 @@ export const chamberOfSecretsWizardingWorld: Pick<
           value: {
             en: 'Draco’s father, and a Death Eater',
             it: 'Padre di Draco e Mangiamorte',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 130,
+          value: {
+            en: 'Draco’s father, a Death Eater caught at the Ministry of Magic',
+            it: 'Padre di Draco, Mangiamorte catturato al Ministero della Magia',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: {
+            en: 'Draco’s father, a Death Eater held in Azkaban',
+            it: 'Padre di Draco, Mangiamorte rinchiuso ad Azkaban',
           },
         },
       ],
@@ -542,12 +578,27 @@ export const chamberOfSecretsWizardingWorld: Pick<
         ...wizardingWorldRelationships['mundungus-fletcher'],
         ...gobletReturningLaterRelationships['mundungus-fletcher'],
       ],
-      role: { en: 'Wizard', it: 'Mago' },
+      role: [
+        { ...NOT_SHOWN, chapter: 20, value: { en: 'Wizard', it: 'Mago' } },
+        {
+          ...NOT_SHOWN,
+          chapter: 99,
+          value: {
+            en: 'Petty thief who works for the Order of the Phoenix',
+            it: 'Ladruncolo che lavora per l’Ordine della Fenice',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 20,
           value: { en: 'None known', it: 'Nessuna nota' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 99,
+          value: { en: 'The Order of the Phoenix', it: 'Ordine della Fenice' },
         },
       ],
       log: {

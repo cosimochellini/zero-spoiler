@@ -42,8 +42,8 @@ export const chamberOfSecretsCreatures: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Fawkes', it: 'Fanny' },
       summary: {
-        en: 'The phoenix that lives in Dumbledore’s office.',
-        it: 'La fenice che vive nell’ufficio di Silente.',
+        en: 'The phoenix that belongs to Albus Dumbledore.',
+        it: 'La fenice di Albus Silente.',
       },
       visual: { art: 'fawkes', tint: 'vermilion' },
     },

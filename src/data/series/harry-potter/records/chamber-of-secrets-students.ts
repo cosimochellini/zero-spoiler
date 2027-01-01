@@ -82,8 +82,8 @@ export const chamberOfSecretsStudents: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Penelope Clearwater', it: 'Penelope Light' },
       summary: {
-        en: 'A Ravenclaw prefect, and Percy’s girlfriend.',
-        it: 'Una prefetta di Corvonero, fidanzata di Percy.',
+        en: 'A Ravenclaw prefect in Harry’s second year, and Percy’s girlfriend at the time.',
+        it: 'Una prefetta di Corvonero al secondo anno di Harry, allora fidanzata di Percy.',
       },
       visual: { art: 'penelope-clearwater', tint: 'blue' },
     },
@@ -129,6 +129,15 @@ export const chamberOfSecretsStudents: Pick<
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
+        },
       ],
       log: {
         en: 'He admires Harry, and takes photos of him whenever he can.',
@@ -142,7 +151,19 @@ export const chamberOfSecretsStudents: Pick<
         ...studentRelationships['ernie-macmillan'],
         ...gobletReturningLaterRelationships['ernie-macmillan'],
       ],
-      role: { en: 'Hufflepuff student', it: 'Studente di Tassorosso' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 28,
+          film: 2,
+          value: { en: 'Hufflepuff student', it: 'Studente di Tassorosso' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          value: { en: 'Hufflepuff prefect', it: 'Prefetto di Tassorosso' },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -150,6 +171,15 @@ export const chamberOfSecretsStudents: Pick<
           film: 2,
           factions: ['hufflepuff'],
           value: { en: 'Hufflepuff', it: 'Tassorosso' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          factions: ['hufflepuff'],
+          value: {
+            en: 'Hufflepuff, and Dumbledore’s Army',
+            it: 'Tassorosso ed Esercito di Silente',
+          },
         },
       ],
       log: {

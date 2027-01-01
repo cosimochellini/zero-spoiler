@@ -1,4 +1,9 @@
-import type { LocalizedText, PlaceDossier, Timeline } from '~/data/types'
+import type {
+  Affiliation,
+  LocalizedText,
+  PlaceDossier,
+  Timeline,
+} from '~/data/types'
 
 import { returningRelationships } from './chamber-of-secrets-returning.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
@@ -54,6 +59,80 @@ const BOY_AT_HOGWARTS: Timeline<LocalizedText> = [
       en: 'Fourth-year at Hogwarts',
       it: 'Studente del quarto anno a Hogwarts',
     },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 104,
+    film: 5,
+    value: {
+      en: 'Fifth-year at Hogwarts',
+      it: 'Studente del quinto anno a Hogwarts',
+    },
+  },
+]
+
+/** Crabbe and Goyle, whose years go the same way. */
+const CRABBE_AND_GOYLE: Timeline<LocalizedText> = [
+  ...BOY_AT_HOGWARTS,
+  {
+    ...NOT_SHOWN,
+    chapter: 113,
+    value: {
+      en: 'Fifth-year and Slytherin Beater',
+      it: 'Studente del quinto anno e Battitore di Serpeverde',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 126,
+    film: 5,
+    value: {
+      en: 'Fifth-year and member of the Inquisitorial Squad',
+      it: 'Studente del quinto anno e membro della Squadra d’Inquisizione',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 132,
+    value: {
+      en: 'Fifth-year and Slytherin Beater',
+      it: 'Studente del quinto anno e Battitore di Serpeverde',
+    },
+  },
+]
+
+/** Fred and George, who do everything together. */
+const WEASLEY_TWINS: Affiliation<PotterVocabulary>[] = [
+  {
+    episode: 2,
+    chapter: 6,
+    film: 1,
+    factions: ['gryffindor'],
+    value: { en: 'Gryffindor', it: 'Grifondoro' },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 112,
+    film: 5,
+    factions: ['gryffindor'],
+    value: {
+      en: 'Gryffindor, and Dumbledore’s Army',
+      it: 'Grifondoro ed Esercito di Silente',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 123,
+    film: 5,
+    value: {
+      en: 'None. He has left Hogwarts',
+      it: 'Nessuna. Ha lasciato Hogwarts',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 124,
+    value: { en: 'Weasleys’ Wizard Wheezes', it: 'Tiri Vispi Weasley' },
   },
 ]
 
@@ -677,6 +756,19 @@ export const philosophersStone: PotterSaga = {
           film: 2,
           value: { en: 'Headmaster of Hogwarts', it: 'Preside di Hogwarts' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 121,
+          value: {
+            en: 'Former headmaster of Hogwarts, on the run from the Ministry of Magic',
+            it: 'Ex preside di Hogwarts, in fuga dal Ministero della Magia',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: { en: 'Headmaster of Hogwarts', it: 'Preside di Hogwarts' },
+        },
       ],
       affiliation: [
         {
@@ -684,6 +776,28 @@ export const philosophersStone: PotterSaga = {
           chapter: 4,
           film: 1,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          film: 5,
+          value: {
+            en: 'Hogwarts, and the Order of the Phoenix',
+            it: 'Hogwarts e Ordine della Fenice',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 121,
+          value: { en: 'The Order of the Phoenix', it: 'Ordine della Fenice' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: {
+            en: 'Hogwarts, and the Order of the Phoenix',
+            it: 'Hogwarts e Ordine della Fenice',
+          },
         },
       ],
       log: {
@@ -816,6 +930,46 @@ export const philosophersStone: PotterSaga = {
             it: 'Custode delle Chiavi e dei Luoghi, insegnante e mezzogigante',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 105,
+          value: {
+            en: 'Keeper of Keys and Grounds, away from Hogwarts, and a half-giant',
+            it: 'Custode delle Chiavi e dei Luoghi, lontano da Hogwarts, e mezzogigante',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 113,
+          value: {
+            en: 'Keeper of Keys and Grounds, teacher, and a half-giant',
+            it: 'Custode delle Chiavi e dei Luoghi, insegnante e mezzogigante',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 119,
+          value: {
+            en: 'Keeper of Keys and Grounds, teacher on probation, and a half-giant',
+            it: 'Custode delle Chiavi e dei Luoghi, insegnante in verifica e mezzogigante',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 125,
+          value: {
+            en: 'Half-giant on the run from the Ministry of Magic',
+            it: 'Mezzogigante in fuga dal Ministero della Magia',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: {
+            en: 'Keeper of Keys and Grounds, teacher, and a half-giant',
+            it: 'Custode delle Chiavi e dei Luoghi, insegnante e mezzogigante',
+          },
+        },
       ],
       affiliation: [
         {
@@ -823,6 +977,15 @@ export const philosophersStone: PotterSaga = {
           chapter: 4,
           film: 1,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 103,
+          film: 5,
+          value: {
+            en: 'Hogwarts, and the first Order of the Phoenix',
+            it: 'Hogwarts e primo Ordine della Fenice',
+          },
         },
       ],
       log: {
@@ -905,6 +1068,32 @@ export const philosophersStone: PotterSaga = {
             it: 'Studente del quarto anno e campione del Torneo Tremaghi',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          film: 5,
+          value: {
+            en: 'Fifth-year at Hogwarts',
+            it: 'Studente del quinto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          value: {
+            en: 'Fifth-year who teaches Dumbledore’s Army',
+            it: 'Studente del quinto anno che insegna all’Esercito di Silente',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 121,
+          film: 5,
+          value: {
+            en: 'Fifth-year who taught Dumbledore’s Army',
+            it: 'Studente del quinto anno che ha insegnato all’Esercito di Silente',
+          },
+        },
       ],
       affiliation: [
         {
@@ -919,6 +1108,16 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -1166,7 +1365,25 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['ron-weasley'],
         ...gobletReturningRelationships['ron-weasley'],
       ],
-      role: BOY_AT_HOGWARTS,
+      role: [
+        ...BOY_AT_HOGWARTS,
+        {
+          ...NOT_SHOWN,
+          chapter: 105,
+          value: {
+            en: 'Fifth-year and Gryffindor prefect',
+            it: 'Studente del quinto anno e prefetto di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 107,
+          value: {
+            en: 'Fifth-year, Gryffindor prefect and Keeper',
+            it: 'Studente del quinto anno, prefetto e portiere di Grifondoro',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 2,
@@ -1174,6 +1391,16 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -1232,6 +1459,23 @@ export const philosophersStone: PotterSaga = {
             it: 'Studentessa del quarto anno a Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          film: 5,
+          value: {
+            en: 'Fifth-year at Hogwarts',
+            it: 'Studentessa del quinto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 105,
+          value: {
+            en: 'Fifth-year and Gryffindor prefect',
+            it: 'Studentessa del quinto anno e prefetta di Grifondoro',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1240,6 +1484,16 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -1267,6 +1521,16 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -1334,6 +1598,31 @@ export const philosophersStone: PotterSaga = {
             it: 'Studente del quarto anno a Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          value: {
+            en: 'Fifth-year and Slytherin prefect',
+            it: 'Studente del quinto anno e prefetto di Serpeverde',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 122,
+          film: 5,
+          value: {
+            en: 'Fifth-year and member of the Inquisitorial Squad',
+            it: 'Studente del quinto anno e membro della Squadra d’Inquisizione',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: {
+            en: 'Fifth-year and Slytherin prefect',
+            it: 'Studente del quinto anno e prefetto di Serpeverde',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1363,7 +1652,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships.crabbe,
         ...gobletReturningRelationships.crabbe,
       ],
-      role: BOY_AT_HOGWARTS,
+      role: CRABBE_AND_GOYLE,
       affiliation: [
         {
           episode: 2,
@@ -1392,7 +1681,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships.goyle,
         ...gobletReturningRelationships.goyle,
       ],
-      role: BOY_AT_HOGWARTS,
+      role: CRABBE_AND_GOYLE,
       affiliation: [
         {
           episode: 2,
@@ -1441,6 +1730,14 @@ export const philosophersStone: PotterSaga = {
             it: 'Funzionario del Ministero della Magia',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          value: {
+            en: 'Junior Assistant to the Minister for Magic',
+            it: 'Assistente junior del Ministro della Magia',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1475,16 +1772,32 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['fred-weasley'],
         ...gobletReturningRelationships['fred-weasley'],
       ],
-      role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
-      affiliation: [
+      role: [
         {
           episode: 2,
           chapter: 6,
           film: 1,
-          factions: ['gryffindor'],
-          value: { en: 'Gryffindor', it: 'Grifondoro' },
+          value: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 123,
+          film: 5,
+          value: {
+            en: 'Joke-maker who left Hogwarts with George',
+            it: 'Inventore di scherzi, ha lasciato Hogwarts con George',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 124,
+          value: {
+            en: 'Owner of a joke shop, with George',
+            it: 'Proprietario di un negozio di scherzi, con George',
+          },
         },
       ],
+      affiliation: WEASLEY_TWINS,
       log: {
         en: 'He and George are hard to tell apart.',
         it: 'Lui e George sono difficili da distinguere.',
@@ -1504,16 +1817,32 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['george-weasley'],
         ...gobletReturningRelationships['george-weasley'],
       ],
-      role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
-      affiliation: [
+      role: [
         {
           episode: 2,
           chapter: 6,
           film: 1,
-          factions: ['gryffindor'],
-          value: { en: 'Gryffindor', it: 'Grifondoro' },
+          value: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 123,
+          film: 5,
+          value: {
+            en: 'Joke-maker who left Hogwarts with Fred',
+            it: 'Inventore di scherzi, ha lasciato Hogwarts con Fred',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 124,
+          value: {
+            en: 'Owner of a joke shop, with Fred',
+            it: 'Proprietario di un negozio di scherzi, con Fred',
+          },
         },
       ],
+      affiliation: WEASLEY_TWINS,
       log: {
         en: 'He goes to Hogwarts with Fred, Percy and Ron.',
         it: 'Va a Hogwarts con Fred, Percy e Ron.',
@@ -1565,6 +1894,23 @@ export const philosophersStone: PotterSaga = {
             it: 'Studentessa del terzo anno a Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          film: 5,
+          value: {
+            en: 'Fourth-year at Hogwarts',
+            it: 'Studentessa del quarto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 115,
+          value: {
+            en: 'Fourth-year and Gryffindor Seeker',
+            it: 'Studentessa del quarto anno e Cercatrice di Grifondoro',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1579,6 +1925,16 @@ export const philosophersStone: PotterSaga = {
           film: 2,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -1639,6 +1995,16 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           factions: ['slytherin'],
           value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          film: 5,
+          factions: ['slytherin'],
+          value: {
+            en: 'Slytherin, and the Order of the Phoenix',
+            it: 'Serpeverde e Ordine della Fenice',
+          },
         },
       ],
       log: {
@@ -1748,7 +2114,22 @@ export const philosophersStone: PotterSaga = {
     'firenze': {
       chronicle: philosophersStoneChronicles.firenze,
       relationships: philosophersStoneRelationships.firenze,
-      role: { en: 'Centaur', it: 'Centauro' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 15,
+          film: 1,
+          value: { en: 'Centaur', it: 'Centauro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 120,
+          value: {
+            en: 'Centaur, and Divination teacher',
+            it: 'Centauro e insegnante di Divinazione',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -1757,6 +2138,14 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'The centaurs of the Forbidden Forest',
             it: 'I centauri della Foresta Proibita',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 121,
+          value: {
+            en: 'Hogwarts. The centaurs have banished him',
+            it: 'Hogwarts. I centauri lo hanno bandito',
           },
         },
       ],

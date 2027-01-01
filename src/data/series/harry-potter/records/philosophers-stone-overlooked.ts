@@ -59,16 +59,17 @@ export const philosophersStoneOverlooked: Pick<
       },
       visual: { art: 'giant-squid', tint: 'flamingo' },
     },
-    // Books: she breaks her leg and cannot take Harry on Dudley’s birthday. Films: no naming found. Show: the wiki lists a mention in episode 1.
+    // Books: she breaks her leg and cannot take Harry on Dudley’s birthday. Films: she meets Harry after the Dementors in the fifth, which says nothing of her cats. Show: the wiki lists a mention in episode 1.
     {
       id: 'mrs-figg',
       kind: 'character',
       revealedAtEpisode: 1,
       revealedAtChapter: 2,
+      revealedAtFilm: 5,
       name: { en: 'Mrs Figg', it: 'Signora Figg' },
       summary: {
-        en: 'An old neighbour of the Dursleys who has many cats.',
-        it: 'Un’anziana vicina dei Dursley che ha molti gatti.',
+        en: 'An old neighbour of the Dursleys.',
+        it: 'Un’anziana vicina dei Dursley.',
       },
       visual: { art: 'mrs-figg', tint: 'magenta' },
     },
@@ -94,19 +95,49 @@ export const philosophersStoneOverlooked: Pick<
     'mrs-figg': {
       chronicle: gobletOfFireChronicles['mrs-figg'],
       relationships: gobletLastRelationships['mrs-figg'],
-      role: { en: 'Neighbour of the Dursleys', it: 'Vicina dei Dursley' },
+      role: [
+        {
+          episode: 1,
+          chapter: 2,
+          film: 5,
+          value: { en: 'Neighbour of the Dursleys', it: 'Vicina dei Dursley' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 96,
+          film: 5,
+          value: {
+            en: 'Neighbour of the Dursleys who watches over Harry',
+            it: 'Vicina dei Dursley che veglia su Harry',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 102,
+          value: {
+            en: 'Squib who lives near the Dursleys and watches over Harry',
+            it: 'Maganò che abita vicino ai Dursley e veglia su Harry',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 1,
           chapter: 2,
+          film: 5,
           value: { en: 'None known', it: 'Nessuna nota' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          value: { en: 'The Order of the Phoenix', it: 'Ordine della Fenice' },
         },
       ],
       log: {
-        en: 'She looks after Harry when the Dursleys go out, and shows him photographs of her cats.',
-        it: 'Bada a Harry quando i Dursley escono, e gli mostra le fotografie dei suoi gatti.',
+        en: 'Harry has known her for years.',
+        it: 'Harry la conosce da anni.',
       },
-      status: [{ episode: 1, chapter: 2, value: 'alive' }],
+      status: [{ episode: 1, chapter: 2, film: 5, value: 'alive' }],
     },
   },
 }

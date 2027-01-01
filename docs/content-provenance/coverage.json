@@ -79,6 +79,7 @@
       "the-order-of-the-phoenix:luna-lovegood": "#2825",
       "the-order-of-the-phoenix:nymphadora-tonks": "#2825",
       "the-order-of-the-phoenix:kingsley-shacklebolt": "#2825"
-    }
+    },
+    "deathDrawing": { "sirius-black": "#2819", "bode": "#2821" }
   }
 }

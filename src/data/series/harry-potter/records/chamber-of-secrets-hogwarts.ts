@@ -301,8 +301,8 @@ export const chamberOfSecretsHogwarts: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Dumbledore’s office', it: 'Ufficio di Silente' },
       summary: {
-        en: 'The round room where Dumbledore works.',
-        it: 'La stanza rotonda dove lavora Silente.',
+        en: 'The round room where the headmaster of Hogwarts works.',
+        it: 'La stanza rotonda dove lavora il preside di Hogwarts.',
       },
       visual: { art: 'headmasters-office', tint: 'lavender' },
     },

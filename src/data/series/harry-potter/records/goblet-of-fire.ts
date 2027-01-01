@@ -111,8 +111,8 @@ export const gobletOfFire: PotterSaga = {
       untold: NOT_SHOWN.untold,
       name: { en: 'Fleur Delacour', it: 'Fleur Delacour' },
       summary: {
-        en: 'A student of Beauxbatons who takes part in the Triwizard Tournament.',
-        it: 'Una studentessa di Beauxbatons che partecipa al Torneo Tremaghi.',
+        en: 'The student of Beauxbatons who was chosen for the Triwizard Tournament.',
+        it: 'La studentessa di Beauxbatons che è stata scelta per il Torneo Tremaghi.',
       },
       visual: { art: 'fleur-delacour', tint: 'azure' },
     },
@@ -247,6 +247,14 @@ export const gobletOfFire: PotterSaga = {
             it: 'Giornalista che sa trasformarsi in uno scarabeo, e lo teneva segreto',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 119,
+          value: {
+            en: 'Out-of-work reporter who can turn into a beetle',
+            it: 'Giornalista senza lavoro che sa trasformarsi in uno scarabeo',
+          },
+        },
       ],
       affiliation: [
         {
@@ -254,6 +262,11 @@ export const gobletOfFire: PotterSaga = {
           chapter: 67,
           film: 4,
           value: { en: 'The Daily Prophet', it: 'La Gazzetta del Profeta' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 119,
+          value: { en: 'None known', it: 'Nessuna nota' },
         },
       ],
       log: {
@@ -289,6 +302,15 @@ export const gobletOfFire: PotterSaga = {
             it: 'Auror in pensione, tenuto prigioniero mentre un impostore insegnava al suo posto',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          film: 5,
+          value: {
+            en: 'Retired Auror, and a member of the Order of the Phoenix',
+            it: 'Auror in pensione e membro dell’Ordine della Fenice',
+          },
+        },
       ],
       affiliation: [
         {
@@ -310,6 +332,12 @@ export const gobletOfFire: PotterSaga = {
             en: 'None. An impostor took his place at Hogwarts',
             it: 'Nessuna. Un impostore ha preso il suo posto a Hogwarts',
           },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          film: 5,
+          value: { en: 'The Order of the Phoenix', it: 'Ordine della Fenice' },
         },
       ],
       log: {
@@ -392,6 +420,14 @@ export const gobletOfFire: PotterSaga = {
             it: 'Campionessa di Beauxbatons, con una nonna Veela',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          value: {
+            en: 'Former champion of Beauxbatons, who works for Gringotts',
+            it: 'Ex campionessa di Beauxbatons, lavora per la Gringott',
+          },
+        },
       ],
       affiliation: [
         {
@@ -399,6 +435,11 @@ export const gobletOfFire: PotterSaga = {
           chapter: 73,
           film: 4,
           value: { en: 'Beauxbatons', it: 'Beauxbatons' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          value: { en: 'Gringotts', it: 'Gringott' },
         },
       ],
       log: {
