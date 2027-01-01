@@ -122,7 +122,7 @@ orders them), and every card stays true through 73. The pins are in
 | Daenerys  | 71, 72, 73 | Jon (71, 72), Cersei (71, 72), Rhaegal (71), Missandei (71, carried to 73), Tyrion, Varys (72) |
 | Varys     | 71, 72     | Tyrion (71, 72), Daenerys (71, 72), Jon (72), Martha (72)                                      |
 | Tyrion    | 71, 72, 73 | Varys (71, 72), Daenerys (71, 72)                                                              |
-| Jon       | 71, 72, 73 | Daenerys (71, 72), Varys (72)                                                                  |
+| Jon       | 71, 72, 73 | Daenerys (71, 72), Tyrion (71, 72; #2724), Varys (72)                                          |
 | Grey Worm | 71, 72, 73 | Missandei (71), Euron, Cersei (71, 72), Daenerys (72)                                          |
 | Missandei | 71         | Grey Worm, Cersei                                                                              |
 | Drogon    | 71, 72     | Rhaegal (71), Daenerys, Varys (72)                                                             |
@@ -154,9 +154,19 @@ orders them), and every card stays true through 73. The pins are in
   Brienne) are carried as #2634 filed them; the aftermath (#2658) rewrites 73.
 - **The five-card cap.** Cards leave a page to make room: Jorah and Viserion
   leave Daenerys's at 71, Rhaegal at 72; Ellaria and Illyrio leave Varys's at
-  72; Lyanna Stark leaves Jon's at 72; Daario leaves Grey Worm's at 71; Jon
-  leaves Missandei's at 71; Melisandre leaves Arya's at 71 and Beric at 72;
-  Tyrion leaves Sansa's at 71.
+  72; Lyanna Stark leaves Jon's at 72, and Cersei leaves it from 68 so that
+  Tyrion stays (#2724); Daario leaves Grey Worm's at 71; Jon leaves Missandei's
+  at 71; Melisandre leaves Arya's at 71 and Beric at 72; Tyrion leaves Sansa's
+  at 71.
+- **Jon on Tyrion, 71 and 72 (#2724).** The owner chose Tyrion for Jon's page.
+  `jnTyrion71`: Sansa tells Tyrion the secret of Jon's birth, Tyrion passes it
+  to Varys on the voyage south, and on Dragonstone begs Varys not to act against
+  Daenerys ("The Last of the Starks", 749435). `jnTyrion72`: Tyrion names Varys
+  to Daenerys, Jon is on the shore at the burning, and outside King's Landing
+  Tyrion tells Jon to call off his men if the bells ring ("The Bells", 749465).
+  Both are typed "Hand of the Queen", which Tyrion still is at 72. Jon's page at
+  73 is left as #2634 filed it, with Cersei and without Tyrion, until the
+  aftermath (#2658) rewrites it with its own card on Tyrion.
 - **Arya, 71 and 72** (the issue's rulings). Gendry comes back at 71 in place of
   Melisandre, with the proposal and her refusal (`aryGendry71`, beside Gendry's
   own `genArya71`). At 72 the page is Sandor, Gendry, the Night King, Sansa and

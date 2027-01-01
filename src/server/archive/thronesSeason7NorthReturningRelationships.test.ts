@@ -13,8 +13,8 @@ import {
 } from '~/test/thronesRelationships'
 
 // The seventh stage at Winterfell and in the North, for the returning
-// characters (#2615): Jon's Winterfell steps and his cards on Sansa, Arya,
-// Bran and his parents, and the pages of Sansa, Arya, Bran, Petyr, Brienne,
+// characters (#2615): Jon's Winterfell steps and his cards on Sansa, Bran
+// and his parents (his card on Arya at 65 gave way to Tyrion's, #2724), and the pages of Sansa, Arya, Bran, Petyr, Brienne,
 // Podrick, Meera, Wolkan and the northern lords. Every step is the show's
 // alone, pinned at the episode of its scene (the Game of Thrones Wiki's
 // synopses of episodes 61 to 67). `order` is chapter 344, the books' last,
@@ -93,18 +93,6 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     words: {
       en: 'sail to Dragonstone and meet Daenerys',
       it: 'Roccia del Drago e incontrare Daenerys',
-    },
-  },
-  {
-    owner: 'jon-snow',
-    person: 'arya-stark',
-    type: { en: 'Half-sister', it: 'Sorellastra' },
-    unit: 'episode',
-    at: 65,
-    order: 344,
-    words: {
-      en: 'on Dragonstone, and he tells Daenerys',
-      it: 'e lui ne parla a Daenerys',
     },
   },
   {
@@ -1334,7 +1322,7 @@ const SNAPSHOTS: { at: number; owner: string; shown: string[] }[] = [
       'daenerys-targaryen',
       'jorah-mormont',
       'gendry',
-      'arya-stark',
+      'tyrion-lannister',
       'bran-stark',
     ],
   },
@@ -1344,7 +1332,7 @@ const SNAPSHOTS: { at: number; owner: string; shown: string[] }[] = [
     shown: [
       'daenerys-targaryen',
       'cersei-lannister',
-      'theon-greyjoy',
+      'tyrion-lannister',
       'lyanna-stark',
       'rhaegar-targaryen',
     ],

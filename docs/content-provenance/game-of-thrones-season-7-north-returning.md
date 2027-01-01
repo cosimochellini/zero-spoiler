@@ -35,7 +35,7 @@ the rest are carried from earlier snapshots.
 | ------------------ | ------- | -------------------------------------------------------------------- |
 | `jon-snow`         | 61      | Sansa (Lady of Winterfell), Ned Umber (Bannerman), Lyanna Mormont    |
 |                    | 62      | Sansa (left to rule), Petyr (in the crypts), Lyanna Mormont          |
-|                    | 65      | Arya (Half-sister), Bran (Half-brother), with Dragonstone's three    |
+|                    | 65      | Bran (Half-brother), with Dragonstone's four                         |
 |                    | 67      | Lyanna Stark (Mother), Rhaegar (Father), with Dragonstone's three    |
 | `sansa-stark`      | 61      | Jon (King in the North), Ned Umber (Bannerman), Petyr, Brienne       |
 |                    | 62      | Jon (leaves her to rule the North)                                   |
@@ -109,13 +109,16 @@ unchanged.
   - 61 and 62 carry Davos's and Tormund's season-6 cards, since Dragonstone
     writes no newer one before 63;
   - 63 and 64 carry the North's card on Sansa from 62;
-  - 65 keeps Daenerys, Jorah, Gendry, Arya and Bran, so Dragonstone's new cards
-    on Tyrion and Davos give way;
-  - 67 keeps Daenerys, Cersei, Theon, Lyanna Stark and Rhaegar, so Dragonstone's
-    new card on Tyrion gives way.
-- **Jon on Arya and Bran from 65.** Jon never meets them in the season. In
-  "Eastwatch" he tells Daenerys that the two are home, which is the first scene
-  where the pair changes for him.
+  - 65 keeps Daenerys, Jorah, Gendry, Tyrion and Bran: Dragonstone's card on
+    Davos gives way, and since #2724 the North's card on Arya gives way to
+    Tyrion's;
+  - 67 keeps Daenerys, Cersei, Tyrion, Lyanna Stark and Rhaegar: since #2724
+    Tyrion's card stays, and Dragonstone's card on Theon gives way.
+- **Jon on Bran from 65.** Jon never meets him in the season. In "Eastwatch" he
+  tells Daenerys that Arya and Bran are home, which is the first scene where the
+  pair changes for him. The card on Arya written for that scene gave way to
+  Tyrion's (#2724) and is removed; Jon's next card on Arya is the Winterfell
+  group's at 68.
 - **Jon on his parents at 67.** Bran tells Sam, not Jon; the cards say so ("Far
   from Jon"). The name Jon is given at birth is left out, as in #2563.
 - **Titles name no fate.** Petyr's card on his own trial is typed "Accused" on

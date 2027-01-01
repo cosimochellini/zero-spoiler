@@ -598,12 +598,6 @@ const PINS: StalePin[] = [
     },
   },
   {
-    owner: 'jon-snow',
-    person: 'cersei-lannister',
-    at: 72,
-    type: { en: 'Late queen', it: 'Regina defunta' },
-  },
-  {
     owner: 'olenna-tyrell',
     person: 'cersei-lannister',
     at: 72,
@@ -1050,7 +1044,6 @@ const CARRIED: {
     from: 72,
     through: 73,
   },
-  { owner: 'jon-snow', person: 'cersei-lannister', from: 72, through: 73 },
   { owner: 'jon-snow', person: 'daenerys-targaryen', from: 73, through: 73 },
   { owner: 'jorah-mormont', person: 'jon-snow', from: 68, through: 73 },
   {
@@ -1209,7 +1202,10 @@ const GROUP_STEPS: Record<string, number[]> = {
   'gilly': [69],
   'grey-worm': [69, 71, 72],
   'jaime-lannister': [68, 69],
-  'jon-snow': [68, 69, 71, 72],
+  // Jon's 73 is no copy of his 72 either: Tyrion takes Cersei's place there
+  // (#2724), and 73 keeps this sweep's page until the aftermath (#2658)
+  // rewrites it.
+  'jon-snow': [68, 69, 71, 72, 73],
   'jorah-mormont': [69, 70],
   'lyanna-mormont': [69, 70],
   'melisandre': [70],

@@ -38883,14 +38883,6 @@ const north7 = {
       it: 'La giovane lady dell’Isola dell’Orso, che lo esorta a restare nel Nord quando lui decide di salpare per Roccia del Drago e incontrare Daenerys.',
     },
   },
-  jnArya65: {
-    character: 'arya-stark',
-    type: { en: 'Half-sister', it: 'Sorellastra' },
-    summary: {
-      en: 'His younger half-sister, home at Winterfell again. Word of her return reaches Jon on Dragonstone, and he tells Daenerys.',
-      it: 'La sorellastra più piccola, di nuovo a Grande Inverno. La notizia del suo ritorno raggiunge Jon a Roccia del Drago, e lui ne parla a Daenerys.',
-    },
-  },
   jnBran65: {
     character: 'bran-stark',
     type: { en: 'Half-brother', it: 'Fratellastro' },
@@ -40485,6 +40477,16 @@ const dragonstone7 = {
       it: 'Il figlio bastardo di Robert Baratheon, che Davos porta da Approdo del Re. Gendry dice subito a Jon chi era suo padre, e si unisce alla spedizione oltre la Barriera.',
     },
   },
+  // #2724: cut by #2620 for the five-card cap, brought back on Jon's page at
+  // 65 and 66, where his cards on Arya and Beric give way.
+  jnTyrion65: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand, who proposes to catch a wight and show it to Cersei to win a truce.',
+      it: 'Il Primo Cavaliere di Daenerys, che propone di catturare un non morto e mostrarlo a Cersei per ottenere una tregua.',
+    },
+  },
   jnDaenerys66: {
     character: 'daenerys-targaryen',
     type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
@@ -40507,14 +40509,6 @@ const dragonstone7 = {
     summary: {
       en: 'Eddard’s brother, who rides out beyond the Wall as the dead close in on Jon. He puts Jon on his horse and stays behind to hold them off; riding away, Jon sees the dead overwhelm him.',
       it: 'Il fratello di Eddard, che compare a cavallo oltre la Barriera mentre i morti accerchiano Jon. Lo mette sul suo cavallo e resta indietro a trattenerli; mentre fugge, Jon vede i morti travolgerlo.',
-    },
-  },
-  jnBeric66: {
-    character: 'beric-dondarrion',
-    type: { en: 'Companion', it: 'Compagno' },
-    summary: {
-      en: 'The lord of the Brotherhood Without Banners, brought back from death six times. On the hunt for a wight he tells Jon that they were both brought back to fight for the living.',
-      it: 'Il lord della Fratellanza senza Vessilli, riportato in vita sei volte. Durante la caccia a un non morto dice a Jon che sono stati entrambi riportati indietro per combattere per i vivi.',
     },
   },
   jnGendry66: {
@@ -40557,12 +40551,14 @@ const dragonstone7 = {
       it: 'Cersei Lannister. Alla Fossa del Drago chiede a Jon di restare fuori dalla sua guerra con Daenerys. Quando lui dice che non può servire due regine, lei se ne va, poi torna e promette il suo esercito contro i morti.',
     },
   },
-  jnTheon67: {
-    character: 'theon-greyjoy',
-    type: { en: 'Old companion', it: 'Vecchio compagno' },
+  // #2724: cut by #2620 for the five-card cap, brought back on Jon's page from
+  // 67 to 70, where his cards on Theon (67) and Cersei (68 to 70) give way.
+  jnTyrion67: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
-      en: 'Eddard’s ward. On Dragonstone Theon tells Jon he never knew whether he was a Greyjoy or a Stark. Jon tells him he is both, forgives him what he can, and urges him to save Yara.',
-      it: 'Il pupillo di Eddard. A Roccia del Drago Theon dice a Jon di non aver mai saputo se era un Greyjoy o uno Stark. Jon gli dice che è tutti e due, gli perdona ciò che può, e lo spinge a salvare Yara.',
+      en: 'Daenerys’s Hand, who wishes Jon could lie a little, then goes alone to Cersei to save the truce.',
+      it: 'Il Primo Cavaliere di Daenerys, che vorrebbe Jon capace di mentire un po’, poi va da solo da Cersei per salvare la tregua.',
     },
   },
   tyDaenerys62: {
@@ -42276,6 +42272,27 @@ const roadSouth8 = {
     summary: {
       en: 'The queen he serves as Hand. He told her that Varys had betrayed her, and she had Varys burned. Tyrion begged her to spare King’s Landing, and she agreed to call off the attack if the city’s bells rang in surrender. The bells rang, and she burned the city.',
       it: 'La regina che serve come Primo Cavaliere. Tyrion le ha rivelato il tradimento di Varys, e Daenerys ha fatto bruciare Varys. Tyrion l’ha supplicata di risparmiare Approdo del Re, e Daenerys ha accettato di fermare l’attacco se le campane della città avessero suonato la resa. Le campane hanno suonato, e Daenerys ha bruciato la città.',
+    },
+  },
+  // "The Last of the Starks" (71), #2724: on the walls of Winterfell Sansa
+  // tells Tyrion of Jon's birth; on the ship he tells Varys, and on
+  // Dragonstone he begs Varys not to act against Daenerys.
+  jnTyrion71: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Tyrion Lannister, Daenerys’s Hand. After the battle Sansa told Tyrion the secret of Jon’s birth. On the voyage south Tyrion passed it on to Varys, and on Dragonstone Varys argued that Jon would make the better ruler; Tyrion begged Varys not to act against Daenerys.',
+      it: 'Tyrion Lannister, il Primo Cavaliere di Daenerys. Dopo la battaglia Sansa ha rivelato a Tyrion il segreto della nascita di Jon. Durante il viaggio verso sud Tyrion lo ha confidato a Varys, e a Roccia del Drago Varys ha sostenuto che Jon sarebbe stato un sovrano migliore; Tyrion ha supplicato Varys di non agire contro Daenerys.',
+    },
+  },
+  // "The Bells" (72), #2724: Tyrion names Varys to Daenerys; outside King's
+  // Landing he tells Jon to call off his men if the bells ring.
+  jnTyrion72: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Tyrion Lannister, Daenerys’s Hand. Tyrion told Daenerys that Varys had betrayed her, and Jon was on the shore with them when Drogon burned Varys. Outside King’s Landing Tyrion told Jon to call off his men if the city’s bells rang. The bells rang, and Daenerys burned the city.',
+      it: 'Tyrion Lannister, il Primo Cavaliere di Daenerys. Tyrion ha detto a Daenerys che Varys aveva tradito la regina, e Jon era sulla spiaggia con Tyrion e Daenerys quando Drogon ha bruciato Varys. Davanti ad Approdo del Re Tyrion ha detto a Jon di richiamare i suoi uomini se le campane della città avessero suonato. Le campane hanno suonato, e Daenerys ha bruciato la città.',
     },
   },
   // "The Last of the Starks" (71): Daenerys begs Jon to keep his birth
@@ -51118,7 +51135,7 @@ export const season1Relationships = {
         dragonstone7.jnDaenerys65,
         dragonstone7.jnJorah65,
         dragonstone7.jnGendry65,
-        north7.jnArya65,
+        dragonstone7.jnTyrion65,
         north7.jnBran65,
       ],
     },
@@ -51130,8 +51147,8 @@ export const season1Relationships = {
         dragonstone7.jnDaenerys66,
         dragonstone7.jnJorah66,
         dragonstone7.jnBenjen66,
-        dragonstone7.jnBeric66,
         dragonstone7.jnGendry66,
+        dragonstone7.jnTyrion65,
       ],
     },
     {
@@ -51141,7 +51158,7 @@ export const season1Relationships = {
       value: [
         dragonstone7.jnDaenerys67,
         dragonstone7.jnCersei67,
-        dragonstone7.jnTheon67,
+        dragonstone7.jnTyrion67,
         north7.jnLyanna67,
         north7.jnRhaegar67,
       ],
@@ -51156,7 +51173,7 @@ export const season1Relationships = {
         winterfell8.jnSamwell68,
         winterfell8.jnArya68,
         dragonstone7.jnDaenerys67,
-        dragonstone7.jnCersei67,
+        dragonstone7.jnTyrion67,
         north7.jnLyanna67,
       ],
     },
@@ -51170,7 +51187,7 @@ export const season1Relationships = {
         winterfell8.jnSamwell68,
         winterfell8.jnArya68,
         dragonstone7.jnDaenerys67,
-        dragonstone7.jnCersei67,
+        dragonstone7.jnTyrion67,
         winterfell8.jnLyanna69,
       ],
     },
@@ -51184,13 +51201,13 @@ export const season1Relationships = {
         winterfell8.jnSamwell68,
         winterfell8.jnArya68,
         roadSouth8.jnDaenerys71,
-        dragonstone7.jnCersei67,
+        roadSouth8.jnTyrion71,
         winterfell8.jnLyanna69,
       ],
     },
     // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep. #2654:
     // Varys urges Jon to rule and is burned. Built on the page at 71; Lyanna
-    // Stark leaves it for the five-card cap.
+    // Stark leaves it for the five-card cap, and Cersei for Tyrion (#2724).
     {
       episode: 72,
       chapter: 344,
@@ -51199,7 +51216,7 @@ export const season1Relationships = {
         winterfell8.jnSamwell68,
         winterfell8.jnArya68,
         roadSouth8.jnDaenerys72,
-        dragonstone7.jnCersei72,
+        roadSouth8.jnTyrion72,
         roadSouth8.jnVarys72,
       ],
     },
