@@ -3561,5 +3561,307 @@
     "unverified": [
       "Neither the book nor the film was opened: every point is the wiki’s."
     ]
+  },
+  "frank-bryce": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Frank_Bryce",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: nobody says his name; it is only in the cast.",
+      "Film: that he also keeps the garden, as in the book."
+    ]
+  },
+  "dot": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Dot",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: no page gives her name; the English one stands in.",
+      "Book: whether a character says her name, or only the narration."
+    ]
+  },
+  "nagini": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Nagini",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "mr-riddle": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Thomas_Riddle",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: that his name on the stone can be read.",
+      "Film: his tie to Voldemort is only implied by the grave he shares with Voldemort’s father.",
+      "Book: the chapter that says who his grandson is, 89 or 90."
+    ]
+  },
+  "mrs-riddle": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Mary_Riddle",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: that her name on the stone can be read.",
+      "Film: her tie to Voldemort is only implied by the grave she shares with Voldemort’s father.",
+      "Book: the chapter that says who her grandson is, 89 or 90."
+    ]
+  },
+  "riddle-house": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Riddle_House",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether a character says its name, or only the narration.",
+      "Film: whether its name is said or shown."
+    ]
+  },
+  "little-hangleton": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Little_Hangleton",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether a character says its name, or only the narration.",
+      "Film: whether its name is said or shown."
+    ]
+  },
+  "the-hanged-man": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/The_Hanged_Man",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: narration alone names it."
+    ]
+  },
+  "little-hangleton-graveyard": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Little_Hangleton_graveyard",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether chapter 58 already speaks of the graveyard, or only of the burial.",
+      "Film: the graveyard is spoken of, but not the name of the village."
+    ]
+  },
+  "mrs-figg": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Arabella_Figg",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: that episode 1 says her name; the wiki only marks a mention.",
+      "Book: her first name is not told in the stories filed so far."
+    ]
+  },
+  "mr-crouchs-son": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Bartemius_Crouch_Junior",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether a character says his first name before 92.",
+      "Book: Sirius doubts that he was a Death Eater; the role gives what he was sentenced for.",
+      "Film: what becomes of him at the end is not shown."
+    ]
+  },
+  "mrs-crouch": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Bartemius_Crouch_Junior's_mother",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether anyone calls her Mrs Crouch; the page marks the name as conjectural.",
+      "Book: that Sirius tells of the visit at chapter 84."
+    ]
+  },
+  "evan-rosier": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Evan_Rosier",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: the first name is said only at 87, three chapters after the record opens.",
+      "Film: when he died."
+    ]
+  },
+  "wilkes": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Wilkes",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "No source gives Wilkes’s gender, so the texts avoid it."
+    ]
+  },
+  "avery": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Avery_II",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "mrs-lestrange": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Bellatrix_Lestrange",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: only the surname is given.",
+      "Book: whether the trial at 87 names the couple; no step is filed for it."
+    ]
+  },
+  "mr-lestrange": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Rodolphus_Lestrange_(II)",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: only the surname is given.",
+      "Book: whether the trial at 87 names the couple; no step is filed for it."
+    ]
+  },
+  "antonin-dolohov": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Antonin_Dolohov",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "travers": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Travers",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "mulciber": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Mulciber_II",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The wiki has two wizards of this surname and only thinks it likely that this one is meant."
+    ]
+  },
+  "augustus-rookwood": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Augustus_Rookwood",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "frank-longbottom": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Frank_Longbottom",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: whether he is alive is not said."
+    ]
+  },
+  "mr-crabbe": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Crabbe",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: the dub’s line was not found; the surname is the son’s.",
+      "Film: that he is the father is not said."
+    ]
+  },
+  "mr-goyle": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Goyle",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: that he is the father is not said."
+    ]
+  },
+  "mr-nott": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Nott",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_calice_di_fuoco"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: that Voldemort interrupts him; the quote only breaks off."
+    ]
   }
 }

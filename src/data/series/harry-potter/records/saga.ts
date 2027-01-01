@@ -23,6 +23,7 @@ export interface PotterVocabulary extends Vocabulary {
     | 'courtroom'
     | 'dungeon'
     | 'forest'
+    | 'graveyard'
     | 'greenhouse'
     | 'hall'
     | 'hill'
