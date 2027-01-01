@@ -900,6 +900,14 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#2725',
     owners: ['joffrey-baratheon', 'ygritte'],
   },
+  // Older book pages whose present-state card ends in the fifth stage
+  // (#2726), each given only the snapshot that rewords it: Gregor's card on
+  // Oberyn at Cersei IV (243).
+  {
+    group: 'Older book cards whose present state ended',
+    issue: '#2726',
+    owners: ['gregor-clegane'],
+  },
 ]
 
 /**
@@ -1144,6 +1152,14 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'trystane-martell',
       'tyene-sand',
     ],
+  },
+  // Older book pages whose present-state card ends in the sixth stage
+  // (#2726), each given only the snapshot that rewords it: Salladhor's card on
+  // Stannis at Davos I (281).
+  {
+    group: 'Older book cards whose present state ended',
+    issue: '#2726',
+    owners: ['salladhor-saan'],
   },
   // The older book cards on the North, the Wall and Essos (#2719), a batch
   // of #2709: the pages it gives a first stage-6 snapshot, where Mance burns
