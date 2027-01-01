@@ -271,17 +271,18 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   'season-7': [
     // Winterfell and the North (#2561): the sister who rules the North while
     // Jon is away, the sister and the brother who come home, and the lord
-    // they put on trial. Until #2763 writes season 7's chronicles, each is
-    // waived in `coverage.json`'s `leadsNamed`.
+    // they put on trial. Season 7's Dragonstone stories (#2765) name the
+    // three Starks, so only Petyr is still waived in `coverage.json`'s
+    // `leadsNamed`, until the North's stories (#2767) name him.
     'sansa-stark',
     'arya-stark',
     'bran-stark',
     'petyr-baelish',
     // The war in the south (#2570): the ironborn princess and the Dornish
     // lady whose fleet Euron takes, the lady of Highgarden, and the lord who
-    // turns from the Tyrells to the Lannisters. Season 7's King's Landing
-    // stories (#2766) name all four, so none is waived in `coverage.json`'s
-    // `leadsNamed`.
+    // turns from the Tyrells to the Lannisters. Season 7's Dragonstone
+    // (#2765) and King's Landing (#2766) stories name all four, so none is
+    // waived in `coverage.json`'s `leadsNamed`.
     'asha-greyjoy',
     'ellaria-sand',
     'olenna-tyrell',
