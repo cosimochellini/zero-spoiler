@@ -457,9 +457,12 @@ const PINS: StalePin[] = [
 /**
  * The pages both media shared, split so that the show's half swaps the stale
  * card and the books keep the rest: each as the episode and site chapter of
- * the pair, and the person whose card differs.
+ * the pair, and the person whose card differs. `also` lists the people whose
+ * cards a later batch swapped on the same show page: Eddard's, as the Hand
+ * and lord he then was (#2716).
  */
 const SPLITS: {
+  also?: string[]
   chapter: number
   episode: number
   owner: string
@@ -482,12 +485,14 @@ const SPLITS: {
     person: 'robert-baratheon',
     episode: 7,
     chapter: 50,
+    also: ['eddard-stark'],
   },
   {
     owner: 'cersei-lannister',
     person: 'robert-baratheon',
     episode: 9,
     chapter: 66,
+    also: ['eddard-stark'],
   },
   {
     owner: 'eddard-stark',
@@ -502,9 +507,27 @@ const SPLITS: {
     chapter: 66,
   },
   { owner: 'ilyn-payne', person: 'robert-baratheon', episode: 7, chapter: 50 },
-  { owner: 'ilyn-payne', person: 'robert-baratheon', episode: 9, chapter: 66 },
-  { owner: 'pycelle', person: 'robert-baratheon', episode: 7, chapter: 50 },
-  { owner: 'pycelle', person: 'robert-baratheon', episode: 9, chapter: 66 },
+  {
+    owner: 'ilyn-payne',
+    person: 'robert-baratheon',
+    episode: 9,
+    chapter: 66,
+    also: ['eddard-stark'],
+  },
+  {
+    owner: 'pycelle',
+    person: 'robert-baratheon',
+    episode: 7,
+    chapter: 50,
+    also: ['eddard-stark'],
+  },
+  {
+    owner: 'pycelle',
+    person: 'robert-baratheon',
+    episode: 9,
+    chapter: 66,
+    also: ['eddard-stark'],
+  },
   {
     owner: 'sansa-stark',
     person: 'joffrey-baratheon',
@@ -729,10 +752,11 @@ describe.each(LOCALES)(
     // A split page is the books' page with one card swapped.
     it.each(SPLITS)(
       'shows $owner’s page at episode $episode as the books’ at $chapter, but for $person',
-      ({ owner, person, episode, chapter }) => {
+      ({ owner, person, episode, chapter, also = [] }) => {
+        const swapped = [person, ...also]
         const page = (at: ['chapter' | 'episode', number]): string[] =>
           people(owner, at, locale)
-            .filter((id) => id !== person)
+            .filter((id) => !swapped.includes(id))
             .toSorted(byId)
             .map((id) => `${id}: ${cardAt([owner, id], at, locale)}`)
 
@@ -742,9 +766,12 @@ describe.each(LOCALES)(
         expect(page(['episode', episode])).toStrictEqual(
           page(['chapter', chapter]),
         )
-        expect(cardAt([owner, person], ['episode', episode], locale)).not.toBe(
-          cardAt([owner, person], ['chapter', chapter], locale),
-        )
+        for (const id of swapped) {
+          expect(
+            cardAt([owner, id], ['episode', episode], locale),
+            id,
+          ).not.toBe(cardAt([owner, id], ['chapter', chapter], locale))
+        }
       },
     )
 

@@ -3999,6 +3999,15 @@ const riverlands3 = {
       it: 'Il signore delle Torri Gemelle, che l’ha insultata al suo arrivo. È stata uccisa a coltellate al suo banchetto.',
     },
   },
+  // Older stale cards (#2716): Walder dies in "The Winds of Winter" (60).
+  taWalder60: {
+    character: 'walder-frey',
+    type: { en: 'Host', it: 'Ospite che accoglie' },
+    summary: {
+      en: 'Walder Frey, then lord of the Twins, who insulted her when she arrived. She was stabbed to death at his feast.',
+      it: 'Walder Frey, allora signore delle Torri Gemelle, che ha insultato Talisa al suo arrivo. Talisa è stata uccisa a coltellate al banchetto di Walder.',
+    },
+  },
   taEdmure29: {
     character: 'edmure-tully',
     type: { en: 'Husband’s uncle', it: 'Zio del marito' },
@@ -5448,12 +5457,13 @@ const wall3 = {
       it: 'Sua figlia e moglie, le cui grida durante il parto lo infastidiscono.',
     },
   },
+  // Older stale cards (#2716): Jeor dies in "And Now His Watch Is Ended" (24).
   crJeor24: {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, whom Craster told to kill his wounded or leave. Jeor held Rast back from Craster’s axe.',
-      it: 'Il lord comandante, a cui Craster aveva detto di uccidere i feriti o di andarsene. Jeor ha trattenuto Rast davanti all’ascia di Craster.',
+      en: 'Jeor Mormont, then Lord Commander, whom Craster told to kill his wounded or leave. Jeor held Rast back from Craster’s axe.',
+      it: 'Jeor Mormont, allora lord comandante, a cui Craster aveva detto di uccidere i feriti o di andarsene. Jeor ha trattenuto Rast davanti all’ascia di Craster.',
     },
   },
   crRast24: {
@@ -5514,12 +5524,13 @@ const wall3 = {
       it: 'Un confratello che lui e Grenn hanno lasciato indietro al Pugno. Durante la marcia non lo hanno più abbandonato.',
     },
   },
+  // Older stale cards (#2716): Jeor dies in "And Now His Watch Is Ended" (24).
   edJeor24: {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, killed by Rast in the mutiny at Craster’s Keep.',
-      it: 'Il lord comandante, ucciso da Rast nell’ammutinamento alla Fortezza di Craster.',
+      en: 'Jeor Mormont, then Lord Commander, killed by Rast in the mutiny at Craster’s Keep.',
+      it: 'Jeor Mormont, allora lord comandante, ucciso da Rast nell’ammutinamento alla Fortezza di Craster.',
     },
   },
   edCraster24: {
@@ -6662,6 +6673,15 @@ const wall4 = {
     summary: {
       en: 'The King-Beyond-the-Wall, whose host attacks the Wall from the north the same night.',
       it: 'Il Re oltre la Barriera, il cui esercito attacca la Barriera da nord la stessa notte.',
+    },
+  },
+  // Older stale cards (#2716): Mance dies in "The Wars to Come" (41).
+  ygMance41: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host attacked the Wall from the north the same night.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, il cui esercito ha attaccato la Barriera da nord la stessa notte.',
     },
   },
   // Ygritte, the books
@@ -8155,12 +8175,13 @@ const dorne5 = {
  * Dragons' in the books, so no book card tells them.
  */
 const wall5 = {
+  // Older stale cards (#2716): Mance dies in "The Wars to Come" (41).
   staMance41: {
     character: 'mance-rayder',
     type: { en: 'Condemned', it: 'Condannato' },
     summary: {
-      en: 'The captive wildling king, who will not kneel and fight for Stannis. Stannis has Mance burned at the stake, and Jon’s arrow kills Mance in the flames.',
-      it: 'Il re dei bruti prigioniero, che non vuole inginocchiarsi e combattere per Stannis. Stannis fa bruciare Mance sul rogo, e la freccia di Jon uccide Mance tra le fiamme.',
+      en: 'Mance Rayder, then the captive wildling king, who will not kneel and fight for Stannis. Stannis has Mance burned at the stake, and Jon’s arrow kills Mance in the flames.',
+      it: 'Mance Rayder, allora re dei bruti prigioniero, che non vuole inginocchiarsi e combattere per Stannis. Stannis fa bruciare Mance sul rogo, e la freccia di Jon uccide Mance tra le fiamme.',
     },
   },
   staJon41: {
@@ -8430,12 +8451,16 @@ const wall5 = {
       it: 'Il giovane confratello che porta da Stannis in cima alla Barriera. Al rogo di Mance, Jon mette fine a tutto con una freccia.',
     },
   },
+  // Older stale cards (#2716): Mance dies in "The Wars to Come" (41).
   mlMance41: {
     character: 'mance-rayder',
-    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    type: {
+      en: 'Late King-Beyond-the-Wall',
+      it: 'Defunto Re oltre la Barriera',
+    },
     summary: {
-      en: 'The wildling king, who will not kneel. She lights the pyre, and Mance burns at the stake.',
-      it: 'Il re dei bruti, che rifiuta di inginocchiarsi. Melisandre accende il rogo, e Mance brucia tra le fiamme.',
+      en: 'Mance Rayder, then the wildling king, who will not kneel. She lights the pyre, and Mance burns at the stake.',
+      it: 'Mance Rayder, allora re dei bruti, che rifiuta di inginocchiarsi. Melisandre accende il rogo, e Mance brucia tra le fiamme.',
     },
   },
   mlStannis44: {
@@ -8542,12 +8567,16 @@ const wall5 = {
       it: 'Il vecchio maestro che Jon ha mandato a sud. Aemon muore in mare, e Gilly pensa che Jon lo abbia allontanato dai fuochi di Melisandre.',
     },
   },
+  // Older stale cards (#2716): Mance dies in "The Wars to Come" (41).
   daMance41: {
     character: 'mance-rayder',
-    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    type: {
+      en: 'Late King-Beyond-the-Wall',
+      it: 'Defunto Re oltre la Barriera',
+    },
     summary: {
-      en: 'The King-Beyond-the-Wall, whose host Davos and Stannis rode down. Mance is burned for refusing to kneel.',
-      it: 'Il Re oltre la Barriera, il cui esercito Davos e Stannis hanno travolto. Mance viene bruciato perché rifiuta di inginocchiarsi.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host Davos and Stannis rode down. Mance is burned for refusing to kneel.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, il cui esercito Davos e Stannis hanno travolto. Mance viene bruciato perché rifiuta di inginocchiarsi.',
     },
   },
   daJon43: {
@@ -9990,12 +10019,13 @@ const meereen6 = {
       it: 'Suo zio, che ha ammesso di aver ucciso Balon e ha vinto contro di lei l’acclamazione di re promettendo di sposare Daenerys. Yara e Theon sono fuggiti dalle isole prima che Euron potesse ucciderli.',
     },
   },
+  // Older stale cards (#2716): Balon dies in "Home" (52).
   asBalon57: {
     character: 'balon-greyjoy',
     type: { en: 'Late father', it: 'Padre defunto' },
     summary: {
-      en: 'Her father, the king, killed on a bridge at Pyke. At the kingsmoot Euron admitted the killing.',
-      it: 'Suo padre, il re, ucciso su un ponte a Pyke. All’acclamazione di re Euron ha ammesso di averlo ucciso.',
+      en: 'Her father, then king, killed on a bridge at Pyke. At the kingsmoot Euron admitted the killing.',
+      it: 'Suo padre, allora re, ucciso su un ponte a Pyke. All’acclamazione di re Euron ha ammesso di averlo ucciso.',
     },
   },
   asDaenerys59: {
@@ -11379,12 +11409,13 @@ const wall6 = {
       it: 'Il Lord Comandante, sul cui corpo Melisandre ha pregato. Sembrava che non succedesse nulla, e Davos ha lasciato la stanza prima che Jon si risvegliasse.',
     },
   },
+  // Older stale cards (#2716): Jon gives up his command in "Oathbreaker" (53).
   daJon53: {
     character: 'jon-snow',
-    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
     summary: {
-      en: 'The Lord Commander, alive again. Davos helps Jon to his feet and tells him to keep fighting, even if he fails again.',
-      it: 'Il Lord Comandante, di nuovo vivo. Davos aiuta Jon ad alzarsi e gli dice di continuare a combattere, anche a costo di fallire ancora.',
+      en: 'Jon, alive again. Davos helps Jon to his feet and tells him to keep fighting, even if he fails again.',
+      it: 'Jon, di nuovo vivo. Davos aiuta Jon ad alzarsi e gli dice di continuare a combattere, anche a costo di fallire ancora.',
     },
   },
   daMelisandre53: {
@@ -11532,12 +11563,13 @@ const wall6 = {
       it: 'Il Lord Comandante. Melisandre gli ha lavato le ferite, gli ha tagliato i capelli e ha pregato sul corpo. Sembrava che non succedesse nulla, e se n’è andata prima che Jon si risvegliasse.',
     },
   },
+  // Older stale cards (#2716): Jon gives up his command in "Oathbreaker" (53).
   mlJon53: {
     character: 'jon-snow',
-    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
     summary: {
-      en: 'The Lord Commander, alive again after her rite. Jon says he saw nothing after death. She tells him the Lord of Light brought him back for a reason.',
-      it: 'Il Lord Comandante, di nuovo vivo dopo il rito di lei. Jon dice di non aver visto nulla dopo la morte. Lei gli dice che il Signore della Luce lo ha riportato indietro per un motivo.',
+      en: 'Jon, alive again after her rite. Jon says he saw nothing after death. She tells him the Lord of Light brought him back for a reason.',
+      it: 'Jon, di nuovo vivo dopo il rito di Melisandre. Jon dice di non aver visto nulla dopo la morte. Lei gli dice che il Signore della Luce lo ha riportato indietro per un motivo.',
     },
   },
   mlStannis53: {
@@ -12670,12 +12702,13 @@ const riverlands6 = {
       it: 'Suo figlio, che i Bolton hanno tenuto prigioniero e mutilato. Balon non ha voluto trattare per Theon, e rimprovera a Yara gli uomini persi nell’assalto per liberare il fratello.',
     },
   },
+  // Older stale cards (#2716): Balon dies in "Home" (52).
   ashBalon52: {
     character: 'balon-greyjoy',
     type: { en: 'Late father', it: 'Padre defunto' },
     summary: {
-      en: 'Her father, the king, who would not end the war in the North and was killed on a bridge at Pyke. At the funeral Yara swears to find the killer, but the priest tells her the kingsmoot must choose the next ruler.',
-      it: 'Suo padre, il re, che non ha voluto porre fine alla guerra nel Nord ed è stato ucciso su un ponte di Pyke. Al funerale Yara giura di trovare l’assassino, ma il sacerdote le dice che il prossimo sovrano dovrà sceglierlo l’acclamazione di re.',
+      en: 'Her father, then king, who would not end the war in the North and was killed on a bridge at Pyke. At the funeral Yara swears to find the killer, but the priest tells her the kingsmoot must choose the next ruler.',
+      it: 'Suo padre, allora re, che non ha voluto porre fine alla guerra nel Nord ed è stato ucciso su un ponte di Pyke. Al funerale Yara giura di trovare l’assassino, ma il sacerdote le dice che il prossimo sovrano dovrà sceglierlo l’acclamazione di re.',
     },
   },
   ashTheon52: {
@@ -12718,12 +12751,13 @@ const riverlands6 = {
       it: 'Suo fratello, che all’acclamazione di re sostiene la pretesa di Yara. Quando gli uomini di ferro scelgono Euron, Theon fugge con Yara e le navi migliori.',
     },
   },
+  // Older stale cards (#2716): Balon dies in "Home" (52).
   ashBalon55: {
     character: 'balon-greyjoy',
     type: { en: 'Late father', it: 'Padre defunto' },
     summary: {
-      en: 'Her father, the king, killed on a bridge at Pyke. At the kingsmoot Euron admits the killing.',
-      it: 'Suo padre, il re, ucciso su un ponte di Pyke. All’acclamazione di re Euron ammette di averlo ucciso.',
+      en: 'Her father, then king, killed on a bridge at Pyke. At the kingsmoot Euron admits the killing.',
+      it: 'Suo padre, allora re, ucciso su un ponte di Pyke. All’acclamazione di re Euron ammette di averlo ucciso.',
     },
   },
   ashAeron55: {
@@ -12766,12 +12800,13 @@ const riverlands6 = {
       it: 'Il figlio di Balon, che all’acclamazione di re sostiene la sorella e fugge con Yara quando viene scelto Euron.',
     },
   },
+  // Older stale cards (#2716): Balon dies in "Home" (52).
   aerBalon55: {
     character: 'balon-greyjoy',
     type: { en: 'Late brother', it: 'Fratello defunto' },
     summary: {
-      en: 'His brother the king, whose funeral Aeron led. At the kingsmoot Euron admits to killing Balon.',
-      it: 'Il fratello re, di cui Aeron ha celebrato il funerale. All’acclamazione di re Euron ammette di aver ucciso Balon.',
+      en: 'His brother, then king, whose funeral Aeron led. At the kingsmoot Euron admits to killing Balon.',
+      it: 'Il fratello, allora re, di cui Aeron ha celebrato il funerale. All’acclamazione di re Euron ammette di aver ucciso Balon.',
     },
   },
   dagTheon272: {
@@ -15972,6 +16007,19 @@ export const season2Relationships = {
         wall4.ygMance39,
       ],
     },
+    // Older stale cards (#2716), the show’s, "The Wars to Come" (41): Mance dies.
+    {
+      episode: 41,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall4.ygJon39,
+        wall4.ygPyp39,
+        wall4.ygTormund39,
+        wall4.ygGilly38,
+        wall4.ygMance41,
+      ],
+    },
     // Present states (#2725), "Mother's Mercy" (50): Jon is killed by his
     // brothers.
     {
@@ -15983,7 +16031,7 @@ export const season2Relationships = {
         wall4.ygPyp39,
         wall4.ygTormund39,
         wall4.ygGilly38,
-        wall4.ygMance39,
+        wall4.ygMance41,
       ],
     },
     {
@@ -17866,6 +17914,19 @@ export const season2Relationships = {
         riverlands3.taRobb29,
         riverlands3.taCatelyn29,
         riverlands3.taWalder29,
+        riverlands3.taEdmure29,
+      ],
+    },
+    // Older stale cards (#2716), the show’s, "The Winds of Winter" (60):
+    // Walder dies.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands3.taRobb29,
+        riverlands3.taCatelyn29,
+        riverlands3.taWalder60,
         riverlands3.taEdmure29,
       ],
     },

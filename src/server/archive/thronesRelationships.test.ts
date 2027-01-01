@@ -497,6 +497,14 @@ const STAGE_3_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'dagmer',
     ],
   },
+  // The show's older stale cards on the North, the Wall and Essos (#2716),
+  // the last batch of #2709: Othor's first stage-3 snapshot, at Jeor's
+  // death in "And Now His Watch Is Ended" (24).
+  {
+    group: 'Older stale cards on the North, the Wall and Essos',
+    issue: '#2716',
+    owners: ['othor'],
+  },
 ]
 
 /**
@@ -691,6 +699,14 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     group: 'Older stale cards on the crown',
     issue: '#2717',
     owners: ['eddard-stark'],
+  },
+  // The show's older stale cards on the North, the Wall and Essos (#2716),
+  // the last batch of #2709: Vardis's first stage-4 snapshot, at Lysa's
+  // death in "Mockingbird" (37).
+  {
+    group: 'Older stale cards on the North, the Wall and Essos',
+    issue: '#2716',
+    owners: ['vardis-egen'],
   },
 ]
 
@@ -891,6 +907,14 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     group: 'Older book cards whose present state ended',
     issue: '#2726',
     owners: ['gregor-clegane'],
+  },
+  // The show's older stale cards on the North, the Wall and Essos (#2716),
+  // the last batch of #2709: Mag's and Orell's first stage-5 snapshots,
+  // at Mance's death in "The Wars to Come" (41).
+  {
+    group: 'Older stale cards on the North, the Wall and Essos',
+    issue: '#2716',
+    owners: ['mag-the-mighty', 'orell'],
   },
 ]
 
@@ -1144,6 +1168,21 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     group: 'Older book cards whose present state ended',
     issue: '#2726',
     owners: ['salladhor-saan'],
+  },
+  // The show's older stale cards on the North, the Wall and Essos (#2716),
+  // the last batch of #2709: the first stage-6 snapshots of Aemon, where
+  // Jon gives up his command in "Oathbreaker" (53), and of Catelyn, Robb,
+  // Stevron and Talisa, at Walder's death in "The Winds of Winter" (60).
+  {
+    group: 'Older stale cards on the North, the Wall and Essos',
+    issue: '#2716',
+    owners: [
+      'aemon',
+      'catelyn-stark',
+      'robb-stark',
+      'stevron-frey',
+      'talisa-maegyr',
+    ],
   },
 ]
 
@@ -1406,6 +1445,14 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     group: 'Older cards on castellans, captains and lesser lords',
     issue: '#2732',
     owners: ['lancel-lannister'],
+  },
+  // The show's older stale cards on the North, the Wall and Essos (#2716),
+  // the last batch of #2709: Luwin's first stage-8 snapshot, at Theon's
+  // death in "The Long Night" (70).
+  {
+    group: 'Older stale cards on the North, the Wall and Essos',
+    issue: '#2716',
+    owners: ['luwin'],
   },
 ]
 
@@ -2074,7 +2121,15 @@ describe.each(LOCALES)(
       expect(ned(ep(9))).not.toBe(ned(ep(8)))
       expect(ned(ch(65))).toBeDefined()
       expect(ned(ch(66))).not.toBe(ned(ch(65)))
-      expect(ned(ep(9))).toBe(ned(ch(66)))
+      // The show names him as the lord he then was (#2716); the second
+      // sentence, his death, is the same in both media.
+      const show = ned(ep(9)) ?? ''
+      const books = ned(ch(66)) ?? ''
+      const death = books.slice(books.indexOf('. '))
+
+      expect(show).not.toBe(books)
+      expect(books).toContain('. ')
+      expect(show.endsWith(death)).toBe(true)
     })
 
     it('gives Jeor the letter for Jon in the books alone', () => {
@@ -7208,7 +7263,8 @@ describe.each(LOCALES)(
         chapter: 224,
       },
       { owner: 'robin-arryn', person: 'lysa-arryn', episode: 37, chapter: 224 },
-      { owner: 'mord', person: 'lysa-arryn', episode: 37, chapter: 224 },
+      // Mord's card on Lysa names her as the lady she then was in the show
+      // alone, in thronesOlderStaleNorth.test.ts (#2716).
     ] as const)(
       'tells $owner’s card for $person the same way at $episode and $chapter',
       ({ owner, person, episode, chapter }) => {
@@ -14650,10 +14706,12 @@ describe.each(LOCALES)(
     })
 
     it('keeps the cards the Wall’s dead die with', () => {
+      // Janos's and Aemon's last show pages are the ones that name Jon as
+      // the Lord Commander he was until "Oathbreaker" (53, #2716).
       const keeps = [
         ['mance-rayder', 'episode', 41],
-        ['janos-slynt', 'episode', 43],
-        ['aemon', 'episode', 47],
+        ['janos-slynt', 'episode', 53],
+        ['aemon', 'episode', 53],
         ['aemon', 'chapter', 261],
         ['shireen-baratheon', 'episode', 49],
         ['selyse-baratheon', 'episode', 49],

@@ -2984,12 +2984,13 @@ const riverlands6 = {
       it: 'Il marito, che si lamentava perché l’assedio avrebbe danneggiato Delta delle Acque, ora concessa a Emmon. Genna ha mandato via Emmon per parlare da sola con Jaime.',
     },
   },
+  // Older stale cards (#2716): Balon dies in "Home" (52).
   eurBalon55: {
     character: 'balon-greyjoy',
     type: { en: 'Brother he killed', it: 'Fratello che ha ucciso' },
     summary: {
-      en: 'His brother the king, whom Euron threw from a rope bridge at Pyke. At the kingsmoot Euron admits the killing: his only regret is not doing it sooner.',
-      it: 'Il fratello re, che Euron ha gettato da un ponte di corda di Pyke. All’acclamazione di re Euron ammette l’omicidio: rimpiange solo di non averlo fatto prima.',
+      en: 'His brother, then king, whom Euron threw from a rope bridge at Pyke. At the kingsmoot Euron admits the killing: his only regret is not doing it sooner.',
+      it: 'Il fratello, allora re, che Euron ha gettato da un ponte di corda di Pyke. All’acclamazione di re Euron ammette l’omicidio: rimpiange solo di non averlo fatto prima.',
     },
   },
   eurYara55: {
@@ -3222,12 +3223,13 @@ const wall6 = {
       it: 'Il Lord Comandante che ha pugnalato, il cui corpo i confratelli fedeli hanno difeso dietro una porta sbarrata.',
     },
   },
+  // Older stale cards (#2716): Jon gives up his command in "Oathbreaker" (53).
   olJon53: {
     character: 'jon-snow',
-    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
     summary: {
-      en: 'The Lord Commander he stabbed, alive again. On the gallows Olly says nothing and glares at Jon, who cuts the rope himself.',
-      it: 'Il Lord Comandante che ha pugnalato, di nuovo vivo. Sul patibolo Olly non dice nulla e fissa Jon con odio, e Jon taglia la corda di persona.',
+      en: 'Jon, then the Lord Commander he stabbed, alive again. On the gallows Olly says nothing and glares at Jon, who cuts the rope himself.',
+      it: 'Jon, allora il Lord Comandante pugnalato da Olly, di nuovo vivo. Sul patibolo Olly non dice nulla e fissa Jon con odio, e Jon taglia la corda di persona.',
     },
   },
   olAlliser53: {

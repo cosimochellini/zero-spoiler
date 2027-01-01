@@ -1768,6 +1768,15 @@ const wall = {
       it: 'Il Re oltre la Barriera, per cui faceva da esploratore con la sua aquila.',
     },
   },
+  // Older stale cards (#2716): Mance dies in "The Wars to Come" (41).
+  orMance41: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, for whom he scouted with his eagle.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, per cui Orell faceva da esploratore con la sua aquila.',
+    },
+  },
   // Orell, the books: he opens dead, the watcher Jon killed in A Clash of
   // Kings.
   orJonBook: {
@@ -3834,6 +3843,15 @@ const wall4 = {
       it: 'Il Re oltre la Barriera, che dopo la battaglia dice a Jon che il gigante mai uscito dal tunnel era Mag il Possente, re dei giganti, e brinda alla sua memoria.',
     },
   },
+  // Older stale cards (#2716): Mance dies in "The Wars to Come" (41).
+  mgMance41: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who told Jon after the battle that the giant who never came out of the tunnel was Mag the Mighty, king of the giants, and drank to him.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che dopo la battaglia ha detto a Jon che il gigante mai uscito dal tunnel era Mag il Possente, re dei giganti, e ha brindato alla sua memoria.',
+    },
+  },
   mgGrenn40: {
     character: 'grenn',
     type: {
@@ -4392,12 +4410,13 @@ const dorne5 = {
  * Dragons' in the books, so no book card tells them.
  */
 const wall5 = {
+  // Older stale cards (#2716): Mance dies in "The Wars to Come" (41).
   toMance41: {
     character: 'mance-rayder',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The King-Beyond-the-Wall. Stannis has Mance burned for refusing to kneel, and an arrow from Jon ends it.',
-      it: 'Il Re oltre la Barriera. Stannis fa bruciare Mance perché rifiuta di inginocchiarsi, e una freccia di Jon pone fine a tutto.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall. Stannis has Mance burned for refusing to kneel, and an arrow from Jon ends it.',
+      it: 'Mance Rayder, allora Re oltre la Barriera. Stannis fa bruciare Mance perché rifiuta di inginocchiarsi, e una freccia di Jon pone fine a tutto.',
     },
   },
   toJon45: {
@@ -9948,6 +9967,13 @@ export const season3Relationships = {
       source: 'episode',
       value: [wall.orJon29, wall.orTormund29, wall.orYgritte29, wall.orMance29],
     },
+    // Older stale cards (#2716), the show’s, "The Wars to Come" (41): Mance dies.
+    {
+      episode: 41,
+      chapter: 344,
+      source: 'episode',
+      value: [wall.orJon29, wall.orTormund29, wall.orYgritte29, wall.orMance41],
+    },
     {
       episode: 22,
       chapter: 151,
@@ -10789,6 +10815,13 @@ export const season3Relationships = {
       chapter: 208,
       source: 'episode',
       value: [wall4.mgMance40, wall4.mgGrenn40, wall4.mgJon40],
+    },
+    // Older stale cards (#2716), the show’s, "The Wars to Come" (41): Mance dies.
+    {
+      episode: 41,
+      chapter: 344,
+      source: 'episode',
+      value: [wall4.mgMance41, wall4.mgGrenn40, wall4.mgJon40],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>
