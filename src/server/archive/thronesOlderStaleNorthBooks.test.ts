@@ -754,8 +754,8 @@ const PINS: StalePin[] = [
       it: 'Ex attendente del lord comandante',
     },
     words: {
-      en: 'The young steward. Jon brought him Jeor’s orders at Craster’s Keep, and Edd answered that the axe would end up in Jeor’s skull.',
-      it: 'Il giovane attendente. Alla Fortezza di Craster Jon gli ha portato gli ordini di Jeor, ed Edd ha risposto che l’ascia sarebbe finita conficcata nel cranio di Jeor.',
+      en: 'Jon Snow, then the Lord Commander’s steward. Jon brought him Jeor’s orders at Craster’s Keep, and Edd answered that the axe would end up in Jeor’s skull.',
+      it: 'Jon Snow, allora attendente del lord comandante. Alla Fortezza di Craster Jon gli ha portato gli ordini di Jeor, ed Edd ha risposto che l’ascia sarebbe finita conficcata nel cranio di Jeor.',
     },
   },
   {
@@ -780,8 +780,8 @@ const PINS: StalePin[] = [
       it: 'Ex attendente del lord comandante',
     },
     words: {
-      en: 'The young steward. At Craster’s Keep Jarman told him to keep a good edge on his sword, since he would need it soon.',
-      it: 'Il giovane attendente. Alla Fortezza di Craster Jarman gli ha detto di tenere bene affilata la spada, perché gli sarebbe servita presto.',
+      en: 'Jon Snow, then the Lord Commander’s steward. At Craster’s Keep Jarman told him to keep a good edge on his sword, since he would need it soon.',
+      it: 'Jon Snow, allora attendente del lord comandante. Alla Fortezza di Craster Jarman gli ha detto di tenere bene affilata la spada, perché gli sarebbe servita presto.',
     },
   },
   {
