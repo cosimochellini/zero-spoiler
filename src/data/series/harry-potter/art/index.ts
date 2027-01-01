@@ -1,5 +1,17 @@
 import type { Drawings, Redrawings } from '~/data/art/stroke'
 
+import {
+  AZKABAN_CREATURE_DRAWINGS,
+  AZKABAN_CREATURE_STAGES,
+} from './azkaban-creatures'
+import {
+  AZKABAN_HOGWARTS_DRAWINGS,
+  AZKABAN_HOGWARTS_STAGES,
+} from './azkaban-hogwarts'
+import {
+  AZKABAN_WORLD_DRAWINGS,
+  AZKABAN_WORLD_STAGES,
+} from './azkaban-wizarding-world'
 import { CHAMBER_OF_SECRETS_DRAWINGS, DOBBY_SOCK } from './chamber-of-secrets'
 import { CHARACTER_DRAWINGS, TURBAN, TURBAN_UNWOUND } from './characters'
 import {
@@ -18,7 +30,6 @@ import {
 } from './hogwarts-staff'
 import { HOUSE_DRAWINGS } from './houses'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
-import { PRISONER_OF_AZKABAN_DRAWINGS } from './prisoner-of-azkaban'
 import { STUDENT_DRAWINGS } from './students'
 import { WIZARDING_WORLD_DRAWINGS } from './wizarding-world'
 
@@ -33,7 +44,9 @@ export const DRAWINGS = {
   ...WIZARDING_WORLD_DRAWINGS,
   ...STUDENT_DRAWINGS,
   ...CREATURE_DRAWINGS,
-  ...PRISONER_OF_AZKABAN_DRAWINGS,
+  ...AZKABAN_WORLD_DRAWINGS,
+  ...AZKABAN_HOGWARTS_DRAWINGS,
+  ...AZKABAN_CREATURE_DRAWINGS,
 } satisfies Drawings
 
 /** The id of a drawing filed here. */
@@ -41,6 +54,9 @@ export type ArtId = keyof typeof DRAWINGS
 
 /** Later stages of a drawing. */
 export const REDRAWINGS: Redrawings = {
+  ...AZKABAN_WORLD_STAGES,
+  ...AZKABAN_HOGWARTS_STAGES,
+  ...AZKABAN_CREATURE_STAGES,
   // He comes to Harry in the Chamber.
   'fawkes': [
     { episode: 8, chapter: 34, film: 2, untold: 'episode', value: PHOENIX },
