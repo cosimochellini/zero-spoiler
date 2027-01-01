@@ -923,8 +923,8 @@ const wall = {
       it: 'Ex attendente del lord comandante',
     },
     summary: {
-      en: 'The young steward. At Craster’s Keep Jarman tells him to keep a good edge on his sword, since he will need it soon.',
-      it: 'Il giovane attendente. Alla Fortezza di Craster Jarman gli dice di tenere bene affilata la spada, perché gli servirà presto.',
+      en: 'The young steward. At Craster’s Keep Jarman told him to keep a good edge on his sword, since he would need it soon.',
+      it: 'Il giovane attendente. Alla Fortezza di Craster Jarman gli ha detto di tenere bene affilata la spada, perché gli sarebbe servita presto.',
     },
   },
 
@@ -1024,8 +1024,8 @@ const wall = {
       it: 'Ex attendente del lord comandante',
     },
     summary: {
-      en: 'The young steward. Jon brings him Jeor’s orders at Craster’s Keep, and Edd answers that the axe will end up in Jeor’s skull.',
-      it: 'Il giovane attendente. Alla Fortezza di Craster Jon gli porta gli ordini di Jeor, ed Edd risponde che l’ascia finirà conficcata nel cranio di Jeor.',
+      en: 'The young steward. Jon brought him Jeor’s orders at Craster’s Keep, and Edd answered that the axe would end up in Jeor’s skull.',
+      it: 'Il giovane attendente. Alla Fortezza di Craster Jon gli ha portato gli ordini di Jeor, ed Edd ha risposto che l’ascia sarebbe finita conficcata nel cranio di Jeor.',
     },
   },
   eddCrasterBook: {
@@ -1191,16 +1191,16 @@ const wall = {
     character: 'jon-snow',
     type: { en: 'King’s half-brother', it: 'Fratellastro del re' },
     summary: {
-      en: 'Jon Snow, then the Lord Commander’s steward, who promises Ghost will not hurt her. She asks him to take her to the Wall, and he says it is for Jeor to decide.',
-      it: 'Jon Snow, allora attendente del lord comandante, che le promette che Spettro non le farà del male. Lei gli chiede di portarla alla Barriera, e lui risponde che deve decidere Jeor.',
+      en: 'Jon Snow, then the Lord Commander’s steward, who promised Ghost would not hurt her. She asked him to take her to the Wall, and he said it was for Jeor to decide.',
+      it: 'Jon Snow, allora attendente del lord comandante, che le ha promesso che Spettro non le avrebbe fatto del male. Lei gli ha chiesto di portarla alla Barriera, e lui ha risposto che doveva decidere Jeor.',
     },
   },
   gilJonBookB195: {
     character: 'jon-snow',
     type: { en: 'Late king’s half-brother', it: 'Fratellastro del re defunto' },
     summary: {
-      en: 'Jon Snow, then the Lord Commander’s steward, who promises Ghost will not hurt her. She asks him to take her to the Wall, and he says it is for Jeor to decide.',
-      it: 'Jon Snow, allora attendente del lord comandante, che le promette che Spettro non le farà del male. Lei gli chiede di portarla alla Barriera, e lui risponde che deve decidere Jeor.',
+      en: 'Jon Snow, then the Lord Commander’s steward, who promised Ghost would not hurt her. She asked him to take her to the Wall, and he said it was for Jeor to decide.',
+      it: 'Jon Snow, allora attendente del lord comandante, che le ha promesso che Spettro non le avrebbe fatto del male. Lei gli ha chiesto di portarla alla Barriera, e lui ha risposto che doveva decidere Jeor.',
     },
   },
   gilSamBook: {
@@ -5268,16 +5268,16 @@ const wall3 = {
     character: 'mance-rayder',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'Mance Rayder, then King-Beyond-the-Wall, to whose tent she brings Jon.',
-      it: 'Mance Rayder, allora Re oltre la Barriera, nella cui tenda Ygritte porta Jon.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall, to whose tent she brought Jon.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, nella cui tenda Ygritte ha portato Jon.',
     },
   },
   ygMance151B282B303: {
     character: 'mance-rayder',
     type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     summary: {
-      en: 'Mance Rayder, then King-Beyond-the-Wall, to whose tent she brings Jon.',
-      it: 'Mance Rayder, allora Re oltre la Barriera, nella cui tenda Ygritte porta Jon.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall, to whose tent she brought Jon.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, nella cui tenda Ygritte ha portato Jon.',
     },
   },
   ygJon159: {
@@ -12446,8 +12446,8 @@ const dorne6 = {
       it: 'Padre del bambino che allatta',
     },
     summary: {
-      en: 'Mance Rayder, then king of the wildlings, whose son she nurses in place of her own. At Castle Black, Stannis condemns Mance to burn.',
-      it: 'Mance Rayder, allora re dei bruti, di cui allatta il figlio al posto del proprio. A Castello Nero, Stannis condanna Mance al rogo.',
+      en: 'Mance Rayder, then Stannis’s prisoner, whose son she nurses in place of her own. At Castle Black, Stannis condemned Mance to burn.',
+      it: 'Mance Rayder, allora prigioniero di Stannis, di cui Gilly allatta il figlio al posto del proprio. A Castello Nero, Stannis ha condannato Mance al rogo.',
     },
   },
   giJon341: {

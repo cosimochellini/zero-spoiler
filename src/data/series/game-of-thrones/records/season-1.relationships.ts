@@ -1413,8 +1413,8 @@ const links = {
     character: 'drogo',
     type: { en: 'Former khal', it: 'Ex khal' },
     summary: {
-      en: 'The khal who once told him to find another captive. Drogo can no longer lead, and Mago follows a new khal.',
-      it: 'Il khal che gli aveva detto di trovarsi un’altra prigioniera. Drogo non può più guidare, e Mago segue un nuovo khal.',
+      en: 'The khal who once told him to find another captive. Drogo could no longer lead, and Mago followed a new khal.',
+      it: 'Il khal che gli aveva detto di trovarsi un’altra prigioniera. Drogo non poteva più guidare, e Mago ha seguito un nuovo khal.',
     },
   },
 
@@ -1977,8 +1977,8 @@ const links = {
     character: 'jon-snow',
     type: { en: 'Brother of the Watch', it: 'Confratello' },
     summary: {
-      en: 'Jon Snow, then the Lord Commander’s steward, torn between his vows and his brother’s war. Aemon, a Targaryen by birth, tells him how he chose the Watch over his family.',
-      it: 'Jon Snow, allora attendente del lord comandante, diviso tra il giuramento e la guerra di suo fratello. Aemon gli rivela di essere un Targaryen e di aver scelto i Guardiani invece della propria famiglia.',
+      en: 'Jon Snow, then the Lord Commander’s steward, torn between his vows and his brother’s war. Aemon, a Targaryen by birth, told him how he chose the Watch over his family.',
+      it: 'Jon Snow, allora attendente del lord comandante, diviso tra il giuramento e la guerra di suo fratello. Aemon gli ha rivelato di essere un Targaryen e di aver scelto i Guardiani invece della propria famiglia.',
     },
   },
 
@@ -2162,8 +2162,8 @@ const links = {
       it: 'Defunto lord di Grande Inverno',
     },
     summary: {
-      en: 'Yoren once rode to him with word that his wife had seized Tyrion. He was beheaded before a crowd in King’s Landing.',
-      it: 'Yoren gli aveva portato la notizia che sua moglie aveva catturato Tyrion. È stato decapitato davanti alla folla ad Approdo del Re.',
+      en: 'Yoren once rode to him with word that Eddard’s wife had seized Tyrion. He was beheaded before a crowd in King’s Landing.',
+      it: 'Yoren gli aveva portato la notizia che la moglie di Eddard aveva catturato Tyrion. È stato decapitato davanti alla folla ad Approdo del Re.',
     },
   },
   yorTyrion: {
@@ -2633,7 +2633,7 @@ const links = {
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'Jeor Mormont, then head of the Night’s Watch, under whom Jaremy commanded rangers.',
-      it: 'Jeor Mormont, allora capo dei Guardiani della notte. Jaremy comandava i ranger ai suoi ordini.',
+      it: 'Jeor Mormont, allora capo dei Guardiani della notte. Jaremy comandava i ranger sotto Jeor.',
     },
   },
   jarJeorLate: {
@@ -2725,8 +2725,8 @@ const links = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'Jeor Mormont, then head of the Night’s Watch. Othor’s corpse rises and attacks him in his rooms.',
-      it: 'Jeor Mormont, allora capo dei Guardiani della notte. Il cadavere di Othor si rialza e lo aggredisce nelle sue stanze.',
+      en: 'Jeor Mormont, then head of the Night’s Watch. Othor’s corpse rose and attacked him in his rooms.',
+      it: 'Jeor Mormont, allora capo dei Guardiani della notte. Il cadavere di Othor si è rialzato e lo ha aggredito nelle sue stanze.',
     },
   },
   otrJon: {
@@ -2747,8 +2747,8 @@ const links = {
       it: 'Ex attendente del lord comandante',
     },
     summary: {
-      en: 'Eddard Stark’s bastard son. He destroys Othor’s corpse with fire.',
-      it: 'Il figlio bastardo di Eddard Stark. Distrugge il cadavere di Othor con il fuoco.',
+      en: 'Eddard Stark’s bastard son. He destroyed Othor’s corpse with fire.',
+      it: 'Il figlio bastardo di Eddard Stark. Ha distrutto il cadavere di Othor con il fuoco.',
     },
   },
   jafOthor: {
@@ -16411,7 +16411,7 @@ const riverlands3 = {
   },
   haRobb195: {
     character: 'robb-stark',
-    type: { en: 'Young lord', it: 'Giovane lord' },
+    type: { en: 'Late lord', it: 'Lord defunto' },
     summary: {
       en: 'Lord Eddard’s heir, with whom he came to Catelyn after the attack.',
       it: 'L’erede di lord Eddard, con cui si era presentato da Catelyn dopo l’aggressione.',

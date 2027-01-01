@@ -569,7 +569,7 @@ const riverlands = {
   },
   rolCatelynDead: {
     character: 'catelyn-stark',
-    type: { en: 'King’s mother', it: 'Madre del re' },
+    type: { en: 'Late king’s mother', it: 'Madre del re defunto' },
     summary: {
       en: 'Robb’s mother, who had Robb send Rolph away from court. She was killed with her son at the Twins.',
       it: 'La madre di Robb, che aveva fatto allontanare Rolph dalla corte. È stata uccisa con il figlio alle Torri Gemelle.',
@@ -635,7 +635,7 @@ const riverlands = {
   },
   rayCatelynDead: {
     character: 'catelyn-stark',
-    type: { en: 'King’s mother', it: 'Madre del re' },
+    type: { en: 'Late king’s mother', it: 'Madre del re defunto' },
     summary: {
       en: 'Robb’s mother, who rode beside him to the Twins. She was killed with him there.',
       it: 'La madre di Robb, che aveva cavalcato al suo fianco fino alle Torri Gemelle. È stata uccisa lì insieme a lui.',
@@ -1055,7 +1055,7 @@ const riverlands = {
   },
   rymCatelynFeast: {
     character: 'catelyn-stark',
-    type: { en: 'King’s mother', it: 'Madre del re' },
+    type: { en: 'Late king’s mother', it: 'Madre del re defunto' },
     summary: {
       en: 'Robb’s mother, seated beside Ryman at the wedding feast. She was killed in the hall.',
       it: 'La madre di Robb, seduta accanto a Ryman al banchetto di nozze. È stata uccisa nella sala.',
@@ -1816,16 +1816,16 @@ const wall = {
     character: 'mance-rayder',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'Mance Rayder, then King-Beyond-the-Wall, who sends him and Jarl to climb the Wall, with Jon to tell them what he knows of the Watch.',
-      it: 'Mance Rayder, allora Re oltre la Barriera, che manda Styr e Jarl a scalare la Barriera, con Jon a dire loro quello che sa dei Guardiani della notte.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who sent him and Jarl to climb the Wall, with Jon to tell them what he knew of the Watch.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che ha mandato Styr e Jarl a scalare la Barriera, con Jon a dire loro quello che sapeva dei Guardiani della notte.',
     },
   },
   styManceFistB282B303: {
     character: 'mance-rayder',
     type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     summary: {
-      en: 'Mance Rayder, then King-Beyond-the-Wall, who sends him and Jarl to climb the Wall, with Jon to tell them what he knows of the Watch.',
-      it: 'Mance Rayder, allora Re oltre la Barriera, che manda Styr e Jarl a scalare la Barriera, con Jon a dire loro quello che sa dei Guardiani della notte.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who sent him and Jarl to climb the Wall, with Jon to tell them what he knew of the Watch.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che ha mandato Styr e Jarl a scalare la Barriera, con Jon a dire loro quello che sapeva dei Guardiani della notte.',
     },
   },
   styJonFist: {
@@ -3812,8 +3812,8 @@ const wall4 = {
     character: 'mance-rayder',
     type: { en: 'Husband', it: 'Marito' },
     summary: {
-      en: 'Her husband, then a prisoner at Castle Black. She dies giving birth to his son.',
-      it: 'Suo marito, allora prigioniero a Castello Nero. Dalla muore dando alla luce il figlio di Mance.',
+      en: 'Her husband, then a prisoner at Castle Black. She died giving birth to his son.',
+      it: 'Suo marito, allora prigioniero a Castello Nero. Dalla è morta dando alla luce il figlio di Mance.',
     },
   },
   dlVal219: {
@@ -3845,16 +3845,16 @@ const wall4 = {
     character: 'mance-rayder',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host he follows south at the head of the giants.',
-      it: 'Mance Rayder, allora Re oltre la Barriera, di cui segue l’esercito verso sud alla testa dei giganti.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host he followed south at the head of the giants.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, di cui Mag ha seguito l’esercito verso sud alla testa dei giganti.',
     },
   },
   mgMance159B282B303: {
     character: 'mance-rayder',
     type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     summary: {
-      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host he follows south at the head of the giants.',
-      it: 'Mance Rayder, allora Re oltre la Barriera, di cui segue l’esercito verso sud alla testa dei giganti.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host he followed south at the head of the giants.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, di cui Mag ha seguito l’esercito verso sud alla testa dei giganti.',
     },
   },
   mgTormund159: {

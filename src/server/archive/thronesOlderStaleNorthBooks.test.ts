@@ -13,16 +13,17 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // or woman no longer holds, at the site chapter that ends it. The rows, with
 // the chapter that makes each old card untrue, are in
 // docs/content-provenance/game-of-thrones-older-stale-cards.md; the
-// siblings the rows missed (Melisandre's and Dalla's cards on Mance, and
-// Gilly's type on Jon after Robb's death) are pinned here too. Every card
+// siblings the rows missed (Melisandre's and Dalla's cards on Mance, Gilly's
+// type on Jon and Hallis's on Robb after Robb's death, and the "King's mother"
+// cards on Catelyn from then on) are pinned here too. Every card
 // changes in the books alone. A card whose own snapshot opens at `at` is
 // reworded in place; `snapshot` marks one the owner's page files a new
 // books-only snapshot for, copying the page before it with only the pinned
 // cards swapped. `show` gives the card the show keeps at `episode`, word for
 // word, where both media told it before; `split` marks a page both media
 // shared at `at` that this batch splits (#2717 split Cersei's, Ilyn's and
-// Pycelle's before it). `words` are new on
-// the card at `at`, unless `chained` (a pin before it on the same pair opened
+// Pycelle's before it). `words` are the
+// card's whole words at `at`, new there, unless `chained` (a pin before it on the same pair opened
 // them); `type` is its type there, new at `at` unless `retyped` is false.
 // `opens` marks a card the books first wrote at `at`, so the type it keeps
 // is not the type of the card before it; `showType` marks a type the show
@@ -54,8 +55,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Late brother', it: 'Fratello defunto' },
     words: {
-      en: 'Balon Greyjoy, then king, whose death reaches Aeron on Great Wyk.',
-      it: 'Balon Greyjoy, allora re, la cui morte viene annunciata ad Aeron su Grande Wyk.',
+      en: 'Balon Greyjoy, then king, whose death reaches Aeron on Great Wyk. Aeron never agreed with Balon that Asha should rule the isles.',
+      it: 'Balon Greyjoy, allora re, la cui morte viene annunciata ad Aeron su Grande Wyk. Aeron non è mai stato d’accordo con Balon sul fatto che Asha dovesse regnare sulle isole.',
     },
   },
   {
@@ -67,8 +68,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Father', it: 'Padre' },
     words: {
-      en: 'Her father, then king, who wanted her to follow him.',
-      it: 'Il padre, allora re, che la voleva come erede.',
+      en: 'Her father, then king, who wanted her to follow him. Balon is dead, and she claims his throne.',
+      it: 'Il padre, allora re, che la voleva come erede. Balon è morto, e lei ne reclama il trono.',
     },
   },
   {
@@ -79,10 +80,9 @@ const PINS: StalePin[] = [
     retyped: false,
     opens: true,
     type: { en: 'Father', it: 'Padre' },
-    chained: true,
     words: {
-      en: 'Her father, then king, who wanted her to follow him.',
-      it: 'Il padre, allora re, che la voleva come erede.',
+      en: 'Her father, then king, who wanted her to follow him. After Balon’s death she claimed his throne at the kingsmoot.',
+      it: 'Il padre, allora re, che la voleva come erede. Dopo la morte di Balon lei ne ha reclamato il trono all’acclamazione di re.',
     },
   },
   {
@@ -115,7 +115,10 @@ const PINS: StalePin[] = [
     at: 69,
     through: 121,
     type: { en: 'Late khal', it: 'Khal defunto' },
-    words: { en: 'Drogo, then his khal.', it: 'Drogo, allora il suo khal.' },
+    words: {
+      en: 'Drogo, then his khal. The blood magic left Drogo empty, his khalasar broke apart, and Drogo died.',
+      it: 'Drogo, allora il suo khal. La magia del sangue ha lasciato Drogo assente, il suo khalasar si è diviso, e Drogo è morto.',
+    },
   },
   {
     owner: 'qotho',
@@ -138,8 +141,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Enemy', it: 'Nemico' },
     words: {
-      en: 'Robert’s former Hand.',
-      it: 'L’ex Primo Cavaliere di Robert.',
+      en: 'Robert’s former Hand. He found out that her children are Jaime’s and told her to flee. When Robert dies, she has him seized.',
+      it: 'L’ex Primo Cavaliere di Robert. Ha scoperto che i figli della regina sono di Jaime e le ha detto di fuggire. Alla morte di Robert, Cersei lo fa arrestare.',
     },
     show: {
       episode: 7,
@@ -158,8 +161,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Enemy', it: 'Nemico' },
     words: {
-      en: 'Robert’s former Hand, who found out that her children are Jaime’s.',
-      it: 'L’ex Primo Cavaliere di Robert, che aveva scoperto che i figli della regina sono di Jaime.',
+      en: 'Robert’s former Hand, who found out that her children are Jaime’s. Joffrey had him beheaded.',
+      it: 'L’ex Primo Cavaliere di Robert, che aveva scoperto che i figli della regina sono di Jaime. Joffrey lo ha fatto decapitare.',
     },
     show: {
       episode: 9,
@@ -198,8 +201,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Man he betrayed', it: 'Uomo tradito da lui' },
     words: {
-      en: 'Robert’s former Hand.',
-      it: 'L’ex Primo Cavaliere di Robert.',
+      en: 'Robert’s former Hand. In the throne room the men of the City Watch turned on him, and he was seized.',
+      it: 'L’ex Primo Cavaliere di Robert. Nella sala del trono gli uomini della Guardia cittadina si sono rivoltati contro Eddard, ed Eddard è stato arrestato.',
     },
     split: true,
     show: {
@@ -219,8 +222,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Traitor in his eyes', it: 'Traditore ai suoi occhi' },
     words: {
-      en: 'Robert’s former Hand, who says the throne is not Joffrey’s.',
-      it: 'L’ex Primo Cavaliere di Robert, che sostiene che il trono non spetti a Joffrey.',
+      en: 'Robert’s former Hand, who says the throne is not Joffrey’s. Joffrey has him seized for treason.',
+      it: 'L’ex Primo Cavaliere di Robert, che sostiene che il trono non spetti a Joffrey. Joffrey lo fa arrestare per tradimento.',
     },
     split: true,
     show: {
@@ -240,8 +243,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Man he had beheaded', it: 'Uomo fatto decapitare da lui' },
     words: {
-      en: 'Robert’s former Hand, who confessed to treason before the Great Sept.',
-      it: 'L’ex Primo Cavaliere di Robert, che ha confessato il tradimento davanti al Grande Tempio.',
+      en: 'Robert’s former Hand, who confessed to treason before the Great Sept. Joffrey had him beheaded instead of sending him to the Wall.',
+      it: 'L’ex Primo Cavaliere di Robert, che ha confessato il tradimento davanti al Grande Tempio. Joffrey lo ha fatto decapitare invece di mandarlo alla Barriera.',
     },
     split: true,
     show: {
@@ -301,8 +304,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Councillor', it: 'Consigliere' },
     words: {
-      en: 'Robert’s former Hand.',
-      it: 'L’ex Primo Cavaliere di Robert.',
+      en: 'Robert’s former Hand. As Robert lay dying, Renly offered him men to seize the queen’s children, and Eddard refused.',
+      it: 'L’ex Primo Cavaliere di Robert. Mentre Robert moriva, Renly gli ha offerto degli uomini per prendere i figli della regina, ed Eddard ha rifiutato.',
     },
   },
   {
@@ -314,8 +317,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Councillor', it: 'Consigliere' },
     words: {
-      en: 'Robert’s former Hand, who refused the men Renly offered him to seize the queen’s children.',
-      it: 'L’ex Primo Cavaliere di Robert, che aveva rifiutato gli uomini offerti da Renly per prendere i figli della regina.',
+      en: 'Robert’s former Hand, who refused the men Renly offered him to seize the queen’s children. Joffrey had him beheaded.',
+      it: 'L’ex Primo Cavaliere di Robert, che aveva rifiutato gli uomini offerti da Renly per prendere i figli della regina. Joffrey lo ha fatto decapitare.',
     },
   },
   {
@@ -348,8 +351,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Prisoner', it: 'Prigioniero' },
     words: {
-      en: 'Robert’s former Hand, now a prisoner.',
-      it: 'L’ex Primo Cavaliere di Robert, ora prigioniero.',
+      en: 'Robert’s former Hand, now a prisoner. Varys visits him in the dungeons and urges him to confess for his daughters’ sake.',
+      it: 'L’ex Primo Cavaliere di Robert, ora prigioniero. Varys lo va a trovare nelle segrete e lo esorta a confessare per il bene delle figlie.',
     },
   },
   {
@@ -361,8 +364,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Prisoner', it: 'Prigioniero' },
     words: {
-      en: 'Robert’s former Hand.',
-      it: 'L’ex Primo Cavaliere di Robert.',
+      en: 'Robert’s former Hand. Varys urged him to confess to save his daughters, and Joffrey had him beheaded all the same.',
+      it: 'L’ex Primo Cavaliere di Robert. Varys lo aveva esortato a confessare per salvare le figlie, e Joffrey lo ha fatto decapitare lo stesso.',
     },
     split: true,
     show: {
@@ -403,8 +406,8 @@ const PINS: StalePin[] = [
     retyped: false,
     type: { en: 'His executioner', it: 'Il suo giustiziere' },
     words: {
-      en: 'Eddard Stark, then Lord of Winterfell.',
-      it: 'Eddard Stark, allora lord di Grande Inverno.',
+      en: 'Eddard Stark, then Lord of Winterfell. Gared fled south, and Eddard beheaded him as a deserter.',
+      it: 'Eddard Stark, allora lord di Grande Inverno. Gared è fuggito a sud, ed Eddard lo ha decapitato come disertore.',
     },
   },
   {
@@ -416,8 +419,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Father', it: 'Padre' },
     words: {
-      en: 'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is.',
-      it: 'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo.',
+      en: 'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is. Arrested for treason, he was beheaded in King’s Landing.',
+      it: 'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Arrestato per tradimento, è stato decapitato ad Approdo del Re.',
     },
   },
   {
@@ -429,8 +432,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Father', it: 'Padre' },
     words: {
-      en: 'Eddard Stark, then Lord of Winterfell, beheaded in King’s Landing.',
-      it: 'Eddard Stark, allora lord di Grande Inverno, decapitato ad Approdo del Re.',
+      en: 'Eddard Stark, then Lord of Winterfell, beheaded in King’s Landing. When the news reaches the Wall, Jon tries to leave and join Robb.',
+      it: 'Eddard Stark, allora lord di Grande Inverno, decapitato ad Approdo del Re. Quando la notizia arriva alla Barriera, Jon tenta di partire per unirsi a Robb.',
     },
     split: true,
     show: {
@@ -449,6 +452,10 @@ const PINS: StalePin[] = [
     type: {
       en: 'Late lord of Winterfell',
       it: 'Defunto lord di Grande Inverno',
+    },
+    words: {
+      en: 'Yoren once rode to him with word that Eddard’s wife had seized Tyrion. He was beheaded before a crowd in King’s Landing.',
+      it: 'Yoren gli aveva portato la notizia che la moglie di Eddard aveva catturato Tyrion. È stato decapitato davanti alla folla ad Approdo del Re.',
     },
     split: true,
     show: {
@@ -510,8 +517,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
-      en: 'Jeor Mormont, then head of the Night’s Watch.',
-      it: 'Jeor Mormont, allora capo dei Guardiani della notte.',
+      en: 'Jeor Mormont, then head of the Night’s Watch. Bowen sat at his table among the officers.',
+      it: 'Jeor Mormont, allora capo dei Guardiani della notte. Bowen sedeva alla sua tavola con gli altri ufficiali.',
     },
   },
   {
@@ -523,8 +530,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Target', it: 'Bersaglio' },
     words: {
-      en: 'Jeor Mormont, then Lord Commander, whom Chett’s plotters meant to kill before they deserted.',
-      it: 'Jeor Mormont, allora lord comandante, che i congiurati di Chett volevano uccidere prima di disertare.',
+      en: 'Jeor Mormont, then Lord Commander, whom Chett’s plotters meant to kill before they deserted. The snow ruined the plan.',
+      it: 'Jeor Mormont, allora lord comandante, che i congiurati di Chett volevano uccidere prima di disertare. La neve aveva mandato a monte il piano.',
     },
   },
   {
@@ -549,8 +556,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
-      en: 'Jeor Mormont, then Lord Commander, who brought forty-four survivors of the Fist to his keep.',
-      it: 'Jeor Mormont, allora lord comandante, che ha portato alla fortezza di Craster quarantaquattro sopravvissuti del Pugno.',
+      en: 'Jeor Mormont, then Lord Commander, who brought forty-four survivors of the Fist to his keep. Craster wanted them gone.',
+      it: 'Jeor Mormont, allora lord comandante, che ha portato alla fortezza di Craster quarantaquattro sopravvissuti del Pugno. Craster li voleva fuori dai piedi.',
     },
   },
   {
@@ -583,8 +590,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
-      en: 'Jeor Mormont, then Lord Commander, who cried that there was no worse crime than murder at a host’s table.',
-      it: 'Jeor Mormont, allora lord comandante, che ha gridato che non c’è delitto peggiore di un omicidio alla tavola di chi ti ospita.',
+      en: 'Jeor Mormont, then Lord Commander, who cried that there was no worse crime than murder at a host’s table. Ollo stabbed him.',
+      it: 'Jeor Mormont, allora lord comandante, che ha gridato che non c’è delitto peggiore di un omicidio alla tavola di chi ti ospita. Ollo lo ha pugnalato.',
     },
   },
   {
@@ -596,8 +603,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
-      en: 'Jeor Mormont, then Lord Commander, stabbed by Ollo in the mutiny at Craster’s Keep.',
-      it: 'Jeor Mormont, allora lord comandante, pugnalato da Ollo durante l’ammutinamento alla Fortezza di Craster.',
+      en: 'Jeor Mormont, then Lord Commander, stabbed by Ollo in the mutiny at Craster’s Keep. Edd got away with Grenn and a few others.',
+      it: 'Jeor Mormont, allora lord comandante, pugnalato da Ollo durante l’ammutinamento alla Fortezza di Craster. Edd è riuscito a fuggire con Grenn e pochi altri.',
     },
   },
   {
@@ -609,8 +616,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
-      en: 'Jeor Mormont, then Lord Commander, betrayed and killed at Craster’s Keep.',
-      it: 'Jeor Mormont, allora lord comandante, tradito e ucciso alla Fortezza di Craster.',
+      en: 'Jeor Mormont, then Lord Commander, betrayed and killed at Craster’s Keep. Grenn is one of the few who made it back to the Wall.',
+      it: 'Jeor Mormont, allora lord comandante, tradito e ucciso alla Fortezza di Craster. Grenn è uno dei pochi che sono tornati alla Barriera.',
     },
   },
   {
@@ -623,7 +630,7 @@ const PINS: StalePin[] = [
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
       en: 'Jeor Mormont, then head of the Night’s Watch, under whom Jaremy commanded rangers.',
-      it: 'Jeor Mormont, allora capo dei Guardiani della notte.',
+      it: 'Jeor Mormont, allora capo dei Guardiani della notte. Jaremy comandava i ranger sotto Jeor.',
     },
   },
   {
@@ -664,8 +671,8 @@ const PINS: StalePin[] = [
       it: 'Lord comandante che ha pugnalato',
     },
     words: {
-      en: 'Jeor Mormont, then Lord Commander, who cried out against the murder of their host at his own table.',
-      it: 'Jeor Mormont, allora lord comandante, che ha gridato contro l’omicidio del loro ospite alla sua stessa tavola.',
+      en: 'Jeor Mormont, then Lord Commander, who cried out against the murder of their host at his own table. Ollo stabbed him.',
+      it: 'Jeor Mormont, allora lord comandante, che ha gridato contro l’omicidio del loro ospite alla sua stessa tavola. Ollo lo ha pugnalato.',
     },
   },
   {
@@ -676,8 +683,8 @@ const PINS: StalePin[] = [
     snapshot: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
-      en: 'Jeor Mormont, then head of the Night’s Watch.',
-      it: 'Jeor Mormont, allora capo dei Guardiani della notte.',
+      en: 'Jeor Mormont, then head of the Night’s Watch. Othor’s corpse rose and attacked him in his rooms.',
+      it: 'Jeor Mormont, allora capo dei Guardiani della notte. Il cadavere di Othor si è rialzato e lo ha aggredito nelle sue stanze.',
     },
   },
   {
@@ -689,8 +696,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
-      en: 'Jeor Mormont, then Lord Commander, who talked with Sam about dragonglass at Craster’s Keep.',
-      it: 'Jeor Mormont, allora lord comandante, che alla Fortezza di Craster ha parlato con Sam del vetro di drago.',
+      en: 'Jeor Mormont, then Lord Commander, who talked with Sam about dragonglass at Craster’s Keep. Ollo stabbed him in the mutiny, and dying he told Sam to reach the Wall and to ask his son Jorah to take the black.',
+      it: 'Jeor Mormont, allora lord comandante, che alla Fortezza di Craster ha parlato con Sam del vetro di drago. Ollo lo ha pugnalato nell’ammutinamento, e morendo ha detto a Sam di raggiungere la Barriera e di chiedere a suo figlio Jorah di prendere il nero.',
     },
   },
   {
@@ -701,8 +708,8 @@ const PINS: StalePin[] = [
     snapshot: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
-      en: 'Jeor Mormont, then Lord Commander, whose raven Paul wanted.',
-      it: 'Jeor Mormont, allora lord comandante, di cui Paul voleva il corvo.',
+      en: 'Jeor Mormont, then Lord Commander, whose raven Paul wanted. Jeor led the survivors out of the Fist.',
+      it: 'Jeor Mormont, allora lord comandante, di cui Paul voleva il corvo. Jeor ha guidato i sopravvissuti fuori dal Pugno.',
     },
   },
   {
@@ -713,8 +720,8 @@ const PINS: StalePin[] = [
     snapshot: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
-      en: 'Jeor Mormont, then Lord Commander, whom Thoren urged to give battle to Mance Rayder’s host.',
-      it: 'Jeor Mormont, allora lord comandante, che Thoren spingeva a dare battaglia all’esercito di Mance Rayder.',
+      en: 'Jeor Mormont, then Lord Commander, whom Thoren urged to give battle to Mance Rayder’s host. Jeor waited for the scouts, then chose to march.',
+      it: 'Jeor Mormont, allora lord comandante, che Thoren spingeva a dare battaglia all’esercito di Mance Rayder. Jeor ha aspettato gli esploratori, poi ha scelto di marciare.',
     },
   },
   {
@@ -725,8 +732,8 @@ const PINS: StalePin[] = [
     retyped: false,
     type: { en: 'Brother of the Watch', it: 'Confratello' },
     words: {
-      en: 'Jon Snow, then the Lord Commander’s steward, torn between his vows and his brother’s war.',
-      it: 'Jon Snow, allora attendente del lord comandante, diviso tra il giuramento e la guerra di suo fratello.',
+      en: 'Jon Snow, then the Lord Commander’s steward, torn between his vows and his brother’s war. Aemon, a Targaryen by birth, told him how he chose the Watch over his family.',
+      it: 'Jon Snow, allora attendente del lord comandante, diviso tra il giuramento e la guerra di suo fratello. Aemon gli ha rivelato di essere un Targaryen e di aver scelto i Guardiani invece della propria famiglia.',
     },
     split: true,
     show: {
@@ -746,6 +753,10 @@ const PINS: StalePin[] = [
       en: 'Former Lord Commander’s steward',
       it: 'Ex attendente del lord comandante',
     },
+    words: {
+      en: 'The young steward. Jon brought him Jeor’s orders at Craster’s Keep, and Edd answered that the axe would end up in Jeor’s skull.',
+      it: 'Il giovane attendente. Alla Fortezza di Craster Jon gli ha portato gli ordini di Jeor, ed Edd ha risposto che l’ascia sarebbe finita conficcata nel cranio di Jeor.',
+    },
   },
   {
     owner: 'gilly',
@@ -755,8 +766,8 @@ const PINS: StalePin[] = [
     retyped: false,
     type: { en: 'King’s half-brother', it: 'Fratellastro del re' },
     words: {
-      en: 'Jon Snow, then the Lord Commander’s steward, who promises Ghost will not hurt her.',
-      it: 'Jon Snow, allora attendente del lord comandante, che le promette che Spettro non le farà del male.',
+      en: 'Jon Snow, then the Lord Commander’s steward, who promised Ghost would not hurt her. She asked him to take her to the Wall, and he said it was for Jeor to decide.',
+      it: 'Jon Snow, allora attendente del lord comandante, che le ha promesso che Spettro non le avrebbe fatto del male. Lei gli ha chiesto di portarla alla Barriera, e lui ha risposto che doveva decidere Jeor.',
     },
   },
   {
@@ -767,6 +778,10 @@ const PINS: StalePin[] = [
     type: {
       en: 'Former Lord Commander’s steward',
       it: 'Ex attendente del lord comandante',
+    },
+    words: {
+      en: 'The young steward. At Craster’s Keep Jarman told him to keep a good edge on his sword, since he would need it soon.',
+      it: 'Il giovane attendente. Alla Fortezza di Craster Jarman gli ha detto di tenere bene affilata la spada, perché gli sarebbe servita presto.',
     },
   },
   {
@@ -779,6 +794,10 @@ const PINS: StalePin[] = [
       en: 'Former Lord Commander’s steward',
       it: 'Ex attendente del lord comandante',
     },
+    words: {
+      en: 'Eddard Stark’s bastard son. He destroyed Othor’s corpse with fire.',
+      it: 'Il figlio bastardo di Eddard Stark. Ha distrutto il cadavere di Othor con il fuoco.',
+    },
   },
   {
     owner: 'brynden-tully',
@@ -789,8 +808,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Niece', it: 'Nipote' },
     words: {
-      en: 'His niece, then lady of the Eyrie, who never answered Robb’s letters.',
-      it: 'Sua nipote, allora signora del Nido dell’Aquila, che non ha mai risposto alle lettere di Robb.',
+      en: 'His niece, then lady of the Eyrie, who never answered Robb’s letters. She dies at the Moon Door.',
+      it: 'Sua nipote, allora signora del Nido dell’Aquila, che non ha mai risposto alle lettere di Robb. Lysa muore alla Porta della Luna.',
     },
   },
   {
@@ -815,8 +834,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Lady he courted', it: 'Signora da lui corteggiata' },
     words: {
-      en: 'Lysa Arryn, then lady of the Eyrie.',
-      it: 'Lysa Arryn, allora signora del Nido dell’Aquila.',
+      en: 'Lysa Arryn, then lady of the Eyrie. He offered to be her champion, and she chose Vardis Egen instead. She dies at the Moon Door.',
+      it: 'Lysa Arryn, allora signora del Nido dell’Aquila. Lyn si era offerto come suo campione, ma lei aveva scelto Vardis Egen. Lysa muore alla Porta della Luna.',
     },
   },
   {
@@ -829,8 +848,8 @@ const PINS: StalePin[] = [
       it: 'Defunta signora del Nido dell’Aquila',
     },
     words: {
-      en: 'Lysa Arryn, then lady of the Eyrie.',
-      it: 'Lysa Arryn, allora signora del Nido dell’Aquila.',
+      en: 'Lysa Arryn, then lady of the Eyrie. When Petyr pushes her through the Moon Door and she dies, he names Marillion as her killer.',
+      it: 'Lysa Arryn, allora signora del Nido dell’Aquila. Quando Petyr la spinge giù dalla Porta della Luna e lei muore, Petyr accusa Marillion di averla uccisa.',
     },
   },
   {
@@ -858,8 +877,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Liege lady', it: 'Signora' },
     words: {
-      en: 'Lysa Arryn, then lady of the Eyrie, whose sky cells he kept.',
-      it: 'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo.',
+      en: 'Lysa Arryn, then lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
+      it: 'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo. Lysa muore alla Porta della Luna.',
     },
     split: true,
     show: {
@@ -879,8 +898,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Liege lady', it: 'Signora' },
     words: {
-      en: 'Lysa Arryn, then lady of the Eyrie, for whom he held the Gates of the Moon.',
-      it: 'Lysa Arryn, allora signora del Nido dell’Aquila, per cui Nestor teneva le Porte della Luna.',
+      en: 'Lysa Arryn, then lady of the Eyrie, for whom he held the Gates of the Moon. She dies at the Moon Door.',
+      it: 'Lysa Arryn, allora signora del Nido dell’Aquila, per cui Nestor teneva le Porte della Luna. Lysa muore alla Porta della Luna.',
     },
   },
   {
@@ -908,8 +927,8 @@ const PINS: StalePin[] = [
       it: 'Padre del bambino che allatta',
     },
     words: {
-      en: 'Mance Rayder, then king of the wildlings, whose son she nurses in place of her own.',
-      it: 'Mance Rayder, allora re dei bruti, di cui allatta il figlio al posto del proprio.',
+      en: 'Mance Rayder, then Stannis’s prisoner, whose son she nurses in place of her own. At Castle Black, Stannis condemned Mance to burn.',
+      it: 'Mance Rayder, allora prigioniero di Stannis, di cui Gilly allatta il figlio al posto del proprio. A Castello Nero, Stannis ha condannato Mance al rogo.',
     },
   },
   {
@@ -940,8 +959,8 @@ const PINS: StalePin[] = [
     snapshot: true,
     type: { en: 'Late king', it: 'Re defunto' },
     words: {
-      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host he follows south at the head of the giants.',
-      it: 'Mance Rayder, allora Re oltre la Barriera, di cui segue l’esercito verso sud alla testa dei giganti.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host he followed south at the head of the giants.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, di cui Mag ha seguito l’esercito verso sud alla testa dei giganti.',
     },
   },
   {
@@ -960,8 +979,8 @@ const PINS: StalePin[] = [
     snapshot: true,
     type: { en: 'Late king', it: 'Re defunto' },
     words: {
-      en: 'Mance Rayder, then King-Beyond-the-Wall, who sends him and Jarl to climb the Wall, with Jon to tell them what he knows of the Watch.',
-      it: 'Mance Rayder, allora Re oltre la Barriera, che manda Styr e Jarl a scalare la Barriera, con Jon a dire loro quello che sa dei Guardiani della notte.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who sent him and Jarl to climb the Wall, with Jon to tell them what he knew of the Watch.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che ha mandato Styr e Jarl a scalare la Barriera, con Jon a dire loro quello che sapeva dei Guardiani della notte.',
     },
   },
   {
@@ -980,8 +999,8 @@ const PINS: StalePin[] = [
     snapshot: true,
     type: { en: 'Late king', it: 'Re defunto' },
     words: {
-      en: 'Mance Rayder, then King-Beyond-the-Wall, to whose tent she brings Jon.',
-      it: 'Mance Rayder, allora Re oltre la Barriera, nella cui tenda Ygritte porta Jon.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall, to whose tent she brought Jon.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, nella cui tenda Ygritte ha portato Jon.',
     },
   },
   {
@@ -1001,8 +1020,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Late king', it: 'Re defunto' },
     words: {
-      en: 'Mance Rayder, then Stannis’s prisoner, burned in a cage before the free folk.',
-      it: 'Mance Rayder, allora prigioniero di Stannis, bruciato in una gabbia davanti al popolo libero.',
+      en: 'Mance Rayder, then Stannis’s prisoner, burned in a cage before the free folk. Mance begs for mercy and denies his name, and Jon has his archers end it with arrows.',
+      it: 'Mance Rayder, allora prigioniero di Stannis, bruciato in una gabbia davanti al popolo libero. Mance implora pietà e rinnega il proprio nome, e Jon fa porre fine al supplizio dai suoi arcieri.',
     },
   },
   {
@@ -1025,8 +1044,8 @@ const PINS: StalePin[] = [
     through: 306,
     type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     words: {
-      en: 'The former wildling king, alive.',
-      it: 'L’ex re dei bruti, vivo.',
+      en: 'The former wildling king, alive. Melisandre lifts a glamour to show Jon that the man he took for the Lord of Bones is Mance, spared from her fire. She means Mance to bring Jon his sister.',
+      it: 'L’ex re dei bruti, vivo. Melisandre scioglie un incantesimo e mostra a Jon che l’uomo creduto il Lord delle Ossa è Mance, risparmiato dal suo fuoco. Vuole che Mance porti a Jon sua sorella.',
     },
   },
   {
@@ -1049,8 +1068,8 @@ const PINS: StalePin[] = [
     through: 344,
     type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     words: {
-      en: 'The former King-Beyond-the-Wall.',
-      it: 'L’ex Re oltre la Barriera.',
+      en: 'The former King-Beyond-the-Wall. Melisandre glamoured the two of them to look like each other, and the Lord of Bones was the man who burned in the cage.',
+      it: 'L’ex Re oltre la Barriera. Melisandre ha dato a ciascuno dei due l’aspetto dell’altro con un incantesimo, e il Lord delle Ossa è l’uomo bruciato nella gabbia.',
     },
   },
   {
@@ -1072,10 +1091,9 @@ const PINS: StalePin[] = [
     retyped: false,
     opens: true,
     type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
-    chained: true,
     words: {
-      en: 'The former King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk.',
-      it: 'L’ex Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero.',
+      en: 'The former King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Tormund believes Mance burned at Castle Black.',
+      it: 'L’ex Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. Tormund crede che Mance sia bruciato a Castello Nero.',
     },
   },
   {
@@ -1086,10 +1104,9 @@ const PINS: StalePin[] = [
     retyped: false,
     opens: true,
     type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
-    chained: true,
     words: {
-      en: 'The former King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk.',
-      it: 'L’ex Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero.',
+      en: 'The former King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
+      it: 'L’ex Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
     },
   },
   {
@@ -1101,8 +1118,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
     words: {
-      en: 'The former wildling king she spared from the fire, giving his face to the Lord of Bones, who burned in his place.',
-      it: 'L’ex re dei bruti che lei ha risparmiato dal fuoco, dando il volto di Mance al Lord delle Ossa, bruciato al suo posto.',
+      en: 'The former wildling king she spared from the fire, giving his face to the Lord of Bones, who burned in his place. She wants Mance to bring Jon the girl she saw in her flames.',
+      it: 'L’ex re dei bruti che lei ha risparmiato dal fuoco, dando il volto di Mance al Lord delle Ossa, bruciato al suo posto. Vuole che Mance porti a Jon la ragazza vista nelle fiamme.',
     },
   },
   {
@@ -1114,8 +1131,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
     words: {
-      en: 'The former wildling king she spared from the fire.',
-      it: 'L’ex re dei bruti che lei ha risparmiato dal fuoco.',
+      en: 'The former wildling king she spared from the fire. She sent him south with six spearwives to find the girl she saw in her flames.',
+      it: 'L’ex re dei bruti che lei ha risparmiato dal fuoco. Lo ha mandato a sud con sei mogli di lancia a cercare la ragazza vista nelle fiamme.',
     },
   },
   {
@@ -1127,8 +1144,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
     words: {
-      en: 'The former wildling king she spared and sent south.',
-      it: 'L’ex re dei bruti che lei ha risparmiato e mandato a sud.',
+      en: 'The former wildling king she spared and sent south. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
+      it: 'L’ex re dei bruti che lei ha risparmiato e mandato a sud. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
     },
   },
   {
@@ -1140,8 +1157,8 @@ const PINS: StalePin[] = [
     retyped: false,
     type: { en: 'Husband', it: 'Marito' },
     words: {
-      en: 'Her husband, then a prisoner at Castle Black.',
-      it: 'Suo marito, allora prigioniero a Castello Nero.',
+      en: 'Her husband, then a prisoner at Castle Black. She died giving birth to his son.',
+      it: 'Suo marito, allora prigioniero a Castello Nero. Dalla è morta dando alla luce il figlio di Mance.',
     },
   },
   {
@@ -1217,8 +1234,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Brother', it: 'Fratello' },
     words: {
-      en: 'Her brother, then King in the North.',
-      it: 'Suo fratello, allora Re del Nord.',
+      en: 'Her brother, then King in the North. She learns that he was killed at a wedding.',
+      it: 'Suo fratello, allora Re del Nord. Viene a sapere che è stato ucciso durante un matrimonio.',
     },
   },
   {
@@ -1228,6 +1245,47 @@ const PINS: StalePin[] = [
     through: 199,
     snapshot: true,
     type: { en: 'Late king’s half-brother', it: 'Fratellastro del re defunto' },
+  },
+  {
+    owner: 'hallis-mollen',
+    person: 'robb-stark',
+    at: 195,
+    through: 344,
+    type: { en: 'Late lord', it: 'Lord defunto' },
+  },
+  {
+    owner: 'raynald-westerling',
+    person: 'catelyn-stark',
+    at: 195,
+    through: 344,
+    type: { en: 'Late king’s mother', it: 'Madre del re defunto' },
+  },
+  {
+    owner: 'rolph-spicer',
+    person: 'catelyn-stark',
+    at: 195,
+    through: 344,
+    type: { en: 'Late king’s mother', it: 'Madre del re defunto' },
+  },
+  {
+    owner: 'ryman-frey',
+    person: 'catelyn-stark',
+    at: 195,
+    through: 344,
+    type: { en: 'Late king’s mother', it: 'Madre del re defunto' },
+  },
+  {
+    owner: 'mago',
+    person: 'drogo',
+    at: 69,
+    through: 344,
+    retyped: false,
+    opens: true,
+    type: { en: 'Former khal', it: 'Ex khal' },
+    words: {
+      en: 'The khal who once told him to find another captive. Drogo could no longer lead, and Mago followed a new khal.',
+      it: 'Il khal che gli aveva detto di trovarsi un’altra prigioniera. Drogo non poteva più guidare, e Mago ha seguito un nuovo khal.',
+    },
   },
 ]
 
