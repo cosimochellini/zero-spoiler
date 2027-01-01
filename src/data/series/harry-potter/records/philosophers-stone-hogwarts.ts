@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import { hogwartsRelationships } from './chamber-of-secrets-hogwarts.relationships'
+import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -254,6 +255,7 @@ export const philosophersStoneHogwarts: Pick<
   ],
   dossiers: {
     'madam-pomfrey': {
+      chronicle: chamberOfSecretsChronicles['madam-pomfrey'],
       relationships: hogwartsRelationships['madam-pomfrey'],
       role: { en: 'Nurse of Hogwarts', it: 'Infermiera di Hogwarts' },
       affiliation: [
@@ -271,6 +273,7 @@ export const philosophersStoneHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 9, film: 2, value: 'alive' }],
     },
     'madam-hooch': {
+      chronicle: chamberOfSecretsChronicles['madam-hooch'],
       relationships: hogwartsRelationships['madam-hooch'],
       role: [
         {
@@ -304,6 +307,7 @@ export const philosophersStoneHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'alive' }],
     },
     'nearly-headless-nick': {
+      chronicle: chamberOfSecretsChronicles['nearly-headless-nick'],
       relationships: hogwartsRelationships['nearly-headless-nick'],
       role: [
         {
@@ -344,6 +348,7 @@ export const philosophersStoneHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'deceased' }],
     },
     'bloody-baron': {
+      chronicle: chamberOfSecretsChronicles['bloody-baron'],
       relationships: hogwartsRelationships['bloody-baron'],
       role: { en: 'Ghost of Slytherin', it: 'Fantasma di Serpeverde' },
       affiliation: [
@@ -362,6 +367,7 @@ export const philosophersStoneHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'deceased' }],
     },
     'fat-friar': {
+      chronicle: chamberOfSecretsChronicles['fat-friar'],
       relationships: hogwartsRelationships['fat-friar'],
       role: { en: 'Ghost of Hufflepuff', it: 'Fantasma di Tassorosso' },
       affiliation: [
@@ -380,6 +386,7 @@ export const philosophersStoneHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'deceased' }],
     },
     'sorting-hat': {
+      chronicle: chamberOfSecretsChronicles['sorting-hat'],
       relationships: hogwartsRelationships['sorting-hat'],
       role: {
         en: 'Sorts the students of Hogwarts',
@@ -405,6 +412,7 @@ export const philosophersStoneHogwarts: Pick<
       status: [{ episode: 2, chapter: 7, film: 1, value: 'unknown' }],
     },
     'professor-sprout': {
+      chronicle: chamberOfSecretsChronicles['professor-sprout'],
       relationships: hogwartsRelationships['professor-sprout'],
       role: { en: 'Herbology teacher', it: 'Insegnante di Erbologia' },
       affiliation: [
@@ -422,6 +430,7 @@ export const philosophersStoneHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 14, film: 2, value: 'alive' }],
     },
     'fat-lady': {
+      chronicle: chamberOfSecretsChronicles['fat-lady'],
       relationships: hogwartsRelationships['fat-lady'],
       role: { en: 'Portrait at Hogwarts', it: 'Ritratto di Hogwarts' },
       affiliation: [

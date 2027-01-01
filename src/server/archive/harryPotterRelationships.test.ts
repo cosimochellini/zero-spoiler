@@ -4,7 +4,7 @@ import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RelationshipView } from '~/lib/view/relationships'
 import { withoutDrawings } from '~/test/archive'
-import { UNWRITTEN } from '~/test/harryPotterSecondStory'
+import { SECOND_CAST } from '~/test/harryPotterSecondStory'
 import { loadedSeries } from '~/test/series'
 
 import { relationshipsPage } from './pages.server'
@@ -37,7 +37,7 @@ const words = (owner: string, bookmark: Bookmark, locale: Locale): string =>
 /** The first story's own cast. */
 const OWNERS = archive.characters
   .map(({ id }) => id)
-  .filter((id) => !UNWRITTEN.has(id))
+  .filter((id) => !SECOND_CAST.has(id))
 
 describe('Harry Potter relationship cards', () => {
   it('gives every character cards at the end of the first story', () => {

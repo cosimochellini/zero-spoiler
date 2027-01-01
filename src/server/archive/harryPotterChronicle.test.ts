@@ -5,7 +5,7 @@ import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Medium } from '~/lib/progress/spoiler'
 import type { ProseSegment } from '~/lib/view/records'
-import { UNWRITTEN } from '~/test/harryPotterSecondStory'
+import { SECOND_STORIES } from '~/test/harryPotterSecondStories'
 import { HARRY_POTTER_STORIES, type StoryStep } from '~/test/harryPotterStories'
 import { loadedSeries } from '~/test/series'
 
@@ -89,16 +89,25 @@ function storiesIn(owner: string, medium: Medium): StoryStep[] {
   return steps
 }
 
-const OWNERS = archive.characters
-  .map(({ id }) => id)
-  .filter((id) => !UNWRITTEN.has(id))
+const OWNERS = archive.characters.map(({ id }) => id)
+
+/** Both stories' chronicles: a returning character's follows the first. */
+const STORIES: typeof HARRY_POTTER_STORIES = { ...SECOND_STORIES }
+for (const [owner, first] of Object.entries(HARRY_POTTER_STORIES)) {
+  const added = SECOND_STORIES[owner]
+  STORIES[owner] = {
+    chapter: [...first.chapter, ...(added?.chapter ?? [])],
+    episode: [...first.episode, ...(added?.episode ?? [])],
+    film: [...first.film, ...(added?.film ?? [])],
+  }
+}
 
 describe('Harry Potter chronicles', () => {
   it('lists every character', () => {
-    expect(Object.keys(HARRY_POTTER_STORIES)).toStrictEqual(OWNERS)
+    expect(new Set(Object.keys(STORIES))).toStrictEqual(new Set(OWNERS))
   })
 
-  it.each(Object.entries(HARRY_POTTER_STORIES))(
+  it.each(Object.entries(STORIES))(
     'opens each story of %s in the media that tell it, at its count',
     (owner, stories) => {
       expect({
@@ -115,8 +124,11 @@ describe('Harry Potter chronicles', () => {
   it.each([
     { bookmark: at.film(1), last: 17 },
     { bookmark: at.episode(1), last: 4 },
-    { bookmark: at.episode(8), last: 7 },
+    // Hermione's parents: in the show at the station, in the books at 21.
+    { bookmark: at.episode(8), last: 21 },
     { bookmark: at.chapter(17), last: 17 },
+    { bookmark: at.film(2), last: 35 },
+    { bookmark: at.chapter(35), last: 35 },
   ])(
     'lists the home page’s stories last first at $bookmark',
     ({ bookmark, last }) => {
@@ -152,6 +164,25 @@ describe('Harry Potter chronicles', () => {
       last: 16,
       first: 17,
       said: /was protecting|stava proteggendo/u,
+    },
+    { told: 'what the monster is', last: 32, first: 33, said: /Basilis/u },
+    {
+      told: 'who Tom Riddle is',
+      last: 33,
+      first: 34,
+      said: /Riddle is Lord Voldemort|Riddle è Lord Voldemort/u,
+    },
+    {
+      told: 'who opened the Chamber',
+      last: 33,
+      first: 34,
+      said: /she who opened|stata lei ad aprire/u,
+    },
+    {
+      told: 'whom Dobby served',
+      last: 34,
+      first: 35,
+      said: /his servant|suo servo/u,
     },
   ])(
     'keeps $told out of every story up to chapter $last',
@@ -207,7 +238,7 @@ describe('Harry Potter chronicles', () => {
       const words = OWNERS.map((id) => wordsAt(id, at.episode(8), locale))
 
       expect(words.join('\n')).not.toMatch(
-        /Philosopher|Filosofale|serves Voldemort|servire Voldemort|Filch|Gazza|troll/u,
+        /Philosopher|Filosofale|serves Voldemort|servire Voldemort|Filch|Gazza|troll|Basilis|Riddle|Lockhart|Allock/u,
       )
     }
   })
