@@ -385,6 +385,27 @@ function snapshotCounts(owner: string, unit: Unit): number[] {
     .filter((count): count is number => count !== undefined)
 }
 
+/** The `source` of each of an owner's snapshots told at one count of a medium. */
+function snapshotSources(
+  owner: string,
+  unit: Unit,
+  at: number,
+): (string | undefined)[] {
+  const entity = archive.getCharacter(owner)
+  if (entity === undefined) {
+    throw new Error(`${owner} is not a character`)
+  }
+
+  return archive
+    .datedOf(entity, 'relationships')
+    .filter(
+      (entry) =>
+        toldIn(entry, unit)
+        && (unit === 'episode' ? entry.episode : entry.chapter) === at,
+    )
+    .map(({ source }) => source)
+}
+
 /** A card's type and words at a count, as one text. */
 function cardAt(
   pair: [string, string],
@@ -428,6 +449,16 @@ describe('Game of Thrones older cards on castellans, captains and lesser lords',
     'files a snapshot for $owner at $unit $at',
     ({ owner, unit, at }) => {
       expect(snapshotCounts(owner, unit)).toContain(at)
+    },
+  )
+
+  // A new snapshot is told in its own medium alone: an entry that lost its
+  // `source` would also reach the other medium, where the card's person may
+  // not be on the page to catch it, but the rest of the page would change.
+  it.each(SNAPSHOTS)(
+    'tells $owner’s $unit-$at snapshot in that medium alone',
+    ({ owner, unit, at }) => {
+      expect(snapshotSources(owner, unit, at)).toStrictEqual([unit])
     },
   )
 
@@ -506,16 +537,20 @@ describe.each(LOCALES)(
     )
 
     // A change in one medium leaves the other alone: a new type or new words
-    // never reach the other medium's last count, unless the other medium
-    // rewords the card the same way in a pin of its own.
+    // never reach the other medium at any count, unless the other medium
+    // rewords the card the same way in a pin of its own (`both`). Every
+    // count is read, so an entry that lost its `source` shows here.
     it.each(RETYPED.filter(({ both }) => both === undefined))(
       'keeps $owner’s $unit-$at type on $person out of the other medium',
       ({ owner, person, unit, type }) => {
         const other = otherUnit(unit)
 
-        expect(
-          typeOn([owner, person], [other, lastCountOf(archive, other)], locale),
-        ).not.toBe(type[locale])
+        for (let count = 1; count <= lastCountOf(archive, other); count += 1) {
+          expect(
+            typeOn([owner, person], [other, count], locale),
+            `${other} ${String(count)}`,
+          ).not.toBe(type[locale])
+        }
       },
     )
 
@@ -523,11 +558,15 @@ describe.each(LOCALES)(
       'keeps $owner’s $unit-$at words on $person out of the other medium',
       ({ owner, person, unit, words }) => {
         const other = otherUnit(unit)
+        const said = words?.[locale] ?? ''
 
-        expect(
-          cardOn([owner, person], [other, lastCountOf(archive, other)], locale)
-            ?? '',
-        ).not.toContain(words?.[locale] ?? '')
+        expect(said).not.toBe('')
+        for (let count = 1; count <= lastCountOf(archive, other); count += 1) {
+          expect(
+            cardOn([owner, person], [other, count], locale) ?? '',
+            `${other} ${String(count)}`,
+          ).not.toContain(said)
+        }
       },
     )
 
