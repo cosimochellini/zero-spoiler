@@ -393,13 +393,13 @@ has not told it yet (`untold`), and no reader of that medium is sent it. It
 files the first story, headed by its own `heading`: 25 characters, ten places
 and the four houses, as factions. Every one of those characters has relationship
 cards (#2585) and a chronicle (#2586). The people #2679 to #2682 add under it
-have neither until #2687 and #2688. The second story (#2674) is being filed, its
-two new leads first (#2677), then its families, shops and officials (#2679),
-Hogwarts' staff and ghosts (#2680), the students (#2681) and the creatures
-(#2682). The families, shops and officials (#2683) and Hogwarts' staff, ghosts
-and rooms (#2684) are drawn; the rest show a placeholder until #2685 and #2686
-draw them. It files no arc page, rank or map. Its inventories are
-`docs/content-provenance/harry-potter-first-story.md` and
+have their cards (#2687) and wait for #2688 for their stories. The second story
+(#2674) is being filed, its two new leads first (#2677), then its families,
+shops and officials (#2679), Hogwarts' staff and ghosts (#2680), the students
+(#2681) and the creatures (#2682). The families, shops and officials (#2683) and
+Hogwarts' staff, ghosts and rooms (#2684) are drawn; the rest show a placeholder
+until #2685 and #2686 draw them. It files no arc page, rank or map. Its
+inventories are `docs/content-provenance/harry-potter-first-story.md` and
 `harry-potter-second-story.md` beside it. The dial of its landing page offers
 films as a third unit.
 
@@ -1564,7 +1564,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules      | 2                                                                                   |
 | Line drawings     | 148, one per record and 2 for the seasons' headings, plus 8 redrawings of 7 records |
 | Chronicle stories | 91, for 25 characters                                                               |
-| Dated timelines   | 300                                                                                 |
+| Dated timelines   | 374                                                                                 |
 | Affiliation steps | 115                                                                                 |
 | Status steps      | 111                                                                                 |
 

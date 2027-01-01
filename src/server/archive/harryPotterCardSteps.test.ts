@@ -3,7 +3,11 @@ import { describe, expect, it } from 'vitest'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Medium } from '~/lib/progress/spoiler'
 import { type CardStep, HARRY_POTTER_CARD_PAGES } from '~/test/harryPotterCards'
-import { UNWRITTEN } from '~/test/harryPotterSecondStory'
+import {
+  CARDLESS,
+  RETURNING_CARD_PAGES,
+  SECOND_STORY_CARD_PAGES,
+} from '~/test/harryPotterSecondCards'
 import { loadedSeries } from '~/test/series'
 
 import { relationshipsPage } from './pages.server'
@@ -15,6 +19,17 @@ const at: Record<Medium, (count: number) => Bookmark> = {
   chapter: (chapter) => ({ mode: 'chapter', chapter }),
   episode: (episode) => ({ mode: 'episode', episode }),
   film: (film) => ({ mode: 'film', film }),
+}
+
+/** Both stories' pages: a returning character's follow the first story's. */
+const PAGES: typeof HARRY_POTTER_CARD_PAGES = { ...SECOND_STORY_CARD_PAGES }
+for (const [owner, first] of Object.entries(HARRY_POTTER_CARD_PAGES)) {
+  const added = RETURNING_CARD_PAGES[owner]
+  PAGES[owner] = {
+    chapter: [...first.chapter, ...(added?.chapter ?? [])],
+    episode: [...first.episode, ...(added?.episode ?? [])],
+    film: [...first.film, ...(added?.film ?? [])],
+  }
 }
 
 const LAST: Record<Medium, number> = { chapter: 199, episode: 8, film: 8 }
@@ -40,13 +55,15 @@ function stepsOf(owner: string, medium: Medium): CardStep[] {
 
 describe('Harry Potter card pages', () => {
   it('lists every character', () => {
-    expect(Object.keys(HARRY_POTTER_CARD_PAGES)).toStrictEqual(
-      archive.characters.map(({ id }) => id).filter((id) => !UNWRITTEN.has(id)),
-    )
+    const carded = archive.characters
+      .map(({ id }) => id)
+      .filter((id) => !CARDLESS.has(id))
+
+    expect(new Set(Object.keys(PAGES))).toStrictEqual(new Set(carded))
   })
 
   // They are second-years from the second story on.
-  it.each(Object.keys(HARRY_POTTER_CARD_PAGES))(
+  it.each(Object.keys(PAGES))(
     'calls nobody a first-year on the last page of %s',
     (owner) => {
       for (const bookmark of [at.chapter(35), at.film(2)]) {
@@ -65,7 +82,7 @@ describe('Harry Potter card pages', () => {
     },
   )
 
-  it.each(Object.entries(HARRY_POTTER_CARD_PAGES))(
+  it.each(Object.entries(PAGES))(
     'shows %s exactly these cards from exactly these counts',
     (owner, steps) => {
       expect({

@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -304,6 +305,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
   ],
   dossiers: {
     'mr-mason': {
+      relationships: wizardingWorldRelationships['mr-mason'],
       role: { en: 'Vernon Dursley’s client', it: 'Cliente di Vernon Dursley' },
       affiliation: [
         {
@@ -320,6 +322,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 18, film: 2, value: 'alive' }],
     },
     'mrs-mason': {
+      relationships: wizardingWorldRelationships['mrs-mason'],
       role: { en: 'Mr Mason’s wife', it: 'Moglie del signor Mason' },
       affiliation: [
         {
@@ -336,6 +339,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 18, film: 2, value: 'alive' }],
     },
     'mafalda-hopkirk': {
+      relationships: wizardingWorldRelationships['mafalda-hopkirk'],
       role: {
         en: 'Ministry of Magic official',
         it: 'Funzionaria del Ministero della Magia',
@@ -354,6 +358,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 19, value: 'alive' }],
     },
     'molly-weasley': {
+      relationships: wizardingWorldRelationships['molly-weasley'],
       role: { en: 'Ron’s mother', it: 'Madre di Ron' },
       affiliation: [
         {
@@ -370,6 +375,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },
     'arthur-weasley': {
+      relationships: wizardingWorldRelationships['arthur-weasley'],
       role: {
         en: 'Ministry of Magic official',
         it: 'Funzionario del Ministero della Magia',
@@ -389,6 +395,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },
     'lucius-malfoy': {
+      relationships: wizardingWorldRelationships['lucius-malfoy'],
       role: [
         {
           ...NOT_SHOWN,
@@ -445,6 +452,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, value: 'alive' }],
     },
     'perkins': {
+      relationships: wizardingWorldRelationships.perkins,
       role: {
         en: 'Ministry of Magic official',
         it: 'Funzionario del Ministero della Magia',
@@ -478,6 +486,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, value: 'alive' }],
     },
     'mundungus-fletcher': {
+      relationships: wizardingWorldRelationships['mundungus-fletcher'],
       role: { en: 'Wizard', it: 'Mago' },
       affiliation: [
         {
@@ -493,6 +502,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, value: 'alive' }],
     },
     'mr-borgin': {
+      relationships: wizardingWorldRelationships['mr-borgin'],
       role: { en: 'Shopkeeper', it: 'Negoziante' },
       affiliation: [
         {
@@ -555,6 +565,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 23, value: 'unknown' }],
     },
     'gladys-gudgeon': {
+      relationships: wizardingWorldRelationships['gladys-gudgeon'],
       role: {
         en: 'Admirer of Gilderoy Lockhart',
         it: 'Ammiratrice di Gilderoy Allock',
@@ -573,6 +584,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 24, value: 'alive' }],
     },
     'veronica-smethley': {
+      relationships: wizardingWorldRelationships['veronica-smethley'],
       role: {
         en: 'Admirer of Gilderoy Lockhart',
         it: 'Ammiratrice di Gilderoy Allock',

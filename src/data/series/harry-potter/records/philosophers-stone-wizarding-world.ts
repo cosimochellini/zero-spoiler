@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -189,6 +190,7 @@ export const philosophersStoneWizardingWorld: Pick<
   ],
   dossiers: {
     'james-potter': {
+      relationships: wizardingWorldRelationships['james-potter'],
       role: { en: 'Harry’s father', it: 'Padre di Harry' },
       affiliation: [
         {
@@ -205,6 +207,7 @@ export const philosophersStoneWizardingWorld: Pick<
       status: [{ episode: 1, chapter: 1, film: 1, value: 'deceased' }],
     },
     'lily-potter': {
+      relationships: wizardingWorldRelationships['lily-potter'],
       role: { en: 'Harry’s mother', it: 'Madre di Harry' },
       affiliation: [
         {
@@ -236,6 +239,7 @@ export const philosophersStoneWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 5, value: 'unknown' }],
     },
     'cornelius-fudge': {
+      relationships: wizardingWorldRelationships['cornelius-fudge'],
       role: { en: 'Minister for Magic', it: 'Ministro della Magia' },
       affiliation: [
         {
@@ -252,6 +256,7 @@ export const philosophersStoneWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 5, film: 2, value: 'alive' }],
     },
     'madam-malkin': {
+      relationships: wizardingWorldRelationships['madam-malkin'],
       role: { en: 'Robe maker', it: 'Sarta' },
       affiliation: [
         {
@@ -271,6 +276,7 @@ export const philosophersStoneWizardingWorld: Pick<
       status: [{ episode: 2, chapter: 5, film: 1, value: 'alive' }],
     },
     'bill-weasley': {
+      relationships: wizardingWorldRelationships['bill-weasley'],
       role: { en: 'Ron’s brother', it: 'Fratello di Ron' },
       affiliation: [
         {
@@ -286,6 +292,7 @@ export const philosophersStoneWizardingWorld: Pick<
       status: [{ episode: 2, chapter: 6, value: 'alive' }],
     },
     'charlie-weasley': {
+      relationships: wizardingWorldRelationships['charlie-weasley'],
       role: { en: 'Ron’s brother', it: 'Fratello di Ron' },
       affiliation: [
         {
@@ -302,6 +309,7 @@ export const philosophersStoneWizardingWorld: Pick<
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'mr-granger': {
+      relationships: wizardingWorldRelationships['mr-granger'],
       role: { en: 'Hermione’s father', it: 'Padre di Hermione' },
       affiliation: [
         {
@@ -318,6 +326,7 @@ export const philosophersStoneWizardingWorld: Pick<
       status: [{ episode: 2, chapter: 21, film: 2, value: 'alive' }],
     },
     'mrs-granger': {
+      relationships: wizardingWorldRelationships['mrs-granger'],
       role: { en: 'Hermione’s mother', it: 'Madre di Hermione' },
       affiliation: [
         {
