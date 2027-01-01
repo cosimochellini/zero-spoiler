@@ -68,15 +68,16 @@ medium. In this file, a later pull request only flips each row it lands from
 Suggested issues, each under the 80-card cap:
 
 1. Show, the North, the Wall and Essos (Jon, Jeor, Robb, Eddard, Mance, Ramsay,
-   Roose, Walder, Balon, Theon, Lysa, Petyr, Drogo, Viserys, Hizdahr, Xaro): 56
-   cards (#2716).
+   Walder, Balon, Theon, Lysa, Petyr, Drogo): 56 cards (#2716).
 2. Show, the crown and the south (Robert, Joffrey, Tommen, Cersei, Margaery,
-   Renly, Stannis, Selyse, Tywin, Kevan, Tyrion, Pycelle, Varys, Mace, Davos,
-   the High Sparrow, the Martells, Myrcella, Shireen): 91 cards, over the cap,
-   so split in two: Robert, Joffrey and Tommen, 29 cards (#2717); the rest, 62
+   Renly, Stannis, Selyse, Tywin, Kevan, Jaime, Tyrion, Pycelle, Varys, Mace,
+   Davos, the High Sparrow, the Martells, Myrcella): 91 cards, over the cap, so
+   split in two: Robert, Joffrey and Tommen, 29 cards (#2717); the rest, 62
    cards (#2718).
-3. Books, the North, the Wall and Essos: 59 cards (#2719).
-4. Books, the crown and the south: 77 cards (#2720).
+3. Books, the North, the Wall and Essos (Drogo, Eddard, Jeor, Jon, Lysa, Mance,
+   Robb): 59 cards (#2719).
+4. Books, the crown and the south (Barristan, Cersei, Joffrey, Kevan, Pycelle,
+   Renly, Robert, Tommen, Tyrion, Tywin): 77 cards (#2720).
 5. Present states: sorted in #2721. The 17 changes are #2725 (show, 7 cards) and
    #2726 (books, 10 cards).
 
