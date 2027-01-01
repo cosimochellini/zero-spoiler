@@ -580,5 +580,19 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       note: 'Show: the Oldtown synopsis (GOT705) and the Gilly page, season 7: Gilly reading the High Septon’s diary aloud, proudly giving the facts it records (the steps of the Citadel, the windows of the Great Sept of Baelor), the annulment for a prince so that he could marry again in Dorne, Sam too frustrated with the maesters to pay attention; Gilly and her son waiting in a wagon in the Citadel’s courtyard, her question whether he is sure he wants to give up his studies, and the ride into the night. Left out on purpose (#2763, Jon’s parentage is not told in season 7): the prince’s name (“Prince Ragger”, the card giSam65 quotes it) and any word on the bride; the High Septon’s name, Maynard, which is also a One Piece record’s name. No book tells the season, so 344 orders it.',
     },
   },
+  'jorah-mormont': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the Oldtown synopsis of the episode page (GOT701) and the Jorah Mormont page, season 7: Jorah in one of the Citadel’s sick cells, come to Oldtown for a cure, his whole left arm covered in greyscale (the Jorah Mormont page), reaching out as Sam collects empty bowls and asking whether the Dragon Queen has arrived, Sam not knowing, the arm withdrawn. The synopsis calls him only a shadowy figure, and nobody names him until he names himself at 62, so the text says “a man” (coordinator ruling on #2768). No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the Oldtown synopsis (GOT702) and the Jorah Mormont page, season 7: the archmaester and Sam examining Jorah, greyscale spread to the torso, beyond saving, one more day before being sent to live with the Stone Men (the Jorah Mormont page); Jorah naming himself, no point writing to Lyanna Mormont, House Mormont long since forgetting him (the Jorah Mormont page); that night the farewell note to Daenerys, Sam’s visit, Sam’s service in the Night’s Watch under Jeor Mormont, the forbidden procedure (the Samwell Tarly page: Pylos’s, forbidden), Jorah’s consent, the rum, the leather to bite, the pain, Sam cutting away the infected skin. The archmaester, Ebrose, is filed only at 73 and stays unnamed. Left out: the six months, and the suicide the archmaester implies. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the Oldtown synopsis (GOT703) and the Jorah Mormont page, season 7: the archmaester finding the infection no longer active and letting Jorah go, Jorah crediting rest, the archmaester realizing someone (Sam) treated him; Jorah telling Sam he is returning to Daenerys and thanking him for saving him, Sam’s answer about Jeor Mormont, Jorah moved to take the offered handshake, having expected never to touch another person again, and leaving. His arrival on Dragonstone (65) is Beyond the Wall’s (#2769). The archmaester stays unnamed (filed at 73). No book tells the season, so 344 orders it.',
+    },
+  },
   // Oldtown and the Citadel end.
 }

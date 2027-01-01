@@ -148,6 +148,9 @@ const STORIES: ShowRow[] = [
   { id: 'samwell-tarly', episode: 67, title: 'Back in the North' },
   { id: 'gilly', episode: 61, title: 'A book on the Long Night' },
   { id: 'gilly', episode: 65, title: 'The High Septon’s diary' },
+  { id: 'jorah-mormont', episode: 61, title: 'A sick cell at the Citadel' },
+  { id: 'jorah-mormont', episode: 62, title: 'One more day' },
+  { id: 'jorah-mormont', episode: 63, title: 'Healed' },
   // Oldtown and the Citadel end.
 ]
 

@@ -1265,6 +1265,31 @@ export const season1Chronicles = {
         en: 'Jorah has joined the Second Sons with [[tyrion-lannister|Tyrion]], under [[ben-plumm|Ben Plumm]]. Jorah has put together a mismatch of armour, which he says is of decent quality, and Tyrion and the dwarf girl find him in it while they look for armour of their own. Jorah and Tyrion agree that in the coming battle the company is on the side that will lose.',
       },
     ),
+    // The seventh stage, Oldtown and the Citadel (#2768): show-only, ordered at 344.
+    onScreen(
+      [61, 344],
+      { it: 'Una cella della Cittadella', en: 'A sick cell at the Citadel' },
+      {
+        it: 'In una cella per malati della Cittadella, a Vecchia Città, c’è un uomo venuto a cercare una cura per il morbo grigio, che ormai gli copre tutto il braccio sinistro. Quando [[samwell-tarly|Sam]] passa a raccogliere le ciotole vuote, l’uomo sporge il braccio dalla cella e chiede se [[daenerys-targaryen|la regina dei draghi]] è già arrivata a Westeros. Sam risponde di non saperlo, e l’uomo ritira il braccio.',
+        en: 'In a sick cell at the Citadel in Oldtown is a man who has come seeking a cure for greyscale, which now covers his whole left arm. When [[samwell-tarly|Sam]] comes by to collect the empty bowls, the man reaches his arm out of the cell and asks whether [[daenerys-targaryen|the Dragon Queen]] has reached Westeros yet. Sam says he does not know, and the man pulls his arm back in.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Un ultimo giorno', en: 'One more day' },
+      {
+        it: 'L’arcimaestro visita Jorah insieme a [[samwell-tarly|Sam]]: il morbo grigio è arrivato al torso di Jorah, e l’arcimaestro giudica il male incurabile. Concede a Jorah un ultimo giorno, prima che debba partire per vivere tra gli uomini di pietra. Quando Sam si offre di scrivere alla famiglia di Jorah, Jorah dice il proprio nome e spiega che è inutile scrivere a [[lyanna-mormont|Lyanna Mormont]]: la casata Mormont ha dimenticato Jorah da tempo. Quella notte, mentre Jorah scrive una lettera d’addio a [[daenerys-targaryen|Daenerys]], Sam entra nella cella. Sam, che nei Guardiani della notte ha servito sotto il padre di Jorah, [[jeor-mormont|Jeor]], propone a Jorah una cura proibita. Jorah accetta, beve del rum, morde una striscia di cuoio e sopporta il dolore mentre Sam comincia a tagliare via la pelle malata.',
+        en: 'The archmaester examines Jorah with [[samwell-tarly|Sam]]: the greyscale has reached Jorah’s torso, and the archmaester judges it past treating. The archmaester allows Jorah one more day before he must go to live among the Stone Men. When Sam offers to write to Jorah’s family, Jorah gives his name and says there is no use writing to [[lyanna-mormont|Lyanna Mormont]]: House Mormont forgot Jorah long ago. That night, as Jorah writes a farewell letter to [[daenerys-targaryen|Daenerys]], Sam comes to the cell. Sam, who served in the Night’s Watch under Jorah’s father, [[jeor-mormont|Jeor]], offers Jorah a forbidden treatment. Jorah agrees, drinks rum, bites down on a strip of leather and bears the pain as Sam begins to cut away the diseased skin.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Guarito', en: 'Healed' },
+      {
+        it: 'Al mattino l’arcimaestro trova che il morbo grigio di Jorah non è più attivo e lascia uscire Jorah dalla cella. Jorah dice che il riposo deve averlo guarito, ma l’arcimaestro capisce che a curare Jorah è stato [[samwell-tarly|Sam]]. Prima di partire, Jorah dice a Sam che tornerà da [[daenerys-targaryen|Daenerys]], e ringrazia Sam: Sam gli ha salvato la vita. Sam risponde che è il minimo, dopo quello che il padre di Jorah ha fatto per Sam. Jorah, che non pensava di poter più toccare nessuno, stringe la mano che Sam gli porge e lascia la Cittadella.',
+        en: 'In the morning the archmaester finds that Jorah’s greyscale is no longer active, and lets Jorah out of the cell. Jorah says rest must have healed him, but the archmaester sees that [[samwell-tarly|Sam]] treated Jorah. Before going, Jorah says that he is returning to [[daenerys-targaryen|Daenerys]], and thanks Sam for saving him. Sam answers that it is the least Sam can do after all Jorah’s father did for Sam. Jorah, who thought no one would ever touch him again, takes the hand Sam holds out, and leaves the Citadel.',
+      },
+    ),
   ],
   'illyrio-mopatis': [
     inBoth(
