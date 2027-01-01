@@ -9,7 +9,7 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // The older book cards whose present state ("now", "still") ends while the
 // page still shows them (#2726, a batch of #2709). Each row is read against
 // its chapter's summary on A Wiki of Ice and Fire: Bran VI (120), where Theon
-// takes Winterfell; Arya IX (121), where Harrenhal falls and Amory is fed to
+// takes Winterfell; Bran VII (143), where Winterfell is in ashes; Arya IX (121), where Harrenhal falls and Amory is fed to
 // the bear; Theon IV (124), where the wolves are gone from the godswood;
 // Davos IV (180), where Stannis receives Davos and names him Hand; Arya XIII
 // (218), where Arya leaves the Hound; Tyrion XI (221), where Tyrion escapes
@@ -82,8 +82,8 @@ const PINS: PresentPin[] = [
       it: 'L’uomo che le deve tre vite. Gli ha dato Chiswyck, poi Weese, e le resta ancora un nome da dare.',
     },
     words: {
-      en: 'The man who paid his debt by breaking the northmen out of Harrenhal. He left her a coin and the words to find him.',
-      it: 'L’uomo che ha saldato il suo debito facendo evadere i nordici da Harrenhal. Le ha lasciato una moneta e le parole per ritrovarlo.',
+      en: 'The man who paid his debt by freeing the northmen from the dungeons of Harrenhal. He left her a coin and the words to find him.',
+      it: 'L’uomo che ha saldato il suo debito liberando i nordici dalle segrete di Harrenhal. Le ha lasciato una moneta e le parole per ritrovarlo.',
     },
   },
   // Siblings of row 147 (verifier): the Walders’ cards on Bran, at Bran VI (120),
@@ -102,6 +102,70 @@ const PINS: PresentPin[] = [
     words: {
       en: 'The boy who held Winterfell, until Theon Greyjoy took the castle. Bran once threatened to set Summer on him.',
       it: 'Il ragazzo che reggeva Grande Inverno, finché Theon Greyjoy non ha preso il castello. Una volta Bran ha minacciato di sguinzagliargli contro Estate.',
+    },
+  },
+  // Siblings of row 147 (review round 1): Hodor and Rickon are gone at 124,
+  // and Winterfell is in ashes at Bran VII (143).
+  {
+    owner: 'little-walder-frey',
+    person: 'hodor',
+    at: 124,
+    order: 16,
+    through: 283,
+    type: { en: 'Servant he mocked', it: 'Servo che derideva' },
+    before: {
+      en: 'Bran’s carrier, whom he calls an ugly horse and bumps with his own mount.',
+      it: 'Chi porta Bran, che chiama brutto cavallo e urta con il proprio destriero.',
+    },
+    words: {
+      en: 'Bran’s carrier, whom he mocked at Winterfell as an ugly horse.',
+      it: 'Il servo che portava Bran, e che Piccolo Walder a Grande Inverno derideva come un brutto cavallo.',
+    },
+  },
+  {
+    owner: 'big-walder-frey',
+    person: 'rickon-stark',
+    at: 124,
+    order: 16,
+    through: 283,
+    type: { en: 'Former playmate', it: 'Ex compagno di giochi' },
+    before: {
+      en: 'The youngest Stark, who took to the wards after Shaggydog bit Little Walder. They play monsters and maidens together.',
+      it: 'Il più giovane degli Stark, che si è affezionato ai pupilli dopo che Cagnaccio ha morso Piccolo Walder. Giocano insieme ai mostri e alle fanciulle.',
+    },
+    words: {
+      en: 'The youngest Stark, who took to the wards at Winterfell after Shaggydog bit Little Walder.',
+      it: 'Il più giovane degli Stark, che a Grande Inverno si era affezionato ai pupilli dopo che Cagnaccio aveva morso Piccolo Walder.',
+    },
+  },
+  {
+    owner: 'big-walder-frey',
+    person: 'little-walder-frey',
+    at: 143,
+    order: 20,
+    through: 283,
+    before: {
+      en: 'His cousin and fellow ward at Winterfell. They joust at the quintains together.',
+      it: 'Suo cugino e compagno di pupillato a Grande Inverno. Si esercitano insieme alla giostra contro i bersagli.',
+    },
+    words: {
+      en: 'His cousin, once a fellow ward at Winterfell, where they jousted together at the quintains.',
+      it: 'Suo cugino, un tempo compagno di pupillato a Grande Inverno, dove si esercitavano insieme alla giostra contro i bersagli.',
+    },
+  },
+  {
+    owner: 'little-walder-frey',
+    person: 'big-walder-frey',
+    at: 143,
+    order: 20,
+    through: 283,
+    before: {
+      en: 'His cousin, fifty-two days older and half a foot shorter. They joust at the quintains together.',
+      it: 'Suo cugino, più vecchio di cinquantadue giorni e più basso di mezzo piede. Si esercitano insieme alla giostra contro i bersagli.',
+    },
+    words: {
+      en: 'His cousin, fifty-two days older and half a foot shorter, with whom he jousted at the quintains at Winterfell.',
+      it: 'Suo cugino, più vecchio di cinquantadue giorni e più basso di mezzo piede, con cui Piccolo Walder si esercitava alla giostra contro i bersagli a Grande Inverno.',
     },
   },
   // Siblings of row 147 (verifier): Shaggydog’s own page at Theon IV (124).
@@ -140,15 +204,15 @@ const PINS: PresentPin[] = [
     person: 'bran-stark',
     at: 120,
     order: 15,
-    through: 283,
+    through: 271,
     type: { en: 'Robb’s brother', it: 'Fratello di Robb' },
     before: {
       en: 'The boy who holds Winterfell for Robb. When Little Walder mocks Bran’s carrier, Big Walder looks ashamed.',
       it: 'Il ragazzo che regge Grande Inverno per Robb. Quando Piccolo Walder prende in giro chi porta Bran, Grande Walder sembra vergognarsi.',
     },
     words: {
-      en: 'The boy who held Winterfell for Robb while the Freys were wards there, until Theon Greyjoy took the castle.',
-      it: 'Il ragazzo che reggeva Grande Inverno per Robb quando i Frey vi erano pupilli, finché Theon Greyjoy non ha preso il castello.',
+      en: 'The boy who held Winterfell for Robb, until Theon Greyjoy took the castle.',
+      it: 'Il ragazzo che reggeva Grande Inverno per Robb, finché Theon Greyjoy non ha preso il castello.',
     },
   },
   {

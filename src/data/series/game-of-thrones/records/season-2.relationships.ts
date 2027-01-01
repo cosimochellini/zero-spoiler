@@ -3557,6 +3557,16 @@ const winterfell = {
       it: 'Lord Walder Frey dei Gemelli, di cui porta il nome insieme a una folla di cugini.',
     },
   },
+  // Present states (#2726), Bran VI (120): Theon takes Winterfell; the
+  // Freys are still wards there.
+  bwBran120: {
+    character: 'bran-stark',
+    type: { en: 'Robb’s brother', it: 'Fratello di Robb' },
+    summary: {
+      en: 'The boy who held Winterfell for Robb, until Theon Greyjoy took the castle.',
+      it: 'Il ragazzo che reggeva Grande Inverno per Robb, finché Theon Greyjoy non ha preso il castello.',
+    },
+  },
   litBig: {
     character: 'big-walder-frey',
     type: { en: 'Cousin', it: 'Cugino' },
@@ -17341,9 +17351,37 @@ export const season2Relationships = {
       source: 'chapter',
       value: [
         winterfell.bigLittle,
-        north6.bwBran272,
+        winterfell.bwBran120,
         winterfell.bigLuwin,
         winterfell.bigRickon,
+        winterfell.bigWalder,
+      ],
+    },
+    // Present states (#2726), Theon IV (124): Rickon is gone. Episode 16
+    // only orders it.
+    {
+      episode: 16,
+      chapter: 124,
+      source: 'chapter',
+      value: [
+        winterfell.bigLittle,
+        winterfell.bwBran120,
+        winterfell.bigLuwin,
+        north6.bwRickon272,
+        winterfell.bigWalder,
+      ],
+    },
+    // Present states (#2726), Bran VII (143): Winterfell is in ashes.
+    // Episode 20 only orders it.
+    {
+      episode: 20,
+      chapter: 143,
+      source: 'chapter',
+      value: [
+        north6.bwLittleWalder272,
+        winterfell.bwBran120,
+        winterfell.bigLuwin,
+        north6.bwRickon272,
         winterfell.bigWalder,
       ],
     },
@@ -17415,7 +17453,21 @@ export const season2Relationships = {
       value: [
         winterfell.litBig,
         north6.lwBran272,
-        winterfell.litHodor,
+        north6.lwHodor272,
+        winterfell.litShaggydog124,
+        winterfell.litLuwin,
+      ],
+    },
+    // Present states (#2726), Bran VII (143): Winterfell is in ashes.
+    // Episode 20 only orders it.
+    {
+      episode: 20,
+      chapter: 143,
+      source: 'chapter',
+      value: [
+        north6.lwBigWalder272,
+        north6.lwBran272,
+        north6.lwHodor272,
         winterfell.litShaggydog124,
         winterfell.litLuwin,
       ],

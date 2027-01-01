@@ -11533,8 +11533,8 @@ const riverlands2 = {
     character: 'jaqen-hghar',
     type: { en: 'Helper', it: 'Alleato' },
     summary: {
-      en: 'The man who paid his debt by breaking the northmen out of Harrenhal. He left her a coin and the words to find him.',
-      it: 'L’uomo che ha saldato il suo debito facendo evadere i nordici da Harrenhal. Le ha lasciato una moneta e le parole per ritrovarlo.',
+      en: 'The man who paid his debt by freeing the northmen from the dungeons of Harrenhal. He left her a coin and the words to find him.',
+      it: 'L’uomo che ha saldato il suo debito liberando i nordici dalle segrete di Harrenhal. Le ha lasciato una moneta e le parole per ritrovarlo.',
     },
   },
   aryGendryRide: {
