@@ -61,8 +61,8 @@ const HEIR_CROWNED = {
 
 /** The Tyrell cousins' card on Margaery once Joffrey is dead. */
 const MARGAERY_WIDOWED = {
-  en: 'The cousin she attends in King’s Landing, then the king’s bride to be.',
-  it: 'La cugina di cui è dama di compagnia ad Approdo del Re, allora futura sposa del re.',
+  en: 'The cousin she attends in King’s Landing, then Joffrey’s bride to be.',
+  it: 'La cugina di cui è dama di compagnia ad Approdo del Re, allora futura sposa di Joffrey.',
 }
 
 const PINS: StalePin[] = [
@@ -361,7 +361,7 @@ const PINS: StalePin[] = [
     type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
     words: {
       en: 'Tyrion, then the new Hand. Varys told him he served the realm, the king and Tyrion, who did not trust Varys.',
-      it: 'Tyrion, allora nuovo Primo Cavaliere. Varys gli ha detto di servire il regno, il re e lui, ma Tyrion non si fidava di Varys.',
+      it: 'Tyrion, allora nuovo Primo Cavaliere. Varys gli ha detto di servire il regno, il re e Tyrion, ma Tyrion non si fidava di Varys.',
     },
   },
   {

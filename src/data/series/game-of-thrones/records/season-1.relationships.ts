@@ -10083,7 +10083,7 @@ const kingsLanding2 = {
     type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
     summary: {
       en: 'Tyrion, then the new Hand. Varys told him he served the realm, the king and Tyrion, who did not trust Varys.',
-      it: 'Tyrion, allora nuovo Primo Cavaliere. Varys gli ha detto di servire il regno, il re e lui, ma Tyrion non si fidava di Varys.',
+      it: 'Tyrion, allora nuovo Primo Cavaliere. Varys gli ha detto di servire il regno, il re e Tyrion, ma Tyrion non si fidava di Varys.',
     },
   },
   varJacelyn: {

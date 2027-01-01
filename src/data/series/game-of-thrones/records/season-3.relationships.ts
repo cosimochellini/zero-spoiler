@@ -1251,8 +1251,8 @@ const kingsLanding = {
     character: 'margaery-tyrell',
     type: { en: 'Cousin', it: 'Cugina' },
     summary: {
-      en: 'The cousin she attends in King’s Landing, then the king’s bride to be.',
-      it: 'La cugina di cui è dama di compagnia ad Approdo del Re, allora futura sposa del re.',
+      en: 'The cousin she attends in King’s Landing, then Joffrey’s bride to be.',
+      it: 'La cugina di cui è dama di compagnia ad Approdo del Re, allora futura sposa di Joffrey.',
     },
   },
   cousinSansaMet: {
