@@ -167,20 +167,26 @@ export const CREATURE_DRAWINGS = {
     { d: 'M76 166 l5 -10 M46 110 l5 -10', role: 'ambient' },
     shadow(80, 194, 40),
   ],
-  // The shabby black diary with fifty years on its cover, its ribbon in
-  // tint: chapter 30. The ribbon is ours.
+  // The schoolboy in the diary’s memory (chapter 30).
   'tom-riddle': [
-    { d: 'M34 28 L112 18 L128 152 L50 164 Z' },
-    { d: 'M34 28 Q26 30 26 38 L42 168 Q44 176 52 174 L130 162 L128 152' },
-    { d: 'M50 164 Q42 166 42 168 M48 169 L129 157', role: 'soft' },
-    { d: 'M46 27 L62 162', role: 'soft' },
-    { d: 'M70 52 L104 48 L107 74 L73 78 Z' },
-    { d: 'M96 168 L98 188 L105 180 L113 185 L110 165', role: 'accent' },
-    { d: 'M112 18 L110 30 L122 32 M128 152 L118 146 L114 155' },
-    { d: 'M78 62 L96 60 M79 69 L90 68', role: 'soft' },
-    { d: 'M74 110 L84 118 L80 128 M104 104 L98 114' },
-    { d: 'M58 52 l8 -14 M68 142 l10 -16 M78 146 l8 -12', role: 'ambient' },
-    shadow(84, 192, 48),
+    {
+      d: 'M43 83C31 51 55 19 83 23C108 9 142 37 124 81L115 62L108 54Q84 66 66 56L78 44Q53 49 43 83Z',
+    },
+    {
+      d: 'M43 80Q29 68 34 93L46 102L52 116L77 133L100 124L116 106L118 95Q131 91 130 75L121 81M44 76L46 102M120 74L118 95',
+    },
+    {
+      d: 'M50 73Q58 67 73 74M89 73Q102 65 112 70M51 81L71 82Q61 91 51 81ZM91 80L109 77Q100 87 91 80ZM79 83L73 100L82 100M65 110Q77 115 93 107',
+    },
+    {
+      d: 'M62 123L58 136L80 150L102 130L101 123M58 136L47 143L64 169L80 150L94 160M47 143L15 153L8 175M35 148L48 172M77 156L74 175M82 156L85 175',
+    },
+    {
+      d: 'M96 132L132 120L146 160L108 175ZM101 132L113 171M105 136L129 128L139 157L112 167',
+      role: 'accent',
+    },
+    { d: 'M68 35Q82 35 91 29M83 47Q102 50 112 35M112 43L119 53', role: 'soft' },
+    shadow(80, 188, 46),
   ],
   // A hat and coat on their pegs: a Muggle his son is named for, chapter 30.
   // The story does not say how he looks, so both are ours.
