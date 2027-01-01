@@ -603,12 +603,6 @@ const PINS: StalePin[] = [
     },
   },
   {
-    owner: 'jon-snow',
-    person: 'cersei-lannister',
-    at: 72,
-    type: { en: 'Late queen', it: 'Regina defunta' },
-  },
-  {
     owner: 'olenna-tyrell',
     person: 'cersei-lannister',
     at: 72,
@@ -979,7 +973,6 @@ const CARRIED: {
     from: 72,
     through: 73,
   },
-  { owner: 'jon-snow', person: 'cersei-lannister', from: 72, through: 72 },
   { owner: 'jorah-mormont', person: 'jon-snow', from: 68, through: 73 },
   {
     owner: 'jorah-mormont',

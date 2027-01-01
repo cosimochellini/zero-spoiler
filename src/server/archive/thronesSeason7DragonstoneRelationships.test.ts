@@ -479,6 +479,18 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
   {
     owner: 'jon-snow',
+    person: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    unit: 'episode',
+    at: 65,
+    order: 344,
+    words: {
+      en: 'catch a wight and show it to Cersei to win a truce',
+      it: 'catturare un non morto e mostrarlo a Cersei per ottenere una tregua',
+    },
+  },
+  {
+    owner: 'jon-snow',
     person: 'daenerys-targaryen',
     type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
     unit: 'episode',
@@ -511,18 +523,6 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     words: {
       en: 'riding away, Jon sees the dead overwhelm him',
       it: 'mentre fugge, Jon vede i morti travolgerlo',
-    },
-  },
-  {
-    owner: 'jon-snow',
-    person: 'beric-dondarrion',
-    type: { en: 'Companion', it: 'Compagno' },
-    unit: 'episode',
-    at: 66,
-    order: 344,
-    words: {
-      en: 'Jon that they were both brought back to fight for the living',
-      it: 'Jon che sono stati entrambi riportati indietro per combattere per i vivi',
     },
   },
   {
@@ -563,14 +563,14 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
   {
     owner: 'jon-snow',
-    person: 'theon-greyjoy',
-    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    person: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     unit: 'episode',
     at: 67,
     order: 344,
     words: {
-      en: 'both, forgives him what he can, and urges him to save Yara',
-      it: 'due, gli perdona ciò che può, e lo spinge a salvare Yara',
+      en: 'lie a little, then goes alone to Cersei to save the truce',
+      it: 'un po’, poi va da solo da Cersei per salvare la tregua',
     },
   },
   {
@@ -1540,7 +1540,8 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
     },
   ],
   // Jon's page is one per episode across two groups: Winterfell (61, 62),
-  // Arya and Bran (65) and his parents (67) are the North's (#2615).
+  // Bran (65) and his parents (67) are the North's (#2615). Tyrion is back at
+  // 65 and 67 (#2724), in place of Arya (65), Beric (66) and Theon (67).
   'jon-snow': [
     {
       at: 61,
@@ -1587,7 +1588,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'daenerys-targaryen',
         'jorah-mormont',
         'gendry',
-        'arya-stark',
+        'tyrion-lannister',
         'bran-stark',
       ],
     },
@@ -1597,8 +1598,8 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'daenerys-targaryen',
         'jorah-mormont',
         'benjen-stark',
-        'beric-dondarrion',
         'gendry',
+        'tyrion-lannister',
       ],
     },
     {
@@ -1606,7 +1607,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       shown: [
         'daenerys-targaryen',
         'cersei-lannister',
-        'theon-greyjoy',
+        'tyrion-lannister',
         'lyanna-stark',
         'rhaegar-targaryen',
       ],
@@ -1934,10 +1935,11 @@ const CARRIED: {
   },
   { owner: 'daenerys-targaryen', person: 'viserion', from: 67, through: 67 },
   { owner: 'jon-snow', person: 'tyrion-lannister', from: 63, through: 64 },
+  { owner: 'jon-snow', person: 'tyrion-lannister', from: 65, through: 66 },
+  { owner: 'jon-snow', person: 'tyrion-lannister', from: 67, through: 70 },
   { owner: 'jon-snow', person: 'sansa-stark', from: 62, through: 64 },
   { owner: 'jon-snow', person: 'daenerys-targaryen', from: 67, through: 70 },
-  { owner: 'jon-snow', person: 'cersei-lannister', from: 67, through: 71 },
-  { owner: 'jon-snow', person: 'theon-greyjoy', from: 67, through: 67 },
+  { owner: 'jon-snow', person: 'cersei-lannister', from: 67, through: 67 },
   { owner: 'jon-snow', person: 'lyanna-stark', from: 67, through: 68 },
   { owner: 'jon-snow', person: 'rhaegar-targaryen', from: 67, through: 67 },
   { owner: 'tyrion-lannister', person: 'varys', from: 62, through: 64 },

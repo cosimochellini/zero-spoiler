@@ -254,13 +254,13 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
 
 ## jon-snow
 
-| Card on            | Opened | Status        | Reason                                                                                    |
-| ------------------ | ------ | ------------- | ----------------------------------------------------------------------------------------- |
-| daenerys-targaryen | 67     | changed at 73 | Daenerys dies (73): “the queen he has pledged himself to” ends.                           |
-| cersei-lannister   | 67     | changed at 72 | Cersei dies (72): “Queen on the Iron Throne” ends.                                        |
-| theon-greyjoy      | 67     | still true    | “Old companion”; the 67 scene is finished, and Theon’s death (70) does not contradict it. |
-| lyanna-stark       | 67     | still true    | The parentage Sam tells Jon at 68; nothing in season 8 contradicts it.                    |
-| rhaegar-targaryen  | 67     | still true    | The parentage Sam tells Jon at 68; nothing in season 8 contradicts it.                    |
+| Card on            | Opened | Status        | Reason                                                                                     |
+| ------------------ | ------ | ------------- | ------------------------------------------------------------------------------------------ |
+| daenerys-targaryen | 67     | changed at 73 | Daenerys dies (73): “the queen he has pledged himself to” ends.                            |
+| cersei-lannister   | 67     | changed at 72 | Cersei dies (72): “Queen on the Iron Throne” ends. #2724 later gives Jon's slot to Tyrion. |
+| theon-greyjoy      | 67     | still true    | “Old companion”; the 67 scene is finished, and Theon’s death (70) does not contradict it.  |
+| lyanna-stark       | 67     | still true    | The parentage Sam tells Jon at 68; nothing in season 8 contradicts it.                     |
+| rhaegar-targaryen  | 67     | still true    | The parentage Sam tells Jon at 68; nothing in season 8 contradicts it.                     |
 
 ## jorah-mormont
 
