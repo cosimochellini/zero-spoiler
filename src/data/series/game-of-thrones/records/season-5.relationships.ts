@@ -1010,13 +1010,22 @@ const dorne = {
       it: 'Il figlio, mandato ad Approdo del Re con Myrcella a prendere il posto di Oberyn nel concilio ristretto. Il fidanzamento resta valido.',
     },
   },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  tryJaime50: {
+    character: 'jaime-lannister',
+    type: { en: 'Myrcella’s uncle', it: 'Zio di Myrcella' },
+    summary: {
+      en: 'Myrcella’s uncle, who agreed to Doran’s terms: Myrcella would go home, and Trystane would go with her.',
+      it: 'Lo zio di Myrcella, che ha accettato le condizioni di Doran: Myrcella sarebbe tornata a casa, e Trystane sarebbe partito con lei.',
+    },
+  },
   // Myrcella dies in "Mother’s Mercy" (50) (#2718).
   dorTrystane50: {
     character: 'trystane-martell',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
       en: 'His son, who sails for King’s Landing with Myrcella to take Oberyn’s seat on the small council.',
-      it: 'Il figlio, che salpa con Myrcella per Approdo del Re per prendere il posto di Oberyn nel concilio ristretto.',
+      it: 'Il figlio, che salpa con Myrcella per Approdo del Re, dove prenderà il posto di Oberyn nel concilio ristretto.',
     },
   },
   dorMyrcella49: {
@@ -4772,7 +4781,7 @@ export const season5Relationships = {
       value: [
         dorne.tryMyrcella50,
         dorne.tryDoran49,
-        dorne.tryJaime49,
+        dorne.tryJaime50,
         dorne.tryBronn49,
       ],
     },

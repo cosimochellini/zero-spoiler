@@ -29693,8 +29693,8 @@ const kingsLanding5 = {
     character: 'kevan-lannister',
     type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere del re' },
     summary: {
-      en: 'Tywin’s brother, whom Pycelle summoned back to court as Hand.',
-      it: 'Il fratello di Tywin, che Pycelle ha richiamato a corte come Primo Cavaliere.',
+      en: 'Kevan, Tywin’s brother, whom Pycelle summoned back to court as Hand.',
+      it: 'Kevan, il fratello di Tywin, che Pycelle ha richiamato a corte come Primo Cavaliere.',
     },
   },
   pycCersei48: {
@@ -30385,6 +30385,15 @@ const dorne5 = {
     summary: {
       en: 'The Prince of Dorne, who receives Jaime instead of taking Jaime’s head, and drinks to King Tommen. Myrcella may go home, with Trystane to take Oberyn’s seat on the small council.',
       it: 'Il principe di Dorne, che riceve Jaime invece di fargli tagliare la testa, e brinda a re Tommen. Myrcella può tornare a casa, con Trystane che prenderà il posto di Oberyn nel concilio ristretto.',
+    },
+  },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  jaiDoran50: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'Doran, Prince of Dorne, who received Jaime instead of taking Jaime’s head, and drank to King Tommen. He let Myrcella leave for home, with Trystane to take Oberyn’s seat on the small council.',
+      it: 'Doran, principe di Dorne, che ha ricevuto Jaime invece di fargli tagliare la testa, e ha brindato a re Tommen. Ha lasciato partire Myrcella verso casa, con Trystane che doveva prendere il posto di Oberyn nel concilio ristretto.',
     },
   },
   jaiEllaria49: {
@@ -56462,7 +56471,7 @@ export const season1Relationships = {
       value: [
         dorne5.jaiMyrcella50,
         dorne5.jaiEllaria50,
-        dorne5.jaiDoran49,
+        dorne5.jaiDoran50,
         dorne5.jaiTrystane50,
         dorne5.jaiBronn49,
       ],

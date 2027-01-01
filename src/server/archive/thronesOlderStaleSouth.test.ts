@@ -556,6 +556,32 @@ const PINS: StalePin[] = [
       it: 'A Dorne Trystane ha risparmiato Bronn a una condizione.',
     },
   },
+  // Siblings of Doran's row on Trystane: Jaime's card on Doran and
+  // Trystane's on Jaime no longer send Myrcella home at 50.
+  {
+    owner: 'jaime-lannister',
+    person: 'doran-martell',
+    at: 50,
+    through: 50,
+    retyped: false,
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    words: {
+      en: 'He let Myrcella leave for home',
+      it: 'Ha lasciato partire Myrcella verso casa',
+    },
+  },
+  {
+    owner: 'trystane-martell',
+    person: 'jaime-lannister',
+    at: 50,
+    through: 50,
+    retyped: false,
+    type: { en: 'Myrcella’s uncle', it: 'Zio di Myrcella' },
+    words: {
+      en: 'who agreed to Doran’s terms: Myrcella would go home',
+      it: 'che ha accettato le condizioni di Doran: Myrcella sarebbe tornata',
+    },
+  },
 
   // Ellaria kills Doran, and the Sand Snakes Trystane, in "The Red Woman" (51).
   {
