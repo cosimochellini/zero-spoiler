@@ -1,3 +1,4 @@
+import { gobletOfFireWorldCup } from './goblet-of-fire-world-cup'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -109,6 +110,7 @@ export const gobletOfFire: PotterSaga = {
       },
       visual: { art: 'fleur-delacour', tint: 'azure' },
     },
+    ...gobletOfFireWorldCup.entries,
   ],
   dossiers: {
     'viktor-krum': {
@@ -383,5 +385,6 @@ export const gobletOfFire: PotterSaga = {
       },
       status: [{ ...NOT_SHOWN, chapter: 73, film: 4, value: 'alive' }],
     },
+    ...gobletOfFireWorldCup.dossiers,
   },
 }
