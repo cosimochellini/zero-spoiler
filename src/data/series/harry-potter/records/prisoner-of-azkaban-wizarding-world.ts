@@ -493,7 +493,7 @@ export const PRISONER_OF_AZKABAN_WORLD_PLACES: Record<
       en: 'It is small, noisy and smelly. Ron takes Scabbers there for a check-up.',
       it: 'È piccolo, rumoroso e puzzolente. Ron ci porta Crosta per una visita.',
     },
-    filedHere: [],
+    filedHere: ['crookshanks'],
   },
   'honeydukes': {
     form: 'shop',

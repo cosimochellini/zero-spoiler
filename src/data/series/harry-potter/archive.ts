@@ -14,6 +14,7 @@ import {
   philosophersStone,
 } from './records/philosophers-stone'
 import { PHILOSOPHERS_STONE_HOGWARTS_PLACES } from './records/philosophers-stone-hogwarts'
+import { PHILOSOPHERS_STONE_LATER_PLACES } from './records/philosophers-stone-later'
 import { PHILOSOPHERS_STONE_WORLD_PLACES } from './records/philosophers-stone-wizarding-world'
 import { prisonerOfAzkaban } from './records/prisoner-of-azkaban'
 import { PRISONER_OF_AZKABAN_HOGWARTS_PLACES } from './records/prisoner-of-azkaban-hogwarts'
@@ -39,6 +40,7 @@ const { core } = sagaArchive({
     ...CHAMBER_OF_SECRETS_WORLD_PLACES,
     ...CHAMBER_OF_SECRETS_HOGWARTS_PLACES,
     ...CHAMBER_OF_SECRETS_CREATURES_PLACES,
+    ...PHILOSOPHERS_STONE_LATER_PLACES,
     ...PRISONER_OF_AZKABAN_HOGWARTS_PLACES,
     ...PRISONER_OF_AZKABAN_WORLD_PLACES,
     ...CHAMBER_OF_SECRETS_LATER_PLACES,

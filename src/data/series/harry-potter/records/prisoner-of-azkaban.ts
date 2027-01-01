@@ -1,3 +1,4 @@
+import { prisonerOfAzkabanCreatures } from './prisoner-of-azkaban-creatures'
 import { prisonerOfAzkabanHogwarts } from './prisoner-of-azkaban-hogwarts'
 import { prisonerOfAzkabanWizardingWorld } from './prisoner-of-azkaban-wizarding-world'
 import { NOT_SHOWN, type PotterSaga } from './saga'
@@ -54,6 +55,7 @@ export const prisonerOfAzkaban: PotterSaga = {
     },
     ...prisonerOfAzkabanWizardingWorld.entries,
     ...prisonerOfAzkabanHogwarts.entries,
+    ...prisonerOfAzkabanCreatures.entries,
   ],
   dossiers: {
     'remus-lupin': {
@@ -127,5 +129,6 @@ export const prisonerOfAzkaban: PotterSaga = {
     },
     ...prisonerOfAzkabanWizardingWorld.dossiers,
     ...prisonerOfAzkabanHogwarts.dossiers,
+    ...prisonerOfAzkabanCreatures.dossiers,
   },
 }
