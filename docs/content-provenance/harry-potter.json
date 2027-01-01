@@ -2407,5 +2407,72 @@
       "Neither the book nor the film was opened: every point is the wiki’s.",
       "Each medium: what the characters call it."
     ]
+  },
+  "viktor-krum": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Viktor_Krum",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who says his name at The Burrow.",
+      "Film: who says his name first."
+    ]
+  },
+  "barty-crouch": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Bartemius_Crouch_Senior",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 4: Percy is not in it, so the opening scene is the book’s alone."
+    ]
+  },
+  "rita-skeeter": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Rita_Skeeter",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 4: her article on the World Cup is not confirmed, so the opening scene is the book’s."
+    ]
+  },
+  "alastor-moody": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Alastor_Moody",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether his first name is already said at chapter 68."
+    ]
+  },
+  "igor-karkaroff": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Igor_Karkaroff",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: the chapter that first says he has fled; the wiki cites chapter 92.",
+      "Film: whether it says that he leaves."
+    ]
+  },
+  "fleur-delacour": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Fleur_Delacour",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
   }
 }

@@ -22,6 +22,7 @@ import {
   PHOENIX,
   SLAIN_SNAKE,
 } from './creatures'
+import { GOBLET_OF_FIRE_DRAWINGS } from './goblet-of-fire'
 import { HOGWARTS_PLACE_DRAWINGS, OPEN_PIPE } from './hogwarts-places'
 import {
   GRYFFINDOR_SWORD,
@@ -44,6 +45,7 @@ export const DRAWINGS = {
   ...WIZARDING_WORLD_DRAWINGS,
   ...STUDENT_DRAWINGS,
   ...CREATURE_DRAWINGS,
+  ...GOBLET_OF_FIRE_DRAWINGS,
   ...AZKABAN_WORLD_DRAWINGS,
   ...AZKABAN_HOGWARTS_DRAWINGS,
   ...AZKABAN_CREATURE_DRAWINGS,

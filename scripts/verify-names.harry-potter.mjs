@@ -78,6 +78,12 @@ export const HARRY_POTTER_TITLES = {
   'cho-chang': 'Personaggi di Harry Potter#Cho Chang',
   'buckbeak': 'Personaggi di Harry Potter#Fierobecco',
   'peter-pettigrew': 'Personaggi di Harry Potter#Peter Minus',
+  'viktor-krum': 'Personaggi di Harry Potter#Viktor Krum',
+  'barty-crouch': 'Personaggi di Harry Potter#Barty Crouch Sr.',
+  'rita-skeeter': 'Personaggi di Harry Potter#Rita Skeeter',
+  'alastor-moody': 'Personaggi di Harry Potter#Alastor Moody',
+  'igor-karkaroff': 'Personaggi di Harry Potter#Igor Karkaroff',
+  'fleur-delacour': 'Personaggi di Harry Potter#Fleur Delacour',
 }
 
 /**
