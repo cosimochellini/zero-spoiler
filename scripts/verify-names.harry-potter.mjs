@@ -74,6 +74,8 @@ export const HARRY_POTTER_TITLES = {
   'honeydukes': 'Luoghi di Harry Potter#Mielandia',
   'shrieking-shack': 'Luoghi di Harry Potter#Stamberga Strillante',
   'three-broomsticks': 'Luoghi di Harry Potter#I tre manici di scopa',
+  'cedric-diggory': 'Personaggi di Harry Potter#Cedric Diggory',
+  'cho-chang': 'Personaggi di Harry Potter#Cho Chang',
 }
 
 /**
@@ -176,4 +178,15 @@ export const HARRY_POTTER_NAMES_KEPT = {
   'macnair': 'Macnair',
   'fortescues-parlour': 'Gelateria di Florian Fortebraccio',
   'zonkos-joke-shop': 'Emporio degli Scherzi di Zonko',
+  'professor-kettleburn': 'Professor Kettleburn',
+  'sir-cadogan': 'Sir Cadogan',
+  'professor-vector': 'Professoressa Vector',
+  'derek': 'Derek',
+  'roger-davies': 'Roger Davies',
+  'warrington': 'Warrington',
+  'montague': 'Montague',
+  'derrick': 'Derrick',
+  'bole': 'Bole',
+  'defence-classroom': 'Aula di Difesa contro le Arti Oscure',
+  'divination-classroom': 'Aula di Divinazione',
 }
