@@ -555,7 +555,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
   'jorah-mormont': {
     '65:344': {
       source: EPISODE_65,
-      note: 'Show: the On Dragonstone and At Eastwatch-by-the-Sea synopses (GOT705), with the Season 7 section of the Jorah Mormont page: the return of a recently-healed Jorah, Daenerys accepting his service and hugging him, Jon having served under Jeor in the Night’s Watch, the plan to bring a wight to Cersei, Jorah volunteering to go north, Daenerys’s remark that they should be used to saying farewell, leaving with Jon, Davos and Gendry, Thoros recognising Jorah from the Siege of Pyke, and Tormund’s grievance over Jeor hunting the wildlings, with Jorah’s answer. His cure at the Citadel (61–63) is Oldtown’s (#2768). No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the On Dragonstone and At Eastwatch-by-the-Sea synopses (GOT705), with the Season 7 section of the Jorah Mormont page: the return of a recently-healed Jorah, Daenerys accepting his service and hugging him, Jon having served under Jeor in the Night’s Watch, the plan to bring a wight to Cersei, Jorah volunteering to go north, Daenerys’s quip that farewells ought to be familiar to them by now, leaving with Jon, Davos and Gendry, Thoros recognising Jorah from the Siege of Pyke, and Tormund’s grievance over Jeor hunting the wildlings, with Jorah’s answer. His cure at the Citadel (61–63) is Oldtown’s (#2768). No book tells it; chapter 344 only orders it (#852).',
     },
     '66:344': {
       source: EPISODE_66,
@@ -569,11 +569,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
   'sandor-clegane': {
     '61:344': {
       source: EPISODE_61,
-      note: 'Show: the In the Riverlands synopsis (GOT701), with the Season 7 section of the Sandor Clegane page: riding north with the Brotherhood, Sandor recognising the farmhouse of the farmer and Sally and calling it unsafe, Beric ordering camp, the bodies (the father apparently killed his daughter and himself rather than starve), Sandor asking why Beric keeps being resurrected and Beric not knowing, Thoros making him look into the fire, the vision (the Wall, a castle where the Wall meets the sea, a mountain like an arrowhead, the dead marching), the burial with Thoros, the forgotten prayer, and the dead deserving better. Sally is a record (#2601). No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the In the Riverlands synopsis (GOT701), with the Season 7 section of the Sandor Clegane page: riding north with the Brotherhood, Sandor recognising the farmhouse of the farmer and Sally and calling it unsafe, Beric ordering camp, the bodies (the father apparently killed his daughter and himself rather than starve), Sandor asking why Beric keeps being resurrected and Beric not knowing, Thoros making him look into the fire, the vision (the Wall, a castle on the coast at the Wall’s end, an arrowhead-shaped peak, the dead marching), the burial with Thoros, the forgotten prayer, and the dead deserving better. Sally is a record (#2601). No book tells it; chapter 344 only orders it (#852).',
     },
     '65:344': {
       source: EPISODE_65,
-      note: 'Show: the At Eastwatch-by-the-Sea synopsis (GOT705), with the Season 7 section of the Sandor Clegane page: Sandor and the Brotherhood apprehended by the wildlings and held in the ice cells, Jon recognising Sandor from his visit to Winterfell, Beric’s speech that the Lord of Light brought them together cut off by a bored Sandor asking Jon whether they are coming with them, Jon answering that they are all on the same side because they are still breathing, and the party leaving Eastwatch. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the At Eastwatch-by-the-Sea synopsis (GOT705), with the Season 7 section of the Sandor Clegane page: Sandor and the Brotherhood apprehended by the wildlings and held in the ice cells, Jon recognising Sandor from his visit to Winterfell, Beric’s speech about R’hllor uniting them cut short by a bored Sandor asking Jon whether the prisoners may come along, Jon answering that breathing puts them all on one side, and the party leaving Eastwatch. No book tells it; chapter 344 only orders it (#852).',
     },
     '66:344': {
       source: EPISODE_66,
@@ -591,7 +591,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '65:344': {
       source: EPISODE_65,
-      note: 'Show: the At Eastwatch-by-the-Sea synopsis (GOT705), with the Season 7 section of the Beric Dondarrion page: Beric, Thoros and Sandor captured by Tormund’s wildlings and held in the ice cells, Jon arriving with Jorah, Tormund and Gendry, Gendry’s anger at being sold to Melisandre, Beric’s claim that the Lord of Light brought them together (Sandor page), Jon deciding they are on the same side and freeing them, and the three joining the party north to capture a wight. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the At Eastwatch-by-the-Sea synopsis (GOT705), with the Season 7 section of the Beric Dondarrion page: Beric, Thoros and Sandor captured by Tormund’s wildlings and held in the ice cells, Jon arriving with Jorah, Tormund and Gendry, Gendry’s anger at being sold to Melisandre, Beric’s claim that R’hllor had united them (Sandor page), Jon deciding they are on the same side and freeing them, and the three joining the party north to capture a wight. No book tells it; chapter 344 only orders it (#852).',
     },
     '66:344': {
       source: EPISODE_66,
@@ -605,21 +605,21 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
   'thoros-of-myr': {
     '61:344': {
       source: EPISODE_61,
-      note: 'Show: the In the Riverlands synopsis (GOT701), with the Season 7 section of the Thoros page: the farmhouse Sandor had stopped at, the dead farmer and daughter, Thoros telling Sandor (who fears flames) to look into the fire since only it shows what the Lord of Light wants him to see, the vision of the Wall, the castle by the sea and the dead, Thoros finding Sandor burying the bodies, deducing that he knew them, Sandor denying it, the two burying them together, and the forgotten verse of the Seven. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the In the Riverlands synopsis (GOT701), with the Season 7 section of the Thoros page: the farmhouse Sandor had stopped at, the dead farmer and daughter, Thoros telling Sandor (who fears flames) to look into the fire since only the flames reveal what R’hllor means him to see, the vision of the Wall, the castle by the sea and the dead, Thoros finding Sandor burying the bodies, deducing that he knew them, Sandor denying it, the two burying them together, and the forgotten verse of the Seven. No book tells it; chapter 344 only orders it (#852).',
     },
     '65:344': {
       source: EPISODE_65,
-      note: 'Show: the At Eastwatch-by-the-Sea synopsis (GOT705), with the Season 7 section of the Thoros page: Thoros held in the ice cells with Beric and Sandor, Jon arriving with Jorah, Tormund and Gendry, Gendry urging them not to trust Thoros because the Brotherhood sold him to the Red Witch, Thoros surprised to see Jorah, an old comrade from the Siege of Pyke, differences set aside, the prisoners freed, and the party leaving to capture a wight. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the At Eastwatch-by-the-Sea synopsis (GOT705), with the Season 7 section of the Thoros page: Thoros held in the ice cells with Beric and Sandor, Jon arriving with Jorah, Tormund and Gendry, Gendry’s distrust of Thoros, whose Brotherhood sold Gendry to Melisandre, Thoros surprised to see Jorah, an old comrade from the Siege of Pyke, differences set aside, the prisoners freed, and the party leaving to capture a wight. No book tells it; chapter 344 only orders it (#852).',
     },
     '66:344': {
       source: EPISODE_66,
-      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Thoros page: Thoros asking Gendry whether he is still upset about being sold, offering him a drink; the wight bear in the snowstorm, Thoros putting himself in its path when it attacks Sandor, who is frozen by the flames, mauled until Jorah kills it; Beric cauterising his wounds; Thoros admitting to Jorah that he was too drunk at Pyke to remember his charge; and Thoros dying of his wounds in the night on the lake, his body burned by Beric. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Thoros page: Thoros asking Gendry whether he is still upset about being sold, offering him a drink; the wight bear in the snowstorm, Thoros stepping between the bear and Sandor, who is frozen by the flames, mauled until Jorah kills it; Beric cauterising his wounds; Thoros admitting to Jorah that he was too drunk at Pyke to remember his charge; and Thoros dying of his wounds in the night on the lake, his body burned by Beric. No book tells it; chapter 344 only orders it (#852).',
     },
   },
   'gendry': {
     '65:344': {
       source: EPISODE_65,
-      note: 'Show: the In King’s Landing and On Dragonstone synopses (GOT705), with the Season 7 section of the Gendry Baratheon page: Davos finding Gendry in a smithy on the Street of Steel, Gendry never happy serving the family who murdered his father and ready for the moment, taking his war hammer instead of a sword, the two gold cloaks recognising Tyrion and Gendry killing them with the hammer, Gendry at once telling Jon he is Robert Baratheon’s bastard and volunteering to go north, and at Eastwatch warning Jon not to trust the Brotherhood, who sold him to Melisandre. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the In King’s Landing and On Dragonstone synopses (GOT705), with the Season 7 section of the Gendry Baratheon page: Davos finding Gendry at a forge on the Street of Steel, Gendry unhappy in the service of his father’s killers and ready for the moment, taking his war hammer instead of a sword, the two gold cloaks recognising Tyrion and Gendry killing them with the hammer, Gendry at once telling Jon he is Robert Baratheon’s bastard and volunteering to go north, and at Eastwatch warning Jon not to trust the Brotherhood, who sold him to Melisandre. No book tells it; chapter 344 only orders it (#852).',
     },
     '66:344': {
       source: EPISODE_66,
@@ -657,7 +657,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '65:344': {
       source: EPISODE_65,
-      note: 'Show: the At Winterfell synopsis (GOT705), with the Season 7 section of the Night King page: Bran warging into a flock of ravens beyond the Wall, seeing the army of the dead led by the White Walkers and the Night King heading to Eastwatch, the Night King looking up, Bran breaking the connection, and Bran in the godswood telling Wolkan to send ravens at once. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the At Winterfell synopsis (GOT705), with the Season 7 section of the Night King page: Bran warging into a flock of ravens beyond the Wall, seeing the dead, with the Walkers and the Night King at their head, bound for Eastwatch, the Night King looking up, Bran breaking the connection, and Bran in the godswood telling Wolkan to send ravens at once. No book tells it; chapter 344 only orders it (#852).',
     },
     '66:344': {
       source: EPISODE_66,
@@ -671,7 +671,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
   'drogon': {
     '63:344': {
       source: EPISODE_63,
-      note: 'Show: the On Dragonstone synopsis (GOT703): Drogon and Viserion flying low over the causeway, Jon and Davos diving to the ground while Missandei and Tyrion keep their composure, Tyrion helping Jon up and saying no one is used to the dragons except their mother, who waits within; later Daenerys watching over her dragons and Jon joining her. The Drogon page says all three flew overhead; the story keeps the two the synopsis names. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the On Dragonstone synopsis (GOT703): Drogon and Viserion passing low above the causeway, Jon and Davos diving to the ground while Missandei and Tyrion keep their composure, Tyrion helping Jon up and saying no one is used to the dragons except their mother, who waits within; later Daenerys watching over her dragons and Jon joining her. The Drogon page says all three flew overhead; the story keeps the two the synopsis names. No book tells it; chapter 344 only orders it (#852).',
     },
     '64:344': {
       source: EPISODE_64,
@@ -693,7 +693,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
   'viserion': {
     '63:344': {
       source: EPISODE_63,
-      note: 'Show: the On Dragonstone synopsis (GOT703), with the Season 7 section of the Viserion page: Drogon and Viserion flying low over the causeway and Jon and Davos diving to the ground; Daenerys watching over her dragons, telling Jon she named Rhaegal and Viserion after her brothers Rhaegar and Viserys, remarking that Jon has lost two brothers himself, and allowing him to mine the dragonglass. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the On Dragonstone synopsis (GOT703), with the Season 7 section of the Viserion page: Drogon and Viserion passing low above the causeway and Jon and Davos diving to the ground; Daenerys watching over her dragons, telling Jon that Rhaegal and Viserion carry the names of her dead brothers, remarking that Jon has lost two brothers himself, and allowing him to mine the dragonglass. No book tells it; chapter 344 only orders it (#852).',
     },
     '66:344': {
       source: EPISODE_66,
@@ -711,7 +711,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '67:344': {
       source: EPISODE_67,
-      note: 'Show: the In King’s Landing synopsis (GOT707), with the Season 7 section of the Rhaegal page: Daenerys arriving at the Dragonpit on Drogon with Rhaegal circling overhead, and Cersei noticing Viserion’s absence and concluding that something happened to him, brushing off Jaime’s suggestion that the third dragon guards the fleet. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the In King’s Landing synopsis (GOT707), with the Season 7 section of the Rhaegal page: Daenerys arriving at the Dragonpit on Drogon with Rhaegal circling overhead, and Cersei spotting that Viserion is missing and guessing he has come to harm, dismissing Jaime’s idea that he is with the fleet. No book tells it; chapter 344 only orders it (#852).',
     },
   },
 }
