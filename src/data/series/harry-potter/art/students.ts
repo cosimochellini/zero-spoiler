@@ -183,23 +183,26 @@ export const STUDENT_DRAWINGS = {
     { d: 'M34 168 Q42 176 40 190 M126 168 Q118 176 120 190', role: 'soft' },
     { d: 'M54 44 l8 -6 M22 182 l8 -12 M106 160 l8 10', role: 'ambient' },
   ],
-  // The crate of balls he opens to teach Harry the game, the big one in tint:
-  // chapter 10.
+  // The broad-shouldered captain (chapter 9) with the Quaffle (chapter 10).
   'oliver-wood': [
-    { d: 'M14 108 L34 88 H126 L146 108 V170 H14 Z M14 108 H146' },
-    { d: 'M34 88 L26 40 H134 L126 88' },
-    { d: 'M34 48 L40 82 H120 L126 48 Z', role: 'soft' },
     {
-      d: `${circle(80, 86, 23)} M60 76 Q80 90 100 76 M62 100 Q80 86 98 100`,
+      d: 'M37 76L28 48L37 49L28 28L55 32L58 15L86 29L109 18L108 31L135 30L123 52L130 54L121 78L108 53L88 58L70 48L51 59L45 52Z',
+    },
+    {
+      d: 'M37 76L45 107L63 127L90 132L114 110L122 74M46 66L67 75M109 63L90 74M46 76Q57 94 67 79ZM111 74Q102 91 91 78ZM57 78V83M101 76V81M78 77L73 94L83 96M54 102Q82 115 102 99Q83 124 54 102Z',
+    },
+    {
+      d: 'M58 122L53 138L19 147L8 174M102 121L104 130M53 138L78 158L99 140M42 141L74 174L93 158',
+    },
+    {
+      d: 'M96 148a27 27 0 1 0 54 0a27 27 0 1 0 -54 0M100 135Q123 148 146 135M101 163Q122 149 146 163',
       role: 'accent',
     },
-    { d: `${circle(40, 96, 11)} ${circle(120, 96, 11)}` },
-    { d: 'M28 92 Q40 82 52 92 M108 92 Q120 82 132 92' },
-    { d: 'M72 108 V122 H88 V108 M80 114 V118' },
-    { d: 'M14 140 H146 M34 108 V170 M126 108 V170', role: 'soft' },
-    { d: 'M4 130 H14 M4 130 V144 H14 M146 130 H156 V144 H146' },
-    { d: 'M48 162 l8 -12 M58 162 l8 -12 M104 132 l8 -12', role: 'ambient' },
-    shadow(80, 182, 62),
+    {
+      d: 'M104 134L114 127M30 151L24 171M55 92L64 94M94 94L103 90',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // A hand held up: she tells Malfoy to shut up when he laughs at Neville,
   // chapter 9. The cuff in tint is ours.
