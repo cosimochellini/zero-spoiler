@@ -1141,6 +1141,23 @@ export const season2Chronicles = {
         en: 'Melisandre performs the marriage of [[alys-karstark|Alys Karstark]] and [[sigorn|Sigorn]], the new Magnar of Thenn, at Castle Black. She asks each of them to share their fire with the other, and the bride and groom leap together across a burning ditch. Only a few brothers of the Night’s Watch attend, with Queen [[selyse-baratheon|Selyse]], her queen’s men and the few king’s men [[stannis-baratheon|Stannis]] has left behind. The match is Lord Commander [[jon-snow|Jon Snow]]’s plan.',
       },
     ),
+    // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
+    onScreen(
+      [62, 344],
+      { it: 'Il principe promesso', en: 'The prince who was promised' },
+      {
+        it: 'Melisandre arriva a Roccia del Drago, e [[varys|Varys]] la interroga su come ha servito [[stannis-baratheon|Stannis]]. Melisandre parla a [[daenerys-targaryen|Daenerys]] del principe promesso, che potrebbe essere la regina stessa; [[missandei|Missandei]] spiega che in alto valyriano la parola vale tanto per un principe quanto per una principessa. Quando Daenerys le chiede se ci crede, Melisandre risponde che la profezia può riguardare Daenerys o un’altra persona: [[jon-snow|Jon Snow]], il Re del Nord, che ha unito il Nord e i bruti contro un nemico comune. [[tyrion-lannister|Tyrion]] garantisce per Jon, e Daenerys lo fa invitare a Roccia del Drago.',
+        en: 'Melisandre comes to Dragonstone, and [[varys|Varys]] questions her about her service to [[stannis-baratheon|Stannis]]. She tells [[daenerys-targaryen|Daenerys]] of the prince who was promised, who may be the queen herself; [[missandei|Missandei]] explains that in High Valyrian the word means a prince or a princess alike. Asked whether she believes it, Melisandre says the prophecy may mean Daenerys or one other: [[jon-snow|Jon Snow]], the King in the North, who has united the North and the wildlings against a common enemy. [[tyrion-lannister|Tyrion]] vouches for Jon, and Daenerys has him invited to Dragonstone.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'In partenza per Volantis', en: 'Bound for Volantis' },
+      {
+        it: 'Sulla scogliera di Roccia del Drago, [[varys|Varys]] chiede a Melisandre perché non voglia incontrare il Re del Nord. Melisandre risponde che si è separata da [[jon-snow|Jon]] e da [[davos-seaworth|Davos]] in cattivi rapporti, per errori terribili che ha commesso. Ha unito il ghiaccio e il fuoco, dice, e ora smetterà di sussurrare all’orecchio dei re e partirà per Volantis. Varys le suggerisce di non tornare a Westeros. Melisandre risponde che dovrà tornare un’ultima volta, perché è destinata a morire in questo paese, come Varys.',
+        en: 'On the cliffs of Dragonstone, [[varys|Varys]] asks Melisandre why she will not meet the King in the North. She answers that she parted badly from [[jon-snow|Jon]] and [[davos-seaworth|Davos]], because of terrible mistakes she made. She has brought ice and fire together, she says, and now she will stop whispering in the ears of kings and leave for Volantis. Varys suggests that she should not return to Westeros. Melisandre replies that she must come back one last time, because she is to die in this country, and so is Varys.',
+      },
+    ),
   ],
   'davos-seaworth': [
     inBooks(
@@ -1443,6 +1460,58 @@ export const season2Chronicles = {
       {
         it: 'In attesa della morte nella Tana del Lupo, Davos scrive delle lettere ai figli. Poi [[robett-glover|Robett Glover]] lo guida per passaggi segreti fino a lord [[wyman-manderly|Wyman Manderly]], che rivela che al posto di Davos è stato decapitato un altro uomo. Wyman asseconda i Frey solo per liberare il figlio tenuto in ostaggio, e chiama assassinio la morte di [[wendel-manderly|Wendel]]. Giurerà fedeltà a [[stannis-baratheon|Stannis]] con Porto Bianco e le terre a est del Coltello Bianco, a un solo prezzo: non gli serve un re, ma un contrabbandiere, che riporti a casa [[rickon-stark|Rickon Stark]]. [[wex-pyke|Wex]], lo scudiero muto di [[theon-greyjoy|Theon]], lancia un pugnale sul punto della mappa dove è andato Rickon.',
         en: 'Awaiting death in the Wolf’s Den, Davos writes letters to his sons. Then [[robett-glover|Robett Glover]] leads him through secret passages to Lord [[wyman-manderly|Wyman Manderly]], who reveals that another man was beheaded in Davos’s place. Wyman plays along with the Freys only to free his son held hostage, and calls [[wendel-manderly|Wendel]]’s death murder. He will pledge White Harbor and the lands east of the White Knife to [[stannis-baratheon|Stannis]], at one price: he needs not a king but a smuggler, to bring home [[rickon-stark|Rickon Stark]]. [[wex-pyke|Wex]], [[theon-greyjoy|Theon]]’s mute squire, throws a dagger at the spot on the map where Rickon went.',
+      },
+    ),
+    // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
+    onScreen(
+      [62, 344],
+      {
+        it: 'Un invito da Roccia del Drago',
+        en: 'An invitation from Dragonstone',
+      },
+      {
+        it: 'A Grande Inverno Davos, [[jon-snow|Jon]] e [[sansa-stark|Sansa]] discutono di una lettera di [[tyrion-lannister|Tyrion]] che invita Jon a Roccia del Drago. Sansa teme una trappola, ma Davos pensa che [[daenerys-targaryen|Daenerys]] sarebbe una buona alleata contro gli Estranei: il fuoco uccide i non morti, e i draghi di Daenerys sputano fuoco. Più tardi, quando una lettera di [[samwell-tarly|Sam]] rivela che sotto Roccia del Drago c’è vetro di drago, Jon annuncia ai lord del Nord che ci andrà per mare con Davos partendo da Porto Bianco, e lascia a Sansa il governo del Nord in sua assenza. Davos parte a cavallo verso sud con Jon.',
+        en: 'At Winterfell, Davos, [[jon-snow|Jon]] and [[sansa-stark|Sansa]] discuss a letter from [[tyrion-lannister|Tyrion]] inviting Jon to Dragonstone. Sansa fears a trap, but Davos thinks [[daenerys-targaryen|Daenerys]] would be a good ally against the White Walkers: fire kills the wights, and her dragons breathe fire. Later, when a letter from [[samwell-tarly|Sam]] reveals dragonglass beneath Dragonstone, Jon tells the northern lords that he will sail there with Davos from White Harbor, and leaves Sansa to rule the North in his absence. Davos rides south with Jon.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Davanti alla regina dei draghi', en: 'Before the dragon queen' },
+      {
+        it: 'Davos arriva a Roccia del Drago con [[jon-snow|Jon]]. Mentre salgono al castello, [[missandei|Missandei]] gli racconta di venire da Naath, che Davos ricorda come un paradiso di palme, e due draghi passano così bassi che Davos e Jon si gettano a terra. Nella sala del trono Davos presenta Jon semplicemente come Re del Nord. Quando [[daenerys-targaryen|Daenerys]] dubita dell’avvertimento di Jon, Davos le racconta che Jon ha conquistato i bruti e ha combattuto gli Estranei, ma Jon lo interrompe prima che possa parlare dell’ammutinamento al Castello Nero. Chiunque pieghi il ginocchio, dice Davos, moriranno tutti se non affrontano i morti.',
+        en: 'Davos comes to Dragonstone with [[jon-snow|Jon]]. On the walk up, [[missandei|Missandei]] tells him that she comes from Naath, which Davos remembers as a paradise of palm trees, and two dragons swoop so low that Davos and Jon throw themselves to the ground. In the throne room Davos presents Jon simply as King in the North. When [[daenerys-targaryen|Daenerys]] doubts Jon’s warning, Davos tells her that Jon won over the wildlings and fought the White Walkers, but Jon cuts him off before he can speak of the mutiny at Castle Black. Whoever bends the knee, Davos says, they will all die if they do not face the dead.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'La salita dalla spiaggia', en: 'The walk up from the beach' },
+      {
+        it: 'Risalendo al castello, Davos osserva che [[daenerys-targaryen|Daenerys]] sembra piacere a [[jon-snow|Jon]]. Jon risponde che non ha tempo per queste cose, e che al Nord restano forse meno di diecimila uomini. [[missandei|Missandei]] li raggiunge e chiede a Jon perché si chiami Snow. Davos le chiede di Naath, dove secondo lei il matrimonio non esiste, e del suo servizio presso Daenerys. Quando Davos le chiede che cosa succederebbe se volesse tornare a casa, Missandei risponde che la regina le darebbe una nave. Poi da una barca degli uomini di ferro sbarca [[theon-greyjoy|Theon]], e Jon lo risparmia soltanto perché Theon ha salvato [[sansa-stark|Sansa]].',
+        en: 'Climbing back to the castle, Davos remarks that [[jon-snow|Jon]] seems taken with [[daenerys-targaryen|Daenerys]]. Jon answers that he has no time for that, and that the North may have fewer than ten thousand men left. [[missandei|Missandei]] joins them and asks Jon why he is called Snow. Davos asks her about Naath, where she says there is no marriage, and about her service to Daenerys. When Davos asks what would happen if she wished to go home, Missandei answers that the queen would give her a ship. Then an ironborn boat lands [[theon-greyjoy|Theon]], and Jon spares him only for saving [[sansa-stark|Sansa]].',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Granchio fermentato', en: 'Fermented crab' },
+      {
+        it: 'Davos accetta di portare di nascosto [[tyrion-lannister|Tyrion]] ad Approdo del Re. Lì trova [[gendry|Gendry]] in una forgia del Fondo delle Pulci, e Gendry, che aspettava da tempo un’occasione simile, parte subito con un martello da guerra. Sulla riva due cappe dorate li fermano; Davos si spaccia per contrabbandiere e le corrompe con monete e granchio fermentato, ma quando riconoscono Tyrion, Gendry le uccide entrambe con il martello. Tornato a Roccia del Drago, Davos salpa verso nord con [[jon-snow|Jon]]. Al Forte Orientale resta indietro, perché troppo vecchio per essere utile, quando gli altri partono oltre la Barriera.',
+        en: 'Davos agrees to smuggle [[tyrion-lannister|Tyrion]] into King’s Landing. There he finds [[gendry|Gendry]] at a forge in Flea Bottom, and Gendry, who has long been ready for this, comes at once with a war hammer. On the shore two gold cloaks stop them; Davos passes himself off as a smuggler and bribes them with coins and fermented crab, but when they recognise Tyrion, Gendry kills both with his hammer. Back on Dragonstone Davos sails north with [[jon-snow|Jon]]. At Eastwatch he stays behind, as too old to be of use, when the others set out beyond the Wall.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'Un corvo dal Forte Orientale', en: 'A raven from Eastwatch' },
+      {
+        it: 'Al Forte Orientale [[gendry|Gendry]] torna di corsa da oltre la Barriera e crolla davanti alla porta esterna. Davos e le guardie lo soccorrono, e Gendry dice a Davos di preparare un corvo; Davos manda a chiamare il maestro. Più tardi, sulla loro nave, Davos e Gendry tolgono i vestiti congelati a [[jon-snow|Jon]], tornato da oltre la Barriera mezzo morto di freddo, e gli curano le ferite, mentre [[daenerys-targaryen|Daenerys]] vede le cicatrici sul petto di Jon.',
+        en: 'At Eastwatch, [[gendry|Gendry]] runs back from beyond the Wall and collapses at the outer gate. Davos and the guards come to him, and Gendry tells Davos to prepare a raven; Davos sends for the maester. Later, aboard their ship, Davos and Gendry strip the frozen clothes off [[jon-snow|Jon]], who has come back from beyond the Wall half dead with cold, and tend his wounds, while [[daenerys-targaryen|Daenerys]] sees the scars on Jon’s chest.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Una torcia per Jon', en: 'A torch for Jon' },
+      {
+        it: 'Davos arriva in nave ad Approdo del Re con [[jon-snow|Jon]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] e [[missandei|Missandei]], oltre la flotta di [[euron-greyjoy|Euron]]. Alla Fossa del Drago rappresenta il Nord con Jon e [[brienne-of-tarth|Brienne]]. Quando [[sandor-clegane|il Mastino]] taglia in due il non morto, Davos passa a Jon la torcia con cui Jon ne brucia la mano mozzata. [[cersei-lannister|Cersei]] se ne va quando Jon dichiara di aver giurato fedeltà a [[daenerys-targaryen|Daenerys]], poi torna dopo aver parlato con Tyrion, e promette il suo esercito contro i morti.',
+        en: 'Davos sails into King’s Landing with [[jon-snow|Jon]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] and [[missandei|Missandei]], past [[euron-greyjoy|Euron]]’s fleet. At the dragonpit he stands for the North with Jon and [[brienne-of-tarth|Brienne]]. When [[sandor-clegane|the Hound]] cuts the wight in half, Davos hands Jon the torch with which he burns its severed hand. [[cersei-lannister|Cersei]] walks out when Jon says he has pledged himself to [[daenerys-targaryen|Daenerys]], then comes back after Tyrion talks with her, and promises her army against the dead.',
       },
     ),
   ],
