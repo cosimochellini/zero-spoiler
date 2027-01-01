@@ -11,7 +11,7 @@ import { NOT_SHOWN } from './saga'
  * waits for an entry with no `film`. Facts and pinned revisions:
  * docs/content-provenance/harry-potter-relationships.json.
  */
-const links = {
+export const returningLinks = {
   // albus-dumbledore
   dumbledoreFawkes: {
     character: 'fawkes',
@@ -435,8 +435,8 @@ const links = {
     character: 'penelope-clearwater',
     type: { en: 'Girlfriend', it: 'Ragazza' },
     summary: {
-      en: 'Percy and Penelope are together in secret. Ginny finds out.',
-      it: 'Percy e Penelope stanno insieme di nascosto. Ginny lo scopre.',
+      en: 'At first Percy and Penelope keep their love a secret, until Ginny finds out.',
+      it: 'All’inizio Percy e Penelope tengono segreto il loro amore, finché Ginny non li scopre.',
     },
   },
   // fred-weasley
@@ -585,6 +585,8 @@ const links = {
     },
   },
 } satisfies Record<string, Relationship>
+
+const links = returningLinks
 
 export const returningRelationships = {
   'albus-dumbledore': [

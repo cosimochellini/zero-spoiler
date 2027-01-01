@@ -8,7 +8,11 @@ import {
   RETURNING_CARD_PAGES,
   SECOND_STORY_CARD_PAGES,
 } from '~/test/harryPotterSecondCards'
-import { THIRD_CAST } from '~/test/harryPotterThirdStory'
+import {
+  THIRD_CARDLESS,
+  THIRD_RETURNING_CARD_PAGES,
+  THIRD_STORY_CARD_PAGES,
+} from '~/test/harryPotterThirdCards'
 import { loadedSeries } from '~/test/series'
 
 import { relationshipsPage } from './pages.server'
@@ -22,14 +26,25 @@ const at: Record<Medium, (count: number) => Bookmark> = {
   film: (film) => ({ mode: 'film', film }),
 }
 
-/** Both stories' pages: a returning character's follow the first story's. */
-const PAGES: typeof HARRY_POTTER_CARD_PAGES = { ...SECOND_STORY_CARD_PAGES }
+/** Every story's pages: a returning character's follow the earlier ones. */
+const PAGES: typeof HARRY_POTTER_CARD_PAGES = {
+  ...SECOND_STORY_CARD_PAGES,
+  ...THIRD_STORY_CARD_PAGES,
+}
 for (const [owner, first] of Object.entries(HARRY_POTTER_CARD_PAGES)) {
   const added = RETURNING_CARD_PAGES[owner]
   PAGES[owner] = {
     chapter: [...first.chapter, ...(added?.chapter ?? [])],
     episode: [...first.episode, ...(added?.episode ?? [])],
     film: [...first.film, ...(added?.film ?? [])],
+  }
+}
+for (const [owner, added] of Object.entries(THIRD_RETURNING_CARD_PAGES)) {
+  const before = PAGES[owner]
+  PAGES[owner] = {
+    chapter: [...(before?.chapter ?? []), ...added.chapter],
+    episode: [...(before?.episode ?? []), ...added.episode],
+    film: [...(before?.film ?? []), ...added.film],
   }
 }
 
@@ -58,7 +73,7 @@ describe('Harry Potter card pages', () => {
   it('lists every character', () => {
     const carded = archive.characters
       .map(({ id }) => id)
-      .filter((id) => !CARDLESS.has(id) && !THIRD_CAST.has(id))
+      .filter((id) => !CARDLESS.has(id) && !THIRD_CARDLESS.has(id))
 
     expect(new Set(Object.keys(PAGES))).toStrictEqual(new Set(carded))
   })

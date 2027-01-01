@@ -1,5 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { azkabanCreatureRelationships } from './prisoner-of-azkaban-creatures.relationships'
+import { azkabanWorldRelationships } from './prisoner-of-azkaban-wizarding-world.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -101,6 +103,7 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
     ],
     dossiers: {
       'sirius-black': {
+        relationships: azkabanWorldRelationships['sirius-black'],
         role: [
           {
             ...NOT_SHOWN,
@@ -159,6 +162,7 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 1, film: 3, value: 'alive' }],
       },
       'aunt-marge': {
+        relationships: azkabanWorldRelationships['aunt-marge'],
         role: [
           {
             ...NOT_SHOWN,
@@ -194,6 +198,7 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 2, film: 1, value: 'alive' }],
       },
       'tom-the-barman': {
+        relationships: azkabanWorldRelationships['tom-the-barman'],
         role: [
           {
             episode: 2,
@@ -244,6 +249,7 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 5, value: 'unknown' }],
       },
       'trevor': {
+        relationships: azkabanCreatureRelationships.trevor,
         role: { en: 'Neville’s toad', it: 'Rospo di Neville' },
         affiliation: [
           {

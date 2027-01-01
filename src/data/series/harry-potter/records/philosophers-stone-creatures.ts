@@ -1,5 +1,6 @@
 import { creatureRelationships } from './chamber-of-secrets-creatures.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -74,7 +75,10 @@ export const philosophersStoneCreatures: Pick<
   dossiers: {
     'scabbers': {
       chronicle: chamberOfSecretsChronicles.scabbers,
-      relationships: creatureRelationships.scabbers,
+      relationships: [
+        ...creatureRelationships.scabbers,
+        ...azkabanReturningSecondRelationships.scabbers,
+      ],
       role: [
         {
           episode: 2,
@@ -154,7 +158,10 @@ export const philosophersStoneCreatures: Pick<
     },
     'fang': {
       chronicle: chamberOfSecretsChronicles.fang,
-      relationships: creatureRelationships.fang,
+      relationships: [
+        ...creatureRelationships.fang,
+        ...azkabanReturningSecondRelationships.fang,
+      ],
       role: { en: 'Hagrid’s dog', it: 'Cane di Hagrid' },
       affiliation: [
         {

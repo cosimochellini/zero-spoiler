@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { azkabanWorldRelationships } from './prisoner-of-azkaban-wizarding-world.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -292,6 +293,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 36, value: 'unknown' }],
     },
     'colonel-fubster': {
+      relationships: azkabanWorldRelationships['colonel-fubster'],
       role: { en: 'Retired colonel', it: 'Colonnello in pensione' },
       affiliation: [
         {
@@ -307,6 +309,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 37, value: 'alive' }],
     },
     'stan-shunpike': {
+      relationships: azkabanWorldRelationships['stan-shunpike'],
       role: {
         en: 'Conductor of the Knight Bus',
         it: 'Bigliettaio del Nottetempo',
@@ -326,6 +329,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 38, film: 3, value: 'alive' }],
     },
     'ernie-prang': {
+      relationships: azkabanWorldRelationships['ernie-prang'],
       role: { en: 'Driver of the Knight Bus', it: 'Autista del Nottetempo' },
       affiliation: [
         {
@@ -342,6 +346,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 38, film: 3, value: 'alive' }],
     },
     'madam-marsh': {
+      relationships: azkabanWorldRelationships['madam-marsh'],
       role: {
         en: 'Passenger on the Knight Bus',
         it: 'Passeggera del Nottetempo',
@@ -360,6 +365,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 38, value: 'alive' }],
     },
     'florean-fortescue': {
+      relationships: azkabanWorldRelationships['florean-fortescue'],
       role: { en: 'Ice cream maker', it: 'Gelataio' },
       affiliation: [
         {
@@ -393,6 +399,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 39, value: 'unknown' }],
     },
     'madam-rosmerta': {
+      relationships: azkabanWorldRelationships['madam-rosmerta'],
       role: {
         en: 'Landlady of the Three Broomsticks',
         it: 'Proprietaria dei Tre Manici di Scopa',
@@ -427,6 +434,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 45, value: 'unknown' }],
     },
     'macnair': {
+      relationships: azkabanWorldRelationships.macnair,
       role: {
         en: 'Executioner at the Ministry of Magic',
         it: 'Boia del Ministero della Magia',

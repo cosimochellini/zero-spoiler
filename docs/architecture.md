@@ -393,15 +393,16 @@ has not told it yet (`untold`), and no reader of that medium is sent it. It
 files the first story, headed by its own `heading`: 25 characters, ten places
 and the four houses, as factions. Every one of those characters has relationship
 cards (#2585) and a chronicle (#2586). The people #2679 to #2682 add under it
-have theirs from #2687 and #2688. The second story (#2674) has its two leads
-(#2677), its families, shops and officials (#2679), Hogwarts’ staff and ghosts
-(#2680), the students (#2681) and the creatures (#2682), each with its own
-drawing (#2683 to #2686). The third (#2734) is being filed: its three leads
-first (#2736), then the wizarding world and Hogsmeade (#2738), Hogwarts (#2739)
-and the creatures (#2740). Until their drawings (#2741 to #2743) its entries
-show a placeholder. What an earlier story already names is filed with that
-story, in its `-later` module. Harry Potter files no arc page, rank or map. Its
-inventories are `docs/content-provenance/harry-potter-first-story.md`, and
+have theirs from #2687 and #2688, and those of the third story their cards from
+#2744. The second story (#2674) has its two leads (#2677), its families, shops
+and officials (#2679), Hogwarts’ staff and ghosts (#2680), the students (#2681)
+and the creatures (#2682), each with its own drawing (#2683 to #2686). The third
+(#2734) is being filed: its three leads first (#2736), then the wizarding world
+and Hogsmeade (#2738), Hogwarts (#2739) and the creatures (#2740). Until their
+drawings (#2741 to #2743) its entries show a placeholder. What an earlier story
+already names is filed with that story, in its `-later` module. Harry Potter
+files no arc page, rank or map. Its inventories are
+`docs/content-provenance/harry-potter-first-story.md`, and
 `harry-potter-second-story.md` and `harry-potter-third-story.md` beside it. The
 dial of its landing page offers films as a third unit.
 
@@ -1566,7 +1567,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules      | 3                                                                                     |
 | Line drawings     | 196, one per record and 3 for the seasons' headings, plus 13 redrawings of 11 records |
 | Chronicle stories | 263, for 108 characters                                                               |
-| Dated timelines   | 541                                                                                   |
+| Dated timelines   | 572                                                                                   |
 | Affiliation steps | 154                                                                                   |
 | Status steps      | 149                                                                                   |
 

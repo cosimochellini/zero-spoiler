@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { azkabanHogwartsRelationships } from './prisoner-of-azkaban-hogwarts.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -185,6 +186,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
   ],
   dossiers: {
     'professor-kettleburn': {
+      relationships: azkabanHogwartsRelationships['professor-kettleburn'],
       role: {
         en: 'Former Care of Magical Creatures teacher',
         it: 'Ex insegnante di Cura delle Creature Magiche',
@@ -207,6 +209,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 40, film: 3, value: 'alive' }],
     },
     'sir-cadogan': {
+      relationships: azkabanHogwartsRelationships['sir-cadogan'],
       role: [
         {
           ...NOT_SHOWN,
@@ -241,6 +244,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 41, value: 'unknown' }],
     },
     'professor-vector': {
+      relationships: azkabanHogwartsRelationships['professor-vector'],
       role: { en: 'Arithmancy teacher', it: 'Insegnante di Aritmanzia' },
       affiliation: [
         {
@@ -256,6 +260,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 47, value: 'alive' }],
     },
     'cedric-diggory': {
+      relationships: azkabanHogwartsRelationships['cedric-diggory'],
       role: {
         en: 'Captain and Seeker of Hufflepuff',
         it: 'Capitano e Cercatore di Tassorosso',
@@ -274,6 +279,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 44, value: 'alive' }],
     },
     'derek': {
+      relationships: azkabanHogwartsRelationships.derek,
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
         {
@@ -289,6 +295,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 46, value: 'alive' }],
     },
     'cho-chang': {
+      relationships: azkabanHogwartsRelationships['cho-chang'],
       role: { en: 'Seeker of Ravenclaw', it: 'Cercatrice di Corvonero' },
       affiliation: [
         {
@@ -304,6 +311,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 48, value: 'alive' }],
     },
     'roger-davies': {
+      relationships: azkabanHogwartsRelationships['roger-davies'],
       role: { en: 'Captain of Ravenclaw', it: 'Capitano di Corvonero' },
       affiliation: [
         {
@@ -319,6 +327,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 48, value: 'alive' }],
     },
     'warrington': {
+      relationships: azkabanHogwartsRelationships.warrington,
       role: { en: 'Chaser for Slytherin', it: 'Cacciatore di Serpeverde' },
       affiliation: [
         {
@@ -334,6 +343,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 50, value: 'alive' }],
     },
     'montague': {
+      relationships: azkabanHogwartsRelationships.montague,
       role: { en: 'Chaser for Slytherin', it: 'Cacciatore di Serpeverde' },
       affiliation: [
         {
@@ -349,6 +359,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 50, value: 'alive' }],
     },
     'derrick': {
+      relationships: azkabanHogwartsRelationships.derrick,
       role: { en: 'Beater for Slytherin', it: 'Battitore di Serpeverde' },
       affiliation: [
         {
@@ -364,6 +375,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 50, value: 'alive' }],
     },
     'bole': {
+      relationships: azkabanHogwartsRelationships.bole,
       role: { en: 'Beater for Slytherin', it: 'Battitore di Serpeverde' },
       affiliation: [
         {

@@ -1,3 +1,4 @@
+import { azkabanCreatureRelationships } from './prisoner-of-azkaban-creatures.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -116,6 +117,7 @@ export const prisonerOfAzkabanCreatures: Pick<
   ],
   dossiers: {
     'ripper': {
+      relationships: azkabanCreatureRelationships.ripper,
       role: { en: 'Aunt Marge’s dog', it: 'Cane di zia Marge' },
       affiliation: [
         {
@@ -132,6 +134,7 @@ export const prisonerOfAzkabanCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 37, film: 3, value: 'alive' }],
     },
     'crookshanks': {
+      relationships: azkabanCreatureRelationships.crookshanks,
       role: { en: 'Hermione’s cat', it: 'Gatto di Hermione' },
       affiliation: [
         {
@@ -148,6 +151,7 @@ export const prisonerOfAzkabanCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 39, film: 3, value: 'alive' }],
     },
     'dementors': {
+      relationships: azkabanCreatureRelationships.dementors,
       role: { en: 'Guards of Azkaban', it: 'Guardie di Azkaban' },
       affiliation: [
         {
@@ -164,6 +168,7 @@ export const prisonerOfAzkabanCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 40, film: 3, value: 'alive' }],
     },
     'buckbeak': {
+      relationships: azkabanCreatureRelationships.buckbeak,
       role: [
         {
           ...NOT_SHOWN,
@@ -215,6 +220,7 @@ export const prisonerOfAzkabanCreatures: Pick<
       ],
     },
     'binky': {
+      relationships: azkabanCreatureRelationships.binky,
       role: { en: 'Lavender’s rabbit', it: 'Coniglio di Lavanda' },
       affiliation: [
         {
@@ -230,6 +236,7 @@ export const prisonerOfAzkabanCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 43, value: 'deceased' }],
     },
     'bilius': {
+      relationships: azkabanCreatureRelationships.bilius,
       role: { en: 'Ron’s uncle', it: 'Zio di Ron' },
       affiliation: [
         {
@@ -245,6 +252,7 @@ export const prisonerOfAzkabanCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 41, value: 'deceased' }],
     },
     'peter-pettigrew': {
+      relationships: azkabanCreatureRelationships['peter-pettigrew'],
       role: [
         {
           ...NOT_SHOWN,
