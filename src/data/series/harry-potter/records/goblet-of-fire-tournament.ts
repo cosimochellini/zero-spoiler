@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { gobletTournamentRelationships } from './goblet-of-fire-tournament.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -263,6 +264,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
     ],
     dossiers: {
       'madame-maxime': {
+        relationships: gobletTournamentRelationships['madame-maxime'],
         role: [
           {
             ...NOT_SHOWN,
@@ -306,6 +308,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 66, film: 4, value: 'alive' }],
       },
       'blast-ended-skrewts': {
+        relationships: gobletTournamentRelationships['blast-ended-skrewts'],
         role: {
           en: 'Creatures raised by Hagrid',
           it: 'Creature allevate da Hagrid',
@@ -320,6 +323,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 70, value: 'alive' }],
       },
       'poliakoff': {
+        relationships: gobletTournamentRelationships.poliakoff,
         role: { en: 'Durmstrang student', it: 'Studente di Durmstrang' },
         affiliation: [
           {
@@ -335,6 +339,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 73, value: 'alive' }],
       },
       'gregorovitch': {
+        relationships: gobletTournamentRelationships.gregorovitch,
         role: { en: 'Wand maker', it: 'Fabbricante di bacchette' },
         affiliation: [
           {
@@ -350,6 +355,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 75, value: 'unknown' }],
       },
       'hungarian-horntail': {
+        relationships: gobletTournamentRelationships['hungarian-horntail'],
         role: [
           {
             ...NOT_SHOWN,
@@ -385,6 +391,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 76, film: 4, value: 'alive' }],
       },
       'chinese-fireball': {
+        relationships: gobletTournamentRelationships['chinese-fireball'],
         role: [
           {
             ...NOT_SHOWN,
@@ -420,6 +427,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 76, film: 4, value: 'alive' }],
       },
       'swedish-short-snout': {
+        relationships: gobletTournamentRelationships['swedish-short-snout'],
         role: [
           {
             ...NOT_SHOWN,
@@ -455,6 +463,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 76, film: 4, value: 'alive' }],
       },
       'common-welsh-green': {
+        relationships: gobletTournamentRelationships['common-welsh-green'],
         role: [
           {
             ...NOT_SHOWN,
@@ -490,6 +499,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 76, film: 4, value: 'alive' }],
       },
       'gabrielle-delacour': {
+        relationships: gobletTournamentRelationships['gabrielle-delacour'],
         role: { en: 'Fleur’s sister', it: 'Sorella di Fleur' },
         affiliation: [
           {
@@ -506,6 +516,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 83, film: 4, value: 'alive' }],
       },
       'murcus': {
+        relationships: gobletTournamentRelationships.murcus,
         role: { en: 'Chief of the merpeople', it: 'Capo dei Maridi' },
         affiliation: [
           {
@@ -521,6 +532,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 83, value: 'alive' }],
       },
       'maze-sphinx': {
+        relationships: gobletTournamentRelationships['maze-sphinx'],
         role: {
           en: 'Guard in the Triwizard maze',
           it: 'Guardiana nel labirinto del Torneo Tremaghi',

@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { hogwartsRelationships } from './chamber-of-secrets-hogwarts.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -374,7 +375,10 @@ export const chamberOfSecretsHogwarts: Pick<
     },
     'moaning-myrtle': {
       chronicle: chamberOfSecretsChronicles['moaning-myrtle'],
-      relationships: hogwartsRelationships['moaning-myrtle'],
+      relationships: [
+        ...hogwartsRelationships['moaning-myrtle'],
+        ...gobletReturningLaterRelationships['moaning-myrtle'],
+      ],
       role: [
         {
           ...NOT_SHOWN,

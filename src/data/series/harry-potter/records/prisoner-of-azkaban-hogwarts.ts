@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { azkabanHogwartsRelationships } from './prisoner-of-azkaban-hogwarts.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -268,7 +269,10 @@ export const prisonerOfAzkabanHogwarts: Pick<
     },
     'cedric-diggory': {
       chronicle: prisonerOfAzkabanChronicles['cedric-diggory'],
-      relationships: azkabanHogwartsRelationships['cedric-diggory'],
+      relationships: [
+        ...azkabanHogwartsRelationships['cedric-diggory'],
+        ...gobletReturningLaterRelationships['cedric-diggory'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -330,7 +334,10 @@ export const prisonerOfAzkabanHogwarts: Pick<
     },
     'cho-chang': {
       chronicle: prisonerOfAzkabanChronicles['cho-chang'],
-      relationships: azkabanHogwartsRelationships['cho-chang'],
+      relationships: [
+        ...azkabanHogwartsRelationships['cho-chang'],
+        ...gobletReturningLaterRelationships['cho-chang'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -360,7 +367,10 @@ export const prisonerOfAzkabanHogwarts: Pick<
     },
     'roger-davies': {
       chronicle: prisonerOfAzkabanChronicles['roger-davies'],
-      relationships: azkabanHogwartsRelationships['roger-davies'],
+      relationships: [
+        ...azkabanHogwartsRelationships['roger-davies'],
+        ...gobletReturningLaterRelationships['roger-davies'],
+      ],
       role: [
         {
           ...NOT_SHOWN,

@@ -1,3 +1,4 @@
+import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { azkabanCreatureRelationships } from './prisoner-of-azkaban-creatures.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
@@ -155,7 +156,10 @@ export const prisonerOfAzkabanCreatures: Pick<
     },
     'dementors': {
       chronicle: prisonerOfAzkabanChronicles.dementors,
-      relationships: azkabanCreatureRelationships.dementors,
+      relationships: [
+        ...azkabanCreatureRelationships.dementors,
+        ...gobletReturningLaterRelationships.dementors,
+      ],
       role: { en: 'Guards of Azkaban', it: 'Guardie di Azkaban' },
       affiliation: [
         {
@@ -173,7 +177,10 @@ export const prisonerOfAzkabanCreatures: Pick<
     },
     'buckbeak': {
       chronicle: prisonerOfAzkabanChronicles.buckbeak,
-      relationships: azkabanCreatureRelationships.buckbeak,
+      relationships: [
+        ...azkabanCreatureRelationships.buckbeak,
+        ...gobletReturningLaterRelationships.buckbeak,
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -260,7 +267,10 @@ export const prisonerOfAzkabanCreatures: Pick<
     },
     'peter-pettigrew': {
       chronicle: prisonerOfAzkabanChronicles['peter-pettigrew'],
-      relationships: azkabanCreatureRelationships['peter-pettigrew'],
+      relationships: [
+        ...azkabanCreatureRelationships['peter-pettigrew'],
+        ...gobletReturningLaterRelationships['peter-pettigrew'],
+      ],
       role: [
         {
           ...NOT_SHOWN,

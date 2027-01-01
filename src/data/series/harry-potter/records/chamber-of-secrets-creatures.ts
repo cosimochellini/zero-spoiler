@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { creatureRelationships } from './chamber-of-secrets-creatures.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -172,7 +173,10 @@ export const chamberOfSecretsCreatures: Pick<
     },
     'fawkes': {
       chronicle: chamberOfSecretsChronicles.fawkes,
-      relationships: creatureRelationships.fawkes,
+      relationships: [
+        ...creatureRelationships.fawkes,
+        ...gobletReturningLaterRelationships.fawkes,
+      ],
       role: { en: 'Dumbledore’s phoenix', it: 'Fenice di Silente' },
       affiliation: [
         {
@@ -234,7 +238,10 @@ export const chamberOfSecretsCreatures: Pick<
     },
     'tom-riddles-father': {
       chronicle: chamberOfSecretsChronicles['tom-riddles-father'],
-      relationships: creatureRelationships['tom-riddles-father'],
+      relationships: [
+        ...creatureRelationships['tom-riddles-father'],
+        ...gobletReturningLaterRelationships['tom-riddles-father'],
+      ],
       role: [
         {
           ...NOT_SHOWN,

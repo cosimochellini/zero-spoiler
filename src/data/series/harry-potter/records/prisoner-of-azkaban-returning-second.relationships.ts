@@ -13,7 +13,7 @@ import { NOT_SHOWN } from './saga'
  * waits for an entry with no `film`. Facts and pinned revisions:
  * docs/content-provenance/harry-potter-relationships.json.
  */
-const links = {
+export const azkabanSecondLinks = {
   // scabbers
   scabbersCrookshanks: {
     character: 'crookshanks',
@@ -678,6 +678,8 @@ const links = {
     },
   },
 } satisfies Record<string, Relationship>
+
+const links = azkabanSecondLinks
 
 export const azkabanReturningSecondRelationships = {
   'scabbers': [

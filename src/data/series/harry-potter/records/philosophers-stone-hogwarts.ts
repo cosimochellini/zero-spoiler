@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { hogwartsRelationships } from './chamber-of-secrets-hogwarts.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -261,6 +262,7 @@ export const philosophersStoneHogwarts: Pick<
       relationships: [
         ...hogwartsRelationships['madam-pomfrey'],
         ...azkabanReturningSecondRelationships['madam-pomfrey'],
+        ...gobletReturningLaterRelationships['madam-pomfrey'],
       ],
       role: { en: 'Nurse of Hogwarts', it: 'Infermiera di Hogwarts' },
       affiliation: [
@@ -445,6 +447,7 @@ export const philosophersStoneHogwarts: Pick<
       relationships: [
         ...hogwartsRelationships['fat-lady'],
         ...azkabanReturningSecondRelationships['fat-lady'],
+        ...gobletReturningLaterRelationships['fat-lady'],
       ],
       role: { en: 'Portrait at Hogwarts', it: 'Ritratto di Hogwarts' },
       affiliation: [

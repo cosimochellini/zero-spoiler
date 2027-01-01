@@ -3,7 +3,11 @@ import { describe, expect, it } from 'vitest'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Medium } from '~/lib/progress/spoiler'
 import { type CardStep, HARRY_POTTER_CARD_PAGES } from '~/test/harryPotterCards'
-import { FOURTH_CAST } from '~/test/harryPotterFourthStory'
+import {
+  FOURTH_CARDLESS,
+  FOURTH_RETURNING_CARD_PAGES,
+  FOURTH_STORY_CARD_PAGES,
+} from '~/test/harryPotterFourthCards'
 import {
   CARDLESS,
   RETURNING_CARD_PAGES,
@@ -31,6 +35,7 @@ const at: Record<Medium, (count: number) => Bookmark> = {
 const PAGES: typeof HARRY_POTTER_CARD_PAGES = {
   ...SECOND_STORY_CARD_PAGES,
   ...THIRD_STORY_CARD_PAGES,
+  ...FOURTH_STORY_CARD_PAGES,
 }
 for (const [owner, first] of Object.entries(HARRY_POTTER_CARD_PAGES)) {
   const added = RETURNING_CARD_PAGES[owner]
@@ -40,7 +45,10 @@ for (const [owner, first] of Object.entries(HARRY_POTTER_CARD_PAGES)) {
     film: [...first.film, ...(added?.film ?? [])],
   }
 }
-for (const [owner, added] of Object.entries(THIRD_RETURNING_CARD_PAGES)) {
+for (const [owner, added] of [
+  Object.entries(THIRD_RETURNING_CARD_PAGES),
+  Object.entries(FOURTH_RETURNING_CARD_PAGES),
+].flat()) {
   const before = PAGES[owner]
   PAGES[owner] = {
     chapter: [...(before?.chapter ?? []), ...added.chapter],
@@ -76,7 +84,9 @@ describe('Harry Potter card pages', () => {
       .map(({ id }) => id)
       .filter(
         (id) =>
-          !CARDLESS.has(id) && !THIRD_CARDLESS.has(id) && !FOURTH_CAST.has(id),
+          !CARDLESS.has(id)
+          && !THIRD_CARDLESS.has(id)
+          && !FOURTH_CARDLESS.has(id),
       )
 
     expect(new Set(Object.keys(PAGES))).toStrictEqual(new Set(carded))

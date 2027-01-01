@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { gobletLastRelationships } from './goblet-of-fire-last.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -364,6 +365,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
   ],
   dossiers: {
     'frank-bryce': {
+      relationships: gobletLastRelationships['frank-bryce'],
       role: {
         en: 'Caretaker of an old manor',
         it: 'Custode di una vecchia villa',
@@ -383,6 +385,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 58, film: 4, value: 'deceased' }],
     },
     'dot': {
+      relationships: gobletLastRelationships.dot,
       role: {
         en: 'Resident of Little Hangleton',
         it: 'Abitante di Little Hangleton',
@@ -401,6 +404,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 58, value: 'unknown' }],
     },
     'nagini': {
+      relationships: gobletLastRelationships.nagini,
       role: { en: 'Lord Voldemort’s snake', it: 'Serpente di Lord Voldemort' },
       affiliation: [
         {
@@ -417,6 +421,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 58, film: 4, value: 'alive' }],
     },
     'mr-riddle': {
+      relationships: gobletLastRelationships['mr-riddle'],
       role: [
         {
           ...NOT_SHOWN,
@@ -452,6 +457,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 58, film: 4, value: 'deceased' }],
     },
     'mrs-riddle': {
+      relationships: gobletLastRelationships['mrs-riddle'],
       role: [
         {
           ...NOT_SHOWN,
@@ -487,6 +493,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 58, film: 4, value: 'deceased' }],
     },
     'mr-crouchs-son': {
+      relationships: gobletLastRelationships['mr-crouchs-son'],
       role: [
         {
           ...NOT_SHOWN,
@@ -548,6 +555,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'mrs-crouch': {
+      relationships: gobletLastRelationships['mrs-crouch'],
       role: [
         {
           ...NOT_SHOWN,
@@ -577,6 +585,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 84, value: 'deceased' }],
     },
     'evan-rosier': {
+      relationships: gobletLastRelationships['evan-rosier'],
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -593,6 +602,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 84, film: 4, value: 'deceased' }],
     },
     'wilkes': {
+      relationships: gobletLastRelationships.wilkes,
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -608,6 +618,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 84, value: 'deceased' }],
     },
     'avery': {
+      relationships: gobletLastRelationships.avery,
       role: [
         {
           ...NOT_SHOWN,
@@ -642,6 +653,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 84, value: 'alive' }],
     },
     'mrs-lestrange': {
+      relationships: gobletLastRelationships['mrs-lestrange'],
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -657,6 +669,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 84, value: 'alive' }],
     },
     'mr-lestrange': {
+      relationships: gobletLastRelationships['mr-lestrange'],
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -672,6 +685,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 84, value: 'alive' }],
     },
     'antonin-dolohov': {
+      relationships: gobletLastRelationships['antonin-dolohov'],
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -687,6 +701,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 87, value: 'alive' }],
     },
     'travers': {
+      relationships: gobletLastRelationships.travers,
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -702,6 +717,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 87, value: 'alive' }],
     },
     'mulciber': {
+      relationships: gobletLastRelationships.mulciber,
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -717,6 +733,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 87, value: 'alive' }],
     },
     'augustus-rookwood': {
+      relationships: gobletLastRelationships['augustus-rookwood'],
       role: {
         en: 'Death Eater and former spy in the Department of Mysteries',
         it: 'Mangiamorte ed ex spia nell’Ufficio Misteri',
@@ -736,6 +753,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 87, film: 4, value: 'alive' }],
     },
     'frank-longbottom': {
+      relationships: gobletLastRelationships['frank-longbottom'],
       role: { en: 'Auror', it: 'Auror' },
       affiliation: [
         {
@@ -752,6 +770,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 87, film: 4, value: 'alive' }],
     },
     'mr-crabbe': {
+      relationships: gobletLastRelationships['mr-crabbe'],
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -768,6 +787,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 90, film: 4, value: 'alive' }],
     },
     'mr-goyle': {
+      relationships: gobletLastRelationships['mr-goyle'],
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -784,6 +804,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 90, film: 4, value: 'alive' }],
     },
     'mr-nott': {
+      relationships: gobletLastRelationships['mr-nott'],
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {

@@ -3,6 +3,7 @@ import { gobletOfFireLast } from './goblet-of-fire-last'
 import { gobletOfFireMinistry } from './goblet-of-fire-ministry'
 import { gobletOfFireTournament } from './goblet-of-fire-tournament'
 import { gobletOfFireWorldCup } from './goblet-of-fire-world-cup'
+import { gobletLeadRelationships } from './goblet-of-fire.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -122,6 +123,7 @@ export const gobletOfFire: PotterSaga = {
   ],
   dossiers: {
     'viktor-krum': {
+      relationships: gobletLeadRelationships['viktor-krum'],
       role: [
         {
           ...NOT_SHOWN,
@@ -175,6 +177,7 @@ export const gobletOfFire: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 62, film: 4, value: 'alive' }],
     },
     'barty-crouch': {
+      relationships: gobletLeadRelationships['barty-crouch'],
       role: [
         {
           ...NOT_SHOWN,
@@ -221,6 +224,7 @@ export const gobletOfFire: PotterSaga = {
       ],
     },
     'rita-skeeter': {
+      relationships: gobletLeadRelationships['rita-skeeter'],
       role: [
         {
           ...NOT_SHOWN,
@@ -255,6 +259,7 @@ export const gobletOfFire: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 67, film: 4, value: 'alive' }],
     },
     'alastor-moody': {
+      relationships: gobletLeadRelationships['alastor-moody'],
       role: [
         {
           ...NOT_SHOWN,
@@ -309,6 +314,7 @@ export const gobletOfFire: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 68, film: 4, value: 'alive' }],
     },
     'igor-karkaroff': {
+      relationships: gobletLeadRelationships['igor-karkaroff'],
       role: [
         {
           ...NOT_SHOWN,
@@ -360,6 +366,7 @@ export const gobletOfFire: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 72, film: 4, value: 'alive' }],
     },
     'fleur-delacour': {
+      relationships: gobletLeadRelationships['fleur-delacour'],
       role: [
         {
           ...NOT_SHOWN,

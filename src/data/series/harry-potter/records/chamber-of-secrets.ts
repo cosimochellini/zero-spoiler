@@ -5,6 +5,7 @@ import { chamberOfSecretsStudents } from './chamber-of-secrets-students'
 import { chamberOfSecretsWizardingWorld } from './chamber-of-secrets-wizarding-world'
 import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -65,7 +66,10 @@ export const chamberOfSecrets: PotterSaga = {
   dossiers: {
     'dobby': {
       chronicle: chamberOfSecretsChronicles.dobby,
-      relationships: wizardingWorldRelationships.dobby,
+      relationships: [
+        ...wizardingWorldRelationships.dobby,
+        ...gobletReturningLaterRelationships.dobby,
+      ],
       role: [
         {
           ...NOT_SHOWN,
