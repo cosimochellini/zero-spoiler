@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -197,6 +198,7 @@ export const philosophersStoneWizardingWorld: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['james-potter'],
         ...prisonerOfAzkabanChronicles['james-potter'],
+        ...gobletOfFireChronicles['james-potter'],
       ],
       relationships: [
         ...wizardingWorldRelationships['james-potter'],
@@ -238,6 +240,7 @@ export const philosophersStoneWizardingWorld: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['lily-potter'],
         ...prisonerOfAzkabanChronicles['lily-potter'],
+        ...gobletOfFireChronicles['lily-potter'],
       ],
       relationships: [
         ...wizardingWorldRelationships['lily-potter'],
@@ -279,6 +282,7 @@ export const philosophersStoneWizardingWorld: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['cornelius-fudge'],
         ...prisonerOfAzkabanChronicles['cornelius-fudge'],
+        ...gobletOfFireChronicles['cornelius-fudge'],
       ],
       relationships: [
         ...wizardingWorldRelationships['cornelius-fudge'],
@@ -322,7 +326,10 @@ export const philosophersStoneWizardingWorld: Pick<
       status: [{ episode: 2, chapter: 5, film: 1, value: 'alive' }],
     },
     'bill-weasley': {
-      chronicle: chamberOfSecretsChronicles['bill-weasley'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['bill-weasley'],
+        ...gobletOfFireChronicles['bill-weasley'],
+      ],
       relationships: [
         ...wizardingWorldRelationships['bill-weasley'],
         ...gobletReturningLaterRelationships['bill-weasley'],
@@ -342,7 +349,10 @@ export const philosophersStoneWizardingWorld: Pick<
       status: [{ episode: 2, chapter: 6, value: 'alive' }],
     },
     'charlie-weasley': {
-      chronicle: chamberOfSecretsChronicles['charlie-weasley'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['charlie-weasley'],
+        ...gobletOfFireChronicles['charlie-weasley'],
+      ],
       relationships: [
         ...wizardingWorldRelationships['charlie-weasley'],
         ...gobletReturningLaterRelationships['charlie-weasley'],

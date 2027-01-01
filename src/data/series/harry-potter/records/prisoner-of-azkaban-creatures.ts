@@ -1,4 +1,5 @@
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { azkabanCreatureRelationships } from './prisoner-of-azkaban-creatures.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
@@ -155,7 +156,10 @@ export const prisonerOfAzkabanCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 39, film: 3, value: 'alive' }],
     },
     'dementors': {
-      chronicle: prisonerOfAzkabanChronicles.dementors,
+      chronicle: [
+        ...prisonerOfAzkabanChronicles.dementors,
+        ...gobletOfFireChronicles.dementors,
+      ],
       relationships: [
         ...azkabanCreatureRelationships.dementors,
         ...gobletReturningLaterRelationships.dementors,
@@ -176,7 +180,10 @@ export const prisonerOfAzkabanCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 40, film: 3, value: 'alive' }],
     },
     'buckbeak': {
-      chronicle: prisonerOfAzkabanChronicles.buckbeak,
+      chronicle: [
+        ...prisonerOfAzkabanChronicles.buckbeak,
+        ...gobletOfFireChronicles.buckbeak,
+      ],
       relationships: [
         ...azkabanCreatureRelationships.buckbeak,
         ...gobletReturningLaterRelationships.buckbeak,
@@ -266,7 +273,10 @@ export const prisonerOfAzkabanCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 41, value: 'deceased' }],
     },
     'peter-pettigrew': {
-      chronicle: prisonerOfAzkabanChronicles['peter-pettigrew'],
+      chronicle: [
+        ...prisonerOfAzkabanChronicles['peter-pettigrew'],
+        ...gobletOfFireChronicles['peter-pettigrew'],
+      ],
       relationships: [
         ...azkabanCreatureRelationships['peter-pettigrew'],
         ...gobletReturningLaterRelationships['peter-pettigrew'],

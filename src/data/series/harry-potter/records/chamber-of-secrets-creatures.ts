@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { creatureRelationships } from './chamber-of-secrets-creatures.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -172,7 +173,10 @@ export const chamberOfSecretsCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },
     'fawkes': {
-      chronicle: chamberOfSecretsChronicles.fawkes,
+      chronicle: [
+        ...chamberOfSecretsChronicles.fawkes,
+        ...gobletOfFireChronicles.fawkes,
+      ],
       relationships: [
         ...creatureRelationships.fawkes,
         ...gobletReturningLaterRelationships.fawkes,
@@ -237,7 +241,10 @@ export const chamberOfSecretsCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 30, film: 2, value: 'unknown' }],
     },
     'tom-riddles-father': {
-      chronicle: chamberOfSecretsChronicles['tom-riddles-father'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['tom-riddles-father'],
+        ...gobletOfFireChronicles['tom-riddles-father'],
+      ],
       relationships: [
         ...creatureRelationships['tom-riddles-father'],
         ...gobletReturningLaterRelationships['tom-riddles-father'],

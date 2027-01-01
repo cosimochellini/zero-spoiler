@@ -1,4 +1,5 @@
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { prisonerOfAzkabanCreatures } from './prisoner-of-azkaban-creatures'
 import { prisonerOfAzkabanHogwarts } from './prisoner-of-azkaban-hogwarts'
 import { prisonerOfAzkabanWizardingWorld } from './prisoner-of-azkaban-wizarding-world'
@@ -117,7 +118,10 @@ export const prisonerOfAzkaban: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 40, film: 3, value: 'alive' }],
     },
     'sybill-trelawney': {
-      chronicle: prisonerOfAzkabanChronicles['sybill-trelawney'],
+      chronicle: [
+        ...prisonerOfAzkabanChronicles['sybill-trelawney'],
+        ...gobletOfFireChronicles['sybill-trelawney'],
+      ],
       relationships: [
         ...azkabanWorldRelationships['sybill-trelawney'],
         ...gobletReturningLaterRelationships['sybill-trelawney'],

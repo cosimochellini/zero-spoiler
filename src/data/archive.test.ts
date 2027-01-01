@@ -1060,7 +1060,12 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
 
   // Owner, #2273: no lawful page holds a scene of Napoleon at 816, so his
   // record opens there with no story until the sword at 818.
-  const LATER_FIRST_STORY = new Map([['napoleon', 818]])
+  // Mrs Figg: the show only mentions her, so every story of hers is for book
+  // readers, filed at the last episode as what it has not told.
+  const LATER_FIRST_STORY = new Map([
+    ['napoleon', 818],
+    ['mrs-figg', 8],
+  ])
 
   /**
    * Where a chronicle opens, and where it must. A record both media tell

@@ -1,6 +1,7 @@
 import { studentRelationships } from './chamber-of-secrets-students.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
@@ -317,7 +318,10 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 6, film: 1, value: 'alive' }],
     },
     'seamus-finnigan': {
-      chronicle: chamberOfSecretsChronicles['seamus-finnigan'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['seamus-finnigan'],
+        ...gobletOfFireChronicles['seamus-finnigan'],
+      ],
       relationships: [
         ...studentRelationships['seamus-finnigan'],
         ...azkabanReturningSecondRelationships['seamus-finnigan'],
@@ -365,7 +369,10 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
     },
     'hannah-abbott': {
-      chronicle: chamberOfSecretsChronicles['hannah-abbott'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['hannah-abbott'],
+        ...gobletOfFireChronicles['hannah-abbott'],
+      ],
       relationships: studentRelationships['hannah-abbott'],
       role: { en: 'Hufflepuff student', it: 'Studentessa di Tassorosso' },
       affiliation: [
@@ -485,6 +492,7 @@ export const philosophersStoneStudents: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['oliver-wood'],
         ...prisonerOfAzkabanChronicles['oliver-wood'],
+        ...gobletOfFireChronicles['oliver-wood'],
       ],
       relationships: [
         ...studentRelationships['oliver-wood'],
@@ -540,6 +548,7 @@ export const philosophersStoneStudents: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['parvati-patil'],
         ...prisonerOfAzkabanChronicles['parvati-patil'],
+        ...gobletOfFireChronicles['parvati-patil'],
       ],
       relationships: [
         ...studentRelationships['parvati-patil'],
@@ -563,7 +572,10 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 9, film: 1, value: 'alive' }],
     },
     'pansy-parkinson': {
-      chronicle: chamberOfSecretsChronicles['pansy-parkinson'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['pansy-parkinson'],
+        ...gobletOfFireChronicles['pansy-parkinson'],
+      ],
       relationships: [
         ...studentRelationships['pansy-parkinson'],
         ...azkabanReturningSecondRelationships['pansy-parkinson'],
@@ -585,7 +597,10 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 9, value: 'alive' }],
     },
     'dean-thomas': {
-      chronicle: chamberOfSecretsChronicles['dean-thomas'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['dean-thomas'],
+        ...gobletOfFireChronicles['dean-thomas'],
+      ],
       relationships: [
         ...studentRelationships['dean-thomas'],
         ...azkabanReturningSecondRelationships['dean-thomas'],

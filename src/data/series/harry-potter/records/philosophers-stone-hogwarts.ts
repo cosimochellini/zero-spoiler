@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { hogwartsRelationships } from './chamber-of-secrets-hogwarts.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -258,7 +259,10 @@ export const philosophersStoneHogwarts: Pick<
   ],
   dossiers: {
     'madam-pomfrey': {
-      chronicle: chamberOfSecretsChronicles['madam-pomfrey'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['madam-pomfrey'],
+        ...gobletOfFireChronicles['madam-pomfrey'],
+      ],
       relationships: [
         ...hogwartsRelationships['madam-pomfrey'],
         ...azkabanReturningSecondRelationships['madam-pomfrey'],
@@ -317,7 +321,10 @@ export const philosophersStoneHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'alive' }],
     },
     'nearly-headless-nick': {
-      chronicle: chamberOfSecretsChronicles['nearly-headless-nick'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['nearly-headless-nick'],
+        ...gobletOfFireChronicles['nearly-headless-nick'],
+      ],
       relationships: hogwartsRelationships['nearly-headless-nick'],
       role: [
         {
@@ -396,7 +403,10 @@ export const philosophersStoneHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'deceased' }],
     },
     'sorting-hat': {
-      chronicle: chamberOfSecretsChronicles['sorting-hat'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['sorting-hat'],
+        ...gobletOfFireChronicles['sorting-hat'],
+      ],
       relationships: hogwartsRelationships['sorting-hat'],
       role: {
         en: 'Sorts the students of Hogwarts',
@@ -422,7 +432,10 @@ export const philosophersStoneHogwarts: Pick<
       status: [{ episode: 2, chapter: 7, film: 1, value: 'unknown' }],
     },
     'professor-sprout': {
-      chronicle: chamberOfSecretsChronicles['professor-sprout'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['professor-sprout'],
+        ...gobletOfFireChronicles['professor-sprout'],
+      ],
       relationships: hogwartsRelationships['professor-sprout'],
       role: { en: 'Herbology teacher', it: 'Insegnante di Erbologia' },
       affiliation: [
@@ -443,6 +456,7 @@ export const philosophersStoneHogwarts: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['fat-lady'],
         ...prisonerOfAzkabanChronicles['fat-lady'],
+        ...gobletOfFireChronicles['fat-lady'],
       ],
       relationships: [
         ...hogwartsRelationships['fat-lady'],

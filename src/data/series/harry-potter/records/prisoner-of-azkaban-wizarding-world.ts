@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { azkabanWorldRelationships } from './prisoner-of-azkaban-wizarding-world.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -445,7 +446,10 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 45, value: 'unknown' }],
     },
     'macnair': {
-      chronicle: prisonerOfAzkabanChronicles.macnair,
+      chronicle: [
+        ...prisonerOfAzkabanChronicles.macnair,
+        ...gobletOfFireChronicles.macnair,
+      ],
       relationships: [
         ...azkabanWorldRelationships.macnair,
         ...gobletReturningLaterRelationships.macnair,
