@@ -392,7 +392,9 @@ const PINS: PresentPin[] = [
     person: 'pycelle',
     at: 243,
     order: 42,
-    through: 344,
+    // The epilogue (344) names Pycelle as the Grand Maester he then was
+    // (#2720).
+    through: 343,
     before: {
       en: 'The Grand Maester, who keeps him in his solar and tends his wounds, as Tywin ordered.',
       it: 'Il Gran Maestro, che lo tiene nel suo studio e gli cura le ferite, come aveva ordinato Tywin.',
@@ -423,7 +425,9 @@ const PINS: PresentPin[] = [
     person: 'pycelle',
     at: 326,
     order: 48,
-    through: 344,
+    // The epilogue (344) names Pycelle as the Grand Maester he then was
+    // (#2720).
+    through: 343,
     before: {
       en: 'The Grand Maester, who governs the realm with Harys Swyft after Cersei’s fall. Their council drops Qyburn, though Qyburn still runs the whisperers for them.',
       it: 'Il Gran Maestro, che governa il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio estromette Qyburn, che però per loro dirige ancora i sussurratori.',
@@ -442,6 +446,14 @@ interface NewSnapshot {
   owner: string
   person: string
 }
+
+/**
+ * Cards another batch swaps in one of these snapshots: #2720 names Cersei as
+ * the regent she then was on Qyburn's page at Cersei I (326).
+ */
+const SWAPPED_ELSEWHERE: { at: number; owner: string; person: string }[] = [
+  { owner: 'qyburn', person: 'cersei-lannister', at: 326 },
+]
 
 const NEW_SNAPSHOTS: NewSnapshot[] = PINS.flatMap(
   ({ owner, person, at, order }) =>
@@ -579,9 +591,9 @@ describe.each(LOCALES)(
       'copies $owner’s other cards into the chapter-$at snapshot',
       ({ owner, at }) => {
         const swapped = new Set(
-          PINS.filter((pin) => pin.owner === owner && pin.at === at).map(
-            ({ person }) => person,
-          ),
+          [...PINS, ...SWAPPED_ELSEWHERE]
+            .filter((pin) => pin.owner === owner && pin.at === at)
+            .map(({ person }) => person),
         )
         const others = people(owner, ['chapter', at], locale).filter(
           (id) => !swapped.has(id),

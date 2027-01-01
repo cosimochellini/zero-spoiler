@@ -1,4 +1,4 @@
-import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
+import { circle, dots, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
 // The twins have the same red hair, freckles and stocky build (chapter 6).
@@ -320,31 +320,26 @@ export const CHARACTER_DRAWINGS = {
     },
     shadow(80, 188, 50),
   ],
-  // The prefect's badge, in tint, pinned to the front of his robes: chapter 6,
-  // film 1, episode 2. A star stands in for its letter.
+  // The prefect on the train, his badge marked by a star (chapter 6).
   'percy-weasley': [
     {
-      d: 'M 35.8 38 H 124.2 V 95.8 Q 124.2 136.6 80 157 Q 35.8 136.6 35.8 95.8 Z',
+      d: 'M42 77L35 41Q43 25 86 19Q119 15 123 48L116 79L106 50L66 44L52 58L48 49Z',
+    },
+    {
+      d: 'M42 76L48 106L69 133L86 137L111 108L116 76M50 66L72 72M89 72L111 65M54 77H70M90 77H107M62 77V81M98 77V81M78 76L73 100L83 102M66 116L93 113',
+    },
+    {
+      d: 'M59 121L58 136L18 153L12 174M102 120L103 137L143 152L148 174M58 136L80 149L103 137M44 142L59 164L80 149L98 164L115 142M74 154L70 175M86 154L91 175',
+    },
+    {
+      d: 'M108 150H132V161Q131 172 120 176Q108 172 108 161ZM120 154L122 159L128 160L123 163L124 169L120 166L115 169L116 163L112 160L118 159Z',
       role: 'accent',
     },
-    { d: 'M 46 48.2 H 114 V 94.1 Q 114 126.4 80 143.4 Q 46 126.4 46 94.1 Z' },
     {
-      d: 'M 80 61.8 L 86.8 80.5 H 105.5 L 90.2 92.4 L 95.3 112.8 L 80 100.9 L 64.7 112.8 L 69.8 92.4 L 54.5 80.5 H 73.2 Z',
-    },
-    {
-      d: 'M 124.2 38 L 132.7 44.8 V 99.2 Q 131 140 83.4 163.8 L 80 157',
+      d: 'M56 88H58M63 92H65M97 92H99M103 88H105M41 43L63 31L106 36',
       role: 'soft',
     },
-    { d: 'M30 20 Q24 100 8 176 M136 20 Q140 100 152 176' },
-    {
-      d: 'M80 164 V184 M56 150 Q50 168 48 184 M108 150 Q112 168 114 184',
-      role: 'soft',
-    },
-    {
-      d: 'M108 128 l12 -16 M100 138 l22 -28 M16 168 l12 -18 M20 176 l14 -20 M132 176 l10 -14',
-      role: 'ambient',
-    },
-    { d: 'M8 176 Q80 196 152 176', role: 'ambient', dashed: true },
+    shadow(80, 188, 46),
   ],
   // Fred at the station (chapter 6) with his Beater’s bat (chapter 11).
   'fred-weasley': [
@@ -424,63 +419,44 @@ export const CHARACTER_DRAWINGS = {
     },
     shadow(80, 188, 46),
   ],
-  // The pile of books he stands on to see over his desk, and his wand, in
-  // tint: chapter 8, film 1.
+  // The tiny Charms teacher over a stack of books (chapter 8).
   'flitwick': [
-    { d: 'M36 138 H118 V156 H36 Q30 147 36 138 Z' },
-    { d: 'M46 120 H130 Q136 129 130 138 H46 Z' },
-    { d: 'M40 104 H112 V120 H40 Q34 112 40 104 Z' },
     {
-      d: 'M42 143 H118 M42 150 H118 M46 126 H128 M46 132 H128 M44 109 H112 M44 115 H112',
-      role: 'soft',
-    },
-    { d: 'M46 88 L104 34 L108 38 L50 92 Q44 94 46 88 Z', role: 'accent' },
-    { d: 'M58 77 L62 81 M64 71 L68 75', role: 'soft' },
-    { d: 'M116 26 L122 14 M120 34 L134 30 M106 24 L104 12 M116 42 L126 48' },
-    {
-      d: 'M96 154 l8 -14 M106 154 l8 -14 M116 136 l8 -14 M106 136 l8 -14',
-      role: 'ambient',
-    },
-    shadow(82, 172, 54),
-  ],
-  // The chains he keeps in his office, well oiled, the cuffs in tint. He
-  // tells the first-years of them on the way to a detention: chapter 15.
-  'filch': [
-    { d: 'M58 14 H102 V34 H58 Z' },
-    { d: `${circle(66, 24, 2)} ${circle(94, 24, 2)}`, role: 'soft' },
-    { d: 'M74 34 V42 Q74 52 80 52 Q86 52 86 42 V34' },
-    {
-      d: `${ellipse(70, 58, 6, 10)} ${ellipse(60, 84, 6, 10)} ${ellipse(50, 110, 6, 10)} ${ellipse(90, 58, 6, 10)} ${ellipse(100, 84, 6, 10)} ${ellipse(110, 110, 6, 10)}`,
+      d: 'M48 71L29 69L42 54L24 38L46 39L38 20L64 32L78 13L90 31L115 18L111 39L131 35L120 53L131 69L109 72L101 50L83 55L63 47Z',
     },
     {
-      d: 'M67 65 L63 77 M57 91 L53 103 M47 117 L45 124 M93 65 L97 77 M103 91 L107 103 M113 117 L115 124',
+      d: 'M47 69Q45 109 77 116Q109 111 111 69M55 73Q62 65 71 72M87 71Q97 64 105 72M80 76L74 86L83 86M66 94Q81 110 94 93ZM60 109L34 118L29 132M98 109L125 120L129 133M60 109L80 128L98 109',
     },
     {
-      d: `${ellipse(42, 146, 28, 20)} ${ellipse(42, 142, 19, 11)} ${ellipse(118, 146, 28, 20)} ${ellipse(118, 142, 19, 11)}`,
+      d: 'M18 146Q11 138 19 132H120V146ZM35 146H143Q150 154 143 161H35ZM27 161Q18 169 27 175H128V161M124 124L146 52L150 54L130 126Z',
       role: 'accent',
     },
     {
-      d: 'M14 146 V160 Q20 180 42 180 Q64 180 70 160 V146 M90 146 V160 Q96 180 118 180 Q140 180 146 160 V146',
-    },
-    {
-      d: 'M36 166 V180 M48 166 V180 M112 166 V180 M124 166 V180',
+      d: 'M25 139H112M44 154H136M35 168H119M52 80L64 83M94 82L103 79',
       role: 'soft',
     },
+    shadow(80, 188, 46),
+  ],
+  // The caretaker’s sunken cheeks, jowls and hunched shoulders (chapter 7).
+  'filch': [
     {
-      d: dots([
-        [42, 173],
-        [118, 173],
-      ]),
+      d: 'M42 58Q48 17 81 20Q116 18 119 58M46 42Q22 40 22 85L13 125L38 110L35 131L56 120M114 42Q141 37 139 85L149 126L122 109L125 131L105 119',
+    },
+    {
+      d: 'M39 73L48 96Q43 128 70 132Q83 144 95 131Q116 128 112 97L122 72M41 54L68 66M117 54L91 66M80 66L67 92Q77 105 93 93L85 72M60 115Q81 100 101 114M69 121L91 120',
+    },
+    {
+      d: 'M43 73a12 11 0 1 0 24 0a12 11 0 1 0 -24 0M93 73a12 11 0 1 0 24 0a12 11 0 1 0 -24 0M55 71V76M105 71V76',
+      role: 'accent',
+    },
+    {
+      d: 'M22 120Q4 128 8 166M140 120Q156 127 153 166M32 126L50 158L72 149L60 128M128 126L110 158L88 149L100 128M50 158L79 175L110 158',
+    },
+    {
+      d: 'M64 37Q83 31 98 37M60 43Q82 39 100 43M49 85L59 96L53 110M110 86L100 95L107 109M34 59L28 96M125 54L133 94',
       role: 'soft',
     },
-    {
-      d: 'M54 176 l8 -11 M60 172 l8 -11 M130 176 l8 -11 M136 172 l8 -11',
-      role: 'ambient',
-    },
-    {
-      d: 'M20 40 H44 M116 40 H140 M8 66 H34 M126 66 H152 M18 92 H36 M124 92 H142',
-      role: 'ambient',
-    },
+    shadow(80, 188, 46),
   ],
   // The bundle of walking sticks that floats over the first-years, one in
   // tint: chapter 7.
@@ -534,89 +510,83 @@ export const CHARACTER_DRAWINGS = {
     },
     shadow(84, 180, 58),
   ],
-  // A wand in its narrow box, the lid off, the wand in tint: chapter 5,
-  // film 1, episode 2.
+  // The wandmaker’s moon-like silver eyes in the shop (chapter 5).
   'ollivander': [
-    { d: 'M16 112 L128 72 L140 88 L28 130 Z' },
-    { d: 'M28 130 V146 L140 104 V88 M16 112 V128 L28 146' },
     {
-      d: 'M34 118 L104 91 L126 85 L107 97 L37 124 Q31 123 34 118 Z',
+      d: 'M41 88L23 73L31 64L15 51L35 48L24 25L50 33L59 13L75 24L94 10L97 29L125 18L120 42L146 44L131 59L140 79L119 87M43 62Q78 29 118 63',
+    },
+    {
+      d: 'M38 77L50 116L78 139L94 135L113 110L122 78M79 78L68 102L82 106M61 114Q78 126 95 115',
+    },
+    {
+      d: 'M40 77a16 16 0 1 0 32 0a16 16 0 1 0 -32 0M88 77a16 16 0 1 0 32 0a16 16 0 1 0 -32 0M54 76a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M101 76a3 3 0 1 0 6 0a3 3 0 1 0 -6 0',
       role: 'accent',
     },
-    { d: 'M48 112 L52 118 M56 109 L60 115', role: 'soft' },
     {
-      d: 'M24 78 L112 44 L122 56 L34 92 Z M34 92 V100 L122 64 V56 M24 78 V86 L34 100',
+      d: 'M57 123L53 142L19 152L10 175M102 129L106 141L137 152L144 175M44 145L83 174L115 145M130 169L147 77L151 78L135 169Z',
     },
-    { d: 'M58 76 L90 63 L95 69 L63 82 Z', role: 'soft' },
     {
-      d: 'M40 136 l8 -5 M56 130 l8 -5 M72 124 l8 -5 M88 118 l8 -5 M104 112 l8 -5 M120 106 l8 -5',
-      role: 'ambient',
+      d: 'M65 51L92 49M48 98L60 102M97 101L109 96M63 109L61 115M96 109L99 115M104 113L99 122',
+      role: 'soft',
     },
-    { d: 'M20 114 L128 76', role: 'soft' },
-    shadow(82, 164, 60),
+    shadow(80, 188, 46),
   ],
-  // The kitchen scissors she cuts Harry's hair with, one lock in tint:
-  // chapter 2, episode 1.
+  // The long neck and inquisitive sidelong look over the hedge (chapter 1).
   'petunia-dursley': [
-    { d: `${circle(50, 142, 18)} ${circle(104, 146, 18)}` },
-    { d: `${circle(50, 142, 11)} ${circle(104, 146, 11)}`, role: 'soft' },
-    { d: 'M60 127 L78 96 L112 26 Q116 60 90 104 L94 131' },
-    { d: 'M94 131 L76 96 L44 30 Q38 62 66 106 L60 127' },
-    { d: circle(78, 101, 4) },
     {
-      d: 'M124 88 Q142 92 138 108 Q132 122 146 130 M128 98 Q136 104 132 116 M120 96 Q128 108 124 118',
+      d: 'M45 87C18 67 34 16 81 22Q117 26 116 62L105 46Q85 59 59 57L63 73L53 79L43 67M106 47L112 73L125 86L112 89L109 105L97 115L80 111L62 92',
+    },
+    {
+      d: 'M74 65L87 66M97 66L105 64M73 73Q82 68 89 72L83 76ZM97 71L106 70L104 74L98 75M95 98L107 96M52 76Q39 68 44 84Q48 90 59 85',
+    },
+    {
+      d: 'M39 49Q13 24 29 13Q46 1 59 26M38 52Q64 48 87 33M56 87L45 109L61 104L69 99',
       role: 'accent',
     },
-    { d: 'M104 48 L86 88 M52 50 L70 88', role: 'soft' },
-    { d: 'M96 76 l8 -8 M92 86 l10 -11 M100 64 l7 -7', role: 'ambient' },
-    shadow(78, 178, 50),
+    {
+      d: 'M67 98L58 150L24 160L13 174M93 114L92 149L120 158L134 174M49 153L58 168L75 159L58 148M104 153L91 169L75 159L92 148',
+    },
+    { d: 'M34 22Q30 27 38 34M78 116L73 140M68 83L76 86', role: 'soft' },
+    shadow(80, 188, 46),
   ],
-  // The big moustache over his collar and tie, in tint: chapter 1.
+  // The beefy face, bushy moustache and work tie at Privet Drive (chapter 1).
   'vernon-dursley': [
     {
-      d: 'M80 56 Q60 40 38 62 Q28 76 14 70 Q26 92 54 86 Q72 82 80 70 Q88 82 106 86 Q134 92 146 70 Q132 76 122 62 Q100 40 80 56 Z',
+      d: 'M27 76L21 45L33 47Q31 20 68 24L100 16L97 24Q138 21 135 71L122 74L113 47L82 53L91 42L43 53L39 75Z',
+    },
+    {
+      d: 'M30 71Q8 91 24 118L43 134L59 137M130 72Q152 92 136 119L116 136L101 137M43 65L68 73L47 75M116 65L92 73L112 75M71 75Q50 96 80 96Q110 96 89 75',
+    },
+    {
+      d: 'M64 89Q43 84 13 102L25 106L18 115L37 113L34 122Q69 120 80 103Q91 120 126 122L123 113L142 115L135 106L147 102Q118 85 96 90',
       role: 'accent',
     },
-    { d: 'M68 54 Q64 34 80 32 Q96 34 92 54' },
-    { d: 'M20 82 Q26 108 48 116 M140 82 Q134 108 112 116' },
-    { d: 'M48 116 L66 104 L80 122 L94 104 L112 116 L98 138 L80 122 L62 138 Z' },
-    { d: 'M72 130 H88 L94 172 L80 184 L66 172 Z' },
-    { d: 'M48 116 Q20 124 12 164 M112 116 Q140 124 148 164' },
-    { d: 'M74 142 L90 152 M71 156 L92 168', role: 'soft' },
     {
-      d: 'M46 66 Q54 60 64 64 M96 64 Q106 60 114 66 M42 76 Q54 76 64 70 M96 70 Q106 76 118 76',
-      role: 'soft',
+      d: 'M41 134L15 147L6 173M118 134L145 147L154 173M41 135L55 160L80 140L105 160L118 135M65 152L75 162L71 175M94 152L85 162L89 175M75 162H85',
     },
-    {
-      d: 'M116 140 l12 -12 M118 152 l16 -16 M120 164 l18 -18',
-      role: 'ambient',
-    },
+    { d: 'M35 105L51 97M125 105L109 97M67 125H93M74 130H86', role: 'soft' },
+    shadow(80, 188, 46),
   ],
-  // His birthday presents in a pile, the ribbon of the top one in tint:
-  // chapter 2, film 1, episode 1.
+  // Dudley’s round cheeks and thick fair hair at Privet Drive (chapters 1–2).
   'dudley-dursley': [
-    { d: 'M18 116 H86 V158 H18 Z M86 116 L96 108 V150 L86 158' },
     {
-      d: 'M100 124 H138 V158 H100 Z M100 124 L108 116 H146 L138 124 M146 116 V150 L138 158',
+      d: 'M27 80Q13 36 50 32Q57 9 88 23Q118 16 124 40Q149 43 131 82L116 60L112 72L89 56L95 71L68 57L72 72L42 60Z',
     },
     {
-      d: 'M34 76 H104 V116 H34 Z M34 76 L44 68 H114 L104 76 M114 68 V108 L104 116',
+      d: 'M29 74Q9 68 16 93L26 100C25 151 135 154 134 99Q154 78 133 74M44 83Q55 74 66 83M95 82Q106 74 118 83M54 81V87M106 81V87M71 96Q80 88 89 96Q83 104 71 96ZM56 114Q84 104 102 112M69 121L92 120',
     },
-    { d: 'M54 42 H94 V68 M54 42 V68 M54 42 L60 36 H100 L94 42 M100 36 V68' },
     {
-      d: 'M72 42 V68 M78 42 V68 M75 38 Q56 16 60 34 Q64 40 75 38 Q94 16 92 32 Q88 40 75 38',
+      d: 'M25 168L37 143L59 152L43 173ZM32 153L51 159M44 146L35 172M37 143Q23 126 21 142Q20 150 37 143Q55 127 43 127Q35 127 37 143',
       role: 'accent',
     },
     {
-      d: 'M48 116 V158 M56 116 V158 M34 92 H104 M34 98 H104 M118 124 V158',
+      d: 'M56 137Q78 161 105 137L137 152L148 174M56 151Q76 175 117 143M25 148L12 160L8 174',
+    },
+    {
+      d: 'M36 97Q42 91 51 96M110 96Q118 90 124 97M48 45L71 37M94 36L113 48',
       role: 'soft',
     },
-    { d: 'M70 76 V116 M18 134 H48 M56 134 H86', role: 'soft' },
-    {
-      d: 'M88 130 l6 -6 M88 142 l6 -6 M106 90 l6 -6 M106 102 l6 -6 M140 136 l5 -5 M140 148 l5 -5',
-      role: 'ambient',
-    },
-    shadow(82, 174, 66),
+    shadow(80, 188, 46),
   ],
 } satisfies Record<string, Stroke[]>
 

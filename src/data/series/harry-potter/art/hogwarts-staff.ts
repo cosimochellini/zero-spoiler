@@ -1,4 +1,4 @@
-import { circle, dots, ellipse, shadow, star } from '~/lib/svg/primitives'
+import { circle, dots, shadow, star } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
 /**
@@ -45,27 +45,26 @@ export const STAFF_DRAWINGS = {
     { d: 'M42 178 l8 -14 M112 156 l6 10 M58 90 l5 -9', role: 'ambient' },
     { d: 'M58 44 Q64 34 74 32 M90 32 Q100 36 104 46', role: 'soft' },
   ],
-  // The ghost of Gryffindor shows a table how he got his name, his head
-  // tipped off his neck, the ruff in tint: chapter 7, film 1.
+  // The tilted head, curls and ruff at the feast (chapter 7).
   'nearly-headless-nick': [
     {
-      d: 'M96 92 Q86 64 104 46 Q122 30 140 48 Q152 64 142 84 Q128 102 112 100 Q102 100 96 92',
+      d: 'M63 103Q45 109 40 97Q17 98 28 81Q9 63 31 57Q25 37 48 36Q48 15 73 23Q94 4 102 26Q124 22 121 46Q146 52 128 70Q142 85 120 91Q126 109 102 109',
     },
     {
-      d: 'M108 46 Q96 30 112 22 Q124 10 138 22 Q154 24 152 40 Q160 54 148 64 M104 50 Q92 54 92 66 Q84 76 94 84',
+      d: 'M47 66Q57 54 68 42Q92 53 108 41L117 70L112 96L98 114L80 108L58 91ZM60 67L71 67M88 57L99 52M65 74L72 72M93 65L101 61M82 68L83 82L90 81M72 94Q84 81 93 90Q99 79 110 81M89 95L101 91M94 103L101 119L106 101',
     },
-    { d: 'M122 62 L132 72 L124 78' },
-    { d: 'M62 112 L66 94 Q78 88 90 94 L92 112' },
-    { d: 'M88 92 L98 94' },
     {
-      d: 'M34 120 Q38 106 48 112 Q54 100 62 110 Q70 100 78 110 Q86 100 94 110 Q104 102 110 112 Q120 108 122 120 Q118 130 108 126 Q102 136 94 128 Q86 138 78 128 Q70 138 62 128 Q54 136 48 126 Q36 130 34 120',
+      d: 'M29 135Q12 120 36 117Q38 101 56 113Q65 100 78 117L90 122L112 110Q123 102 127 117Q147 113 140 130Q151 147 128 145Q119 163 103 151Q90 168 75 153Q60 166 48 147Q30 155 29 135ZM38 119L59 135M60 117L74 136M110 118L100 134M127 121L117 136',
       role: 'accent',
     },
-    { d: 'M46 130 Q26 142 24 176 M110 130 Q130 142 132 176' },
-    { d: 'M24 176 Q34 190 46 178 T70 180 T94 178 T118 180 T132 176' },
-    { d: 'M78 138 V168 M66 142 L70 166 M90 142 L86 166', role: 'soft' },
-    { d: 'M70 99 H86', role: 'soft' },
-    { d: 'M36 164 l8 -12 M114 156 l6 10 M130 42 l7 8', role: 'ambient' },
+    {
+      d: 'M44 150Q20 154 12 174Q37 164 62 175Q81 184 103 173Q120 166 143 175Q138 155 122 149',
+    },
+    {
+      d: 'M36 69Q27 77 41 82M73 33Q82 23 91 33M56 47L47 54M126 59Q120 64 125 71',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // A gaunt ghost, his robes stained with blood, in tint: chapter 7. His long
   // hair is ours.
@@ -129,37 +128,26 @@ export const STAFF_DRAWINGS = {
     { d: 'M108 104 l6 8 M66 56 l6 -10', role: 'ambient' },
     shadow(80, 192, 48),
   ],
-  // The squat witch under a patched hat, the patch in tint, hair flying out,
-  // earth on her clothes: chapter 23.
+  // The Herbology teacher’s patched hat and flyaway hair (chapter 23).
   'professor-sprout': [
-    { d: 'M48 70 Q58 40 64 24 Q76 12 92 18 Q86 24 92 34 Q104 50 110 70' },
-    { d: ellipse(79, 72, 54, 10) },
     {
-      d: 'M76 42 L92 38 L96 54 L80 58 Z M76 48 L72 49 M94 46 L99 45 M85 40 L84 36 M88 56 L89 60',
+      d: 'M39 62L55 26Q57 19 77 21L106 17L122 62M38 61C2 62 1 77 30 81Q81 89 128 81C165 78 151 64 121 62M39 61Q80 52 122 62',
+    },
+    {
+      d: 'M74 29L96 26L101 48L79 51ZM79 26L81 32M89 23L91 30M74 39L80 38M95 35L101 34M87 47L89 54M107 154L121 148L115 161L105 167L99 155L93 149L105 152V171',
       role: 'accent',
     },
     {
-      d: 'M44 82 Q26 84 20 98 M42 88 Q30 96 30 110 M46 94 Q38 104 42 116 M114 82 Q132 84 138 98 M116 88 Q128 96 128 110 M112 94 Q120 104 116 116',
+      d: 'M36 82Q9 94 27 107L12 122L34 119L28 137L59 126M124 82Q151 95 138 109L150 122L128 120L137 138L103 126M41 84Q39 137 81 140Q126 136 120 83M49 97Q58 87 69 96M93 96Q102 86 112 97M78 96Q65 113 86 109M62 117Q80 132 99 117',
     },
-    { d: 'M46 82 Q44 110 60 122 Q79 132 98 122 Q114 110 112 82' },
-    { d: 'M79 92 Q72 106 80 108 Q87 108 85 102' },
-    { d: 'M60 122 Q26 130 16 190 M98 122 Q132 130 142 190' },
-    { d: 'M58 126 L79 146 L100 126 M79 146 V190' },
     {
-      d: dots([
-        [40, 158],
-        [46, 166],
-        [36, 172],
-        [50, 176],
-        [44, 184],
-        [106, 160],
-        [114, 168],
-        [104, 174],
-        [118, 180],
-      ]),
+      d: 'M57 132L31 146L18 174M104 132L132 148L142 174M55 134Q75 162 106 133',
     },
-    { d: 'M34 150 Q44 146 52 152 M104 150 Q114 146 122 154', role: 'soft' },
-    { d: 'M56 60 l5 -12 M62 58 l4 -10', role: 'ambient' },
+    {
+      d: 'M43 151L51 154M55 165L60 168M123 166L129 161M54 105L60 106M103 106L109 104',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // Her portrait in its frame, the pink silk dress in tint: chapter 7. The
   // frame's corners are ours.
@@ -232,25 +220,23 @@ export const STAFF_DRAWINGS = {
     { d: 'M50 54 Q48 88 38 116 M110 54 Q112 84 122 112', role: 'soft' },
     { d: 'M66 30 l8 -5 M46 162 l6 -14 M56 164 l5 -12', role: 'ambient' },
   ],
-  // Lank hair and thick glasses, in tint, on the ghost of a girl: chapter 25.
+  // The ghost’s thick glasses and lank hair in the bathroom (chapter 25).
   'moaning-myrtle': [
-    { d: 'M44 128 Q34 92 42 56 Q52 22 80 22 Q108 22 118 56 Q126 92 116 128' },
     {
-      d: 'M80 22 Q70 40 56 52 Q54 90 58 126 M80 22 Q90 40 104 52 Q106 90 102 126',
+      d: 'M20 146Q26 113 25 73Q25 23 78 19Q136 20 135 80L143 147L116 130L108 149L95 130M37 67Q66 50 78 29Q96 56 122 66M40 88Q42 124 80 135Q116 126 120 88M20 146L45 133L53 145L63 129',
     },
-    { d: 'M44 128 L50 120 L58 126 M116 128 L110 120 L102 126' },
-    { d: 'M58 100 Q66 120 80 122 Q94 120 102 100' },
     {
-      d: `${circle(66, 78, 14)} ${circle(94, 78, 14)} ${circle(66, 78, 10)} ${circle(94, 78, 10)} M78 73 Q80 70 82 73`,
+      d: 'M30 80a23 23 0 1 0 46 0a23 23 0 1 0 -46 0M84 80a23 23 0 1 0 46 0a23 23 0 1 0 -46 0M76 79H84M35 80a18 18 0 1 0 36 0a18 18 0 1 0 -36 0M89 80a18 18 0 1 0 36 0a18 18 0 1 0 -36 0',
       role: 'accent',
     },
-    { d: 'M80 88 L77 100 L82 102' },
-    { d: 'M70 120 V134 M90 120 V134' },
-    { d: 'M70 132 Q36 138 28 176 M90 132 Q124 138 132 176' },
-    { d: 'M70 132 L80 152 L90 132' },
-    { d: 'M28 176 Q40 190 54 178 T80 182 T108 178 T132 176' },
-    { d: 'M48 60 Q44 84 48 110 M112 60 Q116 84 112 110', role: 'soft' },
-    { d: 'M42 166 l8 -12 M108 158 l7 11', role: 'ambient' },
+    {
+      d: 'M41 82L62 74M97 74L117 82M54 78V85M106 78V85M77 91L73 101L81 102M62 119Q80 105 97 119M53 108H55M58 111H60M104 108H106',
+    },
+    {
+      d: 'M63 130L60 144Q24 149 14 174Q35 161 55 174Q76 184 97 171Q124 160 145 174Q135 149 100 144L97 130M61 145L80 158L99 145M73 154L69 170M86 154L91 167',
+    },
+    { d: 'M33 96V124M125 95L131 128M43 48L52 39M106 38L118 48', role: 'soft' },
+    shadow(80, 188, 46),
   ],
   // The ghost comes in to teach through the blackboard, his small thick
   // glasses in tint: chapter 26.
