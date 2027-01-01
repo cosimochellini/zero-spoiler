@@ -155,8 +155,8 @@ export const prisonerOfAzkabanHogwarts: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Derrick', it: 'Derrick' },
       summary: {
-        en: 'A Beater on Slytherin’s Quidditch team.',
-        it: 'Un Battitore della squadra di Quidditch di Serpeverde.',
+        en: 'A Beater on Slytherin’s Quidditch team in Harry’s third year.',
+        it: 'Un Battitore della squadra di Quidditch di Serpeverde al terzo anno di Harry.',
       },
       visual: { art: 'derrick', tint: 'acid' },
     },
@@ -169,8 +169,8 @@ export const prisonerOfAzkabanHogwarts: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Bole', it: 'Bole' },
       summary: {
-        en: 'A Beater on Slytherin’s Quidditch team.',
-        it: 'Un Battitore della squadra di Quidditch di Serpeverde.',
+        en: 'A Beater on Slytherin’s Quidditch team in Harry’s third year.',
+        it: 'Un Battitore della squadra di Quidditch di Serpeverde al terzo anno di Harry.',
       },
       visual: { art: 'bole', tint: 'wine' },
     },
@@ -365,6 +365,16 @@ export const prisonerOfAzkabanHogwarts: Pick<
           film: 4,
           value: { en: 'Ravenclaw', it: 'Corvonero' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['ravenclaw'],
+          value: {
+            en: 'Ravenclaw, and Dumbledore’s Army',
+            it: 'Corvonero ed Esercito di Silente',
+          },
+        },
       ],
       log: {
         en: 'Harry cannot help noticing her.',
@@ -411,7 +421,26 @@ export const prisonerOfAzkabanHogwarts: Pick<
     'warrington': {
       chronicle: prisonerOfAzkabanChronicles.warrington,
       relationships: azkabanHogwartsRelationships.warrington,
-      role: { en: 'Chaser for Slytherin', it: 'Cacciatore di Serpeverde' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 50,
+          value: { en: 'Chaser for Slytherin', it: 'Cacciatore di Serpeverde' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 124,
+          value: {
+            en: 'Chaser for Slytherin and member of the Inquisitorial Squad',
+            it: 'Cacciatore di Serpeverde e membro della Squadra d’Inquisizione',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: { en: 'Chaser for Slytherin', it: 'Cacciatore di Serpeverde' },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -428,7 +457,37 @@ export const prisonerOfAzkabanHogwarts: Pick<
     'montague': {
       chronicle: prisonerOfAzkabanChronicles.montague,
       relationships: azkabanHogwartsRelationships.montague,
-      role: { en: 'Chaser for Slytherin', it: 'Cacciatore di Serpeverde' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 50,
+          value: { en: 'Chaser for Slytherin', it: 'Cacciatore di Serpeverde' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 113,
+          value: {
+            en: 'Captain and Chaser for Slytherin',
+            it: 'Capitano e Cacciatore di Serpeverde',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 122,
+          value: {
+            en: 'Captain of Slytherin and member of the Inquisitorial Squad',
+            it: 'Capitano di Serpeverde e membro della Squadra d’Inquisizione',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: {
+            en: 'Captain and Chaser for Slytherin',
+            it: 'Capitano e Cacciatore di Serpeverde',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -445,7 +504,21 @@ export const prisonerOfAzkabanHogwarts: Pick<
     'derrick': {
       chronicle: prisonerOfAzkabanChronicles.derrick,
       relationships: azkabanHogwartsRelationships.derrick,
-      role: { en: 'Beater for Slytherin', it: 'Battitore di Serpeverde' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 50,
+          value: { en: 'Beater for Slytherin', it: 'Battitore di Serpeverde' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 113,
+          value: {
+            en: 'Former Beater for Slytherin',
+            it: 'Ex Battitore di Serpeverde',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -462,7 +535,21 @@ export const prisonerOfAzkabanHogwarts: Pick<
     'bole': {
       chronicle: prisonerOfAzkabanChronicles.bole,
       relationships: azkabanHogwartsRelationships.bole,
-      role: { en: 'Beater for Slytherin', it: 'Battitore di Serpeverde' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 50,
+          value: { en: 'Beater for Slytherin', it: 'Battitore di Serpeverde' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 113,
+          value: {
+            en: 'Former Beater for Slytherin',
+            it: 'Ex Battitore di Serpeverde',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,

@@ -1,10 +1,32 @@
+import type { Affiliation } from '~/data/types'
+
 import { studentRelationships } from './chamber-of-secrets-students.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
-import { NOT_SHOWN, type PotterSaga } from './saga'
+import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
+
+/** Gryffindor players who join the same group. */
+const GRYFFINDOR_PLAYERS: Affiliation<PotterVocabulary>[] = [
+  {
+    ...NOT_SHOWN,
+    chapter: 11,
+    film: 1,
+    factions: ['gryffindor'],
+    value: { en: 'Gryffindor', it: 'Grifondoro' },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 112,
+    factions: ['gryffindor'],
+    value: {
+      en: 'Gryffindor, and Dumbledore’s Army',
+      it: 'Grifondoro ed Esercito di Silente',
+    },
+  },
+]
 
 /**
  * The students the first story already names (#2681): in the second story's
@@ -247,8 +269,8 @@ export const philosophersStoneStudents: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Marcus Flint', it: 'Marcus Flitt' },
       summary: {
-        en: 'The captain of the Slytherin Quidditch team.',
-        it: 'Il capitano della squadra di Quidditch di Serpeverde.',
+        en: 'The captain of the Slytherin Quidditch team when Harry starts to play.',
+        it: 'Il capitano della squadra di Quidditch di Serpeverde quando Harry comincia a giocare.',
       },
       visual: { art: 'marcus-flint', tint: 'acid' },
     },
@@ -310,6 +332,15 @@ export const philosophersStoneStudents: Pick<
           film: 1,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
+        },
       ],
       log: {
         en: 'He is already at Hogwarts when Harry starts there.',
@@ -336,6 +367,15 @@ export const philosophersStoneStudents: Pick<
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 121,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
+        },
       ],
       log: {
         en: 'His father is a Muggle and his mother is a witch.',
@@ -361,6 +401,15 @@ export const philosophersStoneStudents: Pick<
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
+        },
       ],
       log: {
         en: 'She starts at Hogwarts in the same year as Harry.',
@@ -374,13 +423,33 @@ export const philosophersStoneStudents: Pick<
         ...gobletOfFireChronicles['hannah-abbott'],
       ],
       relationships: studentRelationships['hannah-abbott'],
-      role: { en: 'Hufflepuff student', it: 'Studentessa di Tassorosso' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 7,
+          value: { en: 'Hufflepuff student', it: 'Studentessa di Tassorosso' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          value: { en: 'Hufflepuff prefect', it: 'Prefetta di Tassorosso' },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 7,
           factions: ['hufflepuff'],
           value: { en: 'Hufflepuff', it: 'Tassorosso' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          factions: ['hufflepuff'],
+          value: {
+            en: 'Hufflepuff, and Dumbledore’s Army',
+            it: 'Tassorosso ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -399,6 +468,15 @@ export const philosophersStoneStudents: Pick<
           film: 1,
           factions: ['hufflepuff'],
           value: { en: 'Hufflepuff', it: 'Tassorosso' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          factions: ['hufflepuff'],
+          value: {
+            en: 'Hufflepuff, and Dumbledore’s Army',
+            it: 'Tassorosso ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -444,6 +522,15 @@ export const philosophersStoneStudents: Pick<
           factions: ['hufflepuff'],
           value: { en: 'Hufflepuff', it: 'Tassorosso' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          factions: ['hufflepuff'],
+          value: {
+            en: 'Hufflepuff, and Dumbledore’s Army',
+            it: 'Tassorosso ed Esercito di Silente',
+          },
+        },
       ],
       log: {
         en: 'He starts at Hogwarts in the same year as Harry.',
@@ -462,6 +549,15 @@ export const philosophersStoneStudents: Pick<
           factions: ['ravenclaw'],
           value: { en: 'Ravenclaw', it: 'Corvonero' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          factions: ['ravenclaw'],
+          value: {
+            en: 'Ravenclaw, and Dumbledore’s Army',
+            it: 'Corvonero ed Esercito di Silente',
+          },
+        },
       ],
       log: {
         en: 'The Sorting Hat puts him in Ravenclaw.',
@@ -472,7 +568,27 @@ export const philosophersStoneStudents: Pick<
     'millicent-bulstrode': {
       chronicle: chamberOfSecretsChronicles['millicent-bulstrode'],
       relationships: studentRelationships['millicent-bulstrode'],
-      role: { en: 'Slytherin student', it: 'Studentessa di Serpeverde' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 7,
+          film: 2,
+          value: { en: 'Slytherin student', it: 'Studentessa di Serpeverde' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 126,
+          value: {
+            en: 'Slytherin student and member of the Inquisitorial Squad',
+            it: 'Studentessa di Serpeverde e membro della Squadra d’Inquisizione',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: { en: 'Slytherin student', it: 'Studentessa di Serpeverde' },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -564,6 +680,16 @@ export const philosophersStoneStudents: Pick<
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
+        },
       ],
       log: {
         en: 'She starts at Hogwarts in the same year as Harry.',
@@ -581,7 +707,31 @@ export const philosophersStoneStudents: Pick<
         ...azkabanReturningSecondRelationships['pansy-parkinson'],
         ...gobletReturningLaterRelationships['pansy-parkinson'],
       ],
-      role: { en: 'Slytherin student', it: 'Studentessa di Serpeverde' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 9,
+          value: { en: 'Slytherin student', it: 'Studentessa di Serpeverde' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          value: { en: 'Slytherin prefect', it: 'Prefetta di Serpeverde' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 124,
+          value: {
+            en: 'Slytherin prefect and member of the Inquisitorial Squad',
+            it: 'Prefetta di Serpeverde e membro della Squadra d’Inquisizione',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: { en: 'Slytherin prefect', it: 'Prefetta di Serpeverde' },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -614,6 +764,16 @@ export const philosophersStoneStudents: Pick<
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
+        },
       ],
       log: {
         en: 'He starts at Hogwarts in the same year as Harry.',
@@ -628,16 +788,23 @@ export const philosophersStoneStudents: Pick<
         ...azkabanReturningSecondRelationships['angelina-johnson'],
         ...gobletReturningLaterRelationships['angelina-johnson'],
       ],
-      role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
-      affiliation: [
+      role: [
         {
           ...NOT_SHOWN,
           chapter: 11,
           film: 1,
-          factions: ['gryffindor'],
-          value: { en: 'Gryffindor', it: 'Grifondoro' },
+          value: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 106,
+          value: {
+            en: 'Captain and Chaser for Gryffindor',
+            it: 'Capitana e Cacciatrice di Grifondoro',
+          },
         },
       ],
+      affiliation: GRYFFINDOR_PLAYERS,
       log: {
         en: 'She scores for Gryffindor in Harry’s first match.',
         it: 'Segna per Grifondoro nella prima partita di Harry.',
@@ -651,15 +818,7 @@ export const philosophersStoneStudents: Pick<
         ...azkabanReturningSecondRelationships['alicia-spinnet'],
       ],
       role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
-      affiliation: [
-        {
-          ...NOT_SHOWN,
-          chapter: 11,
-          film: 1,
-          factions: ['gryffindor'],
-          value: { en: 'Gryffindor', it: 'Grifondoro' },
-        },
-      ],
+      affiliation: GRYFFINDOR_PLAYERS,
       log: {
         en: 'She is on the pitch in Harry’s first match.',
         it: 'È in campo nella prima partita di Harry.',
@@ -673,15 +832,7 @@ export const philosophersStoneStudents: Pick<
         ...azkabanReturningSecondRelationships['katie-bell'],
       ],
       role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
-      affiliation: [
-        {
-          ...NOT_SHOWN,
-          chapter: 11,
-          film: 1,
-          factions: ['gryffindor'],
-          value: { en: 'Gryffindor', it: 'Grifondoro' },
-        },
-      ],
+      affiliation: GRYFFINDOR_PLAYERS,
       log: {
         en: 'She is on the team when Harry joins it.',
         it: 'È già in squadra quando arriva Harry.',
@@ -697,7 +848,22 @@ export const philosophersStoneStudents: Pick<
         ...studentRelationships['marcus-flint'],
         ...azkabanReturningSecondRelationships['marcus-flint'],
       ],
-      role: { en: 'Captain of Slytherin', it: 'Capitano di Serpeverde' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 11,
+          film: 1,
+          value: { en: 'Captain of Slytherin', it: 'Capitano di Serpeverde' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 113,
+          value: {
+            en: 'Former captain of Slytherin',
+            it: 'Ex capitano di Serpeverde',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,

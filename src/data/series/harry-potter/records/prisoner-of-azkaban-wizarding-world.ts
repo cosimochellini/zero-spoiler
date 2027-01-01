@@ -155,8 +155,8 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Macnair', it: 'Macnair' },
       summary: {
-        en: 'The Ministry of Magic’s executioner.',
-        it: 'Il boia del Ministero della Magia.',
+        en: 'An executioner sent to Hogwarts by the Ministry of Magic.',
+        it: 'Un boia mandato a Hogwarts dal Ministero della Magia.',
       },
       visual: { art: 'macnair', tint: 'acid' },
     },
@@ -471,6 +471,14 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
           value: {
             en: 'Executioner at the Ministry of Magic, and a Death Eater',
             it: 'Boia del Ministero della Magia e Mangiamorte',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 130,
+          value: {
+            en: 'Former executioner, a Death Eater caught at the Ministry of Magic',
+            it: 'Ex boia, Mangiamorte catturato al Ministero della Magia',
           },
         },
       ],

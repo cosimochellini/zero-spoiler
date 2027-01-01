@@ -156,6 +156,15 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
               it: 'Padrino di Harry, ricercato per delitti che non ha commesso',
             },
           },
+          {
+            ...NOT_SHOWN,
+            chapter: 98,
+            film: 5,
+            value: {
+              en: 'Harry’s godfather, and a member of the Order of the Phoenix',
+              it: 'Padrino di Harry e membro dell’Ordine della Fenice',
+            },
+          },
         ],
         affiliation: [
           {
@@ -164,12 +173,24 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
             film: 3,
             value: { en: 'None known', it: 'Nessuna nota' },
           },
+          {
+            ...NOT_SHOWN,
+            chapter: 98,
+            film: 5,
+            value: {
+              en: 'The Order of the Phoenix',
+              it: 'Ordine della Fenice',
+            },
+          },
         ],
         log: {
           en: 'He is still young when Lord Voldemort kills Harry’s parents.',
           it: 'È ancora giovane quando Lord Voldemort uccide i genitori di Harry.',
         },
-        status: [{ ...NOT_SHOWN, chapter: 1, film: 3, value: 'alive' }],
+        status: [
+          { ...NOT_SHOWN, chapter: 1, film: 3, value: 'alive' },
+          { ...NOT_SHOWN, chapter: 129, film: 5, value: 'deceased' },
+        ],
       },
       'aunt-marge': {
         chronicle: prisonerOfAzkabanChronicles['aunt-marge'],

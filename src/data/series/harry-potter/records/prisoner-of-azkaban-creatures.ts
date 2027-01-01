@@ -54,8 +54,8 @@ export const prisonerOfAzkabanCreatures: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Dementors', it: 'Dissennatori' },
       summary: {
-        en: 'The hooded guards of Azkaban. The air turns cold around them.',
-        it: 'Le guardie incappucciate di Azkaban. Intorno a loro l’aria diventa gelida.',
+        en: 'Hooded creatures that make the air turn cold around them.',
+        it: 'Creature incappucciate che rendono gelida l’aria intorno a loro.',
       },
       visual: { art: 'dementors', tint: 'ice' },
     },
@@ -164,13 +164,33 @@ export const prisonerOfAzkabanCreatures: Pick<
         ...azkabanCreatureRelationships.dementors,
         ...gobletReturningLaterRelationships.dementors,
       ],
-      role: { en: 'Guards of Azkaban', it: 'Guardie di Azkaban' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: { en: 'Guards of Azkaban', it: 'Guardie di Azkaban' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: {
+            en: 'Former guards of Azkaban',
+            it: 'Ex guardie di Azkaban',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 40,
           film: 3,
           value: { en: 'Azkaban', it: 'Azkaban' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: { en: 'Lord Voldemort', it: 'Lord Voldemort' },
         },
       ],
       log: {
@@ -226,6 +246,11 @@ export const prisonerOfAzkabanCreatures: Pick<
           chapter: 56,
           film: 3,
           value: { en: 'Sirius Black', it: 'Sirius Black' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 129,
+          value: { en: 'None known', it: 'Nessuna nota' },
         },
       ],
       log: {

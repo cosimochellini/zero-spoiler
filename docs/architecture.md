@@ -1582,8 +1582,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules      | 5                                                                                     |
 | Line drawings     | 330, one per record and 5 for the seasons' headings, plus 46 redrawings of 37 records |
 | Chronicle stories | 833, for 251 characters                                                               |
-| Dated timelines   | 1105                                                                                  |
-| Affiliation steps | 288                                                                                   |
-| Status steps      | 268                                                                                   |
+| Dated timelines   | 1138                                                                                  |
+| Affiliation steps | 341                                                                                   |
+| Status steps      | 270                                                                                   |
 
 <!-- End of the generated counts. -->

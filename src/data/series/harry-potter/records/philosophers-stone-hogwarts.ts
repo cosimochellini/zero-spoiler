@@ -163,8 +163,8 @@ export const philosophersStoneHogwarts: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Hagrid’s hut', it: 'Capanna di Hagrid' },
       summary: {
-        en: 'The small house where Hagrid lives.',
-        it: 'La casetta dove vive Hagrid.',
+        en: 'Hagrid’s small house in the grounds of Hogwarts.',
+        it: 'La casetta di Hagrid nel parco di Hogwarts.',
       },
       visual: { art: 'hagrids-hut', tint: 'orange' },
     },

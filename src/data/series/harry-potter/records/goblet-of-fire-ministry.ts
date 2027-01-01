@@ -132,9 +132,19 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       revealedAtChapter: 64,
       untold: NOT_SHOWN.untold,
       name: { en: 'Bode', it: 'Bode' },
+      // His first name, held to the chapter that tells it.
+      shortNames: {
+        add: [
+          {
+            episode: NOT_SHOWN.episode,
+            chapter: 119,
+            name: { en: 'Broderick', it: 'Broderick' },
+          },
+        ],
+      },
       summary: {
-        en: 'A Ministry of Magic wizard whose work is secret.',
-        it: 'Un mago del Ministero della Magia che fa un lavoro segreto.',
+        en: 'A wizard with a secret job at the Ministry of Magic.',
+        it: 'Un mago con un lavoro segreto al Ministero della Magia.',
       },
       visual: { art: 'bode', tint: 'violet' },
     },
@@ -461,10 +471,24 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'bode': {
       chronicle: gobletOfFireChronicles.bode,
       relationships: gobletMinistryRelationships.bode,
-      role: {
-        en: 'Unspeakable in the Department of Mysteries',
-        it: 'Indicibile dell’Ufficio Misteri',
-      },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 64,
+          value: {
+            en: 'Unspeakable in the Department of Mysteries',
+            it: 'Indicibile dell’Ufficio Misteri',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 119,
+          value: {
+            en: 'Former Unspeakable, killed at St Mungo’s Hospital',
+            it: 'Ex Indicibile, ucciso all’Ospedale San Mungo',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -476,7 +500,17 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
         en: 'He passes by at the World Cup with Croaker. Arthur Weasley has no idea what the two of them do.',
         it: 'Passa con Croaker alla Coppa del Mondo. Arthur Weasley non ha idea di che cosa facciano i due.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
+      status: [
+        { ...NOT_SHOWN, chapter: 64, value: 'alive' },
+        { ...NOT_SHOWN, chapter: 119, value: 'deceased' },
+      ],
+      epithet: [
+        {
+          ...NOT_SHOWN,
+          chapter: 119,
+          value: { en: 'Broderick Bode', it: 'Broderick Bode' },
+        },
+      ],
     },
     'croaker': {
       chronicle: gobletOfFireChronicles.croaker,
@@ -604,6 +638,14 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
           ...NOT_SHOWN,
           chapter: 81,
           value: { en: 'None known', it: 'Nessuna nota' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 103,
+          value: {
+            en: 'The first Order of the Phoenix',
+            it: 'Primo Ordine della Fenice',
+          },
         },
       ],
       log: {

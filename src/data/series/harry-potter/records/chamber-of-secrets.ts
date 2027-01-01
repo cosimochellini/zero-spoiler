@@ -182,6 +182,14 @@ export const chamberOfSecrets: PotterSaga = {
             it: 'Nessuna. Ha lasciato Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 117,
+          value: {
+            en: 'None. He is a patient at St Mungo’s Hospital',
+            it: 'Nessuna. È ricoverato all’Ospedale San Mungo',
+          },
+        },
       ],
       log: {
         en: 'His picture is on the cover of one of his books.',

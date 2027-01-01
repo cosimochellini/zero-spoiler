@@ -219,17 +219,18 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       },
       visual: { art: 'avery', tint: 'violet' },
     },
-    // Books: Sirius speaks of the Lestranges, a married couple. Films: not in the fourth.
+    // Books: Sirius speaks of the Lestranges, a married couple. Films: named in the fifth, with her first name.
     {
       id: 'mrs-lestrange',
       kind: 'character',
       revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 84,
+      revealedAtFilm: 5,
       untold: NOT_SHOWN.untold,
       name: { en: 'Mrs Lestrange', it: 'Signora Lestrange' },
       summary: {
-        en: 'A Death Eater held in Azkaban, like her husband.',
-        it: 'Una Mangiamorte rinchiusa ad Azkaban, come il marito.',
+        en: 'A Death Eater who was sent to Azkaban.',
+        it: 'Una Mangiamorte che è stata mandata ad Azkaban.',
       },
       visual: { art: 'mrs-lestrange', tint: 'wine' },
     },
@@ -241,9 +242,19 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       revealedAtChapter: 84,
       untold: NOT_SHOWN.untold,
       name: { en: 'Mr Lestrange', it: 'Signor Lestrange' },
+      // His first name, held to the chapter that tells it.
+      shortNames: {
+        add: [
+          {
+            episode: NOT_SHOWN.episode,
+            chapter: 100,
+            name: { en: 'Rodolphus', it: 'Rodolphus' },
+          },
+        ],
+      },
       summary: {
-        en: 'A Death Eater held in Azkaban, like his wife.',
-        it: 'Un Mangiamorte rinchiuso ad Azkaban, come la moglie.',
+        en: 'A Death Eater sent to Azkaban together with his wife.',
+        it: 'Un Mangiamorte mandato ad Azkaban insieme alla moglie.',
       },
       visual: { art: 'mr-lestrange', tint: 'blue' },
     },
@@ -644,6 +655,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
           chapter: 90,
           value: { en: 'Death Eater', it: 'Mangiamorte' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 129,
+          value: {
+            en: 'Death Eater who fought at the Ministry of Magic',
+            it: 'Mangiamorte che ha combattuto al Ministero della Magia',
+          },
+        },
       ],
       affiliation: [
         {
@@ -666,24 +685,80 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'mrs-lestrange': {
       chronicle: gobletOfFireChronicles['mrs-lestrange'],
       relationships: gobletLastRelationships['mrs-lestrange'],
-      role: { en: 'Death Eater', it: 'Mangiamorte' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 84,
+          film: 5,
+          value: { en: 'Death Eater', it: 'Mangiamorte' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 119,
+          film: 5,
+          value: {
+            en: 'Death Eater who escaped from Azkaban',
+            it: 'Mangiamorte evasa da Azkaban',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 129,
+          film: 5,
+          value: {
+            en: 'Death Eater on the run, who killed Sirius Black',
+            it: 'Mangiamorte in fuga che ha ucciso Sirius Black',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 84,
+          film: 5,
           value: { en: 'Lord Voldemort', it: 'Lord Voldemort' },
         },
       ],
       log: {
-        en: 'Sirius names her among the Slytherins Snape went around with at school.',
-        it: 'Sirius la nomina tra i Serpeverde che Piton frequentava a scuola.',
+        en: 'Harry hears about her from Sirius Black.',
+        it: 'Harry sente parlare di lei da Sirius Black.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 84, value: 'alive' }],
+      status: [{ ...NOT_SHOWN, chapter: 84, film: 5, value: 'alive' }],
+      epithet: [
+        {
+          ...NOT_SHOWN,
+          chapter: 100,
+          film: 5,
+          value: { en: 'Bellatrix Lestrange', it: 'Bellatrix Lestrange' },
+        },
+      ],
     },
     'mr-lestrange': {
       chronicle: gobletOfFireChronicles['mr-lestrange'],
       relationships: gobletLastRelationships['mr-lestrange'],
-      role: { en: 'Death Eater', it: 'Mangiamorte' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 84,
+          value: { en: 'Death Eater', it: 'Mangiamorte' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 129,
+          value: {
+            en: 'Death Eater who escaped from Azkaban',
+            it: 'Mangiamorte evaso da Azkaban',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 130,
+          value: {
+            en: 'Death Eater caught again after escaping from Azkaban',
+            it: 'Mangiamorte catturato di nuovo dopo l’evasione da Azkaban',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -696,11 +771,40 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
         it: 'Sirius dice che era nello stesso gruppo di Serpeverde di Piton.',
       },
       status: [{ ...NOT_SHOWN, chapter: 84, value: 'alive' }],
+      epithet: [
+        {
+          ...NOT_SHOWN,
+          chapter: 100,
+          value: { en: 'Rodolphus Lestrange', it: 'Rodolphus Lestrange' },
+        },
+      ],
     },
     'antonin-dolohov': {
       chronicle: gobletOfFireChronicles['antonin-dolohov'],
       relationships: gobletLastRelationships['antonin-dolohov'],
-      role: { en: 'Death Eater', it: 'Mangiamorte' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 87,
+          value: { en: 'Death Eater', it: 'Mangiamorte' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 119,
+          value: {
+            en: 'Death Eater who escaped from Azkaban',
+            it: 'Mangiamorte evaso da Azkaban',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 130,
+          value: {
+            en: 'Death Eater caught again after escaping from Azkaban',
+            it: 'Mangiamorte catturato di nuovo dopo l’evasione da Azkaban',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -734,7 +838,29 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'mulciber': {
       chronicle: gobletOfFireChronicles.mulciber,
       relationships: gobletLastRelationships.mulciber,
-      role: { en: 'Death Eater', it: 'Mangiamorte' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 87,
+          value: { en: 'Death Eater', it: 'Mangiamorte' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 129,
+          value: {
+            en: 'Death Eater who escaped from Azkaban',
+            it: 'Mangiamorte evaso da Azkaban',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 130,
+          value: {
+            en: 'Death Eater caught again after escaping from Azkaban',
+            it: 'Mangiamorte catturato di nuovo dopo l’evasione da Azkaban',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -751,10 +877,33 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'augustus-rookwood': {
       chronicle: gobletOfFireChronicles['augustus-rookwood'],
       relationships: gobletLastRelationships['augustus-rookwood'],
-      role: {
-        en: 'Death Eater and former spy in the Department of Mysteries',
-        it: 'Mangiamorte ed ex spia nell’Ufficio Misteri',
-      },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 87,
+          film: 4,
+          value: {
+            en: 'Death Eater and former spy in the Department of Mysteries',
+            it: 'Mangiamorte ed ex spia nell’Ufficio Misteri',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 119,
+          value: {
+            en: 'Former spy at the Ministry of Magic who escaped from Azkaban',
+            it: 'Ex spia al Ministero della Magia evasa da Azkaban',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 130,
+          value: {
+            en: 'Death Eater caught again after escaping from Azkaban',
+            it: 'Mangiamorte catturato di nuovo dopo l’evasione da Azkaban',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -772,13 +921,37 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'frank-longbottom': {
       chronicle: gobletOfFireChronicles['frank-longbottom'],
       relationships: gobletLastRelationships['frank-longbottom'],
-      role: { en: 'Auror', it: 'Auror' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 87,
+          film: 4,
+          value: { en: 'Auror', it: 'Auror' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 117,
+          value: {
+            en: 'Former Auror, a patient at St Mungo’s Hospital',
+            it: 'Ex Auror, ricoverato all’Ospedale San Mungo',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 87,
           film: 4,
           value: { en: 'The Longbottom family', it: 'Famiglia Paciock' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 103,
+          film: 5,
+          value: {
+            en: 'The Longbottom family, and the first Order of the Phoenix',
+            it: 'Famiglia Paciock e primo Ordine della Fenice',
+          },
         },
       ],
       log: {
@@ -790,7 +963,22 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'mr-crabbe': {
       chronicle: gobletOfFireChronicles['mr-crabbe'],
       relationships: gobletLastRelationships['mr-crabbe'],
-      role: { en: 'Death Eater', it: 'Mangiamorte' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 90,
+          film: 4,
+          value: { en: 'Death Eater', it: 'Mangiamorte' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 130,
+          value: {
+            en: 'Death Eater caught at the Ministry of Magic',
+            it: 'Mangiamorte catturato al Ministero della Magia',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -826,7 +1014,21 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'mr-nott': {
       chronicle: gobletOfFireChronicles['mr-nott'],
       relationships: gobletLastRelationships['mr-nott'],
-      role: { en: 'Death Eater', it: 'Mangiamorte' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 90,
+          value: { en: 'Death Eater', it: 'Mangiamorte' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 130,
+          value: {
+            en: 'Death Eater caught at the Ministry of Magic',
+            it: 'Mangiamorte catturato al Ministero della Magia',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
