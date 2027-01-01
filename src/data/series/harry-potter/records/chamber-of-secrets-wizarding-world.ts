@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -365,7 +366,10 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 19, value: 'alive' }],
     },
     'molly-weasley': {
-      chronicle: chamberOfSecretsChronicles['molly-weasley'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['molly-weasley'],
+        ...gobletOfFireChronicles['molly-weasley'],
+      ],
       relationships: [
         ...wizardingWorldRelationships['molly-weasley'],
         ...azkabanReturningSecondRelationships['molly-weasley'],
@@ -390,6 +394,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['arthur-weasley'],
         ...prisonerOfAzkabanChronicles['arthur-weasley'],
+        ...gobletOfFireChronicles['arthur-weasley'],
       ],
       relationships: [
         ...wizardingWorldRelationships['arthur-weasley'],
@@ -415,7 +420,10 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },
     'lucius-malfoy': {
-      chronicle: chamberOfSecretsChronicles['lucius-malfoy'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['lucius-malfoy'],
+        ...gobletOfFireChronicles['lucius-malfoy'],
+      ],
       relationships: [
         ...wizardingWorldRelationships['lucius-malfoy'],
         ...azkabanReturningSecondRelationships['lucius-malfoy'],

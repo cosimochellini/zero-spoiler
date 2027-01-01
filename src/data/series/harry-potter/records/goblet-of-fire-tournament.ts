@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import { gobletTournamentRelationships } from './goblet-of-fire-tournament.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -264,6 +265,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
     ],
     dossiers: {
       'madame-maxime': {
+        chronicle: gobletOfFireChronicles['madame-maxime'],
         relationships: gobletTournamentRelationships['madame-maxime'],
         role: [
           {
@@ -308,6 +310,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 66, film: 4, value: 'alive' }],
       },
       'blast-ended-skrewts': {
+        chronicle: gobletOfFireChronicles['blast-ended-skrewts'],
         relationships: gobletTournamentRelationships['blast-ended-skrewts'],
         role: {
           en: 'Creatures raised by Hagrid',
@@ -323,6 +326,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 70, value: 'alive' }],
       },
       'poliakoff': {
+        chronicle: gobletOfFireChronicles.poliakoff,
         relationships: gobletTournamentRelationships.poliakoff,
         role: { en: 'Durmstrang student', it: 'Studente di Durmstrang' },
         affiliation: [
@@ -339,6 +343,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 73, value: 'alive' }],
       },
       'gregorovitch': {
+        chronicle: gobletOfFireChronicles.gregorovitch,
         relationships: gobletTournamentRelationships.gregorovitch,
         role: { en: 'Wand maker', it: 'Fabbricante di bacchette' },
         affiliation: [
@@ -355,6 +360,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 75, value: 'unknown' }],
       },
       'hungarian-horntail': {
+        chronicle: gobletOfFireChronicles['hungarian-horntail'],
         relationships: gobletTournamentRelationships['hungarian-horntail'],
         role: [
           {
@@ -391,6 +397,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 76, film: 4, value: 'alive' }],
       },
       'chinese-fireball': {
+        chronicle: gobletOfFireChronicles['chinese-fireball'],
         relationships: gobletTournamentRelationships['chinese-fireball'],
         role: [
           {
@@ -427,6 +434,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 76, film: 4, value: 'alive' }],
       },
       'swedish-short-snout': {
+        chronicle: gobletOfFireChronicles['swedish-short-snout'],
         relationships: gobletTournamentRelationships['swedish-short-snout'],
         role: [
           {
@@ -463,6 +471,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 76, film: 4, value: 'alive' }],
       },
       'common-welsh-green': {
+        chronicle: gobletOfFireChronicles['common-welsh-green'],
         relationships: gobletTournamentRelationships['common-welsh-green'],
         role: [
           {
@@ -499,6 +508,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 76, film: 4, value: 'alive' }],
       },
       'gabrielle-delacour': {
+        chronicle: gobletOfFireChronicles['gabrielle-delacour'],
         relationships: gobletTournamentRelationships['gabrielle-delacour'],
         role: { en: 'Fleur’s sister', it: 'Sorella di Fleur' },
         affiliation: [
@@ -516,6 +526,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 83, film: 4, value: 'alive' }],
       },
       'murcus': {
+        chronicle: gobletOfFireChronicles.murcus,
         relationships: gobletTournamentRelationships.murcus,
         role: { en: 'Chief of the merpeople', it: 'Capo dei Maridi' },
         affiliation: [
@@ -532,6 +543,7 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 83, value: 'alive' }],
       },
       'maze-sphinx': {
+        chronicle: gobletOfFireChronicles['maze-sphinx'],
         relationships: gobletTournamentRelationships['maze-sphinx'],
         role: {
           en: 'Guard in the Triwizard maze',

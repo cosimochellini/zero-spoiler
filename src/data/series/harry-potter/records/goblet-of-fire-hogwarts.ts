@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import { gobletHogwartsRelationships } from './goblet-of-fire-hogwarts.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -408,6 +409,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
   ],
   dossiers: {
     'pigwidgeon': {
+      chronicle: gobletOfFireChronicles.pigwidgeon,
       relationships: gobletHogwartsRelationships.pigwidgeon,
       role: { en: 'Ron’s owl', it: 'Gufo di Ron' },
       affiliation: [
@@ -424,6 +426,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 62, value: 'alive' }],
     },
     'winky': {
+      chronicle: gobletOfFireChronicles.winky,
       relationships: gobletHogwartsRelationships.winky,
       role: [
         {
@@ -475,6 +478,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'dennis-creevey': {
+      chronicle: gobletOfFireChronicles['dennis-creevey'],
       relationships: gobletHogwartsRelationships['dennis-creevey'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -491,6 +495,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 69, value: 'alive' }],
     },
     'stewart-ackerley': {
+      chronicle: gobletOfFireChronicles['stewart-ackerley'],
       relationships: gobletHogwartsRelationships['stewart-ackerley'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -507,6 +512,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 69, value: 'alive' }],
     },
     'malcolm-baddock': {
+      chronicle: gobletOfFireChronicles['malcolm-baddock'],
       relationships: gobletHogwartsRelationships['malcolm-baddock'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -523,6 +529,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 69, value: 'alive' }],
     },
     'eleanor-branstone': {
+      chronicle: gobletOfFireChronicles['eleanor-branstone'],
       relationships: gobletHogwartsRelationships['eleanor-branstone'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
@@ -539,6 +546,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 69, value: 'alive' }],
     },
     'owen-cauldwell': {
+      chronicle: gobletOfFireChronicles['owen-cauldwell'],
       relationships: gobletHogwartsRelationships['owen-cauldwell'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -555,6 +563,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 69, value: 'alive' }],
     },
     'emma-dobbs': {
+      chronicle: gobletOfFireChronicles['emma-dobbs'],
       relationships: gobletHogwartsRelationships['emma-dobbs'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
@@ -565,12 +574,13 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
         },
       ],
       log: {
-        en: 'She is called to the Sorting Hat. The book does not say which house she joins.',
-        it: 'Viene chiamata al Cappello Parlante. Il libro non dice in quale casa va.',
+        en: 'She is called to the Sorting Hat with the other new pupils.',
+        it: 'Viene chiamata al Cappello Parlante con gli altri nuovi studenti.',
       },
       status: [{ ...NOT_SHOWN, chapter: 69, value: 'alive' }],
     },
     'laura-madley': {
+      chronicle: gobletOfFireChronicles['laura-madley'],
       relationships: gobletHogwartsRelationships['laura-madley'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
@@ -587,6 +597,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 69, value: 'alive' }],
     },
     'natalie-mcdonald': {
+      chronicle: gobletOfFireChronicles['natalie-mcdonald'],
       relationships: gobletHogwartsRelationships['natalie-mcdonald'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
@@ -603,6 +614,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 69, value: 'alive' }],
     },
     'graham-pritchard': {
+      chronicle: gobletOfFireChronicles['graham-pritchard'],
       relationships: gobletHogwartsRelationships['graham-pritchard'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -619,6 +631,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 69, value: 'alive' }],
     },
     'orla-quirke': {
+      chronicle: gobletOfFireChronicles['orla-quirke'],
       relationships: gobletHogwartsRelationships['orla-quirke'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
@@ -635,6 +648,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 69, value: 'alive' }],
     },
     'kevin-whitby': {
+      chronicle: gobletOfFireChronicles['kevin-whitby'],
       relationships: gobletHogwartsRelationships['kevin-whitby'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -651,6 +665,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 69, value: 'alive' }],
     },
     'eloise-midgen': {
+      chronicle: gobletOfFireChronicles['eloise-midgen'],
       relationships: gobletHogwartsRelationships['eloise-midgen'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
@@ -668,6 +683,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 70, film: 4, value: 'alive' }],
     },
     'summers': {
+      chronicle: gobletOfFireChronicles.summers,
       relationships: gobletHogwartsRelationships.summers,
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -684,6 +700,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 73, value: 'alive' }],
     },
     'violet': {
+      chronicle: gobletOfFireChronicles.violet,
       relationships: gobletHogwartsRelationships.violet,
       role: { en: 'Witch in a painting', it: 'Strega in un quadro' },
       affiliation: [
@@ -700,6 +717,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 74, value: 'unknown' }],
     },
     'padma-patil': {
+      chronicle: gobletOfFireChronicles['padma-patil'],
       relationships: gobletHogwartsRelationships['padma-patil'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
@@ -717,6 +735,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 79, film: 4, value: 'alive' }],
     },
     'weird-sisters': {
+      chronicle: gobletOfFireChronicles['weird-sisters'],
       relationships: gobletHogwartsRelationships['weird-sisters'],
       role: { en: 'Band', it: 'Gruppo musicale' },
       affiliation: [
@@ -733,6 +752,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 79, value: 'alive' }],
     },
     'stebbins': {
+      chronicle: gobletOfFireChronicles.stebbins,
       relationships: gobletHogwartsRelationships.stebbins,
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -749,6 +769,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 80, value: 'alive' }],
     },
     'fridwulfa': {
+      chronicle: gobletOfFireChronicles.fridwulfa,
       relationships: gobletHogwartsRelationships.fridwulfa,
       role: {
         en: 'Giantess, Hagrid’s mother',
@@ -768,6 +789,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 81, value: 'unknown' }],
     },
     'professor-grubbly-plank': {
+      chronicle: gobletOfFireChronicles['professor-grubbly-plank'],
       relationships: gobletHogwartsRelationships['professor-grubbly-plank'],
       role: {
         en: 'Substitute Care of Magical Creatures teacher',
@@ -787,6 +809,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 81, value: 'alive' }],
     },
     'florence': {
+      chronicle: gobletOfFireChronicles.florence,
       relationships: gobletHogwartsRelationships.florence,
       role: { en: 'Former Hogwarts student', it: 'Ex studentessa di Hogwarts' },
       affiliation: [
@@ -803,6 +826,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 87, value: 'unknown' }],
     },
     'mrs-diggory': {
+      chronicle: gobletOfFireChronicles['mrs-diggory'],
       relationships: gobletHogwartsRelationships['mrs-diggory'],
       role: { en: 'Cedric’s mother', it: 'Madre di Cedric' },
       affiliation: [
@@ -819,6 +843,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 88, value: 'alive' }],
     },
     'apollyon-pringle': {
+      chronicle: gobletOfFireChronicles['apollyon-pringle'],
       relationships: gobletHogwartsRelationships['apollyon-pringle'],
       role: {
         en: 'Former caretaker of Hogwarts',
@@ -838,6 +863,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 88, value: 'unknown' }],
     },
     'ogg': {
+      chronicle: gobletOfFireChronicles.ogg,
       relationships: gobletHogwartsRelationships.ogg,
       role: {
         en: 'Former gamekeeper of Hogwarts',

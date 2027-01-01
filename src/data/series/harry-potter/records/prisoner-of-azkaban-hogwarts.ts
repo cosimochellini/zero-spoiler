@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { azkabanHogwartsRelationships } from './prisoner-of-azkaban-hogwarts.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -268,7 +269,10 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 47, value: 'alive' }],
     },
     'cedric-diggory': {
-      chronicle: prisonerOfAzkabanChronicles['cedric-diggory'],
+      chronicle: [
+        ...prisonerOfAzkabanChronicles['cedric-diggory'],
+        ...gobletOfFireChronicles['cedric-diggory'],
+      ],
       relationships: [
         ...azkabanHogwartsRelationships['cedric-diggory'],
         ...gobletReturningLaterRelationships['cedric-diggory'],
@@ -333,7 +337,10 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 46, value: 'alive' }],
     },
     'cho-chang': {
-      chronicle: prisonerOfAzkabanChronicles['cho-chang'],
+      chronicle: [
+        ...prisonerOfAzkabanChronicles['cho-chang'],
+        ...gobletOfFireChronicles['cho-chang'],
+      ],
       relationships: [
         ...azkabanHogwartsRelationships['cho-chang'],
         ...gobletReturningLaterRelationships['cho-chang'],
@@ -366,7 +373,10 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 48, film: 4, value: 'alive' }],
     },
     'roger-davies': {
-      chronicle: prisonerOfAzkabanChronicles['roger-davies'],
+      chronicle: [
+        ...prisonerOfAzkabanChronicles['roger-davies'],
+        ...gobletOfFireChronicles['roger-davies'],
+      ],
       relationships: [
         ...azkabanHogwartsRelationships['roger-davies'],
         ...gobletReturningLaterRelationships['roger-davies'],

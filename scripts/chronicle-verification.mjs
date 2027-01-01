@@ -23,6 +23,7 @@ import { GAME_OF_THRONES_SOURCES as GAME_OF_THRONES_EARLIER } from './chronicle-
 import { HUNTER_X_HUNTER_SOURCES } from './chronicle-sources-hxh.mjs'
 import { HARRY_POTTER_AZKABAN_SOURCES } from './chronicle-sources-potter-azkaban.mjs'
 import { HARRY_POTTER_CHAMBER_SOURCES } from './chronicle-sources-potter-chamber.mjs'
+import { HARRY_POTTER_GOBLET_SOURCES } from './chronicle-sources-potter-goblet.mjs'
 import { HARRY_POTTER_STUDENT_SOURCES } from './chronicle-sources-potter-students.mjs'
 import { HARRY_POTTER_SOURCES as HARRY_POTTER_STAFF } from './chronicle-sources-potter.mjs'
 import { CHRONICLE_SOURCES } from './chronicle-sources.mjs'
@@ -70,16 +71,24 @@ export const GAME_OF_THRONES_SOURCES = mergeSources(
 /** The series' name, as an error about its sources gives it. */
 const POTTER = 'Harry Potter'
 
-/** Every Harry Potter source, from all four files. */
-export const HARRY_POTTER_SOURCES = mergeSources(
-  mergeSources(
-    mergeSources(HARRY_POTTER_STAFF, HARRY_POTTER_STUDENT_SOURCES, POTTER),
+/** Every Harry Potter source, from all five files. */
+export const HARRY_POTTER_SOURCES = mergedPotterSources()
+
+/**
+ * @returns {typeof HARRY_POTTER_STAFF} the sources of the five files as one
+ */
+function mergedPotterSources() {
+  let merged = HARRY_POTTER_STAFF
+  for (const added of [
+    HARRY_POTTER_STUDENT_SOURCES,
     HARRY_POTTER_CHAMBER_SOURCES,
-    POTTER,
-  ),
-  HARRY_POTTER_AZKABAN_SOURCES,
-  POTTER,
-)
+    HARRY_POTTER_AZKABAN_SOURCES,
+    HARRY_POTTER_GOBLET_SOURCES,
+  ]) {
+    merged = mergeSources(merged, added, POTTER)
+  }
+  return merged
+}
 
 /** Where the rendered log is written. */
 export const DOC_PATH = path.join(ROOT, 'docs', 'chronicle-verification.md')
@@ -95,7 +104,8 @@ const PREAMBLE = `# Chronicle verification
      \`scripts/chronicle-sources-potter.mjs\` (Harry Potter; the Dursleys and
      the students in \`scripts/chronicle-sources-potter-students.mjs\`, the
      second story in \`scripts/chronicle-sources-potter-chamber.mjs\`, the
-     third in \`scripts/chronicle-sources-potter-azkaban.mjs\`) or
+     third in \`scripts/chronicle-sources-potter-azkaban.mjs\`, the fourth
+     in \`scripts/chronicle-sources-potter-goblet.mjs\`) or
      \`scripts/chronicle-sources-got.mjs\` (Game of Thrones; the fifth stage in
      \`scripts/chronicle-sources-got-5.mjs\`, the sixth in
      \`scripts/chronicle-sources-got-6.mjs\`), then regenerate. -->

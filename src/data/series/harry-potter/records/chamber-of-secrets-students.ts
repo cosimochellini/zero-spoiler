@@ -1,6 +1,7 @@
 import { studentRelationships } from './chamber-of-secrets-students.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
@@ -89,7 +90,10 @@ export const chamberOfSecretsStudents: Pick<
   ],
   dossiers: {
     'colin-creevey': {
-      chronicle: chamberOfSecretsChronicles['colin-creevey'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['colin-creevey'],
+        ...gobletOfFireChronicles['colin-creevey'],
+      ],
       relationships: [
         ...studentRelationships['colin-creevey'],
         ...gobletReturningLaterRelationships['colin-creevey'],
@@ -155,7 +159,10 @@ export const chamberOfSecretsStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 28, film: 2, value: 'alive' }],
     },
     'miss-fawcett': {
-      chronicle: chamberOfSecretsChronicles['miss-fawcett'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['miss-fawcett'],
+        ...gobletOfFireChronicles['miss-fawcett'],
+      ],
       relationships: [
         ...studentRelationships['miss-fawcett'],
         ...gobletReturningLaterRelationships['miss-fawcett'],
