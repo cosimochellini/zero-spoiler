@@ -31,8 +31,8 @@ const links = {
     character: 'lord-voldemort',
     type: { en: 'Wizard who kills him', it: 'Mago che lo uccide' },
     summary: {
-      en: 'Voldemort kills James and then his wife.',
-      it: 'Voldemort uccide James e poi sua moglie.',
+      en: 'Voldemort kills both James and his wife.',
+      it: 'Voldemort uccide sia James sia sua moglie.',
     },
   },
   // lily-potter
@@ -64,16 +64,16 @@ const links = {
     character: 'petunia-dursley',
     type: { en: 'Sister', it: 'Sorella' },
     summary: {
-      en: 'Petunia is Lily’s sister. Harry grows up in her house.',
-      it: 'Petunia è la sorella di Lily. Harry cresce in casa sua.',
+      en: 'Petunia is Lily’s sister. Harry is left at her door.',
+      it: 'Petunia è la sorella di Lily. Harry viene lasciato davanti alla sua porta.',
     },
   },
   lilyVoldemort: {
     character: 'lord-voldemort',
     type: { en: 'Wizard who kills her', it: 'Mago che la uccide' },
     summary: {
-      en: 'Voldemort kills Lily after her husband.',
-      it: 'Voldemort uccide Lily dopo suo marito.',
+      en: 'Voldemort kills both Lily and her husband.',
+      it: 'Voldemort uccide sia Lily sia suo marito.',
     },
   },
   // madam-malkin
@@ -96,7 +96,7 @@ const links = {
   },
   billCharlie: {
     character: 'charlie-weasley',
-    type: { en: 'Younger brother', it: 'Fratello minore' },
+    type: { en: 'Brother', it: 'Fratello' },
     summary: {
       en: 'Bill and Charlie have both left Hogwarts when Ron starts there.',
       it: 'Bill e Charlie hanno già finito Hogwarts quando Ron comincia.',
@@ -145,17 +145,17 @@ const links = {
   },
   charlieBill: {
     character: 'bill-weasley',
-    type: { en: 'Older brother', it: 'Fratello maggiore' },
+    type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'Bill is the only one of Charlie’s brothers who is older than him.',
-      it: 'Bill è l’unico dei fratelli di Charlie più grande di lui.',
+      en: 'Bill and Charlie have both left Hogwarts when Ron starts there.',
+      it: 'Bill e Charlie hanno già finito Hogwarts quando Ron comincia.',
     },
   },
   charlieHagrid: {
     character: 'rubeus-hagrid',
     type: { en: 'Friend with a dragon', it: 'Amico con un drago' },
     summary: {
-      en: 'Hagrid is hiding a baby dragon at Hogwarts. Charlie, who works with dragons, arranges for it to be taken to Romania.',
+      en: 'Hagrid hides a baby dragon at Hogwarts. Charlie, who works with dragons, has it taken to Romania.',
       it: 'Hagrid nasconde un cucciolo di drago a Hogwarts. Charlie, che lavora con i draghi, lo fa portare in Romania.',
     },
   },
@@ -386,8 +386,8 @@ const links = {
     character: 'ginny-weasley',
     type: { en: 'Daughter', it: 'Figlia' },
     summary: {
-      en: 'Ginny is the youngest of Molly’s seven children, and the only girl.',
-      it: 'Ginny è la più piccola dei sette figli di Molly, e l’unica femmina.',
+      en: 'Ginny is the youngest of Molly’s children, and the only girl.',
+      it: 'Ginny è la più piccola dei figli di Molly, e l’unica femmina.',
     },
   },
   mollyHarry: {
@@ -403,8 +403,8 @@ const links = {
     character: 'molly-weasley',
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
-      en: 'Molly is angry with Arthur because he put a spell on a car to make it fly.',
-      it: 'Molly si arrabbia con Arthur perché ha incantato un’auto per farla volare.',
+      en: 'Arthur has put a spell on a car to make it fly. Molly is angry when their sons take it.',
+      it: 'Arthur ha incantato un’auto per farla volare. Molly si arrabbia quando i figli la prendono.',
     },
   },
   arthurRon: {
@@ -419,8 +419,8 @@ const links = {
     character: 'ginny-weasley',
     type: { en: 'Daughter', it: 'Figlia' },
     summary: {
-      en: 'Ginny is the youngest of Arthur’s seven children.',
-      it: 'Ginny è la più piccola dei sette figli di Arthur.',
+      en: 'Ginny is the youngest of Arthur’s children.',
+      it: 'Ginny è la più piccola dei figli di Arthur.',
     },
   },
   arthurHarry: {
@@ -508,8 +508,8 @@ const links = {
   luciusGinny: {
     character: 'ginny-weasley',
     type: {
-      en: 'Girl he gives the diary to',
-      it: 'Ragazza a cui dà il diario',
+      en: 'Girl he slips the diary to',
+      it: 'Ragazza a cui rifila il diario',
     },
     summary: {
       en: 'Lucius hid Tom Riddle’s diary among Ginny’s school things, in the bookshop in Diagon Alley.',
@@ -530,11 +530,11 @@ const links = {
     character: 'arthur-weasley',
     type: {
       en: 'Wizard he attacks from behind',
-      it: 'Mago che attacca alle spalle',
+      it: 'Mago che cerca di colpire alle spalle',
     },
     summary: {
       en: 'Arthur is out on a raid for the Ministry of Magic. When he turns his back, Mundungus tries to put a hex on him.',
-      it: 'Arthur sta facendo una perquisizione per il Ministero della Magia. Quando si gira, Mundungus cerca di lanciargli una fattura.',
+      it: 'Arthur sta facendo una perquisizione per il Ministero della Magia. Quando gli volta le spalle, Mundungus cerca di lanciargli una fattura.',
     },
   },
   // mr-borgin
@@ -559,8 +559,8 @@ const links = {
     character: 'gilderoy-lockhart',
     type: { en: 'Writer she admires', it: 'Scrittore che ammira' },
     summary: {
-      en: 'Gladys Gudgeon writes to Lockhart every week.',
-      it: 'Gladys Gudgeon scrive ad Allock tutte le settimane.',
+      en: 'Gladys Gudgeon is a great admirer of Lockhart. During a detention Harry helps him answer her letter.',
+      it: 'Gladys Gudgeon è una grande ammiratrice di Allock. Durante una punizione Harry lo aiuta a rispondere alla sua lettera.',
     },
   },
   // veronica-smethley
@@ -609,6 +609,17 @@ const links = {
     summary: {
       en: 'At the Duelling Club, Snape knocks Lockhart down with a single spell.',
       it: 'Al Club dei Duellanti Piton butta a terra Allock con un solo incantesimo.',
+    },
+  },
+  lockhartRonSpell: {
+    character: 'ron-weasley',
+    type: {
+      en: 'Boy whose wand he takes',
+      it: 'Ragazzo a cui prende la bacchetta',
+    },
+    summary: {
+      en: 'Lockhart takes Ron’s broken wand to cast a Memory Charm on the boys, but the spell backfires on him.',
+      it: 'Allock prende la bacchetta rotta di Ron per lanciare un Incantesimo di Memoria sui ragazzi, ma l’incantesimo gli si ritorce contro.',
     },
   },
   // dobby
@@ -690,7 +701,7 @@ export const wizardingWorldRelationships = {
     },
     {
       ...NOT_SHOWN,
-      chapter: 20,
+      chapter: 21,
       value: [
         links.billMolly,
         links.billArthur,
@@ -719,7 +730,7 @@ export const wizardingWorldRelationships = {
     },
     {
       ...NOT_SHOWN,
-      chapter: 20,
+      chapter: 21,
       value: [
         links.charlieMolly,
         links.charlieArthur,
@@ -922,6 +933,15 @@ export const wizardingWorldRelationships = {
     {
       ...NOT_SHOWN,
       chapter: 33,
+      value: [
+        links.lockhartHarryFraud,
+        links.lockhartRonSpell,
+        links.lockhartSnape,
+      ],
+    },
+    {
+      ...NOT_SHOWN,
+      chapter: 34,
       film: 2,
       value: [links.lockhartHarryFraud, links.lockhartRon, links.lockhartSnape],
     },

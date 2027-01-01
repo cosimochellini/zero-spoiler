@@ -97,17 +97,17 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
       [
         6,
         [
-          'charlie-weasley: Younger brother',
+          'charlie-weasley: Brother',
           'ron-weasley: Younger brother',
           'ginny-weasley: Younger sister',
         ],
       ],
       [
-        20,
+        21,
         [
           'molly-weasley: Mother',
           'arthur-weasley: Father',
-          'charlie-weasley: Younger brother',
+          'charlie-weasley: Brother',
           'ron-weasley: Younger brother',
           'ginny-weasley: Younger sister',
         ],
@@ -117,7 +117,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
       [
         2,
         [
-          'charlie-weasley: Younger brother',
+          'charlie-weasley: Brother',
           'ron-weasley: Younger brother',
           'ginny-weasley: Younger sister',
         ],
@@ -131,18 +131,18 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
       [
         14,
         [
-          'bill-weasley: Older brother',
+          'bill-weasley: Brother',
           'ron-weasley: Younger brother',
           'ginny-weasley: Younger sister',
           'rubeus-hagrid: Friend with a dragon',
         ],
       ],
       [
-        20,
+        21,
         [
           'molly-weasley: Mother',
           'arthur-weasley: Father',
-          'bill-weasley: Older brother',
+          'bill-weasley: Brother',
           'ron-weasley: Younger brother',
           'rubeus-hagrid: Friend with a dragon',
         ],
@@ -354,7 +354,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
           'arthur-weasley: Enemy',
           'albus-dumbledore: Headmaster he fails to remove',
           'dobby: House-elf he loses',
-          'ginny-weasley: Girl he gives the diary to',
+          'ginny-weasley: Girl he slips the diary to',
         ],
       ],
     ],
@@ -367,7 +367,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
           'arthur-weasley: Enemy',
           'albus-dumbledore: Headmaster he fails to remove',
           'dobby: House-elf he loses',
-          'ginny-weasley: Girl he gives the diary to',
+          'ginny-weasley: Girl he slips the diary to',
         ],
       ],
     ],
@@ -464,7 +464,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
   'mrs-norris': {
     chapter: [
       [8, ['filch: Master']],
-      [25, ['filch: Master', 'harry-potter: Boy who finds her']],
+      [26, ['filch: Master', 'harry-potter: Boy who finds her']],
       [
         33,
         [
@@ -1186,6 +1186,14 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
           'justin-finch-fletchley: Friend',
         ],
       ],
+      [
+        32,
+        [
+          'ernie-macmillan: Friend',
+          'harry-potter: Boy she apologises to',
+          'justin-finch-fletchley: Friend',
+        ],
+      ],
     ],
     episode: [],
     film: [],
@@ -1205,6 +1213,14 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
         33,
         [
           'harry-potter: Boy he is afraid of',
+          'nearly-headless-nick: Ghost found with him',
+          'chamber-monster: Monster that petrifies him',
+        ],
+      ],
+      [
+        35,
+        [
+          'harry-potter: Boy he apologises to',
           'nearly-headless-nick: Ghost found with him',
           'chamber-monster: Monster that petrifies him',
         ],
@@ -1458,9 +1474,8 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
   },
   'ernie-macmillan': {
     chapter: [
-      [28, ['harry-potter: Boy he accuses']],
       [
-        29,
+        28,
         [
           'harry-potter: Boy he accuses',
           'justin-finch-fletchley: Friend he tells to hide',
@@ -1477,7 +1492,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
       ],
     ],
     episode: [],
-    film: [[2, ['harry-potter: Boy he accuses']]],
+    film: [],
   },
   'miss-fawcett': {
     chapter: [[28, ['gilderoy-lockhart: Teacher who runs the Duelling Club']]],
@@ -1675,7 +1690,7 @@ export const RETURNING_CARD_PAGES: Pages = {
         [
           'ron-weasley: Best friend',
           'hermione-granger: Friend',
-          'albus-dumbledore: Headmaster who explains',
+          'lord-voldemort: Enemy',
           'dobby: House-elf who warns him',
           'gilderoy-lockhart: Writer who uses his fame',
         ],
@@ -1685,7 +1700,7 @@ export const RETURNING_CARD_PAGES: Pages = {
         [
           'ron-weasley: Best friend',
           'hermione-granger: Friend',
-          'albus-dumbledore: Headmaster who explains',
+          'lord-voldemort: Enemy',
           'dobby: House-elf who wants him to leave',
           'gilderoy-lockhart: Writer who uses his fame',
         ],
@@ -1695,7 +1710,7 @@ export const RETURNING_CARD_PAGES: Pages = {
         [
           'ron-weasley: Best friend',
           'hermione-granger: Friend',
-          'albus-dumbledore: Headmaster who explains',
+          'lord-voldemort: Enemy',
           'dobby: House-elf who wants him to leave',
           'tom-riddle: Boy from the diary',
         ],
@@ -1705,7 +1720,7 @@ export const RETURNING_CARD_PAGES: Pages = {
         [
           'ron-weasley: Best friend',
           'hermione-granger: Friend who finds the answer',
-          'albus-dumbledore: Headmaster who explains',
+          'lord-voldemort: Enemy',
           'dobby: House-elf who wants him to leave',
           'tom-riddle: Boy from the diary',
         ],

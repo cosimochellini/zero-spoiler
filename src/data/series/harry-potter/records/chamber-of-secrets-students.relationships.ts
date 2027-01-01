@@ -85,8 +85,8 @@ const links = {
     character: 'ernie-macmillan',
     type: { en: 'Friend', it: 'Amico' },
     summary: {
-      en: 'Ernie is sure that Harry is behind the attacks, and Hannah listens to him.',
-      it: 'Ernie è sicuro che dietro le aggressioni ci sia Harry, e Hannah gli dà ascolto.',
+      en: 'After the Duelling Club Ernie tells Hannah that Harry is behind the attacks, and she listens to him.',
+      it: 'Dopo il Club dei Duellanti Ernie dice a Hannah che dietro le aggressioni c’è Harry, e lei gli dà ascolto.',
     },
   },
   hannahHarry: {
@@ -101,8 +101,16 @@ const links = {
     character: 'justin-finch-fletchley',
     type: { en: 'Friend', it: 'Amico' },
     summary: {
-      en: 'Justin is in Hufflepuff with Hannah. She is worried for him.',
-      it: 'Justin è a Tassorosso con Hannah. Lei è in pensiero per lui.',
+      en: 'Justin is in Hufflepuff with Hannah. Ernie tells her that Harry is after him.',
+      it: 'Justin è a Tassorosso con Hannah. Ernie le dice che Harry ce l’ha con lui.',
+    },
+  },
+  hannahHarrySorry: {
+    character: 'harry-potter',
+    type: { en: 'Boy she apologises to', it: 'Ragazzo a cui chiede scusa' },
+    summary: {
+      en: 'Hannah apologises to Harry with Ernie when Hermione is attacked too.',
+      it: 'Hannah chiede scusa a Harry insieme a Ernie quando viene aggredita anche Hermione.',
     },
   },
   // justin-finch-fletchley
@@ -123,6 +131,14 @@ const links = {
     summary: {
       en: 'At the Duelling Club Harry tells a snake to leave Justin alone. Justin thinks that he was setting it on him.',
       it: 'Al Club dei Duellanti Harry dice a un serpente di lasciare stare Justin. Justin crede che glielo stesse aizzando contro.',
+    },
+  },
+  justinHarrySorry: {
+    character: 'harry-potter',
+    type: { en: 'Boy he apologises to', it: 'Ragazzo a cui chiede scusa' },
+    summary: {
+      en: 'Justin thought that Harry had set a snake on him. At the end of the year he apologises.',
+      it: 'Justin credeva che Harry gli avesse aizzato contro un serpente. Alla fine dell’anno gli chiede scusa.',
     },
   },
   justinErnie: {
@@ -568,6 +584,11 @@ export const studentRelationships = {
       chapter: 28,
       value: [links.hannahErnie, links.hannahHarry, links.hannahJustin],
     },
+    {
+      ...NOT_SHOWN,
+      chapter: 32,
+      value: [links.hannahErnie, links.hannahHarrySorry, links.hannahJustin],
+    },
   ],
   'justin-finch-fletchley': [
     { ...NOT_SHOWN, chapter: 23, value: [links.justinHarry] },
@@ -581,6 +602,11 @@ export const studentRelationships = {
       chapter: 33,
       film: 2,
       value: [links.justinHarrySnake, links.justinNick, links.justinMonster],
+    },
+    {
+      ...NOT_SHOWN,
+      chapter: 35,
+      value: [links.justinHarrySorry, links.justinNick, links.justinMonster],
     },
   ],
   'terry-boot': [{ ...NOT_SHOWN, chapter: 28, value: [links.terryLockhart] }],
@@ -700,10 +726,9 @@ export const studentRelationships = {
     },
   ],
   'ernie-macmillan': [
-    { ...NOT_SHOWN, chapter: 28, film: 2, value: [links.ernieHarry] },
     {
       ...NOT_SHOWN,
-      chapter: 29,
+      chapter: 28,
       value: [links.ernieHarry, links.ernieJustin, links.ernieHannah],
     },
     {

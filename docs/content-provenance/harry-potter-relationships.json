@@ -665,7 +665,6 @@
     "ernie-macmillan": {
       "sources": [
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
-        "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Ernest_Macmillan-2048851.json"
       ]
     },
@@ -781,9 +780,9 @@
     "mortlake": "Through chapter 35 Mr Weasley only says that Mortlake was questioned. His case belongs to another office, and he meets no character of the archive. Judged from hp-en-Mortlake-1887489.json.",
     "hetty-bayliss": "Through chapter 35 she is a name in a newspaper, a Muggle who saw a car in the sky. She never learns who was in it. Judged from hp-en-Hetty_Bayliss-1841572.json.",
     "angus-fleet": "Through chapter 35 he is a name in a newspaper, a Muggle who saw a car in the sky. He never learns who was in it. Judged from hp-en-Angus_Fleet-1807136.json.",
-    "ogden": "Through chapter 35 he is only the name on a bottle of whisky. Judged from hp-en-Ogden-2034326.json.",
+    "ogden": "Through chapter 35 this is only the name on a bottle of whisky. Judged from hp-en-Ogden-2034326.json.",
     "madam-nettles": "Through chapter 35 she is only the writer of a letter in an advertisement. She meets no character of the archive. Judged from hp-en-Z._Nettles-2017959.json.",
     "warlock-prod": "Through chapter 35 he is only the writer of a letter in an advertisement. He meets no character of the archive. Judged from hp-en-Demetrius_Prod-2007714.json.",
-    "susan-bones": "Through chapter 35 the book only sorts her into Hufflepuff. The library gives her no exchange with a character of the archive in the book. Judged from hp-en-Susan_Bones-2048875.json."
+    "susan-bones": "Through chapter 35 the book only sorts her into Hufflepuff. The library gives her no exchange with a character of the archive in the book. In the films she only sits in class and at the Duelling Club. Judged from hp-en-Susan_Bones-2048875.json."
   }
 }

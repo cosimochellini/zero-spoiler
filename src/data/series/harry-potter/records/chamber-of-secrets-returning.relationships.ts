@@ -80,7 +80,7 @@ const links = {
     character: 'ron-weasley',
     type: { en: 'Pupil she punishes', it: 'Allievo che punisce' },
     summary: {
-      en: 'McGonagall gives Ron a detention, and writes to his family about the flying car.',
+      en: 'McGonagall gives Ron a detention, and his family gets a letter about the flying car.',
       it: 'La McGranitt mette in punizione Ron, e la sua famiglia riceve una lettera sull’auto volante.',
     },
   },
@@ -260,8 +260,8 @@ const links = {
     character: 'harry-potter',
     type: { en: 'Nephew he locks in', it: 'Nipote che tiene sotto chiave' },
     summary: {
-      en: 'Vernon locks Harry in his room and has bars put on the window, so that he cannot go back to Hogwarts.',
-      it: 'Vernon chiude Harry in camera e fa mettere le sbarre alla finestra, perché non torni a Hogwarts.',
+      en: 'Vernon locks Harry in his room, with bars on the window, so that he cannot go back to Hogwarts.',
+      it: 'Vernon chiude Harry in camera, con le sbarre alla finestra, perché non torni a Hogwarts.',
     },
   },
   // ron-weasley
@@ -294,10 +294,7 @@ const links = {
   },
   ronDracoSlugs: {
     character: 'draco-malfoy',
-    type: {
-      en: 'Boy he tries to curse',
-      it: 'Ragazzo a cui lancia un incantesimo',
-    },
+    type: { en: 'Boy he tries to curse', it: 'Ragazzo che cerca di colpire' },
     summary: {
       en: 'Draco insults Hermione. Ron tries to curse him, but his broken wand makes the spell hit Ron instead.',
       it: 'Draco insulta Hermione. Ron cerca di colpirlo, ma la sua bacchetta rotta gli ritorce contro l’incantesimo.',
@@ -365,8 +362,8 @@ const links = {
     character: 'lucius-malfoy',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'Draco’s father is rich, and a governor of Hogwarts.',
-      it: 'Il padre di Draco è ricco e fa parte del consiglio di Hogwarts.',
+      en: 'Draco’s father is a rich wizard. As a governor of Hogwarts, he has Dumbledore suspended.',
+      it: 'Il padre di Draco è un mago ricco. Come membro del consiglio di Hogwarts, fa sospendere Silente.',
     },
   },
   dracoLuciusRich: {
@@ -389,8 +386,8 @@ const links = {
     character: 'harry-potter',
     type: { en: 'Rival Seeker', it: 'Cercatore rivale' },
     summary: {
-      en: 'Draco becomes Slytherin’s Seeker, and plays against Harry.',
-      it: 'Draco diventa il Cercatore di Serpeverde, e gioca contro Harry.',
+      en: 'Draco becomes Slytherin’s Seeker. Harry is Gryffindor’s.',
+      it: 'Draco diventa il Cercatore di Serpeverde. Harry è quello di Grifondoro.',
     },
   },
   // crabbe
@@ -422,8 +419,8 @@ const links = {
     character: 'molly-weasley',
     type: { en: 'Mother', it: 'Madre' },
     summary: {
-      en: 'Percy is the third of Molly’s seven children.',
-      it: 'Percy è il terzo dei sette figli di Molly.',
+      en: 'Percy is one of Molly’s older sons.',
+      it: 'Percy è uno dei figli più grandi di Molly.',
     },
   },
   percyArthur: {
@@ -576,7 +573,7 @@ const links = {
     type: { en: 'Ghost he teases', it: 'Fantasma che prende in giro' },
     summary: {
       en: 'Peeves makes fun of Myrtle at Nick’s party, until she runs away in tears.',
-      it: 'Pix prende in giro Mirtilla alla festa di Nick, finché lei scappa in lacrime.',
+      it: 'Pix prende in giro Mirtilla alla festa di Nick, finché lei non scappa in lacrime.',
     },
   },
   peevesHarryAttack: {
@@ -715,7 +712,7 @@ export const returningRelationships = {
       value: [
         first.harryRonChess,
         first.harryHermioneTroll,
-        first.harryDumbledore,
+        first.harryVoldemortStone,
         links.harryDobby,
         links.harryLockhart,
       ],
@@ -726,7 +723,7 @@ export const returningRelationships = {
       value: [
         first.harryRonChess,
         first.harryHermioneTroll,
-        first.harryDumbledore,
+        first.harryVoldemortStone,
         links.harryDobbyBludger,
         links.harryLockhart,
       ],
@@ -737,7 +734,7 @@ export const returningRelationships = {
       value: [
         first.harryRonChess,
         first.harryHermioneTroll,
-        first.harryDumbledore,
+        first.harryVoldemortStone,
         links.harryDobbyBludger,
         links.harryRiddle,
       ],
@@ -748,7 +745,7 @@ export const returningRelationships = {
       value: [
         links.harryRonChamber,
         links.harryHermioneChamber,
-        first.harryDumbledore,
+        first.harryVoldemortStone,
         links.harryDobbyBludger,
         links.harryRiddle,
       ],

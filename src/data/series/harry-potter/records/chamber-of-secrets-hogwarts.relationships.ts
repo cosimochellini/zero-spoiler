@@ -116,7 +116,7 @@ const links = {
     type: { en: 'Guest at his party', it: 'Ospite alla sua festa' },
     summary: {
       en: 'Nick gets Harry out of trouble with Filch. In return Harry goes to the party for the anniversary of Nick’s death.',
-      it: 'Nick toglie Harry dai guai con Gazza. In cambio Harry va alla festa per l’anniversario della sua morte.',
+      it: 'Nick toglie Harry dai guai con Gazza. In cambio Harry va alla festa per l’anniversario della morte di Nick.',
     },
   },
   nickPodmore: {
@@ -124,7 +124,7 @@ const links = {
     type: { en: 'Ghost who turns him down', it: 'Fantasma che lo rifiuta' },
     summary: {
       en: 'Sir Patrick does not let Nick join the Headless Hunt, because his head is not completely cut off.',
-      it: 'Sir Patrick non ammette Nick tra i cacciatori senza testa, perché la sua non è staccata del tutto.',
+      it: 'Sir Patrick non ammette Nick alla Caccia dei Senzatesta, perché la sua testa non è staccata del tutto.',
     },
   },
   nickHarryFinds: {
@@ -246,8 +246,8 @@ const links = {
       it: 'Gatta che le sue piante possono guarire',
     },
     summary: {
-      en: 'Professor Sprout grows the Mandrakes that will bring the petrified Mrs Norris back.',
-      it: 'La professoressa Sprite coltiva le mandragole che servono a risvegliare Mrs Purr, pietrificata.',
+      en: 'Mrs Norris is petrified. Professor Sprout grows the Mandrakes needed to cure her.',
+      it: 'Mrs Purr viene pietrificata. La professoressa Sprite coltiva le mandragole che servono a guarirla.',
     },
   },
   // patrick-delaney-podmore
@@ -256,7 +256,7 @@ const links = {
     type: { en: 'Ghost he does not let in', it: 'Fantasma che non ammette' },
     summary: {
       en: 'Sir Patrick leads the Headless Hunt and turns Nick down. Then he comes to Nick’s party and steals the show.',
-      it: 'Sir Patrick guida i cacciatori senza testa e rifiuta Nick. Poi va alla sua festa e gli ruba la scena.',
+      it: 'Sir Patrick guida la Caccia dei Senzatesta e non ammette Nick. Poi va alla sua festa e gli ruba la scena.',
     },
   },
   // wailing-widow
@@ -277,7 +277,7 @@ const links = {
     },
     summary: {
       en: 'Peeves makes fun of Myrtle at Nick’s party, until she runs away in tears.',
-      it: 'Pix prende in giro Mirtilla alla festa di Nick, finché lei scappa in lacrime.',
+      it: 'Pix prende in giro Mirtilla alla festa di Nick, finché lei non scappa in lacrime.',
     },
   },
   myrtleHermione: {
@@ -529,8 +529,8 @@ const links = {
     character: 'rubeus-hagrid',
     type: { en: 'Student he expels', it: 'Studente che espelle' },
     summary: {
-      en: 'Hagrid is expelled when Professor Dippet is headmaster, because people believe that he opened the Chamber of Secrets.',
-      it: 'Hagrid viene espulso quando il preside è il professor Dippet, perché si crede che abbia aperto la Camera dei Segreti.',
+      en: 'Hagrid is accused of opening the Chamber of Secrets, and is expelled while Professor Dippet is headmaster.',
+      it: 'Hagrid viene accusato di aver aperto la Camera dei Segreti, ed è espulso quando il preside è il professor Dippet.',
     },
   },
 } satisfies Record<string, Relationship>

@@ -141,8 +141,8 @@ const links = {
       it: 'Ragazzo a cui porta una Strillettera',
     },
     summary: {
-      en: 'Errol brings Ron a Howler from his mother at breakfast.',
-      it: 'Errol porta a Ron, a colazione, una Strillettera di sua madre.',
+      en: 'Errol brings Ron a Howler from his mother, in front of the whole school.',
+      it: 'Errol porta a Ron una Strillettera di sua madre, davanti a tutta la scuola.',
     },
   },
   errolMolly: {
@@ -304,8 +304,8 @@ const links = {
     character: 'rubeus-hagrid',
     type: { en: 'Man who raised him', it: 'Uomo che lo ha cresciuto' },
     summary: {
-      en: 'Hagrid raised Aragog from an egg when he was a student at Hogwarts. Aragog has never harmed anyone there out of respect for him.',
-      it: 'Hagrid ha cresciuto Aragog da un uovo quando era studente a Hogwarts. Per rispetto verso di lui, lì Aragog non ha mai fatto del male a nessuno.',
+      en: 'Hagrid kept Aragog hidden at Hogwarts when he was a student. When Aragog was accused of being the monster, Hagrid took him to the Forbidden Forest.',
+      it: 'Hagrid teneva Aragog nascosto a Hogwarts quando era studente. Quando Aragog fu accusato di essere il mostro, Hagrid lo portò nella Foresta Proibita.',
     },
   },
   aragogHarry: {
@@ -333,6 +333,14 @@ const links = {
     summary: {
       en: 'Spiders fear the Basilisk more than anything else. Aragog will not even say its name.',
       it: 'I ragni temono il Basilisco più di ogni altra cosa. Aragog non vuole nemmeno dirne il nome.',
+    },
+  },
+  aragogHagridEgg: {
+    character: 'rubeus-hagrid',
+    type: { en: 'Man who raised him', it: 'Uomo che lo ha cresciuto' },
+    summary: {
+      en: 'Hagrid raised Aragog from an egg when he was a student at Hogwarts. Aragog has never harmed anyone there out of respect for him.',
+      it: 'Hagrid ha cresciuto Aragog da un uovo quando era studente a Hogwarts. Per rispetto verso di lui, lì Aragog non ha mai fatto del male a nessuno.',
     },
   },
   // mosag
@@ -376,8 +384,8 @@ const links = {
       it: 'Ragazza che capisce cos’è',
     },
     summary: {
-      en: 'Hermione finds out that the monster is a Basilisk. It petrifies her before she can tell anyone.',
-      it: 'Hermione scopre che il mostro è un Basilisco. Viene pietrificata prima di poterlo dire a qualcuno.',
+      en: 'Hermione finds out that the monster is a Basilisk. It petrifies her before she can tell Harry and Ron.',
+      it: 'Hermione scopre che il mostro è un Basilisco. Viene pietrificata prima di poterlo dire a Harry e Ron.',
     },
   },
   monsterRiddle: {
@@ -404,7 +412,7 @@ export const creatureRelationships = {
     { ...NOT_SHOWN, chapter: 8, film: 1, value: [links.norrisFilch] },
     {
       ...NOT_SHOWN,
-      chapter: 25,
+      chapter: 26,
       value: [links.norrisFilch, links.norrisHarry],
     },
     {
@@ -505,7 +513,7 @@ export const creatureRelationships = {
       ...NOT_SHOWN,
       chapter: 33,
       value: [
-        links.aragogHagrid,
+        links.aragogHagridEgg,
         links.aragogMosag,
         links.aragogHarry,
         links.aragogMonster,
