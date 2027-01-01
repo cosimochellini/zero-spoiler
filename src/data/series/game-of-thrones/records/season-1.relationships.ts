@@ -40460,7 +40460,7 @@ const dragonstone7 = {
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'Daenerys’s Hand, who proposes to catch a wight and show it to Cersei to win a truce.',
-      it: 'Il Primo Cavaliere di Daenerys, che propone di catturare un non morto e mostrarlo a Cersei per ottenere una tregua.',
+      it: 'Il Primo Cavaliere di Daenerys. Tyrion propone di catturare un non morto e mostrarlo a Cersei per ottenere una tregua.',
     },
   },
   jnDaenerys66: {
@@ -40518,7 +40518,7 @@ const dragonstone7 = {
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'Daenerys’s Hand, who wishes Jon could lie a little, then goes alone to Cersei to save the truce.',
-      it: 'Il Primo Cavaliere di Daenerys, che vorrebbe che Jon sapesse mentire un po’, poi va da solo da Cersei per salvare la tregua.',
+      it: 'Il Primo Cavaliere di Daenerys. Tyrion vorrebbe che Jon sapesse mentire un po’, poi va da solo da Cersei per salvare la tregua.',
     },
   },
   tyDaenerys62: {

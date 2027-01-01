@@ -101,11 +101,11 @@ unchanged.
 ## Decisions
 
 - **Jon's page is shared.** This group writes Jon's Winterfell snapshots
-  (61, 62) and his cards on Sansa, Arya, Bran, Ned Umber, Lyanna Mormont, Petyr,
-  Lyanna Stark and Rhaegar. His cards on Daenerys, Davos, Tyrion, Jorah, Theon,
-  Gendry, Benjen, Beric and Cersei are the Dragonstone group's (#2613), and Jon
-  is filed in that group's row. Each episode has one snapshot of at most five
-  cards, each episode's new cards first:
+  (61, 62) and his cards on Sansa, Arya (removed by #2724), Bran, Ned Umber,
+  Lyanna Mormont, Petyr, Lyanna Stark and Rhaegar. His cards on Daenerys, Davos,
+  Tyrion, Jorah, Theon, Gendry, Benjen, Beric and Cersei are the Dragonstone
+  group's (#2613), and Jon is filed in that group's row. Each episode has one
+  snapshot of at most five cards, each episode's new cards first:
   - 61 and 62 carry Davos's and Tormund's season-6 cards, since Dragonstone
     writes no newer one before 63;
   - 63 and 64 carry the North's card on Sansa from 62;
