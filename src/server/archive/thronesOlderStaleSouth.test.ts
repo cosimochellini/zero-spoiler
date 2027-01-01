@@ -68,8 +68,7 @@ const PINS: StalePin[] = [
     at: 15,
     through: 15,
     snapshot: true,
-    retyped: false,
-    type: { en: 'King to win over', it: 'Re da conquistare' },
+    type: LATE_KING,
     words: {
       en: 'Renly, the Baratheon who also called himself king',
       it: 'Renly, il Baratheon che si era proclamato re a sua volta',
@@ -219,6 +218,14 @@ const PINS: StalePin[] = [
       en: 'Tyrion, who kept her hidden in the Tower of the Hand',
       it: 'Tyrion, che l’ha tenuta nascosta nella Torre del Primo Cavaliere',
     },
+  },
+  // Sibling of Pycelle's row on Tyrion: Varys's card at 20 (#2718).
+  {
+    owner: 'varys',
+    person: 'tyrion-lannister',
+    at: 20,
+    through: 23,
+    type: { en: 'Wounded former Hand', it: 'Ex Primo Cavaliere ferito' },
   },
 
   // Tyrion kills Tywin in "The Children" (40).
@@ -413,6 +420,18 @@ const PINS: StalePin[] = [
       it: 'Stannis, che Petyr, lasciando Grande Inverno, dava per vincitore',
     },
   },
+  // Sibling of Petyr's row on Stannis at 50: the card at 51 names him too.
+  {
+    owner: 'petyr-baelish',
+    person: 'stannis-baratheon',
+    at: 51,
+    through: 53,
+    type: { en: 'Defeated claimant', it: 'Pretendente sconfitto' },
+    words: {
+      en: 'Stannis, whom Petyr, leaving Winterfell, had expected',
+      it: 'Stannis, che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton. I Bolton hanno distrutto',
+    },
+  },
   {
     owner: 'podrick-payne',
     person: 'stannis-baratheon',
@@ -508,6 +527,34 @@ const PINS: StalePin[] = [
     at: 50,
     through: 50,
     type: { en: 'Late betrothed', it: 'Defunta promessa sposa' },
+  },
+  // Siblings of the rows on Myrcella at 50: Doran's and Jaime's cards on
+  // Trystane, who sails with her.
+  {
+    owner: 'doran-martell',
+    person: 'trystane-martell',
+    at: 50,
+    through: 50,
+    retyped: false,
+    type: { en: 'Son', it: 'Figlio' },
+    words: {
+      en: 'His son, who sails for King’s Landing with Myrcella',
+      it: 'Il figlio, che salpa con Myrcella per Approdo del Re',
+    },
+  },
+  {
+    owner: 'jaime-lannister',
+    person: 'trystane-martell',
+    at: 50,
+    through: 50,
+    type: {
+      en: 'Myrcella’s former betrothed',
+      it: 'Ex promesso sposo di Myrcella',
+    },
+    words: {
+      en: 'In Dorne Trystane spared Bronn on one condition.',
+      it: 'A Dorne Trystane ha risparmiato Bronn a una condizione.',
+    },
   },
 
   // Ellaria kills Doran, and the Sand Snakes Trystane, in "The Red Woman" (51).
@@ -690,6 +737,19 @@ const PINS: StalePin[] = [
     words: {
       en: 'Mace Tyrell, then master of coin,',
       it: 'Mace Tyrell, allora maestro del conio,',
+    },
+  },
+  // Sibling of Meryn's row on Mace: Pycelle's card at 60 (#2718).
+  {
+    owner: 'pycelle',
+    person: 'mace-tyrell',
+    at: 60,
+    through: 73,
+    retyped: false,
+    type: { en: 'Fellow councillor', it: 'Collega del concilio' },
+    words: {
+      en: 'Mace Tyrell, then master of coin, back on the small council.',
+      it: 'Mace Tyrell, allora maestro del conio, di nuovo al concilio ristretto.',
     },
   },
   {

@@ -10108,9 +10108,10 @@ const kingsLanding2 = {
       it: 'La regina reggente, che ha fatto uccidere la figlia neonata di Robert. Varys dice di non aver mai pensato che una neonata sembrasse una minaccia.',
     },
   },
+  // Tyrion is no longer Hand from "Valar Morghulis" (20) (#2718).
   varTyrionWounded: {
     character: 'tyrion-lannister',
-    type: { en: 'Wounded Hand', it: 'Primo Cavaliere ferito' },
+    type: { en: 'Wounded former Hand', it: 'Ex Primo Cavaliere ferito' },
     summary: {
       en: 'The former Hand, whom he visits to say that Bronn has lost his command. He thanks him for defending the city.',
       it: 'L’ex Primo Cavaliere, che visita per dirgli che Bronn ha perso il comando. Lo ringrazia per aver difeso la città.',
@@ -13049,7 +13050,7 @@ const riverlands2 = {
   // Renly dies in "The Ghost of Harrenhal" (15) (#2718).
   catRenly15: {
     character: 'renly-baratheon',
-    type: { en: 'King to win over', it: 'Re da conquistare' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'Renly, the Baratheon who also called himself king, whose help Robb sent her to ask for.',
       it: 'Renly, il Baratheon che si era proclamato re a sua volta, di cui Robb l’aveva mandata a chiedere l’aiuto.',
@@ -30326,6 +30327,18 @@ const dorne5 = {
       it: 'Il figlio del principe Doran, che partirà con Myrcella per Approdo del Re. Trystane risparmia Bronn a una condizione.',
     },
   },
+  // Myrcella dies in "Mother’s Mercy" (50) (#2718).
+  jaiTrystane50: {
+    character: 'trystane-martell',
+    type: {
+      en: 'Myrcella’s former betrothed',
+      it: 'Ex promesso sposo di Myrcella',
+    },
+    summary: {
+      en: 'Prince Doran’s son, who sailed with Myrcella for King’s Landing. In Dorne Trystane spared Bronn on one condition.',
+      it: 'Il figlio del principe Doran, che è salpato con Myrcella per Approdo del Re. A Dorne Trystane ha risparmiato Bronn a una condizione.',
+    },
+  },
   jaiBronn49: {
     character: 'bronn',
     type: { en: 'Companion', it: 'Compagno' },
@@ -33737,6 +33750,15 @@ const kingsLanding6 = {
       it: 'Lord Tyrell, maestro del conio, di nuovo al concilio ristretto.',
     },
   },
+  // Mace dies in "The Winds of Winter" (60) (#2718).
+  pycMace60: {
+    character: 'mace-tyrell',
+    type: { en: 'Fellow councillor', it: 'Collega del concilio' },
+    summary: {
+      en: 'Mace Tyrell, then master of coin, back on the small council.',
+      it: 'Mace Tyrell, allora maestro del conio, di nuovo al concilio ristretto.',
+    },
+  },
   pycQyburn60: {
     character: 'qyburn',
     type: { en: 'Rival and killer', it: 'Rivale e assassino' },
@@ -35823,13 +35845,13 @@ const north6 = {
       it: 'Il bruto che risponde che il suo popolo è stato invitato, e non è un invasore.',
     },
   },
-  // Petyr, the show.
+  // Petyr, the show. Named, as the claimant is dead (#2718).
   pbStannis51: {
     character: 'stannis-baratheon',
     type: { en: 'Defeated claimant', it: 'Pretendente sconfitto' },
     summary: {
-      en: 'The claimant Petyr, leaving Winterfell, expected to beat the Boltons. The Boltons destroyed his army.',
-      it: 'Il pretendente che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton. I Bolton hanno distrutto il suo esercito.',
+      en: 'Stannis, whom Petyr, leaving Winterfell, had expected to beat the Boltons. The Boltons destroyed his army.',
+      it: 'Stannis, che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton. I Bolton hanno distrutto il suo esercito.',
     },
   },
   pbOlenna51: {
@@ -56330,7 +56352,7 @@ export const season1Relationships = {
         dorne5.jaiMyrcella50,
         dorne5.jaiEllaria50,
         dorne5.jaiDoran49,
-        dorne5.jaiTrystane49,
+        dorne5.jaiTrystane50,
         dorne5.jaiBronn49,
       ],
     },
@@ -60188,7 +60210,7 @@ export const season1Relationships = {
         kingsLanding6.pycGregor53,
         kingsLanding6.pycCersei60,
         kingsLanding5.pycKevan60,
-        kingsLanding6.pycMace53,
+        kingsLanding6.pycMace60,
       ],
     },
     // Season 8 (#2692), "The Bells" (72): Cersei dies.
@@ -60201,7 +60223,7 @@ export const season1Relationships = {
         kingsLanding6.pycGregor53,
         kingsLanding6.pycCersei72,
         kingsLanding5.pycKevan60,
-        kingsLanding6.pycMace53,
+        kingsLanding6.pycMace60,
       ],
     },
     {

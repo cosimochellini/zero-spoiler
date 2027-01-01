@@ -1010,6 +1010,15 @@ const dorne = {
       it: 'Il figlio, mandato ad Approdo del Re con Myrcella a prendere il posto di Oberyn nel concilio ristretto. Il fidanzamento resta valido.',
     },
   },
+  // Myrcella dies in "Mother’s Mercy" (50) (#2718).
+  dorTrystane50: {
+    character: 'trystane-martell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, who sails for King’s Landing with Myrcella to take Oberyn’s seat on the small council.',
+      it: 'Il figlio, che salpa con Myrcella per Approdo del Re per prendere il posto di Oberyn nel concilio ristretto.',
+    },
+  },
   dorMyrcella49: {
     character: 'myrcella-baratheon',
     type: { en: 'Son’s betrothed', it: 'Promessa sposa del figlio' },
@@ -4591,7 +4600,7 @@ export const season5Relationships = {
       value: [
         dorne.dorMyrcella50,
         dorne.dorEllaria50,
-        dorne.dorTrystane49,
+        dorne.dorTrystane50,
         dorne.dorJaime49,
         dorne.dorObara49,
       ],

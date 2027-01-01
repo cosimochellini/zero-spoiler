@@ -696,11 +696,13 @@ const HELD: HeldRow[] = [
     at: 341,
     words: { en: 'stab Jon', it: 'pugnalano Jon' },
   },
+  // The betrothal ends with Myrcella's death in "Mother’s Mercy" (50), where
+  // Doran's card on Trystane is reworded (#2718, thronesOlderStaleSouth.test.ts).
   {
     owner: 'doran-martell',
     person: 'trystane-martell',
     unit: 'episode',
-    at: 51,
+    at: 50,
     gone: {
       en: ['The betrothal stands', 'sent to King’s Landing'],
       it: ['Il fidanzamento resta valido', 'mandato ad Approdo del Re'],
