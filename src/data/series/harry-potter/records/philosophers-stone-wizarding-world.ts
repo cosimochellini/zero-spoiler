@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -192,7 +193,10 @@ export const philosophersStoneWizardingWorld: Pick<
   dossiers: {
     'james-potter': {
       chronicle: chamberOfSecretsChronicles['james-potter'],
-      relationships: wizardingWorldRelationships['james-potter'],
+      relationships: [
+        ...wizardingWorldRelationships['james-potter'],
+        ...azkabanReturningSecondRelationships['james-potter'],
+      ],
       role: [
         {
           episode: 1,
@@ -226,7 +230,10 @@ export const philosophersStoneWizardingWorld: Pick<
     },
     'lily-potter': {
       chronicle: chamberOfSecretsChronicles['lily-potter'],
-      relationships: wizardingWorldRelationships['lily-potter'],
+      relationships: [
+        ...wizardingWorldRelationships['lily-potter'],
+        ...azkabanReturningSecondRelationships['lily-potter'],
+      ],
       role: { en: 'Harry’s mother', it: 'Madre di Harry' },
       affiliation: [
         {
@@ -260,7 +267,10 @@ export const philosophersStoneWizardingWorld: Pick<
     },
     'cornelius-fudge': {
       chronicle: chamberOfSecretsChronicles['cornelius-fudge'],
-      relationships: wizardingWorldRelationships['cornelius-fudge'],
+      relationships: [
+        ...wizardingWorldRelationships['cornelius-fudge'],
+        ...azkabanReturningSecondRelationships['cornelius-fudge'],
+      ],
       role: { en: 'Minister for Magic', it: 'Ministro della Magia' },
       affiliation: [
         {

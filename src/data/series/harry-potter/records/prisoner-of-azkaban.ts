@@ -1,5 +1,7 @@
+import { prisonerOfAzkabanCreatures } from './prisoner-of-azkaban-creatures'
 import { prisonerOfAzkabanHogwarts } from './prisoner-of-azkaban-hogwarts'
 import { prisonerOfAzkabanWizardingWorld } from './prisoner-of-azkaban-wizarding-world'
+import { azkabanWorldRelationships } from './prisoner-of-azkaban-wizarding-world.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -54,9 +56,11 @@ export const prisonerOfAzkaban: PotterSaga = {
     },
     ...prisonerOfAzkabanWizardingWorld.entries,
     ...prisonerOfAzkabanHogwarts.entries,
+    ...prisonerOfAzkabanCreatures.entries,
   ],
   dossiers: {
     'remus-lupin': {
+      relationships: azkabanWorldRelationships['remus-lupin'],
       role: [
         {
           ...NOT_SHOWN,
@@ -110,6 +114,7 @@ export const prisonerOfAzkaban: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 40, film: 3, value: 'alive' }],
     },
     'sybill-trelawney': {
+      relationships: azkabanWorldRelationships['sybill-trelawney'],
       role: { en: 'Divination teacher', it: 'Insegnante di Divinazione' },
       affiliation: [
         {
@@ -127,5 +132,6 @@ export const prisonerOfAzkaban: PotterSaga = {
     },
     ...prisonerOfAzkabanWizardingWorld.dossiers,
     ...prisonerOfAzkabanHogwarts.dossiers,
+    ...prisonerOfAzkabanCreatures.dossiers,
   },
 }

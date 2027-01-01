@@ -1,4 +1,8 @@
-import { NOT_SHOWN, type PotterSaga } from './saga'
+import type { PlaceDossier } from '~/data/types'
+
+import { azkabanCreatureRelationships } from './prisoner-of-azkaban-creatures.relationships'
+import { azkabanWorldRelationships } from './prisoner-of-azkaban-wizarding-world.relationships'
+import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
  * The records of the third story (#2734) that the first one already names or shows:
@@ -68,9 +72,38 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         },
         visual: { art: 'bathilda-bagshot', tint: 'wine' },
       },
+      // Books: Neville calls him when he finds him. Films: the same journey. Show: the same search in episode 2.
+      {
+        id: 'trevor',
+        kind: 'character',
+        revealedAtEpisode: 2,
+        revealedAtChapter: 6,
+        revealedAtFilm: 1,
+        name: { en: 'Trevor', it: 'Oscar' },
+        summary: {
+          en: 'The toad that belongs to Neville Longbottom.',
+          it: 'Il rospo di Neville Paciock.',
+        },
+        visual: { art: 'trevor', tint: 'green' },
+      },
+      // Books: the first-years cross it. Films and show: the same crossing. A plain description, not a name anyone says.
+      {
+        id: 'hogwarts-lake',
+        kind: 'place',
+        revealedAtEpisode: 2,
+        revealedAtChapter: 6,
+        revealedAtFilm: 1,
+        name: { en: 'Hogwarts lake', it: 'Lago di Hogwarts' },
+        summary: {
+          en: 'The large lake below the castle.',
+          it: 'Il grande lago sotto il castello.',
+        },
+        visual: { art: 'hogwarts-lake', tint: 'blue' },
+      },
     ],
     dossiers: {
       'sirius-black': {
+        relationships: azkabanWorldRelationships['sirius-black'],
         role: [
           {
             ...NOT_SHOWN,
@@ -129,6 +162,7 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 1, film: 3, value: 'alive' }],
       },
       'aunt-marge': {
+        relationships: azkabanWorldRelationships['aunt-marge'],
         role: [
           {
             ...NOT_SHOWN,
@@ -164,6 +198,7 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 2, film: 1, value: 'alive' }],
       },
       'tom-the-barman': {
+        relationships: azkabanWorldRelationships['tom-the-barman'],
         role: [
           {
             episode: 2,
@@ -213,5 +248,41 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         },
         status: [{ ...NOT_SHOWN, chapter: 5, value: 'unknown' }],
       },
+      'trevor': {
+        relationships: azkabanCreatureRelationships.trevor,
+        role: { en: 'Neville’s toad', it: 'Rospo di Neville' },
+        affiliation: [
+          {
+            episode: 2,
+            chapter: 6,
+            film: 1,
+            value: { en: 'Neville Longbottom', it: 'Neville Paciock' },
+          },
+        ],
+        log: {
+          en: 'He gets lost on the train to Hogwarts, and Hermione helps to look for him.',
+          it: 'Si perde sul treno per Hogwarts, e Hermione aiuta a cercarlo.',
+        },
+        status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
+      },
     },
   }
+
+export const PHILOSOPHERS_STONE_LATER_PLACES: Record<
+  string,
+  PlaceDossier<PotterVocabulary>
+> = {
+  'hogwarts-lake': {
+    form: 'lake',
+    region: 'school-grounds',
+    landmark: {
+      en: 'The castle above the water',
+      it: 'Il castello sopra l’acqua',
+    },
+    log: {
+      en: 'New students cross it in small boats on their first evening.',
+      it: 'I nuovi studenti lo attraversano su piccole barche la prima sera.',
+    },
+    filedHere: [],
+  },
+}

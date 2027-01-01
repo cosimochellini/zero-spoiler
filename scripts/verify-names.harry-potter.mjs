@@ -76,6 +76,8 @@ export const HARRY_POTTER_TITLES = {
   'three-broomsticks': 'Luoghi di Harry Potter#I tre manici di scopa',
   'cedric-diggory': 'Personaggi di Harry Potter#Cedric Diggory',
   'cho-chang': 'Personaggi di Harry Potter#Cho Chang',
+  'buckbeak': 'Personaggi di Harry Potter#Fierobecco',
+  'peter-pettigrew': 'Personaggi di Harry Potter#Peter Minus',
 }
 
 /**
@@ -189,4 +191,11 @@ export const HARRY_POTTER_NAMES_KEPT = {
   'bole': 'Bole',
   'defence-classroom': 'Aula di Difesa contro le Arti Oscure',
   'divination-classroom': 'Aula di Divinazione',
+  'trevor': 'Oscar',
+  'ripper': 'Squarta',
+  'crookshanks': 'Grattastinchi',
+  'dementors': 'Dissennatori',
+  'binky': 'Binky',
+  'bilius': 'Bilius',
+  'hogwarts-lake': 'Lago di Hogwarts',
 }

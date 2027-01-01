@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -363,7 +364,10 @@ export const chamberOfSecretsWizardingWorld: Pick<
     },
     'molly-weasley': {
       chronicle: chamberOfSecretsChronicles['molly-weasley'],
-      relationships: wizardingWorldRelationships['molly-weasley'],
+      relationships: [
+        ...wizardingWorldRelationships['molly-weasley'],
+        ...azkabanReturningSecondRelationships['molly-weasley'],
+      ],
       role: { en: 'Ron’s mother', it: 'Madre di Ron' },
       affiliation: [
         {
@@ -381,7 +385,10 @@ export const chamberOfSecretsWizardingWorld: Pick<
     },
     'arthur-weasley': {
       chronicle: chamberOfSecretsChronicles['arthur-weasley'],
-      relationships: wizardingWorldRelationships['arthur-weasley'],
+      relationships: [
+        ...wizardingWorldRelationships['arthur-weasley'],
+        ...azkabanReturningSecondRelationships['arthur-weasley'],
+      ],
       role: {
         en: 'Ministry of Magic official',
         it: 'Funzionario del Ministero della Magia',
@@ -402,7 +409,10 @@ export const chamberOfSecretsWizardingWorld: Pick<
     },
     'lucius-malfoy': {
       chronicle: chamberOfSecretsChronicles['lucius-malfoy'],
-      relationships: wizardingWorldRelationships['lucius-malfoy'],
+      relationships: [
+        ...wizardingWorldRelationships['lucius-malfoy'],
+        ...azkabanReturningSecondRelationships['lucius-malfoy'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
