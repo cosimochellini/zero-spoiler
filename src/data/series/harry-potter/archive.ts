@@ -9,6 +9,7 @@ import { CHAMBER_OF_SECRETS_CREATURES_PLACES } from './records/chamber-of-secret
 import { CHAMBER_OF_SECRETS_HOGWARTS_PLACES } from './records/chamber-of-secrets-hogwarts'
 import { CHAMBER_OF_SECRETS_LATER_PLACES } from './records/chamber-of-secrets-later'
 import { CHAMBER_OF_SECRETS_WORLD_PLACES } from './records/chamber-of-secrets-wizarding-world'
+import { gobletOfFire } from './records/goblet-of-fire'
 import {
   PHILOSOPHERS_STONE_PLACES,
   philosophersStone,
@@ -20,7 +21,12 @@ import { prisonerOfAzkaban } from './records/prisoner-of-azkaban'
 import { PRISONER_OF_AZKABAN_HOGWARTS_PLACES } from './records/prisoner-of-azkaban-hogwarts'
 import { PRISONER_OF_AZKABAN_WORLD_PLACES } from './records/prisoner-of-azkaban-wizarding-world'
 
-const sagas = [philosophersStone, chamberOfSecrets, prisonerOfAzkaban]
+const sagas = [
+  philosophersStone,
+  chamberOfSecrets,
+  prisonerOfAzkaban,
+  gobletOfFire,
+]
 
 /** The cast at the head of the landing chart and the featured row. */
 const LEADS = [
@@ -85,6 +91,14 @@ export const HARRY_POTTER_ARCHIVE: SeriesArchive = {
       'remus-lupin',
       'sybill-trelawney',
       'severus-snape',
+    ],
+    'the-goblet-of-fire': [
+      ...LEADS,
+      'alastor-moody',
+      'viktor-krum',
+      'fleur-delacour',
+      'cedric-diggory',
+      'barty-crouch',
     ],
   },
 }

@@ -65,5 +65,28 @@
       "nen": "ruling:#921"
     }
   },
-  "harry-potter": { "features": "ruling:#2576" }
+  "harry-potter": {
+    "features": "ruling:#2576",
+    "chronicle": {
+      "viktor-krum": "#2794",
+      "barty-crouch": "#2794",
+      "rita-skeeter": "#2794",
+      "alastor-moody": "#2794",
+      "igor-karkaroff": "#2794",
+      "fleur-delacour": "#2794"
+    },
+    "deathDrawing": { "barty-crouch": "#2791" },
+    "leadsNamed": {
+      "the-goblet-of-fire:harry-potter": "#2794",
+      "the-goblet-of-fire:ron-weasley": "#2794",
+      "the-goblet-of-fire:hermione-granger": "#2794",
+      "the-goblet-of-fire:albus-dumbledore": "#2794",
+      "the-goblet-of-fire:rubeus-hagrid": "#2794",
+      "the-goblet-of-fire:alastor-moody": "#2794",
+      "the-goblet-of-fire:viktor-krum": "#2794",
+      "the-goblet-of-fire:fleur-delacour": "#2794",
+      "the-goblet-of-fire:cedric-diggory": "#2794",
+      "the-goblet-of-fire:barty-crouch": "#2794"
+    }
+  }
 }
