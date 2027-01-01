@@ -221,7 +221,7 @@ export const CREATURE_FACTS: typeof WIZARDING_WORLD_FACTS = [
   ['chamber-monster', 'Salazar Slytherin', 'alive'],
 ]
 
-/** Characters whose cards and stories come with #2687 and #2688. */
+/** Characters whose stories come with #2688. */
 export const UNWRITTEN = new Set([
   'dobby',
   'gilderoy-lockhart',

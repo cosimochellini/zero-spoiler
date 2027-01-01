@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { hogwartsRelationships } from './chamber-of-secrets-hogwarts.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -334,6 +335,7 @@ export const chamberOfSecretsHogwarts: Pick<
   ],
   dossiers: {
     'patrick-delaney-podmore': {
+      relationships: hogwartsRelationships['patrick-delaney-podmore'],
       role: {
         en: 'Leader of the Headless Hunt',
         it: 'Capo della Caccia dei Senzatesta',
@@ -352,6 +354,7 @@ export const chamberOfSecretsHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 25, value: 'deceased' }],
     },
     'wailing-widow': {
+      relationships: hogwartsRelationships['wailing-widow'],
       role: { en: 'Ghost', it: 'Fantasma' },
       affiliation: [
         {
@@ -367,6 +370,7 @@ export const chamberOfSecretsHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 25, value: 'deceased' }],
     },
     'moaning-myrtle': {
+      relationships: hogwartsRelationships['moaning-myrtle'],
       role: [
         {
           ...NOT_SHOWN,
@@ -402,6 +406,7 @@ export const chamberOfSecretsHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 25, film: 2, value: 'deceased' }],
     },
     'professor-binns': {
+      relationships: hogwartsRelationships['professor-binns'],
       role: {
         en: 'History of Magic teacher',
         it: 'Insegnante di Storia della Magia',
@@ -420,6 +425,7 @@ export const chamberOfSecretsHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 26, value: 'deceased' }],
     },
     'godric-gryffindor': {
+      relationships: hogwartsRelationships['godric-gryffindor'],
       role: { en: 'Founder of Gryffindor', it: 'Fondatore di Grifondoro' },
       affiliation: [
         {
@@ -436,6 +442,7 @@ export const chamberOfSecretsHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 26, film: 2, value: 'deceased' }],
     },
     'helga-hufflepuff': {
+      relationships: hogwartsRelationships['helga-hufflepuff'],
       role: { en: 'Founder of Hufflepuff', it: 'Fondatrice di Tassorosso' },
       affiliation: [
         {
@@ -452,6 +459,7 @@ export const chamberOfSecretsHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 26, film: 2, value: 'deceased' }],
     },
     'rowena-ravenclaw': {
+      relationships: hogwartsRelationships['rowena-ravenclaw'],
       role: { en: 'Founder of Ravenclaw', it: 'Fondatrice di Corvonero' },
       affiliation: [
         {
@@ -468,6 +476,7 @@ export const chamberOfSecretsHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 26, film: 2, value: 'deceased' }],
     },
     'salazar-slytherin': {
+      relationships: hogwartsRelationships['salazar-slytherin'],
       role: { en: 'Founder of Slytherin', it: 'Fondatore di Serpeverde' },
       affiliation: [
         {
@@ -484,6 +493,7 @@ export const chamberOfSecretsHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 26, film: 2, value: 'deceased' }],
     },
     'madam-pince': {
+      relationships: hogwartsRelationships['madam-pince'],
       role: { en: 'Librarian of Hogwarts', it: 'Bibliotecaria di Hogwarts' },
       affiliation: [
         {
@@ -499,6 +509,7 @@ export const chamberOfSecretsHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 27, value: 'alive' }],
     },
     'professor-sinistra': {
+      relationships: hogwartsRelationships['professor-sinistra'],
       role: { en: 'Astronomy teacher', it: 'Insegnante di Astronomia' },
       affiliation: [
         {
@@ -514,6 +525,7 @@ export const chamberOfSecretsHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 28, value: 'alive' }],
     },
     'professor-dippet': {
+      relationships: hogwartsRelationships['professor-dippet'],
       role: {
         en: 'Headmaster of Hogwarts fifty years ago',
         it: 'Preside di Hogwarts cinquant’anni fa',

@@ -1,5 +1,6 @@
 import type { LocalizedText, PlaceDossier, Timeline } from '~/data/types'
 
+import { returningRelationships } from './chamber-of-secrets-returning.relationships'
 import { philosophersStoneCreatures } from './philosophers-stone-creatures'
 import { philosophersStoneHogwarts } from './philosophers-stone-hogwarts'
 import { philosophersStoneStudents } from './philosophers-stone-students'
@@ -610,7 +611,10 @@ export const philosophersStone: PotterSaga = {
   dossiers: {
     'albus-dumbledore': {
       chronicle: philosophersStoneChronicles['albus-dumbledore'],
-      relationships: philosophersStoneRelationships['albus-dumbledore'],
+      relationships: [
+        ...philosophersStoneRelationships['albus-dumbledore'],
+        ...returningRelationships['albus-dumbledore'],
+      ],
       role: [
         {
           episode: 1,
@@ -656,7 +660,10 @@ export const philosophersStone: PotterSaga = {
     },
     'minerva-mcgonagall': {
       chronicle: philosophersStoneChronicles['minerva-mcgonagall'],
-      relationships: philosophersStoneRelationships['minerva-mcgonagall'],
+      relationships: [
+        ...philosophersStoneRelationships['minerva-mcgonagall'],
+        ...returningRelationships['minerva-mcgonagall'],
+      ],
       role: [
         {
           episode: 1,
@@ -707,7 +714,10 @@ export const philosophersStone: PotterSaga = {
     },
     'rubeus-hagrid': {
       chronicle: philosophersStoneChronicles['rubeus-hagrid'],
-      relationships: philosophersStoneRelationships['rubeus-hagrid'],
+      relationships: [
+        ...philosophersStoneRelationships['rubeus-hagrid'],
+        ...returningRelationships['rubeus-hagrid'],
+      ],
       role: [
         {
           episode: 1,
@@ -759,7 +769,10 @@ export const philosophersStone: PotterSaga = {
     },
     'harry-potter': {
       chronicle: philosophersStoneChronicles['harry-potter'],
-      relationships: philosophersStoneRelationships['harry-potter'],
+      relationships: [
+        ...philosophersStoneRelationships['harry-potter'],
+        ...returningRelationships['harry-potter'],
+      ],
       role: [
         {
           episode: 1,
@@ -818,7 +831,10 @@ export const philosophersStone: PotterSaga = {
     },
     'lord-voldemort': {
       chronicle: philosophersStoneChronicles['lord-voldemort'],
-      relationships: philosophersStoneRelationships['lord-voldemort'],
+      relationships: [
+        ...philosophersStoneRelationships['lord-voldemort'],
+        ...returningRelationships['lord-voldemort'],
+      ],
       role: { en: 'Dark wizard', it: 'Mago oscuro' },
       affiliation: [
         {
@@ -885,7 +901,10 @@ export const philosophersStone: PotterSaga = {
     },
     'vernon-dursley': {
       chronicle: philosophersStoneStudentChronicles['vernon-dursley'],
-      relationships: philosophersStoneRelationships['vernon-dursley'],
+      relationships: [
+        ...philosophersStoneRelationships['vernon-dursley'],
+        ...returningRelationships['vernon-dursley'],
+      ],
       role: { en: 'Harry Potter’s uncle', it: 'Zio di Harry Potter' },
       affiliation: [
         {
@@ -976,7 +995,10 @@ export const philosophersStone: PotterSaga = {
     },
     'ron-weasley': {
       chronicle: philosophersStoneStudentChronicles['ron-weasley'],
-      relationships: philosophersStoneRelationships['ron-weasley'],
+      relationships: [
+        ...philosophersStoneRelationships['ron-weasley'],
+        ...returningRelationships['ron-weasley'],
+      ],
       role: BOY_AT_HOGWARTS,
       affiliation: [
         {
@@ -995,7 +1017,10 @@ export const philosophersStone: PotterSaga = {
     },
     'hermione-granger': {
       chronicle: philosophersStoneStudentChronicles['hermione-granger'],
-      relationships: philosophersStoneRelationships['hermione-granger'],
+      relationships: [
+        ...philosophersStoneRelationships['hermione-granger'],
+        ...returningRelationships['hermione-granger'],
+      ],
       role: [
         {
           episode: 2,
@@ -1052,7 +1077,10 @@ export const philosophersStone: PotterSaga = {
     },
     'draco-malfoy': {
       chronicle: philosophersStoneStudentChronicles['draco-malfoy'],
-      relationships: philosophersStoneRelationships['draco-malfoy'],
+      relationships: [
+        ...philosophersStoneRelationships['draco-malfoy'],
+        ...returningRelationships['draco-malfoy'],
+      ],
       role: [
         {
           episode: 2,
@@ -1099,7 +1127,10 @@ export const philosophersStone: PotterSaga = {
     },
     'crabbe': {
       chronicle: philosophersStoneStudentChronicles.crabbe,
-      relationships: philosophersStoneRelationships.crabbe,
+      relationships: [
+        ...philosophersStoneRelationships.crabbe,
+        ...returningRelationships.crabbe,
+      ],
       role: BOY_AT_HOGWARTS,
       affiliation: [
         {
@@ -1118,7 +1149,10 @@ export const philosophersStone: PotterSaga = {
     },
     'goyle': {
       chronicle: philosophersStoneStudentChronicles.goyle,
-      relationships: philosophersStoneRelationships.goyle,
+      relationships: [
+        ...philosophersStoneRelationships.goyle,
+        ...returningRelationships.goyle,
+      ],
       role: BOY_AT_HOGWARTS,
       affiliation: [
         {
@@ -1137,7 +1171,10 @@ export const philosophersStone: PotterSaga = {
     },
     'percy-weasley': {
       chronicle: philosophersStoneStudentChronicles['percy-weasley'],
-      relationships: philosophersStoneRelationships['percy-weasley'],
+      relationships: [
+        ...philosophersStoneRelationships['percy-weasley'],
+        ...returningRelationships['percy-weasley'],
+      ],
       role: { en: 'Gryffindor prefect', it: 'Prefetto di Grifondoro' },
       affiliation: [
         {
@@ -1156,7 +1193,10 @@ export const philosophersStone: PotterSaga = {
     },
     'fred-weasley': {
       chronicle: philosophersStoneStudentChronicles['fred-weasley'],
-      relationships: philosophersStoneRelationships['fred-weasley'],
+      relationships: [
+        ...philosophersStoneRelationships['fred-weasley'],
+        ...returningRelationships['fred-weasley'],
+      ],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
         {
@@ -1175,7 +1215,10 @@ export const philosophersStone: PotterSaga = {
     },
     'george-weasley': {
       chronicle: philosophersStoneStudentChronicles['george-weasley'],
-      relationships: philosophersStoneRelationships['george-weasley'],
+      relationships: [
+        ...philosophersStoneRelationships['george-weasley'],
+        ...returningRelationships['george-weasley'],
+      ],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
         {
@@ -1194,7 +1237,10 @@ export const philosophersStone: PotterSaga = {
     },
     'ginny-weasley': {
       chronicle: philosophersStoneStudentChronicles['ginny-weasley'],
-      relationships: philosophersStoneRelationships['ginny-weasley'],
+      relationships: [
+        ...philosophersStoneRelationships['ginny-weasley'],
+        ...returningRelationships['ginny-weasley'],
+      ],
       role: [
         {
           episode: 2,
@@ -1235,7 +1281,10 @@ export const philosophersStone: PotterSaga = {
     },
     'severus-snape': {
       chronicle: philosophersStoneChronicles['severus-snape'],
-      relationships: philosophersStoneRelationships['severus-snape'],
+      relationships: [
+        ...philosophersStoneRelationships['severus-snape'],
+        ...returningRelationships['severus-snape'],
+      ],
       role: [
         {
           episode: 2,
@@ -1276,7 +1325,10 @@ export const philosophersStone: PotterSaga = {
     },
     'filch': {
       chronicle: philosophersStoneChronicles.filch,
-      relationships: philosophersStoneRelationships.filch,
+      relationships: [
+        ...philosophersStoneRelationships.filch,
+        ...returningRelationships.filch,
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -1310,7 +1362,10 @@ export const philosophersStone: PotterSaga = {
     },
     'peeves': {
       chronicle: philosophersStoneChronicles.peeves,
-      relationships: philosophersStoneRelationships.peeves,
+      relationships: [
+        ...philosophersStoneRelationships.peeves,
+        ...returningRelationships.peeves,
+      ],
       role: { en: 'Poltergeist', it: 'Poltergeist' },
       affiliation: [
         { ...NOT_SHOWN, chapter: 7, value: { en: 'Hogwarts', it: 'Hogwarts' } },
