@@ -91,6 +91,19 @@
       "fabian-prewett": "#2825",
       "dorcas-meadowes": "#2825",
       "kreacher": "#2825",
+      "mrs-black": "#2825",
+      "andromeda-tonks": "#2825",
+      "ted-tonks": "#2825",
+      "phineas-nigellus": "#2825",
+      "regulus-black": "#2825",
+      "alphard-black": "#2825",
+      "araminta-meliflua": "#2825",
+      "elladora-black": "#2825",
+      "everard": "#2825",
+      "dilys-derwent": "#2825",
+      "elfrida-cragg": "#2825",
+      "urquhart-rackharrow": "#2825",
+      "fortescue-headmaster": "#2825",
       "dolores-umbridge": "#2825",
       "luna-lovegood": "#2825"
     },
@@ -106,6 +119,10 @@
       "the-order-of-the-phoenix:nymphadora-tonks": "#2825",
       "the-order-of-the-phoenix:kingsley-shacklebolt": "#2825"
     },
-    "deathDrawing": { "sirius-black": "#2819", "bode": "#2821" }
+    "deathDrawing": {
+      "sirius-black": "#2819",
+      "bode": "#2821",
+      "mrs-black": "#2820"
+    }
   }
 }

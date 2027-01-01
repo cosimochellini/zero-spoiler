@@ -746,6 +746,6 @@ export const ORDER_OF_THE_PHOENIX_ORDER_PLACES: Record<
       en: 'The guard brings Harry to this address after they leave Privet Drive.',
       it: 'La scorta porta Harry a questo indirizzo dopo la partenza da Privet Drive.',
     },
-    filedHere: ['kreacher'],
+    filedHere: ['kreacher', 'mrs-black', 'phineas-nigellus'],
   },
 }
