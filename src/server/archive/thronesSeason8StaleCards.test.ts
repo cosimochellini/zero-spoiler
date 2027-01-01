@@ -50,6 +50,11 @@ const PINS: StalePin[] = [
     person: 'jon-snow',
     at: 68,
     type: { en: 'Half-brother', it: 'Fratellastro' },
+    // Told in the past from here (#2716).
+    words: {
+      en: 'Hot Pie told her that Jon had beaten the Boltons',
+      it: 'Frittella le ha raccontato che Jon aveva sconfitto i Bolton',
+    },
   },
   {
     owner: 'asha-greyjoy',
@@ -113,9 +118,10 @@ const PINS: StalePin[] = [
     person: 'jon-snow',
     at: 68,
     type: { en: 'Companion', it: 'Compagno' },
+    // Jon is named as the king he then was (#2716).
     words: {
-      en: 'Jon Snow, named King in the North',
-      it: 'Jon Snow, proclamato Re del Nord',
+      en: 'Jon Snow, then King in the North.',
+      it: 'Jon Snow, allora Re del Nord.',
     },
   },
   {
@@ -152,7 +158,11 @@ const PINS: StalePin[] = [
     person: 'jon-snow',
     at: 68,
     type: { en: 'King he knelt to', it: 'Re davanti a cui si è inginocchiato' },
-    words: { en: 'Jon, newly named king', it: 'Jon, appena proclamato re' },
+    // Jon is named as the king he then was (#2716).
+    words: {
+      en: 'Jon, then King in the North, at Winterfell.',
+      it: 'Jon, allora Re del Nord, a Grande Inverno.',
+    },
   },
   {
     owner: 'ned-umber',

@@ -952,6 +952,14 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#2726',
     owners: ['gregor-clegane'],
   },
+  // The show's older stale cards on the North, the Wall and Essos (#2716),
+  // the last batch of #2709: Mag's and Orell's first stage-5 snapshots,
+  // at Mance's death in "The Wars to Come" (41).
+  {
+    group: 'Older stale cards on the North, the Wall and Essos',
+    issue: '#2716',
+    owners: ['mag-the-mighty', 'orell'],
+  },
 ]
 
 /**
@@ -1220,6 +1228,25 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     group: 'Older book cards whose present state ended',
     issue: '#2726',
     owners: ['salladhor-saan'],
+  },
+  // The show's older stale cards on the North, the Wall and Essos (#2716),
+  // the last batch of #2709: the first stage-6 snapshots of Aemon, where
+  // Jon gives up his command in "Oathbreaker" (53), of Othor and Jafer
+  // Flowers, where Benjen turns up beyond the Wall in "Blood of My Blood"
+  // (56), and of Catelyn, Robb, Stevron and Talisa, at Walder's death in "The
+  // Winds of Winter" (60).
+  {
+    group: 'Older stale cards on the North, the Wall and Essos',
+    issue: '#2716',
+    owners: [
+      'aemon',
+      'jafer-flowers',
+      'othor',
+      'catelyn-stark',
+      'robb-stark',
+      'stevron-frey',
+      'talisa-maegyr',
+    ],
   },
   // The older book cards on the North, the Wall and Essos (#2719), a batch
   // of #2709: the pages it gives a first stage-6 snapshot, where Mance burns
@@ -1490,6 +1517,15 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     group: 'Older cards on castellans, captains and lesser lords',
     issue: '#2732',
     owners: ['lancel-lannister'],
+  },
+  // The show's older stale cards on the North, the Wall and Essos (#2716),
+  // the last batch of #2709: Luwin's first stage-8 snapshot, at Theon's
+  // death in "The Long Night" (70), and Hot Pie's, where Jon has bent the
+  // knee, "Winterfell" (68).
+  {
+    group: 'Older stale cards on the North, the Wall and Essos',
+    issue: '#2716',
+    owners: ['luwin', 'hot-pie'],
   },
 ]
 
@@ -2118,6 +2154,12 @@ describe.each(LOCALES)(
       projected(owner, bookmark, locale).find(
         (relation) => relation.person.id === person,
       )
+    // Yoren's whole card on Arya, type and words, at a bookmark.
+    const yorenOnArya = (bookmark: Bookmark): string => {
+      const view = card('yoren', 'arya-stark', bookmark)
+
+      return view === undefined ? '' : `${view.type} · ${view.summary}`
+    }
     // Ned's words on Jon's page, Jafer's type on Jaremy's, Jon's on Halder's.
     const ned = (bookmark: Bookmark): string | undefined =>
       card('jon-snow', 'eddard-stark', bookmark)?.summary
@@ -2159,15 +2201,16 @@ describe.each(LOCALES)(
       expect(ned(ch(65))).toBeDefined()
       expect(ned(ch(66))).not.toBe(ned(ch(65)))
       // The books name Ned by the lordship he held then and tell his arrest
-      // as its own sentence (#2719); the show keeps its card.
+      // as its own sentence (#2719); the show names him the same way in its
+      // own words (#2716).
       const { show, books } = {
         en: {
-          show: 'The Lord of Winterfell, whose bastard son Jon is. Arrested for treason, he was beheaded in King’s Landing.',
+          show: 'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is. Arrested for treason, he was beheaded in King’s Landing.',
           books:
             'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is. Eddard was arrested for treason and beheaded in King’s Landing.',
         },
         it: {
-          show: 'Il lord di Grande Inverno, di cui Jon è il figlio bastardo. Arrestato per tradimento, è stato decapitato ad Approdo del Re.',
+          show: 'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Arrestato per tradimento, è stato decapitato ad Approdo del Re.',
           books:
             'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Eddard è stato arrestato per tradimento e decapitato ad Approdo del Re.',
         },
@@ -2201,6 +2244,19 @@ describe.each(LOCALES)(
       expect(people('yoren', ep(9))).not.toContain('gendry')
       expect(people('yoren', ep(10))).toContain('gendry')
       expect(people('yoren', ch(73))).not.toContain('gendry')
+    })
+
+    // The books' card on Arya at chapter 93 stays out of the show: an entry
+    // that lost its `source` would reach the episodes from 13.
+    it('keeps Yoren’s chapter-93 card on Arya out of the show', () => {
+      const books = yorenOnArya(ch(93))
+
+      expect(books).not.toBe('')
+      for (let count = 13; count <= 73; count += 1) {
+        expect(yorenOnArya(ep(count)), `episode ${String(count)}`).not.toBe(
+          books,
+        )
+      }
     })
 
     it('kills Jaremy by Jafer’s corpse in the books alone', () => {
@@ -7368,13 +7424,14 @@ describe.each(LOCALES)(
     // its card.
     it('tells Mord’s card on Lysa in each medium’s words at 37 and 224', () => {
       const { show, books } = {
+        // The show tells her death as past, in its own words (#2716).
         en: {
-          show: 'The lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
+          show: 'Lysa Arryn, then lady of the Eyrie, whose sky cells he kept. She died at the Moon Door.',
           books:
             'Lysa Arryn, then lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
         },
         it: {
-          show: 'La signora del Nido dell’Aquila, di cui custodiva le celle del cielo. Muore alla Porta della Luna.',
+          show: 'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo. Lysa è morta alla Porta della Luna.',
           books:
             'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo. Lysa muore alla Porta della Luna.',
         },
@@ -14821,11 +14878,13 @@ describe.each(LOCALES)(
     })
 
     it('keeps the cards the Wall’s dead die with', () => {
+      // Janos's and Aemon's last show pages are the ones that name Jon as
+      // the Lord Commander he was until "Oathbreaker" (53, #2716).
       const keeps = [
         ['mance-rayder', 'episode', 41],
         // Stannis's card is retyped at his death (#2718).
-        ['janos-slynt', 'episode', 50],
-        ['aemon', 'episode', 47],
+        ['janos-slynt', 'episode', 53],
+        ['aemon', 'episode', 53],
         ['aemon', 'chapter', 261],
         ['shireen-baratheon', 'episode', 49],
         ['selyse-baratheon', 'episode', 49],

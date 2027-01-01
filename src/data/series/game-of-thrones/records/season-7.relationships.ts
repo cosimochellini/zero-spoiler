@@ -30,12 +30,13 @@ const north = {
       it: 'Il nuovo re, a Grande Inverno. Jon non vuole togliere l’Ultimo Focolare agli Umber per essersi schierati con i Bolton. Chiama Ned davanti a sé, e il ragazzo si inginocchia e giura fedeltà a Casa Stark, ora e per sempre.',
     },
   },
+  // Older stale cards (#2716): Jon has bent the knee by "Winterfell" (68).
   nuJon68: {
     character: 'jon-snow',
     type: { en: 'King he knelt to', it: 'Re davanti a cui si è inginocchiato' },
     summary: {
-      en: 'Jon, newly named king, at Winterfell. Jon will not take Last Hearth from the Umbers for siding with the Boltons. He calls Ned before him, and the boy kneels and swears fealty to House Stark, now and always.',
-      it: 'Jon, appena proclamato re, a Grande Inverno. Jon non vuole togliere l’Ultimo Focolare agli Umber per essersi schierati con i Bolton. Chiama Ned davanti a sé, e il ragazzo si inginocchia e giura fedeltà a Casa Stark, ora e per sempre.',
+      en: 'Jon, then King in the North, at Winterfell. Jon would not take Last Hearth from the Umbers for siding with the Boltons. He called Ned before him, and the boy knelt and swore fealty to House Stark, now and always.',
+      it: 'Jon, allora Re del Nord, a Grande Inverno. Jon non ha voluto togliere l’Ultimo Focolare agli Umber per essersi schierati con i Bolton. Ha chiamato Ned davanti a sé, e il ragazzo si è inginocchiato e ha giurato fedeltà a Casa Stark, ora e per sempre.',
     },
   },
   nuSansa61: {

@@ -109,12 +109,13 @@ const essos = {
  */
 const wall = {
   // Karl Tanner, the show
+  // Older stale cards (#2716): Jeor dies in "And Now His Watch Is Ended" (24).
   kaJeor34: {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord Comandante' },
     summary: {
-      en: 'The Lord Commander, killed in the mutiny at Craster’s Keep. Karl drinks wine from Jeor’s skull.',
-      it: 'Il Lord Comandante, ucciso nell’ammutinamento alla Fortezza di Craster. Karl beve vino dal teschio di Jeor.',
+      en: 'Jeor Mormont, then Lord Commander, killed in the mutiny at Craster’s Keep. Karl drinks wine from Jeor’s skull.',
+      it: 'Jeor Mormont, allora Lord Comandante, ucciso nell’ammutinamento alla Fortezza di Craster. Karl beve vino dal teschio di Jeor.',
     },
   },
   kaRast34: {
