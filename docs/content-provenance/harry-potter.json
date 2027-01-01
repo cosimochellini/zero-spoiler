@@ -5100,5 +5100,171 @@
       "Gender: not told in the book.",
       "Italian: the name in the book."
     ]
+  },
+  "bane": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Bane",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who says his name first at 15.",
+      "Film: that his name is only in the cast; what he thinks of humans is taken from the book.",
+      "Italian: the name is from the Italian book; the dub never says it."
+    ]
+  },
+  "ronan": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Ronan",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who says his name first at 15.",
+      "Italian: the name is from the Italian book."
+    ]
+  },
+  "department-of-mysteries": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Department_of_Mysteries",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: that its work is secret, and that Mr Weasley knows nothing of it, as in the book."
+    ]
+  },
+  "ragnok": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Ragnok",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether it says that he works at Gringotts, as the wiki does; no affiliation is filed for it."
+    ]
+  },
+  "rabastan-lestrange": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Rabastan_Lestrange",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: that Sirius names him at 100; the library has no quote of it.",
+      "Book: whether chapter 119 gives his name."
+    ]
+  },
+  "karkus": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Karkus",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "golgomath": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Golgomath",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether Hagrid says that Golgomath himself killed Karkus, as the wiki does."
+    ]
+  },
+  "thestrals": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Hogwarts_Thestral_herd",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: who says the word first."
+    ]
+  },
+  "tenebrus": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Tenebrus",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "grawp": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Grawp",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "magorian": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Magorian",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who says his name at 124.",
+      "Film: that his name is only in the cast, and the colour of his hair."
+    ]
+  },
+  "archway-room": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Death_Chamber",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: the veil looks like mist, not cloth."
+    ]
+  },
+  "hall-of-prophecy": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Hall_of_Prophecy",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether anyone calls the room by this name; the wiki uses it as its title.",
+      "Italian: the wiki also calls it Stanza delle Profezie."
+    ]
+  },
+  "jugson": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Jugson",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
   }
 }

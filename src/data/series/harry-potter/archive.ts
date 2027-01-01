@@ -18,6 +18,7 @@ import { GOBLET_OF_FIRE_TOURNAMENT_PLACES } from './records/goblet-of-fire-tourn
 import { GOBLET_OF_FIRE_WORLD_CUP_PLACES } from './records/goblet-of-fire-world-cup'
 import { orderOfThePhoenix } from './records/order-of-the-phoenix'
 import { ORDER_OF_THE_PHOENIX_HOGWARTS_PLACES } from './records/order-of-the-phoenix-hogwarts'
+import { ORDER_OF_THE_PHOENIX_LAST_PLACES } from './records/order-of-the-phoenix-last'
 import { ORDER_OF_THE_PHOENIX_MINISTRY_PLACES } from './records/order-of-the-phoenix-ministry'
 import { ORDER_OF_THE_PHOENIX_ORDER_PLACES } from './records/order-of-the-phoenix-order'
 import {
@@ -59,6 +60,7 @@ const { core } = sagaArchive({
     ...CHAMBER_OF_SECRETS_WORLD_PLACES,
     ...CHAMBER_OF_SECRETS_HOGWARTS_PLACES,
     ...CHAMBER_OF_SECRETS_CREATURES_PLACES,
+    ...ORDER_OF_THE_PHOENIX_LAST_PLACES,
     ...ORDER_OF_THE_PHOENIX_HOGWARTS_PLACES,
     ...ORDER_OF_THE_PHOENIX_MINISTRY_PLACES,
     ...GOBLET_OF_FIRE_OMITTED_PLACES,
