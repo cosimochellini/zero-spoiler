@@ -12,11 +12,12 @@ import {
 } from './hogwarts-staff'
 import { HOUSE_DRAWINGS } from './houses'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
+import { STUDENT_DRAWINGS } from './students'
 import { WIZARDING_WORLD_DRAWINGS } from './wizarding-world'
 
 /**
- * What a person of the second story shows until its group is drawn (#2685
- * and #2686): a bust with a blank head and no face, as Game of Thrones' new
+ * What a person of the second story shows until its group is drawn
+ * (#2686): a bust with a blank head and no face, as Game of Thrones' new
  * characters showed. It stands for nobody, so it tells a reader nothing.
  */
 const PERSON: Stroke[] = [
@@ -58,30 +59,7 @@ export const DRAWINGS = {
   ...HOGWARTS_PLACE_DRAWINGS,
   ...CHAMBER_OF_SECRETS_DRAWINGS,
   ...WIZARDING_WORLD_DRAWINGS,
-  // #2681: the students, until #2685 draws them.
-  'lee-jordan': PERSON,
-  'seamus-finnigan': PERSON,
-  'lavender-brown': PERSON,
-  'hannah-abbott': PERSON,
-  'susan-bones': PERSON,
-  'justin-finch-fletchley': PERSON,
-  'terry-boot': PERSON,
-  'millicent-bulstrode': PERSON,
-  'oliver-wood': PERSON,
-  'parvati-patil': PERSON,
-  'pansy-parkinson': PERSON,
-  'dean-thomas': PERSON,
-  'angelina-johnson': PERSON,
-  'alicia-spinnet': PERSON,
-  'katie-bell': PERSON,
-  'marcus-flint': PERSON,
-  'adrian-pucey': PERSON,
-  'bletchley': PERSON,
-  'colin-creevey': PERSON,
-  'ernie-macmillan': PERSON,
-  'miss-fawcett': PERSON,
-  'olive-hornby': PERSON,
-  'penelope-clearwater': PERSON,
+  ...STUDENT_DRAWINGS,
   // #2682: the creatures and the last chapters, until #2686 draws them.
   'scabbers': CREATURE,
   'mrs-norris': CREATURE,

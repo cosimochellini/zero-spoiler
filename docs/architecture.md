@@ -396,9 +396,10 @@ cards (#2585) and a chronicle (#2586). The people #2679 to #2682 add under it
 have neither until #2687 and #2688. The second story (#2674) is being filed, its
 two new leads first (#2677), then its families, shops and officials (#2679),
 Hogwarts' staff and ghosts (#2680), the students (#2681) and the creatures
-(#2682). The families, shops and officials (#2683) and Hogwarts' staff, ghosts
-and rooms (#2684) are drawn; the rest show a placeholder until #2685 and #2686
-draw them. It files no arc page, rank or map. Its inventories are
+(#2682). The families, shops and officials (#2683), Hogwarts' staff, ghosts and
+rooms (#2684) and the students (#2685) are drawn; the creatures and the last
+characters show a placeholder until #2686 draws them. It files no arc page, rank
+or map. Its inventories are
 `docs/content-provenance/harry-potter-first-story.md` and
 `harry-potter-second-story.md` beside it. The dial of its landing page offers
 films as a third unit.
