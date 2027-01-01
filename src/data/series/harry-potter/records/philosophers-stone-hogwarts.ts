@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { hogwartsRelationships } from './chamber-of-secrets-hogwarts.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
+import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -437,7 +438,10 @@ export const philosophersStoneHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 14, film: 2, value: 'alive' }],
     },
     'fat-lady': {
-      chronicle: chamberOfSecretsChronicles['fat-lady'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['fat-lady'],
+        ...prisonerOfAzkabanChronicles['fat-lady'],
+      ],
       relationships: [
         ...hogwartsRelationships['fat-lady'],
         ...azkabanReturningSecondRelationships['fat-lady'],

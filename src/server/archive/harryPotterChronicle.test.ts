@@ -7,7 +7,7 @@ import type { Medium } from '~/lib/progress/spoiler'
 import type { ProseSegment } from '~/lib/view/records'
 import { SECOND_STORIES } from '~/test/harryPotterSecondStories'
 import { HARRY_POTTER_STORIES, type StoryStep } from '~/test/harryPotterStories'
-import { THIRD_CAST } from '~/test/harryPotterThirdStory'
+import { THIRD_STORIES } from '~/test/harryPotterThirdStories'
 import { loadedSeries } from '~/test/series'
 
 import { chronicleOf, chronicleRestOf } from './chronicle.server'
@@ -90,19 +90,18 @@ function storiesIn(owner: string, medium: Medium): StoryStep[] {
   return steps
 }
 
-// The third story’s stories come with its own issue.
-const OWNERS = archive.characters
-  .map(({ id }) => id)
-  .filter((id) => !THIRD_CAST.has(id))
+const OWNERS = archive.characters.map(({ id }) => id)
 
-/** Both stories' chronicles: a returning character's follows the first. */
-const STORIES: typeof HARRY_POTTER_STORIES = { ...SECOND_STORIES }
-for (const [owner, first] of Object.entries(HARRY_POTTER_STORIES)) {
-  const added = SECOND_STORIES[owner]
-  STORIES[owner] = {
-    chapter: [...first.chapter, ...(added?.chapter ?? [])],
-    episode: [...first.episode, ...(added?.episode ?? [])],
-    film: [...first.film, ...(added?.film ?? [])],
+/** Every story's chronicle: a returning character's follows the earlier ones. */
+const STORIES: typeof HARRY_POTTER_STORIES = {}
+for (const added of [HARRY_POTTER_STORIES, SECOND_STORIES, THIRD_STORIES]) {
+  for (const [owner, { chapter, episode, film }] of Object.entries(added)) {
+    const before = STORIES[owner]
+    STORIES[owner] = {
+      chapter: [...(before?.chapter ?? []), ...chapter],
+      episode: [...(before?.episode ?? []), ...episode],
+      film: [...(before?.film ?? []), ...film],
+    }
   }
 }
 
@@ -133,6 +132,8 @@ describe('Harry Potter chronicles', () => {
     { bookmark: at.chapter(17), last: 17 },
     { bookmark: at.film(2), last: 35 },
     { bookmark: at.chapter(35), last: 35 },
+    { bookmark: at.film(3), last: 57 },
+    { bookmark: at.chapter(57), last: 57 },
   ])(
     'lists the home page’s stories last first at $bookmark',
     ({ bookmark, last }) => {
@@ -187,6 +188,30 @@ describe('Harry Potter chronicles', () => {
       last: 34,
       first: 35,
       said: /his servant|suo servo/u,
+    },
+    {
+      told: 'what Lupin is',
+      last: 51,
+      first: 52,
+      said: /werewol|lupo mannaro|lupi mannari/u,
+    },
+    {
+      told: 'that Black is innocent',
+      last: 53,
+      first: 54,
+      said: /(?:is|was) innocent|(?:è|essere) innocente/u,
+    },
+    {
+      told: 'who Scabbers is',
+      last: 53,
+      first: 54,
+      said: /turned into a rat|trasformò in un topo/u,
+    },
+    {
+      told: 'how Hermione reaches her lessons',
+      last: 55,
+      first: 56,
+      said: /Time-Turner|Giratempo/u,
     },
   ])(
     'keeps $told out of every story up to chapter $last',

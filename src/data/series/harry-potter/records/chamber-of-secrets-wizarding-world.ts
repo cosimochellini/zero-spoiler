@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
+import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -384,7 +385,10 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },
     'arthur-weasley': {
-      chronicle: chamberOfSecretsChronicles['arthur-weasley'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['arthur-weasley'],
+        ...prisonerOfAzkabanChronicles['arthur-weasley'],
+      ],
       relationships: [
         ...wizardingWorldRelationships['arthur-weasley'],
         ...azkabanReturningSecondRelationships['arthur-weasley'],
