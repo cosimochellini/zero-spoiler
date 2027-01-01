@@ -4,13 +4,19 @@ import type { Stroke } from '~/lib/view/records'
 
 import { CHAMBER_OF_SECRETS_DRAWINGS, DOBBY_SOCK } from './chamber-of-secrets'
 import { CHARACTER_DRAWINGS, TURBAN, TURBAN_UNWOUND } from './characters'
+import { HOGWARTS_PLACE_DRAWINGS, OPEN_PIPE } from './hogwarts-places'
+import {
+  GRYFFINDOR_SWORD,
+  SLYTHERIN_STATUE,
+  STAFF_DRAWINGS,
+} from './hogwarts-staff'
 import { HOUSE_DRAWINGS } from './houses'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
 import { WIZARDING_WORLD_DRAWINGS } from './wizarding-world'
 
 /**
- * What a person of the second story shows until its group is drawn (#2684
- * to #2686): a bust with a blank head and no face, as Game of Thrones' new
+ * What a person of the second story shows until its group is drawn (#2685
+ * and #2686): a bust with a blank head and no face, as Game of Thrones' new
  * characters showed. It stands for nobody, so it tells a reader nothing.
  */
 const PERSON: Stroke[] = [
@@ -48,46 +54,10 @@ export const DRAWINGS = {
   ...CHARACTER_DRAWINGS,
   ...HOUSE_DRAWINGS,
   ...PLACE_DRAWINGS,
+  ...STAFF_DRAWINGS,
+  ...HOGWARTS_PLACE_DRAWINGS,
   ...CHAMBER_OF_SECRETS_DRAWINGS,
   ...WIZARDING_WORLD_DRAWINGS,
-  // #2680: the staff, the ghosts and the school, until #2684 draws them.
-  'madam-pomfrey': PERSON,
-  'madam-hooch': PERSON,
-  'nearly-headless-nick': PERSON,
-  'bloody-baron': PERSON,
-  'fat-friar': PERSON,
-  'sorting-hat': PERSON,
-  'professor-sprout': PERSON,
-  'fat-lady': PERSON,
-  'patrick-delaney-podmore': PERSON,
-  'wailing-widow': PERSON,
-  'moaning-myrtle': PERSON,
-  'professor-binns': PERSON,
-  'godric-gryffindor': PERSON,
-  'helga-hufflepuff': PERSON,
-  'rowena-ravenclaw': PERSON,
-  'salazar-slytherin': PERSON,
-  'madam-pince': PERSON,
-  'professor-sinistra': PERSON,
-  'professor-dippet': PERSON,
-  'gryffindor-common-room': PLACE,
-  'hagrids-hut': PLACE,
-  'hospital-wing': PLACE,
-  'trophy-room': PLACE,
-  'dungeons': PLACE,
-  'quidditch-pitch': PLACE,
-  'hogwarts-library': PLACE,
-  'whomping-willow': PLACE,
-  'snapes-office': PLACE,
-  'greenhouse-three': PLACE,
-  'filchs-office': PLACE,
-  'second-floor-corridor': PLACE,
-  'lockharts-office': PLACE,
-  'moaning-myrtles-bathroom': PLACE,
-  'headmasters-office': PLACE,
-  'slytherin-common-room': PLACE,
-  'staff-room': PLACE,
-  'mcgonagalls-office': PLACE,
   // #2681: the students, until #2685 draws them.
   'lee-jordan': PERSON,
   'seamus-finnigan': PERSON,
@@ -136,6 +106,30 @@ export const REDRAWINGS: Redrawings = {
   // Harry tricks his master into freeing him.
   'dobby': [
     { episode: 8, chapter: 35, film: 2, untold: 'episode', value: DOBBY_SOCK },
+  ],
+  // Harry reads the name on the sword.
+  'godric-gryffindor': [
+    {
+      episode: 8,
+      chapter: 35,
+      film: 2,
+      untold: 'episode',
+      value: GRYFFINDOR_SWORD,
+    },
+  ],
+  // Harry finds his statue.
+  'salazar-slytherin': [
+    {
+      episode: 8,
+      chapter: 34,
+      film: 2,
+      untold: 'episode',
+      value: SLYTHERIN_STATUE,
+    },
+  ],
+  // One of the sinks moves.
+  'moaning-myrtles-bathroom': [
+    { episode: 8, chapter: 33, film: 2, untold: 'episode', value: OPEN_PIPE },
   ],
   // The first-years see it from the lake.
   'hogwarts': [{ episode: 2, chapter: 6, film: 1, value: HOGWARTS_CASTLE }],
