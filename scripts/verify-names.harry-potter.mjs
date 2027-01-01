@@ -1,3 +1,5 @@
+import { HARRY_POTTER_FOURTH_TITLES } from './verify-names.harry-potter-fourth.mjs'
+
 /**
  * Harry Potter's rows (#2576) for `verify-names.mjs`, kept apart from the
  * other series' for the file-length cap: each record's Italian Wikipedia
@@ -84,6 +86,8 @@ export const HARRY_POTTER_TITLES = {
   'alastor-moody': 'Personaggi di Harry Potter#Alastor Moody',
   'igor-karkaroff': 'Personaggi di Harry Potter#Igor Karkaroff',
   'fleur-delacour': 'Personaggi di Harry Potter#Fleur Delacour',
+  'narcissa-malfoy': 'Personaggi di Harry Potter#Narcissa Malfoy',
+  'veela': 'Creature magiche di Harry Potter#Veela',
 }
 
 /**
@@ -204,4 +208,5 @@ export const HARRY_POTTER_NAMES_KEPT = {
   'binky': 'Binky',
   'bilius': 'Bilius',
   'hogwarts-lake': 'Lago di Hogwarts',
+  ...HARRY_POTTER_FOURTH_TITLES,
 }
