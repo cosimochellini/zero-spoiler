@@ -1173,6 +1173,38 @@ export const season5Chronicles = {
         en: 'Euron is the younger brother who has thrown [[balon-greyjoy|Balon]] off a rope bridge at Pyke. He arrives at the kingsmoot as the ironborn are about to choose his niece [[asha-greyjoy|Yara]], claims the throne and mocks his nephew [[theon-greyjoy|Theon]]’s defeats and maiming. When Yara accuses him of murdering Balon, Euron admits it before the captains: Balon led them into wars they could not win, and Euron regrets only not killing him sooner. He promises to sail to Slaver’s Bay, marry [[daenerys-targaryen|Daenerys]] and bring her army and dragons to Westeros, and the ironborn choose him. His brother [[aeron-greyjoy|Aeron]] drowns him in the sea, and once Euron revives, Aeron crowns him. Finding that Yara and Theon have fled with the best ships, Euron orders a thousand ships built.',
       },
     ),
+    onScreen(
+      [61, 344],
+      { it: 'Una proposta', en: 'A proposal' },
+      {
+        it: 'La flotta di Euron entra ad Approdo del Re, dove [[cersei-lannister|Cersei]] cerca un’alleanza con lui. Nella sala del trono Euron, che vuole vendicarsi di [[asha-greyjoy|Yara]] e [[theon-greyjoy|Theon]], fuggiti con parte della flotta, propone alla regina di uccidere insieme i loro nemici, [[tyrion-lannister|Tyrion]] compreso. Quando [[jaime-lannister|Jaime]] dubita di lui, Euron loda l’abilità di Jaime con la spada e lascia intendere che un uomo con una mano sola serve a poco. Si vanta che la Flotta di Ferro sia la più grande mai vista a Westeros, e chiede la mano di Cersei. Cersei lo respinge, per i giuramenti che Euron ha tradito e per il fratello che ha ucciso. Euron, per nulla turbato, promette di tornare con un dono.',
+        en: 'Euron’s fleet sails into King’s Landing, where [[cersei-lannister|Cersei]] seeks an alliance with him. In the throne room Euron, who wants revenge on [[asha-greyjoy|Yara]] and [[theon-greyjoy|Theon]] for fleeing with part of the fleet, offers to kill the queen’s enemies with her, [[tyrion-lannister|Tyrion]] among them. When [[jaime-lannister|Jaime]] doubts him, Euron praises Jaime’s swordsmanship and hints that a one-handed man is of little use. He boasts that the Iron Fleet is the greatest Westeros has seen, and asks for Cersei’s hand. She refuses him for his broken oaths and his murdered brother. Unruffled, Euron promises to come back with a gift.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'L’imboscata', en: 'The ambush' },
+      {
+        it: 'Di notte le navi di Euron piombano sulla flotta di [[asha-greyjoy|Yara]], che viaggia con gli alleati dorniani. La nave di Euron sperona quella di Yara, ed Euron guida l’abbordaggio. Uccide [[obara-sand|Obara]] con la lancia di lei e strangola con la frusta la sorellastra di Obara; [[ellaria-sand|Ellaria]] e la figlia di Ellaria vengono prese vive. Euron batte Yara in un duello con le asce, la tiene prigioniera e sfida [[theon-greyjoy|Theon]] a venire a salvare la sorella. Theon invece si getta in mare, ed Euron ride. La flotta di Euron salpa verso Approdo del Re, lasciando bruciare quella di Yara.',
+        en: 'By night Euron’s ships fall on the fleet of [[asha-greyjoy|Yara]], who sails with her Dornish allies. Euron’s ship rams hers, and Euron leads the boarding party. He kills [[obara-sand|Obara]] with her own spear and strangles Obara’s half-sister with her whip; [[ellaria-sand|Ellaria]] and Ellaria’s daughter are taken alive. Euron beats Yara in a fight with axes, holds her captive and goads [[theon-greyjoy|Theon]] to come and save his sister. Theon jumps overboard instead, and Euron laughs. His fleet sails for King’s Landing, leaving Yara’s to burn.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'La sfilata delle prigioniere', en: 'The captives’ parade' },
+      {
+        it: 'Euron fa sfilare le sue prigioniere, [[asha-greyjoy|Yara]], [[ellaria-sand|Ellaria]] e [[tyene-sand|Tyene]], per le strade di Approdo del Re fino alla Fortezza Rossa, mentre la folla le bersaglia di frutta marcia. [[cersei-lannister|Cersei]] accetta il dono e l’alleanza, e nomina Euron comandante della propria flotta, ma Euron avrà la sua ricompensa solo a guerra vinta. Euron provoca [[jaime-lannister|Jaime]] chiedendogli che cosa piaccia a Cersei a letto. Più tardi Euron guida la Flotta di Ferro a ovest, fino a Castel Granito, dove sorprende alle spalle le navi degli Immacolati e ne incendia molte.',
+        en: 'Euron parades his captives, [[asha-greyjoy|Yara]], [[ellaria-sand|Ellaria]] and [[tyene-sand|Tyene]], through the streets of King’s Landing to the Red Keep, while the crowd pelts them with rotting fruit. [[cersei-lannister|Cersei]] accepts the gift and the alliance, and makes Euron commander of her fleet, but his reward must wait until the war is won. Euron goads [[jaime-lannister|Jaime]] by asking what pleases Cersei in bed. Later Euron leads the Iron Fleet west to Casterly Rock, where it comes up behind the Unsullied ships and sets many of them ablaze.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Fuori dalla Fossa del Drago', en: 'Out of the Dragonpit' },
+      {
+        it: 'Alla Fossa del Drago Euron siede accanto a [[cersei-lannister|Cersei]]. Minaccia di uccidere [[asha-greyjoy|Yara]] se [[theon-greyjoy|Theon]] non si sottomette a Euron, e deride la statura di [[tyrion-lannister|Tyrion]]. [[jaime-lannister|Jaime]] ordina a Euron di sedersi, ed Euron obbedisce solo quando Cersei ripete l’ordine. Dopo che il non morto è stato mostrato, Euron chiede se i morti sanno nuotare. [[jon-snow|Jon Snow]] risponde di no, ed Euron annuncia che riporterà la flotta alle Isole di Ferro: niente lo aveva mai spaventato prima. Uscendo, dice a [[daenerys-targaryen|Daenerys]] di venirlo a cercare quando saranno rimasti vivi solo loro due. Più tardi Cersei rivela a Jaime che in realtà Euron è andato in Essos a prendere la Compagnia Dorata.',
+        en: 'At the Dragonpit Euron sits with [[cersei-lannister|Cersei]]. He threatens to kill [[asha-greyjoy|Yara]] unless [[theon-greyjoy|Theon]] yields to him, and mocks [[tyrion-lannister|Tyrion]]’s size. [[jaime-lannister|Jaime]] orders Euron to sit down, and he obeys only when Cersei repeats the order. After the wight is shown, Euron asks whether the dead can swim. [[jon-snow|Jon Snow]] says they cannot, and Euron announces that he is taking his fleet home to the Iron Islands: nothing has ever frightened him until now. On his way out he tells [[daenerys-targaryen|Daenerys]] to find him when they are the last two alive. Cersei later tells Jaime that Euron has in fact gone to Essos to bring back the Golden Company.',
+      },
+    ),
   ],
   // Meereen (#1871). Hizdahr opens on screen at 44 and in the books at 274,
   // past the stage; every story is the show's, each ordered by a Meereen
