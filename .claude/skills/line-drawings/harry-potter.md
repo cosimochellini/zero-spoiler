@@ -2,7 +2,8 @@
 
 What Harry Potter adds to the [line-drawings](SKILL.md) rules. Its drawings are
 `DRAWINGS` in `src/data/series/harry-potter/art/index.ts`, spread from
-`characters.ts`, `places.ts`, `houses.ts` and `chamber-of-secrets.ts` beside it. Render them with
+`characters.ts`, `places.ts`, `houses.ts`, `chamber-of-secrets.ts` and
+`wizarding-world.ts` beside it. Render them with
 `npm run art:sheet -- --series harry-potter <id>`.
 
 ## The books are the reference
@@ -16,7 +17,7 @@ is copied. A comment above each drawing names the object and its chapter.
   scissors, Dudley's presents and the green flash over the ruined house
   (chapter 2 objects, chapter 1 records), the first story
   heading's letter (chapter 3), Lockhart's quill (chapter 27), the front of King's Cross (chapter 6), Neville's Remembrall
-  (chapter 9), Fred's bat (chapter 11), Filch's chains (chapter 15) and each
+  (chapter 9), Fred's bat (chapter 11), Filch's chains (chapter 15), James's glasses (chapter 12), Charlie's Snitch (chapter 9), Bill's work in Egypt (chapter 29), Fudge's hat (chapter 31), Lily's wand (chapter 5), Mrs Mason's letter (chapter 19), Lucius Malfoy's parchment (chapter 21) and each
   house's animal.
 - **No pets for people** (requester's rule, #2691). A person is their own
   features or an object, never their animal. The exception is an Animagus,

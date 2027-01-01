@@ -32,7 +32,9 @@ const { archive } = loadedSeries('game-of-thrones')
  * (#2642), thronesSeason8WinterfellRelationships.test.ts, the Long Night
  * (#2646), thronesSeason8LongNightRelationships.test.ts, and King's Landing's
  * returning characters (#2650),
- * thronesSeason8KingsLandingReturningRelationships.test.ts.
+ * thronesSeason8KingsLandingReturningRelationships.test.ts, and the road
+ * south's returning characters (#2654),
+ * thronesSeason8RoadSouthReturningRelationships.test.ts.
  */
 export const SEASON_8_PAGES: Record<string, number> = {
   'arya-stark': 68,
@@ -41,18 +43,23 @@ export const SEASON_8_PAGES: Record<string, number> = {
   'bronn': 68,
   'cersei-lannister': 71,
   'daenerys-targaryen': 68,
+  'drogon': 72,
   'euron-greyjoy': 72,
   'gendry': 68,
+  'grey-worm': 71,
   'jaime-lannister': 68,
   'jon-snow': 68,
   'jorah-mormont': 69,
   'lyanna-mormont': 69,
   'melisandre': 70,
+  'missandei': 71,
   'qyburn': 68,
+  'rhaegal': 71,
   'samwell-tarly': 70,
   'sandor-clegane': 70,
   'sansa-stark': 68,
   'theon-greyjoy': 69,
+  'varys': 71,
 }
 
 /** One step of an owner's page: the words new on one person's card. */

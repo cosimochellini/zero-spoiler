@@ -40381,14 +40381,6 @@ const dragonstone7 = {
       it: 'La regina che siede sul Trono di Spade. Alla Fossa del Drago vede il non morto e se ne va quando Jon rifiuta di restare neutrale, poi torna e promette il suo esercito per la guerra al Nord.',
     },
   },
-  daeCersei72: {
-    character: 'cersei-lannister',
-    type: { en: 'Late enemy', it: 'Nemica defunta' },
-    summary: {
-      en: 'The queen who sat on the Iron Throne. At the Dragonpit she sees the wight and walks out when Jon will not stay neutral, then comes back to promise her army for the war in the North.',
-      it: 'La regina che sedeva sul Trono di Spade. Alla Fossa del Drago vede il non morto e se ne va quando Jon rifiuta di restare neutrale, poi torna e promette il suo esercito per la guerra al Nord.',
-    },
-  },
   daeTyrion67: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
@@ -40693,14 +40685,6 @@ const dragonstone7 = {
       it: 'L’eunuco che serve la regina con lui. Dopo il rogo dei Tarly, Varys racconta a Tyrion di quando voltava lo sguardo mentre il Re Folle bruciava gli uomini vivi, e gli chiede di tenere a freno la regina.',
     },
   },
-  tyVarys72: {
-    character: 'varys',
-    type: { en: 'Former ally', it: 'Ex alleato' },
-    summary: {
-      en: 'The eunuch who served the queen with him. After the Tarlys burn, Varys tells Tyrion how he looked away while the Mad King burned men alive, and asks him to rein the queen in.',
-      it: 'L’eunuco che serviva la regina con lui. Dopo il rogo dei Tarly, Varys racconta a Tyrion di quando voltava lo sguardo mentre il Re Folle bruciava gli uomini vivi, e gli chiede di tenere a freno la regina.',
-    },
-  },
   tyDavos65: {
     character: 'davos-seaworth',
     type: { en: 'Smuggler', it: 'Contrabbandiere' },
@@ -40813,28 +40797,12 @@ const dragonstone7 = {
       it: 'La regina che serve, che fa bruciare i Tarly perché non si inginocchiano. Varys racconta a Tyrion di quando voltava lo sguardo mentre il padre di lei bruciava gli uomini vivi, e teme dove possa portarla il suo carattere.',
     },
   },
-  vaDaenerys72: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Queen he served', it: 'Regina che serviva' },
-    summary: {
-      en: 'The queen he served, who has the Tarlys burned for refusing to kneel. Varys tells Tyrion how he looked away while her father burned men alive, and fears where her temper may lead.',
-      it: 'La regina che serviva, che fa bruciare i Tarly perché non si inginocchiano. Varys racconta a Tyrion di quando voltava lo sguardo mentre il padre di lei bruciava gli uomini vivi, e teme dove possa portarla il suo carattere.',
-    },
-  },
   vaTyrion65: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'The queen’s Hand, whom Varys asks to rein her in. Tyrion plans to show Cersei a wight; Varys calls it suicide to appeal to her.',
       it: 'Il Primo Cavaliere della regina, a cui Varys chiede di tenerla a freno. Tyrion vuole mostrare a Cersei un non morto; Varys dice che appellarsi a lei è un suicidio.',
-    },
-  },
-  vaTyrion72: {
-    character: 'tyrion-lannister',
-    type: { en: 'Former ally', it: 'Ex alleato' },
-    summary: {
-      en: 'Tyrion, the queen’s Hand when Varys asked him to rein her in. Tyrion planned to show Cersei a wight; Varys called it suicide to appeal to her.',
-      it: 'Tyrion, Primo Cavaliere della regina quando Varys gli ha chiesto di tenerla a freno. Tyrion voleva mostrare a Cersei un non morto; Varys ha detto che appellarsi a lei era un suicidio.',
     },
   },
   joSamwell62: {
@@ -41625,17 +41593,6 @@ const kingsLanding8 = {
       it: 'Il fratello maggiore, che da ragazzi gli ha bruciato la faccia. Nella Fortezza Rossa in fiamme Sandor ha abbattuto le guardie di Cersei e ha affrontato finalmente Gregor. Né la spada né il coltello riuscivano a uccidere la Montagna, così Sandor si è gettato con Gregor oltre un muro, nel fuoco di sotto.',
     },
   },
-  // Alanna, her gate and her death, "The Bells" (72): a man shouts for his
-  // wife Alanna and asks Arya whether she has seen her (Alanna). How she dies
-  // is not told.
-  aryAlanna72: {
-    character: 'alanna',
-    type: { en: 'Woman a husband sought', it: 'Donna cercata dal marito' },
-    summary: {
-      en: 'A woman of King’s Landing. During the battle for the city her husband shouted for her and asked Arya if she had seen Alanna.',
-      it: 'Una donna di Approdo del Re. Durante la battaglia per la città il marito ha gridato il nome della moglie e ha chiesto ad Arya se avesse visto Alanna.',
-    },
-  },
   arySandor72: {
     character: 'sandor-clegane',
     type: { en: 'Late companion', it: 'Defunto compagno' },
@@ -42114,6 +42071,276 @@ const longNight8 = {
     summary: {
       en: 'Jeor Mormont’s son, whose greyscale Sam cut away in secret. At Winterfell Sam lent Jorah the Tarlys’ Valyrian steel sword, and when the dead attacked, Jorah saved Sam with it. Jorah died defending Daenerys.',
       it: 'Jorah, figlio di Jeor Mormont: Sam gli ha asportato il morbo grigio di nascosto. A Grande Inverno Sam ha prestato a Jorah la spada di acciaio di Valyria dei Tarly, e quando i morti hanno attaccato, Jorah ha salvato Sam con quella spada. Jorah è morto difendendo Daenerys.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Season 8, the road south and the fall (#2654): the snapshots of the
+ * group's returning characters at "The Last of the Starks" (71) and "The
+ * Bells" (72): Rhaegal's death, Missandei's capture and execution, Varys's
+ * betrayal and execution, the march on King's Landing, and Jaime's return to
+ * Cersei. The show only; chapter 344, the books' last, only orders each
+ * entry. Every fact is from the Game of Thrones Wiki's synopses of the two
+ * episodes, and of "The Long Night" (70) for Theon's death; the inventory is
+ * docs/content-provenance/game-of-thrones-season-8-road-south.md. Each card
+ * is worded to stay true through "The Iron Throne" (73). Varys dies at 72
+ * and Daenerys at 73, so no card they keep to 73 gives a living title. A
+ * card that replaces one of the season-8 sweep's (#2634) keeps its id,
+ * opening words and type.
+ */
+const roadSouth8 = {
+  // "The Last of the Starks" (71), "After the feast at Winterfell": Daenerys
+  // begs Jon to tell no one, his sisters included; Jon says they are his
+  // family.
+  daeJon71: {
+    character: 'jon-snow',
+    type: { en: 'Lover and nephew', it: 'Amante e nipote' },
+    summary: {
+      en: 'Jon Snow, who pledged himself to her. In the crypts he told her that his parents were Lyanna Stark and Daenerys’s brother Rhaegar, wed in secret. After the battle Daenerys begged him to keep it from everyone, even his sisters; Jon answered that they were his family.',
+      it: 'Jon Snow, che si è schierato con lei. Nelle cripte Jon le ha rivelato di essere figlio di Lyanna Stark e di Rhaegar, il fratello di Daenerys, sposati in segreto. Dopo la battaglia Daenerys lo ha supplicato di non dirlo a nessuno, nemmeno alle sorelle di Jon; Jon ha risposto che erano la sua famiglia.',
+    },
+  },
+  // "The Bells" (72): Daenerys tells Tyrion that Jon told Sansa, and Sansa
+  // Tyrion; after Varys's death Jon says he loves her but breaks off the
+  // kiss.
+  daeJon72: {
+    character: 'jon-snow',
+    type: { en: 'Lover and nephew', it: 'Amante e nipote' },
+    summary: {
+      en: 'Jon Snow, son of Lyanna Stark and Daenerys’s brother Rhaegar. She begged him to keep his birth a secret, but he let Bran tell his sisters, and through Sansa and Tyrion it reached Varys. After Varys was burned, Jon told Daenerys that he loved her and that she would always be his queen, but he drew back from her kiss.',
+      it: 'Jon Snow, figlio di Lyanna Stark e di Rhaegar, il fratello di Daenerys. Daenerys lo ha supplicato di tenere segreta la nascita di Jon, ma Jon ha lasciato che fosse Bran a dirlo alle sorelle, e tramite Sansa e Tyrion il segreto è arrivato a Varys. Dopo il rogo di Varys, Jon ha detto a Daenerys di amarla e che sarebbe sempre stata la sua regina, ma si è sottratto al bacio di Daenerys.',
+    },
+  },
+  // "The Last of the Starks" (71): Euron's fleet kills Rhaegal and takes
+  // Missandei; at the gates Cersei hears Tyrion out, then has Gregor behead
+  // Missandei. #2634's card at 72 opens "The queen who sat on the Iron
+  // Throne", so this one does not.
+  daeCersei71: {
+    character: 'cersei-lannister',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Cersei Lannister, the queen in King’s Landing. Her ally Euron’s fleet killed Rhaegal off Dragonstone and took Missandei captive. At the gates of the city Cersei heard Tyrion out, then had the Mountain behead Missandei.',
+      it: 'Cersei Lannister, la regina ad Approdo del Re. La flotta del suo alleato Euron ha ucciso Rhaegal al largo di Roccia del Drago e ha catturato Missandei. Alle porte della città Cersei ha ascoltato Tyrion, poi ha fatto decapitare Missandei dalla Montagna.',
+    },
+  },
+  // "The Bells" (72): Cersei dies as the Red Keep caves in. Replaces #2634's
+  // card of the same id, keeping its opening words and type.
+  daeCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late enemy', it: 'Nemica defunta' },
+    summary: {
+      en: 'The queen who sat on the Iron Throne. Her ally Euron’s fleet killed Rhaegal and took Missandei, and at the gates of King’s Landing Cersei had the Mountain behead Missandei. When the city’s bells rang in surrender, Daenerys burned the city all the same, and Cersei died beneath the falling Red Keep.',
+      it: 'La regina che sedeva sul Trono di Spade. La flotta del suo alleato Euron ha ucciso Rhaegal e catturato Missandei, e alle porte di Approdo del Re Cersei ha fatto decapitare Missandei dalla Montagna. Quando le campane della città hanno suonato la resa, Daenerys ha bruciato lo stesso la città, e Cersei è morta sotto le macerie della Fortezza Rossa.',
+    },
+  },
+  // "The Bells" (72): Tyrion tells her it was Varys; he pleads for the city,
+  // she agrees to the bells, then warns him his next failure will be his
+  // last. #2634's card at 73 opens "Tyrion, her Hand until he resigned".
+  daeTyrion72: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand', it: 'Primo Cavaliere' },
+    summary: {
+      en: 'Her Hand. Tyrion told her that Varys had betrayed her. He then begged her to spare King’s Landing, and she agreed, reluctantly, to call off the attack if the city’s bells rang in surrender, but warned Tyrion that his next failure would be his last. The bells rang, and she burned the city.',
+      it: 'Il suo Primo Cavaliere. Tyrion le ha rivelato che Varys l’aveva tradita. Poi l’ha supplicata di risparmiare Approdo del Re, e Daenerys ha accettato a malincuore di fermare l’attacco se le campane della città avessero suonato la resa, ma ha avvertito Tyrion che, se avesse fallito ancora, sarebbe stata l’ultima volta. Le campane hanno suonato, e Daenerys ha bruciato la città.',
+    },
+  },
+  // "The Bells" (72), "On Dragonstone": Varys writes letters about Jon's
+  // birth; Tyrion names him; Drogon burns him at Daenerys's command.
+  daeVarys72: {
+    character: 'varys',
+    type: { en: 'Traitor she burned', it: 'Traditore fatto bruciare da lei' },
+    summary: {
+      en: 'Varys, who had served her as master of whisperers. He feared for her state of mind, and wrote letters revealing Jon’s birth. When Tyrion told her of the betrayal, Daenerys had Varys taken to the shore of Dragonstone, and Drogon burned him at her command.',
+      it: 'Varys, che aveva servito Daenerys come maestro dei sussurri. Temeva per la lucidità di Daenerys, e scriveva lettere sulla vera nascita di Jon. Quando Tyrion ha rivelato a Daenerys il tradimento, lei ha fatto portare Varys sulla spiaggia di Roccia del Drago, dove Drogon lo ha bruciato su ordine di Daenerys.',
+    },
+  },
+  // "The Last of the Starks" (71), "Approaching Dragonstone": three scorpion
+  // bolts from Euron's fleet bring Rhaegal down into the sea.
+  daeRhaegal71: {
+    character: 'rhaegal',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'One of the three dragons she hatched, whom Jon Snow rode at Winterfell. Off Dragonstone, as Rhaegal flew beside her and Drogon, three bolts from Euron Greyjoy’s fleet struck him, and he plunged into the sea and drowned.',
+      it: 'Uno dei tre draghi che ha fatto schiudere, cavalcato da Jon Snow a Grande Inverno. Al largo di Roccia del Drago, mentre Rhaegal volava accanto a Daenerys e a Drogon, tre dardi della flotta di Euron Greyjoy lo hanno colpito, e Rhaegal è precipitato in mare ed è annegato.',
+    },
+  },
+  // "The Last of the Starks" (71): taken in the ambush; at the gates her
+  // last word is "Dracarys", and Gregor beheads her at Cersei's nod.
+  daeMissandei71: {
+    character: 'missandei',
+    type: { en: 'Late adviser', it: 'Consigliera defunta' },
+    summary: {
+      en: 'Missandei, who had long served her. Euron Greyjoy’s fleet took her captive off Dragonstone. At the gates of King’s Landing, with Daenerys looking on, Cersei had the Mountain behead her; Missandei’s last word was “Dracarys”.',
+      it: 'Missandei, che la serviva da tempo. La flotta di Euron Greyjoy l’ha catturata al largo di Roccia del Drago. Alle porte di Approdo del Re, sotto gli occhi di Daenerys, Cersei ha fatto decapitare Missandei dalla Montagna; l’ultima parola di Missandei è stata “Dracarys”.',
+    },
+  },
+  // "The Last of the Starks" (71): on the ship Tyrion tells Varys what Sansa
+  // told him; in the throne room of Dragonstone Varys argues for Jon and
+  // hints at acting against Daenerys, and Tyrion begs him not to.
+  vaTyrion71: {
+    character: 'tyrion-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Tyrion, the queen’s Hand. On the voyage south he told Varys the secret he had learned from Sansa: Jon was the trueborn son of Rhaegar Targaryen and Lyanna Stark. On Dragonstone Varys argued that Jon would make the better ruler, and hinted that he would act against Daenerys; Tyrion begged him not to.',
+      it: 'Tyrion, il Primo Cavaliere della regina. Durante il viaggio verso sud Tyrion ha confidato a Varys il segreto appreso da Sansa: Jon era il figlio legittimo di Rhaegar Targaryen e di Lyanna Stark. A Roccia del Drago Varys ha sostenuto che Jon sarebbe stato un sovrano migliore, e ha lasciato intendere che avrebbe agito contro Daenerys; Tyrion lo ha supplicato di non farlo.',
+    },
+  },
+  // "The Last of the Starks" (71): Varys worries over Daenerys's isolation,
+  // and warns her that storming a city of refugees would be tyranny. #2634's
+  // card at 72 opens "The queen he served".
+  vaDaenerys71: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. Varys grew worried by how alone she was. After Rhaegal died and Missandei was taken, he warned her that storming a city full of refugees would itself be tyranny.',
+      it: 'La regina che serve. Varys era preoccupato per il crescente isolamento della regina. Dopo la morte di Rhaegal e la cattura di Missandei, Varys l’ha avvertita che assaltare una città piena di profughi sarebbe stato a sua volta un atto di tirannia.',
+    },
+  },
+  // "The Bells" (72): Varys dies. Replaces #2634's card of the same id,
+  // keeping its opening words and type.
+  vaDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen he served. Varys feared for her mind, and wrote letters revealing Jon’s birth. Tyrion told her of Varys’s treason, and on the shore of Dragonstone, at her command, Drogon burned Varys.',
+      it: 'La regina che serviva. Varys temeva per la lucidità di Daenerys, e scriveva lettere sulla vera nascita di Jon. Tyrion le ha rivelato il tradimento di Varys, e sulla spiaggia di Roccia del Drago, su ordine di Daenerys, Drogon ha bruciato Varys.',
+    },
+  },
+  // "The Bells" (72): Tyrion tells Varys that he was the one who told
+  // Daenerys; Varys bids him farewell. Replaces #2634's card of the same id,
+  // keeping its opening words and type.
+  vaTyrion72: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former ally', it: 'Ex alleato' },
+    summary: {
+      en: 'Tyrion, the queen’s Hand when Varys asked him to rein her in. Later Tyrion told Varys the secret of Jon’s birth, and then told Daenerys that Varys had betrayed her. On the shore of Dragonstone Varys bade Tyrion farewell before Drogon burned him.',
+      it: 'Tyrion, Primo Cavaliere della regina quando Varys gli ha chiesto di tenerla a freno. Più tardi Tyrion ha rivelato a Varys il segreto della nascita di Jon, e poi ha detto a Daenerys che Varys l’aveva tradita. Sulla spiaggia di Roccia del Drago Varys ha salutato Tyrion un’ultima volta, prima di essere bruciato da Drogon.',
+    },
+  },
+  // "The Bells" (72): Varys hints that Jon should take the throne; Jon
+  // refuses. Jon is on the shore at the burning.
+  vaJon72: {
+    character: 'jon-snow',
+    type: { en: 'Heir he backed', it: 'Erede che sosteneva' },
+    summary: {
+      en: 'Jon Snow, the trueborn son of Rhaegar Targaryen. When Jon reached Dragonstone, Varys hinted that Jon should take the throne in Daenerys’s place; Jon refused, calling her his queen. Jon was on the shore with Daenerys and Tyrion when Drogon burned Varys.',
+      it: 'Jon Snow, figlio legittimo di Rhaegar Targaryen. Quando Jon è arrivato a Roccia del Drago, Varys gli ha lasciato intendere che Jon avrebbe dovuto prendere il trono al posto di Daenerys; Jon ha rifiutato, dicendo che Daenerys era la sua regina. Jon era sulla spiaggia con Daenerys e Tyrion quando Drogon ha bruciato Varys.',
+    },
+  },
+  // Martha, her gate, "The Bells" (72).
+  vaMartha72: {
+    character: 'martha',
+    type: { en: 'Spy', it: 'Spia' },
+    summary: {
+      en: 'Martha, who worked in the kitchens of Dragonstone and spied for him. She told Varys that Daenerys had not eaten in days and that Daenerys’s soldiers were always on alert. Varys sent Martha back to the kitchen.',
+      it: 'Martha, che lavorava nelle cucine di Roccia del Drago e faceva la spia per lui. Ha riferito a Varys che Daenerys non mangiava da giorni e che i soldati di Daenerys erano sempre all’erta. Varys ha rimandato Martha in cucina.',
+    },
+  },
+  // "The Last of the Starks" (71): the same two scenes from Tyrion's side.
+  // #2634's card at 72 opens "The eunuch who served the queen with him".
+  tyVarys71: {
+    character: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Varys, who serves the queen with him. On the voyage south Tyrion passed on to Varys the secret he had learned from Sansa: Jon was the trueborn son of Rhaegar Targaryen and Lyanna Stark. On Dragonstone Varys argued that Jon would make the better ruler, and hinted that he would act against Daenerys; Tyrion begged him not to.',
+      it: 'Varys, che serve la regina con lui. Durante il viaggio verso sud Tyrion ha confidato a Varys il segreto appreso da Sansa: Jon era il figlio legittimo di Rhaegar Targaryen e di Lyanna Stark. A Roccia del Drago Varys ha sostenuto che Jon sarebbe stato un sovrano migliore, e ha lasciato intendere che avrebbe agito contro Daenerys; Tyrion lo ha supplicato di non farlo.',
+    },
+  },
+  // "The Bells" (72): Varys is burned. Replaces #2634's card of the same id,
+  // keeping its opening words and type.
+  tyVarys72: {
+    character: 'varys',
+    type: { en: 'Former ally', it: 'Ex alleato' },
+    summary: {
+      en: 'The eunuch who served the queen with him. Tyrion passed on to Varys the secret of Jon’s birth, and Varys came to think Jon the better ruler. Tyrion told Daenerys that Varys had betrayed her, and watched as Drogon burned Varys on the shore of Dragonstone.',
+      it: 'L’eunuco che serviva la regina con lui. Tyrion ha confidato a Varys il segreto della nascita di Jon, e Varys si è convinto che Jon sarebbe stato un sovrano migliore. Tyrion ha detto a Daenerys che Varys l’aveva tradita, e ha guardato Drogon bruciare Varys sulla spiaggia di Roccia del Drago.',
+    },
+  },
+  // "The Last of the Starks" (71), "At the Dragonstone council" and "At the
+  // gates of King's Landing": Tyrion urges a chance to surrender, and pleads
+  // with Cersei. #2634's card at 73 opens "The queen he served as Hand".
+  tyDaenerys71: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. After Rhaegal died and Missandei was taken, Tyrion urged her to give Cersei a chance to surrender, and went to the gates of King’s Landing to plead with Cersei himself.',
+      it: 'La regina che serve come Primo Cavaliere. Dopo la morte di Rhaegal e la cattura di Missandei, Tyrion l’ha esortata a dare a Cersei la possibilità di arrendersi, ed è andato lui stesso alle porte di Approdo del Re a supplicare Cersei.',
+    },
+  },
+  // "The Bells" (72): Tyrion names Varys, pleads for the city, and the bells
+  // ring before she burns it.
+  tyDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. He told her that Varys had betrayed her, and she had Varys burned. Tyrion begged her to spare King’s Landing, and she agreed to call off the attack if the city’s bells rang in surrender. The bells rang, and she burned the city.',
+      it: 'La regina che serve come Primo Cavaliere. Tyrion le ha rivelato il tradimento di Varys, e Daenerys ha fatto bruciare Varys. Tyrion l’ha supplicata di risparmiare Approdo del Re, e Daenerys ha accettato di fermare l’attacco se le campane della città avessero suonato la resa. Le campane hanno suonato, e Daenerys ha bruciato la città.',
+    },
+  },
+  // "The Last of the Starks" (71): Daenerys begs Jon to keep his birth
+  // secret; in the godswood Jon lets Bran tell Sansa and Arya. #2634's card
+  // at 73 holds "the queen he pledged himself to".
+  jnDaenerys71: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Lover and aunt', it: 'Amante e zia' },
+    summary: {
+      en: 'Daenerys Targaryen, the queen he bent the knee to. After the battle she begged Jon to keep his birth a secret, even from his sisters. Jon said that Sansa and Arya were his family, and in the godswood he let Bran tell them.',
+      it: 'Daenerys Targaryen, la regina davanti a cui Jon si è inginocchiato. Dopo la battaglia Daenerys lo ha supplicato di non rivelare a nessuno la verità sulla nascita di Jon, nemmeno alle sorelle. Jon ha risposto che Sansa e Arya erano la sua famiglia, e nel parco degli dei ha lasciato che fosse Bran a dirglielo.',
+    },
+  },
+  // "The Bells" (72).
+  jnDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Lover and aunt', it: 'Amante e zia' },
+    summary: {
+      en: 'Daenerys Targaryen, the queen he bent the knee to. She begged him to keep his birth a secret, but Jon let Bran tell his sisters, and through Sansa and Tyrion the secret reached Varys. After Varys was burned, Jon told Daenerys that he loved her, but drew back from her kiss. When King’s Landing surrendered, she burned it.',
+      it: 'Daenerys Targaryen, la regina davanti a cui Jon si è inginocchiato. Daenerys lo ha supplicato di tenere segreta la nascita di Jon, ma Jon ha lasciato che fosse Bran a dirlo alle sorelle, e tramite Sansa e Tyrion il segreto è arrivato a Varys. Dopo il rogo di Varys, Jon ha detto a Daenerys di amarla, ma si è sottratto al suo bacio. Quando Approdo del Re si è arresa, Daenerys ha bruciato la città.',
+    },
+  },
+  // "The Bells" (72), "On Dragonstone".
+  jnVarys72: {
+    character: 'varys',
+    type: {
+      en: 'Man who urged him to rule',
+      it: 'Uomo che lo ha spinto a regnare',
+    },
+    summary: {
+      en: 'Varys, who learned the secret of Jon’s birth. When Jon reached Dragonstone, Varys hinted that Jon should take the throne in Daenerys’s place; Jon refused, saying that she was his queen. Jon was on the shore with Daenerys and Tyrion when Drogon burned Varys.',
+      it: 'Varys, che aveva scoperto il segreto della nascita di Jon. Quando Jon è arrivato a Roccia del Drago, Varys gli ha lasciato intendere che Jon avrebbe dovuto prendere il trono al posto di Daenerys; Jon ha rifiutato, dicendo che Daenerys era la sua regina. Jon era sulla spiaggia con Daenerys e Tyrion quando Drogon ha bruciato Varys.',
+    },
+  },
+  // "The Last of the Starks" (71), "After the feast at Winterfell": Gendry,
+  // made Lord of Storm's End, asks Arya to marry him; she kisses him and
+  // refuses. Gendry's own card is winterfell8.genArya71.
+  aryGendry71: {
+    character: 'gendry',
+    type: { en: 'Former lover', it: 'Ex amante' },
+    summary: {
+      en: 'Gendry, the smith the outlaws sold to Melisandre. He forged Arya a weapon, and the night before the battle they slept together. After the battle Daenerys made him Lord of Storm’s End, and Gendry asked Arya to marry him. She kissed him, but refused: she was not a lady.',
+      it: 'Gendry, il fabbro che i fuorilegge hanno venduto a Melisandre. Gendry ha forgiato un’arma per Arya, e la sera prima della battaglia sono andati a letto insieme. Dopo la battaglia Daenerys lo ha nominato lord di Capo Tempesta, e Gendry ha chiesto ad Arya di sposarlo. Arya lo ha baciato, ma ha rifiutato: non era una lady.',
+    },
+  },
+  // "The Long Night" (70): Theon dies defending Bran from the Night King.
+  // "The Last of the Starks" (71): at the pyres Sansa weeps over him and
+  // pins her Stark direwolf on his chest.
+  saTheon71: {
+    character: 'theon-greyjoy',
+    type: { en: 'Late rescuer', it: 'Defunto salvatore' },
+    summary: {
+      en: 'Theon, who once saved her from Ramsay. He came back to defend Winterfell, and died in the godswood defending Bran from the Night King. At the funeral pyres Sansa wept over his body, and pinned on his chest a Stark direwolf from her own gown.',
+      it: 'Theon, che un tempo l’ha salvata da Ramsay. È tornato a difendere Grande Inverno, ed è morto nel parco degli dei difendendo Bran dal Re della Notte. Davanti alle pire funebri Sansa ha pianto sul corpo di Theon, e gli ha appuntato sul petto la spilla con il metalupo degli Stark che portava sull’abito.',
+    },
+  },
+  // "The Last of the Starks" (71): after the feast Jaime comes to Brienne's
+  // chamber; when word of the ambush comes, he rides south to Cersei, and
+  // Brienne begs him to stay.
+  jaiBrienne71: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lover he left', it: 'Amante lasciata da lui' },
+    summary: {
+      en: 'Brienne, who spoke for him before Daenerys. Jaime knighted her by the fire, and after the battle they became lovers. When word came of the ambush off Dragonstone, Jaime rode south in the night to go back to Cersei. Brienne begged him to stay, and wept as he left.',
+      it: 'Brienne, che ha parlato in favore di Jaime davanti a Daenerys. Jaime l’ha nominata cavaliere davanti al fuoco, e dopo la battaglia sono diventati amanti. Quando è arrivata la notizia dell’agguato al largo di Roccia del Drago, Jaime è partito di notte verso sud per tornare da Cersei. Brienne lo ha supplicato di restare, e ha pianto vedendolo partire.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -42805,17 +43032,35 @@ export const season1Relationships = {
         longNight8.daeViserion70,
       ],
     },
+    // Season 8, the road south (#2654), "The Last of the Starks" (71): Euron's
+    // fleet kills Rhaegal and takes Missandei, whom Cersei has beheaded at the
+    // gates. Built on the Long Night's (#2646) page at 70; Jorah and Viserion
+    // leave it for the five-card cap.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        roadSouth8.daeJon71,
+        roadSouth8.daeCersei71,
+        dragonstone7.daeTyrion67,
+        roadSouth8.daeRhaegal71,
+        roadSouth8.daeMissandei71,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    // #2654: Varys is burned, and Daenerys burns King's Landing. Built on the
+    // page at 71; Rhaegal leaves it for the five-card cap.
     {
       episode: 72,
       chapter: 344,
       source: 'episode',
       value: [
-        winterfell8.daeJon69,
-        dragonstone7.daeCersei72,
-        dragonstone7.daeTyrion67,
-        longNight8.daeJorah70,
-        longNight8.daeViserion70,
+        roadSouth8.daeJon72,
+        roadSouth8.daeCersei72,
+        roadSouth8.daeTyrion72,
+        roadSouth8.daeVarys72,
+        roadSouth8.daeMissandei71,
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies in the throne
@@ -42826,11 +43071,11 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        winterfell8.daeJon69,
-        dragonstone7.daeCersei72,
+        roadSouth8.daeJon72,
+        roadSouth8.daeCersei72,
         dragonstone7.daeTyrion73,
-        longNight8.daeJorah70,
-        longNight8.daeViserion70,
+        roadSouth8.daeVarys72,
+        roadSouth8.daeMissandei71,
       ],
     },
     {
@@ -46298,14 +46543,15 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "The Last of the Starks" (71): Bran tells Sansa and
-    // Arya whose son Jon is.
+    // Arya whose son Jon is. #2654: Sansa weeps over Theon at the pyres;
+    // Tyrion leaves the page for the five-card cap.
     {
       episode: 71,
       chapter: 344,
       source: 'episode',
       value: [
         longNight8.saArya70,
-        longNight8.saTyrion70,
+        roadSouth8.saTheon71,
         winterfell8.saDaenerys69,
         north7.saJon71,
         north7.saBrienne66,
@@ -46319,7 +46565,7 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         longNight8.saArya70,
-        longNight8.saTyrion70,
+        roadSouth8.saTheon71,
         winterfell8.saDaenerys73,
         north7.saJon71,
         north7.saBrienne73,
@@ -47100,7 +47346,8 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "The Last of the Starks" (71): Bran tells Sansa and
-    // Arya whose son Jon is.
+    // Arya whose son Jon is. #2654: Gendry asks Arya to marry him; Melisandre
+    // leaves the page for the five-card cap.
     {
       episode: 71,
       chapter: 344,
@@ -47108,21 +47355,20 @@ export const season1Relationships = {
       value: [
         longNight8.aryNightKing70,
         longNight8.aryBeric70,
-        longNight8.aryMelisandre70,
+        roadSouth8.aryGendry71,
         longNight8.arySansa70,
         north7.aryJon71,
       ],
     },
     // Season 8, King's Landing (#2650), "The Bells" (72): she parts from the
-    // Hound, and Alanna's husband asks her for his wife. Built on the page at
-    // 71; Beric and Melisandre leave it for the five-card cap.
+    // Hound. Built on the page at 71; Beric leaves it for the five-card cap.
     {
       episode: 72,
       chapter: 344,
       source: 'episode',
       value: [
         kingsLanding8.arySandor72,
-        kingsLanding8.aryAlanna72,
+        roadSouth8.aryGendry71,
         longNight8.aryNightKing70,
         longNight8.arySansa70,
         north7.aryJon71,
@@ -50928,7 +51174,23 @@ export const season1Relationships = {
         winterfell8.jnLyanna69,
       ],
     },
-    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    // Season 8, the road south (#2654), "The Last of the Starks" (71):
+    // Daenerys begs Jon to keep his birth secret.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.jnSamwell68,
+        winterfell8.jnArya68,
+        roadSouth8.jnDaenerys71,
+        dragonstone7.jnCersei67,
+        winterfell8.jnLyanna69,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep. #2654:
+    // Varys urges Jon to rule and is burned. Built on the page at 71; Lyanna
+    // Stark leaves it for the five-card cap.
     {
       episode: 72,
       chapter: 344,
@@ -50936,9 +51198,9 @@ export const season1Relationships = {
       value: [
         winterfell8.jnSamwell68,
         winterfell8.jnArya68,
-        dragonstone7.jnDaenerys67,
+        roadSouth8.jnDaenerys72,
         dragonstone7.jnCersei72,
-        winterfell8.jnLyanna69,
+        roadSouth8.jnVarys72,
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies in the throne
@@ -50952,7 +51214,7 @@ export const season1Relationships = {
         winterfell8.jnArya68,
         dragonstone7.jnDaenerys73,
         dragonstone7.jnCersei72,
-        winterfell8.jnLyanna69,
+        roadSouth8.jnVarys72,
       ],
     },
     {
@@ -53912,7 +54174,8 @@ export const season1Relationships = {
       ],
     },
     // Season 8, King's Landing (#2650), "The Last of the Starks" (71): Tyrion
-    // pleads with Cersei at the gates of King's Landing.
+    // pleads with Cersei at the gates of King's Landing. #2654: Tyrion tells
+    // Varys whose son Jon is.
     {
       episode: 71,
       chapter: 344,
@@ -53920,14 +54183,15 @@ export const season1Relationships = {
       value: [
         kingsLanding8.tyCersei71,
         dragonstone7.tyJaime67,
-        dragonstone7.tyDaenerys67,
+        roadSouth8.tyDaenerys71,
         dragonstone7.tyJon68,
-        dragonstone7.tyVarys65,
+        roadSouth8.tyVarys71,
       ],
     },
     // Season 8 (#2634), "The Bells" (72): Varys is burned after Tyrion tells
     // Daenerys of his treason, and Cersei and Jaime die.
-    // #2650: Tyrion frees Jaime and sends him to Cersei.
+    // #2650: Tyrion frees Jaime and sends him to Cersei. #2654: Daenerys burns
+    // King's Landing after its bells ring.
     {
       episode: 72,
       chapter: 344,
@@ -53935,9 +54199,9 @@ export const season1Relationships = {
       value: [
         kingsLanding8.tyCersei72,
         kingsLanding8.tyJaime72,
-        dragonstone7.tyDaenerys67,
+        roadSouth8.tyDaenerys72,
         dragonstone7.tyJon68,
-        dragonstone7.tyVarys72,
+        roadSouth8.tyVarys72,
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies, after Tyrion
@@ -53951,7 +54215,7 @@ export const season1Relationships = {
         kingsLanding8.tyJaime72,
         dragonstone7.tyDaenerys73,
         dragonstone7.tyJon68,
-        dragonstone7.tyVarys72,
+        roadSouth8.tyVarys72,
       ],
     },
   ],
@@ -55380,6 +55644,20 @@ export const season1Relationships = {
         winterfell8.jaiTyrion69,
       ],
     },
+    // Season 8, the road south (#2654), "The Last of the Starks" (71): Jaime
+    // leaves Brienne to go back to Cersei.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.jaiCersei67,
+        winterfell8.jaiDaenerys69,
+        roadSouth8.jaiBrienne71,
+        winterfell8.jaiBran69,
+        winterfell8.jaiTyrion69,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Jaime dies with Cersei; his death
     // snapshot keeps his cards, reworded to stay true through 73.
     // #2650: Tyrion frees him, and he kills Euron on his way to Cersei.
@@ -55392,7 +55670,7 @@ export const season1Relationships = {
       value: [
         kingsLanding8.jaiCersei72,
         kingsLanding8.jaiTyrion72,
-        winterfell8.jaiBrienne69,
+        roadSouth8.jaiBrienne71,
         kingsLanding8.jaiEuron72,
         winterfell8.jaiDaenerys69,
       ],
@@ -58404,18 +58682,34 @@ export const season1Relationships = {
         road5.varIllyrio41,
       ],
     },
+    // Season 8, the road south (#2654), "The Last of the Starks" (71): Tyrion
+    // tells Varys whose son Jon is, and Varys argues for Jon.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        roadSouth8.vaTyrion71,
+        roadSouth8.vaDaenerys71,
+        dragonstone7.vaMelisandre63,
+        dragonstone7.vaEllaria63,
+        road5.varIllyrio41,
+      ],
+    },
     // Season 8 (#2634), "The Bells" (72): Varys is burned; his death snapshot
-    // keeps his cards, reworded to stay true through 73.
+    // keeps his cards, reworded to stay true through 73. #2654: Varys urges Jon
+    // to rule, and Martha reports to him. Built on the page at 71; Ellaria and
+    // Illyrio leave it for the five-card cap.
     {
       episode: 72,
       chapter: 344,
       source: 'episode',
       value: [
-        dragonstone7.vaDaenerys72,
-        dragonstone7.vaTyrion72,
+        roadSouth8.vaDaenerys72,
+        roadSouth8.vaTyrion72,
+        roadSouth8.vaJon72,
+        roadSouth8.vaMartha72,
         dragonstone7.vaMelisandre63,
-        dragonstone7.vaEllaria63,
-        road5.varIllyrio41,
       ],
     },
   ],

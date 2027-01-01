@@ -103,7 +103,79 @@ Left out:
 - **Jon** on Martha's page: Varys hears of his arrival as she leaves, and no
   page read ties them.
 - **Lyanna Stark**, whose statue Martha hides behind: a statue, not a meeting.
-- **Returning characters' cards on Martha** (Varys's, Daenerys's): #2654's.
+- **Returning characters' cards on Martha**: Varys's is #2654's, under
+  Relationships of the returning characters. Daenerys's was drafted there and
+  dropped at review: she never meets Martha on screen.
+
+## Relationships of the returning characters (#2654)
+
+The season-8 snapshots of the group's returning characters, in new `roadSouth8`
+blocks in the module that first filed each owner: `season-1.relationships.ts`
+(Daenerys, Varys, Tyrion, Jon, Arya, Sansa, Jaime), `season-2.relationships.ts`
+(Brienne, Drogon, Rhaegal) and `season-3.relationships.ts` (Grey Worm,
+Missandei). They are the show's alone (`source: 'episode'`, chapter 344 only
+orders them), and every card stays true through 73. The pins are in
+`thronesSeason8RoadSouthReturningRelationships.test.ts`.
+
+| Owner     | Snapshots  | New cards                                                                                      |
+| --------- | ---------- | ---------------------------------------------------------------------------------------------- |
+| Daenerys  | 71, 72, 73 | Jon (71, 72), Cersei (71, 72), Rhaegal (71), Missandei (71, carried to 73), Tyrion, Varys (72) |
+| Varys     | 71, 72     | Tyrion (71, 72), Daenerys (71, 72), Jon (72), Martha (72)                                      |
+| Tyrion    | 71, 72, 73 | Varys (71, 72), Daenerys (71, 72)                                                              |
+| Jon       | 71, 72, 73 | Daenerys (71, 72), Varys (72)                                                                  |
+| Grey Worm | 71, 72, 73 | Missandei (71), Euron, Cersei (71, 72), Daenerys (72)                                          |
+| Missandei | 71         | Grey Worm, Cersei                                                                              |
+| Drogon    | 71, 72     | Rhaegal (71), Daenerys, Varys (72)                                                             |
+| Rhaegal   | 71         | Daenerys, Euron                                                                                |
+| Arya      | 71, 72     | Gendry (71, carried to 72)                                                                     |
+| Sansa     | 71, 73     | Theon (71)                                                                                     |
+| Jaime     | 71, 72     | Brienne (71, carried to 72)                                                                    |
+| Brienne   | 71, 73     | Jaime (71)                                                                                     |
+
+- **Sources.** The Game of Thrones Wiki's synopses of "The Last of the Starks"
+  (749435: "At the Winterfell feast", "After the feast at Winterfell",
+  "Departing Winterfell", "Approaching Dragonstone", "After the ambush", "At the
+  gates of King's Landing") and "The Bells" (749465: "On Dragonstone", "In
+  King's Landing"), and "The Long Night" (717684) for Theon's death, all pinned
+  in `sources.json`. The episodes were not viewed. The one quoted word is
+  Missandei's "Dracarys", which the synopsis gives.
+- **Built on the other groups' pages.** Each snapshot starts from main's page at
+  the count before and adds this group's cards: Daenerys's 71 from the Long
+  Night's 70, Jon's, Jaime's and Brienne's 71 from the Winterfell group's 69,
+  Varys's 71 from his 65, Tyrion's 71 and 72 from King's Landing's (#2650),
+  Drogon's and Rhaegal's 71 from their 60. Where #2634 already had a snapshot at
+  the episode, the cards merge into it.
+- **The sweep's cards.** A card that replaces one of #2634's keeps its id,
+  opening words and type, and the sweep's card is gone: Daenerys's on Cersei
+  (72), Varys's on Daenerys and Tyrion (72), Tyrion's on Varys (72) and Grey
+  Worm's on Missandei (71). `thronesSeason8StaleCards.test.ts` keeps its pins on
+  those words. Its other cards at 73 (Daenerys's, Tyrion's, Grey Worm's and
+  Jon's on each other, Brienne's on Podrick and Sansa, Sansa's on Daenerys and
+  Brienne) are carried as #2634 filed them; the aftermath (#2658) rewrites 73.
+- **The five-card cap.** Cards leave a page to make room: Jorah and Viserion
+  leave Daenerys's at 71, Rhaegal at 72; Ellaria and Illyrio leave Varys's at
+  72; Lyanna Stark leaves Jon's at 72; Daario leaves Grey Worm's at 71; Jon
+  leaves Missandei's at 71; Melisandre leaves Arya's at 71 and Beric at 72;
+  Tyrion leaves Sansa's at 71.
+- **Arya, 71 and 72** (the issue's rulings). Gendry comes back at 71 in place of
+  Melisandre, with the proposal and her refusal (`aryGendry71`, beside Gendry's
+  own `genArya71`). At 72 the page is Sandor, Gendry, the Night King, Sansa and
+  Jon: `aryAlanna72` is removed, since Arya never knew Alanna and Alanna's own
+  page keeps the tie.
+- **Sansa, 71.** Theon comes back, as Sansa weeps over him at the pyres and pins
+  her Stark direwolf on him; Tyrion's card gives way, Brienne's stays.
+- **Martha.** Varys's card on her tells her report at 72. Daenerys's card on her
+  was dropped at review, since they never meet on screen; Missandei's card stays
+  on Daenerys's page at 72 and 73 in its place.
+- **Retyped at a death.** Grey Worm's cards on Cersei and Euron keep their words
+  at 72 and turn "Late enemy", as both die in "The Bells".
+- **Dead owners.** Missandei and Rhaegal die at 71, Varys at 72 and Daenerys at
+  73: every card they keep to 73 is in the past tense, with no living title. Jon
+  is never King in the North on these cards.
+- **Left to other groups.** Davos's, Gendry's (Lord of Storm's End), Bronn's,
+  Tormund's and Sam's scenes at 71, the Hound's ride south (his 72 page), and
+  everything at 73. Harry Strickland's show side has no gate, so no card names
+  him.
 
 ## Pending
 
