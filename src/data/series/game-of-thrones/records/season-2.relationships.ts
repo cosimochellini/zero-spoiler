@@ -1672,7 +1672,7 @@ const riverlands = {
     type: { en: 'Lord', it: 'Signore' },
     summary: {
       en: 'Tywin, the lord he served at Harrenhal, who scolded him for sending a letter to the enemy because he could not read it properly.',
-      it: 'Tywin, il lord che ha servito a Harrenhal, che lo ha rimproverato per aver mandato una lettera al nemico perché non la sapeva leggere bene.',
+      it: 'Tywin, il lord che Amory ha servito a Harrenhal. Tywin lo ha rimproverato per aver mandato una lettera al nemico perché non la sapeva leggere bene.',
     },
   },
   lorArya: {

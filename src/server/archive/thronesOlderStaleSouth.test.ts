@@ -252,7 +252,7 @@ const PINS: StalePin[] = [
     type: { en: 'Lord', it: 'Signore' },
     words: {
       en: 'Tywin, the lord he served at Harrenhal, who scolded him',
-      it: 'Tywin, il lord che ha servito a Harrenhal, che lo ha rimproverato',
+      it: 'Tywin, il lord che Amory ha servito a Harrenhal. Tywin lo ha rimproverato',
     },
   },
   {
@@ -688,7 +688,10 @@ const PINS: StalePin[] = [
     through: 73,
     snapshot: true,
     type: { en: 'Late betrothed', it: 'Defunto promesso sposo' },
-    words: { en: 'who sailed with Myrcella', it: 'che è salpato con Myrcella' },
+    words: {
+      en: 'who sailed with Myrcella',
+      it: 'Trystane è salpato con Myrcella',
+    },
   },
 
   // Tommen strips Jaime of his white cloak in "Blood of My Blood" (56).

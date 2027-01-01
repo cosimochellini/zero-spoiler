@@ -10132,7 +10132,7 @@ const kingsLanding2 = {
     type: { en: 'Wounded former Hand', it: 'Ex Primo Cavaliere ferito' },
     summary: {
       en: 'The former Hand, whom he visits to say that Bronn has lost his command. He thanks him for defending the city.',
-      it: 'L’ex Primo Cavaliere, che visita per dirgli che Bronn ha perso il comando. Lo ringrazia per aver difeso la città.',
+      it: 'L’ex Primo Cavaliere. Varys va a trovarlo per dirgli che Bronn ha perso il comando. Lo ringrazia per aver difeso la città.',
     },
   },
   varRos: {
@@ -29927,7 +29927,7 @@ const dorne5 = {
     type: { en: 'Late betrothed', it: 'Defunto promesso sposo' },
     summary: {
       en: 'Prince Doran’s son, who sailed with Myrcella for King’s Landing.',
-      it: 'Il figlio del principe Doran, che è salpato con Myrcella per Approdo del Re.',
+      it: 'Il figlio del principe Doran. Trystane è salpato con Myrcella per Approdo del Re.',
     },
   },
   myrDoran50: {
@@ -30429,7 +30429,7 @@ const dorne5 = {
     },
     summary: {
       en: 'Prince Doran’s son, who sailed with Myrcella for King’s Landing. In Dorne Trystane spared Bronn on one condition.',
-      it: 'Il figlio del principe Doran, che è salpato con Myrcella per Approdo del Re. A Dorne Trystane ha risparmiato Bronn a una condizione.',
+      it: 'Il figlio del principe Doran. Trystane è salpato con Myrcella per Approdo del Re. A Dorne Trystane ha risparmiato Bronn a una condizione.',
     },
   },
   jaiBronn49: {

@@ -439,7 +439,10 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 51,
     order: 344,
-    words: { en: 'who sailed with Myrcella', it: 'che è salpato con Myrcella' },
+    words: {
+      en: 'who sailed with Myrcella',
+      it: 'Trystane è salpato con Myrcella',
+    },
   },
   {
     owner: 'myrcella-baratheon',
