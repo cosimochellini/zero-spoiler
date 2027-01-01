@@ -1228,7 +1228,7 @@ export const philosophersStoneLinks = {
   // Peeves
   peevesPercy: {
     character: 'percy-weasley',
-    type: { en: 'Prefect he ignores', it: 'Prefetto che ignora' },
+    type: { en: 'Student he ignores', it: 'Studente che ignora' },
     summary: {
       en: 'Peeves throws walking sticks at Percy and takes no notice of his threats.',
       it: 'Pix tira bastoni da passeggio a Percy e non dà peso alle sue minacce.',

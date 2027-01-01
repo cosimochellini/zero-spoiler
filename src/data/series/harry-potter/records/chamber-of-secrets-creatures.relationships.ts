@@ -9,7 +9,7 @@ import { NOT_SHOWN } from './saga'
  * waits for an entry with no `film`. Facts and pinned revisions:
  * docs/content-provenance/harry-potter-relationships.json.
  */
-const links = {
+export const creatureLinks = {
   // scabbers
   scabbersRon: {
     character: 'ron-weasley',
@@ -116,10 +116,13 @@ const links = {
   },
   hedwigVernon: {
     character: 'vernon-dursley',
-    type: { en: 'Man who keeps her locked up', it: 'Uomo che la tiene chiusa' },
+    type: {
+      en: 'Man who locks her up one summer',
+      it: 'Uomo che la tiene chiusa per un’estate',
+    },
     summary: {
-      en: 'Vernon puts a padlock on Hedwig’s cage for the summer, so that Harry cannot send letters.',
-      it: 'Vernon mette un lucchetto alla gabbia di Edvige per l’estate, così Harry non può mandare lettere.',
+      en: 'In the summer after Harry’s first year, Vernon puts a padlock on Hedwig’s cage, so that Harry cannot send letters.',
+      it: 'Nell’estate dopo il primo anno di Harry, Vernon mette un lucchetto alla gabbia di Edvige, così Harry non può mandare lettere.',
     },
   },
   // errol
@@ -405,6 +408,8 @@ const links = {
     },
   },
 } satisfies Record<string, Relationship>
+
+const links = creatureLinks
 
 export const creatureRelationships = {
   'scabbers': [{ episode: 2, chapter: 6, film: 1, value: [links.scabbersRon] }],

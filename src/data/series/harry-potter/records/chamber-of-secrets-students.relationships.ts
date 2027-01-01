@@ -9,7 +9,7 @@ import { NOT_SHOWN } from './saga'
  * waits for an entry with no `film`. Facts and pinned revisions:
  * docs/content-provenance/harry-potter-relationships.json.
  */
-const links = {
+export const studentLinks = {
   // lee-jordan
   leeFred: {
     character: 'fred-weasley',
@@ -538,8 +538,8 @@ const links = {
     character: 'percy-weasley',
     type: { en: 'Boyfriend', it: 'Ragazzo' },
     summary: {
-      en: 'Penelope and Percy are together in secret. Ginny once saw them kissing.',
-      it: 'Penelope e Percy stanno insieme di nascosto. Una volta Ginny li ha visti baciarsi.',
+      en: 'At first Penelope and Percy keep their love a secret, until Ginny sees them kissing.',
+      it: 'All’inizio Penelope e Percy tengono segreto il loro amore, finché Ginny non li vede baciarsi.',
     },
   },
   penelopeHermione: {
@@ -551,6 +551,8 @@ const links = {
     },
   },
 } satisfies Record<string, Relationship>
+
+const links = studentLinks
 
 export const studentRelationships = {
   'lee-jordan': [

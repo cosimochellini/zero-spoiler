@@ -1130,7 +1130,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
       [
         7,
         [
-          'percy-weasley: Prefect he ignores',
+          'percy-weasley: Student he ignores',
           'neville-longbottom: Boy he hits',
         ],
       ],
@@ -1139,7 +1139,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         [
           'filch: Caretaker he annoys',
           'harry-potter: Pupil he gives away',
-          'percy-weasley: Prefect he ignores',
+          'percy-weasley: Student he ignores',
           'neville-longbottom: Boy he hits',
         ],
       ],
@@ -1148,7 +1148,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         [
           'filch: Caretaker he annoys',
           'harry-potter: Pupil who tricks him',
-          'percy-weasley: Prefect he ignores',
+          'percy-weasley: Student he ignores',
           'neville-longbottom: Boy he hits',
         ],
       ],
