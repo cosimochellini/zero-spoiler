@@ -25,6 +25,16 @@ const PLACE: Stroke[] = [
   shadow(80, 154, 40),
 ]
 
+/** The same for a creature: an empty hook on a stable door. */
+const CREATURE: Stroke[] = [
+  { d: 'M44 40 H116 V150 H44 Z' },
+  { d: 'M44 92 H116' },
+  { d: `${circle(80, 70, 4)} M80 74 Q80 84 88 84`, role: 'accent' },
+  { d: 'M62 92 V150 M80 92 V150 M98 92 V150', role: 'soft' },
+  { d: 'M30 150 H130', role: 'ambient' },
+  shadow(80, 156, 46),
+]
+
 /** The third story's drawings, all placeholders until the issues above. */
 export const PRISONER_OF_AZKABAN_DRAWINGS = {
   'the-prisoner-of-azkaban': PLACE,
@@ -66,4 +76,13 @@ export const PRISONER_OF_AZKABAN_DRAWINGS = {
   'bole': PERSON,
   'defence-classroom': PLACE,
   'divination-classroom': PLACE,
+  'trevor': CREATURE,
+  'ripper': CREATURE,
+  'crookshanks': CREATURE,
+  'dementors': CREATURE,
+  'buckbeak': CREATURE,
+  'binky': CREATURE,
+  'bilius': PERSON,
+  'peter-pettigrew': PERSON,
+  'hogwarts-lake': PLACE,
 } satisfies Record<string, Stroke[]>
