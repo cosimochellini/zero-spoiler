@@ -865,8 +865,9 @@ Its Winterfell and North group (#2561) files Ned Umber at 61, where Jon calls
 him forward to swear fealty, and Lyanna Stark and Rhaegar Targaryen at 67, where
 Bran names them both as Jon's parents and sees their wedding. #2562 draws them
 in `art/north.ts`: Ned's shield and sword, Lyanna's crown of winter roses and
-Rhaegar's silver hair. Until #2763 writes the season's chronicles,
-`coverage.json` waives their stories and the season's leads. Its inventory is
+Rhaegar's silver hair. Season 7's Winterfell and North chronicles (#2767) give
+Ned Umber his story and name the season's leads, so `coverage.json` waives only
+Lyanna's and Rhaegar's stories. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-north.md`.
 
 Its war in the south group (#2570) files Dickon Tarly at 62, where he gives

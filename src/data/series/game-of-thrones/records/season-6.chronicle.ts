@@ -450,8 +450,8 @@ export const season6Chronicles = {
         en: 'Every girl on Bear Island',
       },
       {
-        it: 'Al consiglio di [[jon-snow|Jon]] a Grande Inverno, il re ordina che tutto il Nord si addestri contro i morti, donne e ragazze come uomini e ragazzi. Quando [[robett-glover|Robett Glover]] esita ad armare la nipotina, Lyanna dice che non resterà a casa a lavorare a maglia accanto al fuoco mentre gli uomini combattono per lei, e che ogni ragazza dell’Isola dell’Orso si addestrerà accanto ai ragazzi. Robett ritira l’obiezione, e i lord più anziani si adeguano.',
-        en: 'At [[jon-snow|Jon]]’s council in Winterfell, the king orders the whole North to train against the dead, women and girls as well as men and boys. When [[robett-glover|Robett Glover]] balks at arming his young granddaughter, Lyanna says she will not stay home knitting by the fire while men fight for her, and that every girl on Bear Island will train beside the boys. Robett takes back his objection, and the older lords fall in line.',
+        it: 'Al consiglio di [[jon-snow|Jon]] a Grande Inverno, il re ordina che tutto il Nord si addestri contro i morti, donne e ragazze come uomini e ragazzi. Quando [[robett-glover|Robett Glover]] esita ad armare la nipotina, Lyanna risponde che non si lascerà tenere fuori dai combattimenti, e che ogni ragazza dell’Isola dell’Orso si addestrerà accanto ai ragazzi. Robett ritira l’obiezione, e i lord più anziani si adeguano.',
+        en: 'At [[jon-snow|Jon]]’s council in Winterfell, the king orders the whole North to train against the dead, women and girls as well as men and boys. When [[robett-glover|Robett Glover]] balks at arming his young granddaughter, Lyanna answers that she will not be kept out of the fighting, and that every girl on Bear Island will train beside the boys. Robett takes back his objection, and the older lords fall in line.',
       },
     ),
     onScreen(
