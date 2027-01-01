@@ -24322,6 +24322,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=658273",
       "contentSha256": "6a24aad860be1158dffd1514a3515bda4898bd7447f9ec605fd8b94908dd1f0e"
     },
+    "got-en-Long_farewell-676174.json": {
+      "locale": "en",
+      "title": "Long farewell",
+      "revision": 676174,
+      "revisionDate": "2024-04-16T18:02:20Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Long_farewell",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=676174",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=676174",
+      "contentSha256": "dcee955ce5409be3965188e63459c62acddb84e30e520c4853d0c9cd987c22e7"
+    },
     "got-en-Loras_Tyrell-735762.json": {
       "locale": "en",
       "title": "Loras Tyrell",

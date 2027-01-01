@@ -1733,6 +1733,30 @@ export const season3Chronicles = {
         en: 'On the day of the trials, Qyburn waits in a room for Grand Maester [[pycelle|Pycelle]], led there by one of Qyburn’s little birds. Qyburn apologises for the inconvenience, and the children stab Pycelle to death. Beneath the Great Sept, Qyburn’s little birds have left candles burning down toward the wildfire. After the Great Sept is destroyed and King [[tommen-baratheon|Tommen]] is dead, [[cersei-lannister|Cersei]] orders Qyburn to have the king’s body burned and the ashes buried where the sept stood. In the throne room Qyburn, now her Hand, proclaims Cersei Queen of the Seven Kingdoms and sets the crown on her head.',
       },
     ),
+    onScreen(
+      [62, 344],
+      { it: 'Una soluzione', en: 'A solution' },
+      {
+        it: 'Quando lord [[randyll-tarly|Randyll Tarly]] fa notare alla corte di [[cersei-lannister|Cersei]] che [[daenerys-targaryen|Daenerys]] ha tre draghi, Qyburn risponde che sta lavorando a una soluzione. Porta Cersei sotto la Fortezza Rossa, tra i teschi dei draghi dei Targaryen. Le spie di Qyburn riferiscono che a Meereen uno dei draghi di Daenerys è stato ferito da una lancia: i draghi non sono invincibili. Qyburn mostra a Cersei uno scorpione, un’arma che scaglia dardi da lontano, e un dardo dello scorpione trapassa il teschio di Balerion, il drago di Aegon il Conquistatore. Cersei ne è soddisfatta.',
+        en: 'When Lord [[randyll-tarly|Randyll Tarly]] points out to [[cersei-lannister|Cersei]]’s court that [[daenerys-targaryen|Daenerys]] has three dragons, Qyburn answers that he is working on a solution. He takes Cersei beneath the Red Keep, among the skulls of the Targaryen dragons. His spies report that one of Daenerys’s dragons was wounded by a spear in Meereen, so the beasts are not invincible. He shows Cersei a scorpion, a weapon that shoots bolts from afar, and one of its bolts pierces the skull of Balerion, the dragon of Aegon the Conqueror. Cersei is pleased.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Il nome del veleno', en: 'The poison’s name' },
+      {
+        it: 'Qyburn va con [[cersei-lannister|Cersei]] e ser [[gregor-clegane|Gregor]] nella cella dove sono incatenate [[ellaria-sand|Ellaria]] e [[tyene-sand|Tyene]]. Cersei bacia Tyene con il veleno che Ellaria ha usato su [[myrcella-baratheon|Myrcella]], e quando Cersei ne sbaglia il nome, Qyburn la corregge. Quanto tempo ci metta, spiega Qyburn a Cersei, dipende dalla costituzione della vittima: ore o giorni. Ma la morte della ragazza è certa. Cersei lascia in vita Ellaria perché guardi morire la figlia.',
+        en: 'Qyburn goes with [[cersei-lannister|Cersei]] and Ser [[gregor-clegane|Gregor]] to the cell where [[ellaria-sand|Ellaria]] and [[tyene-sand|Tyene]] are chained. Cersei kisses Tyene with the poison that Ellaria used on [[myrcella-baratheon|Myrcella]], and when Cersei misnames it, Qyburn gives its name: the long farewell. How long it takes, he tells Cersei, depends on the victim’s constitution: hours or days. But the girl’s death is certain. Cersei leaves Ellaria alive to watch her daughter die.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Il non morto', en: 'The wight' },
+      {
+        it: 'Qyburn annuncia a [[cersei-lannister|Cersei]] che la delegazione di [[daenerys-targaryen|Daenerys]] è arrivata ad Approdo del Re, ma di Daenerys non c’è traccia. Va con Cersei, [[jaime-lannister|Jaime]] ed [[euron-greyjoy|Euron]] all’incontro alla Fossa del Drago. Lì [[sandor-clegane|Sandor]] libera un non morto dalla cassa e lo taglia in due. I Lannister arretrano, ma Qyburn, affascinato, si avvicina a esaminare la metà che ancora si muove, prima che [[jon-snow|Jon Snow]] mostri come il fuoco e il vetro di drago distruggano i morti.',
+        en: 'Qyburn tells [[cersei-lannister|Cersei]] that [[daenerys-targaryen|Daenerys]]’s party has arrived in King’s Landing, though with no sign of Daenerys herself. He goes with Cersei, [[jaime-lannister|Jaime]] and [[euron-greyjoy|Euron]] to the meeting at the Dragonpit. There [[sandor-clegane|Sandor]] lets a wight loose from its crate and cuts it in half. The Lannisters recoil, but Qyburn, fascinated, steps up to examine the half that still moves, before [[jon-snow|Jon Snow]] shows how fire and dragonglass destroy the dead.',
+      },
+    ),
     inBooks(
       [50, 337, 'at-the-castle-gates'],
       { it: 'Ser Robert', en: 'Ser Robert' },
