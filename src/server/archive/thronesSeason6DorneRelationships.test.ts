@@ -150,7 +150,7 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 282,
     order: 41,
-    words: { en: 'condemns Mance to burn', it: 'condanna Mance al rogo' },
+    words: { en: 'condemned Mance to burn', it: 'ha condannato Mance al rogo' },
   },
   {
     owner: 'gilly',
@@ -682,7 +682,9 @@ const HELD: HeldRow[] = [
     person: 'mance-rayder',
     unit: 'chapter',
     at: 282,
-    gone: { en: ['captive wildling king'], it: ['prigioniero'] },
+    // The Italian card names him Stannis's prisoner from 282 (#2719), so the
+    // phrase that goes is the whole old title.
+    gone: { en: ['captive wildling king'], it: ['re dei bruti prigioniero'] },
   },
   {
     owner: 'gilly',

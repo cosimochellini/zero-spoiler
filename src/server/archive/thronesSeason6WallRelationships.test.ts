@@ -3181,7 +3181,7 @@ const REFRESHED: Refreshed[] = [
     at: 303,
     fresh: {
       en: 'giving his face to the Lord of Bones',
-      it: 'dando il suo volto al Lord delle Ossa',
+      it: 'dando il volto di Mance al Lord delle Ossa',
     },
     stale: {
       en: ['hides under a glamour', 'She sends Mance'],

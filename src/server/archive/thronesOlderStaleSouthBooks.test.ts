@@ -1000,9 +1000,12 @@ const PINS: StalePin[] = [
  * chapter with `person`'s card swapped, the show's half keeps the episode.
  * This issue splits those without `both`, the show's half as both media had
  * it; `both` marks one #2717 split, whose show half rewords the card the
- * same way, so the two halves now give the same card.
+ * same way, so the two halves now give the same card. `books` names Eddard
+ * where the books' half rewords his card as well (#2719), so that card
+ * differs between the halves.
  */
 const SPLITS: {
+  books?: string
   both?: true
   chapter: number
   episode: number
@@ -1028,6 +1031,7 @@ const SPLITS: {
     both: true,
     owner: 'cersei-lannister',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 7,
     chapter: 50,
   },
@@ -1035,6 +1039,7 @@ const SPLITS: {
     both: true,
     owner: 'cersei-lannister',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 9,
     chapter: 66,
   },
@@ -1063,6 +1068,7 @@ const SPLITS: {
     both: true,
     owner: 'ilyn-payne',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 9,
     chapter: 66,
   },
@@ -1070,6 +1076,7 @@ const SPLITS: {
     both: true,
     owner: 'pycelle',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 7,
     chapter: 50,
   },
@@ -1077,6 +1084,7 @@ const SPLITS: {
     both: true,
     owner: 'pycelle',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 9,
     chapter: 66,
   },
@@ -1368,12 +1376,16 @@ describe.each(LOCALES)(
     )
 
     // The sibling #2717 missed: the show's card, rewritten with the books'
-    // in the snapshot both media share, opens with Robert's death.
+    // in the snapshot both media shared, opens with Robert's death. #2719
+    // splits that page for Eddard's card, and both halves carry this one.
     it('opens Robert’s card on Joffrey in both media with his death', () => {
       const pair: [string, string] = ['robert-baratheon', 'joffrey-baratheon']
 
       expect(snapshotSources('robert-baratheon', 'episode', 7)).toStrictEqual([
-        undefined,
+        'episode',
+      ])
+      expect(snapshotSources('robert-baratheon', 'chapter', 50)).toStrictEqual([
+        'chapter',
       ])
       expect(cardOn(pair, ['episode', 7], locale)).toBe(HEIR_CROWNED[locale])
       expect(cardOn(pair, ['chapter', 50], locale)).toBe(HEIR_CROWNED[locale])
@@ -1413,13 +1425,14 @@ describe.each(LOCALES)(
     )
 
     // A split page is the same page in both media but for the one card,
-    // which is the same too where `both` marks it.
+    // which is the same too where `both` marks it, and for the `books` card.
     it.each(SPLITS)(
       'shows $owner’s page at episode $episode as the books’ at chapter $chapter, but for $person',
-      ({ both, owner, person, episode, chapter, sameIn }) => {
+      ({ both, owner, person, books = person, episode, chapter, sameIn }) => {
+        const alike = both === true || sameIn?.includes(locale) === true
         const page = (at: [Unit, number]): string[] =>
           people(owner, at, locale)
-            .filter((id) => id !== person)
+            .filter((id) => id !== person && id !== books)
             .toSorted(byId)
             .map((id) => `${id}: ${cardAt([owner, id], at, locale)}`)
 
@@ -1436,7 +1449,12 @@ describe.each(LOCALES)(
         expect(
           cardAt([owner, person], ['episode', episode], locale)
             === cardAt([owner, person], ['chapter', chapter], locale),
-        ).toBe(both === true || (sameIn?.includes(locale) ?? false))
+        ).toBe(alike)
+        // A `books` card always differs between the halves.
+        expect(
+          cardAt([owner, books], ['episode', episode], locale)
+            === cardAt([owner, books], ['chapter', chapter], locale),
+        ).toBe(books === person && alike)
       },
     )
   },

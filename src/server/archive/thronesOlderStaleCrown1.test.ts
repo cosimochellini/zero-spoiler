@@ -480,8 +480,11 @@ const PINS: StalePin[] = [
  * card and the books keep the rest: each as the episode and site chapter of
  * the pair, and the person whose card differs. `both` marks a page whose
  * books' half #2720 rewords the same way, so the card no longer differs.
+ * `books` names Eddard where the books' half rewords his card as well
+ * (#2719), so that card differs between the halves.
  */
 const SPLITS: {
+  books?: string
   both?: true
   chapter: number
   episode: number
@@ -506,6 +509,7 @@ const SPLITS: {
     both: true,
     owner: 'cersei-lannister',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 7,
     chapter: 50,
   },
@@ -513,6 +517,7 @@ const SPLITS: {
     both: true,
     owner: 'cersei-lannister',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 9,
     chapter: 66,
   },
@@ -541,6 +546,7 @@ const SPLITS: {
     both: true,
     owner: 'ilyn-payne',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 9,
     chapter: 66,
   },
@@ -548,6 +554,7 @@ const SPLITS: {
     both: true,
     owner: 'pycelle',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 7,
     chapter: 50,
   },
@@ -555,6 +562,7 @@ const SPLITS: {
     both: true,
     owner: 'pycelle',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 9,
     chapter: 66,
   },
@@ -798,13 +806,14 @@ describe.each(LOCALES)(
     )
 
     // A split page is the books' page with one card swapped, or with the
-    // same card where `both` marks it.
+    // same card where `both` marks it; `books` names a second card the
+    // books' half rewords on its own.
     it.each(SPLITS)(
       'shows $owner’s page at episode $episode as the books’ at $chapter, but for $person',
-      ({ both, owner, person, episode, chapter }) => {
+      ({ both, owner, person, books = person, episode, chapter }) => {
         const page = (at: ['chapter' | 'episode', number]): string[] =>
           people(owner, at, locale)
-            .filter((id) => id !== person)
+            .filter((id) => id !== person && id !== books)
             .toSorted(byId)
             .map((id) => `${id}: ${cardAt([owner, id], at, locale)}`)
 
@@ -819,6 +828,11 @@ describe.each(LOCALES)(
           cardAt([owner, person], ['episode', episode], locale)
             === cardAt([owner, person], ['chapter', chapter], locale),
         ).toBe(both === true)
+        // A `books` card always differs between the halves.
+        expect(
+          cardAt([owner, books], ['episode', episode], locale)
+            === cardAt([owner, books], ['chapter', chapter], locale),
+        ).toBe(books === person && both === true)
       },
     )
 
