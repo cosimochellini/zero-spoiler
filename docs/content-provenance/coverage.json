@@ -54,12 +54,5 @@
       "nen": "ruling:#921"
     }
   },
-  "harry-potter": {
-    "features": "ruling:#2576",
-    "deathDrawing": {
-      "sirius-black": "#2819",
-      "bode": "#2821",
-      "mrs-black": "#2820"
-    }
-  }
+  "harry-potter": { "features": "ruling:#2576" }
 }
