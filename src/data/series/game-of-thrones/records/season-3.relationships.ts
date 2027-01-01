@@ -2724,9 +2724,10 @@ const dorne4 = {
       it: 'La madre di Joffrey, che alle nozze disprezza le origini di Ellaria. Oberyn le ricorda che sua figlia Myrcella si trova a Dorne.',
     },
   },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   obeJoffrey32: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king whose wedding he attends in his brother’s place. Joffrey dies at the feast.',
       it: 'Il re alle cui nozze partecipa al posto del fratello. Joffrey muore al banchetto.',
@@ -2939,9 +2940,10 @@ const dorne4 = {
       it: 'Il padre di Cersei, che è cortese con lei quando Oberyn gliela presenta alle nozze.',
     },
   },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   ellJoffrey32: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king whose wedding she attends with Oberyn. Joffrey dies at the feast.',
       it: 'Il re alle cui nozze partecipa con Oberyn. Joffrey muore al banchetto.',
@@ -5131,12 +5133,13 @@ const kingsLanding6 = {
       it: 'Il Gran Maestro. Il giorno del processo Qyburn lo fa attirare da un bambino, gli chiede scusa e lascia che gli uccelletti lo uccidano a coltellate.',
     },
   },
+  // Tommen dies in "The Winds of Winter" (60) (#2717).
   qybTommen60: {
     character: 'tommen-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The young king, who steps from a window after the Great Sept burns. Qyburn stands with Cersei over his body.',
-      it: 'Il giovane re, che si getta da una finestra dopo che il Grande Tempio di Baelor brucia. Qyburn è accanto a Cersei davanti al corpo di Tommen.',
+      en: 'Tommen, then the young king, who steps from a window after the Great Sept burns. Qyburn stands with Cersei over his body.',
+      it: 'Tommen, allora giovane re, che si getta da una finestra dopo che il Grande Tempio di Baelor brucia. Qyburn è accanto a Cersei davanti al corpo di Tommen.',
     },
   },
   qybLancel60: {

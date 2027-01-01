@@ -692,6 +692,14 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'shireen-baratheon',
     ],
   },
+  // The pages from before season 7 whose only stage-4 snapshot rewords a
+  // stale card, shown in the show (#2717): Eddard's card on Joffrey, at the
+  // king's death in "The Lion and the Rose" (32).
+  {
+    group: 'Older stale cards on the crown',
+    issue: '#2717',
+    owners: ['eddard-stark'],
+  },
   // The older book cards on the North, the Wall and Essos (#2719), a batch
   // of #2709: the pages it gives a first stage-4 snapshot, where Lysa dies
   // in Sansa VII (224).
@@ -5806,19 +5814,38 @@ describe.each(LOCALES)(
     })
 
     // The same card at both bookmarks, and not missing at either.
-    it.each([
-      { owner: 'joffrey-baratheon', person: 'tyrion-lannister' },
-      { owner: 'tyrion-lannister', person: 'joffrey-baratheon' },
-      { owner: 'cersei-lannister', person: 'joffrey-baratheon' },
-      { owner: 'meryn-trant', person: 'joffrey-baratheon' },
-      { owner: 'ilyn-payne', person: 'joffrey-baratheon' },
-    ])(
+    it.each([{ owner: 'joffrey-baratheon', person: 'tyrion-lannister' }])(
       'tells the king’s death on $owner’s one card for $person at 32 and 204',
       ({ owner, person }) => {
         const card = said(owner, person, ep(32))
 
         expect(card).toBeDefined()
         expect(said(owner, person, ch(204))).toBe(card)
+      },
+    )
+
+    // The show's cards name Joffrey as the king he then was (#2717), so each
+    // medium tells his death on a card of its own; the show's new words are
+    // kept off the books in thronesOlderStaleCrown1.test.ts.
+    it.each([
+      { owner: 'tyrion-lannister', person: 'joffrey-baratheon' },
+      { owner: 'cersei-lannister', person: 'joffrey-baratheon' },
+      { owner: 'meryn-trant', person: 'joffrey-baratheon' },
+      { owner: 'ilyn-payne', person: 'joffrey-baratheon' },
+    ])(
+      'tells the king’s death on $owner’s card for $person at 32 and 204, in each medium',
+      ({ owner, person }) => {
+        const shown = said(owner, person, ep(32))
+        const told = said(owner, person, ch(204))
+        const death = { en: /\bdie[sd]\b/u, it: /\b(?:muore|morto)\b/u }[locale]
+
+        expect(shown).toBeDefined()
+        expect(told).toBeDefined()
+        expect(shown).toMatch(death)
+        expect(told).toMatch(death)
+        expect(shown).not.toBe(told)
+        expect(said(owner, person, ep(31))).not.toBe(shown)
+        expect(said(owner, person, ch(203))).not.toBe(told)
       },
     )
 
@@ -7126,9 +7153,14 @@ describe.each(LOCALES)(
       }
     })
 
+    // The show rewords Marillion's card on Joffrey at the king's death, "The
+    // Lion and the Rose" (32), in thronesOlderStaleCrown1.test.ts (#2717).
     it('keeps the books’ Marillion of Sansa VI and VII off show pages', () => {
-      expect(projected('marillion', ep(40), locale)).toStrictEqual(
+      expect(projected('marillion', ep(31), locale)).toStrictEqual(
         projected('marillion', ep(30), locale),
+      )
+      expect(projected('marillion', ep(40), locale)).toStrictEqual(
+        projected('marillion', ep(32), locale),
       )
       expect(people('marillion', ch(212))).toContain('sansa-stark')
       expect(people('marillion', ch(224))).toContain('lysa-arryn')

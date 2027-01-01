@@ -18,8 +18,10 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // changes in the books alone. A card whose own snapshot opens at `at` is
 // reworded in place; `snapshot` marks one the owner's page files a new
 // books-only snapshot for, copying the page before it with only the pinned
-// cards swapped. `show` marks a page both media shared at `at`: it is split,
-// and the show keeps `old` at `episode`, word for word. `words` are new on
+// cards swapped. `show` gives the card the show keeps at `episode`, word for
+// word, where both media told it before; `split` marks a page both media
+// shared at `at` that this batch splits (#2717 split Cersei's, Ilyn's and
+// Pycelle's before it). `words` are new on
 // the card at `at`, unless `chained` (a pin before it on the same pair opened
 // them); `type` is its type there, new at `at` unless `retyped` is false.
 // `opens` marks a card the books first wrote at `at`, so the type it keeps
@@ -36,6 +38,7 @@ interface StalePin {
   show?: { episode: number; old: Record<Locale, string> }
   showType?: true
   snapshot?: true
+  split?: true
   through: number
   type: Record<Locale, string>
   words?: Record<Locale, string>
@@ -198,6 +201,7 @@ const PINS: StalePin[] = [
       en: 'Robert’s former Hand.',
       it: 'L’ex Primo Cavaliere di Robert.',
     },
+    split: true,
     show: {
       episode: 7,
       old: {
@@ -218,6 +222,7 @@ const PINS: StalePin[] = [
       en: 'Robert’s former Hand, who says the throne is not Joffrey’s.',
       it: 'L’ex Primo Cavaliere di Robert, che sostiene che il trono non spetti a Joffrey.',
     },
+    split: true,
     show: {
       episode: 7,
       old: {
@@ -238,6 +243,7 @@ const PINS: StalePin[] = [
       en: 'Robert’s former Hand, who confessed to treason before the Great Sept.',
       it: 'L’ex Primo Cavaliere di Robert, che ha confessato il tradimento davanti al Grande Tempio.',
     },
+    split: true,
     show: {
       episode: 9,
       old: {
@@ -324,6 +330,7 @@ const PINS: StalePin[] = [
       en: 'Eddard Stark, then his Hand, whom Robert named Protector of the Realm as he lay dying.',
       it: 'Eddard Stark, allora il suo Primo Cavaliere, che Robert ha nominato Protettore del Regno mentre stava morendo.',
     },
+    split: true,
     show: {
       episode: 7,
       old: {
@@ -357,6 +364,7 @@ const PINS: StalePin[] = [
       en: 'Robert’s former Hand.',
       it: 'L’ex Primo Cavaliere di Robert.',
     },
+    split: true,
     show: {
       episode: 9,
       old: {
@@ -377,6 +385,7 @@ const PINS: StalePin[] = [
       en: 'His elder brother, then lord of Winterfell, beheaded in the capital.',
       it: 'Il fratello maggiore, allora lord di Grande Inverno, decapitato nella capitale.',
     },
+    split: true,
     show: {
       episode: 9,
       old: {
@@ -423,6 +432,7 @@ const PINS: StalePin[] = [
       en: 'Eddard Stark, then Lord of Winterfell, beheaded in King’s Landing.',
       it: 'Eddard Stark, allora lord di Grande Inverno, decapitato ad Approdo del Re.',
     },
+    split: true,
     show: {
       episode: 10,
       old: {
@@ -440,6 +450,7 @@ const PINS: StalePin[] = [
       en: 'Late lord of Winterfell',
       it: 'Defunto lord di Grande Inverno',
     },
+    split: true,
     show: {
       episode: 9,
       old: {
@@ -460,6 +471,7 @@ const PINS: StalePin[] = [
       en: 'Jeor Mormont, then head of the Night’s Watch, whose maester Aemon was.',
       it: 'Jeor Mormont, allora capo dei Guardiani della notte, di cui Aemon era il maestro.',
     },
+    split: true,
     show: {
       episode: 24,
       old: {
@@ -480,6 +492,7 @@ const PINS: StalePin[] = [
       en: 'Jeor Mormont, then head of the Night’s Watch, who sent Alliser to King’s Landing with the dead man’s hand to ask the king for help.',
       it: 'Jeor Mormont, allora capo dei Guardiani della notte, che aveva mandato Alliser ad Approdo del Re con la mano del morto, per chiedere aiuto al re.',
     },
+    split: true,
     show: {
       episode: 24,
       old: {
@@ -552,6 +565,7 @@ const PINS: StalePin[] = [
       en: 'Jeor Mormont, then head of the Night’s Watch, who took Dareon’s group of recruits into the Watch.',
       it: 'Jeor Mormont, allora capo dei Guardiani della notte, che aveva accolto nei Guardiani il gruppo di reclute di Dareon.',
     },
+    split: true,
     show: {
       episode: 24,
       old: {
@@ -714,6 +728,7 @@ const PINS: StalePin[] = [
       en: 'Jon Snow, then the Lord Commander’s steward, torn between his vows and his brother’s war.',
       it: 'Jon Snow, allora attendente del lord comandante, diviso tra il giuramento e la guerra di suo fratello.',
     },
+    split: true,
     show: {
       episode: 24,
       old: {
@@ -846,6 +861,7 @@ const PINS: StalePin[] = [
       en: 'Lysa Arryn, then lady of the Eyrie, whose sky cells he kept.',
       it: 'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo.',
     },
+    split: true,
     show: {
       episode: 37,
       old: {
@@ -1221,8 +1237,8 @@ const BOOKS_END = lastCountOf(archive, 'chapter')
 
 const SHOW_END = lastCountOf(archive, 'episode')
 
-/** A split pin: a page both media shared at `at`. */
-interface SplitPin extends StalePin {
+/** A pin whose card the show keeps in its old words. */
+interface ShownPin extends StalePin {
   show: { episode: number; old: Record<Locale, string> }
 }
 
@@ -1290,7 +1306,9 @@ function pinnedAt({
 
 const SNAPSHOTS = PINS.filter(({ snapshot }) => snapshot === true)
 
-const SPLITS = PINS.filter((pin): pin is SplitPin => pin.show !== undefined)
+const SHOWN = PINS.filter((pin): pin is ShownPin => pin.show !== undefined)
+
+const SPLITS = SHOWN.filter(({ split }) => split === true)
 
 const RETYPED = PINS.filter(({ retyped }) => retyped !== false)
 
@@ -1459,7 +1477,7 @@ describe.each(LOCALES)(
     )
 
     // A split page's show half keeps the card both media told before.
-    it.each(SPLITS)(
+    it.each(SHOWN)(
       'keeps $owner’s old card on $person in the show at episode $show.episode',
       ({ owner, person, show }) => {
         expect(cardAt([owner, person], ['episode', show.episode], locale)).toBe(

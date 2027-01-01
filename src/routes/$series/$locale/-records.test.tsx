@@ -7,6 +7,7 @@ import { preloadBookmarkForm } from '~/components/bookmarkFormLoader'
 import { CharacterFacts } from '~/components/CharacterFacts'
 import { CharacterGrid } from '~/components/CharacterGrid'
 import { SiteBar } from '~/components/SiteBar'
+import { withFeatures } from '~/data/features'
 import { sourceOf, toldIn } from '~/data/reveal'
 import { filedArchiveOf, SERIES } from '~/data/series'
 import type { Entity, SeriesArchive } from '~/data/types'
@@ -118,11 +119,22 @@ function pagesOf(archive: SeriesArchive, ids: string[]): PageAsk[] {
 
 /**
  * A record one medium alone tells, or has not told yet, has no page for a
- * reader who counts in a medium without it or has no bookmark; for every
+ * reader who counts in a medium without it or has no bookmark. Nor has one
+ * whose page is drawn in one medium (`pageSourceOf`, #2599) for a reader with
+ * no bookmark: its route draws it in that medium's copy instead. For every
  * other reader the page must still draw.
  */
-function readsIn(entity: Entity | undefined, bookmark: Bookmark): boolean {
-  return entity !== undefined && toldIn(entity, sourceOf(bookmark))
+function readsIn(
+  archive: SeriesArchive,
+  entity: Entity | undefined,
+  bookmark: Bookmark,
+): boolean {
+  return (
+    entity !== undefined
+    && toldIn(entity, sourceOf(bookmark))
+    && (bookmark !== null
+      || withFeatures(archive).pageSourceOf(entity) === undefined)
+  )
 }
 
 interface BandsProps {
@@ -285,7 +297,7 @@ describe.each(LOADED)('every record page of $series.slug', (archive) => {
   it.each(LOCALES)('draws each character’s page in %s', async (locale) => {
     const ids = sample(archive.characters.map((entity) => entity.id))
     const pages = pagesOf(archive, ids).filter(({ bookmark, id }) =>
-      readsIn(archive.getCharacter(id), bookmark),
+      readsIn(archive, archive.getCharacter(id), bookmark),
     )
     for (const { bookmark, id } of pages) {
       const { unmount } = renderWithProviders(
@@ -342,7 +354,7 @@ describe.each(LOADED)('every record page of $series.slug', (archive) => {
   it.each(LOCALES)('draws each place’s page in %s', async (locale) => {
     const ids = sample(archive.places.map((entity) => entity.id))
     const pages = pagesOf(archive, ids).filter(({ bookmark, id }) =>
-      readsIn(archive.getPlace(id), bookmark),
+      readsIn(archive, archive.getPlace(id), bookmark),
     )
     for (const { bookmark, id } of pages) {
       const { unmount } = renderWithProviders(

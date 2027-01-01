@@ -64,7 +64,7 @@ site.
   a page with their current and former members, in the show or in the books.
 - **Harry Potter**, the first two stories: books 1 and 2, films 1 and 2, and the
   first two episodes of the HBO show. The third story, book 3 and film 3, is
-  being filed. So far there are 111 characters, 34 places and the four houses.
+  being filed. So far there are 135 characters, 45 places and the four houses.
   You can set your bookmark by book, by film or by episode, and an entry your
   version has not told stays hidden.
 

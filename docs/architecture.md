@@ -1559,15 +1559,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing             | Count                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------- |
-| Records           | 149                                                                                   |
-| Characters        | 111                                                                                   |
+| Records           | 184                                                                                   |
+| Characters        | 135                                                                                   |
 | Factions          | 4                                                                                     |
-| Places            | 34                                                                                    |
+| Places            | 45                                                                                    |
 | Saga modules      | 3                                                                                     |
-| Line drawings     | 152, one per record and 3 for the seasons' headings, plus 13 redrawings of 11 records |
+| Line drawings     | 187, one per record and 3 for the seasons' headings, plus 13 redrawings of 11 records |
 | Chronicle stories | 263, for 108 characters                                                               |
-| Dated timelines   | 472                                                                                   |
-| Affiliation steps | 120                                                                                   |
-| Status steps      | 114                                                                                   |
+| Dated timelines   | 523                                                                                   |
+| Affiliation steps | 144                                                                                   |
+| Status steps      | 138                                                                                   |
 
 <!-- End of the generated counts. -->

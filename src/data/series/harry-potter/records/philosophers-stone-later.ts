@@ -23,6 +23,51 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         },
         visual: { art: 'sirius-black', tint: 'ice' },
       },
+      // Books: Vernon thinks of calling her to look after Harry. Films: Vernon reads her postcard aloud in the first one. Show: no page read lists her.
+      {
+        id: 'aunt-marge',
+        kind: 'character',
+        revealedAtEpisode: NOT_SHOWN.episode,
+        revealedAtChapter: 2,
+        revealedAtFilm: 1,
+        untold: NOT_SHOWN.untold,
+        name: { en: 'Aunt Marge', it: 'Zia Marge' },
+        summary: {
+          en: 'A relative of the Dursleys.',
+          it: 'Una parente dei Dursley.',
+        },
+        visual: { art: 'aunt-marge', tint: 'magenta' },
+        // “Aunt” and “Zia” are ordinary words: Petunia is an aunt too.
+        shortNames: { drop: ['Aunt', 'Zia'] },
+      },
+      // Books: Hagrid calls him by name at the bar. Films: in the cast of the first one. Show: in the cast of episode 1; it waits for the pub, in episode 2.
+      {
+        id: 'tom-the-barman',
+        kind: 'character',
+        revealedAtEpisode: 2,
+        revealedAtChapter: 5,
+        revealedAtFilm: 1,
+        name: { en: 'Tom', it: 'Tom' },
+        summary: {
+          en: 'The barman of a wizards’ pub in London.',
+          it: 'Il barista di un pub di maghi a Londra.',
+        },
+        visual: { art: 'tom-the-barman', tint: 'sand' },
+      },
+      // Books: printed on the list of school books. Films: no naming found. Show: the wiki lists her name on a cover in episode 2, which may not be readable.
+      {
+        id: 'bathilda-bagshot',
+        kind: 'character',
+        revealedAtEpisode: NOT_SHOWN.episode,
+        revealedAtChapter: 5,
+        untold: NOT_SHOWN.untold,
+        name: { en: 'Bathilda Bagshot', it: 'Bathilda Bath' },
+        summary: {
+          en: 'The author of a book on the history of magic.',
+          it: 'L’autrice di un libro sulla storia della magia.',
+        },
+        visual: { art: 'bathilda-bagshot', tint: 'wine' },
+      },
     ],
     dossiers: {
       'sirius-black': {
@@ -82,6 +127,91 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
           it: 'È ancora giovane quando Lord Voldemort uccide i genitori di Harry.',
         },
         status: [{ ...NOT_SHOWN, chapter: 1, film: 3, value: 'alive' }],
+      },
+      'aunt-marge': {
+        role: [
+          {
+            ...NOT_SHOWN,
+            chapter: 2,
+            film: 1,
+            value: {
+              en: 'Relative of the Dursleys',
+              it: 'Parente dei Dursley',
+            },
+          },
+          {
+            ...NOT_SHOWN,
+            chapter: 3,
+            film: 3,
+            value: {
+              en: 'Vernon Dursley’s sister',
+              it: 'Sorella di Vernon Dursley',
+            },
+          },
+        ],
+        affiliation: [
+          {
+            ...NOT_SHOWN,
+            chapter: 2,
+            film: 1,
+            value: { en: 'The Dursley family', it: 'Famiglia Dursley' },
+          },
+        ],
+        log: {
+          en: 'She does not live with the Dursleys, but she keeps in touch with them.',
+          it: 'Non vive con i Dursley, ma si tiene in contatto con loro.',
+        },
+        status: [{ ...NOT_SHOWN, chapter: 2, film: 1, value: 'alive' }],
+      },
+      'tom-the-barman': {
+        role: [
+          {
+            episode: 2,
+            chapter: 5,
+            film: 1,
+            value: {
+              en: 'Barman of the Leaky Cauldron',
+              it: 'Barista del Paiolo Magico',
+            },
+          },
+          {
+            ...NOT_SHOWN,
+            chapter: 38,
+            film: 3,
+            value: {
+              en: 'Landlord of the Leaky Cauldron',
+              it: 'Proprietario del Paiolo Magico',
+            },
+          },
+        ],
+        affiliation: [
+          {
+            episode: 2,
+            chapter: 5,
+            film: 1,
+            value: { en: 'The Leaky Cauldron', it: 'Il Paiolo Magico' },
+          },
+        ],
+        log: {
+          en: 'He greets Hagrid at the bar and recognises Harry.',
+          it: 'Saluta Hagrid al bancone e riconosce Harry.',
+        },
+        status: [{ episode: 2, chapter: 5, film: 1, value: 'alive' }],
+      },
+      'bathilda-bagshot': {
+        role: { en: 'Author', it: 'Scrittrice' },
+        affiliation: [
+          {
+            ...NOT_SHOWN,
+            chapter: 5,
+            value: { en: 'None known', it: 'Nessuna nota' },
+          },
+        ],
+        log: {
+          en: 'Hogwarts first-years have to buy her book.',
+          it: 'Gli studenti del primo anno di Hogwarts devono comprare il suo libro.',
+        },
+        status: [{ ...NOT_SHOWN, chapter: 5, value: 'unknown' }],
       },
     },
   }

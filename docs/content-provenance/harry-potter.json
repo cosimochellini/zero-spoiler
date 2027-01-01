@@ -1902,5 +1902,408 @@
       "Neither the book nor the film was opened: every point is the wiki’s.",
       "Book: who says her name first, and whether chapter 40 already does."
     ]
+  },
+  "aunt-marge": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Marjorie_Dursley",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 1: her name is said, but not that she is a relative."
+    ]
+  },
+  "tom-the-barman": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Tom",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 1 and show: that his name is said, and not only given in the cast.",
+      "Film 1 and show: that he recognises Harry."
+    ]
+  },
+  "bathilda-bagshot": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Bathilda_Bagshot",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: whether the cover in episode 2 can be read."
+    ]
+  },
+  "wendelin-the-weird": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Wendelin_the_Weird",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "colonel-fubster": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Fubster",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: the form of his title."
+    ]
+  },
+  "stan-shunpike": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Stanley_Shunpike",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "ernie-prang": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Ernest_Prang",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: that his glasses are thick, as in the book."
+    ]
+  },
+  "madam-marsh": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Marsh",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: her title."
+    ]
+  },
+  "florean-fortescue": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Florean_Fortescue",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: the chapter names him in narration alone.",
+      "Film 2: whether his shop sign can be read."
+    ]
+  },
+  "cassandra-vablatsky": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Cassandra_Vablatsky",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether a character says her name, or only the narration."
+    ]
+  },
+  "madam-rosmerta": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Rosmerta",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "davey-gudgeon": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Davey_Gudgeon",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "macnair": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Walden_Macnair",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: the chapter that first says his name, and whether it gives his first name; the page uses the surname alone."
+    ]
+  },
+  "azkaban": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "The story does not visit it: filed by the requester’s choice."
+    ]
+  },
+  "hogsmeade": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Hogsmeade",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "knight-bus": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Knight_Bus",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "fortescues-parlour": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Florean_Fortescue's_Ice_Cream_Parlour",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: narration alone names it.",
+      "Film 2: whether its sign can be read."
+    ]
+  },
+  "magical-menagerie": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Magical_Menagerie",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether a character says its name.",
+      "Films 1 and 2: whether its sign can be read."
+    ]
+  },
+  "honeydukes": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Honeydukes",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: where its name is said or shown."
+    ]
+  },
+  "shrieking-shack": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Shrieking_Shack",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "three-broomsticks": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Three_Broomsticks_Inn",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "zonkos-joke-shop": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Zonko's_Joke_Shop",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: where the shop itself is named."
+    ]
+  },
+  "professor-kettleburn": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Silvanus_Kettleburn",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: that Dumbledore names him.",
+      "Show: he is in the cast; whether an episode names him."
+    ]
+  },
+  "sir-cadogan": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Cadogan",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: that he says his own name at chapter 41."
+    ]
+  },
+  "professor-vector": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Septima_Vector",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "cedric-diggory": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Cedric_Diggory",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: whether anyone names Hufflepuff’s Seeker."
+    ]
+  },
+  "derek": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Derek",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "cho-chang": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Cho_Chang",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether Wood already names her at chapter 47."
+    ]
+  },
+  "roger-davies": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Roger_Davies",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: that his first name is said at this chapter."
+    ]
+  },
+  "warrington": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Cassius_Warrington",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "montague": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Graham_Montague",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "derrick": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Peregrine_Derrick",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: he is in the cast; whether an episode names him.",
+      "Film 1: whether anyone names him."
+    ]
+  },
+  "bole": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Lucian_Bole",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: whether episode 2 names him; it waits.",
+      "Film 1: whether anyone names him."
+    ]
+  },
+  "defence-classroom": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Classroom_3C",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book 1 and film 1 have lessons there too; the first scene set in it was not found."
+    ]
+  },
+  "divination-classroom": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Divination_Classroom",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
   }
 }

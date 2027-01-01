@@ -1,0 +1,398 @@
+import type { PlaceDossier } from '~/data/types'
+
+import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
+
+/**
+ * The staff, students and classrooms of the third story (#2739):
+ * book 3 is chapters 36 to 57, and the show has not told it. Gates and what is
+ * still open: docs/content-provenance/harry-potter-third-story.md.
+ */
+export const prisonerOfAzkabanHogwarts: Pick<
+  PotterSaga,
+  'dossiers' | 'entries'
+> = {
+  entries: [
+    // Books: Dumbledore announces that he has retired. Films: the same speech.
+    {
+      id: 'professor-kettleburn',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 40,
+      revealedAtFilm: 3,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Professor Kettleburn', it: 'Professor Kettleburn' },
+      summary: {
+        en: 'The teacher who taught Care of Magical Creatures before Hagrid.',
+        it: 'L’insegnante di Cura delle Creature Magiche prima di Hagrid.',
+      },
+      visual: { art: 'professor-kettleburn', tint: 'orange' },
+    },
+    // Books: on the way to the first Divination lesson. Films: in the cast of the third, but cut from the film.
+    {
+      id: 'sir-cadogan',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 41,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Sir Cadogan', it: 'Sir Cadogan' },
+      summary: {
+        en: 'A knight in a painting, always looking for a fight.',
+        it: 'Un cavaliere in un quadro, sempre in cerca di un duello.',
+      },
+      visual: { art: 'sir-cadogan', tint: 'ice' },
+    },
+    // Books: Ron says whom Hermione was talking to (quoted). Films: not in the third.
+    {
+      id: 'professor-vector',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 47,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Professor Vector', it: 'Professoressa Vector' },
+      summary: {
+        en: 'The teacher of Arithmancy, a subject Hermione takes.',
+        it: 'L’insegnante di Aritmanzia, una materia che Hermione studia.',
+      },
+      visual: { art: 'professor-vector', tint: 'blue' },
+    },
+    // Books: Wood warns his team about him. Films: an uncredited part in the third, with no naming found.
+    {
+      id: 'cedric-diggory',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 44,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Cedric Diggory', it: 'Cedric Diggory' },
+      summary: {
+        en: 'The captain of Hufflepuff’s Quidditch team.',
+        it: 'Il capitano della squadra di Quidditch di Tassorosso.',
+      },
+      visual: { art: 'cedric-diggory', tint: 'yellow' },
+    },
+    // Books: Dumbledore speaks to him at the table. Films: not in the third.
+    {
+      id: 'derek',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 46,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Derek', it: 'Derek' },
+      summary: {
+        en: 'A student who stays at Hogwarts for Christmas.',
+        it: 'Uno studente che resta a Hogwarts per Natale.',
+      },
+      visual: { art: 'derek', tint: 'sand' },
+    },
+    // Books: Wood names her before the match. Films: not in the third.
+    {
+      id: 'cho-chang',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 48,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Cho Chang', it: 'Cho Chang' },
+      summary: {
+        en: 'A Ravenclaw who plays Quidditch against Harry.',
+        it: 'Una Corvonero che gioca a Quidditch contro Harry.',
+      },
+      visual: { art: 'cho-chang', tint: 'azure' },
+    },
+    // Books: at the match. Films: not in the third.
+    {
+      id: 'roger-davies',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 48,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Roger Davies', it: 'Roger Davies' },
+      summary: {
+        en: 'The captain of Ravenclaw’s Quidditch team.',
+        it: 'Il capitano della squadra di Quidditch di Corvonero.',
+      },
+      visual: { art: 'roger-davies', tint: 'cyan' },
+    },
+    // Books: Lee names the team at the final. Films: not in the third.
+    {
+      id: 'warrington',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 50,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Warrington', it: 'Warrington' },
+      summary: {
+        en: 'A Chaser on Slytherin’s Quidditch team.',
+        it: 'Un Cacciatore della squadra di Quidditch di Serpeverde.',
+      },
+      visual: { art: 'warrington', tint: 'green' },
+    },
+    // Books: Lee names the team at the final. Films: not in the third.
+    {
+      id: 'montague',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 50,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Montague', it: 'Montague' },
+      summary: {
+        en: 'A Chaser on Slytherin’s Quidditch team.',
+        it: 'Un Cacciatore della squadra di Quidditch di Serpeverde.',
+      },
+      visual: { art: 'montague', tint: 'teal' },
+    },
+    // Books: Lee names the team at the final. Films: no naming found.
+    {
+      id: 'derrick',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 50,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Derrick', it: 'Derrick' },
+      summary: {
+        en: 'A Beater on Slytherin’s Quidditch team.',
+        it: 'Un Battitore della squadra di Quidditch di Serpeverde.',
+      },
+      visual: { art: 'derrick', tint: 'acid' },
+    },
+    // Books: Lee names the team at the final. Films: no naming found. Show: in the cast of episode 2, with no naming found.
+    {
+      id: 'bole',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 50,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Bole', it: 'Bole' },
+      summary: {
+        en: 'A Beater on Slytherin’s Quidditch team.',
+        it: 'Un Battitore della squadra di Quidditch di Serpeverde.',
+      },
+      visual: { art: 'bole', tint: 'wine' },
+    },
+    // Books: the first lesson. Films: the same lesson.
+    {
+      id: 'divination-classroom',
+      kind: 'place',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 41,
+      revealedAtFilm: 3,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Divination classroom', it: 'Aula di Divinazione' },
+      summary: {
+        en: 'The classroom at the top of a tower, where the future is read.',
+        it: 'L’aula in cima a una torre, dove si legge il futuro.',
+      },
+      visual: { art: 'divination-classroom', tint: 'magenta' },
+    },
+  ],
+  dossiers: {
+    'professor-kettleburn': {
+      role: {
+        en: 'Former Care of Magical Creatures teacher',
+        it: 'Ex insegnante di Cura delle Creature Magiche',
+      },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: {
+            en: 'None. He has left Hogwarts',
+            it: 'Nessuna. Ha lasciato Hogwarts',
+          },
+        },
+      ],
+      log: {
+        en: 'He retires to spend more time with the limbs he has left.',
+        it: 'Va in pensione per passare più tempo con gli arti che gli restano.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 40, film: 3, value: 'alive' }],
+    },
+    'sir-cadogan': {
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 41,
+          value: { en: 'Knight in a painting', it: 'Cavaliere in un quadro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 44,
+          value: {
+            en: 'Guard of the Gryffindor entrance, in a painting',
+            it: 'Guardiano dell’ingresso di Grifondoro, in un quadro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 49,
+          value: { en: 'Knight in a painting', it: 'Cavaliere in un quadro' },
+        },
+      ],
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 41,
+          value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+      ],
+      log: {
+        en: 'He shows Harry, Ron and Hermione the way to the North Tower.',
+        it: 'Mostra a Harry, Ron e Hermione la strada per la Torre Nord.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 41, value: 'unknown' }],
+    },
+    'professor-vector': {
+      role: { en: 'Arithmancy teacher', it: 'Insegnante di Aritmanzia' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 47,
+          value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+      ],
+      log: {
+        en: 'Ron overhears her talking with Hermione about the last lesson.',
+        it: 'Ron la sente parlare con Hermione dell’ultima lezione.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 47, value: 'alive' }],
+    },
+    'cedric-diggory': {
+      role: {
+        en: 'Captain and Seeker of Hufflepuff',
+        it: 'Capitano e Cercatore di Tassorosso',
+      },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 44,
+          value: { en: 'Hufflepuff', it: 'Tassorosso' },
+        },
+      ],
+      log: {
+        en: 'He wins the match when Harry falls, and asks to play it again.',
+        it: 'Vince la partita quando Harry cade, e chiede di rigiocarla.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 44, value: 'alive' }],
+    },
+    'derek': {
+      role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 46,
+          value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+      ],
+      log: {
+        en: 'He goes red when Dumbledore offers him sausages at Christmas lunch.',
+        it: 'Diventa rosso quando Silente gli offre le salsicce al pranzo di Natale.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 46, value: 'alive' }],
+    },
+    'cho-chang': {
+      role: { en: 'Seeker of Ravenclaw', it: 'Cercatrice di Corvonero' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 48,
+          value: { en: 'Ravenclaw', it: 'Corvonero' },
+        },
+      ],
+      log: {
+        en: 'She is the only girl on her team. Harry cannot help noticing her.',
+        it: 'È l’unica ragazza della sua squadra. Harry non può fare a meno di notarla.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 48, value: 'alive' }],
+    },
+    'roger-davies': {
+      role: { en: 'Captain of Ravenclaw', it: 'Capitano di Corvonero' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 48,
+          value: { en: 'Ravenclaw', it: 'Corvonero' },
+        },
+      ],
+      log: {
+        en: 'His team loses to Gryffindor.',
+        it: 'La sua squadra perde contro Grifondoro.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 48, value: 'alive' }],
+    },
+    'warrington': {
+      role: { en: 'Chaser for Slytherin', it: 'Cacciatore di Serpeverde' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 50,
+          value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+      ],
+      log: {
+        en: 'Lee Jordan hints that he was picked for his size.',
+        it: 'Lee Jordan lascia capire che è stato scelto per la sua stazza.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 50, value: 'alive' }],
+    },
+    'montague': {
+      role: { en: 'Chaser for Slytherin', it: 'Cacciatore di Serpeverde' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 50,
+          value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+      ],
+      log: {
+        en: 'In the final he grabs Katie Bell by the head instead of taking the ball.',
+        it: 'In finale afferra Katie Bell per la testa invece di prendere la palla.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 50, value: 'alive' }],
+    },
+    'derrick': {
+      role: { en: 'Beater for Slytherin', it: 'Battitore di Serpeverde' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 50,
+          value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+      ],
+      log: {
+        en: 'He plays in the final that Gryffindor wins.',
+        it: 'Gioca nella finale vinta da Grifondoro.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 50, value: 'alive' }],
+    },
+    'bole': {
+      role: { en: 'Beater for Slytherin', it: 'Battitore di Serpeverde' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 50,
+          value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+      ],
+      log: {
+        en: 'In the final he hits Alicia Spinnet with his club, and says he took her for a Bludger.',
+        it: 'In finale colpisce Alicia Spinnet con la mazza, e dice di averla scambiata per un Bolide.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 50, value: 'alive' }],
+    },
+  },
+}
+
+export const PRISONER_OF_AZKABAN_HOGWARTS_PLACES: Record<
+  string,
+  PlaceDossier<PotterVocabulary>
+> = {
+  'divination-classroom': {
+    form: 'classroom',
+    region: 'school-grounds',
+    landmark: { en: 'The small round tables', it: 'I tavolini rotondi' },
+    log: {
+      en: 'Harry, Ron and Hermione read tea leaves here at their first lesson.',
+      it: 'Qui Harry, Ron e Hermione leggono le foglie di tè alla prima lezione.',
+    },
+    filedHere: ['sybill-trelawney'],
+  },
+}
