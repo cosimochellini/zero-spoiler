@@ -773,7 +773,24 @@
       ]
     }
   },
-  "pending": {},
+  "pending": {
+    "sirius-black": "#2744",
+    "remus-lupin": "#2744",
+    "sybill-trelawney": "#2744",
+    "aunt-marge": "#2744",
+    "tom-the-barman": "#2744",
+    "bathilda-bagshot": "#2744",
+    "wendelin-the-weird": "#2744",
+    "colonel-fubster": "#2744",
+    "stan-shunpike": "#2744",
+    "ernie-prang": "#2744",
+    "madam-marsh": "#2744",
+    "florean-fortescue": "#2744",
+    "cassandra-vablatsky": "#2744",
+    "madam-rosmerta": "#2744",
+    "davey-gudgeon": "#2744",
+    "macnair": "#2744"
+  },
   "omitted": {
     "miranda-goshawk": "Through chapter 35 she is only the name on a schoolbook. She meets no character of the archive. Judged from hp-en-Miranda_Goshawk-2020103.json.",
     "celestina-warbeck": "Through chapter 35 she is only a voice on the radio at the Burrow. She meets no character of the archive. Judged from hp-en-Celestina_Warbeck-2028754.json.",

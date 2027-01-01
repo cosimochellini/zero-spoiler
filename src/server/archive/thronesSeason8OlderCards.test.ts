@@ -87,6 +87,11 @@ const PINS: OlderPin[] = [
       it: 'Missandei, allora interprete di Daenerys.',
     },
   },
+  // Mero's card on Daenerys, the queen his company was paid to fight, is
+  // retyped at her death by the older-cards batch #2732
+  // (thronesOlderCastellansCaptains.test.ts), on the page this table pins
+  // at 71.
+  { owner: 'mero', person: 'daenerys-targaryen', at: 73, type: LATE_QUEEN },
   {
     owner: 'aeron-greyjoy',
     person: 'euron-greyjoy',
@@ -396,7 +401,7 @@ const STEPS: Record<string, number[]> = {
   'mace-tyrell': [72],
   'mago': [73],
   'malakho': [73],
-  'mero': [71],
+  'mero': [71, 73],
   'meryn-trant': [72],
   'oberyn-martell': [72],
   'othell-yarwyck': [73],

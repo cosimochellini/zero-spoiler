@@ -65,5 +65,36 @@
       "nen": "ruling:#921"
     }
   },
-  "harry-potter": { "features": "ruling:#2576" }
+  "harry-potter": {
+    "features": "ruling:#2576",
+    "chronicle": {
+      "sirius-black": "#2745",
+      "remus-lupin": "#2745",
+      "sybill-trelawney": "#2745",
+      "aunt-marge": "#2745",
+      "tom-the-barman": "#2745",
+      "bathilda-bagshot": "#2745",
+      "wendelin-the-weird": "#2745",
+      "colonel-fubster": "#2745",
+      "stan-shunpike": "#2745",
+      "ernie-prang": "#2745",
+      "madam-marsh": "#2745",
+      "florean-fortescue": "#2745",
+      "cassandra-vablatsky": "#2745",
+      "madam-rosmerta": "#2745",
+      "davey-gudgeon": "#2745",
+      "macnair": "#2745"
+    },
+    "leadsNamed": {
+      "the-prisoner-of-azkaban:harry-potter": "#2745",
+      "the-prisoner-of-azkaban:ron-weasley": "#2745",
+      "the-prisoner-of-azkaban:hermione-granger": "#2745",
+      "the-prisoner-of-azkaban:albus-dumbledore": "#2745",
+      "the-prisoner-of-azkaban:rubeus-hagrid": "#2745",
+      "the-prisoner-of-azkaban:sirius-black": "#2745",
+      "the-prisoner-of-azkaban:remus-lupin": "#2745",
+      "the-prisoner-of-azkaban:sybill-trelawney": "#2745",
+      "the-prisoner-of-azkaban:severus-snape": "#2745"
+    }
+  }
 }

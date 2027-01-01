@@ -18,6 +18,7 @@ import {
 } from './hogwarts-staff'
 import { HOUSE_DRAWINGS } from './houses'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
+import { PRISONER_OF_AZKABAN_DRAWINGS } from './prisoner-of-azkaban'
 import { STUDENT_DRAWINGS } from './students'
 import { WIZARDING_WORLD_DRAWINGS } from './wizarding-world'
 
@@ -32,6 +33,7 @@ export const DRAWINGS = {
   ...WIZARDING_WORLD_DRAWINGS,
   ...STUDENT_DRAWINGS,
   ...CREATURE_DRAWINGS,
+  ...PRISONER_OF_AZKABAN_DRAWINGS,
 } satisfies Drawings
 
 /** The id of a drawing filed here. */

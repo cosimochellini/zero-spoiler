@@ -7,6 +7,7 @@ import { DRAWINGS, REDRAWINGS } from './art'
 import { chamberOfSecrets } from './records/chamber-of-secrets'
 import { CHAMBER_OF_SECRETS_CREATURES_PLACES } from './records/chamber-of-secrets-creatures'
 import { CHAMBER_OF_SECRETS_HOGWARTS_PLACES } from './records/chamber-of-secrets-hogwarts'
+import { CHAMBER_OF_SECRETS_LATER_PLACES } from './records/chamber-of-secrets-later'
 import { CHAMBER_OF_SECRETS_WORLD_PLACES } from './records/chamber-of-secrets-wizarding-world'
 import {
   PHILOSOPHERS_STONE_PLACES,
@@ -14,8 +15,10 @@ import {
 } from './records/philosophers-stone'
 import { PHILOSOPHERS_STONE_HOGWARTS_PLACES } from './records/philosophers-stone-hogwarts'
 import { PHILOSOPHERS_STONE_WORLD_PLACES } from './records/philosophers-stone-wizarding-world'
+import { prisonerOfAzkaban } from './records/prisoner-of-azkaban'
+import { PRISONER_OF_AZKABAN_WORLD_PLACES } from './records/prisoner-of-azkaban-wizarding-world'
 
-const sagas = [philosophersStone, chamberOfSecrets]
+const sagas = [philosophersStone, chamberOfSecrets, prisonerOfAzkaban]
 
 /** The cast at the head of the landing chart and the featured row. */
 const LEADS = [
@@ -35,6 +38,8 @@ const { core } = sagaArchive({
     ...CHAMBER_OF_SECRETS_WORLD_PLACES,
     ...CHAMBER_OF_SECRETS_HOGWARTS_PLACES,
     ...CHAMBER_OF_SECRETS_CREATURES_PLACES,
+    ...PRISONER_OF_AZKABAN_WORLD_PLACES,
+    ...CHAMBER_OF_SECRETS_LATER_PLACES,
   },
   redrawings: REDRAWINGS,
   sagas,
@@ -69,6 +74,13 @@ export const HARRY_POTTER_ARCHIVE: SeriesArchive = {
       'gilderoy-lockhart',
       'ginny-weasley',
       'draco-malfoy',
+    ],
+    'the-prisoner-of-azkaban': [
+      ...LEADS,
+      'sirius-black',
+      'remus-lupin',
+      'sybill-trelawney',
+      'severus-snape',
     ],
   },
 }

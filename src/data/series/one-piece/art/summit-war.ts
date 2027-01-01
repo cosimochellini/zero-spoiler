@@ -2160,26 +2160,23 @@ export const summitWarArt = {
     shadow(66, 150, 50),
     shadow(112, 176, 26),
   ],
-  // The white Marine coat he wears draped over his shoulders, hung empty and
-  // open, its far half hatched, the epaulettes fully gold in his colour with
-  // their fringes; behind it the World Government's flag on its standard,
-  // the four circles round a fifth and no words. He wears it at Mary Geoise
-  // when Sengoku resigns, in chapter 594 (episode 511).
+  // Spiked beard and stitched cheek at Mary Geoise (511).
   'kong': [
-    { d: 'M150 182 V14' },
-    { d: 'M150 16 H92 V64 H150', role: 'soft' },
-    { d: WORLD_GOVERNMENT_EMBLEM, role: 'soft' },
     {
-      d: 'M60 76 C52 78 42 82 38 90 L28 178 C40 182 58 182 74 179 L78 86 M82 86 L86 179 C102 182 120 182 132 178 L120 90 C116 82 106 78 98 76',
+      d: 'M29 79L17 61L35 63L24 45L47 50L44 25L66 32L81 9L93 31L119 23L112 50L136 44L125 63L144 61L131 77L140 97L123 91L128 116L111 109L114 130L97 127L80 148L63 127L46 130L49 109L32 116L38 91L22 98ZM43 82L49 54L66 47L81 54L94 47L113 56L119 90L104 112L80 126L54 111Z',
     },
-    { d: 'M60 76 C60 66 98 66 98 76 C92 82 66 82 60 76 Z', role: 'soft' },
-    { d: 'M64 80 L72 106 L78 86 M94 80 L86 106 L82 86', role: 'soft' },
-    { d: 'M98 120 l18 -8 M100 140 l20 -8 M102 160 l22 -8', role: 'ambient' },
     {
-      d: 'M34 94 C36 84 50 80 60 82 L58 94 Z M124 94 C122 84 108 80 98 82 L100 94 Z M36 96 v8 M42 96 v9 M48 96 v9 M54 96 v8 M122 96 v8 M116 96 v9 M110 96 v9 M104 96 v8',
+      d: 'M50 64L71 72L55 74ZM91 72L110 64L107 74ZM73 74L65 89L80 94L94 89L87 74M58 102L80 99L102 102M72 110H88M95 83L114 79M100 78L102 86M106 77L108 85',
+    },
+    {
+      d: 'M33 119L12 135L22 158L61 174L80 163L100 175L142 157L150 136L127 120M25 133L79 163L137 132M45 136L62 145M99 145L116 136',
       role: 'accent',
     },
-    shadow(80, 186, 54),
+    {
+      d: 'M63 56L95 56M12 142L6 166M148 143L154 166M34 157L57 167M102 167L130 155',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Sengoku recalls the escape at 425. Keep his face in shadow behind the cell bars.
