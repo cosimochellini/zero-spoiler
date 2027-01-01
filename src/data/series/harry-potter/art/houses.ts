@@ -1,78 +1,97 @@
 import { circle, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
-/**
- * The four houses, each by its animal on a small banner hung from a rod. The
- * animals are the books' own (the crest on the school's letters, chapter 3).
- * Which house each belongs to is drawn before a page tells it, because it
- * gives away no plot. No house's colour is shaded in: the tint carries it.
- */
+// The four animals on the Hogwarts seal (chapter 3). The hanging tabs and
+// pointed hem are our own. Only the animal takes the house colour.
 const BANNER: Stroke[] = [
-  { d: 'M22 26 H138' },
-  { d: `${circle(18, 26, 4)} ${circle(142, 26, 4)}` },
-  { d: 'M36 26 V146 L80 172 L124 146 V26' },
-  { d: 'M42 36 V142 L80 164 L118 142 V36', role: 'soft' },
-  { d: 'M48 26 V31 M64 26 V31 M96 26 V31 M112 26 V31', role: 'ambient' },
-  shadow(80, 188, 36),
+  { d: 'M12 19H26 M44 19H71 M89 19H116 M134 19H148' },
+  { d: `${circle(8, 19, 4)} ${circle(152, 19, 4)}` },
+  {
+    d: 'M20 31H140V142L80 178L20 142ZM26 31V14H44V31M71 31V14H89V31M116 31V14H134V31',
+  },
+  {
+    d: 'M27 39V138L80 170L133 138V39M35 21V26M80 21V26M125 21V26',
+    role: 'ambient',
+  },
+  shadow(80, 190, 43),
 ]
 
 export const HOUSE_DRAWINGS = {
-  // The lion rampant, its mane ragged: Gryffindor's.
+  // A lion rampant, forepaws raised and a tuft on the curling tail.
   gryffindor: [
     ...BANNER,
     {
-      d: 'M72 56 Q62 52 58 62 Q50 66 56 74 Q50 82 60 86 Q62 96 72 92 Q82 98 86 88 Q94 82 88 74 Q92 62 82 62 Q80 54 72 56 Z',
+      d: 'M74 54L62 53L55 61L44 63L47 71L60 72L55 78L68 76M46 66L51 67L49 70M59 62L64 61M72 59Q68 48 79 53L79 59',
+    },
+    {
+      d: 'M61 52L73 43L74 47L91 42L88 49L103 53L96 57L107 70L99 69L104 86L94 81L90 97L82 87L74 99L71 88L60 91L68 76M84 55L92 65L86 63L89 78L80 72L76 85',
       role: 'accent',
     },
-    { d: 'M64 70 L54 74 L58 80 L66 80 M66 92 Q62 108 68 124 L60 140 H72' },
-    { d: 'M86 88 Q100 102 96 122 L104 138 H92 L84 124 Q76 122 70 116' },
-    { d: 'M64 98 L48 94 L46 100 M66 108 L50 112 L50 118', role: 'soft' },
-    { d: 'M97 116 Q112 112 106 96 Q102 86 110 80', role: 'soft' },
+    {
+      d: 'M62 88L52 85L44 76L36 76L39 81L35 84L44 86L54 96L70 93M72 100L51 100L44 95L36 99L42 102L39 107L49 105L63 111L74 109',
+    },
+    {
+      d: 'M93 86Q92 98 105 109L99 128L110 140L104 145L88 132L87 122M74 99L74 109Q79 112 83 112M92 121Q89 107 78 115L64 129L71 143L60 144L57 150H81L75 132L87 122',
+    },
+    {
+      d: 'M103 109C136 106 103 83 118 68M118 68Q108 61 118 46Q118 55 126 55Q129 64 118 68Z',
+    },
   ],
-  // The snake coiled in an S, its head raised: Slytherin's.
+  // A broad head and forked tongue above the narrowing coils.
   slytherin: [
     ...BANNER,
     {
-      d: 'M62 60 Q84 46 96 62 Q104 78 84 88 Q58 98 60 114 Q64 132 90 130 Q106 128 106 116',
+      d: 'M74 60Q99 34 119 57C143 89 87 101 66 111Q51 120 79 125C104 131 125 116 111 107Q132 111 122 128C111 149 39 143 37 119Q35 99 79 86C123 73 105 55 86 73',
       role: 'accent',
     },
     {
-      d: 'M66 70 Q82 58 87 68 Q90 76 76 80 Q48 92 50 116 Q56 144 92 140 Q114 136 106 116',
+      d: 'M74 60L61 56L42 66L41 73L57 79L74 76L86 73M42 70L57 72L69 68M55 65L63 63L60 67ZM49 76L42 87L34 89M42 87L43 94',
     },
-    { d: 'M62 60 Q50 58 48 68 Q54 76 66 70' },
-    { d: 'M48 68 L40 72 M44 70 L42 78', role: 'soft' },
     {
-      d: 'M92 64 l-6 6 M78 84 l-5 -5 M60 100 l-7 -3 M56 118 l-6 3 M72 132 l-3 8 M94 130 l2 8',
+      d: 'M83 56L93 62M98 49L102 61M114 53L109 64M123 68L109 71M117 84L104 80M101 94L91 87M83 103L73 94M63 113L54 102M58 120L43 116M66 127L56 135M82 130L79 141M99 130L104 139',
       role: 'ambient',
     },
+    {
+      d: 'M78 106Q99 95 111 107M70 110Q91 103 103 112Q87 108 79 116Q74 120 78 125',
+    },
   ],
-  // The badger on all fours, two stripes along its head: Hufflepuff's.
+  // The badger's long muzzle and paired dark stripes, low over its forepaws.
   hufflepuff: [
     ...BANNER,
-    { d: 'M46 104 Q48 92 60 92 Q82 74 104 88 Q116 98 112 118' },
-    { d: 'M46 104 Q44 110 52 112 L62 112 Q70 122 92 118 L112 118' },
-    { d: 'M46 102 L64 90 M52 111 L70 97', role: 'accent' },
-    { d: 'M62 91 Q62 84 68 86 M112 104 Q120 106 118 114', role: 'soft' },
-    { d: 'M64 114 L60 132 H70 L74 120 M94 119 L94 132 H104 L106 118' },
     {
-      d: 'M78 90 l-4 8 M86 88 l-4 9 M94 89 l-4 9 M102 93 l-4 9',
+      d: 'M46 86Q33 74 42 66Q48 62 57 70Q79 54 103 70Q115 61 120 69Q127 78 114 86L116 101L110 98L107 113L101 109L89 127Q80 133 71 127L59 109L53 114L50 100L44 104Z',
+    },
+    {
+      d: 'M57 71Q75 79 73 101L69 116L60 100L49 91L51 80ZM103 71Q85 79 87 101L91 116L100 100L111 91L109 80ZM54 86L67 91L59 93ZM106 86L93 91L101 93Z',
+      role: 'accent',
+    },
+    {
+      d: 'M70 117Q80 113 90 117L84 124H76ZM80 124V129M59 116L43 113M61 121L46 123M101 116L117 113M99 121L114 123',
+    },
+    {
+      d: 'M46 86C28 104 32 133 51 139L60 145L69 134M114 86C132 104 128 133 109 139L100 145L91 134M46 132L43 140M51 134L49 143M56 136L55 145M114 132L117 140M109 134L111 143M104 136L105 145',
+    },
+    {
+      d: 'M42 66Q78 26 119 67M49 62L59 54M111 62L101 54M71 135L80 145L89 135',
       role: 'ambient',
     },
   ],
-  // The eagle with its wings spread, its head turned: Ravenclaw's.
+  // The book's eagle, with a hooked beak and spread primary feathers.
   ravenclaw: [
     ...BANNER,
-    { d: 'M76 70 Q74 56 84 56 Q92 58 90 70', role: 'soft' },
-    { d: 'M76 62 L68 66 L76 69' },
     {
-      d: 'M76 72 Q60 58 46 62 Q46 86 54 102 Q62 108 72 100 M90 72 Q104 58 116 62 Q116 86 108 102 Q100 108 92 100',
+      d: 'M71 80L75 64L66 62L61 67Q59 55 70 55Q84 43 94 60L89 59L96 73L91 71L93 80M70 56L76 60L81 56M75 64L82 63',
+    },
+    {
+      d: 'M71 80L53 68L32 44Q31 65 45 78L33 71Q35 89 50 96L36 92Q41 110 57 111L46 115Q54 124 72 112M93 80L107 68L128 44Q129 65 115 78L127 71Q125 89 110 96L124 92Q119 110 103 111L114 115Q106 124 88 112',
       role: 'accent',
     },
-    { d: 'M72 78 Q68 104 82 124 Q96 104 92 78' },
-    { d: 'M74 116 L66 138 L82 132 L98 138 L90 116' },
     {
-      d: 'M52 72 Q56 84 62 92 M110 72 Q106 84 100 92 M80 88 l2 3 l2 -3 M80 100 l2 3 l2 -3',
-      role: 'ambient',
+      d: 'M49 77L66 89M51 94L67 100M111 77L94 89M109 94L93 100M68 85Q64 110 80 125Q96 110 93 85M74 119L63 140L80 150L97 140L86 119M80 128V149',
+    },
+    {
+      d: 'M70 111L60 128L54 127L51 132M60 128L60 134M90 111L100 128L106 127L109 132M100 128V134M75 91L80 95L85 91M76 104L80 107L84 104',
+      role: 'soft',
     },
   ],
 } satisfies Record<string, Stroke[]>
