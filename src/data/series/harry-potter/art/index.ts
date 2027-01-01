@@ -46,6 +46,7 @@ import {
   STAFF_DRAWINGS,
 } from './hogwarts-staff'
 import { HOUSE_DRAWINGS } from './houses'
+import { ORDER_OF_THE_PHOENIX_DRAWINGS } from './order-of-the-phoenix'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
 import { STUDENT_DRAWINGS } from './students'
 import { WIZARDING_WORLD_DRAWINGS } from './wizarding-world'
@@ -61,6 +62,7 @@ export const DRAWINGS = {
   ...WIZARDING_WORLD_DRAWINGS,
   ...STUDENT_DRAWINGS,
   ...CREATURE_DRAWINGS,
+  ...ORDER_OF_THE_PHOENIX_DRAWINGS,
   ...GOBLET_WORLD_CUP_DRAWINGS,
   ...GOBLET_MINISTRY_DRAWINGS,
   ...GOBLET_HOGWARTS_DRAWINGS,

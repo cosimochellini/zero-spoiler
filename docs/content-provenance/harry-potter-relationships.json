@@ -1810,7 +1810,13 @@
       ]
     }
   },
-  "pending": {},
+  "pending": {
+    "nymphadora-tonks": "#2824",
+    "kingsley-shacklebolt": "#2824",
+    "kreacher": "#2824",
+    "dolores-umbridge": "#2824",
+    "luna-lovegood": "#2824"
+  },
   "omitted": {
     "miranda-goshawk": "Through chapter 35 she is only the name on a schoolbook. She meets no character of the archive. Judged from hp-en-Miranda_Goshawk-2020103.json.",
     "celestina-warbeck": "Through chapter 35 she is only a voice on the radio at the Burrow. She meets no character of the archive. Judged from hp-en-Celestina_Warbeck-2028754.json.",

@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { toldIn } from '~/data/reveal'
 import type { Bookmark } from '~/lib/progress/episode'
 import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
+import { FIFTH_STEPS } from '~/test/harryPotterFifthStory'
 import { FOURTH_STEPS } from '~/test/harryPotterFourthStory'
 import { RETURNING_STEPS } from '~/test/harryPotterReturning'
 import {
@@ -43,6 +44,7 @@ type Step = [
 const STEPS: Step[] = [
   ...THIRD_STEPS,
   ...FOURTH_STEPS,
+  ...FIFTH_STEPS,
   ...RETURNING_STEPS,
   ['albus-dumbledore', 'role', 1, 1, 1, 'Wizard'],
   ['albus-dumbledore', 'role', 4, 2, 1, 'Headmaster of Hogwarts'],

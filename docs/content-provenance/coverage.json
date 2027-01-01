@@ -62,5 +62,26 @@
       "nen": "ruling:#921"
     }
   },
-  "harry-potter": { "features": "ruling:#2576" }
+  "harry-potter": {
+    "features": "ruling:#2576",
+    "chronicle": {
+      "nymphadora-tonks": "#2825",
+      "kingsley-shacklebolt": "#2825",
+      "kreacher": "#2825",
+      "dolores-umbridge": "#2825",
+      "luna-lovegood": "#2825"
+    },
+    "leadsNamed": {
+      "the-order-of-the-phoenix:harry-potter": "#2825",
+      "the-order-of-the-phoenix:ron-weasley": "#2825",
+      "the-order-of-the-phoenix:hermione-granger": "#2825",
+      "the-order-of-the-phoenix:albus-dumbledore": "#2825",
+      "the-order-of-the-phoenix:rubeus-hagrid": "#2825",
+      "the-order-of-the-phoenix:sirius-black": "#2825",
+      "the-order-of-the-phoenix:dolores-umbridge": "#2825",
+      "the-order-of-the-phoenix:luna-lovegood": "#2825",
+      "the-order-of-the-phoenix:nymphadora-tonks": "#2825",
+      "the-order-of-the-phoenix:kingsley-shacklebolt": "#2825"
+    }
+  }
 }
