@@ -26,6 +26,8 @@ interface PresentPin {
   before?: Record<Locale, string>
   owner: string
   person: string
+  /** False when the card is swapped in a snapshot already filed. */
+  snapshot?: false
   /** The last episode that shows the new card. */
   through: number
   words: Record<Locale, string>
@@ -41,6 +43,35 @@ const PINS: PresentPin[] = [
     words: {
       en: 'The Stark girl he was to marry. He talks happily of the feast and her gown, and agrees with her that the Red Keep is a terrible place.',
       it: 'La ragazza Stark che doveva sposare. Parla volentieri del banchetto e dell’abito di Sansa, e conviene con lei che la Fortezza Rossa è un posto terribile.',
+    },
+  },
+  // Siblings of the Loras row (review round 1): the same two matches end at
+  // 26 on Sansa's page and on Olenna's.
+  {
+    owner: 'sansa-stark',
+    person: 'loras-tyrell',
+    at: 26,
+    through: 27,
+    type: { en: 'Former intended husband', it: 'Ex promesso sposo' },
+    words: {
+      en: 'The Knight of Flowers. He talks of the feast and her gown more than of her, and agrees that the Red Keep is the worst place there is.',
+      it: 'Il Cavaliere di Fiori. Parla del banchetto e dell’abito di Sansa più che di lei, e conviene che la Fortezza Rossa sia il posto peggiore che ci sia.',
+    },
+  },
+  {
+    owner: 'olenna-tyrell',
+    person: 'sansa-stark',
+    at: 26,
+    through: 31,
+    snapshot: false,
+    type: { en: 'Bride she wanted', it: 'Sposa che voleva' },
+    before: {
+      en: 'The Stark girl who would carry the North to whoever marries her. After Varys’s warning, the Tyrells mean to wed her to Loras.',
+      it: 'La ragazza Stark che porterebbe il Nord a chi la sposa. Dopo l’avvertimento di Varys, i Tyrell vogliono darla in moglie a Loras.',
+    },
+    words: {
+      en: 'The Stark girl who would carry the North to whoever marries her. After Varys’s warning, the Tyrells meant to wed her to Loras.',
+      it: 'La ragazza Stark che porterebbe il Nord a chi la sposa. Dopo l’avvertimento di Varys, i Tyrell volevano darla in moglie a Loras.',
     },
   },
   {
@@ -112,9 +143,9 @@ const PINS: PresentPin[] = [
 ]
 
 /** The new snapshots, as episodes; an "in place" row files none. */
-const NEW_SNAPSHOTS = PINS.filter(({ before }) => before !== undefined).map(
-  ({ owner, person, at }) => ({ owner, person, at }),
-)
+const NEW_SNAPSHOTS = PINS.filter(
+  ({ before, snapshot }) => before !== undefined && snapshot !== false,
+).map(({ owner, person, at }) => ({ owner, person, at }))
 
 /** The show's last episode and the books' last site chapter. */
 const SHOW_END = 73
@@ -191,7 +222,11 @@ describe.each(LOCALES)(
       },
     )
 
-    it.each(PINS.filter(({ before }) => before !== undefined))(
+    it.each(
+      PINS.filter(
+        ({ before, type }) => before !== undefined && type === undefined,
+      ),
+    )(
       'keeps $owner’s type on $person across episode $at',
       ({ owner, person, at }) => {
         expect(typeOn([owner, person], ['episode', at], locale)).toBe(
@@ -262,9 +297,12 @@ describe.each(LOCALES)(
     it.each(PINS)(
       'keeps $owner’s new words on $person out of the books',
       ({ owner, person, words }) => {
-        expect(
-          cardOn([owner, person], ['chapter', BOOKS_END], locale) ?? '',
-        ).not.toBe(words[locale])
+        for (let chapter = 1; chapter <= BOOKS_END; chapter += 1) {
+          expect(
+            cardOn([owner, person], ['chapter', chapter], locale),
+            `chapter ${String(chapter)}`,
+          ).not.toBe(words[locale])
+        }
       },
     )
 

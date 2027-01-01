@@ -10218,11 +10218,12 @@ const ENDED: (HeldRow & { gone: Record<Locale, string[]> })[] = [
     at: 28,
     gone: { en: ['is to marry Sansa'], it: ['dovrà sposare Sansa'] },
   },
+  // Olenna consents to Loras and Cersei, "The Climb" (26, #2725).
   {
     owner: 'olenna-tyrell',
     person: 'sansa-stark',
     unit: 'episode',
-    at: 32,
+    at: 26,
     gone: { en: ['mean to wed her'], it: ['vogliono darla in moglie'] },
   },
   {
