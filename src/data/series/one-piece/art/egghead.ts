@@ -731,90 +731,78 @@ export const eggheadArt = {
     shadow(80, 188, 46),
   ],
 
-  // Her pink headphones in 3/4, as she wears them from her first appearance
-  // (1090): the band, the near cup as the accent with its blue stripes in
-  // soft and its back rim hatched, the far cup turned away. Below, the strap
-  // of her backpack with Kopy-senpai, her teddy bear, hanging from it on a
-  // cord. No face on the bear.
+  // The ponytail and striped headphones at G-14 (1090).
   'hibari': [
-    { d: 'M40 96 C38 44 118 40 120 92' },
-    { d: 'M48 94 C48 54 110 52 112 90', role: 'soft' },
-    { d: ellipse(42, 106, 13, 19), role: 'accent' },
-    { d: 'M42 87 C34 87 28 95 28 106 C28 117 34 125 42 125' },
-    { d: 'M30 100 l5 -4 M30 112 l5 -4', role: 'ambient' },
-    { d: ellipse(120, 102, 8, 16) },
-    { d: 'M34 98 h16 M32 106 h20 M34 114 h16', role: 'soft' },
-    { d: 'M24 146 L136 128 M26 154 L138 136' },
-    { d: circle(82, 141, 3), role: 'soft' },
-    { d: 'M82 144 V152' },
-    { d: circle(82, 161, 9) },
-    { d: [circle(74, 153, 3), circle(90, 153, 3)].join(' ') },
-    { d: ellipse(82, 179, 11, 8) },
-    shadow(82, 194, 40),
-  ],
-  // His Marine cap with its oversized bill, "his most noticeable trait",
-  // over the fur collar of his coat, as he first appears (1090). His clay
-  // from 1114, in `eggheadRedrawn`.
-  'prince-grus': [
-    ...GRUS_CAP,
     {
-      d: 'M22 160 q6 -10 14 -3 q8 -10 16 -2 q8 -10 16 -1 q8 -10 16 0 q8 -10 16 -1 q8 -10 16 -2 q8 -8 14 3',
-    },
-    { d: 'M30 166 Q80 178 134 166', role: 'soft' },
-    shadow(80, 186, 54),
-  ],
-  // Her spiked choker lying open in 3/4, as she wears it from her first
-  // appearance (1090): the band with its thickness, hatched at the front,
-  // the two cut ends of the opening at the back, seven large spikes round it
-  // as the accent, and one of her hoop earrings beside it.
-  'doll': [
-    { d: 'M89.1 106.1 A50 19 0 1 1 54.9 106.1' },
-    { d: 'M85.7 109.7 A40 15.2 0 1 1 58.3 109.7' },
-    { d: 'M89.1 106.1 L85.7 109.7 M54.9 106.1 L58.3 109.7' },
-    { d: 'M22 124 V132 A50 19 0 0 0 122 132 V124' },
-    {
-      d: 'M34 139 l4 -5 M52 144 l4 -5 M92 144 l4 -5 M110 139 l4 -5',
-      role: 'ambient',
+      d: 'M31 74Q23 19 75 23Q82 5 113 10Q150 20 141 75L131 58L131 94M32 89L41 58L58 43L53 72L75 53L71 73L91 56L111 76L109 60L121 78Q124 109 81 134Q48 118 39 96M62 122L57 138L36 145L25 172M97 125L102 138L126 147L137 173M56 138L79 167L104 138M40 143L45 162L60 155M121 145L114 163L99 154',
     },
     {
-      d: 'M33.1 136 L10.5 137.5 L25.3 130.8 M58.2 142.3 L42 148.5 L44 139.8 M88.3 142 L84.3 150.6 L72.9 143 M112.5 135.2 L122.2 143.1 L101.4 139.4 M122 124.3 L141.9 128.7 L119.3 130.2 M23.9 118.8 L7.7 112.6 L30.5 113.4 M113.5 113.4 L136.3 112.6 L120.1 118.8',
+      d: 'M47 86Q58 75 69 84Q60 102 47 86ZM91 84Q102 75 114 86Q102 102 91 84ZM59 83V89M101 83V89M78 93L75 100L80 101M69 111Q80 108 91 111',
+    },
+    {
+      d: 'M26 70C17 8 143 7 134 70M38 81Q20 57 14 82V97Q19 119 37 102ZM121 81Q140 57 146 82V97Q141 119 123 102ZM23 72V107M137 72V107',
       role: 'accent',
     },
-    { d: circle(128, 66, 13) },
-    { d: 'M119 74 A13 13 0 0 0 139 72', role: 'soft' },
-    { d: 'M128 53 q4 -8 0 -12', role: 'soft' },
-    shadow(76, 162, 60),
+    {
+      d: 'M95 19Q123 13 130 40M52 76L66 74M94 74L111 76M50 142L37 174M110 142L123 174',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // The long cap bill over the fur collar at G-14 (1090).
+  'prince-grus': [
+    {
+      d: 'M42 54L50 22Q91 5 121 32L129 75L116 67L126 106L110 95L114 120L102 111M41 78L28 114L45 105L41 125L57 112M48 82L58 114L86 130L111 107L115 74M35 108L18 105L23 123L7 130L20 137L10 155L29 155L29 171L60 155L72 174M123 109L140 107L135 122L152 130L139 140L151 156L130 155L130 172L100 154L88 175',
+    },
+    {
+      d: 'M60 87L71 89M95 79L108 77L101 83M83 82L74 96L85 98M68 110L92 106M79 115L88 114',
+    },
+    {
+      d: 'M8 80L43 50Q89 40 127 61Q91 60 42 88Q18 91 8 80ZM9 80Q49 67 83 66',
+      role: 'accent',
+    },
+    {
+      d: 'M56 35L59 29L106 32M66 130L61 143L80 151L102 141L98 129M33 134L39 128M116 132L125 141',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // The bob, hoop earrings and studded collar at G-14 (1090).
+  'doll': [
+    {
+      d: 'M35 118L19 121L26 67Q27 18 80 17Q136 18 135 77L144 119L128 114M44 82L48 60L63 70L66 53L77 67L93 65L94 51L108 65L114 54L119 81L111 111L82 134L50 111ZM65 122L60 141L20 158L11 174M97 123L101 141L140 157L149 174M28 103a9 13 0 1 0 18 0a9 13 0 1 0 -18 0M115 103a9 13 0 1 0 18 0a9 13 0 1 0 -18 0',
+    },
+    {
+      d: 'M48 79L70 85Q54 94 48 79ZM91 85L114 79Q107 94 91 85ZM51 80L47 76M111 79L115 74M79 84L74 101L81 102M66 112L76 109L82 111L87 109L97 112Q80 124 66 112Z',
+    },
+    {
+      d: 'M57 138Q80 147 104 138L109 151Q80 162 52 151ZM57 153L57 168L66 155M75 157L81 174L86 157M97 155L105 169L104 152',
+      role: 'accent',
+    },
+    {
+      d: 'M35 65Q39 35 64 31M103 32L122 49M129 62L134 94M24 161L40 164M120 164L134 162',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // Beethoven, her steel-core whip: its handle the hilt of a sword with a
-  // round guard, lying on the ground, the wrap and the guard's rim in soft,
-  // and its lash, as the accent, cracking out and round the corner of a
-  // building that leans as it moves, the windows in soft and the side
-  // hatched. Whatever she whips obeys her, and she drives the buildings of
-  // Hachinosu out of the way in her debut (ch. 1080 pp. 9-17, ep. 1113).
-  // No stages.
+  // The flower on the cloche at Hachinosu (1113).
   'kujaku': [
-    { d: 'M92 176 L104 108 H140 L128 176' },
-    { d: 'M104 108 L113 101 H149 L140 108 M149 101 L137 169 L128 176' },
     {
-      d: 'M106 120 h9 l-1.4 9 h-9 z M122 120 h9 l-1.4 9 h-9 z M103 142 h9 l-1.4 9 h-9 z M119 142 h9 l-1.4 9 h-9 z',
-      role: 'soft',
+      d: 'M17 76Q25 23 73 18Q118 15 135 58M15 76Q78 48 148 72Q103 84 15 76ZM42 79Q20 93 29 113Q11 132 22 161L43 148L41 168L64 153M118 77Q147 99 133 114Q151 140 140 161L117 147L119 167L99 154M43 78Q46 118 82 133Q117 116 118 77M68 124L64 153L55 172M96 124L99 154L108 173',
     },
-    { d: 'M141 120 l5 -4 M139 136 l5 -4 M136 152 l5 -4', role: 'ambient' },
-    { d: circle(14, 168, 5) },
-    { d: 'M19 163 H48 M19 173 H48' },
-    { d: 'M24 163 l5 10 M33 163 l5 10 M42 163 l5 10', role: 'soft' },
-    { d: ellipse(53, 168, 4, 13) },
-    { d: 'M56 155 a4 13 0 0 1 0 26', role: 'soft' },
     {
-      d: 'M57 168 C76 166 82 150 72 134 C60 116 42 104 50 82 C58 62 86 66 92 88 C96 104 98 120 100 136 L134 131 L142 122',
+      d: 'M50 87L71 90Q60 100 50 87ZM91 90L112 87Q100 100 91 90ZM79 93L74 103L82 104M62 112L76 109L81 111L87 109L101 112Q80 128 62 112ZM66 113H98',
+    },
+    {
+      d: 'M113 45C94 43 103 21 117 35C119 12 141 19 131 37C149 23 158 45 136 47C155 59 132 73 125 54C110 71 96 53 113 45ZM119 44a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M31 56Q64 41 99 48',
       role: 'accent',
     },
     {
-      d: 'M90 148 l-8 4 M88 136 l-8 2 M150 112 l6 -2 M150 124 h6',
+      d: 'M35 126Q45 118 40 100M121 121L126 138M69 152L79 157L94 151',
       role: 'soft',
     },
-    shadow(80, 184, 66),
+    shadow(80, 188, 46),
   ],
   // Her mechanical left arm, raised the way she aims it at the ship coming
   // in to Momoiro, ready to shoot (ch. 1082 pp. 12–13, ep. 1116): the ball
@@ -1224,40 +1212,23 @@ export const eggheadArt = {
     shadow(80, 188, 46),
   ],
 
-  // Its horned helmet in 3/4, missing its left horn, as it is on screen
-  // from 1095 (ch. 1065 pp. 18-19); it wakes at 1145 (ch. 1111) and is
-  // named at 1151 (ch. 1119). The grill of vertical bars over the face, the
-  // right horn whole and the left horn snapped off to a stub as the accent,
-  // the side of the helmet hatched, moss and rust in soft. No stages: the
-  // arm Ju Peter bites off at 1152 is a state of the body, and at 1153 it
-  // only powers down.
+  // The barred face and broken horn at Egghead (1151).
   'emet': [
-    { d: 'M32 176 V112 C32 76 54 58 80 58 C108 58 130 76 132 108 V170' },
-    { d: 'M112 70 C118 86 118 100 118 112 V176' },
-    { d: 'M124 124 l6 -6 M124 142 l6 -6 M124 160 l6 -6', role: 'ambient' },
     {
-      d: 'M42 112 h60 v58 h-60z M54 112 V170 M66 112 V170 M78 112 V170 M90 112 V170',
+      d: 'M32 82Q34 34 79 31Q126 34 129 82L144 95L132 134L115 140L92 164H69L43 139L26 135L15 96ZM27 86Q80 70 134 86L128 103Q80 94 31 103ZM43 104L54 133L68 149H94L106 133L118 104M34 140L10 154L8 174M126 140L149 155L152 174',
     },
-    { d: 'M24 176 h116 M132 170 L118 176' },
-    { d: 'M36 100 C18 88 10 66 16 40 C22 62 34 74 48 80' },
     {
-      d: 'M126 96 C132 92 136 86 138 80 L133 77 L132 82 L128 79 C126 84 124 88 120 90',
+      d: 'M48 109Q79 103 113 109M58 108V135M69 106V148M80 106V148M91 106V148M102 108V136M36 115L38 122M124 115L122 122M74 32V77M86 32V77',
+    },
+    {
+      d: 'M36 67Q4 57 10 10Q22 38 51 46ZM111 46L132 38L129 49L143 55L123 67ZM38 91H43M59 88H64M78 87H83M98 88H103M118 91H123',
       role: 'accent',
     },
     {
-      d: 'M48 74 q3 -4 6 0 q3 -4 6 0 M100 66 q3 -4 6 0 M36 150 q3 -4 6 0',
+      d: 'M48 62Q52 53 60 50M102 51L111 62M38 148L50 159M120 148L108 159M22 164L28 158',
       role: 'soft',
     },
-    {
-      d: dots([
-        [60, 90],
-        [94, 84],
-        [38, 132],
-        [112, 150],
-      ]),
-      role: 'soft',
-    },
-    shadow(80, 188, 52),
+    shadow(80, 188, 46),
   ],
 } satisfies Drawings
 
