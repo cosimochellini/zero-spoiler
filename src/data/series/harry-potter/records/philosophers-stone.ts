@@ -12,6 +12,7 @@ import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { philosophersStoneCreatures } from './philosophers-stone-creatures'
 import { philosophersStoneHogwarts } from './philosophers-stone-hogwarts'
 import { philosophersStoneLater } from './philosophers-stone-later'
+import { philosophersStoneOmitted } from './philosophers-stone-omitted'
 import { philosophersStoneOverlooked } from './philosophers-stone-overlooked'
 import { philosophersStoneStudents } from './philosophers-stone-students'
 import { philosophersStoneStudentChronicles } from './philosophers-stone-students.chronicle'
@@ -713,6 +714,7 @@ export const philosophersStone: PotterSaga = {
     ...philosophersStoneCreatures.entries,
     ...philosophersStoneLater.entries,
     ...philosophersStoneOverlooked.entries,
+    ...philosophersStoneOmitted.entries,
   ],
   dossiers: {
     'albus-dumbledore': {
@@ -2161,6 +2163,7 @@ export const philosophersStone: PotterSaga = {
     ...philosophersStoneCreatures.dossiers,
     ...philosophersStoneLater.dossiers,
     ...philosophersStoneOverlooked.dossiers,
+    ...philosophersStoneOmitted.dossiers,
   },
 }
 

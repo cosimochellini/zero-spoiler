@@ -1,3 +1,4 @@
+import { HARRY_POTTER_FIFTH_TITLES } from './verify-names.harry-potter-fifth.mjs'
 import { HARRY_POTTER_FOURTH_TITLES } from './verify-names.harry-potter-fourth.mjs'
 
 /**
@@ -225,4 +226,5 @@ export const HARRY_POTTER_NAMES_KEPT = {
   'bilius': 'Bilius',
   'hogwarts-lake': 'Lago di Hogwarts',
   ...HARRY_POTTER_FOURTH_TITLES,
+  ...HARRY_POTTER_FIFTH_TITLES,
 }
