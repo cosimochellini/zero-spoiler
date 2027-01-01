@@ -14,11 +14,12 @@ import {
 
 // The seventh stage at Winterfell and in the North, for the returning
 // characters (#2615): Jon's Winterfell steps and his cards on Sansa, Bran
-// and his parents (his card on Arya at 65 gave way to Tyrion's, #2724), and the pages of Sansa, Arya, Bran, Petyr, Brienne,
-// Podrick, Meera, Wolkan and the northern lords. Every step is the show's
-// alone, pinned at the episode of its scene (the Game of Thrones Wiki's
-// synopses of episodes 61 to 67). `order` is chapter 344, the books' last,
-// which only orders a show entry. `type` is the card's type from that scene.
+// and his parents (his card on Arya at 65 gave way to Tyrion's, #2724), and
+// the pages of Sansa, Arya, Bran, Petyr, Brienne, Podrick, Meera, Wolkan and
+// the northern lords. Every step is the show's alone, pinned at the episode
+// of its scene (the Game of Thrones Wiki's synopses of episodes 61 to 67).
+// `order` is chapter 344, the books' last, which only orders a show entry.
+// `type` is the card's type from that scene.
 const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'jon-snow',

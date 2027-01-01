@@ -164,9 +164,9 @@ orders them), and every card stays true through 73. The pins are in
   Daenerys ("The Last of the Starks", 749435). `jnTyrion72`: Tyrion names Varys
   to Daenerys, Jon is on the shore at the burning, and outside King's Landing
   Tyrion tells Jon to call off his men if the bells ring ("The Bells", 749465).
-  Both are typed "Hand of the Queen", which Tyrion still is at 72. Jon's page at
-  73 is left as #2634 filed it, with Cersei and without Tyrion, until the
-  aftermath (#2658) rewrites it with its own card on Tyrion.
+  Both are typed "Hand of the Queen", which Tyrion still is at 72. At 73 the
+  aftermath (#2658) gives Jon its own card on Tyrion. Cersei's card, retyped
+  "Late queen" by #2634, is removed: no page of Jon's shows it any more.
 - **Arya, 71 and 72** (the issue's rulings). Gendry comes back at 71 in place of
   Melisandre, with the proposal and her refusal (`aryGendry71`, beside Gendry's
   own `genArya71`). At 72 the page is Sandor, Gendry, the Night King, Sansa and

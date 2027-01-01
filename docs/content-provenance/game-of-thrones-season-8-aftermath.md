@@ -112,7 +112,7 @@ on top. The pins are in `thronesSeason8AftermathReturningRelationships.test.ts`.
 | Owner     | Built on   | New cards at 73 (person, type)                                                                                                                 | Left for the five-card cap |
 | --------- | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
 | Daenerys  | 73 (#2634) | Jon (Lover and nephew who killed her), Tyrion (Former Hand), Grey Worm (Commander of the Unsullied), Drogon (Dragon)                           | Cersei, Varys              |
-| Jon       | 73 (#2634) | Daenerys (Lover and aunt he killed), Tyrion (Friend), Arya (Cousin), Sansa (Cousin), Tormund (Friend)                                          | Sam, Cersei, Varys         |
+| Jon       | 73 (#2634) | Daenerys (Lover and aunt he killed), Tyrion (Friend), Arya (Cousin), Sansa (Cousin), Tormund (Friend)                                          | Sam, Varys (#2724)         |
 | Tyrion    | 73 (#2634) | Daenerys (Queen he served), Jon (Friend), Jaime (Brother), Bran (King he serves as Hand), Ebrose (Archmaester whose history leaves Tyrion out) | Cersei, Varys              |
 | Grey Worm | 73 (#2634) | Daenerys (Queen he served), Jon (Man who killed his queen), Tyrion (Former Hand of the Queen), Missandei (Late beloved)                        | Euron                      |
 | Drogon    | 72         | Daenerys (Mother), Jon (Man he spared)                                                                                                         | none                       |

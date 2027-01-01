@@ -40511,14 +40511,6 @@ const dragonstone7 = {
       it: 'Cersei Lannister. Alla Fossa del Drago chiede a Jon di restare fuori dalla sua guerra con Daenerys. Quando lui dice che non può servire due regine, lei se ne va, poi torna e promette il suo esercito contro i morti.',
     },
   },
-  jnCersei72: {
-    character: 'cersei-lannister',
-    type: { en: 'Late queen', it: 'Regina defunta' },
-    summary: {
-      en: 'Cersei Lannister. At the Dragonpit she asks Jon to stay out of her war with Daenerys. When he says that he cannot serve two queens, she walks out, then comes back to promise her army against the dead.',
-      it: 'Cersei Lannister. Alla Fossa del Drago chiede a Jon di restare fuori dalla sua guerra con Daenerys. Quando lui dice che non può servire due regine, lei se ne va, poi torna e promette il suo esercito contro i morti.',
-    },
-  },
   // #2724: cut by #2620 for the five-card cap, brought back on Jon's page from
   // 67 to 70, where his cards on Theon (67) and Cersei (68 to 70) give way.
   jnTyrion67: {
@@ -40526,7 +40518,7 @@ const dragonstone7 = {
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'Daenerys’s Hand, who wishes Jon could lie a little, then goes alone to Cersei to save the truce.',
-      it: 'Il Primo Cavaliere di Daenerys, che vorrebbe Jon capace di mentire un po’, poi va da solo da Cersei per salvare la tregua.',
+      it: 'Il Primo Cavaliere di Daenerys, che vorrebbe che Jon sapesse mentire un po’, poi va da solo da Cersei per salvare la tregua.',
     },
   },
   tyDaenerys62: {
@@ -42244,7 +42236,7 @@ const roadSouth8 = {
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'Tyrion Lannister, Daenerys’s Hand. Tyrion told Daenerys that Varys had betrayed her, and Jon was on the shore with them when Drogon burned Varys. Outside King’s Landing Tyrion told Jon to call off his men if the city’s bells rang. The bells rang, and Daenerys burned the city.',
-      it: 'Tyrion Lannister, il Primo Cavaliere di Daenerys. Tyrion ha detto a Daenerys che Varys aveva tradito la regina, e Jon era sulla spiaggia con Tyrion e Daenerys quando Drogon ha bruciato Varys. Davanti ad Approdo del Re Tyrion ha detto a Jon di richiamare i suoi uomini se le campane della città avessero suonato. Le campane hanno suonato, e Daenerys ha bruciato la città.',
+      it: 'Tyrion Lannister, il Primo Cavaliere di Daenerys. Tyrion ha rivelato a Daenerys il tradimento di Varys, e Jon era sulla spiaggia con Tyrion e Daenerys quando Drogon ha bruciato Varys. Davanti ad Approdo del Re Tyrion ha detto a Jon di richiamare i suoi uomini se le campane della città avessero suonato. Le campane hanno suonato, e Daenerys ha bruciato la città.',
     },
   },
   // "The Last of the Starks" (71): Daenerys begs Jon to keep his birth
@@ -51559,7 +51551,8 @@ export const season1Relationships = {
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies in the throne
     // room. The aftermath (#2658): Jon kills her, is sent to the Night's Watch,
     // says goodbye to his sisters and goes beyond the Wall with Tormund. Built
-    // on the page at 72; Sam, Cersei and Varys leave it for the five-card cap.
+    // on the page at 72; Sam and Varys leave it for the five-card cap, and
+    // Tyrion's card is rewritten.
     {
       episode: 73,
       chapter: 344,
