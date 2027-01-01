@@ -26,6 +26,8 @@ export const HARRY_POTTER_PLACE_WORDS: PlaceWords<PotterVocabulary> = {
     'surrey': { en: 'Surrey', it: 'Surrey' },
   },
   forms: {
+    courtroom: { en: 'Courtroom', it: 'Aula di tribunale' },
+    ministry: { en: 'Ministry', it: 'Ministero' },
     campsite: { en: 'Campsite', it: 'Campeggio' },
     hill: { en: 'Hill', it: 'Collina' },
     stadium: { en: 'Stadium', it: 'Stadio' },

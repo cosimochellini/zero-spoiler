@@ -88,6 +88,8 @@ export const HARRY_POTTER_TITLES = {
   'fleur-delacour': 'Personaggi di Harry Potter#Fleur Delacour',
   'narcissa-malfoy': 'Personaggi di Harry Potter#Narcissa Malfoy',
   'veela': 'Creature magiche di Harry Potter#Veela',
+  'ministry-of-magic': 'Luoghi di Harry Potter#Ministero della Magia',
+  'ludo-bagman': 'Personaggi di Harry Potter#Ludo Bagman',
 }
 
 /**
