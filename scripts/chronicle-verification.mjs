@@ -21,6 +21,7 @@ import { GAME_OF_THRONES_STAGE_5_SOURCES } from './chronicle-sources-got-5.mjs'
 import { GAME_OF_THRONES_STAGE_6_SOURCES } from './chronicle-sources-got-6.mjs'
 import { GAME_OF_THRONES_SOURCES as GAME_OF_THRONES_EARLIER } from './chronicle-sources-got.mjs'
 import { HUNTER_X_HUNTER_SOURCES } from './chronicle-sources-hxh.mjs'
+import { HARRY_POTTER_CHAMBER_SOURCES } from './chronicle-sources-potter-chamber.mjs'
 import { HARRY_POTTER_STUDENT_SOURCES } from './chronicle-sources-potter-students.mjs'
 import { HARRY_POTTER_SOURCES as HARRY_POTTER_STAFF } from './chronicle-sources-potter.mjs'
 import { CHRONICLE_SOURCES } from './chronicle-sources.mjs'
@@ -65,10 +66,14 @@ export const GAME_OF_THRONES_SOURCES = mergeSources(
   GAME_OF_THRONES_STAGE_6_SOURCES,
 )
 
-/** Every Harry Potter source, from both files. */
+/** Every Harry Potter source, from all three files. */
 export const HARRY_POTTER_SOURCES = mergeSources(
-  HARRY_POTTER_STAFF,
-  HARRY_POTTER_STUDENT_SOURCES,
+  mergeSources(
+    HARRY_POTTER_STAFF,
+    HARRY_POTTER_STUDENT_SOURCES,
+    'Harry Potter',
+  ),
+  HARRY_POTTER_CHAMBER_SOURCES,
   'Harry Potter',
 )
 
@@ -84,7 +89,8 @@ const PREAMBLE = `# Chronicle verification
      there in \`scripts/chronicle-sources-2.mjs\`),
      \`scripts/chronicle-sources-hxh.mjs\` (Hunter x Hunter),
      \`scripts/chronicle-sources-potter.mjs\` (Harry Potter; the Dursleys and
-     the students in \`scripts/chronicle-sources-potter-students.mjs\`) or
+     the students in \`scripts/chronicle-sources-potter-students.mjs\`, the
+     second story in \`scripts/chronicle-sources-potter-chamber.mjs\`) or
      \`scripts/chronicle-sources-got.mjs\` (Game of Thrones; the fifth stage in
      \`scripts/chronicle-sources-got-5.mjs\`, the sixth in
      \`scripts/chronicle-sources-got-6.mjs\`), then regenerate. -->

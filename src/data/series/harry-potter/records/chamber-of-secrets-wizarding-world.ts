@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
+import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -305,6 +306,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
   ],
   dossiers: {
     'mr-mason': {
+      chronicle: chamberOfSecretsChronicles['mr-mason'],
       relationships: wizardingWorldRelationships['mr-mason'],
       role: { en: 'Vernon Dursley’s client', it: 'Cliente di Vernon Dursley' },
       affiliation: [
@@ -322,6 +324,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 18, film: 2, value: 'alive' }],
     },
     'mrs-mason': {
+      chronicle: chamberOfSecretsChronicles['mrs-mason'],
       relationships: wizardingWorldRelationships['mrs-mason'],
       role: { en: 'Mr Mason’s wife', it: 'Moglie del signor Mason' },
       affiliation: [
@@ -339,6 +342,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 18, film: 2, value: 'alive' }],
     },
     'mafalda-hopkirk': {
+      chronicle: chamberOfSecretsChronicles['mafalda-hopkirk'],
       relationships: wizardingWorldRelationships['mafalda-hopkirk'],
       role: {
         en: 'Ministry of Magic official',
@@ -358,6 +362,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 19, value: 'alive' }],
     },
     'molly-weasley': {
+      chronicle: chamberOfSecretsChronicles['molly-weasley'],
       relationships: wizardingWorldRelationships['molly-weasley'],
       role: { en: 'Ron’s mother', it: 'Madre di Ron' },
       affiliation: [
@@ -375,6 +380,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },
     'arthur-weasley': {
+      chronicle: chamberOfSecretsChronicles['arthur-weasley'],
       relationships: wizardingWorldRelationships['arthur-weasley'],
       role: {
         en: 'Ministry of Magic official',
@@ -395,6 +401,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },
     'lucius-malfoy': {
+      chronicle: chamberOfSecretsChronicles['lucius-malfoy'],
       relationships: wizardingWorldRelationships['lucius-malfoy'],
       role: [
         {
@@ -437,6 +444,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },
     'celestina-warbeck': {
+      chronicle: chamberOfSecretsChronicles['celestina-warbeck'],
       role: { en: 'Singer', it: 'Cantante' },
       affiliation: [
         {
@@ -452,6 +460,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, value: 'alive' }],
     },
     'perkins': {
+      chronicle: chamberOfSecretsChronicles.perkins,
       relationships: wizardingWorldRelationships.perkins,
       role: {
         en: 'Ministry of Magic official',
@@ -471,6 +480,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, value: 'alive' }],
     },
     'mortlake': {
+      chronicle: chamberOfSecretsChronicles.mortlake,
       role: { en: 'Wizard', it: 'Mago' },
       affiliation: [
         {
@@ -486,6 +496,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, value: 'alive' }],
     },
     'mundungus-fletcher': {
+      chronicle: chamberOfSecretsChronicles['mundungus-fletcher'],
       relationships: wizardingWorldRelationships['mundungus-fletcher'],
       role: { en: 'Wizard', it: 'Mago' },
       affiliation: [
@@ -502,6 +513,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, value: 'alive' }],
     },
     'mr-borgin': {
+      chronicle: chamberOfSecretsChronicles['mr-borgin'],
       relationships: wizardingWorldRelationships['mr-borgin'],
       role: { en: 'Shopkeeper', it: 'Negoziante' },
       affiliation: [
@@ -518,6 +530,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 21, value: 'alive' }],
     },
     'hetty-bayliss': {
+      chronicle: chamberOfSecretsChronicles['hetty-bayliss'],
       role: { en: 'Witness', it: 'Testimone' },
       affiliation: [
         {
@@ -534,6 +547,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 22, film: 2, value: 'alive' }],
     },
     'angus-fleet': {
+      chronicle: chamberOfSecretsChronicles['angus-fleet'],
       role: { en: 'Witness', it: 'Testimone' },
       affiliation: [
         {
@@ -550,6 +564,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 22, film: 2, value: 'alive' }],
     },
     'ogden': {
+      chronicle: chamberOfSecretsChronicles.ogden,
       role: { en: 'Whisky maker', it: 'Produttore di whisky' },
       affiliation: [
         {
@@ -565,6 +580,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 23, value: 'unknown' }],
     },
     'gladys-gudgeon': {
+      chronicle: chamberOfSecretsChronicles['gladys-gudgeon'],
       relationships: wizardingWorldRelationships['gladys-gudgeon'],
       role: {
         en: 'Admirer of Gilderoy Lockhart',
@@ -584,6 +600,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 24, value: 'alive' }],
     },
     'veronica-smethley': {
+      chronicle: chamberOfSecretsChronicles['veronica-smethley'],
       relationships: wizardingWorldRelationships['veronica-smethley'],
       role: {
         en: 'Admirer of Gilderoy Lockhart',
@@ -603,6 +620,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 24, value: 'alive' }],
     },
     'madam-nettles': {
+      chronicle: chamberOfSecretsChronicles['madam-nettles'],
       role: {
         en: 'Student of a course by post',
         it: 'Allieva di un corso per corrispondenza',
@@ -621,6 +639,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 25, value: 'alive' }],
     },
     'warlock-prod': {
+      chronicle: chamberOfSecretsChronicles['warlock-prod'],
       role: {
         en: 'Student of a course by post',
         it: 'Allievo di un corso per corrispondenza',

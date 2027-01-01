@@ -606,9 +606,11 @@ function isNamesake(entity: Entity, { archive }: ListedSeries): boolean {
 /**
  * Records whose name is another thing's in another series, as `slug/id`.
  * Crabbe is "Tiger" in Italian: a Zodiac's codename in Hunter x Hunter, and
- * part of Fisher Tiger's name in One Piece. His id and drawing still count.
+ * part of Fisher Tiger's name in One Piece. One Piece's Ginny shares her name
+ * with Ginny Weasley, whom the stories call by it. Their ids and drawings still
+ * count.
  */
-const HOMONYMS = new Set(['harry-potter/crabbe'])
+const HOMONYMS = new Set(['harry-potter/crabbe', 'one-piece/ginny'])
 
 /**
  * Whether another series' page that says this record's name says the record:

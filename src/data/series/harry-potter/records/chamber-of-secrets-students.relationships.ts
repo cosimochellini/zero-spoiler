@@ -32,7 +32,7 @@ const links = {
     type: { en: 'Player he talks about', it: 'Giocatore di cui parla' },
     summary: {
       en: 'Lee does the commentary for Harry’s first Quidditch match.',
-      it: 'Lee fa la telecronaca della prima partita di Quidditch di Harry.',
+      it: 'Lee fa la cronaca della prima partita di Quidditch di Harry.',
     },
   },
   leeMcgonagall: {
