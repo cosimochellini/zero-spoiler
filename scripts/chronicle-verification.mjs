@@ -5,8 +5,9 @@
 // (One Piece), `chronicle-sources-hxh.mjs` (Hunter x Hunter),
 // `chronicle-sources-potter.mjs` with `chronicle-sources-potter-students.mjs`
 // (Harry Potter) and
-// `chronicle-sources-got.mjs` with `chronicle-sources-got-5.mjs` and
-// `chronicle-sources-got-6.mjs` (Game of Thrones, the fifth and sixth stages),
+// `chronicle-sources-got.mjs` with `chronicle-sources-got-5.mjs`,
+// `chronicle-sources-got-6.mjs` and `chronicle-sources-got-7.mjs` (Game of
+// Thrones, the fifth, the sixth, and the seventh and eighth stages),
 // the only part a human keeps.
 //
 // Run it with `npm run docs:chronicle`. The output is already shaped the way
@@ -19,6 +20,7 @@ import { importArchive, ROOT } from './archive-loader.mjs'
 import { CHRONICLE_SOURCES_2 } from './chronicle-sources-2.mjs'
 import { GAME_OF_THRONES_STAGE_5_SOURCES } from './chronicle-sources-got-5.mjs'
 import { GAME_OF_THRONES_STAGE_6_SOURCES } from './chronicle-sources-got-6.mjs'
+import { GAME_OF_THRONES_STAGE_7_SOURCES } from './chronicle-sources-got-7.mjs'
 import { GAME_OF_THRONES_SOURCES as GAME_OF_THRONES_EARLIER } from './chronicle-sources-got.mjs'
 import { HUNTER_X_HUNTER_SOURCES } from './chronicle-sources-hxh.mjs'
 import { HARRY_POTTER_AZKABAN_SOURCES } from './chronicle-sources-potter-azkaban.mjs'
@@ -62,10 +64,13 @@ export const ONE_PIECE_SOURCES = mergeSources(
   'One Piece',
 )
 
-/** Every Game of Thrones source, from all three files. */
+/** Every Game of Thrones source, from all four files. */
 export const GAME_OF_THRONES_SOURCES = mergeSources(
-  mergeSources(GAME_OF_THRONES_EARLIER, GAME_OF_THRONES_STAGE_5_SOURCES),
-  GAME_OF_THRONES_STAGE_6_SOURCES,
+  mergeSources(
+    mergeSources(GAME_OF_THRONES_EARLIER, GAME_OF_THRONES_STAGE_5_SOURCES),
+    GAME_OF_THRONES_STAGE_6_SOURCES,
+  ),
+  GAME_OF_THRONES_STAGE_7_SOURCES,
 )
 
 /** The series' name, as an error about its sources gives it. */
@@ -108,7 +113,8 @@ const PREAMBLE = `# Chronicle verification
      in \`scripts/chronicle-sources-potter-goblet.mjs\`) or
      \`scripts/chronicle-sources-got.mjs\` (Game of Thrones; the fifth stage in
      \`scripts/chronicle-sources-got-5.mjs\`, the sixth in
-     \`scripts/chronicle-sources-got-6.mjs\`), then regenerate. -->
+     \`scripts/chronicle-sources-got-6.mjs\`, the seventh and eighth in
+     \`scripts/chronicle-sources-got-7.mjs\`), then regenerate. -->
 
 Every story in a character's chronicle (\`chronicle\` in the dossiers, filed in
 \`src/data/series/<series>/records/<saga>.chronicle.ts\`) was checked against the
@@ -260,7 +266,7 @@ function sourceFor(sources, story, id) {
 
   if (source === undefined) {
     throw new Error(
-      `No verification source for ${id} at episode ${story.episode}: add it to scripts/chronicle-sources.mjs (One Piece, a character already keyed there) or scripts/chronicle-sources-2.mjs (One Piece, any other), scripts/chronicle-sources-hxh.mjs (Hunter x Hunter), scripts/chronicle-sources-potter.mjs (Harry Potter) or scripts/chronicle-sources-got-6.mjs (Game of Thrones).`,
+      `No verification source for ${id} at episode ${story.episode}: add it to scripts/chronicle-sources.mjs (One Piece, a character already keyed there) or scripts/chronicle-sources-2.mjs (One Piece, any other), scripts/chronicle-sources-hxh.mjs (Hunter x Hunter), scripts/chronicle-sources-potter.mjs (Harry Potter) or scripts/chronicle-sources-got-6.mjs (Game of Thrones, seasons 1–6; scripts/chronicle-sources-got-7.mjs for seasons 7 and 8).`,
     )
   }
 

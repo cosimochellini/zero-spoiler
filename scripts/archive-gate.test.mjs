@@ -327,6 +327,31 @@ describe('the prose the gate looks for', { timeout: 30_000 }, () => {
     }
   })
 
+  it('passes over a chronicle module with no story yet, but not a full one', () => {
+    const root = mkdtempSync(path.join(tmpdir(), 'archive-gate-'))
+    const dir = path.join(root, 'src/data/series/untold/records')
+    mkdirSync(dir, { recursive: true })
+    writeFileSync(
+      path.join(dir, 'season-7.chronicle.ts'),
+      'export const season7Chronicles = {} satisfies Record<string, Timeline<Story>>\n',
+    )
+    writeFileSync(
+      path.join(dir, 'season-8.chronicle.ts'),
+      "export const season8Chronicles = {\n  jon: [{ title: { en: 'Short' } }],\n} satisfies Record<string, Timeline<Story>>\n",
+    )
+
+    try {
+      expect(proseCanaries(root, 'untold')).toStrictEqual([
+        {
+          file: 'src/data/series/untold/records/season-8.chronicle.ts',
+          phrase: null,
+        },
+      ])
+    } finally {
+      rmSync(root, { recursive: true })
+    }
+  })
+
   it('reads a canary from every module of One Piece it names', () => {
     const canaries = [
       ...proseCanaries(repositoryRoot, 'one-piece'),

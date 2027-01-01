@@ -105,7 +105,7 @@ interface LatestToldResult {
  * The stories of the latest reached arc that has any, and that arc: the
  * reader's own, or, while nothing is concluded there yet, the last stories
  * of the latest arc before it with some, walking back past arcs with none
- * (Game of Thrones' seasons 7 and 8 have no chronicles, #2075). No upper
+ * (Game of Thrones' seasons 7 and 8 until #2763 writes theirs). No upper
  * bound is needed, because everything reached is below the later arc's
  * start. With none anywhere, the reader's own arc and no story.
  */

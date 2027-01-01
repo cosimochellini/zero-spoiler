@@ -351,10 +351,11 @@ function planted(id: string, title: string, body: string): FiledStory {
 const titles = (home: HomeView): string[] =>
   home.stories.map(({ title }) => title)
 
-// Game of Thrones' seasons 7 and 8 have no chronicles (#2075), so a show
-// reader in either reads the latest season that has stories, season 6, and
-// its leads (#2647). At 68 the home page used to fall back one season only,
-// to season 7, and show no story and no cast.
+// Game of Thrones' seasons 7 and 8 have no stories until #2763 writes them,
+// so a show reader in either reads the latest season that has stories,
+// season 6, and its leads (#2647). At 68 the home page used to fall back one
+// season only, to season 7, and show no story and no cast. Once season 7 has
+// a story, this test moves to a fixture.
 describe('a season with no stories after another with none', () => {
   const thrones = loadedSeries('game-of-thrones').archive
   const homeAt = (episode: number): HomeView =>
