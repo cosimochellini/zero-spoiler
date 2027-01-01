@@ -3602,6 +3602,23 @@ const winterfell = {
       it: 'Il ragazzo che reggeva Grande Inverno per Robb, finché Theon Greyjoy non ha preso il castello.',
     },
   },
+  // Present states (#2726), Bran VII (143): Luwin dies in the godswood.
+  bwLuwin143: {
+    character: 'luwin',
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    summary: {
+      en: 'The maester who scolded the wards for mocking Hodor and told them to keep out of the godswood.',
+      it: 'Il maestro che rimproverava i pupilli per aver preso in giro Hodor e diceva loro di stare lontani dal parco degli dèi.',
+    },
+  },
+  lwLuwin143: {
+    character: 'luwin',
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    summary: {
+      en: 'The maester who scolded him for mocking Hodor. Little Walder stayed haughty.',
+      it: 'Il maestro che lo rimproverava per aver preso in giro Hodor. Piccolo Walder restava altezzoso.',
+    },
+  },
   litBig: {
     character: 'big-walder-frey',
     type: { en: 'Cousin', it: 'Cugino' },
@@ -17487,7 +17504,7 @@ export const season2Relationships = {
       value: [
         north6.bwLittleWalder272,
         winterfell.bwBran120,
-        winterfell.bigLuwin,
+        winterfell.bwLuwin143,
         north6.bwRickon272,
         winterfell.bigWalder,
       ],
@@ -17576,7 +17593,7 @@ export const season2Relationships = {
         north6.lwBran272,
         north6.lwHodor272,
         winterfell.litShaggydog124,
-        winterfell.litLuwin,
+        winterfell.lwLuwin143,
       ],
     },
     // Stage 6 (#1965), the books: the stage's opening (272) and Reek I (284).

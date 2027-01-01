@@ -168,6 +168,39 @@ const PINS: PresentPin[] = [
       it: 'Suo cugino, più vecchio di cinquantadue giorni e più basso di mezzo piede, con cui Piccolo Walder si esercitava alla giostra contro i bersagli a Grande Inverno.',
     },
   },
+  // Siblings of row 147 (review round 2): Luwin dies at Bran VII (143).
+  {
+    owner: 'big-walder-frey',
+    person: 'luwin',
+    at: 143,
+    order: 20,
+    through: 271,
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    before: {
+      en: 'The maester who scolds the wards for mocking Hodor and tells them to keep out of the godswood.',
+      it: 'Il maestro che rimprovera i pupilli per aver preso in giro Hodor e dice loro di stare lontani dal parco degli dèi.',
+    },
+    words: {
+      en: 'The maester who scolded the wards for mocking Hodor and told them to keep out of the godswood.',
+      it: 'Il maestro che rimproverava i pupilli per aver preso in giro Hodor e diceva loro di stare lontani dal parco degli dèi.',
+    },
+  },
+  {
+    owner: 'little-walder-frey',
+    person: 'luwin',
+    at: 143,
+    order: 20,
+    through: 271,
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    before: {
+      en: 'The maester who scolds him for mocking Hodor. Little Walder stays haughty.',
+      it: 'Il maestro che lo rimprovera per aver preso in giro Hodor. Piccolo Walder resta altezzoso.',
+    },
+    words: {
+      en: 'The maester who scolded him for mocking Hodor. Little Walder stayed haughty.',
+      it: 'Il maestro che lo rimproverava per aver preso in giro Hodor. Piccolo Walder restava altezzoso.',
+    },
+  },
   // Siblings of row 147 (verifier): Shaggydog’s own page at Theon IV (124).
   {
     owner: 'shaggydog',

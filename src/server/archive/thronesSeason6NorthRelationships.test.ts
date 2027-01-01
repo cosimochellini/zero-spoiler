@@ -1552,10 +1552,7 @@ const OPENED: Opened[] = [
   {
     owner: 'little-walder-frey',
     person: 'shaggydog',
-    stale: {
-      en: 'The wolves are now kept in the godswood',
-      it: 'Ora i lupi sono tenuti nel parco degli dèi',
-    },
+    stale: { en: 'kept in the godswood', it: 'tenuti nel parco degli dèi' },
   },
   {
     owner: 'jeyne-poole',
@@ -2257,9 +2254,9 @@ const PINNED_ELSEWHERE: Partial<Record<string, string[]>> = {
     'episode 59',
   ],
   'brienne-of-tarth': ['chapter 320', 'episode 58'],
-  // Little Walder's stage opening (272) brings no words a pin can catch in
-  // both locales: it drops Luwin, and the cards it carries open at 120, 124
-  // and 143, pinned in thronesOlderPresentStatesBooks.test.ts (#2726).
+  // 272 adds no words (it drops Luwin and the wolves' sentence); the step is
+  // held by thronesOlderPresentStatesBooks.test.ts, which replaces the 124
+  // Shaggydog card after 271.
   'little-walder-frey': ['chapter 272'],
   'podrick-payne': ['episode 58'],
   'theon-greyjoy': ['episode 54', 'episode 55', 'episode 57', 'episode 59'],
