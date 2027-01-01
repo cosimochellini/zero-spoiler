@@ -1121,6 +1121,14 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'tyene-sand',
     ],
   },
+  // Older book pages whose present-state card ends in the sixth stage
+  // (#2726), each given only the snapshot that rewords it: Salladhor's card on
+  // Stannis at Davos I (281).
+  {
+    group: 'Older book cards whose present state ended',
+    issue: '#2726',
+    owners: ['salladhor-saan'],
+  },
 ]
 
 /**

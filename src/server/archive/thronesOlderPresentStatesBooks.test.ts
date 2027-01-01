@@ -8,16 +8,19 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 
 // The older book cards whose present state ("now", "still") ends while the
 // page still shows them (#2726, a batch of #2709). Each row is read against
-// its chapter's summary on A Wiki of Ice and Fire: Arya IX (121), where
-// Harrenhal falls and Amory is fed to the bear; Theon IV (124), where the
-// wolves are gone from the godswood; Davos IV (180), where Stannis receives
-// Davos and names him Hand; Arya XIII (218), where Arya leaves the Hound;
-// Tyrion XI (221), where Tyrion escapes and kills Tywin; Cersei IV (243),
-// where the Mountain's head goes to Dorne; Cersei X (269), where the council
-// drops Qyburn; and Cersei I (326), where Kevan governs as Lord Regent. A new
-// snapshot copies the owner's previous book snapshot with only the card
-// swapped; an "in place" row rewords the card in the snapshot that already
-// opens at its chapter. Every change is the books' alone, and
+// its chapter's summary on A Wiki of Ice and Fire: Bran VI (120), where Theon
+// takes Winterfell; Arya IX (121), where Harrenhal falls and Amory is fed to
+// the bear; Theon IV (124), where the wolves are gone from the godswood;
+// Davos IV (180), where Stannis receives Davos and names him Hand; Arya XIII
+// (218), where Arya leaves the Hound; Tyrion XI (221), where Tyrion escapes
+// and kills Tywin; Cersei II (233), where Qyburn takes over the dying
+// Mountain; Cersei IV (243), where the Mountain's head goes to Dorne; Cersei X
+// (269), where the council drops Qyburn; Davos I (281), where Salladhor has
+// sailed south; and Cersei I (326), where Kevan governs as Lord Regent. A new
+// snapshot copies the owner's previous book snapshot with only the named
+// cards swapped; an "in place" row rewords the card in the snapshot that
+// already opens at its chapter. The siblings the chronicle-verifier found
+// change with their rows. Every change is the books' alone, and
 // docs/content-provenance/game-of-thrones-older-stale-cards.md lists each row
 // ("Present states").
 interface PresentPin {
@@ -30,6 +33,8 @@ interface PresentPin {
   person: string
   /** The last site chapter that shows the new card. */
   through: number
+  /** The new type, where the card is retyped at its chapter. */
+  type?: Record<Locale, string>
   words: Record<Locale, string>
 }
 
@@ -64,6 +69,88 @@ const PINS: PresentPin[] = [
       it: 'L’uomo senza naso del carro, allora uno degli uomini di Amory. Rorge le dice che non è più così coraggiosa ora che lui è senza catene.',
     },
   },
+  // Sibling of rows 47 and 48 (verifier): Jaqen’s debt is paid at 121.
+  {
+    owner: 'arya-stark',
+    person: 'jaqen-hghar',
+    at: 121,
+    order: 16,
+    through: 156,
+    type: { en: 'Helper', it: 'Alleato' },
+    before: {
+      en: 'The man who owes her three lives. She has given him Chiswyck, then Weese, and has one name left to give.',
+      it: 'L’uomo che le deve tre vite. Gli ha dato Chiswyck, poi Weese, e le resta ancora un nome da dare.',
+    },
+    words: {
+      en: 'The man who paid his debt by breaking the northmen out of Harrenhal. He left her a coin and the words to find him.',
+      it: 'L’uomo che ha saldato il suo debito facendo evadere i nordici da Harrenhal. Le ha lasciato una moneta e le parole per ritrovarlo.',
+    },
+  },
+  // Siblings of row 147 (verifier): the Walders’ cards on Bran, at Bran VI (120),
+  // where Theon takes Winterfell. Both carry the stage-6 card from 120.
+  {
+    owner: 'little-walder-frey',
+    person: 'bran-stark',
+    at: 120,
+    order: 15,
+    through: 283,
+    type: { en: 'Robb’s brother', it: 'Fratello di Robb' },
+    before: {
+      en: 'The boy who holds Winterfell. When Bran threatens to set Summer on him, Little Walder says he wants a wolfskin cloak.',
+      it: 'Il ragazzo che regge Grande Inverno. Quando Bran minaccia di sguinzagliargli contro Estate, Piccolo Walder dice che vorrebbe un mantello di pelle di lupo.',
+    },
+    words: {
+      en: 'The boy who held Winterfell, until Theon Greyjoy took the castle. Bran once threatened to set Summer on him.',
+      it: 'Il ragazzo che reggeva Grande Inverno, finché Theon Greyjoy non ha preso il castello. Una volta Bran ha minacciato di sguinzagliargli contro Estate.',
+    },
+  },
+  // Siblings of row 147 (verifier): Shaggydog’s own page at Theon IV (124).
+  {
+    owner: 'shaggydog',
+    person: 'rickon-stark',
+    at: 124,
+    order: 16,
+    through: 142,
+    before: {
+      en: 'The boy he belongs to. Shaggydog obeyed him until Little Walder hit Rickon with a stick, and since the bite he is kept in the godswood.',
+      it: 'Il ragazzo a cui appartiene. Cagnaccio gli obbediva finché Piccolo Walder non ha colpito Rickon con un bastone, e dal morso è tenuto nel parco degli dèi.',
+    },
+    words: {
+      en: 'The boy he belongs to. Shaggydog obeyed him until Little Walder hit Rickon with a stick, and after the bite he was kept in the godswood.',
+      it: 'Il ragazzo a cui appartiene. Cagnaccio gli obbediva finché Piccolo Walder non ha colpito Rickon con un bastone, e dopo il morso è stato tenuto nel parco degli dèi.',
+    },
+  },
+  {
+    owner: 'shaggydog',
+    person: 'summer-direwolf',
+    at: 124,
+    order: 16,
+    through: 142,
+    before: {
+      en: 'Bran’s direwolf, penned in the godswood with him.',
+      it: 'Il metalupo di Bran, chiuso con lui nel parco degli dèi.',
+    },
+    words: {
+      en: 'Bran’s direwolf, once penned in the godswood with him.',
+      it: 'Il metalupo di Bran, un tempo chiuso con lui nel parco degli dèi.',
+    },
+  },
+  {
+    owner: 'big-walder-frey',
+    person: 'bran-stark',
+    at: 120,
+    order: 15,
+    through: 283,
+    type: { en: 'Robb’s brother', it: 'Fratello di Robb' },
+    before: {
+      en: 'The boy who holds Winterfell for Robb. When Little Walder mocks Bran’s carrier, Big Walder looks ashamed.',
+      it: 'Il ragazzo che regge Grande Inverno per Robb. Quando Piccolo Walder prende in giro chi porta Bran, Grande Walder sembra vergognarsi.',
+    },
+    words: {
+      en: 'The boy who held Winterfell for Robb while the Freys were wards there, until Theon Greyjoy took the castle.',
+      it: 'Il ragazzo che reggeva Grande Inverno per Robb quando i Frey vi erano pupilli, finché Theon Greyjoy non ha preso il castello.',
+    },
+  },
   {
     owner: 'little-walder-frey',
     person: 'shaggydog',
@@ -84,7 +171,7 @@ const PINS: PresentPin[] = [
     person: 'stannis-baratheon',
     at: 180,
     order: 25,
-    through: 344,
+    through: 280,
     before: {
       en: 'The king who still has not paid him, and who sees no one but Melisandre.',
       it: 'Il re che non lo ha ancora pagato, e che non vede nessuno tranne Melisandre.',
@@ -92,6 +179,24 @@ const PINS: PresentPin[] = [
     words: {
       en: 'The king who still has not paid him, and who for a time saw no one but Melisandre.',
       it: 'Il re che non lo ha ancora pagato, e che per un periodo non ha visto nessuno tranne Melisandre.',
+    },
+  },
+  // Sibling of row 146 (verifier): Davos I (281), where Salladhor has left
+  // Stannis’s cause and sailed south.
+  {
+    owner: 'salladhor-saan',
+    person: 'stannis-baratheon',
+    at: 281,
+    order: 52,
+    through: 344,
+    type: { en: 'Former employer', it: 'Ex committente' },
+    before: {
+      en: 'The king who still has not paid him, and who for a time saw no one but Melisandre.',
+      it: 'Il re che non lo ha ancora pagato, e che per un periodo non ha visto nessuno tranne Melisandre.',
+    },
+    words: {
+      en: 'The king who never paid him as promised. Salladhor has given up Stannis’s cause and sailed south.',
+      it: 'Il re che non lo ha mai pagato come promesso. Salladhor ha abbandonato la causa di Stannis ed è salpato verso sud.',
     },
   },
   // In place: the Tickler's own snapshot opens at Arya XIII (218).
@@ -116,8 +221,8 @@ const PINS: PresentPin[] = [
       it: 'L’uomo che ha servito, ora accusato dell’omicidio del re. Bronn non si batterà per lui contro la Montagna.',
     },
     words: {
-      en: 'The man he served, then accused of the king’s murder. Bronn will not stand for him against the Mountain.',
-      it: 'L’uomo che Bronn ha servito, allora accusato dell’omicidio del re. Non si batterà per lui contro la Montagna.',
+      en: 'The man he served, then accused of the king’s murder. Bronn would not stand for him against the Mountain.',
+      it: 'L’uomo che ha servito, allora accusato dell’omicidio del re. Bronn non ha voluto battersi per lui contro la Montagna.',
     },
   },
   {
@@ -135,6 +240,40 @@ const PINS: PresentPin[] = [
       it: 'Il nano che sua madre un tempo voleva per lei, allora accusato dell’omicidio del re.',
     },
   },
+  // Sibling of rows 109 and 162 (verifier), also swapped into Osmund’s 238
+  // and 253 snapshots.
+  {
+    owner: 'osmund-kettleblack',
+    person: 'tyrion-lannister',
+    at: 221,
+    order: 39,
+    through: 268,
+    before: {
+      en: 'The former Hand, who set the Kingsguard to guard the king on the walls. He is accused of the king’s murder.',
+      it: 'L’ex Primo Cavaliere, che ha messo la Guardia reale a proteggere il re sulle mura. È accusato dell’omicidio del re.',
+    },
+    words: {
+      en: 'The former Hand, who set the Kingsguard to guard the king on the walls. He was then accused of the king’s murder.',
+      it: 'L’ex Primo Cavaliere, che ha messo la Guardia reale a proteggere il re sulle mura. Allora era accusato dell’omicidio del re.',
+    },
+  },
+  // Sibling of row 102 (verifier): Cersei II (233), where Qyburn takes over
+  // the dying Mountain.
+  {
+    owner: 'pycelle',
+    person: 'gregor-clegane',
+    at: 233,
+    order: 41,
+    through: 242,
+    before: {
+      en: 'The Mountain, poisoned by Oberyn’s spear. On Tywin’s orders Pycelle tries to heal him, so that he can be executed.',
+      it: 'La Montagna, avvelenata dalla lancia di Oberyn. Per ordine di Tywin, Pycelle cerca di curarlo perché possa essere giustiziato.',
+    },
+    words: {
+      en: 'The Mountain, poisoned by Oberyn’s spear. On Tywin’s orders Pycelle tried to heal him, so that he could be executed.',
+      it: 'La Montagna, avvelenata dalla lancia di Oberyn. Per ordine di Tywin, Pycelle ha cercato di curarlo perché potesse essere giustiziato.',
+    },
+  },
   {
     owner: 'gregor-clegane',
     person: 'oberyn-martell',
@@ -147,7 +286,23 @@ const PINS: PresentPin[] = [
     },
     words: {
       en: 'The Dornish prince who fought him as Tyrion’s champion. The Mountain killed him, then lay screaming from the wounds of Oberyn’s poisoned spear.',
-      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. La Montagna lo ha ucciso, poi è rimasto a urlare per le ferite della lancia avvelenata di Oberyn.',
+      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. La Montagna lo ha ucciso, poi Gregor è rimasto a urlare per le ferite della lancia avvelenata di Oberyn.',
+    },
+  },
+  // Sibling of row 102 (verifier), in the same snapshot.
+  {
+    owner: 'gregor-clegane',
+    person: 'pycelle',
+    at: 243,
+    order: 42,
+    through: 344,
+    before: {
+      en: 'The Grand Maester, who keeps him in his solar and tends his wounds, as Tywin ordered.',
+      it: 'Il Gran Maestro, che lo tiene nel suo studio e gli cura le ferite, come aveva ordinato Tywin.',
+    },
+    words: {
+      en: 'The Grand Maester, who kept him in his solar and tended his wounds, as Tywin had ordered.',
+      it: 'Il Gran Maestro, che lo teneva nel suo studio e gli curava le ferite, come aveva ordinato Tywin.',
     },
   },
   // In place: Pycelle's own snapshots open at Cersei X (269) and Cersei I
@@ -171,14 +326,14 @@ const PINS: PresentPin[] = [
     person: 'pycelle',
     at: 326,
     order: 48,
-    through: 336,
+    through: 344,
     before: {
       en: 'The Grand Maester, who governs the realm with Harys Swyft after Cersei’s fall. Their council drops Qyburn, though Qyburn still runs the whisperers for them.',
       it: 'Il Gran Maestro, che governa il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio estromette Qyburn, che però per loro dirige ancora i sussurratori.',
     },
     words: {
-      en: 'The Grand Maester, who governed the realm with Harys Swyft after Cersei’s fall. Their council dropped Qyburn, though for a time he went on running the whisperers for them.',
-      it: 'Il Gran Maestro, che ha governato il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio ha estromesso Qyburn, che però per un periodo ha continuato a dirigere per loro i sussurratori.',
+      en: 'The Grand Maester, who governed the realm with Harys Swyft after Cersei’s fall. Their council dropped Qyburn, though Qyburn still runs the whisperers.',
+      it: 'Il Gran Maestro, che ha governato il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio ha estromesso Qyburn, che però dirige ancora i sussurratori.',
     },
   },
 ]
@@ -264,11 +419,27 @@ describe.each(LOCALES)(
       },
     )
 
-    it.each(PINS.filter(({ before }) => before !== undefined))(
+    it.each(
+      PINS.filter(
+        ({ before, type }) => before !== undefined && type === undefined,
+      ),
+    )(
       'keeps $owner’s type on $person across chapter $at',
       ({ owner, person, at }) => {
         expect(typeOn([owner, person], ['chapter', at], locale)).toBe(
           typeOn([owner, person], ['chapter', at - 1], locale),
+        )
+      },
+    )
+
+    it.each(PINS.filter(({ type }) => type !== undefined))(
+      'retypes $owner’s card on $person at chapter $at',
+      ({ owner, person, at, type }) => {
+        expect(typeOn([owner, person], ['chapter', at], locale)).toBe(
+          type?.[locale],
+        )
+        expect(typeOn([owner, person], ['chapter', at - 1], locale)).not.toBe(
+          type?.[locale],
         )
       },
     )

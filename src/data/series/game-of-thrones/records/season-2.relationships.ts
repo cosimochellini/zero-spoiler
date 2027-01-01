@@ -4673,6 +4673,16 @@ const dragonstone3 = {
       it: 'Il re che non lo ha ancora pagato, e che per un periodo non ha visto nessuno tranne Melisandre.',
     },
   },
+  // Present states (#2726), Davos I (281): Salladhor has left Stannis's
+  // cause and sailed south.
+  salStannis281: {
+    character: 'stannis-baratheon',
+    type: { en: 'Former employer', it: 'Ex committente' },
+    summary: {
+      en: 'The king who never paid him as promised. Salladhor has given up Stannis’s cause and sailed south.',
+      it: 'Il re che non lo ha mai pagato come promesso. Salladhor ha abbandonato la causa di Stannis ed è salpato verso sud.',
+    },
+  },
   salMelisandreBook154: {
     character: 'melisandre',
     type: { en: 'Danger', it: 'Pericolo' },
@@ -5985,6 +5995,16 @@ const kingsLanding4 = {
     summary: {
       en: 'The former Hand, who set the Kingsguard to guard the king on the walls. He is accused of the king’s murder.',
       it: 'L’ex Primo Cavaliere, che ha messo la Guardia reale a proteggere il re sulle mura. È accusato dell’omicidio del re.',
+    },
+  },
+  // Present states (#2726), Tyrion XI (221): Tyrion escapes and kills
+  // Tywin.
+  osmTyrion221: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
+    summary: {
+      en: 'The former Hand, who set the Kingsguard to guard the king on the walls. He was then accused of the king’s murder.',
+      it: 'L’ex Primo Cavaliere, che ha messo la Guardia reale a proteggere il re sulle mura. Allora era accusato dell’omicidio del re.',
     },
   },
   lolTyrionAccused: {
@@ -13905,6 +13925,18 @@ export const season2Relationships = {
         kingsLanding.osmCersei,
       ],
     },
+    // Present states (#2726), Tyrion XI (221): Tyrion escapes and kills
+    // Tywin. Episode 39 only orders it.
+    {
+      episode: 39,
+      chapter: 221,
+      source: 'chapter',
+      value: [
+        kingsLanding4.osmTyrion221,
+        kingsLanding4.osmJoffreyDead,
+        kingsLanding.osmCersei,
+      ],
+    },
     // Stage 5 (#1858), the books: Cersei III (238), Jaime III (253) and
     // Cersei X (269).
     {
@@ -13913,7 +13945,7 @@ export const season2Relationships = {
       source: 'chapter',
       value: [
         kingsLanding5.osmCersei238,
-        kingsLanding4.osmTyrionAccused,
+        kingsLanding4.osmTyrion221,
         kingsLanding4.osmJoffreyDead,
       ],
     },
@@ -13925,7 +13957,7 @@ export const season2Relationships = {
         kingsLanding5.osmCersei253,
         kingsLanding5.osmOsney253,
         kingsLanding5.osmJaime253,
-        kingsLanding4.osmTyrionAccused,
+        kingsLanding4.osmTyrion221,
         kingsLanding4.osmJoffreyDead,
       ],
     },
@@ -17301,6 +17333,20 @@ export const season2Relationships = {
         winterfell.bigWalder,
       ],
     },
+    // Present states (#2726), Bran VI (120): Theon takes Winterfell. Episode
+    // 15 only orders it.
+    {
+      episode: 15,
+      chapter: 120,
+      source: 'chapter',
+      value: [
+        winterfell.bigLittle,
+        north6.bwBran272,
+        winterfell.bigLuwin,
+        winterfell.bigRickon,
+        winterfell.bigWalder,
+      ],
+    },
     // Stage 6 (#1965), the books: the stage's opening (272), Reek I (284),
     // Reek III (304) and Theon I (323). See the `north6` block.
     {
@@ -17346,6 +17392,20 @@ export const season2Relationships = {
         winterfell.litLuwin,
       ],
     },
+    // Present states (#2726), Bran VI (120): Theon takes Winterfell. Episode
+    // 15 only orders it.
+    {
+      episode: 15,
+      chapter: 120,
+      source: 'chapter',
+      value: [
+        winterfell.litBig,
+        north6.lwBran272,
+        winterfell.litHodor,
+        winterfell.litShaggydog,
+        winterfell.litLuwin,
+      ],
+    },
     // Present states (#2726), Theon IV (124): the wolves are gone from the
     // godswood with Bran and Rickon. Episode 16 only orders it.
     {
@@ -17354,7 +17414,7 @@ export const season2Relationships = {
       source: 'chapter',
       value: [
         winterfell.litBig,
-        winterfell.litBran,
+        north6.lwBran272,
         winterfell.litHodor,
         winterfell.litShaggydog124,
         winterfell.litLuwin,
@@ -19418,6 +19478,18 @@ export const season2Relationships = {
       value: [
         dragonstone3.salDavosHarbour154,
         dragonstone3.salStannis180,
+        dragonstone3.salMelisandreBook154,
+      ],
+    },
+    // Present states (#2726), Davos I (281): Salladhor has left Stannis's
+    // cause and sailed south. Episode 52 only orders it.
+    {
+      episode: 52,
+      chapter: 281,
+      source: 'chapter',
+      value: [
+        dragonstone3.salDavosHarbour154,
+        dragonstone3.salStannis281,
         dragonstone3.salMelisandreBook154,
       ],
     },

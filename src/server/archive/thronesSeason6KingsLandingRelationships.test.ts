@@ -644,10 +644,7 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 326,
     order: 48,
-    words: {
-      en: 'for a time he went on running the whisperers',
-      it: 'per un periodo ha continuato a dirigere',
-    },
+    words: { en: 'governed the realm', it: 'ha governato il regno' },
   },
   {
     owner: 'qyburn',

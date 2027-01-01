@@ -4188,8 +4188,8 @@ const kingsLanding5 = {
     character: 'pycelle',
     type: { en: 'Rival', it: 'Rivale' },
     summary: {
-      en: 'The Grand Maester, who governed the realm with Harys Swyft after Cersei’s fall. Their council dropped Qyburn, though for a time he went on running the whisperers for them.',
-      it: 'Il Gran Maestro, che ha governato il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio ha estromesso Qyburn, che però per un periodo ha continuato a dirigere per loro i sussurratori.',
+      en: 'The Grand Maester, who governed the realm with Harys Swyft after Cersei’s fall. Their council dropped Qyburn, though Qyburn still runs the whisperers.',
+      it: 'Il Gran Maestro, che ha governato il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio ha estromesso Qyburn, che però dirige ancora i sussurratori.',
     },
   },
   oleLoras44: {
@@ -10516,7 +10516,7 @@ export const season3Relationships = {
         kingsLanding6.qybCersei337,
         kingsLanding6.qybRobertStrong337,
         kingsLanding6.qybKevan337,
-        kingsLanding5.qybPycelle243,
+        kingsLanding5.qybPycelle326,
         kingsLanding5.qybGregor243,
       ],
     },

@@ -6074,6 +6074,24 @@ const winterfell2 = {
       it: 'Il ragazzo dei Reed che dice che Cagnaccio è pieno di paura e di rabbia.',
     },
   },
+  // Present states (#2726), Theon IV (124): the wolves are gone from the
+  // godswood with Bran and Rickon.
+  shBRickon124: {
+    character: 'rickon-stark',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'The boy he belongs to. Shaggydog obeyed him until Little Walder hit Rickon with a stick, and after the bite he was kept in the godswood.',
+      it: 'Il ragazzo a cui appartiene. Cagnaccio gli obbediva finché Piccolo Walder non ha colpito Rickon con un bastone, e dopo il morso è stato tenuto nel parco degli dèi.',
+    },
+  },
+  shBSummer124: {
+    character: 'summer-direwolf',
+    type: { en: 'Fellow direwolf', it: 'Altro metalupo' },
+    summary: {
+      en: 'Bran’s direwolf, once penned in the godswood with him.',
+      it: 'Il metalupo di Bran, un tempo chiuso con lui nel parco degli dèi.',
+    },
+  },
   shBRickon143: {
     character: 'rickon-stark',
     type: { en: 'Master', it: 'Padrone' },
@@ -21622,6 +21640,16 @@ const kingsLanding4 = {
       it: 'La Montagna, avvelenata dalla lancia di Oberyn. Per ordine di Tywin, Pycelle cerca di curarlo perché possa essere giustiziato.',
     },
   },
+  // Present states (#2726), Cersei II (233): Qyburn takes over the dying
+  // Mountain.
+  pycGregor233: {
+    character: 'gregor-clegane',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Mountain, poisoned by Oberyn’s spear. On Tywin’s orders Pycelle tried to heal him, so that he could be executed.',
+      it: 'La Montagna, avvelenata dalla lancia di Oberyn. Per ordine di Tywin, Pycelle ha cercato di curarlo perché potesse essere giustiziato.',
+    },
+  },
 
   // Shae, the show
   shaTyrionShip: {
@@ -21722,8 +21750,8 @@ const kingsLanding4 = {
     character: 'tyrion-lannister',
     type: { en: 'Former employer', it: 'Ex padrone' },
     summary: {
-      en: 'The man he served, then accused of the king’s murder. Bronn will not stand for him against the Mountain.',
-      it: 'L’uomo che Bronn ha servito, allora accusato dell’omicidio del re. Non si batterà per lui contro la Montagna.',
+      en: 'The man he served, then accused of the king’s murder. Bronn would not stand for him against the Mountain.',
+      it: 'L’uomo che ha servito, allora accusato dell’omicidio del re. Bronn non ha voluto battersi per lui contro la Montagna.',
     },
   },
   brnLollys: {
@@ -22854,7 +22882,7 @@ const dorne4 = {
     type: { en: 'Man he killed', it: 'Uomo che ha ucciso' },
     summary: {
       en: 'The Dornish prince who fought him as Tyrion’s champion. The Mountain killed him, then lay screaming from the wounds of Oberyn’s poisoned spear.',
-      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. La Montagna lo ha ucciso, poi è rimasto a urlare per le ferite della lancia avvelenata di Oberyn.',
+      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. La Montagna lo ha ucciso, poi Gregor è rimasto a urlare per le ferite della lancia avvelenata di Oberyn.',
     },
   },
   grePycelle221: {
@@ -22863,6 +22891,15 @@ const dorne4 = {
     summary: {
       en: 'The Grand Maester, who keeps him in his solar and tends his wounds, as Tywin ordered.',
       it: 'Il Gran Maestro, che lo tiene nel suo studio e gli cura le ferite, come aveva ordinato Tywin.',
+    },
+  },
+  // Present states (#2726), Cersei IV (243): the Mountain is dead.
+  grePycelle243: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, who kept him in his solar and tended his wounds, as Tywin had ordered.',
+      it: 'Il Gran Maestro, che lo teneva nel suo studio e gli curava le ferite, come aveva ordinato Tywin.',
     },
   },
   greTywin221: {
@@ -47102,7 +47139,7 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         riverlands2.aryWeeseBook,
-        riverlands2.aryJaqenDebt,
+        riverlands2.aryJaqenCoinBook,
         riverlands2.aryAmory121,
         riverlands2.aryRorge121,
         riverlands2.aryGendryForge,
@@ -48502,6 +48539,19 @@ export const season1Relationships = {
         winterfell2.shBRickon95,
         winterfell2.shBLittle95,
         winterfell2.shBSummer95,
+        winterfell2.shBJojen95,
+      ],
+    },
+    // Present states (#2726), Theon IV (124): the wolves are gone from the
+    // godswood with Bran and Rickon. Episode 16 only orders it.
+    {
+      episode: 16,
+      chapter: 124,
+      source: 'chapter',
+      value: [
+        winterfell2.shBRickon124,
+        winterfell2.shBLittle95,
+        winterfell2.shBSummer124,
         winterfell2.shBJojen95,
       ],
     },
@@ -59293,6 +59343,19 @@ export const season1Relationships = {
         kingsLanding3.pycMace,
       ],
     },
+    // Present states (#2726), Cersei II (233): Qyburn takes over the dying
+    // Mountain. Episode 41 only orders it.
+    {
+      episode: 41,
+      chapter: 233,
+      source: 'chapter',
+      value: [
+        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTyrionTrial,
+        kingsLanding4.pycGregor233,
+        kingsLanding3.pycMace,
+      ],
+    },
     // Stage 5 (#1858). The show: the council (42 and 44), Kevan (48) and
     // the walk (50).
     {
@@ -60434,7 +60497,7 @@ export const season1Relationships = {
       chapter: 243,
       source: 'chapter',
       value: [
-        dorne4.grePycelle221,
+        dorne4.grePycelle243,
         dorne4.greTywin221,
         dorne4.greOberyn243,
         dorne4.greCerseiChampion,
