@@ -7,49 +7,41 @@ import type { Stroke } from '~/lib/view/records'
  * viewed. A chapter is the site's: book 2 starts at 18.
  */
 export const WIZARDING_WORLD_DRAWINGS = {
-  // Harry's father as the Mirror shows him, thin and untidy, the hair up at
-  // the back, his glasses in tint: chapter 12.
+  // The unruly hair and glasses in the mirror (chapter 12).
   'james-potter': [
     {
-      d: 'M52 78 Q42 58 52 40 L42 36 L56 28 L52 16 L68 22 Q84 10 100 20 L114 12 L112 26 L126 26 L118 38 L130 46 L118 52 Q120 66 110 80',
+      d: 'M38 80L21 50L32 51L14 25L43 31L37 12L66 26L86 13L96 26L130 16L121 37L145 39L124 74L119 51L107 66L82 46L86 62L59 46L55 64L43 58Z',
     },
-    { d: 'M52 78 L58 56 L66 64 L74 48 L84 60 L94 46 L100 62 L108 54 L110 80' },
-    { d: 'M53 76 Q54 112 66 128 Q80 142 94 128 Q107 112 109 78' },
     {
-      d: `${circle(67, 86, 11)} ${circle(95, 86, 11)} M78 85 Q81 81 84 85 M56 84 L51 80 M106 84 L111 80`,
+      d: 'M39 84a18 18 0 1 0 36 0a18 18 0 1 0 -36 0M85 84a18 18 0 1 0 36 0a18 18 0 1 0 -36 0M75 82Q80 78 85 82M39 82L30 77M121 82L129 77',
       role: 'accent',
     },
-    { d: 'M81 92 L77 110 Q80 115 85 112' },
-    { d: 'M68 130 V146 M93 130 V146' },
-    { d: 'M68 142 L48 152 Q28 160 24 190 M93 142 L112 152 Q132 160 136 190' },
-    { d: 'M68 144 L80 172 L93 144 M58 149 L76 186 M103 149 L84 186' },
-    { d: 'M66 30 Q76 24 84 28 M106 30 L112 40 M56 46 L62 40', role: 'soft' },
-    { d: 'M118 170 l8 -12 M122 182 l9 -13 M98 118 l6 -10', role: 'ambient' },
+    {
+      d: 'M44 97L49 116L71 137L91 135L110 113L116 98M48 84Q57 77 65 84M94 84Q102 77 111 84M57 82V86M102 82V86M79 88L74 104L81 106M66 115Q81 122 94 111',
+    },
+    {
+      d: 'M59 126L57 142L21 155L14 174M100 126L103 141L136 153L144 174M44 147L59 165L79 150L58 138M116 146L101 165L79 150L102 138',
+    },
+    { d: 'M73 156L68 174M86 156L93 174M33 37L45 47', role: 'soft' },
+    shadow(80, 188, 46),
   ],
-  // Harry's mother, whom the Mirror shows him: chapter 12. How long her hair
-  // is, is ours. The willow wand, in tint, is the one Ollivander remembers:
-  // chapter 5.
+  // Lily’s red hair in the mirror (chapter 12).
   'lily-potter': [
     {
-      d: 'M70 24 Q38 28 34 66 Q32 96 22 122 Q38 136 54 124 Q50 104 52 82 Q52 60 70 46',
+      d: 'M56 133Q37 151 11 133C40 101 10 17 74 20C132 5 124 78 132 105Q134 120 149 130Q125 151 100 132M34 117Q38 58 86 39Q108 53 119 93',
+      role: 'accent',
     },
     {
-      d: 'M70 24 Q104 20 110 60 Q112 92 124 118 Q110 134 92 124 Q98 104 96 80 Q94 58 70 46',
+      d: 'M42 81Q49 124 79 135Q112 126 116 83M53 73Q62 66 72 71M88 71Q97 66 106 72M51 82Q60 73 71 82Q62 92 51 82ZM89 82Q99 73 109 82Q98 92 89 82ZM61 80V84M99 80V84M80 86L76 99L81 100M66 111Q80 121 94 110',
     },
-    { d: 'M52 78 Q54 104 64 114 Q74 122 84 114 Q95 104 96 78' },
-    { d: 'M75 80 L72 95 Q75 99 79 96' },
     {
-      d: 'M44 58 Q42 88 34 116 M104 62 Q104 92 112 116 M58 34 Q46 44 44 58',
+      d: 'M65 129L63 142Q24 149 19 174M95 127L97 142Q135 149 141 174M53 145Q80 182 107 145',
+    },
+    {
+      d: 'M68 33Q38 40 36 78M94 33Q124 48 122 103M45 115Q40 130 29 133M115 114L126 132',
       role: 'soft',
     },
-    { d: 'M65 116 V132 M84 116 V132' },
-    { d: 'M65 128 Q36 136 28 162 L26 188 M84 128 Q112 134 118 156 L120 188' },
-    { d: 'M58 131 Q74 152 92 131', role: 'soft' },
-    { d: 'M138 54 L130 142 H135 L141 54 Z', role: 'accent' },
-    {
-      d: 'M124 146 Q124 141 130 142 H139 Q144 143 143 149 L141 164 Q134 168 126 164 Z M124 150 H142 M125 157 H142 M128 165 L126 190 M140 164 L142 190',
-    },
-    { d: 'M42 178 l8 -13 M50 182 l8 -13 M40 108 l5 -14', role: 'ambient' },
+    shadow(80, 188, 46),
   ],
   // The Standard Book of Spells she writes, for a first-year's list, its
   // clasp in tint, a wand on the cover: chapter 5.
@@ -68,30 +60,26 @@ export const WIZARDING_WORLD_DRAWINGS = {
     { d: 'M54 128 l8 -10 M58 136 l10 -14 M98 128 l8 -10', role: 'ambient' },
     shadow(82, 174, 50),
   ],
-  // The lime green bowler hat, in tint, over the collar of the cloak:
-  // chapter 31.
+  // The Minister’s lime-green bowler (chapter 31).
   'cornelius-fudge': [
     {
-      d: 'M44 62 Q42 18 80 16 Q118 18 116 62 M26 62 Q18 58 22 52 Q36 60 44 60 M116 60 Q124 60 138 52 Q142 58 134 62 Q80 82 26 62',
+      d: 'M41 54Q40 13 80 13Q120 13 119 54M42 43Q80 53 118 43M21 45Q79 67 139 45Q148 66 80 67Q12 66 21 45Z',
       role: 'accent',
     },
-    { d: 'M44 50 Q80 66 116 50' },
-    { d: 'M48 70 Q46 106 60 120 Q80 134 100 120 Q114 106 112 70' },
     {
-      d: 'M48 76 Q36 78 40 94 Q42 102 50 100 M112 76 Q124 78 120 94 Q118 102 110 100',
+      d: 'M34 61L26 75L39 72L29 90L41 87Q33 115 56 130Q80 144 106 128Q127 113 119 89L132 92L123 75L136 76L124 61',
     },
-    { d: 'M81 82 L78 98 Q82 103 87 99' },
-    { d: 'M60 126 L46 134 Q24 144 18 190 M100 126 L114 134 Q136 144 142 190' },
-    { d: 'M60 124 L80 144 L100 124 M80 144 L73 152 L80 190 L87 152 Z' },
     {
-      d: 'M58 30 Q64 24 72 23 M50 72 Q50 82 54 86 M110 72 Q110 82 106 86',
+      d: 'M47 77L66 74M94 74L113 78M49 85Q57 81 67 86M94 86Q103 81 111 85M74 81Q58 105 81 102Q99 103 87 88M58 111Q83 122 104 110M72 124H89',
+    },
+    {
+      d: 'M54 129L21 143L10 174M107 129L140 143L150 174M54 129L80 149L62 162L42 134M107 129L80 149L98 162L118 134M72 156L76 174M88 156L84 174',
+    },
+    {
+      d: 'M31 146L23 171M43 149L37 172M130 146L138 171M118 149L124 172',
       role: 'soft',
     },
-    {
-      d: 'M44 144 L38 190 M58 138 L56 190 M102 138 L104 190 M116 144 L122 190',
-      role: 'soft',
-    },
-    { d: 'M98 34 l8 10 M92 28 l10 14 M30 176 l6 -10', role: 'ambient' },
+    shadow(80, 188, 46),
   ],
   // A school robe on the footstool where the customers stand, half pinned,
   // the turned hem in tint: chapter 5.
