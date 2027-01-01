@@ -10,6 +10,7 @@ import { CHAMBER_OF_SECRETS_HOGWARTS_PLACES } from './records/chamber-of-secrets
 import { CHAMBER_OF_SECRETS_LATER_PLACES } from './records/chamber-of-secrets-later'
 import { CHAMBER_OF_SECRETS_WORLD_PLACES } from './records/chamber-of-secrets-wizarding-world'
 import { gobletOfFire } from './records/goblet-of-fire'
+import { GOBLET_OF_FIRE_MINISTRY_PLACES } from './records/goblet-of-fire-ministry'
 import { GOBLET_OF_FIRE_WORLD_CUP_PLACES } from './records/goblet-of-fire-world-cup'
 import {
   PHILOSOPHERS_STONE_PLACES,
@@ -17,6 +18,7 @@ import {
 } from './records/philosophers-stone'
 import { PHILOSOPHERS_STONE_HOGWARTS_PLACES } from './records/philosophers-stone-hogwarts'
 import { PHILOSOPHERS_STONE_LATER_PLACES } from './records/philosophers-stone-later'
+import { PHILOSOPHERS_STONE_OVERLOOKED_PLACES } from './records/philosophers-stone-overlooked'
 import { PHILOSOPHERS_STONE_WORLD_PLACES } from './records/philosophers-stone-wizarding-world'
 import { prisonerOfAzkaban } from './records/prisoner-of-azkaban'
 import { PRISONER_OF_AZKABAN_HOGWARTS_PLACES } from './records/prisoner-of-azkaban-hogwarts'
@@ -47,6 +49,8 @@ const { core } = sagaArchive({
     ...CHAMBER_OF_SECRETS_WORLD_PLACES,
     ...CHAMBER_OF_SECRETS_HOGWARTS_PLACES,
     ...CHAMBER_OF_SECRETS_CREATURES_PLACES,
+    ...GOBLET_OF_FIRE_MINISTRY_PLACES,
+    ...PHILOSOPHERS_STONE_OVERLOOKED_PLACES,
     ...GOBLET_OF_FIRE_WORLD_CUP_PLACES,
     ...PHILOSOPHERS_STONE_LATER_PLACES,
     ...PRISONER_OF_AZKABAN_HOGWARTS_PLACES,

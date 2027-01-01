@@ -899,7 +899,7 @@ export const GOBLET_OF_FIRE_WORLD_CUP_PLACES: Record<
       en: 'Harry, Hermione and the Weasleys climb it early in the morning. An old boot at the top is their Portkey.',
       it: 'Harry, Hermione e i Weasley la salgono di mattina presto. In cima, un vecchio stivale è la loro Passaporta.',
     },
-    filedHere: [],
+    filedHere: ['amos-diggory'],
   },
   'world-cup-campsite': {
     form: 'campsite',
@@ -909,7 +909,18 @@ export const GOBLET_OF_FIRE_WORLD_CUP_PLACES: Record<
       en: 'Harry, Hermione and the Weasleys camp here on the night of the final.',
       it: 'Harry, Hermione e i Weasley si accampano qui per la notte della finale.',
     },
-    filedHere: ['mr-roberts', 'kevin', 'archie', 'mrs-finnigan', 'mrs-roberts'],
+    filedHere: [
+      'mr-roberts',
+      'kevin',
+      'archie',
+      'mrs-finnigan',
+      'cuthbert-mockridge',
+      'gilbert-wimple',
+      'arnold-peasegood',
+      'bode',
+      'croaker',
+      'mrs-roberts',
+    ],
   },
   'world-cup-stadium': {
     form: 'stadium',
@@ -923,6 +934,7 @@ export const GOBLET_OF_FIRE_WORLD_CUP_PLACES: Record<
       it: 'Harry guarda qui la finale tra Irlanda e Bulgaria.',
     },
     filedHere: [
+      'bulgarian-minister',
       'narcissa-malfoy',
       'veela',
       'leprechauns',
