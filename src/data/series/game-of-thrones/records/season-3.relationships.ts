@@ -4428,6 +4428,15 @@ const dorne5 = {
       it: 'Il fratello di Cersei, che arriva per primo da Myrcella e viene arrestato con le Serpi delle Sabbie.',
     },
   },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  ellDoran50: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'Oberyn’s brother, who drank to King Tommen and let Myrcella leave for home. Ellaria called Doran spineless. In the courtyard she had to swear Doran allegiance or die, and knelt.',
+      it: 'Il fratello di Oberyn, che ha brindato a re Tommen e ha lasciato partire Myrcella verso casa. Ellaria ha accusato Doran di non avere spina dorsale. Nel cortile Ellaria ha dovuto giurare fedeltà a Doran o morire, e si è inginocchiata.',
+    },
+  },
   ellDoran49: {
     character: 'doran-martell',
     type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
@@ -5087,12 +5096,13 @@ const kingsLanding6 = {
       it: 'Il figlio, morto con i figli nel Grande Tempio di Baelor.',
     },
   },
+  // Cersei is crowned in "The Winds of Winter" (60) (#2718).
   oleCersei60: {
     character: 'cersei-lannister',
-    type: { en: 'Queen mother', it: 'Regina madre' },
+    type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'The queen mother, who has the Great Sept burned with Olenna’s family inside, and takes the Iron Throne.',
-      it: 'La regina madre, che fa bruciare il Grande Tempio di Baelor con dentro la famiglia di Olenna, e sale sul Trono di Spade.',
+      en: 'Cersei, then queen mother, who has the Great Sept burned with Olenna’s family inside, and takes the Iron Throne.',
+      it: 'Cersei, allora regina madre, che fa bruciare il Grande Tempio di Baelor con dentro la famiglia di Olenna, e sale sul Trono di Spade.',
     },
   },
   oleMargaery326: {
@@ -5162,12 +5172,13 @@ const kingsLanding6 = {
       it: 'La regina che serve. Dopo che il Grande Tempio di Baelor brucia, Qyburn diventa Primo Cavaliere di Cersei e la incorona regina dei Sette Regni.',
     },
   },
+  // Pycelle dies in "The Winds of Winter" (60) (#2718).
   qybPycelle60: {
     character: 'pycelle',
     type: { en: 'Rival', it: 'Rivale' },
     summary: {
-      en: 'The Grand Maester. On the day of the trial Qyburn has a child bring Pycelle to him, apologises, and lets the little birds stab Pycelle to death.',
-      it: 'Il Gran Maestro. Il giorno del processo Qyburn lo fa attirare da un bambino, gli chiede scusa e lascia che gli uccelletti lo uccidano a coltellate.',
+      en: 'Pycelle, then Grand Maester. On the day of the trial Qyburn has a child bring Pycelle to him, apologises, and lets the little birds stab Pycelle to death.',
+      it: 'Pycelle, allora Gran Maestro. Il giorno del processo Qyburn lo fa attirare da un bambino, gli chiede scusa e lascia che gli uccelletti lo uccidano a coltellate.',
     },
   },
   // Tommen dies in "The Winds of Winter" (60) (#2717).
@@ -9297,7 +9308,7 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         dorne5.ellMyrcella50,
-        dorne5.ellDoran49,
+        dorne5.ellDoran50,
         dorne5.ellJaime49,
         dorne5.ellObara49,
         dorne4.ellOberynKilled,

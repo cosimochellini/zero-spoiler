@@ -431,6 +431,19 @@ const PINS: RelationshipPin[] = [
       it: 'Balon dà la caccia a Gerold a Dorne',
     },
   },
+  // Trystane dies in "The Red Woman" (51): Myrcella's last page retypes him
+  // (#2718, thronesOlderStaleSouth.test.ts).
+  {
+    owner: 'myrcella-baratheon',
+    person: 'trystane-martell',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'who sailed with Myrcella',
+      it: 'Trystane è salpato con Myrcella',
+    },
+  },
   {
     owner: 'myrcella-baratheon',
     person: 'arianne-martell',
@@ -688,11 +701,13 @@ const HELD: HeldRow[] = [
     at: 341,
     words: { en: 'stab Jon', it: 'pugnalano Jon' },
   },
+  // The betrothal ends with Myrcella's death in "Mother’s Mercy" (50), where
+  // Doran's card on Trystane is reworded (#2718, thronesOlderStaleSouth.test.ts).
   {
     owner: 'doran-martell',
     person: 'trystane-martell',
     unit: 'episode',
-    at: 51,
+    at: 50,
     gone: {
       en: ['The betrothal stands', 'sent to King’s Landing'],
       it: ['Il fidanzamento resta valido', 'mandato ad Approdo del Re'],
@@ -718,13 +733,14 @@ const HELD: HeldRow[] = [
       it: ['Ellaria si inginocchia e giura fedeltà'],
     },
   },
+  // The card is retyped at Myrcella's death, "Mother’s Mercy" (50), in
+  // thronesOlderStaleSouth.test.ts (#2718), and keeps the type here.
   {
     owner: 'trystane-martell',
     person: 'myrcella-baratheon',
     unit: 'episode',
     at: 51,
     type: { en: 'Late betrothed', it: 'Defunta promessa sposa' },
-    goneType: { en: 'Betrothed', it: 'Promessa sposa' },
   },
   {
     owner: 'trystane-martell',
@@ -762,9 +778,10 @@ const HELD: HeldRow[] = [
     unit: 'episode',
     at: 51,
     type: { en: 'Prince she kills', it: 'Principe che uccide' },
+    // The words of the card at 50, past tense since #2718.
     gone: {
-      en: ['In the courtyard she must swear Doran allegiance or die'],
-      it: ['Nel cortile deve giurare fedeltà a Doran o morire'],
+      en: ['In the courtyard she had to swear Doran allegiance or die'],
+      it: ['Nel cortile Ellaria ha dovuto giurare fedeltà a Doran o morire'],
     },
   },
   {

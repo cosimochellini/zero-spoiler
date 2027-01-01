@@ -275,7 +275,9 @@ const STAGE_2_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     ],
   },
   // Older book cards on the crown and the south (#2720): Kevan's page gets
-  // a snapshot at Tyrion XV (141), where Tywin takes over as Hand.
+  // a snapshot at Tyrion XV (141), where Tywin takes over as Hand. The show's
+  // snapshot at "Valar Morghulis" (20), which rewords his card on Tyrion
+  // (#2718), falls in the same stage.
   {
     group: 'Older book cards on the crown and the south',
     issue: '#2720',
@@ -708,10 +710,19 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#2717',
     owners: ['eddard-stark'],
   },
+  // The pages from before season 7 whose only snapshot in this stage rewords a
+  // stale show card (#2718): Amory’s card on Tywin, who dies in "The Children"
+  // (40). Addam’s show snapshot there is filed in #2720's row below.
+  {
+    group: 'Older stale cards on the crown and the south',
+    issue: '#2718',
+    owners: ['amory-lorch'],
+  },
   // Older book cards on the crown and the south (#2720), each page given
   // only the snapshot that rewords one card: Jacelyn's at Jaime IX (216),
   // Addam's and Masha's at Tyrion XI (221), and the Tyrell cousins' at
   // Tyrion VIII (204). Eddard's at Tyrion VIII is filed in #2717's row above.
+  // Addam's show snapshot at "The Children" (40) (#2718) is filed here too.
   {
     group: 'Older book cards on the crown and the south',
     issue: '#2720',
@@ -923,6 +934,15 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     group: 'Older show cards whose present state ended',
     issue: '#2725',
     owners: ['joffrey-baratheon', 'ygritte'],
+  },
+  // The pages from before season 7 whose only snapshot in this stage rewords a
+  // stale show card (#2718): Cressen’s card on Stannis, who dies in "Mother’s
+  // Mercy" (50), and Illyrio’s on Varys, gone from the Red Keep by "The House of
+  // Black and White" (42).
+  {
+    group: 'Older stale cards on the crown and the south',
+    issue: '#2718',
+    owners: ['cressen', 'illyrio-mopatis'],
   },
   // Older book pages whose present-state card ends in the fifth stage
   // (#2726), each given only the snapshot that rewords it: Gregor's card on
@@ -1176,6 +1196,14 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'trystane-martell',
       'tyene-sand',
     ],
+  },
+  // The pages from before season 7 whose only snapshot in this stage rewords a
+  // stale show card (#2718): Meryn’s card on Cersei, queen from that episode,
+  // and on Mace, who dies there.
+  {
+    group: 'Older stale cards on the crown and the south',
+    issue: '#2718',
+    owners: ['meryn-trant'],
   },
   // Older book cards on the crown and the south (#2720), each page given
   // only the snapshots that reword its cards: Aurane's and Balman's at
@@ -6441,26 +6469,34 @@ describe.each(LOCALES)(
       ).toBeUndefined()
     })
 
-    // The show's card keeps Tywin as the Hand; the books' names him as the
-    // Hand he then was (#2720), each pinned to its own words, and nothing
-    // else on the card differs.
+    // Each medium names Tywin as the Hand he then was, on a card of its
+    // own: the show's from #2718, the books' from #2720. Each is pinned to
+    // its own words, and the show's new words are kept off the books in
+    // thronesOlderStaleSouth.test.ts.
     it('tells Tywin’s death on Kevan’s card in each medium at 40 and 221', () => {
-      const card = said('kevan-lannister', 'tywin-lannister', ep(40))
+      const shown = said('kevan-lannister', 'tywin-lannister', ep(40))
       const told = said('kevan-lannister', 'tywin-lannister', ch(221))
+      const killed = locale === 'it' ? /ucciso da Tyrion/u : /killed by Tyrion/u
       const [show, book] =
         locale === 'en' ?
-          ['His elder brother, the Hand,', 'His elder brother, then Hand,']
+          [
+            'His elder brother, then Hand of the King,',
+            'His elder brother, then Hand,',
+          ]
         : [
-            'Il fratello maggiore, il Primo Cavaliere,',
+            'Il fratello maggiore, allora Primo Cavaliere,',
             'Il fratello maggiore, allora Primo Cavaliere,',
           ]
 
-      expect(card).toBeDefined()
-      expect(card).not.toBe(said('kevan-lannister', 'tywin-lannister', ep(39)))
-      expect(card?.startsWith(show)).toBe(true)
+      expect(shown).toMatch(killed)
+      expect(told).toMatch(killed)
+      expect(shown?.startsWith(show)).toBe(true)
       expect(told?.startsWith(book)).toBe(true)
+      // The two read alike in Italian, where "then Hand" and "then Hand of
+      // the King" are one phrase.
+      expect(shown === told).toBe(locale === 'it')
+      expect(shown).not.toBe(said('kevan-lannister', 'tywin-lannister', ep(39)))
       expect(told).not.toBe(said('kevan-lannister', 'tywin-lannister', ch(220)))
-      expect(told).toBe(card?.replace(show, () => book))
     })
 
     it.each([
@@ -13633,6 +13669,8 @@ describe.each(LOCALES)(
       },
     )
 
+    // Trystane's card is retyped at his death, "The Red Woman" (51), on
+    // Myrcella's last page (#2718, thronesOlderStaleSouth.test.ts).
     it('keeps the cards Myrcella dies with in the show and Arys in the books', () => {
       expect(
         projected(
@@ -13640,7 +13678,10 @@ describe.each(LOCALES)(
           ep(archive.series.episodeCeiling),
           locale,
         ),
-      ).toStrictEqual(projected('myrcella-baratheon', ep(50), locale))
+      ).toStrictEqual(projected('myrcella-baratheon', ep(51), locale))
+      expect(people('myrcella-baratheon', ep(51))).toStrictEqual(
+        people('myrcella-baratheon', ep(50)),
+      )
       expect(
         projected('arys-oakheart', ch(archive.series.chapterCeiling), locale),
       ).toStrictEqual(projected('arys-oakheart', ch(247), locale))
@@ -14782,7 +14823,8 @@ describe.each(LOCALES)(
     it('keeps the cards the Wall’s dead die with', () => {
       const keeps = [
         ['mance-rayder', 'episode', 41],
-        ['janos-slynt', 'episode', 43],
+        // Stannis's card is retyped at his death (#2718).
+        ['janos-slynt', 'episode', 50],
         ['aemon', 'episode', 47],
         ['aemon', 'chapter', 261],
         ['shireen-baratheon', 'episode', 49],
@@ -15961,11 +16003,19 @@ describe.each(LOCALES)(
       }
     })
 
-    // Season 8 retypes Meryn's card on Cersei at her death, "The Bells" (72),
-    // in thronesSeason8OlderCards.test.ts (#2692).
+    // Meryn's cards on Cersei and Mace name the titles they then held from
+    // "The Winds of Winter" (60) (#2718, thronesOlderStaleSouth.test.ts), and
+    // season 8 retypes his card on Cersei at her death, "The Bells" (72), in
+    // thronesSeason8OlderCards.test.ts (#2692).
     it('keeps the cards Meryn died with in the show', () => {
-      expect(projected('meryn-trant', ep(71), locale)).toStrictEqual(
+      expect(projected('meryn-trant', ep(59), locale)).toStrictEqual(
         projected('meryn-trant', ep(50), locale),
+      )
+      expect(projected('meryn-trant', ep(71), locale)).toStrictEqual(
+        projected('meryn-trant', ep(60), locale),
+      )
+      expect(people('meryn-trant', ep(60))).toStrictEqual(
+        people('meryn-trant', ep(50)),
       )
     })
 
@@ -16891,10 +16941,18 @@ describe.each(LOCALES)(
     })
 
     // Illyrio has no stage-5 scene: Varys names him in Pentos at 41, and
-    // A Feast for Crows does not show him.
-    it('gives Illyrio no stage-5 snapshot', () => {
-      expect(projected('illyrio-mopatis', ep(50), locale)).toStrictEqual(
+    // A Feast for Crows does not show him. His show page only rewords its
+    // card on Varys, gone from the Red Keep at "The House of Black and White"
+    // (42) (#2718, thronesOlderStaleSouth.test.ts).
+    it('gives Illyrio no stage-5 scene', () => {
+      expect(projected('illyrio-mopatis', ep(41), locale)).toStrictEqual(
         projected('illyrio-mopatis', ep(40), locale),
+      )
+      expect(projected('illyrio-mopatis', ep(50), locale)).toStrictEqual(
+        projected('illyrio-mopatis', ep(42), locale),
+      )
+      expect(people('illyrio-mopatis', ep(42))).toStrictEqual(
+        people('illyrio-mopatis', ep(41)),
       )
       expect(projected('illyrio-mopatis', ch(271), locale)).toStrictEqual(
         projected('illyrio-mopatis', ch(225), locale),

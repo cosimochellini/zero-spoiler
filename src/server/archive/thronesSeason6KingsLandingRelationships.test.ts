@@ -902,9 +902,11 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 344,
     order: 60,
+    // The show's card opens "Pycelle, then Grand Maester." too, at his death
+    // in "The Winds of Winter" (60) (#2718): the pin takes the books' clause.
     words: {
-      en: 'Pycelle, then Grand Maester',
-      it: 'Pycelle, allora Gran Maestro',
+      en: 'Pycelle, then Grand Maester, who governed the realm',
+      it: 'Pycelle, allora Gran Maestro, che ha governato il regno',
     },
   },
   {

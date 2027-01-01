@@ -1021,6 +1021,15 @@ const dorne = {
       it: 'Il fratello di Cersei, che entra nei Giardini dell’Acqua in vesti dorniane per riportare Myrcella a casa. Le guardie di Doran arrestano Jaime.',
     },
   },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  dorJaime50: {
+    character: 'jaime-lannister',
+    type: { en: 'Lannister guest', it: 'Ospite Lannister' },
+    summary: {
+      en: 'Jaime, Cersei’s brother, whom Doran received instead of having Jaime beheaded. Doran drank to King Tommen and let Jaime take Myrcella home, with Trystane.',
+      it: 'Jaime, il fratello di Cersei, che Doran ha ricevuto invece di farlo decapitare. Doran ha brindato a re Tommen e ha lasciato che Jaime riportasse a casa Myrcella, insieme a Trystane.',
+    },
+  },
   dorJaime49: {
     character: 'jaime-lannister',
     type: { en: 'Lannister guest', it: 'Ospite Lannister' },
@@ -1035,6 +1044,24 @@ const dorne = {
     summary: {
       en: 'His son, sent to King’s Landing with Myrcella to take Oberyn’s seat on the small council. The betrothal stands.',
       it: 'Il figlio, mandato ad Approdo del Re con Myrcella a prendere il posto di Oberyn nel concilio ristretto. Il fidanzamento resta valido.',
+    },
+  },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  tryJaime50: {
+    character: 'jaime-lannister',
+    type: { en: 'Myrcella’s uncle', it: 'Zio di Myrcella' },
+    summary: {
+      en: 'Myrcella’s uncle, who agreed to Doran’s terms: Myrcella would go home, and Trystane would go with her.',
+      it: 'Lo zio di Myrcella, che ha accettato le condizioni di Doran: Myrcella sarebbe tornata a casa, e Trystane sarebbe partito con lei.',
+    },
+  },
+  // Myrcella dies in "Mother’s Mercy" (50) (#2718).
+  dorTrystane50: {
+    character: 'trystane-martell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, who sails for King’s Landing with Myrcella to take Oberyn’s seat on the small council.',
+      it: 'Il figlio, che salpa con Myrcella per Approdo del Re, dove prenderà il posto di Oberyn nel concilio ristretto.',
     },
   },
   dorMyrcella49: {
@@ -1061,9 +1088,13 @@ const dorne = {
       it: 'La figlia maggiore di Oberyn, portata dalle celle nel cortile con Ellaria e le altre Serpi delle Sabbie. Ellaria giura fedeltà a Doran e viene perdonata.',
     },
   },
+  // Myrcella dies in "Mother’s Mercy" (50) (#2718).
   dorMyrcella50: {
     character: 'myrcella-baratheon',
-    type: { en: 'Son’s betrothed', it: 'Promessa sposa del figlio' },
+    type: {
+      en: 'Son’s late betrothed',
+      it: 'Defunta promessa sposa del figlio',
+    },
     summary: {
       en: 'Cersei’s daughter, who bids Doran farewell at the harbour and sails for King’s Landing with Trystane. Myrcella dies on the voyage, poisoned by Ellaria’s kiss.',
       it: 'La figlia di Cersei, che saluta Doran al porto e salpa per Approdo del Re con Trystane. Myrcella muore durante il viaggio, avvelenata dal bacio di Ellaria.',
@@ -1234,6 +1265,15 @@ const dorne = {
       it: 'Il cavaliere mercenario che ha colpito Trystane. Areo porta Bronn dalle celle al principe, poi stende Bronn con una gomitata: è il prezzo che Trystane chiede per lasciare andare Bronn.',
     },
   },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  areJaime50: {
+    character: 'jaime-lannister',
+    type: { en: 'Lannister guest', it: 'Ospite Lannister' },
+    summary: {
+      en: 'Jaime, Cersei’s brother, whom Areo escorted to the prince. Doran let Jaime take Myrcella home.',
+      it: 'Jaime, il fratello di Cersei, che Areo ha accompagnato dal principe. Doran ha lasciato che Jaime riportasse Myrcella a casa.',
+    },
+  },
   areJaime49: {
     character: 'jaime-lannister',
     type: { en: 'Lannister guest', it: 'Ospite Lannister' },
@@ -1398,9 +1438,10 @@ const dorne = {
       it: 'Lo zio di Myrcella, che accetta le condizioni di Doran: Myrcella torna a casa, e Trystane parte con lei.',
     },
   },
+  // Myrcella dies in "Mother’s Mercy" (50) (#2718).
   tryMyrcella50: {
     character: 'myrcella-baratheon',
-    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    type: { en: 'Late betrothed', it: 'Defunta promessa sposa' },
     summary: {
       en: 'His betrothed, who sails with Trystane for King’s Landing. Myrcella dies on the voyage, poisoned by Ellaria’s farewell kiss.',
       it: 'La promessa sposa, che salpa con Trystane per Approdo del Re. Myrcella muore durante il viaggio, avvelenata dal bacio d’addio di Ellaria.',
@@ -2684,12 +2725,13 @@ const kingsLanding6 = {
       it: 'La giovane regina, che ha portato il re alla Fede. L’Alto Passero annulla la camminata dell’espiazione di Margaery.',
     },
   },
+  // Tommen dismisses Jaime from the Kingsguard in "Blood of My Blood" (56) (#2718).
   hsJaime56: {
     character: 'jaime-lannister',
     type: { en: 'Kingslayer', it: 'Sterminatore di Re' },
     summary: {
-      en: 'The Lord Commander, who comes with the Tyrell army to free Margaery and Loras. The High Sparrow faces him down, and the king strips Jaime of his white cloak.',
-      it: 'Il Lord Comandante, che arriva con l’esercito Tyrell per liberare Margaery e Loras. L’Alto Passero gli tiene testa, e il re toglie a Jaime il mantello bianco.',
+      en: 'Jaime, then Lord Commander, who comes with the Tyrell army to free Margaery and Loras. The High Sparrow faces him down, and the king strips Jaime of his white cloak.',
+      it: 'Jaime, allora Lord Comandante, che arriva con l’esercito Tyrell per liberare Margaery e Loras. L’Alto Passero gli tiene testa, e il re toglie a Jaime il mantello bianco.',
     },
   },
   hsLoras60: {
@@ -2700,20 +2742,22 @@ const kingsLanding6 = {
       it: 'Il Cavaliere di Fiori, che al processo confessa e rinuncia al proprio nome e ad Alto Giardino per servire la Fede. I passeri gli incidono la stella sulla fronte.',
     },
   },
+  // Margaery dies in "The Winds of Winter" (60) (#2718).
   hsMargaery60: {
     character: 'margaery-tyrell',
-    type: { en: 'Queen', it: 'Regina' },
+    type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The young queen, who warns him that Cersei’s absence is a trap. He does not listen, and the wildfire beneath the Great Sept burns them all.',
-      it: 'La giovane regina, che lo avverte che l’assenza di Cersei è una trappola. Lui non le dà ascolto, e l’altofuoco sotto il Grande Tempio di Baelor li brucia tutti.',
+      en: 'Margaery, then the young queen, who warns him that Cersei’s absence is a trap. He does not listen, and the wildfire beneath the Great Sept burns them all.',
+      it: 'Margaery, allora giovane regina, che lo avverte che l’assenza di Cersei è una trappola. L’Alto Passero non le dà ascolto, e l’altofuoco sotto il Grande Tempio di Baelor li brucia tutti.',
     },
   },
+  // Cersei is crowned in "The Winds of Winter" (60) (#2718).
   hsCersei60: {
     character: 'cersei-lannister',
     type: { en: 'Accused', it: 'Accusata' },
     summary: {
-      en: 'The king’s mother, who does not come to her trial.',
-      it: 'La madre del re, che non si presenta al processo.',
+      en: 'Cersei, then the king’s mother, who does not come to her trial.',
+      it: 'Cersei, allora madre del re, che non si presenta al processo.',
     },
   },
   hsLancel60: {
@@ -3375,12 +3419,13 @@ const dorne6 = {
     },
   },
   // Areo, the show: "The Red Woman" (51), his death.
+  // Doran dies in "The Red Woman" (51) (#2718).
   areDoran51: {
     character: 'doran-martell',
-    type: { en: 'Prince', it: 'Principe' },
+    type: { en: 'Late prince', it: 'Principe defunto' },
     summary: {
-      en: 'The Prince of Dorne, whom Areo guards in the Water Gardens. As Ellaria stabs Doran, Areo is stabbed in the back and killed.',
-      it: 'Il principe di Dorne, che Areo scorta nei Giardini dell’Acqua. Mentre Ellaria pugnala Doran, Areo viene pugnalato alle spalle e ucciso.',
+      en: 'Doran, then Prince of Dorne, whom Areo guards in the Water Gardens. As Ellaria stabs Doran, Areo is stabbed in the back and killed.',
+      it: 'Doran, allora principe di Dorne, che Areo scorta nei Giardini dell’Acqua. Mentre Ellaria pugnala Doran, Areo viene pugnalato alle spalle e ucciso.',
     },
   },
   areEllaria51: {
@@ -3449,12 +3494,13 @@ const dorne6 = {
       it: 'La promessa sposa, avvelenata dal bacio d’addio di Ellaria. Myrcella è morta durante il viaggio verso Approdo del Re.',
     },
   },
+  // Doran dies in "The Red Woman" (51) (#2718).
   tryDoran51: {
     character: 'doran-martell',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'The Prince of Dorne, killed by Ellaria in the Water Gardens.',
-      it: 'Il principe di Dorne, ucciso da Ellaria nei Giardini dell’Acqua.',
+      en: 'His father Doran, then Prince of Dorne, killed by Ellaria in the Water Gardens.',
+      it: 'Suo padre Doran, allora principe di Dorne, ucciso da Ellaria nei Giardini dell’Acqua.',
     },
   },
   // Obara, the show: "The Red Woman" (51) and "The Winds of Winter" (60).
@@ -3474,12 +3520,13 @@ const dorne6 = {
       it: 'L’amante di Oberyn, che manda Obara a uccidere Trystane mentre lei stessa uccide il principe Doran.',
     },
   },
+  // Doran dies in "The Red Woman" (51) (#2718).
   obaDoran51: {
     character: 'doran-martell',
     type: { en: 'Uncle', it: 'Zio' },
     summary: {
-      en: 'Her uncle, the Prince of Dorne, killed by Ellaria in the Water Gardens.',
-      it: 'Lo zio, il principe di Dorne, ucciso da Ellaria nei Giardini dell’Acqua.',
+      en: 'Her uncle Doran, then Prince of Dorne, killed by Ellaria in the Water Gardens.',
+      it: 'Lo zio Doran, allora principe di Dorne, ucciso da Ellaria nei Giardini dell’Acqua.',
     },
   },
   obaBronn51: {
@@ -4650,8 +4697,8 @@ export const season5Relationships = {
       value: [
         dorne.dorMyrcella50,
         dorne.dorEllaria50,
-        dorne.dorTrystane49,
-        dorne.dorJaime49,
+        dorne.dorTrystane50,
+        dorne.dorJaime50,
         dorne.dorObara49,
       ],
     },
@@ -4745,6 +4792,19 @@ export const season5Relationships = {
         dorne.areObara49,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Mother’s Mercy" (50): Myrcella leaves Dorne and dies.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne.areDoran49,
+        dorne.areJaime50,
+        dorne.areBronn49,
+        dorne.areEllaria49,
+        dorne.areObara49,
+      ],
+    },
     {
       episode: 46,
       chapter: 228,
@@ -4822,7 +4882,7 @@ export const season5Relationships = {
       value: [
         dorne.tryMyrcella50,
         dorne.tryDoran49,
-        dorne.tryJaime49,
+        dorne.tryJaime50,
         dorne.tryBronn49,
       ],
     },

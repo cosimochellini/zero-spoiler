@@ -30,7 +30,12 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // card the books' old one shared, which the show keeps, unless `both` marks
 // a card the show rewords the same way, at its own episode, in a pin of its
 // own (#2717's in thronesOlderStaleCrown1.test.ts, or `show` here);
-// `both: 'type'` marks one whose type alone the show shares.
+// `both: 'type'` marks one whose type alone the show shares. `showAt` marks
+// a card the show rewords at its own episode of the same event, with a card
+// of its own (#2718, pinned in thronesOlderStaleSouth.test.ts): the books'
+// new type and words are held off the show only before it, and `show` pins
+// the show's old card only up to it. `sameIn` lists the locales where the
+// show's own card there reads the same as the books', word for word.
 /** The show's card on a pin's person, over the episodes it spans. */
 interface ShowCard {
   from: number
@@ -45,7 +50,9 @@ interface StalePin {
   owner: string
   person: string
   retyped?: false
+  sameIn?: Locale[]
   show?: ShowCard
+  showAt?: number
   snapshot?: true
   through: number
   type: Record<Locale, string>
@@ -252,6 +259,7 @@ const PINS: StalePin[] = [
     person: 'renly-baratheon',
     at: 107,
     through: 215,
+    showAt: 15,
     type: { en: 'Late king', it: 'Re defunto' },
     words: {
       en: 'Renly, then king, whom she is arming when a shadow cuts his throat. His guards think she killed him.',
@@ -318,7 +326,7 @@ const PINS: StalePin[] = [
     },
     show: {
       from: 10,
-      through: 31,
+      through: 19,
       type: { en: 'Nephew', it: 'Nipote' },
       words: {
         en: 'His nephew, whom Tywin sends to King’s Landing as Hand of the King.',
@@ -625,6 +633,7 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 221,
     through: 344,
+    showAt: 40,
     snapshot: true,
     type: { en: 'Late commander', it: 'Comandante defunto' },
     words: {
@@ -633,7 +642,7 @@ const PINS: StalePin[] = [
     },
     show: {
       from: 10,
-      through: 73,
+      through: 39,
       type: { en: 'Commander', it: 'Comandante' },
       words: {
         en: 'The lord he serves in the war against the Starks.',
@@ -657,6 +666,8 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 221,
     through: 344,
+    sameIn: ['it'],
+    showAt: 40,
     snapshot: true,
     retyped: false,
     type: { en: 'Grandfather', it: 'Nonno' },
@@ -666,7 +677,7 @@ const PINS: StalePin[] = [
     },
     show: {
       from: 32,
-      through: 73,
+      through: 39,
       type: { en: 'Grandfather', it: 'Nonno' },
       words: {
         en: 'His grandfather, the Hand, who sent him to bed when he defied him.',
@@ -679,20 +690,13 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 221,
     through: 325,
+    sameIn: ['it'],
+    showAt: 40,
     retyped: false,
     type: { en: 'Brother', it: 'Fratello' },
     words: {
       en: 'His elder brother, then Hand, killed by Tyrion with a crossbow.',
       it: 'Il fratello maggiore, allora Primo Cavaliere, ucciso da Tyrion con una balestra.',
-    },
-    show: {
-      from: 40,
-      through: 53,
-      type: { en: 'Brother', it: 'Fratello' },
-      words: {
-        en: 'His elder brother, the Hand, killed by Tyrion with a crossbow.',
-        it: 'Il fratello maggiore, il Primo Cavaliere, ucciso da Tyrion con una balestra.',
-      },
     },
   },
   {
@@ -713,35 +717,20 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 221,
     through: 325,
+    sameIn: ['en', 'it'],
+    showAt: 40,
     type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
-    show: {
-      from: 40,
-      through: 52,
-      type: { en: 'Hand of the King', it: 'Primo Cavaliere' },
-      words: {
-        en: 'The Hand he served, killed by Tyrion in the night.',
-        it: 'Il Primo Cavaliere che serviva, ucciso da Tyrion nella notte.',
-      },
-    },
   },
   {
     owner: 'shae',
     person: 'tywin-lannister',
     at: 221,
     through: 344,
+    showAt: 40,
     type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
     words: {
       en: 'Tywin, then Hand, in whose bed Tyrion found her. Tyrion killed Tywin the same night.',
       it: 'Tywin, allora Primo Cavaliere, nel cui letto Tyrion l’ha trovata. Tyrion ha ucciso Tywin quella stessa notte.',
-    },
-    show: {
-      from: 40,
-      through: 73,
-      type: { en: 'Hand of the King', it: 'Primo Cavaliere' },
-      words: {
-        en: 'The Hand, in whose bed Tyrion found her. Tyrion killed him the same night.',
-        it: 'Il Primo Cavaliere, nel cui letto Tyrion l’ha trovata. Tyrion lo ha ucciso quella stessa notte.',
-      },
     },
   },
   {
@@ -749,19 +738,12 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 221,
     through: 343,
+    sameIn: ['en', 'it'],
+    showAt: 40,
     type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
     words: {
       en: 'Tywin, then Hand, killed by Tyrion on the night of his escape.',
       it: 'Tywin, allora Primo Cavaliere, ucciso da Tyrion la notte della fuga.',
-    },
-    show: {
-      from: 40,
-      through: 50,
-      type: { en: 'Hand of the King', it: 'Primo Cavaliere' },
-      words: {
-        en: 'The Hand, killed by Tyrion on the night of his escape.',
-        it: 'Il Primo Cavaliere, ucciso da Tyrion la notte della fuga.',
-      },
     },
   },
   // Cersei is no longer regent in Cersei I (326).
@@ -1035,6 +1017,7 @@ const SPLITS: {
   episode: number
   owner: string
   person: string
+  sameIn?: Locale[]
 }[] = [
   {
     both: true,
@@ -1139,14 +1122,23 @@ const SPLITS: {
     episode: 33,
     chapter: 205,
   },
+  // The show rewords the Tywin cards at 40 too (#2718): Kevan's halves
+  // read alike in Italian, Varys's in both languages.
   {
     owner: 'kevan-lannister',
     person: 'tywin-lannister',
     episode: 40,
     chapter: 221,
+    sameIn: ['it'],
   },
   { owner: 'shae', person: 'tywin-lannister', episode: 40, chapter: 221 },
-  { owner: 'varys', person: 'tywin-lannister', episode: 40, chapter: 221 },
+  {
+    owner: 'varys',
+    person: 'tywin-lannister',
+    episode: 40,
+    chapter: 221,
+    sameIn: ['en', 'it'],
+  },
 ]
 
 const { archive } = loadedSeries('game-of-thrones')
@@ -1350,8 +1342,8 @@ describe.each(LOCALES)(
     // `source` shows here.
     it.each(TYPE_BOOKS_ONLY.filter(({ retyped }) => retyped !== false))(
       'keeps $owner’s chapter-$at type on $person out of the show',
-      ({ owner, person, type }) => {
-        for (let count = 1; count <= SHOW_END; count += 1) {
+      ({ owner, person, type, showAt }) => {
+        for (let count = 1; count < (showAt ?? SHOW_END + 1); count += 1) {
           expect(
             typeOn([owner, person], ['episode', count], locale),
             `episode ${String(count)}`,
@@ -1362,16 +1354,47 @@ describe.each(LOCALES)(
 
     it.each(WORDS_BOOKS_ONLY.filter(({ words }) => words !== undefined))(
       'keeps $owner’s chapter-$at words on $person out of the show',
-      ({ owner, person, words }) => {
+      ({ owner, person, words, showAt }) => {
         const said = words?.[locale] ?? ''
 
         expect(said).not.toBe('')
-        for (let count = 1; count <= SHOW_END; count += 1) {
+        for (let count = 1; count < (showAt ?? SHOW_END + 1); count += 1) {
           expect(
             cardOn([owner, person], ['episode', count], locale) ?? '',
             `episode ${String(count)}`,
           ).not.toContain(said)
         }
+      },
+    )
+
+    // No episode, from the first to the last, shows the books' new card, but
+    // where the show says the same at its own event (`both`, `sameIn`).
+    it.each(
+      PINS.filter(
+        ({ both, sameIn }) =>
+          both !== true && sameIn?.includes(locale) !== true,
+      ),
+    )(
+      'keeps $owner’s chapter-$at card on $person out of the show',
+      ({ owner, person, at }) => {
+        const told = cardAt([owner, person], ['chapter', at], locale)
+
+        for (let count = 1; count <= SHOW_END; count += 1) {
+          expect(
+            cardAt([owner, person], ['episode', count], locale),
+            `episode ${String(count)}`,
+          ).not.toBe(told)
+        }
+      },
+    )
+
+    // `sameIn` is exact: the show's card at `showAt` is the books' card.
+    it.each(PINS.filter(({ sameIn }) => sameIn?.includes(locale) === true))(
+      'gives $owner’s card on $person the same words in both media',
+      ({ owner, person, at, showAt = 0 }) => {
+        expect(cardAt([owner, person], ['episode', showAt], locale)).toBe(
+          cardAt([owner, person], ['chapter', at], locale),
+        )
       },
     )
 
@@ -1442,7 +1465,8 @@ describe.each(LOCALES)(
     // which is the same too where `both` marks it, and for the `books` card.
     it.each(SPLITS)(
       'shows $owner’s page at episode $episode as the books’ at chapter $chapter, but for $person',
-      ({ both, owner, person, books = person, episode, chapter }) => {
+      ({ both, owner, person, books = person, episode, chapter, sameIn }) => {
+        const alike = both === true || sameIn?.includes(locale) === true
         const page = (at: [Unit, number]): string[] =>
           people(owner, at, locale)
             .filter((id) => id !== person && id !== books)
@@ -1457,16 +1481,17 @@ describe.each(LOCALES)(
         expect(page(['episode', episode])).toStrictEqual(
           page(['chapter', chapter]),
         )
-        // A `both` split's halves give the same card; the others differ.
+        // A `both` split's halves give the same card, as do those `sameIn`
+        // the locale; the others differ.
         expect(
           cardAt([owner, person], ['episode', episode], locale)
             === cardAt([owner, person], ['chapter', chapter], locale),
-        ).toBe(both === true)
+        ).toBe(alike)
         // A `books` card always differs between the halves.
         expect(
           cardAt([owner, books], ['episode', episode], locale)
             === cardAt([owner, books], ['chapter', chapter], locale),
-        ).toBe(books === person && both === true)
+        ).toBe(books === person && alike)
       },
     )
   },

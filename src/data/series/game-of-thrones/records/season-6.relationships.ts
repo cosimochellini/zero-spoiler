@@ -97,12 +97,13 @@ const kingsLanding = {
       it: 'Il cavaliere gigantesco che allora faceva da guardia a Cersei. Nella segreta si toglie l’elmo, e Unella urla mentre Cersei li lascia soli.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   unHighSparrow60: {
     character: 'high-sparrow',
-    type: { en: 'High Septon', it: 'Alto Septon' },
+    type: { en: 'Late High Septon', it: 'Defunto Alto Septon' },
     summary: {
-      en: 'The High Septon she served, burned to death when wildfire destroys the Great Sept.',
-      it: 'L’Alto Septon che serviva, morto bruciato quando l’altofuoco distrugge il Grande Tempio di Baelor.',
+      en: 'The High Sparrow, then the High Septon she served, burned to death when wildfire destroys the Great Sept.',
+      it: 'L’Alto Passero, allora l’Alto Septon che Unella serviva, morto bruciato quando l’altofuoco distrugge il Grande Tempio di Baelor.',
     },
   },
   unMargaery60: {
