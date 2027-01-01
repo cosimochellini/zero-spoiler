@@ -567,7 +567,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '67:344': {
       source: EPISODE_67,
-      note: 'Show: the Winterfell synopsis (GOT707) and the Samwell Tarly page, season 7: Sam and Gilly arriving at Winterfell, Sam calling on Bran on hearing he is back, their meeting at the Nightfort years earlier (the Samwell Tarly page: Sam helped him and the Reeds pass through the Wall), Bran glad but surprised to see him, Sam’s intent to help Jon win the war against the Night King. Left out on purpose (#2763): everything Bran and Sam then say about Jon’s parents, the annulment and the vision of the wedding. No book tells the season, so 344 orders it.',
+      note: 'Show: the Winterfell synopsis (GOT707) and the Samwell Tarly page, season 7: Sam and Gilly arriving at Winterfell, Sam calling on Bran on hearing he is back, their meeting at the Nightfort years earlier (the Samwell Tarly page: years before, Sam got Bran and the Reeds through the Wall), Bran glad but surprised to see him, Sam wanting to be of use to Jon in the fight with the Night King. Left out on purpose (#2763): everything Bran and Sam then say about Jon’s parents, the annulment and the vision of the wedding. No book tells the season, so 344 orders it.',
     },
   },
   'gilly': {
