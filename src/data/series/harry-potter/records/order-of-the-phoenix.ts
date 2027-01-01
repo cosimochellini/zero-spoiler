@@ -5,6 +5,7 @@ import { orderOfThePhoenixLast } from './order-of-the-phoenix-last'
 import { orderOfThePhoenixMinistry } from './order-of-the-phoenix-ministry'
 import { orderOfThePhoenixOrder } from './order-of-the-phoenix-order'
 import { orderOfThePhoenixPortraits } from './order-of-the-phoenix-portraits'
+import { phoenixLeadRelationships } from './order-of-the-phoenix.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /** Shared by nymphadora-tonks, kingsley-shacklebolt. */
@@ -142,6 +143,7 @@ export const orderOfThePhoenix: PotterSaga = {
   ],
   dossiers: {
     'nymphadora-tonks': {
+      relationships: phoenixLeadRelationships['nymphadora-tonks'],
       role: AUROR_ROLE,
       affiliation: AUROR_AFFILIATION,
       log: {
@@ -151,6 +153,7 @@ export const orderOfThePhoenix: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 97, film: 5, value: 'alive' }],
     },
     'kingsley-shacklebolt': {
+      relationships: phoenixLeadRelationships['kingsley-shacklebolt'],
       role: AUROR_ROLE,
       affiliation: AUROR_AFFILIATION,
       log: {
@@ -160,6 +163,7 @@ export const orderOfThePhoenix: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 97, film: 5, value: 'alive' }],
     },
     'kreacher': {
+      relationships: phoenixLeadRelationships.kreacher,
       role: [
         {
           ...NOT_SHOWN,
@@ -209,6 +213,7 @@ export const orderOfThePhoenix: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 98, film: 5, value: 'alive' }],
     },
     'dolores-umbridge': {
+      relationships: phoenixLeadRelationships['dolores-umbridge'],
       role: [
         {
           ...NOT_SHOWN,
@@ -294,6 +299,7 @@ export const orderOfThePhoenix: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 102, film: 5, value: 'alive' }],
     },
     'luna-lovegood': {
+      relationships: phoenixLeadRelationships['luna-lovegood'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
         {

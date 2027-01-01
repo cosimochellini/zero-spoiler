@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { gobletWorldCupRelationships } from './goblet-of-fire-world-cup.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -503,7 +504,10 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     },
     'mrs-finnigan': {
       chronicle: gobletOfFireChronicles['mrs-finnigan'],
-      relationships: gobletWorldCupRelationships['mrs-finnigan'],
+      relationships: [
+        ...gobletWorldCupRelationships['mrs-finnigan'],
+        ...phoenixReturningLaterRelationships['mrs-finnigan'],
+      ],
       role: { en: 'Seamus’s mother', it: 'Madre di Seamus' },
       affiliation: [
         {
@@ -557,7 +561,10 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     },
     'narcissa-malfoy': {
       chronicle: gobletOfFireChronicles['narcissa-malfoy'],
-      relationships: gobletWorldCupRelationships['narcissa-malfoy'],
+      relationships: [
+        ...gobletWorldCupRelationships['narcissa-malfoy'],
+        ...phoenixReturningLaterRelationships['narcissa-malfoy'],
+      ],
       role: { en: 'Draco’s mother', it: 'Madre di Draco' },
       affiliation: [
         {

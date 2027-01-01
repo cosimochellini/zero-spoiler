@@ -4,6 +4,7 @@ import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-worl
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -348,7 +349,10 @@ export const chamberOfSecretsWizardingWorld: Pick<
     },
     'mafalda-hopkirk': {
       chronicle: chamberOfSecretsChronicles['mafalda-hopkirk'],
-      relationships: wizardingWorldRelationships['mafalda-hopkirk'],
+      relationships: [
+        ...wizardingWorldRelationships['mafalda-hopkirk'],
+        ...phoenixReturningLaterRelationships['mafalda-hopkirk'],
+      ],
       role: {
         en: 'Ministry of Magic official',
         it: 'Funzionaria del Ministero della Magia',
@@ -376,6 +380,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
         ...wizardingWorldRelationships['molly-weasley'],
         ...azkabanReturningSecondRelationships['molly-weasley'],
         ...gobletReturningLaterRelationships['molly-weasley'],
+        ...phoenixReturningLaterRelationships['molly-weasley'],
       ],
       role: { en: 'Ron’s mother', it: 'Madre di Ron' },
       affiliation: [
@@ -411,6 +416,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
         ...wizardingWorldRelationships['arthur-weasley'],
         ...azkabanReturningSecondRelationships['arthur-weasley'],
         ...gobletReturningLaterRelationships['arthur-weasley'],
+        ...phoenixReturningLaterRelationships['arthur-weasley'],
       ],
       role: {
         en: 'Ministry of Magic official',
@@ -448,6 +454,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
         ...wizardingWorldRelationships['lucius-malfoy'],
         ...azkabanReturningSecondRelationships['lucius-malfoy'],
         ...gobletReturningLaterRelationships['lucius-malfoy'],
+        ...phoenixReturningLaterRelationships['lucius-malfoy'],
       ],
       role: [
         {
@@ -577,6 +584,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       relationships: [
         ...wizardingWorldRelationships['mundungus-fletcher'],
         ...gobletReturningLaterRelationships['mundungus-fletcher'],
+        ...phoenixReturningLaterRelationships['mundungus-fletcher'],
       ],
       role: [
         { ...NOT_SHOWN, chapter: 20, value: { en: 'Wizard', it: 'Mago' } },
@@ -676,7 +684,10 @@ export const chamberOfSecretsWizardingWorld: Pick<
     },
     'gladys-gudgeon': {
       chronicle: chamberOfSecretsChronicles['gladys-gudgeon'],
-      relationships: wizardingWorldRelationships['gladys-gudgeon'],
+      relationships: [
+        ...wizardingWorldRelationships['gladys-gudgeon'],
+        ...phoenixReturningLaterRelationships['gladys-gudgeon'],
+      ],
       role: {
         en: 'Admirer of Gilderoy Lockhart',
         it: 'Ammiratrice di Gilderoy Allock',

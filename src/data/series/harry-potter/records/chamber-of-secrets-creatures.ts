@@ -4,6 +4,7 @@ import { creatureRelationships } from './chamber-of-secrets-creatures.relationsh
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -180,6 +181,7 @@ export const chamberOfSecretsCreatures: Pick<
       relationships: [
         ...creatureRelationships.fawkes,
         ...gobletReturningLaterRelationships.fawkes,
+        ...phoenixReturningLaterRelationships.fawkes,
       ],
       role: { en: 'Dumbledore’s phoenix', it: 'Fenice di Silente' },
       affiliation: [

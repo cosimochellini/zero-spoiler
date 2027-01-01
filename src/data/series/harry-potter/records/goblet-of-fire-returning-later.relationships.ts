@@ -17,7 +17,7 @@ import { NOT_SHOWN } from './saga'
  * waits for an entry with no `film`. Facts and pinned revisions:
  * docs/content-provenance/harry-potter-relationships.json.
  */
-const links = {
+export const gobletLaterLinks = {
   // molly-weasley
   mollyFredSweets4: {
     character: 'fred-weasley',
@@ -970,6 +970,8 @@ const links = {
     },
   },
 } satisfies Record<string, Relationship>
+
+const links = gobletLaterLinks
 
 export const gobletReturningLaterRelationships = {
   'molly-weasley': [

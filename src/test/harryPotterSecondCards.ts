@@ -1529,7 +1529,6 @@ export const CARDLESS = new Set([
   'ogden',
   'madam-nettles',
   'warlock-prod',
-  'susan-bones',
 ])
 
 /** The pages the second story adds to the first story's characters. */

@@ -8,6 +8,7 @@ import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-worl
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -75,6 +76,7 @@ export const chamberOfSecrets: PotterSaga = {
       relationships: [
         ...wizardingWorldRelationships.dobby,
         ...gobletReturningLaterRelationships.dobby,
+        ...phoenixReturningLaterRelationships.dobby,
       ],
       role: [
         {
@@ -131,7 +133,10 @@ export const chamberOfSecrets: PotterSaga = {
     },
     'gilderoy-lockhart': {
       chronicle: chamberOfSecretsChronicles['gilderoy-lockhart'],
-      relationships: wizardingWorldRelationships['gilderoy-lockhart'],
+      relationships: [
+        ...wizardingWorldRelationships['gilderoy-lockhart'],
+        ...phoenixReturningLaterRelationships['gilderoy-lockhart'],
+      ],
       role: [
         {
           ...NOT_SHOWN,

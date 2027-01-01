@@ -1,5 +1,6 @@
 import type { LocalizedText, PlaceDossier, Timeline } from '~/data/types'
 
+import { phoenixOrderRelationships } from './order-of-the-phoenix-order.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -321,6 +322,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
     ],
     dossiers: {
       'bungy': {
+        relationships: phoenixOrderRelationships.bungy,
         role: {
           en: 'Water-skiing budgerigar',
           it: 'Pappagallino che fa sci d’acqua',
@@ -342,6 +344,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 95, value: 'alive' }],
       },
       'mary-dorkins': {
+        relationships: phoenixOrderRelationships['mary-dorkins'],
         role: { en: 'Television reporter', it: 'Giornalista televisiva' },
         affiliation: [
           {
@@ -357,6 +360,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 95, value: 'alive' }],
       },
       'mark-evans': {
+        relationships: phoenixOrderRelationships['mark-evans'],
         role: {
           en: 'Boy from Little Whinging',
           it: 'Bambino di Little Whinging',
@@ -375,6 +379,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 95, value: 'alive' }],
       },
       'mr-prentice': {
+        relationships: phoenixOrderRelationships['mr-prentice'],
         role: {
           en: 'Resident of Little Whinging',
           it: 'Abitante di Little Whinging',
@@ -393,6 +398,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 96, value: 'alive' }],
       },
       'elphias-doge': {
+        relationships: phoenixOrderRelationships['elphias-doge'],
         role: [
           {
             ...NOT_SHOWN,
@@ -421,6 +427,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 97, film: 5, value: 'alive' }],
       },
       'emmeline-vance': {
+        relationships: phoenixOrderRelationships['emmeline-vance'],
         role: [
           {
             ...NOT_SHOWN,
@@ -449,6 +456,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 97, film: 5, value: 'alive' }],
       },
       'sturgis-podmore': {
+        relationships: phoenixOrderRelationships['sturgis-podmore'],
         role: [
           {
             ...NOT_SHOWN,
@@ -491,6 +499,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 97, value: 'alive' }],
       },
       'hestia-jones': {
+        relationships: phoenixOrderRelationships['hestia-jones'],
         role: [
           {
             ...NOT_SHOWN,
@@ -517,6 +526,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 97, value: 'alive' }],
       },
       'will': {
+        relationships: phoenixOrderRelationships.will,
         role: { en: 'Thief', it: 'Ladro' },
         affiliation: [
           {
@@ -532,6 +542,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 99, value: 'alive' }],
       },
       'warty-harris': {
+        relationships: phoenixOrderRelationships['warty-harris'],
         role: {
           en: 'Owner of stolen toads',
           it: 'Proprietario di rospi rubati',
@@ -550,6 +561,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 99, value: 'alive' }],
       },
       'marlene-mckinnon': {
+        relationships: phoenixOrderRelationships['marlene-mckinnon'],
         role: {
           en: 'Member of the first Order of the Phoenix',
           it: 'Membro del primo Ordine della Fenice',
@@ -572,6 +584,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 103, film: 5, value: 'deceased' }],
       },
       'alice-longbottom': {
+        relationships: phoenixOrderRelationships['alice-longbottom'],
         role: [
           {
             ...NOT_SHOWN,
@@ -609,6 +622,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 103, film: 5, value: 'alive' }],
       },
       'benjy-fenwick': {
+        relationships: phoenixOrderRelationships['benjy-fenwick'],
         role: {
           en: 'Member of the first Order of the Phoenix',
           it: 'Membro del primo Ordine della Fenice',
@@ -630,6 +644,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 103, value: 'deceased' }],
       },
       'edgar-bones': {
+        relationships: phoenixOrderRelationships['edgar-bones'],
         role: {
           en: 'Member of the first Order of the Phoenix',
           it: 'Membro del primo Ordine della Fenice',
@@ -651,6 +666,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 103, value: 'deceased' }],
       },
       'caradoc-dearborn': {
+        relationships: phoenixOrderRelationships['caradoc-dearborn'],
         role: {
           en: 'Member of the first Order of the Phoenix',
           it: 'Membro del primo Ordine della Fenice',
@@ -672,6 +688,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 103, value: 'presumed-dead' }],
       },
       'gideon-prewett': {
+        relationships: phoenixOrderRelationships['gideon-prewett'],
         role: {
           en: 'Member of the first Order of the Phoenix',
           it: 'Membro del primo Ordine della Fenice',
@@ -693,6 +710,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 103, value: 'deceased' }],
       },
       'fabian-prewett': {
+        relationships: phoenixOrderRelationships['fabian-prewett'],
         role: { en: 'Gideon’s brother', it: 'Fratello di Gideon' },
         affiliation: [
           {
@@ -708,6 +726,7 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 103, value: 'deceased' }],
       },
       'dorcas-meadowes': {
+        relationships: phoenixOrderRelationships['dorcas-meadowes'],
         role: {
           en: 'Member of the first Order of the Phoenix',
           it: 'Membro del primo Ordine della Fenice',

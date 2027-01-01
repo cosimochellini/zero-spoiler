@@ -4,6 +4,7 @@ import { studentRelationships } from './chamber-of-secrets-students.relationship
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningStudentRelationships } from './order-of-the-phoenix-returning-students.relationships'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -307,7 +308,10 @@ export const philosophersStoneStudents: Pick<
   dossiers: {
     'lee-jordan': {
       chronicle: chamberOfSecretsChronicles['lee-jordan'],
-      relationships: studentRelationships['lee-jordan'],
+      relationships: [
+        ...studentRelationships['lee-jordan'],
+        ...phoenixReturningStudentRelationships['lee-jordan'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -357,6 +361,7 @@ export const philosophersStoneStudents: Pick<
         ...studentRelationships['seamus-finnigan'],
         ...azkabanReturningSecondRelationships['seamus-finnigan'],
         ...gobletReturningLaterRelationships['seamus-finnigan'],
+        ...phoenixReturningStudentRelationships['seamus-finnigan'],
       ],
       role: { en: 'Gryffindor student', it: 'Studente di Grifondoro' },
       affiliation: [
@@ -392,6 +397,7 @@ export const philosophersStoneStudents: Pick<
         ...studentRelationships['lavender-brown'],
         ...azkabanReturningSecondRelationships['lavender-brown'],
         ...gobletReturningLaterRelationships['lavender-brown'],
+        ...phoenixReturningStudentRelationships['lavender-brown'],
       ],
       role: { en: 'Gryffindor student', it: 'Studentessa di Grifondoro' },
       affiliation: [
@@ -422,7 +428,10 @@ export const philosophersStoneStudents: Pick<
         ...chamberOfSecretsChronicles['hannah-abbott'],
         ...gobletOfFireChronicles['hannah-abbott'],
       ],
-      relationships: studentRelationships['hannah-abbott'],
+      relationships: [
+        ...studentRelationships['hannah-abbott'],
+        ...phoenixReturningStudentRelationships['hannah-abbott'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -459,6 +468,7 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
     },
     'susan-bones': {
+      relationships: phoenixReturningStudentRelationships['susan-bones'],
       chronicle: chamberOfSecretsChronicles['susan-bones'],
       role: { en: 'Hufflepuff student', it: 'Studentessa di Tassorosso' },
       affiliation: [
@@ -490,6 +500,7 @@ export const philosophersStoneStudents: Pick<
       relationships: [
         ...studentRelationships['justin-finch-fletchley'],
         ...gobletReturningLaterRelationships['justin-finch-fletchley'],
+        ...phoenixReturningStudentRelationships['justin-finch-fletchley'],
       ],
       role: [
         {
@@ -540,7 +551,10 @@ export const philosophersStoneStudents: Pick<
     },
     'terry-boot': {
       chronicle: chamberOfSecretsChronicles['terry-boot'],
-      relationships: studentRelationships['terry-boot'],
+      relationships: [
+        ...studentRelationships['terry-boot'],
+        ...phoenixReturningStudentRelationships['terry-boot'],
+      ],
       role: { en: 'Ravenclaw student', it: 'Studente di Corvonero' },
       affiliation: [
         {
@@ -567,7 +581,10 @@ export const philosophersStoneStudents: Pick<
     },
     'millicent-bulstrode': {
       chronicle: chamberOfSecretsChronicles['millicent-bulstrode'],
-      relationships: studentRelationships['millicent-bulstrode'],
+      relationships: [
+        ...studentRelationships['millicent-bulstrode'],
+        ...phoenixReturningStudentRelationships['millicent-bulstrode'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -670,6 +687,7 @@ export const philosophersStoneStudents: Pick<
         ...studentRelationships['parvati-patil'],
         ...azkabanReturningSecondRelationships['parvati-patil'],
         ...gobletReturningLaterRelationships['parvati-patil'],
+        ...phoenixReturningStudentRelationships['parvati-patil'],
       ],
       role: { en: 'Gryffindor student', it: 'Studentessa di Grifondoro' },
       affiliation: [
@@ -706,6 +724,7 @@ export const philosophersStoneStudents: Pick<
         ...studentRelationships['pansy-parkinson'],
         ...azkabanReturningSecondRelationships['pansy-parkinson'],
         ...gobletReturningLaterRelationships['pansy-parkinson'],
+        ...phoenixReturningStudentRelationships['pansy-parkinson'],
       ],
       role: [
         {
@@ -754,6 +773,7 @@ export const philosophersStoneStudents: Pick<
       relationships: [
         ...studentRelationships['dean-thomas'],
         ...azkabanReturningSecondRelationships['dean-thomas'],
+        ...phoenixReturningStudentRelationships['dean-thomas'],
       ],
       role: { en: 'Gryffindor student', it: 'Studente di Grifondoro' },
       affiliation: [
@@ -787,6 +807,7 @@ export const philosophersStoneStudents: Pick<
         ...studentRelationships['angelina-johnson'],
         ...azkabanReturningSecondRelationships['angelina-johnson'],
         ...gobletReturningLaterRelationships['angelina-johnson'],
+        ...phoenixReturningStudentRelationships['angelina-johnson'],
       ],
       role: [
         {
@@ -816,6 +837,7 @@ export const philosophersStoneStudents: Pick<
       relationships: [
         ...studentRelationships['alicia-spinnet'],
         ...azkabanReturningSecondRelationships['alicia-spinnet'],
+        ...phoenixReturningStudentRelationships['alicia-spinnet'],
       ],
       role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
       affiliation: GRYFFINDOR_PLAYERS,
@@ -830,6 +852,7 @@ export const philosophersStoneStudents: Pick<
       relationships: [
         ...studentRelationships['katie-bell'],
         ...azkabanReturningSecondRelationships['katie-bell'],
+        ...phoenixReturningStudentRelationships['katie-bell'],
       ],
       role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
       affiliation: GRYFFINDOR_PLAYERS,
@@ -900,7 +923,10 @@ export const philosophersStoneStudents: Pick<
     },
     'bletchley': {
       chronicle: chamberOfSecretsChronicles.bletchley,
-      relationships: studentRelationships.bletchley,
+      relationships: [
+        ...studentRelationships.bletchley,
+        ...phoenixReturningStudentRelationships.bletchley,
+      ],
       role: { en: 'Slytherin Keeper', it: 'Portiere di Serpeverde' },
       affiliation: [
         {
