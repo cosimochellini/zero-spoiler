@@ -65,8 +65,5 @@
       "nen": "ruling:#921"
     }
   },
-  "harry-potter": {
-    "features": "ruling:#2576",
-    "deathDrawing": { "chamber-monster": "#2686" }
-  }
+  "harry-potter": { "features": "ruling:#2576" }
 }
