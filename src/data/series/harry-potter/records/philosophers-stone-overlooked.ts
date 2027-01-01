@@ -27,8 +27,53 @@ export const philosophersStoneOverlooked: Pick<
       },
       visual: { art: 'ministry-of-magic', tint: 'ice' },
     },
+    // Books: Harry says its name to Hermione in the first one (quoted). Films: the wiki lists it as mentioned in the first and the third.
+    {
+      id: 'owlery',
+      kind: 'place',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 16,
+      revealedAtFilm: 3,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Owlery', it: 'Guferia' },
+      summary: {
+        en: 'The place at Hogwarts where the owls live.',
+        it: 'Il posto di Hogwarts dove vivono i gufi.',
+      },
+      visual: { art: 'owlery', tint: 'ocher' },
+    },
+    // Books: chapter 16 of the first one. Films: no naming found.
+    {
+      id: 'giant-squid',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 16,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'The giant squid', it: 'La piovra gigante' },
+      summary: {
+        en: 'A giant squid that lives in the Hogwarts lake.',
+        it: 'Una piovra gigante che vive nel lago di Hogwarts.',
+      },
+      visual: { art: 'giant-squid', tint: 'flamingo' },
+    },
   ],
-  dossiers: {},
+  dossiers: {
+    'giant-squid': {
+      role: { en: 'Creature of the lake', it: 'Creatura del lago' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 16,
+          value: { en: 'Hogwarts lake', it: 'Lago di Hogwarts' },
+        },
+      ],
+      log: {
+        en: 'Fred, George and Lee Jordan spend an afternoon tickling its tentacles.',
+        it: 'Fred, George e Lee Jordan passano un pomeriggio a farle il solletico ai tentacoli.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 16, value: 'alive' }],
+    },
+  },
 }
 
 export const PHILOSOPHERS_STONE_OVERLOOKED_PLACES: Record<
@@ -42,6 +87,19 @@ export const PHILOSOPHERS_STONE_OVERLOOKED_PLACES: Record<
     log: {
       en: 'Its main job is to keep people without magic from finding out about witches and wizards.',
       it: 'Il suo compito principale è nascondere streghe e maghi a chi non ha poteri magici.',
+    },
+    filedHere: [],
+  },
+  'owlery': {
+    form: 'room',
+    region: 'school-grounds',
+    landmark: {
+      en: 'The owls of the school and of the students',
+      it: 'I gufi della scuola e degli studenti',
+    },
+    log: {
+      en: 'Harry tells Hermione to go there and send an owl to Dumbledore.',
+      it: 'Harry dice a Hermione di andarci e di mandare un gufo a Silente.',
     },
     filedHere: [],
   },
