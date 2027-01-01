@@ -136,13 +136,28 @@ const PINS: StalePin[] = [
     through: 40,
     type: { en: 'Late king of the giants', it: 'Re dei giganti defunto' },
   },
-  // Daario kills Mero and leads the Second Sons from "Second Sons" (28).
+  // Daario kills Mero and leads the Second Sons from "Second Sons" (28):
+  // the card of that episode tells the killing, so it is retyped in place,
+  // and the card of 29 keeps the type (independent verifier, #2732).
+  {
+    owner: 'daario-naharis',
+    person: 'mero',
+    unit: 'episode',
+    at: 28,
+    through: 28,
+    type: { en: 'Late captain', it: 'Capitano defunto' },
+    words: {
+      en: 'Mero, then captain of the Second Sons, who had him draw the coin',
+      it: 'Mero, allora capitano dei Secondi Figli, che ha fatto pescare a Daario la moneta',
+    },
+  },
   {
     owner: 'daario-naharis',
     person: 'mero',
     unit: 'episode',
     at: 29,
     through: 30,
+    retyped: false,
     type: { en: 'Late captain', it: 'Capitano defunto' },
     words: {
       en: 'Mero, then captain of the Second Sons, who sent him',
@@ -297,7 +312,10 @@ const PINS: StalePin[] = [
     unit: 'chapter',
     at: 186,
     through: 273,
-    type: { en: 'Late fellow captain', it: 'Altro capitano defunto' },
+    type: {
+      en: 'Late fellow captain',
+      it: 'Capitano defunto della sua compagnia',
+    },
   },
   // Roose tells Robb that Ramsay holds Theon in Catelyn VI (193).
   {

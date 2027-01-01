@@ -276,10 +276,10 @@ const essos = {
   },
   daaMero: {
     character: 'mero',
-    type: { en: 'Captain', it: 'Capitano' },
+    type: { en: 'Late captain', it: 'Capitano defunto' },
     summary: {
-      en: 'The captain of the Second Sons, who had him draw the coin to kill Daenerys. Daario killed him and took his head to her.',
-      it: 'Il capitano dei Secondi Figli, che gli ha fatto pescare la moneta per uccidere Daenerys. Daario lo ha ucciso e ha portato a lei la sua testa.',
+      en: 'Mero, then captain of the Second Sons, who had him draw the coin to kill Daenerys. Daario killed him and took his head to her.',
+      it: 'Mero, allora capitano dei Secondi Figli, che ha fatto pescare a Daario la moneta per uccidere Daenerys. Daario lo ha ucciso e ha portato a lei la testa di Mero.',
     },
   },
   daaMissandei: {
@@ -333,7 +333,10 @@ const essos = {
   },
   daaPrendahl: {
     character: 'prendahl-na-ghezn',
-    type: { en: 'Late fellow captain', it: 'Altro capitano defunto' },
+    type: {
+      en: 'Late fellow captain',
+      it: 'Capitano defunto della sua compagnia',
+    },
     summary: {
       en: 'Another captain of the Stormcrows, who turned down Daenerys’s offer. Daario killed him and took his head to her.',
       it: 'Un altro capitano dei Corvi della Tempesta, che ha respinto l’offerta di Daenerys. Daario lo ha ucciso e ha portato a lei la sua testa.',
