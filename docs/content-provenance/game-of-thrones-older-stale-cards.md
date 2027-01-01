@@ -27,13 +27,14 @@ medium. In this file, a later pull request only flips each row it lands from
   the rows it changes and the judgement calls; its other hits name a title the
   person holds again (Margaery's queenship, Tyrion as Hand of the Queen,
   Barristan's Queensguard), a new state (a second widowhood) or a past scene.
-  The round 5 sweep, over the events the script added, lists every hit that
-  names the person's own ended title, change or kept; its other hits name a
-  title that belongs to someone else ("the queen's brother"), a role step that
-  ends nothing (Eddard stays Lord of Winterfell as Hand, Tywin and Mace stay
-  lords as Hand, Hizdahr stays the queen's husband as king), a keyword inside a
-  name (King's Landing, the Night King) or Jon's death at 50, after which he
-  holds the command again until 53.
+  The round 5 sweep, over the events the script added, lists its changes and its
+  judgement calls; the kept rows listed are judgement calls, not every hit that
+  stays. Each batch rereads the cards on its people for hits not listed here
+  (see "Unjudged hits"). Its other hits name a title that belongs to someone
+  else ("the queen's brother"), a role step that ends nothing (Eddard stays Lord
+  of Winterfell as Hand, Tywin and Mace stay lords as Hand, Hizdahr stays the
+  queen's husband as king), a keyword inside a name (King's Landing, the Night
+  King) or Jon's death at 50, after which he holds the command again until 53.
 - **Title and office ends.** Taken from the archive's own timelines by script
   (review round 5): each person's `status` (deaths) and dated `role` steps, in
   the medium that tells them. An event is a death, or a role step whose old role
@@ -82,12 +83,27 @@ medium. In this file, a later pull request only flips each row it lands from
 
 ## Counts
 
-- Title and office cards: 360 to change (187 in the show, 173 in the books), on
+- Title and office cards: 359 to change (187 in the show, 172 in the books), on
   146 owners; 180 kept.
 - Present-state cards: 263 read (95 show, 168 books), carried more than three
   episodes or more than ten chapters with "now", "still", "is to marry",
   "promised to" or "await" in any form: 16 to change (6 in the show, 10 in the
   books), 247 kept.
+
+## Unjudged hits
+
+The review of round 5 found these groups in the sweep's output with no row. Each
+batch judges them when it rereads its people's cards:
+
+- Books, the "Boy lord" cards on Bran after 143 (Meera, Hodor, Osha, Old Nan,
+  Mikken, Luwin): #2719.
+- Books, the "The prince who…" cards on Theon after 193 (Luwin, Mikken, Dagmer,
+  Black Lorren, Farlen): #2732.
+- Both media, "The captain of Eddard Stark's guard" on Jory (Jaime, Hugh):
+  #2732.
+
+The show's "Queen he served" and "Queen she served" cards at 73 stay: they are
+in the past tense.
 
 ## Split
 
@@ -105,9 +121,9 @@ Suggested issues, each under the 80-card cap:
 4. Books, the crown and the south (Barristan, Cersei, Joffrey, Kevan, Pycelle,
    Renly, Robert, Tommen, Tyrion, Tywin): 80 cards (#2720).
 5. Both media, the castellans, captains and lesser lords the round 5 sweep
-   added: 24 cards (#2732). Show, 10: Rodrik Cassel, Jory Cassel, Janos Slynt,
+   added: 23 cards (#2732). Show, 10: Rodrik Cassel, Jory Cassel, Janos Slynt,
    Mag the Mighty, the Smalljon, Mero, Gregor Clegane, and Daenerys on Mero's
-   page. Books, 14: Rodrik Cassel, Jory Cassel, Janos Slynt, Amory Lorch,
+   page. Books, 13: Rodrik Cassel, Jory Cassel, Janos Slynt, Amory Lorch,
    Cortnay Penrose, Styr, Prendahl na Ghezn, Theon.
 6. Present states: sorted in #2721. The 16 changes are #2725 (show, 6 cards) and
    #2726 (books, 10 cards).
@@ -515,7 +531,6 @@ Suggested issues, each under the 80-card cap:
 
 | Card on             | Person                   | Shown            | At  | Status | Type · opener                                                                                                                                        | Reason                                                                                                    |
 | ------------------- | ------------------------ | ---------------- | --- | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| arya-stark          | amory-lorch              | 112–137          | 121 | change | Enemy · The knight who killed Yoren, now castellan of Harrenhal as the host marches out.                                                             | opener states a present title ("now castellan of Harrenhal")                                              |
 | tywin-lannister     | amory-lorch              | 112–147          | 121 | change | Castellan · The bannerman he leaves as castellan of Harrenhal when the host marches out.                                                             | living title (Castellan) on a dead man                                                                    |
 | vargo-hoat          | amory-lorch              | 121–137          | 121 | change | Victim · The Lannister castellan of Harrenhal, whom his men parade naked and feed to a caged bear.                                                   | opener names by title (castellan of Harrenhal)                                                            |
 | aeron-greyjoy       | balon-greyjoy            | 227–344          | 189 | change | Late brother · His brother the king, whose death reaches Aeron on Great Wyk.                                                                         | opener names by title; in place at 227                                                                    |
