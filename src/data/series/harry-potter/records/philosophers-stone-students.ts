@@ -1,3 +1,5 @@
+import { studentRelationships } from './chamber-of-secrets-students.relationships'
+import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -278,6 +280,8 @@ export const philosophersStoneStudents: Pick<
   ],
   dossiers: {
     'lee-jordan': {
+      chronicle: chamberOfSecretsChronicles['lee-jordan'],
+      relationships: studentRelationships['lee-jordan'],
       role: [
         {
           ...NOT_SHOWN,
@@ -310,6 +314,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 6, film: 1, value: 'alive' }],
     },
     'seamus-finnigan': {
+      chronicle: chamberOfSecretsChronicles['seamus-finnigan'],
+      relationships: studentRelationships['seamus-finnigan'],
       role: { en: 'Gryffindor student', it: 'Studente di Grifondoro' },
       affiliation: [
         {
@@ -327,6 +333,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'alive' }],
     },
     'lavender-brown': {
+      chronicle: chamberOfSecretsChronicles['lavender-brown'],
+      relationships: studentRelationships['lavender-brown'],
       role: { en: 'Gryffindor student', it: 'Studentessa di Grifondoro' },
       affiliation: [
         {
@@ -343,6 +351,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
     },
     'hannah-abbott': {
+      chronicle: chamberOfSecretsChronicles['hannah-abbott'],
+      relationships: studentRelationships['hannah-abbott'],
       role: { en: 'Hufflepuff student', it: 'Studentessa di Tassorosso' },
       affiliation: [
         {
@@ -359,6 +369,7 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
     },
     'susan-bones': {
+      chronicle: chamberOfSecretsChronicles['susan-bones'],
       role: { en: 'Hufflepuff student', it: 'Studentessa di Tassorosso' },
       affiliation: [
         {
@@ -376,6 +387,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'alive' }],
     },
     'justin-finch-fletchley': {
+      chronicle: chamberOfSecretsChronicles['justin-finch-fletchley'],
+      relationships: studentRelationships['justin-finch-fletchley'],
       role: [
         {
           ...NOT_SHOWN,
@@ -415,6 +428,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 2, value: 'alive' }],
     },
     'terry-boot': {
+      chronicle: chamberOfSecretsChronicles['terry-boot'],
+      relationships: studentRelationships['terry-boot'],
       role: { en: 'Ravenclaw student', it: 'Studente di Corvonero' },
       affiliation: [
         {
@@ -431,6 +446,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
     },
     'millicent-bulstrode': {
+      chronicle: chamberOfSecretsChronicles['millicent-bulstrode'],
+      relationships: studentRelationships['millicent-bulstrode'],
       role: { en: 'Slytherin student', it: 'Studentessa di Serpeverde' },
       affiliation: [
         {
@@ -448,6 +465,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 2, value: 'alive' }],
     },
     'oliver-wood': {
+      chronicle: chamberOfSecretsChronicles['oliver-wood'],
+      relationships: studentRelationships['oliver-wood'],
       role: [
         {
           ...NOT_SHOWN,
@@ -481,6 +500,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 9, film: 1, value: 'alive' }],
     },
     'parvati-patil': {
+      chronicle: chamberOfSecretsChronicles['parvati-patil'],
+      relationships: studentRelationships['parvati-patil'],
       role: { en: 'Gryffindor student', it: 'Studentessa di Grifondoro' },
       affiliation: [
         {
@@ -498,6 +519,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 9, film: 1, value: 'alive' }],
     },
     'pansy-parkinson': {
+      chronicle: chamberOfSecretsChronicles['pansy-parkinson'],
+      relationships: studentRelationships['pansy-parkinson'],
       role: { en: 'Slytherin student', it: 'Studentessa di Serpeverde' },
       affiliation: [
         {
@@ -514,6 +537,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 9, value: 'alive' }],
     },
     'dean-thomas': {
+      chronicle: chamberOfSecretsChronicles['dean-thomas'],
+      relationships: studentRelationships['dean-thomas'],
       role: { en: 'Gryffindor student', it: 'Studente di Grifondoro' },
       affiliation: [
         {
@@ -531,6 +556,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 11, film: 1, value: 'alive' }],
     },
     'angelina-johnson': {
+      chronicle: chamberOfSecretsChronicles['angelina-johnson'],
+      relationships: studentRelationships['angelina-johnson'],
       role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
       affiliation: [
         {
@@ -548,6 +575,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 11, film: 1, value: 'alive' }],
     },
     'alicia-spinnet': {
+      chronicle: chamberOfSecretsChronicles['alicia-spinnet'],
+      relationships: studentRelationships['alicia-spinnet'],
       role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
       affiliation: [
         {
@@ -565,6 +594,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 11, film: 1, value: 'alive' }],
     },
     'katie-bell': {
+      chronicle: chamberOfSecretsChronicles['katie-bell'],
+      relationships: studentRelationships['katie-bell'],
       role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
       affiliation: [
         {
@@ -582,6 +613,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 11, film: 1, value: 'alive' }],
     },
     'marcus-flint': {
+      chronicle: chamberOfSecretsChronicles['marcus-flint'],
+      relationships: studentRelationships['marcus-flint'],
       role: { en: 'Captain of Slytherin', it: 'Capitano di Serpeverde' },
       affiliation: [
         {
@@ -599,6 +632,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 11, film: 1, value: 'alive' }],
     },
     'adrian-pucey': {
+      chronicle: chamberOfSecretsChronicles['adrian-pucey'],
+      relationships: studentRelationships['adrian-pucey'],
       role: { en: 'Slytherin Chaser', it: 'Cacciatore di Serpeverde' },
       affiliation: [
         {
@@ -616,6 +651,8 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 11, film: 1, value: 'alive' }],
     },
     'bletchley': {
+      chronicle: chamberOfSecretsChronicles.bletchley,
+      relationships: studentRelationships.bletchley,
       role: { en: 'Slytherin Keeper', it: 'Portiere di Serpeverde' },
       affiliation: [
         {

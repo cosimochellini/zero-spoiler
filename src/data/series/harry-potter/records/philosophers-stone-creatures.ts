@@ -1,3 +1,5 @@
+import { creatureRelationships } from './chamber-of-secrets-creatures.relationships'
+import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -71,6 +73,8 @@ export const philosophersStoneCreatures: Pick<
   ],
   dossiers: {
     'scabbers': {
+      chronicle: chamberOfSecretsChronicles.scabbers,
+      relationships: creatureRelationships.scabbers,
       role: { en: 'Ron’s rat', it: 'Topo di Ron' },
       affiliation: [
         {
@@ -87,6 +91,8 @@ export const philosophersStoneCreatures: Pick<
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'mrs-norris': {
+      chronicle: chamberOfSecretsChronicles['mrs-norris'],
+      relationships: creatureRelationships['mrs-norris'],
       role: [
         {
           ...NOT_SHOWN,
@@ -125,6 +131,8 @@ export const philosophersStoneCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 8, film: 1, value: 'alive' }],
     },
     'fang': {
+      chronicle: chamberOfSecretsChronicles.fang,
+      relationships: creatureRelationships.fang,
       role: { en: 'Hagrid’s dog', it: 'Cane di Hagrid' },
       affiliation: [
         {
@@ -141,6 +149,8 @@ export const philosophersStoneCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 8, film: 1, value: 'alive' }],
     },
     'hedwig': {
+      chronicle: chamberOfSecretsChronicles.hedwig,
+      relationships: creatureRelationships.hedwig,
       role: { en: 'Harry’s owl', it: 'Civetta di Harry' },
       affiliation: [
         {

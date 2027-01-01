@@ -1,5 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { creatureRelationships } from './chamber-of-secrets-creatures.relationships'
+import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -150,6 +152,8 @@ export const chamberOfSecretsCreatures: Pick<
   ],
   dossiers: {
     'errol': {
+      chronicle: chamberOfSecretsChronicles.errol,
+      relationships: creatureRelationships.errol,
       role: { en: 'The Weasleys’ owl', it: 'Gufo dei Weasley' },
       affiliation: [
         {
@@ -166,6 +170,8 @@ export const chamberOfSecretsCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 20, film: 2, value: 'alive' }],
     },
     'fawkes': {
+      chronicle: chamberOfSecretsChronicles.fawkes,
+      relationships: creatureRelationships.fawkes,
       role: { en: 'Dumbledore’s phoenix', it: 'Fenice di Silente' },
       affiliation: [
         {
@@ -182,6 +188,8 @@ export const chamberOfSecretsCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 29, film: 2, value: 'alive' }],
     },
     'tom-riddle': {
+      chronicle: chamberOfSecretsChronicles['tom-riddle'],
+      relationships: creatureRelationships['tom-riddle'],
       role: [
         {
           ...NOT_SHOWN,
@@ -224,6 +232,8 @@ export const chamberOfSecretsCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 30, film: 2, value: 'unknown' }],
     },
     'tom-riddles-father': {
+      chronicle: chamberOfSecretsChronicles['tom-riddles-father'],
+      relationships: creatureRelationships['tom-riddles-father'],
       role: { en: 'Father of Tom Riddle', it: 'Padre di Tom Riddle' },
       affiliation: [
         {
@@ -239,6 +249,8 @@ export const chamberOfSecretsCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 30, value: 'unknown' }],
     },
     'marvolo': {
+      chronicle: chamberOfSecretsChronicles.marvolo,
+      relationships: creatureRelationships.marvolo,
       role: { en: 'Grandfather of Tom Riddle', it: 'Nonno di Tom Riddle' },
       affiliation: [
         {
@@ -254,6 +266,8 @@ export const chamberOfSecretsCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 30, value: 'unknown' }],
     },
     'aragog': {
+      chronicle: chamberOfSecretsChronicles.aragog,
+      relationships: creatureRelationships.aragog,
       role: {
         en: 'Head of the forest spiders',
         it: 'Capo dei ragni della foresta',
@@ -273,6 +287,8 @@ export const chamberOfSecretsCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 32, film: 2, value: 'alive' }],
     },
     'mosag': {
+      chronicle: chamberOfSecretsChronicles.mosag,
+      relationships: creatureRelationships.mosag,
       role: { en: 'Mate of Aragog', it: 'Compagna di Aragog' },
       affiliation: [
         {
@@ -285,6 +301,8 @@ export const chamberOfSecretsCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 32, value: 'unknown' }],
     },
     'chamber-monster': {
+      chronicle: chamberOfSecretsChronicles['chamber-monster'],
+      relationships: creatureRelationships['chamber-monster'],
       role: {
         en: 'Monster of the Chamber of Secrets',
         it: 'Mostro della Camera dei Segreti',

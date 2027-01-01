@@ -13,12 +13,13 @@ import {
 } from '~/test/thronesRelationships'
 
 // The seventh stage at Winterfell and in the North, for the returning
-// characters (#2615): Jon's Winterfell steps and his cards on Sansa, Arya,
-// Bran and his parents, and the pages of Sansa, Arya, Bran, Petyr, Brienne,
-// Podrick, Meera, Wolkan and the northern lords. Every step is the show's
-// alone, pinned at the episode of its scene (the Game of Thrones Wiki's
-// synopses of episodes 61 to 67). `order` is chapter 344, the books' last,
-// which only orders a show entry. `type` is the card's type from that scene.
+// characters (#2615): Jon's Winterfell steps and his cards on Sansa, Bran
+// and his parents (his card on Arya at 65 gave way to Tyrion's, #2724), and
+// the pages of Sansa, Arya, Bran, Petyr, Brienne, Podrick, Meera, Wolkan and
+// the northern lords. Every step is the show's alone, pinned at the episode
+// of its scene (the Game of Thrones Wiki's synopses of episodes 61 to 67).
+// `order` is chapter 344, the books' last, which only orders a show entry.
+// `type` is the card's type from that scene.
 const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'jon-snow',
@@ -93,18 +94,6 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     words: {
       en: 'sail to Dragonstone and meet Daenerys',
       it: 'Roccia del Drago e incontrare Daenerys',
-    },
-  },
-  {
-    owner: 'jon-snow',
-    person: 'arya-stark',
-    type: { en: 'Half-sister', it: 'Sorellastra' },
-    unit: 'episode',
-    at: 65,
-    order: 344,
-    words: {
-      en: 'on Dragonstone, and he tells Daenerys',
-      it: 'e lui ne parla a Daenerys',
     },
   },
   {
@@ -1334,7 +1323,7 @@ const SNAPSHOTS: { at: number; owner: string; shown: string[] }[] = [
       'daenerys-targaryen',
       'jorah-mormont',
       'gendry',
-      'arya-stark',
+      'tyrion-lannister',
       'bran-stark',
     ],
   },
@@ -1344,7 +1333,7 @@ const SNAPSHOTS: { at: number; owner: string; shown: string[] }[] = [
     shown: [
       'daenerys-targaryen',
       'cersei-lannister',
-      'theon-greyjoy',
+      'tyrion-lannister',
       'lyanna-stark',
       'rhaegar-targaryen',
     ],
@@ -1908,10 +1897,10 @@ const CARRIED: {
   { owner: 'arya-stark', person: 'brienne-of-tarth', from: 64, through: 67 },
   { owner: 'arya-stark', person: 'petyr-baelish', from: 67, through: 67 },
   { owner: 'bran-stark', person: 'jon-snow', from: 61, through: 66 },
-  { owner: 'bran-stark', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'bran-stark', person: 'jon-snow', from: 67, through: 72 },
   { owner: 'bran-stark', person: 'sansa-stark', from: 63, through: 66 },
   { owner: 'bran-stark', person: 'petyr-baelish', from: 67, through: 67 },
-  { owner: 'bran-stark', person: 'samwell-tarly', from: 67, through: 73 },
+  { owner: 'bran-stark', person: 'samwell-tarly', from: 67, through: 72 },
   { owner: 'bran-stark', person: 'lyanna-stark', from: 67, through: 69 },
   { owner: 'bran-stark', person: 'rhaegar-targaryen', from: 67, through: 68 },
   { owner: 'brienne-of-tarth', person: 'sansa-stark', from: 61, through: 65 },
@@ -1930,7 +1919,7 @@ const CARRIED: {
     from: 67,
     through: 68,
   },
-  { owner: 'brienne-of-tarth', person: 'arya-stark', from: 64, through: 73 },
+  { owner: 'brienne-of-tarth', person: 'arya-stark', from: 64, through: 72 },
   {
     owner: 'brienne-of-tarth',
     person: 'sandor-clegane',
@@ -1962,7 +1951,7 @@ const CARRIED: {
   { owner: 'petyr-baelish', person: 'bran-stark', from: 67, through: 73 },
   { owner: 'petyr-baelish', person: 'arya-stark', from: 67, through: 73 },
   { owner: 'podrick-payne', person: 'brienne-of-tarth', from: 67, through: 68 },
-  { owner: 'podrick-payne', person: 'tormund', from: 61, through: 73 },
+  { owner: 'podrick-payne', person: 'tormund', from: 61, through: 72 },
   { owner: 'podrick-payne', person: 'sansa-stark', from: 61, through: 72 },
   { owner: 'podrick-payne', person: 'bronn', from: 61, through: 66 },
   { owner: 'podrick-payne', person: 'bronn', from: 67, through: 67 },

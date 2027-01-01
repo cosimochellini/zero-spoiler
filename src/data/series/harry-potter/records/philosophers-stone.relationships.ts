@@ -10,7 +10,7 @@ import { NOT_SHOWN } from './saga'
  * tells has one entry with a `film`: the last state the book and the film
  * share. What only one of them tells waits for an entry with no `film`.
  */
-const links = {
+export const philosophersStoneLinks = {
   // Albus Dumbledore
   dumbledoreHarry: {
     character: 'harry-potter',
@@ -1312,6 +1312,8 @@ const links = {
     },
   },
 } satisfies Record<string, Relationship>
+
+const links = philosophersStoneLinks
 
 export const philosophersStoneRelationships = {
   'albus-dumbledore': [

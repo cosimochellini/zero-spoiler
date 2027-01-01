@@ -4,7 +4,7 @@ import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RelationshipView } from '~/lib/view/relationships'
 import { withoutDrawings } from '~/test/archive'
-import { UNWRITTEN } from '~/test/harryPotterSecondStory'
+import { SECOND_CAST } from '~/test/harryPotterSecondStory'
 import { loadedSeries } from '~/test/series'
 
 import { relationshipsPage } from './pages.server'
@@ -34,9 +34,10 @@ const people = (owner: string, bookmark: Bookmark): string[] =>
 const words = (owner: string, bookmark: Bookmark, locale: Locale): string =>
   JSON.stringify(projected(owner, bookmark, locale))
 
+/** The first story's own cast. */
 const OWNERS = archive.characters
   .map(({ id }) => id)
-  .filter((id) => !UNWRITTEN.has(id))
+  .filter((id) => !SECOND_CAST.has(id))
 
 describe('Harry Potter relationship cards', () => {
   it('gives every character cards at the end of the first story', () => {
@@ -146,7 +147,7 @@ describe('Harry Potter relationship cards', () => {
 
   it('sends a film reader one state per card, and no show or book stage', () => {
     for (const owner of OWNERS) {
-      const cards = projected(owner, film(8))
+      const cards = projected(owner, film(1))
       for (const { history, person } of cards) {
         expect(history, `${owner} on ${person.id}`).toHaveLength(1)
         expect(history[0]?.revealedAtFilm).toBe(1)
@@ -154,7 +155,46 @@ describe('Harry Potter relationship cards', () => {
     }
   })
 
-  it.each([ch(17), ep(8), film(1)])(
+  // The second story's late reveals. Everyone's cards are read, and a show
+  // reader, whom nobody has told any of it, must never see the words.
+  it.each([
+    { told: 'what the monster is', last: 32, said: /Basilisk|Basilisco/u },
+    { told: 'who Tom Riddle is', last: 33, said: /sixteen|sedici anni/u },
+    {
+      told: 'who was behind the attacks',
+      last: 33,
+      said: /opened the Chamber of Secrets himself|uses her to open|È stato Riddle|la usa per aprire/u,
+    },
+    {
+      told: 'who gave Ginny the diary',
+      last: 34,
+      said: /hid Tom Riddle’s diary|hides Tom Riddle’s diary|nascosto il diario|nasconde il diario/u,
+    },
+    { told: 'that Dobby goes free', last: 34, said: /a sock|un calzino/u },
+  ])('keeps $told out of every card up to chapter $last', (secret) => {
+    const everyone = archive.characters.map(({ id }) => id)
+    const all = (bookmark: Bookmark, locale: Locale): string =>
+      everyone.map((owner) => words(owner, bookmark, locale)).join('\n')
+
+    for (const locale of LOCALES) {
+      expect(all(ch(secret.last), locale)).not.toMatch(secret.said)
+      expect(all(ch(secret.last + 1), locale)).toMatch(secret.said)
+      expect(all(film(1), locale)).not.toMatch(secret.said)
+      expect(all(film(2), locale)).toMatch(secret.said)
+      expect(all(ep(8), locale)).not.toMatch(secret.said)
+    }
+  })
+
+  it('ties Tom Riddle to Lord Voldemort only from chapter 34', () => {
+    expect(people('tom-riddle', ch(33))).not.toContain('lord-voldemort')
+    expect(people('lord-voldemort', ch(33))).not.toContain('tom-riddle')
+    expect(people('tom-riddle', ch(34))).toContain('lord-voldemort')
+    expect(people('lord-voldemort', ch(34))).toContain('tom-riddle')
+    expect(people('tom-riddle', film(1))).toStrictEqual([])
+    expect(people('tom-riddle', film(2))).toContain('lord-voldemort')
+  })
+
+  it.each([ch(17), ep(8), film(1), ch(35), film(2)])(
     'gives every stage of a card a key of its own at %j',
     (bookmark) => {
       const cards = OWNERS.flatMap((owner) => projected(owner, bookmark))

@@ -2,6 +2,8 @@ import { chamberOfSecretsCreatures } from './chamber-of-secrets-creatures'
 import { chamberOfSecretsHogwarts } from './chamber-of-secrets-hogwarts'
 import { chamberOfSecretsStudents } from './chamber-of-secrets-students'
 import { chamberOfSecretsWizardingWorld } from './chamber-of-secrets-wizarding-world'
+import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
+import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -60,6 +62,8 @@ export const chamberOfSecrets: PotterSaga = {
   ],
   dossiers: {
     'dobby': {
+      chronicle: chamberOfSecretsChronicles.dobby,
+      relationships: wizardingWorldRelationships.dobby,
       role: [
         {
           ...NOT_SHOWN,
@@ -101,6 +105,8 @@ export const chamberOfSecrets: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 19, film: 2, value: 'alive' }],
     },
     'gilderoy-lockhart': {
+      chronicle: chamberOfSecretsChronicles['gilderoy-lockhart'],
+      relationships: wizardingWorldRelationships['gilderoy-lockhart'],
       role: [
         {
           ...NOT_SHOWN,

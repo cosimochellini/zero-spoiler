@@ -141,10 +141,11 @@ Iron Throne" (73). Pins are in `thronesSeason8WinterfellRelationships.test.ts`.
   Samwell's; and Wyman Manderly leaves Lyanna Mormont's. Bran's card on Theon
   and Theon's on Bran are rewritten there.
 - **Dropped cards.** A page keeps five cards, so each new card takes the place
-  of an older one: Jon's cards on Theon and Rhaegar, Daenerys's on Jorah and
-  Viserion, Sansa's on Petyr, Bran and Arya, Arya's on Petyr and Brienne, Bran's
-  on Petyr and Rhaegar, Jaime's on Bronn and Euron, Gendry's on Beric, Theon's
-  on Daenerys, Jorah's on Thoros, and Lyanna Mormont's on Davos.
+  of an older one: Jon's cards on Cersei and Rhaegar (Cersei's so that Tyrion's
+  card at 67 stays to 70, #2724), Daenerys's on Jorah and Viserion, Sansa's on
+  Petyr, Bran and Arya, Arya's on Petyr and Brienne, Bran's on Petyr and
+  Rhaegar, Jaime's on Bronn and Euron, Gendry's on Beric, Theon's on Daenerys,
+  Jorah's on Thoros, and Lyanna Mormont's on Davos.
 
 ## Omitted
 
