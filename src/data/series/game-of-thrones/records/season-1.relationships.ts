@@ -4233,8 +4233,8 @@ const north = {
     character: 'jory-cassel',
     type: { en: 'Kinsman', it: 'Parente' },
     summary: {
-      en: 'A Cassel and the captain of Lord Eddard’s guard. He was killed defending Eddard against Jaime Lannister’s men.',
-      it: 'Un Cassel, capitano della guardia di lord Eddard. È stato ucciso difendendo Eddard dagli uomini di Jaime Lannister.',
+      en: 'Jory Cassel, then captain of Lord Eddard’s guard. He was killed defending Eddard against Jaime Lannister’s men.',
+      it: 'Jory Cassel, allora capitano della guardia di lord Eddard. È stato ucciso difendendo Eddard dagli uomini di Jaime Lannister.',
     },
   },
   rodEddardDead: {
@@ -4960,7 +4960,7 @@ const winterfell2 = {
   },
   brShowRodrik: {
     character: 'rodrik-cassel',
-    type: { en: 'Castellan', it: 'Castellano' },
+    type: { en: 'Late castellan', it: 'Castellano defunto' },
     summary: {
       en: 'The knight Theon beheads before the castle. Bran and Rickon beg for his life.',
       it: 'Il cavaliere che Theon decapita davanti al castello. Bran e Rickon ne implorano la vita.',
@@ -5176,7 +5176,7 @@ const winterfell2 = {
   },
   riShowRodrik: {
     character: 'rodrik-cassel',
-    type: { en: 'Castellan', it: 'Castellano' },
+    type: { en: 'Late castellan', it: 'Castellano defunto' },
     summary: {
       en: 'The knight he and Bran beg Theon to spare. He is beheaded in front of them.',
       it: 'Il cavaliere che lui e Bran pregano Theon di risparmiare. Viene decapitato davanti a loro.',
@@ -5600,7 +5600,7 @@ const winterfell2 = {
   },
   luShowRodrik16: {
     character: 'rodrik-cassel',
-    type: { en: 'Castellan', it: 'Castellano' },
+    type: { en: 'Late castellan', it: 'Castellano defunto' },
     summary: {
       en: 'The knight Theon beheads in front of the castle.',
       it: 'Il cavaliere che Theon decapita davanti al castello.',
@@ -7547,6 +7547,14 @@ const crown = {
       it: 'Il comandante della Guardia cittadina, i cui uomini Petyr paga perché si rivoltino contro Eddard Stark.',
     },
   },
+  petJanosDismissed: {
+    character: 'janos-slynt',
+    type: { en: 'Bought man', it: 'Uomo comprato' },
+    summary: {
+      en: 'Janos Slynt, then commander of the City Watch, whose men Petyr paid to turn on Eddard Stark.',
+      it: 'Janos Slynt, allora comandante della Guardia cittadina, i cui uomini Petyr ha pagato perché si rivoltassero contro Eddard Stark.',
+    },
+  },
   // Varys
   varPetyr: {
     character: 'petyr-baelish',
@@ -8165,6 +8173,14 @@ const crown = {
     summary: {
       en: 'The captain of Eddard Stark’s guard, sent to question him. Hugh refused to talk to him.',
       it: 'Il capitano delle guardie di Eddard Stark, mandato a interrogarlo. Hugh si è rifiutato di parlargli.',
+    },
+  },
+  hugJoryDead: {
+    character: 'jory-cassel',
+    type: { en: 'Rebuffed messenger', it: 'Messaggero respinto' },
+    summary: {
+      en: 'Jory Cassel, then captain of Eddard Stark’s guard, sent to question him. Hugh refused to talk to him.',
+      it: 'Jory Cassel, allora capitano delle guardie di Eddard Stark, mandato a interrogare Hugh, che si è rifiutato di parlargli.',
     },
   },
   hugBarristan: {
@@ -9708,8 +9724,8 @@ const kingsLanding2 = {
     character: 'janos-slynt',
     type: { en: 'Dismissed commander', it: 'Comandante destituito' },
     summary: {
-      en: 'The commander of the City Watch. Tyrion dines him, asks about the murder of Robert’s baby daughter and Eddard’s death, then has him taken to the Wall.',
-      it: 'Il comandante della Guardia cittadina. Tyrion lo invita a cena, gli chiede della figlia neonata di Robert uccisa e della morte di Eddard, poi lo fa portare alla Barriera.',
+      en: 'Janos Slynt, then commander of the City Watch. Tyrion dines him, asks about the murder of Robert’s baby daughter and Eddard’s death, then has him taken to the Wall.',
+      it: 'Janos Slynt, allora comandante della Guardia cittadina. Tyrion lo invita a cena, gli chiede della figlia neonata di Robert uccisa e della morte di Eddard, poi lo fa portare alla Barriera.',
     },
   },
   tyrJacelynBook: {
@@ -12236,6 +12252,14 @@ const riverlands2 = {
   tywAmoryCastellan: {
     character: 'amory-lorch',
     type: { en: 'Castellan', it: 'Castellano' },
+    summary: {
+      en: 'The bannerman he leaves as castellan of Harrenhal when the host marches out.',
+      it: 'Il vassallo che lascia come castellano di Harrenhal quando l’esercito parte.',
+    },
+  },
+  tywAmory121: {
+    character: 'amory-lorch',
+    type: { en: 'Late castellan', it: 'Castellano defunto' },
     summary: {
       en: 'The bannerman he leaves as castellan of Harrenhal when the host marches out.',
       it: 'Il vassallo che lascia come castellano di Harrenhal quando l’esercito parte.',
@@ -25448,8 +25472,8 @@ const wall4 = {
     character: 'styr',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'The Magnar of Thenn. When his men climb the stair, Noye fires the kegs he set along it, and the stair and the ice above fall on Styr and his men and kill them.',
-      it: 'Il Magnar di Thenn. Quando i Thenn salgono la scala, Noye dà fuoco ai barili sistemati lungo i gradini, e la scala e il ghiaccio sovrastante crollano su Styr e sui suoi uomini e li uccidono.',
+      en: 'Styr, then Magnar of Thenn. When his men climb the stair, Noye fires the kegs he set along it, and the stair and the ice above fall on Styr and his men and kill them.',
+      it: 'Styr, allora Magnar di Thenn. Quando i Thenn salgono la scala, Noye dà fuoco ai barili sistemati lungo i gradini, e la scala e il ghiaccio sovrastante crollano su Styr e sui suoi uomini e li uccidono.',
     },
   },
   dnJon208: {
@@ -33220,6 +33244,14 @@ const kingsLanding6 = {
   lanGregor58: {
     character: 'gregor-clegane',
     type: { en: 'Queen’s guard', it: 'Guardia della regina' },
+    summary: {
+      en: 'The Mountain, whom Lancel tells Cersei to order aside. Cersei refuses, and the Mountain tears the head off one of the Faith Militant.',
+      it: 'La Montagna, che Lancel dice a Cersei di far spostare. Cersei rifiuta, e la Montagna stacca la testa a uno del Credo Militante.',
+    },
+  },
+  lanGregor72: {
+    character: 'gregor-clegane',
+    type: { en: 'Cersei’s late guard', it: 'Guardia defunta di Cersei' },
     summary: {
       en: 'The Mountain, whom Lancel tells Cersei to order aside. Cersei refuses, and the Mountain tears the head off one of the Faith Militant.',
       it: 'La Montagna, che Lancel dice a Cersei di far spostare. Cersei rifiuta, e la Montagna stacca la testa a uno del Credo Militante.',
@@ -56443,6 +56475,18 @@ export const season1Relationships = {
         riverlands2.tywKevanBook,
       ],
     },
+    // Older stale cards (#2732), Arya IX (121): Vargo's men feed Amory to
+    // the bear. Episode 14 only orders the entry.
+    {
+      episode: 14,
+      chapter: 121,
+      source: 'chapter',
+      value: [
+        riverlands2.tywAmory121,
+        riverlands2.tywGregorVan,
+        riverlands2.tywKevanBook,
+      ],
+    },
     // Stage 3 (#1651). The show: "Valar Dohaeris" (21), "Walk of
     // Punishment" (23), "The Climb" (26, with the orders of "Kissed by
     // Fire") and "Mhysa" (30).
@@ -58621,6 +58665,31 @@ export const season1Relationships = {
       value: [
         crown.petNedBetrayed,
         crown.petJanos,
+        crown.petCatelyn,
+        crown.petVarys,
+      ],
+    },
+    // Older stale cards (#2732): Tyrion sends Janos to the Wall, in "The
+    // Night Lands" (12) and in Tyrion II (82). Chapter 344 and episode 12
+    // only order the two entries.
+    {
+      episode: 12,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        crown.petNedBetrayed,
+        crown.petJanosDismissed,
+        crown.petCatelyn,
+        crown.petVarys,
+      ],
+    },
+    {
+      episode: 12,
+      chapter: 82,
+      source: 'chapter',
+      value: [
+        crown.petNedBetrayed,
+        crown.petJanosDismissed,
         crown.petCatelyn,
         crown.petVarys,
       ],
@@ -61585,6 +61654,18 @@ export const season1Relationships = {
         kingsLanding6.lanGregor58,
       ],
     },
+    // Older stale cards (#2732), "The Bells" (72): the Mountain dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding6.lanHighSparrow60,
+        kingsLanding6.lanCersei60,
+        kingsLanding6.lanKevan60,
+        kingsLanding6.lanGregor72,
+      ],
+    },
     {
       episode: 50,
       chapter: 337,
@@ -61659,10 +61740,27 @@ export const season1Relationships = {
   ],
   'hugh-of-the-vale': [
     { episode: 4, chapter: 30, value: [crown.hugGregor, crown.hugJory] },
+    // Older stale cards (#2732): Jory dies in "The Wolf and the Lion" (5),
+    // the episode of this snapshot, and in Eddard IX (36). The show's entry
+    // is its own so that the books keep the captain until 36. Chapter 344
+    // only orders it.
+    {
+      episode: 5,
+      chapter: 344,
+      source: 'episode',
+      value: [crown.hugGregor, crown.hugBarristan, crown.hugJoryDead],
+    },
     {
       episode: 5,
       chapter: 31,
+      source: 'chapter',
       value: [crown.hugGregor, crown.hugBarristan, crown.hugJory],
+    },
+    {
+      episode: 5,
+      chapter: 36,
+      source: 'chapter',
+      value: [crown.hugGregor, crown.hugBarristan, crown.hugJoryDead],
     },
   ],
   'tobho-mott': [

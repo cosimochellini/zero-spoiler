@@ -215,6 +215,14 @@ const essos = {
       it: 'La regina che Yunkai ha pagato la sua compagnia per combattere. Alla trattativa la deride, rifiuta di cambiare parte e se ne va con il suo vino. Tornato al campo, progetta di farla uccidere.',
     },
   },
+  merDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'The queen Yunkai hired his company to fight. At the parley he mocks her, refuses to change sides and leaves with her wine. Back in camp he plans to have her killed.',
+      it: 'La regina che Yunkai ha pagato la sua compagnia per combattere. Alla trattativa la deride, rifiuta di cambiare parte e se ne va con il suo vino. Tornato al campo, progetta di farla uccidere.',
+    },
+  },
   merDaario: {
     character: 'daario-naharis',
     type: { en: 'Lieutenant', it: 'Luogotenente' },
@@ -268,10 +276,10 @@ const essos = {
   },
   daaMero: {
     character: 'mero',
-    type: { en: 'Captain', it: 'Capitano' },
+    type: { en: 'Late captain', it: 'Capitano defunto' },
     summary: {
-      en: 'The captain of the Second Sons, who had him draw the coin to kill Daenerys. Daario killed him and took his head to her.',
-      it: 'Il capitano dei Secondi Figli, che gli ha fatto pescare la moneta per uccidere Daenerys. Daario lo ha ucciso e ha portato a lei la sua testa.',
+      en: 'Mero, then captain of the Second Sons, who had him draw the coin to kill Daenerys. Daario killed him and took his head to her.',
+      it: 'Mero, allora capitano dei Secondi Figli, che ha fatto pescare a Daario la moneta per uccidere Daenerys. Daario lo ha ucciso e ha portato a lei la testa di Mero.',
     },
   },
   daaMissandei: {
@@ -308,10 +316,10 @@ const essos = {
   },
   daaMeroDead: {
     character: 'mero',
-    type: { en: 'Captain', it: 'Capitano' },
+    type: { en: 'Late captain', it: 'Capitano defunto' },
     summary: {
-      en: 'The captain of the Second Sons, who sent him to kill Daenerys. Daario killed him and took his head to her.',
-      it: 'Il capitano dei Secondi Figli, che lo aveva mandato a uccidere Daenerys. Daario lo ha ucciso e ha portato a lei la sua testa.',
+      en: 'Mero, then captain of the Second Sons, who sent him to kill Daenerys. Daario killed him and took his head to her.',
+      it: 'Mero, allora capitano dei Secondi Figli, che aveva mandato Daario a uccidere Daenerys. Daario lo ha ucciso e ha portato a lei la testa di Mero.',
     },
   },
   // Daario Naharis, the books
@@ -325,7 +333,10 @@ const essos = {
   },
   daaPrendahl: {
     character: 'prendahl-na-ghezn',
-    type: { en: 'Fellow captain', it: 'Altro capitano' },
+    type: {
+      en: 'Late fellow captain',
+      it: 'Capitano defunto della sua compagnia',
+    },
     summary: {
       en: 'Another captain of the Stormcrows, who turned down Daenerys’s offer. Daario killed him and took his head to her.',
       it: 'Un altro capitano dei Corvi della Tempesta, che ha respinto l’offerta di Daenerys. Daario lo ha ucciso e ha portato a lei la sua testa.',
@@ -3555,7 +3566,7 @@ const wall4 = {
   },
   maMag40: {
     character: 'mag-the-mighty',
-    type: { en: 'King of the giants', it: 'Re dei giganti' },
+    type: { en: 'Late king of the giants', it: 'Re dei giganti defunto' },
     summary: {
       en: 'The king of the giants, last of an ancient line, who died in the tunnel beneath the Wall. Mance and Jon drink to him.',
       it: 'Il re dei giganti, ultimo di una stirpe antichissima, morto nel tunnel sotto la Barriera. Mance e Jon brindano alla sua memoria.',
@@ -5844,8 +5855,8 @@ const wall6 = {
     character: 'smalljon-umber',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'The lord of Last Hearth, fighting for Ramsay. Tormund tears out his throat with his teeth and stabs him to death.',
-      it: 'Il lord di Ultimo Focolare, che combatte per Ramsay. Tormund gli strappa la gola a morsi e lo finisce a pugnalate.',
+      en: 'Smalljon Umber, then lord of Last Hearth, who fought for Ramsay. Tormund tears out his throat with his teeth and stabs him to death.',
+      it: 'Smalljon Umber, allora lord di Ultimo Focolare, che combatteva per Ramsay. Tormund gli strappa la gola a morsi e lo finisce a pugnalate.',
     },
   },
   toDavos59: {
@@ -7746,6 +7757,18 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         essos.merDaenerysShow,
+        essos.merDaario,
+        essos.merMissandei71,
+        essos.merGreyWorm,
+      ],
+    },
+    // Older stale cards (#2732), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        essos.merDaenerys73,
         essos.merDaario,
         essos.merMissandei71,
         essos.merGreyWorm,

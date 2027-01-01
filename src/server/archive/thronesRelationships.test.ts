@@ -1382,6 +1382,15 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'wyman-manderly',
     ],
   },
+  // The older cards on castellans, captains and lesser lords (#2732), a
+  // batch of #2709: the one page it gives a first season-8 snapshot. Mero's
+  // snapshot at "The Iron Throne" (73) is the batch's too, on a page the
+  // #2692 row already lists.
+  {
+    group: 'Older cards on castellans, captains and lesser lords',
+    issue: '#2732',
+    owners: ['lancel-lannister'],
+  },
 ]
 
 /** Ids in alphabetical order. */
