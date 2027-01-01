@@ -868,6 +868,14 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'raynald-westerling',
     ],
   },
+  // Older show pages whose present-state card ends in season 5 (#2725), each
+  // given only the snapshot that rewords it: Joffrey's card on Sansa at 46,
+  // Ygritte's on Jon at 50.
+  {
+    group: 'Older show cards whose present state ended',
+    issue: '#2725',
+    owners: ['joffrey-baratheon', 'ygritte'],
+  },
 ]
 
 /**
@@ -10201,19 +10209,21 @@ const OTHELL_HELD: HeldRow[] = [
  * the owner's cards on that person from `at` to the end of the show.
  */
 const ENDED: (HeldRow & { gone: Record<Locale, string[]> })[] = [
-  // Sansa vanishes (32): no card keeps her match current (#1795 review).
+  // Tyrion weds Sansa, "Second Sons" (28): no card keeps the match to come
+  // current (#1795 review, #2725).
   {
     owner: 'bronn',
     person: 'tyrion-lannister',
     unit: 'episode',
-    at: 32,
+    at: 28,
     gone: { en: ['is to marry Sansa'], it: ['dovrà sposare Sansa'] },
   },
+  // Olenna consents to Loras and Cersei, "The Climb" (26, #2725).
   {
     owner: 'olenna-tyrell',
     person: 'sansa-stark',
     unit: 'episode',
-    at: 32,
+    at: 26,
     gone: { en: ['mean to wed her'], it: ['vogliono darla in moglie'] },
   },
   {
