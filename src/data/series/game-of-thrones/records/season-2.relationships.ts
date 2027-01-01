@@ -3989,8 +3989,8 @@ const kingsLanding3 = {
     character: 'sansa-stark',
     type: { en: 'Friend', it: 'Amica' },
     summary: {
-      en: 'The Stark girl now to marry Tyrion. Margaery consoles her that he is far from the worst Lannister.',
-      it: 'La ragazza Stark che ora dovrà sposare Tyrion. Margaery la consola dicendole che lui è tutt’altro che il peggiore dei Lannister.',
+      en: 'The Stark girl made to marry Tyrion. Margaery consoles her that he is far from the worst Lannister.',
+      it: 'La ragazza Stark costretta a sposare Tyrion. Margaery la consola dicendole che lui è tutt’altro che il peggiore dei Lannister.',
     },
   },
   // Margaery, the books
@@ -6501,6 +6501,14 @@ const wall4 = {
     summary: {
       en: 'Her lover, now fighting for the Watch. In the battle at Castle Black she has Jon at the end of her arrow and hesitates. A boy of the castle shoots her, and she dies in Jon’s arms.',
       it: 'Il suo amante, che ora combatte per i Guardiani della notte. Nella battaglia di Castello Nero Ygritte ha Jon sotto tiro ed esita. Un ragazzo del castello la colpisce con una freccia, e lei muore tra le braccia di Jon.',
+    },
+  },
+  ygJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, then fighting for the Watch. In the battle at Castle Black she has Jon at the end of her arrow and hesitates. A boy of the castle shoots her, and she dies in Jon’s arms.',
+      it: 'Il suo amante, che allora combatteva per i Guardiani della notte. Nella battaglia di Castello Nero Ygritte ha Jon sotto tiro ed esita. Un ragazzo del castello la colpisce con una freccia, e lei muore tra le braccia di Jon.',
     },
   },
   ygPyp39: {
@@ -15808,6 +15816,20 @@ export const season2Relationships = {
       source: 'episode',
       value: [
         wall4.ygJon39,
+        wall4.ygPyp39,
+        wall4.ygTormund39,
+        wall4.ygGilly38,
+        wall4.ygMance39,
+      ],
+    },
+    // Present states (#2725), "Mother's Mercy" (50): Jon is killed by his
+    // brothers.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall4.ygJon50,
         wall4.ygPyp39,
         wall4.ygTormund39,
         wall4.ygGilly38,

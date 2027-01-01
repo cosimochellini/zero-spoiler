@@ -17326,8 +17326,8 @@ const kingsLanding3 = {
     character: 'sansa-stark',
     type: { en: 'Intended bride', it: 'Promessa sposa' },
     summary: {
-      en: 'The Stark girl he is to marry. He talks happily of the feast and her gown, and agrees with her that the Red Keep is a terrible place.',
-      it: 'La ragazza Stark che deve sposare. Parla volentieri del banchetto e dell’abito di Sansa, e conviene con lei che la Fortezza Rossa è un posto terribile.',
+      en: 'The Stark girl he was to marry. He talks happily of the feast and her gown, and agrees with her that the Red Keep is a terrible place.',
+      it: 'La ragazza Stark che doveva sposare. Parla volentieri del banchetto e dell’abito di Sansa, e conviene con lei che la Fortezza Rossa è un posto terribile.',
     },
   },
   // Loras, the books
@@ -17403,6 +17403,14 @@ const kingsLanding3 = {
     summary: {
       en: 'Her lover, now to marry Sansa. She tells him she will not sleep with him once he is wed.',
       it: 'Il suo amante, che ora dovrà sposare Sansa. Gli dice che non dormirà più con lui quando sarà sposato.',
+    },
+  },
+  shaTyrionEnds28: {
+    character: 'tyrion-lannister',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, who was then about to marry Sansa. She tells him she will not sleep with him once he is wed.',
+      it: 'Il suo amante, che allora stava per sposare Sansa. Shae gli dice che non dormirà più con lui quando sarà sposato.',
     },
   },
   shaVarysDiamonds: {
@@ -17520,6 +17528,14 @@ const kingsLanding3 = {
     summary: {
       en: 'His employer, who is to marry Sansa. Bronn tells him to get an heir on her and keep Shae on the side.',
       it: 'Il suo datore di lavoro, che dovrà sposare Sansa. Bronn gli consiglia di darle un erede e di tenersi Shae di nascosto.',
+    },
+  },
+  brnTyrionAdvice28: {
+    character: 'tyrion-lannister',
+    type: { en: 'Employer', it: 'Datore di lavoro' },
+    summary: {
+      en: 'His employer, who was then about to marry Sansa. Bronn tells him to get an heir on her and keep Shae on the side.',
+      it: 'Il suo datore di lavoro, che allora stava per sposare Sansa. Bronn gli consiglia di darle un erede e di tenersi Shae di nascosto.',
     },
   },
   brnPodShow: {
@@ -21272,6 +21288,14 @@ const kingsLanding4 = {
     summary: {
       en: 'The girl he once meant to marry, now his uncle’s wife. She was at the feast when he died.',
       it: 'La ragazza che un tempo doveva sposare, ora moglie di suo zio. Era al banchetto quando è morto.',
+    },
+  },
+  jofSansaFeast46: {
+    character: 'sansa-stark',
+    type: { en: 'Former betrothed', it: 'Ex promessa sposa' },
+    summary: {
+      en: 'The girl he once meant to marry, then his uncle’s wife. She was at the feast when he died.',
+      it: 'La ragazza che un tempo doveva sposare, allora moglie di suo zio. Era al banchetto quando Joffrey è morto.',
     },
   },
 
@@ -56494,6 +56518,20 @@ export const season1Relationships = {
         kingsLanding4.jofSansaFeast,
       ],
     },
+    // Present states (#2725), "Unbowed, Unbent, Unbroken" (46): Sansa weds
+    // Ramsay.
+    {
+      episode: 46,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding4.jofMargaeryWed,
+        kingsLanding4.jofTyrionCup,
+        kingsLanding4.jofCerseiArrest,
+        kingsLanding4.jofTywinBed,
+        kingsLanding4.jofSansaFeast46,
+      ],
+    },
   ],
   'myrcella-baratheon': [
     {
@@ -57324,6 +57362,13 @@ export const season1Relationships = {
       source: 'episode',
       value: [kingsLanding3.brnTyrionAdvice, kingsLanding3.brnPodShow],
     },
+    // Present states (#2725), "Second Sons" (28): Tyrion weds Sansa.
+    {
+      episode: 28,
+      chapter: 344,
+      source: 'episode',
+      value: [kingsLanding3.brnTyrionAdvice28, kingsLanding3.brnPodShow],
+    },
     // "The Lion and the Rose" (32): the match is made and Sansa gone.
     {
       episode: 32,
@@ -57635,13 +57680,26 @@ export const season1Relationships = {
         kingsLanding2.shaVarysShow,
       ],
     },
+    // Present states (#2725), "Second Sons" (28): Tyrion weds Sansa.
+    {
+      episode: 28,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding3.shaTyrionEnds28,
+        kingsLanding3.shaSansaWarns,
+        kingsLanding3.shaPetyr,
+        kingsLanding3.shaRosDead,
+        kingsLanding2.shaVarysShow,
+      ],
+    },
     {
       episode: 30,
       chapter: 196,
       source: 'episode',
       value: [
         kingsLanding3.shaVarysDiamonds,
-        kingsLanding3.shaTyrionEnds,
+        kingsLanding3.shaTyrionEnds28,
         kingsLanding3.shaSansaCares,
         kingsLanding3.shaPetyr,
         kingsLanding3.shaRosDead,
