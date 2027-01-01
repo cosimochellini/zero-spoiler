@@ -89,28 +89,23 @@ export const CREATURE_DRAWINGS = {
     },
     { d: 'M30 72 l5 -12 M130 72 l5 -12 M40 176 l8 -14', role: 'ambient' },
   ],
-  // The snowy owl on the perch of her cage, the owl in tint: chapter 20. A
-  // plain cage: what happens to it is for the log to tell.
+  // The snowy owl on her perch, looking out past her folded wings (chapter 20).
   'hedwig': [
-    { d: 'M24 168 V78 Q26 24 80 22 Q134 24 136 78 V168 Z' },
-    { d: 'M80 22 V14 M72 8 Q72 0 80 0 Q88 0 88 8 Q88 14 80 14 Q72 14 72 8' },
-    { d: 'M40 44 V168 M120 44 V168 M24 92 H42 M118 92 H136', role: 'soft' },
     {
-      d: 'M56 80 Q54 48 80 46 Q106 48 104 80 Q116 104 108 130 Q100 150 80 152 Q60 150 52 130 Q44 104 56 80',
+      d: 'M34 82Q17 11 80 20Q144 13 126 83C149 124 117 158 80 161C39 159 14 112 34 82ZM41 88Q67 105 53 144M118 87Q95 106 108 146M18 162H57M72 162H88M103 162H142M60 158V168M68 158V168M92 158V168M100 158V168',
+    },
+    {
+      d: 'M40 60a17 17 0 1 0 34 0a17 17 0 1 0 -34 0M86 60a17 17 0 1 0 34 0a17 17 0 1 0 -34 0M52 59a5 6 0 1 0 10 0a5 6 0 1 0 -10 0M98 59a5 6 0 1 0 10 0a5 6 0 1 0 -10 0',
       role: 'accent',
     },
     {
-      d: 'M60 66 Q66 56 80 66 Q94 56 100 66 Q102 82 90 86 Q82 88 80 80 Q78 88 70 86 Q58 82 60 66',
+      d: 'M34 42Q59 30 80 51Q101 30 126 42M73 74L80 89L87 74L80 68ZM61 104Q68 114 75 104M85 104Q92 114 99 104M73 123Q80 133 87 123',
     },
-    { d: 'M77 76 L80 86 L83 76' },
-    { d: 'M54 92 Q62 120 58 142 M106 92 Q98 120 102 142' },
     {
-      d: 'M72 104 q4 5 8 0 q4 5 8 0 M68 116 q4 5 8 0 M84 116 q4 5 8 0 M72 128 q4 5 8 0 q4 5 8 0',
+      d: 'M38 104L44 124M123 104L116 124M55 84L62 89M107 84L100 89M72 34L80 38L88 34',
       role: 'soft',
     },
-    { d: 'M38 154 H122 M70 152 V158 M76 152 V158 M84 152 V158 M90 152 V158' },
-    { d: 'M30 72 l6 -14 M62 58 l6 -6', role: 'ambient' },
-    shadow(80, 180, 58),
+    shadow(80, 188, 46),
   ],
   // The ancient owl, known to collapse on a delivery: chapter 20. The letter,
   // in tint, is chapter 21's, and the pose is ours.
