@@ -28,9 +28,13 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // `type` is its type there, new at `at` unless `retyped` is false. `through`
 // is the last episode the page shows the card unchanged. `bookType` marks a
 // type the books' own card on the person also has, so only its words and
-// whole card are held off the books.
+// whole card are held off the books. `bookAt` marks a card whose event the
+// books tell too, at that site chapter, with a card of their own (#2720): the
+// show's card, words and type are held off the books only before it, and the
+// books' card must change there.
 interface StalePin {
   at: number
+  bookAt?: number
   bookType?: true
   owner: string
   person: string
@@ -55,6 +59,7 @@ const PINS: StalePin[] = [
     owner: 'brienne-of-tarth',
     person: 'renly-baratheon',
     at: 15,
+    bookAt: 107,
     through: 33,
     type: LATE_KING,
     words: {
@@ -233,6 +238,7 @@ const PINS: StalePin[] = [
     owner: 'addam-marbrand',
     person: 'tywin-lannister',
     at: 40,
+    bookAt: 221,
     through: 73,
     snapshot: true,
     retyped: false,
@@ -259,6 +265,7 @@ const PINS: StalePin[] = [
     owner: 'joffrey-baratheon',
     person: 'tywin-lannister',
     at: 40,
+    bookAt: 221,
     through: 73,
     snapshot: true,
     retyped: false,
@@ -272,6 +279,7 @@ const PINS: StalePin[] = [
     owner: 'kevan-lannister',
     person: 'tywin-lannister',
     at: 40,
+    bookAt: 221,
     through: 53,
     split: 221,
     retyped: false,
@@ -285,6 +293,7 @@ const PINS: StalePin[] = [
     owner: 'pycelle',
     person: 'tywin-lannister',
     at: 40,
+    bookAt: 221,
     through: 52,
     type: LATE_HAND,
   },
@@ -292,6 +301,7 @@ const PINS: StalePin[] = [
     owner: 'shae',
     person: 'tywin-lannister',
     at: 40,
+    bookAt: 221,
     through: 73,
     split: 221,
     type: LATE_HAND,
@@ -304,6 +314,7 @@ const PINS: StalePin[] = [
     owner: 'varys',
     person: 'tywin-lannister',
     at: 40,
+    bookAt: 221,
     through: 50,
     split: 221,
     type: LATE_HAND,
@@ -1134,10 +1145,10 @@ describe.each(LOCALES)(
     // count is read, so an entry that lost its `source` shows here.
     it.each(PINS)(
       'keeps $owner’s episode-$at card on $person out of the books',
-      ({ owner, person, at }) => {
+      ({ owner, person, at, bookAt }) => {
         const shown = cardAt([owner, person], ['episode', at], locale)
 
-        for (let count = 1; count <= BOOKS_END; count += 1) {
+        for (let count = 1; count < (bookAt ?? BOOKS_END + 1); count += 1) {
           expect(
             cardAt([owner, person], ['chapter', count], locale),
             `chapter ${String(count)}`,
@@ -1148,8 +1159,8 @@ describe.each(LOCALES)(
 
     it.each(WORDED)(
       'keeps $owner’s episode-$at words on $person out of the books',
-      ({ owner, person, words }) => {
-        for (let count = 1; count <= BOOKS_END; count += 1) {
+      ({ owner, person, words, bookAt }) => {
+        for (let count = 1; count < (bookAt ?? BOOKS_END + 1); count += 1) {
           expect(
             cardOn([owner, person], ['chapter', count], locale) ?? '',
             `chapter ${String(count)}`,
@@ -1162,13 +1173,24 @@ describe.each(LOCALES)(
     // is held off only as part of the whole card.
     it.each(RETYPED.filter(({ bookType }) => bookType === undefined))(
       'keeps $owner’s episode-$at type on $person out of the books',
-      ({ owner, person, type }) => {
-        for (let count = 1; count <= BOOKS_END; count += 1) {
+      ({ owner, person, type, bookAt }) => {
+        for (let count = 1; count < (bookAt ?? BOOKS_END + 1); count += 1) {
           expect(
             typeOn([owner, person], ['chapter', count], locale),
             `chapter ${String(count)}`,
           ).not.toBe(type[locale])
         }
+      },
+    )
+
+    // Where the books tell the event too, their own card changes at their
+    // count.
+    it.each(PINS.filter(({ bookAt }) => bookAt !== undefined))(
+      'changes the books’ card of $owner on $person at their own count',
+      ({ owner, person, bookAt = 0 }) => {
+        expect(cardAt([owner, person], ['chapter', bookAt], locale)).not.toBe(
+          cardAt([owner, person], ['chapter', bookAt - 1], locale),
+        )
       },
     )
 
@@ -1199,10 +1221,11 @@ describe.each(LOCALES)(
       },
     )
 
-    // A split page is the books' page with one card swapped.
+    // A split page is the books' page with one card swapped. Where the books
+    // reword the card at the same event (`bookAt`), the two may read alike.
     it.each(SPLITS)(
       'shows $owner’s page at episode $at as the books’ at $split, but for $person',
-      ({ owner, person, at, split }) => {
+      ({ owner, person, at, split, bookAt }) => {
         const page = (where: [Unit, number]): string[] =>
           people(owner, where, locale)
             .filter((id) => id !== person)
@@ -1212,9 +1235,11 @@ describe.each(LOCALES)(
           people(owner, ['chapter', split], locale),
         )
         expect(page(['episode', at])).toStrictEqual(page(['chapter', split]))
-        expect(cardAt([owner, person], ['episode', at], locale)).not.toBe(
-          cardAt([owner, person], ['chapter', split], locale),
-        )
+        expect(
+          bookAt === split
+            || cardAt([owner, person], ['episode', at], locale)
+              !== cardAt([owner, person], ['chapter', split], locale),
+        ).toBe(true)
       },
     )
   },
