@@ -25,7 +25,6 @@
   },
   "game-of-thrones": {
     "chronicle": {
-      "ned-umber": "#2763",
       "lyanna-stark": "#2763",
       "rhaegar-targaryen": "#2763",
       "dickon-tarly": "#2763",
@@ -35,15 +34,8 @@
       "martha": "#2763",
       "ebrose": "#2763"
     },
-    "arcFields": {
-      "season-7:chronicle": "#2763",
-      "season-8:chronicle": "#2763"
-    },
+    "arcFields": { "season-8:chronicle": "#2763" },
     "leadsNamed": {
-      "season-7:sansa-stark": "#2763",
-      "season-7:arya-stark": "#2763",
-      "season-7:bran-stark": "#2763",
-      "season-7:petyr-baelish": "#2763",
       "season-8:jon-snow": "#2763",
       "season-8:daenerys-targaryen": "#2763",
       "season-8:brienne-of-tarth": "#2763",

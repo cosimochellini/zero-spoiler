@@ -271,8 +271,8 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   'season-7': [
     // Winterfell and the North (#2561): the sister who rules the North while
     // Jon is away, the sister and the brother who come home, and the lord
-    // they put on trial. Until #2763 writes season 7's chronicles, each is
-    // waived in `coverage.json`'s `leadsNamed`.
+    // they put on trial. Season 7's Winterfell and North stories (#2767)
+    // name all four, so none is waived in `coverage.json`'s `leadsNamed`.
     'sansa-stark',
     'arya-stark',
     'bran-stark',

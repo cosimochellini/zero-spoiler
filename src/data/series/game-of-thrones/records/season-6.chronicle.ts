@@ -297,6 +297,47 @@ export const season6Chronicles = {
         en: 'Maester Wolkan announces to [[roose-bolton|Roose]] and [[ramsay-snow|Ramsay]] that Lady [[walda-frey|Walda]] has given birth to a boy, then sees Ramsay stab his father to death. Terrified, Wolkan obeys the new Lord Bolton’s order to tell the northern houses that Roose was poisoned by their enemies. When Ramsay tells him to bring Walda and the baby, Wolkan answers that she is resting, as a quiet plea for their lives, but Ramsay’s glare scares him into obeying.',
       },
     ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Una lettera della regina', en: 'A letter from the queen' },
+      {
+        it: 'Il maestro Wolkan ora serve Casa Stark a Grande Inverno. Dopo il primo consiglio di [[jon-snow|Jon]], Wolkan porta a Jon e a [[sansa-stark|Sansa]] una lettera della regina [[cersei-lannister|Cersei]], che pretende che il Nord pieghi il ginocchio davanti a lei. Jon ha in mente il Re della Notte, e Sansa avverte Jon di non sottovalutare Cersei.',
+        en: 'Maester Wolkan now serves House Stark at Winterfell. After [[jon-snow|Jon]]’s first council, Wolkan brings Jon and [[sansa-stark|Sansa]] a letter from Queen [[cersei-lannister|Cersei]], who demands that the North bend the knee to her. Jon’s mind is on the Night King, and Sansa warns Jon not to underestimate Cersei.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Notizie dalla Cittadella', en: 'Word from the Citadel' },
+      {
+        it: 'Il maestro Wolkan porta a [[jon-snow|Jon]] una lettera di [[samwell-tarly|Sam]] dalla Cittadella. Jon riunisce i lord nella sala grande e riferisce che cosa ha scoperto Sam: sotto Roccia del Drago c’è vetro di drago in grande quantità. Jon decide di andarci per mare a incontrare [[daenerys-targaryen|Daenerys]], e affida a [[sansa-stark|Sansa]] il governo del Nord.',
+        en: 'Maester Wolkan brings [[jon-snow|Jon]] a letter from [[samwell-tarly|Sam]] at the Citadel. Jon calls the lords to the great hall and tells them what Sam has found: dragonglass, in great quantity, beneath Dragonstone. Jon decides to sail there and meet [[daenerys-targaryen|Daenerys]], and leaves [[sansa-stark|Sansa]] to rule the North.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Quattromila staia', en: 'Four thousand bushels' },
+      {
+        it: 'Il maestro Wolkan dice a [[sansa-stark|Sansa]] e a [[petyr-baelish|Ditocorto]] che nei magazzini di Grande Inverno ci sono circa quattromila staia di grano. Sansa calcola che non basteranno per l’inverno, e Wolkan conviene che il Nord non ha cibo a sufficienza. Sansa ordina di costruire granai per fare scorte, e Wolkan promette di consultare gli appunti del maestro Luwin sull’inverno più lungo degli ultimi cento anni.',
+        en: 'Maester Wolkan tells [[sansa-stark|Sansa]] and [[petyr-baelish|Littlefinger]] that Winterfell’s stores hold about four thousand bushels of wheat. Sansa works out that it will not last the winter, and Wolkan agrees that the North does not have enough food. Sansa orders granaries built to stockpile grain, and Wolkan promises to look through Maester Luwin’s records of the longest winter of the last hundred years.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Corvi e una copia', en: 'Ravens and a copy' },
+      {
+        it: 'Tornato da una visione dell’esercito dei morti, [[bran-stark|Bran]] dice al maestro Wolkan di mandare subito dei corvi. Più tardi, alla porta della propria stanza, [[petyr-baelish|Ditocorto]] chiede a Wolkan se sia davvero l’unica copia, e Wolkan gli assicura di sì. [[arya-stark|Arya]], nascosta lì vicino, li sente, e poco dopo trova nella stanza di Petyr una lettera che [[sansa-stark|Sansa]] scrisse tempo fa a Robb.',
+        en: 'Back from watching the dead through the eyes of ravens, [[bran-stark|Bran]] tells Maester Wolkan to send ravens at once. Later, at the door of Petyr’s room, [[petyr-baelish|Littlefinger]] asks Wolkan whether it is truly the only copy, and Wolkan assures him that it is. [[arya-stark|Arya]], hidden nearby, overhears them, and soon finds in Petyr’s room a letter that [[sansa-stark|Sansa]] wrote to Robb long ago.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'Una lettera per Sansa', en: 'A letter for Sansa' },
+      {
+        it: 'Una mattina il maestro Wolkan avvisa [[sansa-stark|Sansa]] che è arrivata una lettera della regina [[cersei-lannister|Cersei]]. Sansa decide di non andare di persona, e manda [[brienne-of-tarth|Brienne]] ad Approdo del Re a parlare per lei. Brienne la mette in guardia dal restare sola con [[petyr-baelish|Ditocorto]], ma Sansa insiste di sapersela cavare da sola.',
+        en: 'One morning Maester Wolkan tells [[sansa-stark|Sansa]] that a letter has come from Queen [[cersei-lannister|Cersei]]. Sansa decides not to go herself, and sends [[brienne-of-tarth|Brienne]] to King’s Landing to speak for her. Brienne warns against leaving Sansa alone with [[petyr-baelish|Littlefinger]], but Sansa insists that she can look after herself.',
+      },
+    ),
   ],
   'harald-karstark': [
     onScreen(
@@ -391,6 +432,26 @@ export const season6Chronicles = {
       {
         it: 'Nella sala grande di Grande Inverno i cavalieri della Valle, i lord del Nord e il popolo libero litigano. Lyanna si alza e rimprovera lord [[wyman-manderly|Wyman Manderly]], lord [[robett-glover|Robett Glover]] e lord Cerwyn per aver rifiutato la chiamata di [[jon-snow|Jon]] e [[sansa-stark|Sansa]]. Dichiara che Casa Mormont ricorda che il Nord non conosce altro re che il Re del Nord, il cui nome è Stark. Non le importa che Jon sia un bastardo: nelle sue vene scorre il sangue di Ned Stark, ed è lui il re di Lyanna. Wyman, Robett e gli altri seguono l’esempio di Lyanna, e lei esulta mentre acclamano Jon Re del Nord.',
         en: 'In the great hall of Winterfell, the knights of the Vale, the northern lords and the free folk bicker. Lyanna stands and calls out Lord [[wyman-manderly|Wyman Manderly]], Lord [[robett-glover|Robett Glover]] and Lord Cerwyn for refusing the call of [[jon-snow|Jon]] and [[sansa-stark|Sansa]]. She declares that House Mormont has not forgotten: the only king the North accepts is a Stark, the King in the North. She does not care that Jon is a bastard: Ned Stark’s blood runs in his veins, and he is her king. Wyman, Robett and the rest follow her lead, and Lyanna cheers as they hail Jon as King in the North.',
+      },
+    ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      {
+        it: 'Ogni ragazza dell’Isola dell’Orso',
+        en: 'Every girl on Bear Island',
+      },
+      {
+        it: 'Al consiglio di [[jon-snow|Jon]] a Grande Inverno, il re ordina che tutto il Nord si addestri contro i morti, donne e ragazze come uomini e ragazzi. Quando [[robett-glover|Robett Glover]] esita ad armare la nipotina, Lyanna dice che non resterà a casa a lavorare a maglia accanto al fuoco mentre gli uomini combattono per lei, e che ogni ragazza dell’Isola dell’Orso si addestrerà accanto ai ragazzi. Robett ritira l’obiezione, e i lord più anziani si adeguano.',
+        en: 'At [[jon-snow|Jon]]’s council in Winterfell, the king orders the whole North to train against the dead, women and girls as well as men and boys. When [[robett-glover|Robett Glover]] balks at arming his young granddaughter, Lyanna says she will not stay home knitting by the fire while men fight for her, and that every girl on Bear Island will train beside the boys. Robett takes back his objection, and the older lords fall in line.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Resta nel Nord', en: 'Stay in the North' },
+      {
+        it: 'Quando [[jon-snow|Jon]] annuncia ai lord, nella sala grande di Grande Inverno, che andrà per mare a Roccia del Drago per incontrare [[daenerys-targaryen|Daenerys]], Lyanna esorta il re a restare: l’inverno è arrivato, e il Nord ha bisogno del suo re a casa. Jon risponde che deve andare, se il Nord vuole sopravvivere, e affida a [[sansa-stark|Sansa]] il governo in sua vece.',
+        en: 'When [[jon-snow|Jon]] tells the lords in Winterfell’s great hall that he will sail to Dragonstone to meet [[daenerys-targaryen|Daenerys]], Lyanna urges the king to stay: winter is here, and the North needs its king at home. Jon answers that he must go if the North is to survive, and leaves [[sansa-stark|Sansa]] to rule in his place.',
       },
     ),
   ],
