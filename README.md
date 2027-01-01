@@ -62,11 +62,11 @@ site.
   the show has a page with the characters and places that first appear in it.
   Eighteen factions, the great houses and groups such as the Night's Watch, have
   a page with their current and former members, in the show or in the books.
-- **Harry Potter**, the first story: book 1, film 1 and the first two episodes
-  of the HBO show. The second story, book 2 and film 2, is being filed. So far
-  there are 108 characters, 34 places and the four houses. You can set your
-  bookmark by book, by film or by episode, and an entry your version has not
-  told stays hidden.
+- **Harry Potter**, the first two stories: books 1 and 2, films 1 and 2, and the
+  first two episodes of the HBO show. The third story, book 3 and film 3, is
+  being filed. So far there are 135 characters, 45 places and the four houses.
+  You can set your bookmark by book, by film or by episode, and an entry your
+  version has not told stays hidden.
 
 Every entry has its own line drawing, made for this project, except the newest
 Game of Thrones and Harry Potter entries, which show a placeholder until theirs

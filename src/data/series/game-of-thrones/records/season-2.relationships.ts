@@ -1999,8 +1999,8 @@ const riverlands = {
     character: 'amory-lorch',
     type: { en: 'Victim', it: 'Vittima' },
     summary: {
-      en: 'The Lannister castellan of Harrenhal, whom his men parade naked and feed to a caged bear.',
-      it: 'Il castellano Lannister di Harrenhal, che i suoi uomini fanno sfilare nudo e danno in pasto a un orso in gabbia.',
+      en: 'Amory Lorch, then the Lannister castellan of Harrenhal, whom Vargo’s men parade naked and feed to a caged bear.',
+      it: 'Amory Lorch, allora castellano Lannister di Harrenhal, che gli uomini di Vargo fanno sfilare nudo e danno in pasto a un orso in gabbia.',
     },
   },
   vagRobett: {
@@ -2189,6 +2189,14 @@ const stormlands = {
     summary: {
       en: 'The castellan of Storm’s End, who will not give up the castle or Robert’s bastard son. Stannis refuses his challenge to single combat.',
       it: 'Il castellano di Capo Tempesta, che non vuole cedere il castello né il figlio bastardo di Robert. Stannis rifiuta la sua sfida a duello.',
+    },
+  },
+  staCortnay118: {
+    character: 'cortnay-penrose',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Cortnay Penrose, then castellan of Storm’s End, who would not give up the castle or Robert’s bastard son. Stannis refused his challenge to single combat.',
+      it: 'Cortnay Penrose, allora castellano di Capo Tempesta, che non voleva cedere il castello né il figlio bastardo di Robert. Stannis ha rifiutato la sfida a duello di Cortnay.',
     },
   },
   staDavosBeneath: {
@@ -3085,6 +3093,14 @@ const winterfell = {
       it: 'Suo fratello, che si fa chiamare principe di Grande Inverno. Gli dice che la scelta saggia era radere al suolo il castello e portare a Pyke i ragazzi Stark, e gli chiede di andarsene con lei. Lui non vuole.',
     },
   },
+  ashTheon193: {
+    character: 'theon-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, who then called himself Prince of Winterfell. She tells him the wise course was to raze the castle and take the Stark boys to Pyke, and asks him to leave with her. He will not.',
+      it: 'Suo fratello, che allora si faceva chiamare principe di Grande Inverno. Gli dice che la scelta saggia era radere al suolo il castello e portare a Pyke i ragazzi Stark, e gli chiede di andarsene con lei. Lui non vuole.',
+    },
+  },
   ashDagmerBook: {
     character: 'dagmer',
     type: { en: 'Raider', it: 'Predone' },
@@ -3264,6 +3280,14 @@ const winterfell = {
   dagRodrikBook130: {
     character: 'rodrik-cassel',
     type: { en: 'Castellan', it: 'Castellano' },
+    summary: {
+      en: 'The castellan of Winterfell, whom the siege at Torrhen’s Square drew out of the castle. Dagmer lost the fight there.',
+      it: 'Il castellano di Grande Inverno, che l’assedio di Piazza di Torrhen ha attirato fuori dal castello. Dagmer ha perso lo scontro.',
+    },
+  },
+  dagRodrikBook140: {
+    character: 'rodrik-cassel',
+    type: { en: 'Late castellan', it: 'Castellano defunto' },
     summary: {
       en: 'The castellan of Winterfell, whom the siege at Torrhen’s Square drew out of the castle. Dagmer lost the fight there.',
       it: 'Il castellano di Grande Inverno, che l’assedio di Piazza di Torrhen ha attirato fuori dal castello. Dagmer ha perso lo scontro.',
@@ -3501,6 +3525,17 @@ const winterfell = {
       it: 'Il principe di Grande Inverno. Ramsay si toglie l’elmo e dice a Theon che l’uomo che conosceva come Reek è morto e che lui è Ramsay Snow, poi lo stende con un pugno.',
     },
   },
+  ramTheon193: {
+    character: 'theon-greyjoy',
+    type: {
+      en: 'Former Prince of Winterfell',
+      it: 'Ex principe di Grande Inverno',
+    },
+    summary: {
+      en: 'Theon, then prince of Winterfell. Ramsay lifts his helm and tells Theon the man he knew as Reek is dead and that he is Ramsay Snow, then punches him to the ground.',
+      it: 'Theon, allora principe di Grande Inverno. Ramsay si toglie l’elmo e dice a Theon che l’uomo che conosceva come Reek è morto e che lui è Ramsay Snow, poi lo stende con un pugno.',
+    },
+  },
   ramRoose: {
     character: 'roose-bolton',
     type: { en: 'Father', it: 'Padre' },
@@ -3645,6 +3680,14 @@ const winterfell = {
       it: 'Il castellano tornato da est con un prigioniero. Uomini dei Manderly e dei Bolton combattono nelle terre degli Hornwood, e Rodrik non ha la forza di fermarli.',
     },
   },
+  wymRodrik140: {
+    character: 'rodrik-cassel',
+    type: { en: 'Late castellan', it: 'Castellano defunto' },
+    summary: {
+      en: 'The castellan who had come back from the east with a prisoner. Manderly and Bolton men were fighting in the Hornwood, and Rodrik lacked the strength to stop them.',
+      it: 'Il castellano tornato da est con un prigioniero. Uomini dei Manderly e dei Bolton combattevano nelle terre degli Hornwood, e Rodrik non aveva la forza di fermarli.',
+    },
+  },
   donBran90: {
     character: 'bran-stark',
     type: { en: 'Boy lord', it: 'Giovane signore' },
@@ -3696,6 +3739,14 @@ const winterfell = {
   donRodrikPast: {
     character: 'rodrik-cassel',
     type: { en: 'Castellan', it: 'Castellano' },
+    summary: {
+      en: 'The castellan who came back from the east with a prisoner held for her murder.',
+      it: 'Il castellano tornato da est con un prigioniero accusato di averla uccisa.',
+    },
+  },
+  donRodrik140: {
+    character: 'rodrik-cassel',
+    type: { en: 'Late castellan', it: 'Castellano defunto' },
     summary: {
       en: 'The castellan who came back from the east with a prisoner held for her murder.',
       it: 'Il castellano tornato da est con un prigioniero accusato di averla uccisa.',
@@ -3989,8 +4040,8 @@ const kingsLanding3 = {
     character: 'sansa-stark',
     type: { en: 'Friend', it: 'Amica' },
     summary: {
-      en: 'The Stark girl now to marry Tyrion. Margaery consoles her that he is far from the worst Lannister.',
-      it: 'La ragazza Stark che ora dovrà sposare Tyrion. Margaery la consola dicendole che lui è tutt’altro che il peggiore dei Lannister.',
+      en: 'The Stark girl made to marry Tyrion. Margaery consoles her that he is far from the worst Lannister.',
+      it: 'La ragazza Stark costretta a sposare Tyrion. Margaery la consola dicendole che lui è tutt’altro che il peggiore dei Lannister.',
     },
   },
   // Margaery, the books
@@ -6013,12 +6064,13 @@ const road4 = {
       it: 'La sorella di Jaime. Al banchetto di nozze ringrazia Brienne per aver riportato Jaime a casa, poi le chiede se ama Jaime. Brienne se ne va senza rispondere.',
     },
   },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   briJoffrey32: {
     character: 'joffrey-baratheon',
     type: { en: 'Late king', it: 'Defunto re' },
     summary: {
-      en: 'The king, who takes her for Renly’s killer when she bows at his wedding. He dies at the feast, poisoned.',
-      it: 'Il re, che quando Brienne si inchina alle sue nozze la scambia per l’assassina di Renly. Muore al banchetto, avvelenato.',
+      en: 'Joffrey, then king, who takes her for Renly’s killer when she bows at his wedding. He dies at the feast, poisoned.',
+      it: 'Joffrey, allora re, che quando Brienne si inchina alle sue nozze la scambia per l’assassina di Renly. Joffrey muore al banchetto, avvelenato.',
     },
   },
   // The show: "Oathkeeper" (34) and "First of His Name" (35).
@@ -6501,6 +6553,14 @@ const wall4 = {
     summary: {
       en: 'Her lover, now fighting for the Watch. In the battle at Castle Black she has Jon at the end of her arrow and hesitates. A boy of the castle shoots her, and she dies in Jon’s arms.',
       it: 'Il suo amante, che ora combatte per i Guardiani della notte. Nella battaglia di Castello Nero Ygritte ha Jon sotto tiro ed esita. Un ragazzo del castello la colpisce con una freccia, e lei muore tra le braccia di Jon.',
+    },
+  },
+  ygJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, then fighting for the Watch. In the battle at Castle Black she has Jon at the end of her arrow and hesitates. A boy of the castle shoots her, and she dies in Jon’s arms.',
+      it: 'Il suo amante, che allora combatteva per i Guardiani della notte. Nella battaglia di Castello Nero Ygritte ha Jon sotto tiro ed esita. Un ragazzo del castello la colpisce con una freccia, e lei muore tra le braccia di Jon.',
     },
   },
   ygPyp39: {
@@ -9361,12 +9421,13 @@ const kingsLanding6 = {
       it: 'La madre di Tommen, che non si presenta al processo. Margaery capisce troppo tardi la trappola: il Credo Militante sbarra le porte e l’altofuoco esplode sotto il tempio.',
     },
   },
+  // Tommen dies in "The Winds of Winter" (60) (#2717).
   marTommen60: {
     character: 'tommen-baratheon',
     type: { en: 'Husband', it: 'Marito' },
     summary: {
-      en: 'Her husband, the king, kept away from the trial. Told of Margaery’s death, Tommen steps from a window.',
-      it: 'Il marito, il re, tenuto lontano dal processo. Saputo della morte di Margaery, Tommen si getta da una finestra.',
+      en: 'Her husband, then king, kept away from the trial. Told of Margaery’s death, Tommen steps from a window.',
+      it: 'Il marito, allora re, tenuto lontano dal processo. Saputo della morte di Margaery, Tommen si getta da una finestra.',
     },
   },
   marHighSparrow326: {
@@ -15814,6 +15875,20 @@ export const season2Relationships = {
         wall4.ygMance39,
       ],
     },
+    // Present states (#2725), "Mother's Mercy" (50): Jon is killed by his
+    // brothers.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall4.ygJon50,
+        wall4.ygPyp39,
+        wall4.ygTormund39,
+        wall4.ygGilly38,
+        wall4.ygMance39,
+      ],
+    },
     {
       episode: 39,
       chapter: 199,
@@ -16056,6 +16131,14 @@ export const season2Relationships = {
       chapter: 130,
       source: 'chapter',
       value: [winterfell.ashTheonWinterfellBook, winterfell.ashDagmerBook],
+    },
+    // Older stale cards (#2732), Catelyn VI (193): Roose tells Robb that
+    // Ramsay holds Theon. Episode 18 only orders the entry.
+    {
+      episode: 18,
+      chapter: 193,
+      source: 'chapter',
+      value: [winterfell.ashTheon193, winterfell.ashDagmerBook],
     },
     // Stage 3 (#1658): the box from the Dreadfort, "Mhysa" (30). The
     // Wayward Bride of A Dance with Dragons (298), where the books give her
@@ -16499,6 +16582,18 @@ export const season2Relationships = {
         winterfell.dagTheonBook130,
         winterfell.dagAshaBook130,
         winterfell.dagRodrikBook130,
+      ],
+    },
+    // Older stale cards (#2732), Theon VI (140): Rodrik is killed outside
+    // Winterfell. Episode 18 only orders the entry.
+    {
+      episode: 18,
+      chapter: 140,
+      source: 'chapter',
+      value: [
+        winterfell.dagTheonBook130,
+        winterfell.dagAshaBook130,
+        winterfell.dagRodrikBook140,
       ],
     },
     // Stage 3 (#1658): his death, the show's alone, told in the letter
@@ -16968,6 +17063,18 @@ export const season2Relationships = {
       source: 'chapter',
       value: [winterfell.ramTheon, winterfell.ramRoose, winterfell.ramRodrik],
     },
+    // Older stale cards (#2732), Catelyn VI (193): Roose tells Robb that
+    // Ramsay holds Theon. Episode 30 only orders the entry.
+    {
+      episode: 30,
+      chapter: 193,
+      source: 'chapter',
+      value: [
+        winterfell.ramTheon193,
+        winterfell.ramRoose,
+        winterfell.ramRodrik,
+      ],
+    },
     // Stage 3 (#1658): his first show cards, at his show gate, "Mhysa"
     // (30). Reek I of A Dance with Dragons (284) only orders the entry.
     {
@@ -17022,7 +17129,7 @@ export const season2Relationships = {
       value: [
         dreadfort4.raRoose216,
         dreadfort4.raTommen216,
-        winterfell.ramTheon,
+        winterfell.ramTheon193,
         winterfell.ramRodrik,
       ],
     },
@@ -17347,6 +17454,14 @@ export const season2Relationships = {
       source: 'chapter',
       value: [winterfell.wymDonellaDead, winterfell.wymRodrik109],
     },
+    // Older stale cards (#2732), Theon VI (140): Rodrik is killed outside
+    // Winterfell. Episode 60 only orders the entry.
+    {
+      episode: 60,
+      chapter: 140,
+      source: 'chapter',
+      value: [winterfell.wymDonellaDead, winterfell.wymRodrik140],
+    },
     // Stage 6 (#1965), the show, where he opens: "The Winds of Winter" (60),
     // ordered by Davos IV (301), which the episode lists; the books: Davos III
     // (291), Davos IV (301) and Theon I (323), at his episode gate (60). See
@@ -17433,6 +17548,14 @@ export const season2Relationships = {
       chapter: 109,
       source: 'chapter',
       value: [winterfell.donWymanPast, winterfell.donRodrikPast],
+    },
+    // Older stale cards (#2732), Theon VI (140): Rodrik is killed outside
+    // Winterfell. Episode 15 only orders the entry.
+    {
+      episode: 15,
+      chapter: 140,
+      source: 'chapter',
+      value: [winterfell.donWymanPast, winterfell.donRodrik140],
     },
   ],
   // Robb's war, the Riverlands and Harrenhal (#1481). Show only: Robb sends
@@ -17895,6 +18018,19 @@ export const season2Relationships = {
         stormlands.staRenlyGrief,
         stormlands.staMelisandreNight,
         stormlands.staCortnay,
+        stormlands.staDavosBeneath,
+      ],
+    },
+    // Older stale cards (#2732), Tyrion X (118): Varys tells how Cortnay
+    // died. Episode 16 only orders the entry.
+    {
+      episode: 16,
+      chapter: 118,
+      source: 'chapter',
+      value: [
+        stormlands.staRenlyGrief,
+        stormlands.staMelisandreNight,
+        stormlands.staCortnay118,
         stormlands.staDavosBeneath,
       ],
     },

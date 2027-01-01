@@ -2640,6 +2640,15 @@ const kingsLanding6 = {
       it: 'Il giovane re, che va a trovare Margaery in cella e finisce per darle ragione sull’Alto Passero. Sui gradini del Grande Tempio di Baelor Tommen annuncia l’alleanza tra la Corona e la Fede.',
     },
   },
+  // Tommen dies in "The Winds of Winter" (60) (#2717).
+  hsTommen60: {
+    character: 'tommen-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Tommen, then the young king, who visits Margaery in her cell and comes to agree with her about the High Sparrow. On the steps of the Great Sept Tommen announces that the Crown and the Faith are allies.',
+      it: 'Tommen, allora giovane re, che va a trovare Margaery in cella e finisce per darle ragione sull’Alto Passero. Sui gradini del Grande Tempio di Baelor Tommen annuncia l’alleanza tra la Corona e la Fede.',
+    },
+  },
   hsMargaery56: {
     character: 'margaery-tyrell',
     type: { en: 'Queen', it: 'Regina' },
@@ -4064,7 +4073,7 @@ export const season5Relationships = {
         kingsLanding6.hsMargaery60,
         kingsLanding6.hsCersei60,
         kingsLanding6.hsLancel60,
-        kingsLanding6.hsTommen56,
+        kingsLanding6.hsTommen60,
       ],
     },
     {

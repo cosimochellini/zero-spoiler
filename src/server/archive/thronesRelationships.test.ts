@@ -684,6 +684,14 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'shireen-baratheon',
     ],
   },
+  // The pages from before season 7 whose only stage-4 snapshot rewords a
+  // stale card, shown in the show (#2717): Eddard's card on Joffrey, at the
+  // king's death in "The Lion and the Rose" (32).
+  {
+    group: 'Older stale cards on the crown',
+    issue: '#2717',
+    owners: ['eddard-stark'],
+  },
 ]
 
 /**
@@ -867,6 +875,14 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'vargo-hoat',
       'raynald-westerling',
     ],
+  },
+  // Older show pages whose present-state card ends in season 5 (#2725), each
+  // given only the snapshot that rewords it: Joffrey's card on Sansa at 46,
+  // Ygritte's on Jon at 50.
+  {
+    group: 'Older show cards whose present state ended',
+    issue: '#2725',
+    owners: ['joffrey-baratheon', 'ygritte'],
   },
 ]
 
@@ -1365,6 +1381,15 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'walder-frey',
       'wyman-manderly',
     ],
+  },
+  // The older cards on castellans, captains and lesser lords (#2732), a
+  // batch of #2709: the one page it gives a first season-8 snapshot. Mero's
+  // snapshot at "The Iron Throne" (73) is the batch's too, on a page the
+  // #2692 row already lists.
+  {
+    group: 'Older cards on castellans, captains and lesser lords',
+    issue: '#2732',
+    owners: ['lancel-lannister'],
   },
 ]
 
@@ -5749,19 +5774,38 @@ describe.each(LOCALES)(
     })
 
     // The same card at both bookmarks, and not missing at either.
-    it.each([
-      { owner: 'joffrey-baratheon', person: 'tyrion-lannister' },
-      { owner: 'tyrion-lannister', person: 'joffrey-baratheon' },
-      { owner: 'cersei-lannister', person: 'joffrey-baratheon' },
-      { owner: 'meryn-trant', person: 'joffrey-baratheon' },
-      { owner: 'ilyn-payne', person: 'joffrey-baratheon' },
-    ])(
+    it.each([{ owner: 'joffrey-baratheon', person: 'tyrion-lannister' }])(
       'tells the king’s death on $owner’s one card for $person at 32 and 204',
       ({ owner, person }) => {
         const card = said(owner, person, ep(32))
 
         expect(card).toBeDefined()
         expect(said(owner, person, ch(204))).toBe(card)
+      },
+    )
+
+    // The show's cards name Joffrey as the king he then was (#2717), so each
+    // medium tells his death on a card of its own; the show's new words are
+    // kept off the books in thronesOlderStaleCrown1.test.ts.
+    it.each([
+      { owner: 'tyrion-lannister', person: 'joffrey-baratheon' },
+      { owner: 'cersei-lannister', person: 'joffrey-baratheon' },
+      { owner: 'meryn-trant', person: 'joffrey-baratheon' },
+      { owner: 'ilyn-payne', person: 'joffrey-baratheon' },
+    ])(
+      'tells the king’s death on $owner’s card for $person at 32 and 204, in each medium',
+      ({ owner, person }) => {
+        const shown = said(owner, person, ep(32))
+        const told = said(owner, person, ch(204))
+        const death = { en: /\bdie[sd]\b/u, it: /\b(?:muore|morto)\b/u }[locale]
+
+        expect(shown).toBeDefined()
+        expect(told).toBeDefined()
+        expect(shown).toMatch(death)
+        expect(told).toMatch(death)
+        expect(shown).not.toBe(told)
+        expect(said(owner, person, ep(31))).not.toBe(shown)
+        expect(said(owner, person, ch(203))).not.toBe(told)
       },
     )
 
@@ -7069,9 +7113,14 @@ describe.each(LOCALES)(
       }
     })
 
+    // The show rewords Marillion's card on Joffrey at the king's death, "The
+    // Lion and the Rose" (32), in thronesOlderStaleCrown1.test.ts (#2717).
     it('keeps the books’ Marillion of Sansa VI and VII off show pages', () => {
-      expect(projected('marillion', ep(40), locale)).toStrictEqual(
+      expect(projected('marillion', ep(31), locale)).toStrictEqual(
         projected('marillion', ep(30), locale),
+      )
+      expect(projected('marillion', ep(40), locale)).toStrictEqual(
+        projected('marillion', ep(32), locale),
       )
       expect(people('marillion', ch(212))).toContain('sansa-stark')
       expect(people('marillion', ch(224))).toContain('lysa-arryn')
@@ -10201,19 +10250,21 @@ const OTHELL_HELD: HeldRow[] = [
  * the owner's cards on that person from `at` to the end of the show.
  */
 const ENDED: (HeldRow & { gone: Record<Locale, string[]> })[] = [
-  // Sansa vanishes (32): no card keeps her match current (#1795 review).
+  // Tyrion weds Sansa, "Second Sons" (28): no card keeps the match to come
+  // current (#1795 review, #2725).
   {
     owner: 'bronn',
     person: 'tyrion-lannister',
     unit: 'episode',
-    at: 32,
+    at: 28,
     gone: { en: ['is to marry Sansa'], it: ['dovrà sposare Sansa'] },
   },
+  // Olenna consents to Loras and Cersei, "The Climb" (26, #2725).
   {
     owner: 'olenna-tyrell',
     person: 'sansa-stark',
     unit: 'episode',
-    at: 32,
+    at: 26,
     gone: { en: ['mean to wed her'], it: ['vogliono darla in moglie'] },
   },
   {

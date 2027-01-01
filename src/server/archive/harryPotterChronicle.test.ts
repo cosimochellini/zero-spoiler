@@ -7,6 +7,7 @@ import type { Medium } from '~/lib/progress/spoiler'
 import type { ProseSegment } from '~/lib/view/records'
 import { SECOND_STORIES } from '~/test/harryPotterSecondStories'
 import { HARRY_POTTER_STORIES, type StoryStep } from '~/test/harryPotterStories'
+import { THIRD_CAST } from '~/test/harryPotterThirdStory'
 import { loadedSeries } from '~/test/series'
 
 import { chronicleOf, chronicleRestOf } from './chronicle.server'
@@ -89,7 +90,10 @@ function storiesIn(owner: string, medium: Medium): StoryStep[] {
   return steps
 }
 
-const OWNERS = archive.characters.map(({ id }) => id)
+// The third story’s stories come with its own issue.
+const OWNERS = archive.characters
+  .map(({ id }) => id)
+  .filter((id) => !THIRD_CAST.has(id))
 
 /** Both stories' chronicles: a returning character's follows the first. */
 const STORIES: typeof HARRY_POTTER_STORIES = { ...SECOND_STORIES }
