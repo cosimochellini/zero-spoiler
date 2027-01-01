@@ -169,7 +169,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '63:344': {
       source: EPISODE_63,
-      note: 'Show: the On Dragonstone synopsis (GOT703): Davos arriving with Jon, Missandei telling him she comes from Naath, his memory of a paradise full of palm trees, Drogon and Viserion flying low and Jon and Davos diving to the ground, Davos introducing Jon simply as King in the North, his speaking up (the wildlings, the White Walkers), Jon cutting him off before the Mutiny at Castle Black, and his point that it does not matter who bends the knee if they all die. Chapter 344 only orders it.',
+      note: 'Show: the On Dragonstone synopsis (GOT703): Davos arriving with Jon, Missandei telling him she comes from Naath, what he has heard of a paradise full of palm trees, Drogon and Viserion flying low and Jon and Davos diving to the ground, Davos introducing Jon simply as King in the North, his speaking up (the wildlings, the White Walkers), Jon cutting him off before the Mutiny at Castle Black, and his point that it does not matter who bends the knee if they all die. Chapter 344 only orders it.',
     },
     '64:344': {
       source: EPISODE_64,
