@@ -909,6 +909,14 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#2718',
     owners: ['cressen', 'illyrio-mopatis'],
   },
+  // Older book pages whose present-state card ends in the fifth stage
+  // (#2726), each given only the snapshot that rewords it: Gregor's card on
+  // Oberyn at Cersei IV (243).
+  {
+    group: 'Older book cards whose present state ended',
+    issue: '#2726',
+    owners: ['gregor-clegane'],
+  },
 ]
 
 /**
@@ -1161,6 +1169,14 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     group: 'Older stale cards on the crown and the south',
     issue: '#2718',
     owners: ['meryn-trant'],
+  },
+  // Older book pages whose present-state card ends in the sixth stage
+  // (#2726), each given only the snapshot that rewords it: Salladhor's card on
+  // Stannis at Davos I (281).
+  {
+    group: 'Older book cards whose present state ended',
+    issue: '#2726',
+    owners: ['salladhor-saan'],
   },
 ]
 

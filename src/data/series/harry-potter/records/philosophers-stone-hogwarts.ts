@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { hogwartsRelationships } from './chamber-of-secrets-hogwarts.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -256,7 +257,10 @@ export const philosophersStoneHogwarts: Pick<
   dossiers: {
     'madam-pomfrey': {
       chronicle: chamberOfSecretsChronicles['madam-pomfrey'],
-      relationships: hogwartsRelationships['madam-pomfrey'],
+      relationships: [
+        ...hogwartsRelationships['madam-pomfrey'],
+        ...azkabanReturningSecondRelationships['madam-pomfrey'],
+      ],
       role: { en: 'Nurse of Hogwarts', it: 'Infermiera di Hogwarts' },
       affiliation: [
         {
@@ -274,7 +278,10 @@ export const philosophersStoneHogwarts: Pick<
     },
     'madam-hooch': {
       chronicle: chamberOfSecretsChronicles['madam-hooch'],
-      relationships: hogwartsRelationships['madam-hooch'],
+      relationships: [
+        ...hogwartsRelationships['madam-hooch'],
+        ...azkabanReturningSecondRelationships['madam-hooch'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -431,7 +438,10 @@ export const philosophersStoneHogwarts: Pick<
     },
     'fat-lady': {
       chronicle: chamberOfSecretsChronicles['fat-lady'],
-      relationships: hogwartsRelationships['fat-lady'],
+      relationships: [
+        ...hogwartsRelationships['fat-lady'],
+        ...azkabanReturningSecondRelationships['fat-lady'],
+      ],
       role: { en: 'Portrait at Hogwarts', it: 'Ritratto di Hogwarts' },
       affiliation: [
         {

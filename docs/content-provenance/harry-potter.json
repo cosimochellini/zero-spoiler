@@ -2305,5 +2305,107 @@
     "unverified": [
       "Neither the book nor the film was opened: every point is the wiki’s."
     ]
+  },
+  "trevor": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Trevor",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: the chapter that first says his name, 6 or later."
+    ]
+  },
+  "ripper": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Ripper",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "crookshanks": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Crookshanks",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "dementors": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Dementor",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether a character names them before chapter 40."
+    ]
+  },
+  "buckbeak": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Buckbeak",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "binky": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Binky",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "bilius": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Bilius",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "peter-pettigrew": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Peter_Pettigrew",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "hogwarts-lake": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Great_Lake",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Each medium: what the characters call it."
+    ]
   }
 }

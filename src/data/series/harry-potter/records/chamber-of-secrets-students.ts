@@ -1,5 +1,6 @@
 import { studentRelationships } from './chamber-of-secrets-students.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -183,7 +184,10 @@ export const chamberOfSecretsStudents: Pick<
     },
     'penelope-clearwater': {
       chronicle: chamberOfSecretsChronicles['penelope-clearwater'],
-      relationships: studentRelationships['penelope-clearwater'],
+      relationships: [
+        ...studentRelationships['penelope-clearwater'],
+        ...azkabanReturningSecondRelationships['penelope-clearwater'],
+      ],
       role: { en: 'Ravenclaw prefect', it: 'Prefetta di Corvonero' },
       affiliation: [
         {
