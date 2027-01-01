@@ -1866,5 +1866,41 @@
     "unverified": [
       "Neither the book nor the film was opened: every point is the wiki’s."
     ]
+  },
+  "sirius-black": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Sirius_Black",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film 1: whether Hagrid names him; the record waits for film 3.",
+      "Show: whether episode 1 names him."
+    ]
+  },
+  "remus-lupin": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Remus_Lupin",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: the chapter that first says his first name; his case gives only initials."
+    ]
+  },
+  "sybill-trelawney": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Sybill_Trelawney",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_prigioniero_di_Azkaban"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who says her name first, and whether chapter 40 already does."
+    ]
   }
 }

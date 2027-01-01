@@ -65,5 +65,23 @@
       "nen": "ruling:#921"
     }
   },
-  "harry-potter": { "features": "ruling:#2576" }
+  "harry-potter": {
+    "features": "ruling:#2576",
+    "chronicle": {
+      "sirius-black": "#2745",
+      "remus-lupin": "#2745",
+      "sybill-trelawney": "#2745"
+    },
+    "leadsNamed": {
+      "the-prisoner-of-azkaban:harry-potter": "#2745",
+      "the-prisoner-of-azkaban:ron-weasley": "#2745",
+      "the-prisoner-of-azkaban:hermione-granger": "#2745",
+      "the-prisoner-of-azkaban:albus-dumbledore": "#2745",
+      "the-prisoner-of-azkaban:rubeus-hagrid": "#2745",
+      "the-prisoner-of-azkaban:sirius-black": "#2745",
+      "the-prisoner-of-azkaban:remus-lupin": "#2745",
+      "the-prisoner-of-azkaban:sybill-trelawney": "#2745",
+      "the-prisoner-of-azkaban:severus-snape": "#2745"
+    }
+  }
 }

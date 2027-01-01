@@ -12,6 +12,11 @@ export const HARRY_POTTER_PLACE_WORDS: PlaceWords<PotterVocabulary> = {
   allRegions: { en: 'All regions', it: 'Tutte le regioni' },
   regions: {
     'devon': { en: 'Devon', it: 'Devon' },
+    'elsewhere': { en: 'Elsewhere', it: 'Altrove' },
+    'hogsmeade-area': {
+      en: 'Hogsmeade and around',
+      it: 'Hogsmeade e dintorni',
+    },
     'london': { en: 'London', it: 'Londra' },
     // Not "Hogwarts": a place under it can open before the school's own record.
     'school-grounds': {
@@ -21,6 +26,12 @@ export const HARRY_POTTER_PLACE_WORDS: PlaceWords<PotterVocabulary> = {
     'surrey': { en: 'Surrey', it: 'Surrey' },
   },
   forms: {
+    building: { en: 'Building', it: 'Edificio' },
+    bus: { en: 'Bus', it: 'Autobus' },
+    classroom: { en: 'Classroom', it: 'Aula' },
+    lake: { en: 'Lake', it: 'Lago' },
+    prison: { en: 'Prison', it: 'Prigione' },
+    village: { en: 'Village', it: 'Villaggio' },
     bank: { en: 'Bank', it: 'Banca' },
     bathroom: { en: 'Bathroom', it: 'Bagno' },
     chamber: { en: 'Chamber', it: 'Camera' },
