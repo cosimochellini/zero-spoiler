@@ -497,6 +497,14 @@ const STAGE_3_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'dagmer',
     ],
   },
+  // The older book cards on the North, the Wall and Essos (#2719), a batch
+  // of #2709: the page it gives a first stage-3 snapshot, where Jeor dies
+  // in Samwell II (177).
+  {
+    group: 'Older book cards on the North, the Wall and Essos',
+    issue: '#2719',
+    owners: ['othor'],
+  },
 ]
 
 /**
@@ -683,6 +691,14 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'selyse-baratheon',
       'shireen-baratheon',
     ],
+  },
+  // The older book cards on the North, the Wall and Essos (#2719), a batch
+  // of #2709: the pages it gives a first stage-4 snapshot, where Lysa dies
+  // in Sansa VII (224).
+  {
+    group: 'Older book cards on the North, the Wall and Essos',
+    issue: '#2719',
+    owners: ['hoster-tully', 'vardis-egen'],
   },
 ]
 
@@ -1120,6 +1136,14 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'trystane-martell',
       'tyene-sand',
     ],
+  },
+  // The older book cards on the North, the Wall and Essos (#2719), a batch
+  // of #2709: the pages it gives a first stage-6 snapshot, where Mance burns
+  // in Jon III (282) and is found alive in Melisandre I (303).
+  {
+    group: 'Older book cards on the North, the Wall and Essos',
+    issue: '#2719',
+    owners: ['dalla', 'jarl', 'mag-the-mighty', 'styr', 'ygritte'],
   },
 ]
 
@@ -2050,7 +2074,23 @@ describe.each(LOCALES)(
       expect(ned(ep(9))).not.toBe(ned(ep(8)))
       expect(ned(ch(65))).toBeDefined()
       expect(ned(ch(66))).not.toBe(ned(ch(65)))
-      expect(ned(ep(9))).toBe(ned(ch(66)))
+      // The books name Ned by the lordship he held then (#2719); the rest of
+      // the card is the show's.
+      const { show, books } = {
+        en: {
+          show: 'The Lord of Winterfell',
+          books: 'Eddard Stark, then Lord of Winterfell',
+        },
+        it: {
+          show: 'Il lord di Grande Inverno',
+          books: 'Eddard Stark, allora lord di Grande Inverno',
+        },
+      }[locale]
+
+      const shown = ned(ep(9)) ?? ''
+
+      expect(shown.startsWith(show)).toBe(true)
+      expect(ned(ch(66))).toBe(`${books}${shown.slice(show.length)}`)
     })
 
     it('gives Jeor the letter for Jon in the books alone', () => {
@@ -7160,7 +7200,6 @@ describe.each(LOCALES)(
         chapter: 224,
       },
       { owner: 'robin-arryn', person: 'lysa-arryn', episode: 37, chapter: 224 },
-      { owner: 'mord', person: 'lysa-arryn', episode: 37, chapter: 224 },
     ] as const)(
       'tells $owner’s card for $person the same way at $episode and $chapter',
       ({ owner, person, episode, chapter }) => {
@@ -7170,6 +7209,27 @@ describe.each(LOCALES)(
         expect(said(owner, person, ch(chapter))).toBe(card)
       },
     )
+
+    // The books name Lysa by the title she held then (#2719); the show keeps
+    // its card.
+    it('tells Mord’s card on Lysa in each medium’s words at 37 and 224', () => {
+      const { show, books } = {
+        en: {
+          show: 'The lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
+          books:
+            'Lysa Arryn, then lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
+        },
+        it: {
+          show: 'La signora del Nido dell’Aquila, di cui custodiva le celle del cielo. Muore alla Porta della Luna.',
+          books:
+            'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo. Lysa muore alla Porta della Luna.',
+        },
+      }[locale]
+
+      expect(said('mord', 'lysa-arryn', ep(37))).toBe(show)
+      expect(said('mord', 'lysa-arryn', showCeiling)).toBe(show)
+      expect(said('mord', 'lysa-arryn', ch(224))).toBe(books)
+    })
 
     it('splits the cousins’ quarrel and Petyr’s scapegoat by medium', () => {
       expect(said('sansa-stark', 'robin-arryn', ep(37))).toBeDefined()

@@ -916,6 +916,17 @@ const wall = {
       it: 'Il giovane attendente. Alla Fortezza di Craster Jarman gli dice di tenere bene affilata la spada, perché gli servirà presto.',
     },
   },
+  jarJonB177: {
+    character: 'jon-snow',
+    type: {
+      en: 'Former Lord Commander’s steward',
+      it: 'Ex attendente del lord comandante',
+    },
+    summary: {
+      en: 'The young steward. At Craster’s Keep Jarman tells him to keep a good edge on his sword, since he will need it soon.',
+      it: 'Il giovane attendente. Alla Fortezza di Craster Jarman gli dice di tenere bene affilata la spada, perché gli servirà presto.',
+    },
+  },
 
   // Mallador Locke (books only)
   locJeor: {
@@ -1000,6 +1011,17 @@ const wall = {
     type: {
       en: 'Lord Commander’s steward',
       it: 'Attendente del lord comandante',
+    },
+    summary: {
+      en: 'The young steward. Jon brings him Jeor’s orders at Craster’s Keep, and Edd answers that the axe will end up in Jeor’s skull.',
+      it: 'Il giovane attendente. Alla Fortezza di Craster Jon gli porta gli ordini di Jeor, ed Edd risponde che l’ascia finirà conficcata nel cranio di Jeor.',
+    },
+  },
+  eddJonCrasterB177: {
+    character: 'jon-snow',
+    type: {
+      en: 'Former Lord Commander’s steward',
+      it: 'Ex attendente del lord comandante',
     },
     summary: {
       en: 'The young steward. Jon brings him Jeor’s orders at Craster’s Keep, and Edd answers that the axe will end up in Jeor’s skull.',
@@ -1163,6 +1185,22 @@ const wall = {
     summary: {
       en: 'The Lord Commander’s steward, who promises Ghost will not hurt her. She asks him to take her to the Wall, and he says it is for Jeor to decide.',
       it: 'L’attendente del lord comandante, che le promette che Spettro non le farà del male. Lei gli chiede di portarla alla Barriera, e lui risponde che deve decidere Jeor.',
+    },
+  },
+  gilJonBookB177: {
+    character: 'jon-snow',
+    type: { en: 'King’s half-brother', it: 'Fratellastro del re' },
+    summary: {
+      en: 'Jon Snow, then the Lord Commander’s steward, who promises Ghost will not hurt her. She asks him to take her to the Wall, and he says it is for Jeor to decide.',
+      it: 'Jon Snow, allora attendente del lord comandante, che le promette che Spettro non le farà del male. Lei gli chiede di portarla alla Barriera, e lui risponde che deve decidere Jeor.',
+    },
+  },
+  gilJonBookB195: {
+    character: 'jon-snow',
+    type: { en: 'Late king’s half-brother', it: 'Fratellastro del re defunto' },
+    summary: {
+      en: 'Jon Snow, then the Lord Commander’s steward, who promises Ghost will not hurt her. She asks him to take her to the Wall, and he says it is for Jeor to decide.',
+      it: 'Jon Snow, allora attendente del lord comandante, che le promette che Spettro non le farà del male. Lei gli chiede di portarla alla Barriera, e lui risponde che deve decidere Jeor.',
     },
   },
   gilSamBook: {
@@ -5226,6 +5264,22 @@ const wall3 = {
       it: 'Il Re oltre la Barriera, nella cui tenda porta Jon.',
     },
   },
+  ygMance151B282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, to whose tent she brings Jon.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, nella cui tenda Ygritte porta Jon.',
+    },
+  },
+  ygMance151B282B303: {
+    character: 'mance-rayder',
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, to whose tent she brings Jon.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, nella cui tenda Ygritte porta Jon.',
+    },
+  },
   ygJon159: {
     character: 'jon-snow',
     type: { en: 'Lover', it: 'Amante' },
@@ -5427,8 +5481,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, who brought forty-four survivors of the Fist to his keep. Craster wanted them gone.',
-      it: 'Il lord comandante, che ha portato alla sua fortezza quarantaquattro sopravvissuti del Pugno. Craster li voleva fuori dai piedi.',
+      en: 'Jeor Mormont, then Lord Commander, who brought forty-four survivors of the Fist to his keep. Craster wanted them gone.',
+      it: 'Jeor Mormont, allora lord comandante, che ha portato alla fortezza di Craster quarantaquattro sopravvissuti del Pugno. Craster li voleva fuori dai piedi.',
     },
   },
   crKarl177: {
@@ -5477,8 +5531,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, stabbed by Ollo in the mutiny at Craster’s Keep. Edd got away with Grenn and a few others.',
-      it: 'Il lord comandante, pugnalato da Ollo durante l’ammutinamento alla Fortezza di Craster. Edd è riuscito a fuggire con Grenn e pochi altri.',
+      en: 'Jeor Mormont, then Lord Commander, stabbed by Ollo in the mutiny at Craster’s Keep. Edd got away with Grenn and a few others.',
+      it: 'Jeor Mormont, allora lord comandante, pugnalato da Ollo durante l’ammutinamento alla Fortezza di Craster. Edd è riuscito a fuggire con Grenn e pochi altri.',
     },
   },
   edCraster177: {
@@ -5519,8 +5573,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, who had Jarman’s scouts ride out first from Whitetree.',
-      it: 'Il lord comandante, che da Whitetree aveva mandato avanti per primi gli esploratori di Jarman.',
+      en: 'Jeor Mormont, then Lord Commander, who had Jarman’s scouts ride out first from Whitetree.',
+      it: 'Jeor Mormont, allora lord comandante, che da Whitetree aveva mandato avanti per primi gli esploratori di Jarman.',
     },
   },
   maThorenPast: {
@@ -5535,8 +5589,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, who put him in charge of the baggage train.',
-      it: 'Il lord comandante, che gli aveva affidato le salmerie.',
+      en: 'Jeor Mormont, then Lord Commander, who put Mallador in charge of the baggage train.',
+      it: 'Jeor Mormont, allora lord comandante, che aveva affidato le salmerie a Mallador.',
     },
   },
   stJeorPast: {
@@ -5555,6 +5609,14 @@ const wall3 = {
     summary: {
       en: 'The Lord Commander, whom Thoren urged to give battle to Mance Rayder’s host. Jeor waited for the scouts, then chose to march.',
       it: 'Il lord comandante, che Thoren spingeva a dare battaglia all’esercito di Mance Rayder. Jeor ha aspettato gli esploratori, poi ha scelto di marciare.',
+    },
+  },
+  thJeor162B177: {
+    character: 'jeor-mormont',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'Jeor Mormont, then Lord Commander, whom Thoren urged to give battle to Mance Rayder’s host. Jeor waited for the scouts, then chose to march.',
+      it: 'Jeor Mormont, allora lord comandante, che Thoren spingeva a dare battaglia all’esercito di Mance Rayder. Jeor ha aspettato gli esploratori, poi ha scelto di marciare.',
     },
   },
   thJarman162: {
@@ -9028,8 +9090,8 @@ const riverlands5 = {
     character: 'balon-greyjoy',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'Her father, the king, who wanted her to follow him. Balon is dead, and she claims his throne.',
-      it: 'Il padre, il re, che la voleva come erede. Balon è morto, e lei ne reclama il trono.',
+      en: 'Her father, then king, who wanted her to follow him. Balon is dead, and she claims his throne.',
+      it: 'Il padre, allora re, che la voleva come erede. Balon è morto, e lei ne reclama il trono.',
     },
   },
   ashVictarion244: {
@@ -9086,8 +9148,8 @@ const riverlands5 = {
     character: 'balon-greyjoy',
     type: { en: 'Late brother', it: 'Fratello defunto' },
     summary: {
-      en: 'His brother the king, whose death reaches Aeron on Great Wyk. Aeron never agreed with Balon that Asha should rule the isles.',
-      it: 'Il fratello re, la cui morte viene annunciata ad Aeron su Grande Wyk. Aeron non è mai stato d’accordo con Balon sul fatto che Asha dovesse regnare sulle isole.',
+      en: 'Balon Greyjoy, then king, whose death reaches Aeron on Great Wyk. Aeron never agreed with Balon that Asha should rule the isles.',
+      it: 'Balon Greyjoy, allora re, la cui morte viene annunciata ad Aeron su Grande Wyk. Aeron non è mai stato d’accordo con Balon sul fatto che Asha dovesse regnare sulle isole.',
     },
   },
   aerVictarion227: {
@@ -9266,8 +9328,8 @@ const riverlands5 = {
     character: 'balon-greyjoy',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'Her father, the king, who wanted her to follow him. After Balon’s death she claimed his throne at the kingsmoot.',
-      it: 'Il padre, il re, che la voleva come erede. Dopo la morte di Balon lei ne ha reclamato il trono all’acclamazione di re.',
+      en: 'Her father, then king, who wanted her to follow him. After Balon’s death she claimed his throne at the kingsmoot.',
+      it: 'Il padre, allora re, che la voleva come erede. Dopo la morte di Balon lei ne ha reclamato il trono all’acclamazione di re.',
     },
   },
   // Vargo Hoat, the books: Jaime III (253) tells his death at Harrenhal,
@@ -11554,8 +11616,8 @@ const wall6 = {
     character: 'mance-rayder',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The wildling king, whom she burns in a cage before the free folk, with the great horn.',
-      it: 'Il re dei bruti, che lei brucia in una gabbia davanti al popolo libero, insieme al grande corno.',
+      en: 'Mance Rayder, then Stannis’s prisoner, whom she burns in a cage before the free folk, with the great horn.',
+      it: 'Mance Rayder, allora prigioniero di Stannis, che Melisandre brucia in una gabbia davanti al popolo libero, insieme al grande corno.',
     },
   },
   mlJon282: {
@@ -11602,8 +11664,8 @@ const wall6 = {
     character: 'mance-rayder',
     type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
     summary: {
-      en: 'The wildling king she spared from the fire, giving his face to the Lord of Bones, who burned in his place. She wants Mance to bring Jon the girl she saw in her flames.',
-      it: 'Il re dei bruti che lei ha risparmiato dal fuoco, dando il suo volto al Lord delle Ossa, bruciato al suo posto. Vuole che Mance porti a Jon la ragazza vista nelle fiamme.',
+      en: 'The former wildling king she spared from the fire, giving his face to the Lord of Bones, who burned in his place. She wants Mance to bring Jon the girl she saw in her flames.',
+      it: 'L’ex re dei bruti che lei ha risparmiato dal fuoco, dando il volto di Mance al Lord delle Ossa, bruciato al suo posto. Vuole che Mance porti a Jon la ragazza vista nelle fiamme.',
     },
   },
   mlLordOfBones303: {
@@ -11666,8 +11728,8 @@ const wall6 = {
     character: 'mance-rayder',
     type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
     summary: {
-      en: 'The wildling king she spared and sent south. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
-      it: 'Il re dei bruti che lei ha risparmiato e mandato a sud. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
+      en: 'The former wildling king she spared and sent south. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
+      it: 'L’ex re dei bruti che lei ha risparmiato e mandato a sud. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
     },
   },
   // Selyse Baratheon, the books.
@@ -11811,10 +11873,10 @@ const wall6 = {
   // The Lord of Bones, the books: Melisandre I (303).
   lbMance303: {
     character: 'mance-rayder',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     summary: {
-      en: 'The King-Beyond-the-Wall. Melisandre glamoured the two of them to look like each other, and the Lord of Bones was the man who burned in the cage.',
-      it: 'Il Re oltre la Barriera. Melisandre ha dato a ciascuno dei due l’aspetto dell’altro con un incantesimo, e il Lord delle Ossa è l’uomo bruciato nella gabbia.',
+      en: 'The former King-Beyond-the-Wall. Melisandre glamoured the two of them to look like each other, and the Lord of Bones was the man who burned in the cage.',
+      it: 'L’ex Re oltre la Barriera. Melisandre ha dato a ciascuno dei due l’aspetto dell’altro con un incantesimo, e il Lord delle Ossa è l’uomo bruciato nella gabbia.',
     },
   },
   lbMelisandre303: {
@@ -11877,8 +11939,8 @@ const wall6 = {
     character: 'mance-rayder',
     type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
     summary: {
-      en: 'The wildling king she spared from the fire. She sent him south with six spearwives to find the girl she saw in her flames.',
-      it: 'Il re dei bruti che lei ha risparmiato dal fuoco. Lo ha mandato a sud con sei mogli di lancia a cercare la ragazza vista nelle fiamme.',
+      en: 'The former wildling king she spared from the fire. She sent him south with six spearwives to find the girl she saw in her flames.',
+      it: 'L’ex re dei bruti che lei ha risparmiato dal fuoco. Lo ha mandato a sud con sei mogli di lancia a cercare la ragazza vista nelle fiamme.',
     },
   },
   shMelisandre316: {
@@ -12382,8 +12444,8 @@ const dorne6 = {
       it: 'Padre del bambino che allatta',
     },
     summary: {
-      en: 'The wildling king, whose son she nurses in place of her own. At Castle Black, Stannis condemns Mance to burn.',
-      it: 'Il re dei bruti, di cui allatta il figlio al posto del proprio. A Castello Nero, Stannis condanna Mance al rogo.',
+      en: 'Mance Rayder, then king of the wildlings, whose son she nurses in place of her own. At Castle Black, Stannis condemns Mance to burn.',
+      it: 'Mance Rayder, allora re dei bruti, di cui allatta il figlio al posto del proprio. A Castello Nero, Stannis condanna Mance al rogo.',
     },
   },
   giJon341: {
@@ -14954,6 +15016,19 @@ export const season2Relationships = {
         wall3.thQhorinPast,
       ],
     },
+    // Older stale cards (#2719), Samwell II (177): Jeor dies at Craster’s Keep,
+    // and Jon is no longer his steward. Episode 24 only orders the entry.
+    {
+      episode: 24,
+      chapter: 177,
+      source: 'chapter',
+      value: [
+        wall3.thJeor162B177,
+        wall3.thJarman162,
+        wall3.thMallador162,
+        wall3.thQhorinPast,
+      ],
+    },
   ],
   // Books only: Whitetree in Jon II (chapter 87), Craster's Keep in Jon III
   // (97).
@@ -14984,7 +15059,7 @@ export const season2Relationships = {
       source: 'chapter',
       value: [
         wall3.jaCrasterPast,
-        wall.jarJon,
+        wall.jarJonB177,
         wall3.jaJeorPast,
         wall3.jaThorenPast,
       ],
@@ -15061,7 +15136,7 @@ export const season2Relationships = {
         wall3.edJeor177,
         wall3.edCraster177,
         wall3.edGrenn177,
-        wall.eddJonCraster,
+        wall.eddJonCrasterB177,
         wall.eddSamBook,
       ],
     },
@@ -15382,7 +15457,7 @@ export const season2Relationships = {
       value: [
         wall3.giSam177,
         wall3.giCraster177,
-        wall.gilJonBook,
+        wall.gilJonBookB177,
         wall.gilGhostBook,
       ],
     },
@@ -15393,7 +15468,20 @@ export const season2Relationships = {
       value: [
         wall3.giSam190,
         wall3.giCraster177,
-        wall.gilJonBook,
+        wall.gilJonBookB177,
+        wall.gilGhostBook,
+      ],
+    },
+    // Older stale cards (#2719), Catelyn VII (195): Robb dies at the Twins.
+    // Episode 29 only orders the entry.
+    {
+      episode: 29,
+      chapter: 195,
+      source: 'chapter',
+      value: [
+        wall3.giSam190,
+        wall3.giCraster177,
+        wall.gilJonBookB195,
         wall.gilGhostBook,
       ],
     },
@@ -15896,6 +15984,32 @@ export const season2Relationships = {
         wall4.ygStyr199,
         wall3.ygTormund159,
         wall3.ygMance151,
+      ],
+    },
+    // Older stale cards (#2719), Jon III (282): Mance burns, as the books tell
+    // it there. Episode 52 only orders the entry.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall4.ygJon199,
+        wall4.ygStyr199,
+        wall3.ygTormund159,
+        wall3.ygMance151B282,
+      ],
+    },
+    // Older stale cards (#2719), Melisandre I (303): Mance is alive, no longer
+    // king. Episode 55 only orders the entry.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall4.ygJon199,
+        wall4.ygStyr199,
+        wall3.ygTormund159,
+        wall3.ygMance151B282B303,
       ],
     },
   ],

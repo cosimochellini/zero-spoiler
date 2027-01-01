@@ -1063,7 +1063,7 @@ const riverlands = {
   },
   rymRobbDead: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king whose host Ryman met on the road. He was killed at the wedding feast.',
       it: 'Il re di cui Ryman era andato incontro all’esercito sulla strada. È stato ucciso alla festa nuziale.',
@@ -1812,6 +1812,22 @@ const wall = {
       it: 'Il Re oltre la Barriera, che manda lui e Jarl a scalare la Barriera, con Jon a dire loro quello che sa dei Guardiani della notte.',
     },
   },
+  styManceFistB282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who sends him and Jarl to climb the Wall, with Jon to tell them what he knows of the Watch.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che manda Styr e Jarl a scalare la Barriera, con Jon a dire loro quello che sa dei Guardiani della notte.',
+    },
+  },
+  styManceFistB282B303: {
+    character: 'mance-rayder',
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who sends him and Jarl to climb the Wall, with Jon to tell them what he knows of the Watch.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che manda Styr e Jarl a scalare la Barriera, con Jon a dire loro quello che sa dei Guardiani della notte.',
+    },
+  },
   styJonFist: {
     character: 'jon-snow',
     type: { en: 'Crow he distrusts', it: 'Corvo di cui diffida' },
@@ -1986,6 +2002,22 @@ const wall = {
       it: 'Il Re oltre la Barriera, che lo aveva mandato a scalarla.',
     },
   },
+  jarManceDeadB282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who sent him to climb it.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che lo aveva mandato a scalarla.',
+    },
+  },
+  jarManceDeadB282B303: {
+    character: 'mance-rayder',
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who sent him to climb it.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che lo aveva mandato a scalarla.',
+    },
+  },
 
   // Small Paul (books only)
   spaChett: {
@@ -2036,6 +2068,14 @@ const wall = {
       it: 'Il lord comandante di cui Paul voleva il corvo. Jeor ha guidato i sopravvissuti fuori dal Pugno.',
     },
   },
+  spaJeorDeadB177: {
+    character: 'jeor-mormont',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'Jeor Mormont, then Lord Commander, whose raven Paul wanted. Jeor led the survivors out of the Fist.',
+      it: 'Jeor Mormont, allora lord comandante, di cui Paul voleva il corvo. Jeor ha guidato i sopravvissuti fuori dal Pugno.',
+    },
+  },
 
   // Dirk, Ollo Lophand and Clubfoot Karl (books only)
   plotChett: {
@@ -2066,8 +2106,8 @@ const wall = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, who cried that there was no worse crime than murder at a host’s table. Ollo stabbed him.',
-      it: 'Il lord comandante, che ha gridato che non c’è delitto peggiore di un omicidio alla tavola di chi ti ospita. Ollo lo ha pugnalato.',
+      en: 'Jeor Mormont, then Lord Commander, who cried that there was no worse crime than murder at a host’s table. Ollo stabbed him.',
+      it: 'Jeor Mormont, allora lord comandante, che ha gridato che non c’è delitto peggiore di un omicidio alla tavola di chi ti ospita. Ollo lo ha pugnalato.',
     },
   },
   dirOllo: {
@@ -2093,8 +2133,8 @@ const wall = {
       it: 'Lord comandante che ha pugnalato',
     },
     summary: {
-      en: 'The Lord Commander, who cried out against the murder of their host at his own table. Ollo stabbed him.',
-      it: 'Il lord comandante, che ha gridato contro l’omicidio del loro ospite alla sua stessa tavola. Ollo lo ha pugnalato.',
+      en: 'Jeor Mormont, then Lord Commander, who cried out against the murder of their host at his own table. Ollo stabbed him.',
+      it: 'Jeor Mormont, allora lord comandante, che ha gridato contro l’omicidio del loro ospite alla sua stessa tavola. Ollo lo ha pugnalato.',
     },
   },
   olCraster: {
@@ -2136,8 +2176,8 @@ const wall = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, stabbed by Ollo in the mutiny that followed.',
-      it: 'Il lord comandante, pugnalato da Ollo nell’ammutinamento che è seguito.',
+      en: 'Jeor Mormont, then Lord Commander, stabbed by Ollo in the mutiny that followed.',
+      it: 'Jeor Mormont, allora lord comandante, pugnalato da Ollo nell’ammutinamento che è seguito.',
     },
   },
   kaDirk: {
@@ -3766,6 +3806,14 @@ const wall4 = {
       it: 'Suo marito, prigioniero a Castello Nero. Dalla muore dando alla luce il figlio di Mance.',
     },
   },
+  dlMance219B282: {
+    character: 'mance-rayder',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, then a prisoner at Castle Black. She dies giving birth to his son.',
+      it: 'Suo marito, allora prigioniero a Castello Nero. Dalla muore dando alla luce il figlio di Mance.',
+    },
+  },
   dlVal219: {
     character: 'val',
     type: { en: 'Sister', it: 'Sorella' },
@@ -3789,6 +3837,22 @@ const wall4 = {
     summary: {
       en: 'The King-Beyond-the-Wall, whose host he follows south at the head of the giants.',
       it: 'Il Re oltre la Barriera, di cui segue l’esercito verso sud alla testa dei giganti.',
+    },
+  },
+  mgMance159B282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host he follows south at the head of the giants.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, di cui segue l’esercito verso sud alla testa dei giganti.',
+    },
+  },
+  mgMance159B282B303: {
+    character: 'mance-rayder',
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host he follows south at the head of the giants.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, di cui segue l’esercito verso sud alla testa dei giganti.',
     },
   },
   mgTormund159: {
@@ -6032,18 +6096,18 @@ const wall6 = {
   },
   toMance325: {
     character: 'mance-rayder',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     summary: {
-      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Tormund believes Mance burned at Castle Black.',
-      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. Tormund crede che Mance sia bruciato a Castello Nero.',
+      en: 'The former King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Tormund believes Mance burned at Castle Black.',
+      it: 'L’ex Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. Tormund crede che Mance sia bruciato a Castello Nero.',
     },
   },
   toMance341: {
     character: 'mance-rayder',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     summary: {
-      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
-      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
+      en: 'The former King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
+      it: 'L’ex Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
     },
   },
   toStannis325: {
@@ -6100,6 +6164,14 @@ const wall6 = {
     summary: {
       en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk.',
       it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero.',
+    },
+  },
+  toMance272B303: {
+    character: 'mance-rayder',
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
+    summary: {
+      en: 'The former King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk.',
+      it: 'L’ex Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero.',
     },
   },
   toStannis272: {
@@ -9866,7 +9938,7 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         wall6.toJon272,
-        wall6.toMance272,
+        wall6.toMance272B303,
         wall6.toStannis272,
         wall4.toYgritte199,
       ],
@@ -9999,6 +10071,34 @@ export const season3Relationships = {
         wall.styManceFist,
       ],
     },
+    // Older stale cards (#2719), Jon III (282): Mance burns, as the books tell
+    // it there. Episode 52 only orders the entry.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall4.stJon199,
+        wall4.stNoye199,
+        wall4.stYgritte199,
+        wall.styJarlDead,
+        wall.styManceFistB282,
+      ],
+    },
+    // Older stale cards (#2719), Melisandre I (303): Mance is alive, no longer
+    // king. Episode 55 only orders the entry.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall4.stJon199,
+        wall4.stNoye199,
+        wall4.stYgritte199,
+        wall.styJarlDead,
+        wall.styManceFistB282B303,
+      ],
+    },
   ],
   // Books only: Jon I (151).
   'dalla': [
@@ -10021,6 +10121,14 @@ export const season3Relationships = {
       chapter: 219,
       source: 'chapter',
       value: [wall4.dlMance219, wall4.dlVal219, wall4.dlGilly219],
+    },
+    // Older stale cards (#2719), Jon III (282): Mance burns, as the books tell
+    // it there. Episode 52 only orders the entry.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [wall4.dlMance219B282, wall4.dlVal219, wall4.dlGilly219],
     },
   ],
   // Books only: Jon I (151), and Jarl in the past tense from his fall in Jon
@@ -10155,6 +10263,32 @@ export const season3Relationships = {
         wall.jarManceDead,
       ],
     },
+    // Older stale cards (#2719), Jon III (282): Mance burns, as the books tell
+    // it there. Episode 52 only orders the entry.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall.jarStyrDead,
+        wall.jarJonDead,
+        wall.jarValDead,
+        wall.jarManceDeadB282,
+      ],
+    },
+    // Older stale cards (#2719), Melisandre I (303): Mance is alive, no longer
+    // king. Episode 55 only orders the entry.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall.jarStyrDead,
+        wall.jarJonDead,
+        wall.jarValDead,
+        wall.jarManceDeadB282B303,
+      ],
+    },
   ],
   // Books only: the prologue (144), and Samwell I (162), where he dies.
   'small-paul': [
@@ -10169,6 +10303,19 @@ export const season3Relationships = {
       chapter: 162,
       source: 'chapter',
       value: [wall.spaSam, wall.spaGrenn, wall.spaChettDead, wall.spaJeorDead],
+    },
+    // Older stale cards (#2719), Samwell II (177): Jeor dies at Craster’s Keep,
+    // and Jon is no longer his steward. Episode 24 only orders the entry.
+    {
+      episode: 24,
+      chapter: 177,
+      source: 'chapter',
+      value: [
+        wall.spaSam,
+        wall.spaGrenn,
+        wall.spaChettDead,
+        wall.spaJeorDeadB177,
+      ],
     },
   ],
   // Books only: the prologue (144) and the mutiny in Samwell II (177).
@@ -10755,6 +10902,32 @@ export const season3Relationships = {
         wall4.mgNoye208,
         wall4.mgJon208,
         wall4.mgMance159,
+        wall4.mgTormund159,
+      ],
+    },
+    // Older stale cards (#2719), Jon III (282): Mance burns, as the books tell
+    // it there. Episode 52 only orders the entry.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall4.mgNoye208,
+        wall4.mgJon208,
+        wall4.mgMance159B282,
+        wall4.mgTormund159,
+      ],
+    },
+    // Older stale cards (#2719), Melisandre I (303): Mance is alive, no longer
+    // king. Episode 55 only orders the entry.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall4.mgNoye208,
+        wall4.mgJon208,
+        wall4.mgMance159B282B303,
         wall4.mgTormund159,
       ],
     },
