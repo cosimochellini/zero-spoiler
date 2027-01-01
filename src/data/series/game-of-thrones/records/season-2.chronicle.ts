@@ -3429,6 +3429,23 @@ export const season2Chronicles = {
         en: 'Yara and [[theon-greyjoy|Theon]] reach Meereen and offer [[daenerys-targaryen|Daenerys]] a hundred ships, if she helps them deal with their uncle [[euron-greyjoy|Euron]] and backs Yara’s claim to the Iron Islands. Daenerys agrees, if the ironborn stop raiding, reaving, pillaging and raping. Yara balks; Daenerys answers that their fathers left the world worse than they found it, and that together they can leave it better. Yara agrees, and the two seal their pact.',
       },
     ),
+    // The war in the south (#2770).
+    onScreen(
+      [62, 344],
+      { it: 'La flotta in fiamme', en: 'The burning fleet' },
+      {
+        it: 'A Roccia del Drago, alla tavola dipinta di [[daenerys-targaryen|Daenerys]], Yara e [[ellaria-sand|Ellaria]] chiedono di attaccare subito Approdo del Re. La regina sceglie invece il piano di [[tyrion-lannister|Tyrion]]: le navi di Yara porteranno Ellaria a Dorne e riporteranno l’esercito dorniano fino alla capitale. In mare Yara beve e scherza con Ellaria, e le dice che [[theon-greyjoy|Theon]] sarà il consigliere e la guardia di Yara, una volta ucciso lo zio. Poi, di notte, la flotta di [[euron-greyjoy|Euron]] attacca. La nave di Euron sperona quella di Yara, e i suoi uomini salgono a bordo. Yara ne abbatte molti, ma Euron la vince in un duello con le asce e la tiene sotto la lama, sfidando Theon a salvarla. Theon si getta in mare. Euron porta via Yara prigioniera, mentre la flotta di lei brucia.',
+        en: 'On Dragonstone, at [[daenerys-targaryen|Daenerys]]’s painted table, Yara and [[ellaria-sand|Ellaria]] press for an attack on King’s Landing at once. The queen chooses [[tyrion-lannister|Tyrion]]’s plan instead: Yara’s ships will carry Ellaria to Dorne and bring the Dornish army up to the capital. At sea Yara drinks and flirts with Ellaria, and tells her that [[theon-greyjoy|Theon]] will be Yara’s adviser and guard once their uncle is dead. Then, by night, [[euron-greyjoy|Euron]]’s fleet attacks. Euron’s ship rams Yara’s, and his men swarm aboard. Yara cuts many of them down, but Euron beats her in a fight with axes and holds her under his blade, daring Theon to save her. Theon throws himself into the sea. Euron takes Yara away as a prisoner, while her fleet burns.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Per le strade della capitale', en: 'Through the capital' },
+      {
+        it: '[[euron-greyjoy|Euron]] trascina Yara in catene per le strade di Approdo del Re, insieme a [[ellaria-sand|Ellaria]] e [[tyene-sand|Tyene]], mentre la folla lancia frutta marcia contro le prigioniere. Euron si fa beffe della nipote: dice che è un’accoglienza da eroi. Alla Fortezza Rossa Euron offre le tre donne in dono a [[cersei-lannister|Cersei]]. La regina accetta e nomina Euron comandante della propria flotta. Ellaria e Tyene restano a Cersei, che vuole punirle, e le guardie portano via Yara. A Roccia del Drago [[varys|Varys]] riferisce a [[daenerys-targaryen|Daenerys]] che Yara è stata catturata.',
+        en: '[[euron-greyjoy|Euron]] leads Yara, chained, across King’s Landing, with [[ellaria-sand|Ellaria]] and [[tyene-sand|Tyene]], while the crowd pelts the captives with rotten fruit. Euron mocks his niece, calling it a hero’s welcome. At the Red Keep Euron offers the three women to [[cersei-lannister|Cersei]] as a gift. The queen accepts and makes Euron commander of her fleet. Ellaria and Tyene are left for Cersei to punish, and guards lead Yara away. On Dragonstone, [[varys|Varys]] tells [[daenerys-targaryen|Daenerys]] that Yara has been captured.',
+      },
+    ),
   ],
   'aeron-greyjoy': [
     inBooks(
@@ -5243,6 +5260,39 @@ export const season2Chronicles = {
       {
         it: 'Come maestro delle leggi, lord Randyll Tarly siede nel concilio ristretto del lord reggente, [[kevan-lannister|Kevan Lannister]], accanto a [[mace-tyrell|Mace Tyrell]], ora Primo Cavaliere del re. Mace e Randyll hanno entrambi portato i loro eserciti ad Approdo del Re. Mentre un esercito di mercenari marcia su Capo Tempesta, i due lord sono riluttanti ad affrontare i mercenari prima del processo di [[margaery-tyrell|Margaery]], e Kevan li rimprovera entrambi. Quando Kevan annuncia che [[cersei-lannister|Cersei]] ha scelto il processo per combattimento, con ser [[robert-strong|Robert Strong]] come campione, Randyll esprime con Mace profondi dubbi su quel cavaliere. Poi il concilio si aggiorna a cinque giorni dopo.',
         en: 'As master of laws, Lord Randyll Tarly sits on the small council of the Lord Regent, [[kevan-lannister|Kevan Lannister]], beside [[mace-tyrell|Mace Tyrell]], now Hand of the King. Mace and Randyll have both brought armies to King’s Landing. With a host of sellswords marching on Storm’s End, the two lords are reluctant to move against the sellswords before [[margaery-tyrell|Margaery]]’s trial, and Kevan chides them both. When Kevan announces that [[cersei-lannister|Cersei]] has chosen trial by combat, with Ser [[robert-strong|Robert Strong]] as her champion, Randyll joins Mace in voicing deep misgivings about the knight. The council then adjourns for five days.',
+      },
+    ),
+    // The war in the south (#2770).
+    onScreen(
+      [62, 344],
+      { it: 'La fedeltà ai Tyrell', en: 'Faith with the Tyrells' },
+      {
+        it: 'Lord Randyll Tarly arriva ad Approdo del Re con il figlio [[dickon-tarly|Dickon]], tra i lord dell’Altopiano che [[cersei-lannister|Cersei]] convoca nella sala del trono. La regina chiede loro di restare fedeli al Trono di Spade e di non seguire Casa Tyrell dalla parte di [[daenerys-targaryen|Daenerys]]. Randyll fa notare che Daenerys ha tre draghi, e [[qyburn|Qyburn]] risponde che ci sta lavorando. Poi [[jaime-lannister|Jaime]] sbaglia il nome di Dickon e chiede a Randyll di parlargli da solo. Jaime vuole Randyll come proprio generale. Randyll non vuole rompere il giuramento fatto a [[olenna-tyrell|Olenna]], e non si fida dei Lannister dopo le Nozze Rosse. Jaime gli ricorda che Randyll ha giurato anche al trono, contrappone Cersei a una regina straniera con eserciti stranieri e promette a Randyll il titolo di Protettore del Sud.',
+        en: 'Lord Randyll Tarly comes to King’s Landing with his son [[dickon-tarly|Dickon]], among the lords of the Reach whom [[cersei-lannister|Cersei]] summons to the throne room. The queen asks them to stay loyal to the Iron Throne rather than follow House Tyrell over to [[daenerys-targaryen|Daenerys]]. Randyll points out that Daenerys has three dragons, and [[qyburn|Qyburn]] answers that he is working on it. Afterwards [[jaime-lannister|Jaime]] gets Dickon’s name wrong and asks Randyll for a word alone. Jaime wants Randyll as his general. Randyll will not break his oath to [[olenna-tyrell|Olenna]], and distrusts the Lannisters after the Red Wedding. Jaime points out that Randyll also swore to the Iron Throne, sets Cersei against a foreign queen with foreign armies, and promises to have Randyll made Warden of the South.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Contro Alto Giardino', en: 'Against Highgarden' },
+      {
+        it: 'Randyll ha abbandonato i Tyrell, che la sua casata ha servito per generazioni, e si è schierato con i Lannister. Con [[jaime-lannister|Jaime]] e [[bronn|Bronn]] guida l’esercito Lannister contro Alto Giardino, con il figlio [[dickon-tarly|Dickon]] al suo fianco, mentre [[olenna-tyrell|Olenna]] lo guarda arrivare da un balcone. La battaglia è rapida, e i soldati dei Tyrell vengono massacrati. Alto Giardino, la sede di quella che era la casata di cui Randyll era vassallo, cade.',
+        en: 'Randyll has turned from the Tyrells, whom his house has served for generations, to the Lannisters. With [[jaime-lannister|Jaime]] and [[bronn|Bronn]] he leads the Lannister army against Highgarden, his son [[dickon-tarly|Dickon]] at his side, while [[olenna-tyrell|Olenna]] watches it come from a balcony. The battle is swift, and the Tyrell soldiers are slaughtered. Highgarden, the seat of Randyll’s former liege lords, falls.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'I carri e il fiume', en: 'The wagons and the river' },
+      {
+        it: 'Ad Alto Giardino Randyll e il figlio [[dickon-tarly|Dickon]] svuotano i granai dei Tyrell e raccolgono il raccolto, con l’aiuto di [[bronn|Bronn]]. Durante la marcia Randyll riferisce a [[jaime-lannister|Jaime]] che l’oro dei Tyrell è arrivato ad Approdo del Re, e che i carri del grano devono passare il fiume in fretta, perché l’esercito diviso tra le due sponde è esposto. Randyll vorrebbe frustare chi resta indietro; Jaime preferisce prima avvertirli. Poi i dothraki caricano, e [[drogon|Drogon]] esce dalle nuvole con [[daenerys-targaryen|Daenerys]] in groppa. Randyll e Jaime radunano i soldati Lannister e Tarly, e la loro linea regge per un po’, ma il fuoco del drago e i cavalieri dothraki la spezzano.',
+        en: 'At Highgarden, Randyll and his son [[dickon-tarly|Dickon]] empty the Tyrell granaries and gather in the harvest, with [[bronn|Bronn]] to help. On the march Randyll tells [[jaime-lannister|Jaime]] that the Tyrell gold has reached King’s Landing, and that the grain wagons must cross the river quickly, since the army is exposed while it is split between the banks. Randyll would flog the stragglers; Jaime would warn them first. Then the Dothraki charge, and [[drogon|Drogon]] comes out of the clouds with [[daenerys-targaryen|Daenerys]] on his back. Randyll and Jaime rally the Lannister and Tarly soldiers, and their line holds for a time, but the dragon’s fire and the horsemen break it.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Non è la sua regina', en: 'Not his queen' },
+      {
+        it: 'Randyll è tra i prigionieri portati davanti a [[daenerys-targaryen|Daenerys]] dopo la battaglia. La regina offre loro di piegare il ginocchio o morire, e quando [[drogon|Drogon]] ruggisce quasi tutti si inginocchiano. Randyll no: ha già una regina. [[tyrion-lannister|Tyrion]] gli fa notare che Randyll ha scelto [[cersei-lannister|Cersei]] solo di recente, e Randyll chiama Tyrion parricida al servizio di un’invasora straniera. Tyrion propone la Barriera, ma Randyll risponde che Daenerys non è la sua regina e non può mandarcelo. Il figlio [[dickon-tarly|Dickon]] vuole morire con il padre, e Randyll, inorridito, cerca di zittire il ragazzo, poi annuisce quando Tyrion esorta Dickon a inginocchiarsi. Dickon rifiuta. Daenerys non vuole saperne delle celle, e Randyll prende per mano il figlio mentre Drogon li brucia.',
+        en: 'Randyll is among the prisoners brought before [[daenerys-targaryen|Daenerys]] after the battle. She offers them the knee or death, and when [[drogon|Drogon]] roars, most of the men kneel. Randyll does not: he already has a queen. [[tyrion-lannister|Tyrion]] points out that Randyll chose [[cersei-lannister|Cersei]] only lately, and Randyll calls Tyrion a kinslayer who serves a foreign invader. Tyrion proposes the Wall, but Randyll answers that Daenerys is not his queen and cannot send him there. His son [[dickon-tarly|Dickon]] insists on dying with his father, and Randyll, horrified, tries to silence the boy, then nods when Tyrion urges Dickon to kneel. Dickon refuses. Daenerys will not hear of the cells, and Randyll takes his son’s hand as Drogon burns them.',
       },
     ),
   ],

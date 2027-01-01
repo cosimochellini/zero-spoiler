@@ -876,11 +876,11 @@ Lyanna's and Rhaegar's stories. Its inventory is
 
 Its war in the south group (#2570) files Dickon Tarly at 62, where he gives
 Jaime his name at Cersei's court, with his death at 65. #2571 draws him in
-`art/oldtown.ts` beside his father: the Tarly standard, burnt from 65. The
-season's chronicles come with #2763; until then `coverage.json` waives his
-stories and the leads no story names. Harrag and three of the Lannister soldiers
-Arya meets stay pending. Its inventory is
-`docs/content-provenance/game-of-thrones-season-7-south.md`.
+`art/oldtown.ts` beside his father: the Tarly standard, burnt from 65. Season
+7's war in the south chronicles (#2770) give him his stories, from 62 to 65, so
+`coverage.json` no longer waives them. Harrag and three of the Lannister
+soldiers Arya meets stay pending, so the stories leave them unnamed. Its
+inventory is `docs/content-provenance/game-of-thrones-season-7-south.md`.
 
 Two named corpses (#2601) follow the owner's ruling that a corpse named on
 screen counts as a character. Weyland, the maester the archmaester names over
@@ -1566,8 +1566,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Places                 | 138                                                                                     |
 | Saga modules           | 8                                                                                       |
 | Line drawings          | 512, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
-| Chronicle stories      | 3207, for 340 characters                                                                |
-| Dated timelines        | 1765                                                                                    |
+| Chronicle stories      | 3231, for 341 characters                                                                |
+| Dated timelines        | 1766                                                                                    |
 | Affiliation steps      | 445                                                                                     |
 | Status steps           | 677                                                                                     |
 | Later visits to places | 54                                                                                      |

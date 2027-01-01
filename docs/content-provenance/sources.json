@@ -25252,6 +25252,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=746409",
       "contentSha256": "111e334ebaf92d534c0f2b06fab51e02415f14bfd9c37ab40b9304aeff4051bb"
     },
+    "got-en-Nymeria_(direwolf)-728336.json": {
+      "locale": "en",
+      "title": "Nymeria (direwolf)",
+      "revision": 728336,
+      "revisionDate": "2026-02-05T07:29:03Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Nymeria_%28direwolf%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728336",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728336",
+      "contentSha256": "b08ec3c3b1fae154508a94ba4f951a2075c260666c3a59af9551d8efd432c029"
+    },
     "got-en-Nymeria_Sand-735730.json": {
       "locale": "en",
       "title": "Nymeria Sand",
