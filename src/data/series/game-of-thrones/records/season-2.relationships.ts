@@ -6013,12 +6013,13 @@ const road4 = {
       it: 'La sorella di Jaime. Al banchetto di nozze ringrazia Brienne per aver riportato Jaime a casa, poi le chiede se ama Jaime. Brienne se ne va senza rispondere.',
     },
   },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   briJoffrey32: {
     character: 'joffrey-baratheon',
     type: { en: 'Late king', it: 'Defunto re' },
     summary: {
-      en: 'The king, who takes her for Renly’s killer when she bows at his wedding. He dies at the feast, poisoned.',
-      it: 'Il re, che quando Brienne si inchina alle sue nozze la scambia per l’assassina di Renly. Muore al banchetto, avvelenato.',
+      en: 'Joffrey, then king, who takes her for Renly’s killer when she bows at his wedding. He dies at the feast, poisoned.',
+      it: 'Joffrey, allora re, che quando Brienne si inchina alle sue nozze la scambia per l’assassina di Renly. Joffrey muore al banchetto, avvelenato.',
     },
   },
   // The show: "Oathkeeper" (34) and "First of His Name" (35).
@@ -9361,12 +9362,13 @@ const kingsLanding6 = {
       it: 'La madre di Tommen, che non si presenta al processo. Margaery capisce troppo tardi la trappola: il Credo Militante sbarra le porte e l’altofuoco esplode sotto il tempio.',
     },
   },
+  // Tommen dies in "The Winds of Winter" (60) (#2717).
   marTommen60: {
     character: 'tommen-baratheon',
     type: { en: 'Husband', it: 'Marito' },
     summary: {
-      en: 'Her husband, the king, kept away from the trial. Told of Margaery’s death, Tommen steps from a window.',
-      it: 'Il marito, il re, tenuto lontano dal processo. Saputo della morte di Margaery, Tommen si getta da una finestra.',
+      en: 'Her husband, then king, kept away from the trial. Told of Margaery’s death, Tommen steps from a window.',
+      it: 'Il marito, allora re, tenuto lontano dal processo. Saputo della morte di Margaery, Tommen si getta da una finestra.',
     },
   },
   marHighSparrow326: {

@@ -310,6 +310,15 @@ const links = {
       it: 'Il re sul trono che Viserys considerava di suo padre. Viserys è morto senza riprenderselo.',
     },
   },
+  // Robert dies in "You Win or You Die" (7) (#2717).
+  visRobertLate: {
+    character: 'robert-baratheon',
+    type: { en: 'Usurper', it: 'Usurpatore' },
+    summary: {
+      en: 'Robert, then the king on the throne Viserys called his father’s. Viserys died without taking it back.',
+      it: 'Robert, allora re sul trono che Viserys considerava di suo padre. Viserys è morto senza riprenderselo.',
+    },
+  },
 
   // Drogo
   droDaenerysPromised: {
@@ -2842,6 +2851,15 @@ const north = {
       it: 'Il re che ha servito come Primo Cavaliere. In punto di morte, dopo una caccia, Robert ha affidato a Eddard il regno finché il suo erede non fosse diventato adulto.',
     },
   },
+  // Robert dies in "You Win or You Die" (7) (#2717).
+  nedRobertLate: {
+    character: 'robert-baratheon',
+    type: { en: 'Old friend and late king', it: 'Vecchio amico e re defunto' },
+    summary: {
+      en: 'The king he served as Hand. Dying after a hunt, Robert named Eddard to rule until his heir came of age.',
+      it: 'Il re che ha servito come Primo Cavaliere. In punto di morte, dopo una caccia, Robert ha affidato a Eddard il regno finché il suo erede non fosse diventato adulto.',
+    },
+  },
   nedCersei: {
     character: 'cersei-lannister',
     type: { en: 'Enemy', it: 'Nemica' },
@@ -2872,6 +2890,15 @@ const north = {
     summary: {
       en: 'The boy king. Eddard confessed to treason and named him rightful king, and Joffrey had him beheaded all the same.',
       it: 'Il giovane re. Eddard ha confessato il tradimento e lo ha riconosciuto re legittimo, ma Joffrey lo ha fatto decapitare lo stesso.',
+    },
+  },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
+  nedJoffreyLate: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King who had him killed', it: 'Re che lo ha fatto uccidere' },
+    summary: {
+      en: 'Joffrey, then the boy king. Eddard confessed to treason and named him rightful king, and Joffrey had him beheaded all the same.',
+      it: 'Joffrey, allora giovane re. Eddard ha confessato il tradimento e lo ha riconosciuto re legittimo, ma Joffrey lo ha fatto decapitare lo stesso.',
     },
   },
   nedSansaExecution: {
@@ -3396,6 +3423,15 @@ const north = {
     summary: {
       en: 'The prince she is to marry. When he is bitten by Arya’s wolf, Sansa does not tell the king what she saw.',
       it: 'Il principe che dovrà sposare. Quando la lupa di Arya lo morde, Sansa non racconta al re ciò che ha visto.',
+    },
+  },
+  // Joffrey is king from "You Win or You Die" (7) (#2717).
+  sanJoffreyRiver7: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'Joffrey, then a prince, whom she is to marry. When he is bitten by Arya’s wolf, Sansa does not tell King Robert what she saw.',
+      it: 'Joffrey, allora principe, che Sansa dovrà sposare. Quando la lupa di Arya lo morde, Sansa non racconta a re Robert ciò che ha visto.',
     },
   },
   sanLadyDead: {
@@ -6468,6 +6504,15 @@ const crown = {
       it: 'Suo marito, il re. È morto per la ferita di un cinghiale durante una caccia.',
     },
   },
+  // Robert dies in "You Win or You Die" (7) (#2717).
+  cerRobertLate: {
+    character: 'robert-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, the late king. He died of a wound from a boar hunt.',
+      it: 'Suo marito, il defunto re. È morto per la ferita di un cinghiale durante una caccia.',
+    },
+  },
   cerJaimeFather: {
     character: 'jaime-lannister',
     type: { en: 'Brother and lover', it: 'Fratello e amante' },
@@ -6989,6 +7034,15 @@ const crown = {
       it: 'Il fratello maggiore, il re. Robert è morto per la ferita di un cinghiale durante una caccia.',
     },
   },
+  // Robert dies in "You Win or You Die" (7) (#2717).
+  renRobertLate: {
+    character: 'robert-baratheon',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His elder brother, the late king. Robert died of a wound from a boar hunt.',
+      it: 'Il fratello maggiore, il re defunto. Robert è morto per la ferita di un cinghiale durante una caccia.',
+    },
+  },
   renNedOffer: {
     character: 'eddard-stark',
     type: { en: 'Councillor', it: 'Consigliere' },
@@ -7305,6 +7359,15 @@ const crown = {
       it: 'Il re defunto, di cui eseguiva le condanne a morte. Robert è morto per la ferita di un cinghiale durante una caccia.',
     },
   },
+  // Robert dies in "You Win or You Die" (7) (#2717).
+  ilyRobertLate: {
+    character: 'robert-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The late king, whose death sentences he carried out. Robert died of a wound from a boar hunt.',
+      it: 'Il re defunto, di cui eseguiva le condanne a morte. Robert è morto per la ferita di un cinghiale durante una caccia.',
+    },
+  },
   ilyNed: {
     character: 'eddard-stark',
     type: { en: 'Man he beheaded', it: 'Uomo decapitato da lui' },
@@ -7361,6 +7424,15 @@ const crown = {
   barRobertDead: {
     character: 'robert-baratheon',
     type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king he was sworn to guard. Robert died of a wound from a boar hunt.',
+      it: 'Il re che lui aveva giurato di proteggere. Robert è morto per la ferita di un cinghiale durante una caccia.',
+    },
+  },
+  // Robert dies in "You Win or You Die" (7) (#2717).
+  barRobertLate: {
+    character: 'robert-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king he was sworn to guard. Robert died of a wound from a boar hunt.',
       it: 'Il re che lui aveva giurato di proteggere. Robert è morto per la ferita di un cinghiale durante una caccia.',
@@ -7594,6 +7666,15 @@ const crown = {
   pycRobertDead: {
     character: 'robert-baratheon',
     type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king he served as Grand Maester. Robert died of a wound from a boar hunt.',
+      it: 'Il re di cui è stato gran maestro. Robert è morto per la ferita di un cinghiale durante una caccia.',
+    },
+  },
+  // Robert dies in "You Win or You Die" (7) (#2717).
+  pycRobertLate: {
+    character: 'robert-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king he served as Grand Maester. Robert died of a wound from a boar hunt.',
       it: 'Il re di cui è stato gran maestro. Robert è morto per la ferita di un cinghiale durante una caccia.',
@@ -8597,6 +8678,15 @@ const crown = {
     summary: {
       en: 'The young king, who punishes him for a song about the late king and the queen.',
       it: 'Il giovane re, che lo punisce per una canzone sul re defunto e sulla regina.',
+    },
+  },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
+  marJoffreyLate: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King who punished him', it: 'Re che lo ha punito' },
+    summary: {
+      en: 'Joffrey, then the young king, who punishes him for a song about the late king and the queen.',
+      it: 'Joffrey, allora giovane re, che lo punisce per una canzone sul re defunto e sulla regina.',
     },
   },
   marIlyn: {
@@ -20769,6 +20859,15 @@ const kingsLanding4 = {
       it: 'Il re, suo nipote. Al banchetto di nozze gli versa il vino in testa e lo costringe a fargli da coppiere. Poi beve dalla coppa che Tyrion gli ha riempito, soffoca e muore a tavola.',
     },
   },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
+  tyrJoffreyLate: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His nephew Joffrey, then king. At his wedding feast he pours wine over Tyrion’s head and makes him his cupbearer. Then he drinks from the cup Tyrion filled, chokes and dies at the table.',
+      it: 'Suo nipote Joffrey, allora re. Al banchetto di nozze gli versa il vino in testa e lo costringe a fargli da coppiere. Poi beve dalla coppa che Tyrion gli ha riempito, soffoca e muore a tavola.',
+    },
+  },
   tyrCerseiArrest: {
     character: 'cersei-lannister',
     type: { en: 'Sister', it: 'Sorella' },
@@ -21062,6 +21161,15 @@ const kingsLanding4 = {
       it: 'Suo figlio, il re. Soffoca e muore al suo stesso banchetto di nozze, e lei ne stringe il corpo.',
     },
   },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
+  cerJoffreyLate: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, then king. He chokes and dies at his own wedding feast, and she holds his body.',
+      it: 'Suo figlio, allora re. Soffoca e muore al suo stesso banchetto di nozze, e lei ne stringe il corpo.',
+    },
+  },
   cerTyrionAccused: {
     character: 'tyrion-lannister',
     type: { en: 'Brother', it: 'Fratello' },
@@ -21326,6 +21434,15 @@ const kingsLanding4 = {
     summary: {
       en: 'His grandson, the king, who died at his wedding feast.',
       it: 'Suo nipote, il re, morto al banchetto di nozze.',
+    },
+  },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
+  tywJoffreyLate: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Grandson', it: 'Nipote' },
+    summary: {
+      en: 'His grandson, then king, who died at his wedding feast.',
+      it: 'Suo nipote, allora re, morto al banchetto di nozze.',
     },
   },
   tywTyrionAccused: {
@@ -21716,9 +21833,10 @@ const kingsLanding4 = {
   },
 
   // Loras, the show
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   lorJoffreyFeast: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king who married his sister. Loras walked out of the wedding feast when the dwarfs mocked Renly, and the king died there.',
       it: 'Il re che ha sposato sua sorella. Loras ha lasciato il banchetto di nozze quando i nani hanno deriso Renly, e lì il re è morto.',
@@ -21765,6 +21883,15 @@ const kingsLanding4 = {
     summary: {
       en: 'The king who once wanted him drowned. He died at his wedding feast.',
       it: 'Il re che un tempo voleva farlo annegare. È morto al suo banchetto di nozze.',
+    },
+  },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
+  donJoffreyLate: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The king who once wanted him drowned. Joffrey died at his wedding feast.',
+      it: 'Il re che un tempo voleva farlo annegare. Joffrey è morto al suo banchetto di nozze.',
     },
   },
 
@@ -21827,12 +21954,30 @@ const kingsLanding4 = {
       it: 'Il giovane re, per ordine del quale ha colpito Sansa. È morto al suo banchetto di nozze.',
     },
   },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
+  merJoffreyLate: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Joffrey, then the young king, on whose order he struck Sansa. Joffrey died at his wedding feast.',
+      it: 'Joffrey, allora giovane re, per ordine del quale ha colpito Sansa. Joffrey è morto al suo banchetto di nozze.',
+    },
+  },
   ilyJoffreyDead: {
     character: 'joffrey-baratheon',
     type: { en: 'King', it: 'Re' },
     summary: {
       en: 'The young king, who ordered him to behead Eddard Stark. He died at his wedding feast.',
       it: 'Il giovane re, che gli ha ordinato di decapitare Eddard Stark. È morto al suo banchetto di nozze.',
+    },
+  },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
+  ilyJoffreyLate: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Joffrey, then the young king, who ordered him to behead Eddard Stark. Joffrey died at his wedding feast.',
+      it: 'Joffrey, allora giovane re, che gli ha ordinato di decapitare Eddard Stark. Joffrey è morto al suo banchetto di nozze.',
     },
   },
 
@@ -21846,12 +21991,22 @@ const kingsLanding4 = {
       it: 'Il fratello maggiore, il re, morto al suo banchetto di nozze.',
     },
   },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
+  tomJoffreyLate: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His elder brother, then king, who died at his wedding feast.',
+      it: 'Il fratello maggiore, allora re, morto al suo banchetto di nozze.',
+    },
+  },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   varJoffreyDead: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king, who died at his wedding feast.',
-      it: 'Il re, morto al suo banchetto di nozze.',
+      en: 'Joffrey, then king, who died at his wedding feast.',
+      it: 'Joffrey, allora re, morto al suo banchetto di nozze.',
     },
   },
   varTyrionWarned: {
@@ -21949,6 +22104,15 @@ const eyrie4 = {
     summary: {
       en: 'The king, who dies at his wedding feast. In the confusion she slips away.',
       it: 'Il re, che muore al suo banchetto di nozze. Nella confusione lei si allontana di nascosto.',
+    },
+  },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
+  sanJoffreyLate: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Former betrothed', it: 'Ex promesso sposo' },
+    summary: {
+      en: 'Joffrey, then king, who dies at his wedding feast. In the confusion she slips away.',
+      it: 'Joffrey, allora re, che muore al suo banchetto di nozze. Nella confusione Sansa si allontana di nascosto.',
     },
   },
   sanTyrionCupbearer: {
@@ -32633,12 +32797,13 @@ const kingsLanding6 = {
       it: 'La Montagna, la guardia silenziosa di Cersei. Uccide un uomo del Credo Militante venuto a prenderla, ma il divieto di Tommen sul processo per combattimento la lascia senza campione.',
     },
   },
+  // Tommen dies in "The Winds of Winter" (60) (#2717).
   cerTommen60: {
     character: 'tommen-baratheon',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Her son, the king. On the day of her trial the Mountain keeps Tommen in the king’s chambers. When Tommen learns that Margaery died in the Great Sept, he steps from a window to his death, and Cersei has his body burned.',
-      it: 'Il figlio, il re. Il giorno del processo la Montagna trattiene Tommen nelle stanze del re. Quando Tommen scopre che Margaery è morta nel Grande Tempio di Baelor, si getta da una finestra, e Cersei ne fa bruciare il corpo.',
+      en: 'Her son, then king. On the day of her trial the Mountain keeps Tommen in the king’s chambers. When Tommen learns that Margaery died in the Great Sept, he steps from a window to his death, and Cersei has his body burned.',
+      it: 'Il figlio, allora re. Il giorno del processo la Montagna trattiene Tommen nelle stanze del re. Quando Tommen scopre che Margaery è morta nel Grande Tempio di Baelor, si getta da una finestra, e Cersei ne fa bruciare il corpo.',
     },
   },
   cerQyburn60: {
@@ -33135,6 +33300,15 @@ const kingsLanding6 = {
       it: 'Il giovane re, che Kevan serve come Primo Cavaliere. Tommen fissa i processi di Cersei e Loras e abolisce il processo per combattimento.',
     },
   },
+  // Tommen dies in "The Winds of Winter" (60) (#2717).
+  kevTommen60: {
+    character: 'tommen-baratheon',
+    type: { en: 'Great-nephew', it: 'Pronipote' },
+    summary: {
+      en: 'His great-nephew, then the young king, whom Kevan served as Hand. Tommen sets the trials of Cersei and Loras and forbids trial by combat.',
+      it: 'Il pronipote, allora giovane re, che Kevan serviva come Primo Cavaliere. Tommen fissa i processi di Cersei e Loras e abolisce il processo per combattimento.',
+    },
+  },
   kevCersei60: {
     character: 'cersei-lannister',
     type: { en: 'Niece', it: 'Nipote' },
@@ -33429,12 +33603,13 @@ const kingsLanding6 = {
       it: 'La septa che gridava vergogna durante la camminata di Cersei. Cersei lascia Unella sola con lui nelle segrete, e lui si toglie l’elmo.',
     },
   },
+  // Tommen dies in "The Winds of Winter" (60) (#2717).
   greTommen60: {
     character: 'tommen-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The young king, whom the Mountain holds back in the king’s chambers. When the Great Sept burns, Tommen steps from a window.',
-      it: 'Il giovane re, che la Montagna trattiene nelle stanze del re. Quando il Grande Tempio di Baelor brucia, Tommen si getta da una finestra.',
+      en: 'Tommen, then the young king, whom the Mountain holds back in the king’s chambers. When the Great Sept burns, Tommen steps from a window.',
+      it: 'Tommen, allora giovane re, che la Montagna trattiene nelle stanze del re. Quando il Grande Tempio di Baelor brucia, Tommen si getta da una finestra.',
     },
   },
   // Jaime, the show: "The Red Woman" (51) to "Blood of My Blood" (56), where
@@ -38449,12 +38624,13 @@ const riverlands6 = {
       it: 'La gemella. Tornato ad Approdo del Re, Jaime trova il Grande Tempio di Baelor distrutto e assiste all’incoronazione di Cersei a regina dei Sette Regni.',
     },
   },
+  // Tommen dies in "The Winds of Winter" (60) (#2717).
   jaiTommen60: {
     character: 'tommen-baratheon',
     type: { en: 'Late king and son', it: 'Re e figlio defunto' },
     summary: {
-      en: 'The boy king, who stripped Jaime of his place in the Kingsguard. Tommen threw himself from a window after the Great Sept burned.',
-      it: 'Il giovane re, che ha rimosso Jaime dalla Guardia reale. Tommen si è gettato da una finestra dopo l’incendio del Grande Tempio di Baelor.',
+      en: 'His son, then the boy king, who stripped Jaime of his place in the Kingsguard. Tommen threw himself from a window after the Great Sept burned.',
+      it: 'Suo figlio, allora giovane re, che ha rimosso Jaime dalla Guardia reale. Tommen si è gettato da una finestra dopo l’incendio del Grande Tempio di Baelor.',
     },
   },
   jaiWalder60: {
@@ -43582,6 +43758,18 @@ export const season1Relationships = {
         links.visRobertDead,
       ],
     },
+    // Older stale cards (#2717), the show’s, "You Win or You Die" (7): Robert dies.
+    {
+      episode: 7,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        links.visDaenerysDead,
+        links.visDrogoDead,
+        links.visJorahDead,
+        links.visRobertLate,
+      ],
+    },
     // Stage 4 follow-up (#1825): Daenerys banishes Jorah in "The Mountain
     // and the Viper" (38) and Daenerys VI (215).
     {
@@ -43592,7 +43780,7 @@ export const season1Relationships = {
         links.visDaenerysDead,
         links.visDrogoDead,
         followUp4.visJorahBanished,
-        links.visRobertDead,
+        links.visRobertLate,
       ],
     },
     {
@@ -45250,8 +45438,23 @@ export const season1Relationships = {
     {
       episode: 7,
       chapter: 50,
+      source: 'chapter',
       value: [
         north.nedRobertDead,
+        north.nedCersei,
+        north.nedPetyr,
+        north.nedSansaCourt,
+        north.nedArya,
+      ],
+    },
+    // Older stale cards (#2717): the show’s page at "You Win or You Die" (7),
+    // with Robert’s card retyped; the books keep the page above.
+    {
+      episode: 7,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north.nedRobertLate,
         north.nedCersei,
         north.nedPetyr,
         north.nedSansaCourt,
@@ -45261,6 +45464,7 @@ export const season1Relationships = {
     {
       episode: 9,
       chapter: 66,
+      source: 'chapter',
       value: [
         north.nedJoffreyExecution,
         north.nedSansaExecution,
@@ -45269,17 +45473,44 @@ export const season1Relationships = {
         north.nedRobertDead,
       ],
     },
-    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    // Older stale cards (#2717): the show’s page at "Baelor" (9),
+    // with Robert’s card from 7; the books keep the page above.
     {
-      episode: 72,
+      episode: 9,
       chapter: 344,
       source: 'episode',
       value: [
         north.nedJoffreyExecution,
         north.nedSansaExecution,
         north.nedAryaCrowd,
+        north.nedCerseiDead,
+        north.nedRobertLate,
+      ],
+    },
+    // Older stale cards (#2717), the show’s, "The Lion and the Rose" (32): Joffrey dies.
+    {
+      episode: 32,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north.nedJoffreyLate,
+        north.nedSansaExecution,
+        north.nedAryaCrowd,
+        north.nedCerseiDead,
+        north.nedRobertLate,
+      ],
+    },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north.nedJoffreyLate,
+        north.nedSansaExecution,
+        north.nedAryaCrowd,
         north.nedCersei72,
-        north.nedRobertDead,
+        north.nedRobertLate,
       ],
     },
   ],
@@ -46119,6 +46350,19 @@ export const season1Relationships = {
         north.sanCersei,
       ],
     },
+    // Older stale cards (#2717), the show’s, "You Win or You Die" (7): Joffrey is king.
+    {
+      episode: 7,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north.sanJoffreyRiver7,
+        north.sanLadyDead,
+        north.sanEddardLady,
+        north.sanAryaQuarrel,
+        north.sanCersei,
+      ],
+    },
     {
       episode: 8,
       chapter: 52,
@@ -46365,7 +46609,7 @@ export const season1Relationships = {
       chapter: 204,
       source: 'episode',
       value: [
-        eyrie4.sanJoffreyDead,
+        eyrie4.sanJoffreyLate,
         eyrie4.sanDontosFeast,
         eyrie4.sanTyrionCupbearer,
         kingsLanding3.sanCatelynDead,
@@ -46400,11 +46644,26 @@ export const season1Relationships = {
     {
       episode: 33,
       chapter: 205,
+      source: 'chapter',
       value: [
         eyrie4.sanPetyrWaits,
         eyrie4.sanDontosKilled,
         eyrie4.sanTyrionAccused,
         eyrie4.sanJoffreyDead,
+        kingsLanding3.sanCatelynDead,
+      ],
+    },
+    // Older stale cards (#2717): the show’s page at "Breaker of Chains" (33),
+    // with Joffrey’s card from 32; the books keep the page above.
+    {
+      episode: 33,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        eyrie4.sanPetyrWaits,
+        eyrie4.sanDontosKilled,
+        eyrie4.sanTyrionAccused,
+        eyrie4.sanJoffreyLate,
         kingsLanding3.sanCatelynDead,
       ],
     },
@@ -46417,7 +46676,7 @@ export const season1Relationships = {
         eyrie4.sanPetyrNecklace,
         eyrie4.sanCerseiHunts,
         eyrie4.sanTyrionAccused,
-        eyrie4.sanJoffreyDead,
+        eyrie4.sanJoffreyLate,
         eyrie4.sanDontosKilled,
       ],
     },
@@ -53982,7 +54241,7 @@ export const season1Relationships = {
       chapter: 204,
       source: 'episode',
       value: [
-        kingsLanding4.tyrJoffreyCup,
+        kingsLanding4.tyrJoffreyLate,
         kingsLanding4.tyrCerseiArrest,
         kingsLanding4.tyrSansaGone,
         kingsLanding4.tyrShaeShip,
@@ -54623,6 +54882,7 @@ export const season1Relationships = {
     {
       episode: 7,
       chapter: 50,
+      source: 'chapter',
       value: [
         crown.cerNed,
         crown.cerJaimeFather,
@@ -54631,14 +54891,43 @@ export const season1Relationships = {
         crown.cerTyrion,
       ],
     },
+    // Older stale cards (#2717): the show’s page at "You Win or You Die" (7),
+    // with Robert’s card reworded; the books keep the page above.
+    {
+      episode: 7,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        crown.cerNed,
+        crown.cerJaimeFather,
+        crown.cerJoffreyKing,
+        crown.cerRobertLate,
+        crown.cerTyrion,
+      ],
+    },
     {
       episode: 9,
       chapter: 66,
+      source: 'chapter',
       value: [
         crown.cerNedDead,
         crown.cerJaimeCaptive,
         crown.cerJoffreyKing,
         crown.cerRobertDead,
+        crown.cerTyrion,
+      ],
+    },
+    // Older stale cards (#2717): the show’s page at "Baelor" (9),
+    // with Robert’s card from 7; the books keep the page above.
+    {
+      episode: 9,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        crown.cerNedDead,
+        crown.cerJaimeCaptive,
+        crown.cerJoffreyKing,
+        crown.cerRobertLate,
         crown.cerTyrion,
       ],
     },
@@ -54651,7 +54940,7 @@ export const season1Relationships = {
         crown.cerJaimeCaptive,
         crown.cerJoffreyKing,
         crown.cerNedDead,
-        crown.cerRobertDead,
+        crown.cerRobertLate,
       ],
     },
     // Stage 2 (#1479): she has the woman she takes for Tyrion's lover
@@ -54761,7 +55050,7 @@ export const season1Relationships = {
       chapter: 204,
       source: 'episode',
       value: [
-        kingsLanding4.cerJoffreyDies,
+        kingsLanding4.cerJoffreyLate,
         kingsLanding4.cerTyrionAccused,
         kingsLanding4.cerMargaeryWidowed,
         kingsLanding3.cerTywinMarry,
@@ -56217,7 +56506,7 @@ export const season1Relationships = {
       chapter: 204,
       source: 'episode',
       value: [
-        kingsLanding4.tywJoffreyDead,
+        kingsLanding4.tywJoffreyLate,
         kingsLanding4.tywTyrionAccused,
         kingsLanding4.tywCerseiMourns,
         kingsLanding3.tywWalder,
@@ -56232,7 +56521,7 @@ export const season1Relationships = {
       value: [
         kingsLanding4.tywTommenLessons,
         kingsLanding4.tywOberynJudge,
-        kingsLanding4.tywJoffreyDead,
+        kingsLanding4.tywJoffreyLate,
         kingsLanding4.tywTyrionAccused,
         kingsLanding4.tywCerseiMourns,
       ],
@@ -56640,9 +56929,24 @@ export const season1Relationships = {
     {
       episode: 32,
       chapter: 204,
+      source: 'chapter',
       value: [
         crown.tomCersei,
         kingsLanding4.tomJoffreyDies,
+        crown.tomJaime,
+        crown.tomMyrcella,
+        crown.tomRobertDead,
+      ],
+    },
+    // Older stale cards (#2717): the show’s page at "The Lion and the Rose" (32),
+    // with Joffrey’s card reworded; the books keep the page above.
+    {
+      episode: 32,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        crown.tomCersei,
+        kingsLanding4.tomJoffreyLate,
         crown.tomJaime,
         crown.tomMyrcella,
         crown.tomRobertDead,
@@ -56952,7 +57256,7 @@ export const season1Relationships = {
       chapter: 50,
       source: 'episode',
       value: [
-        crown.renRobertDead,
+        crown.renRobertLate,
         crown.renNedOffer,
         crown.renLorasFledEpisode,
       ],
@@ -56971,7 +57275,7 @@ export const season1Relationships = {
       episode: 9,
       chapter: 66,
       source: 'episode',
-      value: [crown.renRobertDead, crown.renNedDead, crown.renLorasFledEpisode],
+      value: [crown.renRobertLate, crown.renNedDead, crown.renLorasFledEpisode],
     },
     {
       episode: 9,
@@ -57893,11 +58197,33 @@ export const season1Relationships = {
   ],
   'ilyn-payne': [
     { episode: 2, chapter: 16, value: [crown.ilySansa, crown.ilyRobert] },
-    { episode: 7, chapter: 50, value: [crown.ilySansa, crown.ilyRobertDead] },
+    {
+      episode: 7,
+      chapter: 50,
+      source: 'chapter',
+      value: [crown.ilySansa, crown.ilyRobertDead],
+    },
+    // Older stale cards (#2717): the show’s page at "You Win or You Die" (7),
+    // with Robert’s card retyped; the books keep the page above.
+    {
+      episode: 7,
+      chapter: 344,
+      source: 'episode',
+      value: [crown.ilySansa, crown.ilyRobertLate],
+    },
     {
       episode: 9,
       chapter: 66,
+      source: 'chapter',
       value: [crown.ilyNed, crown.ilyJoffrey, crown.ilyRobertDead],
+    },
+    // Older stale cards (#2717): the show’s page at "Baelor" (9),
+    // with Robert’s card from 7; the books keep the page above.
+    {
+      episode: 9,
+      chapter: 344,
+      source: 'episode',
+      value: [crown.ilyNed, crown.ilyJoffrey, crown.ilyRobertLate],
     },
     {
       episode: 10,
@@ -57907,7 +58233,7 @@ export const season1Relationships = {
         crown.ilyMarillion,
         crown.ilyNed,
         crown.ilyJoffrey,
-        crown.ilyRobertDead,
+        crown.ilyRobertLate,
       ],
     },
     // Stage 4 (#1763, round 1): the king dies at his wedding feast, "The
@@ -57919,8 +58245,8 @@ export const season1Relationships = {
       value: [
         crown.ilyMarillion,
         crown.ilyNed,
-        kingsLanding4.ilyJoffreyDead,
-        crown.ilyRobertDead,
+        kingsLanding4.ilyJoffreyLate,
+        crown.ilyRobertLate,
       ],
     },
     {
@@ -57960,8 +58286,22 @@ export const season1Relationships = {
     {
       episode: 7,
       chapter: 50,
+      source: 'chapter',
       value: [
         crown.barRobertDead,
+        crown.barNedProtector,
+        crown.barJoffrey,
+        crown.barHugh,
+      ],
+    },
+    // Older stale cards (#2717): the show’s page at "You Win or You Die" (7),
+    // with Robert’s card retyped; the books keep the page above.
+    {
+      episode: 7,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        crown.barRobertLate,
         crown.barNedProtector,
         crown.barJoffrey,
         crown.barHugh,
@@ -57970,10 +58310,24 @@ export const season1Relationships = {
     {
       episode: 8,
       chapter: 58,
+      source: 'chapter',
       value: [
         crown.barJoffreyDismissal,
         crown.barJaime,
         crown.barRobertDead,
+        crown.barHugh,
+      ],
+    },
+    // Older stale cards (#2717): the show’s page at "The Pointy End" (8),
+    // with Robert’s card from 7; the books keep the page above.
+    {
+      episode: 8,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        crown.barJoffreyDismissal,
+        crown.barJaime,
+        crown.barRobertLate,
         crown.barHugh,
       ],
     },
@@ -57989,7 +58343,7 @@ export const season1Relationships = {
         essos3.barDaenerysSworn,
         essos3.barJorahKnown,
         crown.barJoffreyDismissal,
-        crown.barRobertDead,
+        crown.barRobertLate,
       ],
     },
     {
@@ -58000,7 +58354,7 @@ export const season1Relationships = {
         essos3.barDaenerysRebuke,
         essos3.barJorahRival,
         crown.barJoffreyDismissal,
-        crown.barRobertDead,
+        crown.barRobertLate,
       ],
     },
     {
@@ -59090,8 +59444,23 @@ export const season1Relationships = {
     {
       episode: 7,
       chapter: 50,
+      source: 'chapter',
       value: [
         crown.pycRobertDead,
+        crown.pycNedSeized,
+        crown.pycJoffrey,
+        crown.pycCersei,
+        crown.pycVarys,
+      ],
+    },
+    // Older stale cards (#2717): the show’s page at "You Win or You Die" (7),
+    // with Robert’s card retyped; the books keep the page above.
+    {
+      episode: 7,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        crown.pycRobertLate,
         crown.pycNedSeized,
         crown.pycJoffrey,
         crown.pycCersei,
@@ -59101,11 +59470,26 @@ export const season1Relationships = {
     {
       episode: 9,
       chapter: 66,
+      source: 'chapter',
       value: [
         crown.pycNedDead,
         crown.pycJoffrey,
         crown.pycCersei,
         crown.pycRobertDead,
+        crown.pycVarys,
+      ],
+    },
+    // Older stale cards (#2717): the show’s page at "Baelor" (9),
+    // with Robert’s card from 7; the books keep the page above.
+    {
+      episode: 9,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        crown.pycNedDead,
+        crown.pycJoffrey,
+        crown.pycCersei,
+        crown.pycRobertLate,
         crown.pycVarys,
       ],
     },
@@ -59118,7 +59502,7 @@ export const season1Relationships = {
         crown.pycNedDead,
         crown.pycJoffrey,
         crown.pycCersei,
-        crown.pycRobertDead,
+        crown.pycRobertLate,
       ],
     },
     // Stage 2 (#1479): arrested for passing Tyrion's secret to the queen.
@@ -60810,9 +61194,23 @@ export const season1Relationships = {
     {
       episode: 32,
       chapter: 204,
+      source: 'chapter',
       value: [
         crown.merSansa,
         kingsLanding4.merJoffreyDead,
+        crown.merArya,
+        crown.merSyrio,
+      ],
+    },
+    // Older stale cards (#2717): the show’s page at "The Lion and the Rose" (32),
+    // with Joffrey’s card reworded; the books keep the page above.
+    {
+      episode: 32,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        crown.merSansa,
+        kingsLanding4.merJoffreyLate,
         crown.merArya,
         crown.merSyrio,
       ],
@@ -60828,7 +61226,7 @@ export const season1Relationships = {
       value: [
         braavos5.merMace44,
         braavos5.merCersei44,
-        kingsLanding4.merJoffreyDead,
+        kingsLanding4.merJoffreyLate,
         crown.merSansa,
         crown.merArya,
       ],
@@ -60842,7 +61240,7 @@ export const season1Relationships = {
         braavos5.merSyrio50,
         braavos5.merMace50,
         braavos5.merCersei50,
-        kingsLanding4.merJoffreyDead,
+        kingsLanding4.merJoffreyLate,
       ],
     },
     // Season 8 (#2692), "The Bells" (72): Cersei dies.
@@ -60855,7 +61253,7 @@ export const season1Relationships = {
         braavos5.merSyrio50,
         braavos5.merMace50,
         braavos5.merCersei72,
-        kingsLanding4.merJoffreyDead,
+        kingsLanding4.merJoffreyLate,
       ],
     },
   ],
@@ -61181,10 +61579,23 @@ export const season1Relationships = {
     {
       episode: 33,
       chapter: 205,
+      source: 'chapter',
       value: [
         kingsLanding4.donPetyrBolts,
         kingsLanding4.donSansaFled,
         kingsLanding4.donJoffreyDead,
+      ],
+    },
+    // Older stale cards (#2717): the show’s page at "Breaker of Chains" (33),
+    // with Joffrey’s card retyped; the books keep the page above.
+    {
+      episode: 33,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding4.donPetyrBolts,
+        kingsLanding4.donSansaFled,
+        kingsLanding4.donJoffreyLate,
       ],
     },
   ],
@@ -62007,7 +62418,7 @@ export const season1Relationships = {
       value: [
         kingsLanding6.kevCersei60,
         kingsLanding6.kevLancel60,
-        kingsLanding6.kevTommen58,
+        kingsLanding6.kevTommen60,
         kingsLanding6.kevJaime54,
         kingsLanding6.kevOlenna57,
       ],
@@ -63010,6 +63421,18 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         crown.marJoffrey,
+        crown.marIlyn,
+        riverlands3.mrCatelyn,
+        crown.marTyrion,
+      ],
+    },
+    // Older stale cards (#2717), the show’s, "The Lion and the Rose" (32): Joffrey dies.
+    {
+      episode: 32,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        crown.marJoffreyLate,
         crown.marIlyn,
         riverlands3.mrCatelyn,
         crown.marTyrion,
