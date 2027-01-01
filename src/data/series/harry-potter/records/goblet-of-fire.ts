@@ -1,4 +1,5 @@
 import { gobletOfFireHogwarts } from './goblet-of-fire-hogwarts'
+import { gobletOfFireLast } from './goblet-of-fire-last'
 import { gobletOfFireMinistry } from './goblet-of-fire-ministry'
 import { gobletOfFireTournament } from './goblet-of-fire-tournament'
 import { gobletOfFireWorldCup } from './goblet-of-fire-world-cup'
@@ -117,6 +118,7 @@ export const gobletOfFire: PotterSaga = {
     ...gobletOfFireMinistry.entries,
     ...gobletOfFireHogwarts.entries,
     ...gobletOfFireTournament.entries,
+    ...gobletOfFireLast.entries,
   ],
   dossiers: {
     'viktor-krum': {
@@ -395,5 +397,6 @@ export const gobletOfFire: PotterSaga = {
     ...gobletOfFireMinistry.dossiers,
     ...gobletOfFireHogwarts.dossiers,
     ...gobletOfFireTournament.dossiers,
+    ...gobletOfFireLast.dossiers,
   },
 }
