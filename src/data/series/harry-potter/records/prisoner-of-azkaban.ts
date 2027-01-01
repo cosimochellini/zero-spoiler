@@ -1,3 +1,4 @@
+import { prisonerOfAzkabanWizardingWorld } from './prisoner-of-azkaban-wizarding-world'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -50,6 +51,7 @@ export const prisonerOfAzkaban: PotterSaga = {
       },
       visual: { art: 'sybill-trelawney', tint: 'violet' },
     },
+    ...prisonerOfAzkabanWizardingWorld.entries,
   ],
   dossiers: {
     'remus-lupin': {
@@ -121,5 +123,6 @@ export const prisonerOfAzkaban: PotterSaga = {
       },
       status: [{ ...NOT_SHOWN, chapter: 41, film: 3, value: 'alive' }],
     },
+    ...prisonerOfAzkabanWizardingWorld.dossiers,
   },
 }
