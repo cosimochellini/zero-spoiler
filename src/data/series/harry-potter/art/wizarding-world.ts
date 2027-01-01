@@ -1,4 +1,4 @@
-import { circle, dots, ellipse, shadow, star } from '~/lib/svg/primitives'
+import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
 /**
@@ -106,52 +106,41 @@ export const WIZARDING_WORLD_DRAWINGS = {
     { d: 'M98 60 l6 -10 M98 72 l7 -12 M108 168 l6 -6', role: 'ambient' },
     shadow(80, 192, 52),
   ],
-  // A wizard seen from behind, his wand alight, in tint, before a sealed
-  // door: he works in Egypt for the wizards' bank, chapter 29. The door, the
-  // robes and the hat are ours: the first two books do not describe them.
+  // The eldest Weasley (chapter 6), ponytail and fang earring.
   'bill-weasley': [
-    { d: 'M12 184 V44 M148 184 V44 M6 44 H154 V26 H6 Z' },
-    { d: 'M30 184 V60 H130 V184' },
     {
-      d: 'M12 78 H30 M12 112 H30 M12 146 H30 M130 78 H148 M130 112 H148 M130 146 H148 M44 26 V44 M80 26 V44 M116 26 V44',
-      role: 'soft',
+      d: 'M38 81Q20 25 70 21Q116 2 128 65L115 87M43 69L48 109L77 137L106 115L116 64Q90 51 78 36Q68 57 43 69ZM44 73Q25 66 34 85L45 90M115 73Q135 63 123 89L112 94M121 93Q145 106 133 133L149 150Q116 144 114 123ZM65 128L61 141L17 159L10 174M95 125L101 142L123 155L130 174',
     },
-    { d: 'M44 114 L54 90 L58 70 L74 88 L84 114' },
-    { d: ellipse(64, 115, 27, 6) },
-    { d: 'M50 121 Q50 134 64 136 Q78 134 78 121' },
-    { d: 'M52 133 Q40 140 36 184 H94 Q92 156 88 146' },
-    { d: 'M76 133 L98 110 L106 117 L88 146' },
-    { d: 'M64 144 V184 M50 154 L46 184 M78 154 L82 184', role: 'soft' },
-    { d: 'M102 111 L110 97' },
     {
-      d: `${star(114, 86, 11, 5)} M114 72 V68 M124 76 L127 73 M104 76 L101 73`,
+      d: 'M48 75L68 79M90 78L110 73M54 82L67 84M92 83L104 81M78 80L72 99L81 101M65 111Q83 119 94 107',
+    },
+    {
+      d: 'M34 90L43 91Q45 109 33 120ZM37 59Q43 34 72 29M89 29Q112 36 118 54M124 108Q131 111 128 128',
       role: 'accent',
     },
     {
-      d: `${circle(114, 142, 6)} M106 156 H122 M106 164 H122 M106 172 H122`,
+      d: 'M61 141L80 168L101 142M49 148L43 165L69 159M109 148L116 165L92 159M54 93L57 95M98 92L101 90',
       role: 'soft',
     },
-    { d: 'M136 100 l6 -10 M136 134 l6 -10 M18 134 l6 -10', role: 'ambient' },
-    shadow(80, 190, 70),
+    shadow(80, 188, 46),
   ],
-  // The Snitch, in tint, a moment before his hand closes on it. He was the
-  // Seeker Gryffindor still talks about: chapter 9.
+  // The stocky former Seeker (chapter 9), with a face full of freckles.
   'charlie-weasley': [
-    { d: circle(100, 48, 14), role: 'accent' },
-    { d: 'M87 42 Q66 16 34 22 Q42 34 58 36 Q50 42 44 44 Q62 54 86 50' },
     {
-      d: 'M113 42 Q128 18 154 22 Q150 34 138 38 Q144 42 148 46 Q132 54 114 50',
+      d: 'M32 73L23 45L33 48L23 29L47 35L51 17L65 28L81 12L90 24L118 14L110 34L139 30L126 52L134 56L123 79L112 56L93 59L73 46L57 58L44 54ZM35 74Q16 66 28 90L38 94L45 115Q80 144 116 115L124 94Q149 78 128 73M36 73L38 94M124 94L123 78M47 117L38 132Q10 132 4 174M113 117L122 132Q150 132 156 174',
     },
-    { d: 'M78 36 L58 28 M78 46 L60 42 M122 36 L138 28', role: 'soft' },
     {
-      d: 'M20 150 L46 116 Q50 96 62 84 Q70 78 73 86 L68 102 L84 76 Q92 70 95 78 L86 104 L106 80 Q114 76 116 84 L102 110 L118 94 Q126 92 125 100 L106 126 Q96 142 78 146 L52 174',
+      d: 'M45 68L68 74M115 68L92 74M47 82Q56 75 66 82M94 82Q104 75 114 82M76 78L70 96L87 95M55 103Q76 113 107 102Q85 132 55 103Z',
     },
-    { d: 'M68 112 Q74 104 84 106 M86 114 Q92 106 100 112', role: 'soft' },
-    { d: 'M14 144 L58 180 L50 190 L6 154 Z' },
-    { d: 'M18 156 L52 184', role: 'soft' },
-    { d: 'M96 44 Q100 38 106 40', role: 'soft' },
-    { d: 'M76 138 l10 -14 M86 136 l10 -14 M66 146 l8 -11', role: 'ambient' },
-    { d: 'M126 66 l10 8 M118 70 l6 10', role: 'ambient' },
+    {
+      d: 'M45 89H47M54 94H56M60 88H62M49 98H51M64 96H66M94 96H96M98 88H100M104 94H106M113 89H115M109 98H111M37 45L48 42M84 34L100 26',
+      role: 'accent',
+    },
+    {
+      d: 'M37 132Q80 170 123 132M31 138Q80 184 129 138M23 154L19 170M137 154L141 170',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // Hermione's father at work, a dentist: chapter 12. The mask, in tint, and
   // the little mirror are any dentist's: the books do not say how he looks.
