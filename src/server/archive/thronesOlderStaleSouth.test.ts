@@ -582,6 +582,43 @@ const PINS: StalePin[] = [
       it: 'che ha accettato le condizioni di Doran: Myrcella sarebbe tornata',
     },
   },
+  {
+    owner: 'doran-martell',
+    person: 'jaime-lannister',
+    at: 50,
+    through: 50,
+    retyped: false,
+    type: { en: 'Lannister guest', it: 'Ospite Lannister' },
+    words: {
+      en: 'Doran drank to King Tommen and let Jaime take Myrcella home',
+      it: 'Doran ha brindato a re Tommen e ha lasciato che Jaime riportasse',
+    },
+  },
+  {
+    owner: 'areo-hotah',
+    person: 'jaime-lannister',
+    at: 50,
+    through: 50,
+    snapshot: true,
+    retyped: false,
+    type: { en: 'Lannister guest', it: 'Ospite Lannister' },
+    words: {
+      en: 'whom Areo escorted to the prince. Doran let Jaime take',
+      it: 'che Areo ha accompagnato dal principe. Doran ha lasciato',
+    },
+  },
+  {
+    owner: 'ellaria-sand',
+    person: 'doran-martell',
+    at: 50,
+    through: 50,
+    retyped: false,
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    words: {
+      en: 'who drank to King Tommen and let Myrcella leave for home',
+      it: 'che ha brindato a re Tommen e ha lasciato partire Myrcella',
+    },
+  },
 
   // Ellaria kills Doran, and the Sand Snakes Trystane, in "The Red Woman" (51).
   {

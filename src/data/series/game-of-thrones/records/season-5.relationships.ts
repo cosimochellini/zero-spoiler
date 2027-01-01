@@ -994,6 +994,15 @@ const dorne = {
       it: 'Il fratello di Cersei, che entra nei Giardini dell’Acqua in vesti dorniane per riportare Myrcella a casa. Le guardie di Doran arrestano Jaime.',
     },
   },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  dorJaime50: {
+    character: 'jaime-lannister',
+    type: { en: 'Lannister guest', it: 'Ospite Lannister' },
+    summary: {
+      en: 'Jaime, Cersei’s brother, whom Doran received instead of having Jaime beheaded. Doran drank to King Tommen and let Jaime take Myrcella home, with Trystane.',
+      it: 'Jaime, il fratello di Cersei, che Doran ha ricevuto invece di farlo decapitare. Doran ha brindato a re Tommen e ha lasciato che Jaime riportasse a casa Myrcella, insieme a Trystane.',
+    },
+  },
   dorJaime49: {
     character: 'jaime-lannister',
     type: { en: 'Lannister guest', it: 'Ospite Lannister' },
@@ -1227,6 +1236,15 @@ const dorne = {
     summary: {
       en: 'The sellsword knight who struck Trystane. Areo leads Bronn from the cells to the prince, then knocks Bronn to the floor with an elbow: the price Trystane asks for letting Bronn go.',
       it: 'Il cavaliere mercenario che ha colpito Trystane. Areo porta Bronn dalle celle al principe, poi stende Bronn con una gomitata: è il prezzo che Trystane chiede per lasciare andare Bronn.',
+    },
+  },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  areJaime50: {
+    character: 'jaime-lannister',
+    type: { en: 'Lannister guest', it: 'Ospite Lannister' },
+    summary: {
+      en: 'Jaime, Cersei’s brother, whom Areo escorted to the prince. Doran let Jaime take Myrcella home.',
+      it: 'Jaime, il fratello di Cersei, che Areo ha accompagnato dal principe. Doran ha lasciato che Jaime riportasse Myrcella a casa.',
     },
   },
   areJaime49: {
@@ -4610,7 +4628,7 @@ export const season5Relationships = {
         dorne.dorMyrcella50,
         dorne.dorEllaria50,
         dorne.dorTrystane50,
-        dorne.dorJaime49,
+        dorne.dorJaime50,
         dorne.dorObara49,
       ],
     },
@@ -4699,6 +4717,19 @@ export const season5Relationships = {
       value: [
         dorne.areDoran49,
         dorne.areJaime49,
+        dorne.areBronn49,
+        dorne.areEllaria49,
+        dorne.areObara49,
+      ],
+    },
+    // Older stale cards (#2718), the show’s, "Mother’s Mercy" (50): Myrcella leaves Dorne and dies.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne.areDoran49,
+        dorne.areJaime50,
         dorne.areBronn49,
         dorne.areEllaria49,
         dorne.areObara49,

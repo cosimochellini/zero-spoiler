@@ -773,9 +773,10 @@ const HELD: HeldRow[] = [
     unit: 'episode',
     at: 51,
     type: { en: 'Prince she kills', it: 'Principe che uccide' },
+    // The words of the card at 50, past tense since #2718.
     gone: {
-      en: ['In the courtyard she must swear Doran allegiance or die'],
-      it: ['Nel cortile deve giurare fedeltà a Doran o morire'],
+      en: ['In the courtyard she had to swear Doran allegiance or die'],
+      it: ['Nel cortile Ellaria ha dovuto giurare fedeltà a Doran o morire'],
     },
   },
   {

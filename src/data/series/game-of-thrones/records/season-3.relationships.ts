@@ -4336,6 +4336,15 @@ const dorne5 = {
       it: 'Il fratello di Cersei, che arriva per primo da Myrcella e viene arrestato con le Serpi delle Sabbie.',
     },
   },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  ellDoran50: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'Oberyn’s brother, who drank to King Tommen and let Myrcella leave for home. Ellaria called Doran spineless. In the courtyard she had to swear Doran allegiance or die, and knelt.',
+      it: 'Il fratello di Oberyn, che ha brindato a re Tommen e ha lasciato partire Myrcella verso casa. Ellaria ha accusato Doran di non avere spina dorsale. Nel cortile Ellaria ha dovuto giurare fedeltà a Doran o morire, e si è inginocchiata.',
+    },
+  },
   ellDoran49: {
     character: 'doran-martell',
     type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
@@ -9148,7 +9157,7 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         dorne5.ellMyrcella50,
-        dorne5.ellDoran49,
+        dorne5.ellDoran50,
         dorne5.ellJaime49,
         dorne5.ellObara49,
         dorne4.ellOberynKilled,
