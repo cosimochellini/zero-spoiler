@@ -15,11 +15,14 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // half of a page both media shared, which the books keep as it was. `words`
 // are new on the card at `at`; `type` is its type there, new at `at` unless
 // `retyped` is false. `through` is the last episode the page shows the card.
-// `book` is a site chapter where the books show the same person's card, which
-// keeps its old words.
+// `book` is a site chapter where the books show the same person's card, and
+// `old` its words there, which the books keep. `inPlace` marks a card whose
+// words were rewritten from its first episode, with nothing before to check.
 interface StalePin {
   at: number
   book?: number
+  inPlace?: true
+  old?: Record<Locale, string>
   owner: string
   person: string
   retyped?: false
@@ -31,6 +34,7 @@ interface StalePin {
 /** A pin whose person the books show a card on too. */
 interface BookPin extends StalePin {
   book: number
+  old: Record<Locale, string>
 }
 
 const LATE_KING = { en: 'Late king', it: 'Re defunto' }
@@ -43,6 +47,10 @@ const PINS: StalePin[] = [
     at: 7,
     through: 27,
     book: 50,
+    old: {
+      en: 'The king he was sworn to guard. Robert died of a wound from a boar hunt.',
+      it: 'Il re che lui aveva giurato di proteggere. Robert è morto per la ferita di un cinghiale durante una caccia.',
+    },
     type: LATE_KING,
   },
   {
@@ -51,6 +59,10 @@ const PINS: StalePin[] = [
     at: 7,
     through: 17,
     book: 50,
+    old: {
+      en: 'Her husband, the king. He died of a wound from a boar hunt.',
+      it: 'Suo marito, il re. È morto per la ferita di un cinghiale durante una caccia.',
+    },
     type: { en: 'Husband', it: 'Marito' },
     words: {
       en: 'Her husband, the late king.',
@@ -64,6 +76,10 @@ const PINS: StalePin[] = [
     at: 7,
     through: 73,
     book: 50,
+    old: {
+      en: 'The king he served as Hand. Dying after a hunt, Robert named Eddard to rule until his heir came of age.',
+      it: 'Il re che ha servito come Primo Cavaliere. In punto di morte, dopo una caccia, Robert ha affidato a Eddard il regno finché il suo erede non fosse diventato adulto.',
+    },
     type: { en: 'Old friend and late king', it: 'Vecchio amico e re defunto' },
   },
   {
@@ -72,6 +88,10 @@ const PINS: StalePin[] = [
     at: 7,
     through: 73,
     book: 50,
+    old: {
+      en: 'The late king, whose death sentences he carried out. Robert died of a wound from a boar hunt.',
+      it: 'Il re defunto, di cui eseguiva le condanne a morte. Robert è morto per la ferita di un cinghiale durante una caccia.',
+    },
     type: LATE_KING,
   },
   {
@@ -80,6 +100,10 @@ const PINS: StalePin[] = [
     at: 7,
     through: 12,
     book: 50,
+    old: {
+      en: 'The king he served as Grand Maester. Robert died of a wound from a boar hunt.',
+      it: 'Il re di cui è stato gran maestro. Robert è morto per la ferita di un cinghiale durante una caccia.',
+    },
     type: LATE_KING,
   },
   {
@@ -88,6 +112,10 @@ const PINS: StalePin[] = [
     at: 7,
     through: 12,
     book: 50,
+    old: {
+      en: 'His elder brother, the king. Robert died of a wound from a boar hunt.',
+      it: 'Il fratello maggiore, il re. Robert è morto per la ferita di un cinghiale durante una caccia.',
+    },
     type: { en: 'Brother', it: 'Fratello' },
     words: {
       en: 'His elder brother, the late king.',
@@ -101,6 +129,10 @@ const PINS: StalePin[] = [
     at: 7,
     through: 73,
     book: 47,
+    old: {
+      en: 'The king on the throne Viserys called his father’s. Viserys died without taking it back.',
+      it: 'Il re sul trono che Viserys considerava di suo padre. Viserys è morto senza riprenderselo.',
+    },
     type: { en: 'Usurper', it: 'Usurpatore' },
     words: {
       en: 'Robert, then the king on the throne',
@@ -115,6 +147,10 @@ const PINS: StalePin[] = [
     at: 7,
     through: 7,
     book: 50,
+    old: {
+      en: 'The prince she is to marry. When he is bitten by Arya’s wolf, Sansa does not tell the king what she saw.',
+      it: 'Il principe che dovrà sposare. Quando la lupa di Arya lo morde, Sansa non racconta al re ciò che ha visto.',
+    },
     type: { en: 'Betrothed', it: 'Promesso sposo' },
     words: {
       en: 'Joffrey, then a prince, whom she is to marry.',
@@ -140,6 +176,10 @@ const PINS: StalePin[] = [
     at: 32,
     through: 36,
     book: 204,
+    old: {
+      en: 'Her son, the king. He chokes and dies at his own wedding feast, and she holds his body.',
+      it: 'Suo figlio, il re. Soffoca e muore al suo stesso banchetto di nozze, e lei ne stringe il corpo.',
+    },
     type: { en: 'Son', it: 'Figlio' },
     words: { en: 'Her son, then king.', it: 'Suo figlio, allora re.' },
     retyped: false,
@@ -150,6 +190,10 @@ const PINS: StalePin[] = [
     at: 33,
     through: 73,
     book: 205,
+    old: {
+      en: 'The king who once wanted him drowned. He died at his wedding feast.',
+      it: 'Il re che un tempo voleva farlo annegare. È morto al suo banchetto di nozze.',
+    },
     type: LATE_KING,
     words: {
       en: 'Joffrey died at his wedding feast.',
@@ -162,6 +206,10 @@ const PINS: StalePin[] = [
     at: 32,
     through: 73,
     book: 66,
+    old: {
+      en: 'The boy king. Eddard confessed to treason and named him rightful king, and Joffrey had him beheaded all the same.',
+      it: 'Il giovane re. Eddard ha confessato il tradimento e lo ha riconosciuto re legittimo, ma Joffrey lo ha fatto decapitare lo stesso.',
+    },
     type: { en: 'King who had him killed', it: 'Re che lo ha fatto uccidere' },
     words: {
       en: 'Joffrey, then the boy king.',
@@ -182,6 +230,10 @@ const PINS: StalePin[] = [
     at: 32,
     through: 73,
     book: 204,
+    old: {
+      en: 'The young king, who ordered him to behead Eddard Stark. He died at his wedding feast.',
+      it: 'Il giovane re, che gli ha ordinato di decapitare Eddard Stark. È morto al suo banchetto di nozze.',
+    },
     type: LATE_KING,
     words: {
       en: 'Joffrey, then the young king, who ordered him',
@@ -202,8 +254,8 @@ const PINS: StalePin[] = [
     through: 73,
     type: { en: 'King who punished him', it: 'Re che lo ha punito' },
     words: {
-      en: 'Joffrey, then the young king, who punishes him',
-      it: 'Joffrey, allora giovane re, che lo punisce',
+      en: 'Joffrey, then the young king, who punishes him for a song about King Robert and Cersei.',
+      it: 'Joffrey, allora giovane re, che lo punisce per una canzone su re Robert e su Cersei.',
     },
     retyped: false,
   },
@@ -213,6 +265,10 @@ const PINS: StalePin[] = [
     at: 32,
     through: 73,
     book: 204,
+    old: {
+      en: 'The young king, on whose order he struck Sansa. He died at his wedding feast.',
+      it: 'Il giovane re, per ordine del quale ha colpito Sansa. È morto al suo banchetto di nozze.',
+    },
     type: LATE_KING,
     words: {
       en: 'Joffrey, then the young king, on whose order',
@@ -232,6 +288,10 @@ const PINS: StalePin[] = [
     at: 32,
     through: 34,
     book: 204,
+    old: {
+      en: 'The king, who dies at his wedding feast. In the confusion she slips away.',
+      it: 'Il re, che muore al suo banchetto di nozze. Nella confusione lei si allontana di nascosto.',
+    },
     type: { en: 'Former betrothed', it: 'Ex promesso sposo' },
     words: {
       en: 'Joffrey, then king, who dies at his wedding feast.',
@@ -245,6 +305,10 @@ const PINS: StalePin[] = [
     at: 32,
     through: 34,
     book: 204,
+    old: {
+      en: 'His elder brother, the king, who died at his wedding feast.',
+      it: 'Il fratello maggiore, il re, morto al suo banchetto di nozze.',
+    },
     type: { en: 'Brother', it: 'Fratello' },
     words: {
       en: 'His elder brother, then king,',
@@ -258,6 +322,10 @@ const PINS: StalePin[] = [
     at: 32,
     through: 33,
     book: 204,
+    old: {
+      en: 'The king, his nephew. At his wedding feast he pours wine over Tyrion’s head and makes him his cupbearer. Then he drinks from the cup Tyrion filled, chokes and dies at the table.',
+      it: 'Il re, suo nipote. Al banchetto di nozze gli versa il vino in testa e lo costringe a fargli da coppiere. Poi beve dalla coppa che Tyrion gli ha riempito, soffoca e muore a tavola.',
+    },
     type: { en: 'Nephew', it: 'Nipote' },
     words: {
       en: 'His nephew Joffrey, then king.',
@@ -271,6 +339,10 @@ const PINS: StalePin[] = [
     at: 32,
     through: 35,
     book: 204,
+    old: {
+      en: 'His grandson, the king, who died at his wedding feast.',
+      it: 'Suo nipote, il re, morto al banchetto di nozze.',
+    },
     type: { en: 'Grandson', it: 'Nipote' },
     words: { en: 'His grandson, then king,', it: 'Suo nipote, allora re,' },
     retyped: false,
@@ -285,6 +357,24 @@ const PINS: StalePin[] = [
       en: 'Joffrey, then king, who died',
       it: 'Joffrey, allora re, morto',
     },
+  },
+  // The song Joffrey punished Marillion for, on Ilyn's card, reworded in
+  // place from its first episode, "Fire and Blood" (10).
+  {
+    owner: 'ilyn-payne',
+    person: 'marillion',
+    at: 10,
+    through: 73,
+    inPlace: true,
+    type: {
+      en: 'Singer he silenced',
+      it: 'Cantore ridotto al silenzio da lui',
+    },
+    words: {
+      en: 'for a song about King Robert and Cersei',
+      it: 'per una canzone su re Robert e su Cersei',
+    },
+    retyped: false,
   },
   // Tommen, at "The Winds of Winter" (60).
   {
@@ -537,7 +627,11 @@ describe.each(LOCALES)(
       },
     )
 
-    it.each(PINS.filter(({ words }) => words !== undefined))(
+    it.each(
+      PINS.filter(
+        ({ words, inPlace }) => words !== undefined && inPlace === undefined,
+      ),
+    )(
       'opens $owner’s new words on $person at episode $at, and not before',
       ({ owner, person, at, words }) => {
         const said = words?.[locale] ?? ''
@@ -583,12 +677,23 @@ describe.each(LOCALES)(
 
     // The books keep every card they had: the show's new type and words
     // reach no chapter reader.
-    const inBooks = PINS.filter((pin): pin is BookPin => pin.book !== undefined)
+    const inBooks = PINS.filter(
+      (pin): pin is BookPin => pin.book !== undefined && pin.old !== undefined,
+    )
 
     it.each(inBooks)(
       'keeps $owner’s book card on $person at chapter $book',
       ({ owner, person, book }) => {
         expect(cardOn([owner, person], ['chapter', book], locale)).toBeDefined()
+      },
+    )
+
+    it.each(inBooks)(
+      'keeps $owner’s old book words on $person at chapter $book',
+      ({ owner, person, book, old }) => {
+        expect(cardOn([owner, person], ['chapter', book], locale)).toContain(
+          old[locale],
+        )
       },
     )
 
