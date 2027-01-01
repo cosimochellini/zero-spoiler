@@ -15,6 +15,7 @@ import { GOBLET_OF_FIRE_LAST_PLACES } from './records/goblet-of-fire-last'
 import { GOBLET_OF_FIRE_MINISTRY_PLACES } from './records/goblet-of-fire-ministry'
 import { GOBLET_OF_FIRE_TOURNAMENT_PLACES } from './records/goblet-of-fire-tournament'
 import { GOBLET_OF_FIRE_WORLD_CUP_PLACES } from './records/goblet-of-fire-world-cup'
+import { orderOfThePhoenix } from './records/order-of-the-phoenix'
 import {
   PHILOSOPHERS_STONE_PLACES,
   philosophersStone,
@@ -32,6 +33,7 @@ const sagas = [
   chamberOfSecrets,
   prisonerOfAzkaban,
   gobletOfFire,
+  orderOfThePhoenix,
 ]
 
 /** The cast at the head of the landing chart and the featured row. */
@@ -111,6 +113,14 @@ export const HARRY_POTTER_ARCHIVE: SeriesArchive = {
       'fleur-delacour',
       'cedric-diggory',
       'barty-crouch',
+    ],
+    'the-order-of-the-phoenix': [
+      ...LEADS,
+      'sirius-black',
+      'dolores-umbridge',
+      'luna-lovegood',
+      'nymphadora-tonks',
+      'kingsley-shacklebolt',
     ],
   },
 }

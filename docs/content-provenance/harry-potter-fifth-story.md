@@ -190,3 +190,13 @@ copied from them. The pages behind the rows are pinned in `sources.json` under
 - Magical objects, as in the earlier stories.
 - People with no name, people seen only in deleted scenes, and names found only
   on the film’s props, in the actors’ profiles or in the later books.
+
+## Changed when filed
+
+- Thestrals: filed at 115, where the book names them, and not at 104.
+- Nott, Marietta, Eric: filed under the only name the story has given when they
+  open. The rest of the name is a dated second name, at 120, 121 and 108.
+- Gordon, Hermes and Griselda Marchbanks: closed to film readers. The films show
+  them, or a newspaper does, and neither name nor credit them.
+- St Mungo’s: closed to the show’s readers. The wiki lists a mention in episode
+  1, and no source confirms that the name is said.
