@@ -4855,6 +4855,23 @@ export const season2Chronicles = {
         en: 'Gilly, her son and [[samwell-tarly|Sam]] reach Oldtown as dozens of white ravens are released over the city. At a desk in the Citadel, Sam asks to train as a maester, and after explaining the deaths at Castle Black, he is let into the library. But when Gilly and the boy try to follow Sam, the maester at the desk bars their way, and Sam goes into the library alone.',
       },
     ),
+    // The seventh stage, Oldtown and the Citadel (#2768): show-only, ordered at 344.
+    onScreen(
+      [61, 344],
+      { it: 'Un libro sulla Lunga Notte', en: 'A book on the Long Night' },
+      {
+        it: 'A Vecchia Città Gilly gioca con il figlio, che ormai cammina, mentre [[samwell-tarly|Sam]] studia i libri presi dal reparto chiuso della Cittadella. Quando Gilly chiede che cosa stia leggendo, Sam risponde che il libro parla della Lunga Notte. Sam ha scoperto che a Roccia del Drago c’è una montagna di vetro di drago, molto più di quanto [[stannis-baratheon|Stannis]] gli avesse detto, e si mette subito a scrivere a [[jon-snow|Jon]] per dargli la notizia.',
+        en: 'In Oldtown Gilly plays with her son, now a toddler, while [[samwell-tarly|Sam]] studies books taken from the Citadel’s locked section. When Gilly asks what he is reading, Sam says the book is about the Long Night. He has learned that a mountain of dragonglass lies at Dragonstone, far more than [[stannis-baratheon|Stannis]] once told him, and he sets about writing to [[jon-snow|Jon]] with the news.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Il diario dell’Alto Septon', en: 'The High Septon’s diary' },
+      {
+        it: 'Di notte, a Vecchia Città, Gilly legge ad alta voce il diario di un Alto Septon del passato, un diario che [[samwell-tarly|Sam]] deve copiare. Legge con orgoglio i piccoli fatti che vi sono annotati, come il numero dei gradini della Cittadella e quello delle finestre del Grande Tempio di Baelor. Poi legge di un principe il cui matrimonio l’Alto Septon annullò perché il principe potesse risposarsi a Dorne, ma Sam è troppo arrabbiato con i maestri per ascoltare Gilly. Più tardi Gilly aspetta con il figlio su un carro nel cortile della Cittadella. Chiede a Sam se è sicuro di voler rinunciare agli studi, e partono insieme nella notte.',
+        en: 'At night in Oldtown, Gilly reads aloud from a past High Septon’s diary, which [[samwell-tarly|Sam]] must copy. She proudly reads out the small facts it keeps, such as the Citadel’s steps and the Great Sept of Baelor’s windows, each one counted. Then she reads of a prince whose marriage the High Septon annulled so that the prince could wed again in Dorne, but Sam is too angry with the maesters to listen to Gilly. Later Gilly waits with her son in a wagon in the Citadel’s courtyard. She asks Sam whether he is sure he wants to give up his studies, and they ride off into the night.',
+      },
+    ),
   ],
   'qhorin-halfhand': [
     inBooks(

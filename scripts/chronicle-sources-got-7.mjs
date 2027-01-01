@@ -547,4 +547,52 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       note: 'Show: the At Winterfell synopsis (GOT701): the council, the Umbers and Karstarks who fought alongside the Boltons, Sansa’s proposal, Jon refusing to punish children for their fathers’ crimes, Ned Umber and Alys Karstark (left unnamed: her record is the books’, and her name is said in narration only) summoned, terrified, asked to reaffirm their loyalty and kneeling. The Ned Umber page (season 7) for Sansa suggesting Last Hearth go to an ally of Jon, his fear, the two swearing fealty, and his keeping Last Hearth. His record opens at 61. No book tells the season, so 344 orders it.',
     },
   },
+  // Oldtown and the Citadel (#2768).
+  'samwell-tarly': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the Oldtown synopsis of the episode page (GOT701): Sam’s menial work (serving the maesters’ meals, emptying chamber pots, shelving books), helping an archmaester dissect a corpse, asking for the restricted section after what he saw in the North, the archmaester accepting the claim of the dead but holding that the Wall will stand, Sam sent back to work, the stolen key, the book showing far more dragonglass on Dragonstone than Stannis had said, the letter to Jon, and the greyscale-covered arm from a cell asking whether the Dragon Queen has arrived, Sam not knowing. The Weyland page names the body (the archmaester names him over it). The archmaester, Ebrose, is filed only at 73, so he stays unnamed; the patient, Jorah, is unnamed until he names himself at 62, as the synopsis calls him only a shadowy figure. No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the Oldtown synopsis (GOT702) and the Samwell Tarly page, season 7: the archmaester and Sam examining the patient, greyscale spread to the torso, beyond saving, one more day; Sam’s offer to write to the family and the patient naming himself Jorah Mormont, his family long since forgetting him (the Samwell Tarly page); Pylos’s treatment, refused because Pylos caught the disease and died and the procedure was forbidden; Sam going to Jorah after dark, his service in the Night’s Watch under Jeor Mormont, the rum, the leather strip to bite, cutting away the infected skin. The archmaester stays unnamed (filed at 73). The story names no Pylos: Archmaester Pylos has no record, and the archive’s Pylos is Dragonstone’s maester, alive in Davos’s stories, so the story says another archmaester (chronicle verifier, #2768). Left out: the Stone Men custom, the six months, the lecture on writing history. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the Oldtown synopsis (GOT703) and the Samwell Tarly page, season 7: the archmaester finding Jorah’s infection no longer active, Jorah crediting rest and the climate, the archmaester realizing at once that Sam treated him and summoning Sam for the evening; Jorah returning to Daenerys, thanking Sam, Sam’s answer about Jeor Mormont, the handshake; the evening rebuke for the risk of infecting the Citadel, the praise of a very difficult operation, Sam’s answer that he read the books and followed the instructions, and the reward of copying old manuscripts and scrolls, and not being expelled. The archmaester stays unnamed (filed at 73). No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the Oldtown synopsis (GOT705) and the Samwell Tarly and Gilly pages, season 7: Sam at the Conclave as the maesters read Bran’s message about the army of the dead, Sam vouching for Bran (the Samwell Tarly page: he let Bran beyond the Wall), urging them to warn the people, a maester mocking him, the archmaester suggesting the message could be Daenerys’s disinformation, the agreement to write to Winterfell; that night Gilly reading the High Septon’s diary and Sam paying no attention, his leaving with Gilly and her son, dozens of forbidden books taken (the Gilly page), giving up his studies. Left out on purpose (#2763, Jon’s parentage is not told in season 7): what the diary entry says; Gilly’s own story gives it only as a prince’s annulment and a new marriage in Dorne. Left out too: the archmaesters’ talk of Randyll and Dickon after Sam leaves, which Sam does not hear. No book tells the season, so 344 orders it.',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the Winterfell synopsis (GOT707) and the Samwell Tarly page, season 7: Sam and Gilly arriving at Winterfell, Sam calling on Bran on hearing he is back, their meeting at the Nightfort years earlier (the Samwell Tarly page: years before, Sam got Bran and the Reeds through the Wall), Bran glad but surprised to see him, Sam wanting to be of use to Jon in the fight with the Night King. Left out on purpose (#2763): everything Bran and Sam then say about Jon’s parents, the annulment and the vision of the wedding. No book tells the season, so 344 orders it.',
+    },
+  },
+  'gilly': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the Oldtown synopsis (GOT701) and the Gilly page, season 7: Gilly entertaining her son, now a toddler, while Sam studies books from the restricted section, her question about the book, the Long Night, Stannis’s word that dragonglass could be found on Dragonstone, the book showing a mountain of it, and Sam preparing a letter to Jon. The son has no record and stays unnamed. No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the Oldtown synopsis (GOT705) and the Gilly page, season 7: Gilly reading the High Septon’s diary aloud, proudly giving the facts it records (the steps of the Citadel, the windows of the Great Sept of Baelor), the annulment for a prince so that he could marry again in Dorne, Sam too frustrated with the maesters to pay attention; Gilly and her son waiting in a wagon in the Citadel’s courtyard, her question whether he is sure he wants to give up his studies, and the ride into the night. Left out on purpose (#2763, Jon’s parentage is not told in season 7): the prince’s name (“Prince Ragger”, the card giSam65 quotes it) and any word on the bride; the High Septon’s name, Maynard, which is also a One Piece record’s name. No book tells the season, so 344 orders it.',
+    },
+  },
+  'jorah-mormont': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the Oldtown synopsis of the episode page (GOT701) and the Jorah Mormont page, season 7: Jorah in one of the Citadel’s sick cells, come to Oldtown for a cure, his whole left arm covered in greyscale (the Jorah Mormont page), reaching out as Sam collects empty bowls and asking whether the Dragon Queen has arrived, Sam not knowing, the arm withdrawn. The synopsis calls him only a shadowy figure, and nobody names him until he names himself at 62, so the text says “a man” (coordinator ruling on #2768). No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the Oldtown synopsis (GOT702) and the Jorah Mormont page, season 7: the archmaester and Sam examining Jorah, greyscale spread to the torso, beyond saving, one more day before being sent to live with the Stone Men (the Jorah Mormont page); Jorah naming himself, no point writing to Lyanna Mormont, House Mormont long since forgetting him (the Jorah Mormont page); that night the farewell note to Daenerys, Sam’s visit, Sam’s service in the Night’s Watch under Jeor Mormont, the forbidden procedure (the Samwell Tarly page: Pylos’s, forbidden), Jorah’s consent, the rum, the leather to bite, the pain, Sam cutting away the infected skin. The archmaester, Ebrose, is filed only at 73 and stays unnamed. Left out: the six months, and the suicide the archmaester implies. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the Oldtown synopsis (GOT703) and the Jorah Mormont page, season 7: the archmaester finding the infection no longer active and letting Jorah go, Jorah crediting rest, the archmaester realizing someone (Sam) treated him; Jorah telling Sam he is returning to Daenerys and thanking him for saving him, Sam’s answer about Jeor Mormont, Jorah moved to take the offered handshake, having expected never to touch another person again, and leaving. His arrival on Dragonstone (65) is Beyond the Wall’s (#2769). The archmaester stays unnamed (filed at 73). No book tells the season, so 344 orders it.',
+    },
+  },
+  // Oldtown and the Citadel end.
 }
