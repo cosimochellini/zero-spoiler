@@ -194,8 +194,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     owner: 'tyrion-lannister',
     person: 'ebrose',
     type: {
-      en: 'Archmaester whose history leaves him out',
-      it: 'Arcimaestro il cui libro non lo nomina',
+      en: 'Archmaester whose history leaves Tyrion out',
+      it: 'Arcimaestro il cui libro non nomina Tyrion',
     },
     unit: 'episode',
     at: 73,

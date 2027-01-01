@@ -31,7 +31,7 @@ interface StalePin {
 // The aftermath's returning characters (#2658) rewrite Jon's card on
 // Daenerys, Bronn's and Davos's on Tyrion and Brienne's on Podrick at 73, and
 // drop Sansa's on Brienne there for the five-card cap, so the sweep's pins on
-// those four cards are gone; the new cards are pinned in
+// those five cards are gone; the new cards are pinned in
 // thronesSeason8AftermathReturningRelationships.test.ts.
 const PINS: StalePin[] = [
   {

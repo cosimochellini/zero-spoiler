@@ -109,25 +109,25 @@ snapshot starts from main's page at the count before, with the cards #2634,
 #2642, #2646, #2650 and #2654 carry or filed, and applies this group's changes
 on top. The pins are in `thronesSeason8AftermathReturningRelationships.test.ts`.
 
-| Owner     | Built on   | New cards at 73 (person, type)                                                                                                              | Left for the five-card cap |
-| --------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
-| Daenerys  | 73 (#2634) | Jon (Lover and nephew who killed her), Tyrion (Former Hand), Grey Worm (Commander of the Unsullied), Drogon (Dragon)                        | Cersei, Varys              |
-| Jon       | 73 (#2634) | Daenerys (Lover and aunt he killed), Tyrion (Friend), Arya (Cousin), Sansa (Cousin), Tormund (Friend)                                       | Sam, Cersei, Varys         |
-| Tyrion    | 73 (#2634) | Daenerys (Queen he served), Jon (Friend), Jaime (Brother), Bran (King he serves as Hand), Ebrose (Archmaester whose history leaves him out) | Cersei, Varys              |
-| Grey Worm | 73 (#2634) | Daenerys (Queen he served), Jon (Man who killed his queen), Tyrion (Former Hand of the Queen), Missandei (Late beloved)                     | Euron                      |
-| Drogon    | 72         | Daenerys (Mother), Jon (Man he spared)                                                                                                      | none                       |
-| Sansa     | 73 (#2634) | Bran (Brother, King of the Six Kingdoms), Jon (Cousin), Arya (Sister)                                                                       | Brienne                    |
-| Arya      | 72         | Jon (Cousin), Sansa (Sister)                                                                                                                | none                       |
-| Bran      | 70         | Tyrion (Hand), Sansa (Sister), Jon (Cousin)                                                                                                 | Theon, Sam                 |
-| Brienne   | 73 (#2634) | Jaime (Late lover), Bran (King she guards), Podrick (Knight of the Kingsguard)                                                              | Arya                       |
-| Podrick   | 73 (#2634) | Brienne (Lady he squired for), Bran (King he guards)                                                                                        | Tormund                    |
-| Bronn     | 73 (#2634) | Tyrion (Old friend)                                                                                                                         | none                       |
-| Davos     | 73 (#2634) | Jon (Former King in the North), Tyrion (Hand of the King)                                                                                   | none                       |
-| Samwell   | 70         | Ebrose (Archmaester he worked under), Bran (King he serves)                                                                                 | Edd, Randyll               |
-| Tormund   | 73 (#2634) | Jon (Friend)                                                                                                                                | none                       |
-| Yara      | 73 (#2634) | Daenerys (Late ally)                                                                                                                        | none                       |
-| Edmure    | 60         | Sansa (Niece)                                                                                                                               | Walder Frey                |
-| Ghost     | 52         | Jon (Master)                                                                                                                                | none                       |
+| Owner     | Built on   | New cards at 73 (person, type)                                                                                                                 | Left for the five-card cap |
+| --------- | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| Daenerys  | 73 (#2634) | Jon (Lover and nephew who killed her), Tyrion (Former Hand), Grey Worm (Commander of the Unsullied), Drogon (Dragon)                           | Cersei, Varys              |
+| Jon       | 73 (#2634) | Daenerys (Lover and aunt he killed), Tyrion (Friend), Arya (Cousin), Sansa (Cousin), Tormund (Friend)                                          | Sam, Cersei, Varys         |
+| Tyrion    | 73 (#2634) | Daenerys (Queen he served), Jon (Friend), Jaime (Brother), Bran (King he serves as Hand), Ebrose (Archmaester whose history leaves Tyrion out) | Cersei, Varys              |
+| Grey Worm | 73 (#2634) | Daenerys (Queen he served), Jon (Man who killed his queen), Tyrion (Former Hand of the Queen), Missandei (Late beloved)                        | Euron                      |
+| Drogon    | 72         | Daenerys (Mother), Jon (Man he spared)                                                                                                         | none                       |
+| Sansa     | 73 (#2634) | Bran (Brother, King of the Six Kingdoms), Jon (Cousin), Arya (Sister)                                                                          | Brienne                    |
+| Arya      | 72         | Jon (Cousin), Sansa (Sister)                                                                                                                   | none                       |
+| Bran      | 70         | Tyrion (Hand), Sansa (Sister), Jon (Cousin)                                                                                                    | Theon, Sam                 |
+| Brienne   | 73 (#2634) | Jaime (Late lover), Bran (King she guards), Podrick (Knight of the Kingsguard)                                                                 | Arya                       |
+| Podrick   | 73 (#2634) | Brienne (Lady he squired for), Bran (King he guards)                                                                                           | Tormund                    |
+| Bronn     | 73 (#2634) | Tyrion (Old friend)                                                                                                                            | none                       |
+| Davos     | 73 (#2634) | Jon (Former King in the North), Tyrion (Hand of the King)                                                                                      | none                       |
+| Samwell   | 70         | Ebrose (Archmaester he worked under), Bran (King he serves)                                                                                    | Edd, Randyll               |
+| Tormund   | 73 (#2634) | Jon (Friend)                                                                                                                                   | none                       |
+| Yara      | 73 (#2634) | Daenerys (Late ally)                                                                                                                           | none                       |
+| Edmure    | 60         | Sansa (Niece)                                                                                                                                  | Walder Frey                |
+| Ghost     | 52         | Jon (Master)                                                                                                                                   | none                       |
 
 - **Source.** The Game of Thrones Wiki's synopsis of "The Iron Throne" (742992:
   "Queen of the ashes", "The Great Council", "A dream of spring"), read through
@@ -140,6 +140,8 @@ on top. The pins are in `thronesSeason8AftermathReturningRelationships.test.ts`.
   Davos's on Tyrion, Brienne's on Podrick, Yara's on Daenerys, and the
   Winterfell group's Podrick on Brienne. Yara's and Podrick's keep their opening
   words and type; Sansa's #2634 card on Brienne leaves her page for the cap.
+  Podrick's card on Tyrion (`podTyrion73`) and Bronn's on Podrick
+  (`brnPodrick73`) stay as finished season-7 scenes.
 - **Drogon.** His 72 card on Daenerys opened with her sailing from Meereen; at
   73 `drgDaenerys73` tells her burning of the city, her death, the melted throne
   and the flight with her body.

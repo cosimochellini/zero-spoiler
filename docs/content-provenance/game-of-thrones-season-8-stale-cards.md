@@ -59,7 +59,8 @@ carries to 73, the show's end, and says whether season 8 makes it untrue.
   this sweep did. The aftermath's returning characters (#2658) rewrite the 73
   snapshots of Jon, Daenerys, Tyrion, Grey Worm, Davos, Bronn, Brienne, Podrick,
   Sansa, Yara and Tormund: their cards on each other at 73 now tell the finale,
-  and the sweep's 73 cards that told season-7 scenes are gone (see
+  and the sweep's 73 cards on the people listed here are gone, while
+  `podTyrion73` and `brnPodrick73` stay as finished season-7 scenes (see
   game-of-thrones-season-8-aftermath.md). The tables below list the season-7
   cards as the sweep found them.
 

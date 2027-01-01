@@ -42464,8 +42464,8 @@ const aftermath8 = {
   tyEbrose73: {
     character: 'ebrose',
     type: {
-      en: 'Archmaester whose history leaves him out',
-      it: 'Arcimaestro il cui libro non lo nomina',
+      en: 'Archmaester whose history leaves Tyrion out',
+      it: 'Arcimaestro il cui libro non nomina Tyrion',
     },
     summary: {
       en: 'An archmaester of the Citadel. At the small council, Samwell Tarly showed Tyrion Ebrose’s history of the wars that followed King Robert’s death. Tyrion asked how the book told of him, and Samwell said that Tyrion was not in it.',
