@@ -11,7 +11,9 @@ import { CHAMBER_OF_SECRETS_LATER_PLACES } from './records/chamber-of-secrets-la
 import { CHAMBER_OF_SECRETS_WORLD_PLACES } from './records/chamber-of-secrets-wizarding-world'
 import { gobletOfFire } from './records/goblet-of-fire'
 import { GOBLET_OF_FIRE_HOGWARTS_PLACES } from './records/goblet-of-fire-hogwarts'
+import { GOBLET_OF_FIRE_LAST_PLACES } from './records/goblet-of-fire-last'
 import { GOBLET_OF_FIRE_MINISTRY_PLACES } from './records/goblet-of-fire-ministry'
+import { GOBLET_OF_FIRE_TOURNAMENT_PLACES } from './records/goblet-of-fire-tournament'
 import { GOBLET_OF_FIRE_WORLD_CUP_PLACES } from './records/goblet-of-fire-world-cup'
 import {
   PHILOSOPHERS_STONE_PLACES,
@@ -50,6 +52,8 @@ const { core } = sagaArchive({
     ...CHAMBER_OF_SECRETS_WORLD_PLACES,
     ...CHAMBER_OF_SECRETS_HOGWARTS_PLACES,
     ...CHAMBER_OF_SECRETS_CREATURES_PLACES,
+    ...GOBLET_OF_FIRE_LAST_PLACES,
+    ...GOBLET_OF_FIRE_TOURNAMENT_PLACES,
     ...GOBLET_OF_FIRE_HOGWARTS_PLACES,
     ...GOBLET_OF_FIRE_MINISTRY_PLACES,
     ...PHILOSOPHERS_STONE_OVERLOOKED_PLACES,

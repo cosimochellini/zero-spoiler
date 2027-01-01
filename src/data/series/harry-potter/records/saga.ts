@@ -15,6 +15,7 @@ export interface PotterVocabulary extends Vocabulary {
     | 'building'
     | 'bus'
     | 'campsite'
+    | 'carriage'
     | 'cave'
     | 'chamber'
     | 'classroom'
@@ -22,6 +23,7 @@ export interface PotterVocabulary extends Vocabulary {
     | 'courtroom'
     | 'dungeon'
     | 'forest'
+    | 'graveyard'
     | 'greenhouse'
     | 'hall'
     | 'hill'
@@ -31,6 +33,7 @@ export interface PotterVocabulary extends Vocabulary {
     | 'kitchen'
     | 'lake'
     | 'library'
+    | 'maze'
     | 'ministry'
     | 'office'
     | 'pitch'
@@ -44,6 +47,7 @@ export interface PotterVocabulary extends Vocabulary {
     | 'station'
     | 'street'
     | 'tree'
+    | 'vessel'
     | 'village'
   group: PotterGroup
   region:

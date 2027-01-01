@@ -26,6 +26,10 @@ export const HARRY_POTTER_PLACE_WORDS: PlaceWords<PotterVocabulary> = {
     'surrey': { en: 'Surrey', it: 'Surrey' },
   },
   forms: {
+    graveyard: { en: 'Graveyard', it: 'Cimitero' },
+    carriage: { en: 'Carriage', it: 'Carrozza' },
+    maze: { en: 'Maze', it: 'Labirinto' },
+    vessel: { en: 'Ship', it: 'Nave' },
     cave: { en: 'Cave', it: 'Grotta' },
     kitchen: { en: 'Kitchen', it: 'Cucina' },
     courtroom: { en: 'Courtroom', it: 'Aula di tribunale' },

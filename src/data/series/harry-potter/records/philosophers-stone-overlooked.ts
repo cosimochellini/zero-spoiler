@@ -56,6 +56,19 @@ export const philosophersStoneOverlooked: Pick<
       },
       visual: { art: 'giant-squid', tint: 'flamingo' },
     },
+    // Books: she breaks her leg and cannot take Harry on Dudley’s birthday. Films: no naming found. Show: the wiki lists a mention in episode 1.
+    {
+      id: 'mrs-figg',
+      kind: 'character',
+      revealedAtEpisode: 1,
+      revealedAtChapter: 2,
+      name: { en: 'Mrs Figg', it: 'Signora Figg' },
+      summary: {
+        en: 'An old neighbour of the Dursleys who has many cats.',
+        it: 'Un’anziana vicina dei Dursley che ha molti gatti.',
+      },
+      visual: { art: 'mrs-figg', tint: 'magenta' },
+    },
   ],
   dossiers: {
     'giant-squid': {
@@ -72,6 +85,21 @@ export const philosophersStoneOverlooked: Pick<
         it: 'Fred, George e Lee Jordan passano un pomeriggio a farle il solletico ai tentacoli.',
       },
       status: [{ ...NOT_SHOWN, chapter: 16, value: 'alive' }],
+    },
+    'mrs-figg': {
+      role: { en: 'Neighbour of the Dursleys', it: 'Vicina dei Dursley' },
+      affiliation: [
+        {
+          episode: 1,
+          chapter: 2,
+          value: { en: 'None known', it: 'Nessuna nota' },
+        },
+      ],
+      log: {
+        en: 'She looks after Harry when the Dursleys go out, and shows him photographs of her cats.',
+        it: 'Bada a Harry quando i Dursley escono, e gli mostra le fotografie dei suoi gatti.',
+      },
+      status: [{ episode: 1, chapter: 2, value: 'alive' }],
     },
   },
 }

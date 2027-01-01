@@ -93,6 +93,12 @@ export const HARRY_POTTER_TITLES = {
   'winky': 'Personaggi di Harry Potter#Winky',
   'owlery': 'Hogwarts#Guferia',
   'padma-patil': 'Personaggi di Harry Potter#Padma Patil',
+  'beauxbatons': 'Luoghi di Harry Potter#Beauxbatons',
+  'nagini': 'Personaggi di Harry Potter#Nagini',
+  'little-hangleton': 'Luoghi di Harry Potter#Little Hangleton',
+  'antonin-dolohov': 'Personaggi di Harry Potter#Antonin Dolohov',
+  'augustus-rookwood': 'Personaggi di Harry Potter#Augustus Rookwood',
+  'frank-longbottom': 'Personaggi di Harry Potter#Frank e Alice Paciock',
 }
 
 /**
