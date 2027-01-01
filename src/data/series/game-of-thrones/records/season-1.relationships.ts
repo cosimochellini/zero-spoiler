@@ -699,12 +699,22 @@ const links = {
       it: 'Il maestro dei sussurri del re. Illyrio lo incontra in segreto, e parlano dell’esercito di Drogo e del tempo che serve loro.',
     },
   },
+  // Varys has left the Red Keep in "The House of Black and White" (42) (#2718).
+  ilyVarys42: {
+    character: 'varys',
+    type: { en: 'Secret ally', it: 'Alleato segreto' },
+    summary: {
+      en: 'Varys, then the king’s master of whisperers. Illyrio met him in secret, and they talked of Drogo’s army and of the time they needed.',
+      it: 'Varys, allora maestro dei sussurri del re. Illyrio lo ha incontrato in segreto, e hanno parlato dell’esercito di Drogo e del tempo che serviva loro.',
+    },
+  },
+  // In the past tense, as on the card from 42 (#2718).
   ilyVarys72: {
     character: 'varys',
     type: { en: 'Late ally', it: 'Alleato defunto' },
     summary: {
-      en: 'Varys, then the king’s master of whisperers. Illyrio meets him in secret, and they talk of Drogo’s army and of the time they need.',
-      it: 'Varys, allora maestro dei sussurri del re. Illyrio lo incontra in segreto, e parlano dell’esercito di Drogo e del tempo che serve loro.',
+      en: 'Varys, then the king’s master of whisperers. Illyrio met him in secret, and they talked of Drogo’s army and of the time they needed.',
+      it: 'Varys, allora maestro dei sussurri del re. Illyrio lo ha incontrato in segreto, e hanno parlato dell’esercito di Drogo e del tempo che serviva loro.',
     },
   },
   ilyViserysDead: {
@@ -1018,6 +1028,14 @@ const links = {
       it: 'Drogo, il khal al cui fianco cavalcava come cavaliere di sangue.',
     },
   },
+  qotDrogoB69: {
+    character: 'drogo',
+    type: { en: 'Late khal', it: 'Khal defunto' },
+    summary: {
+      en: 'The khal he rode beside as a bloodrider.',
+      it: 'Il khal al cui fianco Qotho cavalcava come cavaliere di sangue.',
+    },
+  },
   // Show only: "A Golden Crown". The wikis read do not say which bloodrider
   // breaks the arm in the books (#1355).
   qotViserys: {
@@ -1095,6 +1113,14 @@ const links = {
       it: 'Il khal che protegge dalla sua nascita, il più anziano dei suoi tre cavalieri di sangue.',
     },
   },
+  cohDrogoB69: {
+    character: 'drogo',
+    type: { en: 'Late khal', it: 'Khal defunto' },
+    summary: {
+      en: 'The khal he guarded from Drogo’s birth, as the oldest of his three bloodriders.',
+      it: 'Il khal che Cohollo ha protetto dalla nascita di Drogo, come il più anziano dei suoi tre cavalieri di sangue.',
+    },
+  },
   cohDaenerys: {
     character: 'daenerys-targaryen',
     type: { en: 'Khaleesi', it: 'Khaleesi' },
@@ -1127,6 +1153,14 @@ const links = {
     summary: {
       en: 'The khal he serves as one of his bloodriders.',
       it: 'Il khal che serve come uno dei suoi cavalieri di sangue.',
+    },
+  },
+  hagDrogoB69: {
+    character: 'drogo',
+    type: { en: 'Late khal', it: 'Khal defunto' },
+    summary: {
+      en: 'The khal he served as one of his bloodriders.',
+      it: 'Il khal che Haggo ha servito come uno dei suoi cavalieri di sangue.',
     },
   },
   hagMirri: {
@@ -1235,10 +1269,10 @@ const links = {
   },
   jhoDrogoDead: {
     character: 'drogo',
-    type: { en: 'Khal', it: 'Khal' },
+    type: { en: 'Late khal', it: 'Khal defunto' },
     summary: {
-      en: 'His khal. The blood magic left Drogo empty, his khalasar broke apart, and he died.',
-      it: 'Il suo khal. La magia del sangue ha lasciato Drogo assente, il suo khalasar si è diviso, e lui è morto.',
+      en: 'Drogo, then his khal. The blood magic left Drogo empty, his khalasar broke apart, and Drogo died.',
+      it: 'Drogo, allora il suo khal. La magia del sangue ha lasciato Drogo assente, il suo khalasar si è diviso, e Drogo è morto.',
     },
   },
   jhoMirriPyre: {
@@ -1398,8 +1432,8 @@ const links = {
     character: 'drogo',
     type: { en: 'Former khal', it: 'Ex khal' },
     summary: {
-      en: 'The khal who once told him to find another captive. Drogo can no longer lead, and Mago follows a new khal.',
-      it: 'Il khal che gli aveva detto di trovarsi un’altra prigioniera. Drogo non può più guidare, e Mago segue un nuovo khal.',
+      en: 'The khal who once told him to find another captive. Drogo could no longer lead, and Mago followed a new khal.',
+      it: 'Il khal che gli aveva detto di trovarsi un’altra prigioniera. Drogo non poteva più guidare, e Mago ha seguito un nuovo khal.',
     },
   },
 
@@ -1715,6 +1749,14 @@ const links = {
       it: 'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Arrestato per tradimento, è stato decapitato ad Approdo del Re.',
     },
   },
+  jonEddardDeadB66: {
+    character: 'eddard-stark',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is. Eddard was arrested for treason and beheaded in King’s Landing.',
+      it: 'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Eddard è stato arrestato per tradimento e decapitato ad Approdo del Re.',
+    },
+  },
   jonJeorLongclaw: {
     character: 'jeor-mormont',
     type: { en: 'Lord Commander', it: 'Lord comandante' },
@@ -1757,6 +1799,14 @@ const links = {
   },
   // Older stale cards (#2716): Eddard dies in "Baelor" (9).
   jonEddard10: {
+    character: 'eddard-stark',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Eddard Stark, then Lord of Winterfell, beheaded in King’s Landing. When the news reaches the Wall, Jon tries to leave and join Robb.',
+      it: 'Eddard Stark, allora lord di Grande Inverno, decapitato ad Approdo del Re. Quando la notizia arriva alla Barriera, Jon tenta di partire per unirsi a Robb.',
+    },
+  },
+  jonEddardDesertB71: {
     character: 'eddard-stark',
     type: { en: 'Father', it: 'Padre' },
     summary: {
@@ -1969,6 +2019,14 @@ const links = {
       it: 'Jon, allora attendente del lord comandante, diviso tra il giuramento e la guerra di suo fratello. Aemon gli ha rivelato di essere un Targaryen e di aver scelto i Guardiani invece della propria famiglia.',
     },
   },
+  aemJonToldB177: {
+    character: 'jon-snow',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'Jon Snow, then the Lord Commander’s steward, torn between his vows and his brother’s war. Aemon, a Targaryen by birth, told him how he chose the Watch over his family.',
+      it: 'Jon Snow, allora attendente del lord comandante, diviso tra il giuramento e la guerra di suo fratello. Aemon gli ha rivelato di essere un Targaryen e di aver scelto i Guardiani invece della propria famiglia.',
+    },
+  },
 
   // Samwell Tarly
   samJon: {
@@ -2155,6 +2213,17 @@ const links = {
       it: 'Yoren gli aveva portato la notizia che sua moglie aveva catturato Tyrion. Eddard è stato decapitato davanti alla folla ad Approdo del Re.',
     },
   },
+  yorEddardB66: {
+    character: 'eddard-stark',
+    type: {
+      en: 'Late lord of Winterfell',
+      it: 'Defunto lord di Grande Inverno',
+    },
+    summary: {
+      en: 'Yoren once rode to Eddard with word that his wife had seized Tyrion. Eddard was beheaded before a crowd in King’s Landing.',
+      it: 'Yoren aveva portato a Eddard la notizia che sua moglie aveva catturato Tyrion. Eddard è stato decapitato davanti alla folla ad Approdo del Re.',
+    },
+  },
   yorTyrion: {
     character: 'tyrion-lannister',
     type: { en: 'Travelling companion', it: 'Compagno di viaggio' },
@@ -2239,6 +2308,14 @@ const links = {
     summary: {
       en: 'The Lord of Winterfell. Gared fled south, and Eddard beheaded him as a deserter.',
       it: 'Il lord di Grande Inverno. Gared è fuggito a sud, ed Eddard lo ha decapitato come disertore.',
+    },
+  },
+  garEddardB66: {
+    character: 'eddard-stark',
+    type: { en: 'His executioner', it: 'Il suo giustiziere' },
+    summary: {
+      en: 'Eddard Stark, then Lord of Winterfell. Gared fled south, and Eddard beheaded him as a deserter.',
+      it: 'Eddard Stark, allora lord di Grande Inverno. Gared è fuggito a sud, ed Eddard lo ha decapitato come disertore.',
     },
   },
   wayWill: {
@@ -2618,6 +2695,14 @@ const links = {
       it: 'Il capo dei Guardiani della notte. Jaremy comandava i ranger ai suoi ordini.',
     },
   },
+  jarJeorDeadB177: {
+    character: 'jeor-mormont',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'Jeor Mormont, then head of the Night’s Watch, under whom Jaremy commanded rangers.',
+      it: 'Jeor Mormont, allora capo dei Guardiani della notte. Jaremy comandava i ranger sotto Jeor.',
+    },
+  },
   // Older stale cards (#2716): Jeor dies in "And Now His Watch Is Ended" (24).
   jarJeorLate: {
     character: 'jeor-mormont',
@@ -2726,6 +2811,14 @@ const links = {
       it: 'Jeor Mormont, allora capo dei Guardiani della notte. Il cadavere di Othor si è rialzato e lo ha aggredito nelle sue stanze.',
     },
   },
+  otrJeorB177: {
+    character: 'jeor-mormont',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'Jeor Mormont, then head of the Night’s Watch. Othor’s corpse rose and attacked him in his rooms.',
+      it: 'Jeor Mormont, allora capo dei Guardiani della notte. Il cadavere di Othor si è rialzato e lo ha aggredito nelle sue stanze.',
+    },
+  },
   otrJon: {
     character: 'jon-snow',
     type: {
@@ -2744,6 +2837,17 @@ const links = {
     summary: {
       en: 'Eddard Stark’s bastard son, then steward to the Lord Commander. He destroyed Othor’s corpse with fire.',
       it: 'Il figlio bastardo di Eddard Stark, allora attendente del lord comandante. Ha distrutto il cadavere di Othor con il fuoco.',
+    },
+  },
+  otrJonB177: {
+    character: 'jon-snow',
+    type: {
+      en: 'Former Lord Commander’s steward',
+      it: 'Ex attendente del lord comandante',
+    },
+    summary: {
+      en: 'Eddard Stark’s bastard son. He destroyed Othor’s corpse with fire.',
+      it: 'Il figlio bastardo di Eddard Stark. Ha distrutto il cadavere di Othor con il fuoco.',
     },
   },
   jafOthor: {
@@ -2943,14 +3047,6 @@ const north = {
     summary: {
       en: 'His son, who fell from a tower before Eddard left. Eddard had to go south without knowing whether he would live.',
       it: 'Suo figlio, caduto da una torre prima della partenza di Eddard. Eddard è dovuto partire senza sapere se sarebbe sopravvissuto.',
-    },
-  },
-  nedRobertDead: {
-    character: 'robert-baratheon',
-    type: { en: 'Old friend and king', it: 'Vecchio amico e re' },
-    summary: {
-      en: 'The king he served as Hand. Dying after a hunt, Robert named Eddard to rule until his heir came of age.',
-      it: 'Il re che ha servito come Primo Cavaliere. In punto di morte, dopo una caccia, Robert ha affidato a Eddard il regno finché il suo erede non fosse diventato adulto.',
     },
   },
   // Robert dies in "You Win or You Die" (7) (#2717).
@@ -3527,6 +3623,15 @@ const north = {
       it: 'Il principe che dovrà sposare. Quando la lupa di Arya lo morde, Sansa non racconta al re ciò che ha visto.',
     },
   },
+  // Older stale cards (#2720): the books’ card from sanJoffreyRiver.
+  sanJoffreyRiverBook: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'Joffrey, then a prince, whom she is to marry. When Arya’s wolf bit him, Sansa did not tell King Robert what she saw.',
+      it: 'Joffrey, allora principe, che Sansa dovrà sposare. Quando la lupa di Arya lo ha morso, Sansa non ha raccontato a re Robert ciò che aveva visto.',
+    },
+  },
   // Joffrey is king from "You Win or You Die" (7) (#2717).
   sanJoffreyRiver7: {
     character: 'joffrey-baratheon',
@@ -3725,6 +3830,16 @@ const north = {
     summary: {
       en: 'Her elder sister, promised to the prince. The two quarrel over what happened on the road.',
       it: 'La sorella maggiore, promessa al principe. Le due litigano per quanto è successo lungo la strada.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from aryaSansaCourt, once
+  // Joffrey is king.
+  aryaSansa50: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her elder sister, promised to Joffrey, then the prince. The two quarrelled over what happened on the road.',
+      it: 'La sorella maggiore, promessa a Joffrey, allora principe. Le due hanno litigato per quanto era successo lungo la strada.',
     },
   },
   arySyrioStand: {
@@ -4021,6 +4136,14 @@ const north = {
   },
   // Older stale cards (#2716): Eddard dies in "Baelor" (9).
   benEddard9: {
+    character: 'eddard-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His elder brother, then lord of Winterfell, beheaded in the capital.',
+      it: 'Il fratello maggiore, allora lord di Grande Inverno, decapitato nella capitale.',
+    },
+  },
+  benEddardDeadB66: {
     character: 'eddard-stark',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
@@ -6643,12 +6766,12 @@ const crown = {
       it: 'Eddard Stark, allora Primo Cavaliere di Robert. Ha scoperto che i figli della regina sono di Jaime e le ha detto di fuggire. Alla morte di Robert, Cersei fa arrestare Eddard.',
     },
   },
-  cerRobertDead: {
-    character: 'robert-baratheon',
-    type: { en: 'Husband', it: 'Marito' },
+  cerNedB50: {
+    character: 'eddard-stark',
+    type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'Her husband, the king. He died of a wound from a boar hunt.',
-      it: 'Suo marito, il re. È morto per la ferita di un cinghiale durante una caccia.',
+      en: 'Robert’s former Hand. He found out that her children are Jaime’s and told her to flee. When Robert dies, she has him seized.',
+      it: 'L’ex Primo Cavaliere di Robert. Ha scoperto che i figli della regina sono di Jaime e le ha detto di fuggire. Alla morte di Robert, Cersei lo fa arrestare.',
     },
   },
   // Robert dies in "You Win or You Die" (7) (#2717).
@@ -6691,6 +6814,14 @@ const crown = {
     summary: {
       en: 'Eddard Stark, then Robert’s Hand, who found out that her children are Jaime’s. Joffrey had him beheaded.',
       it: 'Eddard Stark, allora Primo Cavaliere di Robert, che aveva scoperto che i figli della regina sono di Jaime. Joffrey lo ha fatto decapitare.',
+    },
+  },
+  cerNedDeadB66: {
+    character: 'eddard-stark',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Robert’s former Hand, who found out that her children are Jaime’s. Joffrey had him beheaded.',
+      it: 'L’ex Primo Cavaliere di Robert, che aveva scoperto che i figli della regina sono di Jaime. Joffrey lo ha fatto decapitare.',
     },
   },
   cerJaimeCaptive: {
@@ -6948,6 +7079,14 @@ const crown = {
       it: 'Eddard Stark, allora Primo Cavaliere di Robert, che sostiene che il trono non spetti a Joffrey. Joffrey lo fa arrestare per tradimento.',
     },
   },
+  jofNedB50: {
+    character: 'eddard-stark',
+    type: { en: 'Traitor in his eyes', it: 'Traditore ai suoi occhi' },
+    summary: {
+      en: 'Robert’s former Hand, who says the throne is not Joffrey’s. Joffrey has him seized for treason.',
+      it: 'L’ex Primo Cavaliere di Robert, che sostiene che il trono non spetti a Joffrey. Joffrey lo fa arrestare per tradimento.',
+    },
+  },
   jofJaime: {
     character: 'jaime-lannister',
     type: { en: 'Uncle and father', it: 'Zio e padre' },
@@ -6989,6 +7128,14 @@ const crown = {
     summary: {
       en: 'Eddard Stark, Robert’s former Hand, who confessed to treason before the Great Sept. Joffrey had him beheaded instead of sending him to the Wall.',
       it: 'Eddard Stark, ex Primo Cavaliere di Robert, che ha confessato il tradimento davanti al Grande Tempio. Joffrey lo ha fatto decapitare invece di mandarlo alla Barriera.',
+    },
+  },
+  jofNedDeadB66: {
+    character: 'eddard-stark',
+    type: { en: 'Man he had beheaded', it: 'Uomo fatto decapitare da lui' },
+    summary: {
+      en: 'Robert’s former Hand, who confessed to treason before the Great Sept. Joffrey had him beheaded instead of sending him to the Wall.',
+      it: 'L’ex Primo Cavaliere di Robert, che ha confessato il tradimento davanti al Grande Tempio. Joffrey lo ha fatto decapitare invece di mandarlo alla Barriera.',
     },
   },
   // Myrcella
@@ -7159,6 +7306,14 @@ const crown = {
       it: 'Eddard Stark, allora suo Primo Cavaliere, che Robert ha nominato Protettore del Regno mentre stava morendo.',
     },
   },
+  robNedProtectorB50: {
+    character: 'eddard-stark',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'Eddard Stark, then his Hand, whom Robert named Protector of the Realm as he lay dying.',
+      it: 'Eddard Stark, allora il suo Primo Cavaliere, che Robert ha nominato Protettore del Regno mentre stava morendo.',
+    },
+  },
   robLancel: {
     character: 'lancel-lannister',
     type: { en: 'Squire', it: 'Scudiero' },
@@ -7167,23 +7322,17 @@ const crown = {
       it: 'Il suo scudiero, che gli tiene sempre pieno il calice durante la caccia in cui un cinghiale lo ferisce.',
     },
   },
+  // Older stale cards (#2720): Joffrey takes the throne when Robert dies,
+  // in both media (7, 50), where this card opens.
   robJoffreyHeir: {
     character: 'joffrey-baratheon',
     type: { en: 'Heir', it: 'Erede' },
     summary: {
-      en: 'His heir, the queen’s eldest son, who will take the throne.',
-      it: 'Il suo erede, primogenito della regina, che salirà al trono.',
+      en: 'His heir, the queen’s eldest son, who took the throne when Robert died.',
+      it: 'Il suo erede, primogenito della regina, salito al trono alla morte di Robert.',
     },
   },
-  // Older stale cards (#2716): Joffrey takes the throne in "You Win or You Die" (7).
-  robJoffrey7: {
-    character: 'joffrey-baratheon',
-    type: { en: 'Heir', it: 'Erede' },
-    summary: {
-      en: 'His heir, the queen’s eldest son, who took the throne after Robert.',
-      it: 'Il suo erede, primogenito della regina, salito al trono dopo Robert.',
-    },
-  },
+
   robDaenerysRecall: {
     character: 'daenerys-targaryen',
     type: { en: 'Enemy', it: 'Nemica' },
@@ -7218,14 +7367,6 @@ const crown = {
       it: 'Il Cavaliere dei Fiori, suo amante, che lo spinge a reclamare la corona.',
     },
   },
-  renRobertDead: {
-    character: 'robert-baratheon',
-    type: { en: 'Brother', it: 'Fratello' },
-    summary: {
-      en: 'His elder brother, the king. Robert died of a wound from a boar hunt.',
-      it: 'Il fratello maggiore, il re. Robert è morto per la ferita di un cinghiale durante una caccia.',
-    },
-  },
   // Robert dies in "You Win or You Die" (7) (#2717).
   renRobertLate: {
     character: 'robert-baratheon',
@@ -7252,6 +7393,14 @@ const crown = {
       it: 'Eddard Stark, allora Primo Cavaliere di Robert. Mentre Robert moriva, Renly ha offerto a Eddard degli uomini per prendere i figli della regina, ed Eddard ha rifiutato.',
     },
   },
+  renNedOfferB50: {
+    character: 'eddard-stark',
+    type: { en: 'Councillor', it: 'Consigliere' },
+    summary: {
+      en: 'Robert’s former Hand. As Robert lay dying, Renly offered him men to seize the queen’s children, and Eddard refused.',
+      it: 'L’ex Primo Cavaliere di Robert. Mentre Robert moriva, Renly gli ha offerto degli uomini per prendere i figli della regina, ed Eddard ha rifiutato.',
+    },
+  },
   renNedDead: {
     character: 'eddard-stark',
     type: { en: 'Councillor', it: 'Consigliere' },
@@ -7267,6 +7416,14 @@ const crown = {
     summary: {
       en: 'Eddard Stark, then Robert’s Hand, who refused the men Renly offered him to seize the queen’s children. Joffrey had him beheaded.',
       it: 'Eddard Stark, allora Primo Cavaliere di Robert, che aveva rifiutato gli uomini offerti da Renly per prendere i figli della regina. Joffrey lo ha fatto decapitare.',
+    },
+  },
+  renNedDeadB66: {
+    character: 'eddard-stark',
+    type: { en: 'Councillor', it: 'Consigliere' },
+    summary: {
+      en: 'Robert’s former Hand, who refused the men Renly offered him to seize the queen’s children. Joffrey had him beheaded.',
+      it: 'L’ex Primo Cavaliere di Robert, che aveva rifiutato gli uomini offerti da Renly per prendere i figli della regina. Joffrey lo ha fatto decapitare.',
     },
   },
   renLorasFledEpisode: {
@@ -7561,14 +7718,6 @@ const crown = {
       it: 'Il re, di cui esegue le condanne a morte.',
     },
   },
-  ilyRobertDead: {
-    character: 'robert-baratheon',
-    type: { en: 'King', it: 'Re' },
-    summary: {
-      en: 'The late king, whose death sentences he carried out. Robert died of a wound from a boar hunt.',
-      it: 'Il re defunto, di cui eseguiva le condanne a morte. Robert è morto per la ferita di un cinghiale durante una caccia.',
-    },
-  },
   // Robert dies in "You Win or You Die" (7) (#2717).
   ilyRobertLate: {
     character: 'robert-baratheon',
@@ -7593,6 +7742,14 @@ const crown = {
     summary: {
       en: 'Eddard Stark, Robert’s former Hand, whom he beheaded on Joffrey’s order with Eddard’s own sword.',
       it: 'Eddard Stark, ex Primo Cavaliere di Robert, decapitato da Ilyn per ordine di Joffrey con la spada dello stesso Eddard.',
+    },
+  },
+  ilyNedB66: {
+    character: 'eddard-stark',
+    type: { en: 'Man he beheaded', it: 'Uomo decapitato da lui' },
+    summary: {
+      en: 'Robert’s former Hand, whom he beheaded on Joffrey’s order with Eddard’s own sword.',
+      it: 'L’ex Primo Cavaliere di Robert, decapitato da Ilyn per ordine di Joffrey con la spada dello stesso Eddard.',
     },
   },
   ilyJoffrey: {
@@ -7638,14 +7795,6 @@ const crown = {
     summary: {
       en: 'Eddard Stark, who comes to ask him about Hugh’s death.',
       it: 'Eddard Stark, che viene a chiedergli della morte di Hugh.',
-    },
-  },
-  barRobertDead: {
-    character: 'robert-baratheon',
-    type: { en: 'King', it: 'Re' },
-    summary: {
-      en: 'The king he was sworn to guard. Robert died of a wound from a boar hunt.',
-      it: 'Il re che lui aveva giurato di proteggere. Robert è morto per la ferita di un cinghiale durante una caccia.',
     },
   },
   // Robert dies in "You Win or You Die" (7) (#2717).
@@ -7837,8 +7986,8 @@ const crown = {
     character: 'eddard-stark',
     type: { en: 'Prisoner', it: 'Prigioniero' },
     summary: {
-      en: 'Robert’s Hand, now a prisoner. Varys visits him in the dungeons and urges him to confess for his daughters’ sake.',
-      it: 'Il Primo Cavaliere di Robert, ora prigioniero. Varys lo va a trovare nelle segrete e lo esorta a confessare per il bene delle figlie.',
+      en: 'Robert’s former Hand, now a prisoner. Varys visits him in the dungeons and urges him to confess for his daughters’ sake.',
+      it: 'L’ex Primo Cavaliere di Robert, ora prigioniero. Varys lo va a trovare nelle segrete e lo esorta a confessare per il bene delle figlie.',
     },
   },
   varNedDead: {
@@ -7856,6 +8005,14 @@ const crown = {
     summary: {
       en: 'Eddard Stark, Robert’s former Hand. Varys urged him to confess to save his daughters, and Joffrey had him beheaded all the same.',
       it: 'Eddard Stark, ex Primo Cavaliere di Robert. Varys lo aveva esortato a confessare per salvare le figlie, e Joffrey lo ha fatto decapitare lo stesso.',
+    },
+  },
+  varNedDeadB66: {
+    character: 'eddard-stark',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Robert’s former Hand. Varys urged him to confess to save his daughters, and Joffrey had him beheaded all the same.',
+      it: 'L’ex Primo Cavaliere di Robert. Varys lo aveva esortato a confessare per salvare le figlie, e Joffrey lo ha fatto decapitare lo stesso.',
     },
   },
   varJoffrey: {
@@ -7899,14 +8056,6 @@ const crown = {
       it: 'Il maestro del conio, che siede con lui nel Concilio ristretto.',
     },
   },
-  pycRobertDead: {
-    character: 'robert-baratheon',
-    type: { en: 'King', it: 'Re' },
-    summary: {
-      en: 'The king he served as Grand Maester. Robert died of a wound from a boar hunt.',
-      it: 'Il re di cui è stato gran maestro. Robert è morto per la ferita di un cinghiale durante una caccia.',
-    },
-  },
   // Robert dies in "You Win or You Die" (7) (#2717).
   pycRobertLate: {
     character: 'robert-baratheon',
@@ -7933,6 +8082,14 @@ const crown = {
       it: 'Eddard Stark, ex Primo Cavaliere di Robert, arrestato per tradimento nella sala del trono dopo la morte di Robert.',
     },
   },
+  pycNedSeizedB50: {
+    character: 'eddard-stark',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Robert’s former Hand, seized for treason in the throne room after Robert’s death.',
+      it: 'L’ex Primo Cavaliere di Robert, arrestato per tradimento nella sala del trono dopo la morte di Robert.',
+    },
+  },
   pycNedDead: {
     character: 'eddard-stark',
     type: { en: 'Prisoner', it: 'Prigioniero' },
@@ -7948,6 +8105,14 @@ const crown = {
     summary: {
       en: 'Eddard Stark, Robert’s former Hand, seized for treason after Robert’s death and beheaded on Joffrey’s order.',
       it: 'Eddard Stark, ex Primo Cavaliere di Robert, arrestato per tradimento dopo la morte di Robert e decapitato per ordine di Joffrey.',
+    },
+  },
+  pycNedDeadB66: {
+    character: 'eddard-stark',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Robert’s former Hand, seized for treason after Robert’s death and beheaded on Joffrey’s order.',
+      it: 'L’ex Primo Cavaliere di Robert, arrestato per tradimento dopo la morte di Robert e decapitato per ordine di Joffrey.',
     },
   },
   pycJoffrey: {
@@ -8051,6 +8216,14 @@ const crown = {
     summary: {
       en: 'Eddard Stark, then Robert’s Hand. In the throne room the men of the City Watch turned on him, and he was seized.',
       it: 'Eddard Stark, allora Primo Cavaliere di Robert. Nella sala del trono gli uomini della Guardia cittadina si sono rivoltati contro Eddard, che è stato arrestato.',
+    },
+  },
+  janNedBetrayedB50: {
+    character: 'eddard-stark',
+    type: { en: 'Man he betrayed', it: 'Uomo tradito da lui' },
+    summary: {
+      en: 'Robert’s former Hand. In the throne room the men of the City Watch turned on him, and he was seized.',
+      it: 'L’ex Primo Cavaliere di Robert. Nella sala del trono gli uomini della Guardia cittadina si sono rivoltati contro Eddard, ed Eddard è stato arrestato.',
     },
   },
   janPetyr: {
@@ -8312,20 +8485,22 @@ const crown = {
       it: 'Il giovane re, che lui protegge come cavaliere della Guardia reale.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   kgBarristanLaugh: {
     character: 'barristan-selmy',
     type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
     summary: {
-      en: 'The Lord Commander of the Kingsguard, whom Joffrey dismisses before the court. His sworn brothers laugh at his shame.',
-      it: 'Il Lord Comandante della Guardia reale, che Joffrey congeda davanti alla corte. I suoi confratelli ridono della sua umiliazione.',
+      en: 'Barristan, then Lord Commander of the Kingsguard, whom Joffrey dismisses before the court. His sworn brothers laugh at his shame.',
+      it: 'Barristan, allora Lord Comandante della Guardia reale: Joffrey lo congeda davanti alla corte. I suoi confratelli ridono della sua umiliazione.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   kgBarristan: {
     character: 'barristan-selmy',
     type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
     summary: {
-      en: 'The Lord Commander of the Kingsguard, whom Joffrey dismisses before the court.',
-      it: 'Il Lord Comandante della Guardia reale, che Joffrey congeda davanti alla corte.',
+      en: 'Barristan, then Lord Commander of the Kingsguard, whom Joffrey dismisses before the court.',
+      it: 'Barristan, allora Lord Comandante della Guardia reale: Joffrey lo congeda davanti alla corte.',
     },
   },
   kgJaime: {
@@ -8336,9 +8511,10 @@ const crown = {
       it: 'Un confratello della Guardia reale, nominato Lord Comandante al posto di Barristan.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   kgRobertDead: {
     character: 'robert-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The late king he was sworn to guard. Robert died of a wound from a boar hunt.',
       it: 'Il re defunto che lui aveva giurato di proteggere. Robert è morto per la ferita di un cinghiale durante una caccia.',
@@ -8700,6 +8876,15 @@ const crown = {
       it: 'Il signore di Castel Granito, che l’ha fatta impiccare per aver lasciato catturare suo figlio nella sua locanda.',
     },
   },
+  // Older stale cards (#2720): the books’ card from masTywin.
+  masTywin221: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord who hanged her', it: 'Lord che l’ha fatta impiccare' },
+    summary: {
+      en: 'Tywin, then lord of Casterly Rock, who had her hanged for letting his son be taken at her inn.',
+      it: 'Tywin, allora signore di Castel Granito, che l’ha fatta impiccare per aver lasciato catturare suo figlio nella sua locanda.',
+    },
+  },
   // Kevan
   kevTywin: {
     character: 'tywin-lannister',
@@ -8733,6 +8918,24 @@ const crown = {
       it: 'Suo nipote, che Tywin manda ad Approdo del Re come Primo Cavaliere.',
     },
   },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  kevTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His nephew Tyrion, then Hand of the King, whom Tywin sent to King’s Landing.',
+      it: 'Suo nipote Tyrion, allora Primo Cavaliere, che Tywin ha mandato ad Approdo del Re.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from kevTyrionHand.
+  kevTyrion141: {
+    character: 'tyrion-lannister',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His nephew, whom Tywin sent to King’s Landing as Hand of the King. Tywin now holds the office himself.',
+      it: 'Suo nipote, che Tywin aveva mandato ad Approdo del Re come Primo Cavaliere. Ora la carica è di Tywin.',
+    },
+  },
   // Addam Marbrand
   addTywin: {
     character: 'tywin-lannister',
@@ -8740,6 +8943,24 @@ const crown = {
     summary: {
       en: 'The lord he serves in the war against the Starks.',
       it: 'Il lord al cui servizio combatte nella guerra contro gli Stark.',
+    },
+  },
+  // Tywin dies in "The Children" (40) (#2718).
+  addTywin40: {
+    character: 'tywin-lannister',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'Tywin, the lord he served in the war against the Starks.',
+      it: 'Tywin, il lord al cui servizio ha combattuto nella guerra contro gli Stark.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from addTywin.
+  addTywin221: {
+    character: 'tywin-lannister',
+    type: { en: 'Late commander', it: 'Comandante defunto' },
+    summary: {
+      en: 'Tywin, the lord he served in the war against the Starks.',
+      it: 'Tywin, il lord al cui servizio ha combattuto nella guerra contro gli Stark.',
     },
   },
   // Podrick, books only: Tyrion VIII (chapter 63).
@@ -9062,6 +9283,14 @@ const crown = {
   },
   // Older stale cards (#2716): Lysa dies in "Mockingbird" (37).
   vrdLysa37: {
+    character: 'lysa-arryn',
+    type: { en: 'Liege lady', it: 'Signora' },
+    summary: {
+      en: 'Lysa Arryn, then lady of the Eyrie, for whom he fought as champion in the trial by combat.',
+      it: 'Lysa Arryn, allora signora del Nido dell’Aquila, per cui Vardis ha combattuto come campione nel processo per duello.',
+    },
+  },
+  vrdLysaChampionB224: {
     character: 'lysa-arryn',
     type: { en: 'Liege lady', it: 'Signora' },
     summary: {
@@ -10118,6 +10347,15 @@ const kingsLanding2 = {
       it: 'Il Primo Cavaliere, che premia la sua lealtà con il comando della Guardia cittadina e poi gli chiede se ucciderebbe un neonato, se glielo ordinassero.',
     },
   },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  brnTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Employer', it: 'Datore di lavoro' },
+    summary: {
+      en: 'Tyrion, then Hand, who rewarded his loyalty with command of the City Watch and asked him whether he would kill an infant if told to.',
+      it: 'Tyrion, allora Primo Cavaliere, che ha premiato la sua lealtà con il comando della Guardia cittadina e gli ha chiesto se avrebbe ucciso un neonato, se glielo avessero ordinato.',
+    },
+  },
   brnJanosShow: {
     character: 'janos-slynt',
     type: { en: 'Predecessor', it: 'Predecessore' },
@@ -10142,6 +10380,15 @@ const kingsLanding2 = {
       it: 'Il Primo Cavaliere, di cui sta reclutando la guardia. Alla domanda se ucciderebbe una neonata a comando, risponde che prima chiederebbe quanto.',
     },
   },
+  // Older stale cards (#2720): the books’ card from brnTyrionGuard.
+  brnTyrion141: {
+    character: 'tyrion-lannister',
+    type: { en: 'Employer', it: 'Datore di lavoro' },
+    summary: {
+      en: 'Tyrion, then Hand, whose guard he was recruiting. Asked whether he would kill a baby girl on command, Bronn said he would first ask how much.',
+      it: 'Tyrion, allora Primo Cavaliere, di cui reclutava la guardia. Alla domanda se avrebbe ucciso una neonata a comando, Bronn ha risposto che prima avrebbe chiesto quanto.',
+    },
+  },
 
   // Shae
   shaTyrionTower: {
@@ -10150,6 +10397,15 @@ const kingsLanding2 = {
     summary: {
       en: 'The man who keeps her hidden in the Tower of the Hand, then finds her a place at court as Sansa’s handmaiden.',
       it: 'L’uomo che la tiene nascosta nella Torre del Primo Cavaliere e poi le trova un posto a corte come ancella di Sansa.',
+    },
+  },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  shaTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Tyrion, who kept her hidden in the Tower of the Hand, then found her a place at court as Sansa’s handmaiden.',
+      it: 'Tyrion, che l’ha tenuta nascosta nella Torre del Primo Cavaliere e poi le ha trovato un posto a corte come ancella di Sansa.',
     },
   },
   shaSansa: {
@@ -10176,6 +10432,15 @@ const kingsLanding2 = {
       it: 'Il Primo Cavaliere, che la tiene in città e la vede di nascosto. Varys offre un modo per portarla dentro la fortezza.',
     },
   },
+  // Older stale cards (#2720): the books’ card from shaTyrionBook.
+  shaTyrion141: {
+    character: 'tyrion-lannister',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Tyrion, then Hand, who kept her in the city and saw her in secret. Varys offered a way to bring her into the keep.',
+      it: 'Tyrion, allora Primo Cavaliere, che la teneva in città e la vedeva di nascosto. Varys ha offerto un modo per portarla dentro la fortezza.',
+    },
+  },
   shaLollys: {
     character: 'lollys-stokeworth',
     type: { en: 'Mistress to be', it: 'Futura padrona' },
@@ -10200,6 +10465,15 @@ const kingsLanding2 = {
     summary: {
       en: 'The Hand, who tests him with a false marriage plan, has him arrested when Cersei hears of it and locks him in the Black Cells.',
       it: 'Il Primo Cavaliere, che lo mette alla prova con un falso piano di nozze, lo fa arrestare quando Cersei lo viene a sapere e lo chiude nelle celle nere.',
+    },
+  },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  pycTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Tyrion, then Hand, who tested him with a false marriage plan, had him arrested when Cersei heard of it and locked him in the Black Cells.',
+      it: 'Tyrion, allora Primo Cavaliere, che lo ha messo alla prova con un falso piano di nozze, lo ha fatto arrestare quando Cersei lo ha saputo e lo ha chiuso nelle celle nere.',
     },
   },
   pycCersei: {
@@ -10232,6 +10506,15 @@ const kingsLanding2 = {
     summary: {
       en: 'The Hand, who gave him a secret to pass on, learned that it reached the queen, and has him dragged from his bed to a black cell.',
       it: 'Il Primo Cavaliere, che gli ha affidato un segreto da riferire, ha scoperto che è arrivato alla regina, e lo fa trascinare dal letto in una cella nera.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from pycTyrionBook.
+  pycTyrion141: {
+    character: 'tyrion-lannister',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Tyrion, then Hand, who gave him a secret to pass on, learned that it reached the queen, and had him dragged from his bed to a black cell.',
+      it: 'Tyrion, allora Primo Cavaliere, che gli ha affidato un segreto da riferire, ha scoperto che è arrivato alla regina, e lo ha fatto trascinare dal letto in una cella nera.',
     },
   },
   pycShagga: {
@@ -10302,6 +10585,15 @@ const kingsLanding2 = {
       it: 'Il nuovo Primo Cavaliere. Dice di servire il regno, il re e lui, che non si fida di lui.',
     },
   },
+  // Older stale cards (#2720): the books’ card from varTyrionHand.
+  varTyrion141: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
+    summary: {
+      en: 'Tyrion, then the new Hand. Varys told him he served the realm, the king and Tyrion, who did not trust Varys.',
+      it: 'Tyrion, allora nuovo Primo Cavaliere. Varys gli ha detto di servire il regno, il re e Tyrion, ma Tyrion non si fidava di Varys.',
+    },
+  },
   varJacelyn: {
     character: 'jacelyn-bywater',
     type: { en: 'Man he backs', it: 'Uomo che sostiene' },
@@ -10326,12 +10618,13 @@ const kingsLanding2 = {
       it: 'La regina reggente, che ha fatto uccidere la figlia neonata di Robert. Varys dice di non aver mai pensato che una neonata sembrasse una minaccia.',
     },
   },
+  // Tyrion is no longer Hand from "Valar Morghulis" (20) (#2718).
   varTyrionWounded: {
     character: 'tyrion-lannister',
-    type: { en: 'Wounded Hand', it: 'Primo Cavaliere ferito' },
+    type: { en: 'Wounded former Hand', it: 'Ex Primo Cavaliere ferito' },
     summary: {
       en: 'The former Hand, whom he visits to say that Bronn has lost his command. He thanks him for defending the city.',
-      it: 'L’ex Primo Cavaliere, che visita per dirgli che Bronn ha perso il comando. Lo ringrazia per aver difeso la città.',
+      it: 'L’ex Primo Cavaliere. Varys va a trovarlo per dirgli che Bronn ha perso il comando. Lo ringrazia per aver difeso la città.',
     },
   },
   varRos: {
@@ -10479,6 +10772,18 @@ const kingsLanding2 = {
       it: 'Il Primo Cavaliere in carica, che lo manda alla Barriera a vestire di nero.',
     },
   },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  janTyrion20: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand who exiled him',
+      it: 'Ex Primo Cavaliere che lo ha esiliato',
+    },
+    summary: {
+      en: 'Tyrion, then the acting Hand, who sent him to the Wall to take the black.',
+      it: 'Tyrion, allora Primo Cavaliere in carica, che lo ha mandato alla Barriera a vestire di nero.',
+    },
+  },
   janBronn: {
     character: 'bronn',
     type: { en: 'Successor', it: 'Successore' },
@@ -10523,6 +10828,15 @@ const kingsLanding2 = {
       it: 'Suo fratello, il Primo Cavaliere in carica. Manda Myrcella a Dorne e mette Joffrey sulle mura; lei si vendica sulla donna che crede la sua amante.',
     },
   },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  cerTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, then the acting Hand. He sent Myrcella to Dorne and put Joffrey on the walls; she struck back through the woman she took for his lover.',
+      it: 'Suo fratello, allora Primo Cavaliere in carica. Ha mandato Myrcella a Dorne e messo Joffrey sulle mura; Cersei si è vendicata sulla donna che credeva l’amante di Tyrion.',
+    },
+  },
   cerRosCaptive: {
     character: 'ros',
     type: { en: 'Prostitute she holds', it: 'Prostituta che trattiene' },
@@ -10537,6 +10851,15 @@ const kingsLanding2 = {
     summary: {
       en: 'Her brother, the acting Hand, who has plotted against her since he arrived. She shows him a beaten girl she takes for his lover.',
       it: 'Suo fratello, il Primo Cavaliere in carica, che complotta contro di lei da quando è arrivato. Gli mostra una ragazza picchiata che crede la sua amante.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from cerTyrionBook.
+  cerTyrion141: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, then acting Hand, who plotted against her from the day he arrived. She showed him a beaten girl she took for his lover.',
+      it: 'Suo fratello, allora Primo Cavaliere in carica, che ha complottato contro di lei fin dal suo arrivo. Cersei gli ha mostrato una ragazza picchiata che credeva l’amante di Tyrion.',
     },
   },
   cerAlayaya: {
@@ -13261,6 +13584,15 @@ const riverlands2 = {
       it: 'Il Baratheon che si proclama re a sua volta, di cui Robb la manda a chiedere l’aiuto.',
     },
   },
+  // Renly dies in "The Ghost of Harrenhal" (15) (#2718).
+  catRenly15: {
+    character: 'renly-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Renly, the Baratheon who also called himself king, whose help Robb sent her to ask for.',
+      it: 'Renly, il Baratheon che si era proclamato re a sua volta, di cui Robb l’aveva mandata a chiedere l’aiuto.',
+    },
+  },
   catTheon11: {
     character: 'theon-greyjoy',
     type: { en: 'Ward of her house', it: 'Pupillo della sua casa' },
@@ -13662,12 +13994,13 @@ const stormlands2 = {
       it: 'Il Cavaliere dei Fiori, suo amante. Dopo la morte di Renly, Loras vuole vendetta.',
     },
   },
+  // Renly dies, and Margaery is his widow, in "The Ghost of Harrenhal" (15) (#2718).
   renMargaeryWidow: {
     character: 'margaery-tyrell',
-    type: { en: 'Queen', it: 'Regina' },
+    type: { en: 'Wife', it: 'Moglie' },
     summary: {
-      en: 'His queen, now his widow.',
-      it: 'La sua regina, ora vedova.',
+      en: 'His queen, then his widow.',
+      it: 'La sua regina, poi sua vedova.',
     },
   },
   // Renly, the books
@@ -13793,12 +14126,13 @@ const stormlands2 = {
       it: 'Sua sorella, la regina, che va a chiamare per Renly.',
     },
   },
+  // Renly dies in "The Ghost of Harrenhal" (15) (#2718).
   lorRenlyDeadShow: {
     character: 'renly-baratheon',
     type: { en: 'Lover', it: 'Amante' },
     summary: {
-      en: 'The king, his lover, killed in his tent.',
-      it: 'Il re, suo amante, ucciso nella sua tenda.',
+      en: 'His lover Renly, then king, killed in his tent.',
+      it: 'Il suo amante Renly, allora re, ucciso nella sua tenda.',
     },
   },
   lorPetyr: {
@@ -13817,12 +14151,13 @@ const stormlands2 = {
       it: 'Sua sorella, ora vedova. L’esercito dei Tyrell cavalca con lei verso Alto Giardino.',
     },
   },
+  // Renly dies in "The Ghost of Harrenhal" (15) (#2718).
   lorRenlyArmor: {
     character: 'renly-baratheon',
     type: { en: 'Lover', it: 'Amante' },
     summary: {
-      en: 'The king, his lover, whose armor he wears to lead the charge at the Blackwater.',
-      it: 'Il re, suo amante, di cui indossa l’armatura per guidare la carica alle Acque Nere.',
+      en: 'His lover Renly, the late king, whose armor Loras wears to lead the charge at the Blackwater.',
+      it: 'Il suo amante Renly, il re defunto, di cui Loras indossa l’armatura per guidare la carica alle Acque Nere.',
     },
   },
   lorTywin: {
@@ -13866,9 +14201,10 @@ const stormlands2 = {
       it: 'La campionessa che lo batte nel duello finale, aprendogli la visiera con un pugnale per costringerlo ad arrendersi.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   lorRenlyDeadBook: {
     character: 'renly-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king he served, killed in his tent the night before the battle.',
       it: 'Il re che serviva, ucciso nella sua tenda la notte prima della battaglia.',
@@ -15555,7 +15891,7 @@ const riverlands3 = {
   },
   edRobb195: {
     character: 'robb-stark',
-    type: { en: 'Nephew and king', it: 'Nipote e re' },
+    type: { en: 'Late nephew and king', it: 'Defunto nipote e re' },
     summary: {
       en: 'His nephew, who rode with him to the Twins. He was killed at the wedding feast.',
       it: 'Suo nipote, che era andato con lui alle Torri Gemelle. È stato ucciso alla festa nuziale.',
@@ -15886,6 +16222,14 @@ const riverlands3 = {
     summary: {
       en: 'His daughter, the lady of the Eyrie, to whom Catelyn wrote to come to Riverrun before he died.',
       it: 'Sua figlia, la signora del Nido dell’Aquila, a cui Catelyn aveva scritto di venire a Delta delle Acque prima che lui morisse.',
+    },
+  },
+  hoLysa179B224: {
+    character: 'lysa-arryn',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, then lady of the Eyrie, to whom Catelyn wrote to come to Riverrun before he died.',
+      it: 'Sua figlia, allora signora del Nido dell’Aquila, a cui Catelyn aveva scritto di venire a Delta delle Acque prima che Hoster morisse.',
     },
   },
 
@@ -16283,7 +16627,7 @@ const riverlands3 = {
   },
   gjRobb195: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The young lord he once drew steel on, and was the first to proclaim King in the North. Robb was killed at the wedding feast.',
       it: 'Il giovane lord contro cui aveva sguainato la spada, e che lui per primo aveva proclamato Re del Nord. Robb è stato ucciso alla festa nuziale.',
@@ -16307,7 +16651,7 @@ const riverlands3 = {
   },
   sjRobb195: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The young king he guarded. When the crossbows loosed, he threw a table over Robb to shield him, and Robb was killed all the same.',
       it: 'Il giovane re che proteggeva. Quando le balestre hanno tirato, ha rovesciato un tavolo su Robb per fargli scudo, e Robb è stato ucciso lo stesso.',
@@ -16332,7 +16676,7 @@ const riverlands3 = {
   },
   maRobb195: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The young lord she proclaimed King in the North, who sent her through the marshes before the wedding. He was killed at the Twins.',
       it: 'Il giovane lord che aveva proclamato Re del Nord, e che prima delle nozze l’aveva mandata tra le paludi. È stato ucciso alle Torri Gemelle.',
@@ -16348,7 +16692,7 @@ const riverlands3 = {
   },
   daRobb195: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The young king in whose guard she rode. At the wedding feast the crossbows brought him down.',
       it: 'Il giovane re nella cui guardia cavalcava. Alla festa nuziale le balestre lo hanno abbattuto.',
@@ -16381,7 +16725,7 @@ const riverlands3 = {
   },
   gaRobb195: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The young lord he proclaimed King in the North, who sent him through the marshes before the wedding. Robb was killed at the Twins.',
       it: 'Il giovane lord che aveva proclamato Re del Nord, e che prima delle nozze lo aveva mandato tra le paludi. Robb è stato ucciso alle Torri Gemelle.',
@@ -16389,7 +16733,7 @@ const riverlands3 = {
   },
   roRobb195: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'Lord Eddard’s heir, for whom Robett came to Winterfell. Robb was killed at the Twins.',
       it: 'L’erede di lord Eddard, per cui Robett era venuto a Grande Inverno. Robb è stato ucciso alle Torri Gemelle.',
@@ -16413,7 +16757,7 @@ const riverlands3 = {
   },
   jaRobb195: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king whose host he joined on the march to the Twins. Robb was killed at the wedding feast.',
       it: 'Il re al cui esercito si era unito durante la marcia verso le Torri Gemelle. Robb è stato ucciso alla festa nuziale.',
@@ -16519,7 +16863,7 @@ const riverlands3 = {
   },
   haRobb195: {
     character: 'robb-stark',
-    type: { en: 'Young lord', it: 'Giovane lord' },
+    type: { en: 'Late lord', it: 'Lord defunto' },
     summary: {
       en: 'Lord Eddard’s heir, with whom he came to Catelyn after the attack.',
       it: 'L’erede di lord Eddard, con cui si era presentato da Catelyn dopo l’aggressione.',
@@ -16929,6 +17273,14 @@ const kingsLanding3 = {
     summary: {
       en: 'Her brother Robb, then King in the North. She learned that he had been killed at a wedding.',
       it: 'Suo fratello Robb, allora Re del Nord. Sansa ha saputo che era stato ucciso durante un matrimonio.',
+    },
+  },
+  sanRobbDeadB203: {
+    character: 'robb-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, then King in the North. She learns that he was killed at a wedding.',
+      it: 'Suo fratello, allora Re del Nord. Sansa viene a sapere che Robb è stato ucciso durante un matrimonio.',
     },
   },
   sanCatelynDead: {
@@ -17762,12 +18114,13 @@ const kingsLanding3 = {
       it: 'Sua nonna, da cui porta Sansa.',
     },
   },
+  // Renly dies in "The Ghost of Harrenhal" (15) (#2718).
   lorRenlyDead: {
     character: 'renly-baratheon',
     type: { en: 'Lover', it: 'Amante' },
     summary: {
-      en: 'The king, his lover, who was killed in his tent.',
-      it: 'Il re, suo amante, che è stato ucciso nella sua tenda.',
+      en: 'His lover Renly, then king, who was killed in his tent.',
+      it: 'Il suo amante Renly, allora re, che è stato ucciso nella sua tenda.',
     },
   },
   lorSansaPlans: {
@@ -19041,8 +19394,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, who talked with Sam about dragonglass at Craster’s Keep. Ollo stabbed him in the mutiny, and dying he told Sam to reach the Wall and to ask his son Jorah to take the black.',
-      it: 'Il lord comandante, che alla Fortezza di Craster ha parlato con Sam del vetro di drago. Ollo lo ha pugnalato nell’ammutinamento, e morendo ha detto a Sam di raggiungere la Barriera e di chiedere a suo figlio Jorah di prendere il nero.',
+      en: 'Jeor Mormont, then Lord Commander, who talked with Sam about dragonglass at Craster’s Keep. Ollo stabbed him in the mutiny, and dying he told Sam to reach the Wall and to ask his son Jorah to take the black.',
+      it: 'Jeor Mormont, allora lord comandante, che alla Fortezza di Craster ha parlato con Sam del vetro di drago. Ollo lo ha pugnalato nell’ammutinamento, e morendo ha detto a Sam di raggiungere la Barriera e di chiedere a suo figlio Jorah di prendere il nero.',
     },
   },
   smCraster177: {
@@ -19282,8 +19635,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, betrayed and killed at Craster’s Keep. Grenn is one of the few who made it back to the Wall.',
-      it: 'Il lord comandante, tradito e ucciso alla Fortezza di Craster. Grenn è uno dei pochi che sono tornati alla Barriera.',
+      en: 'Jeor Mormont, then Lord Commander, betrayed and killed at Craster’s Keep. Grenn is one of the few who made it back to the Wall.',
+      it: 'Jeor Mormont, allora lord comandante, tradito e ucciso alla Fortezza di Craster. Grenn è uno dei pochi che sono tornati alla Barriera.',
     },
   },
 
@@ -19324,6 +19677,14 @@ const wall3 = {
   },
   // Older stale cards (#2716): Jeor dies in "And Now His Watch Is Ended" (24).
   aeJeor24: {
+    character: 'jeor-mormont',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'Jeor Mormont, then head of the Night’s Watch, whose maester Aemon was.',
+      it: 'Jeor Mormont, allora capo dei Guardiani della notte, di cui Aemon era il maestro.',
+    },
+  },
+  aeJeorPastB177: {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
@@ -19374,6 +19735,14 @@ const wall3 = {
       it: 'Jeor Mormont, allora capo dei Guardiani della notte, che aveva mandato Alliser ad Approdo del Re con la mano del morto, per chiedere aiuto al re.',
     },
   },
+  alJeorPastB177: {
+    character: 'jeor-mormont',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'Jeor Mormont, then head of the Night’s Watch, who sent Alliser to King’s Landing with the dead man’s hand to ask the king for help.',
+      it: 'Jeor Mormont, allora capo dei Guardiani della notte, che aveva mandato Alliser ad Approdo del Re con la mano del morto, per chiedere aiuto al re.',
+    },
+  },
   daJeorPast: {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
@@ -19384,6 +19753,14 @@ const wall3 = {
   },
   // Older stale cards (#2716): Jeor dies in "And Now His Watch Is Ended" (24).
   daJeor24: {
+    character: 'jeor-mormont',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'Jeor Mormont, then head of the Night’s Watch, who took Dareon’s group of recruits into the Watch.',
+      it: 'Jeor Mormont, allora capo dei Guardiani della notte, che aveva accolto nei Guardiani il gruppo di reclute di Dareon.',
+    },
+  },
+  daJeorPastB177: {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
@@ -19404,8 +19781,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The head of the Night’s Watch. Bowen sat at his table among the officers.',
-      it: 'Il capo dei Guardiani della notte. Bowen sedeva alla sua tavola con gli altri ufficiali.',
+      en: 'Jeor Mormont, then head of the Night’s Watch. Bowen sat at his table among the officers.',
+      it: 'Jeor Mormont, allora capo dei Guardiani della notte. Bowen sedeva alla sua tavola con gli altri ufficiali.',
     },
   },
   boChettPast: {
@@ -19462,8 +19839,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Target', it: 'Bersaglio' },
     summary: {
-      en: 'The Lord Commander, whom Chett’s plotters meant to kill before they deserted. The snow ruined the plan.',
-      it: 'Il lord comandante, che i congiurati di Chett volevano uccidere prima di disertare. La neve aveva mandato a monte il piano.',
+      en: 'Jeor Mormont, then Lord Commander, whom Chett’s plotters meant to kill before they deserted. The snow ruined the plan.',
+      it: 'Jeor Mormont, allora lord comandante, che i congiurati di Chett volevano uccidere prima di disertare. La neve aveva mandato a monte il piano.',
     },
   },
   chSamPast: {
@@ -21256,14 +21633,6 @@ const kingsLanding4 = {
     },
   },
   // Tyrion, both media
-  tyrJoffreyCup: {
-    character: 'joffrey-baratheon',
-    type: { en: 'Nephew', it: 'Nipote' },
-    summary: {
-      en: 'The king, his nephew. At his wedding feast he pours wine over Tyrion’s head and makes him his cupbearer. Then he drinks from the cup Tyrion filled, chokes and dies at the table.',
-      it: 'Il re, suo nipote. Al banchetto di nozze gli versa il vino in testa e lo costringe a fargli da coppiere. Poi beve dalla coppa che Tyrion gli ha riempito, soffoca e muore a tavola.',
-    },
-  },
   // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   tyrJoffreyLate: {
     character: 'joffrey-baratheon',
@@ -21558,14 +21927,6 @@ const kingsLanding4 = {
   },
 
   // Cersei, both media
-  cerJoffreyDies: {
-    character: 'joffrey-baratheon',
-    type: { en: 'Son', it: 'Figlio' },
-    summary: {
-      en: 'Her son, the king. He chokes and dies at his own wedding feast, and she holds his body.',
-      it: 'Suo figlio, il re. Soffoca e muore al suo stesso banchetto di nozze, e lei ne stringe il corpo.',
-    },
-  },
   // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   cerJoffreyLate: {
     character: 'joffrey-baratheon',
@@ -21779,6 +22140,24 @@ const kingsLanding4 = {
       it: 'Suo nonno, il Primo Cavaliere, che lo ha mandato a letto quando lui lo ha sfidato.',
     },
   },
+  // Tywin dies in "The Children" (40) (#2718).
+  jofTywin40: {
+    character: 'tywin-lannister',
+    type: { en: 'Grandfather', it: 'Nonno' },
+    summary: {
+      en: 'His grandfather, then Hand of the King, who sent him to bed when he defied him.',
+      it: 'Suo nonno, allora Primo Cavaliere, che lo ha mandato a letto quando Joffrey lo ha sfidato.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from jofTywinBed.
+  jofTywin221: {
+    character: 'tywin-lannister',
+    type: { en: 'Grandfather', it: 'Nonno' },
+    summary: {
+      en: 'His grandfather, then Hand, who sent him to bed when he defied him.',
+      it: 'Suo nonno, allora Primo Cavaliere, che lo ha mandato a letto quando Joffrey lo ha sfidato.',
+    },
+  },
   jofSansaFeast: {
     character: 'sansa-stark',
     type: { en: 'Former betrothed', it: 'Ex promessa sposa' },
@@ -21841,14 +22220,6 @@ const kingsLanding4 = {
   },
 
   // Tywin, both media
-  tywJoffreyDead: {
-    character: 'joffrey-baratheon',
-    type: { en: 'Grandson', it: 'Nipote' },
-    summary: {
-      en: 'His grandson, the king, who died at his wedding feast.',
-      it: 'Suo nipote, il re, morto al banchetto di nozze.',
-    },
-  },
   // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   tywJoffreyLate: {
     character: 'joffrey-baratheon',
@@ -22032,12 +22403,22 @@ const kingsLanding4 = {
       it: 'Il fratello maggiore, a cui è profondamente leale: Tywin ha fatto pagare ai nemici dei Lannister il disprezzo per il loro padre.',
     },
   },
-  kevTywinKilled: {
+  // Tywin dies in "The Children" (40) (#2718).
+  kevTywin40: {
     character: 'tywin-lannister',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'His elder brother, the Hand, killed by Tyrion with a crossbow.',
-      it: 'Il fratello maggiore, il Primo Cavaliere, ucciso da Tyrion con una balestra.',
+      en: 'His elder brother, then Hand of the King, killed by Tyrion with a crossbow.',
+      it: 'Il fratello maggiore, allora Primo Cavaliere, ucciso da Tyrion con una balestra.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card, beside the show’s kevTywin40.
+  kevTywin221: {
+    character: 'tywin-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His elder brother, then Hand, killed by Tyrion with a crossbow.',
+      it: 'Il fratello maggiore, allora Primo Cavaliere, ucciso da Tyrion con una balestra.',
     },
   },
   kevTyrionFled: {
@@ -22066,12 +22447,22 @@ const kingsLanding4 = {
       it: 'Il lord comandante della Guardia reale, che coinvolge Varys nella fuga di Tyrion.',
     },
   },
-  varTywinKilled: {
+  // Tywin dies in "The Children" (40) (#2718).
+  varTywin40: {
     character: 'tywin-lannister',
-    type: { en: 'Hand of the King', it: 'Primo Cavaliere' },
+    type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
     summary: {
-      en: 'The Hand, killed by Tyrion on the night of his escape.',
-      it: 'Il Primo Cavaliere, ucciso da Tyrion la notte della fuga.',
+      en: 'Tywin, then Hand, killed by Tyrion on the night of his escape.',
+      it: 'Tywin, allora Primo Cavaliere, ucciso da Tyrion la notte della fuga.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card, beside the show’s varTywin40.
+  varTywin221: {
+    character: 'tywin-lannister',
+    type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
+    summary: {
+      en: 'Tywin, then Hand, killed by Tyrion on the night of his escape.',
+      it: 'Tywin, allora Primo Cavaliere, ucciso da Tyrion la notte della fuga.',
     },
   },
   varShaeKilled: {
@@ -22092,9 +22483,19 @@ const kingsLanding4 = {
       it: 'Il nano contro cui ha testimoniato al processo per l’omicidio del re.',
     },
   },
-  pycTywinKilled: {
+  // Tywin dies in "The Children" (40) (#2718).
+  pycTywin40: {
     character: 'tywin-lannister',
-    type: { en: 'Hand of the King', it: 'Primo Cavaliere' },
+    type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
+    summary: {
+      en: 'The Hand he served, killed by Tyrion in the night.',
+      it: 'Il Primo Cavaliere che serviva, ucciso da Tyrion nella notte.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card, beside the show’s pycTywin40.
+  pycTywinLateBook: {
+    character: 'tywin-lannister',
+    type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
     summary: {
       en: 'The Hand he served, killed by Tyrion in the night.',
       it: 'Il Primo Cavaliere che serviva, ucciso da Tyrion nella notte.',
@@ -22195,12 +22596,22 @@ const kingsLanding4 = {
       it: 'Il suo ex amante, condannato per l’omicidio del re. L’ha trovata nel letto di suo padre e l’ha strangolata.',
     },
   },
-  shaTywinBed: {
+  // Tywin dies in "The Children" (40) (#2718).
+  shaTywin40: {
     character: 'tywin-lannister',
-    type: { en: 'Hand of the King', it: 'Primo Cavaliere' },
+    type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
     summary: {
-      en: 'The Hand, in whose bed Tyrion found her. Tyrion killed him the same night.',
-      it: 'Il Primo Cavaliere, nel cui letto Tyrion l’ha trovata. Tyrion lo ha ucciso quella stessa notte.',
+      en: 'Tywin, then Hand, in whose bed Tyrion found her. Tyrion killed him the same night.',
+      it: 'Tywin, allora Primo Cavaliere, nel cui letto Tyrion l’ha trovata. Tyrion lo ha ucciso quella stessa notte.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card, beside the show’s shaTywin40.
+  shaTywin221: {
+    character: 'tywin-lannister',
+    type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
+    summary: {
+      en: 'Tywin, then Hand, in whose bed Tyrion found her. Tyrion killed Tywin the same night.',
+      it: 'Tywin, allora Primo Cavaliere, nel cui letto Tyrion l’ha trovata. Tyrion ha ucciso Tywin quella stessa notte.',
     },
   },
 
@@ -22284,12 +22695,13 @@ const kingsLanding4 = {
       it: 'La donna che ha accusato di aver ucciso Renly, e contro cui ha snudato la spada nel cortile. Dopo averle parlato, comincia a pensare che possa essere innocente.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   lorJoffreyDead: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king who married his sister. He died at the wedding feast.',
-      it: 'Il re che ha sposato sua sorella. È morto al banchetto di nozze.',
+      en: 'The king who married his sister. Joffrey died at the wedding feast.',
+      it: 'Il re che ha sposato sua sorella. Joffrey è morto al banchetto di nozze.',
     },
   },
 
@@ -22308,14 +22720,6 @@ const kingsLanding4 = {
     summary: {
       en: 'The girl whose plea once saved his life. He led her out of King’s Landing during the king’s wedding feast.',
       it: 'La ragazza la cui supplica un tempo gli ha salvato la vita. L’ha portata via da Approdo del Re durante il banchetto di nozze del re.',
-    },
-  },
-  donJoffreyDead: {
-    character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
-    summary: {
-      en: 'The king who once wanted him drowned. He died at his wedding feast.',
-      it: 'Il re che un tempo voleva farlo annegare. È morto al suo banchetto di nozze.',
     },
   },
   // Joffrey dies in "The Lion and the Rose" (32) (#2717).
@@ -22371,20 +22775,13 @@ const kingsLanding4 = {
       it: 'Sua sorella, rimasta vedova al banchetto di nozze quando il re è morto.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   kgJoffreyDead: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The young king he guarded as a knight of the Kingsguard. He died at his wedding feast.',
-      it: 'Il giovane re che proteggeva come cavaliere della Guardia reale. È morto al suo banchetto di nozze.',
-    },
-  },
-  merJoffreyDead: {
-    character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
-    summary: {
-      en: 'The young king, on whose order he struck Sansa. He died at his wedding feast.',
-      it: 'Il giovane re, per ordine del quale ha colpito Sansa. È morto al suo banchetto di nozze.',
+      en: 'The young king he guarded as a knight of the Kingsguard. Joffrey died at his wedding feast.',
+      it: 'Il giovane re che proteggeva come cavaliere della Guardia reale. Joffrey è morto al suo banchetto di nozze.',
     },
   },
   // Joffrey dies in "The Lion and the Rose" (32) (#2717).
@@ -22394,14 +22791,6 @@ const kingsLanding4 = {
     summary: {
       en: 'Joffrey, then the young king, on whose order he struck Sansa. Joffrey died at his wedding feast.',
       it: 'Joffrey, allora giovane re, per ordine del quale ha colpito Sansa. Joffrey è morto al suo banchetto di nozze.',
-    },
-  },
-  ilyJoffreyDead: {
-    character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
-    summary: {
-      en: 'The young king, who ordered him to behead Eddard Stark. He died at his wedding feast.',
-      it: 'Il giovane re, che gli ha ordinato di decapitare Eddard Stark. È morto al suo banchetto di nozze.',
     },
   },
   // Joffrey dies in "The Lion and the Rose" (32) (#2717).
@@ -22416,14 +22805,6 @@ const kingsLanding4 = {
 
   // Round 2 (#1795): cards true in the gap between a death and an
   // owner's next snapshot.
-  tomJoffreyDies: {
-    character: 'joffrey-baratheon',
-    type: { en: 'Brother', it: 'Fratello' },
-    summary: {
-      en: 'His elder brother, the king, who died at his wedding feast.',
-      it: 'Il fratello maggiore, il re, morto al suo banchetto di nozze.',
-    },
-  },
   // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   tomJoffreyLate: {
     character: 'joffrey-baratheon',
@@ -22531,14 +22912,6 @@ const eyrie4 = {
     },
   },
   // Sansa: "The Lion and the Rose" (32) and Tyrion VIII (204).
-  sanJoffreyDead: {
-    character: 'joffrey-baratheon',
-    type: { en: 'Former betrothed', it: 'Ex promesso sposo' },
-    summary: {
-      en: 'The king, who dies at his wedding feast. In the confusion she slips away.',
-      it: 'Il re, che muore al suo banchetto di nozze. Nella confusione lei si allontana di nascosto.',
-    },
-  },
   // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   sanJoffreyLate: {
     character: 'joffrey-baratheon',
@@ -23119,10 +23492,13 @@ const eyrie4 = {
   },
   mrlLysa: {
     character: 'lysa-arryn',
-    type: { en: 'Lady of the Eyrie', it: 'Signora del Nido dell’Aquila' },
+    type: {
+      en: 'Late lady of the Eyrie',
+      it: 'Defunta signora del Nido dell’Aquila',
+    },
     summary: {
-      en: 'The lady of the Eyrie. When Petyr pushes her through the Moon Door and she dies, he names Marillion as her killer.',
-      it: 'La signora del Nido dell’Aquila. Quando Petyr la spinge giù dalla Porta della Luna e lei muore, lui accusa Marillion di averla uccisa.',
+      en: 'Lysa Arryn, then lady of the Eyrie. When Petyr pushes her through the Moon Door and she dies, he names Marillion as her killer.',
+      it: 'Lysa Arryn, allora signora del Nido dell’Aquila. Quando Petyr la spinge giù dalla Porta della Luna e lei muore, Petyr accusa Marillion di averla uccisa.',
     },
   },
   mrlPetyr: {
@@ -23192,8 +23568,8 @@ const eyrie4 = {
     character: 'lysa-arryn',
     type: { en: 'Liege lady', it: 'Signora' },
     summary: {
-      en: 'The lady of the Eyrie, for whom he held the Gates of the Moon. She dies at the Moon Door.',
-      it: 'La signora del Nido dell’Aquila, per cui teneva le Porte della Luna. Muore alla Porta della Luna.',
+      en: 'Lysa Arryn, then lady of the Eyrie, for whom he held the Gates of the Moon. She dies at the Moon Door.',
+      it: 'Lysa Arryn, allora signora del Nido dell’Aquila, per cui Nestor teneva le Porte della Luna. Lysa muore alla Porta della Luna.',
     },
   },
   morLysaDead: {
@@ -23213,6 +23589,14 @@ const eyrie4 = {
       it: 'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo. Lysa è morta alla Porta della Luna.',
     },
   },
+  morLysaDeadB224: {
+    character: 'lysa-arryn',
+    type: { en: 'Liege lady', it: 'Signora' },
+    summary: {
+      en: 'Lysa Arryn, then lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
+      it: 'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo. Lysa muore alla Porta della Luna.',
+    },
+  },
   // Lyn Corbray, the books: Sansa VI (212), Lysa weds Petyr.
   lynLysaWed: {
     character: 'lysa-arryn',
@@ -23226,16 +23610,16 @@ const eyrie4 = {
     character: 'lysa-arryn',
     type: { en: 'Lady he courted', it: 'Signora da lui corteggiata' },
     summary: {
-      en: 'The lady of the Eyrie. He offered to be her champion, and she chose Vardis Egen instead. She dies at the Moon Door.',
-      it: 'La signora del Nido dell’Aquila. Si era offerto come suo campione, ma lei aveva scelto Vardis Egen. Muore alla Porta della Luna.',
+      en: 'Lysa Arryn, then lady of the Eyrie. He offered to be her champion, and she chose Vardis Egen instead. She dies at the Moon Door.',
+      it: 'Lysa Arryn, allora signora del Nido dell’Aquila. Lyn si era offerto come suo campione, ma lei aveva scelto Vardis Egen. Lysa muore alla Porta della Luna.',
     },
   },
   bryLysaDead: {
     character: 'lysa-arryn',
     type: { en: 'Niece', it: 'Nipote' },
     summary: {
-      en: 'His niece, the lady of the Eyrie, who never answered Robb’s letters. She dies at the Moon Door.',
-      it: 'Sua nipote, la signora del Nido dell’Aquila, che non ha mai risposto alle lettere di Robb. Muore alla Porta della Luna.',
+      en: 'His niece, then lady of the Eyrie, who never answered Robb’s letters. She dies at the Moon Door.',
+      it: 'Sua nipote, allora signora del Nido dell’Aquila, che non ha mai risposto alle lettere di Robb. Lysa muore alla Porta della Luna.',
     },
   },
 
@@ -23453,12 +23837,22 @@ const dorne4 = {
       it: 'Il Gran Maestro, che lo teneva nel suo studio e gli curava le ferite, come aveva ordinato Tywin.',
     },
   },
+  // Older stale cards (#2720): the books’ card from grePycelle221.
+  grePycelle344: {
+    character: 'pycelle',
+    type: { en: 'Late Grand Maester', it: 'Defunto Gran Maestro' },
+    summary: {
+      en: 'Pycelle, then Grand Maester, who kept him in his solar and tended his wounds, as Tywin ordered.',
+      it: 'Pycelle, allora Gran Maestro, che lo ha tenuto nel suo studio e gli ha curato le ferite, come aveva ordinato Tywin.',
+    },
+  },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   greTywin221: {
     character: 'tywin-lannister',
-    type: { en: 'Lord', it: 'Signore' },
+    type: { en: 'Late lord', it: 'Signore defunto' },
     summary: {
-      en: 'His lord, who meant to keep him alive so that he could be executed. Tyrion killed Tywin with a crossbow.',
-      it: 'Il suo signore, che voleva tenerlo in vita per poterlo giustiziare. Tyrion ha ucciso Tywin con una balestra.',
+      en: 'Tywin, then his lord, who meant to keep him alive so that he could be executed. Tyrion killed Tywin with a crossbow.',
+      it: 'Tywin, allora suo signore, che voleva tenerlo in vita per poterlo giustiziare. Tyrion ha ucciso Tywin con una balestra.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -27982,12 +28376,13 @@ const winterfell5 = {
       it: 'Suo marito, che esce a combattere contro Stannis. Lei fugge dalla stanza e accende la candela, e gli eserciti si scontrano; Ramsay sta tornando quando lei salta dalle mura.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   sanStannis50: {
     character: 'stannis-baratheon',
-    type: { en: 'Claimant', it: 'Pretendente' },
+    type: { en: 'Late claimant', it: 'Defunto pretendente' },
     summary: {
-      en: 'The claimant whose army she sees meet the Boltons before Winterfell after she lights the candle.',
-      it: 'Il pretendente il cui esercito vede scontrarsi con i Bolton davanti a Grande Inverno dopo aver acceso la candela.',
+      en: 'Stannis, whose army she sees meet the Boltons before Winterfell after she lights the candle.',
+      it: 'Stannis, il cui esercito Sansa vede scontrarsi con i Bolton davanti a Grande Inverno dopo aver acceso la candela.',
     },
   },
   sanPetyr236: {
@@ -28204,6 +28599,15 @@ const winterfell5 = {
     summary: {
       en: 'The claimant Petyr, leaving Winterfell, expected to beat the Boltons.',
       it: 'Il pretendente che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton.',
+    },
+  },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
+  petStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late claimant', it: 'Defunto pretendente' },
+    summary: {
+      en: 'Stannis, whom Petyr, leaving Winterfell, expected to beat the Boltons.',
+      it: 'Stannis, che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton.',
     },
   },
   petCersei46: {
@@ -28662,12 +29066,13 @@ const winterfell5 = {
       it: 'La figlia maggiore di Catelyn, di cui Brienne attendeva il segnale vicino a Grande Inverno. Brienne smette di attendere quando arriva l’esercito di Stannis.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   podStannis50: {
     character: 'stannis-baratheon',
-    type: { en: 'Claimant', it: 'Pretendente' },
+    type: { en: 'Late claimant', it: 'Defunto pretendente' },
     summary: {
-      en: 'The claimant whose army reaches Winterfell. Pod brings Brienne word of it.',
-      it: 'Il pretendente il cui esercito arriva a Grande Inverno. Pod ne porta notizia a Brienne.',
+      en: 'Stannis, whose army reaches Winterfell. Pod brings Brienne word of it.',
+      it: 'Stannis, il cui esercito arriva a Grande Inverno. Pod ne porta notizia a Brienne.',
     },
   },
   rbnYohn41: {
@@ -28936,10 +29341,13 @@ const winterfell5 = {
   },
   marLysa236: {
     character: 'lysa-arryn',
-    type: { en: 'Lady of the Eyrie', it: 'Signora del Nido dell’Aquila' },
+    type: {
+      en: 'Late lady of the Eyrie',
+      it: 'Defunta signora del Nido dell’Aquila',
+    },
     summary: {
-      en: 'The lady of the Eyrie, whose murder he confesses to.',
-      it: 'La signora del Nido dell’Aquila, di cui confessa l’omicidio.',
+      en: 'Lysa Arryn, then lady of the Eyrie, whose murder he confesses to.',
+      it: 'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Marillion confessa l’omicidio.',
     },
   },
   myaSansa267: {
@@ -29881,6 +30289,15 @@ const kingsLanding5 = {
       it: 'Il fratello di Tywin, che Pycelle richiama a corte come Primo Cavaliere.',
     },
   },
+  // Kevan dies in "The Winds of Winter" (60) (#2718).
+  pycKevan60: {
+    character: 'kevan-lannister',
+    type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere del re' },
+    summary: {
+      en: 'Kevan, Tywin’s brother, whom Pycelle summoned back to court as Hand.',
+      it: 'Kevan, il fratello di Tywin, che Pycelle ha richiamato a corte come Primo Cavaliere.',
+    },
+  },
   pycCersei48: {
     character: 'cersei-lannister',
     type: { en: 'Queen mother', it: 'Regina madre' },
@@ -29995,6 +30412,15 @@ const kingsLanding5 = {
       it: 'La cugina, la regina reggente, con cui Lancel ha confessato di essere stato a letto. La Fede che lei ha riarmato ora la tiene prigioniera in attesa del processo.',
     },
   },
+  // Older stale cards (#2720): the books’ card from lanCersei269.
+  lanCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin Cersei, then queen regent, whom Lancel confessed to having bedded. The Faith she armed now holds her for trial.',
+      it: 'La cugina Cersei, allora regina reggente, con cui Lancel ha confessato di essere stato a letto. La Fede che Cersei ha riarmato ora la tiene prigioniera in attesa del processo.',
+    },
+  },
   kevCersei47: {
     character: 'cersei-lannister',
     type: { en: 'Niece', it: 'Nipote' },
@@ -30103,6 +30529,15 @@ const dorne5 = {
     summary: {
       en: 'Prince Doran’s son, who sails with Myrcella for King’s Landing.',
       it: 'Il figlio del principe Doran, che salpa con Myrcella per Approdo del Re.',
+    },
+  },
+  // Trystane dies in "The Red Woman" (51) (#2718).
+  myrTrystane51: {
+    character: 'trystane-martell',
+    type: { en: 'Late betrothed', it: 'Defunto promesso sposo' },
+    summary: {
+      en: 'Prince Doran’s son, who sailed with Myrcella for King’s Landing.',
+      it: 'Il figlio del principe Doran. Trystane è salpato con Myrcella per Approdo del Re.',
     },
   },
   myrDoran50: {
@@ -30562,6 +30997,15 @@ const dorne5 = {
       it: 'Il principe di Dorne, che riceve Jaime invece di fargli tagliare la testa, e brinda a re Tommen. Myrcella può tornare a casa, con Trystane che prenderà il posto di Oberyn nel concilio ristretto.',
     },
   },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  jaiDoran50: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'Doran, Prince of Dorne, who received Jaime instead of taking Jaime’s head, and drank to King Tommen. He let Myrcella leave for home, with Trystane to take Oberyn’s seat on the small council.',
+      it: 'Doran, principe di Dorne, che ha ricevuto Jaime invece di fargli tagliare la testa, e ha brindato a re Tommen. Ha lasciato partire Myrcella verso casa, con Trystane che doveva prendere il posto di Oberyn nel concilio ristretto.',
+    },
+  },
   jaiEllaria49: {
     character: 'ellaria-sand',
     type: { en: 'Oberyn’s paramour', it: 'Amante di Oberyn' },
@@ -30584,6 +31028,18 @@ const dorne5 = {
     summary: {
       en: 'Prince Doran’s son, who will go with Myrcella to King’s Landing. Trystane spares Bronn on one condition.',
       it: 'Il figlio del principe Doran, che partirà con Myrcella per Approdo del Re. Trystane risparmia Bronn a una condizione.',
+    },
+  },
+  // Myrcella dies in "Mother’s Mercy" (50) (#2718).
+  jaiTrystane50: {
+    character: 'trystane-martell',
+    type: {
+      en: 'Myrcella’s former betrothed',
+      it: 'Ex promesso sposo di Myrcella',
+    },
+    summary: {
+      en: 'Prince Doran’s son, who sailed with Myrcella for King’s Landing. In Dorne Trystane spared Bronn on one condition.',
+      it: 'Il figlio del principe Doran. Trystane è salpato con Myrcella per Approdo del Re. A Dorne Trystane ha risparmiato Bronn a una condizione.',
     },
   },
   jaiBronn49: {
@@ -30854,12 +31310,13 @@ const wall5 = {
       it: 'Il Primo Ranger, che pugnala Jon per primo, per i Guardiani, e guida i confratelli che lasciano Jon sanguinante nella neve.',
     },
   },
+  // Stannis dies, and Davos is no longer his Hand, in "Mother’s Mercy" (50) (#2718).
   jnDavos50: {
     character: 'davos-seaworth',
-    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    type: { en: 'Knight', it: 'Cavaliere' },
     summary: {
-      en: 'Stannis’s Hand, back at Castle Black on the king’s orders. Jon will not ask the wildlings to fight for Stannis.',
-      it: 'Il Primo Cavaliere di Stannis, tornato a Castello Nero per ordine del re. Jon non chiederà ai bruti di combattere per Stannis.',
+      en: 'Davos, then Stannis’s Hand, back at Castle Black on Stannis’s orders. Jon refuses to ask the wildlings to fight for Stannis.',
+      it: 'Davos, allora Primo Cavaliere di Stannis, tornato a Castello Nero per ordine di Stannis. Jon rifiuta di chiedere ai bruti di combattere per Stannis.',
     },
   },
   jnMelisandre50: {
@@ -31448,6 +31905,15 @@ const wall5 = {
       it: 'Il re, che guarda Jon decapitare Janos e approva con un cenno.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
+  jaStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Stannis, then king, who watched Jon behead Janos and nodded.',
+      it: 'Stannis, allora re, che ha guardato Jon decapitare Janos e ha approvato con un cenno.',
+    },
+  },
   daSam241: {
     character: 'samwell-tarly',
     type: { en: 'Brother', it: 'Confratello' },
@@ -31793,6 +32259,15 @@ const braavos5 = {
       it: 'La regina madre, che aveva mandato Meryn a Braavos come scorta di Mace Tyrell.',
     },
   },
+  // Cersei is crowned in "The Winds of Winter" (60) (#2718).
+  merCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'Cersei, then queen mother, who sent Meryn to Braavos as Mace Tyrell’s guard.',
+      it: 'Cersei, allora regina madre, che aveva mandato Meryn a Braavos come scorta di Mace Tyrell.',
+    },
+  },
   merCersei72: {
     character: 'cersei-lannister',
     type: { en: 'Late queen', it: 'Regina defunta' },
@@ -31823,6 +32298,15 @@ const braavos5 = {
     summary: {
       en: 'The master of coin, whom Meryn guarded on the way to the Iron Bank in Braavos.',
       it: 'Il maestro del conio, che Meryn ha scortato fino alla Banca di Ferro a Braavos.',
+    },
+  },
+  // Mace dies in "The Winds of Winter" (60) (#2718).
+  merMace60: {
+    character: 'mace-tyrell',
+    type: { en: 'Lord he guarded', it: 'Lord che scortava' },
+    summary: {
+      en: 'Mace Tyrell, then master of coin, whom Meryn guarded on the way to the Iron Bank in Braavos.',
+      it: 'Mace Tyrell, allora maestro del conio, che Meryn ha scortato fino alla Banca di Ferro a Braavos.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -33323,12 +33807,13 @@ const kingsLanding6 = {
       it: 'Il gemello, tornato da Delta delle Acque con l’esercito Lannister. Jaime arriva sotto il fumo che sale dalla città e assiste all’incoronazione di Cersei.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   cerHighSparrow60: {
     character: 'high-sparrow',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'The High Septon. Cersei stays away from her trial and has the wildfire beneath the Great Sept set off, burning him and everyone inside.',
-      it: 'L’Alto Septon. Cersei non si presenta al processo e fa esplodere l’altofuoco sotto il Grande Tempio di Baelor, che brucia lui e tutti quelli che sono dentro.',
+      en: 'The High Sparrow, then High Septon. Cersei stays away from her trial and has the wildfire beneath the Great Sept set off, burning him and everyone inside.',
+      it: 'L’Alto Passero, allora Alto Septon. Cersei non si presenta al processo e fa esplodere l’altofuoco sotto il Grande Tempio di Baelor, che brucia lui e tutti quelli che sono dentro.',
     },
   },
   // Cersei, the books: Cersei I (326), Cersei II (337) and the epilogue
@@ -33414,12 +33899,13 @@ const kingsLanding6 = {
       it: 'Il cugino, tra i Figli del Guerriero che la scortano nella camminata dell’espiazione.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   cerKevan344: {
     character: 'kevan-lannister',
     type: { en: 'Uncle', it: 'Zio' },
     summary: {
-      en: 'Her uncle, the Lord Regent, who dines with her and Tommen and finds her calm. Kevan tells her he has had the Kettleblacks seized. That night Varys kills Kevan.',
-      it: 'Lo zio, lord reggente, che cena con lei e Tommen e la trova calma. Kevan le dice di aver fatto arrestare i Kettleblack. Quella notte Varys uccide Kevan.',
+      en: 'Her uncle Kevan, then Lord Regent, who dines with her and Tommen and finds her calm. Kevan tells her he has had the Kettleblacks seized. That night Varys kills Kevan.',
+      it: 'Lo zio Kevan, allora lord reggente, che cena con lei e Tommen e la trova calma. Kevan le dice di aver fatto arrestare i Kettleblack. Quella notte Varys uccide Kevan.',
     },
   },
   cerTommen344: {
@@ -33497,12 +33983,13 @@ const kingsLanding6 = {
       it: 'L’Alto Septon. Tommen allea la Corona alla Fede e lo annuncia al fianco dell’Alto Passero sui gradini del Grande Tempio di Baelor.',
     },
   },
+  // Tommen dismisses Jaime from the Kingsguard in "Blood of My Blood" (56) (#2718).
   tomJaime56: {
     character: 'jaime-lannister',
     type: { en: 'Uncle and father', it: 'Zio e padre' },
     summary: {
-      en: 'The Lord Commander, whom Tommen strips of his place in the Kingsguard for marching an army on the Faith, and sends away from King’s Landing.',
-      it: 'Il Lord Comandante, che Tommen rimuove dalla Guardia reale per aver portato un esercito contro la Fede, e manda via da Approdo del Re.',
+      en: 'Jaime, then Lord Commander, whom Tommen strips of his place in the Kingsguard for marching an army on the Faith, and sends away from King’s Landing.',
+      it: 'Jaime, allora Lord Comandante, che Tommen rimuove dalla Guardia reale per aver portato un esercito contro la Fede, e manda via da Approdo del Re.',
     },
   },
   tomCersei58: {
@@ -33521,12 +34008,13 @@ const kingsLanding6 = {
       it: 'Il fratello di Margaery, ancora prigioniero della Fede. Tommen fissa il processo di Loras per il primo giorno della Festa della Madre.',
     },
   },
+  // Margaery dies in "The Winds of Winter" (60) (#2718).
   tomMargaery60: {
     character: 'margaery-tyrell',
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
-      en: 'His wife and queen, killed when the Great Sept burns. Told of her death, Tommen takes off his crown and steps from a window.',
-      it: 'La moglie e regina, morta quando il Grande Tempio di Baelor brucia. Saputo della morte di Margaery, Tommen si toglie la corona e si getta da una finestra.',
+      en: 'His wife, then queen, killed when the Great Sept burns. Told of her death, Tommen takes off his crown and steps from a window.',
+      it: 'La moglie, allora regina, morta quando il Grande Tempio di Baelor brucia. Saputo della morte di Margaery, Tommen si toglie la corona e si getta da una finestra.',
     },
   },
   tomCersei60: {
@@ -33545,20 +34033,22 @@ const kingsLanding6 = {
       it: 'La Montagna, che sbarra la porta delle stanze del re quando Tommen cerca di uscire per andare al processo.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   tomHighSparrow60: {
     character: 'high-sparrow',
-    type: { en: 'High Septon', it: 'Alto Septon' },
+    type: { en: 'Late High Septon', it: 'Defunto Alto Septon' },
     summary: {
-      en: 'The High Septon, burned to death with the Great Sept.',
-      it: 'L’Alto Septon, morto bruciato con il Grande Tempio di Baelor.',
+      en: 'The High Sparrow, then High Septon, burned to death with the Great Sept.',
+      it: 'L’Alto Passero, allora Alto Septon, morto bruciato con il Grande Tempio di Baelor.',
     },
   },
+  // Kevan dies in "The Winds of Winter" (60) (#2718).
   tomKevan60: {
     character: 'kevan-lannister',
     type: { en: 'Great-uncle', it: 'Prozio' },
     summary: {
-      en: 'His great-uncle, the Hand, killed when the Great Sept burns.',
-      it: 'Il prozio, Primo Cavaliere del re, morto quando il Grande Tempio di Baelor brucia.',
+      en: 'His great-uncle, then Hand of the King, killed when the Great Sept burns.',
+      it: 'Il prozio, allora Primo Cavaliere del re, morto quando il Grande Tempio di Baelor brucia.',
     },
   },
   tomCersei326: {
@@ -33593,12 +34083,13 @@ const kingsLanding6 = {
       it: 'La madre, tornata nella Fortezza Rossa dopo la camminata dell’espiazione. Tommen passa con lei più tempo possibile prima del processo.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   tomKevan344: {
     character: 'kevan-lannister',
     type: { en: 'Great-uncle', it: 'Prozio' },
     summary: {
-      en: 'His great-uncle, the Lord Regent, who dines with Tommen and Cersei. Later that night Varys kills Kevan.',
-      it: 'Il prozio, lord reggente, che cena con Tommen e Cersei. Più tardi, quella notte, Varys uccide Kevan.',
+      en: 'His great-uncle Kevan, then Lord Regent, who dines with Tommen and Cersei. Later that night Varys kills Kevan.',
+      it: 'Il prozio Kevan, allora lord reggente, che cena con Tommen e Cersei. Più tardi, quella notte, Varys uccide Kevan.',
     },
   },
   // Loras, the show: "Book of the Stranger" (54) and "The Winds of Winter"
@@ -33612,12 +34103,13 @@ const kingsLanding6 = {
       it: 'La sorella, a cui permettono di visitarlo in cella. Loras la implora di porre fine a tutto; Margaery gli dice di resistere per Casa Tyrell.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   lorHighSparrow60: {
     character: 'high-sparrow',
     type: { en: 'Judge', it: 'Giudice' },
     summary: {
-      en: 'The High Septon, to whom Loras confesses at his trial. Loras gives up his name and Highgarden to serve the Faith, and the sparrows carve the star into his brow. Both die when the Great Sept burns.',
-      it: 'L’Alto Septon, davanti al quale Loras confessa al processo. Loras rinuncia al proprio nome e ad Alto Giardino per servire la Fede, e i passeri gli incidono la stella sulla fronte. Muoiono entrambi quando il Grande Tempio di Baelor brucia.',
+      en: 'The High Sparrow, then High Septon, to whom Loras confesses at his trial. Loras gives up his name and Highgarden to serve the Faith, and the sparrows carve the star into his brow. Both die when the Great Sept burns.',
+      it: 'L’Alto Passero, allora Alto Septon, davanti al quale Loras confessa al processo. Loras rinuncia al proprio nome e ad Alto Giardino per servire la Fede, e i passeri gli incidono la stella sulla fronte. Muoiono entrambi quando il Grande Tempio di Baelor brucia.',
     },
   },
   lorMargaery60: {
@@ -33702,12 +34194,13 @@ const kingsLanding6 = {
       it: 'La Montagna, che Lancel dice a Cersei di far spostare. Cersei rifiuta, e la Montagna stacca la testa a uno del Credo Militante.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   lanHighSparrow60: {
     character: 'high-sparrow',
-    type: { en: 'High Septon', it: 'Alto Septon' },
+    type: { en: 'Late High Septon', it: 'Defunto Alto Septon' },
     summary: {
-      en: 'The High Septon, who sends him to bring Cersei to her trial. The High Sparrow burns with the Great Sept.',
-      it: 'L’Alto Septon, che lo manda a prendere Cersei per il processo. L’Alto Passero brucia con il Grande Tempio di Baelor.',
+      en: 'The High Sparrow, then High Septon, who sends Lancel to bring Cersei to her trial, and burns with the Great Sept.',
+      it: 'L’Alto Passero, allora Alto Septon, che manda Lancel a prendere Cersei per il processo, e brucia con il Grande Tempio di Baelor.',
     },
   },
   lanCersei60: {
@@ -33718,12 +34211,13 @@ const kingsLanding6 = {
       it: 'La cugina, che non si presenta al processo. Un bambino attira Lancel sotto il Grande Tempio di Baelor e lo pugnala; Lancel striscia verso l’altofuoco nascosto lì, ma non arriva in tempo a spegnere le candele.',
     },
   },
+  // Kevan dies in "The Winds of Winter" (60) (#2718).
   lanKevan60: {
     character: 'kevan-lannister',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'His father, the Hand, who dies in the Great Sept with the court.',
-      it: 'Il padre, Primo Cavaliere del re, che muore nel Grande Tempio di Baelor con la corte.',
+      en: 'His father, then Hand of the King, who dies in the Great Sept with the court.',
+      it: 'Il padre, allora Primo Cavaliere del re, che muore nel Grande Tempio di Baelor con la corte.',
     },
   },
   lanCersei337: {
@@ -33734,12 +34228,13 @@ const kingsLanding6 = {
       it: 'La cugina, che confessa all’Alto Septon di essere andata a letto con lui e con i Kettleblack. Lancel è tra i Figli del Guerriero che la scortano nella camminata dell’espiazione.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   lanKevan344: {
     character: 'kevan-lannister',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'His father, the Lord Regent, who thinks of making him a knight of the Kingsguard to draw him from his new piety. That night Varys kills Kevan.',
-      it: 'Il padre, lord reggente, che pensa di farlo entrare nella Guardia reale per distoglierlo dalla nuova devozione. Quella notte Varys uccide Kevan.',
+      en: 'His father, then Lord Regent, who thinks of making him a knight of the Kingsguard to draw him from his new piety. That night Varys kills Kevan.',
+      it: 'Il padre, allora lord reggente, che pensa di far entrare Lancel nella Guardia reale per distoglierlo dalla nuova devozione. Quella notte Varys uccide Kevan.',
     },
   },
   // Kevan, the show: "Book of the Stranger" (54), "No One" (58) and "The
@@ -33957,12 +34452,22 @@ const kingsLanding6 = {
       it: 'La regina madre, che entra nel concilio ristretto con Jaime e la Montagna. Pycelle esce con gli altri.',
     },
   },
+  // Cersei is crowned in "The Winds of Winter" (60) (#2718).
+  pycCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'Cersei, then queen mother, who walked into the small council with Jaime and the Mountain. Pycelle left with the others.',
+      it: 'Cersei, allora regina madre, che è entrata nel concilio ristretto con Jaime e la Montagna. Pycelle è uscito con gli altri.',
+    },
+  },
+  // In the past tense, as on the card from 60 (#2718).
   pycCersei72: {
     character: 'cersei-lannister',
     type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'Cersei, then queen mother, who walks into the small council with Jaime and the Mountain. Pycelle leaves with the others.',
-      it: 'Cersei, allora regina madre, che entra nel concilio ristretto con Jaime e la Montagna. Pycelle esce con gli altri.',
+      en: 'Cersei, then queen mother, who walked into the small council with Jaime and the Mountain. Pycelle left with the others.',
+      it: 'Cersei, allora regina madre, che è entrata nel concilio ristretto con Jaime e la Montagna. Pycelle è uscito con gli altri.',
     },
   },
   pycMace53: {
@@ -33971,6 +34476,15 @@ const kingsLanding6 = {
     summary: {
       en: 'Lord Tyrell, master of coin, back on the small council.',
       it: 'Lord Tyrell, maestro del conio, di nuovo al concilio ristretto.',
+    },
+  },
+  // Mace dies in "The Winds of Winter" (60) (#2718).
+  pycMace60: {
+    character: 'mace-tyrell',
+    type: { en: 'Fellow councillor', it: 'Collega del concilio' },
+    summary: {
+      en: 'Mace Tyrell, then master of coin, back on the small council.',
+      it: 'Mace Tyrell, allora maestro del conio, di nuovo al concilio ristretto.',
     },
   },
   pycQyburn60: {
@@ -34021,12 +34535,13 @@ const kingsLanding6 = {
       it: 'L’ex maestro dei sussurri, tornato in segreto nella Fortezza Rossa. Chiamato quella notte nelle stanze del Gran Maestro, Kevan vi trova Pycelle già morto, con Varys ad aspettarlo.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   pycKevan344: {
     character: 'kevan-lannister',
-    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    type: { en: 'Late Lord Regent', it: 'Defunto lord reggente' },
     summary: {
-      en: 'The Lord Regent. Afraid of Lord Tyrell, Pycelle asks Kevan for guards and is turned down. That night a summons in Pycelle’s name brings Kevan to the Grand Maester’s chambers, where Varys kills Kevan.',
-      it: 'Il lord reggente. Per paura di lord Tyrell, Pycelle gli chiede delle guardie e Kevan rifiuta. Quella notte una chiamata a nome di Pycelle porta Kevan nelle stanze del Gran Maestro, dove Varys uccide Kevan.',
+      en: 'Kevan, then Lord Regent. Afraid of Lord Tyrell, Pycelle asks Kevan for guards and is turned down. That night a summons in Pycelle’s name brings Kevan to the Grand Maester’s chambers, where Varys kills Kevan.',
+      it: 'Kevan, allora lord reggente. Per paura di lord Tyrell, Pycelle gli chiede delle guardie e Kevan rifiuta. Quella notte una chiamata a nome di Pycelle porta Kevan nelle stanze del Gran Maestro, dove Varys uccide Kevan.',
     },
   },
   pycMace344: {
@@ -34140,20 +34655,25 @@ const kingsLanding6 = {
       it: 'L’amante di Oberyn, il cui bacio avvelenato ha ucciso Myrcella. Ellaria ha poi ucciso il principe Doran e preso Dorne.',
     },
   },
+  // Doran dies in "The Red Woman" (51) (#2718).
   jaiDoran51: {
     character: 'doran-martell',
-    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    type: { en: 'Late prince', it: 'Principe defunto' },
     summary: {
-      en: 'The Prince of Dorne, who received Jaime as a guest. Ellaria kills Doran and takes Dorne.',
-      it: 'Il principe di Dorne, che ha accolto Jaime come ospite. Ellaria uccide Doran e prende Dorne.',
+      en: 'Doran, then Prince of Dorne, who received Jaime as a guest. Ellaria kills Doran and takes Dorne.',
+      it: 'Doran, allora principe di Dorne, che ha accolto Jaime come ospite. Ellaria uccide Doran e prende Dorne.',
     },
   },
+  // Trystane dies in "The Red Woman" (51) (#2718).
   jaiTrystane51: {
     character: 'trystane-martell',
-    type: { en: 'Myrcella’s betrothed', it: 'Promesso sposo di Myrcella' },
+    type: {
+      en: 'Myrcella’s late betrothed',
+      it: 'Defunto promesso sposo di Myrcella',
+    },
     summary: {
-      en: 'Prince Doran’s son, Myrcella’s betrothed, killed by the Sand Snakes on his own ship.',
-      it: 'Il figlio del principe Doran, promesso sposo di Myrcella, ucciso dalle Serpi delle Sabbie sulla sua stessa nave.',
+      en: 'Prince Doran’s son, who was to marry Myrcella, killed by the Sand Snakes on his own ship.',
+      it: 'Il figlio del principe Doran, che doveva sposare Myrcella, ucciso dalle Serpi delle Sabbie sulla sua stessa nave.',
     },
   },
   jaiHighSparrow52: {
@@ -34230,20 +34750,22 @@ const kingsLanding6 = {
   },
   // Varys, the books' epilogue (344): his show side is the Meereen group's
   // (#1968).
+  // Older stale cards (#2720): reworded in its own book snapshot.
   varKevan344: {
     character: 'kevan-lannister',
     type: { en: 'Victim', it: 'Vittima' },
     summary: {
-      en: 'The Lord Regent, who was uniting the realm behind Tommen. Varys shoots Kevan with a crossbow, says he bears Kevan no ill will, and has the little birds finish him.',
-      it: 'Il lord reggente, che stava riunendo il regno attorno a Tommen. Varys colpisce Kevan con una balestra, gli dice di non volergli alcun male e lo fa finire dagli uccelletti.',
+      en: 'Kevan, then Lord Regent, who was uniting the realm behind Tommen. Varys shoots Kevan with a crossbow, says he bears Kevan no ill will, and has the little birds finish him.',
+      it: 'Kevan, allora lord reggente, che stava riunendo il regno attorno a Tommen. Varys colpisce Kevan con una balestra, gli dice di non volergli alcun male e lo fa finire dagli uccelletti.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   varPycelle344: {
     character: 'pycelle',
-    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    type: { en: 'Late Grand Maester', it: 'Defunto Gran Maestro' },
     summary: {
-      en: 'The Grand Maester, already dead in his chambers when Kevan arrives there.',
-      it: 'Il Gran Maestro, già morto nelle sue stanze quando vi arriva Kevan.',
+      en: 'Pycelle, then Grand Maester, already dead in his chambers when Kevan arrives there.',
+      it: 'Pycelle, allora Gran Maestro, già morto nelle sue stanze quando vi arriva Kevan.',
     },
   },
   varYoungGriff344: {
@@ -36055,13 +36577,13 @@ const north6 = {
       it: 'Il bruto che risponde che il suo popolo è stato invitato, e non è un invasore.',
     },
   },
-  // Petyr, the show.
+  // Petyr, the show. Named, as the claimant is dead (#2718).
   pbStannis51: {
     character: 'stannis-baratheon',
     type: { en: 'Defeated claimant', it: 'Pretendente sconfitto' },
     summary: {
-      en: 'The claimant Petyr, leaving Winterfell, expected to beat the Boltons. The Boltons destroyed his army.',
-      it: 'Il pretendente che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton. I Bolton hanno distrutto il suo esercito.',
+      en: 'Stannis, whom Petyr, leaving Winterfell, had expected to beat the Boltons. The Boltons destroyed his army.',
+      it: 'Stannis, che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton. I Bolton hanno distrutto il suo esercito.',
     },
   },
   pbOlenna51: {
@@ -37249,8 +37771,8 @@ const wall6 = {
     character: 'mance-rayder',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The captive king, burned in a cage before the free folk. Mance begs for mercy and denies his name, and Jon has his archers end it with arrows.',
-      it: 'Il re prigioniero, bruciato in una gabbia davanti al popolo libero. Mance implora pietà e rinnega il proprio nome, e Jon fa porre fine al supplizio dai suoi arcieri.',
+      en: 'Mance Rayder, then Stannis’s prisoner, burned in a cage before the free folk. Mance begs for mercy and denies his name, and Jon has his archers end it with arrows.',
+      it: 'Mance Rayder, allora prigioniero di Stannis, bruciato in una gabbia davanti al popolo libero. Mance implora pietà e rinnega il proprio nome, e Jon fa porre fine al supplizio dai suoi arcieri.',
     },
   },
   jbMelisandre282: {
@@ -37343,10 +37865,10 @@ const wall6 = {
   },
   jbMance303: {
     character: 'mance-rayder',
-    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     summary: {
-      en: 'The wildling king, alive. Melisandre lifts a glamour to show Jon that the man he took for the Lord of Bones is Mance, spared from her fire. She means Mance to bring Jon his sister.',
-      it: 'Il re dei bruti, vivo. Melisandre scioglie un incantesimo e mostra a Jon che l’uomo creduto il Lord delle Ossa è Mance, risparmiato dal suo fuoco. Vuole che Mance porti a Jon sua sorella.',
+      en: 'The former wildling king, alive. Melisandre lifts a glamour to show Jon that the man he took for the Lord of Bones is Mance, spared from her fire. She means Mance to bring Jon his sister.',
+      it: 'L’ex re dei bruti, vivo. Melisandre scioglie un incantesimo e mostra a Jon che l’uomo creduto il Lord delle Ossa è Mance, risparmiato dal suo fuoco. Vuole che Mance porti a Jon sua sorella.',
     },
   },
   jbLordOfBones303: {
@@ -37375,10 +37897,10 @@ const wall6 = {
   },
   jbMance307: {
     character: 'mance-rayder',
-    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     summary: {
-      en: 'The wildling king, gone south with six spearwives to free the girl Ramsay is to marry.',
-      it: 'Il re dei bruti, partito verso sud con sei mogli di lancia per liberare la ragazza che Ramsay deve sposare.',
+      en: 'The former wildling king, gone south with six spearwives to free the girl Ramsay is to marry.',
+      it: 'L’ex re dei bruti, partito verso sud con sei mogli di lancia per liberare la ragazza che Ramsay deve sposare.',
     },
   },
   jbEdd307: {
@@ -44277,6 +44799,19 @@ export const season1Relationships = {
         links.visRobertDead,
       ],
     },
+    // Older stale cards (#2720), Eddard XIV (50): Robert dies. Episode 7
+    // only orders the entry; the page copies the one before, one card swapped.
+    {
+      episode: 7,
+      chapter: 50,
+      source: 'chapter',
+      value: [
+        links.visDaenerysDead,
+        links.visDrogoDead,
+        links.visJorahDead,
+        links.visRobertLate,
+      ],
+    },
     // Older stale cards (#2717), the show’s, "You Win or You Die" (7): Robert dies.
     {
       episode: 7,
@@ -44310,7 +44845,7 @@ export const season1Relationships = {
         links.visDaenerysDead,
         links.visDrogoDead,
         followUp4.visJorahBanished,
-        links.visRobertDead,
+        links.visRobertLate,
       ],
     },
   ],
@@ -45074,6 +45609,18 @@ export const season1Relationships = {
         links.ilyVarys,
       ],
     },
+    // Older stale cards (#2718), the show’s, "The House of Black and White" (42): Varys has left the Red Keep.
+    {
+      episode: 42,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        links.ilyDaenerysEggs,
+        links.ilyViserysDead,
+        links.ilyDrogoDead,
+        links.ilyVarys42,
+      ],
+    },
     // Season 8 (#2692), "The Bells" (72): Varys dies.
     {
       episode: 72,
@@ -45561,6 +46108,19 @@ export const season1Relationships = {
         links.qotJorah,
       ],
     },
+    // Older stale cards (#2719), Daenerys IX (69): Drogo dies. Episode 10 only
+    // orders the entry.
+    {
+      episode: 10,
+      chapter: 69,
+      source: 'chapter',
+      value: [
+        links.qotDrogoB69,
+        links.qotDaenerys,
+        links.qotMirriRite,
+        links.qotJorah,
+      ],
+    },
     // Stage 4 follow-up (#1825): Daenerys banishes Jorah in "The Mountain
     // and the Viper" (38) and Daenerys VI (215).
     {
@@ -45591,7 +46151,7 @@ export const season1Relationships = {
       chapter: 215,
       source: 'chapter',
       value: [
-        links.qotDrogo,
+        links.qotDrogoB69,
         links.qotDaenerys,
         links.qotMirriRite,
         followUp4.qotJorahBanished,
@@ -45612,6 +46172,14 @@ export const season1Relationships = {
       source: 'chapter',
       value: [links.cohDrogo, links.cohDaenerysRite, links.cohAggo],
     },
+    // Older stale cards (#2719), Daenerys IX (69): Drogo dies. Episode 10 only
+    // orders the entry.
+    {
+      episode: 10,
+      chapter: 69,
+      source: 'chapter',
+      value: [links.cohDrogoB69, links.cohDaenerysRite, links.cohAggo],
+    },
   ],
   'haggo': [
     {
@@ -45626,6 +46194,19 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         links.hagDrogo,
+        links.hagMirriBlame,
+        links.hagRakharo,
+        links.hagJhogo,
+      ],
+    },
+    // Older stale cards (#2719), Daenerys IX (69): Drogo dies. Episode 10 only
+    // orders the entry.
+    {
+      episode: 10,
+      chapter: 69,
+      source: 'chapter',
+      value: [
+        links.hagDrogoB69,
         links.hagMirriBlame,
         links.hagRakharo,
         links.hagJhogo,
@@ -45971,7 +46552,7 @@ export const season1Relationships = {
       chapter: 50,
       source: 'chapter',
       value: [
-        north.nedRobertDead,
+        north.nedRobertLate,
         north.nedCersei,
         north.nedPetyr,
         north.nedSansaCourt,
@@ -45979,7 +46560,8 @@ export const season1Relationships = {
       ],
     },
     // Older stale cards (#2717): the show’s page at "You Win or You Die" (7),
-    // with Robert’s card retyped; the books keep the page above.
+    // with Robert’s card retyped. The books’ page
+    // above has said the same since #2720.
     {
       episode: 7,
       chapter: 344,
@@ -46001,7 +46583,22 @@ export const season1Relationships = {
         north.nedSansaExecution,
         north.nedAryaCrowd,
         north.nedCerseiDead,
-        north.nedRobertDead,
+        north.nedRobertLate,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion VIII (204): Joffrey dies at his wedding
+    // feast. Episode 32 only orders the entry; the page copies the one before,
+    // one card swapped.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        north.nedJoffreyLate,
+        north.nedSansaExecution,
+        north.nedAryaCrowd,
+        north.nedCerseiDead,
+        north.nedRobertLate,
       ],
     },
     // Older stale cards (#2717): the show’s page at "Baelor" (9),
@@ -46128,6 +46725,17 @@ export const season1Relationships = {
       value: [
         riverlands2.catRobb11,
         riverlands2.catRenly11,
+        riverlands2.catTheon11,
+      ],
+    },
+    // Older stale cards (#2718), the show’s, "The Ghost of Harrenhal" (15): Renly dies.
+    {
+      episode: 15,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands2.catRobb11,
+        riverlands2.catRenly15,
         riverlands2.catTheon11,
       ],
     },
@@ -46909,6 +47517,21 @@ export const season1Relationships = {
         north.sanCersei,
       ],
     },
+    // Older stale cards (#2720), Eddard XIV (50): Joffrey takes the throne.
+    // Episode 7 only orders the entry; the page copies the one before, one card
+    // swapped.
+    {
+      episode: 7,
+      chapter: 50,
+      source: 'chapter',
+      value: [
+        north.sanJoffreyRiverBook,
+        north.sanLadyDead,
+        north.sanEddardLady,
+        north.sanAryaQuarrel,
+        north.sanCersei,
+      ],
+    },
     // Older stale cards (#2717), the show’s, "You Win or You Die" (7): Joffrey is king.
     {
       episode: 7,
@@ -47182,7 +47805,7 @@ export const season1Relationships = {
       value: [
         eyrie4.sanTyrionTold,
         eyrie4.sanJoffreyGifts,
-        kingsLanding3.sanRobbDead,
+        kingsLanding3.sanRobbDeadB203,
         kingsLanding3.sanCatelynDead,
         kingsLanding3.sanDontosWary,
       ],
@@ -47192,10 +47815,10 @@ export const season1Relationships = {
       chapter: 204,
       source: 'chapter',
       value: [
-        eyrie4.sanJoffreyDead,
+        eyrie4.sanJoffreyLate,
         eyrie4.sanTyrionCupbearer,
         kingsLanding3.sanDontosWary,
-        kingsLanding3.sanRobbDead,
+        kingsLanding3.sanRobbDeadB203,
         kingsLanding3.sanCatelynDead,
       ],
     },
@@ -47208,12 +47831,13 @@ export const season1Relationships = {
         eyrie4.sanPetyrWaits,
         eyrie4.sanDontosKilled,
         eyrie4.sanTyrionAccused,
-        eyrie4.sanJoffreyDead,
+        eyrie4.sanJoffreyLate,
         kingsLanding3.sanCatelynDead,
       ],
     },
     // Older stale cards (#2717): the show’s page at "Breaker of Chains" (33),
-    // with Joffrey’s card from 32; the books keep the page above.
+    // with Joffrey’s card from 32. The books’ page
+    // above has said the same since #2720.
     {
       episode: 33,
       chapter: 344,
@@ -47722,6 +48346,21 @@ export const season1Relationships = {
         north.aryaEddardHand,
         north.aryaJonNeedle,
         north.aryaSansaCourt,
+        north.aryaNymeriaGone,
+      ],
+    },
+    // Older stale cards (#2720), Eddard XIV (50): Joffrey takes the throne.
+    // Episode 7 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 7,
+      chapter: 50,
+      source: 'chapter',
+      value: [
+        north.arySyrio,
+        north.aryaEddardHand,
+        north.aryaJonNeedle,
+        north.aryaSansa50,
         north.aryaNymeriaGone,
       ],
     },
@@ -49030,19 +49669,21 @@ export const season1Relationships = {
         north.benTyrionWall,
       ],
     },
+    // Older stale cards (#2716): the show’s page at "Baelor" (9), with Eddard’s
+    // card reworded; the books’ half follows.
+    {
+      episode: 9,
+      chapter: 66,
+      source: 'episode',
+      value: [north.benJonRoad, north.benEddard9, north.benTyrion],
+    },
+    // Older stale cards (#2719), Arya V (66): Eddard is beheaded. The books’
+    // half of the page; the show keeps its own above.
     {
       episode: 9,
       chapter: 66,
       source: 'chapter',
-      value: [north.benJonRoad, north.benEddardDead, north.benTyrion],
-    },
-    // Older stale cards (#2716): the show’s page at "Baelor" (9),
-    // with Eddard’s card reworded; the books keep the page above.
-    {
-      episode: 9,
-      chapter: 344,
-      source: 'episode',
-      value: [north.benJonRoad, north.benEddard9, north.benTyrion],
+      value: [north.benJonRoad, north.benEddardDeadB66, north.benTyrion],
     },
     // Stage 6 (#1966), the show's alone: his return in "Blood of My Blood" (56)
     // and the weirwood near the Wall in "The Winds of Winter" (60). The books
@@ -51645,33 +52286,35 @@ export const season1Relationships = {
       chapter: 66,
       source: 'chapter',
       value: [
-        links.jonEddardDead,
+        links.jonEddardDeadB66,
         links.jonJeorLongclaw,
         links.jonAemon,
         links.jonSamwellSworn,
         links.jonRobbWar,
       ],
     },
+    // Older stale cards (#2716): the show’s page at "Fire and Blood" (10), with
+    // Eddard’s card reworded; the books’ half follows.
     {
       episode: 10,
       chapter: 71,
-      source: 'chapter',
+      source: 'episode',
       value: [
-        links.jonEddardDesert,
+        links.jonEddard10,
         links.jonJeorRanging,
         links.jonSamwellStop,
         links.jonGrenn,
         links.jonPyp,
       ],
     },
-    // Older stale cards (#2716): the show’s page at "Fire and Blood" (10),
-    // with Eddard’s card reworded; the books keep the page above.
+    // Older stale cards (#2719), Jon III (71): word of Eddard’s death reaches
+    // the Wall. The books’ half of the page; the show keeps its own above.
     {
       episode: 10,
-      chapter: 344,
-      source: 'episode',
+      chapter: 71,
+      source: 'chapter',
       value: [
-        links.jonEddard10,
+        links.jonEddardDesertB71,
         links.jonJeorRanging,
         links.jonSamwellStop,
         links.jonGrenn,
@@ -52851,20 +53494,23 @@ export const season1Relationships = {
     // Stage 3 (#1656): Jeor in the past tense from his death, "And Now His
     // Watch Is Ended" (24) and Samwell II (177); then Sam's return in "Mhysa"
     // (30) and Jon's in Jon VI (192).
+    // Older stale cards (#2716): the show’s page at "And Now His Watch Is
+    // Ended" (24), with Jeor’s and Jon’s cards reworded; the books’ half
+    // follows.
+    {
+      episode: 24,
+      chapter: 177,
+      source: 'episode',
+      value: [links.aemJon24, links.aemSamwell, wall3.aeJeor24],
+    },
+    // Older stale cards (#2719), Samwell II (177): Jeor dies at Craster’s Keep,
+    // and Jon is no longer his steward. The books’ half of the page; the show
+    // keeps its own above.
     {
       episode: 24,
       chapter: 177,
       source: 'chapter',
-      value: [links.aemJonTold, links.aemSamwell, wall3.aeJeorPast],
-    },
-    // Older stale cards (#2716): the show’s page at "And Now His Watch Is
-    // Ended" (24), with Jeor’s and Jon’s cards reworded; the books keep the
-    // page above.
-    {
-      episode: 24,
-      chapter: 344,
-      source: 'episode',
-      value: [links.aemJon24, links.aemSamwell, wall3.aeJeor24],
+      value: [links.aemJonToldB177, links.aemSamwell, wall3.aeJeorPastB177],
     },
     {
       episode: 30,
@@ -52876,7 +53522,7 @@ export const season1Relationships = {
       episode: 30,
       chapter: 192,
       source: 'chapter',
-      value: [wall3.aeJon192, wall3.aeJeorPast, links.aemSamwell],
+      value: [wall3.aeJon192, wall3.aeJeorPastB177, links.aemSamwell],
     },
     // Stage 4 (#1768). The show: the hearing (31) and the funeral (40). The
     // books: Jon VIII (208), Jon IX (213) and Samwell V (222).
@@ -52908,7 +53554,7 @@ export const season1Relationships = {
       episode: 39,
       chapter: 208,
       source: 'chapter',
-      value: [wall4.aeJon208, wall3.aeJeorPast, links.aemSamwell],
+      value: [wall4.aeJon208, wall3.aeJeorPastB177, links.aemSamwell],
     },
     {
       episode: 39,
@@ -52917,7 +53563,7 @@ export const season1Relationships = {
       value: [
         wall4.aeJon213,
         wall4.aeJanos213,
-        wall3.aeJeorPast,
+        wall3.aeJeorPastB177,
         links.aemSamwell,
       ],
     },
@@ -52928,7 +53574,7 @@ export const season1Relationships = {
       value: [
         wall4.aeJon217,
         wall4.aeJanos217,
-        wall3.aeJeorPast,
+        wall3.aeJeorPastB177,
         links.aemSamwell,
       ],
     },
@@ -52941,7 +53587,7 @@ export const season1Relationships = {
         wall4.aeMelisandre222,
         wall4.aeStannis222,
         wall4.aeJon222,
-        wall3.aeJeorPast,
+        wall3.aeJeorPastB177,
       ],
     },
     {
@@ -52953,7 +53599,7 @@ export const season1Relationships = {
         wall4.aeMelisandre222,
         wall4.aeStannis223,
         wall4.aeJon223,
-        wall3.aeJeorPast,
+        wall3.aeJeorPastB177,
       ],
     },
     // Stage 5 (#1861). The show: the choosing (42), the news from Slaver's Bay
@@ -53018,7 +53664,7 @@ export const season1Relationships = {
         wall5.aeSam231,
         wall5.aeGilly231,
         wall4.aeMelisandre222,
-        wall3.aeJeorPast,
+        wall3.aeJeorPastB177,
       ],
     },
     {
@@ -53030,7 +53676,7 @@ export const season1Relationships = {
         wall5.aeGilly241,
         wall5.aeJon231,
         wall4.aeMelisandre222,
-        wall3.aeJeorPast,
+        wall3.aeJeorPastB177,
       ],
     },
     {
@@ -53042,7 +53688,7 @@ export const season1Relationships = {
         wall5.aeGilly241,
         wall5.aeJon231,
         wall4.aeMelisandre222,
-        wall3.aeJeorPast,
+        wall3.aeJeorPastB177,
       ],
     },
     {
@@ -53716,19 +54362,22 @@ export const season1Relationships = {
     },
     // Stage 3 (#1656): Jeor in the past tense from his death, "And Now His
     // Watch Is Ended" (24) and Samwell II (177).
+    // Older stale cards (#2716): the show’s page at "And Now His Watch Is
+    // Ended" (24), with Jeor’s card reworded; the books’ half follows.
+    {
+      episode: 24,
+      chapter: 177,
+      source: 'episode',
+      value: [wall3.alJeor24, links.allJonKnife, links.allSamwell],
+    },
+    // Older stale cards (#2719), Samwell II (177): Jeor dies at Craster’s Keep,
+    // and Jon is no longer his steward. The books’ half of the page; the show
+    // keeps its own above.
     {
       episode: 24,
       chapter: 177,
       source: 'chapter',
-      value: [wall3.alJeorPast, links.allJonKnife, links.allSamwell],
-    },
-    // Older stale cards (#2716): the show’s page at "And Now His Watch Is
-    // Ended" (24), with Jeor’s card reworded; the books keep the page above.
-    {
-      episode: 24,
-      chapter: 344,
-      source: 'episode',
-      value: [wall3.alJeor24, links.allJonKnife, links.allSamwell],
+      value: [wall3.alJeorPastB177, links.allJonKnife, links.allSamwell],
     },
     // Stage 4 (#1768). The show: the hearing (31), the mission to Craster's
     // Keep (34) and the battle (39). The books: Jon IX (213) and Jon XII
@@ -53765,7 +54414,7 @@ export const season1Relationships = {
         wall4.alJon213,
         wall4.alJanos213,
         wall4.alLord213,
-        wall3.alJeorPast,
+        wall3.alJeorPastB177,
       ],
     },
     {
@@ -53776,7 +54425,7 @@ export const season1Relationships = {
         wall4.alJon217,
         wall4.alJanos213,
         wall4.alLord213,
-        wall3.alJeorPast,
+        wall3.alJeorPastB177,
       ],
     },
     {
@@ -53788,7 +54437,7 @@ export const season1Relationships = {
         wall4.alJanos223,
         wall4.alOthell223,
         wall4.alLord213,
-        wall3.alJeorPast,
+        wall3.alJeorPastB177,
       ],
     },
     // Stage 5 (#1861), the show: the choosing (42) to the mutiny (50).
@@ -53901,7 +54550,7 @@ export const season1Relationships = {
         wall6.alJanos272,
         wall6.alOthell300,
         wall6.alLordOfBones300,
-        wall3.alJeorPast,
+        wall3.alJeorPastB177,
       ],
     },
     {
@@ -53913,7 +54562,7 @@ export const season1Relationships = {
         wall6.alJanos300,
         wall6.alOthell300,
         wall6.alLordOfBones300,
-        wall3.alJeorPast,
+        wall3.alJeorPastB177,
       ],
     },
   ],
@@ -53933,19 +54582,21 @@ export const season1Relationships = {
       source: 'episode',
       value: [links.yorBenjenEpisode, links.yorTyrionEpisode],
     },
+    // Older stale cards (#2716): the show’s page at "Baelor" (9), with Eddard’s
+    // card reworded; the books’ half follows.
+    {
+      episode: 9,
+      chapter: 66,
+      source: 'episode',
+      value: [links.yorArya, links.yorEddard9, links.yorTyrion],
+    },
+    // Older stale cards (#2719), Arya V (66): Eddard is beheaded. The books’
+    // half of the page; the show keeps its own above.
     {
       episode: 9,
       chapter: 66,
       source: 'chapter',
-      value: [links.yorArya, links.yorEddard, links.yorTyrion],
-    },
-    // Older stale cards (#2716): the show’s page at "Baelor" (9),
-    // with Eddard’s card reworded; the books keep the page above.
-    {
-      episode: 9,
-      chapter: 344,
-      source: 'episode',
-      value: [links.yorArya, links.yorEddard9, links.yorTyrion],
+      value: [links.yorArya, links.yorEddardB66, links.yorTyrion],
     },
     {
       episode: 10,
@@ -54023,6 +54674,14 @@ export const season1Relationships = {
       chapter: 2,
       source: 'chapter',
       value: [links.garWaymar, links.garWill, links.garEddard],
+    },
+    // Older stale cards (#2719), Arya V (66): Eddard is beheaded. Episode 9
+    // only orders the entry.
+    {
+      episode: 9,
+      chapter: 66,
+      source: 'chapter',
+      value: [links.garWaymar, links.garWill, links.garEddardB66],
     },
   ],
   'waymar-royce': [
@@ -54213,19 +54872,22 @@ export const season1Relationships = {
     { episode: 7, chapter: 20, source: 'chapter', value: [links.darJon] },
     { episode: 7, chapter: 49, value: [links.darJon, links.darJeor] },
     // Stage 3 (#1656): Jeor in the past tense from his death (24 / 177).
+    // Older stale cards (#2716): the show’s page at "And Now His Watch Is
+    // Ended" (24), with Jeor’s card reworded; the books’ half follows.
+    {
+      episode: 24,
+      chapter: 177,
+      source: 'episode',
+      value: [links.darJon, wall3.daJeor24],
+    },
+    // Older stale cards (#2719), Samwell II (177): Jeor dies at Craster’s Keep,
+    // and Jon is no longer his steward. The books’ half of the page; the show
+    // keeps its own above.
     {
       episode: 24,
       chapter: 177,
       source: 'chapter',
-      value: [links.darJon, wall3.daJeorPast],
-    },
-    // Older stale cards (#2716): the show’s page at "And Now His Watch Is
-    // Ended" (24), with Jeor’s card reworded; the books keep the page above.
-    {
-      episode: 24,
-      chapter: 344,
-      source: 'episode',
-      value: [links.darJon, wall3.daJeor24],
+      value: [links.darJon, wall3.daJeorPastB177],
     },
     // Stage 5 (#1861), the books: the voyage (241), his desertion in Braavos
     // (252) and his death (260).
@@ -54543,6 +55205,14 @@ export const season1Relationships = {
       source: 'chapter',
       value: [links.jarJaferKiller, links.jarOthorDead, links.jarJeorDead],
     },
+    // Older stale cards (#2719), Samwell II (177): Jeor dies at Craster’s Keep,
+    // and Jon is no longer his steward. Episode 24 only orders the entry.
+    {
+      episode: 24,
+      chapter: 177,
+      source: 'chapter',
+      value: [links.jarJaferKiller, links.jarOthorDead, links.jarJeorDeadB177],
+    },
     // Stage 3 (#1656): on the show, where he is still alive, Jeor in the past
     // tense from "And Now His Watch Is Ended" (24).
     {
@@ -54583,6 +55253,19 @@ export const season1Relationships = {
         links.otrJafer,
         links.otrJeor24,
         links.otrJon24,
+      ],
+    },
+    // Older stale cards (#2719), Samwell II (177): Jeor dies at Craster’s Keep,
+    // and Jon is no longer his steward. Episode 24 only orders the entry.
+    {
+      episode: 24,
+      chapter: 177,
+      source: 'chapter',
+      value: [
+        links.otrBenjenLost,
+        links.otrJafer,
+        links.otrJeorB177,
+        links.otrJonB177,
       ],
     },
   ],
@@ -55004,7 +55687,7 @@ export const season1Relationships = {
       chapter: 204,
       source: 'chapter',
       value: [
-        kingsLanding4.tyrJoffreyCup,
+        kingsLanding4.tyrJoffreyLate,
         kingsLanding4.tyrCerseiArrest,
         kingsLanding4.tyrSansaGone,
         kingsLanding4.tyrShaeKnight,
@@ -55586,15 +56269,16 @@ export const season1Relationships = {
       chapter: 50,
       source: 'chapter',
       value: [
-        crown.cerNed,
+        crown.cerNedB50,
         crown.cerJaimeFather,
         crown.cerJoffreyKing,
-        crown.cerRobertDead,
+        crown.cerRobertLate,
         crown.cerTyrion,
       ],
     },
     // Older stale cards (#2717): the show’s page at "You Win or You Die" (7),
-    // with Robert’s card reworded; the books keep the page above.
+    // with Robert’s card reworded. The books’ page
+    // above has said the same since #2720.
     {
       episode: 7,
       chapter: 344,
@@ -55612,15 +56296,16 @@ export const season1Relationships = {
       chapter: 66,
       source: 'chapter',
       value: [
-        crown.cerNedDead,
+        crown.cerNedDeadB66,
         crown.cerJaimeCaptive,
         crown.cerJoffreyKing,
-        crown.cerRobertDead,
+        crown.cerRobertLate,
         crown.cerTyrion,
       ],
     },
     // Older stale cards (#2717): the show’s page at "Baelor" (9),
-    // with Robert’s card from 7; the books keep the page above.
+    // with Robert’s card from 7. The books’ page
+    // above has said the same since #2720.
     {
       episode: 9,
       chapter: 344,
@@ -55659,12 +56344,40 @@ export const season1Relationships = {
         crown.cerLancel,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding2.cerTyrion20,
+        kingsLanding2.cerRosCaptive,
+        crown.cerJoffreyKing,
+        crown.cerJaimeCaptive,
+        crown.cerLancel,
+      ],
+    },
     {
       episode: 18,
       chapter: 128,
       source: 'chapter',
       value: [
         kingsLanding2.cerTyrionBook,
+        kingsLanding2.cerAlayaya,
+        kingsLanding2.cerOsmund,
+        crown.cerJoffreyKing,
+        crown.cerJaimeCaptive,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion XV (141): Tywin has taken over as Hand.
+    // Episode 20 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [
+        kingsLanding2.cerTyrion141,
         kingsLanding2.cerAlayaya,
         kingsLanding2.cerOsmund,
         crown.cerJoffreyKing,
@@ -55793,7 +56506,7 @@ export const season1Relationships = {
       chapter: 204,
       source: 'chapter',
       value: [
-        kingsLanding4.cerJoffreyDies,
+        kingsLanding4.cerJoffreyLate,
         kingsLanding4.cerTyrionAccused,
         kingsLanding4.cerMargaeryWidowed,
         kingsLanding3.cerTywinWillas,
@@ -55805,7 +56518,7 @@ export const season1Relationships = {
       chapter: 206,
       source: 'chapter',
       value: [
-        kingsLanding4.cerJoffreyDies,
+        kingsLanding4.cerJoffreyLate,
         kingsLanding4.cerTyrionAccused,
         kingsLanding4.cerMargaeryWidowed,
         kingsLanding3.cerTywinWillas,
@@ -56725,8 +57438,8 @@ export const season1Relationships = {
       value: [
         dorne5.jaiMyrcella50,
         dorne5.jaiEllaria50,
-        dorne5.jaiDoran49,
-        dorne5.jaiTrystane49,
+        dorne5.jaiDoran50,
+        dorne5.jaiTrystane50,
         dorne5.jaiBronn49,
       ],
     },
@@ -57284,7 +57997,7 @@ export const season1Relationships = {
       chapter: 204,
       source: 'chapter',
       value: [
-        kingsLanding4.tywJoffreyDead,
+        kingsLanding4.tywJoffreyLate,
         kingsLanding4.tywTyrionAccused,
         kingsLanding4.tywSansaVanished,
         kingsLanding3.tywMace,
@@ -57297,7 +58010,7 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         kingsLanding4.tywJaimeVows,
-        kingsLanding4.tywJoffreyDead,
+        kingsLanding4.tywJoffreyLate,
         kingsLanding4.tywTyrionAccused,
         kingsLanding4.tywGregorHarrenhal,
         kingsLanding3.tywCerseiWillas,
@@ -57352,6 +58065,23 @@ export const season1Relationships = {
     },
     // The queen admits the children are Jaime's in "You Win or You Die" and
     // before Robert's death in the books.
+    // Older stale cards (#2716): the show’s page at "You Win or You Die" (7),
+    // with Eddard’s card reworded; the books’ half follows.
+    {
+      episode: 7,
+      chapter: 50,
+      source: 'episode',
+      value: [
+        crown.jofRobertDead,
+        crown.jofCerseiKing,
+        crown.jofNed7,
+        crown.jofJaime,
+        crown.jofSansaKing,
+      ],
+    },
+    // Older stale cards (#2719), Eddard XIV (50): Robert dies and Eddard,
+    // seized, is no longer Hand. The books’ half of the page; the show keeps
+    // its own above.
     {
       episode: 7,
       chapter: 50,
@@ -57359,71 +58089,62 @@ export const season1Relationships = {
       value: [
         crown.jofRobertDead,
         crown.jofCerseiKing,
-        crown.jofNed,
+        crown.jofNedB50,
         crown.jofJaime,
         crown.jofSansaKing,
       ],
     },
-    // Older stale cards (#2716): the show’s page at "You Win or You Die" (7),
-    // with Eddard’s card reworded; the books keep the page above.
+    // Older stale cards (#2716): the show’s page at "The Pointy End" (8), with
+    // Eddard’s card from 7; the books’ half follows.
     {
-      episode: 7,
-      chapter: 344,
+      episode: 8,
+      chapter: 58,
       source: 'episode',
       value: [
-        crown.jofRobertDead,
-        crown.jofCerseiKing,
+        crown.jofSansaPlea,
         crown.jofNed7,
+        crown.jofCerseiKing,
         crown.jofJaime,
-        crown.jofSansaKing,
+        crown.jofRobertDead,
       ],
     },
+    // Older stale cards (#2719), Eddard XIV (50): Robert dies and Eddard,
+    // seized, is no longer Hand. The books’ half of the page; the show keeps
+    // its own above.
     {
       episode: 8,
       chapter: 58,
       source: 'chapter',
       value: [
         crown.jofSansaPlea,
-        crown.jofNed,
+        crown.jofNedB50,
         crown.jofCerseiKing,
         crown.jofJaime,
         crown.jofRobertDead,
       ],
     },
-    // Older stale cards (#2716): the show’s page at "The Pointy End" (8),
-    // with Eddard’s card from 7; the books keep the page above.
+    // Older stale cards (#2716): the show’s page at "Baelor" (9), with Eddard’s
+    // card reworded; the books’ half follows.
     {
-      episode: 8,
-      chapter: 344,
+      episode: 9,
+      chapter: 66,
       source: 'episode',
       value: [
+        crown.jofNed9,
         crown.jofSansaPlea,
-        crown.jofNed7,
         crown.jofCerseiKing,
         crown.jofJaime,
         crown.jofRobertDead,
       ],
     },
+    // Older stale cards (#2719), Arya V (66): Eddard is beheaded. The books’
+    // half of the page; the show keeps its own above.
     {
       episode: 9,
       chapter: 66,
       source: 'chapter',
       value: [
-        crown.jofNedDead,
-        crown.jofSansaPlea,
-        crown.jofCerseiKing,
-        crown.jofJaime,
-        crown.jofRobertDead,
-      ],
-    },
-    // Older stale cards (#2716): the show’s page at "Baelor" (9),
-    // with Eddard’s card reworded; the books keep the page above.
-    {
-      episode: 9,
-      chapter: 344,
-      source: 'episode',
-      value: [
-        crown.jofNed9,
+        crown.jofNedDeadB66,
         crown.jofSansaPlea,
         crown.jofCerseiKing,
         crown.jofJaime,
@@ -57542,6 +58263,34 @@ export const season1Relationships = {
         kingsLanding4.jofSansaFeast,
       ],
     },
+    // Older stale cards (#2720), Tyrion XI (221): Tyrion kills Tywin. Episode
+    // 40 only orders the entry; the page copies the one before, one card
+    // swapped.
+    {
+      episode: 40,
+      chapter: 221,
+      source: 'chapter',
+      value: [
+        kingsLanding4.jofMargaeryWed,
+        kingsLanding4.jofTyrionCup,
+        kingsLanding4.jofCerseiArrest,
+        kingsLanding4.jofTywin221,
+        kingsLanding4.jofSansaFeast,
+      ],
+    },
+    // Older stale cards (#2718), the show’s, "The Children" (40): Tywin dies.
+    {
+      episode: 40,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding4.jofMargaeryWed,
+        kingsLanding4.jofTyrionCup,
+        kingsLanding4.jofCerseiArrest,
+        kingsLanding4.jofTywin40,
+        kingsLanding4.jofSansaFeast,
+      ],
+    },
     // Present states (#2725), "Unbowed, Unbent, Unbroken" (46): Sansa weds
     // Ramsay.
     {
@@ -57552,7 +58301,7 @@ export const season1Relationships = {
         kingsLanding4.jofMargaeryWed,
         kingsLanding4.jofTyrionCup,
         kingsLanding4.jofCerseiArrest,
-        kingsLanding4.jofTywinBed,
+        kingsLanding4.jofTywin40,
         kingsLanding4.jofSansaFeast46,
       ],
     },
@@ -57636,6 +58385,19 @@ export const season1Relationships = {
         kingsLanding2.myrCerseiStays,
       ],
     },
+    // Older stale cards (#2718), the show’s, "The Red Woman" (51): Trystane dies.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne5.myrJaime50,
+        dorne5.myrEllaria50,
+        dorne5.myrTrystane51,
+        dorne5.myrDoran50,
+        kingsLanding2.myrCerseiStays,
+      ],
+    },
     {
       episode: 46,
       chapter: 247,
@@ -57705,14 +58467,15 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         crown.tomCersei,
-        kingsLanding4.tomJoffreyDies,
+        kingsLanding4.tomJoffreyLate,
         crown.tomJaime,
         crown.tomMyrcella,
         crown.tomRobertDead,
       ],
     },
     // Older stale cards (#2717): the show’s page at "The Lion and the Rose" (32),
-    // with Joffrey’s card reworded; the books keep the page above.
+    // with Joffrey’s card reworded. The books’ page
+    // above has said the same since #2720.
     {
       episode: 32,
       chapter: 344,
@@ -57978,55 +58741,60 @@ export const season1Relationships = {
       ],
     },
     // His dying words are pinned to his death, which is later and safe.
+    // Older stale cards (#2716): the show’s page at "You Win or You Die" (7),
+    // with Eddard’s card reworded; the books’ half follows.
     {
       episode: 7,
       chapter: 50,
-      source: 'chapter',
+      source: 'episode',
       value: [
-        crown.robNedProtector,
+        crown.robNed7,
         crown.robLancel,
         crown.robJoffreyHeir,
         crown.robCersei,
         crown.robDaenerysRecall,
       ],
     },
-    // Older stale cards (#2716): the show’s page at "You Win or You Die" (7),
-    // with Eddard’s and Joffrey’s cards reworded; the books keep the page
-    // above.
+    // Older stale cards (#2719), Eddard XIV (50): Robert dies and Eddard,
+    // seized, is no longer Hand. The books’ half of the page; the show keeps
+    // its own above.
     {
       episode: 7,
-      chapter: 344,
-      source: 'episode',
+      chapter: 50,
+      source: 'chapter',
       value: [
-        crown.robNed7,
+        crown.robNedProtectorB50,
         crown.robLancel,
-        crown.robJoffrey7,
+        crown.robJoffreyHeir,
         crown.robCersei,
         crown.robDaenerysRecall,
       ],
     },
     // Stage 4 follow-up (#1825): Joffrey dies at his wedding feast, "The Lion
     // and the Rose" (32) and Tyrion VIII (204).
+    // Older stale cards (#2716): the show’s page at "The Lion and the Rose"
+    // (32), with Eddard’s card from 7; the books’ half follows.
     {
       episode: 32,
       chapter: 204,
-      source: 'chapter',
+      source: 'episode',
       value: [
-        crown.robNedProtector,
+        crown.robNed7,
         crown.robLancel,
         followUp4.robJoffreyDead,
         crown.robCersei,
         crown.robDaenerysRecall,
       ],
     },
-    // Older stale cards (#2716): the show’s page at "The Lion and the Rose" (32),
-    // with Eddard’s card from 7; the books keep the page above.
+    // Older stale cards (#2719), Eddard XIV (50): Robert dies and Eddard,
+    // seized, is no longer Hand. The books’ half of the page; the show keeps
+    // its own above.
     {
       episode: 32,
-      chapter: 344,
-      source: 'episode',
+      chapter: 204,
+      source: 'chapter',
       value: [
-        crown.robNed7,
+        crown.robNedProtectorB50,
         crown.robLancel,
         followUp4.robJoffreyDead,
         crown.robCersei,
@@ -58066,8 +58834,8 @@ export const season1Relationships = {
       chapter: 50,
       source: 'chapter',
       value: [
-        crown.renRobertDead,
-        crown.renNedOffer,
+        crown.renRobertLate,
+        crown.renNedOfferB50,
         crown.renLorasFledChapter,
       ],
     },
@@ -58081,7 +58849,11 @@ export const season1Relationships = {
       episode: 9,
       chapter: 66,
       source: 'chapter',
-      value: [crown.renRobertDead, crown.renNedDead, crown.renLorasFledChapter],
+      value: [
+        crown.renRobertLate,
+        crown.renNedDeadB66,
+        crown.renLorasFledChapter,
+      ],
     },
     // Stage 2 (#1480): the stormlands. The show: Renly's camp at Bitterbridge.
     {
@@ -58407,11 +59179,27 @@ export const season1Relationships = {
       source: 'episode',
       value: [kingsLanding2.brnTyrionWatch, kingsLanding2.brnPycelle],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [kingsLanding2.brnTyrion20, kingsLanding2.brnPycelle],
+    },
     {
       episode: 12,
       chapter: 82,
       source: 'chapter',
       value: [kingsLanding2.brnTyrionGuard],
+    },
+    // Older stale cards (#2720), Tyrion XV (141): Tywin has taken over as Hand.
+    // Episode 20 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [kingsLanding2.brnTyrion141],
     },
     // Stage 3 (#1651). The show: "Valar Dohaeris" (21) and "The Bear and
     // the Maiden Fair" (27, with Podrick's night of 23). The books: Tyrion
@@ -58710,12 +59498,36 @@ export const season1Relationships = {
         kingsLanding2.shaVarysShow,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding2.shaTyrion20,
+        kingsLanding2.shaSansa,
+        kingsLanding2.shaVarysShow,
+      ],
+    },
     {
       episode: 13,
       chapter: 118,
       source: 'chapter',
       value: [
         kingsLanding2.shaTyrionBook,
+        kingsLanding2.shaLollys,
+        kingsLanding2.shaVarysBook,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion XV (141): Tywin has taken over as Hand.
+    // Episode 20 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [
+        kingsLanding2.shaTyrion141,
         kingsLanding2.shaLollys,
         kingsLanding2.shaVarysBook,
       ],
@@ -58814,12 +59626,26 @@ export const season1Relationships = {
       chapter: 214,
       value: [kingsLanding4.shaTyrionTrial, kingsLanding4.shaSansaAccused],
     },
+    // Older stale cards (#2720): the books’ half, one card swapped.
     {
       episode: 40,
       chapter: 221,
+      source: 'chapter',
       value: [
         kingsLanding4.shaTyrionKilled,
-        kingsLanding4.shaTywinBed,
+        kingsLanding4.shaTywin221,
+        kingsLanding4.shaSansaAccused,
+      ],
+    },
+    // Older stale cards (#2718): the show’s page at "The Children" (40),
+    // with Tywin’s card reworded; the books keep the page above.
+    {
+      episode: 40,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding4.shaTyrionKilled,
+        kingsLanding4.shaTywin40,
         kingsLanding4.shaSansaAccused,
       ],
     },
@@ -59034,10 +59860,11 @@ export const season1Relationships = {
       episode: 7,
       chapter: 50,
       source: 'chapter',
-      value: [crown.ilySansa, crown.ilyRobertDead],
+      value: [crown.ilySansa, crown.ilyRobertLate],
     },
     // Older stale cards (#2717): the show’s page at "You Win or You Die" (7),
-    // with Robert’s card retyped; the books keep the page above.
+    // with Robert’s card retyped. The books’ page
+    // above has said the same since #2720.
     {
       episode: 7,
       chapter: 344,
@@ -59048,10 +59875,11 @@ export const season1Relationships = {
       episode: 9,
       chapter: 66,
       source: 'chapter',
-      value: [crown.ilyNed, crown.ilyJoffrey, crown.ilyRobertDead],
+      value: [crown.ilyNedB66, crown.ilyJoffrey, crown.ilyRobertLate],
     },
     // Older stale cards (#2717): the show’s page at "Baelor" (9),
-    // with Robert’s card from 7; the books keep the page above.
+    // with Robert’s card from 7. The books’ page
+    // above has said the same since #2720.
     {
       episode: 9,
       chapter: 344,
@@ -59086,26 +59914,34 @@ export const season1Relationships = {
       episode: 32,
       chapter: 204,
       source: 'chapter',
-      value: [crown.ilyNed, kingsLanding4.ilyJoffreyDead, crown.ilyRobertDead],
+      value: [
+        crown.ilyNedB66,
+        kingsLanding4.ilyJoffreyLate,
+        crown.ilyRobertLate,
+      ],
     },
     // Stage 5, the books (#1865): Jaime III (253), Jaime IV (256) and Jaime VI (264).
     {
       episode: 56,
       chapter: 253,
       source: 'chapter',
-      value: [riverlands5.ilyJaime253, crown.ilyNed],
+      value: [riverlands5.ilyJaime253, crown.ilyNedB66],
     },
     {
       episode: 56,
       chapter: 256,
       source: 'chapter',
-      value: [riverlands5.ilyJaime256, crown.ilyNed],
+      value: [riverlands5.ilyJaime256, crown.ilyNedB66],
     },
     {
       episode: 58,
       chapter: 264,
       source: 'chapter',
-      value: [riverlands5.ilyJaime256, riverlands5.ilyEdmure264, crown.ilyNed],
+      value: [
+        riverlands5.ilyJaime256,
+        riverlands5.ilyEdmure264,
+        crown.ilyNedB66,
+      ],
     },
   ],
   'barristan-selmy': [
@@ -59121,14 +59957,15 @@ export const season1Relationships = {
       chapter: 50,
       source: 'chapter',
       value: [
-        crown.barRobertDead,
+        crown.barRobertLate,
         crown.barNedProtector,
         crown.barJoffrey,
         crown.barHugh,
       ],
     },
     // Older stale cards (#2717): the show’s page at "You Win or You Die" (7),
-    // with Robert’s card retyped; the books keep the page above.
+    // with Robert’s card retyped. The books’ page
+    // above has said the same since #2720.
     {
       episode: 7,
       chapter: 344,
@@ -59147,12 +59984,13 @@ export const season1Relationships = {
       value: [
         crown.barJoffreyDismissal,
         crown.barJaime,
-        crown.barRobertDead,
+        crown.barRobertLate,
         crown.barHugh,
       ],
     },
     // Older stale cards (#2717): the show’s page at "The Pointy End" (8),
-    // with Robert’s card from 7; the books keep the page above.
+    // with Robert’s card from 7. The books’ page
+    // above has said the same since #2720.
     {
       episode: 8,
       chapter: 344,
@@ -59694,6 +60532,19 @@ export const season1Relationships = {
         winterfell5.petStannis44,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Mother’s Mercy" (50): Stannis dies.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell5.petOlenna47,
+        winterfell5.petCersei46,
+        winterfell5.petLancel46,
+        winterfell5.petSansa46,
+        winterfell5.petStannis50,
+      ],
+    },
     // The books: Sansa I (236), Alayne I (249) and Alayne II (267).
     {
       episode: 49,
@@ -59970,19 +60821,21 @@ export const season1Relationships = {
       source: 'chapter',
       value: [crown.varNedCell, crown.varJorahChapter, crown.varPetyr],
     },
+    // Older stale cards (#2716): the show’s page at "Baelor" (9), with Eddard’s
+    // card reworded; the books’ half follows.
+    {
+      episode: 9,
+      chapter: 66,
+      source: 'episode',
+      value: [crown.varNed9, crown.varJoffrey, crown.varPetyr],
+    },
+    // Older stale cards (#2719), Arya V (66): Eddard is beheaded. The books’
+    // half of the page; the show keeps its own above.
     {
       episode: 9,
       chapter: 66,
       source: 'chapter',
-      value: [crown.varNedDead, crown.varJoffrey, crown.varPetyr],
-    },
-    // Older stale cards (#2716): the show’s page at "Baelor" (9),
-    // with Eddard’s card reworded; the books keep the page above.
-    {
-      episode: 9,
-      chapter: 344,
-      source: 'episode',
-      value: [crown.varNed9, crown.varJoffrey, crown.varPetyr],
+      value: [crown.varNedDeadB66, crown.varJoffrey, crown.varPetyr],
     },
     // Stage 2 (#1479): Tyrion II (chapter 82) and "Valar Morghulis".
     {
@@ -59991,6 +60844,20 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         kingsLanding2.varTyrionHand,
+        kingsLanding2.varJacelyn,
+        kingsLanding2.varGendry,
+        kingsLanding2.varCerseiBastards,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion XV (141): Tywin has taken over as Hand.
+    // Episode 20 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [
+        kingsLanding2.varTyrion141,
         kingsLanding2.varJacelyn,
         kingsLanding2.varGendry,
         kingsLanding2.varCerseiBastards,
@@ -60096,13 +60963,28 @@ export const season1Relationships = {
     },
     // Stage 4 (#1763): Tyrion's escape, "The Children" (40) and Tyrion XI
     // (221), with his testimony at 36 / 210.
+    // Older stale cards (#2720): the books’ half, one card swapped.
     {
       episode: 40,
       chapter: 221,
+      source: 'chapter',
       value: [
         kingsLanding4.varTyrionShip,
         kingsLanding4.varJaimeEscape,
-        kingsLanding4.varTywinKilled,
+        kingsLanding4.varTywin221,
+        kingsLanding4.varShaeKilled,
+      ],
+    },
+    // Older stale cards (#2718): the show’s page at "The Children" (40),
+    // with Tywin’s card reworded; the books keep the page above.
+    {
+      episode: 40,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding4.varTyrionShip,
+        kingsLanding4.varJaimeEscape,
+        kingsLanding4.varTywin40,
         kingsLanding4.varShaeKilled,
       ],
     },
@@ -60120,7 +61002,7 @@ export const season1Relationships = {
         road5.varIllyrio41,
         road5.varDaenerys41,
         kingsLanding4.varJaimeEscape,
-        kingsLanding4.varTywinKilled,
+        kingsLanding4.varTywin40,
       ],
     },
     {
@@ -60132,7 +61014,7 @@ export const season1Relationships = {
         road5.varIllyrio41,
         road5.varDaenerys41,
         kingsLanding4.varJaimeEscape,
-        kingsLanding4.varTywinKilled,
+        kingsLanding4.varTywin40,
       ],
     },
     {
@@ -60144,7 +61026,7 @@ export const season1Relationships = {
         road5.varIllyrio41,
         road5.varDaenerys43,
         kingsLanding4.varJaimeEscape,
-        kingsLanding4.varTywinKilled,
+        kingsLanding4.varTywin40,
       ],
     },
     {
@@ -60156,7 +61038,7 @@ export const season1Relationships = {
         road5.varDaenerys50,
         road5.varIllyrio41,
         kingsLanding4.varJaimeEscape,
-        kingsLanding4.varTywinKilled,
+        kingsLanding4.varTywin40,
       ],
     },
     // Stage 6 (#1963), the books' epilogue (344); 60 only orders it.
@@ -60313,15 +61195,16 @@ export const season1Relationships = {
       chapter: 50,
       source: 'chapter',
       value: [
-        crown.pycRobertDead,
-        crown.pycNedSeized,
+        crown.pycRobertLate,
+        crown.pycNedSeizedB50,
         crown.pycJoffrey,
         crown.pycCersei,
         crown.pycVarys,
       ],
     },
     // Older stale cards (#2717): the show’s page at "You Win or You Die" (7),
-    // with Robert’s card retyped; the books keep the page above.
+    // with Robert’s card retyped. The books’ page
+    // above has said the same since #2720.
     {
       episode: 7,
       chapter: 344,
@@ -60339,15 +61222,16 @@ export const season1Relationships = {
       chapter: 66,
       source: 'chapter',
       value: [
-        crown.pycNedDead,
+        crown.pycNedDeadB66,
         crown.pycJoffrey,
         crown.pycCersei,
-        crown.pycRobertDead,
+        crown.pycRobertLate,
         crown.pycVarys,
       ],
     },
     // Older stale cards (#2717): the show’s page at "Baelor" (9),
-    // with Robert’s card from 7; the books keep the page above.
+    // with Robert’s card from 7. The books’ page
+    // above has said the same since #2720.
     {
       episode: 9,
       chapter: 344,
@@ -60384,12 +61268,38 @@ export const season1Relationships = {
         kingsLanding2.pycDaisy,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding2.pycTyrion20,
+        kingsLanding2.pycCersei,
+        kingsLanding2.pycBronn,
+        kingsLanding2.pycDaisy,
+      ],
+    },
     {
       episode: 13,
       chapter: 99,
       source: 'chapter',
       value: [
         kingsLanding2.pycTyrionBook,
+        kingsLanding2.pycCersei,
+        kingsLanding2.pycShagga,
+        kingsLanding2.pycVarys,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion XV (141): Tywin has taken over as Hand.
+    // Episode 20 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [
+        kingsLanding2.pycTyrion141,
         kingsLanding2.pycCersei,
         kingsLanding2.pycShagga,
         kingsLanding2.pycVarys,
@@ -60456,7 +61366,7 @@ export const season1Relationships = {
         kingsLanding4.pycQyburn,
         kingsLanding4.pycGregorLost,
         kingsLanding4.pycTyrionTrial,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywin40,
       ],
     },
     {
@@ -60464,7 +61374,7 @@ export const season1Relationships = {
       chapter: 221,
       source: 'chapter',
       value: [
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywinLateBook,
         kingsLanding4.pycTyrionTrial,
         kingsLanding4.pycGregorOrders,
         kingsLanding3.pycMace,
@@ -60477,7 +61387,7 @@ export const season1Relationships = {
       chapter: 233,
       source: 'chapter',
       value: [
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywinLateBook,
         kingsLanding4.pycTyrionTrial,
         kingsLanding4.pycGregor233,
         kingsLanding3.pycMace,
@@ -60494,7 +61404,7 @@ export const season1Relationships = {
         kingsLanding5.pycCersei42,
         kingsLanding4.pycGregorLost,
         kingsLanding4.pycTyrionTrial,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywin40,
       ],
     },
     {
@@ -60506,7 +61416,7 @@ export const season1Relationships = {
         kingsLanding5.pycMace44,
         kingsLanding5.pycQyburn42,
         kingsLanding4.pycGregorLost,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywin40,
       ],
     },
     {
@@ -60518,7 +61428,7 @@ export const season1Relationships = {
         kingsLanding5.pycCersei48,
         kingsLanding5.pycQyburn42,
         kingsLanding5.pycMace44,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywin40,
       ],
     },
     {
@@ -60530,7 +61440,7 @@ export const season1Relationships = {
         kingsLanding5.pycKevan48,
         kingsLanding5.pycQyburn42,
         kingsLanding5.pycMace44,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywin40,
       ],
     },
     // The books: Cersei IV (243), where the Mountain is dead, IX (265) and
@@ -60542,7 +61452,7 @@ export const season1Relationships = {
       value: [
         kingsLanding5.pycQyburn243,
         kingsLanding5.pycCersei243,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywinLateBook,
         kingsLanding4.pycTyrionTrial,
         kingsLanding3.pycMace,
       ],
@@ -60556,7 +61466,7 @@ export const season1Relationships = {
         kingsLanding5.pycMargaery265,
         kingsLanding5.pycGyles265,
         kingsLanding5.pycQyburn243,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywinLateBook,
       ],
     },
     {
@@ -60568,7 +61478,7 @@ export const season1Relationships = {
         kingsLanding5.pycMargaery269,
         kingsLanding5.pycCersei269,
         kingsLanding5.pycQyburn269,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywinLateBook,
       ],
     },
     // Stage 6 (#1963), the show: "Oathbreaker" (53) and "The Winds of
@@ -60593,9 +61503,9 @@ export const season1Relationships = {
       value: [
         kingsLanding6.pycQyburn60,
         kingsLanding6.pycGregor53,
-        kingsLanding6.pycCersei53,
-        kingsLanding5.pycKevan48,
-        kingsLanding6.pycMace53,
+        kingsLanding6.pycCersei60,
+        kingsLanding5.pycKevan60,
+        kingsLanding6.pycMace60,
       ],
     },
     // Season 8 (#2692), "The Bells" (72): Cersei dies.
@@ -60607,8 +61517,8 @@ export const season1Relationships = {
         kingsLanding6.pycQyburn60,
         kingsLanding6.pycGregor53,
         kingsLanding6.pycCersei72,
-        kingsLanding5.pycKevan48,
-        kingsLanding6.pycMace53,
+        kingsLanding5.pycKevan60,
+        kingsLanding6.pycMace60,
       ],
     },
     {
@@ -60980,33 +61890,39 @@ export const season1Relationships = {
   ],
   'janos-slynt': [
     { episode: 4, chapter: 28, value: [crown.janNed] },
+    // Older stale cards (#2716): the show’s page at "You Win or You Die" (7),
+    // with Eddard’s card reworded; the books’ half follows.
+    {
+      episode: 7,
+      chapter: 50,
+      source: 'episode',
+      value: [crown.janNed7, crown.janPetyr, crown.janJoffrey],
+    },
+    // Older stale cards (#2719), Eddard XIV (50): Robert dies and Eddard,
+    // seized, is no longer Hand. The books’ half of the page; the show keeps
+    // its own above.
     {
       episode: 7,
       chapter: 50,
       source: 'chapter',
-      value: [crown.janNedBetrayed, crown.janPetyr, crown.janJoffrey],
+      value: [crown.janNedBetrayedB50, crown.janPetyr, crown.janJoffrey],
     },
-    // Older stale cards (#2716): the show’s page at "You Win or You Die" (7),
-    // with Eddard’s card reworded; the books keep the page above.
+    // Older stale cards (#2716): the show’s page at "The Pointy End" (8), with
+    // Eddard’s card from 7; the books’ half follows.
     {
-      episode: 7,
-      chapter: 344,
+      episode: 8,
+      chapter: 58,
       source: 'episode',
-      value: [crown.janNed7, crown.janPetyr, crown.janJoffrey],
+      value: [crown.janJoffreyReward, crown.janNed7, crown.janPetyr],
     },
+    // Older stale cards (#2719), Eddard XIV (50): Robert dies and Eddard,
+    // seized, is no longer Hand. The books’ half of the page; the show keeps
+    // its own above.
     {
       episode: 8,
       chapter: 58,
       source: 'chapter',
-      value: [crown.janJoffreyReward, crown.janNedBetrayed, crown.janPetyr],
-    },
-    // Older stale cards (#2716): the show’s page at "The Pointy End" (8),
-    // with Eddard’s card from 7; the books keep the page above.
-    {
-      episode: 8,
-      chapter: 344,
-      source: 'episode',
-      value: [crown.janJoffreyReward, crown.janNed7, crown.janPetyr],
+      value: [crown.janJoffreyReward, crown.janNedBetrayedB50, crown.janPetyr],
     },
     // Stage 2 (#1479): sent to the Wall.
     {
@@ -61014,6 +61930,13 @@ export const season1Relationships = {
       chapter: 82,
       source: 'episode',
       value: [kingsLanding2.janTyrionShow, kingsLanding2.janBronn],
+    },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [kingsLanding2.janTyrion20, kingsLanding2.janBronn],
     },
     {
       episode: 12,
@@ -61179,7 +62102,20 @@ export const season1Relationships = {
         wall5.jaJon53,
         wall5.jaOlly43,
         wall5.jaAlliser43,
-        wall5.jaStannis43,
+        wall5.jaStannis50,
+        wall4.jaTyrion31,
+      ],
+    },
+    // Older stale cards (#2718), the show’s, "Mother’s Mercy" (50): Stannis dies.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall5.jaJon43,
+        wall5.jaOlly43,
+        wall5.jaAlliser43,
+        wall5.jaStannis50,
         wall4.jaTyrion31,
       ],
     },
@@ -61663,6 +62599,21 @@ export const season1Relationships = {
         dorne4.greTyrionChampion,
       ],
     },
+    // Older stale cards (#2720), the Epilogue (344): Pycelle is killed. Episode
+    // 60 only orders the entry; the page copies the one before, one card
+    // swapped.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        dorne4.grePycelle344,
+        dorne4.greTywin221,
+        dorne4.greOberyn243,
+        dorne4.greCerseiChampion,
+        dorne4.greTyrionChampion,
+      ],
+    },
     // Stage 6 (#1963), the show alone: "Home" (52), "No One" (58) and
     // "The Winds of Winter" (60).
     {
@@ -62123,13 +63074,14 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         crown.merSansa,
-        kingsLanding4.merJoffreyDead,
+        kingsLanding4.merJoffreyLate,
         crown.merArya,
         crown.merSyrio,
       ],
     },
     // Older stale cards (#2717): the show’s page at "The Lion and the Rose" (32),
-    // with Joffrey’s card reworded; the books keep the page above.
+    // with Joffrey’s card reworded. The books’ page
+    // above has said the same since #2720.
     {
       episode: 32,
       chapter: 344,
@@ -62169,6 +63121,19 @@ export const season1Relationships = {
         kingsLanding4.merJoffreyLate,
       ],
     },
+    // Older stale cards (#2718), the show’s, "The Winds of Winter" (60): Cersei is crowned and Mace dies.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos5.merArya50,
+        braavos5.merSyrio50,
+        braavos5.merMace60,
+        braavos5.merCersei60,
+        kingsLanding4.merJoffreyLate,
+      ],
+    },
     // Season 8 (#2692), "The Bells" (72): Cersei dies.
     {
       episode: 72,
@@ -62177,7 +63142,7 @@ export const season1Relationships = {
       value: [
         braavos5.merArya50,
         braavos5.merSyrio50,
-        braavos5.merMace50,
+        braavos5.merMace60,
         braavos5.merCersei72,
         kingsLanding4.merJoffreyLate,
       ],
@@ -62428,6 +63393,20 @@ export const season1Relationships = {
         followUp4.lanTyrionFormer,
       ],
     },
+    // Older stale cards (#2720), Cersei I (326): Cersei is no longer regent.
+    // Episode 48 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding5.lanCersei326,
+        kingsLanding5.lanJaime256,
+        kingsLanding5.lanKevan256,
+        followUp4.lanTyrionFormer,
+      ],
+    },
     // Stage 6 (#1963), the show: "No One" (58) and "The Winds of Winter"
     // (60); the books: Cersei II (337) and the epilogue (344).
     {
@@ -62510,7 +63489,7 @@ export const season1Relationships = {
       episode: 32,
       chapter: 204,
       source: 'chapter',
-      value: [crown.donSansa, kingsLanding4.donJoffreyDead],
+      value: [crown.donSansa, kingsLanding4.donJoffreyLate],
     },
     // Stage 4 (#1763): his death on Petyr's ship, "Breaker of Chains" (33)
     // and Sansa V (205).
@@ -62521,11 +63500,12 @@ export const season1Relationships = {
       value: [
         kingsLanding4.donPetyrBolts,
         kingsLanding4.donSansaFled,
-        kingsLanding4.donJoffreyDead,
+        kingsLanding4.donJoffreyLate,
       ],
     },
     // Older stale cards (#2717): the show’s page at "Breaker of Chains" (33),
-    // with Joffrey’s card retyped; the books keep the page above.
+    // with Joffrey’s card retyped. The books’ page
+    // above has said the same since #2720.
     {
       episode: 33,
       chapter: 344,
@@ -63199,6 +64179,15 @@ export const season1Relationships = {
       source: 'chapter',
       value: [crown.masTywin, crown.masCatelyn, crown.masTyrion],
     },
+    // Older stale cards (#2720), Tyrion XI (221): Tyrion kills Tywin. Episode
+    // 40 only orders the entry; the page copies the one before, one card
+    // swapped.
+    {
+      episode: 40,
+      chapter: 221,
+      source: 'chapter',
+      value: [crown.masTywin221, crown.masCatelyn, crown.masTyrion],
+    },
     // Stage 3 (#1653): Catelyn in the past tense from "The Rains of
     // Castamere" (29). The books' Masha is dead by then.
     {
@@ -63214,6 +64203,22 @@ export const season1Relationships = {
       episode: 10,
       chapter: 70,
       value: [crown.kevTywin, crown.kevJaime, crown.kevTyrionHand],
+    },
+    // Older stale cards (#2720), Tyrion XV (141): Tywin has taken over as Hand.
+    // Episode 20 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [crown.kevTywin, crown.kevJaime, crown.kevTyrion141],
+    },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [crown.kevTywin, crown.kevJaime, crown.kevTyrion20],
     },
     // Stage 4 (#1763, round 2): Tyrion's arrest, "The Lion and the Rose"
     // (32) and Tyrion VIII (204). Jaime is back in King's Landing in the
@@ -63247,11 +64252,25 @@ export const season1Relationships = {
         kingsLanding4.kevJaimeBack,
       ],
     },
+    // Older stale cards (#2720): the books’ half, one card swapped.
     {
       episode: 40,
       chapter: 221,
+      source: 'chapter',
       value: [
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin221,
+        kingsLanding4.kevTyrionFled,
+        kingsLanding4.kevJaimeBack,
+      ],
+    },
+    // Older stale cards (#2718): the show’s page at "The Children" (40),
+    // with Tywin’s card reworded; the books keep the page above.
+    {
+      episode: 40,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding4.kevTywin40,
         kingsLanding4.kevTyrionFled,
         kingsLanding4.kevJaimeBack,
       ],
@@ -63264,7 +64283,7 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         kingsLanding5.kevCersei42,
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin40,
         kingsLanding4.kevTyrionFled,
       ],
     },
@@ -63274,7 +64293,7 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         kingsLanding5.kevCersei47,
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin40,
         kingsLanding4.kevTyrionFled,
       ],
     },
@@ -63286,7 +64305,7 @@ export const season1Relationships = {
         kingsLanding5.kevCersei48,
         kingsLanding5.kevPycelle48,
         kingsLanding5.kevTommen48,
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin40,
         kingsLanding4.kevTyrionFled,
       ],
     },
@@ -63298,7 +64317,7 @@ export const season1Relationships = {
         kingsLanding5.kevCersei50,
         kingsLanding5.kevPycelle48,
         kingsLanding5.kevTommen48,
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin40,
         kingsLanding4.kevTyrionFled,
       ],
     },
@@ -63310,7 +64329,7 @@ export const season1Relationships = {
       value: [
         kingsLanding5.kevCersei233,
         kingsLanding5.kevLancel233,
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin221,
         kingsLanding4.kevTyrionFled,
         kingsLanding4.kevJaimeBack,
       ],
@@ -63323,7 +64342,7 @@ export const season1Relationships = {
         kingsLanding5.kevJaime242,
         kingsLanding5.kevCersei233,
         kingsLanding5.kevLancel233,
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin221,
         kingsLanding4.kevTyrionFled,
       ],
     },
@@ -63335,7 +64354,7 @@ export const season1Relationships = {
         kingsLanding5.kevCersei269,
         kingsLanding5.kevJaime242,
         kingsLanding5.kevLancel233,
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin221,
         kingsLanding4.kevTyrionFled,
       ],
     },
@@ -63415,7 +64434,20 @@ export const season1Relationships = {
       ],
     },
   ],
-  'addam-marbrand': [{ episode: 10, chapter: 63, value: [crown.addTywin] }],
+  'addam-marbrand': [
+    { episode: 10, chapter: 63, value: [crown.addTywin] },
+    // Older stale cards (#2720), Tyrion XI (221): Tyrion kills Tywin. Episode
+    // 40 only orders the entry; the page copies the one before, one card
+    // swapped.
+    {
+      episode: 40,
+      chapter: 221,
+      source: 'chapter',
+      value: [crown.addTywin221],
+    },
+    // Older stale cards (#2718), the show’s, "The Children" (40): Tywin dies.
+    { episode: 40, chapter: 344, source: 'episode', value: [crown.addTywin40] },
+  ],
   'podrick-payne': [
     {
       episode: 19,
@@ -64079,6 +65111,20 @@ export const season1Relationships = {
         riverlands3.hoLysa179,
       ],
     },
+    // Older stale cards (#2719), Sansa VII (224): Lysa dies at the Moon Door.
+    // Episode 37 only orders the entry.
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'chapter',
+      value: [
+        riverlands3.hoCatelyn179,
+        riverlands3.hoEdmure179,
+        riverlands3.hoBrynden179,
+        riverlands3.hoRobb179,
+        riverlands3.hoLysa179B224,
+      ],
+    },
   ],
   // Books: he leaves the Vale with Catelyn and joins Robb's host in
   // Catelyn VIII (chapter 56), his own dated affiliation. Hoster's book
@@ -64570,23 +65616,33 @@ export const season1Relationships = {
       source: 'episode',
       value: [crown.vrdLysa37, crown.vrdBronn, crown.vrdTyrion],
     },
-  ],
-  'mord': [
-    { episode: 6, chapter: 39, value: [crown.morTyrion, crown.morLysa] },
-    // Stage 4 (#1765): Lysa dies, "Mockingbird" (37) and Sansa VII (224).
+    // Older stale cards (#2719), Sansa VII (224): Lysa dies at the Moon Door.
+    // Episode 37 only orders the entry.
     {
       episode: 37,
       chapter: 224,
       source: 'chapter',
-      value: [crown.morTyrion, eyrie4.morLysaDead],
+      value: [crown.vrdLysaChampionB224, crown.vrdBronn, crown.vrdTyrion],
     },
+  ],
+  'mord': [
+    { episode: 6, chapter: 39, value: [crown.morTyrion, crown.morLysa] },
+    // Stage 4 (#1765): Lysa dies, "Mockingbird" (37) and Sansa VII (224).
     // Older stale cards (#2716): the show’s page at "Mockingbird" (37), with
-    // Lysa’s card reworded; the books keep the page above.
+    // Lysa’s card reworded; the books’ half follows.
     {
       episode: 37,
-      chapter: 344,
+      chapter: 224,
       source: 'episode',
       value: [crown.morTyrion, eyrie4.morLysa37],
+    },
+    // Older stale cards (#2719), Sansa VII (224): Lysa dies at the Moon Door.
+    // The books’ half of the page; the show keeps its own above.
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'chapter',
+      value: [crown.morTyrion, eyrie4.morLysaDeadB224],
     },
   ],
   // Books: the hearing is Tyrion V (chapter 39). The chapter that has him

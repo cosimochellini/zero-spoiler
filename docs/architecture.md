@@ -399,11 +399,16 @@ shops and officials (#2679), Hogwarts’ staff and ghosts (#2680), the students
 (#2681) and the creatures (#2682), each with its own drawing (#2683 to #2686).
 The third (#2734) has its three leads (#2736), the wizarding world and Hogsmeade
 (#2738), Hogwarts (#2739) and the creatures (#2740), each with its own drawing
-(#2741 to #2743). What an earlier story already names is filed with that story,
-in its `-later` module. Harry Potter files no arc page, rank or map. Its
-inventories are `docs/content-provenance/harry-potter-first-story.md`, and
-`harry-potter-second-story.md` and `harry-potter-third-story.md` beside it. The
-dial of its landing page offers films as a third unit.
+(#2741 to #2743). The fourth (#2779) is being filed: its six leads first
+(#2781), then the World Cup (#2783), the Ministry and the press (#2784),
+Hogwarts (#2785), the tournament (#2786) and the last characters (#2787). Until
+their drawings (#2788 to #2792) its entries show a placeholder. What an earlier
+story already names is filed with that story, in its `-later` or `-overlooked`
+module. Harry Potter files no arc page, rank or map. Its inventories are
+`docs/content-provenance/harry-potter-first-story.md`, and
+`harry-potter-second-story.md`, `harry-potter-third-story.md` and
+`harry-potter-fourth-story.md` beside it. The dial of its landing page offers
+films as a third unit.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -1559,15 +1564,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing             | Count                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------- |
-| Records           | 193                                                                                   |
-| Characters        | 143                                                                                   |
+| Records           | 199                                                                                   |
+| Characters        | 149                                                                                   |
 | Factions          | 4                                                                                     |
 | Places            | 46                                                                                    |
-| Saga modules      | 3                                                                                     |
-| Line drawings     | 196, one per record and 3 for the seasons' headings, plus 22 redrawings of 18 records |
+| Saga modules      | 4                                                                                     |
+| Line drawings     | 203, one per record and 4 for the seasons' headings, plus 22 redrawings of 18 records |
 | Chronicle stories | 401, for 143 characters                                                               |
-| Dated timelines   | 614                                                                                   |
-| Affiliation steps | 154                                                                                   |
-| Status steps      | 149                                                                                   |
+| Dated timelines   | 632                                                                                   |
+| Affiliation steps | 164                                                                                   |
+| Status steps      | 157                                                                                   |
 
 <!-- End of the generated counts. -->

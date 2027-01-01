@@ -16,11 +16,15 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // are new on the card at `at`; `type` is its type there, new at `at` unless
 // `retyped` is false. `through` is the last episode the page shows the card.
 // `book` is a site chapter where the books show the same person's card, and
-// `old` its words there, which the books keep. `inPlace` marks a card whose
-// words were rewritten from its first episode, with nothing before to check.
+// `old` its words there, which the books keep. `both` marks a card the books
+// reword the same way in a pin of their own (#2720's, in
+// thronesOlderStaleSouthBooks.test.ts), as the site chapter that pin opens:
+// the books keep `old` only before it. `inPlace` marks a card whose words
+// were rewritten from its first episode, with nothing before to check.
 interface StalePin {
   at: number
   book?: number
+  both?: number
   inPlace?: true
   old?: Record<Locale, string>
   owner: string
@@ -47,6 +51,7 @@ const PINS: StalePin[] = [
     at: 7,
     through: 27,
     book: 50,
+    both: 50,
     old: {
       en: 'The king he was sworn to guard. Robert died of a wound from a boar hunt.',
       it: 'Il re che lui aveva giurato di proteggere. Robert è morto per la ferita di un cinghiale durante una caccia.',
@@ -59,6 +64,7 @@ const PINS: StalePin[] = [
     at: 7,
     through: 17,
     book: 50,
+    both: 50,
     old: {
       en: 'Her husband, the king. He died of a wound from a boar hunt.',
       it: 'Suo marito, il re. È morto per la ferita di un cinghiale durante una caccia.',
@@ -76,6 +82,7 @@ const PINS: StalePin[] = [
     at: 7,
     through: 73,
     book: 50,
+    both: 50,
     old: {
       en: 'The king he served as Hand. Dying after a hunt, Robert named Eddard to rule until his heir came of age.',
       it: 'Il re che ha servito come Primo Cavaliere. In punto di morte, dopo una caccia, Robert ha affidato a Eddard il regno finché il suo erede non fosse diventato adulto.',
@@ -88,6 +95,7 @@ const PINS: StalePin[] = [
     at: 7,
     through: 73,
     book: 50,
+    both: 50,
     old: {
       en: 'The late king, whose death sentences he carried out. Robert died of a wound from a boar hunt.',
       it: 'Il re defunto, di cui eseguiva le condanne a morte. Robert è morto per la ferita di un cinghiale durante una caccia.',
@@ -100,6 +108,7 @@ const PINS: StalePin[] = [
     at: 7,
     through: 12,
     book: 50,
+    both: 50,
     old: {
       en: 'The king he served as Grand Maester. Robert died of a wound from a boar hunt.',
       it: 'Il re di cui è stato gran maestro. Robert è morto per la ferita di un cinghiale durante una caccia.',
@@ -112,6 +121,7 @@ const PINS: StalePin[] = [
     at: 7,
     through: 12,
     book: 50,
+    both: 50,
     old: {
       en: 'His elder brother, the king. Robert died of a wound from a boar hunt.',
       it: 'Il fratello maggiore, il re. Robert è morto per la ferita di un cinghiale durante una caccia.',
@@ -129,6 +139,7 @@ const PINS: StalePin[] = [
     at: 7,
     through: 73,
     book: 47,
+    both: 50,
     old: {
       en: 'The king on the throne Viserys called his father’s. Viserys died without taking it back.',
       it: 'Il re sul trono che Viserys considerava di suo padre. Viserys è morto senza riprenderselo.',
@@ -147,6 +158,7 @@ const PINS: StalePin[] = [
     at: 7,
     through: 7,
     book: 50,
+    both: 50,
     old: {
       en: 'The prince she is to marry. When he is bitten by Arya’s wolf, Sansa does not tell the king what she saw.',
       it: 'Il principe che dovrà sposare. Quando la lupa di Arya lo morde, Sansa non racconta al re ciò che ha visto.',
@@ -176,6 +188,7 @@ const PINS: StalePin[] = [
     at: 32,
     through: 36,
     book: 204,
+    both: 204,
     old: {
       en: 'Her son, the king. He chokes and dies at his own wedding feast, and she holds his body.',
       it: 'Suo figlio, il re. Soffoca e muore al suo stesso banchetto di nozze, e lei ne stringe il corpo.',
@@ -190,6 +203,7 @@ const PINS: StalePin[] = [
     at: 33,
     through: 73,
     book: 205,
+    both: 204,
     old: {
       en: 'The king who once wanted him drowned. He died at his wedding feast.',
       it: 'Il re che un tempo voleva farlo annegare. È morto al suo banchetto di nozze.',
@@ -206,6 +220,7 @@ const PINS: StalePin[] = [
     at: 32,
     through: 73,
     book: 66,
+    both: 204,
     old: {
       en: 'The boy king. Eddard confessed to treason and named him rightful king, and Joffrey had him beheaded all the same.',
       it: 'Il giovane re. Eddard ha confessato il tradimento e lo ha riconosciuto re legittimo, ma Joffrey lo ha fatto decapitare lo stesso.',
@@ -230,6 +245,7 @@ const PINS: StalePin[] = [
     at: 32,
     through: 73,
     book: 204,
+    both: 204,
     old: {
       en: 'The young king, who ordered him to behead Eddard Stark. He died at his wedding feast.',
       it: 'Il giovane re, che gli ha ordinato di decapitare Eddard Stark. È morto al suo banchetto di nozze.',
@@ -265,6 +281,7 @@ const PINS: StalePin[] = [
     at: 32,
     through: 73,
     book: 204,
+    both: 204,
     old: {
       en: 'The young king, on whose order he struck Sansa. He died at his wedding feast.',
       it: 'Il giovane re, per ordine del quale ha colpito Sansa. È morto al suo banchetto di nozze.',
@@ -288,6 +305,7 @@ const PINS: StalePin[] = [
     at: 32,
     through: 34,
     book: 204,
+    both: 204,
     old: {
       en: 'The king, who dies at his wedding feast. In the confusion she slips away.',
       it: 'Il re, che muore al suo banchetto di nozze. Nella confusione lei si allontana di nascosto.',
@@ -305,6 +323,7 @@ const PINS: StalePin[] = [
     at: 32,
     through: 34,
     book: 204,
+    both: 204,
     old: {
       en: 'His elder brother, the king, who died at his wedding feast.',
       it: 'Il fratello maggiore, il re, morto al suo banchetto di nozze.',
@@ -322,6 +341,7 @@ const PINS: StalePin[] = [
     at: 32,
     through: 33,
     book: 204,
+    both: 204,
     old: {
       en: 'The king, his nephew. At his wedding feast he pours wine over Tyrion’s head and makes him his cupbearer. Then he drinks from the cup Tyrion filled, chokes and dies at the table.',
       it: 'Il re, suo nipote. Al banchetto di nozze gli versa il vino in testa e lo costringe a fargli da coppiere. Poi beve dalla coppa che Tyrion gli ha riempito, soffoca e muore a tavola.',
@@ -339,6 +359,7 @@ const PINS: StalePin[] = [
     at: 32,
     through: 35,
     book: 204,
+    both: 204,
     old: {
       en: 'His grandson, the king, who died at his wedding feast.',
       it: 'Suo nipote, il re, morto al banchetto di nozze.',
@@ -457,96 +478,117 @@ const PINS: StalePin[] = [
 /**
  * The pages both media shared, split so that the show's half swaps the stale
  * card and the books keep the rest: each as the episode and site chapter of
- * the pair, and the person whose card differs. `also` lists the people whose
- * cards a later batch swapped on the same show page: Eddard's, as the Hand
- * and lord he then was (#2716).
+ * the pair, and the person whose card differs. `both` marks a page whose
+ * books' half #2720 rewords the same way, so the card no longer differs.
+ * `books` names Eddard where the books' half rewords his card as well
+ * (#2719), so that card differs between the halves.
  */
 const SPLITS: {
-  also?: string[]
+  books?: string
+  both?: true
   chapter: number
   episode: number
   owner: string
   person: string
 }[] = [
   {
+    both: true,
     owner: 'barristan-selmy',
     person: 'robert-baratheon',
     episode: 7,
     chapter: 50,
   },
   {
+    both: true,
     owner: 'barristan-selmy',
     person: 'robert-baratheon',
     episode: 8,
     chapter: 58,
   },
   {
+    both: true,
     owner: 'cersei-lannister',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 7,
     chapter: 50,
-    also: ['eddard-stark'],
   },
   {
+    both: true,
     owner: 'cersei-lannister',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 9,
     chapter: 66,
-    also: ['eddard-stark'],
   },
   {
+    both: true,
     owner: 'eddard-stark',
     person: 'robert-baratheon',
     episode: 7,
     chapter: 50,
   },
   {
+    both: true,
     owner: 'eddard-stark',
     person: 'robert-baratheon',
     episode: 9,
     chapter: 66,
   },
-  { owner: 'ilyn-payne', person: 'robert-baratheon', episode: 7, chapter: 50 },
   {
+    both: true,
     owner: 'ilyn-payne',
     person: 'robert-baratheon',
-    episode: 9,
-    chapter: 66,
-    also: ['eddard-stark'],
-  },
-  {
-    owner: 'pycelle',
-    person: 'robert-baratheon',
     episode: 7,
     chapter: 50,
-    also: ['eddard-stark'],
   },
   {
-    owner: 'pycelle',
+    both: true,
+    owner: 'ilyn-payne',
     person: 'robert-baratheon',
+    books: 'eddard-stark',
     episode: 9,
     chapter: 66,
-    also: ['eddard-stark'],
   },
   {
+    both: true,
+    owner: 'pycelle',
+    person: 'robert-baratheon',
+    books: 'eddard-stark',
+    episode: 7,
+    chapter: 50,
+  },
+  {
+    both: true,
+    owner: 'pycelle',
+    person: 'robert-baratheon',
+    books: 'eddard-stark',
+    episode: 9,
+    chapter: 66,
+  },
+  {
+    both: true,
     owner: 'sansa-stark',
     person: 'joffrey-baratheon',
     episode: 33,
     chapter: 205,
   },
   {
+    both: true,
     owner: 'dontos-hollard',
     person: 'joffrey-baratheon',
     episode: 33,
     chapter: 205,
   },
   {
+    both: true,
     owner: 'meryn-trant',
     person: 'joffrey-baratheon',
     episode: 32,
     chapter: 204,
   },
   {
+    both: true,
     owner: 'tommen-baratheon',
     person: 'joffrey-baratheon',
     episode: 32,
@@ -556,12 +598,14 @@ const SPLITS: {
 
 /**
  * The show-only snapshots this issue adds where the show had none, each a
- * copy of the page the episode before with one card swapped.
+ * copy of the page the episode before with one card swapped. `both` marks one
+ * whose episode also orders a books-only snapshot #2720 files at the paired
+ * chapter.
  */
-const ADDED: { at: number; owner: string; person: string }[] = [
-  { owner: 'viserys-targaryen', person: 'robert-baratheon', at: 7 },
-  { owner: 'sansa-stark', person: 'joffrey-baratheon', at: 7 },
-  { owner: 'eddard-stark', person: 'joffrey-baratheon', at: 32 },
+const ADDED: { at: number; both?: true; owner: string; person: string }[] = [
+  { owner: 'viserys-targaryen', person: 'robert-baratheon', at: 7, both: true },
+  { owner: 'sansa-stark', person: 'joffrey-baratheon', at: 7, both: true },
+  { owner: 'eddard-stark', person: 'joffrey-baratheon', at: 32, both: true },
   { owner: 'marillion', person: 'joffrey-baratheon', at: 32 },
 ]
 
@@ -571,11 +615,8 @@ const BOOKS_END = 344
 
 const { archive } = loadedSeries('game-of-thrones')
 
-/** An owner's relationship snapshots told in one medium, as episodes. */
-function snapshotEpisodes(
-  owner: string,
-  unit: 'chapter' | 'episode',
-): number[] {
+/** An owner's relationship snapshots told in the show, as episodes. */
+function shownEpisodes(owner: string): number[] {
   const entity = archive.getCharacter(owner)
   if (entity === undefined) {
     throw new Error(`${owner} is not a character`)
@@ -583,7 +624,7 @@ function snapshotEpisodes(
 
   return archive
     .datedOf(entity, 'relationships')
-    .filter((entry) => toldIn(entry, unit))
+    .filter((entry) => toldIn(entry, 'episode'))
     .map(({ episode }) => episode)
 }
 
@@ -617,9 +658,12 @@ function byId(a: string, b: string): number {
 describe('Game of Thrones older stale cards on the crown, part 1', () => {
   it.each(ADDED)(
     'files a show-only snapshot for $owner at episode $at',
-    ({ owner, at }) => {
-      expect(snapshotEpisodes(owner, 'episode')).toContain(at)
-      expect(snapshotEpisodes(owner, 'chapter')).not.toContain(at)
+    ({ owner, at, both }) => {
+      expect(shownEpisodes(owner)).toContain(at)
+      // The books' own snapshot at the pair is told in the books alone.
+      expect(sourcesAt(owner, at).toSorted(byId)).toStrictEqual(
+        both === true ? ['chapter', 'episode'] : ['episode'],
+      )
     },
   )
 
@@ -628,7 +672,7 @@ describe('Game of Thrones older stale cards on the crown, part 1', () => {
   it.each(SPLITS)(
     'splits $owner’s page at episode $episode between the media',
     ({ owner, episode }) => {
-      const shown = snapshotEpisodes(owner, 'episode')
+      const shown = shownEpisodes(owner)
       const sources = sourcesAt(owner, episode)
 
       expect(shown.filter((at) => at === episode)).toHaveLength(1)
@@ -699,9 +743,13 @@ describe.each(LOCALES)(
     )
 
     // The books keep every card they had: the show's new type and words
-    // reach no chapter reader.
+    // reach no chapter reader, unless the books reword the card the same
+    // way in a pin of their own (`both`), and then none before it.
     const inBooks = PINS.filter(
-      (pin): pin is BookPin => pin.book !== undefined && pin.old !== undefined,
+      (pin): pin is BookPin =>
+        pin.book !== undefined
+        && pin.old !== undefined
+        && pin.book < (pin.both ?? Infinity),
     )
 
     it.each(inBooks)(
@@ -731,7 +779,11 @@ describe.each(LOCALES)(
       },
     )
 
-    it.each(PINS.filter(({ retyped }) => retyped !== false))(
+    it.each(
+      PINS.filter(
+        ({ retyped, both }) => retyped !== false && both === undefined,
+      ),
+    )(
       'keeps $owner’s episode-$at type on $person out of the last chapter',
       ({ owner, person, type }) => {
         expect(
@@ -740,7 +792,11 @@ describe.each(LOCALES)(
       },
     )
 
-    it.each(PINS.filter(({ words }) => words !== undefined))(
+    it.each(
+      PINS.filter(
+        ({ words, both }) => words !== undefined && both === undefined,
+      ),
+    )(
       'keeps $owner’s episode-$at words on $person out of the last chapter',
       ({ owner, person, words }) => {
         expect(
@@ -749,14 +805,15 @@ describe.each(LOCALES)(
       },
     )
 
-    // A split page is the books' page with one card swapped.
+    // A split page is the books' page with one card swapped, or with the
+    // same card where `both` marks it; `books` names a second card the
+    // books' half rewords on its own.
     it.each(SPLITS)(
       'shows $owner’s page at episode $episode as the books’ at $chapter, but for $person',
-      ({ owner, person, episode, chapter, also = [] }) => {
-        const swapped = [person, ...also]
+      ({ both, owner, person, books = person, episode, chapter }) => {
         const page = (at: ['chapter' | 'episode', number]): string[] =>
           people(owner, at, locale)
-            .filter((id) => !swapped.includes(id))
+            .filter((id) => id !== person && id !== books)
             .toSorted(byId)
             .map((id) => `${id}: ${cardAt([owner, id], at, locale)}`)
 
@@ -766,12 +823,16 @@ describe.each(LOCALES)(
         expect(page(['episode', episode])).toStrictEqual(
           page(['chapter', chapter]),
         )
-        for (const id of swapped) {
-          expect(
-            cardAt([owner, id], ['episode', episode], locale),
-            id,
-          ).not.toBe(cardAt([owner, id], ['chapter', chapter], locale))
-        }
+        // A `both` page's halves give the same card; the others differ.
+        expect(
+          cardAt([owner, person], ['episode', episode], locale)
+            === cardAt([owner, person], ['chapter', chapter], locale),
+        ).toBe(both === true)
+        // A `books` card always differs between the halves.
+        expect(
+          cardAt([owner, books], ['episode', episode], locale)
+            === cardAt([owner, books], ['chapter', chapter], locale),
+        ).toBe(books === person && both === true)
       },
     )
 

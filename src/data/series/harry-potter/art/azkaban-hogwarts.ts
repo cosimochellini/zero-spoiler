@@ -122,25 +122,26 @@ export const AZKABAN_HOGWARTS_DRAWINGS = {
     },
     shadow(82, 188, 60),
   ],
-  // A hand closed on the Snitch, in tint, in the pouring rain: he catches it
-  // in the match against Gryffindor, chapter 44.
+  // The Hufflepuff captain’s broad shoulders (chapter 44).
   'cedric-diggory': [
     {
-      d: 'M54 102 V86 Q54 78 60.5 78 Q67 78 67 86 Q67 75 73.5 75 Q80 75 80 85 Q80 75 86.5 75 Q93 75 93 86 Q93 79 99.5 79 Q106 79 106 88 V104 Q106 122 94 130 H66 Q54 122 54 102',
+      d: 'M39 79Q20 61 39 36Q43 21 68 23Q87 8 116 25L108 29Q139 38 119 78L111 51Q97 48 88 37L63 63L64 51L47 63L44 80',
     },
-    { d: 'M67 86 V97 M80 85 V98 M93 86 V102', role: 'soft' },
-    { d: 'M54 102 Q68 94 84 100 Q92 106 84 112 Q70 110 62 116' },
-    { d: 'M67.5 74 A15 15 0 1 1 92.5 74', role: 'accent' },
     {
-      d: 'M66 62 Q52 62 44 54 L48 52 Q32 50 24 38 L30 38 Q20 32 16 22 Q50 22 68 56 M94 62 Q108 62 116 54 L112 52 Q128 50 136 38 L130 38 Q140 32 144 22 Q110 22 92 56',
+      d: 'M40 76L47 110L68 132L91 132L113 111L120 79M51 69L72 74M90 73L109 68M52 81Q59 86 69 80M92 79Q102 85 109 79M79 78L74 96L85 98M64 111Q81 116 98 109M73 123H88',
     },
-    { d: 'M36 32 Q50 38 60 52 M124 32 Q110 38 100 52', role: 'soft' },
-    { d: 'M66 130 V140 M94 130 V140 M54 140 H106 V153 H54 Z' },
-    { d: 'M56 153 L48 184 M104 153 L112 184 M72 158 L69 180 M90 158 L92 180' },
     {
-      d: 'M34 76 l-6 18 M24 112 l-6 18 M40 124 l-6 18 M30 154 l-6 18 M132 72 l-6 18 M146 94 l-6 18 M128 116 l-6 18 M142 142 l-6 18 M80 14 l-5 15',
+      d: 'M50 125L80 154L110 124L121 135L80 174L39 135ZM47 134L80 164L113 133',
+      role: 'accent',
     },
-    { d: 'M98 116 l5 -9 M92 124 l6 -10', role: 'ambient' },
+    {
+      d: 'M56 120L53 129M105 120L107 127M39 135L13 144L5 174M121 135L147 144L155 174',
+    },
+    {
+      d: 'M44 47L60 35M98 29L113 39M50 92L60 99M109 92L102 97M26 146L22 161M134 146L138 161',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // The dish of small sausages, in tint, that Dumbledore offers him at
   // Christmas lunch, and a cracker beside it: chapter 46.
@@ -181,36 +182,26 @@ export const AZKABAN_HOGWARTS_DRAWINGS = {
     { d: 'M2 184 H158 M2 192 H158' },
     { d: 'M26 145 H106 M78 178 L136 173', role: 'ambient' },
   ],
-  // The only girl on her team, flying, her robes in tint: chapter 48. Her long
-  // hair is told in a later book, and gives nothing away.
+  // Ravenclaw’s Seeker, long dark hair and freckled nose (chapter 48).
   'cho-chang': [
     {
-      d: 'M104 34 Q113 42 113 53 L120 65 L113 69 L115 75 L112 78 L113 84 Q110 92 97 90 L90 87',
+      d: 'M57 131Q36 149 10 126Q42 121 33 80C22 14 92 5 113 38Q135 49 136 93Q137 117 151 122L129 130L137 139L99 128',
     },
     {
-      d: 'M104 34 Q92 20 74 28 Q48 36 14 24 Q26 36 40 39 Q24 46 8 44 Q22 56 42 54 Q28 64 14 66 Q36 74 56 68 Q46 78 36 82 Q62 86 78 74 Q88 66 88 54 Q98 48 104 34',
+      d: 'M42 81Q54 50 95 39Q87 59 62 64M95 39Q110 56 118 80M42 81Q46 117 79 134Q111 120 118 80M51 74Q60 68 72 73M89 72Q103 66 111 73M50 82Q60 87 70 81M90 81Q100 87 110 80M80 86L76 99L83 100M65 109Q79 120 95 108M65 127L61 141M95 126L98 141',
     },
     {
-      d: 'M92 34 Q72 40 52 40 M88 44 Q70 54 54 54 M82 58 Q74 66 62 68',
-      role: 'soft',
-    },
-    { d: 'M90 64 Q98 62 97 70 Q94 76 90 73' },
-    { d: 'M80 74 L76 98 M99 91 L100 102' },
-    {
-      d: 'M76 94 Q88 106 102 98 L112 114 L124 128 L113 139 L98 126 L92 150 Q66 156 40 150 Q26 146 16 134 Q40 128 52 110 Q62 98 76 94 M64 110 Q58 130 42 142 M80 114 Q78 136 66 148',
+      d: 'M51 136L80 158L105 137L117 143L80 174L41 143ZM49 142L80 166L109 143',
       role: 'accent',
     },
     {
-      d: 'M113 139 Q114 150 124 150 L134 144 Q137 136 131 131 L124 128 M120 141 L128 136',
+      d: 'M41 143L15 155L9 174M117 143L145 155L151 174M65 90H66M70 94H71M75 91H76M84 91H85M89 95H90M94 90H95',
     },
     {
-      d: 'M92 155 L119 149 M136 145 L153 141 Q158 144 155 148 L134 153 L60 169 M62 154 L44 158 M60 169 L46 172',
+      d: 'M44 61Q48 43 70 34M37 110Q45 124 31 128M116 54Q131 83 126 106L131 117',
+      role: 'soft',
     },
-    {
-      d: 'M44 158 L46 172 M44 158 Q24 156 4 170 L12 174 L6 180 L16 180 L14 188 Q34 184 46 172 M36 166 L18 174',
-    },
-    { d: 'M130 50 H150 M134 82 H154 M8 104 H28 M4 118 H18', role: 'soft' },
-    { d: 'M84 132 l6 -10 M78 140 l6 -10', role: 'ambient' },
+    shadow(80, 188, 46),
   ],
   // A captain with his broom in hand, his robes in tint, and his team in a line
   // behind him: chapter 48.

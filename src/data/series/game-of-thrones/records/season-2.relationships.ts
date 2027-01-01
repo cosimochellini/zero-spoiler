@@ -615,6 +615,15 @@ const kingsLanding = {
       it: 'Il Primo Cavaliere del re, che l’ha mandata con Ros dal re. Joffrey vuole che veda che cosa le ha fatto.',
     },
   },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  daiTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Her payer', it: 'Chi la paga' },
+    summary: {
+      en: 'Tyrion, then Hand of the King, who hired her and Ros out to the king. Joffrey wanted him to see what was done to her.',
+      it: 'Tyrion, allora Primo Cavaliere del re, che l’ha mandata con Ros dal re. Joffrey voleva che Tyrion vedesse che cosa le aveva fatto.',
+    },
+  },
 
   // Jacelyn Bywater (books only)
   jacTyrion: {
@@ -663,6 +672,15 @@ const kingsLanding = {
     summary: {
       en: 'The younger prince, whom the queen sent to Rosby to hide. On Tyrion’s orders Jacelyn’s men seize the party and keep him safe there.',
       it: 'Il principe più giovane, che la regina aveva mandato a nascondere a Rosby. Per ordine di Tyrion gli uomini di Jacelyn prendono il gruppo e lo tengono al sicuro lì.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from jacTommen.
+  jacTommen216: {
+    character: 'tommen-baratheon',
+    type: { en: 'Former prince', it: 'Ex principe' },
+    summary: {
+      en: 'Tommen, then the younger prince, whom the queen sent to Rosby to hide. On Tyrion’s orders Jacelyn’s men seized the party and kept Tommen safe there.',
+      it: 'Tommen, allora il principe più giovane, che la regina aveva mandato a nascondere a Rosby. Per ordine di Tyrion gli uomini di Jacelyn hanno preso il gruppo e hanno tenuto Tommen al sicuro lì.',
     },
   },
 
@@ -916,6 +934,17 @@ const wall = {
       it: 'Il giovane attendente. Alla Fortezza di Craster Jarman gli dice di tenere bene affilata la spada, perché gli servirà presto.',
     },
   },
+  jarJonB177: {
+    character: 'jon-snow',
+    type: {
+      en: 'Former Lord Commander’s steward',
+      it: 'Ex attendente del lord comandante',
+    },
+    summary: {
+      en: 'Jon Snow, then the Lord Commander’s steward. At Craster’s Keep Jarman told him to keep a good edge on his sword, since he would need it soon.',
+      it: 'Jon Snow, allora attendente del lord comandante. Alla Fortezza di Craster Jarman gli ha detto di tenere bene affilata la spada, perché gli sarebbe servita presto.',
+    },
+  },
 
   // Mallador Locke (books only)
   locJeor: {
@@ -1004,6 +1033,17 @@ const wall = {
     summary: {
       en: 'The young steward. Jon brings him Jeor’s orders at Craster’s Keep, and Edd answers that the axe will end up in Jeor’s skull.',
       it: 'Il giovane attendente. Alla Fortezza di Craster Jon gli porta gli ordini di Jeor, ed Edd risponde che l’ascia finirà conficcata nel cranio di Jeor.',
+    },
+  },
+  eddJonCrasterB177: {
+    character: 'jon-snow',
+    type: {
+      en: 'Former Lord Commander’s steward',
+      it: 'Ex attendente del lord comandante',
+    },
+    summary: {
+      en: 'Jon Snow, then the Lord Commander’s steward. Jon brought him Jeor’s orders at Craster’s Keep, and Edd answered that the axe would end up in Jeor’s skull.',
+      it: 'Jon Snow, allora attendente del lord comandante. Alla Fortezza di Craster Jon gli ha portato gli ordini di Jeor, ed Edd ha risposto che l’ascia sarebbe finita conficcata nel cranio di Jeor.',
     },
   },
   eddCrasterBook: {
@@ -1163,6 +1203,22 @@ const wall = {
     summary: {
       en: 'The Lord Commander’s steward, who promises Ghost will not hurt her. She asks him to take her to the Wall, and he says it is for Jeor to decide.',
       it: 'L’attendente del lord comandante, che le promette che Spettro non le farà del male. Lei gli chiede di portarla alla Barriera, e lui risponde che deve decidere Jeor.',
+    },
+  },
+  gilJonBookB177: {
+    character: 'jon-snow',
+    type: { en: 'King’s half-brother', it: 'Fratellastro del re' },
+    summary: {
+      en: 'Jon Snow, then the Lord Commander’s steward, who promised Ghost would not hurt her. She asked him to take her to the Wall, and he said it was for Jeor to decide.',
+      it: 'Jon Snow, allora attendente del lord comandante, che le ha promesso che Spettro non le avrebbe fatto del male. Lei gli ha chiesto di portarla alla Barriera, e lui ha risposto che doveva decidere Jeor.',
+    },
+  },
+  gilJonBookB195: {
+    character: 'jon-snow',
+    type: { en: 'Late king’s half-brother', it: 'Fratellastro del re defunto' },
+    summary: {
+      en: 'Jon Snow, then the Lord Commander’s steward, who promised Ghost would not hurt her. She asked him to take her to the Wall, and he said it was for Jeor to decide.',
+      it: 'Jon Snow, allora attendente del lord comandante, che le ha promesso che Spettro non le avrebbe fatto del male. Lei gli ha chiesto di portarla alla Barriera, e lui ha risposto che doveva decidere Jeor.',
     },
   },
   gilSamBook: {
@@ -1605,6 +1661,15 @@ const riverlands = {
       it: 'Il Primo Cavaliere che risponde alle condizioni di Robb con le sue, e lo rimanda indietro con una scorta di guardie Lannister.',
     },
   },
+  // Older stale cards (#2720): the books’ card from cleTyrion.
+  cleTyrion141: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former acting Hand', it: 'Ex Primo Cavaliere reggente' },
+    summary: {
+      en: 'Tyrion, then Hand, who answered Robb’s terms with his own, and sent Cleos back with an escort of Lannister guards.',
+      it: 'Tyrion, allora Primo Cavaliere, che ha risposto alle condizioni di Robb con le sue, e ha rimandato indietro Cleos con una scorta di guardie Lannister.',
+    },
+  },
   clePycelle: {
     character: 'pycelle',
     type: { en: 'Grand maester', it: 'Gran maestro' },
@@ -1655,6 +1720,15 @@ const riverlands = {
     summary: {
       en: 'The lord he serves at Harrenhal, who scolds him for sending a letter to the enemy because he cannot read it properly.',
       it: 'Il lord che serve a Harrenhal, che lo rimprovera per aver mandato una lettera al nemico perché non la sa leggere bene.',
+    },
+  },
+  // Tywin dies in "The Children" (40) (#2718).
+  lorTywin40: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'Tywin, the lord he served at Harrenhal, who scolded him for sending a letter to the enemy because he could not read it properly.',
+      it: 'Tywin, il lord che Amory ha servito a Harrenhal. Tywin lo ha rimproverato per aver mandato una lettera al nemico perché non la sapeva leggere bene.',
     },
   },
   lorArya: {
@@ -2495,6 +2569,15 @@ const stormlands = {
       it: 'Il re che ha servito, e che temeva Melisandre stesse portando in una guerra che non poteva vincere.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
+  creStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The king he served, whom he feared Melisandre was leading into a war he could not win.',
+      it: 'Il re che ha servito, e che temeva Melisandre stesse portando in una guerra che non poteva vincere.',
+    },
+  },
   creDavosHelp: {
     character: 'davos-seaworth',
     type: { en: 'Ally', it: 'Alleato' },
@@ -2732,12 +2815,13 @@ const stormlands = {
       it: 'Il cavaliere che sconfigge nella mischia, per conquistare il suo posto nella guardia del re.',
     },
   },
+  // Renly dies in "The Ghost of Harrenhal" (15) (#2718).
   briRenlyDeadShow: {
     character: 'renly-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king she guards. He is killed in his tent, and she is blamed for it.',
-      it: 'Il re che protegge. Viene ucciso nella sua tenda, e la colpa ricade su di lei.',
+      en: 'Renly, then the king she guards. He is killed in his tent, and she is blamed for it.',
+      it: 'Renly, allora il re che Brienne protegge. Viene ucciso nella sua tenda, e la colpa ricade su di lei.',
     },
   },
   briCatelynFealty: {
@@ -2781,12 +2865,13 @@ const stormlands = {
       it: 'Il cavaliere che abbatte e costringe ad arrendersi, per vincere il torneo.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   briRenlyDeadBook: {
     character: 'renly-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king she is arming when a shadow cuts his throat. His guards think she killed him.',
-      it: 'Il re che sta armando quando un’ombra gli taglia la gola. Le sue guardie credono che sia stata lei.',
+      en: 'Renly, then king, whom she is arming when a shadow cuts his throat. His guards think she killed him.',
+      it: 'Renly, allora re, che Brienne sta armando quando un’ombra gli taglia la gola. Le guardie di Renly credono che sia stata Brienne.',
     },
   },
   briCatelynFlight: {
@@ -5292,6 +5377,22 @@ const wall3 = {
       it: 'Il Re oltre la Barriera, nella cui tenda porta Jon.',
     },
   },
+  ygMance151B282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, to whose tent she brought Jon.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, nella cui tenda Ygritte ha portato Jon.',
+    },
+  },
+  ygMance151B282B303: {
+    character: 'mance-rayder',
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, to whose tent she brought Jon.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, nella cui tenda Ygritte ha portato Jon.',
+    },
+  },
   ygJon159: {
     character: 'jon-snow',
     type: { en: 'Lover', it: 'Amante' },
@@ -5494,8 +5595,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, who brought forty-four survivors of the Fist to his keep. Craster wanted them gone.',
-      it: 'Il lord comandante, che ha portato alla sua fortezza quarantaquattro sopravvissuti del Pugno. Craster li voleva fuori dai piedi.',
+      en: 'Jeor Mormont, then Lord Commander, who brought forty-four survivors of the Fist to Craster’s keep. Craster wanted them gone.',
+      it: 'Jeor Mormont, allora lord comandante, che ha portato alla fortezza di Craster quarantaquattro sopravvissuti del Pugno. Craster li voleva fuori dai piedi.',
     },
   },
   crKarl177: {
@@ -5545,8 +5646,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, stabbed by Ollo in the mutiny at Craster’s Keep. Edd got away with Grenn and a few others.',
-      it: 'Il lord comandante, pugnalato da Ollo durante l’ammutinamento alla Fortezza di Craster. Edd è riuscito a fuggire con Grenn e pochi altri.',
+      en: 'Jeor Mormont, then Lord Commander, stabbed by Ollo in the mutiny at Craster’s Keep. Edd got away with Grenn and a few others.',
+      it: 'Jeor Mormont, allora lord comandante, pugnalato da Ollo durante l’ammutinamento alla Fortezza di Craster. Edd è riuscito a fuggire con Grenn e pochi altri.',
     },
   },
   edCraster177: {
@@ -5587,8 +5688,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, who had Jarman’s scouts ride out first from Whitetree.',
-      it: 'Il lord comandante, che da Whitetree aveva mandato avanti per primi gli esploratori di Jarman.',
+      en: 'Jeor Mormont, then Lord Commander, who had Jarman’s scouts ride out first from Whitetree.',
+      it: 'Jeor Mormont, allora lord comandante, che da Whitetree aveva mandato avanti per primi gli esploratori di Jarman.',
     },
   },
   maThorenPast: {
@@ -5603,8 +5704,8 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, who put him in charge of the baggage train.',
-      it: 'Il lord comandante, che gli aveva affidato le salmerie.',
+      en: 'Jeor Mormont, then Lord Commander, who put Mallador in charge of the baggage train.',
+      it: 'Jeor Mormont, allora lord comandante, che aveva affidato le salmerie a Mallador.',
     },
   },
   stJeorPast: {
@@ -5623,6 +5724,14 @@ const wall3 = {
     summary: {
       en: 'The Lord Commander, whom Thoren urged to give battle to Mance Rayder’s host. Jeor waited for the scouts, then chose to march.',
       it: 'Il lord comandante, che Thoren spingeva a dare battaglia all’esercito di Mance Rayder. Jeor ha aspettato gli esploratori, poi ha scelto di marciare.',
+    },
+  },
+  thJeor162B177: {
+    character: 'jeor-mormont',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'Jeor Mormont, then Lord Commander, whom Thoren urged to give battle to Mance Rayder’s host. Jeor waited for the scouts, then chose to march.',
+      it: 'Jeor Mormont, allora lord comandante, che Thoren spingeva a dare battaglia all’esercito di Mance Rayder. Jeor ha aspettato gli esploratori, poi ha scelto di marciare.',
     },
   },
   thJarman162: {
@@ -5992,12 +6101,13 @@ const kingsLanding4 = {
   },
 
   // Garlan (books only)
+  // Older stale cards (#2720): reworded in its own book snapshot.
   garJoffreyDead: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king his sister married. He died at the wedding feast.',
-      it: 'Il re che ha sposato sua sorella. È morto al banchetto di nozze.',
+      en: 'The king his sister married. Joffrey died at the wedding feast.',
+      it: 'Il re che ha sposato sua sorella. Joffrey è morto al banchetto di nozze.',
     },
   },
 
@@ -6046,12 +6156,13 @@ const kingsLanding4 = {
   },
 
   // Round 2 (#1795)
+  // Older stale cards (#2720): reworded in its own book snapshot.
   macJoffreyDead: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king his daughter married. He died at the wedding feast.',
-      it: 'Il re che ha sposato sua figlia. È morto al banchetto di nozze.',
+      en: 'The king his daughter married. Joffrey died at the wedding feast.',
+      it: 'Il re che ha sposato sua figlia. Joffrey è morto al banchetto di nozze.',
     },
   },
   macTyrionCondemned: {
@@ -7009,12 +7120,13 @@ const wall4 = {
       it: 'Il bastardo del fratello Robert, che Davos fa portare via per nave prima che Melisandre possa bruciarlo.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   staJoffrey207: {
     character: 'joffrey-baratheon',
-    type: { en: 'Rival king', it: 'Re rivale' },
+    type: { en: 'Late rival king', it: 'Defunto re rivale' },
     summary: {
-      en: 'The boy king, whose death Davos brings him word of.',
-      it: 'Il re ragazzo, della cui morte Davos gli porta notizia.',
+      en: 'The late boy king, whose death Davos brings him word of.',
+      it: 'Il defunto re ragazzo, della cui morte Davos gli porta notizia.',
     },
   },
   staMance217: {
@@ -7158,12 +7270,13 @@ const wall4 = {
       it: 'Il pirata sulla cui nave Edric viene portato via.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   daJoffrey207: {
     character: 'joffrey-baratheon',
-    type: { en: 'Rival king', it: 'Re rivale' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The boy king. Davos brings Stannis word of Joffrey’s death.',
-      it: 'Il re ragazzo. Davos porta a Stannis la notizia della morte di Joffrey.',
+      en: 'The late boy king. Davos brings Stannis word of Joffrey’s death.',
+      it: 'Il defunto re ragazzo. Davos porta a Stannis la notizia della morte di Joffrey.',
     },
   },
   // Melisandre, the show
@@ -8304,6 +8417,15 @@ const wall5 = {
       it: 'Il suo Primo Cavaliere, che Stannis rimanda a Castello Nero a chiedere viveri a Jon, prima del rogo.',
     },
   },
+  // Stannis dies, and Davos is no longer his Hand, in "Mother’s Mercy" (50) (#2718).
+  staDavos50: {
+    character: 'davos-seaworth',
+    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
+    summary: {
+      en: 'Davos, then his Hand, whom Stannis sent back to Castle Black to ask Jon for supplies, before the burning.',
+      it: 'Davos, allora suo Primo Cavaliere, che Stannis ha rimandato a Castello Nero a chiedere viveri a Jon, prima del rogo.',
+    },
+  },
   staSelyse50: {
     character: 'selyse-baratheon',
     type: { en: 'Wife', it: 'Moglie' },
@@ -8511,28 +8633,31 @@ const wall5 = {
       it: 'Il re, che consegna la figlia alle fiamme di Melisandre.',
     },
   },
+  // Selyse dies in "Mother’s Mercy" (50) (#2718).
   mlSelyse50: {
     character: 'selyse-baratheon',
-    type: { en: 'Queen', it: 'Regina' },
+    type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The queen, who hangs herself after Shireen’s burning.',
-      it: 'La regina, che si impicca dopo il rogo di Shireen.',
+      en: 'Selyse, then queen, who hangs herself after Shireen’s burning.',
+      it: 'Selyse, allora regina, che si impicca dopo il rogo di Shireen.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   mlStannis50: {
     character: 'stannis-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king, whose camp she flees before his battle.',
-      it: 'Il re, dal cui campo fugge prima della battaglia.',
+      en: 'Stannis, then king, whose camp she flees before his battle.',
+      it: 'Stannis, allora re, dal cui campo Melisandre fugge prima della battaglia.',
     },
   },
+  // Stannis dies, and Davos is no longer his Hand, in "Mother’s Mercy" (50) (#2718).
   mlDavos50: {
     character: 'davos-seaworth',
     type: { en: 'Doubter', it: 'Scettico' },
     summary: {
-      en: 'Stannis’s Hand, who asks her about Shireen when she comes back to Castle Black alone. She says nothing.',
-      it: 'Il Primo Cavaliere di Stannis, che le chiede di Shireen quando lei torna da sola a Castello Nero. Melisandre non risponde.',
+      en: 'Davos, then Stannis’s Hand, who asks her about Shireen when she comes back to Castle Black alone. Melisandre says nothing.',
+      it: 'Davos, allora Primo Cavaliere di Stannis, che le chiede di Shireen quando lei torna da sola a Castello Nero. Melisandre non risponde.',
     },
   },
   mlMance231: {
@@ -8619,12 +8744,13 @@ const wall5 = {
       it: 'Il re, che rimanda Davos a Castello Nero a chiedere viveri a Jon.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   daStannis50: {
     character: 'stannis-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king, whose army the Boltons rout outside Winterfell.',
-      it: 'Il re, il cui esercito viene sbaragliato dai Bolton davanti a Grande Inverno.',
+      en: 'Stannis, then king, whose army the Boltons rout outside Winterfell.',
+      it: 'Stannis, allora re, il cui esercito viene sbaragliato dai Bolton davanti a Grande Inverno.',
     },
   },
   daJon50: {
@@ -9135,8 +9261,8 @@ const riverlands5 = {
     character: 'balon-greyjoy',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'Her father, the king, who wanted her to follow him. Balon is dead, and she claims his throne.',
-      it: 'Il padre, il re, che la voleva come erede. Balon è morto, e lei ne reclama il trono.',
+      en: 'Her father, then king, who wanted her to follow him. Balon is dead, and she claims his throne.',
+      it: 'Il padre, allora re, che la voleva come erede. Balon è morto, e lei ne reclama il trono.',
     },
   },
   ashVictarion244: {
@@ -9193,8 +9319,8 @@ const riverlands5 = {
     character: 'balon-greyjoy',
     type: { en: 'Late brother', it: 'Fratello defunto' },
     summary: {
-      en: 'His brother the king, whose death reaches Aeron on Great Wyk. Aeron never agreed with Balon that Asha should rule the isles.',
-      it: 'Il fratello re, la cui morte viene annunciata ad Aeron su Grande Wyk. Aeron non è mai stato d’accordo con Balon sul fatto che Asha dovesse regnare sulle isole.',
+      en: 'Balon Greyjoy, then king, whose death reaches Aeron on Great Wyk. Aeron never agreed with Balon that Asha should rule the isles.',
+      it: 'Balon Greyjoy, allora re, la cui morte viene annunciata ad Aeron su Grande Wyk. Aeron non è mai stato d’accordo con Balon sul fatto che Asha dovesse regnare sulle isole.',
     },
   },
   aerVictarion227: {
@@ -9373,8 +9499,8 @@ const riverlands5 = {
     character: 'balon-greyjoy',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'Her father, the king, who wanted her to follow him. After Balon’s death she claimed his throne at the kingsmoot.',
-      it: 'Il padre, il re, che la voleva come erede. Dopo la morte di Balon lei ne ha reclamato il trono all’acclamazione di re.',
+      en: 'Her father, then king, who wanted her to follow him. After Balon’s death she claimed his throne at the kingsmoot.',
+      it: 'Il padre, allora re, che la voleva come erede. Dopo la morte di Balon lei ne ha reclamato il trono all’acclamazione di re.',
     },
   },
   // Vargo Hoat, the books: Jaime III (253) tells his death at Harrenhal,
@@ -9503,12 +9629,13 @@ const kingsLanding6 = {
       it: 'Il fratello, che al processo confessa e rinuncia al proprio nome per entrare nella Fede. I passeri gli incidono la stella sulla fronte. Muoiono entrambi quando il Grande Tempio di Baelor brucia.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   marHighSparrow60: {
     character: 'high-sparrow',
-    type: { en: 'High Septon', it: 'Alto Septon' },
+    type: { en: 'Late High Septon', it: 'Defunto Alto Septon' },
     summary: {
-      en: 'The High Septon, who will not listen when Margaery warns him that Cersei’s absence is a trap. They die together when the Great Sept burns.',
-      it: 'L’Alto Septon, che non dà ascolto a Margaery quando lei lo avverte che l’assenza di Cersei è una trappola. Muoiono insieme quando il Grande Tempio di Baelor brucia.',
+      en: 'The High Sparrow, then High Septon, who will not listen when Margaery warns him that Cersei’s absence is a trap. They die together when the Great Sept burns.',
+      it: 'L’Alto Passero, allora Alto Septon, che non dà ascolto a Margaery quando lei lo avverte che l’assenza di Cersei è una trappola. Muoiono insieme quando il Grande Tempio di Baelor brucia.',
     },
   },
   marMace60: {
@@ -9570,12 +9697,13 @@ const kingsLanding6 = {
       it: 'La figlia, regina di Tommen. Mace guida l’esercito Tyrell al Grande Tempio di Baelor per risparmiarle la camminata dell’espiazione, ma Margaery esce accanto al re e all’Alto Passero.',
     },
   },
+  // Tommen dismisses Jaime from the Kingsguard in "Blood of My Blood" (56) (#2718).
   macJaime56: {
     character: 'jaime-lannister',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'The Lord Commander, who meets Mace’s army in the streets and rides with him to the Great Sept.',
-      it: 'Il Lord Comandante, che accoglie l’esercito di Mace per le strade e cavalca con lui fino al Grande Tempio di Baelor.',
+      en: 'Jaime, then Lord Commander, who meets Mace’s army in the streets and rides with him to the Great Sept.',
+      it: 'Jaime, allora Lord Comandante, che accoglie l’esercito di Mace per le strade e cavalca con lui fino al Grande Tempio di Baelor.',
     },
   },
   macHighSparrow56: {
@@ -9610,20 +9738,22 @@ const kingsLanding6 = {
       it: 'La figlia, che lo trattiene dal lanciarsi contro i passeri. Muoiono entrambi quando il Grande Tempio di Baelor brucia.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   macHighSparrow60: {
     character: 'high-sparrow',
-    type: { en: 'High Septon', it: 'Alto Septon' },
+    type: { en: 'Late High Septon', it: 'Defunto Alto Septon' },
     summary: {
-      en: 'The High Septon, burned to death with the Great Sept.',
-      it: 'L’Alto Septon, morto bruciato con il Grande Tempio di Baelor.',
+      en: 'The High Sparrow, then High Septon, burned to death with the Great Sept.',
+      it: 'L’Alto Passero, allora Alto Septon, morto bruciato con il Grande Tempio di Baelor.',
     },
   },
+  // Cersei is crowned in "The Winds of Winter" (60) (#2718).
   macCersei60: {
     character: 'cersei-lannister',
-    type: { en: 'Queen mother', it: 'Regina madre' },
+    type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'The queen mother, who does not come to her trial.',
-      it: 'La regina madre, che non si presenta al processo.',
+      en: 'Cersei, then queen mother, who does not come to her trial.',
+      it: 'Cersei, allora regina madre, che non si presenta al processo.',
     },
   },
   macCersei72: {
@@ -9658,12 +9788,13 @@ const kingsLanding6 = {
       it: 'La regina madre, non più reggente. Confessa all’Alto Septon alcuni peccati e attende il processo per gli altri.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   macKevan344: {
     character: 'kevan-lannister',
-    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    type: { en: 'Late Lord Regent', it: 'Defunto lord reggente' },
     summary: {
-      en: 'The Lord Regent, who will not spare Margaery a trial: defying the Faith, Kevan says, would drive the realm to Connington or Stannis. That night Varys kills Kevan.',
-      it: 'Il lord reggente, che non vuole risparmiare il processo a Margaery: sfidare la Fede, dice Kevan, spingerebbe il regno verso Connington o Stannis. Quella notte Varys uccide Kevan.',
+      en: 'Kevan, then Lord Regent, who will not spare Margaery a trial: defying the Faith, Kevan says, would drive the realm to Connington or Stannis. That night Varys kills Kevan.',
+      it: 'Kevan, allora lord reggente, che non vuole risparmiare il processo a Margaery: sfidare la Fede, dice Kevan, spingerebbe il regno verso Connington o Stannis. Quella notte Varys uccide Kevan.',
     },
   },
   macRobertStrong344: {
@@ -9707,12 +9838,13 @@ const kingsLanding6 = {
       it: 'La giovane regina, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   osmKevan344: {
     character: 'kevan-lannister',
-    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    type: { en: 'Late Lord Regent', it: 'Defunto lord reggente' },
     summary: {
-      en: 'The Lord Regent, who has the Kettleblacks still free seized for lying with the queen. If they confess they go to the Wall; if not, they face Ser Robert Strong. That night Varys kills Kevan.',
-      it: 'Il lord reggente, che fa arrestare i Kettleblack ancora liberi per essere andati a letto con la regina. Se confessano andranno alla Barriera; altrimenti affronteranno ser Robert Strong. Quella notte Varys uccide Kevan.',
+      en: 'Kevan, then Lord Regent, who has the Kettleblacks still free seized for lying with the queen. If they confess they go to the Wall; if not, they face Ser Robert Strong. That night Varys kills Kevan.',
+      it: 'Kevan, allora lord reggente, che fa arrestare i Kettleblack ancora liberi per essere andati a letto con la regina. Se confessano andranno alla Barriera; altrimenti affronteranno ser Robert Strong. Quella notte Varys uccide Kevan.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -11450,12 +11582,13 @@ const wall6 = {
       it: 'La spada giurata di Sansa, che riconosce in Davos uno degli uomini di Stannis. Brienne gli dice di aver giustiziato Stannis per l’omicidio di Renly.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   daStannis54: {
     character: 'stannis-baratheon',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king, routed outside Winterfell. Brienne says she executed Stannis there.',
-      it: 'Il re, sconfitto fuori da Grande Inverno. Brienne dice di averlo giustiziato lì.',
+      en: 'Stannis, then king, routed outside Winterfell. Brienne says she executed Stannis there.',
+      it: 'Stannis, allora re, sconfitto fuori da Grande Inverno. Brienne dice di averlo giustiziato lì.',
     },
   },
   daLyanna57: {
@@ -11665,8 +11798,8 @@ const wall6 = {
     character: 'mance-rayder',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The wildling king, whom she burns in a cage before the free folk, with the great horn.',
-      it: 'Il re dei bruti, che lei brucia in una gabbia davanti al popolo libero, insieme al grande corno.',
+      en: 'Mance Rayder, then Stannis’s prisoner, whom she burns in a cage before the free folk, with the great horn.',
+      it: 'Mance Rayder, allora prigioniero di Stannis, che Melisandre brucia in una gabbia davanti al popolo libero, insieme al grande corno.',
     },
   },
   mlJon282: {
@@ -11713,8 +11846,8 @@ const wall6 = {
     character: 'mance-rayder',
     type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
     summary: {
-      en: 'The wildling king she spared from the fire, giving his face to the Lord of Bones, who burned in his place. She wants Mance to bring Jon the girl she saw in her flames.',
-      it: 'Il re dei bruti che lei ha risparmiato dal fuoco, dando il suo volto al Lord delle Ossa, bruciato al suo posto. Vuole che Mance porti a Jon la ragazza vista nelle fiamme.',
+      en: 'The former wildling king she spared from the fire, giving his face to the Lord of Bones, who burned in his place. She wants Mance to bring Jon the girl she saw in her flames.',
+      it: 'L’ex re dei bruti che lei ha risparmiato dal fuoco, dando il volto di Mance al Lord delle Ossa, bruciato al suo posto. Vuole che Mance porti a Jon la ragazza vista nelle fiamme.',
     },
   },
   mlLordOfBones303: {
@@ -11777,8 +11910,8 @@ const wall6 = {
     character: 'mance-rayder',
     type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
     summary: {
-      en: 'The wildling king she spared and sent south. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
-      it: 'Il re dei bruti che lei ha risparmiato e mandato a sud. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
+      en: 'The former wildling king she spared and sent south. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
+      it: 'L’ex re dei bruti che lei ha risparmiato e mandato a sud. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
     },
   },
   // Selyse Baratheon, the books.
@@ -11922,10 +12055,10 @@ const wall6 = {
   // The Lord of Bones, the books: Melisandre I (303).
   lbMance303: {
     character: 'mance-rayder',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     summary: {
-      en: 'The King-Beyond-the-Wall. Melisandre glamoured the two of them to look like each other, and the Lord of Bones was the man who burned in the cage.',
-      it: 'Il Re oltre la Barriera. Melisandre ha dato a ciascuno dei due l’aspetto dell’altro con un incantesimo, e il Lord delle Ossa è l’uomo bruciato nella gabbia.',
+      en: 'The former King-Beyond-the-Wall. Melisandre glamoured the two of them to look like each other, and the Lord of Bones was the man who burned in the cage.',
+      it: 'L’ex Re oltre la Barriera. Melisandre ha dato a ciascuno dei due l’aspetto dell’altro con un incantesimo, e il Lord delle Ossa è l’uomo bruciato nella gabbia.',
     },
   },
   lbMelisandre303: {
@@ -11988,8 +12121,8 @@ const wall6 = {
     character: 'mance-rayder',
     type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
     summary: {
-      en: 'The wildling king she spared from the fire. She sent him south with six spearwives to find the girl she saw in her flames.',
-      it: 'Il re dei bruti che lei ha risparmiato dal fuoco. Lo ha mandato a sud con sei mogli di lancia a cercare la ragazza vista nelle fiamme.',
+      en: 'The former wildling king she spared from the fire. She sent him south with six spearwives to find the girl she saw in her flames.',
+      it: 'L’ex re dei bruti che lei ha risparmiato dal fuoco. Lo ha mandato a sud con sei mogli di lancia a cercare la ragazza vista nelle fiamme.',
     },
   },
   shMelisandre316: {
@@ -12160,28 +12293,31 @@ const wall6 = {
       it: 'Il Lord Comandante, che ha mandato Edd via da Castello Nero come attendente e secondo in comando di un castello che presidia con i bruti.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   daStannis51: {
     character: 'stannis-baratheon',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king, whose army the Boltons rout outside Winterfell.',
-      it: 'Il re, il cui esercito viene sbaragliato dai Bolton davanti a Grande Inverno.',
+      en: 'Stannis, then king, whose army the Boltons routed outside Winterfell.',
+      it: 'Stannis, allora re, il cui esercito è stato sbaragliato dai Bolton davanti a Grande Inverno.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   mlStannis51: {
     character: 'stannis-baratheon',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king, whose camp she flees before his battle.',
-      it: 'Il re, dal cui campo fugge prima della battaglia.',
+      en: 'Stannis, then king, whose camp she fled before his battle.',
+      it: 'Stannis, allora re, dal cui campo Melisandre è fuggita prima della battaglia.',
     },
   },
+  // Selyse dies in "Mother’s Mercy" (50) (#2718).
   mlSelyse51: {
     character: 'selyse-baratheon',
     type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The queen, who hangs herself after Shireen’s burning.',
-      it: 'La regina, che si impicca dopo il rogo di Shireen.',
+      en: 'Selyse, then queen, who hanged herself after Shireen’s burning.',
+      it: 'Selyse, allora regina, che si è impiccata dopo il rogo di Shireen.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -12493,8 +12629,8 @@ const dorne6 = {
       it: 'Padre del bambino che allatta',
     },
     summary: {
-      en: 'The wildling king, whose son she nurses in place of her own. At Castle Black, Stannis condemns Mance to burn.',
-      it: 'Il re dei bruti, di cui allatta il figlio al posto del proprio. A Castello Nero, Stannis condanna Mance al rogo.',
+      en: 'Mance Rayder, then Stannis’s prisoner, whose son she nurses in place of her own. At Castle Black, Stannis condemned Mance to burn.',
+      it: 'Mance Rayder, allora prigioniero di Stannis, di cui Gilly allatta il figlio al posto del proprio. A Castello Nero, Stannis ha condannato Mance al rogo.',
     },
   },
   giJon341: {
@@ -12590,12 +12726,13 @@ const dorne6 = {
       it: 'Il lord di Alto Giardino, di cui Randyll guida l’avanguardia da molti anni.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   raKevan344: {
     character: 'kevan-lannister',
-    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    type: { en: 'Late Lord Regent', it: 'Defunto lord reggente' },
     summary: {
-      en: 'The Lord Regent, who made Randyll master of laws. At the council Kevan chides Randyll and Mace for their reluctance to march against the invaders in the stormlands. That night Varys kills Kevan.',
-      it: 'Il lord reggente, che ha nominato Randyll maestro delle leggi. Al concilio Kevan rimprovera Randyll e Mace per la riluttanza a marciare contro gli invasori nelle Terre della Tempesta. Quella notte Varys uccide Kevan.',
+      en: 'Kevan, then Lord Regent, who made Randyll master of laws. At the council Kevan chides Randyll and Mace for their reluctance to march against the invaders in the stormlands. That night Varys kills Kevan.',
+      it: 'Kevan, allora lord reggente, che ha nominato Randyll maestro delle leggi. Al concilio Kevan rimprovera Randyll e Mace per la riluttanza a marciare contro gli invasori nelle Terre della Tempesta. Quella notte Varys uccide Kevan.',
     },
   },
   raMace344: {
@@ -13856,6 +13993,17 @@ export const season2Relationships = {
         kingsLanding.daiTyrionSent,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding.daiJoffrey,
+        kingsLanding.daiRosBeats,
+        kingsLanding.daiTyrion20,
+      ],
+    },
     // Stage 3 (#1651): Ros is killed in "The Climb" (26), and Daisy's card
     // on her turns to the past tense.
     {
@@ -13865,7 +14013,7 @@ export const season2Relationships = {
       value: [
         kingsLanding.daiJoffrey,
         kingsLanding3.daiRosDead,
-        kingsLanding.daiTyrionSent,
+        kingsLanding.daiTyrion20,
       ],
     },
     // Stage 4 (#1763, round 1): the king dies at his wedding feast, "The
@@ -13914,6 +14062,18 @@ export const season2Relationships = {
         followUp4.jacTyrionFormer,
         kingsLanding.jacBoros,
         kingsLanding.jacTommen,
+      ],
+    },
+    // Older stale cards (#2720), Jaime IX (216): Tommen is king. Episode 35
+    // only orders the entry; the page copies the one before, one card swapped.
+    {
+      episode: 35,
+      chapter: 216,
+      source: 'chapter',
+      value: [
+        followUp4.jacTyrionFormer,
+        kingsLanding.jacBoros,
+        kingsLanding.jacTommen216,
       ],
     },
   ],
@@ -15088,6 +15248,19 @@ export const season2Relationships = {
         wall3.thQhorinPast,
       ],
     },
+    // Older stale cards (#2719), Samwell II (177): Jeor dies at Craster’s Keep,
+    // and Jon is no longer his steward. Episode 24 only orders the entry.
+    {
+      episode: 24,
+      chapter: 177,
+      source: 'chapter',
+      value: [
+        wall3.thJeor162B177,
+        wall3.thJarman162,
+        wall3.thMallador162,
+        wall3.thQhorinPast,
+      ],
+    },
   ],
   // Books only: Whitetree in Jon II (chapter 87), Craster's Keep in Jon III
   // (97).
@@ -15118,7 +15291,7 @@ export const season2Relationships = {
       source: 'chapter',
       value: [
         wall3.jaCrasterPast,
-        wall.jarJon,
+        wall.jarJonB177,
         wall3.jaJeorPast,
         wall3.jaThorenPast,
       ],
@@ -15195,7 +15368,7 @@ export const season2Relationships = {
         wall3.edJeor177,
         wall3.edCraster177,
         wall3.edGrenn177,
-        wall.eddJonCraster,
+        wall.eddJonCrasterB177,
         wall.eddSamBook,
       ],
     },
@@ -15516,7 +15689,7 @@ export const season2Relationships = {
       value: [
         wall3.giSam177,
         wall3.giCraster177,
-        wall.gilJonBook,
+        wall.gilJonBookB177,
         wall.gilGhostBook,
       ],
     },
@@ -15527,7 +15700,20 @@ export const season2Relationships = {
       value: [
         wall3.giSam190,
         wall3.giCraster177,
-        wall.gilJonBook,
+        wall.gilJonBookB177,
+        wall.gilGhostBook,
+      ],
+    },
+    // Older stale cards (#2719), Catelyn VII (195): Robb dies at the Twins.
+    // Episode 29 only orders the entry.
+    {
+      episode: 29,
+      chapter: 195,
+      source: 'chapter',
+      value: [
+        wall3.giSam190,
+        wall3.giCraster177,
+        wall.gilJonBookB195,
         wall.gilGhostBook,
       ],
     },
@@ -16043,6 +16229,32 @@ export const season2Relationships = {
         wall4.ygStyr199,
         wall3.ygTormund159,
         wall3.ygMance151,
+      ],
+    },
+    // Older stale cards (#2719), Jon III (282): Mance burns, as the books tell
+    // it there. Episode 52 only orders the entry.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall4.ygJon199,
+        wall4.ygStyr199,
+        wall3.ygTormund159,
+        wall3.ygMance151B282,
+      ],
+    },
+    // Older stale cards (#2719), Melisandre I (303): Mance is alive, no longer
+    // king. Episode 55 only orders the entry.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall4.ygJon199,
+        wall4.ygStyr199,
+        wall3.ygTormund159,
+        wall3.ygMance151B282B303,
       ],
     },
   ],
@@ -17840,6 +18052,19 @@ export const season2Relationships = {
         riverlands.cleRobbAnswer,
       ],
     },
+    // Older stale cards (#2720), Tyrion XV (141): Tywin has taken over as Hand.
+    // Episode 20 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [
+        riverlands.cleTyrion141,
+        riverlands.clePycelle,
+        riverlands.cleRobbAnswer,
+      ],
+    },
     // Stage 3 (#1655). Books only: Jaime I (145), and Jaime III (165), where
     // he dies. Episodes 22 and 23 only order the entries.
     {
@@ -17970,6 +18195,13 @@ export const season2Relationships = {
         riverlands.lorJaqenFree,
         riverlands.lorRorgeFree,
       ],
+    },
+    // Older stale cards (#2718), the show’s, "The Children" (40): Tywin dies.
+    {
+      episode: 40,
+      chapter: 344,
+      source: 'episode',
+      value: [riverlands.lorTywin40, riverlands.lorArya, riverlands.lorJaqen],
     },
   ],
   // Show and books agree on the sword; each has its own men around him.
@@ -18528,7 +18760,7 @@ export const season2Relationships = {
         wall5.staSelyse50,
         wall5.staMelisandre50,
         wall5.staShireen49,
-        wall5.staDavos49,
+        wall5.staDavos50,
       ],
     },
     // Stage 6 (#1965), the books: the stage's opening (272), Jon I (275), Jon
@@ -19636,6 +19868,17 @@ export const season2Relationships = {
       value: [
         stormlands.creMelisandrePoison,
         stormlands.creStannisShow,
+        stormlands.creDavosHelp,
+      ],
+    },
+    // Older stale cards (#2718), the show’s, "Mother’s Mercy" (50): Stannis dies.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        stormlands.creMelisandrePoison,
+        stormlands.creStannis50,
         stormlands.creDavosHelp,
       ],
     },
