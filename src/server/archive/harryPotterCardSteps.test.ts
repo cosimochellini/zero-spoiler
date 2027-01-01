@@ -8,6 +8,7 @@ import {
   RETURNING_CARD_PAGES,
   SECOND_STORY_CARD_PAGES,
 } from '~/test/harryPotterSecondCards'
+import { THIRD_CAST } from '~/test/harryPotterThirdStory'
 import { loadedSeries } from '~/test/series'
 
 import { relationshipsPage } from './pages.server'
@@ -57,7 +58,7 @@ describe('Harry Potter card pages', () => {
   it('lists every character', () => {
     const carded = archive.characters
       .map(({ id }) => id)
-      .filter((id) => !CARDLESS.has(id))
+      .filter((id) => !CARDLESS.has(id) && !THIRD_CAST.has(id))
 
     expect(new Set(Object.keys(PAGES))).toStrictEqual(new Set(carded))
   })

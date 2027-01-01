@@ -61,6 +61,9 @@ export const HARRY_POTTER_TITLES = {
   'gringotts': 'Luoghi di Harry Potter#Gringott',
   'great-hall': 'Hogwarts#Sala grande',
   'forbidden-forest': 'Hogwarts#Foresta proibita',
+  'sirius-black': 'Personaggi di Harry Potter#Sirius Black',
+  'remus-lupin': 'Personaggi di Harry Potter#Remus Lupin',
+  'sybill-trelawney': 'Personaggi di Harry Potter#Sibilla Cooman',
 }
 
 /**

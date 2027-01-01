@@ -1134,6 +1134,15 @@ const kingsLanding = {
       it: 'La ragazza Stark che porterebbe il Nord a chi la sposa. Dopo l’avvertimento di Varys, i Tyrell vogliono darla in moglie a Loras.',
     },
   },
+  // "The Climb" (26): Olenna consents to Loras and Cersei (#2725).
+  oleSansaMatch26: {
+    character: 'sansa-stark',
+    type: { en: 'Bride she wanted', it: 'Sposa che voleva' },
+    summary: {
+      en: 'The Stark girl who would carry the North to whoever marries her. After Varys’s warning, the Tyrells meant to wed her to Loras.',
+      it: 'La ragazza Stark che porterebbe il Nord a chi la sposa. Dopo l’avvertimento di Varys, i Tyrell volevano darla in moglie a Loras.',
+    },
+  },
   oleCersei: {
     character: 'cersei-lannister',
     type: { en: 'Queen regent', it: 'Regina reggente' },
@@ -8540,7 +8549,7 @@ export const season3Relationships = {
         kingsLanding.oleCerseiBride,
         kingsLanding.oleLorasBetrothed,
         kingsLanding.oleTyrion,
-        kingsLanding.oleSansaMatch,
+        kingsLanding.oleSansaMatch26,
       ],
     },
     {

@@ -14,8 +14,9 @@ import {
 } from './records/philosophers-stone'
 import { PHILOSOPHERS_STONE_HOGWARTS_PLACES } from './records/philosophers-stone-hogwarts'
 import { PHILOSOPHERS_STONE_WORLD_PLACES } from './records/philosophers-stone-wizarding-world'
+import { prisonerOfAzkaban } from './records/prisoner-of-azkaban'
 
-const sagas = [philosophersStone, chamberOfSecrets]
+const sagas = [philosophersStone, chamberOfSecrets, prisonerOfAzkaban]
 
 /** The cast at the head of the landing chart and the featured row. */
 const LEADS = [
@@ -69,6 +70,13 @@ export const HARRY_POTTER_ARCHIVE: SeriesArchive = {
       'gilderoy-lockhart',
       'ginny-weasley',
       'draco-malfoy',
+    ],
+    'the-prisoner-of-azkaban': [
+      ...LEADS,
+      'sirius-black',
+      'remus-lupin',
+      'sybill-trelawney',
+      'severus-snape',
     ],
   },
 }
