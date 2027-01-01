@@ -316,4 +316,38 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       note: 'Show: the King’s Landing synopsis (GOT707): Euron at the Dragonpit among those representing the Iron Throne, threatening to kill Yara unless Theon yields to him and deriding Tyrion’s dwarfism, Jaime ordering him to sit and Cersei repeating it before he obeys; after the wight, his question whether the dead can swim, Jon’s no, his announced withdrawal of his fleet to the Iron Islands, nothing having terrified him until now, and his parting words to Daenerys to find him when they are the only two left alive; Cersei later telling Jaime that Euron has gone to Essos to ferry the Golden Company back. No book tells the season, so 344 orders it.',
     },
   },
+  // Oldtown and the Citadel (#2768).
+  'samwell-tarly': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the Oldtown synopsis of the episode page (GOT701): Sam’s menial work (serving the maesters’ meals, emptying chamber pots, shelving books), helping an archmaester dissect a corpse, asking for the restricted section after what he saw in the North, the archmaester accepting the claim of the dead but holding that the Wall will stand, Sam sent back to work, the stolen key, the book showing far more dragonglass on Dragonstone than Stannis had said, the letter to Jon, and the greyscale-covered arm from a cell asking whether the Dragon Queen has arrived, Sam not knowing. The Weyland page names the body (the archmaester names him over it). The archmaester, Ebrose, is filed only at 73, so he stays unnamed; the patient, Jorah, is unnamed until he names himself at 62, as the synopsis calls him only a shadowy figure. No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the Oldtown synopsis (GOT702) and the Samwell Tarly page, season 7: the archmaester and Sam examining the patient, greyscale spread to the torso, beyond saving, one more day; Sam’s offer to write to the family and the patient naming himself Jorah Mormont, his family long since forgetting him (the Samwell Tarly page); Pylos’s treatment, refused because Pylos caught the disease and died and the procedure was forbidden; Sam going to Jorah after dark, his service in the Night’s Watch under Jeor Mormont, the rum, the leather strip to bite, cutting away the infected skin. The archmaester stays unnamed (filed at 73). Left out: the Stone Men custom, the six months, the lecture on writing history. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the Oldtown synopsis (GOT703) and the Samwell Tarly page, season 7: the archmaester finding Jorah’s infection no longer active, Jorah crediting rest and the climate, the archmaester realizing at once that Sam treated him and summoning Sam for the evening; Jorah returning to Daenerys, thanking Sam, Sam’s answer about Jeor Mormont, the handshake; the evening rebuke for the risk of infecting the Citadel, the praise of a very difficult operation, Sam’s answer that he read the books and followed the instructions, and the reward of copying old manuscripts and scrolls, and not being expelled. The archmaester stays unnamed (filed at 73). No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the Oldtown synopsis (GOT705) and the Samwell Tarly and Gilly pages, season 7: Sam at the Conclave as the maesters read Bran’s message about the army of the dead, Sam vouching for Bran (the Samwell Tarly page: he let Bran beyond the Wall), urging them to warn the people, a maester mocking him, the archmaester suggesting the message could be Daenerys’s disinformation, the agreement to write to Winterfell; that night Gilly reading the High Septon’s diary and Sam paying no attention, his leaving with Gilly and her son, dozens of forbidden books taken (the Gilly page), giving up his studies. Left out on purpose (#2763, Jon’s parentage is not told in season 7): what the diary entry says; Gilly’s own story gives it only as a prince’s annulment and a new marriage in Dorne. Left out too: the archmaesters’ talk of Randyll and Dickon after Sam leaves, which Sam does not hear. No book tells the season, so 344 orders it.',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the Winterfell synopsis (GOT707) and the Samwell Tarly page, season 7: Sam and Gilly arriving at Winterfell, Sam calling on Bran on hearing he is back, their meeting at the Nightfort years earlier (the Samwell Tarly page: Sam helped him and the Reeds pass through the Wall), Bran glad but surprised to see him, Sam’s intent to help Jon win the war against the Night King. Left out on purpose (#2763): everything Bran and Sam then say about Jon’s parents, the annulment and the vision of the wedding. No book tells the season, so 344 orders it.',
+    },
+  },
+  'gilly': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the Oldtown synopsis (GOT701) and the Gilly page, season 7: Gilly entertaining her son, now a toddler, while Sam studies books from the restricted section, her question about the book, the Long Night, Stannis’s word that dragonglass could be found on Dragonstone, the book showing a mountain of it, and Sam preparing a letter to Jon. The son has no record and stays unnamed. No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the Oldtown synopsis (GOT705) and the Gilly page, season 7: Gilly reading the High Septon’s diary aloud, proudly giving the facts it records (the steps of the Citadel, the windows of the Great Sept of Baelor), the annulment for a prince so that he could marry again in Dorne, Sam too frustrated with the maesters to pay attention; Gilly and her son waiting in a wagon in the Citadel’s courtyard, her question whether he is sure he wants to give up his studies, and the ride into the night. Left out on purpose (#2763, Jon’s parentage is not told in season 7): the prince’s name (“Prince Ragger”, the card giSam65 quotes it) and any word on the bride; the High Septon’s name, Maynard, which is also a One Piece record’s name. No book tells the season, so 344 orders it.',
+    },
+  },
+  // Oldtown and the Citadel end.
 }

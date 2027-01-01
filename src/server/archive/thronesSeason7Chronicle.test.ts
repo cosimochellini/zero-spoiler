@@ -87,6 +87,16 @@ const STORIES: ShowRow[] = [
   { id: 'euron-greyjoy', episode: 62, title: 'The ambush' },
   { id: 'euron-greyjoy', episode: 63, title: 'The captives’ parade' },
   { id: 'euron-greyjoy', episode: 67, title: 'Out of the Dragonpit' },
+  // Oldtown and the Citadel (#2768): returning characters only; the group
+  // files no new one.
+  { id: 'samwell-tarly', episode: 61, title: 'The locked section' },
+  { id: 'samwell-tarly', episode: 62, title: 'The forbidden cure' },
+  { id: 'samwell-tarly', episode: 63, title: 'A reward of scrolls' },
+  { id: 'samwell-tarly', episode: 65, title: 'Away from Oldtown' },
+  { id: 'samwell-tarly', episode: 67, title: 'Back in the North' },
+  { id: 'gilly', episode: 61, title: 'A book on the Long Night' },
+  { id: 'gilly', episode: 65, title: 'The High Septon’s diary' },
+  // Oldtown and the Citadel end.
 ]
 
 /** Each new character's first story, at its own gate. */

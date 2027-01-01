@@ -3209,6 +3209,47 @@ export const season1Chronicles = {
         en: 'Sam, [[gilly|Gilly]] and her son reach Oldtown as dozens of white ravens are released over the city. At a desk in the Citadel, Sam tells a maester that [[jon-snow|Jon Snow]], as Lord Commander of the Night’s Watch, sent him to train as a maester. The maester’s records still list [[jeor-mormont|Jeor Mormont]] as Lord Commander and [[aemon|Aemon]] as maester of Castle Black, and Sam awkwardly explains that both have died. The maester arranges for Sam to meet an Archmaester and lets him into the library, but bars Gilly and the boy from following. Alone, Sam looks around the library in awe.',
       },
     ),
+    // The seventh stage, Oldtown and the Citadel (#2768): show-only, ordered at 344.
+    onScreen(
+      [61, 344],
+      { it: 'Il reparto chiuso', en: 'The locked section' },
+      {
+        it: 'Alla Cittadella Sam serve i pasti, svuota i vasi da notte e rimette a posto i libri. Mentre aiuta un arcimaestro a sezionare il corpo di [[weyland|maestro Weyland]], Sam chiede di poter leggere nel reparto chiuso della biblioteca, per via dell’esercito dei morti che ha visto al Nord. L’arcimaestro crede a Sam, ma è sicuro che la Barriera reggerà, e lo rimanda al lavoro. Quella notte Sam ruba una chiave e prende dei libri dal reparto chiuso. Uno mostra a Roccia del Drago molto più vetro di drago di quanto [[stannis-baratheon|Stannis]] avesse detto a Sam, e Sam scrive subito a [[jon-snow|Jon]]. Il giorno dopo un uomo chiuso in una cella, con un braccio coperto dal morbo grigio, chiede a Sam se [[daenerys-targaryen|la regina dei draghi]] è arrivata. Sam risponde di non saperlo.',
+        en: 'At the Citadel, Sam serves meals, empties chamber pots and puts books back on the shelves. As he helps an archmaester dissect the body of [[weyland|Maester Weyland]], Sam asks to read in the locked section of the library, because of the army of the dead he saw in the North. The archmaester believes Sam, yet is sure the Wall will hold, and sends him back to work. That night Sam steals a key and takes books from the locked section. One shows far more dragonglass on Dragonstone than [[stannis-baratheon|Stannis]] ever told Sam of, and Sam writes to [[jon-snow|Jon]]. The next day a man in a cell, his arm covered in greyscale, asks Sam whether [[daenerys-targaryen|the Dragon Queen]] has come. Sam says he does not know.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'La cura proibita', en: 'The forbidden cure' },
+      {
+        it: 'Sam assiste l’arcimaestro che visita l’uomo della cella: il morbo grigio è arrivato fino al torso. L’arcimaestro giudica il malato ormai incurabile e gli concede un ultimo giorno. Quando Sam si offre di scrivere alla famiglia del malato, l’uomo dice di chiamarsi [[jorah-mormont|Jorah Mormont]] e che i suoi lo hanno dimenticato da tempo. Sam chiede di tentare una cura ideata dall’arcimaestro Pylos, ma l’arcimaestro rifiuta: Pylos ha preso la malattia ed è morto, e la cura è proibita. Quella notte Sam va comunque da Jorah. Racconta a Jorah di aver servito nei Guardiani della notte sotto il padre di Jorah, [[jeor-mormont|Jeor]]. Poi dà a Jorah del rum e una striscia di cuoio da mordere, e comincia a tagliare via la pelle malata.',
+        en: 'Sam assists the archmaester as he examines the man from the cell, whose greyscale has reached his torso. The archmaester judges the disease past treating and allows the sick man one more day. When Sam offers to write to the man’s family, the man gives his name, [[jorah-mormont|Jorah Mormont]], and says they forgot him long ago. Sam asks leave to try a cure devised by Archmaester Pylos, and is refused: Pylos caught the disease and died of it, and the cure is forbidden. That night Sam goes to Jorah anyway. He tells Jorah of his own years in the Night’s Watch under Jorah’s father, [[jeor-mormont|Jeor]], gives Jorah rum and a strip of leather to bite, and starts cutting away the diseased skin.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Una ricompensa di pergamene', en: 'A reward of scrolls' },
+      {
+        it: 'Al mattino l’arcimaestro trova che il morbo grigio di [[jorah-mormont|Jorah]] non è più attivo. Jorah lo attribuisce al riposo e al clima, ma l’arcimaestro capisce subito che a curare Jorah è stato Sam, e convoca Sam per la sera. Prima di partire per tornare da [[daenerys-targaryen|Daenerys]], Jorah ringrazia Sam. Sam risponde che è il minimo, dopo tutto quello che il padre di Jorah ha fatto per Sam, e i due si stringono la mano. La sera l’arcimaestro rimprovera Sam per aver rischiato di contagiare la Cittadella, poi loda un’operazione difficilissima. Alla domanda sul segreto, Sam risponde di aver solo letto i libri e seguito le istruzioni. La ricompensa: copiare vecchi manoscritti e pergamene, e non essere cacciato.',
+        en: 'In the morning the archmaester finds that [[jorah-mormont|Jorah]]’s greyscale is no longer active. Jorah puts it down to rest and the climate, but the archmaester sees at once that Sam treated Jorah, and summons Sam for the evening. Before leaving to rejoin [[daenerys-targaryen|Daenerys]], Jorah thanks Sam, who calls it the least he can do after all Jorah’s father did for him, and the two shake hands. That evening the archmaester scolds Sam for risking an infection of the Citadel, then praises a very hard operation. Asked for the secret, Sam says he only read the books and did as they said. His reward is to copy old manuscripts and scrolls, and to stay at the Citadel.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Via da Vecchia Città', en: 'Away from Oldtown' },
+      {
+        it: 'Sam entra nel Conclave mentre gli arcimaestri leggono una lettera di [[bran-stark|Bran Stark]] sull’esercito dei morti. Sam, che anni prima ha fatto passare Bran oltre la Barriera, garantisce per Bran e chiede ai maestri di usare la loro autorità per avvertire il popolo. Un maestro deride Sam, e l’arcimaestro che Sam assiste ipotizza che la lettera sia un inganno di [[daenerys-targaryen|Daenerys]]: decidono solo di scrivere a Grande Inverno per verificare. Quella notte [[gilly|Gilly]] legge a Sam dei passi dal diario di un vecchio Alto Septon, ma Sam, stufo di dover copiare quel diario, ascolta Gilly appena. Raccoglie decine di libri proibiti e lascia Vecchia Città nella notte con Gilly e il figlio di lei, rinunciando agli studi.',
+        en: 'Sam walks in on the Conclave as the archmaesters read a letter in which [[bran-stark|Bran Stark]] warns of the dead. Sam, who once let Bran through the Wall, vouches for Bran and urges the maesters to use their standing to warn the people. One maester mocks Sam, and the archmaester Sam assists suggests the letter may be a ploy of [[daenerys-targaryen|Daenerys]]’s: they agree only to write to Winterfell to check it. That night [[gilly|Gilly]] reads Sam passages from an old High Septon’s diary, but Sam, sick of having to copy it, barely listens. He gathers dozens of forbidden books and leaves Oldtown by night with Gilly and her son, giving up his studies.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Di nuovo al Nord', en: 'Back in the North' },
+      {
+        it: 'Sam arriva a Grande Inverno con [[gilly|Gilly]] e il figlio di lei. Saputo che [[bran-stark|Bran]] è tornato a casa, Sam va a trovarlo. Sam ha visto Bran l’ultima volta anni prima, al Forte della Notte, quando ha aiutato Bran e i suoi compagni a passare la Barriera. Bran è contento di rivedere Sam, anche se sorpreso di trovarlo lì. Sam dice di essere venuto per aiutare [[jon-snow|Jon]] nella guerra contro i morti.',
+        en: 'Sam reaches Winterfell with [[gilly|Gilly]] and her son. Hearing that [[bran-stark|Bran]] is home, Sam goes to see him. Sam last met Bran years before at the Nightfort, when Sam helped Bran and his companions through the Wall. Bran is glad to see Sam, though surprised to find him at Winterfell. Sam says he has come to help [[jon-snow|Jon]] in the war against the dead.',
+      },
+    ),
   ],
   'alliser-thorne': [
     inBoth(
