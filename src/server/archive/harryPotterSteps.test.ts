@@ -204,6 +204,11 @@ const STEPS: Step[] = [
   ['godric-gryffindor', 'redrawing', 35, null, 2, 'art'],
   ['moaning-myrtles-bathroom', 'redrawing', 33, null, 2, 'art'],
   ['salazar-slytherin', 'redrawing', 34, null, 2, 'art'],
+  ['fawkes', 'redrawing', 34, null, 2, 'art'],
+  ['tom-riddle', 'redrawing', 34, null, 2, 'art'],
+  ['chamber-monster', 'redrawing', 34, null, 2, 'art'],
+  ['chamber-of-secrets', 'redrawing', 33, null, null, 'art'],
+  ['chamber-of-secrets', 'redrawing', 34, null, 2, 'art'],
   ['gilderoy-lockhart', 'role', 20, null, 2, 'Author'],
   [
     'gilderoy-lockhart',

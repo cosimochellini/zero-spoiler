@@ -162,7 +162,6 @@
       "the-chamber-of-secrets:ginny-weasley": "#2688",
       "the-chamber-of-secrets:draco-malfoy": "#2688"
     },
-    "features": "ruling:#2576",
-    "deathDrawing": { "chamber-monster": "#2686" }
+    "features": "ruling:#2576"
   }
 }
