@@ -89,14 +89,15 @@ export const CREATURE_DRAWINGS = {
     },
     { d: 'M30 72 l5 -12 M130 72 l5 -12 M40 176 l8 -14', role: 'ambient' },
   ],
-  // The snowy owl shut in her cage for the summer, the padlock in tint:
-  // chapters 18 and 19.
+  // The snowy owl on the perch of her cage, the owl in tint: chapter 20. A
+  // plain cage: what happens to it is for the log to tell.
   'hedwig': [
     { d: 'M24 168 V78 Q26 24 80 22 Q134 24 136 78 V168 Z' },
     { d: 'M80 22 V14 M72 8 Q72 0 80 0 Q88 0 88 8 Q88 14 80 14 Q72 14 72 8' },
     { d: 'M40 44 V168 M120 44 V168 M24 92 H42 M118 92 H136', role: 'soft' },
     {
       d: 'M56 80 Q54 48 80 46 Q106 48 104 80 Q116 104 108 130 Q100 150 80 152 Q60 150 52 130 Q44 104 56 80',
+      role: 'accent',
     },
     {
       d: 'M60 66 Q66 56 80 66 Q94 56 100 66 Q102 82 90 86 Q82 88 80 80 Q78 88 70 86 Q58 82 60 66',
@@ -108,15 +109,11 @@ export const CREATURE_DRAWINGS = {
       role: 'soft',
     },
     { d: 'M38 154 H122 M70 152 V158 M76 152 V158 M84 152 V158 M90 152 V158' },
-    {
-      d: 'M114 110 H140 V134 H114 Z M119 110 V102 Q120 94 127 94 Q134 94 135 102 V110 M127 120 V126',
-      role: 'accent',
-    },
     { d: 'M30 72 l6 -14 M62 58 l6 -6', role: 'ambient' },
     shadow(80, 180, 58),
   ],
-  // The ancient owl flat on his back after a delivery, the letter in tint:
-  // chapter 20.
+  // The ancient owl, known to collapse on a delivery: chapter 20. The letter,
+  // in tint, is chapter 21's, and the pose is ours.
   'errol': [
     {
       d: 'M36 118 Q34 96 54 92 Q66 92 72 102 Q104 92 126 112 Q134 130 120 144 Q96 158 70 144 Q58 150 46 144 Q36 136 36 118',
@@ -311,8 +308,9 @@ export const CREATURE_DRAWINGS = {
     { d: 'M104 34 l10 -4 M106 176 l8 -10', role: 'ambient' },
     shadow(80, 190, 62),
   ],
-  // A bare stone arch walled up, one torch beside it, in tint: a legend that
-  // nobody has found, chapter 25. The arch is ours.
+  // A bare stone arch walled up, one torch beside it, in tint: at chapter 25
+  // only the words on a wall name it. The arch, the bricks and the torch are
+  // ours.
   'chamber-of-secrets': [
     { d: 'M30 180 V76 Q34 30 80 26 Q126 30 130 76 V180' },
     { d: 'M44 180 V80 Q48 44 80 40 Q112 44 116 80 V180' },
@@ -371,9 +369,7 @@ export const MEMORY: Stroke[] = [
   { d: 'M52 62 Q50 90 62 102 Q74 110 86 102 Q98 90 96 62' },
   { d: 'M76 64 L72 82 Q76 86 81 83' },
   { d: 'M64 104 V118 M84 104 V118' },
-  {
-    d: 'M64 116 L74 134 L84 116 M74 134 V156 M70 132 L68 150 L74 156 L80 150 L78 132',
-  },
+  { d: 'M64 116 Q60 136 64 160 M84 116 Q88 136 84 160' },
   {
     d: 'M64 116 Q40 120 32 142 M30 150 V158 M28 166 V174 M84 116 Q104 118 112 128',
   },
@@ -422,7 +418,7 @@ export const SLAIN_SNAKE: Stroke[] = [
 
 /**
  * The wall at the end of the tunnel, two snakes carved round each other, the
- * emeralds on their heads in tint: chapter 33.
+ * emeralds of their eyes in tint: chapter 33.
  */
 export const CARVED_SNAKES: Stroke[] = [
   { d: 'M10 184 V60 Q14 12 80 8 Q146 12 150 60 V184 Z' },
@@ -453,8 +449,9 @@ export const CARVED_SNAKES: Stroke[] = [
 ]
 
 /**
- * The long chamber, its pillars with stone snakes wound round them, the light
- * at the end in tint: chapter 34, film 2.
+ * The long chamber, the stone snakes round its pillars in tint and a great
+ * statue against the far wall: chapter 34, film 2. The pillars are the
+ * book's, where the film has snakes' heads.
  */
 export const CHAMBER: Stroke[] = [
   {
@@ -463,18 +460,18 @@ export const CHAMBER: Stroke[] = [
   { d: 'M46 30 V152 M58 34 V146 M102 34 V146 M114 30 V152' },
   {
     d: 'M6 168 Q24 160 34 142 M6 152 Q22 146 34 126 M34 110 Q20 92 6 100 M34 96 Q18 76 6 86 M6 62 Q24 54 34 36 M6 48 Q22 40 34 20 M154 168 Q136 160 126 142 M154 152 Q138 146 126 126 M126 110 Q140 92 154 100 M126 96 Q142 76 154 86 M154 62 Q136 54 126 36 M154 48 Q138 40 126 20',
+    role: 'accent',
   },
   {
     d: 'M46 136 L58 124 M46 126 L58 114 M46 86 L58 74 M46 76 L58 64 M114 136 L102 124 M114 126 L102 114 M114 86 L102 74 M114 76 L102 64',
     role: 'soft',
   },
   {
-    d: 'M66 142 V74 Q68 58 80 56 Q92 58 94 74 V142 M72 142 V82 Q74 68 80 66 Q86 68 88 82 V142',
-    role: 'accent',
+    d: 'M74 44 Q74 32 80 32 Q86 32 86 44 Q86 52 80 54 Q74 52 74 44 M76 52 L78 84 L80 90 L82 84 L84 52 M74 54 Q66 58 66 76 V134 M86 54 Q94 58 94 76 V134 M70 134 V142 H78 V134 M82 134 V142 H90 V134 M66 134 H94',
   },
   { d: 'M34 172 L66 142 H94 L126 172' },
   { d: 'M52 160 Q80 166 108 160 M44 172 Q80 182 116 172', role: 'soft' },
-  { d: 'M80 4 V14 M62 8 L66 18 M98 8 L94 18', role: 'soft' },
+  { d: 'M74 92 L72 128 M86 92 L88 128', role: 'soft' },
   { d: 'M14 124 l8 -10 M136 30 l8 -10', role: 'ambient' },
   shadow(80, 190, 50),
 ]

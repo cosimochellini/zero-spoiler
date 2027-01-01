@@ -21,6 +21,7 @@ import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
 import { STUDENT_DRAWINGS } from './students'
 import { WIZARDING_WORLD_DRAWINGS } from './wizarding-world'
 
+/** Every Harry Potter drawing, by its record's id. */
 export const DRAWINGS = {
   ...CHARACTER_DRAWINGS,
   ...HOUSE_DRAWINGS,
@@ -42,7 +43,7 @@ export const REDRAWINGS: Redrawings = {
   'fawkes': [
     { episode: 8, chapter: 34, film: 2, untold: 'episode', value: PHOENIX },
   ],
-  // Harry meets him.
+  // He steps out of the diary and says who he is.
   'tom-riddle': [
     { episode: 8, chapter: 34, film: 2, untold: 'episode', value: MEMORY },
   ],
