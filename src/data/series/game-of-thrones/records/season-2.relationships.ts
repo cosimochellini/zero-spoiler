@@ -12813,14 +12813,6 @@ const north7 = {
       it: 'Il suo scudiero, che la accompagna ad Approdo del Re per l’incontro alla Fossa del Drago.',
     },
   },
-  briPodrick73: {
-    character: 'podrick-payne',
-    type: { en: 'Former squire', it: 'Ex scudiero' },
-    summary: {
-      en: 'Podrick, then her squire, who comes with her to King’s Landing for the meeting at the Dragonpit.',
-      it: 'Podrick, allora suo scudiero, che la accompagna ad Approdo del Re per l’incontro alla Fossa del Drago.',
-    },
-  },
   // Meera, the show: Castle Black in "Dragonstone" (61), Winterfell in "The
   // Queen's Justice" (63), her farewell in "The Spoils of War" (64).
   meBran61: {
@@ -13156,17 +13148,6 @@ const dragonstone7 = {
       it: 'Il Primo Cavaliere della regina, che Davos porta di nascosto ad Approdo del Re per incontrare il fratello.',
     },
   },
-  daTyrion73: {
-    character: 'tyrion-lannister',
-    type: {
-      en: 'Former Hand of the Queen',
-      it: 'Ex Primo Cavaliere della regina',
-    },
-    summary: {
-      en: 'Tyrion, then the queen’s Hand. Davos smuggles him into King’s Landing to meet his brother.',
-      it: 'Tyrion, allora Primo Cavaliere della regina. Davos lo porta di nascosto ad Approdo del Re per incontrare il fratello.',
-    },
-  },
   daGendry66: {
     character: 'gendry',
     type: { en: 'Old friend', it: 'Vecchio amico' },
@@ -13221,14 +13202,6 @@ const dragonstone7 = {
     summary: {
       en: 'The dragon queen, whom Yara backs with her ships. At the council on Dragonstone Yara urges an attack on King’s Landing at once; on Tyrion’s plan, Yara’s fleet is to take the Dornish home.',
       it: 'La regina dei draghi, che Yara sostiene con le sue navi. Al consiglio a Roccia del Drago Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la flotta di Yara deve riportare a casa i dorniani.',
-    },
-  },
-  asDaenerys73: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Late ally', it: 'Alleata defunta' },
-    summary: {
-      en: 'Daenerys Targaryen, whom Yara backed with her ships. At the council on Dragonstone Yara urges an attack on King’s Landing at once; on Tyrion’s plan, Yara’s fleet is to take the Dornish home.',
-      it: 'Daenerys Targaryen, che Yara sosteneva con le sue navi. Al consiglio a Roccia del Drago Yara vuole attaccare subito Approdo del Re; secondo il piano di Tyrion, la flotta di Yara deve riportare a casa i dorniani.',
     },
   },
   asEuron63: {
@@ -13433,6 +13406,108 @@ const roadSouth8 = {
     summary: {
       en: 'Euron Greyjoy, whose ships lay in wait off Dragonstone, armed with giant scorpions. Their bolts struck Rhaegal in the chest, the wing and the throat.',
       it: 'Euron Greyjoy, le cui navi aspettavano al largo di Roccia del Drago, armate di enormi scorpioni. I loro dardi hanno colpito Rhaegal al petto, a un’ala e alla gola.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Season 8, the aftermath (#2658): the snapshots of Drogon, Brienne, Davos
+ * and Yara at "The Iron Throne" (73), the show's last episode. The show only;
+ * chapter 344, the books' last, only orders each entry. Every fact is from
+ * the Game of Thrones Wiki's synopsis of the episode (revision 742992);
+ * earlier facts a card repeats come from the cards it replaces. The
+ * inventory is docs/content-provenance/game-of-thrones-season-8-aftermath.md.
+ * Daenerys dies here and Jaime at 72, so no card gives them a living title.
+ */
+const aftermath8 = {
+  // "Queen of the ashes": Drogon lands with Daenerys at the gates; after Jon
+  // kills her, Drogon tries to wake her, melts the Iron Throne and flies away
+  // with her body. Replaces `roadSouth8.drgDaenerys72`.
+  drgDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Daenerys Targaryen. Riding Drogon, she burned Euron’s fleet and King’s Landing, and Drogon brought her to the city gates, where she addressed her army. When Jon killed Daenerys in the throne room, Drogon tried to wake her, then melted the Iron Throne with his fire and flew away with her body.',
+      it: 'Daenerys Targaryen. In groppa a Drogon Daenerys ha bruciato la flotta di Euron e Approdo del Re, e Drogon l’ha portata alle porte della città, dove Daenerys ha parlato all’esercito. Quando Jon ha ucciso Daenerys nella sala del trono, Drogon ha cercato di svegliarla, poi ha fuso il Trono di Spade con il suo fuoco ed è volato via con il corpo di Daenerys.',
+    },
+  },
+  // "Queen of the ashes": Drogon rises from the ash before Jon and goes back
+  // to sleep; after Daenerys's death he roars at Jon but burns the throne
+  // instead.
+  drgJon73: {
+    character: 'jon-snow',
+    type: { en: 'Man he spared', it: 'Uomo risparmiato da lui' },
+    summary: {
+      en: 'Jon Snow. In the ruins of the Red Keep Drogon rose from the ash before Jon, then went back to sleep. After Jon killed Daenerys, Drogon roared at Jon but did not burn him, and turned his fire on the Iron Throne instead.',
+      it: 'Jon Snow. Tra le rovine della Fortezza Rossa Drogon è emerso dalla cenere davanti a Jon, poi si è riaddormentato. Dopo che Jon ha ucciso Daenerys, Drogon ha ruggito contro Jon ma non lo ha bruciato, e ha rivolto il suo fuoco contro il Trono di Spade.',
+    },
+  },
+  // "A dream of spring": Brienne, the first Lady Commander of Bran's
+  // Kingsguard, finishes Jaime's entry in the White Book, writing that he
+  // died protecting his queen. Earlier facts from `roadSouth8.briJaime71`.
+  briJaime73: {
+    character: 'jaime-lannister',
+    type: { en: 'Late lover', it: 'Amante defunto' },
+    summary: {
+      en: 'Jaime Lannister, who knighted her at Winterfell and became her lover, then rode back to Cersei. As Lady Commander of King Bran’s Kingsguard, Brienne finished Jaime’s entry in the White Book, writing that Jaime had died protecting his queen.',
+      it: 'Jaime Lannister, che l’ha nominata cavaliere a Grande Inverno ed è diventato il suo amante, poi è tornato da Cersei. Da Lady Comandante della Guardia reale di re Bran, Brienne ha completato la voce di Jaime nel Libro Bianco, scrivendo che Jaime era morto proteggendo la sua regina.',
+    },
+  },
+  // "The Great Council": Brienne is among those at the Dragonpit; "A dream of
+  // spring": she is the first Lady Commander of Bran's Kingsguard, and comes
+  // to the small council with him.
+  briBran73: {
+    character: 'bran-stark',
+    type: { en: 'King she guards', it: 'Re che protegge' },
+    summary: {
+      en: 'Bran Stark, Eddard’s son, chosen king at the Dragonpit, where Brienne was among the lords and ladies. Brienne became the first Lady Commander of King Bran’s Kingsguard, and came with him to the small council.',
+      it: 'Bran Stark, figlio di Eddard, scelto come re alla Fossa del Drago, dove c’era anche Brienne. Brienne è diventata la prima Lady Comandante della Guardia reale di re Bran, ed è arrivata con lui al concilio ristretto.',
+    },
+  },
+  // "A dream of spring": Podrick, now a knight of the Kingsguard, leaves the
+  // small council with King Bran. Replaces `north7.briPodrick73`.
+  briPodrick73: {
+    character: 'podrick-payne',
+    type: {
+      en: 'Knight of the Kingsguard',
+      it: 'Cavaliere della Guardia reale',
+    },
+    summary: {
+      en: 'Podrick, once her squire, who came with her to King’s Landing for the talks with Cersei at the Dragonpit. Now he is a knight of King Bran’s Kingsguard, which Brienne commands, and he left the small council with the king.',
+      it: 'Podrick, un tempo suo scudiero, venuto con lei ad Approdo del Re per l’incontro con Cersei alla Fossa del Drago. Ora Podrick è cavaliere della Guardia reale di re Bran, al comando di Brienne, ed è uscito dal concilio ristretto insieme al re.',
+    },
+  },
+  // "Queen of the ashes": Davos walks the ashes with Jon and defuses Jon's
+  // clash with Grey Worm; "The Great Council": Davos urges Grey Worm to find
+  // a better way than war, with Jon a prisoner.
+  daJon73: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Jon Snow, whom Davos served when Jon was King in the North. Davos walked through the ash of King’s Landing with Jon, and calmed Jon’s clash with Grey Worm over the Lannister prisoners. At the Dragonpit, with Jon a prisoner of the Unsullied, Davos urged Grey Worm to find a better way than war.',
+      it: 'Jon Snow, che Davos ha servito quando Jon era Re del Nord. Davos ha attraversato con Jon le ceneri di Approdo del Re, e ha placato lo scontro tra Jon e Verme Grigio sui prigionieri Lannister. Alla Fossa del Drago, con Jon prigioniero degli Immacolati, Davos ha esortato Verme Grigio a trovare una strada migliore della guerra.',
+    },
+  },
+  // "Queen of the ashes": Davos walks the ashes with Tyrion and Jon; "A dream
+  // of spring": on the small council Tyrion gives Davos the rebuilding of the
+  // fleet, and Davos asks for the funds. Replaces `dragonstone7.daTyrion73`.
+  daTyrion73: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Tyrion, King Bran’s Hand. Davos walked through the ash of King’s Landing with Tyrion and Jon. On King Bran’s small council Tyrion charged Davos, the master of ships, with rebuilding the fleet, and Davos asked for the funds.',
+      it: 'Tyrion, Primo Cavaliere di re Bran. Davos ha attraversato le ceneri di Approdo del Re con Tyrion e Jon. Nel concilio ristretto di re Bran Tyrion ha affidato a Davos, maestro delle navi, la ricostruzione della flotta, e Davos ha chiesto i fondi.',
+    },
+  },
+  // "The Great Council": Yara, sworn to Daenerys, sides with Grey Worm and
+  // demands Jon's execution; Arya threatens to cut her throat. Replaces
+  // `dragonstone7.asDaenerys73`, keeping its opening words and type.
+  asDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late ally', it: 'Alleata defunta' },
+    summary: {
+      en: 'Daenerys Targaryen, whom Yara backed with her ships. Yara had sworn to follow her, and after Jon killed Daenerys, Yara sided with Grey Worm at the Dragonpit and demanded that the Unsullied be allowed to execute Jon. Arya threatened to cut Yara’s throat.',
+      it: 'Daenerys Targaryen, che Yara sosteneva con le sue navi. Yara aveva giurato di seguirla, e dopo che Jon ha ucciso Daenerys, alla Fossa del Drago Yara si è schierata con Verme Grigio e ha chiesto che gli Immacolati potessero giustiziare Jon. Arya ha minacciato di tagliare la gola a Yara.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -14327,6 +14402,21 @@ export const season2Relationships = {
       source: 'episode',
       value: [
         roadSouth8.drgDaenerys72,
+        roadSouth8.drgRhaegal71,
+        meereen6.drgViserion59,
+        roadSouth8.drgVarys72,
+      ],
+    },
+    // Season 8, the aftermath (#2658), "The Iron Throne" (73): Jon kills
+    // Daenerys, and Drogon spares him, melts the throne and carries her away.
+    // Built on the page at 72; it has room for Jon.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        aftermath8.drgDaenerys73,
+        aftermath8.drgJon73,
         roadSouth8.drgRhaegal71,
         meereen6.drgViserion59,
         roadSouth8.drgVarys72,
@@ -16179,7 +16269,8 @@ export const season2Relationships = {
         dragonstone7.asDaenerys62,
       ],
     },
-    // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies.
+    // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies. The aftermath
+    // (#2658): Yara demands Jon's death at the Dragonpit.
     {
       episode: 73,
       chapter: 344,
@@ -16189,7 +16280,7 @@ export const season2Relationships = {
         dragonstone7.asCersei72,
         dragonstone7.asEllaria68,
         dragonstone7.asTheon62,
-        dragonstone7.asDaenerys73,
+        aftermath8.asDaenerys73,
       ],
     },
   ],
@@ -19143,15 +19234,16 @@ export const season2Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Tyrion resigns as Hand of the
-    // Queen.
+    // Queen. The aftermath (#2658): Davos walks the ashes with Jon and Tyrion,
+    // speaks at the Dragonpit, and sits on King Bran's small council.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
         dragonstone7.daGendry66,
-        dragonstone7.daJon68,
-        dragonstone7.daTyrion73,
+        aftermath8.daJon73,
+        aftermath8.daTyrion73,
         dragonstone7.daMissandei71,
         longNight8.daMelisandre70,
       ],
@@ -20079,17 +20171,19 @@ export const season2Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Brienne leads Bran’s
-    // Kingsguard, and Podrick is a knight.
+    // Kingsguard, and Podrick is a knight. The aftermath (#2658): Brienne
+    // finishes Jaime's entry in the White Book and serves King Bran. Built on
+    // the page at 71; Arya leaves it for the five-card cap.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
-        roadSouth8.briJaime71,
-        north7.briSandor67,
-        north7.briPodrick73,
+        aftermath8.briJaime73,
+        aftermath8.briBran73,
+        aftermath8.briPodrick73,
         north7.briSansa73,
-        north7.briArya64,
+        north7.briSandor67,
       ],
     },
   ],

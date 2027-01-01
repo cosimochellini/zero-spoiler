@@ -28,6 +28,11 @@ interface StalePin {
   words?: Partial<Record<Locale, string>>
 }
 
+// The aftermath's returning characters (#2658) rewrite Jon's card on
+// Daenerys, Bronn's and Davos's on Tyrion and Brienne's on Podrick at 73, and
+// drop Sansa's on Brienne there for the five-card cap, so the sweep's pins on
+// those five cards are gone; the new cards are pinned in
+// thronesSeason8AftermathReturningRelationships.test.ts.
 const PINS: StalePin[] = [
   {
     owner: 'dickon-tarly',
@@ -716,16 +721,6 @@ const PINS: StalePin[] = [
   },
   {
     owner: 'brienne-of-tarth',
-    person: 'podrick-payne',
-    at: 73,
-    type: { en: 'Former squire', it: 'Ex scudiero' },
-    words: {
-      en: 'Podrick, then her squire',
-      it: 'Podrick, allora suo scudiero',
-    },
-  },
-  {
-    owner: 'brienne-of-tarth',
     person: 'sansa-stark',
     at: 73,
     type: { en: 'Lady she served', it: 'Lady che serviva' },
@@ -743,17 +738,6 @@ const PINS: StalePin[] = [
     retyped: false,
   },
   {
-    owner: 'bronn',
-    person: 'tyrion-lannister',
-    at: 73,
-    type: { en: 'Old friend', it: 'Vecchio amico' },
-    words: {
-      en: 'Tyrion, then Daenerys’s Hand',
-      it: 'Tyrion, allora Primo Cavaliere di Daenerys',
-    },
-    retyped: false,
-  },
-  {
     owner: 'daenerys-targaryen',
     person: 'tyrion-lannister',
     at: 73,
@@ -761,19 +745,6 @@ const PINS: StalePin[] = [
     words: {
       en: 'Tyrion, her Hand until he resigned',
       it: 'Tyrion, suo Primo Cavaliere finché non si è dimesso',
-    },
-  },
-  {
-    owner: 'davos-seaworth',
-    person: 'tyrion-lannister',
-    at: 73,
-    type: {
-      en: 'Former Hand of the Queen',
-      it: 'Ex Primo Cavaliere della regina',
-    },
-    words: {
-      en: 'Tyrion, then the queen’s Hand',
-      it: 'Tyrion, allora Primo Cavaliere della regina',
     },
   },
   {
@@ -818,16 +789,6 @@ const PINS: StalePin[] = [
     words: {
       en: 'Tyrion, then the queen’s Hand',
       it: 'Tyrion, allora Primo Cavaliere della regina',
-    },
-  },
-  {
-    owner: 'jon-snow',
-    person: 'daenerys-targaryen',
-    at: 73,
-    type: { en: 'Late lover', it: 'Amante defunta' },
-    words: {
-      en: 'the queen he pledged himself to',
-      it: 'la regina con cui si era schierato',
     },
   },
   {
@@ -909,16 +870,6 @@ const PINS: StalePin[] = [
     type: { en: 'Queen in the North', it: 'Regina del Nord' },
   },
   {
-    owner: 'sansa-stark',
-    person: 'brienne-of-tarth',
-    at: 73,
-    type: { en: 'Former sworn sword', it: 'Ex spada giurata' },
-    words: {
-      en: 'until Brienne becomes Lady Commander of Bran’s Kingsguard',
-      it: 'finché Brienne non diventa Lady Comandante della Guardia reale di Bran',
-    },
-  },
-  {
     owner: 'tormund',
     person: 'brienne-of-tarth',
     at: 73,
@@ -964,21 +915,13 @@ const CARRIED: {
   through: number
 }[] = [
   { owner: 'arya-stark', person: 'jon-snow', from: 68, through: 70 },
-  { owner: 'arya-stark', person: 'jon-snow', from: 71, through: 73 },
+  { owner: 'arya-stark', person: 'jon-snow', from: 71, through: 72 },
   { owner: 'asha-greyjoy', person: 'ellaria-sand', from: 68, through: 73 },
   { owner: 'asha-greyjoy', person: 'cersei-lannister', from: 72, through: 73 },
-  {
-    owner: 'asha-greyjoy',
-    person: 'daenerys-targaryen',
-    from: 73,
-    through: 73,
-  },
   { owner: 'beric-dondarrion', person: 'jon-snow', from: 68, through: 73 },
-  { owner: 'brienne-of-tarth', person: 'podrick-payne', from: 73, through: 73 },
   { owner: 'brienne-of-tarth', person: 'sansa-stark', from: 73, through: 73 },
   { owner: 'bronn', person: 'daenerys-targaryen', from: 71, through: 73 },
   { owner: 'bronn', person: 'podrick-payne', from: 73, through: 73 },
-  { owner: 'bronn', person: 'tyrion-lannister', from: 73, through: 73 },
   { owner: 'cersei-lannister', person: 'jon-snow', from: 68, through: 70 },
   {
     owner: 'cersei-lannister',
@@ -993,22 +936,10 @@ const CARRIED: {
     owner: 'daenerys-targaryen',
     person: 'cersei-lannister',
     from: 72,
-    through: 73,
+    through: 72,
   },
-  {
-    owner: 'daenerys-targaryen',
-    person: 'tyrion-lannister',
-    from: 73,
-    through: 73,
-  },
-  { owner: 'davos-seaworth', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'davos-seaworth', person: 'jon-snow', from: 68, through: 72 },
   { owner: 'davos-seaworth', person: 'missandei', from: 71, through: 73 },
-  {
-    owner: 'davos-seaworth',
-    person: 'tyrion-lannister',
-    from: 73,
-    through: 73,
-  },
   { owner: 'dickon-tarly', person: 'jaime-lannister', from: 67, through: 73 },
   {
     owner: 'dickon-tarly',
@@ -1041,17 +972,14 @@ const CARRIED: {
     from: 72,
     through: 73,
   },
-  { owner: 'grey-worm', person: 'missandei', from: 71, through: 73 },
-  { owner: 'grey-worm', person: 'daenerys-targaryen', from: 73, through: 73 },
-  { owner: 'grey-worm', person: 'tyrion-lannister', from: 73, through: 73 },
+  { owner: 'grey-worm', person: 'missandei', from: 71, through: 72 },
   {
     owner: 'jaime-lannister',
     person: 'cersei-lannister',
     from: 72,
     through: 73,
   },
-  { owner: 'jon-snow', person: 'cersei-lannister', from: 72, through: 73 },
-  { owner: 'jon-snow', person: 'daenerys-targaryen', from: 73, through: 73 },
+  { owner: 'jon-snow', person: 'cersei-lannister', from: 72, through: 72 },
   { owner: 'jorah-mormont', person: 'jon-snow', from: 68, through: 73 },
   {
     owner: 'jorah-mormont',
@@ -1080,7 +1008,6 @@ const CARRIED: {
   { owner: 'petyr-baelish', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'petyr-baelish', person: 'sansa-stark', from: 73, through: 73 },
   { owner: 'podrick-payne', person: 'bronn', from: 68, through: 73 },
-  { owner: 'podrick-payne', person: 'brienne-of-tarth', from: 73, through: 73 },
   { owner: 'podrick-payne', person: 'sansa-stark', from: 73, through: 73 },
   { owner: 'podrick-payne', person: 'tyrion-lannister', from: 73, through: 73 },
   { owner: 'qyburn', person: 'cersei-lannister', from: 72, through: 73 },
@@ -1098,7 +1025,7 @@ const CARRIED: {
   { owner: 'robett-glover', person: 'sansa-stark', from: 68, through: 72 },
   { owner: 'robett-glover', person: 'lyanna-mormont', from: 70, through: 73 },
   { owner: 'robett-glover', person: 'sansa-stark', from: 73, through: 73 },
-  { owner: 'samwell-tarly', person: 'randyll-tarly', from: 68, through: 73 },
+  { owner: 'samwell-tarly', person: 'randyll-tarly', from: 68, through: 72 },
   { owner: 'sandor-clegane', person: 'jon-snow', from: 68, through: 71 },
   {
     owner: 'sandor-clegane',
@@ -1107,38 +1034,31 @@ const CARRIED: {
     through: 71,
   },
   { owner: 'sansa-stark', person: 'jon-snow', from: 68, through: 70 },
-  { owner: 'sansa-stark', person: 'jon-snow', from: 71, through: 73 },
-  { owner: 'sansa-stark', person: 'brienne-of-tarth', from: 73, through: 73 },
+  { owner: 'sansa-stark', person: 'jon-snow', from: 71, through: 72 },
   { owner: 'theon-greyjoy', person: 'asha-greyjoy', from: 68, through: 73 },
   { owner: 'theon-greyjoy', person: 'euron-greyjoy', from: 68, through: 73 },
   { owner: 'theon-greyjoy', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'thoros-of-myr', person: 'jon-snow', from: 68, through: 73 },
   { owner: 'thoros-of-myr', person: 'beric-dondarrion', from: 70, through: 73 },
-  { owner: 'tormund', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'tormund', person: 'jon-snow', from: 68, through: 72 },
   { owner: 'tormund', person: 'beric-dondarrion', from: 70, through: 73 },
   { owner: 'tormund', person: 'night-king', from: 70, through: 73 },
   { owner: 'tormund', person: 'brienne-of-tarth', from: 73, through: 73 },
   { owner: 'tyene-sand', person: 'cersei-lannister', from: 72, through: 73 },
-  { owner: 'tyrion-lannister', person: 'jon-snow', from: 68, through: 73 },
+  { owner: 'tyrion-lannister', person: 'jon-snow', from: 68, through: 72 },
   {
     owner: 'tyrion-lannister',
     person: 'cersei-lannister',
     from: 72,
-    through: 73,
+    through: 72,
   },
   {
     owner: 'tyrion-lannister',
     person: 'jaime-lannister',
     from: 72,
-    through: 73,
+    through: 72,
   },
-  { owner: 'tyrion-lannister', person: 'varys', from: 72, through: 73 },
-  {
-    owner: 'tyrion-lannister',
-    person: 'daenerys-targaryen',
-    from: 73,
-    through: 73,
-  },
+  { owner: 'tyrion-lannister', person: 'varys', from: 72, through: 72 },
   { owner: 'varys', person: 'daenerys-targaryen', from: 72, through: 73 },
   { owner: 'varys', person: 'tyrion-lannister', from: 72, through: 73 },
   { owner: 'wolkan', person: 'jon-snow', from: 68, through: 73 },
@@ -1193,32 +1113,36 @@ const STEPS: Record<string, number[]> = {
  * thronesSeason8WinterfellRelationships.test.ts, and the Long Night's (#2646)
  * at 70, in thronesSeason8LongNightRelationships.test.ts, and the road
  * south's (#2654) at 71 and 72, in
- * thronesSeason8RoadSouthReturningRelationships.test.ts. Each later sweep
+ * thronesSeason8RoadSouthReturningRelationships.test.ts, and the
+ * aftermath's (#2658) at 73, in
+ * thronesSeason8AftermathReturningRelationships.test.ts. Each later sweep
  * snapshot copies the group's page, and a count in STEPS too is a sweep
  * snapshot the group merged its own cards into, so it is no copy of the page
  * before.
  */
 const GROUP_STEPS: Record<string, number[]> = {
   'arya-stark': [68, 69, 70],
+  'asha-greyjoy': [73],
   'beric-dondarrion': [70],
   'bran-stark': [68, 69],
-  'brienne-of-tarth': [69, 71],
-  'daenerys-targaryen': [68, 69, 70, 71, 72],
-  'davos-seaworth': [70],
+  'brienne-of-tarth': [69, 71, 73],
+  'daenerys-targaryen': [68, 69, 70, 71, 72, 73],
+  'davos-seaworth': [70, 73],
   'gendry': [68, 69, 71],
   'gilly': [69],
-  'grey-worm': [69, 71, 72],
+  'grey-worm': [69, 71, 72, 73],
   'jaime-lannister': [68, 69],
-  'jon-snow': [68, 69, 71, 72],
+  'jon-snow': [68, 69, 71, 72, 73],
   'jorah-mormont': [69, 70],
   'lyanna-mormont': [69, 70],
   'melisandre': [70],
   'missandei': [69, 71],
-  'podrick-payne': [69],
-  'samwell-tarly': [68, 69, 70],
+  'podrick-payne': [69, 73],
+  'samwell-tarly': [68, 69, 70, 73],
   'sandor-clegane': [70],
-  'sansa-stark': [68, 69, 70, 71],
+  'sansa-stark': [68, 69, 70, 71, 73],
   'theon-greyjoy': [69, 70],
+  'tormund': [73],
   'varys': [71, 72],
 }
 

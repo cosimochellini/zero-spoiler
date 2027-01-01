@@ -1290,7 +1290,22 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     // the battle's row, and Tyrion's on his page in King's Landing's.
     owners: ['drogon', 'martha', 'rhaegal', 'varys'],
   },
-  { group: 'The aftermath', issue: '#2657, #2658', owners: ['ebrose'] },
+  {
+    group: 'The aftermath',
+    issue: '#2657, #2658',
+    // Arya's, Bran's, Brienne's, Daenerys's, Grey Worm's, Jon's, Podrick's,
+    // Sam's and Sansa's snapshots at "The Iron Throne" (73) are this group's
+    // (#2658), built on their pages in Winterfell before the battle's row;
+    // Bronn's and Tyrion's on theirs in King's Landing's, Davos's in the Long
+    // Night's and Drogon's in the road south's.
+    owners: [
+      'asha-greyjoy',
+      'ebrose',
+      'edmure-tully',
+      'ghost-direwolf',
+      'tormund',
+    ],
+  },
   // The season-7 pages season 8 makes untrue (#2634), each given only the
   // snapshot that rewords its stale card. A group's child that authors one
   // of these owners moves it into its own row.
@@ -1298,7 +1313,6 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     group: 'Season-7 cards season 8 makes untrue',
     issue: '#2634',
     owners: [
-      'asha-greyjoy',
       'dickon-tarly',
       'ellaria-sand',
       'meera-reed',
@@ -1308,7 +1322,6 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'randyll-tarly',
       'robett-glover',
       'thoros-of-myr',
-      'tormund',
       'tyene-sand',
       'wolkan',
       'yohn-royce',
