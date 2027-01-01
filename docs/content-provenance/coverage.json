@@ -65,12 +65,5 @@
       "nen": "ruling:#921"
     }
   },
-  "harry-potter": {
-    "features": "ruling:#2576",
-    "deathDrawing": {
-      "cedric-diggory": "#2790",
-      "tom-riddles-father": "#2792",
-      "barty-crouch": "#2791"
-    }
-  }
+  "harry-potter": { "features": "ruling:#2576" }
 }
