@@ -12,8 +12,9 @@ request can carry, so the work is split (see "Split").
 Each split issue under #2709 names its rows here: the title rows by person and
 medium ("Split"), the present-state rows by the batch column in "Present
 states". Read each row against its scene and file the snapshot in the card's own
-medium. In this file, a later pull request only flips each row it lands from
-`change` to `done (#PR)`; it changes nothing else here.
+medium. In this file, a later pull request flips each row it lands from `change`
+to `done (#PR)`, adds a `done (#PR)` row for each sibling card it fixes, and
+keeps "Counts" and "Split" in step; it changes nothing else here.
 
 ## Rules
 
@@ -88,12 +89,16 @@ medium. In this file, a later pull request only flips each row it lands from
 
 ## Counts
 
-- Title and office cards: 347 to change (187 in the show, 160 in the books), on
-  143 owners; 191 kept.
+- Title and office cards: 351 to change or done (190 in the show, 161 in the
+  books), on 144 owners; 198 kept. The sweep listed 347 (187 show, 160 books) on
+  143 owners and 191 kept. The batches added Hugh's card on Jory in both media
+  and Daario's on Mero, a kept row it changed (#2732), Robert's card on Joffrey,
+  a sibling (#2716), and 8 kept rows from the unjudged hits (#2732).
 - Present-state cards: 263 read (95 show, 168 books), carried more than three
   episodes or more than ten chapters with "now", "still", "is to marry",
   "promised to" or "await" in any form: 16 to change (6 in the show, 10 in the
-  books), 247 kept.
+  books), 247 kept. Review found 17 siblings (2 show, #2725; 15 books, #2726),
+  done with their rows: 33 changed in all (8 show, 25 books).
 
 ## Unjudged hits
 
@@ -115,7 +120,8 @@ in the past tense.
 Suggested issues, each under the 80-card cap:
 
 1. Show, the North, the Wall and Essos (Jon, Jeor, Robb, Eddard, Mance, Ramsay,
-   Walder, Balon, Theon, Lysa, Petyr, Drogo): 79 cards (#2716).
+   Walder, Balon, Theon, Lysa, Petyr, Drogo): 79 cards (#2716), and Robert's
+   card on Joffrey, a sibling found in review: 80.
 2. Show, the crown and the south (Robert, Joffrey, Tommen, Cersei, Margaery,
    Renly, Stannis, Selyse, Tywin, Kevan, Jaime, Tyrion, Pycelle, Varys, Mace,
    Davos, the High Sparrow, the Martells, Myrcella): 98 cards, over the cap, so
@@ -129,7 +135,8 @@ Suggested issues, each under the 80-card cap:
    added: 23 cards (#2732). Show, 10: Rodrik Cassel, Jory Cassel, Janos Slynt,
    Mag the Mighty, the Smalljon, Mero, Gregor Clegane, and Daenerys on Mero's
    page. Books, 13: Rodrik Cassel, Jory Cassel, Janos Slynt, Amory Lorch,
-   Cortnay Penrose, Styr, Prendahl na Ghezn, Theon.
+   Cortnay Penrose, Styr, Prendahl na Ghezn, Theon. It also did Hugh's card on
+   Jory in both media, an unjudged hit, and Daario's on Mero, a kept row: 26.
 6. Present states: sorted in #2721. The 16 changes are #2725 (show, 6 cards) and
    #2726 (books, 10 cards).
 
