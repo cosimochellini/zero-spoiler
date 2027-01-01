@@ -4183,6 +4183,15 @@ const kingsLanding5 = {
       it: 'Il Gran Maestro, che governa il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio estromette Qyburn, che però per loro dirige ancora i sussurratori.',
     },
   },
+  // Present states (#2726), Cersei I (326): Kevan governs as Lord Regent.
+  qybPycelle326: {
+    character: 'pycelle',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The Grand Maester, who governed the realm with Harys Swyft after Cersei’s fall. Their council dropped Qyburn, though for a time he went on running the whisperers for them.',
+      it: 'Il Gran Maestro, che ha governato il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio ha estromesso Qyburn, che però per un periodo ha continuato a dirigere per loro i sussurratori.',
+    },
+  },
   oleLoras44: {
     character: 'loras-tyrell',
     type: { en: 'Grandson', it: 'Nipote' },
@@ -10369,6 +10378,20 @@ export const season3Relationships = {
         kingsLanding5.qybCersei269,
         kingsLanding5.qybBlueBard269,
         kingsLanding5.qybPycelle269,
+        kingsLanding5.qybFalyse258,
+        kingsLanding5.qybGregor243,
+      ],
+    },
+    // Present states (#2726), Cersei I (326): Kevan governs as Lord
+    // Regent. Episode 48 only orders it.
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding5.qybCersei269,
+        kingsLanding5.qybBlueBard269,
+        kingsLanding5.qybPycelle326,
         kingsLanding5.qybFalyse258,
         kingsLanding5.qybGregor243,
       ],

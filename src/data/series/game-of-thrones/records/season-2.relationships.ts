@@ -3589,6 +3589,16 @@ const winterfell = {
       it: 'Il metalupo nero di Rickon, che lo ha morso dopo che lui ha colpito Rickon con un bastone. Ora i lupi sono tenuti nel parco degli dèi.',
     },
   },
+  // Present states (#2726), Theon IV (124): the wolves are gone from the
+  // godswood with Bran and Rickon.
+  litShaggydog124: {
+    character: 'shaggydog',
+    type: { en: 'Wolf that bit him', it: 'Lupo che l’ha morso' },
+    summary: {
+      en: 'Rickon’s black direwolf, which bit him after he hit Rickon with a stick. The wolves were then kept in the godswood.',
+      it: 'Il metalupo nero di Rickon, che lo ha morso dopo che lui ha colpito Rickon con un bastone. Allora i lupi erano tenuti nel parco degli dèi.',
+    },
+  },
   litLuwin: {
     character: 'luwin',
     type: { en: 'Maester', it: 'Maestro' },
@@ -4651,6 +4661,16 @@ const dragonstone3 = {
     summary: {
       en: 'The king who still has not paid him, and who sees no one but Melisandre.',
       it: 'Il re che non lo ha ancora pagato, e che non vede nessuno tranne Melisandre.',
+    },
+  },
+  // Present states (#2726), Davos IV (180): Stannis receives Davos and
+  // names him Hand.
+  salStannis180: {
+    character: 'stannis-baratheon',
+    type: { en: 'Employer', it: 'Committente' },
+    summary: {
+      en: 'The king who still has not paid him, and who for a time saw no one but Melisandre.',
+      it: 'Il re che non lo ha ancora pagato, e che per un periodo non ha visto nessuno tranne Melisandre.',
     },
   },
   salMelisandreBook154: {
@@ -5975,6 +5995,16 @@ const kingsLanding4 = {
       it: 'Il nano che sua madre un tempo voleva per lei, ora accusato dell’omicidio del re.',
     },
   },
+  // Present states (#2726), Tyrion XI (221): Tyrion escapes and kills
+  // Tywin.
+  lolTyrion221: {
+    character: 'tyrion-lannister',
+    type: { en: 'Match her mother wanted', it: 'Marito voluto dalla madre' },
+    summary: {
+      en: 'The dwarf her mother once wanted for her, then accused of the king’s murder.',
+      it: 'Il nano che sua madre un tempo voleva per lei, allora accusato dell’omicidio del re.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 /**
@@ -6225,8 +6255,8 @@ const arya4 = {
     character: 'arya-stark',
     type: { en: 'Girl who kills him', it: 'Ragazza che lo uccide' },
     summary: {
-      en: 'A prisoner from the march to Harrenhal, now with the Hound. At the inn at the crossroads she kills him, stabbing him again and again and asking him the questions he asked his prisoners.',
-      it: 'Una prigioniera della marcia verso Harrenhal, ora con il Mastino. Alla locanda all’incrocio lo uccide a pugnalate, facendogli le domande che lui faceva ai prigionieri.',
+      en: 'A prisoner from the march to Harrenhal, then travelling with the Hound. At the inn at the crossroads she kills the Tickler, stabbing him again and again and asking him the questions he asked his prisoners.',
+      it: 'Una prigioniera della marcia verso Harrenhal, allora in viaggio con il Mastino. Alla locanda all’incrocio uccide Messer Sottile a pugnalate, facendogli le domande che lui faceva ai prigionieri.',
     },
   },
   tikSandor218: {
@@ -13798,6 +13828,14 @@ export const season2Relationships = {
       source: 'chapter',
       value: [kingsLanding4.lolBronn, kingsLanding4.lolTyrionAccused],
     },
+    // Present states (#2726), Tyrion XI (221): Tyrion escapes and kills
+    // Tywin. Episode 39 only orders it.
+    {
+      episode: 39,
+      chapter: 221,
+      source: 'chapter',
+      value: [kingsLanding4.lolBronn, kingsLanding4.lolTyrion221],
+    },
     // Stage 5 (#1859): Jaime II (242), wed with a son; Cersei VII (258),
     // Falyse driven out; Cersei VIII (262), Lady of Stokeworth.
     {
@@ -17308,6 +17346,20 @@ export const season2Relationships = {
         winterfell.litLuwin,
       ],
     },
+    // Present states (#2726), Theon IV (124): the wolves are gone from the
+    // godswood with Bran and Rickon. Episode 16 only orders it.
+    {
+      episode: 16,
+      chapter: 124,
+      source: 'chapter',
+      value: [
+        winterfell.litBig,
+        winterfell.litBran,
+        winterfell.litHodor,
+        winterfell.litShaggydog124,
+        winterfell.litLuwin,
+      ],
+    },
     // Stage 6 (#1965), the books: the stage's opening (272) and Reek I (284).
     // He is found dead in Theon I (323) and keeps the cards he died with. See
     // the `north6` block.
@@ -19354,6 +19406,18 @@ export const season2Relationships = {
       value: [
         dragonstone3.salDavosHarbour154,
         dragonstone3.salStannisUnpaid154,
+        dragonstone3.salMelisandreBook154,
+      ],
+    },
+    // Present states (#2726), Davos IV (180): Stannis receives Davos and
+    // names him Hand. Episode 25 only orders it.
+    {
+      episode: 25,
+      chapter: 180,
+      source: 'chapter',
+      value: [
+        dragonstone3.salDavosHarbour154,
+        dragonstone3.salStannis180,
         dragonstone3.salMelisandreBook154,
       ],
     },

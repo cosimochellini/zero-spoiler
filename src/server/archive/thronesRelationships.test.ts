@@ -868,6 +868,14 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'raynald-westerling',
     ],
   },
+  // Older book pages whose present-state card ends in the fifth stage
+  // (#2726), each given only the snapshot that rewords it: Gregor's card on
+  // Oberyn at Cersei IV (243).
+  {
+    group: 'Older book cards whose present state ended',
+    issue: '#2726',
+    owners: ['gregor-clegane'],
+  },
 ]
 
 /**

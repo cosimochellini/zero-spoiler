@@ -11477,6 +11477,24 @@ const riverlands2 = {
       it: 'L’uomo senza naso del carro, uno degli uomini di Amory. Le dice che non è più così coraggiosa ora che lui è senza catene.',
     },
   },
+  // Present states (#2726), Arya IX (121): Harrenhal falls and Amory is fed
+  // to the bear.
+  aryAmory121: {
+    character: 'amory-lorch',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The knight who killed Yoren, left castellan of Harrenhal when the host marched out.',
+      it: 'Il cavaliere che ha ucciso Yoren, lasciato castellano di Harrenhal quando l’esercito è partito.',
+    },
+  },
+  aryRorge121: {
+    character: 'rorge',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The noseless man from the wagon, then one of Amory’s men. Rorge tells her she is not so brave now that he is out of chains.',
+      it: 'L’uomo senza naso del carro, allora uno degli uomini di Amory. Rorge le dice che non è più così coraggiosa ora che lui è senza catene.',
+    },
+  },
   aryGendryForge: {
     character: 'gendry',
     type: { en: 'Friend', it: 'Amico' },
@@ -21698,6 +21716,16 @@ const kingsLanding4 = {
       it: 'L’uomo che ha servito, ora accusato dell’omicidio del re. Bronn non si batterà per lui contro la Montagna.',
     },
   },
+  // Present states (#2726), Tyrion XI (221): Tyrion escapes and kills
+  // Tywin.
+  brnTyrion221: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former employer', it: 'Ex padrone' },
+    summary: {
+      en: 'The man he served, then accused of the king’s murder. Bronn will not stand for him against the Mountain.',
+      it: 'L’uomo che Bronn ha servito, allora accusato dell’omicidio del re. Non si batterà per lui contro la Montagna.',
+    },
+  },
   brnLollys: {
     character: 'lollys-stokeworth',
     type: { en: 'Betrothed', it: 'Promessa sposa' },
@@ -22817,6 +22845,16 @@ const dorne4 = {
     summary: {
       en: 'The Dornish prince who fought him as Tyrion’s champion. The Mountain killed him, and now lies screaming from the wounds of Oberyn’s poisoned spear.',
       it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. La Montagna lo ha ucciso, e ora urla per le ferite della lancia avvelenata di Oberyn.',
+    },
+  },
+  // Present states (#2726), Cersei IV (243): the Mountain is dead and his
+  // head goes to Dorne.
+  greOberyn243: {
+    character: 'oberyn-martell',
+    type: { en: 'Man he killed', it: 'Uomo che ha ucciso' },
+    summary: {
+      en: 'The Dornish prince who fought him as Tyrion’s champion. The Mountain killed him, then lay screaming from the wounds of Oberyn’s poisoned spear.',
+      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. La Montagna lo ha ucciso, poi è rimasto a urlare per le ferite della lancia avvelenata di Oberyn.',
     },
   },
   grePycelle221: {
@@ -29278,6 +29316,15 @@ const kingsLanding5 = {
     summary: {
       en: 'A man the Citadel stripped of a maester’s chain, now raised to lord and seated in Varys’s place. Pycelle is near apoplexy.',
       it: 'Un uomo a cui la Cittadella ha tolto la catena di maestro, ora nominato lord e seduto al posto di Varys. Pycelle è furibondo.',
+    },
+  },
+  // Present states (#2726), Cersei X (269): the council drops Qyburn.
+  pycQyburn269: {
+    character: 'qyburn',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'A man the Citadel stripped of a maester’s chain, then raised to lord and seated for a time in Varys’s place. Pycelle is near apoplexy.',
+      it: 'Un uomo a cui la Cittadella ha tolto la catena di maestro, poi nominato lord e seduto per un periodo al posto di Varys. Pycelle è furibondo.',
     },
   },
   pycCersei243: {
@@ -47047,6 +47094,20 @@ export const season1Relationships = {
         riverlands2.aryGendryForge,
       ],
     },
+    // Present states (#2726), Arya IX (121): Harrenhal falls and Amory is
+    // fed to the bear. Episode 16 only orders it.
+    {
+      episode: 16,
+      chapter: 121,
+      source: 'chapter',
+      value: [
+        riverlands2.aryWeeseBook,
+        riverlands2.aryJaqenDebt,
+        riverlands2.aryAmory121,
+        riverlands2.aryRorge121,
+        riverlands2.aryGendryForge,
+      ],
+    },
     {
       episode: 18,
       chapter: 138,
@@ -57368,6 +57429,19 @@ export const season1Relationships = {
         kingsLanding3.brnPodBook,
       ],
     },
+    // Present states (#2726), Tyrion XI (221): Tyrion escapes and kills
+    // Tywin. Episode 39 only orders it.
+    {
+      episode: 39,
+      chapter: 221,
+      source: 'chapter',
+      value: [
+        kingsLanding4.brnTyrion221,
+        kingsLanding4.brnLollys,
+        kingsLanding4.brnCerseiPay,
+        kingsLanding3.brnPodBook,
+      ],
+    },
     // Stage 5 (#1859). The show: "The House of Black and White" (42) to
     // "The Dance of Dragons" (49), his release. The books: Jaime II (242),
     // Cersei VII (258) and Cersei VIII (262).
@@ -59303,7 +59377,7 @@ export const season1Relationships = {
         kingsLanding5.pycHarys269,
         kingsLanding5.pycMargaery269,
         kingsLanding5.pycCersei269,
-        kingsLanding5.pycQyburn243,
+        kingsLanding5.pycQyburn269,
         kingsLanding4.pycTywinKilled,
       ],
     },
@@ -59356,7 +59430,7 @@ export const season1Relationships = {
         kingsLanding6.pycMace326,
         kingsLanding6.pycCersei326,
         kingsLanding6.pycMargaery326,
-        kingsLanding5.pycQyburn243,
+        kingsLanding5.pycQyburn269,
       ],
     },
     {
@@ -60349,6 +60423,20 @@ export const season1Relationships = {
         dorne4.grePycelle221,
         dorne4.greTywin221,
         dorne4.greOberynWounds,
+        dorne4.greCerseiChampion,
+        dorne4.greTyrionChampion,
+      ],
+    },
+    // Present states (#2726), Cersei IV (243): the Mountain is dead and his
+    // head goes to Dorne. Episode 42 only orders it.
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'chapter',
+      value: [
+        dorne4.grePycelle221,
+        dorne4.greTywin221,
+        dorne4.greOberyn243,
         dorne4.greCerseiChampion,
         dorne4.greTyrionChampion,
       ],

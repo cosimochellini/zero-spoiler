@@ -637,6 +637,18 @@ const PINS: RelationshipPin[] = [
     order: 344,
     words: { en: 'apologises', it: 'gli chiede scusa' },
   },
+  // Present states (#2726): Kevan governs as Lord Regent in Cersei I (326).
+  {
+    owner: 'qyburn',
+    person: 'pycelle',
+    unit: 'chapter',
+    at: 326,
+    order: 48,
+    words: {
+      en: 'for a time he went on running the whisperers',
+      it: 'per un periodo ha continuato a dirigere',
+    },
+  },
   {
     owner: 'qyburn',
     person: 'robert-strong',
