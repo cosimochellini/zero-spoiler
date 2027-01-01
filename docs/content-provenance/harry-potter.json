@@ -4385,5 +4385,361 @@
       "His first name is not in this book as far as the sources show, so it is left out.",
       "Book: that Dumbledore says his name at 121."
     ]
+  },
+  "millicent-bagnold": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Millicent_Bagnold",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether she is still alive is not said."
+    ]
+  },
+  "rufus-scrimgeour": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Rufus_Scrimgeour",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: no source shows that this story gives a first name, so the record has only the surname.",
+      "Book: what his post at the Ministry is; the role stays general."
+    ]
+  },
+  "amelia-bones": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Amelia_Bones",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: her name is not heard aloud, and her post is not said."
+    ]
+  },
+  "ministry-atrium": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Atrium",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: whether its name is said or shown."
+    ]
+  },
+  "eric-munch": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Eric_Munch",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "bob": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Bob",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: whether anyone says his name.",
+      "Italian: his name, with no Italian page."
+    ]
+  },
+  "auror-headquarters": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/British_Auror_Office",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book and film: the wiki lists a mention of the office in the fourth story; the place has this name only here.",
+      "Film: the wiki lists it in the fifth; whether it is seen or named is not clear."
+    ]
+  },
+  "tiberius-ogden": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Tiberius_Ogden",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "dawlish": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/John_Dawlish",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "His first name comes from outside the book, so it is left out."
+    ]
+  },
+  "madam-edgecombe": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Edgecombe",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: no source found gives a first name.",
+      "Italian: the form is the Italian wiki’s."
+    ]
+  },
+  "williamson": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Williamson",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "st-mungos": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/St_Mungo's_Hospital_for_Magical_Maladies_and_Injuries",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Goblet_of_Fire",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: that episode 1 says its name; the wiki only marks a mention.",
+      "Book: the wiki also lists a mention in the second book, without the chapter; the record waits at 65.",
+      "Film 1: the wiki marks a newspaper that mentions it, without saying where.",
+      "Book: where it stands; the region waits for a story that says it."
+    ]
+  },
+  "dai-llewellyn": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Dai_Llewellyn",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who he was; that he played Quidditch comes from Quidditch Through the Ages."
+    ]
+  },
+  "hippocrates-smethwyck": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Hippocrates_Smethwyck",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "augustus-pye": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Augustus_Pye",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "willy-widdershins": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Willy_Widdershins",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: the wiki wonders whether he is the Will of an earlier chapter; nothing proves it."
+    ]
+  },
+  "janus-thickey": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Janus_Thickey",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who he was; his story is told only in Fantastic Beasts and Where to Find Them."
+    ]
+  },
+  "agnes": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Agnes_(St_Mungo's)",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: what happened to her is not said.",
+      "Italian: her name, with no Italian page."
+    ]
+  },
+  "miriam-strout": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Miriam_Strout",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether she goes back to work is not said."
+    ]
+  },
+  "wilbert-slinkhard": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Wilbert_Slinkhard",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "doris-purkiss": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Doris_Purkiss",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: her name, with no Italian page."
+    ]
+  },
+  "stubby-boardman": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Stubby_Boardman",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: the book’s name for the band; the English one stands in."
+    ]
+  },
+  "inigo-imago": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Inigo_Imago",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "paracelsus": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Phillipus_von_Hohenheim",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: that he is dead is known from history; the story does not say it.",
+      "Show: whether an episode shows his card; the wiki lists none."
+    ]
+  },
+  "gregory-the-smarmy": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Gregory_the_Smarmy",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who he was, which nobody says."
+    ]
+  },
+  "baruffio": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Baruffio",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether the elixir named after him in the fifth book is his work."
+    ]
+  },
+  "lachlan-the-lanky": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Lachlan_the_Lanky",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who he was, which nobody says.",
+      "Italian: no page gives his name; the English one stands in."
+    ]
+  },
+  "wilfred-the-wistful": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Wilfred_the_Wistful",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who he was, which nobody says.",
+      "Italian: no page gives his name; the English one stands in."
+    ]
+  },
+  "cassandra-trelawney": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Cassandra_Trelawney",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: whether the inspection scene names her."
+    ]
+  },
+  "ladislaw-zamojski": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Ladislaw_Zamojski",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who says his name."
+    ]
+  },
+  "pierre-bonaccord": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Pierre_Bonaccord",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
   }
 }

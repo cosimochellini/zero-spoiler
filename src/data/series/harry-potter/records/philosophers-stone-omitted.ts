@@ -123,6 +123,48 @@ export const philosophersStoneOmitted: Pick<
       },
       visual: { art: 'dedalus-diggle', tint: 'magenta' },
     },
+    // Books: one of the cards Harry looks at on the train. Films: no naming found.
+    {
+      id: 'paracelsus',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 6,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Paracelsus', it: 'Paracelso' },
+      summary: {
+        en: 'A famous wizard of the past.',
+        it: 'Un famoso mago del passato.',
+      },
+      visual: { art: 'paracelsus', tint: 'wine' },
+    },
+    // Books: the twins talk about the statue in the Great Hall (quoted). Films: no naming found.
+    {
+      id: 'gregory-the-smarmy',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 9,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Gregory the Smarmy', it: 'Gregory il Viscido' },
+      summary: {
+        en: 'A wizard who has a statue at Hogwarts.',
+        it: 'Un mago che ha una statua a Hogwarts.',
+      },
+      visual: { art: 'gregory-the-smarmy', tint: 'acid' },
+    },
+    // Books: Professor Flitwick tells the class about him (quoted). Films: no naming found.
+    {
+      id: 'baruffio',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 10,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Baruffio', it: 'Baruffio' },
+      summary: {
+        en: 'A wizard known for getting a spell wrong.',
+        it: 'Un mago noto per aver sbagliato un incantesimo.',
+      },
+      visual: { art: 'baruffio', tint: 'orange' },
+    },
   ],
   dossiers: {
     'piers-polkiss': {
@@ -284,6 +326,60 @@ export const philosophersStoneOmitted: Pick<
         it: 'Nel Kent cadono stelle cadenti, e la professoressa McGranitt è sicura che sia opera sua.',
       },
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
+    },
+    'paracelsus': {
+      role: {
+        en: 'Wizard on a Chocolate Frog card',
+        it: 'Mago su una figurina delle Cioccorane',
+      },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 6,
+          value: { en: 'None known', it: 'Nessuna nota' },
+        },
+      ],
+      log: {
+        en: 'Harry finds his card in a Chocolate Frog on the Hogwarts Express.',
+        it: 'Harry trova la sua figurina in una Cioccorana sull’Espresso per Hogwarts.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 6, value: 'deceased' }],
+    },
+    'gregory-the-smarmy': {
+      role: {
+        en: 'Wizard with a statue at Hogwarts',
+        it: 'Mago con una statua a Hogwarts',
+      },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 9,
+          value: { en: 'None known', it: 'Nessuna nota' },
+        },
+      ],
+      log: {
+        en: 'Fred and George found a secret passage behind his statue in their first week at school.',
+        it: 'Fred e George hanno trovato un passaggio segreto dietro la sua statua nella loro prima settimana di scuola.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 9, value: 'unknown' }],
+    },
+    'baruffio': {
+      role: {
+        en: 'Wizard who mispronounced a spell',
+        it: 'Mago che ha pronunciato male un incantesimo',
+      },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 10,
+          value: { en: 'None known', it: 'Nessuna nota' },
+        },
+      ],
+      log: {
+        en: 'He said “s” instead of “f” and ended up on the floor with a buffalo on his chest.',
+        it: 'Disse “s” invece di “f” e si ritrovò a terra con un bufalo sul petto.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 10, value: 'unknown' }],
     },
   },
 }
