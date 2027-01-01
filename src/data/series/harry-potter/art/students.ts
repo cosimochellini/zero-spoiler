@@ -8,76 +8,59 @@ import type { Stroke } from '~/lib/view/records'
  * is the site's: book 2 starts at 18.
  */
 export const STUDENT_DRAWINGS = {
-  // The megaphone he tells the match through, in tint: chapter 11. Its shape
-  // is ours.
+  // Long locks and the Quidditch megaphone (chapters 6 and 11).
   'lee-jordan': [
-    { d: 'M34 86 L106 46 V134 L34 110 Z', role: 'accent' },
     {
-      d: 'M106 46 Q120 52 120 90 Q120 128 106 134 Q96 126 96 90 Q96 54 106 46',
+      d: 'M40 115C18 142 9 116 25 88C3 105 13 73 21 51Q23 20 52 24Q61 9 84 19Q112 9 119 31Q147 31 144 87Q146 111 130 96L127 77Q128 103 116 105M39 86Q35 62 49 49L45 77Q53 88 59 59L68 38L65 67Q76 76 81 52L86 35L93 63Q101 81 105 63L102 40L116 76L115 91M39 86L45 108Q66 140 95 124M59 122L54 140L21 151L12 173M54 140L80 164L104 144',
     },
-    { d: 'M34 86 Q26 86 26 98 Q26 110 34 110' },
-    { d: 'M26 92 H14 V104 H26' },
-    { d: 'M54 117 V146 Q54 154 62 154 H70 Q78 154 78 146 V125' },
-    { d: 'M54 132 H78', role: 'soft' },
     {
-      d: 'M128 68 Q136 90 128 112 M138 58 Q150 90 138 122 M148 48 Q164 90 148 132',
+      d: 'M48 86Q58 76 69 84M89 83Q99 75 110 82M58 83V88M99 81V86M74 89L71 98L82 100M61 106Q76 115 95 104L94 116Q74 130 61 106Z',
     },
-    { d: 'M46 90 L88 68 M46 100 H84', role: 'soft' },
-    { d: 'M60 110 l8 -12 M70 114 l8 -12', role: 'ambient' },
-    shadow(80, 174, 52),
-  ],
-  // The feather he was meant to lift, and set alight, the flame in tint:
-  // chapter 10.
-  'seamus-finnigan': [
-    { d: 'M24 166 Q50 128 74 104' },
     {
-      d: 'M40 144 Q26 120 42 96 Q56 76 78 66 M48 136 Q72 142 92 126 Q104 114 108 100',
+      d: 'M93 104L106 101L132 78Q151 96 151 133L111 119L96 118ZM106 101L111 119M132 78Q126 114 151 133M115 121L119 146L130 144L126 125',
+      role: 'accent',
     },
-    { d: 'M74 104 Q88 90 98 84' },
     {
-      d: 'M58 122 L44 108 M68 110 L54 94 M62 118 L82 124 M74 106 L94 110 M82 96 L70 80',
+      d: 'M35 46L25 79M119 49L130 67M34 91L28 114M44 145L56 170M110 155L103 172',
       role: 'soft',
     },
+    shadow(80, 188, 46),
+  ],
+  // Sandy hair at the feast (chapter 7) and the Charms feather (chapter 10).
+  'seamus-finnigan': [
     {
-      d: 'M78 66 Q72 48 88 36 Q90 48 98 46 Q94 24 114 10 Q112 30 126 40 Q142 56 134 80 Q128 98 108 100 Q92 98 84 86 Q78 78 78 66 Z',
+      d: 'M34 77L20 50L37 53L27 29L55 36L59 16L74 28L104 12L99 31L134 26L122 49L139 52L124 78L105 55L108 68L81 49L84 65L56 52L53 68L43 64L44 92Q46 121 79 133Q118 121 118 92L119 72M43 81Q24 70 36 99L46 102M119 82Q137 71 125 99L116 102M57 123L47 142L69 158L80 143L56 130M104 123L113 142L91 158L80 143L105 130M113 142L142 153L148 173',
+    },
+    {
+      d: 'M51 82Q60 74 70 81M92 80Q102 72 112 78M61 81V86M103 80V85M77 91L73 97L81 99M63 108Q85 115 102 101Q86 129 63 108Z',
+    },
+    {
+      d: 'M17 172Q23 145 39 118M23 157C9 157 6 143 14 129L21 135L18 121Q28 111 42 110L40 133L31 137L38 141Q36 153 23 157Z',
       role: 'accent',
     },
-    { d: 'M102 88 Q92 78 102 64 Q106 72 112 64 Q124 78 114 88' },
-    { d: 'M140 26 q6 -6 2 -14 M66 34 q-6 -6 -2 -14 M146 52 q8 -2 8 -10' },
     {
-      d: dots([
-        [62, 48],
-        [136, 104],
-        [148, 92],
-        [122, 114],
-        [74, 20],
-      ]),
+      d: 'M51 93L54 94M60 96H62M102 93H104M110 90H112M43 161L60 172M122 146L113 168',
+      role: 'soft',
     },
-    { d: 'M36 132 l6 -10 M60 92 l6 -8', role: 'ambient' },
-    shadow(74, 182, 50),
+    shadow(80, 188, 46),
   ],
-  // Hands clapping: she is the first new Gryffindor, and the house cheers,
-  // chapter 7. The cuffs, in tint, are ours.
+  // Applause at the feast (chapter 7). The curls are ours.
   'lavender-brown': [
     {
-      d: 'M52 142 L40 110 Q34 92 44 82 L62 48 Q68 40 74 46 Q78 50 74 58 L64 80 L82 38 Q88 30 94 36 Q98 40 94 48 L80 84',
+      d: 'M40 109Q10 111 27 89Q7 74 28 54Q19 27 50 31C54 7 82 22 86 23Q112 11 119 39Q147 39 134 68Q151 88 129 99Q137 121 112 117M40 95Q37 66 66 60L85 43Q97 66 117 67L118 94Q115 119 79 131Q54 123 46 107M100 121L104 140L134 153L145 174M59 128L57 141L79 160L104 140',
     },
     {
-      d: 'M80 84 L98 50 Q104 42 110 48 Q114 54 110 60 L92 94 L106 74 Q112 68 117 74 Q120 80 116 86 L96 118 Q90 130 78 136',
+      d: 'M51 83Q60 72 69 83M91 83Q101 72 109 83M54 80L49 76M106 80L111 76M80 88L77 94L82 95M62 102Q79 110 98 102Q81 126 62 102Z',
     },
-    { d: 'M108 138 Q120 124 122 108 Q130 98 128 84 L124 62 Q122 54 117 56' },
     {
-      d: 'M48 140 L80 128 L90 156 L58 168 Z M78 132 L112 136 L106 162 L90 160',
+      d: 'M18 161Q10 149 13 130L18 112Q23 106 25 117L24 135L32 106Q37 101 38 109L34 137L43 117Q49 111 49 121L44 141L51 132Q58 129 55 138L38 165ZM15 160L41 165L38 175L12 170Z',
       role: 'accent',
     },
-    { d: 'M58 168 L62 182 M90 160 L96 178 M106 162 L110 178' },
-    { d: 'M54 104 Q62 98 68 104 M60 114 Q68 108 76 112', role: 'soft' },
     {
-      d: 'M36 44 L28 34 M52 30 L48 18 M74 24 V12 M98 24 L102 12 M122 36 L130 26 M140 58 L150 52',
+      d: 'M42 48Q28 65 44 66M68 33Q55 27 53 42M107 48Q123 48 120 58M97 147L113 166',
+      role: 'soft',
     },
-    { d: 'M52 150 l20 -7 M98 146 l8 1', role: 'soft' },
-    { d: 'M48 92 l6 -10 M104 100 l6 -9', role: 'ambient' },
-    shadow(82, 192, 38),
+    shadow(80, 188, 46),
   ],
   // The blonde pigtails, in tint, of the first student under the hat:
   // chapter 7.
@@ -204,25 +187,23 @@ export const STUDENT_DRAWINGS = {
     },
     shadow(80, 188, 46),
   ],
-  // A hand held up: she tells Malfoy to shut up when he laughs at Neville,
-  // chapter 9. The cuff in tint is ours.
+  // Long plait and a raised hand during the flying lesson (chapter 9).
   'parvati-patil': [
     {
-      d: 'M52 128 Q46 108 48 92 L40 54 Q40 44 48 44 Q55 44 57 54 L64 84 L62 34 Q62 24 70 24 Q78 24 78 34 L80 82 L88 32 Q90 22 98 24 Q105 26 103 36 L98 86 L112 50 Q116 42 123 45 Q129 49 126 58 L112 98',
+      d: 'M49 120Q16 100 33 51Q43 15 79 18Q128 17 130 72L120 105L105 122M41 74Q62 67 79 36Q95 66 118 68L115 96Q112 114 81 132L58 117L44 97ZM62 120L60 139L32 149L19 173M98 122L102 139L80 161L60 139M38 104L24 115L37 129L26 143L40 153L30 170L54 166L46 153L56 139L45 128L50 119M37 129L45 128M40 153H46',
     },
     {
-      d: 'M112 98 L126 88 Q136 84 139 90 Q141 96 134 102 L112 120 Q106 128 104 134',
+      d: 'M50 80L70 82Q59 95 50 80ZM91 82L111 77Q102 94 91 82ZM61 82V86M101 81V85M79 86L75 98L82 99M69 111Q83 106 94 110M94 150L102 159L112 145',
     },
-    { d: 'M46 130 H110 V152 H46 Z', role: 'accent' },
-    { d: 'M50 152 L42 188 M106 152 L116 188' },
-    { d: 'M78 152 V186 M62 158 L58 186 M94 158 L98 186', role: 'soft' },
     {
-      d: 'M60 104 Q76 96 100 102 M62 114 Q74 122 78 126 M66 112 Q80 108 92 112',
+      d: 'M119 152L111 134L108 117Q111 112 115 118L122 129L125 108L126 90Q129 85 132 93L133 112L137 95Q141 91 142 99L141 116L146 105Q151 104 150 113L143 137L140 152ZM115 152H144L147 173H110Z',
+      role: 'accent',
+    },
+    {
+      d: 'M49 74L67 71M93 70L108 69M39 54Q61 41 68 29M90 28Q101 44 115 51M32 117L41 123M36 138L47 143',
       role: 'soft',
     },
-    { d: 'M28 34 L18 28 M26 56 L14 56 M142 38 L152 32 M146 62 L156 62' },
-    { d: 'M54 146 l8 -11 M94 146 l8 -11', role: 'ambient' },
-    shadow(80, 194, 40),
+    shadow(80, 188, 46),
   ],
   // A hard-faced girl who mocks Parvati for standing up for Neville: chapter
   // 9. Her short hair and its band, in tint, are ours.
@@ -245,22 +226,23 @@ export const STUDENT_DRAWINGS = {
     { d: 'M46 72 Q46 86 50 94 M114 72 Q114 86 110 94', role: 'soft' },
     { d: 'M40 180 l8 -14 M112 168 l7 12', role: 'ambient' },
   ],
-  // The football poster by his bed that Ron cannot get to move, the ball in
-  // tint: chapter 9. What is on the poster is ours.
+  // The tall first-year with his football motif (chapters 9 and 11).
   'dean-thomas': [
-    { d: 'M26 16 H134 V176 H26 Z' },
-    { d: 'M34 24 H126 V168 H34 Z', role: 'soft' },
     {
-      d: `${circle(80, 82, 34)} M80 66 L94 76 L89 92 H71 L66 76 Z M80 66 V48 M94 76 L112 70 M89 92 L100 108 M71 92 L60 108 M66 76 L48 70`,
+      d: 'M42 75C18 59 32 41 39 41Q33 23 51 24Q60 9 76 18Q89 6 101 19Q123 13 123 34Q141 40 119 73L111 54Q97 60 81 51Q65 60 48 53L46 96L57 115L80 128L102 115L114 95L112 58M44 73Q25 64 36 92L46 96M116 74Q135 64 124 93L115 96M58 116L57 142L36 151L22 173M101 117L102 142L112 147M58 141L80 165L102 141',
+    },
+    {
+      d: 'M52 69Q61 65 71 70M89 70Q100 65 109 69M55 76L69 77M92 77L106 76M63 77V82M98 77V82M79 83L73 94Q80 99 87 94M65 103Q84 115 98 102M77 113H85',
+    },
+    {
+      d: 'M106 150a22 22 0 1 0 44 0a22 22 0 1 0 -44 0M128 140L138 148L134 159H122L118 148ZM128 140V129M138 148L149 144M134 159L140 168M122 159L116 168M118 148L107 144',
       role: 'accent',
     },
-    { d: 'M40 138 H120 M54 138 V122 M106 138 V122' },
-    { d: 'M34 152 H126', role: 'soft' },
-    { d: 'M26 16 L20 10 M134 16 L140 10 M26 176 L20 182 M134 176 L140 182' },
-    { d: 'M118 168 L134 152', role: 'soft' },
-    { d: 'M44 40 Q52 34 60 38 M100 38 Q108 34 116 40' },
-    { d: 'M42 126 l8 -12 M112 62 l8 -12 M44 64 l6 -9', role: 'ambient' },
-    shadow(80, 190, 46),
+    {
+      d: 'M46 39Q45 30 55 31M69 34Q74 24 83 30M94 41Q103 33 111 40M52 147L65 170',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // The Quaffle, in tint, through the hoop: she scores in Harry's first
   // match, chapter 11.
@@ -384,26 +366,23 @@ export const STUDENT_DRAWINGS = {
     },
     shadow(80, 190, 60),
   ],
-  // The ordinary Muggle camera he takes everywhere, chapter 24. Its flash, in
-  // tint, is ours.
+  // The small photographer with his camera (chapters 23 and 24).
   'colin-creevey': [
     {
-      d: 'M16 74 H50 L58 60 H102 L110 74 H144 Q150 74 150 80 V144 Q150 150 144 150 H16 Q10 150 10 144 V80 Q10 74 16 74 Z',
+      d: 'M39 86Q15 35 65 26L56 15L88 24L110 14L108 29Q139 36 122 85L112 65L98 72L101 53L81 69L83 54L52 76L53 64ZM40 85Q25 77 30 95L41 103Q47 125 80 130Q114 125 119 101Q139 83 122 85M40 85L41 103M122 85L119 101M50 119L35 140L12 152L9 172M110 119L125 140L148 152L151 172',
     },
-    { d: `${circle(80, 110, 31)} ${circle(80, 110, 23)}` },
-    { d: circle(80, 110, 12), role: 'soft' },
     {
-      d: 'M104 56 V40 H134 V56 Z M108 74 V56 H130 V74 M119 32 V16 M100 34 L90 22 M138 34 L148 22 M142 48 H156',
+      d: 'M49 91a9 10 0 1 0 18 0a9 10 0 1 0 -18 0M93 91a9 10 0 1 0 18 0a9 10 0 1 0 -18 0M59 89V94M101 89V94M64 108Q80 113 96 108Q80 129 64 108Z',
+    },
+    {
+      d: 'M44 141H63L68 133H91L96 141H116V174H44ZM66 157a14 14 0 1 0 28 0a14 14 0 1 0 -28 0M73 157a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M100 147H110V153H100Z',
       role: 'accent',
     },
-    { d: 'M22 74 V66 H40 V74 M66 66 H90' },
-    { d: 'M10 96 H49 M111 96 H150 M10 138 H66 M94 138 H150', role: 'soft' },
     {
-      d: 'M12 78 Q-2 110 14 162 Q40 190 80 184 Q120 190 146 162 Q162 110 148 78',
+      d: 'M47 44L64 35M96 37L111 43M25 157L43 164M135 157L118 164M119 132L134 119M129 139L145 137',
+      role: 'soft',
     },
-    { d: 'M126 84 H140 V90 H126 Z' },
-    { d: 'M68 104 l9 -10 M74 112 l10 -11 M22 130 l8 -12', role: 'ambient' },
-    shadow(80, 194, 44),
+    shadow(80, 188, 46),
   ],
   // A stout boy with fair hair, in tint, over the library table where he
   // warns his friends: chapter 28.

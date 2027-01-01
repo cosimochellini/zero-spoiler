@@ -1,5 +1,5 @@
 import type { Redrawings } from '~/data/art/stroke'
-import { circle, dots, ellipse, shadow, star } from '~/lib/svg/primitives'
+import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
 /**
@@ -72,96 +72,59 @@ export const AZKABAN_CREATURE_DRAWINGS = {
     { d: 'M20 144 l8 -12 M132 144 l8 -12 M54 92 l7 -10', role: 'ambient' },
     shadow(80, 190, 66),
   ],
-  // The big ginger cat on bandy legs, his face squashed flat and his
-  // bottlebrush of a tail in tint: chapter 39.
+  // The cat’s flattened muzzle, tufted cheeks and glare (chapter 39).
   'crookshanks': [
     {
-      d: 'M88 66 L84 42 L101 51 Q112 48 123 51 L140 42 L136 66 Q146 74 140 84 L146 92 L136 96 Q126 108 112 108 Q98 108 88 96 L78 92 L84 84 Q78 74 88 66',
-    },
-    { d: 'M89 50 L95 58 M135 50 L129 58', role: 'soft' },
-    { d: 'M107 77 H117 L112 82 Z M112 82 V87 M106 91 Q112 86 118 91' },
-    {
-      d: 'M99 69 Q112 60 125 69 M104 73 Q112 68 120 73 M103 61 Q112 55 121 61',
-      role: 'soft',
-    },
-    { d: 'M82 76 Q62 76 46 84 Q24 96 26 122' },
-    {
-      d: 'M26 122 Q8 140 20 158 L16 170 H36 Q42 152 54 138 M54 138 Q74 146 90 138',
-    },
-    { d: 'M48 148 Q44 160 50 170 H62 Q62 154 70 143' },
-    {
-      d: 'M90 138 Q76 152 86 162 L84 170 H102 Q104 152 110 142 Q124 150 116 162 L114 170 H132 Q144 138 132 102',
+      d: 'M27 81L20 21L59 41L72 31L75 39L94 30L99 41L142 20L133 80L147 97L135 96L145 115L128 112L133 127L109 129L112 139L89 146L80 154L68 146L49 142L52 131L28 128L33 114L15 120L25 99L13 101ZM44 136L28 169M114 140L133 169',
     },
     {
-      d: 'M30 96 L18 92 L24 84 L8 78 L18 70 L4 60 L16 54 L6 42 L18 38 L12 24 L25 26 L26 11 L37 19 L46 8 L50 21 L63 20 L58 32 L68 40 L55 45 L60 56 L47 57 L52 68 L44 70 L52 81',
+      d: 'M38 69L69 82Q40 96 38 69ZM122 69L91 82Q120 96 122 69ZM52 76V84M108 76V84M71 94Q80 89 89 94L80 102ZM80 102V111Q68 120 57 108M80 111Q93 120 103 108M69 126Q80 121 91 126',
+    },
+    {
+      d: 'M32 63L28 36L50 49M129 63L132 36L110 49M62 50L69 66M80 49V63M98 50L91 66',
       role: 'accent',
     },
     {
-      d: 'M100 114 l4 8 l4 -8 l4 8 l4 -8 l4 8 M50 98 q6 4 4 10 M62 92 q6 4 4 10 M40 112 q6 4 4 10',
+      d: 'M56 96L9 87M54 103L5 108M56 111L17 135M104 96L151 87M106 103L155 108M104 111L143 135',
       role: 'soft',
     },
-    { d: 'M30 150 l6 -10 M70 126 l8 -10 M122 136 l5 -10', role: 'ambient' },
-    shadow(78, 182, 62),
+    shadow(80, 188, 46),
   ],
-  // Tall hooded figures in ragged cloaks that hang clear of the ground, and
-  // the cold that comes with them, in tint: chapter 40.
+  // A folded hood and ragged cloak on the train (chapter 40).
   'dementors': [
     {
-      d: 'M80 12 Q52 18 52 52 Q52 68 62 78 Q80 90 98 78 Q108 68 108 52 Q108 18 80 12',
-    },
-    { d: 'M80 28 Q64 34 64 56 Q66 70 80 76 Q94 70 96 56 Q96 34 80 28' },
-    {
-      d: 'M68 48 L82 32 M66 60 L92 38 M70 68 L95 48 M78 73 L95 60',
-      role: 'ambient',
+      d: 'M30 104C11 63 47 15 73 12Q118 12 133 80L126 105L96 127L86 145L70 133L40 120ZM35 110L10 137L5 174L28 152L34 168L47 142L69 164L65 147M123 108L148 132L155 175L134 152L126 169L112 145L91 168L95 140',
     },
     {
-      d: 'M58 74 Q38 88 36 124 L28 166 L38 156 L44 174 L54 158 L62 180 L72 160 L81 184 L90 160 L99 178 L107 157 L117 173 L122 155 L132 164 L124 124 Q122 88 102 74',
+      d: 'M39 87Q42 51 77 40Q108 51 119 85L109 103L78 116L52 102ZM48 72Q69 47 86 53M67 102L86 109L105 95',
     },
     {
-      d: 'M66 86 Q56 112 54 146 M76 90 Q72 120 74 150 M94 86 Q104 112 106 146 M85 92 Q90 120 88 148',
-      role: 'soft',
-    },
-    {
-      d: 'M40 92 Q40 64 24 62 Q8 66 10 90 Q2 108 2 148 L9 140 L14 154 L21 143 L27 152 M120 92 Q120 64 136 62 Q152 66 150 90 Q158 108 158 148 L151 140 L146 154 L139 143 L133 152',
-    },
-    {
-      d: 'M33 90 Q33 74 24 73 Q16 76 17 90 Q22 98 28 97 M127 90 Q127 74 136 73 Q144 76 143 90 Q138 98 132 97',
-      role: 'soft',
-    },
-    {
-      d: 'M28 14 V34 M19 19 L37 29 M37 19 L19 29 M134 20 V40 M125 25 L143 35 M143 25 L125 35 M14 170 V184 M8 173 L20 181 M20 173 L8 181 M146 168 V182 M140 171 L152 179 M152 171 L140 179',
+      d: 'M9 55H28M18 44V66M11 47L26 63M11 63L26 47M132 28H152M142 17V39M134 20L150 36M134 36L150 20',
       role: 'accent',
     },
-    { d: 'M19 88 L30 78 M130 88 L141 78', role: 'ambient' },
-    shadow(80, 194, 48),
+    {
+      d: 'M31 77Q35 40 62 29M90 26L114 50M53 119L79 131M95 121L113 112M22 135L15 153M139 135L146 153',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
-  // The hippogriff of Hagrid's first lesson, an eagle in front and a grey
-  // horse behind, his folded wing in tint: chapter 41.
+  // The hippogriff’s eagle head above his folded wings (chapter 41).
   'buckbeak': [
     {
-      d: 'M98 54 Q94 28 114 22 Q130 20 134 34 Q150 36 148 54 Q140 46 132 50 Q128 58 122 60',
-    },
-    { d: 'M134 34 Q128 40 132 50 M100 40 L90 34 M98 48 L87 46 M105 28 L98 20' },
-    { d: 'M122 60 Q134 78 126 98 Q124 110 118 118 M98 54 Q96 66 86 74' },
-    {
-      d: 'M118 118 L120 156 L131 166 M120 156 L120 169 M120 156 L110 166 M102 120 L100 154 L109 163 M100 154 L98 167 M100 154 L89 163',
+      d: 'M26 137L19 128L38 89Q24 51 57 31L49 25L78 23L72 15Q119 19 123 61M106 99L96 120L102 117L84 150L76 136L64 153L57 132L42 140L47 109M35 101Q8 120 9 166L32 151L24 171L55 155M106 104Q145 106 151 161L130 149L139 170L104 150',
     },
     {
-      d: 'M98 92 Q94 72 72 68 Q42 64 10 42 Q14 58 28 66 Q20 68 16 67 Q26 80 42 84 Q38 88 34 88 Q50 104 76 106 Q96 106 98 92',
+      d: 'M100 58C145 50 153 85 132 101Q132 80 110 86L87 97Q101 82 100 58ZM95 88L112 99L123 87M54 52L96 67M64 57Q68 87 90 65',
+    },
+    {
+      d: 'M71 66a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M27 137L40 119M112 123L133 141M105 132L121 148',
       role: 'accent',
     },
-    { d: 'M30 60 Q56 76 84 80 M44 76 Q62 86 84 90', role: 'soft' },
     {
-      d: 'M30 90 Q16 98 20 120 Q22 132 28 138 L20 154 L23 168 H36 L33 154 L46 136 Q54 128 56 122 Q80 130 102 120',
-    },
-    { d: 'M48 133 L54 152 L50 168 H62 L64 152 L62 125' },
-    { d: 'M22 98 Q4 100 6 128 Q8 148 0 160 Q18 154 17 130 Q16 118 20 114' },
-    {
-      d: 'M108 66 q4 5 8 0 M106 78 q4 5 8 0 q4 5 8 0 M108 92 q4 5 8 0 M22 163 H35 M50 163 H62',
+      d: 'M110 70L118 67M57 83L48 97M63 89L56 108M78 104L69 127M57 40L78 44',
       role: 'soft',
     },
-    { d: 'M28 124 l8 -12 M38 128 l8 -12 M72 120 l6 -8', role: 'ambient' },
-    shadow(76, 182, 62),
+    shadow(80, 188, 46),
   ],
   // Lavender's rabbit as she would remember him, in the clover, his long ears
   // in tint: chapter 43. The clover is ours.
@@ -220,25 +183,23 @@ export const AZKABAN_CREATURE_DRAWINGS = {
     { d: 'M18 134 l10 -18 M20 146 l12 -22 M118 156 l10 -14', role: 'ambient' },
     shadow(84, 180, 60),
   ],
-  // The Order of Merlin he was given, a medal on its ribbon, the star in
-  // tint: chapter 45. What it looks like is ours.
+  // The plump schoolboy they remember and his Order of Merlin (chapter 45).
   'peter-pettigrew': [
-    { d: 'M44 10 H116 V22 H44 Z' },
-    { d: 'M50 22 L68 86 H92 L110 22' },
-    { d: 'M62 22 L75 86 M98 22 L85 86', role: 'soft' },
-    { d: 'M70 86 H90 V94 H70 Z' },
-    { d: circle(80, 136, 42) },
-    { d: 'M112 109 Q130 124 126 146 Q120 168 100 175' },
-    { d: circle(80, 136, 35), role: 'soft' },
-    { d: star(80, 134, 21, 9), role: 'accent' },
     {
-      d: 'M58 150 Q66 164 78 165 M102 150 Q94 164 82 165 M60 154 L55 158 M65 159 L62 165 M100 154 L105 158 M95 159 L98 165',
+      d: 'M35 83L25 63L31 64L26 40L42 44L43 25L55 28Q68 11 94 24L108 18L111 30L132 36L126 47L136 52L125 80L116 55L102 60L90 47L70 60L67 51L45 64L38 86M37 78Q17 74 31 96L39 99C45 150 120 148 122 95Q141 74 124 78M39 96L37 78M123 78L122 95',
     },
     {
-      d: 'M56 34 l6 -8 M62 54 l8 -12 M60 120 l8 -10 M116 130 l5 -7',
-      role: 'ambient',
+      d: 'M48 75L65 71M95 71L112 75M51 83Q58 76 65 84Q57 91 51 83ZM95 83Q101 76 109 83Q101 91 95 83ZM80 81L71 99L84 97M63 113Q79 105 96 113',
     },
-    shadow(82, 188, 46),
+    {
+      d: 'M65 136L75 150H85L95 136M67 162a13 13 0 1 0 26 0a13 13 0 1 0 -26 0M80 154L83 160L89 161L84 165L85 170L80 167L75 170L76 165L71 161L77 160Z',
+      role: 'accent',
+    },
+    {
+      d: 'M52 125L22 140L11 174M108 125L138 140L149 174M42 133L57 160L65 151M118 133L103 160L95 151',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // The great lake between its banks, the line of the water in tint, two small
   // boats on it and the castle far off: chapter 6, film 1, episode 2.

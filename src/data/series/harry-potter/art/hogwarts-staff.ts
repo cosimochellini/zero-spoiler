@@ -7,43 +7,41 @@ import type { Stroke } from '~/lib/view/records'
  * the show was viewed. A chapter is the site's: book 2 starts at 18.
  */
 export const STAFF_DRAWINGS = {
-  // A bottle and a dose poured from it, its steam in tint: she cures the
-  // whole school's colds, chapter 25. The bottle, the glass and the steam are
-  // ours.
+  // The matron in the hospital wing (chapter 9). The folded cap is ours.
   'madam-pomfrey': [
     {
-      d: 'M34 92 Q34 78 48 74 V54 H74 V74 Q88 78 88 92 V160 Q88 168 80 168 H42 Q34 168 34 160 Z',
+      d: 'M40 71Q33 41 80 38Q123 40 120 73L114 66Q91 62 81 45Q69 61 47 67L45 100L58 122L80 134L102 122L115 100L114 66M44 76Q25 67 34 92L45 97M116 75Q134 70 126 92L115 98M48 116L16 153L12 174M111 116L144 153L148 174',
     },
-    { d: 'M46 54 V40 Q46 34 52 34 H70 Q76 34 76 40 V54 Z' },
-    { d: 'M34 100 H88 M34 144 H88' },
-    { d: 'M61 110 V134 M49 122 H73' },
-    { d: 'M100 124 H144 L138 162 Q136 168 130 168 H114 Q108 168 106 162 Z' },
-    { d: 'M103 138 Q112 132 122 138 T141 138', role: 'soft' },
     {
-      d: 'M112 114 Q104 102 112 92 T112 68 M124 112 Q116 98 124 86 T124 58 M136 114 Q128 102 136 92 T136 70',
+      d: 'M51 78L69 81Q58 92 51 78ZM109 78L91 81Q102 92 109 78ZM79 79L73 100L83 101M67 113Q79 108 93 113M53 119L44 141L68 160L80 143L93 161L116 141L106 119M81 145V174',
+    },
+    {
+      d: 'M39 54L24 25L54 13Q81 22 107 13L136 25L121 54Q84 22 39 54ZM49 31Q80 37 112 31',
       role: 'accent',
     },
-    { d: 'M42 86 l8 -6 M76 160 l8 -12 M54 48 l6 -8', role: 'ambient' },
-    { d: 'M42 154 H62 M110 152 l4 8', role: 'soft' },
-    shadow(88, 182, 62),
+    {
+      d: 'M50 71L68 73M93 73L109 70M61 96L55 93M99 96L105 93M30 147L46 165M130 147L114 165',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
-  // Short grey hair and the whistle, in tint, that starts a flying lesson:
-  // chapter 9.
+  // The flying teacher’s cropped spikes and hawk eyes (chapters 7 and 9).
   'madam-hooch': [
-    { d: 'M48 80 Q38 50 54 34 Q78 14 102 32 Q120 48 110 80' },
-    { d: 'M52 76 Q52 58 62 50 Q76 56 84 46 Q92 56 104 56 Q107 64 106 76' },
-    { d: 'M50 74 Q50 104 64 120 Q79 134 94 120 Q108 104 107 74' },
-    { d: 'M80 76 L75 96 Q79 101 84 98' },
-    { d: 'M66 122 V138 M92 122 V138' },
-    { d: 'M66 136 Q34 142 24 190 M92 136 Q124 142 134 190' },
-    { d: 'M66 136 L79 150 L92 136' },
-    { d: 'M62 138 Q62 160 76 168 M96 138 Q98 156 88 164', role: 'soft' },
     {
-      d: `${circle(80, 176, 10)} M84 166 L106 162 L107 171 L90 175 M80 173 V177`,
+      d: 'M35 93L13 69L32 71L14 44L41 51L27 19L57 34L64 9L81 29L104 10L100 35L134 21L119 50L148 42L127 70L145 69L124 94L113 59L91 66L84 47L66 66L51 58L43 94L58 118L80 134L102 118L117 94L113 61M55 114L23 106L42 140L16 150L9 172M105 114L137 106L118 140L144 150L151 172M41 140L80 171L119 140',
+    },
+    {
+      d: 'M49 72L70 79M111 72L90 79M80 80L72 100L83 103M65 112L80 109L95 112M34 115L79 154L126 115',
+    },
+    {
+      d: 'M47 79L71 85Q53 98 47 79ZM113 79L89 85Q107 98 113 79ZM59 83V89M101 83V89',
       role: 'accent',
     },
-    { d: 'M42 178 l8 -14 M112 156 l6 10 M58 90 l5 -9', role: 'ambient' },
-    { d: 'M58 44 Q64 34 74 32 M90 32 Q100 36 104 46', role: 'soft' },
+    {
+      d: 'M50 96L60 99M110 96L100 99M58 42L46 36M105 44L119 37M79 115H84',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // The tilted head, curls and ruff at the feast (chapter 7).
   'nearly-headless-nick': [
@@ -104,29 +102,23 @@ export const STAFF_DRAWINGS = {
     },
     { d: 'M50 142 l6 -8 M112 138 l8 10 M58 48 l6 -6', role: 'ambient' },
   ],
-  // The hat on its stool, patched and frayed, the patch in tint: chapter 7.
+  // The crooked crown, patch and singing rip at the feast (chapter 7).
   'sorting-hat': [
     {
-      d: 'M42 116 Q50 84 58 66 Q62 46 84 30 Q98 20 116 34 Q104 34 100 44 Q96 52 102 66 Q112 90 118 116',
+      d: 'M30 132Q43 102 37 78L51 84Q48 32 102 17Q120 9 147 36L113 34Q90 37 98 50L107 75L123 71Q115 89 132 131M34 121Q2 127 7 147Q20 169 68 164L75 156L79 165Q156 165 153 140Q154 125 129 121M30 132Q81 152 132 131',
     },
     {
-      d: 'M42 116 Q20 116 16 126 Q40 140 80 140 Q122 140 146 126 Q140 116 118 116',
+      d: 'M44 85L74 96L51 91M114 82L86 96L110 90M46 107C72 116 96 107 113 99Q98 139 65 124ZM56 114Q72 124 102 110',
     },
-    { d: 'M42 116 Q80 128 118 116' },
-    { d: 'M58 68 Q74 76 102 64 M54 82 Q62 88 70 84', role: 'soft' },
-    { d: 'M52 102 Q64 96 76 102 T108 98' },
     {
-      d: 'M76 78 L96 74 L100 90 L80 94 Z M76 84 L72 85 M97 79 L102 78 M86 76 L85 72 M90 92 L91 97',
+      d: 'M55 68L64 43L87 50L78 75ZM56 54L65 57M67 68L64 77M81 58L90 61M73 43L71 50',
       role: 'accent',
     },
     {
-      d: 'M24 130 L20 136 M44 136 L42 143 M112 137 L115 144 M138 130 L143 135',
+      d: 'M81 34L103 27M45 145Q64 153 103 146M18 139L24 144M123 149L133 143',
+      role: 'soft',
     },
-    { d: 'M44 146 H116 V154 H44 Z' },
-    { d: 'M52 154 L44 188 M108 154 L116 188 M80 154 V186' },
-    { d: 'M48 172 H112', role: 'soft' },
-    { d: 'M108 104 l6 8 M66 56 l6 -10', role: 'ambient' },
-    shadow(80, 192, 48),
+    shadow(80, 188, 46),
   ],
   // The Herbology teacher’s patched hat and flyaway hair (chapter 23).
   'professor-sprout': [

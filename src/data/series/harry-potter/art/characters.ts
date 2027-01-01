@@ -272,53 +272,41 @@ export const CHARACTER_DRAWINGS = {
     },
     shadow(80, 188, 46),
   ],
-  // Broad shoulders from behind, a bodyguard's, the back of the collar in
-  // tint: chapter 6, film 1.
+  // Bowl cut, flat nose and thick neck on the train (chapter 6).
   'crabbe': [
-    { d: 'M54 62 Q50 24 80 22 Q110 24 106 62' },
     {
-      d: 'M54 56 Q58 46 64 50 Q72 42 80 48 Q88 42 96 50 Q102 46 106 56',
-      role: 'soft',
+      d: 'M25 74Q21 20 80 20Q139 20 135 74Q80 65 25 74ZM30 75Q15 77 27 99L33 101L40 123Q80 148 120 123L127 101Q145 91 130 74M39 121L35 139L12 147L6 173M121 121L125 139L148 147L154 173M36 138L59 167L80 149L102 167L124 138',
     },
     {
-      d: 'M54 48 Q46 46 48 56 Q50 62 55 60 M106 48 Q114 46 112 56 Q110 62 105 60',
+      d: 'M44 80L68 87L48 89ZM116 80L92 87L112 89ZM66 95L60 104Q80 109 100 104L94 95M69 101H73M87 101H91M55 120Q79 109 105 120M72 125H88',
     },
-    { d: 'M56 62 Q80 78 104 62 L110 74 Q80 92 50 74 Z', role: 'accent' },
-    { d: 'M50 74 Q20 78 14 108 L10 158 H150 L146 108 Q140 78 110 74' },
     {
-      d: 'M34 158 Q32 126 38 108 M126 158 Q128 126 122 108 M80 86 V158',
-      role: 'soft',
-    },
-    { d: 'M58 104 Q62 130 58 156 M102 104 Q98 130 102 156', role: 'soft' },
-    {
-      d: 'M128 118 l10 -10 M130 130 l12 -12 M130 142 l14 -14 M132 154 l12 -12',
-      role: 'ambient',
-    },
-    shadow(80, 174, 66),
-  ],
-  // A heavy fist on the compartment door, its sleeve in tint: chapter 6,
-  // film 1.
-  'goyle': [
-    {
-      d: 'M50 74 Q44 44 60 42 Q70 40 72 52 Q74 38 86 40 Q96 42 95 54 Q102 44 111 50 Q118 56 114 78',
-    },
-    { d: 'M50 74 Q46 96 58 108 H104 Q116 96 114 78' },
-    { d: 'M50 74 Q66 66 88 76 Q98 82 90 90 Q74 86 58 90' },
-    { d: 'M72 52 V68 M95 54 V74', role: 'soft' },
-    {
-      d: 'M54 108 H108 L112 126 H50 Z M50 126 L42 164 H122 L112 126',
+      d: 'M39 66Q85 60 121 66M43 60L48 46M54 59L58 41M64 58L66 44M99 58L97 42M110 60L106 46',
       role: 'accent',
     },
     {
-      d: 'M58 48 Q62 46 66 50 M80 46 Q86 44 90 48 M102 54 Q106 52 110 56',
+      d: 'M47 132L59 147M114 131L103 147M28 148L38 171M132 148L122 171',
       role: 'soft',
     },
-    { d: 'M136 18 V178 M22 18 V178 M22 18 H136', role: 'soft' },
+    shadow(80, 188, 46),
+  ],
+  // Small eyes and heavy arms beside Malfoy (chapter 6).
+  'goyle': [
     {
-      d: 'M98 104 l10 -12 M104 106 l8 -10 M96 160 l12 -16 M106 160 l10 -14 M86 160 l12 -16',
-      role: 'ambient',
+      d: 'M41 80L31 51L42 25L67 29L79 17L90 27L116 21L128 45L119 80L113 53L94 58L82 45L63 59L48 52ZM41 78L46 111L57 132L103 132L115 111L119 80M42 84Q20 72 31 97L44 101M118 84Q140 72 129 97L116 101M44 105L12 123L5 169H39L42 142M116 105L148 123L155 169H121L118 142',
     },
-    shadow(80, 188, 50),
+    {
+      d: 'M50 71L69 76M110 71L91 76M56 82H68M93 82H105M63 82V85M97 82V85M76 85L69 99L86 101M62 112H98L92 117H68ZM50 119L44 137L67 155L80 139L93 155L116 137L110 119',
+    },
+    {
+      d: 'M80 139L69 155L75 161L72 174H88L85 161L91 155ZM75 161H85',
+      role: 'accent',
+    },
+    {
+      d: 'M23 127L19 150M137 127L141 150M50 90L58 94M110 90L102 94M75 125H85',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // The prefect on the train, his badge marked by a star (chapter 6).
   'percy-weasley': [
@@ -458,27 +446,23 @@ export const CHARACTER_DRAWINGS = {
     },
     shadow(80, 188, 46),
   ],
-  // The bundle of walking sticks that floats over the first-years, one in
-  // tint: chapter 7.
+  // The little poltergeist (chapter 7), with a bell hat and a bow tie.
   'peeves': [
-    { d: 'M40 150 L74 38 Q80 18 96 26 Q104 34 96 42' },
-    { d: 'M58 156 L84 56 Q92 34 108 46 Q114 56 104 62', role: 'accent' },
-    { d: 'M78 158 L100 74 Q110 56 124 70 Q126 80 116 82' },
-    { d: 'M34 142 L56 44 Q54 22 38 28 Q30 36 38 42' },
-    { d: 'M50 98 Q72 90 98 104 M48 106 Q70 98 96 112' },
     {
-      d: 'M72 95 L62 82 Q54 90 66 96 M74 95 L86 84 Q92 94 78 98',
+      d: 'M30 68Q22 38 14 49Q17 16 53 31Q59 7 85 17L112 33Q146 15 147 44Q133 33 125 66Q79 47 30 68ZM30 68L37 78Q82 59 122 77L125 66M36 77Q12 73 30 96Q38 139 80 136Q126 134 131 93Q149 69 121 77M8 55a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M141 50a6 6 0 1 0 12 0a6 6 0 1 0 -12 0',
+    },
+    {
+      d: 'M41 79L65 86Q48 95 41 79ZM116 78L93 85Q109 95 116 78ZM71 90Q80 79 89 90Q90 102 71 96ZM39 97C53 106 100 113 122 93Q85 161 39 97ZM59 112Q80 120 102 110',
+    },
+    {
+      d: 'M70 144L42 133Q28 149 42 171L70 159L88 158L117 171Q130 150 118 132L88 144ZM70 144V159M88 144V158',
+      role: 'accent',
+    },
+    {
+      d: 'M40 43L48 54M59 30L74 49M80 24L99 51M115 43L121 53M51 149L65 151M94 151L108 145M32 143L14 156L8 175M128 142L146 157L153 175',
       role: 'soft',
     },
-    {
-      d: 'M20 60 L10 56 M18 80 H6 M132 100 L146 98 M128 118 L142 124',
-      role: 'soft',
-    },
-    {
-      d: 'M46 128 l6 2 M64 132 l6 2 M84 134 l6 2 M40 116 l5 1',
-      role: 'ambient',
-    },
-    shadow(66, 184, 42),
+    shadow(80, 188, 46),
   ],
   // A centaur from behind, turned to the stars, the pale tail in tint:
   // chapter 15, film 1.
