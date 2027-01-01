@@ -93,6 +93,7 @@ export const HARRY_POTTER_TITLES = {
   'winky': 'Personaggi di Harry Potter#Winky',
   'owlery': 'Hogwarts#Guferia',
   'padma-patil': 'Personaggi di Harry Potter#Padma Patil',
+  'beauxbatons': 'Luoghi di Harry Potter#Beauxbatons',
 }
 
 /**
