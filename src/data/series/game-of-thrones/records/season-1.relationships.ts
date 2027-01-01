@@ -21836,14 +21836,6 @@ const kingsLanding4 = {
       it: 'Il fratello maggiore, a cui è profondamente leale: Tywin ha fatto pagare ai nemici dei Lannister il disprezzo per il loro padre.',
     },
   },
-  kevTywinKilled: {
-    character: 'tywin-lannister',
-    type: { en: 'Brother', it: 'Fratello' },
-    summary: {
-      en: 'His elder brother, the Hand, killed by Tyrion with a crossbow.',
-      it: 'Il fratello maggiore, il Primo Cavaliere, ucciso da Tyrion con una balestra.',
-    },
-  },
   // Tywin dies in "The Children" (40) (#2718).
   kevTywin40: {
     character: 'tywin-lannister',
@@ -21888,14 +21880,6 @@ const kingsLanding4 = {
       it: 'Il lord comandante della Guardia reale, che coinvolge Varys nella fuga di Tyrion.',
     },
   },
-  varTywinKilled: {
-    character: 'tywin-lannister',
-    type: { en: 'Hand of the King', it: 'Primo Cavaliere' },
-    summary: {
-      en: 'The Hand, killed by Tyrion on the night of his escape.',
-      it: 'Il Primo Cavaliere, ucciso da Tyrion la notte della fuga.',
-    },
-  },
   // Tywin dies in "The Children" (40) (#2718).
   varTywin40: {
     character: 'tywin-lannister',
@@ -21930,14 +21914,6 @@ const kingsLanding4 = {
     summary: {
       en: 'The dwarf he testified against at the trial for the king’s murder.',
       it: 'Il nano contro cui ha testimoniato al processo per l’omicidio del re.',
-    },
-  },
-  pycTywinKilled: {
-    character: 'tywin-lannister',
-    type: { en: 'Hand of the King', it: 'Primo Cavaliere' },
-    summary: {
-      en: 'The Hand he served, killed by Tyrion in the night.',
-      it: 'Il Primo Cavaliere che serviva, ucciso da Tyrion nella notte.',
     },
   },
   // Tywin dies in "The Children" (40) (#2718).
@@ -22051,14 +22027,6 @@ const kingsLanding4 = {
     summary: {
       en: 'Her former lover, condemned for the king’s murder. He found her in his father’s bed and strangled her.',
       it: 'Il suo ex amante, condannato per l’omicidio del re. L’ha trovata nel letto di suo padre e l’ha strangolata.',
-    },
-  },
-  shaTywinBed: {
-    character: 'tywin-lannister',
-    type: { en: 'Hand of the King', it: 'Primo Cavaliere' },
-    summary: {
-      en: 'The Hand, in whose bed Tyrion found her. Tyrion killed him the same night.',
-      it: 'Il Primo Cavaliere, nel cui letto Tyrion l’ha trovata. Tyrion lo ha ucciso quella stessa notte.',
     },
   },
   // Tywin dies in "The Children" (40) (#2718).
