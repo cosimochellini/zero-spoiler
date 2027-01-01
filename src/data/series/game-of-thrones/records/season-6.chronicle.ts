@@ -307,8 +307,8 @@ export const season6Chronicles = {
       [67, 344],
       { it: 'Attraverso la Barriera', en: 'Through the Wall' },
       {
-        it: 'L’esercito del Re della Notte esce dalla Foresta Stregata e si raduna ai piedi della Barriera a Forte Orientale, dove [[tormund|Tormund]] e [[beric-dondarrion|Beric]] guardano dall’alto. Poi il Re della Notte arriva in volo in groppa a [[viserion|Viserion]], ormai morto. Il fuoco azzurro di Viserion squarcia la Barriera finché l’estremità orientale crolla in mare, e gli Estranei guidano i morti attraverso il varco, mentre il Re della Notte li sorvola.',
-        en: 'The Night King’s army comes out of the Haunted Forest and gathers at the foot of the Wall at Eastwatch, where [[tormund|Tormund]] and [[beric-dondarrion|Beric]] watch from the top. Then the Night King flies in on the dead [[viserion|Viserion]]. Viserion’s blue fire tears into the Wall until its eastern end collapses into the sea, and the White Walkers lead the dead through the gap, while the Night King flies above them.',
+        it: 'L’esercito del Re della Notte esce dalla Foresta Stregata e si ferma davanti alla Barriera a Forte Orientale, dove [[tormund|Tormund]] e [[beric-dondarrion|Beric]] guardano dall’alto. Poi il Re della Notte arriva in volo in groppa a [[viserion|Viserion]], ormai morto. Il fuoco azzurro di Viserion squarcia la Barriera finché l’estremità orientale crolla in mare, e gli Estranei guidano i morti attraverso il varco, mentre il Re della Notte li sorvola.',
+        en: 'The Night King’s army comes out of the Haunted Forest and halts before the Wall at Eastwatch, where [[tormund|Tormund]] and [[beric-dondarrion|Beric]] watch from the top. Then the Night King flies in on the dead [[viserion|Viserion]]. Viserion’s blue fire tears into the Wall until its eastern end collapses into the sea, and the White Walkers lead the dead through the gap, while the Night King flies above them.',
       },
     ),
   ],
