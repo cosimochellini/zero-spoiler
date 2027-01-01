@@ -476,8 +476,8 @@ const links = {
       it: 'Ragazzo che deve fargli compagnia',
     },
     summary: {
-      en: 'Hagrid is afraid of losing his job. He asks Harry and his friends to look after Grawp if he has to go.',
-      it: 'Hagrid ha paura di perdere il lavoro. Chiede a Harry e agli amici di occuparsi di Grop se dovrà andarsene.',
+      en: 'Hagrid takes Harry and his friends into the forest to meet Grawp. He asks them to look after him if he loses his job.',
+      it: 'Hagrid porta Harry e gli amici nella foresta a conoscere Grop. Chiede loro di occuparsi di lui se perderà il lavoro.',
     },
   },
   grawpHermione: {
@@ -525,8 +525,8 @@ const links = {
     character: 'rubeus-hagrid',
     type: { en: 'Half-brother he looks for', it: 'Fratellastro che cerca' },
     summary: {
-      en: 'Hagrid hides Grawp in the forest and teaches him a few words. When Hagrid has to flee, Grawp goes round calling him “Hagger”.',
-      it: 'Hagrid nasconde Grop nella foresta e gli insegna qualche parola. Quando Hagrid deve fuggire, Grop lo cerca chiamandolo “Hagger”.',
+      en: 'Hagrid brings Grawp to the forest and teaches him a few words. When Hagrid has to flee, Grawp goes round calling him “Hagger”.',
+      it: 'Hagrid porta Grop nella foresta e gli insegna qualche parola. Quando Hagrid deve fuggire, Grop lo cerca chiamandolo “Hagger”.',
     },
   },
   grawpHarrySaved: {
@@ -538,17 +538,6 @@ const links = {
     summary: {
       en: 'The centaurs are about to attack Harry and Hermione. Grawp arrives looking for Hagrid, and the herd turns on him.',
       it: 'I centauri stanno per aggredire Harry e Hermione. Grop arriva in cerca di Hagrid, e il branco si getta su di lui.',
-    },
-  },
-  grawpDumbledore: {
-    character: 'albus-dumbledore',
-    type: {
-      en: 'Headmaster who finds him a home',
-      it: 'Preside che gli trova una casa',
-    },
-    summary: {
-      en: 'After the trouble in the forest Dumbledore has Grawp moved to a cave in the mountains. He is happier there.',
-      it: 'Dopo i guai nella foresta Silente fa trasferire Grop in una grotta tra le montagne. Lì sta meglio.',
     },
   },
   // magorian
@@ -914,7 +903,6 @@ export const phoenixLastRelationships = {
       value: [
         links.grawpHagridCalls,
         links.grawpHarrySaved,
-        links.grawpDumbledore,
         links.grawpHermione,
         links.grawpFridwulfa,
       ],

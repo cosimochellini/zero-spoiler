@@ -37,7 +37,7 @@ export const gobletLastLinks = {
   },
   frankBryceMrRiddle: {
     character: 'mr-riddle',
-    type: { en: 'Man he works for', it: 'Uomo per cui lavora' },
+    type: { en: 'Man he worked for', it: 'Uomo per cui lavorava' },
     summary: {
       en: 'Frank Bryce is the gardener of the Riddle family. When they are found dead, the police arrest him, and then let him go.',
       it: 'Frank Bryce è il giardiniere della famiglia Riddle. Quando li trovano morti la polizia lo arresta, e poi lo lascia andare.',
@@ -101,8 +101,8 @@ export const gobletLastLinks = {
       it: 'Padrone che parla la sua lingua',
     },
     summary: {
-      en: 'Voldemort understands what Nagini says to him. She stays with him in the old house where he hides.',
-      it: 'Voldemort capisce quello che Nagini gli dice. Lei sta con lui nella vecchia casa in cui si nasconde.',
+      en: 'Voldemort understands what Nagini says to him. She is with him in the old house on the night Frank Bryce finds them.',
+      it: 'Voldemort capisce quello che Nagini gli dice. Lei è con lui nella vecchia casa la notte in cui Frank Bryce li trova.',
     },
   },
   naginiFrankBryce: {
@@ -158,8 +158,8 @@ export const gobletLastLinks = {
   mrRiddleFrankBryce: {
     character: 'frank-bryce',
     type: {
-      en: 'Gardener who works for him',
-      it: 'Giardiniere che lavora per lui',
+      en: 'Gardener who worked for him',
+      it: 'Giardiniere che lavorava per lui',
     },
     summary: {
       en: 'Frank Bryce keeps the Riddles’ garden. The village blames him for their death, but the police find no proof.',
@@ -328,10 +328,13 @@ export const gobletLastLinks = {
   },
   crouchSonMoody: {
     character: 'alastor-moody',
-    type: { en: 'Auror he pretends to be', it: 'Auror che finge di essere' },
+    type: {
+      en: 'Auror whose place he takes',
+      it: 'Auror di cui prende il posto',
+    },
     summary: {
-      en: 'Crouch’s son keeps Moody prisoner in a trunk. He drinks Polyjuice Potion to look like him, and teaches in his place.',
-      it: 'Il figlio di Crouch tiene Moody prigioniero in un baule. Beve la Pozione Polisucco per avere il suo aspetto, e insegna al suo posto.',
+      en: 'Crouch’s son shuts Moody in a trunk for the whole school year. He drinks Polyjuice Potion to look like him, and teaches in his place.',
+      it: 'Il figlio di Crouch chiude Moody in un baule per tutto l’anno scolastico. Beve la Pozione Polisucco per avere il suo aspetto, e insegna al suo posto.',
     },
   },
   crouchSonHarry: {
@@ -501,18 +504,18 @@ export const gobletLastLinks = {
   },
   rosierVoldemort: {
     character: 'lord-voldemort',
-    type: { en: 'Master he serves', it: 'Padrone che serve' },
+    type: { en: 'Master he served', it: 'Padrone che serviva' },
     summary: {
-      en: 'Rosier is one of Voldemort’s Death Eaters. He dies before his master’s fall.',
-      it: 'Rosier è uno dei Mangiamorte di Voldemort. Muore prima della caduta del suo padrone.',
+      en: 'Rosier was one of Voldemort’s Death Eaters. He died before his master’s fall.',
+      it: 'Rosier era uno dei Mangiamorte di Voldemort. Morì prima della caduta del suo padrone.',
     },
   },
   rosierVoldemortFilm: {
     character: 'lord-voldemort',
-    type: { en: 'Master he serves', it: 'Padrone che serve' },
+    type: { en: 'Master he served', it: 'Padrone che serviva' },
     summary: {
-      en: 'Rosier is a Death Eater, one of Voldemort’s followers.',
-      it: 'Rosier è un Mangiamorte, uno dei seguaci di Voldemort.',
+      en: 'Rosier was a Death Eater, one of Voldemort’s followers.',
+      it: 'Rosier era un Mangiamorte, uno dei seguaci di Voldemort.',
     },
   },
   rosierMoody: {
@@ -539,8 +542,8 @@ export const gobletLastLinks = {
     character: 'severus-snape',
     type: { en: 'School friend', it: 'Compagno di scuola' },
     summary: {
-      en: 'Sirius remembers Wilkes at Hogwarts, in the group of Slytherins that Snape belonged to.',
-      it: 'Sirius ricorda Wilkes a Hogwarts, nel gruppo di Serpeverde di cui faceva parte Piton.',
+      en: 'Sirius tells Harry that Wilkes was in the same group of Slytherins as Snape at Hogwarts.',
+      it: 'Sirius racconta a Harry che a Hogwarts Wilkes era nello stesso gruppo di Serpeverde di Piton.',
     },
   },
   wilkesRosier: {
@@ -556,7 +559,7 @@ export const gobletLastLinks = {
   },
   wilkesVoldemort: {
     character: 'lord-voldemort',
-    type: { en: 'Master', it: 'Padrone' },
+    type: { en: 'Master he served', it: 'Padrone che serviva' },
     summary: {
       en: 'Wilkes is among the Death Eaters who die before Voldemort’s fall.',
       it: 'Wilkes è tra i Mangiamorte che muoiono prima della caduta di Voldemort.',
@@ -567,8 +570,8 @@ export const gobletLastLinks = {
     character: 'severus-snape',
     type: { en: 'School friend', it: 'Compagno di scuola' },
     summary: {
-      en: 'Avery belongs to the same group of Slytherins as Snape. Sirius still remembers them together.',
-      it: 'Avery fa parte dello stesso gruppo di Serpeverde di Piton. Sirius se li ricorda ancora insieme.',
+      en: 'At Hogwarts Avery is in the same group of Slytherins as Snape. Years later Sirius tells Harry about them.',
+      it: 'A Hogwarts Avery è nello stesso gruppo di Serpeverde di Piton. Anni dopo Sirius ne parla a Harry.',
     },
   },
   averySirius: {
@@ -777,10 +780,10 @@ export const gobletLastLinks = {
   },
   rookwoodVoldemort: {
     character: 'lord-voldemort',
-    type: { en: 'Master he spies for', it: 'Padrone per cui fa la spia' },
+    type: { en: 'Master he spied for', it: 'Padrone per cui faceva la spia' },
     summary: {
-      en: 'Rookwood works in the Department of Mysteries, and passes what he learns to Voldemort.',
-      it: 'Rookwood lavora nell’Ufficio Misteri, e passa a Voldemort quello che scopre.',
+      en: 'Rookwood worked in the Department of Mysteries, and passed what he learned to Voldemort.',
+      it: 'Rookwood lavorava nell’Ufficio Misteri, e passava a Voldemort quello che scopriva.',
     },
   },
   rookwoodCrouch: {
@@ -851,8 +854,8 @@ export const gobletLastLinks = {
       it: 'Mago che i suoi aggressori cercavano',
     },
     summary: {
-      en: 'Voldemort has vanished, and his followers think that Frank Longbottom knows where he is. They torture him to find out.',
-      it: 'Voldemort è scomparso, e i suoi seguaci credono che Frank Paciock sappia dov’è. Lo torturano per scoprirlo.',
+      en: 'After Voldemort’s fall his followers think that Frank Longbottom knows where he is. They torture him to find out.',
+      it: 'Dopo la caduta di Voldemort i suoi seguaci credono che Frank Paciock sappia dov’è. Lo torturano per scoprirlo.',
     },
   },
   // mr-crabbe

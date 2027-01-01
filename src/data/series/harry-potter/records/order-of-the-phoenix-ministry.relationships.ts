@@ -624,12 +624,12 @@ const links = {
   agnesStrout: {
     character: 'miriam-strout',
     type: {
-      en: 'Healer who looks after her',
-      it: 'Guaritrice che si occupa di lei',
+      en: 'Healer who brings her good news',
+      it: 'Guaritrice che le dà una bella notizia',
     },
     summary: {
-      en: 'Miriam Strout tells Agnes that her son will visit that evening. Agnes answers with a bark.',
-      it: 'Miriam Strout dice ad Agnes che il figlio verrà a trovarla la sera. Agnes risponde abbaiando.',
+      en: 'At Christmas Miriam Strout tells Agnes that her son will visit that evening. Agnes answers with a bark.',
+      it: 'A Natale Miriam Strout dice ad Agnes che il figlio verrà a trovarla la sera. Agnes risponde abbaiando.',
     },
   },
   // miriam-strout
@@ -648,8 +648,8 @@ const links = {
     character: 'gilderoy-lockhart',
     type: { en: 'Patient she is fond of', it: 'Paziente a cui vuole bene' },
     summary: {
-      en: 'Miriam Strout treats Lockhart like a child. She is happy at Christmas, because she thinks he has visitors.',
-      it: 'Miriam Strout tratta Allock come un bambino. A Natale è contenta, perché crede che abbia visite.',
+      en: 'At Christmas Miriam Strout treats Lockhart like a child. She is happy, because she thinks that he has visitors.',
+      it: 'A Natale Miriam Strout tratta Allock come un bambino. È contenta, perché crede che abbia visite.',
     },
   },
   miriamStroutHarry: {
@@ -665,21 +665,24 @@ const links = {
   },
   miriamStroutAgnes: {
     character: 'agnes',
-    type: { en: 'Patient in her ward', it: 'Paziente del suo reparto' },
+    type: {
+      en: 'Patient she brings good news to',
+      it: 'Paziente a cui dà una bella notizia',
+    },
     summary: {
-      en: 'Miriam Strout tells Agnes that her son will come in the evening. Agnes barks in reply.',
-      it: 'Miriam Strout dice ad Agnes che il figlio verrà in serata. Agnes risponde abbaiando.',
+      en: 'At Christmas Miriam Strout tells Agnes that her son will come in the evening. Agnes barks in reply.',
+      it: 'A Natale Miriam Strout dice ad Agnes che il figlio verrà in serata. Agnes risponde abbaiando.',
     },
   },
   miriamStroutJanus: {
     character: 'janus-thickey',
     type: {
-      en: 'Wizard her ward is named after',
+      en: 'Wizard the ward is named after',
       it: 'Mago a cui è intitolato il reparto',
     },
     summary: {
-      en: 'Miriam Strout looks after the patients of the Janus Thickey ward. After Bode’s death the hospital suspends her.',
-      it: 'Miriam Strout si occupa dei pazienti del reparto Janus Thickey. Dopo la morte di Bode l’ospedale la sospende.',
+      en: 'At Christmas Miriam Strout looks after the patients of the Janus Thickey ward. After Bode’s death the hospital suspends her.',
+      it: 'A Natale Miriam Strout si occupa dei pazienti del reparto Janus Thickey. Dopo la morte di Bode l’ospedale la sospende.',
     },
   },
   // wilbert-slinkhard
@@ -697,12 +700,12 @@ const links = {
   wilbertSlinkhardUmbridge: {
     character: 'dolores-umbridge',
     type: {
-      en: 'Teacher who uses his book',
-      it: 'Insegnante che usa il suo libro',
+      en: 'Teacher who makes the class read his book',
+      it: 'Insegnante che fa leggere il suo libro',
     },
     summary: {
-      en: 'In Umbridge’s lessons the students only read Slinkhard’s book. Nobody is allowed to use magic.',
-      it: 'Alle lezioni della Umbridge gli studenti leggono soltanto il libro di Slinkhard. Nessuno può usare la magia.',
+      en: 'In her first lesson with Harry’s class Umbridge tells everybody to read Slinkhard’s book. Nobody is allowed to use magic.',
+      it: 'Alla prima lezione con la classe di Harry la Umbridge fa leggere a tutti il libro di Slinkhard. Nessuno può usare la magia.',
     },
   },
   wilbertSlinkhardHermione: {
@@ -798,23 +801,23 @@ const links = {
   inigoImagoHarry: {
     character: 'harry-potter',
     type: {
-      en: 'Student who has to study it',
-      it: 'Studente che deve studiarlo',
+      en: 'Student who uses the book in class',
+      it: 'Studente che usa il libro in classe',
     },
     summary: {
-      en: 'Harry has to look up the meaning of dreams in Imago’s book. He does not want to talk about his own.',
-      it: 'Harry deve cercare il significato dei sogni nel libro di Imago. Non ha voglia di parlare dei suoi.',
+      en: 'In the first Divination lesson of his fifth year Harry looks up the meaning of dreams in Imago’s book. He does not want to talk about his own.',
+      it: 'Alla prima lezione di Divinazione del quinto anno Harry cerca il significato dei sogni nel libro di Imago. Non ha voglia di parlare dei suoi.',
     },
   },
   inigoImagoRon: {
     character: 'ron-weasley',
     type: {
-      en: 'Student who has to study it',
-      it: 'Studente che deve studiarlo',
+      en: 'Student who uses the book in class',
+      it: 'Studente che usa il libro in classe',
     },
     summary: {
-      en: 'In Divination Ron works with Harry. They use Imago’s book to explain each other’s dreams.',
-      it: 'A Divinazione Ron lavora con Harry. Con il libro di Imago devono spiegare i sogni l’uno dell’altro.',
+      en: 'In the first Divination lesson of his fifth year Ron works with Harry. They use Imago’s book to explain each other’s dreams.',
+      it: 'Alla prima lezione di Divinazione del quinto anno Ron lavora con Harry. Con il libro di Imago devono spiegare i sogni l’uno dell’altro.',
     },
   },
   inigoImagoTrelawneyAngry: {
@@ -1087,8 +1090,8 @@ const links = {
       it: 'Preside che ricorda il suo dono',
     },
     summary: {
-      en: 'Dumbledore does not want Divination taught any more. He still meets Sybill, because Cassandra had a true gift.',
-      it: 'Silente non vuole più che si insegni Divinazione. Incontra comunque Sibilla, perché Cassandra aveva un vero dono.',
+      en: 'Years ago Dumbledore did not want Divination taught any more. He still agreed to meet Sybill, because Cassandra had a true gift.',
+      it: 'Anni fa Silente non voleva più che si insegnasse Divinazione. Accettò comunque di incontrare Sibilla, perché Cassandra aveva un vero dono.',
     },
   },
   // ladislaw-zamojski

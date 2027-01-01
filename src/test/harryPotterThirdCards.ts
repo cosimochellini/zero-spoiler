@@ -460,7 +460,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
         39,
         [
           'hermione-granger: Girl who chooses him',
-          'ron-weasley: Boy who cannot stand him',
+          'ron-weasley: Boy who complains about him',
           'scabbers: Rat he chases',
         ],
       ],
@@ -486,7 +486,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
         [
           'hermione-granger: Girl he belongs to',
           'peter-pettigrew: Man hidden in the rat',
-          'ron-weasley: Boy who cannot stand him',
+          'ron-weasley: Boy who complains about him',
         ],
       ],
       [
@@ -496,7 +496,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
           'sirius-black: Man he helps',
           'peter-pettigrew: Man hidden in the rat',
           'neville-longbottom: Boy he steals from',
-          'ron-weasley: Boy who cannot stand him',
+          'ron-weasley: Boy who complains about him',
         ],
       ],
       [
@@ -517,7 +517,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
         [
           'hermione-granger: Girl he belongs to',
           'peter-pettigrew: Man hidden in the rat',
-          'ron-weasley: Boy who cannot stand him',
+          'ron-weasley: Boy who complains about him',
         ],
       ],
     ],
@@ -612,7 +612,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
       [
         41,
         [
-          'rubeus-hagrid: Teacher who looks after him',
+          'rubeus-hagrid: Teacher who shows him to his class',
           'harry-potter: Boy he lets ride him',
           'draco-malfoy: Boy he hurts',
         ],
@@ -620,7 +620,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
       [
         46,
         [
-          'rubeus-hagrid: Teacher who looks after him',
+          'rubeus-hagrid: Teacher who shows him to his class',
           'harry-potter: Boy he lets ride him',
           'draco-malfoy: Boy he hurts',
           'hermione-granger: Girl who looks for a way to defend him',
@@ -629,7 +629,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
       [
         49,
         [
-          'rubeus-hagrid: Teacher who looks after him',
+          'rubeus-hagrid: Teacher who shows him to his class',
           'lucius-malfoy: Man who wants him dead',
           'draco-malfoy: Boy he hurts',
           'hermione-granger: Girl who looks for a way to defend him',
@@ -640,7 +640,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
         51,
         [
           'macnair: Executioner sent for him',
-          'rubeus-hagrid: Teacher who looks after him',
+          'rubeus-hagrid: Teacher who shows him to his class',
           'lucius-malfoy: Man who wants him dead',
           'draco-malfoy: Boy he hurts',
           'harry-potter: Boy he lets ride him',
@@ -652,7 +652,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
           'harry-potter: Boy who saves him',
           'sirius-black: Man he escapes with',
           'hermione-granger: Girl who saves him with Harry',
-          'rubeus-hagrid: Teacher who looks after him',
+          'rubeus-hagrid: Teacher who shows him to his class',
           'macnair: Executioner who does not find him',
         ],
       ],
@@ -675,7 +675,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
           'harry-potter: Boy who saves him',
           'sirius-black: Man he escapes with',
           'hermione-granger: Girl who saves him with Harry',
-          'rubeus-hagrid: Teacher who looks after him',
+          'rubeus-hagrid: Teacher who shows him to his class',
           'macnair: Executioner who does not find him',
         ],
       ],
@@ -712,7 +712,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
           'lord-voldemort: Master he serves',
           'james-potter: Friend he betrays',
           'sirius-black: Friend he puts the blame on',
-          'ron-weasley: Boy he lives with as a rat',
+          'ron-weasley: Boy he lived with as a rat',
           'crookshanks: Cat who sees through him',
         ],
       ],
@@ -723,7 +723,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
           'james-potter: Friend he betrays',
           'sirius-black: Friend he puts the blame on',
           'harry-potter: Boy who spares him',
-          'ron-weasley: Boy he lives with as a rat',
+          'ron-weasley: Boy he lived with as a rat',
         ],
       ],
       [
@@ -733,7 +733,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
           'james-potter: Friend he betrays',
           'sirius-black: Friend he puts the blame on',
           'harry-potter: Boy he owes his life to',
-          'ron-weasley: Boy he lives with as a rat',
+          'ron-weasley: Boy he lived with as a rat',
         ],
       ],
     ],
@@ -746,7 +746,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
           'james-potter: Friend he betrays',
           'sirius-black: Friend he puts the blame on',
           'harry-potter: Boy who spares him',
-          'ron-weasley: Boy he lives with as a rat',
+          'ron-weasley: Boy he lived with as a rat',
         ],
       ],
     ],
@@ -786,7 +786,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
         47,
         [
           'fat-lady: Portrait he stands in for',
-          'neville-longbottom: Student who cannot remember his passwords',
+          'neville-longbottom: Student who writes down his passwords',
           'harry-potter: Student he guides',
         ],
       ],
@@ -796,7 +796,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
           'sirius-black: Man he lets in',
           'fat-lady: Portrait he stands in for',
           'minerva-mcgonagall: Teacher who questions him',
-          'neville-longbottom: Student who cannot remember his passwords',
+          'neville-longbottom: Student who writes down his passwords',
           'harry-potter: Student he guides',
         ],
       ],
@@ -806,7 +806,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
           'sirius-black: Man he lets in',
           'fat-lady: Portrait who gets her place back',
           'minerva-mcgonagall: Teacher who questions him',
-          'neville-longbottom: Student who cannot remember his passwords',
+          'neville-longbottom: Student who writes down his passwords',
           'harry-potter: Student he guides',
         ],
       ],
@@ -853,7 +853,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
         [
           'harry-potter: Seeker she plays against',
           'roger-davies: Captain',
-          'oliver-wood: Captain who sees her as a threat',
+          'oliver-wood: Captain who warns his team about her',
         ],
       ],
       [
@@ -861,7 +861,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
         [
           'harry-potter: Seeker she wishes luck',
           'roger-davies: Captain',
-          'oliver-wood: Captain who sees her as a threat',
+          'oliver-wood: Captain who warns his team about her',
         ],
       ],
     ],
@@ -886,7 +886,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
       [
         50,
         [
-          'marcus-flint: Captain',
+          'marcus-flint: Captain who chooses him',
           'lee-jordan: Commentator who makes fun of him',
           'fred-weasley: Beater who hits him',
         ],
@@ -914,7 +914,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
       [
         50,
         [
-          'bole: The other Beater',
+          'bole: Beater he plays the final with',
           'harry-potter: Seeker he tries to hit',
           'oliver-wood: Keeper he hits',
         ],
@@ -930,7 +930,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
         [
           'alicia-spinnet: Player he hits with his club',
           'george-weasley: Beater who pays him back',
-          'derrick: The other Beater',
+          'derrick: Beater he plays the final with',
           'harry-potter: Seeker he tries to hit',
         ],
       ],
@@ -1026,7 +1026,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
           'minerva-mcgonagall: Customer',
           'sirius-black: Wizard she remembers as a student',
           'harry-potter: Boy who listens in secret',
-          'dementors: Guards who scare her customers',
+          'dementors: Creatures who scare her customers',
         ],
       ],
     ],
@@ -1039,7 +1039,7 @@ export const THIRD_STORY_CARD_PAGES: Pages = {
           'minerva-mcgonagall: Customer',
           'sirius-black: Wizard she remembers as a student',
           'harry-potter: Boy who listens in secret',
-          'dementors: Guards who scare her customers',
+          'dementors: Creatures who scare her customers',
         ],
       ],
     ],
@@ -1592,7 +1592,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         [
           'harry-potter: Rival Seeker',
           'buckbeak: Hippogriff who hurts him',
-          'rubeus-hagrid: Teacher he looks down on',
+          'rubeus-hagrid: Man he looks down on',
           'lucius-malfoy: Father',
           'crabbe: Boy who follows him',
         ],
@@ -1602,7 +1602,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         [
           'harry-potter: Rival Seeker',
           'buckbeak: Hippogriff who hurts him',
-          'rubeus-hagrid: Teacher he looks down on',
+          'rubeus-hagrid: Man he looks down on',
           'crabbe: Boy who follows him',
           'goyle: Boy who follows him',
         ],
@@ -1614,7 +1614,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
           'hermione-granger: Girl who hits him',
           'buckbeak: Hippogriff who hurts him',
           'lucius-malfoy: Father',
-          'rubeus-hagrid: Teacher he looks down on',
+          'rubeus-hagrid: Man he looks down on',
         ],
       ],
     ],
@@ -1627,7 +1627,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
           'hermione-granger: Girl who hits him',
           'buckbeak: Hippogriff who hurts him',
           'lucius-malfoy: Father',
-          'rubeus-hagrid: Teacher he looks down on',
+          'rubeus-hagrid: Man he looks down on',
         ],
       ],
     ],
@@ -1682,7 +1682,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         54,
         [
           'peter-pettigrew: Who he really is',
-          'ron-weasley: Boy he deceives',
+          'ron-weasley: Boy he deceived for years',
           'lord-voldemort: Master',
           'sirius-black: Friend he sends to prison',
           'harry-potter: Boy who spares his life',
@@ -1695,7 +1695,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         3,
         [
           'peter-pettigrew: Who he really is',
-          'ron-weasley: Boy he deceives',
+          'ron-weasley: Boy he deceived for years',
           'lord-voldemort: Master',
           'sirius-black: Friend he sends to prison',
           'harry-potter: Boy who spares his life',
@@ -2140,7 +2140,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         [
           'vernon-dursley: Husband',
           'dudley-dursley: Son',
-          'harry-potter: Nephew she keeps in the dark',
+          'harry-potter: Nephew she hid the truth from',
           'aunt-marge: Sister-in-law',
         ],
       ],
@@ -2152,7 +2152,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         [
           'vernon-dursley: Husband',
           'dudley-dursley: Son',
-          'harry-potter: Nephew she keeps in the dark',
+          'harry-potter: Nephew she hid the truth from',
           'aunt-marge: Sister-in-law',
         ],
       ],
@@ -2370,7 +2370,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         41,
         [
           'seamus-finnigan: Friend',
-          'rubeus-hagrid: New teacher he likes',
+          'rubeus-hagrid: Teacher he likes',
           'ron-weasley: Classmate who does not understand football',
           'harry-potter: Classmate he supports',
         ],
@@ -2380,7 +2380,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         [
           'seamus-finnigan: Friend',
           'remus-lupin: Best teacher of the subject',
-          'rubeus-hagrid: New teacher he likes',
+          'rubeus-hagrid: Teacher he likes',
           'ron-weasley: Classmate who does not understand football',
           'harry-potter: Classmate he supports',
         ],
@@ -2468,7 +2468,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         40,
         [
           'harry-potter: Patient who faints',
-          'remus-lupin: Teacher who knows the cure',
+          'remus-lupin: Teacher who gives the right cure',
           'dementors: Guards she does not want there',
           'hermione-granger: Patient',
         ],
@@ -2478,7 +2478,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         [
           'harry-potter: Patient who faints',
           'draco-malfoy: Patient who complains',
-          'remus-lupin: Teacher who knows the cure',
+          'remus-lupin: Teacher who gives the right cure',
           'dementors: Guards she does not want there',
           'hermione-granger: Patient',
         ],
@@ -2488,7 +2488,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         [
           'harry-potter: Patient who keeps coming back',
           'draco-malfoy: Patient who complains',
-          'remus-lupin: Teacher who knows the cure',
+          'remus-lupin: Teacher who gives the right cure',
           'dementors: Guards she does not want there',
           'hermione-granger: Patient',
         ],
@@ -2499,7 +2499,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
           'harry-potter: Patient who keeps coming back',
           'ron-weasley: Patient with a broken leg',
           'draco-malfoy: Patient who complains',
-          'remus-lupin: Teacher who knows the cure',
+          'remus-lupin: Teacher who gives the right cure',
           'hermione-granger: Patient',
         ],
       ],
@@ -2564,7 +2564,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
         [
           'oliver-wood: Rival captain',
           'harry-potter: Seeker he tries to scare',
-          'draco-malfoy: New Seeker',
+          'draco-malfoy: Seeker he brings into the team',
           'lucius-malfoy: Man who pays for the brooms',
         ],
       ],
@@ -2574,7 +2574,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
           'oliver-wood: Rival captain who beats him',
           'harry-potter: Seeker he tries to scare',
           'fred-weasley: Beater who pays him back',
-          'draco-malfoy: New Seeker',
+          'draco-malfoy: Seeker he brings into the team',
           'lucius-malfoy: Man who pays for the brooms',
         ],
       ],
@@ -2633,7 +2633,7 @@ export const THIRD_RETURNING_CARD_PAGES: Pages = {
       [
         44,
         [
-          'harry-potter: Player she watches over',
+          'harry-potter: Player she has to watch over',
           'neville-longbottom: Student who falls',
         ],
       ],

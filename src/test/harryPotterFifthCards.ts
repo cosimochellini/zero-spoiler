@@ -69,7 +69,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
         129,
         [
           'harry-potter: Boy she guards',
-          'sirius-black: Fellow member of the Order',
+          'sirius-black: Comrade lost in the battle',
           'alastor-moody: Auror who fights beside her',
           'kingsley-shacklebolt: Fellow Auror',
           'hermione-granger: Girl at the same table',
@@ -102,7 +102,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
         5,
         [
           'harry-potter: Boy she guards',
-          'sirius-black: Fellow member of the Order',
+          'sirius-black: Comrade lost in the battle',
           'alastor-moody: Auror who fights beside her',
           'kingsley-shacklebolt: Fellow Auror',
           'hermione-granger: Girl at the same table',
@@ -142,7 +142,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
       [
         121,
         [
-          'albus-dumbledore: Headmaster he secretly serves',
+          'albus-dumbledore: Wizard he secretly serves',
           'cornelius-fudge: Minister he deceives',
           'marietta-edgecombe: Girl whose memory he changes',
           'dolores-umbridge: Official he stands up to',
@@ -152,18 +152,18 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
       [
         129,
         [
-          'albus-dumbledore: Headmaster he secretly serves',
+          'albus-dumbledore: Wizard he secretly serves',
           'harry-potter: Boy he guards',
           'cornelius-fudge: Minister he deceives',
-          'sirius-black: Fellow member of the Order',
+          'sirius-black: Comrade lost in the battle',
           'dawlish: Auror sent along with him',
         ],
       ],
       [
         130,
         [
-          'sirius-black: Friend he covers for',
-          'albus-dumbledore: Headmaster he secretly serves',
+          'sirius-black: Friend he covered for',
+          'albus-dumbledore: Wizard he secretly serves',
           'mrs-lestrange: Death Eater who wounds him',
           'cornelius-fudge: Minister he deceives',
           'harry-potter: Boy he guards',
@@ -175,10 +175,10 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
       [
         5,
         [
-          'albus-dumbledore: Headmaster he secretly serves',
+          'albus-dumbledore: Wizard he secretly serves',
           'harry-potter: Boy he guards',
           'cornelius-fudge: Minister he deceives',
-          'sirius-black: Fellow member of the Order',
+          'sirius-black: Comrade lost in the battle',
           'dawlish: Auror sent along with him',
         ],
       ],
@@ -526,7 +526,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
       [
         120,
         [
-          'lucius-malfoy: Death Eater who controls him',
+          'lucius-malfoy: Death Eater who put him under a curse',
           'eric-munch: Watchman who catches him',
           'alastor-moody: Auror who is cross with him',
           'harry-potter: Boy he comes to fetch',
@@ -789,6 +789,16 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
         ],
       ],
       [
+        129,
+        [
+          'mrs-black: Mistress he mourns',
+          'sirius-black: Master he despised',
+          'hermione-granger: Girl who gives him a present',
+          'harry-potter: Guest he insults',
+          'elladora-black: Witch whose custom he admires',
+        ],
+      ],
+      [
         131,
         [
           'sirius-black: Master he betrays',
@@ -1016,7 +1026,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
       [
         116,
         [
-          'arthur-weasley: Patient in the ward with his portrait',
+          'arthur-weasley: Patient taken to the ward with his portrait',
           'harry-potter: Visitor to the ward',
         ],
       ],
@@ -1031,7 +1041,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
         [
           'cornelius-fudge: Minister who makes him angry',
           'phineas-nigellus: Former headmaster he tells off',
-          'albus-dumbledore: Headmaster he serves',
+          'albus-dumbledore: Headmaster he stands up for',
         ],
       ],
     ],
@@ -1186,7 +1196,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
       [
         113,
         [
-          'harry-potter: Boy who teaches her Defence',
+          'harry-potter: Boy whose secret group she joins',
           'ron-weasley: Keeper she cheers for',
           'ginny-weasley: Girl from her year',
           'hermione-granger: Girl who calls her magazine rubbish',
@@ -1196,7 +1206,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
       [
         119,
         [
-          'harry-potter: Boy who teaches her Defence',
+          'harry-potter: Boy whose secret group she joins',
           'hermione-granger: Girl who asks for her help',
           'rita-skeeter: Reporter who writes for her father',
           'ron-weasley: Keeper she cheers for',
@@ -1583,7 +1593,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
       [
         119,
         [
-          'miriam-strout: Healer who looks after her',
+          'miriam-strout: Healer who brings her good news',
           'harry-potter: Visitor who sees her',
           'gilderoy-lockhart: Patient in the same ward',
         ],
@@ -1600,8 +1610,8 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
           'bode: Patient killed by a plant',
           'gilderoy-lockhart: Patient she is fond of',
           'harry-potter: Boy she takes for a visitor',
-          'agnes: Patient in her ward',
-          'janus-thickey: Wizard her ward is named after',
+          'agnes: Patient she brings good news to',
+          'janus-thickey: Wizard the ward is named after',
         ],
       ],
     ],
@@ -1614,7 +1624,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
       [
         106,
         [
-          'dolores-umbridge: Teacher who uses his book',
+          'dolores-umbridge: Teacher who makes the class read his book',
           'harry-potter: Student who has to buy his book',
         ],
       ],
@@ -1622,7 +1632,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
         109,
         [
           'hermione-granger: Reader who disagrees with him',
-          'dolores-umbridge: Teacher who uses his book',
+          'dolores-umbridge: Teacher who makes the class read his book',
           'harry-potter: Student who has to buy his book',
         ],
       ],
@@ -1665,8 +1675,8 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
         106,
         [
           'sybill-trelawney: Teacher who uses the book',
-          'harry-potter: Student who has to study it',
-          'ron-weasley: Student who has to study it',
+          'harry-potter: Student who uses the book in class',
+          'ron-weasley: Student who uses the book in class',
         ],
       ],
       [
@@ -1675,8 +1685,8 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
           'sybill-trelawney: Teacher who throws the books about',
           'neville-longbottom: Boy knocked off his seat',
           'seamus-finnigan: Boy almost hit by a copy',
-          'harry-potter: Student who has to study it',
-          'ron-weasley: Student who has to study it',
+          'harry-potter: Student who uses the book in class',
+          'ron-weasley: Student who uses the book in class',
         ],
       ],
     ],
@@ -1832,7 +1842,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
       [
         112,
         [
-          'harry-potter: Boy who teaches him defence',
+          'harry-potter: Boy whose secret group he joins',
           'michael-corner: Friend in his house',
           'terry-boot: Friend in his house',
           'zacharias-smith: Boy he practises with',
@@ -2045,14 +2055,14 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
           'dolores-umbridge: Inquisitor she protests against',
           'tiberius-ogden: Colleague who resigns with her',
           'cornelius-fudge: Minister she criticises',
-          'albus-dumbledore: Headmaster she supports',
+          'albus-dumbledore: Headmaster whose side she takes',
         ],
       ],
       [
         125,
         [
           'albus-dumbledore: Student she once examined',
-          'dolores-umbridge: Headmistress she is not afraid of',
+          'dolores-umbridge: Woman she is not afraid of',
           'harry-potter: Student she examines',
           'professor-tofty: Fellow examiner',
           'neville-longbottom: Her friend’s grandson',
@@ -2071,7 +2081,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
           'anthony-goldstein: Friend in his house',
           'terry-boot: Friend in his house',
           'ron-weasley: Girlfriend’s brother',
-          'harry-potter: Boy who teaches him defence',
+          'harry-potter: Boy who agrees to teach him defence',
         ],
       ],
       [
@@ -2081,7 +2091,7 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
           'cho-chang: Girl he goes out with next',
           'anthony-goldstein: Friend in his house',
           'terry-boot: Friend in his house',
-          'harry-potter: Boy who teaches him defence',
+          'harry-potter: Boy who agrees to teach him defence',
         ],
       ],
     ],
@@ -2668,7 +2678,6 @@ export const FIFTH_STORY_CARD_PAGES: Pages = {
         [
           'rubeus-hagrid: Half-brother he looks for',
           'harry-potter: Boy he saves without knowing it',
-          'albus-dumbledore: Headmaster who finds him a home',
           'hermione-granger: Girl he reaches out for',
           'fridwulfa: His mother',
         ],
@@ -2899,7 +2908,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
           'hermione-granger: Friend who plans the lessons with him',
           'arthur-weasley: Father he nearly loses',
           'seamus-finnigan: Classmate he stands up to',
-          'draco-malfoy: Student who helps Umbridge',
+          'draco-malfoy: Student who catches him for Umbridge',
         ],
       ],
       [
@@ -2922,7 +2931,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
           'hermione-granger: Friend who plans the lessons with him',
           'arthur-weasley: Father he nearly loses',
           'seamus-finnigan: Classmate he stands up to',
-          'draco-malfoy: Student who helps Umbridge',
+          'draco-malfoy: Student who catches him for Umbridge',
         ],
       ],
     ],
@@ -3008,7 +3017,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         112,
         [
-          'harry-potter: Classmate who teaches him',
+          'harry-potter: Classmate whose secret group he joins',
           'draco-malfoy: Boy he throws himself at',
           'frank-longbottom: Father',
           'severus-snape: Teacher he fears most',
@@ -3019,7 +3028,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'alice-longbottom: Mother who gives him a wrapper',
           'frank-longbottom: Father',
-          'harry-potter: Classmate who teaches him',
+          'harry-potter: Classmate whose secret group he joins',
           'draco-malfoy: Boy he throws himself at',
           'severus-snape: Teacher he fears most',
         ],
@@ -3030,7 +3039,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
           'mrs-lestrange: Woman who tortured his parents',
           'alice-longbottom: Mother who gives him a wrapper',
           'frank-longbottom: Father',
-          'harry-potter: Classmate who teaches him',
+          'harry-potter: Classmate whose secret group he joins',
           'draco-malfoy: Boy he throws himself at',
         ],
       ],
@@ -3038,7 +3047,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         129,
         [
           'mrs-lestrange: Woman who tortured his parents',
-          'harry-potter: Classmate who teaches him',
+          'harry-potter: Classmate whose secret group he joins',
           'frank-longbottom: Father in the first Order',
           'ginny-weasley: Friend who comes with them',
           'severus-snape: Teacher he fears most',
@@ -3061,7 +3070,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         5,
         [
           'mrs-lestrange: Woman who tortured his parents',
-          'harry-potter: Classmate who teaches him',
+          'harry-potter: Classmate whose secret group he joins',
           'frank-longbottom: Father in the first Order',
           'ginny-weasley: Friend who comes with them',
           'severus-snape: Teacher he fears most',
@@ -3169,7 +3178,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'dolores-umbridge: Headmistress he leaves behind',
           'george-weasley: Twin he leaves school with',
-          'harry-potter: Friend who teaches him in secret',
+          'harry-potter: Friend whose secret group he joins',
           'arthur-weasley: Father who is attacked',
         ],
       ],
@@ -3191,7 +3200,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'dolores-umbridge: Headmistress he leaves behind',
           'george-weasley: Twin he leaves school with',
-          'harry-potter: Friend who teaches him in secret',
+          'harry-potter: Friend whose secret group he joins',
           'arthur-weasley: Father who is attacked',
         ],
       ],
@@ -3224,7 +3233,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'dolores-umbridge: Headmistress he rebels against',
           'fred-weasley: Twin he leaves school with',
-          'harry-potter: Friend who teaches him in secret',
+          'harry-potter: Friend whose secret group he joins',
           'arthur-weasley: Father who is attacked',
         ],
       ],
@@ -3246,7 +3255,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'dolores-umbridge: Headmistress he rebels against',
           'fred-weasley: Twin he leaves school with',
-          'harry-potter: Friend who teaches him in secret',
+          'harry-potter: Friend whose secret group he joins',
           'arthur-weasley: Father who is attacked',
         ],
       ],
@@ -3260,7 +3269,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
           'arthur-weasley: Father he breaks with',
           'cornelius-fudge: Minister he works for',
           'molly-weasley: Mother he shuts the door on',
-          'barty-crouch: Boss he stands in for',
+          'barty-crouch: Boss whose place he takes at the tournament',
         ],
       ],
       [
@@ -3753,7 +3762,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         121,
         [
-          'cornelius-fudge: Minister who wants to arrest him',
+          'cornelius-fudge: Minister who tries to arrest him',
           'fawkes: Phoenix who helps him to flee',
           'harry-potter: Student he defends before the court',
           'sybill-trelawney: Teacher he lets stay',
@@ -3765,7 +3774,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'lord-voldemort: Enemy he duels with',
           'harry-potter: Student he keeps away from',
-          'cornelius-fudge: Minister who wants to arrest him',
+          'cornelius-fudge: Minister who tries to arrest him',
           'fawkes: Phoenix who helps him to flee',
           'sybill-trelawney: Teacher he lets stay',
         ],
@@ -3776,7 +3785,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
           'harry-potter: Student he tells the prophecy',
           'lord-voldemort: Enemy he duels with',
           'sybill-trelawney: Woman whose prophecy he hears',
-          'cornelius-fudge: Minister who wants to arrest him',
+          'cornelius-fudge: Minister who tries to arrest him',
           'firenze: Centaur he makes a teacher',
         ],
       ],
@@ -3788,7 +3797,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'lord-voldemort: Enemy he duels with',
           'harry-potter: Student he keeps away from',
-          'cornelius-fudge: Minister who wants to arrest him',
+          'cornelius-fudge: Minister who tries to arrest him',
           'fawkes: Phoenix who helps him to flee',
           'sybill-trelawney: Teacher he lets stay',
         ],
@@ -3826,9 +3835,19 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         ],
       ],
       [
+        121,
+        [
+          'dolores-umbridge: Inspector she puts in her place',
+          'sybill-trelawney: Colleague she comforts',
+          'harry-potter: Student she warns',
+          'albus-dumbledore: Headmaster she is ready to fight for',
+          'cornelius-fudge: Minister she is furious with',
+        ],
+      ],
+      [
         123,
         [
-          'dolores-umbridge: Colleague she stands up to',
+          'dolores-umbridge: Woman she stands up to',
           'sybill-trelawney: Colleague she comforts',
           'mr-crouchs-son: False teacher she helps to stop',
           'harry-potter: Student she is worried about',
@@ -3839,7 +3858,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         125,
         [
           'rubeus-hagrid: Friend she runs to help',
-          'dolores-umbridge: Colleague she stands up to',
+          'dolores-umbridge: Woman she stands up to',
           'harry-potter: Student she promises to help',
           'sybill-trelawney: Colleague she comforts',
           'cornelius-fudge: Minister she is furious with',
@@ -3848,7 +3867,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         132,
         [
-          'dolores-umbridge: Colleague she stands up to',
+          'dolores-umbridge: Woman she stands up to',
           'rubeus-hagrid: Friend she runs to help',
           'harry-potter: Student she promises to help',
           'sybill-trelawney: Colleague she comforts',
@@ -3861,7 +3880,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         5,
         [
-          'dolores-umbridge: Colleague she stands up to',
+          'dolores-umbridge: Woman she stands up to',
           'sybill-trelawney: Colleague she comforts',
           'mr-crouchs-son: False teacher she helps to stop',
           'harry-potter: Student she is worried about',
@@ -3895,7 +3914,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         124,
         [
-          'grawp: Half-brother he hides',
+          'grawp: Half-brother he brings back with him',
           'harry-potter: Friend he asks for a favour',
           'albus-dumbledore: Headmaster who sends him to the giants',
           'dolores-umbridge: Teacher who questions him',
@@ -3904,7 +3923,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         125,
         [
-          'grawp: Half-brother he hides',
+          'grawp: Half-brother he brings back with him',
           'dolores-umbridge: Headmistress who sends Aurors after him',
           'minerva-mcgonagall: Colleague who is hurt for him',
           'madame-maxime: Headmistress he travels with',
@@ -3917,7 +3936,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         5,
         [
-          'grawp: Half-brother he hides',
+          'grawp: Half-brother he brings back with him',
           'harry-potter: Friend he asks for a favour',
           'albus-dumbledore: Headmaster who sends him to the giants',
           'dolores-umbridge: Teacher who questions him',
@@ -4072,7 +4091,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         122,
         [
-          'dolores-umbridge: Headmistress he is happy to serve',
+          'dolores-umbridge: Headmistress he is happy to help',
           'sirius-black: Intruder',
           'mrs-norris: His cat',
           'harry-potter: Pupil he blames',
@@ -4081,7 +4100,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         123,
         [
-          'dolores-umbridge: Headmistress he is happy to serve',
+          'dolores-umbridge: Headmistress he is happy to help',
           'fred-weasley: Student who gets away from him',
           'harry-potter: Student he suspects',
           'peeves: Poltergeist he blames',
@@ -4094,7 +4113,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         5,
         [
-          'dolores-umbridge: Headmistress he is happy to serve',
+          'dolores-umbridge: Headmistress he is happy to help',
           'sirius-black: Intruder',
           'mrs-norris: His cat',
           'harry-potter: Pupil he blames',
@@ -4319,7 +4338,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         96,
         [
           'dudley-dursley: Son who comes home ill',
-          'harry-potter: Nephew she keeps in the dark',
+          'harry-potter: Nephew she hid the truth from',
           'vernon-dursley: Husband',
           'aunt-marge: Sister-in-law',
         ],
@@ -4350,7 +4369,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         5,
         [
           'dudley-dursley: Son who comes home ill',
-          'harry-potter: Nephew she keeps in the dark',
+          'harry-potter: Nephew she hid the truth from',
           'vernon-dursley: Husband',
           'aunt-marge: Sister-in-law',
         ],
@@ -4420,6 +4439,16 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
           'mrs-figg: Woman who hits him',
           'molly-weasley: Woman who shouts at him',
           'fred-weasley: Customer with a joke shop in mind',
+          'albus-dumbledore: Headmaster who sends for him',
+        ],
+      ],
+      [
+        123,
+        [
+          'harry-potter: Boy he leaves alone',
+          'mrs-figg: Woman who hits him',
+          'molly-weasley: Woman who shouts at him',
+          'fred-weasley: Customer who opens a joke shop',
           'albus-dumbledore: Headmaster who sends for him',
         ],
       ],
@@ -4532,7 +4561,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         119,
         [
-          'miriam-strout: Healer who looks after him',
+          'miriam-strout: Healer who does not see the danger',
           'harry-potter: Boy who sees him before he dies',
         ],
       ],
@@ -4540,7 +4569,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         129,
         [
           'lucius-malfoy: Death Eater who puts him under a curse',
-          'miriam-strout: Healer who looks after him',
+          'miriam-strout: Healer who does not see the danger',
           'harry-potter: Boy who sees him before he dies',
         ],
       ],
@@ -4765,7 +4794,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         122,
         [
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'ron-weasley: Keeper he makes fun of',
           'harry-potter: Rival who hits him',
           'pansy-parkinson: Prefect with him',
@@ -4776,17 +4805,17 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         130,
         [
           'harry-potter: Rival he helps to catch',
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'lucius-malfoy: Father who is caught',
           'hermione-granger: Girl who hits him',
-          'rubeus-hagrid: Teacher he looks down on',
+          'rubeus-hagrid: Man he looks down on',
         ],
       ],
       [
         132,
         [
           'harry-potter: Rival he wants revenge on',
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'lucius-malfoy: Father who is caught',
           'ron-weasley: Keeper he makes fun of',
           'pansy-parkinson: Prefect with him',
@@ -4799,10 +4828,10 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         5,
         [
           'harry-potter: Rival he helps to catch',
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'lucius-malfoy: Father who is caught',
           'hermione-granger: Girl who hits him',
-          'rubeus-hagrid: Teacher he looks down on',
+          'rubeus-hagrid: Man he looks down on',
         ],
       ],
     ],
@@ -4821,7 +4850,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         126,
         [
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'draco-malfoy: Boy he follows',
           'goyle: Companion',
           'mr-crabbe: Father',
@@ -4833,7 +4862,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
           'harry-potter: Boy he attacks on the train',
           'mr-crabbe: Father who is arrested',
           'draco-malfoy: Boy he follows',
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'neville-longbottom: Boy he nearly chokes',
         ],
       ],
@@ -4843,7 +4872,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         5,
         [
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'draco-malfoy: Boy he follows',
           'goyle: Companion',
           'mr-crabbe: Father',
@@ -4856,7 +4885,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         126,
         [
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'draco-malfoy: Boy he follows',
           'crabbe: Companion',
           'mr-goyle: Father',
@@ -4868,7 +4897,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
           'harry-potter: Boy he attacks on the train',
           'draco-malfoy: Boy he follows',
           'crabbe: Companion',
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'mr-goyle: Father',
         ],
       ],
@@ -4878,7 +4907,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         5,
         [
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'draco-malfoy: Boy he follows',
           'crabbe: Companion',
           'mr-goyle: Father',
@@ -4926,7 +4955,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         122,
         [
           'fred-weasley: Student who pushes him into a cabinet',
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'draco-malfoy: Seeker on his team',
           'katie-bell: Player he grabs by the head',
           'madam-hooch: Referee who punishes him',
@@ -4942,7 +4971,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         113,
         [
           'ron-weasley: Keeper he scores against',
-          'marcus-flint: Captain',
+          'marcus-flint: Captain who chooses him',
           'lee-jordan: Commentator who makes fun of him',
           'fred-weasley: Beater who hits him',
         ],
@@ -4950,7 +4979,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         127,
         [
-          'dolores-umbridge: Headmistress he serves',
+          'dolores-umbridge: Headmistress he agrees to help',
           'ginny-weasley: Girl he catches',
           'ron-weasley: Keeper he scores against',
           'lee-jordan: Commentator who makes fun of him',
@@ -4981,7 +5010,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         126,
         [
           'hermione-granger: Girl she pins to the wall',
-          'dolores-umbridge: Headmistress she serves',
+          'dolores-umbridge: Headmistress she agrees to help',
         ],
       ],
     ],
@@ -5004,7 +5033,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         113,
         [
           'dolores-umbridge: Inspector who ruins her team',
-          'harry-potter: Seeker who keeps missing training',
+          'harry-potter: Seeker she loses',
           'ron-weasley: Keeper she chooses',
           'alicia-spinnet: Chaser with her',
           'katie-bell: Chaser with her',
@@ -5039,7 +5068,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         112,
         [
-          'harry-potter: Teammate who teaches her in secret',
+          'harry-potter: Student whose secret group she joins',
           'ron-weasley: Keeper who hits her with the ball',
           'fred-weasley: Friend who makes it worse',
           'angelina-johnson: Chaser with her',
@@ -5057,7 +5086,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'bletchley: Slytherin who jinxes her',
           'severus-snape: Teacher who does not believe her',
-          'harry-potter: Teammate who teaches her in secret',
+          'harry-potter: Student whose secret group she joins',
           'angelina-johnson: Chaser with her',
           'katie-bell: Chaser with her',
         ],
@@ -5071,7 +5100,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         112,
         [
-          'harry-potter: Friend who teaches him in secret',
+          'harry-potter: Friend whose secret group he joins',
           'fred-weasley: Friend',
           'george-weasley: Friend',
           'minerva-mcgonagall: Teacher who keeps him in order',
@@ -5083,7 +5112,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
           'dolores-umbridge: Headmistress whose office he wrecks',
           'fred-weasley: Friend who leaves without him',
           'rubeus-hagrid: Teacher who gets the blame for him',
-          'harry-potter: Friend who teaches him in secret',
+          'harry-potter: Friend whose secret group he joins',
           'minerva-mcgonagall: Teacher who keeps him in order',
         ],
       ],
@@ -5098,21 +5127,21 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'dolores-umbridge: Teacher he answers back',
           'seamus-finnigan: Friend',
-          'rubeus-hagrid: New teacher he likes',
+          'rubeus-hagrid: Teacher he likes',
           'ron-weasley: Classmate who does not understand football',
         ],
       ],
       [
         112,
         [
-          'harry-potter: Classmate who teaches him in secret',
+          'harry-potter: Classmate whose secret group he joins',
           'seamus-finnigan: Friend',
         ],
       ],
       [
         113,
         [
-          'harry-potter: Classmate who teaches him in secret',
+          'harry-potter: Classmate whose secret group he joins',
           'dolores-umbridge: Teacher he answers back',
           'seamus-finnigan: Friend',
           'ron-weasley: Classmate who does not understand football',
@@ -5122,7 +5151,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         132,
         [
           'ginny-weasley: Girl who says she has chosen him',
-          'harry-potter: Classmate who teaches him in secret',
+          'harry-potter: Classmate whose secret group he joins',
           'seamus-finnigan: Friend he disagrees with',
           'dolores-umbridge: Teacher he answers back',
           'ron-weasley: Classmate who does not understand football',
@@ -5134,7 +5163,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         5,
         [
-          'harry-potter: Classmate who teaches him in secret',
+          'harry-potter: Classmate whose secret group he joins',
           'seamus-finnigan: Friend',
         ],
       ],
@@ -5189,7 +5218,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         105,
         [
           'harry-potter: Boy she reads about in the newspaper',
-          'albus-dumbledore: Headmaster of her son’s school',
+          'albus-dumbledore: Headmaster who says that Voldemort is back',
           'seamus-finnigan: Son',
           'dean-thomas: Her son’s best friend',
         ],
@@ -5199,7 +5228,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'seamus-finnigan: Son who sends her the truth',
           'harry-potter: Boy she reads about in the newspaper',
-          'albus-dumbledore: Headmaster of her son’s school',
+          'albus-dumbledore: Headmaster who says that Voldemort is back',
           'dean-thomas: Her son’s best friend',
         ],
       ],
@@ -5212,8 +5241,8 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         112,
         [
-          'harry-potter: Classmate who teaches her in secret',
-          'padma-patil: Twin sister in the same group',
+          'harry-potter: Classmate whose secret group she joins',
+          'padma-patil: Twin sister who joins the same group',
           'lavender-brown: Friend',
           'sybill-trelawney: Favourite teacher',
           'professor-grubbly-plank: Teacher she likes better than Hagrid',
@@ -5222,19 +5251,19 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         120,
         [
-          'harry-potter: Classmate who teaches her in secret',
-          'padma-patil: Twin sister in the same group',
+          'harry-potter: Classmate whose secret group she joins',
+          'padma-patil: Twin sister who joins the same group',
           'sybill-trelawney: Teacher she sees dismissed',
         ],
       ],
       [
         121,
         [
-          'harry-potter: Classmate who teaches her in secret',
+          'harry-potter: Classmate whose secret group she joins',
           'firenze: Teacher she finds handsome',
           'sybill-trelawney: Teacher she sees dismissed',
           'lavender-brown: Friend',
-          'padma-patil: Twin sister in the same group',
+          'padma-patil: Twin sister who joins the same group',
         ],
       ],
     ],
@@ -5243,8 +5272,8 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         5,
         [
-          'harry-potter: Classmate who teaches her in secret',
-          'padma-patil: Twin sister in the same group',
+          'harry-potter: Classmate whose secret group she joins',
+          'padma-patil: Twin sister who joins the same group',
           'sybill-trelawney: Teacher she sees dismissed',
         ],
       ],
@@ -5263,16 +5292,16 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         112,
         [
-          'harry-potter: Student who teaches her in secret',
-          'parvati-patil: Twin sister in the same group',
+          'harry-potter: Student whose secret group she joins',
+          'parvati-patil: Twin sister who joins the same group',
         ],
       ],
       [
         113,
         [
-          'harry-potter: Student who teaches her in secret',
+          'harry-potter: Student whose secret group she joins',
           'anthony-goldstein: Prefect with her',
-          'parvati-patil: Twin sister in the same group',
+          'parvati-patil: Twin sister who joins the same group',
           'ron-weasley: Partner who will not dance',
         ],
       ],
@@ -5282,8 +5311,8 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         5,
         [
-          'harry-potter: Student who teaches her in secret',
-          'parvati-patil: Twin sister in the same group',
+          'harry-potter: Student whose secret group she joins',
+          'parvati-patil: Twin sister who joins the same group',
         ],
       ],
     ],
@@ -5293,7 +5322,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         112,
         [
-          'harry-potter: Classmate who teaches her in secret',
+          'harry-potter: Classmate whose secret group she joins',
           'parvati-patil: Friend',
           'sybill-trelawney: Teacher she believes',
           'seamus-finnigan: Partner at the ball',
@@ -5302,7 +5331,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         121,
         [
-          'harry-potter: Classmate who teaches her in secret',
+          'harry-potter: Classmate whose secret group she joins',
           'sybill-trelawney: Teacher she is sorry for',
           'firenze: New teacher she likes',
           'parvati-patil: Friend',
@@ -5340,7 +5369,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         112,
         [
-          'harry-potter: Student who teaches her in secret',
+          'harry-potter: Student whose secret group she joins',
           'ernie-macmillan: Prefect with her',
           'justin-finch-fletchley: Friend',
         ],
@@ -5348,7 +5377,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         121,
         [
-          'harry-potter: Student who teaches her in secret',
+          'harry-potter: Student whose secret group she joins',
           'ernie-macmillan: Prefect with her',
           'madam-pomfrey: Nurse who calms her down',
         ],
@@ -5362,7 +5391,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         112,
         [
-          'harry-potter: Student who teaches him in secret',
+          'harry-potter: Student whose secret group he joins',
           'luna-lovegood: Girl he practises with',
           'nearly-headless-nick: Ghost found with him',
           'chamber-monster: Monster that petrifies him',
@@ -5378,7 +5407,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         112,
         [
           'amelia-bones: Aunt',
-          'harry-potter: Student who teaches her in secret',
+          'harry-potter: Student whose secret group she joins',
           'ernie-macmillan: Friend from the same house',
         ],
       ],
@@ -5405,7 +5434,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         112,
         [
-          'harry-potter: Hero who teaches him',
+          'harry-potter: Hero whose secret group he joins',
           'dennis-creevey: Younger brother who comes along',
           'chamber-monster: Monster that petrifies him',
         ],
@@ -5419,7 +5448,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
       [
         112,
         [
-          'harry-potter: Student who teaches him in secret',
+          'harry-potter: Student whose secret group he joins',
           'colin-creevey: Older brother he follows',
           'giant-squid: Creature that rescues him',
           'sorting-hat: Hat that chooses his house',
@@ -5452,7 +5481,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
           'harry-potter: Boy she hopes to see again',
           'gabrielle-delacour: Little sister',
           'mr-crouchs-son: Man who attacks her in the maze',
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
         ],
       ],
     ],
@@ -5538,7 +5567,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'frank-longbottom: Man she tortured',
           'lord-voldemort: Master who praises her',
-          'sirius-black: Cousin who is ashamed of her',
+          'sirius-black: Cousin who disowns her',
           'mr-lestrange: Husband',
           'narcissa-malfoy: Sister',
         ],
@@ -5548,7 +5577,7 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         [
           'lord-voldemort: Master she escapes to',
           'frank-longbottom: Man she tortured',
-          'sirius-black: Cousin who is ashamed of her',
+          'sirius-black: Cousin who disowns her',
           'narcissa-malfoy: Sister',
         ],
       ],
@@ -5841,6 +5870,16 @@ export const FIFTH_RETURNING_CARD_PAGES: Pages = {
         117,
         [
           'sirius-black: Wizard he lives with',
+          'harry-potter: Boy who saves him',
+          'hermione-granger: Girl who saves him with Harry',
+          'rubeus-hagrid: Teacher who is happy for him',
+          'draco-malfoy: Boy he hurts',
+        ],
+      ],
+      [
+        129,
+        [
+          'sirius-black: Wizard he lived with',
           'harry-potter: Boy who saves him',
           'hermione-granger: Girl who saves him with Harry',
           'rubeus-hagrid: Teacher who is happy for him',

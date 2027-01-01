@@ -24,6 +24,17 @@ import { NOT_SHOWN } from './saga'
  * docs/content-provenance/harry-potter-relationships.json.
  */
 const links = {
+  mundungusFredShop5: {
+    character: 'fred-weasley',
+    type: {
+      en: 'Customer who opens a joke shop',
+      it: 'Cliente che apre un negozio di scherzi',
+    },
+    summary: {
+      en: 'Mundungus sells Fred and George rare ingredients for their jokes. In spring the twins leave Hogwarts for their own shop in Diagon Alley.',
+      it: 'Mundungus vende a Fred e George ingredienti rari per i loro scherzi. In primavera i gemelli lasciano Hogwarts per il loro negozio a Diagon Alley.',
+    },
+  },
   // arthur-weasley
   arthurPercyQuarrel5: {
     character: 'percy-weasley',
@@ -1010,7 +1021,10 @@ const links = {
   },
   bodeMiriamPlant5: {
     character: 'miriam-strout',
-    type: { en: 'Healer who looks after him', it: 'Guaritrice che lo cura' },
+    type: {
+      en: 'Healer who does not see the danger',
+      it: 'Guaritrice che non vede il pericolo',
+    },
     summary: {
       en: 'A potted plant arrives for Bode at St Mungo’s. Miriam Strout does not see what it is, and it strangles him.',
       it: 'Al San Mungo arriva per Bode una pianta in vaso. Miriam Strout non si accorge di che cos’è, e la pianta lo strangola.',
@@ -1260,7 +1274,7 @@ const links = {
   montagueUmbridge5: {
     character: 'dolores-umbridge',
     type: {
-      en: 'Headmistress he serves',
+      en: 'Headmistress he agrees to help',
       it: 'Preside al cui servizio si mette',
     },
     summary: {
@@ -1280,7 +1294,7 @@ const links = {
   warringtonUmbridge5: {
     character: 'dolores-umbridge',
     type: {
-      en: 'Headmistress he serves',
+      en: 'Headmistress he agrees to help',
       it: 'Preside al cui servizio si mette',
     },
     summary: {
@@ -1311,8 +1325,8 @@ const links = {
   mrsFinniganDumbledore5: {
     character: 'albus-dumbledore',
     type: {
-      en: 'Headmaster of her son’s school',
-      it: 'Preside della scuola di suo figlio',
+      en: 'Headmaster who says that Voldemort is back',
+      it: 'Preside che annuncia il ritorno di Voldemort',
     },
     summary: {
       en: 'Dumbledore says that Voldemort is back. At the start of the year Mrs Finnigan does not believe it, and does not want Seamus at his school.',
@@ -1342,8 +1356,8 @@ const links = {
   padmaHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Student who teaches her in secret',
-      it: 'Studente che le insegna in segreto',
+      en: 'Student whose secret group she joins',
+      it: 'Studente nel cui gruppo segreto entra',
     },
     summary: {
       en: 'Padma joins Harry’s secret lessons in defence against the Dark Arts.',
@@ -1353,12 +1367,12 @@ const links = {
   padmaParvatiArmy5: {
     character: 'parvati-patil',
     type: {
-      en: 'Twin sister in the same group',
-      it: 'Gemella nello stesso gruppo',
+      en: 'Twin sister who joins the same group',
+      it: 'Gemella che entra nello stesso gruppo',
     },
     summary: {
-      en: 'Padma goes to the secret lessons with her sister Parvati.',
-      it: 'Padma va alle lezioni segrete con la sorella Calì.',
+      en: 'Padma and her sister Parvati join Harry’s secret group together.',
+      it: 'Padma e la sorella Calì entrano insieme nel gruppo segreto di Harry.',
     },
   },
   // ernie-macmillan
@@ -1377,8 +1391,8 @@ const links = {
     character: 'hannah-abbott',
     type: { en: 'Prefect with him', it: 'Prefetta insieme a lui' },
     summary: {
-      en: 'Ernie and Hannah are the new prefects of Hufflepuff. They go to Harry’s secret lessons together.',
-      it: 'Ernie e Hannah sono i nuovi prefetti di Tassorosso. Vanno insieme alle lezioni segrete di Harry.',
+      en: 'Ernie and Hannah are the new prefects of Hufflepuff. They join Harry’s secret lessons together.',
+      it: 'Ernie e Hannah sono i nuovi prefetti di Tassorosso. Si uniscono insieme alle lezioni segrete di Harry.',
     },
   },
   ernieDracoTrain5: {
@@ -1395,7 +1409,10 @@ const links = {
   // colin-creevey
   colinHarryArmy5: {
     character: 'harry-potter',
-    type: { en: 'Hero who teaches him', it: 'Eroe che gli insegna' },
+    type: {
+      en: 'Hero whose secret group he joins',
+      it: 'Eroe nel cui gruppo segreto entra',
+    },
     summary: {
       en: 'Colin still admires Harry, and joins his secret lessons. There he learns a spell to slow his enemies down.',
       it: 'Colin ammira ancora Harry, e partecipa alle sue lezioni segrete. Lì impara un incantesimo per rallentare i nemici.',
@@ -1408,8 +1425,8 @@ const links = {
       it: 'Fratello minore che va con lui',
     },
     summary: {
-      en: 'Dennis goes with Colin to Harry’s secret lessons, though he is only in his second year.',
-      it: 'Dennis Creevey va con Colin alle lezioni segrete di Harry, anche se è solo al secondo anno.',
+      en: 'Dennis joins Harry’s secret lessons with Colin, though he is only in his second year.',
+      it: 'Dennis Creevey entra con Colin nel gruppo segreto di Harry, anche se è solo al secondo anno.',
     },
   },
   // dennis-creevey
@@ -1424,12 +1441,12 @@ const links = {
   dennisHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Student who teaches him in secret',
-      it: 'Studente che gli insegna in segreto',
+      en: 'Student whose secret group he joins',
+      it: 'Studente nel cui gruppo segreto entra',
     },
     summary: {
-      en: 'Harry teaches a secret group how to defend themselves. Dennis Creevey is one of the youngest in it.',
-      it: 'Harry insegna a un gruppo segreto a difendersi. Dennis Creevey è uno dei più piccoli.',
+      en: 'Dennis Creevey joins the secret group in which Harry teaches the others to defend themselves. He is one of the youngest.',
+      it: 'Dennis Creevey entra nel gruppo segreto in cui Harry insegna agli altri a difendersi. È uno dei più piccoli.',
     },
   },
   // roger-davies
@@ -1556,10 +1573,7 @@ const links = {
   // mrs-lestrange
   mrsLestrangeSiriusCousin5: {
     character: 'sirius-black',
-    type: {
-      en: 'Cousin who is ashamed of her',
-      it: 'Cugino che si vergogna di lei',
-    },
+    type: { en: 'Cousin who disowns her', it: 'Cugino che la rinnega' },
     summary: {
       en: 'Bellatrix and Sirius are cousins. He tells Harry that she is no family of his.',
       it: 'Bellatrix e Sirius sono cugini. Lui dice a Harry che non la considera della sua famiglia.',
@@ -2579,6 +2593,17 @@ export const phoenixReturningLaterRelationships = {
         gobletLater.mundungusDumbledore4,
       ],
     },
+    {
+      ...NOT_SHOWN,
+      chapter: 123,
+      value: [
+        links.mundungusHarryGuard5,
+        links.mundungusFigg5,
+        links.mundungusMolly5,
+        links.mundungusFredShop5,
+        gobletLater.mundungusDumbledore4,
+      ],
+    },
   ],
   'mafalda-hopkirk': [
     {
@@ -3289,6 +3314,17 @@ export const phoenixReturningLaterRelationships = {
       chapter: 117,
       value: [
         links.buckbeakSiriusHouse5,
+        azkabanCreatures.buckbeakHarrySaved,
+        azkabanCreatures.buckbeakHermioneSaved,
+        azkabanCreatures.buckbeakHagridGlad,
+        azkabanCreatures.buckbeakDraco,
+      ],
+    },
+    {
+      ...NOT_SHOWN,
+      chapter: 129,
+      value: [
+        links.buckbeakSiriusLost5,
         azkabanCreatures.buckbeakHarrySaved,
         azkabanCreatures.buckbeakHermioneSaved,
         azkabanCreatures.buckbeakHagridGlad,

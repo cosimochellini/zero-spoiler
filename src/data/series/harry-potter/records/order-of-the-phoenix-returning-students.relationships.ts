@@ -13,6 +13,30 @@ import { NOT_SHOWN } from './saga'
  * docs/content-provenance/harry-potter-relationships.json.
  */
 const links = {
+  angelinaHarryBanned5: {
+    character: 'harry-potter',
+    type: { en: 'Seeker she loses', it: 'Cercatore che perde' },
+    summary: {
+      en: 'Angelina is the captain of Gryffindor. After the match against Slytherin Umbridge bans Harry from playing, and Angelina has to find another Seeker.',
+      it: 'Angelina è la capitana di Grifondoro. Dopo la partita contro Serpeverde la Umbridge vieta a Harry di giocare, e Angelina deve trovare un altro Cercatore.',
+    },
+  },
+  leeGeorgeUntil5: {
+    character: 'george-weasley',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Lee is a friend of the twins. He is at Hogwarts with them until the day they fly away on their brooms.',
+      it: 'Lee è amico dei gemelli. Frequenta Hogwarts con loro fino al giorno in cui volano via sulle scope.',
+    },
+  },
+  leeFredUntil5: {
+    character: 'fred-weasley',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Lee is a friend of the twins. He is at Hogwarts with them until the day they fly away on their brooms.',
+      it: 'Lee è amico dei gemelli. Frequenta Hogwarts con loro fino al giorno in cui volano via sulle scope.',
+    },
+  },
   // pansy-parkinson
   pansyDracoPrefect5: {
     character: 'draco-malfoy',
@@ -79,7 +103,7 @@ const links = {
   millicentUmbridge5: {
     character: 'dolores-umbridge',
     type: {
-      en: 'Headmistress she serves',
+      en: 'Headmistress she agrees to help',
       it: 'Preside al cui servizio si mette',
     },
     summary: {
@@ -160,8 +184,8 @@ const links = {
   katieHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Teammate who teaches her in secret',
-      it: 'Compagno di squadra che le insegna in segreto',
+      en: 'Student whose secret group she joins',
+      it: 'Studente nel cui gruppo segreto entra',
     },
     summary: {
       en: 'Katie joins Harry’s secret lessons in defence against the Dark Arts.',
@@ -194,12 +218,12 @@ const links = {
   aliciaHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Teammate who teaches her in secret',
-      it: 'Compagno di squadra che le insegna in segreto',
+      en: 'Student whose secret group she joins',
+      it: 'Studente nel cui gruppo segreto entra',
     },
     summary: {
-      en: 'Alicia is at the first meeting of Harry’s group, and goes to his secret lessons.',
-      it: 'Alicia è alla prima riunione del gruppo di Harry, e va alle sue lezioni segrete.',
+      en: 'Alicia is at the first meeting of Harry’s group, and joins his secret lessons.',
+      it: 'Alicia è alla prima riunione del gruppo di Harry, e si unisce alle sue lezioni segrete.',
     },
   },
   // lee-jordan
@@ -239,12 +263,12 @@ const links = {
   leeHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Friend who teaches him in secret',
-      it: 'Amico che gli insegna in segreto',
+      en: 'Friend whose secret group he joins',
+      it: 'Amico nel cui gruppo segreto entra',
     },
     summary: {
-      en: 'Lee goes to Harry’s secret lessons, with Fred and George.',
-      it: 'Lee va alle lezioni segrete di Harry, con Fred e George.',
+      en: 'Lee joins Harry’s secret lessons, with Fred and George.',
+      it: 'Lee si unisce alle lezioni segrete di Harry, con Fred e George.',
     },
   },
   // dean-thomas
@@ -259,8 +283,8 @@ const links = {
   deanHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Classmate who teaches him in secret',
-      it: 'Compagno che gli insegna in segreto',
+      en: 'Classmate whose secret group he joins',
+      it: 'Compagno nel cui gruppo segreto entra',
     },
     summary: {
       en: 'Dean joins Harry’s secret group, and learns to defend himself.',
@@ -341,31 +365,31 @@ const links = {
       it: 'Madre a cui manda la verità',
     },
     summary: {
-      en: 'Mrs Finnigan believes the newspaper, which calls Harry a liar. Seamus reads Harry’s own story, and sends her a copy.',
-      it: 'La signora Finnigan crede al giornale, che dà del bugiardo a Harry. Seamus legge la storia raccontata da Harry, e gliene manda una copia.',
+      en: 'When the newspaper calls Harry a liar, Mrs Finnigan believes it. Seamus reads Harry’s own story, and sends her a copy.',
+      it: 'Quando il giornale dà del bugiardo a Harry, la signora Finnigan gli crede. Seamus legge la storia raccontata da Harry, e ne manda una copia alla madre.',
     },
   },
   // parvati-patil
   parvatiHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Classmate who teaches her in secret',
-      it: 'Compagno che le insegna in segreto',
+      en: 'Classmate whose secret group she joins',
+      it: 'Compagno nel cui gruppo segreto entra',
     },
     summary: {
-      en: 'Parvati joins Harry’s secret lessons, and practises spells there that Umbridge will not teach.',
-      it: 'Calì partecipa alle lezioni segrete di Harry, e lì prova gli incantesimi che la Umbridge non insegna.',
+      en: 'Parvati joins Harry’s secret lessons, to practise the spells that Umbridge will not teach.',
+      it: 'Calì entra nel gruppo segreto di Harry, per provare gli incantesimi che la Umbridge non insegna.',
     },
   },
   parvatiPadmaArmy5: {
     character: 'padma-patil',
     type: {
-      en: 'Twin sister in the same group',
-      it: 'Gemella nello stesso gruppo',
+      en: 'Twin sister who joins the same group',
+      it: 'Gemella che entra nello stesso gruppo',
     },
     summary: {
-      en: 'Parvati and Padma both belong to Harry’s secret group.',
-      it: 'Calì e Padma fanno tutte e due parte del gruppo segreto di Harry.',
+      en: 'Parvati and Padma both join Harry’s secret group.',
+      it: 'Calì e Padma entrano tutte e due nel gruppo segreto di Harry.',
     },
   },
   parvatiTrelawneyOut5: {
@@ -394,12 +418,12 @@ const links = {
   lavenderHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Classmate who teaches her in secret',
-      it: 'Compagno che le insegna in segreto',
+      en: 'Classmate whose secret group she joins',
+      it: 'Compagno nel cui gruppo segreto entra',
     },
     summary: {
-      en: 'At first Lavender thinks that Harry is lying about Voldemort. Later she goes to his secret lessons.',
-      it: 'All’inizio Lavanda pensa che Harry menta su Voldemort. Più tardi va alle sue lezioni segrete.',
+      en: 'At first Lavender thinks that Harry is lying about Voldemort. Later she joins his secret lessons.',
+      it: 'All’inizio Lavanda pensa che Harry menta su Voldemort. Più tardi entra nel suo gruppo segreto.',
     },
   },
   lavenderTrelawneyFlowers5: {
@@ -433,8 +457,8 @@ const links = {
   hannahHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Student who teaches her in secret',
-      it: 'Studente che le insegna in segreto',
+      en: 'Student whose secret group she joins',
+      it: 'Studente nel cui gruppo segreto entra',
     },
     summary: {
       en: 'Hannah joins Harry’s secret lessons in defence against the Dark Arts.',
@@ -453,8 +477,8 @@ const links = {
   justinHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Student who teaches him in secret',
-      it: 'Studente che gli insegna in segreto',
+      en: 'Student whose secret group he joins',
+      it: 'Studente nel cui gruppo segreto entra',
     },
     summary: {
       en: 'Justin joins Harry’s secret lessons, with his friends from Hufflepuff.',
@@ -481,20 +505,20 @@ const links = {
   susanHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Student who teaches her in secret',
-      it: 'Studente che le insegna in segreto',
+      en: 'Student whose secret group she joins',
+      it: 'Studente nel cui gruppo segreto entra',
     },
     summary: {
-      en: 'Susan is at the first meeting of Harry’s group, and goes to his secret lessons.',
-      it: 'Susan è alla prima riunione del gruppo di Harry, e va alle sue lezioni segrete.',
+      en: 'Susan is at the first meeting of Harry’s group, and joins his secret lessons.',
+      it: 'Susan è alla prima riunione del gruppo di Harry, e si unisce alle sue lezioni segrete.',
     },
   },
   susanErnie5: {
     character: 'ernie-macmillan',
     type: { en: 'Friend from the same house', it: 'Amico della stessa Casa' },
     summary: {
-      en: 'Susan, Ernie, Hannah and Justin are all in Hufflepuff. They go to Harry’s group together.',
-      it: 'Susan, Ernie, Hannah e Justin sono tutti di Tassorosso. Vanno insieme nel gruppo di Harry.',
+      en: 'Susan, Ernie, Hannah and Justin are all in Hufflepuff. They join Harry’s group together.',
+      it: 'Susan, Ernie, Hannah e Justin sono tutti di Tassorosso. Entrano insieme nel gruppo di Harry.',
     },
   },
   // terry-boot
@@ -590,7 +614,7 @@ export const phoenixReturningStudentRelationships = {
       chapter: 113,
       value: [
         links.angelinaUmbridgeTeam5,
-        links.angelinaHarryDetention5,
+        links.angelinaHarryBanned5,
         links.angelinaRonKeeper5,
         students.angelinaAlicia,
         students.angelinaKatie,
@@ -653,6 +677,16 @@ export const phoenixReturningStudentRelationships = {
         links.leeHarryArmy5,
         students.leeFred,
         students.leeGeorge,
+        students.leeMcgonagall,
+      ],
+    },
+    {
+      ...NOT_SHOWN,
+      chapter: 123,
+      value: [
+        links.leeHarryArmy5,
+        links.leeFredUntil5,
+        links.leeGeorgeUntil5,
         students.leeMcgonagall,
       ],
     },

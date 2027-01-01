@@ -153,8 +153,8 @@ export const gobletHogwartsLinks = {
   winkySon: {
     character: 'mr-crouchs-son',
     type: {
-      en: 'Man she looks after in secret',
-      it: 'Uomo di cui si occupa in segreto',
+      en: 'Man she looked after in secret',
+      it: 'Uomo di cui si è occupata in segreto',
     },
     summary: {
       en: 'For years Winky looks after Crouch’s son, hidden in his father’s house. When he confesses his crimes, she weeps.',
@@ -164,8 +164,8 @@ export const gobletHogwartsLinks = {
   winkyCrouchSecret: {
     character: 'barty-crouch',
     type: {
-      en: 'Master whose secret she keeps',
-      it: 'Padrone di cui custodisce il segreto',
+      en: 'Old master whose secret she kept',
+      it: 'Vecchio padrone di cui custodiva il segreto',
     },
     summary: {
       en: 'The seat Winky keeps at the World Cup is not empty: Crouch’s son is in it, under an Invisibility Cloak. Crouch dismisses her for losing sight of him.',
@@ -256,8 +256,8 @@ export const gobletHogwartsLinks = {
   stewartOrla: {
     character: 'orla-quirke',
     type: {
-      en: 'New student in his house',
-      it: 'Nuova studentessa della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studentessa smistata nella stessa casa',
     },
     summary: {
       en: 'Stewart and Orla are both sent to Ravenclaw on the same evening.',
@@ -312,8 +312,8 @@ export const gobletHogwartsLinks = {
   malcolmGraham: {
     character: 'graham-pritchard',
     type: {
-      en: 'New student in his house',
-      it: 'Nuovo studente della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studente smistato nella stessa casa',
     },
     summary: {
       en: 'Graham is sent to Slytherin on the same evening as Malcolm.',
@@ -324,8 +324,8 @@ export const gobletHogwartsLinks = {
   eleanorLaura: {
     character: 'laura-madley',
     type: {
-      en: 'New student in her house',
-      it: 'Nuova studentessa della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studentessa smistata nella stessa casa',
     },
     summary: {
       en: 'Eleanor and Laura start at Hogwarts together, and both of them are Hufflepuffs.',
@@ -335,8 +335,8 @@ export const gobletHogwartsLinks = {
   eleanorOwen: {
     character: 'owen-cauldwell',
     type: {
-      en: 'New student in her house',
-      it: 'Nuovo studente della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studente smistato nella stessa casa',
     },
     summary: {
       en: 'Owen is another of the new students sent to Hufflepuff that evening.',
@@ -385,8 +385,8 @@ export const gobletHogwartsLinks = {
   owenEleanor: {
     character: 'eleanor-branstone',
     type: {
-      en: 'New student in his house',
-      it: 'Nuova studentessa della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studentessa smistata nella stessa casa',
     },
     summary: {
       en: 'Eleanor is sent to Hufflepuff on the same evening as Owen.',
@@ -396,8 +396,8 @@ export const gobletHogwartsLinks = {
   owenKevin: {
     character: 'kevin-whitby',
     type: {
-      en: 'New student in his house',
-      it: 'Nuovo studente della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studente smistato nella stessa casa',
     },
     summary: {
       en: 'Kevin is a Hufflepuff too. He is the last one to be called that evening.',
@@ -428,8 +428,8 @@ export const gobletHogwartsLinks = {
   lauraEleanor: {
     character: 'eleanor-branstone',
     type: {
-      en: 'New student in her house',
-      it: 'Nuova studentessa della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studentessa smistata nella stessa casa',
     },
     summary: {
       en: 'Laura and Eleanor are both sent to Hufflepuff on their first evening at Hogwarts.',
@@ -439,8 +439,8 @@ export const gobletHogwartsLinks = {
   lauraKevin: {
     character: 'kevin-whitby',
     type: {
-      en: 'New student in her house',
-      it: 'Nuovo studente della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studente smistato nella stessa casa',
     },
     summary: {
       en: 'Kevin joins Laura’s house at the end of the same Sorting.',
@@ -478,8 +478,8 @@ export const gobletHogwartsLinks = {
   natalieDennis: {
     character: 'dennis-creevey',
     type: {
-      en: 'New student in her house',
-      it: 'Nuovo studente della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studente smistato nella stessa casa',
     },
     summary: {
       en: 'Dennis is sent to Gryffindor on the same evening as Natalie.',
@@ -509,8 +509,8 @@ export const gobletHogwartsLinks = {
   grahamMalcolm: {
     character: 'malcolm-baddock',
     type: {
-      en: 'New student in his house',
-      it: 'Nuovo studente della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studente smistato nella stessa casa',
     },
     summary: {
       en: 'Malcolm and Graham are both sent to Slytherin at the same Sorting.',
@@ -540,8 +540,8 @@ export const gobletHogwartsLinks = {
   orlaStewart: {
     character: 'stewart-ackerley',
     type: {
-      en: 'New student in her house',
-      it: 'Nuovo studente della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studente smistato nella stessa casa',
     },
     summary: {
       en: 'Stewart is a Ravenclaw too, and he starts at Hogwarts in the same year as Orla.',
@@ -590,8 +590,8 @@ export const gobletHogwartsLinks = {
   kevinOwen: {
     character: 'owen-cauldwell',
     type: {
-      en: 'New student in his house',
-      it: 'Nuovo studente della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studente smistato nella stessa casa',
     },
     summary: {
       en: 'Owen has already been sent to Hufflepuff when Kevin joins the same table.',
@@ -601,8 +601,8 @@ export const gobletHogwartsLinks = {
   kevinLaura: {
     character: 'laura-madley',
     type: {
-      en: 'New student in his house',
-      it: 'Nuova studentessa della sua casa',
+      en: 'Student sorted into the same house',
+      it: 'Studentessa smistata nella stessa casa',
     },
     summary: {
       en: 'Laura is another of the new Hufflepuffs of that year.',

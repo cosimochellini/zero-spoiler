@@ -246,8 +246,8 @@ export const hogwartsLinks = {
       it: 'Gatta che le sue piante possono guarire',
     },
     summary: {
-      en: 'Mrs Norris is petrified. Professor Sprout grows the Mandrakes needed to cure her.',
-      it: 'Mrs Purr viene pietrificata. La professoressa Sprite coltiva le mandragole che servono a guarirla.',
+      en: 'When Mrs Norris is petrified, Professor Sprout grows the Mandrakes needed to cure her.',
+      it: 'Quando Mrs Purr viene pietrificata, la professoressa Sprite coltiva le mandragole che servono a guarirla.',
     },
   },
   // patrick-delaney-podmore

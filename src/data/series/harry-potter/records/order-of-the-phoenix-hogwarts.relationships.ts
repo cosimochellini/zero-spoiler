@@ -62,12 +62,12 @@ const links = {
   anthonyGoldsteinHarry: {
     character: 'harry-potter',
     type: {
-      en: 'Boy who teaches him defence',
-      it: 'Ragazzo che gli insegna a difendersi',
+      en: 'Boy whose secret group he joins',
+      it: 'Ragazzo nel cui gruppo segreto entra',
     },
     summary: {
-      en: 'Anthony is in Dumbledore’s Army, the secret group where Harry teaches the others to defend themselves.',
-      it: 'Anthony è nell’Esercito di Silente, il gruppo segreto in cui Harry insegna agli altri a difendersi.',
+      en: 'Anthony puts his name on the list and joins Dumbledore’s Army. Harry shows the secret group how to disarm an enemy.',
+      it: 'Anthony mette il suo nome sulla lista ed entra nell’Esercito di Silente. Harry mostra al gruppo segreto come disarmare un nemico.',
     },
   },
   anthonyGoldsteinHarryTrain: {
@@ -136,8 +136,8 @@ const links = {
     character: 'neville-longbottom',
     type: { en: 'Her grandson', it: 'Suo nipote' },
     summary: {
-      en: 'Neville is about to leave for Hogwarts. He has to tell his grandmother that he has lost his toad again.',
-      it: 'Neville sta per partire per Hogwarts. Deve dire alla nonna che ha perso di nuovo il rospo.',
+      en: 'As he leaves for his first year at Hogwarts, Neville has to tell his grandmother that he has lost his toad again.',
+      it: 'Mentre parte per il primo anno a Hogwarts, Neville deve dire alla nonna che ha perso di nuovo il rospo.',
     },
   },
   nevillesGrandmotherNevilleRaised: {
@@ -223,8 +223,8 @@ const links = {
     character: 'albus-dumbledore',
     type: { en: 'Headmaster she trusts', it: 'Preside di cui si fida' },
     summary: {
-      en: 'The newspaper attacks Dumbledore. Neville’s grandmother has always trusted him, and she goes on doing so.',
-      it: 'Il giornale attacca Silente. La nonna di Neville si è sempre fidata di lui, e continua a farlo.',
+      en: 'When the newspaper attacks Dumbledore, Neville’s grandmother goes on trusting him, as she always has.',
+      it: 'Quando il giornale attacca Silente, la nonna di Neville continua a fidarsi di lui, come ha sempre fatto.',
     },
   },
   nevillesGrandmotherNevilleWard: {
@@ -475,7 +475,10 @@ const links = {
   },
   griseldaMarchbanksDumbledore: {
     character: 'albus-dumbledore',
-    type: { en: 'Headmaster she supports', it: 'Preside che sostiene' },
+    type: {
+      en: 'Headmaster whose side she takes',
+      it: 'Preside di cui prende le parti',
+    },
     summary: {
       en: 'The Ministry wants more power over Dumbledore’s school. Griselda Marchbanks takes his side.',
       it: 'Il Ministero vuole più potere sulla scuola di Silente. Griselda Marchbanks sta dalla parte di lui.',
@@ -495,12 +498,12 @@ const links = {
   griseldaMarchbanksUmbridgeExam: {
     character: 'dolores-umbridge',
     type: {
-      en: 'Headmistress she is not afraid of',
-      it: 'Preside che non la intimidisce',
+      en: 'Woman she is not afraid of',
+      it: 'Donna che non la intimidisce',
     },
     summary: {
-      en: 'Umbridge thinks that the Ministry will soon catch Dumbledore. Griselda Marchbanks tells her that she doubts it.',
-      it: 'La Umbridge crede che il Ministero prenderà presto Silente. Griselda Marchbanks le dice che ne dubita.',
+      en: 'On the day she arrives at Hogwarts Umbridge tells her that the Ministry will soon catch Dumbledore. Griselda Marchbanks answers that she doubts it.',
+      it: 'Il giorno del suo arrivo a Hogwarts la Umbridge le dice che il Ministero prenderà presto Silente. Griselda Marchbanks risponde che ne dubita.',
     },
   },
   griseldaMarchbanksHarry: {
@@ -563,8 +566,8 @@ const links = {
   michaelCornerHarry: {
     character: 'harry-potter',
     type: {
-      en: 'Boy who teaches him defence',
-      it: 'Ragazzo che gli insegna a difendersi',
+      en: 'Boy who agrees to teach him defence',
+      it: 'Ragazzo che accetta di insegnargli a difendersi',
     },
     summary: {
       en: 'Michael wants to learn how to defend himself, and Harry agrees to teach.',

@@ -481,12 +481,12 @@ export const philosophersStoneLinks = {
   petuniaHarryKnew: {
     character: 'harry-potter',
     type: {
-      en: 'Nephew she keeps in the dark',
-      it: 'Nipote a cui nasconde la verità',
+      en: 'Nephew she hid the truth from',
+      it: 'Nipote a cui ha nascosto la verità',
     },
     summary: {
-      en: 'Petunia knows that Harry is a wizard, as his mother was a witch, and hides it from him until Hagrid arrives.',
-      it: 'Petunia sa che Harry è un mago, perché sua madre era una strega, e glielo nasconde finché non arriva Hagrid.',
+      en: 'Petunia always knew that Harry was a wizard, as his mother was a witch. She hid it from him until Hagrid arrived.',
+      it: 'Petunia ha sempre saputo che Harry era un mago, perché sua madre era una strega. Glielo ha nascosto finché non è arrivato Hagrid.',
     },
   },
   petuniaVernon: {

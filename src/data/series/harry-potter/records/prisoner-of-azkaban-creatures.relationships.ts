@@ -96,10 +96,13 @@ export const azkabanCreatureLinks = {
   },
   crookshanksRon: {
     character: 'ron-weasley',
-    type: { en: 'Boy who cannot stand him', it: 'Ragazzo che non lo sopporta' },
+    type: {
+      en: 'Boy who complains about him',
+      it: 'Ragazzo che si lamenta di lui',
+    },
     summary: {
-      en: 'Crookshanks goes after Ron’s rat, and Ron complains to Hermione.',
-      it: 'Grattastinchi dà la caccia al topo di Ron, e Ron si lamenta con Hermione.',
+      en: 'From his first day with Hermione, Crookshanks goes after Ron’s rat. Ron complains to her.',
+      it: 'Fin dal primo giorno con Hermione, Grattastinchi dà la caccia al topo di Ron. Ron se ne lamenta con lei.',
     },
   },
   crookshanksScabbers: {
@@ -311,8 +314,8 @@ export const azkabanCreatureLinks = {
   buckbeakHagrid: {
     character: 'rubeus-hagrid',
     type: {
-      en: 'Teacher who looks after him',
-      it: 'Insegnante che si occupa di lui',
+      en: 'Teacher who shows him to his class',
+      it: 'Insegnante che lo mostra alla classe',
     },
     summary: {
       en: 'At his first lesson, Hagrid shows the students how to approach Buckbeak.',
@@ -515,8 +518,8 @@ export const azkabanCreatureLinks = {
   peterRon: {
     character: 'ron-weasley',
     type: {
-      en: 'Boy he lives with as a rat',
-      it: 'Ragazzo con cui vive come topo',
+      en: 'Boy he lived with as a rat',
+      it: 'Ragazzo con cui ha vissuto come topo',
     },
     summary: {
       en: 'For twelve years Peter hides in Ron’s family in the shape of a rat. Ron calls him Scabbers.',

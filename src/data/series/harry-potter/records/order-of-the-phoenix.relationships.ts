@@ -10,6 +10,14 @@ import { NOT_SHOWN } from './saga'
  * docs/content-provenance/harry-potter-relationships.json.
  */
 const links = {
+  kreacherSiriusDead: {
+    character: 'sirius-black',
+    type: { en: 'Master he despised', it: 'Padrone che disprezzava' },
+    summary: {
+      en: 'Sirius dies at the Ministry. Kreacher had to obey him, but said that he had broken his mother’s heart. Sirius treated him harshly.',
+      it: 'Sirius muore al Ministero. Kreacher doveva obbedirgli, ma diceva che aveva spezzato il cuore di sua madre. Sirius lo trattava con durezza.',
+    },
+  },
   // nymphadora-tonks
   nymphadoraTonksHarry: {
     character: 'harry-potter',
@@ -131,7 +139,10 @@ const links = {
   },
   nymphadoraTonksSiriusFight: {
     character: 'sirius-black',
-    type: { en: 'Fellow member of the Order', it: 'Compagno nell’Ordine' },
+    type: {
+      en: 'Comrade lost in the battle',
+      it: 'Compagno perso in battaglia',
+    },
     summary: {
       en: 'Tonks and Sirius go to the Ministry together to save Harry. Sirius dies in that battle.',
       it: 'Tonks e Sirius vanno insieme al Ministero per salvare Harry. In quella battaglia Sirius muore.',
@@ -234,10 +245,7 @@ const links = {
   },
   kingsleyShackleboltDumbledore: {
     character: 'albus-dumbledore',
-    type: {
-      en: 'Headmaster he secretly serves',
-      it: 'Preside che serve in segreto',
-    },
+    type: { en: 'Wizard he secretly serves', it: 'Mago che serve in segreto' },
     summary: {
       en: 'Kingsley goes with Fudge to arrest Dumbledore, but he is on Dumbledore’s side. Dumbledore knocks him out too, to protect his secret.',
       it: 'Kingsley va con Caramell ad arrestare Silente, ma sta dalla sua parte. Silente stordisce anche lui, per proteggere il segreto.',
@@ -272,10 +280,7 @@ const links = {
   },
   kingsleyShackleboltDumbledoreF: {
     character: 'albus-dumbledore',
-    type: {
-      en: 'Headmaster he secretly serves',
-      it: 'Preside che serve in segreto',
-    },
+    type: { en: 'Wizard he secretly serves', it: 'Mago che serve in segreto' },
     summary: {
       en: 'Kingsley works at the Ministry but belongs to the Order. He is there when Dumbledore escapes arrest in a flash of fire.',
       it: 'Kingsley lavora al Ministero ma fa parte dell’Ordine. È presente quando Silente sfugge all’arresto in una fiammata.',
@@ -302,7 +307,10 @@ const links = {
   },
   kingsleyShackleboltSiriusFight: {
     character: 'sirius-black',
-    type: { en: 'Fellow member of the Order', it: 'Compagno nell’Ordine' },
+    type: {
+      en: 'Comrade lost in the battle',
+      it: 'Compagno perso in battaglia',
+    },
     summary: {
       en: 'Kingsley and Sirius go to the Ministry together to save Harry. Sirius dies in that battle.',
       it: 'Kingsley e Sirius vanno insieme al Ministero per salvare Harry. In quella battaglia Sirius muore.',
@@ -321,7 +329,7 @@ const links = {
   },
   kingsleyShackleboltSiriusTibet: {
     character: 'sirius-black',
-    type: { en: 'Friend he covers for', it: 'Amico che protegge' },
+    type: { en: 'Friend he covered for', it: 'Amico che proteggeva' },
     summary: {
       en: 'Kingsley leads the hunt for Sirius and sends it the wrong way. Then Sirius dies at the Ministry, where both have gone to fight.',
       it: 'Kingsley guida la caccia a Sirius e la manda fuori strada. Poi Sirius muore al Ministero, dove sono andati tutti e due a combattere.',
@@ -764,12 +772,12 @@ const links = {
   lunaLovegoodTeacher: {
     character: 'harry-potter',
     type: {
-      en: 'Boy who teaches her Defence',
-      it: 'Ragazzo che le insegna Difesa',
+      en: 'Boy whose secret group she joins',
+      it: 'Ragazzo nel cui gruppo segreto entra',
     },
     summary: {
-      en: 'Luna believes Harry’s word about Voldemort. She joins the group he teaches in secret.',
-      it: 'Luna crede alle parole di Harry su Voldemort. Entra nel gruppo a cui lui insegna in segreto.',
+      en: 'Luna believes Harry’s word about Voldemort. When he agrees to teach Defence in secret, she joins the group.',
+      it: 'Luna crede alle parole di Harry su Voldemort. Quando lui accetta di insegnare Difesa in segreto, entra nel gruppo.',
     },
   },
   lunaLovegoodLion: {
@@ -1074,6 +1082,17 @@ export const phoenixLeadRelationships = {
       value: [
         links.kreacherMistress,
         links.kreacherSiriusHate,
+        links.kreacherGift,
+        links.kreacherHarry,
+        links.kreacherElladora,
+      ],
+    },
+    {
+      ...NOT_SHOWN,
+      chapter: 129,
+      value: [
+        links.kreacherMistress,
+        links.kreacherSiriusDead,
         links.kreacherGift,
         links.kreacherHarry,
         links.kreacherElladora,

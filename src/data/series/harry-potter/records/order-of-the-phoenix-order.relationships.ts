@@ -545,8 +545,8 @@ const links = {
   sturgisPodmoreLucius: {
     character: 'lucius-malfoy',
     type: {
-      en: 'Death Eater who controls him',
-      it: 'Mangiamorte che lo controlla',
+      en: 'Death Eater who put him under a curse',
+      it: 'Mangiamorte che lo ha stregato',
     },
     summary: {
       en: 'Lucius Malfoy put Sturgis under the Imperius Curse. That is why he tried to get through the door.',

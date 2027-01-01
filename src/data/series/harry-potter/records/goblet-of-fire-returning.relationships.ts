@@ -151,8 +151,8 @@ export const gobletReturningLinks = {
       it: 'Padrino che torna per lui',
     },
     summary: {
-      en: 'Sirius comes back to be near Harry. He hides in a cave by Hogsmeade, and goes about in the shape of a dog.',
-      it: 'Sirius torna per stare vicino a Harry. Si nasconde in una grotta vicino a Hogsmeade, e va in giro in forma di cane.',
+      en: 'During the tournament Sirius comes back to be near Harry. He hides in a cave by Hogsmeade, and Harry, Ron and Hermione bring him food there.',
+      it: 'Durante il torneo Sirius torna per stare vicino a Harry. Si nasconde in una grotta vicino a Hogsmeade, e Harry, Ron e Hermione gli portano lì da mangiare.',
     },
   },
   harryVoldemortBlood4: {
@@ -477,10 +477,13 @@ export const gobletReturningLinks = {
   },
   percyCrouchPlace4: {
     character: 'barty-crouch',
-    type: { en: 'Boss he stands in for', it: 'Capo che sostituisce' },
+    type: {
+      en: 'Boss whose place he takes at the tournament',
+      it: 'Capo di cui prende il posto al torneo',
+    },
     summary: {
-      en: 'Percy admires Crouch and becomes his assistant. When Crouch stays away from the tournament, Percy takes his place.',
-      it: 'Percy ammira Crouch e diventa il suo assistente. Quando Crouch non viene al torneo, Percy prende il suo posto.',
+      en: 'Percy works hard for Crouch, and becomes his assistant. When Crouch stays away from the tournament, Percy goes instead of him.',
+      it: 'Percy lavora sodo per Crouch, e diventa il suo assistente. Quando Crouch non viene al torneo, Percy ci va al posto suo.',
     },
   },
   percyMundungus4: {
@@ -941,8 +944,8 @@ export const gobletReturningLinks = {
       it: 'Servo che si prende cura di lui',
     },
     summary: {
-      en: 'Voldemort is weak, and Pettigrew looks after him. Voldemort knows that he does it out of fear.',
-      it: 'Voldemort è debole, e Minus si prende cura di lui. Voldemort sa che lo fa per paura.',
+      en: 'In the Riddle House Voldemort is weak, and Pettigrew looks after him. Voldemort knows that he does it out of fear.',
+      it: 'Nella casa dei Riddle Voldemort è debole, e Minus si prende cura di lui. Voldemort sa che lo fa per paura.',
     },
   },
   voldemortFrank4: {
@@ -1030,8 +1033,8 @@ export const gobletReturningLinks = {
       it: 'Servo che manda a Hogwarts',
     },
     summary: {
-      en: 'Mr Crouch’s son teaches at Hogwarts as Moody, on Voldemort’s orders. He sees to it that Harry reaches the Cup.',
-      it: 'Il figlio del signor Crouch insegna a Hogwarts fingendosi Moody, per ordine di Voldemort. Fa in modo che Harry arrivi alla Coppa.',
+      en: 'For a whole year Mr Crouch’s son pretends to be Moody at Hogwarts, on Voldemort’s orders. He sees to it that Harry reaches the Cup.',
+      it: 'Per un anno intero il figlio del signor Crouch si finge Moody a Hogwarts, per ordine di Voldemort. Fa in modo che Harry arrivi alla Coppa.',
     },
   },
   // vernon-dursley

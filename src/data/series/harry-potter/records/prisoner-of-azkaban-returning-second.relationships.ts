@@ -33,10 +33,13 @@ export const azkabanSecondLinks = {
   },
   scabbersRonFooled: {
     character: 'ron-weasley',
-    type: { en: 'Boy he deceives', it: 'Ragazzo che inganna' },
+    type: {
+      en: 'Boy he deceived for years',
+      it: 'Ragazzo che ha ingannato per anni',
+    },
     summary: {
-      en: 'Ron looks after Scabbers for years, and does not know that he is a wizard.',
-      it: 'Ron si prende cura di Crosta per anni, e non sa che è un mago.',
+      en: 'Ron looked after Scabbers for years, and did not know that he was a wizard.',
+      it: 'Ron si è preso cura di Crosta per anni, senza sapere che era un mago.',
     },
   },
   scabbersVoldemort: {
@@ -193,8 +196,8 @@ export const azkabanSecondLinks = {
     character: 'harry-potter',
     type: { en: 'Boy he warns', it: 'Ragazzo che mette in guardia' },
     summary: {
-      en: 'Arthur fears that Sirius Black is after Harry. He asks Harry not to go looking for him.',
-      it: 'Arthur teme che Sirius Black voglia trovare Harry. Gli chiede di non andare a cercarlo.',
+      en: 'Before Harry’s third year at Hogwarts, Arthur fears that Sirius Black is after him. He asks Harry not to go looking for Black.',
+      it: 'Prima del terzo anno di Harry a Hogwarts, Arthur teme che Sirius Black voglia trovarlo. Chiede a Harry di non andare a cercarlo.',
     },
   },
   // molly-weasley
@@ -205,8 +208,8 @@ export const azkabanSecondLinks = {
       it: 'Marito con cui non è d’accordo',
     },
     summary: {
-      en: 'Arthur wants to warn Harry about Sirius Black. Molly would rather not frighten him.',
-      it: 'Arthur vuole mettere in guardia Harry su Sirius Black. Molly preferisce non spaventarlo.',
+      en: 'Before Harry’s third year at Hogwarts, Arthur wants to warn him about Sirius Black. Molly would rather not frighten him.',
+      it: 'Prima del terzo anno di Harry a Hogwarts, Arthur vuole metterlo in guardia su Sirius Black. Molly preferisce non spaventarlo.',
     },
   },
   mollyPercy: {
@@ -239,8 +242,8 @@ export const azkabanSecondLinks = {
       it: 'Cercatore che gli fa vincere la Coppa',
     },
     summary: {
-      en: 'It is Wood’s last year at Hogwarts. Harry catches the Snitch in the final, and Gryffindor wins the Quidditch Cup.',
-      it: 'È l’ultimo anno di Baston a Hogwarts. Harry prende il Boccino in finale, e Grifondoro vince la Coppa del Quidditch.',
+      en: 'In Wood’s last year at Hogwarts, Harry catches the Snitch in the final, and Gryffindor wins the Quidditch Cup.',
+      it: 'Nell’ultimo anno di Baston a Hogwarts, Harry prende il Boccino in finale, e Grifondoro vince la Coppa del Quidditch.',
     },
   },
   woodMcgonagallBroom: {
@@ -447,10 +450,10 @@ export const azkabanSecondLinks = {
   // dean-thomas
   deanHagrid: {
     character: 'rubeus-hagrid',
-    type: { en: 'New teacher he likes', it: 'Nuovo insegnante che gli piace' },
+    type: { en: 'Teacher he likes', it: 'Insegnante che gli piace' },
     summary: {
-      en: 'Dean is glad that Hagrid is teaching, but steps back when he sees the hippogriffs.',
-      it: 'Dean è contento che Hagrid insegni, ma si tira indietro quando vede gli ippogrifi.',
+      en: 'Dean is glad that Hagrid becomes a teacher, but steps back when he sees the hippogriffs.',
+      it: 'Dean è contento che Hagrid diventi insegnante, ma si tira indietro quando vede gli ippogrifi.',
     },
   },
   deanLupin: {
@@ -476,8 +479,8 @@ export const azkabanSecondLinks = {
   pomfreyLupin: {
     character: 'remus-lupin',
     type: {
-      en: 'Teacher who knows the cure',
-      it: 'Insegnante che conosce la cura',
+      en: 'Teacher who gives the right cure',
+      it: 'Insegnante che dà il rimedio giusto',
     },
     summary: {
       en: 'Lupin has already given Harry chocolate after the Dementor, and Madam Pomfrey is pleased.',
@@ -671,10 +674,13 @@ export const azkabanSecondLinks = {
   // madam-hooch
   hoochHarryGuard: {
     character: 'harry-potter',
-    type: { en: 'Player she watches over', it: 'Giocatore che sorveglia' },
+    type: {
+      en: 'Player she has to watch over',
+      it: 'Giocatore che deve sorvegliare',
+    },
     summary: {
-      en: 'With Sirius Black on the run, McGonagall asks Madam Hooch to be there when Harry trains in the evening.',
-      it: 'Con Sirius Black in fuga, la McGranitt chiede a Madama Bumb di essere presente quando Harry si allena la sera.',
+      en: 'In Harry’s third year Sirius Black is on the run. McGonagall asks Madam Hooch to be there when Harry trains in the evening.',
+      it: 'Al terzo anno di Harry, Sirius Black è in fuga. La McGranitt chiede a Madama Bumb di essere presente quando Harry si allena la sera.',
     },
   },
 } satisfies Record<string, Relationship>

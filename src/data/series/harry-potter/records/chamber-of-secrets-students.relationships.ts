@@ -169,8 +169,8 @@ export const studentLinks = {
   terryLockhart: {
     character: 'gilderoy-lockhart',
     type: {
-      en: 'Teacher who runs the Duelling Club',
-      it: 'Insegnante che tiene il Club dei Duellanti',
+      en: 'Teacher who opens the Duelling Club',
+      it: 'Insegnante che apre il Club dei Duellanti',
     },
     summary: {
       en: 'Terry is hurt at the Duelling Club, and Lockhart tells him to pinch the wound to stop the bleeding.',
@@ -400,7 +400,10 @@ export const studentLinks = {
   },
   flintDraco: {
     character: 'draco-malfoy',
-    type: { en: 'New Seeker', it: 'Nuovo Cercatore' },
+    type: {
+      en: 'Seeker he brings into the team',
+      it: 'Cercatore che porta in squadra',
+    },
     summary: {
       en: 'Flint brings Draco to training as the team’s new Seeker.',
       it: 'Flitt porta Draco all’allenamento come nuovo Cercatore della squadra.',
@@ -417,7 +420,10 @@ export const studentLinks = {
   // adrian-pucey
   puceyFlint: {
     character: 'marcus-flint',
-    type: { en: 'Captain', it: 'Capitano' },
+    type: {
+      en: 'Captain in Harry’s first match',
+      it: 'Capitano nella prima partita di Harry',
+    },
     summary: {
       en: 'Flint leads Slytherin’s Quidditch team when Harry starts to play. Pucey is on it.',
       it: 'Flitt guida la squadra di Quidditch di Serpeverde quando Harry comincia a giocare. Pucey ne fa parte.',
@@ -516,8 +522,8 @@ export const studentLinks = {
   fawcettLockhart: {
     character: 'gilderoy-lockhart',
     type: {
-      en: 'Teacher who runs the Duelling Club',
-      it: 'Insegnante che tiene il Club dei Duellanti',
+      en: 'Teacher who opens the Duelling Club',
+      it: 'Insegnante che apre il Club dei Duellanti',
     },
     summary: {
       en: 'Fawcett is hurt at the Duelling Club, in front of Lockhart.',

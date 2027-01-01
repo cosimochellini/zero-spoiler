@@ -700,7 +700,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
       [
         34,
         [
-          'tom-riddle: Heir who commands it',
+          'tom-riddle: Heir who sets it on Harry',
           'harry-potter: Boy who kills it',
           'salazar-slytherin: Wizard who left it there',
           'moaning-myrtle: Girl it killed',
@@ -713,7 +713,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
       [
         2,
         [
-          'tom-riddle: Heir who commands it',
+          'tom-riddle: Heir who sets it on Harry',
           'harry-potter: Boy who kills it',
           'salazar-slytherin: Wizard who left it there',
           'moaning-myrtle: Girl it killed',
@@ -1239,7 +1239,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
     ],
   },
   'terry-boot': {
-    chapter: [[28, ['gilderoy-lockhart: Teacher who runs the Duelling Club']]],
+    chapter: [[28, ['gilderoy-lockhart: Teacher who opens the Duelling Club']]],
     episode: [],
     film: [],
   },
@@ -1414,7 +1414,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
         24,
         [
           'oliver-wood: Rival captain',
-          'draco-malfoy: New Seeker',
+          'draco-malfoy: Seeker he brings into the team',
           'lucius-malfoy: Man who pays for the brooms',
         ],
       ],
@@ -1426,16 +1426,16 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
         2,
         [
           'oliver-wood: Rival captain',
-          'draco-malfoy: New Seeker',
+          'draco-malfoy: Seeker he brings into the team',
           'lucius-malfoy: Man who pays for the brooms',
         ],
       ],
     ],
   },
   'adrian-pucey': {
-    chapter: [[11, ['marcus-flint: Captain']]],
+    chapter: [[11, ['marcus-flint: Captain in Harry’s first match']]],
     episode: [],
-    film: [[1, ['marcus-flint: Captain']]],
+    film: [[1, ['marcus-flint: Captain in Harry’s first match']]],
   },
   'bletchley': {
     chapter: [
@@ -1495,7 +1495,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
     film: [],
   },
   'miss-fawcett': {
-    chapter: [[28, ['gilderoy-lockhart: Teacher who runs the Duelling Club']]],
+    chapter: [[28, ['gilderoy-lockhart: Teacher who opens the Duelling Club']]],
     episode: [],
     film: [],
   },

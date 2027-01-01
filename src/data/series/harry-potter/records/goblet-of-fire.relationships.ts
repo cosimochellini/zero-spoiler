@@ -40,7 +40,10 @@ export const gobletLeadLinks = {
   },
   viktorKrumKarkaroff: {
     character: 'igor-karkaroff',
-    type: { en: 'Headmaster of his school', it: 'Preside della sua scuola' },
+    type: {
+      en: 'Headmaster who brings him to Hogwarts',
+      it: 'Preside che lo porta a Hogwarts',
+    },
     summary: {
       en: 'Karkaroff brings Krum and other Durmstrang students to Hogwarts for the Triwizard Tournament.',
       it: 'Karkaroff porta Krum e altri studenti di Durmstrang a Hogwarts per il Torneo Tremaghi.',
@@ -345,8 +348,8 @@ export const gobletLeadLinks = {
   bartyCrouchSiriusHeart: {
     character: 'sirius-black',
     type: {
-      en: 'Man who has a low opinion of him',
-      it: 'Uomo che non lo stima',
+      en: 'Man who tells Harry about him',
+      it: 'Uomo che parla di lui a Harry',
     },
     summary: {
       en: 'Sirius tells Harry that Mr Crouch sent his own son to Azkaban.',
@@ -875,7 +878,10 @@ export const gobletLeadLinks = {
   // fleur-delacour
   fleurMaxime: {
     character: 'madame-maxime',
-    type: { en: 'Headmistress', it: 'Preside' },
+    type: {
+      en: 'Headmistress who brings her to Hogwarts',
+      it: 'Preside che la porta a Hogwarts',
+    },
     summary: {
       en: 'Madame Maxime brings Fleur to Hogwarts. The goblet chooses her as the champion of Beauxbatons.',
       it: 'Madame Maxime porta Fleur a Hogwarts. Il calice la sceglie come campionessa di Beauxbatons.',

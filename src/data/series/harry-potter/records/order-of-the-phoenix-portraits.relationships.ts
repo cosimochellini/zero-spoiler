@@ -61,8 +61,8 @@ const links = {
       it: 'Parente che cancella dall’albero',
     },
     summary: {
-      en: 'Alphard left gold to Sirius. Sirius thinks that is why Mrs Black burned his name off the tapestry too.',
-      it: 'Alphard lasciò dell’oro a Sirius. Secondo Sirius è per questo che la Signora Black bruciò anche il suo nome sull’arazzo.',
+      en: 'Alphard left gold to Sirius. Mrs Black burned his name off the tapestry too, and Sirius tells Harry that this is probably why.',
+      it: 'Alphard lasciò dell’oro a Sirius. La Signora Black bruciò anche il suo nome sull’arazzo, e Sirius dice a Harry che il motivo è probabilmente questo.',
     },
   },
   mrsBlackAraminta: {
@@ -175,8 +175,8 @@ const links = {
       it: 'Parente che lo cancella dall’albero',
     },
     summary: {
-      en: 'Mrs Black burned Alphard’s name off the tapestry. Sirius thinks it was because Alphard had left him gold.',
-      it: 'La Signora Black bruciò il nome di Alphard sull’arazzo. Secondo Sirius fu perché gli aveva lasciato dell’oro.',
+      en: 'Mrs Black burned Alphard’s name off the tapestry. Sirius tells Harry that it was probably because Alphard had left him gold.',
+      it: 'La Signora Black bruciò il nome di Alphard sull’arazzo. Sirius dice a Harry che probabilmente fu perché Alphard gli aveva lasciato dell’oro.',
     },
   },
   // araminta-meliflua
@@ -399,12 +399,12 @@ const links = {
   urquhartRackharrowArthur: {
     character: 'arthur-weasley',
     type: {
-      en: 'Patient in the ward with his portrait',
-      it: 'Paziente del reparto con il suo ritratto',
+      en: 'Patient taken to the ward with his portrait',
+      it: 'Paziente portato nel reparto con il suo ritratto',
     },
     summary: {
-      en: 'Mr Weasley lies in the ward at St Mungo’s where the portrait of Urquhart Rackharrow hangs.',
-      it: 'Il signor Weasley è ricoverato nel reparto del San Mungo dove è appeso il ritratto di Urquhart Rackharrow.',
+      en: 'After the snake’s attack Mr Weasley is taken to St Mungo’s. They put him in the ward where the portrait of Urquhart Rackharrow hangs.',
+      it: 'Dopo l’attacco del serpente il signor Weasley viene portato al San Mungo. Lo mettono nel reparto dove è appeso il ritratto di Urquhart Rackharrow.',
     },
   },
   urquhartRackharrowHarry: {
@@ -429,10 +429,13 @@ const links = {
   },
   fortescueHeadmasterDumbledore: {
     character: 'albus-dumbledore',
-    type: { en: 'Headmaster he serves', it: 'Preside che serve' },
+    type: {
+      en: 'Headmaster he stands up for',
+      it: 'Preside di cui prende le difese',
+    },
     summary: {
-      en: 'The portraits of old heads of Hogwarts must help Dumbledore. Fortescue takes that duty seriously.',
-      it: 'I ritratti degli ex presidi di Hogwarts devono aiutare Silente. Fortescue prende sul serio questo dovere.',
+      en: 'On the night Mr Weasley is hurt, Dumbledore needs help from the portraits of the old heads. Fortescue thinks it is their duty to obey.',
+      it: 'La notte in cui il signor Weasley è ferito, Silente chiede aiuto ai ritratti degli ex presidi. Per Fortescue obbedire è un dovere.',
     },
   },
   fortescueHeadmasterPhineas: {
