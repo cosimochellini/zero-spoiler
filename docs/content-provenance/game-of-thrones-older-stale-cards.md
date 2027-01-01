@@ -89,11 +89,12 @@ keeps "Counts" and "Split" in step; it changes nothing else here.
 
 ## Counts
 
-- Title and office cards: 351 to change or done (190 in the show, 161 in the
-  books), on 144 owners; 198 kept. The sweep listed 347 (187 show, 160 books) on
+- Title and office cards: 354 to change or done (193 in the show, 161 in the
+  books), on 146 owners; 198 kept. The sweep listed 347 (187 show, 160 books) on
   143 owners and 191 kept. The batches added Hugh's card on Jory in both media
-  and Daario's on Mero, a kept row it changed (#2732), Robert's card on Joffrey,
-  a sibling (#2716), and 8 kept rows from the unjudged hits (#2732).
+  and Daario's on Mero, a kept row it changed (#2732), 4 siblings (#2716):
+  Robert's card on Joffrey, Hot Pie's on Arya, and Othor's and Jafer's on
+  Benjen, and 8 kept rows from the unjudged hits (#2732).
 - Present-state cards: 263 read (95 show, 168 books), carried more than three
   episodes or more than ten chapters with "now", "still", "is to marry",
   "promised to" or "await" in any form: 16 to change (6 in the show, 10 in the
@@ -120,8 +121,9 @@ in the past tense.
 Suggested issues, each under the 80-card cap:
 
 1. Show, the North, the Wall and Essos (Jon, Jeor, Robb, Eddard, Mance, Ramsay,
-   Walder, Balon, Theon, Lysa, Petyr, Drogo): 79 cards (#2716), and Robert's
-   card on Joffrey, a sibling found in review: 80.
+   Walder, Balon, Theon, Lysa, Petyr, Drogo): 79 cards (#2716), and 4 siblings
+   found in review: Robert's card on Joffrey, Hot Pie's on Arya, and Othor's and
+   Jafer's on Benjen: 83.
 2. Show, the crown and the south (Robert, Joffrey, Tommen, Cersei, Margaery,
    Renly, Stannis, Selyse, Tywin, Kevan, Jaime, Tyrion, Pycelle, Varys, Mace,
    Davos, the High Sparrow, the Martells, Myrcella): 98 cards, over the cap, so
@@ -259,6 +261,7 @@ Suggested issues, each under the 80-card cap:
 | bronn              | areo-hotah         | 51–56 | 51  | kept         | Late captain · Prince Doran’s captain, who elbowed Bronn to the floor for the blow to Trystane.                                                                            | type is "Late"                                                                                                                |
 | doran-martell      | areo-hotah         | 51–73 | 51  | kept         | Captain of his guards · The captain of his guards, stabbed in the back and killed as Ellaria strikes at Doran.                                                             | "stabbed … and killed" dates the title                                                                                        |
 | obara-sand         | areo-hotah         | 51–59 | 51  | kept         | Prince’s late captain · Prince Doran’s captain, who once brought Obara from the cells.                                                                                     | type is "Prince’s late captain"                                                                                               |
+| hot-pie            | arya-stark         | 62–73 | 68  | done (#2716) | Friend · The girl he fled Harrenhal with, who walks into the inn at the Crossroads where he bakes.                                                                         | sibling of the arya-stark row on jon-snow: "Jon is King in the North" told as present after Jon has bent the knee             |
 | aeron-greyjoy      | balon-greyjoy      | 55–73 | 52  | done (#2716) | Late brother · His brother the king, whose funeral Aeron led.                                                                                                              | opener names by title; in place at 55                                                                                         |
 | asha-greyjoy       | balon-greyjoy      | 52–54 | 52  | done (#2716) | Late father · Her father, the king, who would not end the war in the North and was killed on a bridge at Pyke.                                                             | opener names by title                                                                                                         |
 | asha-greyjoy       | balon-greyjoy      | 55–56 | 52  | done (#2716) | Late father · Her father, the king, killed on a bridge at Pyke.                                                                                                            | opener names by title; in place at 55                                                                                         |
@@ -270,6 +273,8 @@ Suggested issues, each under the 80-card cap:
 | daario-naharis     | barristan-selmy    | 45–49 | 44  | kept         | Queen’s knight · The queen’s old knight, who took a day off on Daario’s word that Daario would guard her.                                                                  | "Queen’s knight" is a relation type; the opener is a past scene (borderline)                                                  |
 | hizdahr-zo-loraq   | barristan-selmy    | 45–48 | 44  | kept         | Queen’s knight · The queen’s old knight, killed by the Sons of the Harpy.                                                                                                  | "killed by the Sons of the Harpy" dates the title (borderline)                                                                |
 | hizdahr-zo-loraq   | barristan-selmy    | 49–73 | 44  | kept         | Queen’s knight · The queen’s old knight, killed by the Sons of the Harpy.                                                                                                  | "killed by the Sons of the Harpy" dates the title (borderline)                                                                |
+| jafer-flowers      | benjen-stark       | 8–73  | 56  | done (#2716) | Ranger he rode with · The ranger at the head of the party Jafer rode out with.                                                                                             | sibling found in verification: "Benjen has not come back" after Benjen turns up beyond the Wall, "Blood of My Blood" (56)     |
+| othor              | benjen-stark       | 8–73  | 56  | done (#2716) | Ranger he rode with · The ranger at the head of the party Othor rode out with.                                                                                             | sibling found in verification: "Benjen has not come back" after Benjen turns up beyond the Wall, "Blood of My Blood" (56)     |
 | high-sparrow       | cersei-lannister   | 60–73 | 60  | change       | Accused · The king’s mother, who does not come to her trial.                                                                                                               | opener names by title                                                                                                         |
 | loras-tyrell       | cersei-lannister   | 60–71 | 60  | kept         | Former intended bride · The queen mother he was to marry, to be tried on the same day.                                                                                     | opener names a past scene                                                                                                     |
 | mace-tyrell        | cersei-lannister   | 60–71 | 60  | change       | Queen mother · The queen mother, who does not come to her trial.                                                                                                           | living title; opener names by title                                                                                           |

@@ -1928,7 +1928,8 @@ const CARRIED: {
   },
   { owner: 'hot-pie', person: 'brienne-of-tarth', from: 61, through: 73 },
   { owner: 'hot-pie', person: 'podrick-payne', from: 61, through: 73 },
-  { owner: 'hot-pie', person: 'arya-stark', from: 62, through: 73 },
+  // Told in the past from "Winterfell" (68), in thronesOlderStaleNorth (#2716).
+  { owner: 'hot-pie', person: 'arya-stark', from: 62, through: 67 },
   { owner: 'hot-pie', person: 'gendry', from: 61, through: 73 },
   { owner: 'hot-pie', person: 'thoros-of-myr', from: 61, through: 73 },
   { owner: 'lyanna-mormont', person: 'jon-snow', from: 62, through: 67 },

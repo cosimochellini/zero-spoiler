@@ -74,8 +74,8 @@ const PINS: StalePin[] = [
     bookEvent: 50,
     type: { en: 'Enemy', it: 'Nemico' },
     words: {
-      en: 'Eddard Stark, then Robert’s Hand.',
-      it: 'Eddard Stark, allora Primo Cavaliere di Robert.',
+      en: 'Eddard Stark, then Robert’s Hand. He found out that her children are Jaime’s and told her to flee. When Robert dies, she has him seized.',
+      it: 'Eddard Stark, allora Primo Cavaliere di Robert. Ha scoperto che i figli della regina sono di Jaime e le ha detto di fuggire. Alla morte di Robert, Cersei fa arrestare Eddard.',
     },
   },
   {
@@ -137,8 +137,8 @@ const PINS: StalePin[] = [
     },
     type: { en: 'Councillor', it: 'Consigliere' },
     words: {
-      en: 'Eddard Stark, then Robert’s Hand.',
-      it: 'Eddard Stark, allora Primo Cavaliere di Robert.',
+      en: 'Eddard Stark, then Robert’s Hand. As Robert lay dying, Renly offered him men to seize the queen’s children, and Eddard refused.',
+      it: 'Eddard Stark, allora Primo Cavaliere di Robert. Mentre Robert moriva, Renly ha offerto a Eddard degli uomini per prendere i figli della regina, ed Eddard ha rifiutato.',
     },
     retyped: false,
   },
@@ -703,8 +703,8 @@ const PINS: StalePin[] = [
     bookEvent: 195,
     type: { en: 'Brother', it: 'Fratello' },
     words: {
-      en: 'Her brother Robb, then King in the North.',
-      it: 'Suo fratello Robb, allora Re del Nord.',
+      en: 'Her brother Robb, then King in the North. She learned that he had been killed at a wedding.',
+      it: 'Suo fratello Robb, allora Re del Nord. Sansa ha saputo che era stato ucciso durante un matrimonio.',
     },
   },
   {
@@ -715,8 +715,8 @@ const PINS: StalePin[] = [
     bookEvent: 195,
     type: { en: 'Brother', it: 'Fratello' },
     words: {
-      en: 'Her brother Robb, then King in the North.',
-      it: 'Suo fratello Robb, allora Re del Nord.',
+      en: 'Her brother Robb, then King in the North. She learned that he had been killed at a wedding.',
+      it: 'Suo fratello Robb, allora Re del Nord. Sansa ha saputo che era stato ucciso durante un matrimonio.',
     },
   },
   {
@@ -1222,7 +1222,7 @@ const PINS: StalePin[] = [
     type: { en: 'Betrayer', it: 'Traditore' },
     words: {
       en: 'Walder Frey, then lord of the Twins, who insulted him and his queen, accepted his apology and gave him guest welcome.',
-      it: 'Walder Frey, allora signore delle Torri Gemelle, che ha insultato Robb e la regina, ha accettato le sue scuse e lo ha accolto come ospite.',
+      it: 'Walder Frey, allora signore delle Torri Gemelle, che ha insultato Robb e la regina, ha accettato le scuse di Robb e lo ha accolto come ospite.',
     },
     retyped: false,
     snapshot: true,
@@ -1310,6 +1310,55 @@ const PINS: StalePin[] = [
     words: {
       en: 'Theon, then a prince, whom he advised to take the black.',
       it: 'Theon, allora principe, a cui Luwin ha consigliato di vestire il nero.',
+    },
+    retyped: false,
+    snapshot: true,
+  },
+  // Siblings found in verification (#2716): cards that still told Benjen as
+  // missing after he turns up beyond the Wall in "Blood of My Blood" (56),
+  // and Hot Pie's card telling Jon's kingship as present after he has bent
+  // the knee, by "Winterfell" (68).
+  {
+    owner: 'jafer-flowers',
+    person: 'benjen-stark',
+    at: 56,
+    through: 73,
+    type: {
+      en: 'Ranger he rode with',
+      it: 'Ranger al cui seguito era partito',
+    },
+    words: {
+      en: 'Benjen never came back to Castle Black.',
+      it: 'Benjen non è mai tornato a Castello Nero.',
+    },
+    retyped: false,
+    snapshot: true,
+  },
+  {
+    owner: 'othor',
+    person: 'benjen-stark',
+    at: 56,
+    through: 73,
+    type: {
+      en: 'Ranger he rode with',
+      it: 'Ranger al cui seguito era partito',
+    },
+    words: {
+      en: 'Benjen never came back to Castle Black.',
+      it: 'Benjen non è mai tornato a Castello Nero.',
+    },
+    retyped: false,
+    snapshot: true,
+  },
+  {
+    owner: 'hot-pie',
+    person: 'arya-stark',
+    at: 68,
+    through: 73,
+    type: { en: 'Friend', it: 'Amica' },
+    words: {
+      en: 'He told her that the Boltons were dead and Jon was King in the North,',
+      it: 'Le ha raccontato che i Bolton erano morti e che Jon era Re del Nord,',
     },
     retyped: false,
     snapshot: true,

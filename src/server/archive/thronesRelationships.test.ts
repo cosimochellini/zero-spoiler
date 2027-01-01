@@ -1171,13 +1171,17 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   },
   // The show's older stale cards on the North, the Wall and Essos (#2716),
   // the last batch of #2709: the first stage-6 snapshots of Aemon, where
-  // Jon gives up his command in "Oathbreaker" (53), and of Catelyn, Robb,
-  // Stevron and Talisa, at Walder's death in "The Winds of Winter" (60).
+  // Jon gives up his command in "Oathbreaker" (53), of Othor and Jafer
+  // Flowers, where Benjen turns up beyond the Wall in "Blood of My Blood"
+  // (56), and of Catelyn, Robb, Stevron and Talisa, at Walder's death in "The
+  // Winds of Winter" (60).
   {
     group: 'Older stale cards on the North, the Wall and Essos',
     issue: '#2716',
     owners: [
       'aemon',
+      'jafer-flowers',
+      'othor',
       'catelyn-stark',
       'robb-stark',
       'stevron-frey',
@@ -1448,11 +1452,12 @@ const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   },
   // The show's older stale cards on the North, the Wall and Essos (#2716),
   // the last batch of #2709: Luwin's first stage-8 snapshot, at Theon's
-  // death in "The Long Night" (70).
+  // death in "The Long Night" (70), and Hot Pie's, where Jon has bent the
+  // knee, "Winterfell" (68).
   {
     group: 'Older stale cards on the North, the Wall and Essos',
     issue: '#2716',
-    owners: ['luwin'],
+    owners: ['luwin', 'hot-pie'],
   },
 ]
 

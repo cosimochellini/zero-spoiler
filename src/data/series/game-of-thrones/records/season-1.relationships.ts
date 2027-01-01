@@ -2688,6 +2688,19 @@ const links = {
       it: 'Il ranger alla guida del gruppo con cui Othor era partito in perlustrazione. Benjen non è tornato.',
     },
   },
+  // Older stale cards (#2716): Benjen is found beyond the Wall in "Blood of
+  // My Blood" (56) and never goes back.
+  otrBenjenLost56: {
+    character: 'benjen-stark',
+    type: {
+      en: 'Ranger he rode with',
+      it: 'Ranger al cui seguito era partito',
+    },
+    summary: {
+      en: 'The ranger at the head of the party Othor rode out with. Benjen never came back to Castle Black.',
+      it: 'Il ranger alla guida del gruppo con cui Othor era partito in perlustrazione. Benjen non è mai tornato a Castello Nero.',
+    },
+  },
   otrJafer: {
     character: 'jafer-flowers',
     type: { en: 'Fellow ranger', it: 'Compagno di pattuglia' },
@@ -2750,6 +2763,19 @@ const links = {
     summary: {
       en: 'The ranger at the head of the party Jafer rode out with. Benjen has not come back.',
       it: 'Il ranger alla guida del gruppo con cui Jafer era partito in perlustrazione. Benjen non è tornato.',
+    },
+  },
+  // Older stale cards (#2716): Benjen is found beyond the Wall in "Blood of
+  // My Blood" (56) and never goes back.
+  jafBenjen56: {
+    character: 'benjen-stark',
+    type: {
+      en: 'Ranger he rode with',
+      it: 'Ranger al cui seguito era partito',
+    },
+    summary: {
+      en: 'The ranger at the head of the party Jafer rode out with. Benjen never came back to Castle Black.',
+      it: 'Il ranger alla guida del gruppo con cui Jafer era partito in perlustrazione. Benjen non è mai tornato a Castello Nero.',
     },
   },
   jafJaremy: {
@@ -6614,7 +6640,7 @@ const crown = {
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'Eddard Stark, then Robert’s Hand. He found out that her children are Jaime’s and told her to flee. When Robert dies, she has him seized.',
-      it: 'Eddard Stark, allora Primo Cavaliere di Robert. Ha scoperto che i figli della regina sono di Jaime e le ha detto di fuggire. Alla morte di Robert lo fa arrestare.',
+      it: 'Eddard Stark, allora Primo Cavaliere di Robert. Ha scoperto che i figli della regina sono di Jaime e le ha detto di fuggire. Alla morte di Robert, Cersei fa arrestare Eddard.',
     },
   },
   cerRobertDead: {
@@ -7223,7 +7249,7 @@ const crown = {
     type: { en: 'Councillor', it: 'Consigliere' },
     summary: {
       en: 'Eddard Stark, then Robert’s Hand. As Robert lay dying, Renly offered him men to seize the queen’s children, and Eddard refused.',
-      it: 'Eddard Stark, allora Primo Cavaliere di Robert. Mentre Robert moriva, Renly gli ha offerto degli uomini per prendere i figli della regina, ed Eddard ha rifiutato.',
+      it: 'Eddard Stark, allora Primo Cavaliere di Robert. Mentre Robert moriva, Renly ha offerto a Eddard degli uomini per prendere i figli della regina, ed Eddard ha rifiutato.',
     },
   },
   renNedDead: {
@@ -14467,7 +14493,7 @@ const riverlands3 = {
     type: { en: 'Betrayer', it: 'Traditore' },
     summary: {
       en: 'Walder Frey, then lord of the Twins, who insulted him and his queen, accepted his apology and gave him guest welcome. At the wedding feast Walder gave the signal for the slaughter, and mocked Robb as he died.',
-      it: 'Walder Frey, allora signore delle Torri Gemelle, che ha insultato Robb e la regina, ha accettato le sue scuse e lo ha accolto come ospite. Alla festa nuziale Walder ha dato il segnale del massacro, e si è fatto beffe di Robb mentre moriva.',
+      it: 'Walder Frey, allora signore delle Torri Gemelle, che ha insultato Robb e la regina, ha accettato le scuse di Robb e lo ha accolto come ospite. Alla festa nuziale Walder ha dato il segnale del massacro, e si è fatto beffe di Robb mentre moriva.',
     },
   },
   rbRoose29: {
@@ -16901,8 +16927,8 @@ const kingsLanding3 = {
     character: 'robb-stark',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'Her brother Robb, then King in the North. She learns that he was killed at a wedding.',
-      it: 'Suo fratello Robb, allora Re del Nord. Sansa viene a sapere che è stato ucciso durante un matrimonio.',
+      en: 'Her brother Robb, then King in the North. She learned that he had been killed at a wedding.',
+      it: 'Suo fratello Robb, allora Re del Nord. Sansa ha saputo che era stato ucciso durante un matrimonio.',
     },
   },
   sanCatelynDead: {
@@ -40282,6 +40308,15 @@ const north7 = {
       it: 'La ragazza con cui è fuggito da Harrenhal, che entra nella locanda all’Incrocio dove lui lavora. Le racconta che i Bolton sono morti e che Jon è Re del Nord, e non vuole i suoi soldi per il pasto.',
     },
   },
+  // Older stale cards (#2716): Jon has bent the knee by "Winterfell" (68).
+  hotArya68: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl he fled Harrenhal with, who walked into the inn at the Crossroads where he bakes. He told her that the Boltons were dead and Jon was King in the North, and would not take her money for the meal.',
+      it: 'La ragazza con cui è fuggito da Harrenhal, che è entrata nella locanda all’Incrocio dove lui lavora. Le ha raccontato che i Bolton erano morti e che Jon era Re del Nord, e non ha voluto i suoi soldi per il pasto.',
+    },
+  },
   nymArya62: {
     character: 'arya-stark',
     type: { en: 'Mistress', it: 'Padrona' },
@@ -54537,9 +54572,30 @@ export const season1Relationships = {
         links.otrJon24,
       ],
     },
+    // Older stale cards (#2716), the show’s, "Blood of My Blood" (56):
+    // Benjen turns up beyond the Wall and never goes back to Castle Black.
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        links.otrBenjenLost56,
+        links.otrJafer,
+        links.otrJeor24,
+        links.otrJon24,
+      ],
+    },
   ],
   'jafer-flowers': [
     { episode: 8, chapter: 53, value: [links.jafOthor, links.jafBenjen] },
+    // Older stale cards (#2716), the show’s, "Blood of My Blood" (56):
+    // Benjen turns up beyond the Wall and never goes back to Castle Black.
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [links.jafOthor, links.jafBenjen56],
+    },
     {
       episode: 8,
       chapter: 61,
@@ -64313,6 +64369,20 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         north7.hotArya62,
+        road4.hotBrienne37,
+        road4.hotPodrick37,
+        brotherhood3.hotGendry23,
+        brotherhood3.hotThoros23,
+      ],
+    },
+    // Older stale cards (#2716), the show’s, "Winterfell" (68): Jon has bent
+    // the knee, so Arya's card tells his kingship as past.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.hotArya68,
         road4.hotBrienne37,
         road4.hotPodrick37,
         brotherhood3.hotGendry23,
