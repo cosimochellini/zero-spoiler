@@ -65,8 +65,5 @@
       "nen": "ruling:#921"
     }
   },
-  "harry-potter": {
-    "features": "ruling:#2576",
-    "deathDrawing": { "buckbeak": "#2743" }
-  }
+  "harry-potter": { "features": "ruling:#2576" }
 }

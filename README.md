@@ -62,18 +62,17 @@ site.
   the show has a page with the characters and places that first appear in it.
   Eighteen factions, the great houses and groups such as the Night's Watch, have
   a page with their current and former members, in the show or in the books.
-- **Harry Potter**, the first two stories: books 1 and 2, films 1 and 2, and the
-  first two episodes of the HBO show. The third story, book 3 and film 3, is
-  being filed. So far there are 143 characters, 46 places and the four houses.
-  You can set your bookmark by book, by film or by episode, and an entry your
-  version has not told stays hidden.
+- **Harry Potter**, the first three stories: books 1 to 3, films 1 to 3, and the
+  first two episodes of the HBO show. So far there are 143 characters, 46 places
+  and the four houses. You can set your bookmark by book, by film or by episode,
+  and an entry your version has not told stays hidden.
 
 Every entry has its own line drawing, made for this project, except the newest
-Game of Thrones and Harry Potter entries, which show a placeholder until theirs
-is drawn; there is no official artwork. Some are redrawn from the episode or
-chapter in which the story changes them. Search finds only the entries you have
-reached. Each series counts in its own units (episodes, seasons, chapters, books
-or films), and the wiki is in English and Italian.
+Game of Thrones entries, which show a placeholder until theirs is drawn; there
+is no official artwork. Some are redrawn from the episode or chapter in which
+the story changes them. Search finds only the entries you have reached. Each
+series counts in its own units (episodes, seasons, chapters, books or films),
+and the wiki is in English and Italian.
 
 |                                                                                                                                                                                                                                               |                                                                                                                                                                                                      |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
