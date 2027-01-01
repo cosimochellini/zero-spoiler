@@ -26,6 +26,7 @@ export const HARRY_POTTER_PLACE_WORDS: PlaceWords<PotterVocabulary> = {
     'surrey': { en: 'Surrey', it: 'Surrey' },
   },
   forms: {
+    archive: { en: 'Archive', it: 'Archivio' },
     tower: { en: 'Tower', it: 'Torre' },
     train: { en: 'Train', it: 'Treno' },
     atrium: { en: 'Atrium', it: 'Atrio' },

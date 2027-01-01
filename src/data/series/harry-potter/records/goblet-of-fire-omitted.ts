@@ -23,6 +23,21 @@ export const gobletOfFireOmitted: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       },
       visual: { art: 'st-mungos', tint: 'green' },
     },
+    // Books: Mr Weasley names it at the World Cup, as Bode and Croaker walk past. Films: Crouch names it at Karkaroff’s hearing in the fourth (quoted).
+    {
+      id: 'department-of-mysteries',
+      kind: 'place',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 64,
+      revealedAtFilm: 4,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Department of Mysteries', it: 'Ufficio Misteri' },
+      summary: {
+        en: 'A department of the Ministry of Magic. Its work is secret.',
+        it: 'Un ufficio del Ministero della Magia. Il suo lavoro è segreto.',
+      },
+      visual: { art: 'department-of-mysteries', tint: 'violet' },
+    },
   ],
   dossiers: {},
 }
@@ -47,5 +62,15 @@ export const GOBLET_OF_FIRE_OMITTED_PLACES: Record<
       'janus-thickey',
       'agnes',
     ],
+  },
+  'department-of-mysteries': {
+    form: 'ministry',
+    region: 'elsewhere',
+    landmark: { en: 'The secret work', it: 'Il lavoro segreto' },
+    log: {
+      en: 'Even Mr Weasley, who works at the Ministry, does not know what they do here.',
+      it: 'Nemmeno il signor Weasley, che lavora al Ministero, sa che cosa si fa qui.',
+    },
+    filedHere: [],
   },
 }

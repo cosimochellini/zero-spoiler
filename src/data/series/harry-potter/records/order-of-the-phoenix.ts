@@ -1,6 +1,7 @@
 import type { LocalizedText, Timeline } from '~/data/types'
 
 import { orderOfThePhoenixHogwarts } from './order-of-the-phoenix-hogwarts'
+import { orderOfThePhoenixLast } from './order-of-the-phoenix-last'
 import { orderOfThePhoenixMinistry } from './order-of-the-phoenix-ministry'
 import { orderOfThePhoenixOrder } from './order-of-the-phoenix-order'
 import { orderOfThePhoenixPortraits } from './order-of-the-phoenix-portraits'
@@ -137,6 +138,7 @@ export const orderOfThePhoenix: PotterSaga = {
     ...orderOfThePhoenixPortraits.entries,
     ...orderOfThePhoenixMinistry.entries,
     ...orderOfThePhoenixHogwarts.entries,
+    ...orderOfThePhoenixLast.entries,
   ],
   dossiers: {
     'nymphadora-tonks': {
@@ -320,5 +322,6 @@ export const orderOfThePhoenix: PotterSaga = {
     ...orderOfThePhoenixPortraits.dossiers,
     ...orderOfThePhoenixMinistry.dossiers,
     ...orderOfThePhoenixHogwarts.dossiers,
+    ...orderOfThePhoenixLast.dossiers,
   },
 }

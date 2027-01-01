@@ -253,6 +253,35 @@ export const philosophersStoneOmitted: Pick<
       },
       visual: { art: 'astronomy-tower', tint: 'violet' },
     },
+    // Books: Hagrid meets him in the forest in the first story, and he scolds Firenze for carrying Harry. Films: left out of the first; in the cast of the fifth, where nobody says his name. Show: not in episodes 1 and 2.
+    {
+      id: 'bane',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 15,
+      revealedAtFilm: 5,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Bane', it: 'Cassandro' },
+      summary: {
+        en: 'A centaur of the Forbidden Forest, with black hair and a black coat.',
+        it: 'Un centauro della Foresta Proibita, con i capelli e il manto neri.',
+      },
+      visual: { art: 'bane', tint: 'wine' },
+    },
+    // Books: Hagrid meets him in the forest in the first story, just before Bane. Films: neither named nor in the cast. Show: not in episodes 1 and 2.
+    {
+      id: 'ronan',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 15,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Ronan', it: 'Conan' },
+      summary: {
+        en: 'A centaur of the Forbidden Forest, with red hair and a red beard.',
+        it: 'Un centauro della Foresta Proibita, con i capelli e la barba rossi.',
+      },
+      visual: { art: 'ronan', tint: 'orange' },
+    },
   ],
   dossiers: {
     'piers-polkiss': {
@@ -536,6 +565,43 @@ export const philosophersStoneOmitted: Pick<
           value: { en: 'Theodore Nott', it: 'Theodore Nott' },
         },
       ],
+    },
+    'bane': {
+      role: { en: 'Centaur', it: 'Centauro' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 15,
+          film: 5,
+          value: {
+            en: 'The centaurs of the Forbidden Forest',
+            it: 'I centauri della Foresta Proibita',
+          },
+        },
+      ],
+      log: {
+        en: 'He thinks that centaurs should have nothing to do with humans.',
+        it: 'Pensa che i centauri non debbano avere niente a che fare con gli umani.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 15, film: 5, value: 'alive' }],
+    },
+    'ronan': {
+      role: { en: 'Centaur', it: 'Centauro' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 15,
+          value: {
+            en: 'The centaurs of the Forbidden Forest',
+            it: 'I centauri della Foresta Proibita',
+          },
+        },
+      ],
+      log: {
+        en: 'Hagrid asks him about the injured unicorn. He only answers that Mars is bright tonight.',
+        it: 'Hagrid gli chiede dell’unicorno ferito. Lui risponde solo che Marte è molto luminoso stasera.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 15, value: 'alive' }],
     },
   },
 }
