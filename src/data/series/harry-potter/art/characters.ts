@@ -1,6 +1,33 @@
 import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
+// The twins have the same red hair, freckles and stocky build (chapter 6).
+const TWINS: Stroke[] = [
+  {
+    d: 'M44 76L32 50L39 49L28 32L59 33L54 18L82 26L103 14L99 26L128 31L120 42L134 44L119 74L109 60L100 67L91 51L79 64L68 50L57 65L50 58Z',
+    role: 'accent',
+  },
+  {
+    d: 'M43 76Q24 65 33 91L45 99L53 114L73 128H88L108 113L118 96Q133 91 129 73L118 77M43 75L45 99M118 74L118 96M78 77L73 94L83 95',
+  },
+  {
+    d: dots([
+      [51, 89],
+      [58, 93],
+      [66, 89],
+      [61, 98],
+      [95, 91],
+      [101, 96],
+      [109, 89],
+      [106, 99],
+    ]),
+  },
+  {
+    d: 'M61 120L59 134Q80 149 102 134L101 119M51 138Q80 164 110 138',
+    role: 'soft',
+  },
+]
+
 /**
  * The first story's cast. Each is the object the books give them, or their own
  * features, in the books, drawn by eye from the Harry Potter Wiki's
@@ -8,254 +35,242 @@ import type { Stroke } from '~/lib/view/records'
  * or prop of theirs is copied.
  */
 export const CHARACTER_DRAWINGS = {
-  // The scar, in tint, through his untidy fringe: chapter 1. His round
-  // glasses, taped at the bridge: chapter 2.
+  // His scar in the unruly fringe (chapter 1) and taped glasses (chapter 2).
   'harry-potter': [
-    { d: 'M24 84 Q14 34 62 26 Q74 12 92 24 Q142 22 138 84' },
     {
-      d: 'M24 84 L38 62 L44 76 L58 52 L62 64 M138 84 L126 60 L118 74 L104 50 L98 64',
+      d: 'M34 82L20 64L28 63L16 39L39 45L32 20L61 29L74 10L83 25L110 14L103 27L139 26L126 43L147 51L128 64L132 82L114 66L110 75L99 53L92 64M64 54L50 74L48 63L34 82',
     },
-    { d: 'M84 34 L72 54 L82 55 L73 76 L92 50 L83 49 Z', role: 'accent' },
-    { d: `${circle(50, 112, 24)} ${circle(110, 112, 24)}` },
-    { d: 'M74 106 H86 V116 H74 Z M78 106 V116 M82 106 V116' },
-    { d: 'M26 108 L14 100 M134 108 L146 100' },
-    { d: 'M36 104 Q40 94 50 93 M96 104 Q100 94 110 93', role: 'soft' },
+    { d: 'M85 34L68 53L80 54L72 73L93 47L81 48Z', role: 'accent' },
     {
-      d: 'M40 40 Q52 32 60 34 M112 34 Q124 40 128 54 M34 58 Q38 48 46 44',
+      d: 'M34 83Q25 76 25 89Q26 103 38 104Q41 124 73 137Q81 140 89 136Q116 122 122 104Q134 103 135 89Q135 77 126 83',
+    },
+    { d: `${circle(54, 91, 20)} ${circle(106, 91, 20)}` },
+    { d: 'M74 88H86V95H74ZM78 88V95M82 88V95M35 88L29 85M125 88L131 85' },
+    {
+      d: 'M46 91Q53 85 62 91M98 91Q106 85 114 91M55 90V95M105 90V95M80 99L76 108L82 109M69 118Q79 125 94 117',
+    },
+    {
+      d: 'M61 132L60 148L27 159L16 175M99 131L100 148L134 159L145 175M52 152Q80 175 108 152M46 154Q80 185 114 154',
+    },
+    {
+      d: 'M43 40L55 47M111 37L119 50M40 89L49 78M113 101L119 94',
       role: 'soft',
     },
-    {
-      d: 'M58 128 l8 -8 M62 130 l6 -6 M118 128 l8 -8 M122 130 l6 -6',
-      role: 'ambient',
-    },
-    shadow(80, 160, 54),
+    shadow(80, 188, 46),
   ],
-  // Ron himself, as the books describe him: red hair in tint, freckles and a
-  // long nose, in a jumper. Draco knows him by the hair and the freckles:
-  // chapter 6. The first film shows neither the freckles nor the nose.
+  // Freckles and a long nose under the red hair on the train (chapter 6).
   'ron-weasley': [
     {
-      d: 'M44 88 Q36 66 44 46 L36 42 Q50 22 70 24 L72 14 Q84 18 88 24 Q112 22 122 42 L130 42 Q126 52 122 58 Q124 74 116 88 L110 70 L102 78 L96 58 L84 72 L76 56 L66 74 L58 62 L50 74 Z',
+      d: 'M41 83Q27 64 36 44L24 42Q37 23 62 26L57 14L80 22L98 11L97 23Q118 25 129 38L137 35L125 56L118 79L111 59L104 70L99 53L89 67L77 50L66 68L57 54L45 64Z',
       role: 'accent',
     },
     {
-      d: 'M47 84 Q46 112 56 128 Q68 146 80 147 Q94 146 105 128 Q114 112 113 84',
+      d: 'M42 80Q22 65 28 91Q31 102 44 102L52 122Q70 144 81 143Q100 140 111 120L117 102Q135 102 133 80Q131 71 119 79M42 80L44 102M119 79L117 102',
     },
     {
-      d: 'M46 90 Q34 84 34 98 Q36 114 50 114 M114 90 Q126 84 126 98 Q124 114 110 114',
+      d: 'M49 75Q58 67 69 74M94 74Q103 70 111 78M51 83Q60 78 68 84M94 84Q103 79 110 86M60 82V88M101 83V89M81 79L74 110Q77 116 87 111M64 121Q80 126 97 117',
     },
-    { d: 'M82 82 L77 116 Q76 124 84 124 Q90 124 90 118' },
     {
       d: dots([
-        [58, 104],
-        [64, 110],
-        [57, 113],
-        [68, 103],
-        [66, 118],
-        [99, 104],
-        [105, 110],
-        [96, 112],
-        [103, 118],
-        [94, 120],
+        [51, 95],
+        [57, 100],
+        [64, 95],
+        [60, 108],
+        [68, 102],
+        [99, 96],
+        [106, 102],
+        [93, 101],
+        [98, 109],
+        [110, 96],
       ]),
     },
-    { d: 'M66 142 V158 M95 142 V158' },
-    { d: 'M58 156 Q80 172 103 156 L106 166 Q80 184 55 166 Z' },
-    { d: 'M55 162 Q28 166 20 190 M106 162 Q132 166 140 190' },
     {
-      d: 'M60 40 Q66 32 74 32 M94 34 Q106 36 112 46 M52 56 Q54 50 58 48',
+      d: 'M63 134L61 149L27 158L14 174M98 135L100 149L134 158L146 174M55 151Q80 169 105 151L111 153Q80 184 49 153Z',
+    },
+    {
+      d: 'M60 155L57 160M71 160L69 166M90 160L92 167M100 155L103 161M49 40L65 32M89 33L105 42',
       role: 'soft',
     },
-    { d: 'M66 164 V173 M74 167 V176 M87 167 V176 M95 164 V173', role: 'soft' },
-    {
-      d: 'M100 134 l8 -10 M94 140 l14 -18 M118 186 l8 -12 M126 188 l7 -11',
-      role: 'ambient',
-    },
+    shadow(80, 188, 46),
   ],
-  // The school books, already read, the open one on top with its ribbon in
-  // tint: chapter 6, film 1, episode 2.
+  // Bushy hair, large front teeth and a schoolbook on the train (chapter 6).
   'hermione-granger': [
     {
-      d: 'M80 62 Q56 44 22 54 V94 Q56 84 80 100 Q104 84 138 94 V54 Q104 44 80 62 Z',
+      d: 'M79 25C54 6 46 30 40 31Q21 27 25 49Q8 53 18 70Q2 79 16 95C-1 116 16 124 21 123Q11 142 30 151M79 25C95 4 120 19 118 36Q143 29 138 56Q158 65 143 84Q161 100 141 114Q157 139 130 151',
     },
-    { d: 'M80 62 V100 M22 94 V100 Q56 90 80 106 Q104 90 138 100 V94' },
-    { d: 'M86 60 Q92 92 88 122 L94 116 L99 122 Q102 90 96 55', role: 'accent' },
     {
-      d: 'M34 64 Q52 60 70 68 M34 74 Q52 70 70 78 M108 63 Q120 61 128 63 M108 73 Q120 71 128 73',
-      role: 'soft',
+      d: 'M80 37Q64 61 46 60L52 69L38 75Q38 117 79 129Q116 122 123 75L109 64L115 61Q91 55 80 37Z',
     },
-    { d: 'M32 112 H82 M104 112 H128 V130 H32 Q26 121 32 112' },
-    { d: 'M24 130 H134 Q140 141 134 152 H24 Z' },
-    { d: 'M128 117 H36 M128 124 H36 M24 136 H132 M24 146 H132', role: 'soft' },
-    { d: 'M44 130 V152 M54 130 V152', role: 'soft' },
-    { d: 'M64 148 l10 -14 M74 148 l10 -14 M84 148 l10 -14', role: 'ambient' },
-    shadow(80, 168, 58),
-  ],
-  // The half-moon spectacles in tint, over the long beard tucked into his
-  // belt, under the tall hat: chapter 1.
-  'albus-dumbledore': [
-    { d: 'M46 62 Q62 26 96 10 Q98 32 114 62' },
-    { d: 'M34 64 Q80 50 126 64 Q80 78 34 64 Z' },
     {
-      d: 'M44 82 H74 Q72 98 59 98 Q46 98 44 82 Z M86 82 H116 Q114 98 101 98 Q88 98 86 82 Z M74 84 Q80 78 86 84',
+      d: 'M46 74Q58 65 69 74M92 74Q101 67 114 73M48 82Q58 75 68 82Q58 93 48 82ZM92 82Q103 75 113 82Q102 93 92 82ZM58 81V85M102 81V85M80 86L76 95L81 96M62 103Q80 110 98 102Q82 123 62 103ZM74 106V112H86V106M80 107V112',
+    },
+    {
+      d: 'M23 136Q51 129 80 145Q107 129 137 136L130 169Q105 164 80 178Q51 164 30 169ZM80 145V178M100 137L97 157L103 153L107 158L111 135',
       role: 'accent',
     },
-    { d: 'M80 88 L74 100 L84 104 L78 110' },
-    { d: 'M42 74 Q32 122 58 166 M118 74 Q128 122 102 166' },
-    { d: 'M52 112 Q66 106 78 114 Q92 106 108 112' },
     {
-      d: 'M58 120 Q58 146 70 176 M80 118 V182 M102 120 Q102 146 90 176',
+      d: 'M64 39Q50 34 44 49M97 34Q118 43 122 58M31 69Q18 89 30 100Q20 114 33 125M128 69Q140 79 129 101Q142 118 127 129M39 147Q54 147 68 154M92 163L122 153',
       role: 'soft',
     },
-    { d: 'M48 164 H112 V174 H48 Z' },
-    { d: 'M68 34 l4 4 M84 26 l3 5 M82 46 l5 3', role: 'soft' },
-    { d: 'M66 130 q4 14 6 26 M94 130 q-4 14 -6 26', role: 'ambient' },
-    shadow(80, 190, 36),
+    { d: 'M44 111L37 125M50 119L45 130M117 114L123 126', role: 'ambient' },
+    shadow(80, 188, 46),
   ],
-  // The tabby cat that sits all day on the garden wall, seen from behind,
-  // the striped tail in tint: chapter 1, film 1, episode 1.
+  // Half-moon spectacles and long beard at Privet Drive (chapter 1).
+  'albus-dumbledore': [
+    {
+      d: 'M35 56Q49 22 107 7L97 23Q107 43 121 55M18 62Q85 42 143 61Q85 73 18 62Z',
+    },
+    {
+      d: 'M40 65Q18 97 25 132L38 126Q45 159 78 179L89 164L95 172Q119 149 124 122L139 129Q139 95 120 65M41 69L39 100L51 111M119 68L122 102L109 110',
+    },
+    {
+      d: 'M44 74L64 68L71 73M88 73L102 68L115 74M53 78Q60 74 66 78M94 78Q101 74 108 78M60 78V81M101 78V81',
+    },
+    {
+      d: 'M40 83H72Q72 98 57 98Q43 98 40 83ZM88 83H120Q117 98 103 98Q88 98 88 83ZM72 84Q80 79 88 84',
+      role: 'accent',
+    },
+    {
+      d: 'M80 88L74 98L80 100L74 108L85 109M79 113C62 101 55 120 42 114Q56 130 80 117Q104 130 119 114C102 120 96 101 79 113M70 125Q79 130 90 125',
+    },
+    {
+      d: 'M51 38L82 25M53 128Q58 145 73 157M77 136L79 165M106 127Q102 141 90 153',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // Square spectacles and a tight bun at Privet Drive (chapter 1).
   'minerva-mcgonagall': [
     {
-      d: 'M58 62 L54 34 L70 46 Q80 42 90 46 L106 34 L102 62 Q104 78 92 84 M58 62 Q56 78 68 84',
+      d: 'M58 32C42 5 113 0 106 34M30 80Q17 35 78 28Q144 32 129 78L115 65Q88 58 76 41Q63 61 46 62L41 78',
     },
-    { d: 'M68 84 Q44 100 46 142 H114 Q116 100 92 84' },
     {
-      d: 'M100 142 Q130 146 134 120 Q134 104 124 104 Q118 108 122 116 Q122 130 100 130',
+      d: 'M39 79Q20 72 29 94L41 102L58 128L76 138L95 134L116 105L128 96Q139 71 121 79M40 89L41 102M120 89L116 105',
+    },
+    {
+      d: 'M34 73H72V97H36ZM88 73H126L124 97H88ZM72 79H88M35 78L28 75M125 78L132 75',
       role: 'accent',
     },
-    { d: 'M72 52 V62 M80 50 V64 M88 52 V62', role: 'soft' },
     {
-      d: 'M64 100 Q80 108 96 100 M58 114 Q80 124 102 114 M54 128 Q80 138 100 130',
+      d: 'M43 79L66 83M94 83L117 79M47 86L65 88M96 88L113 86M57 87V91M104 87V91M81 86L75 108L85 107M69 118L92 117M76 123H85',
+    },
+    {
+      d: 'M56 125L38 116L50 146L18 157L11 174M103 123L125 114L111 148L145 159L150 174M50 145L75 158M86 158L111 146M75 156Q81 151 86 156L84 167H76ZM69 163L55 176M91 164L104 176',
+    },
+    {
+      d: 'M64 27Q68 17 87 17M41 54L62 38M95 41L117 56M46 102L57 106M103 106L114 102',
       role: 'soft',
     },
-    { d: 'M14 142 H146 V152 H14 Z M20 152 V176 H140 V152' },
-    {
-      d: 'M20 164 H140 M50 152 V164 M80 152 V164 M110 152 V164 M36 164 V176 M66 164 V176 M96 164 V176 M126 164 V176',
-      role: 'soft',
-    },
-    { d: 'M52 130 l6 -8 M54 118 l6 -8 M60 106 l5 -7', role: 'ambient' },
-    shadow(80, 188, 64),
+    shadow(80, 188, 46),
   ],
-  // The borrowed motorbike in the air, its lamp in tint: chapter 1, film 1,
-  // episode 1.
+  // Hair and beard nearly hiding his face at Privet Drive (chapter 1).
   'rubeus-hagrid': [
-    { d: `${circle(38, 118, 22)} ${circle(124, 118, 22)}` },
     {
-      d: `${circle(38, 118, 14)} ${circle(124, 118, 5)} ${circle(38, 118, 4)}`,
+      d: 'M32 136Q8 142 15 114Q1 103 16 86Q5 66 24 57Q15 34 44 32Q49 8 79 21Q105 3 120 32Q145 33 138 59Q157 72 142 91Q157 118 137 121Q142 142 123 138',
+    },
+    {
+      d: 'M32 85L44 55L50 65L63 43L76 57L90 41L105 62L113 56L128 89L117 86L112 104M33 87L43 84L48 104',
+    },
+    {
+      d: 'M46 73L64 68L71 75M90 75L100 68L115 73M57 81L60 81M101 81L104 81M75 80Q60 106 81 102Q100 105 87 81M69 116Q80 125 92 116',
+    },
+    {
+      d: 'M46 94Q59 88 66 100L80 107L95 99Q104 88 114 94L126 109L140 107L122 144L111 140L107 162L87 156L79 177L61 155L48 166L46 141L31 146L21 110L35 115Z',
+      role: 'accent',
+    },
+    {
+      d: 'M48 115L60 126L54 131L72 146M107 115L95 130L103 128L90 146M74 133L81 155M32 63L43 43M99 28L112 42',
       role: 'soft',
     },
-    { d: 'M124 118 L108 66 M118 116 L103 70 M108 66 L94 56 M108 66 L112 58' },
-    { d: 'M58 80 Q74 66 100 78 L94 92 H62 Z' },
-    { d: 'M22 84 Q36 74 58 82 L62 92 Q42 94 26 92 Z' },
-    {
-      d: 'M62 92 L70 126 H96 L98 92 M38 118 H72 M74 100 H94 M74 108 H94 M75 116 H94',
-    },
-    {
-      d: `${circle(118, 78, 8)} M128 74 L148 66 M130 80 L152 80 M128 86 L148 94`,
-      role: 'accent',
-    },
-    { d: 'M96 124 Q80 136 20 132', role: 'soft' },
-    { d: 'M110 98 A 24 24 0 0 1 144 104', role: 'soft' },
-    {
-      d: 'M8 156 q8 -8 18 0 q10 -10 20 0 M96 164 q8 -8 18 0 q10 -10 20 0',
-      role: 'ambient',
-    },
-    { d: 'M66 90 l6 -8 M76 90 l7 -9 M86 90 l7 -9', role: 'ambient' },
+    shadow(80, 188, 46),
   ],
-  // A book in two shaking hands, the tremor in tint: he is all nerves in the
-  // Leaky Cauldron, and says he is there for a book on vampires: chapter 5.
+  // The nervous teacher and his book at the Leaky Cauldron (chapter 5).
   'quirrell': [
-    { d: 'M46 52 L104 40 L114 118 L56 132 Z' },
-    { d: 'M46 52 L38 58 L48 138 L56 132 M48 138 L106 124 L114 118' },
-    { d: 'M43 62 L51 134 M41 60 L49 137', role: 'soft' },
-    { d: 'M56 60 L98 51 L105 110 L63 121 Z', role: 'soft' },
     {
-      d: 'M36 96 Q28 98 28 106 Q28 112 36 112 L62 106 Q68 102 64 98 Q60 95 52 97 L42 99 M36 112 Q30 116 32 122 Q34 128 42 126 L64 120 Q70 116 66 112 Q64 109 58 110',
+      d: 'M41 72Q25 37 61 29Q71 15 91 25Q127 28 118 77L109 57L101 63L95 48L78 61L72 52L51 56Z',
     },
     {
-      d: 'M124 82 Q132 84 132 92 Q132 98 124 99 L100 104 Q93 102 96 97 Q98 93 106 92 L117 89 M124 99 Q132 102 130 108 Q128 114 120 114 L102 118 Q95 117 97 111 Q99 108 105 108',
+      d: 'M41 71Q26 65 34 91L46 98L58 123L80 135L102 123L113 99Q129 90 125 74L118 78M41 71L46 98M118 78L113 99',
     },
     {
-      d: 'M30 122 L14 146 L34 172 L56 136 M130 108 L148 132 L130 164 L108 126',
+      d: 'M49 72L65 65M89 65Q102 62 112 72M49 81L68 79L54 85M95 74Q112 73 108 86Q94 92 95 74ZM101 78V83M78 77L69 100L83 101M65 116Q74 105 93 114L95 119Q78 114 65 116ZM102 122L109 139L134 149L145 173M108 140L90 159L82 149L94 174',
     },
-    { d: 'M20 146 L36 164 M142 132 L128 154', role: 'soft' },
     {
-      d: 'M20 90 Q12 98 20 106 M12 86 Q2 98 12 110 M140 76 Q148 84 140 92 M148 72 Q158 84 148 96',
+      d: 'M19 137L60 120L78 163L35 178ZM25 135L41 175M34 139L57 130L68 158L45 166',
+    },
+    {
+      d: 'M42 77L33 69M42 84L29 83M16 143Q9 154 25 169M66 116Q78 115 81 136M78 121Q85 121 88 131',
       role: 'accent',
     },
-    { d: 'M94 58 l-14 16 M98 68 l-18 20 M100 80 l-12 12', role: 'ambient' },
-    shadow(80, 186, 46),
+    { d: 'M60 45Q73 35 91 40M53 91L63 95M96 94L105 91', role: 'soft' },
+    shadow(80, 188, 46),
   ],
-  // The Potters' house in ruins, a flash of green light over it, in tint.
-  // Hagrid says that the house was almost destroyed: chapter 1. Harry
-  // remembers the light: chapter 2. In the show he dreams of it: episode 1.
+  // The missing wizard (chapter 1) and Harry’s flash of green (chapter 2).
   'lord-voldemort': [
     {
-      d: 'M60 84 L26 58 L56 58 L50 22 L74 44 L85 6 L95 44 L121 20 L113 56 L142 56 L108 82',
+      d: 'M32 119L22 107Q33 74 38 52Q48 19 86 13L106 23Q126 35 128 70L142 108L124 117M55 134L17 150L7 174M105 134L143 150L153 174',
+    },
+    {
+      d: 'M29 111Q35 75 55 58L77 36Q119 57 132 108M32 113L73 143L44 139L65 170M126 114L86 144L115 139L96 170',
+    },
+    {
+      d: 'M67 71L80 87L98 52L91 87L119 79L95 97L109 117L84 104L69 134L74 103L42 112L66 94L50 76L72 88Z',
       role: 'accent',
     },
     {
-      d: 'M26 172 V112 L14 118 L46 82 L54 92 L58 104 L66 98 L72 114 L82 104 L92 118 L104 106 L108 96 L114 88 L148 118 L134 112 V172',
-    },
-    { d: 'M68 172 V138 H92 V172 M80 138 V172' },
-    { d: 'M36 124 H56 V144 H36 Z M46 124 V144 M36 134 H56' },
-    { d: 'M104 124 H124 V144 H104 Z M114 124 V144 M104 134 H124' },
-    { d: 'M70 92 L74 70 M84 90 L85 60 M98 92 L96 70', role: 'soft' },
-    {
-      d: 'M8 82 L16 74 L22 84 Z M140 80 L150 72 L152 86 Z M22 34 L32 28 L34 38 Z M130 28 L140 24 L140 36 Z',
-    },
-    { d: 'M30 122 L40 112 M116 104 L128 114', role: 'soft' },
-    {
-      d: 'M32 154 H50 M38 162 H60 M102 154 H118 M108 162 H128',
-      role: 'ambient',
-    },
-    { d: 'M4 172 H156 M16 182 H64 M82 182 H146', role: 'ambient' },
-  ],
-  // Draco himself, in profile: a pale, pointed face and sleek white-blond
-  // hair, in tint, as the wiki describes him from the later books, over the
-  // collar of the robe he is being fitted for: chapter 5.
-  'draco-malfoy': [
-    {
-      d: 'M56 60 Q54 40 72 30 Q100 16 124 36 Q146 58 140 94 Q138 114 130 128 L124 116 L118 124 L112 110 Q116 94 106 82 Q98 72 84 70 Q66 68 56 60 Z',
-      role: 'accent',
-    },
-    {
-      d: 'M56 60 Q48 74 48 82 L30 104 Q30 110 44 110 Q46 118 44 124 L40 142 Q42 150 52 148 L92 130 Q102 124 106 112',
-    },
-    { d: 'M106 84 Q96 78 92 88 Q90 100 98 108 Q104 110 107 104' },
-    { d: 'M84 134 Q86 148 78 160 M120 118 Q120 140 128 152' },
-    {
-      d: 'M78 160 L66 148 Q58 160 60 176 L92 188 L134 172 Q140 158 132 146 L128 152 Q108 168 78 160 Z',
-    },
-    { d: 'M60 176 Q38 180 28 194 M134 172 Q148 178 152 192' },
-    {
-      d: 'M66 54 Q100 54 118 80 Q124 94 122 106 M72 42 Q110 40 128 74 Q132 90 130 104 M90 31 Q116 32 130 56',
+      d: 'M49 49L76 23M98 32Q118 51 115 64M39 151L48 169M117 153L107 174',
       role: 'soft',
     },
-    { d: 'M98 94 Q96 88 101 88', role: 'soft' },
     {
-      d: 'M70 138 l12 -14 M80 134 l14 -16 M94 156 l10 -16 M106 156 l10 -16',
+      d: 'M43 85L37 99M51 90L48 98M60 113L56 122M67 114L62 126M107 95L114 105M110 90L119 100',
       role: 'ambient',
     },
-    { d: 'M100 182 l10 -14 M112 178 l10 -14 M124 174 l8 -12', role: 'ambient' },
+    shadow(80, 188, 46),
   ],
-  // The Remembrall his grandmother sends him, the smoke in it in tint: a glass
-  // ball that shows when he has forgotten something. Chapter 9, film 1.
-  'neville-longbottom': [
-    { d: circle(80, 78, 50) },
+  // The pointed face and sleek hair at Madam Malkin’s (chapter 5).
+  'draco-malfoy': [
     {
-      d: 'M44 92 Q58 76 74 88 Q90 100 104 86 Q112 72 98 68 Q86 68 90 78 M50 70 Q60 54 74 62 Q86 68 92 54 Q94 42 82 42 Q74 46 79 52 M58 108 Q74 98 88 106 Q100 112 110 100',
+      d: 'M31 86C14 52 38 8 89 21Q132 20 137 62L125 82L115 52Q90 56 70 44Q61 59 43 62L42 83ZM40 52Q60 45 68 32M81 31Q98 43 118 42',
       role: 'accent',
     },
-    { d: 'M42 62 Q50 42 68 36', role: 'soft' },
-    { d: 'M38 105 Q22 96 18 106 Q18 118 36 134 Q46 152 60 158 V184' },
-    { d: 'M108 184 V160 Q128 150 134 130 Q146 112 140 104 Q132 98 122 108' },
-    { d: 'M38 105 Q46 116 50 128 M122 108 Q116 118 110 126' },
-    { d: 'M50 128 Q60 140 72 130 Q82 142 92 130 Q102 138 110 126' },
-    { d: 'M72 130 Q74 142 72 150 M92 130 Q92 142 90 150', role: 'soft' },
-    { d: 'M56 184 H112 M56 184 V196 M112 184 V196' },
-    { d: 'M112 114 l12 -16 M104 120 l8 -9 M120 100 l7 -11', role: 'ambient' },
-    { d: 'M100 178 l8 -12 M114 156 l12 -18 M92 180 l6 -9', role: 'ambient' },
+    {
+      d: 'M41 82Q23 70 31 93Q34 102 45 101L51 116L86 139L113 111L119 96Q134 93 133 75L122 81M43 80L46 101M118 68L119 96',
+    },
+    {
+      d: 'M48 71L73 77M92 74L112 64M52 79L72 81Q62 89 52 79ZM93 78L111 72Q103 85 93 78ZM82 81L89 99L81 100M70 113L90 111L102 104M90 111L97 112',
+    },
+    {
+      d: 'M62 124L63 140L38 133L12 169M104 120L104 138L124 127L149 169M39 133L60 160L79 152L63 140M124 127L105 159L79 152L104 138M79 152V175',
+    },
+    { d: 'M45 34L57 29M123 49L128 61M55 94L65 92M94 91L101 89', role: 'soft' },
+    shadow(80, 188, 46),
+  ],
+  // Round cheeks on the train (chapter 6) and his Remembrall (chapter 9).
+  'neville-longbottom': [
+    {
+      d: 'M33 80Q20 51 46 34L40 28Q62 19 75 28L87 19L91 27Q134 28 126 78L114 67L104 73L93 59L88 69L69 56L67 69L53 64L43 80',
+    },
+    {
+      d: 'M40 76Q19 68 29 92L38 99C36 146 115 151 122 101Q138 96 133 78L121 79M39 79L38 99M121 79L122 101',
+    },
+    {
+      d: 'M48 82L66 77M91 77L110 82M50 90Q60 86 68 89M92 89Q100 86 109 90M60 89V94M101 89V94M75 98Q66 108 85 105M65 118Q76 112 94 118M74 116V122H85V116M79 116V122',
+    },
+    {
+      d: 'M55 130L53 143L22 154L12 174M98 134L102 142M43 147Q67 174 99 151M40 154Q62 182 96 161',
+    },
+    {
+      d: `${circle(121, 151, 25)} M99 139Q123 154 145 146M97 146Q120 160 146 152`,
+    },
+    {
+      d: 'M114 167Q136 162 122 149C107 132 141 131 133 144M122 143Q100 147 109 158',
+      role: 'accent',
+    },
+    {
+      d: 'M52 49L65 39M97 39L111 49M46 102L53 105M104 104L112 101',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // Broad shoulders from behind, a bodyguard's, the back of the collar in
   // tint: chapter 6, film 1.
@@ -331,103 +346,83 @@ export const CHARACTER_DRAWINGS = {
     },
     { d: 'M8 176 Q80 196 152 176', role: 'ambient', dashed: true },
   ],
-  // The bat he plays with as a Beater for Gryffindor, and a Bludger, in tint:
-  // chapter 11.
+  // Fred at the station (chapter 6) with his Beater’s bat (chapter 11).
   'fred-weasley': [
-    { d: circle(46, 58, 27), role: 'accent' },
+    ...TWINS,
     {
-      d: 'M74 154 L72 118 Q62 92 63 58 Q65 40 80 40 Q95 40 97 58 Q98 92 88 118 L86 154 Z',
-      transform: 'translate(16 10) rotate(32 80 100)',
+      d: 'M50 73L68 70M91 67L109 69M50 80L68 78L58 83ZM92 78Q101 71 109 77M62 105Q81 110 101 100Q85 128 62 105Z',
     },
     {
-      d: 'M71 154 H89 V163 H71 Z',
-      transform: 'translate(16 10) rotate(32 80 100)',
+      d: 'M59 134L40 141M102 134L136 147L151 174M48 146L70 175M115 149L95 175',
     },
     {
-      d: 'M73 124 L87 130 M73 132 L87 138 M74 140 L86 146',
-      role: 'soft',
-      transform: 'translate(16 10) rotate(32 80 100)',
+      d: 'M27 175L19 138L4 88Q3 81 17 79L30 132L36 173ZM20 144L32 141M24 161L34 158',
     },
-    {
-      d: 'M72 60 Q72 88 78 110 M80 52 Q79 70 81 84',
-      role: 'soft',
-      transform: 'translate(16 10) rotate(32 80 100)',
-    },
-    {
-      d: 'M88 66 l6 -8 M88 78 l8 -11 M87 90 l8 -11 M85 102 l7 -10',
-      role: 'ambient',
-      transform: 'translate(16 10) rotate(32 80 100)',
-    },
-    { d: 'M30 50 Q34 40 44 38', role: 'soft' },
-    { d: 'M48 78 l16 -22 M40 78 l22 -30 M57 77 l10 -14', role: 'ambient' },
-    { d: 'M14 34 L6 26 M24 24 L18 14 M10 48 L0 44' },
-    shadow(80, 186, 50),
+    { d: 'M44 42L58 38M95 38L114 45M25 168L35 165', role: 'soft' },
+    shadow(80, 188, 46),
   ],
-  // A toilet seat: he promises to send Ginny one from Hogwarts. The seat in
-  // tint: chapter 6.
+  // George waving at the station (chapter 6).
   'george-weasley': [
-    { d: 'M38 104 Q24 26 80 22 Q136 26 122 104 Z' },
-    { d: 'M47 96 Q38 36 80 32 Q122 36 113 96', role: 'soft' },
-    { d: 'M50 104 V114 H64 V104 M96 104 V114 H110 V104' },
+    ...TWINS,
     {
-      d: 'M44 114 H116 Q142 122 138 142 Q130 172 80 174 Q30 172 22 142 Q18 122 44 114 Z M56 124 H104 Q118 128 114 140 Q106 156 80 157 Q54 156 46 140 Q42 128 56 124 Z',
-      role: 'accent',
+      d: 'M51 70Q63 65 69 72M91 71L110 70M51 79Q59 71 68 80M92 78Q101 71 108 79M61 78V82M100 77V81M59 101Q75 118 98 105',
     },
-    { d: 'M22 142 V150 Q30 182 80 184 Q130 182 138 150 V142' },
-    { d: 'M48 143 Q54 133 62 132 H98 Q106 133 112 143', role: 'soft' },
-    { d: 'M34 136 Q34 128 44 123', role: 'soft' },
-    { d: 'M96 88 l12 -17 M84 88 l24 -34 M102 90 l8 -11', role: 'ambient' },
-    { d: 'M112 176 l8 -9 M120 173 l8 -9 M104 179 l7 -8', role: 'ambient' },
-    shadow(80, 192, 58),
+    { d: 'M59 134L22 147L8 175M102 134L119 141M48 148L67 173M112 149L93 173' },
+    {
+      d: 'M124 174L125 152Q112 142 111 122Q113 117 117 122L124 130L120 106Q123 100 126 106L131 120L131 98Q135 92 137 99L139 119L144 103Q149 100 149 107L146 125L153 116Q158 117 156 124L145 153L146 174ZM124 159H146M125 165H145',
+    },
+    { d: 'M132 135Q143 135 143 145M61 37L74 42M98 37L108 42', role: 'soft' },
+    shadow(80, 188, 46),
   ],
-  // The girl on the platform who waves the train off, her long hair in tint:
-  // chapter 6.
+  // The little girl with long red hair on the platform (chapter 6).
   'ginny-weasley': [
     {
-      d: 'M58 48 Q60 22 82 22 Q104 24 104 50 L110 108 Q82 120 54 108 Z',
+      d: 'M84 26Q57 11 36 42C16 65 34 107 12 142Q24 142 30 134L22 159Q45 155 56 135Q33 135 41 82Q79 67 86 45Q93 62 119 73C116 97 136 128 103 136Q118 154 139 160L131 137L151 146C127 111 149 64 115 34Q103 22 84 26Z',
       role: 'accent',
     },
     {
-      d: 'M70 30 Q66 68 68 110 M82 24 V114 M94 32 Q98 68 96 110',
+      d: 'M42 81Q39 118 79 133Q114 125 119 80M65 128L63 142L38 157L28 174M94 128L97 142L121 157L132 174',
+    },
+    {
+      d: 'M48 80Q56 74 68 79M91 78Q103 70 111 77M51 88Q59 81 69 86Q60 96 51 88ZM92 86Q102 79 111 84Q103 94 92 86ZM60 86V90M101 84V88M79 93L75 101L81 102M67 112Q80 121 95 109',
+    },
+    {
+      d: dots([
+        [52, 99],
+        [58, 102],
+        [65, 98],
+        [96, 98],
+        [103, 101],
+        [110, 97],
+      ]),
+    },
+    { d: 'M63 142Q76 163 97 142M54 148Q75 180 106 148' },
+    {
+      d: 'M43 63Q66 55 74 36M95 39Q118 51 124 61M33 87Q34 110 26 124M128 85Q128 113 135 122',
       role: 'soft',
     },
-    { d: 'M55 92 Q44 98 42 112 L36 160 H126 L120 112 Q118 98 109 92' },
-    { d: 'M112 96 L132 62 L142 68 L120 112' },
-    { d: 'M132 62 L130 48 M135 62 V44 M139 64 L143 47 M142 68 L149 56' },
-    { d: 'M62 118 L58 158 M100 118 L104 158', role: 'soft' },
-    {
-      d: 'M44 140 l8 -10 M46 154 l8 -10 M108 154 l8 -10 M106 140 l8 -10',
-      role: 'ambient',
-    },
-    { d: 'M8 168 H152 M14 176 H146', role: 'ambient' },
+    shadow(80, 188, 46),
   ],
-  // His hooked nose, in tint, between curtains of black hair, as Harry sees
-  // him across the hall at the first feast: chapter 7, film 1, episode 2.
+  // The hooked nose between curtains of black hair at the feast (chapter 7).
   'severus-snape': [
     {
-      d: 'M78 24 Q40 20 32 62 Q26 100 34 134 Q42 142 52 136 Q46 96 58 62 Q64 46 78 40',
+      d: 'M81 24C51 4 27 31 26 74L16 150L42 134L33 152L59 128M81 24C109 3 138 32 135 82L145 151L117 131L125 152L101 128',
     },
     {
-      d: 'M78 24 Q120 18 128 62 Q134 100 126 134 Q118 142 108 136 Q114 96 102 62 Q96 46 78 40',
-    },
-    { d: 'M54 118 Q62 144 80 150 Q98 144 106 118' },
-    {
-      d: 'M82 62 Q70 72 66 92 Q60 108 68 116 Q74 112 84 114 Q90 112 90 106',
-      role: 'accent',
-    },
-    { d: 'M66 142 V158 M94 142 V158' },
-    {
-      d: 'M66 154 L56 148 L24 168 Q16 174 14 186 H146 Q144 174 136 168 L104 148 L94 154 L80 172 Z',
-    },
-    { d: 'M80 172 V186', role: 'soft' },
-    {
-      d: 'M40 58 Q34 92 42 130 M50 48 Q40 84 46 116 M120 58 Q126 92 118 130 M110 48 Q120 84 114 116',
-      role: 'ambient',
+      d: 'M81 31Q76 63 48 74L54 96L47 91L54 117L82 140L106 119L115 89L108 96L114 69Q94 59 81 31Z',
     },
     {
-      d: 'M30 184 L42 170 M42 184 L54 168 M118 184 L106 168 M130 184 L118 170',
-      role: 'ambient',
+      d: 'M51 70L74 79L62 82ZM110 70L91 79L102 82ZM59 66L74 71M95 71L104 66M68 116Q83 110 96 116M75 122L87 120',
     },
+    { d: 'M83 73Q76 82 70 96Q64 112 81 106L91 103L85 99', role: 'accent' },
+    {
+      d: 'M57 122L46 141L77 174M105 122L114 142L86 174M63 138L81 151L99 138M40 154L16 164L9 176M119 154L145 164L151 176',
+    },
+    {
+      d: 'M63 31Q37 53 39 100L33 124M98 30Q126 52 124 86L130 119M60 91L66 94M101 91L96 94',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // The pile of books he stands on to see over his desk, and his wand, in
   // tint: chapter 8, film 1.

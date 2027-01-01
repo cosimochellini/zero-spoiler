@@ -1,4 +1,4 @@
-import { circle, ellipse, shadow } from '~/lib/svg/primitives'
+import { circle, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
 /**
@@ -29,58 +29,47 @@ export const CHAMBER_OF_SECRETS_DRAWINGS = {
     { d: 'M100 144 l10 -16 M112 142 l8 -12', role: 'ambient' },
     shadow(80, 174, 52),
   ],
-  // His bat's ears and his long nose, over the old pillowcase he wears, in
-  // tint: chapter 19.
+  // Large eyes and bat-like ears in Harry’s room (chapter 19).
   'dobby': [
     {
-      d: 'M50 68 Q52 38 80 36 Q108 38 110 68 Q110 100 92 116 Q80 124 68 116 Q50 100 50 68',
+      d: 'M40 71C42 10 119 10 120 71Q120 97 96 122Q80 136 64 122Q40 99 40 71ZM40 60Q23 46 4 46Q12 101 46 94M120 60Q137 46 156 46Q148 101 114 94',
     },
     {
-      d: 'M51 62 Q28 40 6 46 Q10 78 34 88 Q46 92 54 88 M109 62 Q132 40 154 46 Q150 78 126 88 Q114 92 106 88',
-    },
-    {
-      d: 'M44 70 Q30 56 16 54 Q22 72 40 80 M116 70 Q130 56 144 54 Q138 72 120 80',
-      role: 'soft',
-    },
-    { d: 'M76 66 L72 100 Q80 110 88 100 L84 66' },
-    { d: 'M68 46 Q80 42 92 46 M66 53 Q80 49 94 53', role: 'soft' },
-    { d: 'M74 119 V130 M86 119 V130' },
-    {
-      d: 'M52 134 Q66 126 74 130 Q80 138 86 130 Q94 126 108 134 L114 184 H46 Z',
+      d: `${circle(58, 75, 15)} ${circle(102, 75, 15)} ${circle(59, 75, 6)} ${circle(101, 75, 6)}`,
       role: 'accent',
     },
-    { d: 'M52 134 Q38 146 38 172 M108 134 Q122 146 122 172' },
-    { d: 'M58 146 L62 172 M80 144 V172 M102 146 L98 172', role: 'soft' },
-    { d: 'M48 176 H112', role: 'soft' },
-    { d: 'M88 160 l10 -12 M90 170 l12 -14', role: 'ambient' },
-    shadow(80, 192, 44),
+    {
+      d: 'M77 70L74 104Q81 114 86 104L83 70M61 107Q78 123 99 106M71 125V137M89 125V137M50 142L71 137Q78 148 89 137L110 142L118 176H42ZM49 145Q34 152 33 175M111 145Q126 152 127 175',
+    },
+    {
+      d: 'M64 42Q80 34 96 42M59 51Q77 43 101 51M16 58Q31 65 33 83M144 58Q129 65 127 83M57 152L55 165M105 151L107 165M46 170H114',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
-  // The peacock quill he signs his books with, in tint, over a pile of them:
-  // chapter 27, told of no more than his fame. His own page has a quill for
-  // signing at 21.
+  // The wavy hair and shining smile at Flourish and Blotts (chapter 21).
   'gilderoy-lockhart': [
     {
-      d: `M66 104 Q84 70 98 44 Q104 14 126 10 Q142 24 130 50 Q116 72 66 104 ${ellipse(119, 32, 8, 11)} ${circle(119, 33, 3)}`,
+      d: 'M38 76C3 52 38 22 59 33C88 1 152 20 123 46Q145 55 121 76L111 53Q84 66 63 48Q40 53 38 76Z',
+    },
+    {
+      d: 'M38 72Q23 64 29 89L42 95L51 122L70 135H93L112 118L120 94L132 86Q137 65 122 71M38 72L42 95M122 71L120 94',
+    },
+    {
+      d: 'M46 70Q63 59 73 69M92 69Q103 59 116 67M48 78Q59 74 70 79Q61 86 48 78ZM93 78Q102 72 113 77Q102 85 93 78ZM79 76L73 94Q78 98 88 95',
+    },
+    {
+      d: 'M53 99Q81 108 109 98Q101 121 81 121Q61 121 53 99ZM59 108Q82 116 103 107M81 103V112M70 103V111M92 103V111M126 99V115M118 107H134',
       role: 'accent',
     },
-    { d: 'M54 118 L112 46' },
     {
-      d: 'M98 60 L90 58 M92 70 L82 68 M84 80 L74 80 M108 60 L116 62 M100 72 L108 74 M90 84 L96 88',
+      d: 'M53 124L20 111L42 148L12 164L7 175M107 123L141 111L118 148L147 164L154 175M42 148Q80 176 118 148M26 121L73 153L89 153L136 120',
+    },
+    {
+      d: 'M49 40Q20 38 37 57M71 34C89 15 128 34 106 44Q91 49 82 40M75 128H88',
       role: 'soft',
     },
-    { d: 'M24 122 H128 V144 H24 Q16 133 24 122' },
-    { d: 'M34 144 H140 Q146 155 140 166 H34 Z' },
-    { d: 'M20 166 H126 V188 H20 Q12 177 20 166' },
-    {
-      d: 'M124 128 H28 M124 134 H27 M124 139 H28 M38 151 H138 M38 157 H139 M122 173 H24 M122 180 H24',
-      role: 'soft',
-    },
-    { d: 'M34 118 Q40 110 46 116 Q50 122 54 118', role: 'soft' },
-    {
-      d: 'M100 142 l10 -16 M108 142 l10 -16 M112 164 l10 -16 M96 186 l10 -16',
-      role: 'ambient',
-    },
-    shadow(78, 196, 60),
+    shadow(80, 188, 46),
   ],
 } satisfies Record<string, Stroke[]>
 
