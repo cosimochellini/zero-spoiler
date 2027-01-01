@@ -54,8 +54,8 @@ export const AZKABAN_OPENING_SCENES = {
   EGYPT: {
     title: { en: 'A prize spent in Egypt', it: 'Un premio speso in Egitto' },
     body: {
-      en: 'Arthur wins seven hundred Galleons in a draw run by a wizards’ newspaper. The Weasleys have never had much money, and he spends the prize on a trip to Egypt for the whole family. His eldest son, [[bill-weasley|Bill]], works there. What is left buys a new wand for [[ron-weasley|Ron]]. The newspaper prints a photograph of them all, and Ron sends it to [[harry-potter|Harry]].',
-      it: 'Arthur vince settecento galeoni a un’estrazione organizzata da un giornale dei maghi. I Weasley non hanno mai avuto molti soldi, e lui spende il premio per un viaggio in Egitto con tutta la famiglia. Là lavora il figlio maggiore, [[bill-weasley|Bill]]. Con quello che resta compra una bacchetta nuova a [[ron-weasley|Ron]]. Il giornale pubblica una fotografia di tutti loro, e Ron la manda a [[harry-potter|Harry]].',
+      en: 'Arthur wins seven hundred Galleons in a draw run by a wizards’ newspaper. The Weasleys have never had much money, and he spends the prize on a trip to Egypt for the whole family. His eldest son, [[bill-weasley|Bill Weasley]], works there. What is left buys a new wand for [[ron-weasley|Ron]]. The newspaper prints a photograph of them all, and Ron sends it to [[harry-potter|Harry]].',
+      it: 'Arthur vince settecento galeoni a un’estrazione organizzata da un giornale dei maghi. I Weasley non hanno mai avuto molti soldi, e lui spende il premio per un viaggio in Egitto con tutta la famiglia. Là lavora il figlio maggiore, [[bill-weasley|Bill Weasley]]. Con quello che resta compra una bacchetta nuova a [[ron-weasley|Ron]]. Il giornale pubblica una fotografia di tutti loro, e Ron la manda a [[harry-potter|Harry]].',
     },
   },
   KENNELS: {
