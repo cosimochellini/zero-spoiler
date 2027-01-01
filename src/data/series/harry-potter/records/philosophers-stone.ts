@@ -43,6 +43,15 @@ const BOY_AT_HOGWARTS: Timeline<LocalizedText> = [
       it: 'Studente del terzo anno a Hogwarts',
     },
   },
+  {
+    ...NOT_SHOWN,
+    chapter: 68,
+    film: 4,
+    value: {
+      en: 'Fourth-year at Hogwarts',
+      it: 'Studente del quarto anno a Hogwarts',
+    },
+  },
 ]
 
 /**
@@ -789,6 +798,14 @@ export const philosophersStone: PotterSaga = {
             it: 'Custode delle Chiavi e dei Luoghi e insegnante di Cura delle Creature Magiche',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 80,
+          value: {
+            en: 'Keeper of Keys and Grounds, teacher, and a half-giant',
+            it: 'Custode delle Chiavi e dei Luoghi, insegnante e mezzogigante',
+          },
+        },
       ],
       affiliation: [
         {
@@ -858,6 +875,24 @@ export const philosophersStone: PotterSaga = {
             it: 'Studente del terzo anno e Cercatore di Grifondoro',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 68,
+          film: 4,
+          value: {
+            en: 'Fourth-year at Hogwarts',
+            it: 'Studente del quarto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 74,
+          film: 4,
+          value: {
+            en: 'Fourth-year and Triwizard champion',
+            it: 'Studente del quarto anno e campione del Torneo Tremaghi',
+          },
+        },
       ],
       affiliation: [
         {
@@ -890,7 +925,23 @@ export const philosophersStone: PotterSaga = {
         ...returningRelationships['lord-voldemort'],
         ...azkabanReturningRelationships['lord-voldemort'],
       ],
-      role: { en: 'Dark wizard', it: 'Mago oscuro' },
+      role: [
+        {
+          episode: 1,
+          chapter: 1,
+          film: 1,
+          value: { en: 'Dark wizard', it: 'Mago oscuro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 89,
+          film: 4,
+          value: {
+            en: 'Dark wizard, back in a body of his own',
+            it: 'Mago oscuro, di nuovo con un corpo',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 1,
@@ -906,6 +957,15 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'None known. At school he was a Slytherin',
             it: 'Nessuna nota. A scuola era un Serpeverde',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 66,
+          film: 4,
+          value: {
+            en: 'The Death Eaters, his followers',
+            it: 'I Mangiamorte, i suoi seguaci',
           },
         },
       ],
@@ -1128,6 +1188,15 @@ export const philosophersStone: PotterSaga = {
             it: 'Studentessa del terzo anno a Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 68,
+          film: 4,
+          value: {
+            en: 'Fourth-year at Hogwarts',
+            it: 'Studentessa del quarto anno a Hogwarts',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1215,6 +1284,15 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'Third-year and Slytherin Seeker',
             it: 'Studente del terzo anno e Cercatore di Serpeverde',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 68,
+          film: 4,
+          value: {
+            en: 'Fourth-year at Hogwarts',
+            it: 'Studente del quarto anno a Hogwarts',
           },
         },
       ],
@@ -1310,6 +1388,14 @@ export const philosophersStone: PotterSaga = {
           chapter: 36,
           value: { en: 'Head Boy of Hogwarts', it: 'Caposcuola di Hogwarts' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 60,
+          value: {
+            en: 'Ministry of Magic official',
+            it: 'Funzionario del Ministero della Magia',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1318,6 +1404,11 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 60,
+          value: { en: 'Ministry of Magic', it: 'Ministero della Magia' },
         },
       ],
       log: {
@@ -1414,6 +1505,15 @@ export const philosophersStone: PotterSaga = {
             it: 'Studentessa del secondo anno a Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 68,
+          film: 4,
+          value: {
+            en: 'Third-year at Hogwarts',
+            it: 'Studentessa del terzo anno a Hogwarts',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1467,6 +1567,15 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'Potions teacher, who protected Harry from Quirrell',
             it: 'Insegnante di Pozioni, che ha protetto Harry da Raptor',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 87,
+          film: 4,
+          value: {
+            en: 'Potions teacher, once a Death Eater and then a spy against Voldemort',
+            it: 'Insegnante di Pozioni, un tempo Mangiamorte e poi spia contro Voldemort',
           },
         },
       ],

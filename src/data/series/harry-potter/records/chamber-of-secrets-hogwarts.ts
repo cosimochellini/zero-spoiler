@@ -266,8 +266,8 @@ export const chamberOfSecretsHogwarts: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Lockhart’s office', it: 'Ufficio di Allock' },
       summary: {
-        en: 'The room where Lockhart works, full of pictures of himself.',
-        it: 'La stanza dove lavora Allock, piena di sue fotografie.',
+        en: 'The room where Lockhart works in Harry’s second year, full of pictures of himself.',
+        it: 'La stanza dove lavora Allock durante il secondo anno di Harry, piena di sue fotografie.',
       },
       visual: { art: 'lockharts-office', tint: 'magenta' },
     },

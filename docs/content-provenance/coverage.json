@@ -75,7 +75,11 @@
       "igor-karkaroff": "#2794",
       "fleur-delacour": "#2794"
     },
-    "deathDrawing": { "barty-crouch": "#2791" },
+    "deathDrawing": {
+      "barty-crouch": "#2791",
+      "cedric-diggory": "#2790",
+      "tom-riddles-father": "#2792"
+    },
     "leadsNamed": {
       "the-goblet-of-fire:harry-potter": "#2794",
       "the-goblet-of-fire:ron-weasley": "#2794",

@@ -67,8 +67,8 @@ export const prisonerOfAzkabanCreatures: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Buckbeak', it: 'Fierobecco' },
       summary: {
-        en: 'A hippogriff, half eagle and half horse, that Hagrid looks after.',
-        it: 'Un ippogrifo, metà aquila e metà cavallo, di cui si occupa Hagrid.',
+        en: 'A hippogriff, half eagle and half horse, that Hagrid shows to his class.',
+        it: 'Un ippogrifo, metà aquila e metà cavallo, che Hagrid mostra alla sua classe.',
       },
       visual: { art: 'buckbeak', tint: 'azure' },
     },

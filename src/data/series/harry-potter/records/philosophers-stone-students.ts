@@ -141,8 +141,8 @@ export const philosophersStoneStudents: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Oliver Wood', it: 'Oliver Baston' },
       summary: {
-        en: 'The captain of the Gryffindor Quidditch team.',
-        it: 'Il capitano della squadra di Quidditch di Grifondoro.',
+        en: 'The captain of the Gryffindor Quidditch team when Harry joins it.',
+        it: 'Il capitano della squadra di Quidditch di Grifondoro quando arriva Harry.',
       },
       visual: { art: 'oliver-wood', tint: 'red' },
     },
@@ -500,6 +500,14 @@ export const philosophersStoneStudents: Pick<
             it: 'Capitano e portiere di Grifondoro',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 64,
+          value: {
+            en: 'Reserve player for Puddlemere United',
+            it: 'Riserva del Puddlemere United',
+          },
+        },
       ],
       affiliation: [
         {
@@ -508,6 +516,11 @@ export const philosophersStoneStudents: Pick<
           film: 1,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 64,
+          value: { en: 'Puddlemere United', it: 'Puddlemere United' },
         },
       ],
       log: {

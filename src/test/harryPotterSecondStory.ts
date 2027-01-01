@@ -198,7 +198,7 @@ export const CREATURE_RECORDS: typeof WIZARDING_WORLD_RECORDS = [
   ['errol', 20, null, 2],
   ['fawkes', 29, null, 2],
   ['tom-riddle', 30, null, 2],
-  ['tom-riddles-father', 30, null, null],
+  ['tom-riddles-father', 30, null, 4],
   ['marvolo', 30, null, null],
   ['aragog', 32, null, 2],
   ['mosag', 32, null, null],

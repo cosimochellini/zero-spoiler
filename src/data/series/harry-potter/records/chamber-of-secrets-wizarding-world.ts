@@ -442,6 +442,15 @@ export const chamberOfSecretsWizardingWorld: Pick<
             it: 'Padre di Draco, non più membro del consiglio di Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 90,
+          film: 4,
+          value: {
+            en: 'Draco’s father, and a Death Eater',
+            it: 'Padre di Draco e Mangiamorte',
+          },
+        },
       ],
       affiliation: [
         {
@@ -449,6 +458,12 @@ export const chamberOfSecretsWizardingWorld: Pick<
           chapter: 20,
           film: 2,
           value: { en: 'The Malfoy family', it: 'Famiglia Malfoy' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 90,
+          film: 4,
+          value: { en: 'Lord Voldemort', it: 'Lord Voldemort' },
         },
       ],
       log: {

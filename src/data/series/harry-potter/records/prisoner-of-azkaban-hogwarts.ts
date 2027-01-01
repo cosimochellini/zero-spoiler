@@ -57,17 +57,18 @@ export const prisonerOfAzkabanHogwarts: Pick<
       },
       visual: { art: 'professor-vector', tint: 'blue' },
     },
-    // Books: Wood warns his team about him. Films: an uncredited part in the third, with no naming found.
+    // Books: Wood warns his team about him. Films: an uncredited part in the third; named in the fourth.
     {
       id: 'cedric-diggory',
       kind: 'character',
       revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 44,
+      revealedAtFilm: 4,
       untold: NOT_SHOWN.untold,
       name: { en: 'Cedric Diggory', it: 'Cedric Diggory' },
       summary: {
-        en: 'The captain of Hufflepuff’s Quidditch team.',
-        it: 'Il capitano della squadra di Quidditch di Tassorosso.',
+        en: 'A student of Hufflepuff, older than Harry.',
+        it: 'Uno studente di Tassorosso, più grande di Harry.',
       },
       visual: { art: 'cedric-diggory', tint: 'yellow' },
     },
@@ -85,31 +86,33 @@ export const prisonerOfAzkabanHogwarts: Pick<
       },
       visual: { art: 'derek', tint: 'sand' },
     },
-    // Books: Wood names her before the match. Films: not in the third.
+    // Books: Wood names her before the match. Films: named in the fourth.
     {
       id: 'cho-chang',
       kind: 'character',
       revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 48,
+      revealedAtFilm: 4,
       untold: NOT_SHOWN.untold,
       name: { en: 'Cho Chang', it: 'Cho Chang' },
       summary: {
-        en: 'A Ravenclaw who plays Quidditch against Harry.',
-        it: 'Una Corvonero che gioca a Quidditch contro Harry.',
+        en: 'A student of Ravenclaw, older than Harry.',
+        it: 'Una studentessa di Corvonero, più grande di Harry.',
       },
       visual: { art: 'cho-chang', tint: 'azure' },
     },
-    // Books: at the match. Films: not in the third.
+    // Books: at the match. Films: the credits of the fourth.
     {
       id: 'roger-davies',
       kind: 'character',
       revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 48,
+      revealedAtFilm: 4,
       untold: NOT_SHOWN.untold,
       name: { en: 'Roger Davies', it: 'Roger Davies' },
       summary: {
-        en: 'The captain of Ravenclaw’s Quidditch team.',
-        it: 'Il capitano della squadra di Quidditch di Corvonero.',
+        en: 'A student of Ravenclaw, older than Harry.',
+        it: 'Uno studente di Corvonero, più grande di Harry.',
       },
       visual: { art: 'roger-davies', tint: 'cyan' },
     },
@@ -266,22 +269,47 @@ export const prisonerOfAzkabanHogwarts: Pick<
     'cedric-diggory': {
       chronicle: prisonerOfAzkabanChronicles['cedric-diggory'],
       relationships: azkabanHogwartsRelationships['cedric-diggory'],
-      role: {
-        en: 'Captain and Seeker of Hufflepuff',
-        it: 'Capitano e Cercatore di Tassorosso',
-      },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 44,
+          film: 4,
+          value: { en: 'Hufflepuff student', it: 'Studente di Tassorosso' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 44,
+          value: {
+            en: 'Captain and Seeker of Hufflepuff',
+            it: 'Capitano e Cercatore di Tassorosso',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 73,
+          film: 4,
+          value: {
+            en: 'Hogwarts champion in the Triwizard Tournament',
+            it: 'Campione di Hogwarts al Torneo Tremaghi',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 44,
+          film: 4,
           value: { en: 'Hufflepuff', it: 'Tassorosso' },
         },
       ],
       log: {
-        en: 'He wins the match when Harry falls, and asks to play it again.',
-        it: 'Vince la partita quando Harry cade, e chiede di rigiocarla.',
+        en: 'He is older than Harry, and likes to win fairly.',
+        it: 'È più grande di Harry, e gli piace vincere in modo leale.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 44, value: 'alive' }],
+      status: [
+        { ...NOT_SHOWN, chapter: 44, film: 4, value: 'alive' },
+        { ...NOT_SHOWN, chapter: 89, film: 4, value: 'deceased' },
+      ],
     },
     'derek': {
       chronicle: prisonerOfAzkabanChronicles.derek,
@@ -303,36 +331,62 @@ export const prisonerOfAzkabanHogwarts: Pick<
     'cho-chang': {
       chronicle: prisonerOfAzkabanChronicles['cho-chang'],
       relationships: azkabanHogwartsRelationships['cho-chang'],
-      role: { en: 'Seeker of Ravenclaw', it: 'Cercatrice di Corvonero' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 48,
+          film: 4,
+          value: { en: 'Ravenclaw student', it: 'Studentessa di Corvonero' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 48,
+          value: { en: 'Seeker of Ravenclaw', it: 'Cercatrice di Corvonero' },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 48,
+          film: 4,
           value: { en: 'Ravenclaw', it: 'Corvonero' },
         },
       ],
       log: {
-        en: 'She is the only girl on her team. Harry cannot help noticing her.',
-        it: 'È l’unica ragazza della sua squadra. Harry non può fare a meno di notarla.',
+        en: 'Harry cannot help noticing her.',
+        it: 'Harry non può fare a meno di notarla.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 48, value: 'alive' }],
+      status: [{ ...NOT_SHOWN, chapter: 48, film: 4, value: 'alive' }],
     },
     'roger-davies': {
       chronicle: prisonerOfAzkabanChronicles['roger-davies'],
       relationships: azkabanHogwartsRelationships['roger-davies'],
-      role: { en: 'Captain of Ravenclaw', it: 'Capitano di Corvonero' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 48,
+          film: 4,
+          value: { en: 'Ravenclaw student', it: 'Studente di Corvonero' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 48,
+          value: { en: 'Captain of Ravenclaw', it: 'Capitano di Corvonero' },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 48,
+          film: 4,
           value: { en: 'Ravenclaw', it: 'Corvonero' },
         },
       ],
       log: {
-        en: 'His team loses to Gryffindor.',
-        it: 'La sua squadra perde contro Grifondoro.',
+        en: 'He is in the same house as Cho Chang.',
+        it: 'È della stessa casa di Cho Chang.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 48, value: 'alive' }],
+      status: [{ ...NOT_SHOWN, chapter: 48, film: 4, value: 'alive' }],
     },
     'warrington': {
       chronicle: prisonerOfAzkabanChronicles.warrington,
