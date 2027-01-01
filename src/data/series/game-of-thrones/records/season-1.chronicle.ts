@@ -2488,6 +2488,23 @@ export const season1Chronicles = {
         en: 'Jon means to lead a rescue to Hardhome, though Queen [[selyse-baratheon|Selyse]] and [[melisandre|Melisandre]] would leave the wildlings to their fate. While he plans it with [[tormund|Tormund]], a letter comes from [[ramsay-snow|Ramsay]], claiming that [[stannis-baratheon|Stannis]] is dead and [[mance-rayder|Mance]] taken, and demanding Ramsay’s bride back, with the queen, Melisandre and others. Jon sends Tormund to Hardhome and asks who will ride with him to Winterfell. The wildlings roar their support; [[othell-yarwyck|Othell]] and [[bowen-marsh|Bowen Marsh]] walk out. On his way to the queen, Jon finds [[wun-weg-wun-dar-wun|Wun Wun]] bleeding and smashing the dead Ser [[patrek-of-kings-mountain|Patrek]] against a tower. Then brothers stab Jon, Bowen among them, and at the fourth dagger Jon loses consciousness.',
       },
     ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Il primo consiglio', en: 'The first council' },
+      {
+        it: 'A Grande Inverno Jon tiene il suo primo consiglio da Re del Nord. Mette i maestri a cercare vetro di drago, chiede a [[tormund|Tormund]] e al popolo libero di difendere il Forte Orientale e ordina che ogni uomo e ragazzo tra i dieci e i sessant’anni impari a combattere contro i morti, e con loro ogni donna e ragazza. [[sansa-stark|Sansa]] gli chiede di togliere Ultimo Focolare e Karhold agli Umber e ai Karstark, che hanno combattuto per i Bolton, ma Jon non vuole punire i figli per le colpe dei padri. [[ned-umber|Ned Umber]] e una giovane Karstark si inginocchiano e giurano di nuovo fedeltà agli Stark. In privato Jon chiede a Sansa di non contraddirlo davanti ai lord. Il maestro [[wolkan|Wolkan]] porta una lettera di [[cersei-lannister|Cersei]], che pretende la sottomissione del Nord.',
+        en: 'At Winterfell, Jon holds his first council as King in the North. He sets the maesters to searching for dragonglass, asks [[tormund|Tormund]] and the free folk to hold Eastwatch, and orders every man and boy from ten to sixty trained to fight the dead, with every woman and girl beside them. [[sansa-stark|Sansa]] asks him to take Last Hearth and Karhold from the Umbers and the Karstarks, who fought for the Boltons, but Jon will not punish children for what their fathers did. [[ned-umber|Ned Umber]] and a young Karstark kneel and swear fealty to the Starks again. In private, Jon tells Sansa not to challenge him before the lords. Maester [[wolkan|Wolkan]] brings a letter from [[cersei-lannister|Cersei]], who demands that the North submit to her.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Una lettera di Tyrion', en: 'A letter from Tyrion' },
+      {
+        it: 'Una lettera di [[tyrion-lannister|Tyrion]] invita Jon a Roccia del Drago per incontrare [[daenerys-targaryen|Daenerys]], e Jon la sa autentica da una frase che Tyrion gli disse quando si conobbero. [[sansa-stark|Sansa]] trova il viaggio troppo rischioso. Quando [[samwell-tarly|Sam]] scrive dalla Cittadella che sotto Roccia del Drago c’è vetro di drago, Jon annuncia ai lord che ci andrà per mare da Porto Bianco con [[davos-seaworth|Davos]]. [[yohn-royce|Yohn Royce]] e [[robett-glover|Robett Glover]] dicono che di un Targaryen non ci si può fidare, e [[lyanna-mormont|Lyanna Mormont]] chiede al re di restare, ma Jon affida a Sansa il governo del Nord finché starà via. Nelle cripte [[petyr-baelish|Ditocorto]] confessa a Jon di amare Sansa. Jon afferra Petyr per la gola e giura che ucciderà Petyr con le proprie mani se toccherà Sansa. Poi Jon parte verso sud.',
+        en: 'A letter from [[tyrion-lannister|Tyrion]] invites Jon to Dragonstone to meet [[daenerys-targaryen|Daenerys]], and Jon knows it is genuine from a line Tyrion spoke when they first met. [[sansa-stark|Sansa]] thinks the journey too risky. When [[samwell-tarly|Sam]] writes from the Citadel that there is dragonglass beneath Dragonstone, Jon tells the lords that he will sail there from White Harbor with [[davos-seaworth|Davos]]. [[yohn-royce|Yohn Royce]] and [[robett-glover|Robett Glover]] say no Targaryen can be trusted, and [[lyanna-mormont|Lyanna Mormont]] asks the king to stay, but Jon leaves Sansa to rule the North while he is away. In the crypts [[petyr-baelish|Littlefinger]] tells Jon that he loves Sansa. Jon grabs Petyr by the throat and swears to kill Petyr with his own hands if Petyr touches her. Then Jon rides south.',
+      },
+    ),
     // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
     onScreen(
       [63, 344],
@@ -8146,6 +8163,63 @@ export const season1Chronicles = {
         en: 'In the godswood of Winterfell, Petyr approaches [[sansa-stark|Sansa]], who asks him what he wants. He confesses that he dreams of sitting on the Iron Throne with her beside him, and leans in to kiss her, but she pulls away and leaves. He insists that he now stands openly with House Stark; Sansa answers that he has stood with other houses before. Petyr then asks which of the two the northern lords ought to follow: Ned and Catelyn’s lawful daughter, or a bastard with no mother, born far to the south. Sansa thinks it over, yet goes on without a backward glance.',
       },
     ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Accanto a Sansa', en: 'Beside Sansa' },
+      {
+        it: 'Petyr osserva [[jon-snow|Jon]] lasciare i loro castelli a [[ned-umber|Ned Umber]] e a una giovane Karstark, in cambio della loro fedeltà. Più tardi, mentre [[brienne-of-tarth|Brienne]] allena [[podrick-payne|Podrick]] nel cortile, Petyr raggiunge [[sansa-stark|Sansa]] su una balconata e le chiede se è felice. Sansa risponde che a Grande Inverno è al sicuro, con Brienne che ha giurato di proteggerla, e che vuole solo tranquillità. Quando Brienne si avvicina, Petyr se ne va.',
+        en: 'Petyr watches as [[jon-snow|Jon]] lets [[ned-umber|Ned Umber]] and a young Karstark keep their castles in return for their fealty. Later, as [[brienne-of-tarth|Brienne]] trains [[podrick-payne|Podrick]] in the yard, Petyr joins [[sansa-stark|Sansa]] on a walkway and asks whether she is happy. She says she is safe at Winterfell, with Brienne sworn to guard her, and that all she wants is quiet. When Brienne walks over, Petyr leaves.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Nelle cripte', en: 'In the crypts' },
+      {
+        it: 'Petyr è nella sala grande quando [[jon-snow|Jon]] affida a [[sansa-stark|Sansa]] il governo del Nord. Nelle cripte trova Jon davanti alla tomba di Eddard e gli assicura che di Tyrion ci si può fidare. Quando Jon gli dice di andarsene, Petyr risponde che Jon dovrebbe essere grato a Petyr per averlo salvato da Ramsay. Poi Petyr dice di amare Sansa, come amava la madre di Sansa. Jon afferra Petyr per la gola, lo sbatte contro il muro e giura di ucciderlo se mai toccherà Sansa. Risalito dalle cripte, Petyr guarda Sansa mentre Jon parte.',
+        en: 'Petyr is in the great hall when [[jon-snow|Jon]] leaves [[sansa-stark|Sansa]] to rule the North. In the crypts Petyr finds Jon by Eddard’s tomb and tells him that Tyrion can be trusted. When Jon tells him to leave, Petyr says that Jon should be grateful to Petyr for saving him from Ramsay. Then Petyr says that he loves Sansa, as he loved her mother. Jon grabs Petyr by the throat, slams Petyr against the wall and swears to kill Petyr if Petyr ever touches Sansa. Coming up from the crypts, Petyr gazes at Sansa as Jon rides away.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Combattere ogni battaglia', en: 'Fight every battle' },
+      {
+        it: 'Petyr è con [[sansa-stark|Sansa]] quando il maestro [[wolkan|Wolkan]] riferisce quanto poco grano ci sia a Grande Inverno. Passeggiando con lei, Petyr parla del pericolo che rappresenta [[cersei-lannister|Cersei]], e consiglia a Sansa di combattere ogni battaglia e di guardarsi dalle minacce da ogni lato. Una guardia li interrompe: qualcuno è arrivato al cancello. È [[bran-stark|Bran]].',
+        en: 'Petyr is with [[sansa-stark|Sansa]] when Maester [[wolkan|Wolkan]] reports how little grain Winterfell holds. Walking with her afterwards, Petyr speaks of the danger [[cersei-lannister|Cersei]] poses, and advises Sansa to fight every battle and to watch for threats from every side. A guard interrupts them: someone has come to the gate. It is [[bran-stark|Bran]].',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'Il pugnale del sicario', en: 'The cutthroat’s dagger' },
+      {
+        it: 'Petyr fa visita a [[bran-stark|Bran]], appena tornato, e gli regala il pugnale d’acciaio di Valyria con cui un tempo si tentò di uccidere Bran. Bran chiede soltanto a chi appartenesse, e Petyr risponde che proprio quella domanda ha scatenato la guerra. Quando Petyr accenna al caos che Bran ha attraversato, Bran risponde che il caos è una scala, le parole che Petyr stesso disse a Varys anni prima. Turbato, Petyr chiama Bran lord Stark e se ne va mentre entra [[meera-reed|Meera]]. Più tardi Petyr guarda da una balconata [[arya-stark|Arya]] battersi con [[brienne-of-tarth|Brienne]]. Quando Arya alza su di lui uno sguardo diffidente, Petyr si inchina e se ne va.',
+        en: 'Petyr visits [[bran-stark|Bran]], newly home, and gives Bran the Valyrian steel dagger once used in the attempt on Bran’s life. Bran asks only who owned it, and Petyr answers that this very question started the war. When Petyr remarks on the chaos Bran came through, Bran replies that chaos is a ladder, Petyr’s own words to Varys years before. Unnerved, Petyr calls Bran Lord Stark and leaves as [[meera-reed|Meera]] enters. Later Petyr watches from a walkway as [[arya-stark|Arya]] spars with [[brienne-of-tarth|Brienne]]. When Arya looks up at Petyr with distrust, he bows and walks away.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'L’unica copia', en: 'The only copy' },
+      {
+        it: '[[arya-stark|Arya]] segue Petyr per Grande Inverno. Petyr parla con una serva, poi, alla porta della propria stanza, chiede al maestro [[wolkan|Wolkan]] se quella sia l’unica copia, e Wolkan gli assicura di sì. Petyr esce di nuovo, e Arya fruga nella stanza. Sotto il materasso trova la lettera che [[sansa-stark|Sansa]] scrisse un tempo a Robb per esortarlo a sottomettersi a Joffrey. Mentre Arya sgattaiola via con la lettera, Petyr la osserva da dietro un muro, sorridendo.',
+        en: '[[arya-stark|Arya]] follows Petyr through Winterfell. Petyr talks with a servant, then asks Maester [[wolkan|Wolkan]] at the door of Petyr’s room whether it is the only copy, and Wolkan assures him that it is. Petyr goes out again, and Arya searches the room. Under the mattress she finds the letter [[sansa-stark|Sansa]] once wrote to Robb, urging Robb to yield to Joffrey. As Arya slips out with it, Petyr watches from behind a wall, smiling.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'Il giuramento di Brienne', en: 'Brienne’s oath' },
+      {
+        it: '[[sansa-stark|Sansa]] chiede a Petyr come Arya abbia avuto la lettera, senza sapere che è stato Petyr a organizzare tutto. Teme i lord del Nord: ventimila uomini rispondono a Jon, non a lei, e la lettera potrebbe metterli contro di lei. Petyr le dice che la seguiranno, perché sa governare. Quando Sansa gli confida i suoi contrasti con [[arya-stark|Arya]], Petyr le ricorda che [[brienne-of-tarth|Brienne]] ha giurato di proteggere entrambe le figlie di Catelyn, e le suggerisce di parlare con Brienne.',
+        en: '[[sansa-stark|Sansa]] asks Petyr how [[arya-stark|Arya]] came by the letter, unaware that Petyr arranged it. She fears the northern lords: twenty thousand men answer to Jon, not to her, and the letter could turn them. Petyr tells her that they will follow her because she can rule. When she confides her trouble with Arya, Petyr reminds Sansa that [[brienne-of-tarth|Brienne]] swore to protect both of Catelyn’s daughters, and suggests that she speak to Brienne.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Le accuse', en: 'The charges' },
+      {
+        it: 'Petyr dice a [[sansa-stark|Sansa]] di immaginare il motivo peggiore che [[arya-stark|Arya]] potrebbe avere, e Sansa convoca Arya nella sala grande. Petyr guarda la scena sorridendo, finché Sansa non gli chiede come risponda alle accuse. Lo accusa di aver ucciso Lysa Arryn, di aver fatto assassinare Jon Arryn da Lysa e di aver tradito Eddard. Petyr nega il tradimento, ma [[bran-stark|Bran]] ripete le parole che Petyr disse con un coltello alla gola di Eddard. Petyr ordina a [[yohn-royce|Yohn Royce]] di riportarlo al Nido dell’Aquila, e Royce rifiuta. In ginocchio, Petyr giura di aver amato Catelyn e di amare Sansa. Sansa lo condanna a morte, e Arya gli taglia la gola con il pugnale d’acciaio di Valyria.',
+        en: 'Petyr tells [[sansa-stark|Sansa]] to imagine the worst reason [[arya-stark|Arya]] could have, and Sansa calls Arya to the great hall. Petyr watches, smiling, until Sansa asks how he answers the charges. She accuses him of killing Lysa Arryn, of having Lysa murder Jon Arryn, and of betraying Eddard. Petyr denies the betrayal, but [[bran-stark|Bran]] repeats the words Petyr spoke with a knife at Eddard’s throat. Petyr orders [[yohn-royce|Yohn Royce]] to take him back to the Eyrie, and Royce refuses. On his knees, Petyr swears that he loved Catelyn and that he loves Sansa. Sansa sentences him to death, and Arya cuts his throat with the Valyrian steel dagger.',
+      },
+    ),
   ],
   'varys': [
     inBooks(
@@ -11486,6 +11560,31 @@ export const season1Chronicles = {
         en: 'Podrick comes to Riverrun with [[brienne-of-tarth|Brienne]], who carries [[sansa-stark|Sansa]]’s letter for the Blackfish. While Brienne talks with [[jaime-lannister|Jaime]] in his tent, [[bronn|Bronn]] grabs Podrick from behind in a playful headlock, surprised to find him alive and still a squire. Bronn teases him, and when Podrick says that Brienne has been teaching him to fight, Bronn tests him: he slaps him, corrects his stance and offers to teach him to fight dirty. Podrick goes into the castle with Brienne, and when [[brynden-tully|Brynden]] will not help, Brienne has Podrick send word to Sansa. As the castle falls, Brynden puts the two of them in a boat, and they row away.',
       },
     ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Un colpo fortunato', en: 'A lucky blow' },
+      {
+        it: 'Podrick è al consiglio di [[jon-snow|Jon]] quando il re perdona gli Umber e i Karstark in cambio della loro fedeltà. Più tardi [[brienne-of-tarth|Brienne]] allena Podrick con la spada nel cortile di Grande Inverno, e Podrick non riesce a batterla. Quando [[tormund|Tormund]] attira l’attenzione di Brienne, Podrick riesce a colpirla, e Brienne manda a terra Podrick. Tormund dice a Podrick che Podrick è un uomo fortunato.',
+        en: 'Podrick is at [[jon-snow|Jon]]’s council when the king pardons the Umbers and the Karstarks in return for their fealty. Later [[brienne-of-tarth|Brienne]] trains Podrick with the sword in Winterfell’s yard, and he cannot beat her. When [[tormund|Tormund]] catches Brienne’s eye, Podrick manages to strike her, and Brienne knocks Podrick to the ground. Tormund tells Podrick that he is a lucky man.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'I figli di Catelyn', en: 'Catelyn’s children' },
+      {
+        it: 'Con [[brienne-of-tarth|Brienne]], Podrick vede [[sansa-stark|Sansa]], [[arya-stark|Arya]] e [[bran-stark|Bran]] insieme nel cortile. Dice a Brienne che Catelyn sarebbe fiera di Brienne. Quando Brienne risponde di aver fatto ben poco, Podrick non è d’accordo e la chiama mia signora. Brienne fa per correggerlo, poi si ferma e lo ringrazia. Più tardi, in allenamento, Brienne manda a terra Podrick quando Podrick si sbilancia, e Arya chiede di battersi lei stessa con Brienne.',
+        en: 'With [[brienne-of-tarth|Brienne]], Podrick sees [[sansa-stark|Sansa]], [[arya-stark|Arya]] and [[bran-stark|Bran]] together in the yard. He tells Brienne that Catelyn would be proud of Brienne. When Brienne says she did very little, Podrick disagrees and calls her my lady. Brienne starts to correct him, then stops and thanks him. Later Brienne knocks Podrick down in training when he overreaches, and Arya asks to fight Brienne herself.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Vecchi amici', en: 'Old friends' },
+      {
+        it: 'Podrick arriva ad Approdo del Re con [[brienne-of-tarth|Brienne]] per l’incontro alla Fossa del Drago. In città Podrick ritrova [[bronn|Bronn]] e poi il suo vecchio signore, [[tyrion-lannister|Tyrion]], e Podrick è felice di rivedere Tyrion. Podrick non assiste ai colloqui: con il permesso di Brienne, se ne va con Bronn.',
+        en: 'Podrick comes to King’s Landing with [[brienne-of-tarth|Brienne]] for the meeting at the Dragonpit. In the city Podrick meets [[bronn|Bronn]] again, and then his old lord [[tyrion-lannister|Tyrion]], whom he is glad to see. Podrick does not attend the talks: with Brienne’s leave, he goes off with Bronn.',
+      },
+    ),
   ],
   'addam-marbrand': [
     onScreen(
@@ -12184,6 +12283,39 @@ export const season1Chronicles = {
       {
         it: 'Nella sala grande di Grande Inverno lord Royce si oppone all’alleanza dei cavalieri della Valle con degli invasori bruti. [[tormund|Tormund]] risponde che il popolo libero è stato invitato, e Royce ribatte di non essere stato lui a invitarlo. Royce guarda [[lyanna-mormont|Lyanna Mormont]], lord [[wyman-manderly|Wyman Manderly]] e lord [[robett-glover|Robett Glover]] giurare fedeltà a [[jon-snow|Jon Snow]], poi si unisce agli altri lord della Valle nell’acclamare Jon nuovo Re del Nord.',
         en: 'In the great hall of Winterfell, Lord Royce speaks against the knights of the Vale allying with wildling invaders. [[tormund|Tormund]] answers that the free folk were invited, and Royce retorts that he was not the one who invited them. Royce watches as [[lyanna-mormont|Lyanna Mormont]], Lord [[wyman-manderly|Wyman Manderly]] and Lord [[robett-glover|Robett Glover]] pledge themselves to [[jon-snow|Jon Snow]], then joins the other lords of the Vale in hailing Jon as the new King in the North.',
+      },
+    ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Radere al suolo i castelli', en: 'Tear the castles down' },
+      {
+        it: 'Al primo consiglio di [[jon-snow|Jon]], Yohn Royce dice che Ultimo Focolare e Karhold andrebbero rasi al suolo, perché gli Umber e i Karstark si sono rivoltati contro gli Stark. [[sansa-stark|Sansa]] risponde che i castelli non hanno colpe, e chiede a Jon di darli piuttosto a famiglie fedeli. Jon risparmia sia i castelli sia i loro giovani eredi, e [[ned-umber|Ned Umber]] e una giovane Karstark si inginocchiano per giurare di nuovo fedeltà.',
+        en: 'At [[jon-snow|Jon]]’s first council, Yohn Royce says that Last Hearth and Karhold should be torn down, since the Umbers and the Karstarks turned against the Starks. [[sansa-stark|Sansa]] answers that the castles did nothing wrong, and asks Jon to give them to loyal families instead. Jon spares both the castles and their young heirs, and [[ned-umber|Ned Umber]] and a young Karstark kneel to swear fealty again.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Nessun Targaryen', en: 'No Targaryen' },
+      {
+        it: 'Quando [[jon-snow|Jon]] annuncia nella sala grande che andrà a Roccia del Drago per incontrare [[daenerys-targaryen|Daenerys]], Yohn Royce e [[robett-glover|Robett Glover]] obiettano che di un Targaryen non ci si può fidare, e ricordano i crimini del padre di Daenerys, il Re Folle. Jon parte comunque, e affida a [[sansa-stark|Sansa]] il governo del Nord.',
+        en: 'When [[jon-snow|Jon]] announces in the great hall that he will go to Dragonstone to meet [[daenerys-targaryen|Daenerys]], Yohn Royce and [[robett-glover|Robett Glover]] object that no Targaryen can be trusted, and recall the crimes of Daenerys’s father, the Mad King. Jon goes all the same, leaving [[sansa-stark|Sansa]] to rule the North.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Un re lontano', en: 'A king who leaves' },
+      {
+        it: 'Al consiglio che [[sansa-stark|Sansa]] presiede in assenza di [[jon-snow|Jon]], Yohn Royce e [[robett-glover|Robett Glover]] dicono che il Re del Nord dovrebbe restare nel Nord, e che forse i lord hanno scelto il sovrano sbagliato. Lasciano intendere che Sansa dovrebbe prendere il posto di Jon. Sansa rifiuta: Jon è il loro re, e lei è solo la sua reggente.',
+        en: 'At the council [[sansa-stark|Sansa]] holds in [[jon-snow|Jon]]’s absence, Yohn Royce and [[robett-glover|Robett Glover]] say that the King in the North belongs in the North, and that the lords may have chosen the wrong ruler. They hint that Sansa should take Jon’s place. Sansa refuses: Jon is their king, and she is only his regent.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'L’ordine del Lord Protettore', en: 'The Lord Protector’s order' },
+      {
+        it: 'Yohn Royce è tra gli uomini della Valle nella sala grande di Grande Inverno quando [[sansa-stark|Sansa]] accusa [[petyr-baelish|Ditocorto]] dell’assassinio di Lysa Arryn, e di altri crimini. Da Lord Protettore della Valle, Petyr ordina a Yohn di metterlo in salvo. Yohn rifiuta. Petyr cade in ginocchio e, dopo che Sansa lo ha condannato a morte, [[arya-stark|Arya]] gli taglia la gola. Yohn guarda Petyr morire.',
+        en: 'Yohn Royce stands among the Vale’s men in Winterfell’s great hall when [[sansa-stark|Sansa]] charges [[petyr-baelish|Littlefinger]] with the murder of Lysa Arryn, among other crimes. As Lord Protector of the Vale, Petyr orders Yohn to take him to safety. Yohn refuses. Petyr falls to his knees, and after Sansa sentences him to death, [[arya-stark|Arya]] cuts his throat. Yohn watches him die.',
       },
     ),
   ],
@@ -13173,6 +13305,66 @@ export const season1Chronicles = {
         en: 'At Winterfell, [[jon-snow|Jon]] offers Sansa the chamber that was Ned and Catelyn’s and calls her the Lady of Winterfell. Sansa apologises for not telling him about the knights of the Vale, and says that she does not trust [[petyr-baelish|Littlefinger]]. Jon tells her that they must trust each other. Sansa tells him that a white raven has come: winter has arrived. In the godswood Littlefinger says he wants the Iron Throne with her at his side, and asks whether the northern lords ought to follow Ned’s lawful daughter or a bastard from the south. Sansa thinks it over, yet goes on without a backward glance.',
       },
     ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Ultimo Focolare e Karhold', en: 'Last Hearth and Karhold' },
+      {
+        it: 'Al primo consiglio di [[jon-snow|Jon]], Sansa gli chiede di dare Ultimo Focolare e Karhold a famiglie fedeli agli Stark, perché gli Umber e i Karstark hanno combattuto per i Bolton. Jon rifiuta: i figli non pagheranno per i padri. Rimasto solo con Sansa, Jon le dice che contraddirlo davanti ai lord lo indebolisce. Sansa risponde che vuole che Jon sia più accorto di quanto furono il padre e Robb, e lo avverte di non sottovalutare [[cersei-lannister|Cersei]]. Più tardi, mentre [[brienne-of-tarth|Brienne]] allena [[podrick-payne|Podrick]], [[petyr-baelish|Ditocorto]] chiede a Sansa se è felice. Sansa dice che a Grande Inverno è al sicuro e che vuole solo tranquillità. Brienne si avvicina, e Petyr se ne va. Sansa spiega a Brienne che i cavalieri della Valle hanno aiutato a vincere la battaglia, e che sa bene che cosa vuole Petyr.',
+        en: 'At [[jon-snow|Jon]]’s first council, Sansa asks him to give Last Hearth and Karhold to families loyal to the Starks, since the Umbers and the Karstarks fought for the Boltons. Jon refuses: the children will not pay for their fathers. Alone with Sansa, Jon tells her that questioning him in front of the lords undermines him. She answers that she wants him to be wiser than their father and Robb were, and warns him not to underestimate [[cersei-lannister|Cersei]]. Later, as [[brienne-of-tarth|Brienne]] trains [[podrick-payne|Podrick]], [[petyr-baelish|Littlefinger]] asks Sansa whether she is happy. She says she is safe at Winterfell and wants nothing but quiet. Brienne comes over, and Petyr leaves. Sansa tells Brienne that the knights of the Vale helped win the battle, and that she knows what Petyr wants.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Al posto di Jon', en: 'Ruling in Jon’s place' },
+      {
+        it: 'Una lettera di [[tyrion-lannister|Tyrion]] invita [[jon-snow|Jon]] a Roccia del Drago. Sansa ricorda che Tyrion fu gentile con lei, ma dubita che l’abbia scritta davvero, e trova il viaggio troppo rischioso. Quando Jon annuncia ai lord, nella sala grande, che andrà a incontrare [[daenerys-targaryen|Daenerys]], Sansa si oppone di nuovo. Jon risponde affidandole il governo del Nord in sua assenza, e Sansa accetta. Jon e Sansa si salutano, e dagli spalti Sansa guarda Jon partire verso sud con [[davos-seaworth|Davos]]. Risalito dalle cripte, [[petyr-baelish|Ditocorto]] la osserva.',
+        en: 'A letter from [[tyrion-lannister|Tyrion]] invites [[jon-snow|Jon]] to Dragonstone. Sansa recalls Tyrion’s kindness to her, but she wonders whether he truly wrote it, and thinks the journey too great a risk. When Jon tells the lords in the great hall that he will go to meet [[daenerys-targaryen|Daenerys]], Sansa objects again. Jon answers by naming her to rule the North in his absence, and Sansa accepts. Jon and Sansa say goodbye, and from the battlements she watches him ride south with [[davos-seaworth|Davos]]. Coming up from the crypts, [[petyr-baelish|Littlefinger]] gazes at her.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Bran torna a casa', en: 'Bran comes home' },
+      {
+        it: 'Il maestro [[wolkan|Wolkan]] conta nei magazzini di Grande Inverno circa quattromila staia di grano, e Sansa capisce che non basteranno a sfamare il Nord per tutto l’inverno. Ordina di costruire granai e dice a [[yohn-royce|Yohn Royce]] di far foderare di cuoio le armature dei soldati contro il freddo. Passeggiando con lei, [[petyr-baelish|Ditocorto]] le consiglia di combattere ogni battaglia e di guardarsi dalle minacce da ogni lato. Una guardia annuncia un visitatore al cancello: è [[bran-stark|Bran]], con [[meera-reed|Meera Reed]]. Sansa abbraccia il fratello. Nel parco degli dei gli dice che ora il lord di Grande Inverno è lui, ma Bran rifiuta: è il Corvo con tre occhi. Per mostrarle che cosa significa, Bran rievoca la prima notte di nozze di Sansa con [[ramsay-snow|Ramsay]]. Sansa se ne va in lacrime.',
+        en: 'Maester [[wolkan|Wolkan]] counts about four thousand bushels of wheat in Winterfell’s stores, and Sansa sees it will not feed the North through the winter. She orders granaries built and tells [[yohn-royce|Yohn Royce]] to have the soldiers’ armour lined with leather against the cold. Walking with her, [[petyr-baelish|Littlefinger]] advises her to fight every battle and to watch for threats from every side. A guard announces a visitor at the gate: it is [[bran-stark|Bran]], with [[meera-reed|Meera Reed]]. Sansa embraces her brother. In the godswood she tells Bran that he is the lord of Winterfell now, but he refuses: he is the Three-Eyed Raven. To show her what that means, Bran recalls her wedding night with [[ramsay-snow|Ramsay]]. Sansa walks away in tears.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'Arya nelle cripte', en: 'Arya in the crypts' },
+      {
+        it: 'Due guardie dicono a Sansa che al cancello c’è una ragazza che sostiene di essere Arya e ha chiesto del maestro Luwin e di ser Rodrik. Sansa capisce subito dove è andata la sorella, e trova [[arya-stark|Arya]] nelle cripte, davanti alla statua del padre. Le due si abbracciano. Arya chiede se è stata Sansa a uccidere Joffrey, e Sansa risponde che avrebbe voluto. Arya parla della sua lista di nomi e, quando Sansa tace su Rickon, capisce che è morto. Nel parco degli dei [[bran-stark|Bran]] dà ad Arya il pugnale che gli ha regalato [[petyr-baelish|Ditocorto]], e Sansa osserva che Petyr non dà mai niente senza volere qualcosa in cambio. Più tardi, accanto a Petyr su una balconata, Sansa guarda Arya battersi alla pari con [[brienne-of-tarth|Brienne]], turbata dall’abilità della sorella.',
+        en: 'Two guards tell Sansa that a girl at the gate claims to be Arya and has asked for Maester Luwin and Ser Rodrik. Sansa knows at once where her sister has gone, and finds [[arya-stark|Arya]] in the crypts by their father’s statue. They embrace. Arya asks whether Sansa killed Joffrey, and Sansa says she wishes she had. Arya speaks of her list of names, and when Sansa says nothing of Rickon, Arya understands that he is dead. In the godswood [[bran-stark|Bran]] gives Arya the dagger [[petyr-baelish|Littlefinger]] gave him, and Sansa says that Petyr never gives without wanting something back. Later, beside Petyr on a walkway, Sansa watches Arya fight [[brienne-of-tarth|Brienne]] to a draw, and is troubled by her sister’s skill.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Reggente, non regina', en: 'Regent, not queen' },
+      {
+        it: 'A un consiglio a Grande Inverno, [[robett-glover|Robett Glover]] e [[yohn-royce|Yohn Royce]] dicono che Jon ha sbagliato a lasciare il Nord, e lasciano intendere che dovrebbe governare Sansa al suo posto. Sansa difende [[jon-snow|Jon]]: il re è lui, e lei è la sua reggente. Dopo, [[arya-stark|Arya]] le dice che non dovrebbe permettere ai lord di parlare contro Jon, e lascia intendere che si potrebbero uccidere. Sansa non vuole sentirne parlare. Arya le fa notare che Sansa occupa le stanze dei loro genitori, e insinua che una parte di Sansa voglia il Nord per sé. Ferita, Sansa chiude il discorso: ha da fare.',
+        en: 'At a council in Winterfell, [[robett-glover|Robett Glover]] and [[yohn-royce|Yohn Royce]] say that Jon was wrong to leave the North, and hint that Sansa should rule in his place. Sansa defends [[jon-snow|Jon]]: he is their king, and she is his regent. Afterwards [[arya-stark|Arya]] tells her she should not let the lords speak against Jon, and hints that they could be killed. Sansa will not hear of it. Arya points out that Sansa has taken their parents’ chambers, and suggests that part of her wants the North for herself. Hurt, Sansa ends the talk: she has work to do.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'La lettera e i volti', en: 'The letter and the faces' },
+      {
+        it: '[[arya-stark|Arya]] mette Sansa di fronte alla lettera che Sansa scrisse da ragazza per esortare Robb a piegare il ginocchio davanti a Joffrey. Sansa dice che fu Cersei a costringerla, e che nemmeno Arya fece nulla per salvare il padre. Teme che i lord del Nord le si rivoltino contro, se la lettera verrà fuori. Sansa chiede consiglio a [[petyr-baelish|Ditocorto]], che le ricorda che [[brienne-of-tarth|Brienne]] ha giurato di proteggere entrambe le figlie di Catelyn. Quando una lettera di [[cersei-lannister|Cersei]] chiede un incontro, Sansa manda Brienne ad Approdo del Re al suo posto, e rifiuta l’offerta di lasciarle [[podrick-payne|Podrick]]. Nella stanza di Arya, Sansa trova una custodia piena di volti. Arya racconta di essersi addestrata con gli Uomini senza volto, fantastica di indossare il volto di Sansa, poi le consegna il pugnale ed esce.',
+        en: '[[arya-stark|Arya]] confronts Sansa with the letter Sansa wrote as a girl, urging Robb to bend the knee to Joffrey. Sansa says that Cersei forced her to write it, and that Arya did nothing to save their father either. She fears that the northern lords will turn on her if the letter comes out. Sansa asks [[petyr-baelish|Littlefinger]] for advice, and he reminds her that [[brienne-of-tarth|Brienne]] swore to protect both of Catelyn’s daughters. When a letter from [[cersei-lannister|Cersei]] calls for a parley, Sansa sends Brienne to King’s Landing in her place, and turns down the offer to leave [[podrick-payne|Podrick]] behind. In Arya’s room Sansa finds a case of faces. Arya says she trained with the Faceless Men, muses about wearing Sansa’s face, then hands Sansa the dagger and walks out.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      {
+        it: 'Il processo nella sala grande',
+        en: 'The trial in the great hall',
+      },
+      {
+        it: '[[petyr-baelish|Ditocorto]] esorta Sansa a pensare al peggio sulle intenzioni di [[arya-stark|Arya]]. Sansa fa portare Arya nella sala grande, davanti ai lord del Nord e della Valle, ma le accuse che legge sono contro Petyr: l’uccisione di Lysa Arryn, l’assassinio di Jon Arryn per mano di Lysa e il tradimento del loro padre. Quando Petyr nega il tradimento, [[bran-stark|Bran]] ripete le parole che Petyr disse tenendo un coltello alla gola di Eddard. [[yohn-royce|Yohn Royce]] si rifiuta di mettere Petyr in salvo. Petyr si inginocchia e implora, ma Sansa lo condanna a morte, e Arya gli taglia la gola con il pugnale d’acciaio di Valyria. Sugli spalti le sorelle ricordano le parole del padre: il lupo solitario muore, ma il branco sopravvive.',
+        en: '[[petyr-baelish|Littlefinger]] urges Sansa to imagine the worst of [[arya-stark|Arya]]’s motives. Sansa summons Arya to the great hall, before the northern and Vale lords, but the charges she reads out are against Petyr: the killing of Lysa Arryn, the murder of Jon Arryn through Lysa, and the betrayal of their father. When Petyr denies the betrayal, [[bran-stark|Bran]] repeats the words Petyr spoke while holding a knife to Eddard’s throat. [[yohn-royce|Yohn Royce]] will not take Petyr to safety. Petyr kneels and begs, but Sansa sentences him to death, and Arya cuts his throat with the Valyrian steel dagger. On the battlements the sisters recall their father’s words: a wolf alone dies, while the pack lives on.',
+      },
+    ),
   ],
   'arya-stark': [
     inBoth(
@@ -13791,6 +13983,39 @@ export const season1Chronicles = {
       {
         it: 'Dopo un’adunanza degli Uomini senza volto, Arya viene giudicata pronta per la sua prima uccisione per il tempio. Il bersaglio è un vecchio che assicura capitani e armatori. Nei panni di Cat dei Canali, Arya torna da [[brusco|Brusco]] e vende i frutti di mare del pescivendolo al porto, mentre osserva il vecchio. Decide di usare il veleno, e l’[[waif|Orfana]] la aiuta a prepararlo. Per darle un volto nuovo, il vecchio sacerdote e l’Orfana la portano sotto il tempio, in una sala piena dei volti dei morti. Arya prende il volto di una ragazza brutta. Infila una moneta avvelenata nella borsa di un cliente del vecchio, sapendo che il vecchio morde ogni moneta. Il sacerdote la fa accolita. Il giorno dopo dovrà prendere un altro volto e lasciare il tempio.',
         en: 'After a gathering of the Faceless Men, Arya is judged ready for her first killing for the temple. Her target is an old man who insures captains and shipowners. As Cat of the Canals she goes back to [[brusco|Brusco]] and sells his seafood at the harbour while she watches the old man. She decides to use poison, and the [[waif|waif]] helps her make it. The old priest and the waif take her below the temple for a new face, to a hall hung with the faces of the dead. Arya takes the face of an ugly girl. She slips a poisoned coin into the purse of one of the old man’s clients, knowing that the old man bites every coin. The priest makes her an acolyte. The next day she is to take another face and leave the temple.',
+      },
+    ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [64, 344],
+      { it: 'A casa', en: 'Home' },
+      {
+        it: 'Arya arriva a Grande Inverno, ma le guardie al cancello non le credono. Lei chiede del maestro Luwin e di ser Rodrik, poi di Jon, e scopre che ora il castello è retto da Lady Stark. Lasciata ad aspettare nel cortile, sgattaiola via nelle cripte, dove [[sansa-stark|Sansa]] la trova davanti alla statua del padre. Arya racconta alla sorella della sua lista. Nel parco degli dei [[bran-stark|Bran]] dice di aver visto Arya alla locanda all’incrocio e di sapere che Cersei è nella sua lista, poi le dà il pugnale d’acciaio di Valyria. Più tardi Arya chiede a [[brienne-of-tarth|Brienne]] di battersi con lei, e lo scontro finisce con ciascuna che punta una lama alla gola dell’altra. Quando Brienne le chiede chi l’abbia addestrata, Arya risponde: nessuno. Poi Arya alza lo sguardo su [[petyr-baelish|Ditocorto]], diffidente.',
+        en: 'Arya reaches Winterfell, but the guards at the gate do not believe that she is Arya Stark. She asks for Maester Luwin and Ser Rodrik, then for Jon, and learns that Lady Stark rules the castle now. Left waiting in the yard, she slips away to the crypts, where [[sansa-stark|Sansa]] finds her by their father’s statue. Arya tells her sister about her list. In the godswood [[bran-stark|Bran]] says he saw Arya at the crossroads inn and knows that Cersei is on her list, then gives her the Valyrian steel dagger. Later Arya asks [[brienne-of-tarth|Brienne]] to spar, and the bout ends with each holding a blade to the other’s throat. Asked who taught her, Arya answers: no one. Then Arya looks up at [[petyr-baelish|Littlefinger]] with distrust.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Sotto il materasso', en: 'Under the mattress' },
+      {
+        it: 'Arya assiste al consiglio in cui alcuni lord parlano contro [[jon-snow|Jon]] davanti a [[sansa-stark|Sansa]]. Dopo, dice alla sorella di non permetterlo, lascia intendere che quei lord si potrebbero uccidere, e insinua che Sansa voglia il Nord per sé. Più tardi Arya segue [[petyr-baelish|Ditocorto]] per Grande Inverno e lo sente chiedere al maestro [[wolkan|Wolkan]] se quella sia l’unica copia. Quando Petyr esce, Arya fruga nella sua stanza e trova, nascosta sotto il materasso, una lettera che Sansa scrisse tempo fa a Robb per esortarlo a piegare il ginocchio davanti a Joffrey. Arya esce con la lettera, senza sapere che Petyr la sta osservando.',
+        en: 'Arya watches [[sansa-stark|Sansa]] hold a council where lords speak against [[jon-snow|Jon]]. Afterwards she tells Sansa not to let them, hints that they could be killed, and suggests that Sansa may want the North for herself. Later Arya follows [[petyr-baelish|Littlefinger]] through Winterfell and overhears him ask Maester [[wolkan|Wolkan]] whether it is the only copy. When Petyr goes out, Arya searches his room and finds, hidden under the mattress, a letter Sansa wrote to Robb long ago, urging Robb to bend the knee to Joffrey. Arya slips out with it, unaware that Petyr is watching her.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'La rabbia e la paura', en: 'Anger over fear' },
+      {
+        it: 'Arya racconta a [[sansa-stark|Sansa]] di quando, da bambina, tirava con l’arco di Bran nel cortile finché non colpì il bersaglio, e il padre, che la guardava, applaudì. Poi le legge la lettera a Robb. Sansa dice che fu Cersei a fargliela scrivere; Arya ribatte che Sansa non fu torturata, e che Arya la vide all’esecuzione del padre. Arya dice di preferire la rabbia alla paura. Più tardi Arya trova Sansa nella stanza di Arya con una custodia piena di volti, tra cui quello di Walder Frey. Arya le parla degli Uomini senza volto e si chiede ad alta voce che effetto farebbe indossare il volto di Sansa. Le si avvicina con il pugnale, poi lo consegna a Sansa ed esce.',
+        en: 'Arya tells [[sansa-stark|Sansa]] how, as a girl, she shot Bran’s bow in the yard until she hit the target, and their father watched and applauded. Then she reads Sansa the letter to Robb. Sansa says that Cersei made her write it; Arya answers that Sansa was not tortured, and that Arya saw her at their father’s execution. Arya says she would rather feel anger than fear. Later Arya finds Sansa in Arya’s room with a case of faces, among them Walder Frey’s. Arya tells her about the Faceless Men and wonders aloud what it would be like to wear Sansa’s face. Arya comes close with the dagger, then hands it to Sansa and leaves.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Un processo rovesciato', en: 'A trial turned around' },
+      {
+        it: '[[sansa-stark|Sansa]] fa portare Arya nella sala grande di Grande Inverno, come se l’imputata fosse Arya. Poi Sansa si rivolge a [[petyr-baelish|Ditocorto]] e lo accusa di crimini contro la loro famiglia, e [[bran-stark|Bran]] conferma le accuse con ciò che ha visto. Arya ricorda a Petyr che fu Petyr, un tempo, a dire alla loro madre che il pugnale era di Tyrion. Quando Petyr implora per la propria vita, Sansa lo condanna a morte, e Arya gli taglia la gola con il pugnale d’acciaio di Valyria. Più tardi, sugli spalti, Arya dice a Sansa che Arya non sarebbe sopravvissuta a ciò che ha passato Sansa, e Sansa la chiama la persona più forte che conosca. Le due ricordano le parole del padre: il lupo solitario muore, ma il branco sopravvive.',
+        en: '[[sansa-stark|Sansa]] summons Arya to Winterfell’s great hall as if Arya were on trial. Then Sansa turns to [[petyr-baelish|Littlefinger]] and charges him with crimes against their family, and [[bran-stark|Bran]] bears her out with what he has seen. Arya reminds Petyr that he once told their mother the dagger was Tyrion’s. When Petyr begs for his life, Sansa sentences him to death, and Arya cuts his throat with the Valyrian steel dagger. Afterwards, on the battlements, Arya tells Sansa that she herself could not have survived what Sansa went through, and Sansa calls her the strongest person she knows. They recall their father’s words: a wolf alone dies, while the pack lives on.',
       },
     ),
   ],
@@ -14492,6 +14717,47 @@ export const season1Chronicles = {
       {
         it: '[[benjen-stark|Benjen]] lascia Bran e [[meera-reed|Meera]] presso un albero-diga in vista della Barriera, la cui magia impedisce ai morti di attraversarla, e Benjen è uno di loro. Meera dubita che Bran sia pronto, ma Bran risponde che, come Corvo con tre occhi, deve esserlo, e posa la mano sull’albero. Bran torna alla torre dove ha combattuto suo padre, e questa volta segue [[eddard-stark|Ned]] all’interno senza chiamarlo. Lì Ned trova la sorella Lyanna, morente in un letto pieno di sangue. Lyanna sussurra qualcosa a Ned e lo implora di proteggere il figlio appena nato, che [[robert-baratheon|Robert]] ucciderebbe se scoprisse chi è. Quando il bambino apre gli occhi, Bran capisce che si tratta di [[jon-snow|Jon]].',
         en: '[[benjen-stark|Benjen]] leaves Bran and [[meera-reed|Meera]] at a weirwood within sight of the Wall, whose magic keeps the dead from crossing it, Benjen among them. Meera doubts that Bran is ready, but Bran says that as the Three-Eyed Raven he has to be, and lays his hand on the tree. Bran returns to the tower where his father fought, and this time follows [[eddard-stark|Ned]] inside without calling out. There Ned finds his sister Lyanna dying in a bloodied bed. Lyanna whispers to Ned and begs him to protect her newborn son, whom [[robert-baratheon|Robert]] would kill if he learned who the boy is. When the baby opens his eyes, Bran understands that the child is [[jon-snow|Jon]].',
+      },
+    ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Alla Barriera', en: 'At the Wall' },
+      {
+        it: 'Bran e [[meera-reed|Meera Reed]] arrivano al cancello sotto Castello Nero. [[eddison-tollett|Edd]], che ora guida i Guardiani della notte, esce con alcuni confratelli armati e chiede se siano bruti. Meera dice chi sono, ma Edd vuole una prova. Bran gli dice di sapere che Edd era al Pugno dei Primi Uomini e ad Aspra Dimora, e che Edd ha visto l’esercito dei morti. Edd li fa entrare.',
+        en: 'Bran and [[meera-reed|Meera Reed]] arrive at the gate under Castle Black. [[eddison-tollett|Edd]], who now leads the Night’s Watch, comes out with armed brothers and asks whether they are wildlings. Meera gives their names, but Edd wants proof. Bran tells Edd that he knows Edd was at Hardhome, and before that on the Fist of the First Men, and that Edd has seen the army of the dead. So Edd lets them in.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Di nuovo a Grande Inverno', en: 'Home to Winterfell' },
+      {
+        it: '[[meera-reed|Meera]] riporta Bran a Grande Inverno, dove [[sansa-stark|Sansa]] corre ad abbracciarlo. Nel parco degli dei Sansa vorrebbe che [[jon-snow|Jon]] fosse lì con loro, e Bran dice di dover parlare con Jon. Sansa dice a Bran che ora il lord di Grande Inverno è lui, l’ultimo figlio legittimo del padre, ma Bran rifiuta: è il Corvo con tre occhi e non può essere lord di nulla. Quando Sansa gli chiede che cosa significhi, Bran le descrive la prima notte di nozze di Sansa con [[ramsay-snow|Ramsay]], fino all’abito bianco. Sansa se ne va in lacrime.',
+        en: '[[meera-reed|Meera]] brings Bran home to Winterfell, where [[sansa-stark|Sansa]] runs to embrace him. In the godswood Sansa wishes [[jon-snow|Jon]] were with them, and Bran says he needs to speak to Jon. Sansa tells Bran that he is the lord of Winterfell now, as their father’s last trueborn son, but Bran refuses: he is the Three-Eyed Raven and cannot be lord of anything. When Sansa asks what that means, he describes her wedding night with [[ramsay-snow|Ramsay]], down to her white dress. Sansa leaves in tears.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'Un dono di Ditocorto', en: 'A gift from Littlefinger' },
+      {
+        it: '[[petyr-baelish|Ditocorto]] regala a Bran il pugnale d’acciaio di Valyria con cui un sicario cercò di uccidere Bran. Bran chiede soltanto a chi appartenesse, e Petyr risponde che quella domanda ha scatenato una guerra. Quando Petyr accenna al caos che Bran ha attraversato, Bran risponde che il caos è una scala, parole che Petyr disse un tempo a Varys. Scosso, Petyr se ne va mentre entra [[meera-reed|Meera]]. Meera sta per tornare dalla sua famiglia. Bran si limita a ringraziarla, e lei gli ricorda tutti quelli che sono morti per lui. Bran dice di non essere più davvero Bran Stark, e Meera se ne va in lacrime. Nel parco degli dei Bran dice ad [[arya-stark|Arya]] di averla vista alla locanda all’incrocio, e le dà il pugnale.',
+        en: '[[petyr-baelish|Littlefinger]] gives Bran the Valyrian steel dagger a cutthroat once brought to kill him. Bran only asks who owned it, and Petyr says that question started a war. When Petyr speaks of the chaos Bran has lived through, Bran answers that chaos is a ladder, words Petyr once said to Varys. Shaken, Petyr leaves as [[meera-reed|Meera]] comes in. Meera is going home to her family. Bran only thanks her, and she reminds him of all who died for him. Bran says he is not really Bran Stark any more, and Meera leaves in tears. In the godswood Bran tells [[arya-stark|Arya]] that he saw her at the crossroads inn, and gives her the dagger.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Corvi oltre la Barriera', en: 'Ravens beyond the Wall' },
+      {
+        it: 'Nel parco degli dei Bran entra nella mente di uno stormo di corvi e vola a nord, oltre la Barriera. Con i loro occhi vede l’esercito dei morti, guidato dagli Estranei e dal [[night-king|Re della Notte]], in marcia verso il Forte Orientale. Quando il Re della Notte alza lo sguardo sui corvi, Bran spezza il legame. Poi dice al maestro [[wolkan|Wolkan]] che bisogna mandare subito dei corvi.',
+        en: 'In the godswood Bran wargs into a flock of ravens and flies north beyond the Wall. Through their eyes he sees the dead on the march toward Eastwatch, with the White Walkers and the [[night-king|Night King]] at their head. When the Night King looks up at the ravens, Bran breaks the link. He tells Maester [[wolkan|Wolkan]] that they must send ravens at once.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Parole nella sala grande', en: 'Words in the great hall' },
+      {
+        it: 'Bran siede accanto a [[sansa-stark|Sansa]] nella sala grande quando Sansa trasforma quello che sembra un processo ad [[arya-stark|Arya]] in un processo a [[petyr-baelish|Ditocorto]]. Quando Petyr nega di aver tradito Eddard, Bran ripete le parole che Petyr disse tenendo un coltello alla gola di Eddard. Bran guarda Sansa condannare Petyr a morte e Arya tagliargli la gola.',
+        en: 'Bran sits beside [[sansa-stark|Sansa]] in the great hall when she turns what looks like a trial of [[arya-stark|Arya]] into a trial of [[petyr-baelish|Littlefinger]]. When Petyr denies betraying Eddard, Bran repeats the words Petyr spoke as he held a knife to Eddard’s throat. Bran watches as Sansa sentences Petyr to death and Arya cuts Petyr’s throat.',
       },
     ),
   ],
@@ -17153,6 +17419,31 @@ export const season1Chronicles = {
       {
         it: 'Robett Glover si presenta alla cella di [[davos-seaworth|Davos]] nella Tana del Lupo e gli chiede con cortesia di seguirlo. Lo guida per passaggi segreti fino a una stanza del Castello Nuovo, dove lo aspetta lord [[wyman-manderly|Wyman Manderly]]. Lì Robett racconta a Davos che [[theon-greyjoy|Theon]] è stato catturato a Grande Inverno e viene scuoiato dai Bolton, e descrive come [[ramsay-snow|Ramsay]] dia la caccia alle donne nei boschi con i suoi cani. Secondo Robett la malvagità è nel sangue di Ramsay, nato da uno stupro.',
         en: 'Robett Glover comes to [[davos-seaworth|Davos]]’s cell in the Wolf’s Den and politely asks him to follow. He leads Davos through secret passages to a room of the New Castle, where Lord [[wyman-manderly|Wyman Manderly]] is waiting. There Robett tells Davos that [[theon-greyjoy|Theon]] was captured at Winterfell and is being flayed by the Boltons, and describes how [[ramsay-snow|Ramsay]] hunts women through the woods with his dogs. Robett says that the evil runs in Ramsay’s blood, since Ramsay was sired by rape.',
+      },
+    ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Armare le ragazze', en: 'Arming the girls' },
+      {
+        it: 'Al consiglio di [[jon-snow|Jon]], Robett Glover si oppone all’ordine del re di addestrare alla guerra donne e ragazze insieme agli uomini, perché vorrebbe dire armare la sua nipotina. [[lyanna-mormont|Lyanna Mormont]] risponde che addestrerà ogni ragazza dell’Isola dell’Orso, e Robett ritira l’obiezione. Poi appoggia la scelta di Jon di lasciare i loro castelli a [[ned-umber|Ned Umber]] e a una giovane Karstark.',
+        en: 'At [[jon-snow|Jon]]’s council, Robett Glover objects to the king’s order that women and girls train for war alongside the men, since it would mean arming his young granddaughter. [[lyanna-mormont|Lyanna Mormont]] answers that she will train every girl on Bear Island, and Robett withdraws his complaint. He backs Jon’s choice to let [[ned-umber|Ned Umber]] and a young Karstark keep their castles.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Contro il viaggio', en: 'Against the journey' },
+      {
+        it: 'Quando [[jon-snow|Jon]] annuncia ai lord che [[samwell-tarly|Sam]] ha trovato vetro di drago sotto Roccia del Drago, e che Jon stesso ci andrà per incontrare [[daenerys-targaryen|Daenerys]], Robett Glover e [[yohn-royce|Yohn Royce]] avvertono che di un Targaryen non ci si può fidare. Jon parte comunque, e [[sansa-stark|Sansa]] governa il Nord in sua assenza.',
+        en: 'When [[jon-snow|Jon]] tells the lords that [[samwell-tarly|Sam]] has found dragonglass beneath Dragonstone, and that Jon himself will go there to meet [[daenerys-targaryen|Daenerys]], Robett Glover and [[yohn-royce|Yohn Royce]] warn that a Targaryen cannot be trusted. Jon leaves all the same, and [[sansa-stark|Sansa]] rules the North in his absence.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Il posto del re', en: 'The king’s place' },
+      {
+        it: 'Al consiglio di [[sansa-stark|Sansa]], Robett Glover dice che [[jon-snow|Jon]] ha sbagliato a partire, che un Re del Nord dovrebbe restare nel Nord, e insieme a [[yohn-royce|Yohn Royce]] lascia intendere che Sansa dovrebbe prendere il posto di Jon. Sansa risponde che Jon è il loro re e che lei governa solo come sua reggente. [[arya-stark|Arya]] assiste, irritata che i lord parlino contro Jon.',
+        en: 'At [[sansa-stark|Sansa]]’s council, Robett Glover says that [[jon-snow|Jon]] was wrong to leave, that a King in the North belongs in the North, and with [[yohn-royce|Yohn Royce]] he hints that Sansa should take Jon’s place. Sansa answers that Jon is their king and that she rules only as his regent. Watching, [[arya-stark|Arya]] is angered that the lords speak against Jon.',
       },
     ),
   ],

@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { toldIn } from '~/data/reveal'
 import { DRAWINGS, REDRAWINGS } from '~/data/series/harry-potter/art'
 import type { Bookmark } from '~/lib/progress/episode'
+import { FIFTH_RECORDS } from '~/test/harryPotterFifthStory'
 import { FOURTH_RECORDS } from '~/test/harryPotterFourthStory'
 import {
   CREATURE_RECORDS,
@@ -79,6 +80,7 @@ const RECORDS: [
   ...CREATURE_RECORDS,
   ...THIRD_RECORDS,
   ...FOURTH_RECORDS,
+  ...FIFTH_RECORDS,
 ]
 
 /** A bookmark at this count of a medium; `null`, nothing read, at 0. */
@@ -143,7 +145,7 @@ describe('the records of Harry Potter', () => {
     const pinned = RECORDS.map(([id]) => id)
 
     expect(pinned).toHaveLength(
-      146 + THIRD_RECORDS.length + FOURTH_RECORDS.length,
+      146 + THIRD_RECORDS.length + FOURTH_RECORDS.length + FIFTH_RECORDS.length,
     )
     expect(new Set(archive.entities.map(({ id }) => id))).toStrictEqual(
       new Set(pinned),

@@ -402,13 +402,17 @@ the wizarding world and Hogsmeade (#2738), Hogwarts (#2739) and the creatures
 (#2740), each with its own drawing (#2741 to #2743). The fourth (#2779) has its
 six leads (#2781), the World Cup (#2783), the Ministry and the press (#2784),
 Hogwarts (#2785), the tournament (#2786) and the last characters (#2787), each
-with its own drawing (#2788 to #2792). What an earlier story already names is
-filed with that story, in its `-later` or `-overlooked` module. Harry Potter
-files no arc page, rank or map. Its inventories are
+with its own drawing (#2788 to #2792). The fifth (#2810) is being filed: its
+five leads first (#2812), then the Order and its headquarters (#2814), a family
+and the portraits (#2815), the Ministry and the hospital (#2816), Hogwarts
+(#2817) and the last characters (#2818). Until their drawings (#2819 to #2823)
+its entries show a placeholder. What an earlier story already names is filed
+with that story, in its `-later`, `-overlooked` or `-omitted` module. Harry
+Potter files no arc page, rank or map. Its inventories are
 `docs/content-provenance/harry-potter-first-story.md`, and
-`harry-potter-second-story.md`, `harry-potter-third-story.md` and
-`harry-potter-fourth-story.md` beside it. The dial of its landing page offers
-films as a third unit.
+`harry-potter-second-story.md`, `harry-potter-third-story.md`,
+`harry-potter-fourth-story.md` and `harry-potter-fifth-story.md` beside it. The
+dial of its landing page offers films as a third unit.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -865,8 +869,9 @@ Its Winterfell and North group (#2561) files Ned Umber at 61, where Jon calls
 him forward to swear fealty, and Lyanna Stark and Rhaegar Targaryen at 67, where
 Bran names them both as Jon's parents and sees their wedding. #2562 draws them
 in `art/north.ts`: Ned's shield and sword, Lyanna's crown of winter roses and
-Rhaegar's silver hair. Until #2763 writes the season's chronicles,
-`coverage.json` waives their stories and the season's leads. Its inventory is
+Rhaegar's silver hair. Season 7's Winterfell and North chronicles (#2767) give
+Ned Umber his story and name the season's leads, so `coverage.json` waives only
+Lyanna's and Rhaegar's stories. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-north.md`.
 
 Its war in the south group (#2570) files Dickon Tarly at 62, where he gives
@@ -1561,8 +1566,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Places                 | 138                                                                                     |
 | Saga modules           | 8                                                                                       |
 | Line drawings          | 512, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
-| Chronicle stories      | 3163, for 339 characters                                                                |
-| Dated timelines        | 1764                                                                                    |
+| Chronicle stories      | 3214, for 340 characters                                                                |
+| Dated timelines        | 1765                                                                                    |
 | Affiliation steps      | 445                                                                                     |
 | Status steps           | 677                                                                                     |
 | Later visits to places | 54                                                                                      |
@@ -1571,15 +1576,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing             | Count                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------- |
-| Records           | 320                                                                                   |
-| Characters        | 251                                                                                   |
+| Records           | 353                                                                                   |
+| Characters        | 282                                                                                   |
 | Factions          | 4                                                                                     |
-| Places            | 65                                                                                    |
-| Saga modules      | 4                                                                                     |
-| Line drawings     | 324, one per record and 4 for the seasons' headings, plus 46 redrawings of 37 records |
+| Places            | 67                                                                                    |
+| Saga modules      | 5                                                                                     |
+| Line drawings     | 358, one per record and 5 for the seasons' headings, plus 46 redrawings of 37 records |
 | Chronicle stories | 833, for 251 characters                                                               |
-| Dated timelines   | 1091                                                                                  |
-| Affiliation steps | 277                                                                                   |
-| Status steps      | 263                                                                                   |
+| Dated timelines   | 1197                                                                                  |
+| Affiliation steps | 373                                                                                   |
+| Status steps      | 296                                                                                   |
 
 <!-- End of the generated counts. -->

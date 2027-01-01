@@ -2189,6 +2189,39 @@ export const season2Chronicles = {
         en: '[[jaime-lannister|Jaime]] leaves Raventree Hall with a young Blackwood as his hostage and rides to Pennytree, a village named for an ancient oak with pennies nailed to it. There Brienne finds him. Her face is bandaged, and she has Oathkeeper, the sword Jaime gave her. She tells Jaime that she has found [[sansa-stark|Sansa]], and that he must come with her alone, or [[sandor-clegane|the Hound]] will kill the girl.',
       },
     ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Allenamento nel cortile', en: 'Sparring in the yard' },
+      {
+        it: 'Al consiglio di [[jon-snow|Jon]], Brienne sorride quando [[lyanna-mormont|Lyanna Mormont]] promette di addestrare ogni ragazza dell’Isola dell’Orso. Più tardi allena [[podrick-payne|Podrick]] nel cortile di Grande Inverno. Quando [[tormund|Tormund]] la distrae, Podrick riesce a colpirla, e Brienne manda Podrick a terra. Vede [[petyr-baelish|Ditocorto]] con [[sansa-stark|Sansa]] su una balconata e si avvicina, e Petyr se ne va. Brienne chiede perché Petyr sia ancora a Grande Inverno. Sansa risponde che i cavalieri della Valle hanno aiutato a vincere la battaglia, e che sa bene che cosa vuole Petyr.',
+        en: 'At [[jon-snow|Jon]]’s council, Brienne smiles when [[lyanna-mormont|Lyanna Mormont]] promises to train every girl on Bear Island. Later she drills [[podrick-payne|Podrick]] in Winterfell’s yard. When [[tormund|Tormund]] distracts her, Podrick lands a blow, and Brienne knocks Podrick to the ground. She sees [[petyr-baelish|Littlefinger]] with [[sansa-stark|Sansa]] on a walkway and goes over, and Petyr leaves. Brienne wants to know why Petyr is still at Winterfell. Sansa answers that the knights of the Vale helped win the battle, and that she knows what Petyr wants.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'Pari con Arya', en: 'A draw with Arya' },
+      {
+        it: 'Da lontano, Brienne e [[podrick-payne|Podrick]] guardano [[sansa-stark|Sansa]], [[arya-stark|Arya]] e [[bran-stark|Bran]] attraversare insieme il cortile: i tre figli di Catelyn ancora in vita. Podrick dice che Catelyn sarebbe fiera di Brienne. Brienne risponde di non aver fatto quasi nulla, poi lo ringrazia. Più tardi, mentre Brienne allena Podrick, Arya chiede di battersi con la donna che ha sconfitto il Mastino. All’inizio Brienne si trattiene, poi combatte sul serio. Fa volare Ago di mano ad Arya, e Arya estrae il pugnale. Finiscono con ciascuna che punta una lama alla gola dell’altra. Brienne chiede ad Arya chi l’abbia addestrata, e Arya risponde: nessuno.',
+        en: 'From a distance, Brienne and [[podrick-payne|Podrick]] watch [[sansa-stark|Sansa]], [[arya-stark|Arya]] and [[bran-stark|Bran]] cross the yard together, Catelyn’s three surviving children. Podrick says Catelyn would be proud of Brienne. Brienne says she did almost nothing, then thanks Podrick. Later, while Brienne trains Podrick, Arya asks to spar with the woman who beat the Hound. Brienne holds back at first, then fights in earnest. She knocks Needle from Arya’s hand, and Arya draws the dagger. They end with each holding a blade to the other’s throat. Brienne asks who taught Arya, and Arya answers: no one.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'Mandata ad Approdo del Re', en: 'Sent to King’s Landing' },
+      {
+        it: 'Una lettera di [[cersei-lannister|Cersei]] arriva a Grande Inverno e chiede un incontro. Brienne consiglia a [[sansa-stark|Sansa]] di non andare, e Sansa decide di mandare Brienne ad Approdo del Re al suo posto, perché Brienne sa come ragionare con [[jaime-lannister|Jaime]]. Brienne non vuole lasciare Sansa sola con [[petyr-baelish|Ditocorto]], che forse sta già comprando le guardie di Sansa. Brienne si offre di lasciarle [[podrick-payne|Podrick]], che con la spada è migliorato, ma Sansa dice di sapersela cavare da sola.',
+        en: 'A letter from [[cersei-lannister|Cersei]] reaches Winterfell, calling for a parley. Brienne advises [[sansa-stark|Sansa]] not to go, and Sansa decides to send Brienne to King’s Landing in her place, since Brienne can reason with [[jaime-lannister|Jaime]]. Brienne does not want to leave Sansa alone with [[petyr-baelish|Littlefinger]], who may be buying off Sansa’s guards. Brienne offers to leave [[podrick-payne|Podrick]], whose swordplay has improved, but Sansa says she can look after herself.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Più dei troni', en: 'Bigger than thrones' },
+      {
+        it: 'Brienne arriva ad Approdo del Re con [[podrick-payne|Podrick]] per l’incontro alla Fossa del Drago. Lungo la strada lei e [[sandor-clegane|Sandor]] riconoscono di essersi battuti solo per proteggere [[arya-stark|Arya]], e Brienne dice a Sandor che ora Arya non ha bisogno di protezione: ne ha bisogno chi le sbarra la strada. All’incontro Brienne sta con il seguito di [[jon-snow|Jon]]. Quando [[cersei-lannister|Cersei]] se ne va infuriata, Brienne implora [[jaime-lannister|Jaime]] di far capire alla sorella che la posta in gioco è più grande delle casate e dei troni. Jaime si allontana, senza sapere che cosa potrebbe dire a Cersei.',
+        en: 'Brienne comes to King’s Landing with [[podrick-payne|Podrick]] for the meeting at the Dragonpit. On the way she and [[sandor-clegane|Sandor]] agree that each of them fought only to protect [[arya-stark|Arya]], and Brienne tells Sandor that Arya needs no protecting now: whoever gets in her way does. At the meeting Brienne is on [[jon-snow|Jon]]’s side. When [[cersei-lannister|Cersei]] storms out, Brienne begs [[jaime-lannister|Jaime]] to make his sister see that this is bigger than houses and thrones. Jaime walks away, unsure what he could say to Cersei.',
+      },
+    ),
   ],
   'margaery-tyrell': [
     onScreen(
@@ -3796,6 +3829,26 @@ export const season2Chronicles = {
         en: '[[benjen-stark|Benjen]] brings Meera and [[bran-stark|Bran]] to a weirwood within sight of the Wall, and goes no farther. The old spells of the Wall keep the dead from passing, Benjen explains, and he is one of the dead. He rides off to keep fighting for the living. Meera asks Bran whether he is ready, and Bran answers that he must be, now that he is the Three-Eyed Raven. Meera watches warily as Bran lays his hand on the tree and slips into another vision.',
       },
     ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      {
+        it: 'Il cancello sotto Castello Nero',
+        en: 'The gate beneath Castle Black',
+      },
+      {
+        it: 'Meera porta [[bran-stark|Bran]] al cancello sotto Castello Nero. [[eddison-tollett|Edd]] e alcuni confratelli armati dei Guardiani della notte chiedono se i due siano bruti. Meera dice di essere la figlia di Howland Reed, e dice chi è Bran. Edd vuole una prova, e Bran gliela dà: sa che cosa Edd ha visto al Pugno dei Primi Uomini e ad Aspra Dimora. Edd li lascia passare.',
+        en: 'Meera brings [[bran-stark|Bran]] to the gate beneath Castle Black. [[eddison-tollett|Edd]] and armed brothers of the Night’s Watch ask whether the two are wildlings. Meera says she is Howland Reed’s daughter, and names Bran too. Edd wants proof, and Bran gives it: Bran knows what Edd saw at Hardhome, and before that on the Fist of the First Men. Edd lets them pass.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'Addio a Bran', en: 'Goodbye to Bran' },
+      {
+        it: 'Meera trova [[bran-stark|Bran]] sulla sua nuova sedia a rotelle e gli dice che se ne va: vuole stare con la sua famiglia, all’Incollatura, quando arriveranno gli Estranei. Bran si limita a ringraziarla. Furiosa, Meera gli ricorda che Hodor, Estate e Jojen, il fratello di Meera, sono morti per lui. Bran risponde di non essere più davvero Bran Stark, ma solo il Corvo con tre occhi. In lacrime, Meera gli dice che Bran è morto nella caverna, e se ne va.',
+        en: 'Meera finds [[bran-stark|Bran]] in his new wheeled chair and tells him that she is leaving: she wants to be with her family in the Neck when the White Walkers come. Bran only thanks her. Angry, Meera reminds Bran that Hodor, Summer and her brother Jojen died for him. Bran answers that he is not really Bran Stark any more, only the Three-Eyed Raven. In tears, Meera tells him that Bran died in the cave, and leaves.',
+      },
+    ),
   ],
   'jojen-reed': [
     inBooks(
@@ -4470,6 +4523,15 @@ export const season2Chronicles = {
       {
         it: 'Tra i bruti arrivati alla Barriera, diciannove ragazze e donne sono alloggiate nella Torre di Hardin, lontano dagli uomini, per evitare guai; c’è già stato un incidente, e tre uomini sono nelle celle di ghiaccio. [[jon-snow|Jon]] intende presidiare tre castelli abbandonati con dei bruti, e mandare a Long Barrow una guarnigione fatta quasi solo di donne, con Iron Emmett al comando ed Edd come primo attendente.',
         en: 'Among the wildlings who have come to the Wall, nineteen girls and women are lodged in Hardin’s Tower, apart from the men, to avoid trouble; there has already been one incident, and three men are in the ice cells. [[jon-snow|Jon]] means to garrison three abandoned castles with wildlings, and to send a garrison made up almost entirely of women to Long Barrow, under Iron Emmett as commander and Edd as chief steward.',
+      },
+    ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Sconosciuti al cancello', en: 'Strangers at the gate' },
+      {
+        it: 'A capo dei Guardiani della notte a Castello Nero, Edd esce con alcuni confratelli armati incontro a due sconosciuti al cancello, e chiede se siano bruti. [[meera-reed|Meera Reed]] dice il suo nome e quello di [[bran-stark|Bran]], ma Edd chiede una prova. Bran sa che Edd era al Pugno dei Primi Uomini e ad Aspra Dimora, e che Edd ha visto l’esercito dei morti. Edd li fa entrare, con uno sguardo inquieto alle terre oltre la Barriera.',
+        en: 'At the head of the Night’s Watch at Castle Black, Edd goes out with armed brothers to meet two strangers at the gate, and asks whether they are wildlings. [[meera-reed|Meera Reed]] gives her name and [[bran-stark|Bran]]’s, but Edd asks for proof. Bran knows that Edd was at Hardhome, and before that on the Fist of the First Men, and that Edd has seen the army of the dead. So Edd lets them in, with an uneasy look at the lands beyond the Wall.',
       },
     ),
   ],

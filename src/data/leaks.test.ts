@@ -1536,6 +1536,20 @@ const SHORT_NAMES: {
  */
 const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   {
+    slug: 'harry-potter',
+    id: 'mr-lestrange',
+    episode: 8,
+    chapter: 100,
+    name: { en: 'Rodolphus', it: 'Rodolphus' },
+  },
+  {
+    slug: 'harry-potter',
+    id: 'bode',
+    episode: 8,
+    chapter: 119,
+    name: { en: 'Broderick', it: 'Broderick' },
+  },
+  {
     slug: 'one-piece',
     id: 'kuro',
     episode: 9,

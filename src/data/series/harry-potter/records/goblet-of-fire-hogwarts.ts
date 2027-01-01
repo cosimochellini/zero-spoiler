@@ -322,17 +322,18 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       },
       visual: { art: 'fridwulfa', tint: 'orange' },
     },
-    // Books: she gives her name at the start of the lesson (quoted). Films: not in the fourth.
+    // Books: she gives her name at the start of the lesson (quoted). Films: in the cast of the fifth, seen among the teachers.
     {
       id: 'professor-grubbly-plank',
       kind: 'character',
       revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 81,
+      revealedAtFilm: 5,
       untold: NOT_SHOWN.untold,
       name: { en: 'Professor Grubbly-Plank', it: 'Professoressa Caporal' },
       summary: {
-        en: 'A substitute teacher of Care of Magical Creatures.',
-        it: 'Una supplente di Cura delle Creature Magiche.',
+        en: 'An elderly witch who has taught at Hogwarts.',
+        it: 'Un’anziana strega che ha insegnato a Hogwarts.',
       },
       visual: { art: 'professor-grubbly-plank', tint: 'blue' },
     },
@@ -486,6 +487,15 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
           ...NOT_SHOWN,
           chapter: 69,
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -719,13 +729,40 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'padma-patil': {
       chronicle: gobletOfFireChronicles['padma-patil'],
       relationships: gobletHogwartsRelationships['padma-patil'],
-      role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 79,
+          film: 4,
+          value: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          value: { en: 'Ravenclaw prefect', it: 'Prefetta di Corvonero' },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 79,
           film: 4,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          factions: ['ravenclaw'],
+          value: { en: 'Ravenclaw', it: 'Corvonero' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          factions: ['ravenclaw'],
+          value: {
+            en: 'Ravenclaw, and Dumbledore’s Army',
+            it: 'Corvonero ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -791,22 +828,35 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'professor-grubbly-plank': {
       chronicle: gobletOfFireChronicles['professor-grubbly-plank'],
       relationships: gobletHogwartsRelationships['professor-grubbly-plank'],
-      role: {
-        en: 'Substitute Care of Magical Creatures teacher',
-        it: 'Supplente di Cura delle Creature Magiche',
-      },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 81,
+          film: 5,
+          value: { en: 'Hogwarts teacher', it: 'Insegnante di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 81,
+          value: {
+            en: 'Substitute Care of Magical Creatures teacher',
+            it: 'Supplente di Cura delle Creature Magiche',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 81,
+          film: 5,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
         },
       ],
       log: {
-        en: 'She takes Hagrid’s class and shows the students a unicorn.',
-        it: 'Fa lezione al posto di Hagrid e mostra agli studenti un unicorno.',
+        en: 'At Hogwarts she is called Professor.',
+        it: 'A Hogwarts la chiamano professoressa.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 81, value: 'alive' }],
+      status: [{ ...NOT_SHOWN, chapter: 81, film: 5, value: 'alive' }],
     },
     'florence': {
       chronicle: gobletOfFireChronicles.florence,

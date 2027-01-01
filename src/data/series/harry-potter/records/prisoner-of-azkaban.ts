@@ -52,8 +52,8 @@ export const prisonerOfAzkaban: PotterSaga = {
       untold: NOT_SHOWN.untold,
       name: { en: 'Sybill Trelawney', it: 'Sibilla Cooman' },
       summary: {
-        en: 'The teacher of Divination, the art of telling the future.',
-        it: 'L’insegnante di Divinazione, l’arte di predire il futuro.',
+        en: 'The teacher of Divination, the art of telling the future, in Harry’s third year.',
+        it: 'L’insegnante di Divinazione, l’arte di predire il futuro, al terzo anno di Harry.',
       },
       visual: { art: 'sybill-trelawney', tint: 'violet' },
     },
@@ -93,6 +93,15 @@ export const prisonerOfAzkaban: PotterSaga = {
             it: 'Ex insegnante di Difesa contro le Arti Oscure e lupo mannaro',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          film: 5,
+          value: {
+            en: 'Member of the Order of the Phoenix, and a werewolf',
+            it: 'Membro dell’Ordine della Fenice e lupo mannaro',
+          },
+        },
       ],
       affiliation: [
         {
@@ -110,6 +119,12 @@ export const prisonerOfAzkaban: PotterSaga = {
             it: 'Nessuna. Ha lasciato Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          film: 5,
+          value: { en: 'The Order of the Phoenix', it: 'Ordine della Fenice' },
+        },
       ],
       log: {
         en: 'He is asleep in the compartment that Harry, Ron and Hermione choose.',
@@ -126,7 +141,31 @@ export const prisonerOfAzkaban: PotterSaga = {
         ...azkabanWorldRelationships['sybill-trelawney'],
         ...gobletReturningLaterRelationships['sybill-trelawney'],
       ],
-      role: { en: 'Divination teacher', it: 'Insegnante di Divinazione' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 41,
+          film: 3,
+          value: { en: 'Divination teacher', it: 'Insegnante di Divinazione' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 111,
+          value: {
+            en: 'Divination teacher on probation',
+            it: 'Insegnante di Divinazione in verifica',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 120,
+          film: 5,
+          value: {
+            en: 'Divination teacher dismissed by Dolores Umbridge',
+            it: 'Insegnante di Divinazione licenziata da Dolores Umbridge',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,

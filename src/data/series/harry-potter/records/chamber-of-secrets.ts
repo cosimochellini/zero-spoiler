@@ -1,6 +1,7 @@
 import { chamberOfSecretsCreatures } from './chamber-of-secrets-creatures'
 import { chamberOfSecretsHogwarts } from './chamber-of-secrets-hogwarts'
 import { chamberOfSecretsLater } from './chamber-of-secrets-later'
+import { chamberOfSecretsOmitted } from './chamber-of-secrets-omitted'
 import { chamberOfSecretsStudents } from './chamber-of-secrets-students'
 import { chamberOfSecretsWizardingWorld } from './chamber-of-secrets-wizarding-world'
 import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
@@ -63,6 +64,7 @@ export const chamberOfSecrets: PotterSaga = {
     ...chamberOfSecretsStudents.entries,
     ...chamberOfSecretsCreatures.entries,
     ...chamberOfSecretsLater.entries,
+    ...chamberOfSecretsOmitted.entries,
   ],
   dossiers: {
     'dobby': {
@@ -182,6 +184,14 @@ export const chamberOfSecrets: PotterSaga = {
             it: 'Nessuna. Ha lasciato Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 117,
+          value: {
+            en: 'None. He is a patient at St Mungo’s Hospital',
+            it: 'Nessuna. È ricoverato all’Ospedale San Mungo',
+          },
+        },
       ],
       log: {
         en: 'His picture is on the cover of one of his books.',
@@ -194,5 +204,6 @@ export const chamberOfSecrets: PotterSaga = {
     ...chamberOfSecretsStudents.dossiers,
     ...chamberOfSecretsCreatures.dossiers,
     ...chamberOfSecretsLater.dossiers,
+    ...chamberOfSecretsOmitted.dossiers,
   },
 }

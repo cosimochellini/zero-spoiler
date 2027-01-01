@@ -5,6 +5,7 @@ import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Medium } from '~/lib/progress/spoiler'
 import type { ProseSegment } from '~/lib/view/records'
+import { FIFTH_CAST } from '~/test/harryPotterFifthStory'
 import { FOURTH_STORIES } from '~/test/harryPotterFourthStories'
 import { SECOND_STORIES } from '~/test/harryPotterSecondStories'
 import { HARRY_POTTER_STORIES, type StoryStep } from '~/test/harryPotterStories'
@@ -91,7 +92,10 @@ function storiesIn(owner: string, medium: Medium): StoryStep[] {
   return steps
 }
 
-const OWNERS = archive.characters.map(({ id }) => id)
+// The fifth story’s stories come with its own issue.
+const OWNERS = archive.characters
+  .map(({ id }) => id)
+  .filter((id) => !FIFTH_CAST.has(id))
 
 /** Every story's chronicle: a returning character's follows the earlier ones. */
 const STORIES: typeof HARRY_POTTER_STORIES = {}

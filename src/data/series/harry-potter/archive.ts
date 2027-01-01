@@ -15,12 +15,15 @@ import { GOBLET_OF_FIRE_LAST_PLACES } from './records/goblet-of-fire-last'
 import { GOBLET_OF_FIRE_MINISTRY_PLACES } from './records/goblet-of-fire-ministry'
 import { GOBLET_OF_FIRE_TOURNAMENT_PLACES } from './records/goblet-of-fire-tournament'
 import { GOBLET_OF_FIRE_WORLD_CUP_PLACES } from './records/goblet-of-fire-world-cup'
+import { orderOfThePhoenix } from './records/order-of-the-phoenix'
+import { ORDER_OF_THE_PHOENIX_ORDER_PLACES } from './records/order-of-the-phoenix-order'
 import {
   PHILOSOPHERS_STONE_PLACES,
   philosophersStone,
 } from './records/philosophers-stone'
 import { PHILOSOPHERS_STONE_HOGWARTS_PLACES } from './records/philosophers-stone-hogwarts'
 import { PHILOSOPHERS_STONE_LATER_PLACES } from './records/philosophers-stone-later'
+import { PHILOSOPHERS_STONE_OMITTED_PLACES } from './records/philosophers-stone-omitted'
 import { PHILOSOPHERS_STONE_OVERLOOKED_PLACES } from './records/philosophers-stone-overlooked'
 import { PHILOSOPHERS_STONE_WORLD_PLACES } from './records/philosophers-stone-wizarding-world'
 import { prisonerOfAzkaban } from './records/prisoner-of-azkaban'
@@ -32,6 +35,7 @@ const sagas = [
   chamberOfSecrets,
   prisonerOfAzkaban,
   gobletOfFire,
+  orderOfThePhoenix,
 ]
 
 /** The cast at the head of the landing chart and the featured row. */
@@ -52,6 +56,8 @@ const { core } = sagaArchive({
     ...CHAMBER_OF_SECRETS_WORLD_PLACES,
     ...CHAMBER_OF_SECRETS_HOGWARTS_PLACES,
     ...CHAMBER_OF_SECRETS_CREATURES_PLACES,
+    ...ORDER_OF_THE_PHOENIX_ORDER_PLACES,
+    ...PHILOSOPHERS_STONE_OMITTED_PLACES,
     ...GOBLET_OF_FIRE_LAST_PLACES,
     ...GOBLET_OF_FIRE_TOURNAMENT_PLACES,
     ...GOBLET_OF_FIRE_HOGWARTS_PLACES,
@@ -111,6 +117,14 @@ export const HARRY_POTTER_ARCHIVE: SeriesArchive = {
       'fleur-delacour',
       'cedric-diggory',
       'barty-crouch',
+    ],
+    'the-order-of-the-phoenix': [
+      ...LEADS,
+      'sirius-black',
+      'dolores-umbridge',
+      'luna-lovegood',
+      'nymphadora-tonks',
+      'kingsley-shacklebolt',
     ],
   },
 }

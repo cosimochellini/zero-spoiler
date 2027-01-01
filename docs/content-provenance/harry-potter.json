@@ -3863,5 +3863,380 @@
       "Neither the book nor the film was opened: every point is the wiki’s.",
       "Book: that Voldemort interrupts him; the quote only breaks off."
     ]
+  },
+  "nymphadora-tonks": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Nymphadora_Tonks",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "kingsley-shacklebolt": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: whether anyone says his surname."
+    ]
+  },
+  "kreacher": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Kreacher",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: the chapter where Ron first says his name, 98 or a later one.",
+      "Film: who says his name first."
+    ]
+  },
+  "dolores-umbridge": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Dolores_Umbridge",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: the dub’s words for her post at the Ministry; the form is the Italian wiki’s.",
+      "Film: the step at 132 rests on a newspaper shown on screen.",
+      "Book and film: whether she keeps her post at the Ministry after 132."
+    ]
+  },
+  "luna-lovegood": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Luna_Lovegood",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: the nickname is the Italian wiki’s; the dub’s word was not heard."
+    ]
+  },
+  "little-whinging": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Little_Whinging",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: which chapter says the name first; the wiki cites both the second and the third.",
+      "Show: whether anyone says the name in episode 1."
+    ]
+  },
+  "piers-polkiss": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Piers_Polkiss",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: whether anyone says his name in episode 1."
+    ]
+  },
+  "mrs-polkiss": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Piers_Polkiss's_mother",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether the first one says her surname, or only calls her Piers’s mother.",
+      "Italian: her title and name, with no Italian page."
+    ]
+  },
+  "mr-tibbles": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Mr_Tibbles",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "gordon": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Gordon",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: whether anyone says his name in episode 1.",
+      "Italian: his name, with no Italian page."
+    ]
+  },
+  "malcolm": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Malcolm",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: whether anyone says his name.",
+      "Show: whether anyone says his name in episode 1.",
+      "Italian: his name, with no Italian page."
+    ]
+  },
+  "dennis": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Dennis",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: his name, with no Italian page."
+    ]
+  },
+  "bungy": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Bungy",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: the bird’s name and the Five Feathers, with no Italian page."
+    ]
+  },
+  "mary-dorkins": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Mary_Dorkins",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: her name, with no Italian page."
+    ]
+  },
+  "mark-evans": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Mark_Evans",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "mr-prentice": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Prentice",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: his title and name, with no Italian page."
+    ]
+  },
+  "hermes": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Hermes",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Show: the wiki lists a mention in episode 2, and does not say whether it gives his name."
+    ]
+  },
+  "dedalus-diggle": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Dedalus_Diggle",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: whether anyone says his name in the first.",
+      "Show: whether anyone says his name in episode 1."
+    ]
+  },
+  "elphias-doge": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Elphias_Doge",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "emmeline-vance": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Emmeline_Vance",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "sturgis-podmore": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Sturgis_Podmore",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "hestia-jones": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Hestia_Jones",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "grimmauld-place": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/12_Grimmauld_Place",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: who says the address first."
+    ]
+  },
+  "will": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Will",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: his name, with no Italian page."
+    ]
+  },
+  "warty-harris": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Warty_Harris",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: his name, with no Italian page."
+    ]
+  },
+  "marlene-mckinnon": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Marlene_McKinnon",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "alice-longbottom": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Alice_Longbottom",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_l%27Ordine_della_Fenice"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether Moody says her first name."
+    ]
+  },
+  "benjy-fenwick": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Benjy_Fenwick",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "edgar-bones": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Edgar_Bones",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "caradoc-dearborn": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Caradoc_Dearborn",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "gideon-prewett": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Gideon_Prewett",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "fabian-prewett": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Fabian_Prewett",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether he is in the photograph; the wiki says he is not.",
+      "Book: whether it says that he was in the Order, as the wiki does."
+    ]
+  },
+  "dorcas-meadowes": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Dorcas_Meadowes",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
   }
 }

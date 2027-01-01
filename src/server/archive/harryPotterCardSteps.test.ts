@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Medium } from '~/lib/progress/spoiler'
 import { type CardStep, HARRY_POTTER_CARD_PAGES } from '~/test/harryPotterCards'
+import { FIFTH_CAST } from '~/test/harryPotterFifthStory'
 import {
   FOURTH_CARDLESS,
   FOURTH_RETURNING_CARD_PAGES,
@@ -86,7 +87,8 @@ describe('Harry Potter card pages', () => {
         (id) =>
           !CARDLESS.has(id)
           && !THIRD_CARDLESS.has(id)
-          && !FOURTH_CARDLESS.has(id),
+          && !FOURTH_CARDLESS.has(id)
+          && !FIFTH_CAST.has(id),
       )
 
     expect(new Set(Object.keys(PAGES))).toStrictEqual(new Set(carded))

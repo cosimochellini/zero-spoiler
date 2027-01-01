@@ -71,8 +71,8 @@ export const philosophersStoneWizardingWorld: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Cornelius Fudge', it: 'Cornelius Caramell' },
       summary: {
-        en: 'The Minister for Magic, who leads the wizards’ government.',
-        it: 'Il Ministro della Magia, a capo del governo dei maghi.',
+        en: 'The Minister for Magic when Harry starts at Hogwarts.',
+        it: 'Il Ministro della Magia quando Harry arriva a Hogwarts.',
       },
       visual: { art: 'cornelius-fudge', tint: 'green' },
     },
@@ -229,6 +229,15 @@ export const philosophersStoneWizardingWorld: Pick<
           film: 1,
           value: { en: 'The Potter family', it: 'Famiglia Potter' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 103,
+          film: 5,
+          value: {
+            en: 'The Potter family, and the first Order of the Phoenix',
+            it: 'Famiglia Potter e primo Ordine della Fenice',
+          },
+        },
       ],
       log: {
         en: 'He dies with his wife on the night Voldemort disappears.',
@@ -254,6 +263,15 @@ export const philosophersStoneWizardingWorld: Pick<
           chapter: 1,
           film: 1,
           value: { en: 'The Potter family', it: 'Famiglia Potter' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 103,
+          film: 5,
+          value: {
+            en: 'The Potter family, and the first Order of the Phoenix',
+            it: 'Famiglia Potter e primo Ordine della Fenice',
+          },
         },
       ],
       log: {
@@ -289,7 +307,23 @@ export const philosophersStoneWizardingWorld: Pick<
         ...azkabanReturningSecondRelationships['cornelius-fudge'],
         ...gobletReturningLaterRelationships['cornelius-fudge'],
       ],
-      role: { en: 'Minister for Magic', it: 'Ministro della Magia' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 5,
+          film: 2,
+          value: { en: 'Minister for Magic', it: 'Ministro della Magia' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 130,
+          film: 5,
+          value: {
+            en: 'Minister for Magic who refused to believe that Voldemort was back',
+            it: 'Ministro della Magia che non voleva credere al ritorno di Voldemort',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -334,12 +368,34 @@ export const philosophersStoneWizardingWorld: Pick<
         ...wizardingWorldRelationships['bill-weasley'],
         ...gobletReturningLaterRelationships['bill-weasley'],
       ],
-      role: { en: 'Ron’s brother', it: 'Fratello di Ron' },
+      role: [
+        {
+          episode: 2,
+          chapter: 6,
+          value: { en: 'Ron’s brother', it: 'Fratello di Ron' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          value: {
+            en: 'Ron’s brother, who works for Gringotts',
+            it: 'Fratello di Ron, lavora per la Gringott',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 2,
           chapter: 6,
           value: { en: 'The Weasley family', it: 'Famiglia Weasley' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          value: {
+            en: 'Gringotts, and the Order of the Phoenix',
+            it: 'Gringott e Ordine della Fenice',
+          },
         },
       ],
       log: {
@@ -364,6 +420,14 @@ export const philosophersStoneWizardingWorld: Pick<
           chapter: 6,
           film: 1,
           value: { en: 'The Weasley family', it: 'Famiglia Weasley' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          value: {
+            en: 'The Weasley family, and the Order of the Phoenix',
+            it: 'Famiglia Weasley e Ordine della Fenice',
+          },
         },
       ],
       log: {

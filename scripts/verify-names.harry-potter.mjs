@@ -1,3 +1,4 @@
+import { HARRY_POTTER_FIFTH_TITLES } from './verify-names.harry-potter-fifth.mjs'
 import { HARRY_POTTER_FOURTH_TITLES } from './verify-names.harry-potter-fourth.mjs'
 
 /**
@@ -99,6 +100,11 @@ export const HARRY_POTTER_TITLES = {
   'antonin-dolohov': 'Personaggi di Harry Potter#Antonin Dolohov',
   'augustus-rookwood': 'Personaggi di Harry Potter#Augustus Rookwood',
   'frank-longbottom': 'Personaggi di Harry Potter#Frank e Alice Paciock',
+  'nymphadora-tonks': 'Personaggi di Harry Potter#Ninfadora Tonks',
+  'kingsley-shacklebolt': 'Personaggi di Harry Potter#Kingsley Shacklebolt',
+  'kreacher': 'Personaggi di Harry Potter#Kreacher',
+  'dolores-umbridge': 'Personaggi di Harry Potter#Dolores Umbridge',
+  'luna-lovegood': 'Personaggi di Harry Potter#Luna Lovegood',
 }
 
 /**
@@ -220,4 +226,5 @@ export const HARRY_POTTER_NAMES_KEPT = {
   'bilius': 'Bilius',
   'hogwarts-lake': 'Lago di Hogwarts',
   ...HARRY_POTTER_FOURTH_TITLES,
+  ...HARRY_POTTER_FIFTH_TITLES,
 }

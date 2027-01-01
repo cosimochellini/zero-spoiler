@@ -39998,8 +39998,8 @@ const north7 = {
     character: 'petyr-baelish',
     type: { en: 'Suitor', it: 'Pretendente' },
     summary: {
-      en: 'Littlefinger, at her side as she plans for the winter. He advises her to treat every quarrel as a battle and to look for threats on every side.',
-      it: 'Ditocorto, al suo fianco mentre lei si prepara all’inverno. Le consiglia di trattare ogni contrasto come una battaglia e di cercare minacce da ogni parte.',
+      en: 'Littlefinger, at her side as she plans for the winter. He advises her to fight every battle and to watch for danger on every side.',
+      it: 'Ditocorto, al suo fianco mentre lei si prepara all’inverno. Le consiglia di combattere ogni battaglia e di cercare minacce da ogni parte.',
     },
   },
   saArya64: {
@@ -40365,8 +40365,8 @@ const north7 = {
     character: 'sansa-stark',
     type: { en: 'Stark girl', it: 'Ragazza Stark' },
     summary: {
-      en: 'Sansa, who rules Winterfell while Jon is away. He advises her to treat every quarrel as a battle and to look for threats on every side, until word comes that her brother Bran is home.',
-      it: 'Sansa, che governa Grande Inverno in assenza di Jon. Lui le consiglia di trattare ogni contrasto come una battaglia e di cercare minacce da ogni parte, finché non arriva la notizia che suo fratello Bran è tornato.',
+      en: 'Sansa, who rules Winterfell while Jon is away. He advises her to fight every battle and to watch for danger on every side, until word comes that her brother Bran is home.',
+      it: 'Sansa, che governa Grande Inverno in assenza di Jon. Lui le consiglia di combattere ogni battaglia e di cercare minacce da ogni parte, finché non arriva la notizia che suo fratello Bran è tornato.',
     },
   },
   pbBran64: {

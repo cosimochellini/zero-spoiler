@@ -22,7 +22,7 @@ export const WIZARDING_WORLD_RECORDS: [
   ['quality-quidditch-supplies', 21, null, 1],
   ['mr-mason', 18, null, 2],
   ['mrs-mason', 18, null, 2],
-  ['mafalda-hopkirk', 19, null, null],
+  ['mafalda-hopkirk', 19, null, 5],
   ['molly-weasley', 20, null, 2],
   ['arthur-weasley', 20, null, 2],
   ['lucius-malfoy', 20, null, 2],

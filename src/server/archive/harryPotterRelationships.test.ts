@@ -4,6 +4,7 @@ import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RelationshipView } from '~/lib/view/relationships'
 import { withoutDrawings } from '~/test/archive'
+import { FIFTH_CAST } from '~/test/harryPotterFifthStory'
 import { FOURTH_CAST } from '~/test/harryPotterFourthStory'
 import { SECOND_CAST } from '~/test/harryPotterSecondStory'
 import { THIRD_CAST } from '~/test/harryPotterThirdStory'
@@ -40,7 +41,11 @@ const words = (owner: string, bookmark: Bookmark, locale: Locale): string =>
 const OWNERS = archive.characters
   .map(({ id }) => id)
   .filter(
-    (id) => !SECOND_CAST.has(id) && !THIRD_CAST.has(id) && !FOURTH_CAST.has(id),
+    (id) =>
+      !SECOND_CAST.has(id)
+      && !THIRD_CAST.has(id)
+      && !FOURTH_CAST.has(id)
+      && !FIFTH_CAST.has(id),
   )
 
 describe('Harry Potter relationship cards', () => {
