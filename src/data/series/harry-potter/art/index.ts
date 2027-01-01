@@ -12,7 +12,7 @@ import {
   AZKABAN_WORLD_DRAWINGS,
   AZKABAN_WORLD_STAGES,
 } from './azkaban-wizarding-world'
-import { CHAMBER_OF_SECRETS_DRAWINGS, DOBBY_SOCK } from './chamber-of-secrets'
+import { CHAMBER_OF_SECRETS_DRAWINGS } from './chamber-of-secrets'
 import { CHARACTER_DRAWINGS, TURBAN, TURBAN_UNWOUND } from './characters'
 import {
   CARVED_SNAKES,
@@ -22,7 +22,23 @@ import {
   PHOENIX,
   SLAIN_SNAKE,
 } from './creatures'
-import { GOBLET_OF_FIRE_DRAWINGS } from './goblet-of-fire'
+import {
+  GOBLET_HOGWARTS_DRAWINGS,
+  GOBLET_HOGWARTS_STAGES,
+} from './goblet-hogwarts'
+import { GOBLET_LAST_DRAWINGS, GOBLET_LAST_STAGES } from './goblet-last'
+import {
+  GOBLET_MINISTRY_DRAWINGS,
+  GOBLET_MINISTRY_STAGES,
+} from './goblet-ministry'
+import {
+  GOBLET_TOURNAMENT_DRAWINGS,
+  GOBLET_TOURNAMENT_STAGES,
+} from './goblet-tournament'
+import {
+  GOBLET_WORLD_CUP_DRAWINGS,
+  GOBLET_WORLD_CUP_STAGES,
+} from './goblet-world-cup'
 import { HOGWARTS_PLACE_DRAWINGS, OPEN_PIPE } from './hogwarts-places'
 import {
   GRYFFINDOR_SWORD,
@@ -45,7 +61,11 @@ export const DRAWINGS = {
   ...WIZARDING_WORLD_DRAWINGS,
   ...STUDENT_DRAWINGS,
   ...CREATURE_DRAWINGS,
-  ...GOBLET_OF_FIRE_DRAWINGS,
+  ...GOBLET_WORLD_CUP_DRAWINGS,
+  ...GOBLET_MINISTRY_DRAWINGS,
+  ...GOBLET_HOGWARTS_DRAWINGS,
+  ...GOBLET_TOURNAMENT_DRAWINGS,
+  ...GOBLET_LAST_DRAWINGS,
   ...AZKABAN_WORLD_DRAWINGS,
   ...AZKABAN_HOGWARTS_DRAWINGS,
   ...AZKABAN_CREATURE_DRAWINGS,
@@ -57,8 +77,13 @@ export type ArtId = keyof typeof DRAWINGS
 /** Later stages of a drawing. */
 export const REDRAWINGS: Redrawings = {
   ...AZKABAN_WORLD_STAGES,
+  ...GOBLET_WORLD_CUP_STAGES,
+  ...GOBLET_MINISTRY_STAGES,
+  ...GOBLET_HOGWARTS_STAGES,
+  ...GOBLET_TOURNAMENT_STAGES,
   ...AZKABAN_HOGWARTS_STAGES,
   ...AZKABAN_CREATURE_STAGES,
+  ...GOBLET_LAST_STAGES,
   // He comes to Harry in the Chamber.
   'fawkes': [
     { episode: 8, chapter: 34, film: 2, untold: 'episode', value: PHOENIX },
@@ -76,10 +101,6 @@ export const REDRAWINGS: Redrawings = {
   'chamber-of-secrets': [
     { episode: 8, chapter: 33, source: 'chapter', value: CARVED_SNAKES },
     { episode: 8, chapter: 34, film: 2, untold: 'episode', value: CHAMBER },
-  ],
-  // Harry tricks his master into freeing him.
-  'dobby': [
-    { episode: 8, chapter: 35, film: 2, untold: 'episode', value: DOBBY_SOCK },
   ],
   // Harry reads the name on the sword.
   'godric-gryffindor': [

@@ -393,18 +393,18 @@ has not told it yet (`untold`), and no reader of that medium is sent it. It
 files the first story, headed by its own `heading`: 25 characters, ten places
 and the four houses, as factions. Every one of those characters has relationship
 cards (#2585) and a chronicle (#2586). The people #2679 to #2682 add under it
-have theirs from #2687 and #2688, and those of the third story theirs from #2744
-and #2745. The second story (#2674) has its two leads (#2677), its families,
-shops and officials (#2679), Hogwarts’ staff and ghosts (#2680), the students
-(#2681) and the creatures (#2682), each with its own drawing (#2683 to #2686).
-The third (#2734) has its three leads (#2736), the wizarding world and Hogsmeade
-(#2738), Hogwarts (#2739) and the creatures (#2740), each with its own drawing
-(#2741 to #2743). The fourth (#2779) is being filed: its six leads first
-(#2781), then the World Cup (#2783), the Ministry and the press (#2784),
-Hogwarts (#2785), the tournament (#2786) and the last characters (#2787). Until
-their drawings (#2788 to #2792) its entries show a placeholder. What an earlier
-story already names is filed with that story, in its `-later` or `-overlooked`
-module. Harry Potter files no arc page, rank or map. Its inventories are
+have theirs from #2687 and #2688, those of the third story from #2744 and #2745,
+and those of the fourth from #2793 and #2794. The second story (#2674) has its
+two leads (#2677), its families, shops and officials (#2679), Hogwarts’ staff
+and ghosts (#2680), the students (#2681) and the creatures (#2682), each with
+its own drawing (#2683 to #2686). The third (#2734) has its three leads (#2736),
+the wizarding world and Hogsmeade (#2738), Hogwarts (#2739) and the creatures
+(#2740), each with its own drawing (#2741 to #2743). The fourth (#2779) has its
+six leads (#2781), the World Cup (#2783), the Ministry and the press (#2784),
+Hogwarts (#2785), the tournament (#2786) and the last characters (#2787), each
+with its own drawing (#2788 to #2792). What an earlier story already names is
+filed with that story, in its `-later` or `-overlooked` module. Harry Potter
+files no arc page, rank or map. Its inventories are
 `docs/content-provenance/harry-potter-first-story.md`, and
 `harry-potter-second-story.md`, `harry-potter-third-story.md` and
 `harry-potter-fourth-story.md` beside it. The dial of its landing page offers
@@ -1569,9 +1569,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Factions          | 4                                                                                     |
 | Places            | 65                                                                                    |
 | Saga modules      | 4                                                                                     |
-| Line drawings     | 324, one per record and 4 for the seasons' headings, plus 22 redrawings of 18 records |
+| Line drawings     | 324, one per record and 4 for the seasons' headings, plus 46 redrawings of 37 records |
 | Chronicle stories | 833, for 251 characters                                                               |
-| Dated timelines   | 1072                                                                                  |
+| Dated timelines   | 1091                                                                                  |
 | Affiliation steps | 277                                                                                   |
 | Status steps      | 263                                                                                   |
 
