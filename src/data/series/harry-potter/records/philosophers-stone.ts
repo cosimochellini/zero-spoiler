@@ -31,6 +31,15 @@ const BOY_AT_HOGWARTS: Timeline<LocalizedText> = [
       it: 'Studente del secondo anno a Hogwarts',
     },
   },
+  {
+    ...NOT_SHOWN,
+    chapter: 40,
+    film: 3,
+    value: {
+      en: 'Third-year at Hogwarts',
+      it: 'Studente del terzo anno a Hogwarts',
+    },
+  },
 ]
 
 /**
@@ -286,8 +295,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Percy Weasley', it: 'Percy Weasley' },
       summary: {
-        en: 'Ron’s older brother, a prefect at Hogwarts.',
-        it: 'Il fratello maggiore di Ron, prefetto a Hogwarts.',
+        en: 'Ron’s older brother, a prefect when Harry starts at Hogwarts.',
+        it: 'Il fratello maggiore di Ron, prefetto quando Harry arriva a Hogwarts.',
       },
       visual: { art: 'percy-weasley', tint: 'ocher' },
     },
@@ -759,6 +768,15 @@ export const philosophersStone: PotterSaga = {
             it: 'Custode delle Chiavi e dei Luoghi a Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: {
+            en: 'Keeper of Keys and Grounds, and Care of Magical Creatures teacher',
+            it: 'Custode delle Chiavi e dei Luoghi e insegnante di Cura delle Creature Magiche',
+          },
+        },
       ],
       affiliation: [
         {
@@ -815,6 +833,15 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'Second-year and Gryffindor Seeker',
             it: 'Studente del secondo anno e Cercatore di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: {
+            en: 'Third-year and Gryffindor Seeker',
+            it: 'Studente del terzo anno e Cercatore di Grifondoro',
           },
         },
       ],
@@ -1065,6 +1092,15 @@ export const philosophersStone: PotterSaga = {
             it: 'Studentessa del secondo anno a Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: {
+            en: 'Third-year at Hogwarts',
+            it: 'Studentessa del terzo anno a Hogwarts',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1135,6 +1171,15 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'Second-year and Slytherin Seeker',
             it: 'Studente del secondo anno e Cercatore di Serpeverde',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: {
+            en: 'Third-year and Slytherin Seeker',
+            it: 'Studente del terzo anno e Cercatore di Serpeverde',
           },
         },
       ],
@@ -1209,7 +1254,20 @@ export const philosophersStone: PotterSaga = {
         ...philosophersStoneRelationships['percy-weasley'],
         ...returningRelationships['percy-weasley'],
       ],
-      role: { en: 'Gryffindor prefect', it: 'Prefetto di Grifondoro' },
+      role: [
+        {
+          episode: 2,
+          chapter: 6,
+          film: 1,
+          value: { en: 'Gryffindor prefect', it: 'Prefetto di Grifondoro' },
+        },
+        // The book alone: no page read has the badge in the third film.
+        {
+          ...NOT_SHOWN,
+          chapter: 36,
+          value: { en: 'Head Boy of Hogwarts', it: 'Caposcuola di Hogwarts' },
+        },
+      ],
       affiliation: [
         {
           episode: 2,
@@ -1298,6 +1356,15 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'First-year at Hogwarts',
             it: 'Studentessa del primo anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: {
+            en: 'Second-year at Hogwarts',
+            it: 'Studentessa del secondo anno a Hogwarts',
           },
         },
       ],

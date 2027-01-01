@@ -193,7 +193,23 @@ export const philosophersStoneWizardingWorld: Pick<
     'james-potter': {
       chronicle: chamberOfSecretsChronicles['james-potter'],
       relationships: wizardingWorldRelationships['james-potter'],
-      role: { en: 'Harry’s father', it: 'Padre di Harry' },
+      role: [
+        {
+          episode: 1,
+          chapter: 1,
+          film: 1,
+          value: { en: 'Harry’s father', it: 'Padre di Harry' },
+        },
+        // The book alone: the third film does not tell it.
+        {
+          ...NOT_SHOWN,
+          chapter: 56,
+          value: {
+            en: 'Harry’s father, who could turn into a stag',
+            it: 'Padre di Harry, capace di trasformarsi in cervo',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 1,
