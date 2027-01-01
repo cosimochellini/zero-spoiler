@@ -123,6 +123,165 @@ export const philosophersStoneOmitted: Pick<
       },
       visual: { art: 'dedalus-diggle', tint: 'magenta' },
     },
+    // Books: one of the cards Harry looks at on the train. Films: no naming found.
+    {
+      id: 'paracelsus',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 6,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Paracelsus', it: 'Paracelso' },
+      summary: {
+        en: 'A famous wizard of the past.',
+        it: 'Un famoso mago del passato.',
+      },
+      visual: { art: 'paracelsus', tint: 'wine' },
+    },
+    // Books: the twins talk about the statue in the Great Hall (quoted). Films: no naming found.
+    {
+      id: 'gregory-the-smarmy',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 9,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Gregory the Smarmy', it: 'Gregory il Viscido' },
+      summary: {
+        en: 'A wizard who has a statue at Hogwarts.',
+        it: 'Un mago che ha una statua a Hogwarts.',
+      },
+      visual: { art: 'gregory-the-smarmy', tint: 'acid' },
+    },
+    // Books: Professor Flitwick tells the class about him (quoted). Films: no naming found.
+    {
+      id: 'baruffio',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 10,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Baruffio', it: 'Baruffio' },
+      summary: {
+        en: 'A wizard known for getting a spell wrong.',
+        it: 'Un mago noto per aver sbagliato un incantesimo.',
+      },
+      visual: { art: 'baruffio', tint: 'orange' },
+    },
+    // Books: Neville talks about him at his first feast, and again on the train at 104. Films: no naming found.
+    {
+      id: 'great-uncle-algie',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 7,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Great-Uncle Algie', it: 'Prozio Algie' },
+      summary: {
+        en: 'The great-uncle of Neville Longbottom.',
+        it: 'Il prozio di Neville Paciock.',
+      },
+      visual: { art: 'great-uncle-algie', tint: 'ocher' },
+      // "Great" and "Uncle" are ordinary words.
+      shortNames: { drop: ['Great', 'Uncle'] },
+    },
+    // Books: Neville calls her Gran on the platform (quoted); he speaks of her again at 105, and Harry meets her at 117. Films: on the platform in the first. Show: no naming found.
+    {
+      id: 'nevilles-grandmother',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Neville’s grandmother', it: 'La nonna di Neville' },
+      summary: {
+        en: 'The grandmother of Neville Longbottom. She takes him to the train for Hogwarts.',
+        it: 'La nonna di Neville Paciock. Lo accompagna al treno per Hogwarts.',
+      },
+      visual: { art: 'nevilles-grandmother', tint: 'wine' },
+    },
+    // Books: the first journey. Films: the first. Show: the wiki lists it in episode 2.
+    {
+      id: 'hogwarts-express',
+      kind: 'place',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Hogwarts Express', it: 'Espresso per Hogwarts' },
+      summary: {
+        en: 'The red steam train that takes the students to Hogwarts and back.',
+        it: 'Il treno a vapore rosso che porta gli studenti a Hogwarts e li riporta indietro.',
+      },
+      visual: { art: 'hogwarts-express', tint: 'vermilion' },
+    },
+    // Books: Hagrid names it in the first one (quoted), and Harry first goes in at 110. Films: the first says only “pub”; the fifth names it and goes inside.
+    {
+      id: 'hogs-head',
+      kind: 'place',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 16,
+      revealedAtFilm: 5,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Hog’s Head', it: 'Testa di Porco' },
+      summary: {
+        en: 'A pub in the village near Hogwarts, where the guests are often strange.',
+        it: 'Un pub del villaggio vicino a Hogwarts, dove i clienti sono spesso strani.',
+      },
+      visual: { art: 'hogs-head', tint: 'teal' },
+    },
+    // Books: only the surname at the first Sorting (quoted); Hermione tells Harry his first name at 120. Films: no naming found.
+    {
+      id: 'theodore-nott',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 7,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Nott', it: 'Nott' },
+      summary: {
+        en: 'A Hogwarts student in the same year as Harry.',
+        it: 'Uno studente di Hogwarts dello stesso anno di Harry.',
+      },
+      visual: { art: 'theodore-nott', tint: 'blue' },
+    },
+    // Books: the first lessons; the story comes back to it at 14 and at 125. Films: seen in the third, with no naming found.
+    {
+      id: 'astronomy-tower',
+      kind: 'place',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 8,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Astronomy Tower', it: 'Torre di Astronomia' },
+      summary: {
+        en: 'The tallest tower of Hogwarts, where the Astronomy lessons take place.',
+        it: 'La torre più alta di Hogwarts, dove si tengono le lezioni di Astronomia.',
+      },
+      visual: { art: 'astronomy-tower', tint: 'violet' },
+    },
+    // Books: Hagrid meets him in the forest in the first story, and he scolds Firenze for carrying Harry. Films: left out of the first; in the cast of the fifth, where nobody says his name. Show: not in episodes 1 and 2.
+    {
+      id: 'bane',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 15,
+      revealedAtFilm: 5,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Bane', it: 'Cassandro' },
+      summary: {
+        en: 'A centaur of the Forbidden Forest, with black hair and a black coat.',
+        it: 'Un centauro della Foresta Proibita, con i capelli e il manto neri.',
+      },
+      visual: { art: 'bane', tint: 'wine' },
+    },
+    // Books: Hagrid meets him in the forest in the first story, just before Bane. Films: neither named nor in the cast. Show: not in episodes 1 and 2.
+    {
+      id: 'ronan',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 15,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Ronan', it: 'Conan' },
+      summary: {
+        en: 'A centaur of the Forbidden Forest, with red hair and a red beard.',
+        it: 'Un centauro della Foresta Proibita, con i capelli e la barba rossi.',
+      },
+      visual: { art: 'ronan', tint: 'orange' },
+    },
   ],
   dossiers: {
     'piers-polkiss': {
@@ -285,6 +444,165 @@ export const philosophersStoneOmitted: Pick<
       },
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
+    'paracelsus': {
+      role: {
+        en: 'Wizard on a Chocolate Frog card',
+        it: 'Mago su una figurina delle Cioccorane',
+      },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 6,
+          value: { en: 'None known', it: 'Nessuna nota' },
+        },
+      ],
+      log: {
+        en: 'Harry finds his card in a Chocolate Frog on the Hogwarts Express.',
+        it: 'Harry trova la sua figurina in una Cioccorana sull’Espresso per Hogwarts.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 6, value: 'deceased' }],
+    },
+    'gregory-the-smarmy': {
+      role: {
+        en: 'Wizard with a statue at Hogwarts',
+        it: 'Mago con una statua a Hogwarts',
+      },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 9,
+          value: { en: 'None known', it: 'Nessuna nota' },
+        },
+      ],
+      log: {
+        en: 'Fred and George found a secret passage behind his statue in their first week at school.',
+        it: 'Fred e George hanno trovato un passaggio segreto dietro la sua statua nella loro prima settimana di scuola.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 9, value: 'unknown' }],
+    },
+    'baruffio': {
+      role: {
+        en: 'Wizard who mispronounced a spell',
+        it: 'Mago che ha pronunciato male un incantesimo',
+      },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 10,
+          value: { en: 'None known', it: 'Nessuna nota' },
+        },
+      ],
+      log: {
+        en: 'He said “s” instead of “f” and ended up on the floor with a buffalo on his chest.',
+        it: 'Disse “s” invece di “f” e si ritrovò a terra con un bufalo sul petto.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 10, value: 'unknown' }],
+    },
+    'great-uncle-algie': {
+      role: { en: 'Neville’s great-uncle', it: 'Prozio di Neville' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 7,
+          value: { en: 'The Longbottom family', it: 'Famiglia Paciock' },
+        },
+      ],
+      log: {
+        en: 'He dropped Neville from an upstairs window by accident, and Neville bounced: he was a wizard.',
+        it: 'Fece cadere Neville per sbaglio da una finestra, e Neville rimbalzò: era un mago.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
+    },
+    'nevilles-grandmother': {
+      role: { en: 'Neville’s grandmother', it: 'Nonna di Neville' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 6,
+          film: 1,
+          value: { en: 'The Longbottom family', it: 'Famiglia Paciock' },
+        },
+      ],
+      log: {
+        en: 'Neville tells her on the platform that he has lost his toad again.',
+        it: 'Sul binario Neville le dice che ha perso di nuovo il rospo.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'theodore-nott': {
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 7,
+          value: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 120,
+          value: {
+            en: 'Hogwarts student, and the son of a Death Eater',
+            it: 'Studente di Hogwarts, figlio di un Mangiamorte',
+          },
+        },
+      ],
+      affiliation: [
+        { ...NOT_SHOWN, chapter: 7, value: { en: 'Hogwarts', it: 'Hogwarts' } },
+        {
+          ...NOT_SHOWN,
+          chapter: 120,
+          value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+      ],
+      log: {
+        en: 'Professor McGonagall calls his surname at the Sorting.',
+        it: 'La professoressa McGranitt dice il suo cognome allo Smistamento.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
+      epithet: [
+        {
+          ...NOT_SHOWN,
+          chapter: 120,
+          value: { en: 'Theodore Nott', it: 'Theodore Nott' },
+        },
+      ],
+    },
+    'bane': {
+      role: { en: 'Centaur', it: 'Centauro' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 15,
+          film: 5,
+          value: {
+            en: 'The centaurs of the Forbidden Forest',
+            it: 'I centauri della Foresta Proibita',
+          },
+        },
+      ],
+      log: {
+        en: 'He thinks that centaurs should have nothing to do with humans.',
+        it: 'Pensa che i centauri non debbano avere niente a che fare con gli umani.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 15, film: 5, value: 'alive' }],
+    },
+    'ronan': {
+      role: { en: 'Centaur', it: 'Centauro' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 15,
+          value: {
+            en: 'The centaurs of the Forbidden Forest',
+            it: 'I centauri della Foresta Proibita',
+          },
+        },
+      ],
+      log: {
+        en: 'Hagrid asks him about the injured unicorn. He only answers that Mars is bright tonight.',
+        it: 'Hagrid gli chiede dell’unicorno ferito. Lui risponde solo che Marte è molto luminoso stasera.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 15, value: 'alive' }],
+    },
   },
 }
 
@@ -310,5 +628,38 @@ export const PHILOSOPHERS_STONE_OMITTED_PLACES: Record<
       'mark-evans',
       'mr-prentice',
     ],
+  },
+  'hogwarts-express': {
+    form: 'train',
+    region: 'elsewhere',
+    landmark: {
+      en: 'The compartments along the corridor',
+      it: 'Gli scompartimenti lungo il corridoio',
+    },
+    log: {
+      en: 'Harry and Ron share a compartment on their first journey to Hogwarts.',
+      it: 'Harry e Ron stanno nello stesso scompartimento nel loro primo viaggio verso Hogwarts.',
+    },
+    filedHere: [],
+  },
+  'hogs-head': {
+    form: 'pub',
+    region: 'elsewhere',
+    landmark: { en: 'The strange guests', it: 'I clienti strani' },
+    log: {
+      en: 'Hagrid won a dragon’s egg there from a stranger.',
+      it: 'Lì Hagrid ha vinto un uovo di drago da uno sconosciuto.',
+    },
+    filedHere: ['michael-corner', 'zacharias-smith'],
+  },
+  'astronomy-tower': {
+    form: 'tower',
+    region: 'school-grounds',
+    landmark: { en: 'The telescopes', it: 'I telescopi' },
+    log: {
+      en: 'The students go up at midnight to look at the stars and the planets.',
+      it: 'Gli studenti ci salgono a mezzanotte per osservare le stelle e i pianeti.',
+    },
+    filedHere: [],
   },
 }

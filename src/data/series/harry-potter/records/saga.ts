@@ -10,6 +10,8 @@ export interface PotterEntity extends Entity {
 /** Harry Potter's words, labelled in `../placeWords`; its groups are houses. */
 export interface PotterVocabulary extends Vocabulary {
   form:
+    | 'archive'
+    | 'atrium'
     | 'bank'
     | 'bathroom'
     | 'building'
@@ -27,6 +29,7 @@ export interface PotterVocabulary extends Vocabulary {
     | 'greenhouse'
     | 'hall'
     | 'hill'
+    | 'hospital'
     | 'house'
     | 'hut'
     | 'infirmary'
@@ -46,6 +49,8 @@ export interface PotterVocabulary extends Vocabulary {
     | 'stadium'
     | 'station'
     | 'street'
+    | 'tower'
+    | 'train'
     | 'tree'
     | 'vessel'
     | 'village'
