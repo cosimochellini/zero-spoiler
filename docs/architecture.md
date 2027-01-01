@@ -485,7 +485,8 @@ holds at an episode and a chapter, and one only a single medium tells, or tells
 its own way, carries `source`, so it never reaches a reader of the other. Their
 notes are in `scripts/chronicle-sources-got.mjs` (the fifth stage's in
 `scripts/chronicle-sources-got-5.mjs`, the sixth's in
-`scripts/chronicle-sources-got-6.mjs`), and the chronicle lede is the series'
+`scripts/chronicle-sources-got-6.mjs`, the seventh's and eighth's in
+`scripts/chronicle-sources-got-7.mjs`), and the chronicle lede is the series'
 own copy, since a story starts at an episode or a chapter. The second stage,
 season 2 and _A Clash of Kings_ (episodes 11–20, site chapters 74–143), was
 filed under #1455. `records/season-2.ts` holds its heading, the characters filed
@@ -825,11 +826,11 @@ Snakes and Ser Balon's hunt for Gerold Dayne. The check of the earlier records
 The seventh stage, season 7 (episodes 61–67), was filed under #2548 in
 `records/season-7.ts` and its `SEASON_7_PLACES`. It is the first stage past the
 books, so every record and step it files is the show's alone
-(`source: 'episode'`), with chapter 344 only to order it, and it has no
-chronicles. The heading's drawing, a ship at sea, is in `art/seasons.ts` and
-stayed out of the archive until the season filed its first record (#2549). Every
-record is the show's, so its heading is too: a book reader never meets it, and
-chapter 344 stays season 6's.
+(`source: 'episode'`), with chapter 344 only to order it, and so are its
+chronicles (#2763). The heading's drawing, a ship at sea, is in `art/seasons.ts`
+and stayed out of the archive until the season filed its first record (#2549).
+Every record is the show's, so its heading is too: a book reader never meets it,
+and chapter 344 stays season 6's.
 
 The stage's places (#2551) add the one place season 7 first visits and names:
 the Dragonpit, named by a soldier in episode 61 and visited at the summit of
@@ -864,16 +865,17 @@ Its Winterfell and North group (#2561) files Ned Umber at 61, where Jon calls
 him forward to swear fealty, and Lyanna Stark and Rhaegar Targaryen at 67, where
 Bran names them both as Jon's parents and sees their wedding. #2562 draws them
 in `art/north.ts`: Ned's shield and sword, Lyanna's crown of winter roses and
-Rhaegar's silver hair. The season has no chronicles, so `coverage.json` waives
-their stories and the season's leads. Its inventory is
+Rhaegar's silver hair. Until #2763 writes the season's chronicles,
+`coverage.json` waives their stories and the season's leads. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-north.md`.
 
 Its war in the south group (#2570) files Dickon Tarly at 62, where he gives
 Jaime his name at Cersei's court, with his death at 65. #2571 draws him in
 `art/oldtown.ts` beside his father: the Tarly standard, burnt from 65. The
-season has no chronicles, so `coverage.json` waives his stories and the leads no
-story names. Harrag and three of the Lannister soldiers Arya meets stay pending.
-Its inventory is `docs/content-provenance/game-of-thrones-season-7-south.md`.
+season's chronicles come with #2763; until then `coverage.json` waives his
+stories and the leads no story names. Harrag and three of the Lannister soldiers
+Arya meets stay pending. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-south.md`.
 
 Two named corpses (#2601) follow the owner's ruling that a corpse named on
 screen counts as a character. Weyland, the maester the archmaester names over
@@ -884,7 +886,7 @@ draws Weyland in `art/oldtown.ts`, his body under a sheet with a maester's
 chain, and #2568 draws Sally in `art/riverlands.ts`, a pot of rabbit stew that
 is cold and empty from 61. With them no record showed the placeholder bust any
 more, and `PERSON` was removed until the eighth stage. `coverage.json` waives
-Weyland's stories under #2075; #2605 wrote Sally's season-4 story.
+Weyland's stories under #2763; #2605 wrote Sally's season-4 story.
 
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). The
@@ -892,8 +894,8 @@ stage's factions child (#2573) tags Lyanna and Rhaegar with their birth houses.
 
 The eighth and last stage, season 8 (episodes 68–73), is being filed under #2631
 in `records/season-8.ts` and its `SEASON_8_PLACES`. Like season 7 it is the
-show's alone (`source: 'episode'`), with chapter 344 only to order it, and it
-has no chronicles. The heading's drawing, snow over Winterfell, is in
+show's alone (`source: 'episode'`), with chapter 344 only to order it, and so
+are its chronicles (#2763). The heading's drawing, snow over Winterfell, is in
 `art/seasons.ts` and has been in the archive since the season's first record
 (#2632, #2647).
 
@@ -1153,9 +1155,14 @@ its bit parts may go untold (owner, 2026-12-16, #2073). The `chronicle` rule of
 `src/data/coverage.test.ts` holds both, and a gap is waived by character in
 `docs/content-provenance/coverage.json` with the issue that fills it.
 
-Game of Thrones' chronicles end with the books. Its status and role steps of
-seasons 7 and 8 (episodes 61–73) stay, and need no story: a show reader there
-may see a change no chronicle tells (owner, 2026-12-16, #2075).
+Game of Thrones' chronicles of seasons 7 and 8 (episodes 61–73) are the show's
+alone, at their episode and at chapter 344, which only orders them, so a book
+reader at 344 meets none (owner, 2027-01-01, #2763, reversing #2075).
+`records/season-7.chronicle.ts` and `season-8.chronicle.ts` hold the new cast's
+stories, which `chronicled` in `records/saga.ts` hands to each dossier; a
+returning character's stay in the module that first filed them. Their notes are
+in `scripts/chronicle-sources-got-7.mjs`. Until a season's stories are written,
+`coverage.json` waives its gaps under #2763.
 
 ### Bookmark sync
 

@@ -12,7 +12,8 @@
      in `scripts/chronicle-sources-potter-goblet.mjs`) or
      `scripts/chronicle-sources-got.mjs` (Game of Thrones; the fifth stage in
      `scripts/chronicle-sources-got-5.mjs`, the sixth in
-     `scripts/chronicle-sources-got-6.mjs`), then regenerate. -->
+     `scripts/chronicle-sources-got-6.mjs`, the seventh and eighth in
+     `scripts/chronicle-sources-got-7.mjs`), then regenerate. -->
 
 Every story in a character's chronicle (`chronicle` in the dossiers, filed in
 `src/data/series/<series>/records/<saga>.chronicle.ts`) was checked against the

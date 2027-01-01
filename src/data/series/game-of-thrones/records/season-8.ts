@@ -1,14 +1,15 @@
 import type { PlaceDossier } from '~/data/types'
 
-import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { chronicled, type ThronesSaga, type ThronesVocabulary } from './saga'
+import { season8Chronicles } from './season-8.chronicle'
 import { season8Relationships } from './season-8.relationships'
 
 /**
  * Season 8 of the show: the eighth and last stage (#2631), episodes 68 to
  * 73. Like season 7 it is past the books, so every record and step it files
  * is the show's alone (`source: 'episode'`), and its chapter, 344, the
- * books' last site chapter, only orders it (#852). It gets no chronicles
- * (owner, 2026-12-16, #2075), so it has no `season-8.chronicle.ts`. Its
+ * books' last site chapter, only orders it (#852). Its new cast's stories
+ * are in `season-8.chronicle.ts` (#2763), show-only too. Its
  * places file none (#2635); each cast group's filing child (#2636) adds its
  * new characters here. A character an earlier season filed keeps its
  * dossier and its new dated steps in the module that filed it.
@@ -30,7 +31,7 @@ export const season8: ThronesSaga = {
     },
     visual: { art: 'season-8', tint: 'ice' },
   },
-  dossiers: {
+  dossiers: chronicled(season8Chronicles, {
     // #2647: King's Landing. Every fact is the show's alone, told at the
     // record's gate. The inventory is
     // `docs/content-provenance/game-of-thrones-season-8-kings-landing.md`.
@@ -159,7 +160,7 @@ export const season8: ThronesSaga = {
       relationships: season8Relationships.ebrose, // #2657
     },
     // #2655 end.
-  },
+  }),
   entries: [
     // #2647: King's Landing. Each record is the show's alone, and chapter
     // 344 only orders it.

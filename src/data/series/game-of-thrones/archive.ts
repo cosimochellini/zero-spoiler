@@ -271,7 +271,7 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   'season-7': [
     // Winterfell and the North (#2561): the sister who rules the North while
     // Jon is away, the sister and the brother who come home, and the lord
-    // they put on trial. Season 7 has no chronicles (#2075), so each is
+    // they put on trial. Until #2763 writes season 7's chronicles, each is
     // waived in `coverage.json`'s `leadsNamed`.
     'sansa-stark',
     'arya-stark',
@@ -279,8 +279,8 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'petyr-baelish',
     // The war in the south (#2570): the ironborn princess and the Dornish
     // lady whose fleet Euron takes, the lady of Highgarden, and the lord who
-    // turns from the Tyrells to the Lannisters. Season 7 has no chronicles
-    // (#2075), so the first three are waived in `coverage.json`'s
+    // turns from the Tyrells to the Lannisters. Until #2763 writes season 7's
+    // chronicles, the first three are waived in `coverage.json`'s
     // `leadsNamed`; a chapter-344 story already names Randyll.
     'asha-greyjoy',
     'ellaria-sand',
@@ -288,7 +288,7 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'randyll-tarly',
   ],
   // The eighth stage's cast row (#2631), added with its first record
-  // (#2647). Season 8 has no chronicles (#2075), so each lead is waived in
+  // (#2647). Until #2763 writes season 8's chronicles, each lead is waived in
   // `coverage.json`'s `leadsNamed`, but Jaime, Cersei, Varys and Tyrion, whom a
   // chapter-344 story already names.
   'season-8': [

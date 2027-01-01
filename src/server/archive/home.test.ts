@@ -351,12 +351,16 @@ function planted(id: string, title: string, body: string): FiledStory {
 const titles = (home: HomeView): string[] =>
   home.stories.map(({ title }) => title)
 
-// Game of Thrones' seasons 7 and 8 have no chronicles (#2075), so a show
-// reader in either reads the latest season that has stories, season 6, and
-// its leads (#2647). At 68 the home page used to fall back one season only,
-// to season 7, and show no story and no cast.
+// Game of Thrones with its stories of seasons 7 and 8 taken out (#2763):
+// a show reader in either reads the latest season that has stories, season
+// 6, and its leads (#2647). At 68 the home page used to fall back one season
+// only, to season 7, and show no story and no cast.
 describe('a season with no stories after another with none', () => {
-  const thrones = loadedSeries('game-of-thrones').archive
+  const filed = loadedSeries('game-of-thrones').archive
+  const thrones = {
+    ...filed,
+    stories: filed.stories.filter(({ episode }) => episode <= 60),
+  }
   const homeAt = (episode: number): HomeView =>
     homePage(readerFor(thrones, { mode: 'episode', episode }, 'en'))
   // Season 6's last episode, where its stories are the reader's own.
