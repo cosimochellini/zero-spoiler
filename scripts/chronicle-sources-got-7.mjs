@@ -37,7 +37,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '62:344': {
       source: EPISODE_62,
-      note: 'Show: the King’s Landing synopsis (GOT702): Cersei’s speech urging the Reach lords, Randyll Tarly among them, to stay loyal and not follow House Tyrell to Daenerys, her warning that the Dothraki and Unsullied would pillage their lands, Randyll’s point about the three dragons and Qyburn’s answer that he is at work on a solution; Qyburn leading her to the dragon skulls beneath the Red Keep, his spies’ report of the dragon wounded by a spear at Meereen, the scorpion, and its bolt piercing the skull of Balerion, Aegon the Conqueror’s dragon, which pleases her. No book tells the season, so 344 orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT702): Cersei’s speech urging the Reach lords, Randyll Tarly among them, to stay loyal and not follow House Tyrell to Daenerys, her warning that the Dothraki and Unsullied would pillage their lands, Randyll’s point about the three dragons and Qyburn’s answer that he is at work on a solution; Qyburn leading her to the dragon skulls beneath the Red Keep, his spies’ report of the dragon wounded by a spear at Meereen, the scorpion, and its bolt piercing the skull of Balerion, Aegon the Conqueror’s dragon, which pleases her. The Qyburn page (season 7) has him invite Cersei to test the scorpion on the skull. No book tells the season, so 344 orders it.',
     },
     '63:344': {
       source: EPISODE_63,
@@ -49,11 +49,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '65:344': {
       source: EPISODE_65,
-      note: 'Show: the King’s Landing synopsis (GOT705): Jaime’s report of the defeat, that no soldiers or sellswords can match the Dothraki and Qyburn’s scorpion only angered Drogon, Olenna’s confession to Joffrey’s murder and Tyrion’s innocence, Cersei’s fury that Olenna ought to have died screaming and her resolve to fight rather than surrender; later, with Qyburn in her chambers, Jaime’s account of the meeting with Tyrion and Daenerys’s armistice against the army of the dead, Cersei knowing that Bronn arranged it, her pregnancy with Jaime’s child and her warning never to betray her again. No book tells the season, so 344 orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT705): Jaime’s report of the defeat, that no soldiers or sellswords can match the Dothraki and Qyburn’s scorpion only angered Drogon, Olenna’s confession to Joffrey’s murder and Tyrion’s innocence, Cersei’s fury that Olenna ought to have died screaming and her resolve to fight rather than surrender; later Jaime finding Qyburn with Cersei in her chambers (the Qyburn page, season 7: she dismisses Qyburn when Jaime walks in), Jaime’s account of the meeting with Tyrion and Daenerys’s armistice against the army of the dead, Cersei knowing that Bronn arranged it, her pregnancy with Jaime’s child and her warning never to betray her again. No book tells the season, so 344 orders it.',
     },
     '67:344': {
       source: EPISODE_67,
-      note: 'Show: the King’s Landing synopsis (GOT707): Qyburn’s word of the arrival, Cersei’s order to Gregor to kill Daenerys, Tyrion and Jon if anything goes wrong; at the Dragonpit the wight charging Cersei before Sandor pulls it back on its chain, her offered terms for the war against the dead on condition that Jon stay out of her war with Daenerys, Jon’s declaration for Daenerys and Cersei storming out; Tyrion alone with her, Gregor at hand and no order given; her agreement to march the army north; then in the map room her telling Jaime that Euron has gone to Essos for the Golden Company, Gregor blocking Jaime, and no order given as he leaves. No book tells the season, so 344 orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT707): Qyburn’s word of the arrival, Cersei’s order to Gregor to kill Daenerys, Tyrion and Jon if anything goes wrong; at the Dragonpit the wight charging Cersei before Sandor pulls it back on its chain, her offered terms for the war against the dead on condition that Jon stay out of her war with Daenerys, Jon’s declaration for Daenerys and Cersei storming out; Tyrion alone with her, Gregor at hand and no order given; her agreement to march the army north; then in the map room her telling Jaime that Euron has gone to Essos for the Golden Company, Gregor blocking Jaime, and no order given to kill him as he leaves. No book tells the season, so 344 orders it.',
     },
   },
   'jaime-lannister': {
@@ -105,15 +105,19 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
   'qyburn': {
     '62:344': {
       source: EPISODE_62,
-      note: 'Show: the King’s Landing synopsis (GOT702): Randyll’s point about Daenerys’s dragons and Qyburn’s answer that he is at work on a solution; Qyburn leading Cersei to the dragon skulls beneath the Red Keep, his spies’ report of the dragon wounded by a spear at Meereen, proof the dragons are not invincible, the scorpion, a long-range weapon, and its bolt piercing Balerion’s skull, which pleases Cersei. No book tells the season, so 344 orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT702): Randyll’s point about Daenerys’s dragons and Qyburn’s answer that he is at work on a solution; Qyburn leading Cersei to the dragon skulls beneath the Red Keep, his spies’ report of the dragon wounded by a spear at Meereen, proof the dragons are not invincible, the scorpion, a long-range weapon, and its bolt piercing Balerion’s skull, which pleases Cersei. The Qyburn page (season 7) has him invite her to test it on the skull. No book tells the season, so 344 orders it.',
     },
     '63:344': {
       source: EPISODE_63,
-      note: 'Show: the King’s Landing synopsis (GOT703): the cell with Cersei and Gregor, Ellaria and Tyene chained, Cersei’s kiss with the long farewell for Myrcella’s murder, Qyburn confirming that when the girl dies is uncertain but that she will, Ellaria kept alive to watch. The Long farewell page (season 7) gives the poison’s name, Cersei misnaming it and Qyburn correcting her, and its prose (season 5) that Ellaria poisoned Myrcella with it; the same page says the time it takes depends on the victim’s constitution. Tyene’s death is her status step at 63; the story says only that it is certain. No book tells the season, so 344 orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT703): the cell with Cersei and Gregor, Ellaria and Tyene chained, Cersei’s kiss with the long farewell for Myrcella’s murder, Qyburn confirming that when the girl dies is uncertain but that she will, Ellaria kept alive to watch. The Long farewell page (season 7) gives the poison’s name, Cersei misnaming it and Qyburn correcting her, and its prose (season 5) that Ellaria poisoned Myrcella with it; the same page says the time it takes depends on the victim’s constitution. The Italian name, il lungo addio (Lungo Addio), is Italian Wikipedia’s “Casa Martell” (https://it.wikipedia.org/wiki/Casa_Martell, pinned), which names Ellaria’s poison so. Tyene’s death is her status step at 63; the story says only that it is certain. No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: `${SHOW}Qyburn`,
+      note: 'Show: the Qyburn page, season 7 (GOT705): upon Jaime’s return to King’s Landing and his secret meeting with Tyrion, Qyburn reveals to Cersei that she is pregnant, and she dismisses Qyburn after Jaime walks in, to tell her brother in private. The Eastwatch synopsis has Qyburn visiting Cersei when Jaime enters. No book tells the season, so 344 orders it.',
     },
     '67:344': {
       source: EPISODE_67,
-      note: 'Show: the King’s Landing synopsis (GOT707): Qyburn telling Cersei of the arrival of Daenerys’s party with no sign of Daenerys; Cersei, Jaime, Qyburn and Euron representing the Iron Throne at the Dragonpit; Sandor freeing the wight from its crate and slicing it in half, the Lannisters recoiling, a fascinated Qyburn briefly examining it before Jon shows fire and a dragonglass dagger destroying it. No book tells the season, so 344 orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT707): Qyburn telling Cersei of the arrival of Daenerys’s party with no sign of Daenerys; Cersei, Jaime, Qyburn and Euron representing the Iron Throne at the Dragonpit; Sandor freeing the wight from its crate and slicing it in half, the Lannisters recoiling, a fascinated Qyburn briefly examining it before Jon shows fire and a dragonglass dagger destroying it. The episode says Sandor slices off one of the wight’s hands; the Qyburn page (season 7, its caption and text) says Qyburn examines the severed hand and gives it to Jon. No book tells the season, so 344 orders it.',
     },
   },
   'euron-greyjoy': {
@@ -127,7 +131,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '63:344': {
       source: EPISODE_63,
-      note: 'Show: the King’s Landing synopsis (GOT703): Euron parading Yara, Ellaria and Tyene through the streets to the Red Keep as the crowd pelts them with rotting fruit, Cersei accepting the gift and the alliance, his reward deferred until the war is over, his command of her naval forces, and his asking Jaime about her tastes; the Casterly Rock synopsis for Euron’s Iron Fleet coming up behind the Unsullied fleet and setting many ships ablaze. No book tells the season, so 344 orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT703): Euron parading Yara, Ellaria and Tyene through the streets to the Red Keep as the crowd pelts them with rotting fruit, Cersei accepting the gift and the alliance, his reward deferred until the war is over, his command of her naval forces, and his asking Jaime about her tastes; the Casterly Rock synopsis for the Iron Fleet coming up behind the Unsullied fleet and setting many ships ablaze, and the Euron Greyjoy page (season 7) for Euron, ordered to sail again, leading the Iron Fleet west to Casterly Rock. No book tells the season, so 344 orders it.',
     },
     '67:344': {
       source: EPISODE_67,

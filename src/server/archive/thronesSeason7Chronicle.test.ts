@@ -35,6 +35,7 @@ const STORIES: ShowRow[] = [
   { id: 'gregor-clegane', episode: 67, title: 'The queen’s order' },
   { id: 'qyburn', episode: 62, title: 'A solution' },
   { id: 'qyburn', episode: 63, title: 'The poison’s name' },
+  { id: 'qyburn', episode: 65, title: 'News for the queen' },
   { id: 'qyburn', episode: 67, title: 'The wight' },
   { id: 'euron-greyjoy', episode: 61, title: 'A proposal' },
   { id: 'euron-greyjoy', episode: 62, title: 'The ambush' },
