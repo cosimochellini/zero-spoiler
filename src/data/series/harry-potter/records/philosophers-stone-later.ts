@@ -1,5 +1,8 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { azkabanCreatureRelationships } from './prisoner-of-azkaban-creatures.relationships'
+import { azkabanWorldRelationships } from './prisoner-of-azkaban-wizarding-world.relationships'
+import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -101,6 +104,8 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
     ],
     dossiers: {
       'sirius-black': {
+        chronicle: prisonerOfAzkabanChronicles['sirius-black'],
+        relationships: azkabanWorldRelationships['sirius-black'],
         role: [
           {
             ...NOT_SHOWN,
@@ -159,6 +164,8 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 1, film: 3, value: 'alive' }],
       },
       'aunt-marge': {
+        chronicle: prisonerOfAzkabanChronicles['aunt-marge'],
+        relationships: azkabanWorldRelationships['aunt-marge'],
         role: [
           {
             ...NOT_SHOWN,
@@ -194,6 +201,8 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 2, film: 1, value: 'alive' }],
       },
       'tom-the-barman': {
+        chronicle: prisonerOfAzkabanChronicles['tom-the-barman'],
+        relationships: azkabanWorldRelationships['tom-the-barman'],
         role: [
           {
             episode: 2,
@@ -229,6 +238,7 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ episode: 2, chapter: 5, film: 1, value: 'alive' }],
       },
       'bathilda-bagshot': {
+        chronicle: prisonerOfAzkabanChronicles['bathilda-bagshot'],
         role: { en: 'Author', it: 'Scrittrice' },
         affiliation: [
           {
@@ -244,6 +254,8 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 5, value: 'unknown' }],
       },
       'trevor': {
+        chronicle: prisonerOfAzkabanChronicles.trevor,
+        relationships: azkabanCreatureRelationships.trevor,
         role: { en: 'Neville’s toad', it: 'Rospo di Neville' },
         affiliation: [
           {

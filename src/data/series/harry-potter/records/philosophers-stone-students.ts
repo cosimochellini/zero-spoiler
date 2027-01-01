@@ -1,5 +1,7 @@
 import { studentRelationships } from './chamber-of-secrets-students.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
+import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -315,7 +317,10 @@ export const philosophersStoneStudents: Pick<
     },
     'seamus-finnigan': {
       chronicle: chamberOfSecretsChronicles['seamus-finnigan'],
-      relationships: studentRelationships['seamus-finnigan'],
+      relationships: [
+        ...studentRelationships['seamus-finnigan'],
+        ...azkabanReturningSecondRelationships['seamus-finnigan'],
+      ],
       role: { en: 'Gryffindor student', it: 'Studente di Grifondoro' },
       affiliation: [
         {
@@ -333,8 +338,14 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'alive' }],
     },
     'lavender-brown': {
-      chronicle: chamberOfSecretsChronicles['lavender-brown'],
-      relationships: studentRelationships['lavender-brown'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['lavender-brown'],
+        ...prisonerOfAzkabanChronicles['lavender-brown'],
+      ],
+      relationships: [
+        ...studentRelationships['lavender-brown'],
+        ...azkabanReturningSecondRelationships['lavender-brown'],
+      ],
       role: { en: 'Gryffindor student', it: 'Studentessa di Grifondoro' },
       affiliation: [
         {
@@ -465,8 +476,14 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, film: 2, value: 'alive' }],
     },
     'oliver-wood': {
-      chronicle: chamberOfSecretsChronicles['oliver-wood'],
-      relationships: studentRelationships['oliver-wood'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['oliver-wood'],
+        ...prisonerOfAzkabanChronicles['oliver-wood'],
+      ],
+      relationships: [
+        ...studentRelationships['oliver-wood'],
+        ...azkabanReturningSecondRelationships['oliver-wood'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -500,8 +517,14 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 9, film: 1, value: 'alive' }],
     },
     'parvati-patil': {
-      chronicle: chamberOfSecretsChronicles['parvati-patil'],
-      relationships: studentRelationships['parvati-patil'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['parvati-patil'],
+        ...prisonerOfAzkabanChronicles['parvati-patil'],
+      ],
+      relationships: [
+        ...studentRelationships['parvati-patil'],
+        ...azkabanReturningSecondRelationships['parvati-patil'],
+      ],
       role: { en: 'Gryffindor student', it: 'Studentessa di Grifondoro' },
       affiliation: [
         {
@@ -520,7 +543,10 @@ export const philosophersStoneStudents: Pick<
     },
     'pansy-parkinson': {
       chronicle: chamberOfSecretsChronicles['pansy-parkinson'],
-      relationships: studentRelationships['pansy-parkinson'],
+      relationships: [
+        ...studentRelationships['pansy-parkinson'],
+        ...azkabanReturningSecondRelationships['pansy-parkinson'],
+      ],
       role: { en: 'Slytherin student', it: 'Studentessa di Serpeverde' },
       affiliation: [
         {
@@ -538,7 +564,10 @@ export const philosophersStoneStudents: Pick<
     },
     'dean-thomas': {
       chronicle: chamberOfSecretsChronicles['dean-thomas'],
-      relationships: studentRelationships['dean-thomas'],
+      relationships: [
+        ...studentRelationships['dean-thomas'],
+        ...azkabanReturningSecondRelationships['dean-thomas'],
+      ],
       role: { en: 'Gryffindor student', it: 'Studente di Grifondoro' },
       affiliation: [
         {
@@ -557,7 +586,10 @@ export const philosophersStoneStudents: Pick<
     },
     'angelina-johnson': {
       chronicle: chamberOfSecretsChronicles['angelina-johnson'],
-      relationships: studentRelationships['angelina-johnson'],
+      relationships: [
+        ...studentRelationships['angelina-johnson'],
+        ...azkabanReturningSecondRelationships['angelina-johnson'],
+      ],
       role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
       affiliation: [
         {
@@ -576,7 +608,10 @@ export const philosophersStoneStudents: Pick<
     },
     'alicia-spinnet': {
       chronicle: chamberOfSecretsChronicles['alicia-spinnet'],
-      relationships: studentRelationships['alicia-spinnet'],
+      relationships: [
+        ...studentRelationships['alicia-spinnet'],
+        ...azkabanReturningSecondRelationships['alicia-spinnet'],
+      ],
       role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
       affiliation: [
         {
@@ -595,7 +630,10 @@ export const philosophersStoneStudents: Pick<
     },
     'katie-bell': {
       chronicle: chamberOfSecretsChronicles['katie-bell'],
-      relationships: studentRelationships['katie-bell'],
+      relationships: [
+        ...studentRelationships['katie-bell'],
+        ...azkabanReturningSecondRelationships['katie-bell'],
+      ],
       role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
       affiliation: [
         {
@@ -613,8 +651,14 @@ export const philosophersStoneStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 11, film: 1, value: 'alive' }],
     },
     'marcus-flint': {
-      chronicle: chamberOfSecretsChronicles['marcus-flint'],
-      relationships: studentRelationships['marcus-flint'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['marcus-flint'],
+        ...prisonerOfAzkabanChronicles['marcus-flint'],
+      ],
+      relationships: [
+        ...studentRelationships['marcus-flint'],
+        ...azkabanReturningSecondRelationships['marcus-flint'],
+      ],
       role: { en: 'Captain of Slytherin', it: 'Capitano di Serpeverde' },
       affiliation: [
         {

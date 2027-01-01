@@ -3592,6 +3592,33 @@ const winterfell = {
       it: 'Lord Walder Frey dei Gemelli, di cui porta il nome insieme a una folla di cugini.',
     },
   },
+  // Present states (#2726), Bran VI (120): Theon takes Winterfell; the
+  // Freys are still wards there.
+  bwBran120: {
+    character: 'bran-stark',
+    type: { en: 'Robb’s brother', it: 'Fratello di Robb' },
+    summary: {
+      en: 'The boy who held Winterfell for Robb, until Theon Greyjoy took the castle.',
+      it: 'Il ragazzo che reggeva Grande Inverno per Robb, finché Theon Greyjoy non ha preso il castello.',
+    },
+  },
+  // Present states (#2726), Bran VII (143): Luwin dies in the godswood.
+  bwLuwin143: {
+    character: 'luwin',
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    summary: {
+      en: 'The maester who scolded the wards for mocking Hodor and told them to keep out of the godswood.',
+      it: 'Il maestro che rimproverava i pupilli per aver preso in giro Hodor e diceva loro di stare lontani dal parco degli dèi.',
+    },
+  },
+  lwLuwin143: {
+    character: 'luwin',
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    summary: {
+      en: 'The maester who scolded him for mocking Hodor. Little Walder stayed haughty.',
+      it: 'Il maestro che lo rimproverava per aver preso in giro Hodor. Piccolo Walder restava altezzoso.',
+    },
+  },
   litBig: {
     character: 'big-walder-frey',
     type: { en: 'Cousin', it: 'Cugino' },
@@ -3622,6 +3649,16 @@ const winterfell = {
     summary: {
       en: 'Rickon’s black direwolf, which bit him after he hit Rickon with a stick. The wolves are now kept in the godswood.',
       it: 'Il metalupo nero di Rickon, che lo ha morso dopo che lui ha colpito Rickon con un bastone. Ora i lupi sono tenuti nel parco degli dèi.',
+    },
+  },
+  // Present states (#2726), Theon IV (124): the wolves are gone from the
+  // godswood with Bran and Rickon.
+  litShaggydog124: {
+    character: 'shaggydog',
+    type: { en: 'Wolf that bit him', it: 'Lupo che l’ha morso' },
+    summary: {
+      en: 'Rickon’s black direwolf, which bit him after he hit Rickon with a stick. The wolves were then kept in the godswood.',
+      it: 'Il metalupo nero di Rickon, che lo ha morso dopo che lui ha colpito Rickon con un bastone. Allora i lupi erano tenuti nel parco degli dèi.',
     },
   },
   litLuwin: {
@@ -4702,6 +4739,26 @@ const dragonstone3 = {
     summary: {
       en: 'The king who still has not paid him, and who sees no one but Melisandre.',
       it: 'Il re che non lo ha ancora pagato, e che non vede nessuno tranne Melisandre.',
+    },
+  },
+  // Present states (#2726), Davos IV (180): Stannis receives Davos and
+  // names him Hand.
+  salStannis180: {
+    character: 'stannis-baratheon',
+    type: { en: 'Employer', it: 'Committente' },
+    summary: {
+      en: 'The king who still has not paid him, and who for a time saw no one but Melisandre.',
+      it: 'Il re che non lo ha ancora pagato, e che per un periodo non ha visto nessuno tranne Melisandre.',
+    },
+  },
+  // Present states (#2726), Davos I (281): Salladhor has left Stannis's
+  // cause and sailed south.
+  salStannis281: {
+    character: 'stannis-baratheon',
+    type: { en: 'Former employer', it: 'Ex committente' },
+    summary: {
+      en: 'The king who never paid him as promised. Salladhor has given up Stannis’s cause and sailed south.',
+      it: 'Il re che non lo ha mai pagato come promesso. Salladhor ha abbandonato la causa di Stannis ed è salpato verso sud.',
     },
   },
   salMelisandreBook154: {
@@ -6018,12 +6075,32 @@ const kingsLanding4 = {
       it: 'L’ex Primo Cavaliere, che ha messo la Guardia reale a proteggere il re sulle mura. È accusato dell’omicidio del re.',
     },
   },
+  // Present states (#2726), Tyrion XI (221): Tyrion escapes and kills
+  // Tywin.
+  osmTyrion221: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
+    summary: {
+      en: 'The former Hand, who set the Kingsguard to guard the king on the walls. He was then accused of the king’s murder.',
+      it: 'L’ex Primo Cavaliere, che ha messo la Guardia reale a proteggere il re sulle mura. Allora era accusato dell’omicidio del re.',
+    },
+  },
   lolTyrionAccused: {
     character: 'tyrion-lannister',
     type: { en: 'Match her mother wanted', it: 'Marito voluto dalla madre' },
     summary: {
       en: 'The dwarf her mother once wanted for her, now accused of the king’s murder.',
       it: 'Il nano che sua madre un tempo voleva per lei, ora accusato dell’omicidio del re.',
+    },
+  },
+  // Present states (#2726), Tyrion XI (221): Tyrion escapes and kills
+  // Tywin.
+  lolTyrion221: {
+    character: 'tyrion-lannister',
+    type: { en: 'Match her mother wanted', it: 'Marito voluto dalla madre' },
+    summary: {
+      en: 'The dwarf her mother once wanted for her, then accused of the king’s murder.',
+      it: 'Il nano che sua madre un tempo voleva per lei, allora accusato dell’omicidio del re.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -6277,8 +6354,8 @@ const arya4 = {
     character: 'arya-stark',
     type: { en: 'Girl who kills him', it: 'Ragazza che lo uccide' },
     summary: {
-      en: 'A prisoner from the march to Harrenhal, now with the Hound. At the inn at the crossroads she kills him, stabbing him again and again and asking him the questions he asked his prisoners.',
-      it: 'Una prigioniera della marcia verso Harrenhal, ora con il Mastino. Alla locanda all’incrocio lo uccide a pugnalate, facendogli le domande che lui faceva ai prigionieri.',
+      en: 'A prisoner from the march to Harrenhal, then travelling with the Hound. At the inn at the crossroads she kills the Tickler, stabbing him again and again and asking him the questions he asked his prisoners.',
+      it: 'Una prigioniera della marcia verso Harrenhal, allora in viaggio con il Mastino. Alla locanda all’incrocio uccide Messer Sottile a pugnalate, facendogli le domande che lui faceva ai prigionieri.',
     },
   },
   tikSandor218: {
@@ -13859,6 +13936,14 @@ export const season2Relationships = {
       source: 'chapter',
       value: [kingsLanding4.lolBronn, kingsLanding4.lolTyrionAccused],
     },
+    // Present states (#2726), Tyrion XI (221): Tyrion escapes and kills
+    // Tywin. Episode 39 only orders it.
+    {
+      episode: 39,
+      chapter: 221,
+      source: 'chapter',
+      value: [kingsLanding4.lolBronn, kingsLanding4.lolTyrion221],
+    },
     // Stage 5 (#1859): Jaime II (242), wed with a son; Cersei VII (258),
     // Falyse driven out; Cersei VIII (262), Lady of Stokeworth.
     {
@@ -13928,6 +14013,18 @@ export const season2Relationships = {
         kingsLanding.osmCersei,
       ],
     },
+    // Present states (#2726), Tyrion XI (221): Tyrion escapes and kills
+    // Tywin. Episode 39 only orders it.
+    {
+      episode: 39,
+      chapter: 221,
+      source: 'chapter',
+      value: [
+        kingsLanding4.osmTyrion221,
+        kingsLanding4.osmJoffreyDead,
+        kingsLanding.osmCersei,
+      ],
+    },
     // Stage 5 (#1858), the books: Cersei III (238), Jaime III (253) and
     // Cersei X (269).
     {
@@ -13936,7 +14033,7 @@ export const season2Relationships = {
       source: 'chapter',
       value: [
         kingsLanding5.osmCersei238,
-        kingsLanding4.osmTyrionAccused,
+        kingsLanding4.osmTyrion221,
         kingsLanding4.osmJoffreyDead,
       ],
     },
@@ -13948,7 +14045,7 @@ export const season2Relationships = {
         kingsLanding5.osmCersei253,
         kingsLanding5.osmOsney253,
         kingsLanding5.osmJaime253,
-        kingsLanding4.osmTyrionAccused,
+        kingsLanding4.osmTyrion221,
         kingsLanding4.osmJoffreyDead,
       ],
     },
@@ -17370,6 +17467,48 @@ export const season2Relationships = {
         winterfell.bigWalder,
       ],
     },
+    // Present states (#2726), Bran VI (120): Theon takes Winterfell. Episode
+    // 15 only orders it.
+    {
+      episode: 15,
+      chapter: 120,
+      source: 'chapter',
+      value: [
+        winterfell.bigLittle,
+        winterfell.bwBran120,
+        winterfell.bigLuwin,
+        winterfell.bigRickon,
+        winterfell.bigWalder,
+      ],
+    },
+    // Present states (#2726), Theon IV (124): Rickon is gone. Episode 16
+    // only orders it.
+    {
+      episode: 16,
+      chapter: 124,
+      source: 'chapter',
+      value: [
+        winterfell.bigLittle,
+        winterfell.bwBran120,
+        winterfell.bigLuwin,
+        north6.bwRickon272,
+        winterfell.bigWalder,
+      ],
+    },
+    // Present states (#2726), Bran VII (143): Winterfell is in ashes.
+    // Episode 20 only orders it.
+    {
+      episode: 20,
+      chapter: 143,
+      source: 'chapter',
+      value: [
+        north6.bwLittleWalder272,
+        winterfell.bwBran120,
+        winterfell.bwLuwin143,
+        north6.bwRickon272,
+        winterfell.bigWalder,
+      ],
+    },
     // Stage 6 (#1965), the books: the stage's opening (272), Reek I (284),
     // Reek III (304) and Theon I (323). See the `north6` block.
     {
@@ -17413,6 +17552,48 @@ export const season2Relationships = {
         winterfell.litHodor,
         winterfell.litShaggydog,
         winterfell.litLuwin,
+      ],
+    },
+    // Present states (#2726), Bran VI (120): Theon takes Winterfell. Episode
+    // 15 only orders it.
+    {
+      episode: 15,
+      chapter: 120,
+      source: 'chapter',
+      value: [
+        winterfell.litBig,
+        north6.lwBran272,
+        winterfell.litHodor,
+        winterfell.litShaggydog,
+        winterfell.litLuwin,
+      ],
+    },
+    // Present states (#2726), Theon IV (124): the wolves are gone from the
+    // godswood with Bran and Rickon. Episode 16 only orders it.
+    {
+      episode: 16,
+      chapter: 124,
+      source: 'chapter',
+      value: [
+        winterfell.litBig,
+        north6.lwBran272,
+        north6.lwHodor272,
+        winterfell.litShaggydog124,
+        winterfell.litLuwin,
+      ],
+    },
+    // Present states (#2726), Bran VII (143): Winterfell is in ashes.
+    // Episode 20 only orders it.
+    {
+      episode: 20,
+      chapter: 143,
+      source: 'chapter',
+      value: [
+        north6.lwBigWalder272,
+        north6.lwBran272,
+        north6.lwHodor272,
+        winterfell.litShaggydog124,
+        winterfell.lwLuwin143,
       ],
     },
     // Stage 6 (#1965), the books: the stage's opening (272) and Reek I (284).
@@ -19490,6 +19671,30 @@ export const season2Relationships = {
       value: [
         dragonstone3.salDavosHarbour154,
         dragonstone3.salStannisUnpaid154,
+        dragonstone3.salMelisandreBook154,
+      ],
+    },
+    // Present states (#2726), Davos IV (180): Stannis receives Davos and
+    // names him Hand. Episode 25 only orders it.
+    {
+      episode: 25,
+      chapter: 180,
+      source: 'chapter',
+      value: [
+        dragonstone3.salDavosHarbour154,
+        dragonstone3.salStannis180,
+        dragonstone3.salMelisandreBook154,
+      ],
+    },
+    // Present states (#2726), Davos I (281): Salladhor has left Stannis's
+    // cause and sailed south. Episode 52 only orders it.
+    {
+      episode: 52,
+      chapter: 281,
+      source: 'chapter',
+      value: [
+        dragonstone3.salDavosHarbour154,
+        dragonstone3.salStannis281,
         dragonstone3.salMelisandreBook154,
       ],
     },

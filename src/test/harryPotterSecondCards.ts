@@ -534,7 +534,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
         [
           'harry-potter: Boy she belongs to',
           'rubeus-hagrid: Man who bought her',
-          'vernon-dursley: Man who keeps her locked up',
+          'vernon-dursley: Man who locks her up one summer',
         ],
       ],
     ],
@@ -545,7 +545,7 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
         [
           'harry-potter: Boy she belongs to',
           'rubeus-hagrid: Man who bought her',
-          'vernon-dursley: Man who keeps her locked up',
+          'vernon-dursley: Man who locks her up one summer',
         ],
       ],
     ],
@@ -756,17 +756,17 @@ export const SECOND_STORY_CARD_PAGES: Pages = {
   },
   'fat-lady': {
     chapter: [
-      [7, ['percy-weasley: Prefect who gives her the password']],
+      [7, ['percy-weasley: Student who gives her the password']],
       [
         9,
         [
-          'percy-weasley: Prefect who gives her the password',
+          'percy-weasley: Student who gives her the password',
           'neville-longbottom: Student left outside',
         ],
       ],
     ],
     episode: [],
-    film: [[1, ['percy-weasley: Prefect who gives her the password']]],
+    film: [[1, ['percy-weasley: Student who gives her the password']]],
   },
   'madam-hooch': {
     chapter: [
@@ -2215,7 +2215,7 @@ export const RETURNING_CARD_PAGES: Pages = {
           'filch: Caretaker he annoys',
           'harry-potter: Pupil who tricks him',
           'moaning-myrtle: Ghost he teases',
-          'percy-weasley: Prefect he ignores',
+          'percy-weasley: Student he ignores',
           'neville-longbottom: Boy he hits',
         ],
       ],
@@ -2225,7 +2225,7 @@ export const RETURNING_CARD_PAGES: Pages = {
           'filch: Caretaker he annoys',
           'harry-potter: Pupil he gives away',
           'moaning-myrtle: Ghost he teases',
-          'percy-weasley: Prefect he ignores',
+          'percy-weasley: Student he ignores',
           'neville-longbottom: Boy he hits',
         ],
       ],

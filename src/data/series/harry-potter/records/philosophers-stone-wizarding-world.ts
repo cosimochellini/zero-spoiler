@@ -2,6 +2,8 @@ import type { PlaceDossier } from '~/data/types'
 
 import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
+import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -191,8 +193,14 @@ export const philosophersStoneWizardingWorld: Pick<
   ],
   dossiers: {
     'james-potter': {
-      chronicle: chamberOfSecretsChronicles['james-potter'],
-      relationships: wizardingWorldRelationships['james-potter'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['james-potter'],
+        ...prisonerOfAzkabanChronicles['james-potter'],
+      ],
+      relationships: [
+        ...wizardingWorldRelationships['james-potter'],
+        ...azkabanReturningSecondRelationships['james-potter'],
+      ],
       role: [
         {
           episode: 1,
@@ -225,8 +233,14 @@ export const philosophersStoneWizardingWorld: Pick<
       status: [{ episode: 1, chapter: 1, film: 1, value: 'deceased' }],
     },
     'lily-potter': {
-      chronicle: chamberOfSecretsChronicles['lily-potter'],
-      relationships: wizardingWorldRelationships['lily-potter'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['lily-potter'],
+        ...prisonerOfAzkabanChronicles['lily-potter'],
+      ],
+      relationships: [
+        ...wizardingWorldRelationships['lily-potter'],
+        ...azkabanReturningSecondRelationships['lily-potter'],
+      ],
       role: { en: 'Harry’s mother', it: 'Madre di Harry' },
       affiliation: [
         {
@@ -259,8 +273,14 @@ export const philosophersStoneWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 5, value: 'unknown' }],
     },
     'cornelius-fudge': {
-      chronicle: chamberOfSecretsChronicles['cornelius-fudge'],
-      relationships: wizardingWorldRelationships['cornelius-fudge'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['cornelius-fudge'],
+        ...prisonerOfAzkabanChronicles['cornelius-fudge'],
+      ],
+      relationships: [
+        ...wizardingWorldRelationships['cornelius-fudge'],
+        ...azkabanReturningSecondRelationships['cornelius-fudge'],
+      ],
       role: { en: 'Minister for Magic', it: 'Ministro della Magia' },
       affiliation: [
         {
