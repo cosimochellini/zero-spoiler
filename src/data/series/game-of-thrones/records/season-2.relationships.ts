@@ -615,6 +615,15 @@ const kingsLanding = {
       it: 'Il Primo Cavaliere del re, che l’ha mandata con Ros dal re. Joffrey vuole che veda che cosa le ha fatto.',
     },
   },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  daiTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Her payer', it: 'Chi la paga' },
+    summary: {
+      en: 'Tyrion, then Hand of the King, who hired her and Ros out to the king. Joffrey wanted him to see what was done to her.',
+      it: 'Tyrion, allora Primo Cavaliere del re, che l’ha mandata con Ros dal re. Joffrey voleva che Tyrion vedesse che cosa le aveva fatto.',
+    },
+  },
 
   // Jacelyn Bywater (books only)
   jacTyrion: {
@@ -1657,6 +1666,15 @@ const riverlands = {
       it: 'Il lord che serve a Harrenhal, che lo rimprovera per aver mandato una lettera al nemico perché non la sa leggere bene.',
     },
   },
+  // Tywin dies in "The Children" (40) (#2718).
+  lorTywin40: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'Tywin, the lord he served at Harrenhal, who scolded him for sending a letter to the enemy because he could not read it properly.',
+      it: 'Tywin, il lord che ha servito a Harrenhal, che lo ha rimproverato per aver mandato una lettera al nemico perché non la sapeva leggere bene.',
+    },
+  },
   lorArya: {
     character: 'arya-stark',
     type: { en: 'Suspect', it: 'Sospettata' },
@@ -2495,6 +2513,15 @@ const stormlands = {
       it: 'Il re che ha servito, e che temeva Melisandre stesse portando in una guerra che non poteva vincere.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
+  creStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The king he served, whom he feared Melisandre was leading into a war he could not win.',
+      it: 'Il re che ha servito, e che temeva Melisandre stesse portando in una guerra che non poteva vincere.',
+    },
+  },
   creDavosHelp: {
     character: 'davos-seaworth',
     type: { en: 'Ally', it: 'Alleato' },
@@ -2732,12 +2759,13 @@ const stormlands = {
       it: 'Il cavaliere che sconfigge nella mischia, per conquistare il suo posto nella guardia del re.',
     },
   },
+  // Renly dies in "The Ghost of Harrenhal" (15) (#2718).
   briRenlyDeadShow: {
     character: 'renly-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king she guards. He is killed in his tent, and she is blamed for it.',
-      it: 'Il re che protegge. Viene ucciso nella sua tenda, e la colpa ricade su di lei.',
+      en: 'Renly, then the king she guards. He is killed in his tent, and she is blamed for it.',
+      it: 'Renly, allora il re che Brienne protegge. Viene ucciso nella sua tenda, e la colpa ricade su di lei.',
     },
   },
   briCatelynFealty: {
@@ -8206,6 +8234,15 @@ const wall5 = {
       it: 'Il suo Primo Cavaliere, che Stannis rimanda a Castello Nero a chiedere viveri a Jon, prima del rogo.',
     },
   },
+  // Stannis dies, and Davos is no longer his Hand, in "Mother’s Mercy" (50) (#2718).
+  staDavos50: {
+    character: 'davos-seaworth',
+    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
+    summary: {
+      en: 'Davos, then his Hand, whom Stannis sent back to Castle Black to ask Jon for supplies, before the burning.',
+      it: 'Davos, allora suo Primo Cavaliere, che Stannis ha rimandato a Castello Nero a chiedere viveri a Jon, prima del rogo.',
+    },
+  },
   staSelyse50: {
     character: 'selyse-baratheon',
     type: { en: 'Wife', it: 'Moglie' },
@@ -8409,28 +8446,31 @@ const wall5 = {
       it: 'Il re, che consegna la figlia alle fiamme di Melisandre.',
     },
   },
+  // Selyse dies in "Mother’s Mercy" (50) (#2718).
   mlSelyse50: {
     character: 'selyse-baratheon',
-    type: { en: 'Queen', it: 'Regina' },
+    type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The queen, who hangs herself after Shireen’s burning.',
-      it: 'La regina, che si impicca dopo il rogo di Shireen.',
+      en: 'Selyse, then queen, who hangs herself after Shireen’s burning.',
+      it: 'Selyse, allora regina, che si impicca dopo il rogo di Shireen.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   mlStannis50: {
     character: 'stannis-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king, whose camp she flees before his battle.',
-      it: 'Il re, dal cui campo fugge prima della battaglia.',
+      en: 'Stannis, then king, whose camp she flees before his battle.',
+      it: 'Stannis, allora re, dal cui campo Melisandre fugge prima della battaglia.',
     },
   },
+  // Stannis dies, and Davos is no longer his Hand, in "Mother’s Mercy" (50) (#2718).
   mlDavos50: {
     character: 'davos-seaworth',
     type: { en: 'Doubter', it: 'Scettico' },
     summary: {
-      en: 'Stannis’s Hand, who asks her about Shireen when she comes back to Castle Black alone. She says nothing.',
-      it: 'Il Primo Cavaliere di Stannis, che le chiede di Shireen quando lei torna da sola a Castello Nero. Melisandre non risponde.',
+      en: 'Davos, then Stannis’s Hand, who asks her about Shireen when she comes back to Castle Black alone. Melisandre says nothing.',
+      it: 'Davos, allora Primo Cavaliere di Stannis, che le chiede di Shireen quando lei torna da sola a Castello Nero. Melisandre non risponde.',
     },
   },
   mlMance231: {
@@ -8513,12 +8553,13 @@ const wall5 = {
       it: 'Il re, che rimanda Davos a Castello Nero a chiedere viveri a Jon.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   daStannis50: {
     character: 'stannis-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king, whose army the Boltons rout outside Winterfell.',
-      it: 'Il re, il cui esercito viene sbaragliato dai Bolton davanti a Grande Inverno.',
+      en: 'Stannis, then king, whose army the Boltons rout outside Winterfell.',
+      it: 'Stannis, allora re, il cui esercito viene sbaragliato dai Bolton davanti a Grande Inverno.',
     },
   },
   daJon50: {
@@ -9397,12 +9438,13 @@ const kingsLanding6 = {
       it: 'Il fratello, che al processo confessa e rinuncia al proprio nome per entrare nella Fede. I passeri gli incidono la stella sulla fronte. Muoiono entrambi quando il Grande Tempio di Baelor brucia.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   marHighSparrow60: {
     character: 'high-sparrow',
-    type: { en: 'High Septon', it: 'Alto Septon' },
+    type: { en: 'Late High Septon', it: 'Defunto Alto Septon' },
     summary: {
-      en: 'The High Septon, who will not listen when Margaery warns him that Cersei’s absence is a trap. They die together when the Great Sept burns.',
-      it: 'L’Alto Septon, che non dà ascolto a Margaery quando lei lo avverte che l’assenza di Cersei è una trappola. Muoiono insieme quando il Grande Tempio di Baelor brucia.',
+      en: 'The High Sparrow, then High Septon, who will not listen when Margaery warns him that Cersei’s absence is a trap. They die together when the Great Sept burns.',
+      it: 'L’Alto Passero, allora Alto Septon, che non dà ascolto a Margaery quando lei lo avverte che l’assenza di Cersei è una trappola. Muoiono insieme quando il Grande Tempio di Baelor brucia.',
     },
   },
   marMace60: {
@@ -9464,12 +9506,13 @@ const kingsLanding6 = {
       it: 'La figlia, regina di Tommen. Mace guida l’esercito Tyrell al Grande Tempio di Baelor per risparmiarle la camminata dell’espiazione, ma Margaery esce accanto al re e all’Alto Passero.',
     },
   },
+  // Tommen dismisses Jaime from the Kingsguard in "Blood of My Blood" (56) (#2718).
   macJaime56: {
     character: 'jaime-lannister',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'The Lord Commander, who meets Mace’s army in the streets and rides with him to the Great Sept.',
-      it: 'Il Lord Comandante, che accoglie l’esercito di Mace per le strade e cavalca con lui fino al Grande Tempio di Baelor.',
+      en: 'Jaime, then Lord Commander, who meets Mace’s army in the streets and rides with him to the Great Sept.',
+      it: 'Jaime, allora Lord Comandante, che accoglie l’esercito di Mace per le strade e cavalca con lui fino al Grande Tempio di Baelor.',
     },
   },
   macHighSparrow56: {
@@ -9504,20 +9547,22 @@ const kingsLanding6 = {
       it: 'La figlia, che lo trattiene dal lanciarsi contro i passeri. Muoiono entrambi quando il Grande Tempio di Baelor brucia.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   macHighSparrow60: {
     character: 'high-sparrow',
-    type: { en: 'High Septon', it: 'Alto Septon' },
+    type: { en: 'Late High Septon', it: 'Defunto Alto Septon' },
     summary: {
-      en: 'The High Septon, burned to death with the Great Sept.',
-      it: 'L’Alto Septon, morto bruciato con il Grande Tempio di Baelor.',
+      en: 'The High Sparrow, then High Septon, burned to death with the Great Sept.',
+      it: 'L’Alto Passero, allora Alto Septon, morto bruciato con il Grande Tempio di Baelor.',
     },
   },
+  // Cersei is crowned in "The Winds of Winter" (60) (#2718).
   macCersei60: {
     character: 'cersei-lannister',
-    type: { en: 'Queen mother', it: 'Regina madre' },
+    type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'The queen mother, who does not come to her trial.',
-      it: 'La regina madre, che non si presenta al processo.',
+      en: 'Cersei, then queen mother, who does not come to her trial.',
+      it: 'Cersei, allora regina madre, che non si presenta al processo.',
     },
   },
   macCersei72: {
@@ -11342,12 +11387,13 @@ const wall6 = {
       it: 'La spada giurata di Sansa, che riconosce in Davos uno degli uomini di Stannis. Brienne gli dice di aver giustiziato Stannis per l’omicidio di Renly.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   daStannis54: {
     character: 'stannis-baratheon',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king, routed outside Winterfell. Brienne says she executed Stannis there.',
-      it: 'Il re, sconfitto fuori da Grande Inverno. Brienne dice di averlo giustiziato lì.',
+      en: 'Stannis, then king, routed outside Winterfell. Brienne says she executed Stannis there.',
+      it: 'Stannis, allora re, sconfitto fuori da Grande Inverno. Brienne dice di averlo giustiziato lì.',
     },
   },
   daLyanna57: {
@@ -12051,28 +12097,31 @@ const wall6 = {
       it: 'Il Lord Comandante, che ha mandato Edd via da Castello Nero come attendente e secondo in comando di un castello che presidia con i bruti.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   daStannis51: {
     character: 'stannis-baratheon',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king, whose army the Boltons rout outside Winterfell.',
-      it: 'Il re, il cui esercito viene sbaragliato dai Bolton davanti a Grande Inverno.',
+      en: 'Stannis, then king, whose army the Boltons routed outside Winterfell.',
+      it: 'Stannis, allora re, il cui esercito è stato sbaragliato dai Bolton davanti a Grande Inverno.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   mlStannis51: {
     character: 'stannis-baratheon',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king, whose camp she flees before his battle.',
-      it: 'Il re, dal cui campo fugge prima della battaglia.',
+      en: 'Stannis, then king, whose camp she fled before his battle.',
+      it: 'Stannis, allora re, dal cui campo Melisandre è fuggita prima della battaglia.',
     },
   },
+  // Selyse dies in "Mother’s Mercy" (50) (#2718).
   mlSelyse51: {
     character: 'selyse-baratheon',
     type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The queen, who hangs herself after Shireen’s burning.',
-      it: 'La regina, che si impicca dopo il rogo di Shireen.',
+      en: 'Selyse, then queen, who hanged herself after Shireen’s burning.',
+      it: 'Selyse, allora regina, che si è impiccata dopo il rogo di Shireen.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -13744,6 +13793,17 @@ export const season2Relationships = {
         kingsLanding.daiTyrionSent,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding.daiJoffrey,
+        kingsLanding.daiRosBeats,
+        kingsLanding.daiTyrion20,
+      ],
+    },
     // Stage 3 (#1651): Ros is killed in "The Climb" (26), and Daisy's card
     // on her turns to the past tense.
     {
@@ -13753,7 +13813,7 @@ export const season2Relationships = {
       value: [
         kingsLanding.daiJoffrey,
         kingsLanding3.daiRosDead,
-        kingsLanding.daiTyrionSent,
+        kingsLanding.daiTyrion20,
       ],
     },
     // Stage 4 (#1763, round 1): the king dies at his wedding feast, "The
@@ -17729,6 +17789,13 @@ export const season2Relationships = {
         riverlands.lorRorgeFree,
       ],
     },
+    // Older stale cards (#2718), the show’s, "The Children" (40): Tywin dies.
+    {
+      episode: 40,
+      chapter: 344,
+      source: 'episode',
+      value: [riverlands.lorTywin40, riverlands.lorArya, riverlands.lorJaqen],
+    },
   ],
   // Show and books agree on the sword; each has its own men around him.
   'polliver': [
@@ -18286,7 +18353,7 @@ export const season2Relationships = {
         wall5.staSelyse50,
         wall5.staMelisandre50,
         wall5.staShireen49,
-        wall5.staDavos49,
+        wall5.staDavos50,
       ],
     },
     // Stage 6 (#1965), the books: the stage's opening (272), Jon I (275), Jon
@@ -19394,6 +19461,17 @@ export const season2Relationships = {
       value: [
         stormlands.creMelisandrePoison,
         stormlands.creStannisShow,
+        stormlands.creDavosHelp,
+      ],
+    },
+    // Older stale cards (#2718), the show’s, "Mother’s Mercy" (50): Stannis dies.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        stormlands.creMelisandrePoison,
+        stormlands.creStannis50,
         stormlands.creDavosHelp,
       ],
     },

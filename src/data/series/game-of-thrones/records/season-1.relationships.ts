@@ -699,12 +699,22 @@ const links = {
       it: 'Il maestro dei sussurri del re. Illyrio lo incontra in segreto, e parlano dell’esercito di Drogo e del tempo che serve loro.',
     },
   },
+  // Varys has left the Red Keep in "The House of Black and White" (42) (#2718).
+  ilyVarys42: {
+    character: 'varys',
+    type: { en: 'Secret ally', it: 'Alleato segreto' },
+    summary: {
+      en: 'Varys, then the king’s master of whisperers. Illyrio met him in secret, and they talked of Drogo’s army and of the time they needed.',
+      it: 'Varys, allora maestro dei sussurri del re. Illyrio lo ha incontrato in segreto, e hanno parlato dell’esercito di Drogo e del tempo che serviva loro.',
+    },
+  },
+  // In the past tense, as on the card from 42 (#2718).
   ilyVarys72: {
     character: 'varys',
     type: { en: 'Late ally', it: 'Alleato defunto' },
     summary: {
-      en: 'Varys, then the king’s master of whisperers. Illyrio meets him in secret, and they talk of Drogo’s army and of the time they need.',
-      it: 'Varys, allora maestro dei sussurri del re. Illyrio lo incontra in segreto, e parlano dell’esercito di Drogo e del tempo che serve loro.',
+      en: 'Varys, then the king’s master of whisperers. Illyrio met him in secret, and they talked of Drogo’s army and of the time they needed.',
+      it: 'Varys, allora maestro dei sussurri del re. Illyrio lo ha incontrato in segreto, e hanno parlato dell’esercito di Drogo e del tempo che serviva loro.',
     },
   },
   ilyViserysDead: {
@@ -8478,6 +8488,15 @@ const crown = {
       it: 'Suo nipote, che Tywin manda ad Approdo del Re come Primo Cavaliere.',
     },
   },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  kevTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His nephew Tyrion, then Hand of the King, whom Tywin sent to King’s Landing.',
+      it: 'Suo nipote Tyrion, allora Primo Cavaliere, che Tywin ha mandato ad Approdo del Re.',
+    },
+  },
   // Addam Marbrand
   addTywin: {
     character: 'tywin-lannister',
@@ -8485,6 +8504,15 @@ const crown = {
     summary: {
       en: 'The lord he serves in the war against the Starks.',
       it: 'Il lord al cui servizio combatte nella guerra contro gli Stark.',
+    },
+  },
+  // Tywin dies in "The Children" (40) (#2718).
+  addTywin40: {
+    character: 'tywin-lannister',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'Tywin, the lord he served in the war against the Starks.',
+      it: 'Tywin, il lord al cui servizio ha combattuto nella guerra contro gli Stark.',
     },
   },
   // Podrick, books only: Tyrion VIII (chapter 63).
@@ -9845,6 +9873,15 @@ const kingsLanding2 = {
       it: 'Il Primo Cavaliere, che premia la sua lealtà con il comando della Guardia cittadina e poi gli chiede se ucciderebbe un neonato, se glielo ordinassero.',
     },
   },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  brnTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Employer', it: 'Datore di lavoro' },
+    summary: {
+      en: 'Tyrion, then Hand, who rewarded his loyalty with command of the City Watch and asked him whether he would kill an infant if told to.',
+      it: 'Tyrion, allora Primo Cavaliere, che ha premiato la sua lealtà con il comando della Guardia cittadina e gli ha chiesto se avrebbe ucciso un neonato, se glielo avessero ordinato.',
+    },
+  },
   brnJanosShow: {
     character: 'janos-slynt',
     type: { en: 'Predecessor', it: 'Predecessore' },
@@ -9877,6 +9914,15 @@ const kingsLanding2 = {
     summary: {
       en: 'The man who keeps her hidden in the Tower of the Hand, then finds her a place at court as Sansa’s handmaiden.',
       it: 'L’uomo che la tiene nascosta nella Torre del Primo Cavaliere e poi le trova un posto a corte come ancella di Sansa.',
+    },
+  },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  shaTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Tyrion, who kept her hidden in the Tower of the Hand, then found her a place at court as Sansa’s handmaiden.',
+      it: 'Tyrion, che l’ha tenuta nascosta nella Torre del Primo Cavaliere e poi le ha trovato un posto a corte come ancella di Sansa.',
     },
   },
   shaSansa: {
@@ -9927,6 +9973,15 @@ const kingsLanding2 = {
     summary: {
       en: 'The Hand, who tests him with a false marriage plan, has him arrested when Cersei hears of it and locks him in the Black Cells.',
       it: 'Il Primo Cavaliere, che lo mette alla prova con un falso piano di nozze, lo fa arrestare quando Cersei lo viene a sapere e lo chiude nelle celle nere.',
+    },
+  },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  pycTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Tyrion, then Hand, who tested him with a false marriage plan, had him arrested when Cersei heard of it and locked him in the Black Cells.',
+      it: 'Tyrion, allora Primo Cavaliere, che lo ha messo alla prova con un falso piano di nozze, lo ha fatto arrestare quando Cersei lo ha saputo e lo ha chiuso nelle celle nere.',
     },
   },
   pycCersei: {
@@ -10206,6 +10261,18 @@ const kingsLanding2 = {
       it: 'Il Primo Cavaliere in carica, che lo manda alla Barriera a vestire di nero.',
     },
   },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  janTyrion20: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand who exiled him',
+      it: 'Ex Primo Cavaliere che lo ha esiliato',
+    },
+    summary: {
+      en: 'Tyrion, then the acting Hand, who sent him to the Wall to take the black.',
+      it: 'Tyrion, allora Primo Cavaliere in carica, che lo ha mandato alla Barriera a vestire di nero.',
+    },
+  },
   janBronn: {
     character: 'bronn',
     type: { en: 'Successor', it: 'Successore' },
@@ -10248,6 +10315,15 @@ const kingsLanding2 = {
     summary: {
       en: 'Her brother, the acting Hand. He sends Myrcella to Dorne and puts Joffrey on the walls; she strikes back through the woman she takes for his lover.',
       it: 'Suo fratello, il Primo Cavaliere in carica. Manda Myrcella a Dorne e mette Joffrey sulle mura; lei si vendica sulla donna che crede la sua amante.',
+    },
+  },
+  // Tywin takes over as Hand in "Valar Morghulis" (20) (#2718).
+  cerTyrion20: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, then the acting Hand. He sent Myrcella to Dorne and put Joffrey on the walls; she struck back through the woman she took for his lover.',
+      it: 'Suo fratello, allora Primo Cavaliere in carica. Ha mandato Myrcella a Dorne e messo Joffrey sulle mura; Cersei si è vendicata sulla donna che credeva l’amante di Tyrion.',
     },
   },
   cerRosCaptive: {
@@ -12970,6 +13046,15 @@ const riverlands2 = {
       it: 'Il Baratheon che si proclama re a sua volta, di cui Robb la manda a chiedere l’aiuto.',
     },
   },
+  // Renly dies in "The Ghost of Harrenhal" (15) (#2718).
+  catRenly15: {
+    character: 'renly-baratheon',
+    type: { en: 'King to win over', it: 'Re da conquistare' },
+    summary: {
+      en: 'Renly, the Baratheon who also called himself king, whose help Robb sent her to ask for.',
+      it: 'Renly, il Baratheon che si era proclamato re a sua volta, di cui Robb l’aveva mandata a chiedere l’aiuto.',
+    },
+  },
   catTheon11: {
     character: 'theon-greyjoy',
     type: { en: 'Ward of her house', it: 'Pupillo della sua casa' },
@@ -13371,12 +13456,13 @@ const stormlands2 = {
       it: 'Il Cavaliere dei Fiori, suo amante. Dopo la morte di Renly, Loras vuole vendetta.',
     },
   },
+  // Renly dies, and Margaery is his widow, in "The Ghost of Harrenhal" (15) (#2718).
   renMargaeryWidow: {
     character: 'margaery-tyrell',
-    type: { en: 'Queen', it: 'Regina' },
+    type: { en: 'Wife', it: 'Moglie' },
     summary: {
-      en: 'His queen, now his widow.',
-      it: 'La sua regina, ora vedova.',
+      en: 'His queen, then his widow.',
+      it: 'La sua regina, poi sua vedova.',
     },
   },
   // Renly, the books
@@ -13502,12 +13588,13 @@ const stormlands2 = {
       it: 'Sua sorella, la regina, che va a chiamare per Renly.',
     },
   },
+  // Renly dies in "The Ghost of Harrenhal" (15) (#2718).
   lorRenlyDeadShow: {
     character: 'renly-baratheon',
     type: { en: 'Lover', it: 'Amante' },
     summary: {
-      en: 'The king, his lover, killed in his tent.',
-      it: 'Il re, suo amante, ucciso nella sua tenda.',
+      en: 'His lover Renly, then king, killed in his tent.',
+      it: 'Il suo amante Renly, allora re, ucciso nella sua tenda.',
     },
   },
   lorPetyr: {
@@ -13526,12 +13613,13 @@ const stormlands2 = {
       it: 'Sua sorella, ora vedova. L’esercito dei Tyrell cavalca con lei verso Alto Giardino.',
     },
   },
+  // Renly dies in "The Ghost of Harrenhal" (15) (#2718).
   lorRenlyArmor: {
     character: 'renly-baratheon',
     type: { en: 'Lover', it: 'Amante' },
     summary: {
-      en: 'The king, his lover, whose armor he wears to lead the charge at the Blackwater.',
-      it: 'Il re, suo amante, di cui indossa l’armatura per guidare la carica alle Acque Nere.',
+      en: 'His lover Renly, the late king, whose armor Loras wears to lead the charge at the Blackwater.',
+      it: 'Il suo amante Renly, il re defunto, di cui Loras indossa l’armatura per guidare la carica alle Acque Nere.',
     },
   },
   lorTywin: {
@@ -17428,12 +17516,13 @@ const kingsLanding3 = {
       it: 'Sua nonna, da cui porta Sansa.',
     },
   },
+  // Renly dies in "The Ghost of Harrenhal" (15) (#2718).
   lorRenlyDead: {
     character: 'renly-baratheon',
     type: { en: 'Lover', it: 'Amante' },
     summary: {
-      en: 'The king, his lover, who was killed in his tent.',
-      it: 'Il re, suo amante, che è stato ucciso nella sua tenda.',
+      en: 'His lover Renly, then king, who was killed in his tent.',
+      it: 'Il suo amante Renly, allora re, che è stato ucciso nella sua tenda.',
     },
   },
   lorSansaPlans: {
@@ -21414,6 +21503,15 @@ const kingsLanding4 = {
       it: 'Suo nonno, il Primo Cavaliere, che lo ha mandato a letto quando lui lo ha sfidato.',
     },
   },
+  // Tywin dies in "The Children" (40) (#2718).
+  jofTywin40: {
+    character: 'tywin-lannister',
+    type: { en: 'Grandfather', it: 'Nonno' },
+    summary: {
+      en: 'His grandfather, then Hand of the King, who sent him to bed when he defied him.',
+      it: 'Suo nonno, allora Primo Cavaliere, che lo ha mandato a letto quando Joffrey lo ha sfidato.',
+    },
+  },
   jofSansaFeast: {
     character: 'sansa-stark',
     type: { en: 'Former betrothed', it: 'Ex promessa sposa' },
@@ -21675,6 +21773,15 @@ const kingsLanding4 = {
       it: 'Il fratello maggiore, il Primo Cavaliere, ucciso da Tyrion con una balestra.',
     },
   },
+  // Tywin dies in "The Children" (40) (#2718).
+  kevTywin40: {
+    character: 'tywin-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His elder brother, then Hand of the King, killed by Tyrion with a crossbow.',
+      it: 'Il fratello maggiore, allora Primo Cavaliere, ucciso da Tyrion con una balestra.',
+    },
+  },
   kevTyrionFled: {
     character: 'tyrion-lannister',
     type: { en: 'Nephew', it: 'Nipote' },
@@ -21709,6 +21816,15 @@ const kingsLanding4 = {
       it: 'Il Primo Cavaliere, ucciso da Tyrion la notte della fuga.',
     },
   },
+  // Tywin dies in "The Children" (40) (#2718).
+  varTywin40: {
+    character: 'tywin-lannister',
+    type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
+    summary: {
+      en: 'Tywin, then Hand, killed by Tyrion on the night of his escape.',
+      it: 'Tywin, allora Primo Cavaliere, ucciso da Tyrion la notte della fuga.',
+    },
+  },
   varShaeKilled: {
     character: 'shae',
     type: { en: 'Tyrion’s lover', it: 'Amante di Tyrion' },
@@ -21730,6 +21846,15 @@ const kingsLanding4 = {
   pycTywinKilled: {
     character: 'tywin-lannister',
     type: { en: 'Hand of the King', it: 'Primo Cavaliere' },
+    summary: {
+      en: 'The Hand he served, killed by Tyrion in the night.',
+      it: 'Il Primo Cavaliere che serviva, ucciso da Tyrion nella notte.',
+    },
+  },
+  // Tywin dies in "The Children" (40) (#2718).
+  pycTywin40: {
+    character: 'tywin-lannister',
+    type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
     summary: {
       en: 'The Hand he served, killed by Tyrion in the night.',
       it: 'Il Primo Cavaliere che serviva, ucciso da Tyrion nella notte.',
@@ -21826,6 +21951,15 @@ const kingsLanding4 = {
     summary: {
       en: 'The Hand, in whose bed Tyrion found her. Tyrion killed him the same night.',
       it: 'Il Primo Cavaliere, nel cui letto Tyrion l’ha trovata. Tyrion lo ha ucciso quella stessa notte.',
+    },
+  },
+  // Tywin dies in "The Children" (40) (#2718).
+  shaTywin40: {
+    character: 'tywin-lannister',
+    type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
+    summary: {
+      en: 'Tywin, then Hand, in whose bed Tyrion found her. Tyrion killed him the same night.',
+      it: 'Tywin, allora Primo Cavaliere, nel cui letto Tyrion l’ha trovata. Tyrion lo ha ucciso quella stessa notte.',
     },
   },
 
@@ -27568,12 +27702,13 @@ const winterfell5 = {
       it: 'Suo marito, che esce a combattere contro Stannis. Lei fugge dalla stanza e accende la candela, e gli eserciti si scontrano; Ramsay sta tornando quando lei salta dalle mura.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   sanStannis50: {
     character: 'stannis-baratheon',
-    type: { en: 'Claimant', it: 'Pretendente' },
+    type: { en: 'Late claimant', it: 'Defunto pretendente' },
     summary: {
-      en: 'The claimant whose army she sees meet the Boltons before Winterfell after she lights the candle.',
-      it: 'Il pretendente il cui esercito vede scontrarsi con i Bolton davanti a Grande Inverno dopo aver acceso la candela.',
+      en: 'Stannis, whose army she sees meet the Boltons before Winterfell after she lights the candle.',
+      it: 'Stannis, il cui esercito Sansa vede scontrarsi con i Bolton davanti a Grande Inverno dopo aver acceso la candela.',
     },
   },
   sanPetyr236: {
@@ -27790,6 +27925,15 @@ const winterfell5 = {
     summary: {
       en: 'The claimant Petyr, leaving Winterfell, expected to beat the Boltons.',
       it: 'Il pretendente che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton.',
+    },
+  },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
+  petStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late claimant', it: 'Defunto pretendente' },
+    summary: {
+      en: 'Stannis, whom Petyr, leaving Winterfell, expected to beat the Boltons.',
+      it: 'Stannis, che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton.',
     },
   },
   petCersei46: {
@@ -28248,12 +28392,13 @@ const winterfell5 = {
       it: 'La figlia maggiore di Catelyn, di cui Brienne attendeva il segnale vicino a Grande Inverno. Brienne smette di attendere quando arriva l’esercito di Stannis.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
   podStannis50: {
     character: 'stannis-baratheon',
-    type: { en: 'Claimant', it: 'Pretendente' },
+    type: { en: 'Late claimant', it: 'Defunto pretendente' },
     summary: {
-      en: 'The claimant whose army reaches Winterfell. Pod brings Brienne word of it.',
-      it: 'Il pretendente il cui esercito arriva a Grande Inverno. Pod ne porta notizia a Brienne.',
+      en: 'Stannis, whose army reaches Winterfell. Pod brings Brienne word of it.',
+      it: 'Stannis, il cui esercito arriva a Grande Inverno. Pod ne porta notizia a Brienne.',
     },
   },
   rbnYohn41: {
@@ -29467,6 +29612,15 @@ const kingsLanding5 = {
       it: 'Il fratello di Tywin, che Pycelle richiama a corte come Primo Cavaliere.',
     },
   },
+  // Kevan dies in "The Winds of Winter" (60) (#2718).
+  pycKevan60: {
+    character: 'kevan-lannister',
+    type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere del re' },
+    summary: {
+      en: 'Tywin’s brother, whom Pycelle summoned back to court as Hand.',
+      it: 'Il fratello di Tywin, che Pycelle ha richiamato a corte come Primo Cavaliere.',
+    },
+  },
   pycCersei48: {
     character: 'cersei-lannister',
     type: { en: 'Queen mother', it: 'Regina madre' },
@@ -29680,6 +29834,15 @@ const dorne5 = {
     summary: {
       en: 'Prince Doran’s son, who sails with Myrcella for King’s Landing.',
       it: 'Il figlio del principe Doran, che salpa con Myrcella per Approdo del Re.',
+    },
+  },
+  // Trystane dies in "The Red Woman" (51) (#2718).
+  myrTrystane51: {
+    character: 'trystane-martell',
+    type: { en: 'Late betrothed', it: 'Defunto promesso sposo' },
+    summary: {
+      en: 'Prince Doran’s son, who sailed with Myrcella for King’s Landing.',
+      it: 'Il figlio del principe Doran, che è salpato con Myrcella per Approdo del Re.',
     },
   },
   myrDoran50: {
@@ -30427,12 +30590,13 @@ const wall5 = {
       it: 'Il Primo Ranger, che pugnala Jon per primo, per i Guardiani, e guida i confratelli che lasciano Jon sanguinante nella neve.',
     },
   },
+  // Stannis dies, and Davos is no longer his Hand, in "Mother’s Mercy" (50) (#2718).
   jnDavos50: {
     character: 'davos-seaworth',
-    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    type: { en: 'Knight', it: 'Cavaliere' },
     summary: {
-      en: 'Stannis’s Hand, back at Castle Black on the king’s orders. Jon will not ask the wildlings to fight for Stannis.',
-      it: 'Il Primo Cavaliere di Stannis, tornato a Castello Nero per ordine del re. Jon non chiederà ai bruti di combattere per Stannis.',
+      en: 'Davos, then Stannis’s Hand, back at Castle Black on Stannis’s orders. Jon refuses to ask the wildlings to fight for Stannis.',
+      it: 'Davos, allora Primo Cavaliere di Stannis, tornato a Castello Nero per ordine di Stannis. Jon rifiuta di chiedere ai bruti di combattere per Stannis.',
     },
   },
   jnMelisandre50: {
@@ -31003,6 +31167,15 @@ const wall5 = {
       it: 'Il re, che guarda Jon decapitare Janos e approva con un cenno.',
     },
   },
+  // Stannis dies in "Mother’s Mercy" (50) (#2718).
+  jaStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Stannis, then king, who watched Jon behead Janos and nodded.',
+      it: 'Stannis, allora re, che ha guardato Jon decapitare Janos e ha approvato con un cenno.',
+    },
+  },
   daSam241: {
     character: 'samwell-tarly',
     type: { en: 'Brother', it: 'Confratello' },
@@ -31348,6 +31521,15 @@ const braavos5 = {
       it: 'La regina madre, che aveva mandato Meryn a Braavos come scorta di Mace Tyrell.',
     },
   },
+  // Cersei is crowned in "The Winds of Winter" (60) (#2718).
+  merCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'Cersei, then queen mother, who sent Meryn to Braavos as Mace Tyrell’s guard.',
+      it: 'Cersei, allora regina madre, che aveva mandato Meryn a Braavos come scorta di Mace Tyrell.',
+    },
+  },
   merCersei72: {
     character: 'cersei-lannister',
     type: { en: 'Late queen', it: 'Regina defunta' },
@@ -31378,6 +31560,15 @@ const braavos5 = {
     summary: {
       en: 'The master of coin, whom Meryn guarded on the way to the Iron Bank in Braavos.',
       it: 'Il maestro del conio, che Meryn ha scortato fino alla Banca di Ferro a Braavos.',
+    },
+  },
+  // Mace dies in "The Winds of Winter" (60) (#2718).
+  merMace60: {
+    character: 'mace-tyrell',
+    type: { en: 'Lord he guarded', it: 'Lord che scortava' },
+    summary: {
+      en: 'Mace Tyrell, then master of coin, whom Meryn guarded on the way to the Iron Bank in Braavos.',
+      it: 'Mace Tyrell, allora maestro del conio, che Meryn ha scortato fino alla Banca di Ferro a Braavos.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -32878,12 +33069,13 @@ const kingsLanding6 = {
       it: 'Il gemello, tornato da Delta delle Acque con l’esercito Lannister. Jaime arriva sotto il fumo che sale dalla città e assiste all’incoronazione di Cersei.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   cerHighSparrow60: {
     character: 'high-sparrow',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'The High Septon. Cersei stays away from her trial and has the wildfire beneath the Great Sept set off, burning him and everyone inside.',
-      it: 'L’Alto Septon. Cersei non si presenta al processo e fa esplodere l’altofuoco sotto il Grande Tempio di Baelor, che brucia lui e tutti quelli che sono dentro.',
+      en: 'The High Sparrow, then High Septon. Cersei stays away from her trial and has the wildfire beneath the Great Sept set off, burning him and everyone inside.',
+      it: 'L’Alto Passero, allora Alto Septon. Cersei non si presenta al processo e fa esplodere l’altofuoco sotto il Grande Tempio di Baelor, che brucia lui e tutti quelli che sono dentro.',
     },
   },
   // Cersei, the books: Cersei I (326), Cersei II (337) and the epilogue
@@ -33052,12 +33244,13 @@ const kingsLanding6 = {
       it: 'L’Alto Septon. Tommen allea la Corona alla Fede e lo annuncia al fianco dell’Alto Passero sui gradini del Grande Tempio di Baelor.',
     },
   },
+  // Tommen dismisses Jaime from the Kingsguard in "Blood of My Blood" (56) (#2718).
   tomJaime56: {
     character: 'jaime-lannister',
     type: { en: 'Uncle and father', it: 'Zio e padre' },
     summary: {
-      en: 'The Lord Commander, whom Tommen strips of his place in the Kingsguard for marching an army on the Faith, and sends away from King’s Landing.',
-      it: 'Il Lord Comandante, che Tommen rimuove dalla Guardia reale per aver portato un esercito contro la Fede, e manda via da Approdo del Re.',
+      en: 'Jaime, then Lord Commander, whom Tommen strips of his place in the Kingsguard for marching an army on the Faith, and sends away from King’s Landing.',
+      it: 'Jaime, allora Lord Comandante, che Tommen rimuove dalla Guardia reale per aver portato un esercito contro la Fede, e manda via da Approdo del Re.',
     },
   },
   tomCersei58: {
@@ -33076,12 +33269,13 @@ const kingsLanding6 = {
       it: 'Il fratello di Margaery, ancora prigioniero della Fede. Tommen fissa il processo di Loras per il primo giorno della Festa della Madre.',
     },
   },
+  // Margaery dies in "The Winds of Winter" (60) (#2718).
   tomMargaery60: {
     character: 'margaery-tyrell',
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
-      en: 'His wife and queen, killed when the Great Sept burns. Told of her death, Tommen takes off his crown and steps from a window.',
-      it: 'La moglie e regina, morta quando il Grande Tempio di Baelor brucia. Saputo della morte di Margaery, Tommen si toglie la corona e si getta da una finestra.',
+      en: 'His wife, then queen, killed when the Great Sept burns. Told of her death, Tommen takes off his crown and steps from a window.',
+      it: 'La moglie, allora regina, morta quando il Grande Tempio di Baelor brucia. Saputo della morte di Margaery, Tommen si toglie la corona e si getta da una finestra.',
     },
   },
   tomCersei60: {
@@ -33100,20 +33294,22 @@ const kingsLanding6 = {
       it: 'La Montagna, che sbarra la porta delle stanze del re quando Tommen cerca di uscire per andare al processo.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   tomHighSparrow60: {
     character: 'high-sparrow',
-    type: { en: 'High Septon', it: 'Alto Septon' },
+    type: { en: 'Late High Septon', it: 'Defunto Alto Septon' },
     summary: {
-      en: 'The High Septon, burned to death with the Great Sept.',
-      it: 'L’Alto Septon, morto bruciato con il Grande Tempio di Baelor.',
+      en: 'The High Sparrow, then High Septon, burned to death with the Great Sept.',
+      it: 'L’Alto Passero, allora Alto Septon, morto bruciato con il Grande Tempio di Baelor.',
     },
   },
+  // Kevan dies in "The Winds of Winter" (60) (#2718).
   tomKevan60: {
     character: 'kevan-lannister',
     type: { en: 'Great-uncle', it: 'Prozio' },
     summary: {
-      en: 'His great-uncle, the Hand, killed when the Great Sept burns.',
-      it: 'Il prozio, Primo Cavaliere del re, morto quando il Grande Tempio di Baelor brucia.',
+      en: 'His great-uncle, then Hand of the King, killed when the Great Sept burns.',
+      it: 'Il prozio, allora Primo Cavaliere del re, morto quando il Grande Tempio di Baelor brucia.',
     },
   },
   tomCersei326: {
@@ -33167,12 +33363,13 @@ const kingsLanding6 = {
       it: 'La sorella, a cui permettono di visitarlo in cella. Loras la implora di porre fine a tutto; Margaery gli dice di resistere per Casa Tyrell.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   lorHighSparrow60: {
     character: 'high-sparrow',
     type: { en: 'Judge', it: 'Giudice' },
     summary: {
-      en: 'The High Septon, to whom Loras confesses at his trial. Loras gives up his name and Highgarden to serve the Faith, and the sparrows carve the star into his brow. Both die when the Great Sept burns.',
-      it: 'L’Alto Septon, davanti al quale Loras confessa al processo. Loras rinuncia al proprio nome e ad Alto Giardino per servire la Fede, e i passeri gli incidono la stella sulla fronte. Muoiono entrambi quando il Grande Tempio di Baelor brucia.',
+      en: 'The High Sparrow, then High Septon, to whom Loras confesses at his trial. Loras gives up his name and Highgarden to serve the Faith, and the sparrows carve the star into his brow. Both die when the Great Sept burns.',
+      it: 'L’Alto Passero, allora Alto Septon, davanti al quale Loras confessa al processo. Loras rinuncia al proprio nome e ad Alto Giardino per servire la Fede, e i passeri gli incidono la stella sulla fronte. Muoiono entrambi quando il Grande Tempio di Baelor brucia.',
     },
   },
   lorMargaery60: {
@@ -33257,12 +33454,13 @@ const kingsLanding6 = {
       it: 'La Montagna, che Lancel dice a Cersei di far spostare. Cersei rifiuta, e la Montagna stacca la testa a uno del Credo Militante.',
     },
   },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   lanHighSparrow60: {
     character: 'high-sparrow',
-    type: { en: 'High Septon', it: 'Alto Septon' },
+    type: { en: 'Late High Septon', it: 'Defunto Alto Septon' },
     summary: {
-      en: 'The High Septon, who sends him to bring Cersei to her trial. The High Sparrow burns with the Great Sept.',
-      it: 'L’Alto Septon, che lo manda a prendere Cersei per il processo. L’Alto Passero brucia con il Grande Tempio di Baelor.',
+      en: 'The High Sparrow, then High Septon, who sends Lancel to bring Cersei to her trial, and burns with the Great Sept.',
+      it: 'L’Alto Passero, allora Alto Septon, che manda Lancel a prendere Cersei per il processo, e brucia con il Grande Tempio di Baelor.',
     },
   },
   lanCersei60: {
@@ -33273,12 +33471,13 @@ const kingsLanding6 = {
       it: 'La cugina, che non si presenta al processo. Un bambino attira Lancel sotto il Grande Tempio di Baelor e lo pugnala; Lancel striscia verso l’altofuoco nascosto lì, ma non arriva in tempo a spegnere le candele.',
     },
   },
+  // Kevan dies in "The Winds of Winter" (60) (#2718).
   lanKevan60: {
     character: 'kevan-lannister',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'His father, the Hand, who dies in the Great Sept with the court.',
-      it: 'Il padre, Primo Cavaliere del re, che muore nel Grande Tempio di Baelor con la corte.',
+      en: 'His father, then Hand of the King, who dies in the Great Sept with the court.',
+      it: 'Il padre, allora Primo Cavaliere del re, che muore nel Grande Tempio di Baelor con la corte.',
     },
   },
   lanCersei337: {
@@ -33512,12 +33711,22 @@ const kingsLanding6 = {
       it: 'La regina madre, che entra nel concilio ristretto con Jaime e la Montagna. Pycelle esce con gli altri.',
     },
   },
+  // Cersei is crowned in "The Winds of Winter" (60) (#2718).
+  pycCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'Cersei, then queen mother, who walked into the small council with Jaime and the Mountain. Pycelle left with the others.',
+      it: 'Cersei, allora regina madre, che è entrata nel concilio ristretto con Jaime e la Montagna. Pycelle è uscito con gli altri.',
+    },
+  },
+  // In the past tense, as on the card from 60 (#2718).
   pycCersei72: {
     character: 'cersei-lannister',
     type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'Cersei, then queen mother, who walks into the small council with Jaime and the Mountain. Pycelle leaves with the others.',
-      it: 'Cersei, allora regina madre, che entra nel concilio ristretto con Jaime e la Montagna. Pycelle esce con gli altri.',
+      en: 'Cersei, then queen mother, who walked into the small council with Jaime and the Mountain. Pycelle left with the others.',
+      it: 'Cersei, allora regina madre, che è entrata nel concilio ristretto con Jaime e la Montagna. Pycelle è uscito con gli altri.',
     },
   },
   pycMace53: {
@@ -33695,20 +33904,25 @@ const kingsLanding6 = {
       it: 'L’amante di Oberyn, il cui bacio avvelenato ha ucciso Myrcella. Ellaria ha poi ucciso il principe Doran e preso Dorne.',
     },
   },
+  // Doran dies in "The Red Woman" (51) (#2718).
   jaiDoran51: {
     character: 'doran-martell',
-    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    type: { en: 'Late prince', it: 'Principe defunto' },
     summary: {
-      en: 'The Prince of Dorne, who received Jaime as a guest. Ellaria kills Doran and takes Dorne.',
-      it: 'Il principe di Dorne, che ha accolto Jaime come ospite. Ellaria uccide Doran e prende Dorne.',
+      en: 'Doran, then Prince of Dorne, who received Jaime as a guest. Ellaria kills Doran and takes Dorne.',
+      it: 'Doran, allora principe di Dorne, che ha accolto Jaime come ospite. Ellaria uccide Doran e prende Dorne.',
     },
   },
+  // Trystane dies in "The Red Woman" (51) (#2718).
   jaiTrystane51: {
     character: 'trystane-martell',
-    type: { en: 'Myrcella’s betrothed', it: 'Promesso sposo di Myrcella' },
+    type: {
+      en: 'Myrcella’s late betrothed',
+      it: 'Defunto promesso sposo di Myrcella',
+    },
     summary: {
-      en: 'Prince Doran’s son, Myrcella’s betrothed, killed by the Sand Snakes on his own ship.',
-      it: 'Il figlio del principe Doran, promesso sposo di Myrcella, ucciso dalle Serpi delle Sabbie sulla sua stessa nave.',
+      en: 'Prince Doran’s son, who was to marry Myrcella, killed by the Sand Snakes on his own ship.',
+      it: 'Il figlio del principe Doran, che doveva sposare Myrcella, ucciso dalle Serpi delle Sabbie sulla sua stessa nave.',
     },
   },
   jaiHighSparrow52: {
@@ -44611,6 +44825,18 @@ export const season1Relationships = {
         links.ilyVarys,
       ],
     },
+    // Older stale cards (#2718), the show’s, "The House of Black and White" (42): Varys has left the Red Keep.
+    {
+      episode: 42,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        links.ilyDaenerysEggs,
+        links.ilyViserysDead,
+        links.ilyDrogoDead,
+        links.ilyVarys42,
+      ],
+    },
     // Season 8 (#2692), "The Bells" (72): Varys dies.
     {
       episode: 72,
@@ -45653,6 +45879,17 @@ export const season1Relationships = {
       value: [
         riverlands2.catRobb11,
         riverlands2.catRenly11,
+        riverlands2.catTheon11,
+      ],
+    },
+    // Older stale cards (#2718), the show’s, "The Ghost of Harrenhal" (15): Renly dies.
+    {
+      episode: 15,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands2.catRobb11,
+        riverlands2.catRenly15,
         riverlands2.catTheon11,
       ],
     },
@@ -55013,6 +55250,19 @@ export const season1Relationships = {
         crown.cerLancel,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding2.cerTyrion20,
+        kingsLanding2.cerRosCaptive,
+        crown.cerJoffreyKing,
+        crown.cerJaimeCaptive,
+        crown.cerLancel,
+      ],
+    },
     {
       episode: 18,
       chapter: 128,
@@ -56851,6 +57101,19 @@ export const season1Relationships = {
         kingsLanding4.jofSansaFeast,
       ],
     },
+    // Older stale cards (#2718), the show’s, "The Children" (40): Tywin dies.
+    {
+      episode: 40,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding4.jofMargaeryWed,
+        kingsLanding4.jofTyrionCup,
+        kingsLanding4.jofCerseiArrest,
+        kingsLanding4.jofTywin40,
+        kingsLanding4.jofSansaFeast,
+      ],
+    },
     // Present states (#2725), "Unbowed, Unbent, Unbroken" (46): Sansa weds
     // Ramsay.
     {
@@ -56861,7 +57124,7 @@ export const season1Relationships = {
         kingsLanding4.jofMargaeryWed,
         kingsLanding4.jofTyrionCup,
         kingsLanding4.jofCerseiArrest,
-        kingsLanding4.jofTywinBed,
+        kingsLanding4.jofTywin40,
         kingsLanding4.jofSansaFeast46,
       ],
     },
@@ -56941,6 +57204,19 @@ export const season1Relationships = {
         dorne5.myrJaime50,
         dorne5.myrEllaria50,
         dorne5.myrTrystane50,
+        dorne5.myrDoran50,
+        kingsLanding2.myrCerseiStays,
+      ],
+    },
+    // Older stale cards (#2718), the show’s, "The Red Woman" (51): Trystane dies.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne5.myrJaime50,
+        dorne5.myrEllaria50,
+        dorne5.myrTrystane51,
         dorne5.myrDoran50,
         kingsLanding2.myrCerseiStays,
       ],
@@ -57689,6 +57965,13 @@ export const season1Relationships = {
       source: 'episode',
       value: [kingsLanding2.brnTyrionWatch, kingsLanding2.brnPycelle],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [kingsLanding2.brnTyrion20, kingsLanding2.brnPycelle],
+    },
     {
       episode: 12,
       chapter: 82,
@@ -57979,6 +58262,17 @@ export const season1Relationships = {
         kingsLanding2.shaVarysShow,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding2.shaTyrion20,
+        kingsLanding2.shaSansa,
+        kingsLanding2.shaVarysShow,
+      ],
+    },
     {
       episode: 13,
       chapter: 118,
@@ -58086,9 +58380,22 @@ export const season1Relationships = {
     {
       episode: 40,
       chapter: 221,
+      source: 'chapter',
       value: [
         kingsLanding4.shaTyrionKilled,
         kingsLanding4.shaTywinBed,
+        kingsLanding4.shaSansaAccused,
+      ],
+    },
+    // Older stale cards (#2718): the show’s page at "The Children" (40),
+    // with Tywin’s card reworded; the books keep the page above.
+    {
+      episode: 40,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding4.shaTyrionKilled,
+        kingsLanding4.shaTywin40,
         kingsLanding4.shaSansaAccused,
       ],
     },
@@ -58963,6 +59270,19 @@ export const season1Relationships = {
         winterfell5.petStannis44,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Mother’s Mercy" (50): Stannis dies.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell5.petOlenna47,
+        winterfell5.petCersei46,
+        winterfell5.petLancel46,
+        winterfell5.petSansa46,
+        winterfell5.petStannis50,
+      ],
+    },
     // The books: Sansa I (236), Alayne I (249) and Alayne II (267).
     {
       episode: 49,
@@ -59359,10 +59679,24 @@ export const season1Relationships = {
     {
       episode: 40,
       chapter: 221,
+      source: 'chapter',
       value: [
         kingsLanding4.varTyrionShip,
         kingsLanding4.varJaimeEscape,
         kingsLanding4.varTywinKilled,
+        kingsLanding4.varShaeKilled,
+      ],
+    },
+    // Older stale cards (#2718): the show’s page at "The Children" (40),
+    // with Tywin’s card reworded; the books keep the page above.
+    {
+      episode: 40,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding4.varTyrionShip,
+        kingsLanding4.varJaimeEscape,
+        kingsLanding4.varTywin40,
         kingsLanding4.varShaeKilled,
       ],
     },
@@ -59380,7 +59714,7 @@ export const season1Relationships = {
         road5.varIllyrio41,
         road5.varDaenerys41,
         kingsLanding4.varJaimeEscape,
-        kingsLanding4.varTywinKilled,
+        kingsLanding4.varTywin40,
       ],
     },
     {
@@ -59392,7 +59726,7 @@ export const season1Relationships = {
         road5.varIllyrio41,
         road5.varDaenerys41,
         kingsLanding4.varJaimeEscape,
-        kingsLanding4.varTywinKilled,
+        kingsLanding4.varTywin40,
       ],
     },
     {
@@ -59404,7 +59738,7 @@ export const season1Relationships = {
         road5.varIllyrio41,
         road5.varDaenerys43,
         kingsLanding4.varJaimeEscape,
-        kingsLanding4.varTywinKilled,
+        kingsLanding4.varTywin40,
       ],
     },
     {
@@ -59416,7 +59750,7 @@ export const season1Relationships = {
         road5.varDaenerys50,
         road5.varIllyrio41,
         kingsLanding4.varJaimeEscape,
-        kingsLanding4.varTywinKilled,
+        kingsLanding4.varTywin40,
       ],
     },
     // Stage 6 (#1963), the books' epilogue (344); 60 only orders it.
@@ -59644,6 +59978,18 @@ export const season1Relationships = {
         kingsLanding2.pycDaisy,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding2.pycTyrion20,
+        kingsLanding2.pycCersei,
+        kingsLanding2.pycBronn,
+        kingsLanding2.pycDaisy,
+      ],
+    },
     {
       episode: 13,
       chapter: 99,
@@ -59716,7 +60062,7 @@ export const season1Relationships = {
         kingsLanding4.pycQyburn,
         kingsLanding4.pycGregorLost,
         kingsLanding4.pycTyrionTrial,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywin40,
       ],
     },
     {
@@ -59741,7 +60087,7 @@ export const season1Relationships = {
         kingsLanding5.pycCersei42,
         kingsLanding4.pycGregorLost,
         kingsLanding4.pycTyrionTrial,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywin40,
       ],
     },
     {
@@ -59753,7 +60099,7 @@ export const season1Relationships = {
         kingsLanding5.pycMace44,
         kingsLanding5.pycQyburn42,
         kingsLanding4.pycGregorLost,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywin40,
       ],
     },
     {
@@ -59765,7 +60111,7 @@ export const season1Relationships = {
         kingsLanding5.pycCersei48,
         kingsLanding5.pycQyburn42,
         kingsLanding5.pycMace44,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywin40,
       ],
     },
     {
@@ -59777,7 +60123,7 @@ export const season1Relationships = {
         kingsLanding5.pycKevan48,
         kingsLanding5.pycQyburn42,
         kingsLanding5.pycMace44,
-        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTywin40,
       ],
     },
     // The books: Cersei IV (243), where the Mountain is dead, IX (265) and
@@ -59840,8 +60186,8 @@ export const season1Relationships = {
       value: [
         kingsLanding6.pycQyburn60,
         kingsLanding6.pycGregor53,
-        kingsLanding6.pycCersei53,
-        kingsLanding5.pycKevan48,
+        kingsLanding6.pycCersei60,
+        kingsLanding5.pycKevan60,
         kingsLanding6.pycMace53,
       ],
     },
@@ -59854,7 +60200,7 @@ export const season1Relationships = {
         kingsLanding6.pycQyburn60,
         kingsLanding6.pycGregor53,
         kingsLanding6.pycCersei72,
-        kingsLanding5.pycKevan48,
+        kingsLanding5.pycKevan60,
         kingsLanding6.pycMace53,
       ],
     },
@@ -60244,6 +60590,13 @@ export const season1Relationships = {
       source: 'episode',
       value: [kingsLanding2.janTyrionShow, kingsLanding2.janBronn],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [kingsLanding2.janTyrion20, kingsLanding2.janBronn],
+    },
     {
       episode: 12,
       chapter: 82,
@@ -60395,6 +60748,19 @@ export const season1Relationships = {
         wall5.jaOlly43,
         wall5.jaAlliser43,
         wall5.jaStannis43,
+        wall4.jaTyrion31,
+      ],
+    },
+    // Older stale cards (#2718), the show’s, "Mother’s Mercy" (50): Stannis dies.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall5.jaJon43,
+        wall5.jaOlly43,
+        wall5.jaAlliser43,
+        wall5.jaStannis50,
         wall4.jaTyrion31,
       ],
     },
@@ -61370,6 +61736,19 @@ export const season1Relationships = {
         kingsLanding4.merJoffreyLate,
       ],
     },
+    // Older stale cards (#2718), the show’s, "The Winds of Winter" (60): Cersei is crowned and Mace dies.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos5.merArya50,
+        braavos5.merSyrio50,
+        braavos5.merMace60,
+        braavos5.merCersei60,
+        kingsLanding4.merJoffreyLate,
+      ],
+    },
     // Season 8 (#2692), "The Bells" (72): Cersei dies.
     {
       episode: 72,
@@ -61378,7 +61757,7 @@ export const season1Relationships = {
       value: [
         braavos5.merArya50,
         braavos5.merSyrio50,
-        braavos5.merMace50,
+        braavos5.merMace60,
         braavos5.merCersei72,
         kingsLanding4.merJoffreyLate,
       ],
@@ -62416,6 +62795,13 @@ export const season1Relationships = {
       chapter: 70,
       value: [crown.kevTywin, crown.kevJaime, crown.kevTyrionHand],
     },
+    // Older stale cards (#2718), the show’s, "Valar Morghulis" (20): Tywin takes over as Hand.
+    {
+      episode: 20,
+      chapter: 344,
+      source: 'episode',
+      value: [crown.kevTywin, crown.kevJaime, crown.kevTyrion20],
+    },
     // Stage 4 (#1763, round 2): Tyrion's arrest, "The Lion and the Rose"
     // (32) and Tyrion VIII (204). Jaime is back in King's Landing in the
     // show (30) but not yet in the books (206).
@@ -62451,8 +62837,21 @@ export const season1Relationships = {
     {
       episode: 40,
       chapter: 221,
+      source: 'chapter',
       value: [
         kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTyrionFled,
+        kingsLanding4.kevJaimeBack,
+      ],
+    },
+    // Older stale cards (#2718): the show’s page at "The Children" (40),
+    // with Tywin’s card reworded; the books keep the page above.
+    {
+      episode: 40,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding4.kevTywin40,
         kingsLanding4.kevTyrionFled,
         kingsLanding4.kevJaimeBack,
       ],
@@ -62465,7 +62864,7 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         kingsLanding5.kevCersei42,
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin40,
         kingsLanding4.kevTyrionFled,
       ],
     },
@@ -62475,7 +62874,7 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         kingsLanding5.kevCersei47,
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin40,
         kingsLanding4.kevTyrionFled,
       ],
     },
@@ -62487,7 +62886,7 @@ export const season1Relationships = {
         kingsLanding5.kevCersei48,
         kingsLanding5.kevPycelle48,
         kingsLanding5.kevTommen48,
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin40,
         kingsLanding4.kevTyrionFled,
       ],
     },
@@ -62499,7 +62898,7 @@ export const season1Relationships = {
         kingsLanding5.kevCersei50,
         kingsLanding5.kevPycelle48,
         kingsLanding5.kevTommen48,
-        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTywin40,
         kingsLanding4.kevTyrionFled,
       ],
     },
@@ -62616,7 +63015,11 @@ export const season1Relationships = {
       ],
     },
   ],
-  'addam-marbrand': [{ episode: 10, chapter: 63, value: [crown.addTywin] }],
+  'addam-marbrand': [
+    { episode: 10, chapter: 63, value: [crown.addTywin] },
+    // Older stale cards (#2718), the show’s, "The Children" (40): Tywin dies.
+    { episode: 40, chapter: 344, source: 'episode', value: [crown.addTywin40] },
+  ],
   'podrick-payne': [
     {
       episode: 19,

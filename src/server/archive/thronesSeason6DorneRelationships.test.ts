@@ -431,6 +431,16 @@ const PINS: RelationshipPin[] = [
       it: 'Balon dà la caccia a Gerold a Dorne',
     },
   },
+  // Trystane dies in "The Red Woman" (51): Myrcella's last page retypes him
+  // (#2718, thronesOlderStaleSouth.test.ts).
+  {
+    owner: 'myrcella-baratheon',
+    person: 'trystane-martell',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: { en: 'who sailed with Myrcella', it: 'che è salpato con Myrcella' },
+  },
   {
     owner: 'myrcella-baratheon',
     person: 'arianne-martell',
@@ -716,13 +726,14 @@ const HELD: HeldRow[] = [
       it: ['Ellaria si inginocchia e giura fedeltà'],
     },
   },
+  // The card is retyped at Myrcella's death, "Mother’s Mercy" (50), in
+  // thronesOlderStaleSouth.test.ts (#2718), and keeps the type here.
   {
     owner: 'trystane-martell',
     person: 'myrcella-baratheon',
     unit: 'episode',
     at: 51,
     type: { en: 'Late betrothed', it: 'Defunta promessa sposa' },
-    goneType: { en: 'Betrothed', it: 'Promessa sposa' },
   },
   {
     owner: 'trystane-martell',

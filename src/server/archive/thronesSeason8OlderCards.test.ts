@@ -111,36 +111,22 @@ const PINS: OlderPin[] = [
     at: 72,
     type: LATE_QUEEN,
   },
+  // Mace's, Meryn's and Pycelle's cards name Cersei as the queen mother she
+  // then was from her coronation in "The Winds of Winter" (60) (#2718,
+  // thronesOlderStaleSouth.test.ts): at 72 only the type changes.
   {
     owner: 'mace-tyrell',
     person: 'cersei-lannister',
     at: 72,
     type: LATE_QUEEN,
-    words: {
-      en: 'Cersei, then queen mother,',
-      it: 'Cersei, allora regina madre,',
-    },
   },
   {
     owner: 'meryn-trant',
     person: 'cersei-lannister',
     at: 72,
     type: LATE_QUEEN,
-    words: {
-      en: 'Cersei, then queen mother,',
-      it: 'Cersei, allora regina madre,',
-    },
   },
-  {
-    owner: 'pycelle',
-    person: 'cersei-lannister',
-    at: 72,
-    type: LATE_QUEEN,
-    words: {
-      en: 'Cersei, then queen mother,',
-      it: 'Cersei, allora regina madre,',
-    },
-  },
+  { owner: 'pycelle', person: 'cersei-lannister', at: 72, type: LATE_QUEEN },
   {
     owner: 'eddard-stark',
     person: 'cersei-lannister',
@@ -168,15 +154,14 @@ const PINS: OlderPin[] = [
     words: { en: 'Cersei, then queen.', it: 'Cersei, allora regina.' },
     retyped: false,
   },
+  // Illyrio's card names Varys as the master of whisperers he then was from
+  // "The House of Black and White" (42), where Qyburn takes the office
+  // (#2718, thronesOlderStaleSouth.test.ts): at 72 only the type changes.
   {
     owner: 'illyrio-mopatis',
     person: 'varys',
     at: 72,
     type: { en: 'Late ally', it: 'Alleato defunto' },
-    words: {
-      en: 'Varys, then the king’s master of whisperers.',
-      it: 'Varys, allora maestro dei sussurri del re.',
-    },
   },
   {
     owner: 'daario-naharis',
