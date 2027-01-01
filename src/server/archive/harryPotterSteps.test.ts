@@ -13,6 +13,7 @@ import {
   WIZARDING_WORLD_FACTS,
   WIZARDING_WORLD_RECORDS,
 } from '~/test/harryPotterSecondStory'
+import { THIRD_STEPS } from '~/test/harryPotterThirdStory'
 import { loadedSeries } from '~/test/series'
 
 import { readerFor } from './reader.server'
@@ -38,6 +39,7 @@ type Step = [
  * with no date opens with its record, which `harryPotter.test.ts` pins.
  */
 const STEPS: Step[] = [
+  ...THIRD_STEPS,
   ['albus-dumbledore', 'role', 1, 1, 1, 'Wizard'],
   ['albus-dumbledore', 'role', 4, 2, 1, 'Headmaster of Hogwarts'],
   ['albus-dumbledore', 'role', 31, null, 2, 'Suspended headmaster of Hogwarts'],

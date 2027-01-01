@@ -4,6 +4,7 @@ import { returningRelationships } from './chamber-of-secrets-returning.relations
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { philosophersStoneCreatures } from './philosophers-stone-creatures'
 import { philosophersStoneHogwarts } from './philosophers-stone-hogwarts'
+import { philosophersStoneLater } from './philosophers-stone-later'
 import { philosophersStoneStudents } from './philosophers-stone-students'
 import { philosophersStoneStudentChronicles } from './philosophers-stone-students.chronicle'
 import { philosophersStoneWizardingWorld } from './philosophers-stone-wizarding-world'
@@ -608,6 +609,7 @@ export const philosophersStone: PotterSaga = {
     ...philosophersStoneHogwarts.entries,
     ...philosophersStoneStudents.entries,
     ...philosophersStoneCreatures.entries,
+    ...philosophersStoneLater.entries,
   ],
   dossiers: {
     'albus-dumbledore': {
@@ -1484,6 +1486,7 @@ export const philosophersStone: PotterSaga = {
     ...philosophersStoneHogwarts.dossiers,
     ...philosophersStoneStudents.dossiers,
     ...philosophersStoneCreatures.dossiers,
+    ...philosophersStoneLater.dossiers,
   },
 }
 

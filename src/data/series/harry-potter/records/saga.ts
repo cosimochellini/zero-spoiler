@@ -12,7 +12,10 @@ export interface PotterVocabulary extends Vocabulary {
   form:
     | 'bank'
     | 'bathroom'
+    | 'building'
+    | 'bus'
     | 'chamber'
+    | 'classroom'
     | 'corridor'
     | 'dungeon'
     | 'forest'
@@ -21,10 +24,12 @@ export interface PotterVocabulary extends Vocabulary {
     | 'house'
     | 'hut'
     | 'infirmary'
+    | 'lake'
     | 'library'
     | 'office'
     | 'pitch'
     | 'platform'
+    | 'prison'
     | 'pub'
     | 'room'
     | 'school'
@@ -32,8 +37,15 @@ export interface PotterVocabulary extends Vocabulary {
     | 'station'
     | 'street'
     | 'tree'
+    | 'village'
   group: PotterGroup
-  region: 'devon' | 'london' | 'school-grounds' | 'surrey'
+  region:
+    | 'devon'
+    | 'elsewhere'
+    | 'hogsmeade-area'
+    | 'london'
+    | 'school-grounds'
+    | 'surrey'
 }
 
 /** One story as a module: a book, its film and its season of the show. */
