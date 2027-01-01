@@ -804,15 +804,18 @@ const PINS: RelationshipPin[] = [
       it: 'tenere Grande Inverno per Stannis',
     },
   },
+  // The cousin cards now open at Bran VII (143), where Winterfell is in
+  // ashes, and are pinned there in thronesOlderPresentStatesBooks.test.ts
+  // (#2726). Big Walder's stage opening still brings his Bran card.
   {
     owner: 'big-walder-frey',
-    person: 'little-walder-frey',
+    person: 'bran-stark',
     unit: 'chapter',
     at: 272,
     order: 51,
     words: {
-      en: 'once a fellow ward at Winterfell',
-      it: 'un tempo compagno di pupillato a Grande Inverno',
+      en: 'while the Freys were wards there',
+      it: 'quando i Frey vi erano pupilli',
     },
   },
   {
@@ -841,17 +844,6 @@ const PINS: RelationshipPin[] = [
     at: 323,
     order: 51,
     words: { en: 'collect silver he was owed', it: 'riscuotere dell’argento' },
-  },
-  {
-    owner: 'little-walder-frey',
-    person: 'big-walder-frey',
-    unit: 'chapter',
-    at: 272,
-    order: 51,
-    words: {
-      en: 'with whom he jousted at the quintains',
-      it: 'con cui Piccolo Walder si esercitava',
-    },
   },
   {
     owner: 'little-walder-frey',
@@ -2251,7 +2243,7 @@ function countsOf(from: number, to: number): number[] {
 const SPLIT: Partial<Record<string, Unit>> = { 'davos-seaworth': 'chapter' }
 
 /**
- * Steps of this group's owners that another group's table pins: Theon and
+ * Steps of this group's owners that another table pins: Theon and
  * Yara at Pyke and the kingsmoot, Brienne and Podrick at Riverrun, are the
  * Riverlands and Iron Islands group's (#1970); Theon's and Yara's from "The
  * Broken Man" (57) are Meereen's (#1968).
@@ -2265,6 +2257,10 @@ const PINNED_ELSEWHERE: Partial<Record<string, string[]>> = {
     'episode 59',
   ],
   'brienne-of-tarth': ['chapter 320', 'episode 58'],
+  // Little Walder's stage opening (272) brings no words a pin can catch in
+  // both locales: it drops Luwin, and the cards it carries open at 120, 124
+  // and 143, pinned in thronesOlderPresentStatesBooks.test.ts (#2726).
+  'little-walder-frey': ['chapter 272'],
   'podrick-payne': ['episode 58'],
   'theon-greyjoy': ['episode 54', 'episode 55', 'episode 57', 'episode 59'],
 }
