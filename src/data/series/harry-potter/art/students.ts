@@ -136,7 +136,8 @@ export const STUDENT_DRAWINGS = {
     { d: 'M81 72 L76 90 Q81 95 86 91' },
     { d: 'M70 118 V134 M90 118 V134' },
     { d: 'M70 132 Q38 138 28 190 M90 132 Q122 138 132 190' },
-    { d: 'M70 132 L80 152 L90 132 M76 146 L74 172 L80 178 L86 172 L84 146' },
+    { d: 'M70 132 Q66 158 72 190 M90 132 Q94 158 88 190' },
+    { d: 'M62 136 Q52 154 60 172 M98 136 Q108 154 100 172', role: 'soft' },
     { d: 'M36 88 l5 -12 M118 88 l5 -12 M44 178 l8 -14', role: 'ambient' },
   ],
   // A handshake over the table: the Ravenclaws get up to greet him, chapter
@@ -220,8 +221,8 @@ export const STUDENT_DRAWINGS = {
     { d: 'M54 146 l8 -11 M94 146 l8 -11', role: 'ambient' },
     shadow(80, 194, 40),
   ],
-  // A hard-faced girl who laughs at Neville's friends: chapter 9. Her short
-  // hair and its band, in tint, are ours.
+  // A hard-faced girl who mocks Parvati for standing up for Neville: chapter
+  // 9. Her short hair and its band, in tint, are ours.
   'pansy-parkinson': [
     { d: 'M50 102 Q36 98 38 66 Q40 24 80 22 Q120 24 122 66 Q124 98 110 102' },
     {
@@ -319,8 +320,8 @@ export const STUDENT_DRAWINGS = {
     { d: 'M20 60 H40 M10 78 H30 M128 40 H148 M134 58 H152' },
     { d: 'M70 42 l6 -6 M74 124 l6 -12', role: 'ambient' },
   ],
-  // A big boy with a thick neck, who looks to Harry as if there were a troll
-  // in the family: chapter 11. The collar in tint is ours.
+  // A big boy who looks to Harry as if there were a troll in the family:
+  // chapter 11. The thick neck, the hair and the collar, in tint, are ours.
   'marcus-flint': [
     {
       d: 'M48 66 L44 44 L56 48 L58 30 L70 40 L80 24 L90 40 L104 30 L106 48 L116 46 L112 66',
@@ -380,7 +381,8 @@ export const STUDENT_DRAWINGS = {
     },
     shadow(80, 190, 60),
   ],
-  // The ordinary camera he takes everywhere, its flash in tint: chapter 24.
+  // The ordinary Muggle camera he takes everywhere, chapter 24. Its flash, in
+  // tint, is ours.
   'colin-creevey': [
     {
       d: 'M16 74 H50 L58 60 H102 L110 74 H144 Q150 74 150 80 V144 Q150 150 144 150 H16 Q10 150 10 144 V80 Q10 74 16 74 Z',
