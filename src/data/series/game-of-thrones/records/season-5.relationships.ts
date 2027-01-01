@@ -281,6 +281,15 @@ const kingsLanding = {
       it: 'Il Gran Maestro, che sconsiglia alla regina di rinviare i debiti della Corona per pagare la flotta.',
     },
   },
+  // Older stale cards (#2720): the books’ card from aurPycelle243.
+  aurPycelle344: {
+    character: 'pycelle',
+    type: { en: 'Fellow councillor', it: 'Collega del concilio' },
+    summary: {
+      en: 'Pycelle, then Grand Maester, who warned the queen against putting off the Crown’s debts to pay for the fleet.',
+      it: 'Pycelle, allora Gran Maestro, che ha sconsigliato alla regina di rinviare i debiti della Corona per pagare la flotta.',
+    },
+  },
   aurHarys243: {
     character: 'harys-swyft',
     type: { en: 'Fellow councillor', it: 'Collega del concilio' },
@@ -319,6 +328,15 @@ const kingsLanding = {
     summary: {
       en: 'The queen regent, who lets him launch his new dromonds in case Lord Tyrell marches on the city. Once the Faith holds her, Aurane sails off with the fleet.',
       it: 'La regina reggente, che gli permette di varare i nuovi dromoni nel caso lord Tyrell marci sulla città. Quando la Fede la imprigiona, Aurane salpa con la flotta.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from aurCersei269.
+  aurCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'Cersei, then queen regent, who let him launch his new dromonds in case Lord Tyrell marched on the city. Once the Faith held her, Aurane sailed off with the fleet.',
+      it: 'Cersei, allora regina reggente, che gli ha permesso di varare i nuovi dromoni nel caso lord Tyrell marciasse sulla città. Quando la Fede ha imprigionato Cersei, Aurane è salpato con la flotta.',
     },
   },
   aurMace269: {
@@ -665,6 +683,15 @@ const kingsLanding = {
     summary: {
       en: 'The queen regent, whose hint sent Balman against Bronn.',
       it: 'La regina reggente, le cui allusioni hanno spinto Balman contro Bronn.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from balCersei258.
+  balCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Former queen regent', it: 'Ex regina reggente' },
+    summary: {
+      en: 'Cersei, then queen regent, whose hint sent Balman against Bronn.',
+      it: 'Cersei, allora regina reggente, le cui allusioni hanno spinto Balman contro Bronn.',
     },
   },
   // The Blue Bard, the books: Cersei IX (265), his gate, and Cersei X
@@ -2762,20 +2789,22 @@ const kingsLanding6 = {
       it: 'Il Gran Maestro, che Cersei annovera, insieme a Harys, tra chi l’ha tradita.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   harKevan344: {
     character: 'kevan-lannister',
     type: { en: 'Son-in-law', it: 'Genero' },
     summary: {
-      en: 'His son-in-law, the Lord Regent, who suggests Harys go to the Iron Bank in Braavos in person. That night Varys kills Kevan.',
-      it: 'Il genero, lord reggente, che suggerisce a Harys di andare di persona alla Banca di Ferro di Braavos. Quella notte Varys uccide Kevan.',
+      en: 'His son-in-law Kevan, then Lord Regent, who suggests Harys go to the Iron Bank in Braavos in person. That night Varys kills Kevan.',
+      it: 'Il genero Kevan, allora lord reggente, che suggerisce a Harys di andare di persona alla Banca di Ferro di Braavos. Quella notte Varys uccide Kevan.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   harPycelle344: {
     character: 'pycelle',
-    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    type: { en: 'Late Grand Maester', it: 'Defunto Gran Maestro' },
     summary: {
-      en: 'The Grand Maester, whose plan to buy off the Golden Company Harys rejects: the treasury is nearly empty. That night Kevan finds Pycelle dead.',
-      it: 'Il Gran Maestro, di cui Harys respinge l’idea di comprare la Compagnia Dorata: il tesoro è quasi vuoto. Quella notte Kevan trova Pycelle morto.',
+      en: 'Pycelle, then Grand Maester, whose plan to buy off the Golden Company Harys rejects: the treasury is nearly empty. That night Kevan finds Pycelle dead.',
+      it: 'Pycelle, allora Gran Maestro, di cui Harys respinge l’idea di comprare la Compagnia Dorata: il tesoro è quasi vuoto. Quella notte Kevan trova Pycelle morto.',
     },
   },
   // Osney, books only: Cersei I (326).
@@ -4192,6 +4221,34 @@ export const season5Relationships = {
         kingsLanding.aurPycelle243,
       ],
     },
+    // Older stale cards (#2720), Cersei I (326): Cersei is no longer regent.
+    // Episode 48 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding.aurCersei326,
+        kingsLanding.aurMace269,
+        kingsLanding.aurLoras262,
+        kingsLanding.aurPycelle243,
+      ],
+    },
+    // Older stale cards (#2720), the Epilogue (344): Pycelle is killed. Episode
+    // 60 only orders the entry; the page copies the one before, one card
+    // swapped.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding.aurCersei326,
+        kingsLanding.aurMace269,
+        kingsLanding.aurLoras262,
+        kingsLanding.aurPycelle344,
+      ],
+    },
   ],
   // Books only: Cersei IV (243), his gate; Cersei IX (265), the Hand;
   // Cersei X (269), the flight.
@@ -4426,6 +4483,19 @@ export const season5Relationships = {
         kingsLanding.balBronn258,
         kingsLanding.balFalyse258,
         kingsLanding.balCersei258,
+      ],
+    },
+    // Older stale cards (#2720), Cersei I (326): Cersei is no longer regent.
+    // Episode 48 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding.balBronn258,
+        kingsLanding.balFalyse258,
+        kingsLanding.balCersei326,
       ],
     },
   ],

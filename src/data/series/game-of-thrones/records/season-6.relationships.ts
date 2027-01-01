@@ -139,6 +139,15 @@ const kingsLanding = {
       it: 'Lo zio di Cersei, lord reggente. Quando l’Alto Septon concede visite a Cersei, Unella va a chiamare Kevan.',
     },
   },
+  // Older stale cards (#2720): the books’ card from unKevan326.
+  unKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Visitor', it: 'Visitatore' },
+    summary: {
+      en: 'Cersei’s uncle Kevan, then Lord Regent. Once the High Septon allowed Cersei visitors, Unella summoned Kevan to her.',
+      it: 'Lo zio di Cersei, Kevan, allora lord reggente. Quando l’Alto Septon ha concesso visite a Cersei, Unella è andata a chiamare Kevan.',
+    },
+  },
   unCersei337: {
     character: 'cersei-lannister',
     type: { en: 'Penitent', it: 'Penitente' },
@@ -183,12 +192,13 @@ const kingsLanding = {
       it: 'La regina, che sceglie il processo per combattimento e nomina lui suo campione.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   rsKevan344: {
     character: 'kevan-lannister',
-    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    type: { en: 'Late Lord Regent', it: 'Defunto lord reggente' },
     summary: {
-      en: 'The Lord Regent, who tells the small council that Ser Robert will fight for Cersei, and silences their doubts about the knight. That night Varys kills Kevan.',
-      it: 'Il lord reggente, che annuncia al concilio ristretto che ser Robert combatterà per Cersei e mette a tacere i dubbi sul cavaliere. Quella notte Varys uccide Kevan.',
+      en: 'Kevan, then Lord Regent, who tells the small council that Ser Robert will fight for Cersei, and silences their doubts about the knight. That night Varys kills Kevan.',
+      it: 'Kevan, allora lord reggente, che annuncia al concilio ristretto che ser Robert combatterà per Cersei e mette a tacere i dubbi sul cavaliere. Quella notte Varys uccide Kevan.',
     },
   },
   rsMace344: {
@@ -2022,6 +2032,19 @@ export const season6Relationships = {
         kingsLanding.unCersei337,
         kingsLanding.unHighSparrow326,
         kingsLanding.unKevan326,
+      ],
+    },
+    // Older stale cards (#2720), the Epilogue (344): Varys kills Kevan. Episode
+    // 60 only orders the entry; the page copies the one before, one card
+    // swapped.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding.unCersei337,
+        kingsLanding.unHighSparrow326,
+        kingsLanding.unKevan344,
       ],
     },
   ],

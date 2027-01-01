@@ -274,6 +274,13 @@ const STAGE_2_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'loras-tyrell',
     ],
   },
+  // Older book cards on the crown and the south (#2720): Kevan's page gets
+  // a snapshot at Tyrion XV (141), where Tywin takes over as Hand.
+  {
+    group: 'Older book cards on the crown and the south',
+    issue: '#2720',
+    owners: ['kevan-lannister'],
+  },
 ]
 
 /**
@@ -684,13 +691,30 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'shireen-baratheon',
     ],
   },
-  // The pages from before season 7 whose only stage-4 snapshot rewords a
-  // stale card, shown in the show (#2717): Eddard's card on Joffrey, at the
-  // king's death in "The Lion and the Rose" (32).
+  // The pages from before season 7 whose only stage-4 snapshots reword a
+  // stale card: Eddard's card on Joffrey, at the king's death in "The Lion
+  // and the Rose" (32) in the show (#2717) and in Tyrion VIII (204) in the
+  // books (#2720).
   {
     group: 'Older stale cards on the crown',
     issue: '#2717',
     owners: ['eddard-stark'],
+  },
+  // Older book cards on the crown and the south (#2720), each page given
+  // only the snapshot that rewords one card: Jacelyn's at Jaime IX (216),
+  // Addam's and Masha's at Tyrion XI (221), and the Tyrell cousins' at
+  // Tyrion VIII (204). Eddard's at Tyrion VIII is filed in #2717's row above.
+  {
+    group: 'Older book cards on the crown and the south',
+    issue: '#2720',
+    owners: [
+      'addam-marbrand',
+      'alla-tyrell',
+      'elinor-tyrell',
+      'jacelyn-bywater',
+      'masha-heddle',
+      'megga-tyrell',
+    ],
   },
 ]
 
@@ -1136,6 +1160,14 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'trystane-martell',
       'tyene-sand',
     ],
+  },
+  // Older book cards on the crown and the south (#2720), each page given
+  // only the snapshots that reword its cards: Aurane's and Balman's at
+  // Cersei I (326), and Aurane's at the Epilogue (344).
+  {
+    group: 'Older book cards on the crown and the south',
+    issue: '#2720',
+    owners: ['aurane-waters', 'balman-byrch'],
   },
   // Older book pages whose present-state card ends in the sixth stage
   // (#2726), each given only the snapshot that rewords it: Salladhor's card on
@@ -5800,26 +5832,50 @@ describe.each(LOCALES)(
       },
     )
 
-    // The show's cards name Joffrey as the king he then was (#2717), so each
-    // medium tells his death on a card of its own; the show's new words are
-    // kept off the books in thronesOlderStaleCrown1.test.ts.
+    // The show's cards name Joffrey as the king he then was (#2717), and the
+    // books' do the same from his death (#2720): each medium opens its card
+    // on its own count, pinned to the words it now opens with.
     it.each([
-      { owner: 'tyrion-lannister', person: 'joffrey-baratheon' },
-      { owner: 'cersei-lannister', person: 'joffrey-baratheon' },
-      { owner: 'meryn-trant', person: 'joffrey-baratheon' },
-      { owner: 'ilyn-payne', person: 'joffrey-baratheon' },
+      {
+        owner: 'tyrion-lannister',
+        person: 'joffrey-baratheon',
+        words: {
+          en: 'His nephew Joffrey, then king.',
+          it: 'Suo nipote Joffrey, allora re.',
+        },
+      },
+      {
+        owner: 'cersei-lannister',
+        person: 'joffrey-baratheon',
+        words: { en: 'Her son, then king.', it: 'Suo figlio, allora re.' },
+      },
+      {
+        owner: 'meryn-trant',
+        person: 'joffrey-baratheon',
+        words: {
+          en: 'Joffrey, then the young king,',
+          it: 'Joffrey, allora giovane re,',
+        },
+      },
+      {
+        owner: 'ilyn-payne',
+        person: 'joffrey-baratheon',
+        words: {
+          en: 'Joffrey, then the young king,',
+          it: 'Joffrey, allora giovane re,',
+        },
+      },
     ])(
       'tells the king’s death on $owner’s card for $person at 32 and 204, in each medium',
-      ({ owner, person }) => {
+      ({ owner, person, words }) => {
         const shown = said(owner, person, ep(32))
         const told = said(owner, person, ch(204))
         const death = { en: /\bdie[sd]\b/u, it: /\b(?:muore|morto)\b/u }[locale]
 
-        expect(shown).toBeDefined()
-        expect(told).toBeDefined()
         expect(shown).toMatch(death)
         expect(told).toMatch(death)
-        expect(shown).not.toBe(told)
+        expect(shown?.startsWith(words[locale])).toBe(true)
+        expect(told?.startsWith(words[locale])).toBe(true)
         expect(said(owner, person, ep(31))).not.toBe(shown)
         expect(said(owner, person, ch(203))).not.toBe(told)
       },
@@ -6345,12 +6401,26 @@ describe.each(LOCALES)(
       ).toBeUndefined()
     })
 
-    it('tells Tywin’s death on Kevan’s one card in both media at 40 and 221', () => {
+    // The show's card keeps Tywin as the Hand; the books' names him as the
+    // Hand he then was (#2720), each pinned to its own words, and nothing
+    // else on the card differs.
+    it('tells Tywin’s death on Kevan’s card in each medium at 40 and 221', () => {
       const card = said('kevan-lannister', 'tywin-lannister', ep(40))
+      const told = said('kevan-lannister', 'tywin-lannister', ch(221))
+      const [show, book] =
+        locale === 'en' ?
+          ['His elder brother, the Hand,', 'His elder brother, then Hand,']
+        : [
+            'Il fratello maggiore, il Primo Cavaliere,',
+            'Il fratello maggiore, allora Primo Cavaliere,',
+          ]
 
       expect(card).toBeDefined()
       expect(card).not.toBe(said('kevan-lannister', 'tywin-lannister', ep(39)))
-      expect(said('kevan-lannister', 'tywin-lannister', ch(221))).toBe(card)
+      expect(card?.startsWith(show)).toBe(true)
+      expect(told?.startsWith(book)).toBe(true)
+      expect(told).not.toBe(said('kevan-lannister', 'tywin-lannister', ch(220)))
+      expect(told).toBe(card?.replace(show, () => book))
     })
 
     it.each([
