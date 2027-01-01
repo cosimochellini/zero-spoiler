@@ -67,7 +67,9 @@ medium. In this file, a later pull request only flips each row it lands from
   past tense dates the title stays ("The castellan who kept his faith…", "His
   father, the lord of Riverrun, who died"); the row gives the words that date
   it. An opener that tells the present ("who will not give up the castle") or a
-  bare title changes.
+  bare title changes. Where a `change` row's opener also narrates the death, the
+  bare title still changes, as #2692 did; only the rows marked kept use this
+  exception.
 - **Owner already dead.** The card is the owner's last view, but it is still
   shown to a reader past the change, so it is reworded with "then …" or "Late …"
   / "Former …", as #2692 reworded Pycelle's, Mace's and Meryn's cards on Cersei
