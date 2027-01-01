@@ -9,7 +9,8 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // The older show cards whose present state ("now", "is to marry") ends while
 // the page still shows them (#2725, a batch of #2709). Each row is read
 // against its episode's synopsis on the Game of Thrones Wiki: "The Climb"
-// (26), where Tywin gives Sansa to Tyrion and Loras to Cersei; "Second Sons"
+// (26), where Olenna consents to Loras and Cersei, the matches Tywin ordered
+// in "Kissed by Fire" (25), and Tyrion breaks the news to Sansa; "Second Sons"
 // (28), where Tyrion weds Sansa; "Unbowed, Unbent, Unbroken" (46), where
 // Sansa weds Ramsay; and "Mother's Mercy" (50), where Jon is killed by his
 // brothers. A new snapshot copies the owner's previous show snapshot with
@@ -19,6 +20,8 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // ("Present states").
 interface PresentPin {
   at: number
+  /** The card's type at `at`, when the row retypes it. */
+  type?: Record<Locale, string>
   /** The card the reader saw one episode before, when it is the same card. */
   before?: Record<Locale, string>
   owner: string
@@ -34,6 +37,7 @@ const PINS: PresentPin[] = [
     person: 'sansa-stark',
     at: 26,
     through: 31,
+    type: { en: 'Former intended bride', it: 'Ex promessa sposa' },
     words: {
       en: 'The Stark girl he was to marry. He talks happily of the feast and her gown, and agrees with her that the Red Keep is a terrible place.',
       it: 'La ragazza Stark che doveva sposare. Parla volentieri del banchetto e dell’abito di Sansa, e conviene con lei che la Fortezza Rossa è un posto terribile.',
@@ -88,7 +92,7 @@ const PINS: PresentPin[] = [
     },
     words: {
       en: 'The girl he once meant to marry, then his uncle’s wife. She was at the feast when he died.',
-      it: 'La ragazza che un tempo doveva sposare, allora moglie di suo zio. Era al banchetto quando Joffrey è morto.',
+      it: 'La ragazza che un tempo doveva sposare, poi moglie di suo zio. Era al banchetto quando Joffrey è morto.',
     },
   },
   {
@@ -192,6 +196,18 @@ describe.each(LOCALES)(
       ({ owner, person, at }) => {
         expect(typeOn([owner, person], ['episode', at], locale)).toBe(
           typeOn([owner, person], ['episode', at - 1], locale),
+        )
+      },
+    )
+
+    it.each(PINS.filter(({ type }) => type !== undefined))(
+      'types $owner’s card on $person at episode $at, and not before',
+      ({ owner, person, at, type }) => {
+        expect(typeOn([owner, person], ['episode', at], locale)).toBe(
+          type?.[locale],
+        )
+        expect(typeOn([owner, person], ['episode', at - 1], locale)).not.toBe(
+          type?.[locale],
         )
       },
     )

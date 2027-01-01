@@ -17324,7 +17324,7 @@ const kingsLanding3 = {
   },
   lorSansaPlans: {
     character: 'sansa-stark',
-    type: { en: 'Intended bride', it: 'Promessa sposa' },
+    type: { en: 'Former intended bride', it: 'Ex promessa sposa' },
     summary: {
       en: 'The Stark girl he was to marry. He talks happily of the feast and her gown, and agrees with her that the Red Keep is a terrible place.',
       it: 'La ragazza Stark che doveva sposare. Parla volentieri del banchetto e dell’abito di Sansa, e conviene con lei che la Fortezza Rossa è un posto terribile.',
@@ -21295,7 +21295,7 @@ const kingsLanding4 = {
     type: { en: 'Former betrothed', it: 'Ex promessa sposa' },
     summary: {
       en: 'The girl he once meant to marry, then his uncle’s wife. She was at the feast when he died.',
-      it: 'La ragazza che un tempo doveva sposare, allora moglie di suo zio. Era al banchetto quando Joffrey è morto.',
+      it: 'La ragazza che un tempo doveva sposare, poi moglie di suo zio. Era al banchetto quando Joffrey è morto.',
     },
   },
 
