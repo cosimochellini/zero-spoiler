@@ -90,6 +90,9 @@ export const HARRY_POTTER_TITLES = {
   'veela': 'Creature magiche di Harry Potter#Veela',
   'ministry-of-magic': 'Luoghi di Harry Potter#Ministero della Magia',
   'ludo-bagman': 'Personaggi di Harry Potter#Ludo Bagman',
+  'winky': 'Personaggi di Harry Potter#Winky',
+  'owlery': 'Hogwarts#Guferia',
+  'padma-patil': 'Personaggi di Harry Potter#Padma Patil',
 }
 
 /**
