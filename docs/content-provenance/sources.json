@@ -24322,6 +24322,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=658273",
       "contentSha256": "6a24aad860be1158dffd1514a3515bda4898bd7447f9ec605fd8b94908dd1f0e"
     },
+    "got-en-Long_farewell-676174.json": {
+      "locale": "en",
+      "title": "Long farewell",
+      "revision": 676174,
+      "revisionDate": "2024-04-16T18:02:20Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Long_farewell",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=676174",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=676174",
+      "contentSha256": "dcee955ce5409be3965188e63459c62acddb84e30e520c4853d0c9cd987c22e7"
+    },
     "got-en-Loras_Tyrell-735762.json": {
       "locale": "en",
       "title": "Loras Tyrell",
@@ -28521,6 +28531,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728552",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728552",
       "contentSha256": "a299c606d702e526d28cc0bb4870dbb1efd0bf776078c9de9c24598b055fd70d"
+    },
+    "got-it-Casa_Martell-139947111.json": {
+      "locale": "it",
+      "title": "Casa Martell",
+      "revision": 139947111,
+      "revisionDate": "2024-06-28T08:14:33Z",
+      "url": "https://it.wikipedia.org/wiki/Casa_Martell",
+      "revisionUrl": "https://it.wikipedia.org/w/index.php?oldid=139947111",
+      "apiUrl": "https://it.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=139947111",
+      "contentSha256": "89156d5deabc6e5eb84d5ca7f7f8a07f95d02e934e2608682622b1afea99be7f"
     },
     "hp-en-4_Privet_Drive-2048949.json": {
       "locale": "en",

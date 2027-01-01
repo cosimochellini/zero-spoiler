@@ -279,9 +279,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'petyr-baelish',
     // The war in the south (#2570): the ironborn princess and the Dornish
     // lady whose fleet Euron takes, the lady of Highgarden, and the lord who
-    // turns from the Tyrells to the Lannisters. Until #2763 writes season 7's
-    // chronicles, the first three are waived in `coverage.json`'s
-    // `leadsNamed`; a chapter-344 story already names Randyll.
+    // turns from the Tyrells to the Lannisters. Season 7's King's Landing
+    // stories (#2766) name all four, so none is waived in `coverage.json`'s
+    // `leadsNamed`.
     'asha-greyjoy',
     'ellaria-sand',
     'olenna-tyrell',

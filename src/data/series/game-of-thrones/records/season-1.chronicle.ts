@@ -5408,6 +5408,54 @@ export const season1Chronicles = {
         en: 'At the Twins, Lord [[walder-frey|Walder Frey]] feasts the Lannisters for the taking of Riverrun. When [[bronn|Bronn]] complains that the serving girls only have eyes for Jaime, Jaime calls two of them over for Bronn. Walder gloats over the victory and calls himself and Jaime kingslayers alike. Irritated, Jaime answers that people fear the Lannisters, not the Freys, and asks why the Lannisters need the Freys if they must keep winning back the riverlands for them; then he leaves. Back in King’s Landing, he and Bronn find the Great Sept in ruins, and that evening Jaime watches [[cersei-lannister|Cersei]] crowned Queen of the Seven Kingdoms.',
       },
     ),
+    onScreen(
+      [61, 344],
+      { it: 'Una guerra che stanno perdendo', en: 'Losing the war' },
+      {
+        it: 'Sulla mappa di Westeros che [[cersei-lannister|Cersei]] sta facendo dipingere su un pavimento, Jaime prevede che [[daenerys-targaryen|Daenerys]] sbarcherà a Roccia del Drago. Avverte la sorella che stanno perdendo la guerra. Con tutti i loro figli morti non resta nessun Lannister a cui lasciare il trono; servono alleati, e Casa Frey è stata sterminata. L’alleato scelto da Cersei è [[euron-greyjoy|Euron Greyjoy]], la cui flotta è entrata in città. Jaime dice che i Greyjoy tradiscono i giuramenti. Nella sala del trono mette in dubbio che ci si possa fidare di Euron, ed Euron, lodando l’abilità di Jaime con la spada, lascia intendere che un uomo con una mano sola servirà a poco nelle guerre a venire.',
+        en: 'Over the map of Westeros that [[cersei-lannister|Cersei]] is having painted on a floor, Jaime guesses that [[daenerys-targaryen|Daenerys]] will land at Dragonstone. He warns his sister that they are losing the war. With all their children dead, no Lannister is left to inherit the throne; they need allies, and House Frey has been wiped out. Cersei’s choice of ally is [[euron-greyjoy|Euron Greyjoy]], whose fleet has sailed into the city. Jaime calls the Greyjoys oath breakers. In the throne room he questions whether Euron can be trusted, and Euron, praising Jaime’s swordsmanship, hints that a one-handed man is of little use in the wars ahead.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Un generale per la regina', en: 'A general for the queen' },
+      {
+        it: 'Dopo l’udienza di [[cersei-lannister|Cersei]] ai lord dell’Altopiano, Jaime incontra da solo lord [[randyll-tarly|Randyll Tarly]] e vuole farne il proprio generale. Randyll non vuole tradire la fedeltà giurata a [[olenna-tyrell|Olenna Tyrell]], e diffida dei Lannister, che secondo lui sgozzano i rivali ai matrimoni. Jaime risponde che Randyll ha giurato fedeltà anche al Trono di Spade, e che Cersei è meglio di [[daenerys-targaryen|Daenerys]] e dei suoi eserciti stranieri. Jaime promette che Cersei farà di Randyll il Protettore del Sud.',
+        en: 'After [[cersei-lannister|Cersei]]’s audience with the lords of the Reach, Jaime meets Lord [[randyll-tarly|Randyll Tarly]] alone and asks him to be his general. Randyll is unwilling to break faith with [[olenna-tyrell|Olenna Tyrell]], and wary of the Lannisters, who, he says, cut their rivals’ throats at weddings. Jaime answers that Randyll also swore an oath to the Iron Throne, and that Cersei is better than [[daenerys-targaryen|Daenerys]] and her foreign armies. Jaime promises that Cersei will make Randyll Warden of the South.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Vino con Olenna', en: 'Wine with Olenna' },
+      {
+        it: '[[cersei-lannister|Cersei]] nomina Jaime comandante dei propri eserciti ed [[euron-greyjoy|Euron]] comandante della propria flotta. Euron chiede a Jaime che cosa piaccia a Cersei a letto, e Jaime ascolta in silenzio, furioso. Poi Jaime, [[bronn|Bronn]] e [[randyll-tarly|Randyll Tarly]] guidano l’esercito che prende Alto Giardino. Jaime trova [[olenna-tyrell|Olenna]] sola nello studio e le spiega che Castel Granito, svuotato in anticipo, era un’esca per gli Immacolati. Ha convinto Cersei a rinunciare a far scorticare o decapitare Olenna, e versa del veleno in una coppa di vino per Olenna, promettendole una morte senza dolore. Olenna beve. Poi rivela a Jaime di aver avvelenato lei [[joffrey-baratheon|Joffrey]], e vuole che Cersei lo sappia.',
+        en: '[[cersei-lannister|Cersei]] names Jaime commander of her armies and [[euron-greyjoy|Euron]] commander of her fleet. Euron asks Jaime what pleases Cersei in bed, and Jaime listens in silent fury. Then Jaime, [[bronn|Bronn]] and [[randyll-tarly|Randyll Tarly]] lead the army that takes Highgarden. Jaime finds [[olenna-tyrell|Olenna]] alone in her study and explains that Casterly Rock, emptied in advance, was bait for the Unsullied. He talked Cersei out of having Olenna flayed or beheaded, and pours poison into a cup of wine for Olenna, promising a painless death. Olenna drinks it. Then she tells him that she poisoned [[joffrey-baratheon|Joffrey]], and that she wants Cersei to know.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'La carica dei dothraki', en: 'The Dothraki charge' },
+      {
+        it: 'Ad Alto Giardino Jaime manda avanti l’oro dei Tyrell verso Approdo del Re, e paga [[bronn|Bronn]] con una borsa di monete, ma non con il castello promesso a Bronn. Sulla via del ritorno i dothraki di [[daenerys-targaryen|Daenerys]] caricano l’esercito Lannister, e [[drogon|Drogon]] ne brucia le file. Jaime raduna i suoi uomini, e [[dickon-tarly|Dickon Tarly]] lo salva da un dothraki. Jaime manda Bronn allo scorpione di [[qyburn|Qyburn]]: un dardo ferisce Drogon, e il drago finisce a terra. Vedendo Daenerys a piedi accanto a Drogon, Jaime la carica con una lancia. Mentre il drago sputa fuoco, Bronn getta Jaime giù da cavallo e nel fiume, dove l’armatura trascina Jaime a fondo.',
+        en: 'At Highgarden Jaime sends the Tyrell gold ahead to King’s Landing, and pays [[bronn|Bronn]] a bag of it, though not the castle Bronn was promised. On the road back, [[daenerys-targaryen|Daenerys]]’s Dothraki charge the Lannister army, and [[drogon|Drogon]] burns through its lines. Jaime rallies his men, and [[dickon-tarly|Dickon Tarly]] saves him from a Dothraki. Jaime sends Bronn to [[qyburn|Qyburn]]’s scorpion; a bolt from it wounds Drogon, and the dragon comes down. Seeing Daenerys on foot beside Drogon, Jaime charges her with a spear. As the dragon breathes fire, Bronn knocks Jaime from his horse into the river, where Jaime’s armour drags him under.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Sotto la Fortezza Rossa', en: 'Beneath the Red Keep' },
+      {
+        it: '[[bronn|Bronn]] tira fuori Jaime dal fiume. Ad Approdo del Re Jaime dice a [[cersei-lannister|Cersei]] che non possono sconfiggere [[daenerys-targaryen|Daenerys]], e che [[olenna-tyrell|Olenna]] ha confessato di aver avvelenato [[joffrey-baratheon|Joffrey]]. Cersei combatterà comunque. Poi Bronn porta Jaime sotto la Fortezza Rossa, tra i teschi dei draghi, dove ad aspettare Jaime c’è [[tyrion-lannister|Tyrion]]. Jaime è furioso: Tyrion ha ucciso il loro padre. Tyrion risponde che [[tywin-lannister|Tywin]] sapeva che Tyrion era innocente e l’ha condannato lo stesso, poi riferisce le condizioni di Daenerys. Quando Jaime racconta l’incontro a Cersei, lei lo sa già. Cersei rivela a Jaime di essere incinta di lui, e gli intima di non tradirla mai più.',
+        en: '[[bronn|Bronn]] pulls Jaime out of the river. In King’s Landing Jaime tells [[cersei-lannister|Cersei]] that they cannot beat [[daenerys-targaryen|Daenerys]], and that [[olenna-tyrell|Olenna]] confessed to poisoning [[joffrey-baratheon|Joffrey]]. Cersei will fight on. Bronn then leads Jaime beneath the Red Keep, among the dragon skulls, where [[tyrion-lannister|Tyrion]] is waiting. Jaime is angry: Tyrion killed their father. Tyrion answers that [[tywin-lannister|Tywin]] knew Tyrion was innocent and condemned him anyway, and passes on Daenerys’s terms. When Jaime reports the meeting, Cersei already knows of it. She tells Jaime she is carrying his child, and warns him never to betray her again.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'L’impegno', en: 'The pledge' },
+      {
+        it: 'Dalle mura Jaime e [[bronn|Bronn]] guardano gli Immacolati e i dothraki radunarsi fuori da Approdo del Re. Alla Fossa del Drago Jaime ordina a [[euron-greyjoy|Euron]] di sedersi, e resta sconvolto dal non morto. Quando [[cersei-lannister|Cersei]] se ne va, [[brienne-of-tarth|Brienne]] supplica Jaime di ripensarci. Più tardi Jaime dice a [[tyrion-lannister|Tyrion]] di non essere riuscito a convincere la sorella, e gli augura buona fortuna prima che Tyrion parli con Cersei. Cersei promette poi l’esercito per la guerra contro i morti, ma mentre Jaime prepara la marcia verso nord gli rivela che era una menzogna: Euron è andato a prendere la Compagnia Dorata. Jaime dice che manterrà l’impegno. Ser [[gregor-clegane|Gregor]] sbarra la strada a Jaime, ma Cersei non dà l’ordine, e Jaime lascia la città da solo mentre comincia a nevicare.',
+        en: 'From the walls Jaime and [[bronn|Bronn]] watch the Unsullied and the Dothraki gather outside King’s Landing. At the Dragonpit Jaime orders [[euron-greyjoy|Euron]] to sit down, and is horrified by the wight. When [[cersei-lannister|Cersei]] walks out, [[brienne-of-tarth|Brienne]] begs Jaime to reconsider. Later Jaime tells [[tyrion-lannister|Tyrion]] that he could not convince their sister, and wishes Tyrion luck before the talk with Cersei. Cersei then promises her army for the war against the dead, but as Jaime plans the march north, she tells him it was a lie: Euron has gone for the Golden Company. Jaime says he will keep the pledge. Ser [[gregor-clegane|Gregor]] bars his way, but Cersei gives no order, and Jaime rides out alone as snow begins to fall.',
+      },
+    ),
     inBooks(
       [58, 320, 'the-siege-of-raventree-hall'],
       { it: 'L’assedio di Raventree Hall', en: 'The siege of Raventree Hall' },
@@ -6424,6 +6472,54 @@ export const season1Chronicles = {
       {
         it: 'Il giorno del processo Cersei resta nella Fortezza Rossa. L’altofuoco nascosto sotto il Grande Tempio esplode e uccide [[margaery-tyrell|Margaery]], [[loras-tyrell|Loras]], [[mace-tyrell|Mace]], [[kevan-lannister|Kevan]] e l’[[high-sparrow|Alto Passero]], e Cersei sorride alla finestra. Ancora trionfante, va da [[unella|Unella]], legata a un tavolo, dice alla septa di aver distrutto il tempio e di averne goduto, e la lascia a ser [[gregor-clegane|Gregor]]. Intanto re [[tommen-baratheon|Tommen]] si è gettato da una finestra. Cersei fa bruciare il corpo del figlio e seppellirne le ceneri dove sorgeva il tempio. Nella sala del trono [[qyburn|Qyburn]], ora suo Primo Cavaliere, la incorona regina dei Sette Regni, e lei guarda soltanto [[jaime-lannister|Jaime]], appena tornato.',
         en: 'On the day of her trial Cersei stays in the Red Keep. Wildfire hidden beneath the Great Sept explodes, killing [[margaery-tyrell|Margaery]], [[loras-tyrell|Loras]], [[mace-tyrell|Mace]], [[kevan-lannister|Kevan]] and the [[high-sparrow|High Sparrow]], and Cersei smiles at her window. Still triumphant, she goes to [[unella|Unella]], strapped to a table, tells the septa that she destroyed the sept and enjoyed it, and leaves her to Ser [[gregor-clegane|Gregor]]. King [[tommen-baratheon|Tommen]] has stepped out of a window. Cersei has his body burned and the ashes buried where the sept stood. In the throne room [[qyburn|Qyburn]], now her Hand, crowns her Queen of the Seven Kingdoms, and she looks only at [[jaime-lannister|Jaime]], just returned.',
+      },
+    ),
+    onScreen(
+      [61, 344],
+      { it: 'La mappa dipinta', en: 'The painted map' },
+      {
+        it: 'Nella Fortezza Rossa Cersei mostra a [[jaime-lannister|Jaime]] la mappa di Westeros che sta facendo dipingere su un pavimento. Il loro fratello [[tyrion-lannister|Tyrion]] è tornato con [[daenerys-targaryen|Daenerys]] e una flotta. Jaime avverte che stanno perdendo la guerra e che non hanno più figli a cui lasciare il trono; Cersei risponde che [[tommen-baratheon|Tommen]] li ha traditi. Mentre una flotta di uomini di ferro entra ad Approdo del Re, Cersei dice a Jaime che intende allearsi con chi la comanda. Nella sala del trono [[euron-greyjoy|Euron Greyjoy]] le offre la propria flotta e le chiede la mano. Cersei rifiuta, perché Euron ha tradito i giuramenti e ucciso il proprio fratello. Euron promette di tornare con un dono.',
+        en: 'In the Red Keep, Cersei shows [[jaime-lannister|Jaime]] the map of Westeros she is having painted on a floor. Their brother [[tyrion-lannister|Tyrion]] has come back with [[daenerys-targaryen|Daenerys]] and a fleet. Jaime warns that they are losing the war, with no children left to inherit the throne; Cersei answers that [[tommen-baratheon|Tommen]] betrayed them. As an ironborn fleet sails into King’s Landing, she tells Jaime she means to ally with its master. In the throne room [[euron-greyjoy|Euron Greyjoy]] offers her his fleet and asks for her hand. Cersei refuses, since Euron has broken his oaths and murdered his own brother. Euron promises to come back with a gift.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'I lord dell’Altopiano', en: 'Lords of the Reach' },
+      {
+        it: 'Nella sala del trono Cersei esorta i lord dell’Altopiano, tra cui lord [[randyll-tarly|Randyll Tarly]], a restare fedeli al Trono di Spade e a non seguire Casa Tyrell dalla parte di [[daenerys-targaryen|Daenerys]]. I dothraki e gli Immacolati di Daenerys, avverte, saccheggerebbero le loro terre. Quando Randyll fa notare che Daenerys ha tre draghi, [[qyburn|Qyburn]] risponde che sta lavorando a una soluzione. Più tardi Qyburn accompagna Cersei sotto la Fortezza Rossa, tra i teschi dei draghi dei Targaryen. Le spie di Qyburn riferiscono che a Meereen uno dei draghi di Daenerys è stato ferito da una lancia. Qyburn mostra a Cersei uno scorpione e glielo fa provare: il dardo trapassa il teschio di Balerion, il drago di Aegon il Conquistatore. Cersei ne è soddisfatta.',
+        en: 'In the throne room Cersei urges the lords of the Reach, Lord [[randyll-tarly|Randyll Tarly]] among them, to stay loyal to the Iron Throne and not follow House Tyrell to [[daenerys-targaryen|Daenerys]]. Daenerys’s Dothraki and Unsullied, she warns, would pillage their lands. When Randyll points out that Daenerys has three dragons, [[qyburn|Qyburn]] answers that he is at work on a solution. Later Qyburn takes Cersei beneath the Red Keep, among the skulls of the Targaryen dragons. His spies report that one of Daenerys’s dragons was wounded by a spear in Meereen. He shows her a scorpion, and when Cersei tries it, the bolt pierces the skull of Balerion, the dragon of Aegon the Conqueror. Cersei is pleased.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Il dono di Euron', en: 'Euron’s gift' },
+      {
+        it: '[[euron-greyjoy|Euron]] fa sfilare per Approdo del Re, fino alla Fortezza Rossa, le sue prigioniere: [[asha-greyjoy|Yara]], [[ellaria-sand|Ellaria]] e [[tyene-sand|Tyene]]. Cersei accetta il dono, nomina Euron comandante della propria flotta e [[jaime-lannister|Jaime]] comandante dei propri eserciti, e promette a Euron la ricompensa a guerra vinta. Con ser [[gregor-clegane|Gregor]] e [[qyburn|Qyburn]], Cersei va nella cella dove Ellaria e Tyene sono incatenate. Per vendicare [[myrcella-baratheon|Myrcella]] bacia Tyene con il veleno che Ellaria ha usato su Myrcella, e Qyburn conferma che la ragazza morirà, anche se nessuno può dire quando. Ellaria dovrà vivere e guardare. Il mattino dopo un emissario della Banca di Ferro viene a parlare dei debiti della Corona, e Cersei promette di saldarli per intero entro due settimane.',
+        en: '[[euron-greyjoy|Euron]] parades his captives, [[asha-greyjoy|Yara]], [[ellaria-sand|Ellaria]] and [[tyene-sand|Tyene]], through King’s Landing to the Red Keep. Cersei accepts the gift, makes Euron commander of her fleet and [[jaime-lannister|Jaime]] commander of her armies, and tells Euron he will have his reward when the war is won. With Ser [[gregor-clegane|Gregor]] and [[qyburn|Qyburn]], Cersei visits Ellaria and Tyene, chained in a cell. To avenge [[myrcella-baratheon|Myrcella]], she kisses Tyene with the poison Ellaria used on Myrcella, and Qyburn confirms that the girl will die, though no one can say when. Ellaria is to live and watch. The next morning an envoy of the Iron Bank comes about the Crown’s debts, and Cersei promises to pay them in full within a fortnight.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'L’oro per la banca', en: 'Gold for the bank' },
+      {
+        it: 'Cersei apprende che l’oro preso ad Alto Giardino sta arrivando ad Approdo del Re, mentre l’esercito resta nell’Altopiano a requisire il grano. Davanti alla mappa dipinta sul pavimento riceve di nuovo l’emissario della Banca di Ferro. L’oro salderà il debito della Corona con la banca, e l’emissario trova Cersei astuta in guerra quanto il padre [[tywin-lannister|Tywin]], se non di più. Cersei vuole nuovi prestiti per assoldare mercenari: [[qyburn|Qyburn]] ha già preso contatti con la Compagnia Dorata, la più grande compagnia delle Città Libere. L’emissario approva e assicura che la banca aiuterà volentieri Cersei, appena avrà ricevuto l’oro.',
+        en: 'Cersei learns that the gold taken at Highgarden is on its way to King’s Landing, while the army stays in the Reach to seize grain. Over her painted map she receives the Iron Bank’s envoy again. The gold will pay the Crown’s debt to the bank, and the envoy finds her as cunning in war as her father [[tywin-lannister|Tywin]], if not more so. Cersei wants new loans to hire sellswords: [[qyburn|Qyburn]] has already approached the Golden Company, the largest company of the Free Cities. The envoy approves, and says the bank will be glad to help once it has her gold.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Combattere fino alla fine', en: 'Fight to the end' },
+      {
+        it: '[[jaime-lannister|Jaime]] torna dalla battaglia perduta e dice a Cersei che non possono sconfiggere [[daenerys-targaryen|Daenerys]]: nessun soldato che possano assoldare terrà testa ai dothraki, e lo scorpione di [[qyburn|Qyburn]] ha solo fatto infuriare il drago. Le rivela anche che [[olenna-tyrell|Olenna]] ha confessato di aver avvelenato [[joffrey-baratheon|Joffrey]], quindi [[tyrion-lannister|Tyrion]] è innocente. Cersei dice che Olenna avrebbe dovuto morire urlando, e giura di combattere piuttosto che cedere il trono. Più tardi Jaime trova Qyburn con Cersei nelle stanze della regina; quando Qyburn se n’è andato, Jaime racconta di aver incontrato Tyrion: Daenerys vuole una tregua per affrontare l’esercito dei morti. Cersei sa già che è stato [[bronn|Bronn]] a organizzare l’incontro. Rivela di essere incinta di Jaime, e ordina al fratello di non tradirla mai più.',
+        en: '[[jaime-lannister|Jaime]] comes back from the lost battle and tells Cersei they cannot beat [[daenerys-targaryen|Daenerys]]: no soldiers they can hire will match her Dothraki, and [[qyburn|Qyburn]]’s scorpion only angered her dragon. He also tells her that [[olenna-tyrell|Olenna]] confessed to poisoning [[joffrey-baratheon|Joffrey]], so [[tyrion-lannister|Tyrion]] is innocent. Cersei says Olenna ought to have died screaming, and vows to fight rather than give up her throne. Later Jaime finds Qyburn with Cersei in her chambers; once Qyburn is gone, Jaime tells her that he has met Tyrion: Daenerys wants a truce to face the army of the dead. Cersei already knows that [[bronn|Bronn]] arranged the meeting. She says she is carrying Jaime’s child, and tells Jaime never to betray her again.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Una tregua alla Fossa del Drago', en: 'A truce at the Dragonpit' },
+      {
+        it: 'Mentre arriva la delegazione di [[daenerys-targaryen|Daenerys]], Cersei ordina a ser [[gregor-clegane|Gregor]] di uccidere Daenerys, [[tyrion-lannister|Tyrion]] e [[jon-snow|Jon Snow]] se all’incontro qualcosa andrà storto. Alla Fossa del Drago un non morto si scaglia contro Cersei, finché [[sandor-clegane|Sandor]] non lo trattiene. Cersei offre una tregua contro i morti, a patto che Jon resti fuori dalla guerra tra lei e Daenerys; quando Jon dichiara di essersi già schierato con Daenerys, Cersei se ne va. Tyrion va da lei da solo, e Cersei lo lascia vivere. Poi accetta di mandare l’esercito a nord. Dopo, Cersei dice a [[jaime-lannister|Jaime]] che era una menzogna: [[euron-greyjoy|Euron]] è andato a prendere la Compagnia Dorata. Quando Jaime parte per mantenere l’impegno, Gregor gli sbarra la strada, ma Cersei non dà l’ordine di uccidere Jaime.',
+        en: 'As [[daenerys-targaryen|Daenerys]]’s party arrives, Cersei tells Ser [[gregor-clegane|Gregor]] that if anything goes wrong at the meeting he is to kill Daenerys, [[tyrion-lannister|Tyrion]] and [[jon-snow|Jon Snow]]. At the Dragonpit a wight lunges at Cersei before [[sandor-clegane|Sandor]] drags it back. She offers a truce against the dead, if Jon stays out of her war with Daenerys; when Jon says he has already declared for Daenerys, Cersei walks out. Tyrion comes to her alone, and she lets him live. Cersei then agrees to send her army north. Afterwards she tells [[jaime-lannister|Jaime]] it was a lie: [[euron-greyjoy|Euron]] has gone to bring the Golden Company. When Jaime leaves to keep the pledge, Gregor bars his way, but Cersei does not give the order to kill Jaime.',
       },
     ),
     inBooks(
@@ -9858,6 +9954,14 @@ export const season1Chronicles = {
         en: 'On the day of the trials, Ser Gregor keeps King [[tommen-baratheon|Tommen]] from leaving the king’s rooms for the Great Sept. After the sept is destroyed, [[cersei-lannister|Cersei]] visits Septa [[unella|Unella]], strapped to a table in a cell of the Red Keep, and tells her that she will not die for a long time. Then Cersei lets Gregor in. He takes off his helmet, Unella screams at what she sees, and Cersei shuts the door on them both.',
       },
     ),
+    onScreen(
+      [67, 344],
+      { it: 'L’ordine della regina', en: 'The queen’s order' },
+      {
+        it: 'Prima dell’incontro alla Fossa del Drago, [[cersei-lannister|Cersei]] ordina a Gregor, se qualcosa andrà storto, di uccidere [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] e [[jon-snow|Jon Snow]], in quest’ordine. Alla Fossa del Drago [[sandor-clegane|Sandor]], il fratello, si trova davanti Gregor per la prima volta dopo anni: si chiede che cosa gli sia successo, e promette che prima o poi lo ucciderà. Più tardi Gregor accompagna Tyrion nelle stanze di Cersei e chiude la porta, ma Cersei non dà l’ordine di uccidere Tyrion. Quando [[jaime-lannister|Jaime]] se ne va per combattere i morti, Gregor gli sbarra la strada, ma Cersei non dà l’ordine, e Jaime parte.',
+        en: 'Before the meeting at the Dragonpit, [[cersei-lannister|Cersei]] tells Gregor that if anything goes wrong he is to kill [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] and [[jon-snow|Jon Snow]], in that order. At the Dragonpit his brother [[sandor-clegane|Sandor]] faces him for the first time in years, wonders what has happened to him, and promises to end Gregor yet. Later Gregor escorts Tyrion to Cersei’s chambers and closes the door behind them, but Cersei does not give the order to kill Tyrion. When [[jaime-lannister|Jaime]] leaves to fight the dead, Gregor bars Jaime’s way, but Cersei does not give the order, and Jaime goes.',
+      },
+    ),
   ],
   'beric-dondarrion': [
     inBooks(
@@ -10766,6 +10870,30 @@ export const season1Chronicles = {
       {
         it: 'Alle Torri Gemelle Bronn siede accanto a [[jaime-lannister|Jaime]] al banchetto di [[walder-frey|Walder Frey]] per la presa di Delta delle Acque. Si lamenta che le serve hanno occhi solo per Jaime, e quando Jaime dice che non sono il suo tipo, Bronn gli chiede se non siano abbastanza bionde, lasciando intendere di sapere di Jaime e [[cersei-lannister|Cersei]]. Jaime chiama due delle ragazze e presenta loro Bronn come un eroe delle Acque Nere. Bronn dice di non essere dell’umore, poi lascia il banchetto con loro. Più tardi cavalca accanto a Jaime mentre l’esercito dei Lannister torna ad Approdo del Re, ed entrambi restano sconvolti nel vedere le rovine fumanti del Grande Tempio di Baelor.',
         en: 'At the Twins, Bronn sits beside [[jaime-lannister|Jaime]] at [[walder-frey|Walder Frey]]’s feast for the taking of Riverrun. He complains that the serving girls only have eyes for Jaime, and when Jaime says they are not his type, Bronn asks whether they are not blonde enough, hinting that he knows about Jaime and [[cersei-lannister|Cersei]]. Jaime calls two of the girls over and introduces Bronn as a hero of the Blackwater. Bronn says he is not in the mood, then leaves the feast with them. Later he rides beside Jaime as the Lannister army returns to King’s Landing, and both are shocked to see the Great Sept in smoking ruins.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'Una borsa d’oro', en: 'A bag of gold' },
+      {
+        it: 'Ad Alto Giardino [[jaime-lannister|Jaime]] paga Bronn con una borsa d’oro, ma non con il castello e la moglie nobile promessi a Bronn, e si rifiuta di dargli Alto Giardino. Bronn aiuta [[randyll-tarly|Randyll]] e [[dickon-tarly|Dickon Tarly]] a requisire il grano, e prende in giro Dickon dopo la prima battaglia di Dickon. Quando i dothraki caricano l’esercito, Bronn esorta Jaime a fuggire verso Approdo del Re, ma Jaime resta. Mandato allo scorpione di [[qyburn|Qyburn]], Bronn perde l’oro, uccide un dothraki con un dardo e colpisce [[drogon|Drogon]] a una spalla. Salta via mentre il drago brucia lo scorpione. Quando Drogon rivolge il fuoco contro Jaime, Bronn arriva al galoppo e getta Jaime giù da cavallo, nel fiume.',
+        en: 'At Highgarden [[jaime-lannister|Jaime]] pays Bronn a bag of gold, but not the castle and noble wife Bronn was promised, and will not give him Highgarden. Bronn helps [[randyll-tarly|Randyll]] and [[dickon-tarly|Dickon Tarly]] seize grain, and teases Dickon after Dickon’s first battle. When the Dothraki charge the army, Bronn urges Jaime to ride for King’s Landing, but Jaime stays. Sent to [[qyburn|Qyburn]]’s scorpion, Bronn loses his gold, kills a Dothraki with a bolt and hits [[drogon|Drogon]] in the shoulder. He leaps clear as the dragon burns the scorpion. When Drogon turns his fire on Jaime, Bronn rides in and knocks Jaime from his horse into the river.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Fuori dal fiume', en: 'Out of the river' },
+      {
+        it: 'Bronn tira fuori [[jaime-lannister|Jaime]] dal fiume e lo porta a riva. Dice di averlo salvato solo perché nessuno può uccidere Jaime prima che Bronn abbia avuto la sua ricompensa. Jaime, sconvolto, teme ciò che potrebbero fare tre draghi; Bronn conta di essere altrove, e pensa che sarebbe più sicuro ributtarsi nel fiume che affrontare [[cersei-lannister|Cersei]]. Ad Approdo del Re Bronn propone a Jaime di allenarsi con la spada sotto la Fortezza Rossa, tra i teschi dei draghi. Lì però ad aspettare Jaime c’è [[tyrion-lannister|Tyrion]]: è un incontro che Bronn ha organizzato in segreto, e Jaime se la prende con Bronn.',
+        en: 'Bronn pulls [[jaime-lannister|Jaime]] out of the river and onto the shore. He saved Jaime, Bronn says, only because nobody gets to kill Jaime before Bronn has his reward. Jaime, shaken, fears what three dragons could do; Bronn means to be elsewhere, and thinks the river safer than facing [[cersei-lannister|Cersei]]. In King’s Landing Bronn offers to take Jaime to spar beneath the Red Keep, among the dragon skulls. There [[tyrion-lannister|Tyrion]] is waiting, at a meeting Bronn has arranged in secret, and Jaime is angry with Bronn for it.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Sulle mura', en: 'On the walls' },
+      {
+        it: 'Dalle mura di Approdo del Re, Bronn e [[jaime-lannister|Jaime]] guardano gli Immacolati schierarsi fuori dalla città e i dothraki arrivare al galoppo. Bronn ha passato abbastanza tempo tra i soldati da sapere per che cosa combattono, e non capisce per che cosa possano combattere uomini privati della virilità. Quando arriva la delegazione di [[daenerys-targaryen|Daenerys]] per l’incontro, Bronn ritrova [[tyrion-lannister|Tyrion]] e ammette di essere contento di rivederlo. I due salutano [[podrick-payne|Podrick]], arrivato con [[brienne-of-tarth|Brienne]], e Bronn se ne va con Podrick.',
+        en: 'From the walls of King’s Landing, Bronn and [[jaime-lannister|Jaime]] watch the Unsullied line up outside the city and the Dothraki ride in. Bronn has been among soldiers long enough to know what they fight for, and cannot see what men without their manhood would fight for. When [[daenerys-targaryen|Daenerys]]’s party arrives for the meeting, Bronn meets [[tyrion-lannister|Tyrion]] again and admits it is good to see him. The two greet [[podrick-payne|Podrick]], who has come with [[brienne-of-tarth|Brienne]], and Bronn goes off with Podrick.',
       },
     ),
   ],
