@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import { azkabanWorldRelationships } from './prisoner-of-azkaban-wizarding-world.relationships'
+import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -278,6 +279,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
   ],
   dossiers: {
     'wendelin-the-weird': {
+      chronicle: prisonerOfAzkabanChronicles['wendelin-the-weird'],
       role: { en: 'Medieval witch', it: 'Strega medievale' },
       affiliation: [
         {
@@ -293,6 +295,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 36, value: 'unknown' }],
     },
     'colonel-fubster': {
+      chronicle: prisonerOfAzkabanChronicles['colonel-fubster'],
       relationships: azkabanWorldRelationships['colonel-fubster'],
       role: { en: 'Retired colonel', it: 'Colonnello in pensione' },
       affiliation: [
@@ -309,6 +312,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 37, value: 'alive' }],
     },
     'stan-shunpike': {
+      chronicle: prisonerOfAzkabanChronicles['stan-shunpike'],
       relationships: azkabanWorldRelationships['stan-shunpike'],
       role: {
         en: 'Conductor of the Knight Bus',
@@ -329,6 +333,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 38, film: 3, value: 'alive' }],
     },
     'ernie-prang': {
+      chronicle: prisonerOfAzkabanChronicles['ernie-prang'],
       relationships: azkabanWorldRelationships['ernie-prang'],
       role: { en: 'Driver of the Knight Bus', it: 'Autista del Nottetempo' },
       affiliation: [
@@ -346,6 +351,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 38, film: 3, value: 'alive' }],
     },
     'madam-marsh': {
+      chronicle: prisonerOfAzkabanChronicles['madam-marsh'],
       relationships: azkabanWorldRelationships['madam-marsh'],
       role: {
         en: 'Passenger on the Knight Bus',
@@ -365,6 +371,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 38, value: 'alive' }],
     },
     'florean-fortescue': {
+      chronicle: prisonerOfAzkabanChronicles['florean-fortescue'],
       relationships: azkabanWorldRelationships['florean-fortescue'],
       role: { en: 'Ice cream maker', it: 'Gelataio' },
       affiliation: [
@@ -384,6 +391,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 39, value: 'alive' }],
     },
     'cassandra-vablatsky': {
+      chronicle: prisonerOfAzkabanChronicles['cassandra-vablatsky'],
       role: { en: 'Author', it: 'Scrittrice' },
       affiliation: [
         {
@@ -399,6 +407,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 39, value: 'unknown' }],
     },
     'madam-rosmerta': {
+      chronicle: prisonerOfAzkabanChronicles['madam-rosmerta'],
       relationships: azkabanWorldRelationships['madam-rosmerta'],
       role: {
         en: 'Landlady of the Three Broomsticks',
@@ -419,6 +428,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 45, film: 3, value: 'alive' }],
     },
     'davey-gudgeon': {
+      chronicle: prisonerOfAzkabanChronicles['davey-gudgeon'],
       role: { en: 'Former Hogwarts student', it: 'Ex studente di Hogwarts' },
       affiliation: [
         {
@@ -434,6 +444,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 45, value: 'unknown' }],
     },
     'macnair': {
+      chronicle: prisonerOfAzkabanChronicles.macnair,
       relationships: azkabanWorldRelationships.macnair,
       role: {
         en: 'Executioner at the Ministry of Magic',

@@ -1,5 +1,6 @@
 import { EARLY_SCENES } from './chronicle-sources-potter-chamber-early.mjs'
 import { CHAMBER_SCENES } from './chronicle-sources-potter-chamber-scenes.mjs'
+import { filedSources } from './chronicle-sources-potter-filed.mjs'
 
 const SCENES = { ...EARLY_SCENES, ...CHAMBER_SCENES }
 
@@ -100,11 +101,4 @@ const FILED = {
  * counts on from book 1. The pages were read at the revisions pinned in
  * `docs/content-provenance/sources.json`; no film was viewed.
  */
-export const HARRY_POTTER_CHAMBER_SOURCES = {}
-for (const [scene, filed] of Object.entries(FILED)) {
-  const [key, ...owners] = filed.split(' ')
-  for (const owner of owners) {
-    HARRY_POTTER_CHAMBER_SOURCES[owner] ??= {}
-    HARRY_POTTER_CHAMBER_SOURCES[owner][key] = SCENES[scene]
-  }
-}
+export const HARRY_POTTER_CHAMBER_SOURCES = filedSources(FILED, SCENES)
