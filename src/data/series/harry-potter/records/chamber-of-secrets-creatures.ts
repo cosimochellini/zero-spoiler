@@ -60,12 +60,13 @@ export const chamberOfSecretsCreatures: Pick<
       },
       visual: { art: 'tom-riddle', tint: 'lavender' },
     },
-    // Books: Riddle talks about him in the memory. Films: the second one speaks of him, without a name.
+    // Books: Riddle talks about him in the memory. Films: the second one speaks of him without a name; the fourth names him.
     {
       id: 'tom-riddles-father',
       kind: 'character',
       revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 30,
+      revealedAtFilm: 4,
       untold: NOT_SHOWN.untold,
       // The ordinary Italian word for “father”.
       shortNames: { drop: ['Padre'] },
@@ -234,11 +235,27 @@ export const chamberOfSecretsCreatures: Pick<
     'tom-riddles-father': {
       chronicle: chamberOfSecretsChronicles['tom-riddles-father'],
       relationships: creatureRelationships['tom-riddles-father'],
-      role: { en: 'Father of Tom Riddle', it: 'Padre di Tom Riddle' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 30,
+          film: 4,
+          value: { en: 'Father of Tom Riddle', it: 'Padre di Tom Riddle' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 90,
+          value: {
+            en: 'Father of Lord Voldemort, who killed him',
+            it: 'Padre di Lord Voldemort, che lo ha ucciso',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 30,
+          film: 4,
           value: { en: 'None known', it: 'Nessuna nota' },
         },
       ],
@@ -246,7 +263,10 @@ export const chamberOfSecretsCreatures: Pick<
         en: 'His son has the same first name.',
         it: 'Suo figlio ha lo stesso nome.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 30, value: 'unknown' }],
+      status: [
+        { ...NOT_SHOWN, chapter: 30, film: 4, value: 'unknown' },
+        { ...NOT_SHOWN, chapter: 89, film: 4, value: 'deceased' },
+      ],
     },
     'marvolo': {
       chronicle: chamberOfSecretsChronicles.marvolo,

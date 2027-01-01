@@ -446,16 +446,38 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
     'macnair': {
       chronicle: prisonerOfAzkabanChronicles.macnair,
       relationships: azkabanWorldRelationships.macnair,
-      role: {
-        en: 'Executioner at the Ministry of Magic',
-        it: 'Boia del Ministero della Magia',
-      },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 51,
+          film: 3,
+          value: {
+            en: 'Executioner at the Ministry of Magic',
+            it: 'Boia del Ministero della Magia',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 90,
+          film: 4,
+          value: {
+            en: 'Executioner at the Ministry of Magic, and a Death Eater',
+            it: 'Boia del Ministero della Magia e Mangiamorte',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 51,
           film: 3,
           value: { en: 'Ministry of Magic', it: 'Ministero della Magia' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 90,
+          film: 4,
+          value: { en: 'Lord Voldemort', it: 'Lord Voldemort' },
         },
       ],
       log: {

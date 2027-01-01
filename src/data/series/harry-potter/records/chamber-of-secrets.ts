@@ -79,6 +79,14 @@ export const chamberOfSecrets: PotterSaga = {
           film: 2,
           value: { en: 'Free house-elf', it: 'Elfo domestico libero' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 78,
+          value: {
+            en: 'Free house-elf who works in the Hogwarts kitchens',
+            it: 'Elfo domestico libero, lavora nelle cucine di Hogwarts',
+          },
+        },
       ],
       affiliation: [
         {
@@ -98,6 +106,11 @@ export const chamberOfSecrets: PotterSaga = {
             en: 'None. He served the Malfoys',
             it: 'Nessuna. Serviva i Malfoy',
           },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 78,
+          value: { en: 'Hogwarts', it: 'Hogwarts' },
         },
       ],
       log: {

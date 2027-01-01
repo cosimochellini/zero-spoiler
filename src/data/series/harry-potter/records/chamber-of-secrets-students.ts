@@ -157,6 +157,11 @@ export const chamberOfSecretsStudents: Pick<
           chapter: 28,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 73,
+          value: { en: 'Ravenclaw', it: 'Corvonero' },
+        },
       ],
       log: {
         en: 'Lockhart talks to her when the first practice gets out of hand.',
