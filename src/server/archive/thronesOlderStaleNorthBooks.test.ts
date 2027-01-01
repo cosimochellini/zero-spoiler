@@ -419,8 +419,8 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Father', it: 'Padre' },
     words: {
-      en: 'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is. Arrested for treason, he was beheaded in King’s Landing.',
-      it: 'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Arrestato per tradimento, è stato decapitato ad Approdo del Re.',
+      en: 'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is. Eddard was arrested for treason and beheaded in King’s Landing.',
+      it: 'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Eddard è stato arrestato per tradimento e decapitato ad Approdo del Re.',
     },
   },
   {
@@ -454,8 +454,8 @@ const PINS: StalePin[] = [
       it: 'Defunto lord di Grande Inverno',
     },
     words: {
-      en: 'Yoren once rode to him with word that Eddard’s wife had seized Tyrion. He was beheaded before a crowd in King’s Landing.',
-      it: 'Yoren gli aveva portato la notizia che la moglie di Eddard aveva catturato Tyrion. È stato decapitato davanti alla folla ad Approdo del Re.',
+      en: 'Yoren once rode to Eddard with word that his wife had seized Tyrion. Eddard was beheaded before a crowd in King’s Landing.',
+      it: 'Yoren aveva portato a Eddard la notizia che sua moglie aveva catturato Tyrion. Eddard è stato decapitato davanti alla folla ad Approdo del Re.',
     },
     split: true,
     show: {
@@ -556,7 +556,7 @@ const PINS: StalePin[] = [
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
-      en: 'Jeor Mormont, then Lord Commander, who brought forty-four survivors of the Fist to his keep. Craster wanted them gone.',
+      en: 'Jeor Mormont, then Lord Commander, who brought forty-four survivors of the Fist to Craster’s keep. Craster wanted them gone.',
       it: 'Jeor Mormont, allora lord comandante, che ha portato alla fortezza di Craster quarantaquattro sopravvissuti del Pugno. Craster li voleva fuori dai piedi.',
     },
   },
@@ -1235,7 +1235,7 @@ const PINS: StalePin[] = [
     type: { en: 'Brother', it: 'Fratello' },
     words: {
       en: 'Her brother, then King in the North. She learns that he was killed at a wedding.',
-      it: 'Suo fratello, allora Re del Nord. Viene a sapere che è stato ucciso durante un matrimonio.',
+      it: 'Suo fratello, allora Re del Nord. Sansa viene a sapere che Robb è stato ucciso durante un matrimonio.',
     },
   },
   {

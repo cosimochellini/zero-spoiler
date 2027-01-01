@@ -2082,23 +2082,23 @@ describe.each(LOCALES)(
       expect(ned(ep(9))).not.toBe(ned(ep(8)))
       expect(ned(ch(65))).toBeDefined()
       expect(ned(ch(66))).not.toBe(ned(ch(65)))
-      // The books name Ned by the lordship he held then (#2719); the rest of
-      // the card is the show's.
+      // The books name Ned by the lordship he held then and tell his arrest
+      // as its own sentence (#2719); the show keeps its card.
       const { show, books } = {
         en: {
-          show: 'The Lord of Winterfell',
-          books: 'Eddard Stark, then Lord of Winterfell',
+          show: 'The Lord of Winterfell, whose bastard son Jon is. Arrested for treason, he was beheaded in King’s Landing.',
+          books:
+            'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is. Eddard was arrested for treason and beheaded in King’s Landing.',
         },
         it: {
-          show: 'Il lord di Grande Inverno',
-          books: 'Eddard Stark, allora lord di Grande Inverno',
+          show: 'Il lord di Grande Inverno, di cui Jon è il figlio bastardo. Arrestato per tradimento, è stato decapitato ad Approdo del Re.',
+          books:
+            'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Eddard è stato arrestato per tradimento e decapitato ad Approdo del Re.',
         },
       }[locale]
 
-      const shown = ned(ep(9)) ?? ''
-
-      expect(shown.startsWith(show)).toBe(true)
-      expect(ned(ch(66))).toBe(`${books}${shown.slice(show.length)}`)
+      expect(ned(ep(9))).toBe(show)
+      expect(ned(ch(66))).toBe(books)
     })
 
     it('gives Jeor the letter for Jon in the books alone', () => {

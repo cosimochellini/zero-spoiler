@@ -5481,7 +5481,7 @@ const wall3 = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'Jeor Mormont, then Lord Commander, who brought forty-four survivors of the Fist to his keep. Craster wanted them gone.',
+      en: 'Jeor Mormont, then Lord Commander, who brought forty-four survivors of the Fist to Craster’s keep. Craster wanted them gone.',
       it: 'Jeor Mormont, allora lord comandante, che ha portato alla fortezza di Craster quarantaquattro sopravvissuti del Pugno. Craster li voleva fuori dai piedi.',
     },
   },

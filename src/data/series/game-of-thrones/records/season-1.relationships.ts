@@ -1725,8 +1725,8 @@ const links = {
     character: 'eddard-stark',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is. Arrested for treason, he was beheaded in King’s Landing.',
-      it: 'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Arrestato per tradimento, è stato decapitato ad Approdo del Re.',
+      en: 'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is. Eddard was arrested for treason and beheaded in King’s Landing.',
+      it: 'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Eddard è stato arrestato per tradimento e decapitato ad Approdo del Re.',
     },
   },
   jonJeorLongclaw: {
@@ -2162,8 +2162,8 @@ const links = {
       it: 'Defunto lord di Grande Inverno',
     },
     summary: {
-      en: 'Yoren once rode to him with word that Eddard’s wife had seized Tyrion. He was beheaded before a crowd in King’s Landing.',
-      it: 'Yoren gli aveva portato la notizia che la moglie di Eddard aveva catturato Tyrion. È stato decapitato davanti alla folla ad Approdo del Re.',
+      en: 'Yoren once rode to Eddard with word that his wife had seized Tyrion. Eddard was beheaded before a crowd in King’s Landing.',
+      it: 'Yoren aveva portato a Eddard la notizia che sua moglie aveva catturato Tyrion. Eddard è stato decapitato davanti alla folla ad Approdo del Re.',
     },
   },
   yorTyrion: {
@@ -16819,7 +16819,7 @@ const kingsLanding3 = {
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
       en: 'Her brother, then King in the North. She learns that he was killed at a wedding.',
-      it: 'Suo fratello, allora Re del Nord. Viene a sapere che è stato ucciso durante un matrimonio.',
+      it: 'Suo fratello, allora Re del Nord. Sansa viene a sapere che Robb è stato ucciso durante un matrimonio.',
     },
   },
   sanCatelynDead: {
