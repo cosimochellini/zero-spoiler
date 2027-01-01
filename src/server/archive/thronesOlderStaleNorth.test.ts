@@ -618,6 +618,10 @@ const PINS: StalePin[] = [
       it: 'Il giovane lord con cui ha marciato verso sud. Lord Glover si unisce ai lord che lo proclamano Re del Nord.',
     },
     type: LATE_KING,
+    words: {
+      en: 'The young lord he marched south with, and proclaimed King in the North. Robb was killed at the Twins.',
+      it: 'Il giovane lord con cui aveva marciato verso sud e che aveva proclamato Re del Nord. Robb è stato ucciso alle Torri Gemelle.',
+    },
   },
   {
     owner: 'greatjon-umber',
@@ -631,6 +635,10 @@ const PINS: StalePin[] = [
       it: 'Il giovane lord contro cui aveva sguainato la spada. Dopo la morte di Eddard il Greatjon è il primo a proclamarlo Re del Nord.',
     },
     type: LATE_KING,
+    words: {
+      en: 'The young lord he once drew steel on, and was the first to proclaim King in the North. Robb was killed at the Twins.',
+      it: 'Il giovane lord contro cui aveva sguainato la spada, e che lui per primo aveva proclamato Re del Nord. Robb è stato ucciso alle Torri Gemelle.',
+    },
   },
   {
     owner: 'hoster-tully',
@@ -675,6 +683,10 @@ const PINS: StalePin[] = [
       it: 'Il giovane lord con cui ha marciato verso sud. È tra i lord che lo proclamano Re del Nord.',
     },
     type: LATE_KING,
+    words: {
+      en: 'The young lord she marched south with, and proclaimed King in the North. He was killed at the Twins.',
+      it: 'Il giovane lord con cui aveva marciato verso sud e che aveva proclamato Re del Nord. È stato ucciso alle Torri Gemelle.',
+    },
   },
   {
     owner: 'sansa-stark',
@@ -1309,8 +1321,8 @@ const PINS: StalePin[] = [
       it: 'Ranger al cui seguito era partito',
     },
     words: {
-      en: 'Benjen never came back to Castle Black.',
-      it: 'Benjen non è mai tornato a Castello Nero.',
+      en: 'Benjen did not return to Castle Black with the party.',
+      it: 'Benjen non è rientrato a Castello Nero con il gruppo.',
     },
     retyped: false,
     snapshot: true,
@@ -1325,8 +1337,8 @@ const PINS: StalePin[] = [
       it: 'Ranger al cui seguito era partito',
     },
     words: {
-      en: 'Benjen never came back to Castle Black.',
-      it: 'Benjen non è mai tornato a Castello Nero.',
+      en: 'Benjen did not return to Castle Black with the party.',
+      it: 'Benjen non è rientrato a Castello Nero con il gruppo.',
     },
     retyped: false,
     snapshot: true,

@@ -28,11 +28,18 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // `opens` marks a card the books first wrote at `at`, so the type it keeps
 // is not the type of the card before it; `showType` marks a type the show
 // gives the same person on its own page, so only the whole card is kept out
-// of the show. `showFrom` is the episode where the show rewords the same
-// card its own way (#2716): from there the show may share the type or words,
-// never before. `show.old` is the card the show gives at `episode`, word for
+// of the show. `shared` gives the episodes, first and last, where the show
+// (reworded by #2716) gives the same whole card, type or words in a locale
+// as the books' new card; only those episodes are spared the checks that keep
+// the books' card out of the show, and each must really match. `show.old` is the card the show gives at `episode`, word for
 // word: the card both media told before, or #2716's where the show rewords
 // it at that episode. `through` is the last site chapter that shows the card.
+/** The first and last episode of a run. */
+type Span = [number, number]
+
+/** The part of a card the show can give the books' way. */
+type SharedPart = 'card' | 'type' | 'words'
+
 interface StalePin {
   at: number
   chained?: true
@@ -40,8 +47,8 @@ interface StalePin {
   owner: string
   person: string
   retyped?: false
+  shared?: Partial<Record<SharedPart, Partial<Record<Locale, Span>>>>
   show?: { episode: number; old: Record<Locale, string> }
-  showFrom?: number
   showType?: true
   snapshot?: true
   split?: true
@@ -130,7 +137,7 @@ const PINS: StalePin[] = [
     person: 'drogo',
     at: 69,
     through: 344,
-    showFrom: 10,
+    shared: { type: { en: [10, 73], it: [10, 73] } },
     snapshot: true,
     type: { en: 'Late khal', it: 'Khal defunto' },
     words: {
@@ -183,7 +190,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 344,
-    showFrom: 9,
+    shared: { words: { en: [9, 73] } },
     retyped: false,
     opens: true,
     type: { en: 'Man he beheaded', it: 'Uomo decapitato da lui' },
@@ -246,7 +253,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 109,
-    showFrom: 9,
+    shared: { words: { en: [9, 13] } },
     retyped: false,
     opens: true,
     type: { en: 'Man he had beheaded', it: 'Uomo fatto decapitare da lui' },
@@ -268,7 +275,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 50,
     through: 65,
-    showFrom: 7,
+    shared: { words: { en: [7, 8] } },
     retyped: false,
     opens: true,
     type: { en: 'Prisoner', it: 'Prigioniero' },
@@ -289,7 +296,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 98,
-    showFrom: 9,
+    shared: { words: { en: [9, 12] } },
     retyped: false,
     opens: true,
     type: { en: 'Prisoner', it: 'Prigioniero' },
@@ -370,7 +377,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 81,
-    showFrom: 9,
+    shared: { words: { en: [9, 19] } },
     retyped: false,
     opens: true,
     type: { en: 'Prisoner', it: 'Prigioniero' },
@@ -392,7 +399,10 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 344,
-    showFrom: 9,
+    shared: {
+      card: { en: [9, 73], it: [9, 73] },
+      words: { en: [9, 73], it: [9, 73] },
+    },
     retyped: false,
     opens: true,
     type: { en: 'Brother', it: 'Fratello' },
@@ -440,7 +450,10 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 71,
     through: 79,
-    showFrom: 9,
+    shared: {
+      card: { en: [10, 10], it: [10, 10] },
+      words: { en: [10, 10], it: [10, 10] },
+    },
     retyped: false,
     opens: true,
     type: { en: 'Father', it: 'Padre' },
@@ -462,7 +475,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 74,
-    showFrom: 9,
+    shared: { type: { it: [9, 11] } },
     type: {
       en: 'Late lord of Winterfell',
       it: 'Defunto lord di Grande Inverno',
@@ -485,7 +498,10 @@ const PINS: StalePin[] = [
     person: 'jeor-mormont',
     at: 177,
     through: 260,
-    showFrom: 24,
+    shared: {
+      card: { en: [24, 73], it: [24, 73] },
+      words: { en: [24, 73], it: [24, 73] },
+    },
     retyped: false,
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
@@ -507,7 +523,10 @@ const PINS: StalePin[] = [
     person: 'jeor-mormont',
     at: 177,
     through: 344,
-    showFrom: 24,
+    shared: {
+      card: { en: [24, 46], it: [24, 46] },
+      words: { en: [24, 46], it: [24, 46] },
+    },
     retyped: false,
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
@@ -581,7 +600,10 @@ const PINS: StalePin[] = [
     person: 'jeor-mormont',
     at: 177,
     through: 240,
-    showFrom: 24,
+    shared: {
+      card: { en: [24, 73], it: [24, 73] },
+      words: { en: [24, 73], it: [24, 73] },
+    },
     retyped: false,
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
@@ -642,7 +664,7 @@ const PINS: StalePin[] = [
     person: 'jeor-mormont',
     at: 177,
     through: 344,
-    showFrom: 24,
+    shared: { card: { en: [24, 73] }, words: { en: [24, 73] } },
     snapshot: true,
     showType: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
@@ -698,7 +720,11 @@ const PINS: StalePin[] = [
     person: 'jeor-mormont',
     at: 177,
     through: 344,
-    showFrom: 24,
+    shared: {
+      card: { en: [24, 73], it: [24, 73] },
+      type: { en: [24, 73], it: [24, 73] },
+      words: { en: [24, 73], it: [24, 73] },
+    },
     snapshot: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
@@ -926,7 +952,10 @@ const PINS: StalePin[] = [
     person: 'lysa-arryn',
     at: 224,
     through: 344,
-    showFrom: 37,
+    shared: {
+      card: { en: [37, 73], it: [37, 73] },
+      words: { en: [37, 73], it: [37, 73] },
+    },
     snapshot: true,
     retyped: false,
     type: { en: 'Liege lady', it: 'Signora' },
@@ -976,7 +1005,7 @@ const PINS: StalePin[] = [
     person: 'mance-rayder',
     at: 282,
     through: 302,
-    showFrom: 41,
+    shared: { type: { en: [41, 73], it: [41, 73] } },
     snapshot: true,
     type: { en: 'Late king', it: 'Re defunto' },
     words: {
@@ -1017,7 +1046,7 @@ const PINS: StalePin[] = [
     person: 'mance-rayder',
     at: 282,
     through: 302,
-    showFrom: 41,
+    shared: { type: { en: [41, 73], it: [41, 73] } },
     snapshot: true,
     type: { en: 'Late king', it: 'Re defunto' },
     words: {
@@ -1195,7 +1224,7 @@ const PINS: StalePin[] = [
     person: 'robb-stark',
     at: 195,
     through: 344,
-    showFrom: 29,
+    shared: { type: { en: [29, 73], it: [29, 73] } },
     type: { en: 'Late king', it: 'Re defunto' },
   },
   {
@@ -1203,7 +1232,7 @@ const PINS: StalePin[] = [
     person: 'robb-stark',
     at: 195,
     through: 344,
-    showFrom: 29,
+    shared: { type: { en: [29, 73], it: [29, 73] } },
     type: { en: 'Late king', it: 'Re defunto' },
   },
   {
@@ -1218,7 +1247,7 @@ const PINS: StalePin[] = [
     person: 'robb-stark',
     at: 195,
     through: 344,
-    showFrom: 29,
+    shared: { type: { en: [29, 73], it: [29, 73] } },
     type: { en: 'Late king', it: 'Re defunto' },
   },
   {
@@ -1389,6 +1418,29 @@ function pinnedAt({
 
 const SNAPSHOTS = PINS.filter(({ snapshot }) => snapshot === true)
 
+const SHARED = PINS.flatMap(({ shared = {}, ...pin }) =>
+  Object.entries(shared).flatMap(([part, spans]) =>
+    Object.entries(spans).map(([locale, [first, last]]) => ({
+      ...pin,
+      first,
+      last,
+      locale,
+      part,
+    })),
+  ),
+)
+
+/** Whether the show gives a pin's part the books' way at an episode. */
+function sharedAt(
+  { shared }: StalePin,
+  part: SharedPart,
+  [locale, count]: [Locale, number],
+): boolean {
+  const span = shared?.[part]?.[locale]
+
+  return span !== undefined && count >= span[0] && count <= span[1]
+}
+
 const SHOWN = PINS.filter((pin): pin is ShownPin => pin.show !== undefined)
 
 const SPLITS = SHOWN.filter(({ split }) => split === true)
@@ -1519,12 +1571,17 @@ describe.each(LOCALES)(
     )
 
     // The show keeps every card it had: a new type or new words never reach
-    // an episode reader before `showFrom`. Every earlier episode is read, so
-    // an entry that lost its `source` shows here.
+    // an episode reader, but in the episodes `shared` marks. Every other
+    // episode is read, so an entry that lost its `source` shows here.
     it.each(RETYPED.filter(({ showType }) => showType === undefined))(
       'keeps $owner’s chapter-$at type on $person out of the show',
-      ({ owner, person, type, showFrom }) => {
-        for (let count = 1; count < (showFrom ?? SHOW_END + 1); count += 1) {
+      (pin) => {
+        const { owner, person, type } = pin
+
+        for (let count = 1; count <= SHOW_END; count += 1) {
+          if (sharedAt(pin, 'type', [locale, count])) {
+            continue
+          }
           expect(
             typeOn([owner, person], ['episode', count], locale),
             `episode ${String(count)}`,
@@ -1535,8 +1592,13 @@ describe.each(LOCALES)(
 
     it.each(WORDED)(
       'keeps $owner’s chapter-$at words on $person out of the show',
-      ({ owner, person, words, showFrom }) => {
-        for (let count = 1; count < (showFrom ?? SHOW_END + 1); count += 1) {
+      (pin) => {
+        const { owner, person, words } = pin
+
+        for (let count = 1; count <= SHOW_END; count += 1) {
+          if (sharedAt(pin, 'words', [locale, count])) {
+            continue
+          }
           expect(
             cardOn([owner, person], ['episode', count], locale) ?? '',
             `episode ${String(count)}`,
@@ -1547,14 +1609,61 @@ describe.each(LOCALES)(
 
     it.each(PINS)(
       'keeps $owner’s chapter-$at card on $person out of the show',
-      ({ owner, person, at, showFrom }) => {
+      (pin) => {
+        const { owner, person, at } = pin
         const card = cardAt([owner, person], ['chapter', at], locale)
 
-        for (let count = 1; count < (showFrom ?? SHOW_END + 1); count += 1) {
+        for (let count = 1; count <= SHOW_END; count += 1) {
+          if (sharedAt(pin, 'card', [locale, count])) {
+            continue
+          }
           expect(
             cardAt([owner, person], ['episode', count], locale),
             `episode ${String(count)}`,
           ).not.toBe(card)
+        }
+      },
+    )
+
+    // A span `shared` marks is true in every episode it names, so a stale
+    // mark cannot hide a book card leaking into the show.
+    const spans = (part: SharedPart): typeof SHARED =>
+      SHARED.filter((span) => span.locale === locale && span.part === part)
+
+    it.each(spans('type'))(
+      'gives $owner’s type on $person the books’ way in the show from $first to $last',
+      ({ owner, person, type, first, last }) => {
+        for (let count = first; count <= last; count += 1) {
+          expect(
+            typeOn([owner, person], ['episode', count], locale),
+            `episode ${String(count)}`,
+          ).toBe(type[locale])
+        }
+      },
+    )
+
+    it.each(spans('words'))(
+      'gives $owner’s words on $person the books’ way in the show from $first to $last',
+      ({ owner, person, words, first, last }) => {
+        for (let count = first; count <= last; count += 1) {
+          expect(
+            cardOn([owner, person], ['episode', count], locale),
+            `episode ${String(count)}`,
+          ).toContain(words?.[locale] ?? '-')
+        }
+      },
+    )
+
+    it.each(spans('card'))(
+      'gives $owner’s card on $person the books’ way in the show from $first to $last',
+      ({ owner, person, at, first, last }) => {
+        const card = cardAt([owner, person], ['chapter', at], locale)
+
+        for (let count = first; count <= last; count += 1) {
+          expect(
+            cardAt([owner, person], ['episode', count], locale),
+            `episode ${String(count)}`,
+          ).toBe(card)
         }
       },
     )

@@ -2758,8 +2758,8 @@ const links = {
       it: 'Ranger al cui seguito era partito',
     },
     summary: {
-      en: 'The ranger at the head of the party Othor rode out with. Benjen never came back to Castle Black.',
-      it: 'Il ranger alla guida del gruppo con cui Othor era partito in perlustrazione. Benjen non è mai tornato a Castello Nero.',
+      en: 'The ranger at the head of the party Othor rode out with. Benjen did not return to Castle Black with the party.',
+      it: 'Il ranger alla guida del gruppo con cui Othor era partito in perlustrazione. Benjen non è rientrato a Castello Nero con il gruppo.',
     },
   },
   otrJafer: {
@@ -2854,8 +2854,8 @@ const links = {
       it: 'Ranger al cui seguito era partito',
     },
     summary: {
-      en: 'The ranger at the head of the party Jafer rode out with. Benjen never came back to Castle Black.',
-      it: 'Il ranger alla guida del gruppo con cui Jafer era partito in perlustrazione. Benjen non è mai tornato a Castello Nero.',
+      en: 'The ranger at the head of the party Jafer rode out with. Benjen did not return to Castle Black with the party.',
+      it: 'Il ranger alla guida del gruppo con cui Jafer era partito in perlustrazione. Benjen non è rientrato a Castello Nero con il gruppo.',
     },
   },
   jafJaremy: {
