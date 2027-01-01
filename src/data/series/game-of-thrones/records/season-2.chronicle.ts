@@ -2141,7 +2141,7 @@ export const season2Chronicles = {
       [66, 344],
       { it: 'Mandata ad Approdo del Re', en: 'Sent to King’s Landing' },
       {
-        it: 'Una lettera di [[cersei-lannister|Cersei]] arriva a Grande Inverno e chiede un incontro. Brienne consiglia a [[sansa-stark|Sansa]] di non andare, e Sansa decide di mandare Brienne ad Approdo del Re al suo posto, perché Brienne sa come ragionare con [[jaime-lannister|Jaime]]. Brienne non vuole lasciare Sansa sola con [[petyr-baelish|Ditocorto]], che potrebbe comprare le guardie di Sansa. Brienne si offre di lasciarle [[podrick-payne|Podrick]], che con la spada è migliorato, ma Sansa dice di sapersela cavare da sola.',
+        it: 'Una lettera di [[cersei-lannister|Cersei]] arriva a Grande Inverno e chiede un incontro. Brienne consiglia a [[sansa-stark|Sansa]] di non andare, e Sansa decide di mandare Brienne ad Approdo del Re al suo posto, perché Brienne sa come ragionare con [[jaime-lannister|Jaime]]. Brienne non vuole lasciare Sansa sola con [[petyr-baelish|Ditocorto]], che forse sta già comprando le guardie di Sansa. Brienne si offre di lasciarle [[podrick-payne|Podrick]], che con la spada è migliorato, ma Sansa dice di sapersela cavare da sola.',
         en: 'A letter from [[cersei-lannister|Cersei]] reaches Winterfell, calling for a parley. Brienne advises [[sansa-stark|Sansa]] not to go, and Sansa decides to send Brienne to King’s Landing in her place, since Brienne can reason with [[jaime-lannister|Jaime]]. Brienne does not want to leave Sansa alone with [[petyr-baelish|Littlefinger]], who may be buying off Sansa’s guards. Brienne offers to leave [[podrick-payne|Podrick]], whose swordplay has improved, but Sansa says she can look after herself.',
       },
     ),
@@ -4461,8 +4461,8 @@ export const season2Chronicles = {
       [61, 344],
       { it: 'Sconosciuti al cancello', en: 'Strangers at the gate' },
       {
-        it: 'A capo dei Guardiani della notte a Castello Nero, Edd esce con alcuni confratelli armati incontro a due sconosciuti al cancello, e chiede se siano bruti. [[meera-reed|Meera Reed]] dice il suo nome e quello di [[bran-stark|Bran]], ma Edd chiede una prova. Bran sa che Edd ha combattuto al Pugno dei Primi Uomini e ad Aspra Dimora, e che ha visto l’esercito dei morti. Edd li fa entrare, con uno sguardo inquieto alle terre oltre la Barriera.',
-        en: 'At the head of the Night’s Watch at Castle Black, Edd goes out with armed brothers to meet two strangers at the gate, and asks whether they are wildlings. [[meera-reed|Meera Reed]] gives her name and [[bran-stark|Bran]]’s, but Edd asks for proof. Bran knows that Edd fought at Hardhome, and before that on the Fist of the First Men, and that Edd has faced the army of the dead. Edd lets them in, with an uneasy look at the lands beyond the Wall.',
+        it: 'A capo dei Guardiani della notte a Castello Nero, Edd esce con alcuni confratelli armati incontro a due sconosciuti al cancello, e chiede se siano bruti. [[meera-reed|Meera Reed]] dice il suo nome e quello di [[bran-stark|Bran]], ma Edd chiede una prova. Bran sa che Edd era al Pugno dei Primi Uomini e ad Aspra Dimora, e che Edd ha visto l’esercito dei morti. Edd li fa entrare, con uno sguardo inquieto alle terre oltre la Barriera.',
+        en: 'At the head of the Night’s Watch at Castle Black, Edd goes out with armed brothers to meet two strangers at the gate, and asks whether they are wildlings. [[meera-reed|Meera Reed]] gives her name and [[bran-stark|Bran]]’s, but Edd asks for proof. Bran knows that Edd was at Hardhome, and before that on the Fist of the First Men, and that Edd has seen the army of the dead. So Edd lets them in, with an uneasy look at the lands beyond the Wall.',
       },
     ),
   ],

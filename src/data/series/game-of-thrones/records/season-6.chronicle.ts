@@ -323,10 +323,18 @@ export const season6Chronicles = {
       },
     ),
     onScreen(
+      [64, 344],
+      { it: 'Una sedia per Bran', en: 'A chair for Bran' },
+      {
+        it: 'Il maestro Wolkan ha costruito una sedia a rotelle per [[bran-stark|Bran]], così che Bran possa spostarsi più facilmente per Grande Inverno. Quando [[meera-reed|Meera]] viene a salutare Bran prima di partire e nota la sedia nuova, Bran le spiega che l’ha costruita Wolkan. A Meera la sedia sembra una buona idea.',
+        en: 'Maester Wolkan has built a wheeled chair for [[bran-stark|Bran]], so that Bran can move around Winterfell more easily. When [[meera-reed|Meera]] comes to say goodbye and notices the new chair, Bran tells her that Wolkan made it for him. Meera thinks the chair is a good idea.',
+      },
+    ),
+    onScreen(
       [65, 344],
       { it: 'Corvi e una copia', en: 'Ravens and a copy' },
       {
-        it: 'Tornato da una visione dell’esercito dei morti, [[bran-stark|Bran]] dice al maestro Wolkan di mandare subito dei corvi. Più tardi, alla porta della propria stanza, [[petyr-baelish|Ditocorto]] chiede a Wolkan se sia davvero l’unica copia, e Wolkan gli assicura di sì. [[arya-stark|Arya]], nascosta lì vicino, li sente, e poco dopo trova nella stanza di Petyr una lettera che [[sansa-stark|Sansa]] scrisse tempo fa a Robb.',
+        it: 'Dopo aver visto l’esercito dei morti con gli occhi dei corvi, [[bran-stark|Bran]] dice al maestro Wolkan di mandare subito dei corvi. Più tardi, alla porta della propria stanza, [[petyr-baelish|Ditocorto]] chiede a Wolkan se sia davvero l’unica copia, e Wolkan gli assicura di sì. [[arya-stark|Arya]], nascosta lì vicino, li sente, e poco dopo trova nella stanza di Petyr una lettera che [[sansa-stark|Sansa]] scrisse tempo fa a Robb.',
         en: 'Back from watching the dead through the eyes of ravens, [[bran-stark|Bran]] tells Maester Wolkan to send ravens at once. Later, at the door of Petyr’s room, [[petyr-baelish|Littlefinger]] asks Wolkan whether it is truly the only copy, and Wolkan assures him that it is. [[arya-stark|Arya]], hidden nearby, overhears them, and soon finds in Petyr’s room a letter that [[sansa-stark|Sansa]] wrote to Robb long ago.',
       },
     ),

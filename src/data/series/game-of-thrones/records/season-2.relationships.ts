@@ -13111,8 +13111,8 @@ const north7 = {
     character: 'sandor-clegane',
     type: { en: 'Old opponent', it: 'Vecchio avversario' },
     summary: {
-      en: 'The Hound, whom she once fought over Arya. At the Dragonpit the two agree that each fought to protect her, and Brienne tells him that Arya no longer needs looking after.',
-      it: 'Il Mastino, contro cui un tempo Brienne si è battuta per Arya. Alla Fossa del Drago i due convengono di essersi battuti entrambi per proteggerla, e Brienne gli dice che Arya non ha più bisogno di essere protetta.',
+      en: 'The Hound, whom she once fought over Arya. On the way to the Dragonpit the two agree that each fought to protect her, and Brienne tells him that Arya no longer needs looking after.',
+      it: 'Il Mastino, contro cui un tempo Brienne si è battuta per Arya. Mentre vanno alla Fossa del Drago, i due convengono di essersi battuti entrambi per proteggerla, e Brienne gli dice che Arya non ha più bisogno di essere protetta.',
     },
   },
   briPodrick67: {
@@ -13140,8 +13140,8 @@ const north7 = {
       it: 'Lord Comandante facente funzione',
     },
     summary: {
-      en: 'The head of the Night’s Watch, who asks who they are at the gate. Meera gives their names, and Edd lets them in once Bran speaks of the battles Edd fought.',
-      it: 'Il capo dei Guardiani della notte, che al cancello chiede chi siano. Meera dice i loro nomi, ed Edd li fa entrare quando Bran parla delle battaglie che Edd ha combattuto.',
+      en: 'The head of the Night’s Watch, who asks who they are at the gate. Meera gives their names, and Edd lets them in once Bran speaks of the battles Edd lived through.',
+      it: 'Il capo dei Guardiani della notte, che al cancello chiede chi siano. Meera dice i loro nomi, ed Edd li fa entrare quando Bran parla delle battaglie a cui Edd è sopravvissuto.',
     },
   },
   meEdd70: {
@@ -13151,8 +13151,8 @@ const north7 = {
       it: 'Defunto Lord Comandante facente funzione',
     },
     summary: {
-      en: 'Edd, then head of the Night’s Watch, who asks who they are at the gate. Meera gives their names, and Edd lets them in once Bran speaks of the battles Edd fought.',
-      it: 'Edd, allora capo dei Guardiani della notte, che al cancello chiede chi siano. Meera dice i loro nomi, ed Edd li fa entrare quando Bran parla delle battaglie che Edd ha combattuto.',
+      en: 'Edd, then head of the Night’s Watch, who asks who they are at the gate. Meera gives their names, and Edd lets them in once Bran speaks of the battles Edd lived through.',
+      it: 'Edd, allora capo dei Guardiani della notte, che al cancello chiede chi siano. Meera dice i loro nomi, ed Edd li fa entrare quando Bran parla delle battaglie a cui Edd è sopravvissuto.',
     },
   },
   meBran63: {

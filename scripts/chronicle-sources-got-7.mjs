@@ -352,6 +352,10 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_63,
       note: 'Show: the At Winterfell synopsis (GOT703): Sansa and Petyr learning from Wolkan of about 4,000 bushels of wheat, not enough for the winter, and the granaries. The Wolkan page (season 7) has him agree that there is not enough food and promise to consult Maester Luwin’s notes on the longest winter of the past century. No book tells the season, so 344 orders it.',
     },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the Wolkan page, season 7 (GOT704): Wolkan builds a wheelchair for the returned Bran so that he can move around Winterfell more easily, and Meera asks about it and calls it a good idea. The At Winterfell synopsis (GOT704) has Meera notice the new wheelchair and Bran explain that Maester Wolkan built it for him. No book tells the season, so 344 orders it.',
+    },
     '65:344': {
       source: EPISODE_65,
       note: 'Show: the At Winterfell synopsis (GOT705): Bran, back from warging into the ravens and seeing the army of the dead, telling Wolkan that they need to send ravens at once; Petyr at his quarters asking Wolkan whether this is the only copy and Wolkan assuring him, Arya eavesdropping, and the scroll she finds in Petyr’s chamber, Sansa’s old letter to Robb. No book tells the season, so 344 orders it.',
