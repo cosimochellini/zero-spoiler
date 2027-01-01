@@ -201,6 +201,9 @@ const STEPS: Step[] = [
   ['dobby', 'affiliation', 35, null, 2, 'None. He served the Malfoys'],
   ['dobby', 'status', 19, null, 2, 'alive'],
   ['dobby', 'redrawing', 35, null, 2, 'art'],
+  ['godric-gryffindor', 'redrawing', 35, null, 2, 'art'],
+  ['moaning-myrtles-bathroom', 'redrawing', 33, null, 2, 'art'],
+  ['salazar-slytherin', 'redrawing', 34, null, 2, 'art'],
   ['gilderoy-lockhart', 'role', 20, null, 2, 'Author'],
   [
     'gilderoy-lockhart',

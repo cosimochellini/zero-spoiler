@@ -39045,14 +39045,6 @@ const north7 = {
       it: 'La sua spada giurata. Quando arriva una lettera di Cersei, Sansa manda Brienne ad Approdo del Re al posto suo. Brienne la mette in guardia da Ditocorto e le offre di lasciarle Podrick; Sansa risponde che sa badare a sé stessa.',
     },
   },
-  saBrienne73: {
-    character: 'brienne-of-tarth',
-    type: { en: 'Former sworn sword', it: 'Ex spada giurata' },
-    summary: {
-      en: 'Her sworn sword, until Brienne becomes Lady Commander of Bran’s Kingsguard. When a letter comes from Cersei, Sansa sends Brienne to King’s Landing in her place. Brienne warns her about Littlefinger and offers to leave Podrick with her; Sansa says she can look after herself.',
-      it: 'La sua spada giurata, finché Brienne non diventa Lady Comandante della Guardia reale di Bran. Quando arriva una lettera di Cersei, Sansa manda Brienne ad Approdo del Re al posto suo. Brienne la mette in guardia da Ditocorto e le offre di lasciarle Podrick; Sansa risponde che sa badare a sé stessa.',
-    },
-  },
   saPetyr67: {
     character: 'petyr-baelish',
     type: { en: 'Accused', it: 'Accusato' },
@@ -40050,14 +40042,6 @@ const kingsLanding7 = {
       it: 'Tyrion, Primo Cavaliere di Daenerys, incontrato da Bronn sulla strada per la Fossa del Drago. Tyrion gli ha detto che la vecchia offerta di raddoppiare qualunque compenso era ancora valida, e i due hanno ammesso che faceva piacere rivedersi.',
     },
   },
-  brnTyrion73: {
-    character: 'tyrion-lannister',
-    type: { en: 'Old friend', it: 'Vecchio amico' },
-    summary: {
-      en: 'Tyrion, then Daenerys’s Hand, whom Bronn met on the way to the Dragonpit. Tyrion said his old offer to double any price still stood, and the two owned that it was good to see each other.',
-      it: 'Tyrion, allora Primo Cavaliere di Daenerys, incontrato da Bronn sulla strada per la Fossa del Drago. Tyrion gli ha detto che la vecchia offerta di raddoppiare qualunque compenso era ancora valida, e i due hanno ammesso che faceva piacere rivedersi.',
-    },
-  },
   brnPodrick67: {
     character: 'podrick-payne',
     type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
@@ -40381,14 +40365,6 @@ const dragonstone7 = {
       it: 'Il suo Primo Cavaliere, che va da solo da Cersei per salvare la tregua e torna con la sua promessa. Sulla nave per il Nord vede Jon entrare nella cabina della regina.',
     },
   },
-  daeTyrion73: {
-    character: 'tyrion-lannister',
-    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
-    summary: {
-      en: 'Tyrion, her Hand until he resigned. He goes alone to Cersei to save the truce and comes back with her promise. On the ship north he sees Jon go into the queen’s cabin.',
-      it: 'Tyrion, suo Primo Cavaliere finché non si è dimesso. Va da solo da Cersei per salvare la tregua e torna con la promessa di lei. Sulla nave per il Nord vede Jon entrare nella cabina della regina.',
-    },
-  },
   daeJorah67: {
     character: 'jorah-mormont',
     type: { en: 'Knight', it: 'Cavaliere' },
@@ -40525,14 +40501,6 @@ const dragonstone7 = {
     summary: {
       en: 'Daenerys Targaryen, the queen he has pledged himself to. At the Dragonpit he will not lie to Cersei about it. Daenerys sails north with him, and on the ship they become lovers.',
       it: 'Daenerys Targaryen, la regina con cui si è schierato. Alla Fossa del Drago Jon non vuole mentire a Cersei su questo. Daenerys salpa per il Nord con lui, e sulla nave diventano amanti.',
-    },
-  },
-  jnDaenerys73: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Late lover', it: 'Amante defunta' },
-    summary: {
-      en: 'Daenerys Targaryen, the queen he pledged himself to. At the Dragonpit he will not lie to Cersei about it. Daenerys sails north with him, and on the ship they become lovers.',
-      it: 'Daenerys Targaryen, la regina con cui si era schierato. Alla Fossa del Drago Jon non vuole mentire a Cersei su questo. Daenerys salpa per il Nord con lui, e sulla nave diventano amanti.',
     },
   },
   jnCersei67: {
@@ -40719,14 +40687,6 @@ const dragonstone7 = {
     summary: {
       en: 'The queen he serves as Hand. On the ship north, on his way to speak with her, Tyrion sees Jon go into her cabin, and walks away.',
       it: 'La regina che serve come Primo Cavaliere. Sulla nave per il Nord, mentre va a parlarle, Tyrion vede Jon entrare nella cabina di lei, e se ne va.',
-    },
-  },
-  tyDaenerys73: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Queen he served', it: 'Regina che serviva' },
-    summary: {
-      en: 'The queen he served as Hand. On the ship north, on his way to speak with her, Tyrion sees Jon go into her cabin, and walks away.',
-      it: 'La regina che serviva come Primo Cavaliere. Sulla nave per il Nord, mentre va a parlarle, Tyrion vede Jon entrare nella cabina di lei, e se ne va.',
     },
   },
   tyJon67: {
@@ -41906,14 +41866,6 @@ const winterfell8 = {
       it: 'La donna di cui è scudiero. Davanti al fuoco a Grande Inverno, quando Jaime si è offerto di nominarla cavaliere, Podrick le ha fatto un cenno, e Brienne si è inginocchiata.',
     },
   },
-  podBrienne73: {
-    character: 'brienne-of-tarth',
-    type: { en: 'Lady he squired for', it: 'Lady di cui era scudiero' },
-    summary: {
-      en: 'The woman he squired for. By the fire at Winterfell, when Jaime offered to knight her, Podrick gave her a nod, and Brienne knelt.',
-      it: 'La donna di cui era scudiero. Davanti al fuoco a Grande Inverno, quando Jaime si è offerto di nominarla cavaliere, Podrick le ha fatto un cenno, e Brienne si è inginocchiata.',
-    },
-  },
 } satisfies Record<string, Relationship>
 
 /**
@@ -42358,6 +42310,348 @@ const roadSouth8 = {
     summary: {
       en: 'Brienne, who spoke for him before Daenerys. Jaime knighted her by the fire, and after the battle they became lovers. When word came of the ambush off Dragonstone, Jaime rode south in the night to go back to Cersei. Brienne begged him to stay, and wept as he left.',
       it: 'Brienne, che ha parlato in favore di Jaime davanti a Daenerys. Jaime l’ha nominata cavaliere davanti al fuoco, e dopo la battaglia sono diventati amanti. Quando è arrivata la notizia dell’agguato al largo di Roccia del Drago, Jaime è partito di notte verso sud per tornare da Cersei. Brienne lo ha supplicato di restare, e ha pianto vedendolo partire.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Season 8, the aftermath (#2658): the season-8 snapshots of the returning
+ * characters at "The Iron Throne" (73), the show's last episode: Tyrion's
+ * resignation, Daenerys's death, the throne melted, the Dragonpit council
+ * that chooses Bran, the North's independence, Jon sent to the Night's
+ * Watch, the Starks' farewell, King Bran's small council, and Jon beyond the
+ * Wall with the free folk. The show only; chapter 344, the books' last, only
+ * orders each entry. Every fact is from the Game of Thrones Wiki's synopsis
+ * of the episode (revision 742992); earlier facts a card repeats come from
+ * the cards it replaces. The inventory is
+ * docs/content-provenance/game-of-thrones-season-8-aftermath.md. Daenerys
+ * dies here, and Cersei and Jaime at 72, so no card gives them a living
+ * title. Jon is no king, and Bran's, Sansa's and the small council's titles
+ * follow their role steps.
+ */
+const aftermath8 = {
+  // "Queen of the ashes": Jon begs Daenerys for mercy in the throne room,
+  // tells her that she is his queen, and stabs her as they kiss.
+  daeJon73: {
+    character: 'jon-snow',
+    type: {
+      en: 'Lover and nephew who killed her',
+      it: 'Amante e nipote che l’ha uccisa',
+    },
+    summary: {
+      en: 'Jon Snow, son of Lyanna Stark and Daenerys’s brother Rhaegar. After she burned King’s Landing, Jon found her in the throne room and begged her to spare Tyrion and the city’s people. Daenerys asked Jon to help her break the wheel. He told her that she was his queen, then stabbed her through the heart as they kissed.',
+      it: 'Jon Snow, figlio di Lyanna Stark e di Rhaegar, il fratello di Daenerys. Dopo il rogo di Approdo del Re, Jon ha raggiunto Daenerys nella sala del trono e l’ha supplicata di risparmiare Tyrion e la gente della città. Daenerys ha chiesto a Jon di aiutarla a spezzare la ruota. Jon le ha detto che era la sua regina, poi, mentre si baciavano, l’ha pugnalata al cuore.',
+    },
+  },
+  // "Queen of the ashes": before her army Daenerys accuses Tyrion of treason
+  // for freeing Jaime; he resigns, discarding his Hand's brooch, and she has
+  // him arrested.
+  daeTyrion73: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
+    summary: {
+      en: 'Tyrion, her Hand until he resigned. Before her army Daenerys accused him of treason for freeing Jaime. Tyrion took off his Hand’s pin and threw it away, and Daenerys had him arrested.',
+      it: 'Tyrion, suo Primo Cavaliere finché non si è dimesso. Davanti all’esercito Daenerys lo ha accusato di tradimento per aver liberato Jaime. Tyrion si è tolto la spilla di Primo Cavaliere e l’ha gettata via, e Daenerys lo ha fatto arrestare.',
+    },
+  },
+  // "Queen of the ashes": Grey Worm executes the Lannister prisoners on
+  // Daenerys's orders; before the army she names him commander of all her
+  // forces and Master of War.
+  daeGreyWorm73: {
+    character: 'grey-worm',
+    type: {
+      en: 'Commander of the Unsullied',
+      it: 'Comandante degli Immacolati',
+    },
+    summary: {
+      en: 'Grey Worm, who led the Unsullied for her. After the sack of King’s Landing he executed the Lannister prisoners on her orders, and before the army Daenerys named him commander of all her forces and Master of War.',
+      it: 'Verme Grigio, che guidava gli Immacolati per lei. Dopo il sacco di Approdo del Re, Verme Grigio ha giustiziato i prigionieri Lannister per ordine di Daenerys, e davanti all’esercito Daenerys lo ha nominato comandante di tutte le sue forze e maestro della guerra.',
+    },
+  },
+  // "Queen of the ashes": Drogon lands with Daenerys at the gates; after her
+  // death he tries to wake her, melts the Iron Throne and flies away with
+  // her body.
+  daeDrogon73: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'Drogon, the last of her three dragons. Riding him, Daenerys burned King’s Landing, and he brought her to the city gates to address her army. When Jon killed her, Drogon melted the Iron Throne with his fire and flew away with her body.',
+      it: 'Drogon, l’ultimo dei suoi tre draghi. In groppa a Drogon Daenerys ha bruciato Approdo del Re, e Drogon l’ha portata alle porte della città, dove Daenerys ha parlato all’esercito. Quando Jon ha ucciso Daenerys, Drogon ha fuso il Trono di Spade con il suo fuoco ed è volato via con il corpo di lei.',
+    },
+  },
+  // "Queen of the ashes": Tyrion urges Jon to stop Daenerys; in the throne
+  // room Jon begs her for mercy, then kills her, and Drogon spares him.
+  jnDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Lover and aunt he killed', it: 'Amante e zia uccisa da lui' },
+    summary: {
+      en: 'Daenerys Targaryen, the queen he bent the knee to. After she burned King’s Landing, Tyrion urged Jon to stop her. In the throne room Jon begged her for mercy, and she refused. Jon told her that she was his queen, and stabbed her through the heart as they kissed. Drogon spared Jon, and melted the Iron Throne.',
+      it: 'Daenerys Targaryen, la regina davanti a cui Jon si è inginocchiato. Dopo il rogo di Approdo del Re, Tyrion ha spinto Jon a fermare Daenerys. Nella sala del trono Jon l’ha supplicata di avere pietà, e Daenerys ha rifiutato. Jon le ha detto che era la sua regina, e mentre si baciavano l’ha pugnalata al cuore. Drogon ha risparmiato Jon, e ha fuso il Trono di Spade.',
+    },
+  },
+  // "Queen of the ashes": Tyrion, in prison, tells Jon that Daenerys will not
+  // stop and that he must choose; "The Great Council": Tyrion tells Jon in
+  // his cell that he is to be sent to the Night's Watch.
+  jnTyrion73: {
+    character: 'tyrion-lannister',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Tyrion Lannister. Imprisoned by Daenerys, Tyrion told Jon that she would never stop, and that Jon had to choose. After Jon killed her, Tyrion, now King Bran’s Hand, came to Jon’s cell to tell him that Jon would be sent to the Night’s Watch.',
+      it: 'Tyrion Lannister. Prigioniero di Daenerys, Tyrion ha detto a Jon che lei non si sarebbe mai fermata, e che Jon doveva scegliere. Dopo che Jon ha ucciso Daenerys, Tyrion, ormai Primo Cavaliere di re Bran, è andato nella cella di Jon a dirgli che Jon sarebbe stato mandato ai Guardiani della notte.',
+    },
+  },
+  // "Queen of the ashes": Arya warns Jon that Daenerys knows who he is;
+  // "A dream of spring": at the harbour she tells him she is sailing west of
+  // Westeros, he asks about Needle, and they embrace.
+  jnArya73: {
+    character: 'arya-stark',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'Raised as his half-sister. In King’s Landing Arya warned Jon that Daenerys knew who Jon really was, and would see him as a threat. When Jon left for the Night’s Watch, Arya told him at the harbour that she was sailing west of Westeros. Jon asked whether she still had Needle, and they embraced.',
+      it: 'Cresciuta come sua sorellastra. Ad Approdo del Re Arya ha avvertito Jon che Daenerys sapeva chi era davvero Jon, e lo avrebbe visto come una minaccia. Quando Jon è partito per i Guardiani della notte, al porto Arya gli ha detto che sarebbe salpata a ovest di Westeros. Jon le ha chiesto se aveva ancora Ago, e si sono abbracciati.',
+    },
+  },
+  // "A dream of spring": at the harbour Sansa asks Jon's forgiveness; he
+  // tells her she has won the North its independence; she is crowned Queen
+  // in the North at Winterfell.
+  jnSansa73: {
+    character: 'sansa-stark',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'Raised as his half-sister. At the harbour, before Jon left for the Night’s Watch, Sansa asked him to forgive her. Jon told her that Sansa had won the North its independence, and that Eddard’s daughter would speak for the North. Sansa was crowned Queen in the North at Winterfell.',
+      it: 'Cresciuta come sua sorellastra. Al porto, prima che Jon partisse per i Guardiani della notte, Sansa gli ha chiesto perdono. Jon le ha detto che Sansa aveva ottenuto l’indipendenza del Nord, e che la figlia di Eddard avrebbe parlato per il Nord. Sansa è stata incoronata Regina del Nord a Grande Inverno.',
+    },
+  },
+  // "A dream of spring": Jon reaches Castle Black, where Tormund is on the
+  // walls, and the two lead the free folk beyond the Wall.
+  jnTormund73: {
+    character: 'tormund',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Tormund, the wildling chief. When Jon reached Castle Black, sent back to the Night’s Watch, Tormund was on the walls. Jon and Tormund led the free folk out through the gate and beyond the Wall.',
+      it: 'Tormund, capo dei bruti. Quando Jon è arrivato a Castello Nero, rimandato ai Guardiani della notte, Tormund era sulle mura. Jon e Tormund hanno guidato insieme il popolo libero fuori dal cancello e oltre la Barriera.',
+    },
+  },
+  // "Queen of the ashes": Tyrion resigns and is arrested, then urges Jon to
+  // stop Daenerys, and Jon kills her.
+  tyDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen he served as Hand. When she accused him of treason for freeing Jaime, Tyrion resigned, throwing away his Hand’s pin, and she had him arrested. From his cell Tyrion urged Jon to stop Daenerys, and Jon killed her.',
+      it: 'La regina che serviva come Primo Cavaliere. Quando Daenerys lo ha accusato di tradimento per aver liberato Jaime, Tyrion si è dimesso gettando via la spilla di Primo Cavaliere, e Daenerys lo ha fatto arrestare. Dalla cella Tyrion ha spinto Jon a fermare Daenerys, e Jon l’ha uccisa.',
+    },
+  },
+  // "Queen of the ashes" and "The Great Council": Tyrion's talks with Jon in
+  // prison, before and after Daenerys's death.
+  tyJon73: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Jon Snow. Tyrion, imprisoned by Daenerys, told Jon that she would never stop, and that Jon had to choose. After Jon killed her, King Bran sent Jon to the Night’s Watch, and Tyrion went to Jon’s cell to tell him.',
+      it: 'Jon Snow. Prigioniero di Daenerys, Tyrion ha detto a Jon che lei non si sarebbe mai fermata, e che Jon doveva scegliere. Dopo che Jon ha ucciso Daenerys, re Bran ha mandato Jon ai Guardiani della notte, e Tyrion è andato nella cella di Jon a dirglielo.',
+    },
+  },
+  // "Queen of the ashes": in the ruins of the Red Keep Tyrion finds Jaime's
+  // golden hand, then Cersei's and Jaime's bodies, and weeps.
+  tyJaime73: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother. Before the battle Tyrion had freed Jaime, so that Jaime could take Cersei out of King’s Landing. In the ruins of the Red Keep Tyrion found Jaime’s golden hand, then the bodies of Cersei and Jaime under the rubble, and wept.',
+      it: 'Suo fratello. Prima della battaglia Tyrion aveva liberato Jaime, perché Jaime portasse Cersei fuori da Approdo del Re. Tra le rovine della Fortezza Rossa Tyrion ha trovato la mano d’oro di Jaime, poi sotto le macerie i corpi di Cersei e di Jaime, e ha pianto.',
+    },
+  },
+  // "The Great Council": Tyrion proposes Bran as king; Bran names Tyrion his
+  // Hand, so that Tyrion spends his life making up for his mistakes.
+  tyBran73: {
+    character: 'bran-stark',
+    type: {
+      en: 'King he serves as Hand',
+      it: 'Re che serve come Primo Cavaliere',
+    },
+    summary: {
+      en: 'Bran Stark, Eddard’s son. At the Dragonpit Tyrion, still a prisoner, proposed Bran as king, and the lords and ladies there hailed Bran. Bran named Tyrion his Hand, so that Tyrion would spend the rest of his life making up for his mistakes.',
+      it: 'Bran Stark, figlio di Eddard. Alla Fossa del Drago Tyrion, ancora prigioniero, ha proposto Bran come re, e i lord e le lady riuniti hanno acclamato Bran. Bran ha nominato Tyrion suo Primo Cavaliere, perché Tyrion passasse il resto della vita a rimediare ai propri errori.',
+    },
+  },
+  // "A dream of spring": at the small council Sam presents Ebrose's history;
+  // Tyrion asks how it shows him, and Sam says he is not in it. The reverse
+  // of `ebTyrion73` (#2702), in season-8.relationships.ts.
+  tyEbrose73: {
+    character: 'ebrose',
+    type: {
+      en: 'Archmaester whose history leaves Tyrion out',
+      it: 'Arcimaestro il cui libro non nomina Tyrion',
+    },
+    summary: {
+      en: 'An archmaester of the Citadel. At the small council, Samwell Tarly showed Tyrion Ebrose’s history of the wars that followed King Robert’s death. Tyrion asked how the book told of him, and Samwell said that Tyrion was not in it.',
+      it: 'Un arcimaestro della Cittadella. Al concilio ristretto Samwell Tarly ha mostrato a Tyrion la storia di Ebrose sulle guerre seguite alla morte di re Robert. Tyrion ha chiesto come il libro parlasse di lui, e Samwell ha risposto che nel libro Tyrion non era nominato.',
+    },
+  },
+  // "The Great Council": the council chooses Bran; Sansa declares the North
+  // independent and Bran agrees; "A dream of spring": she is crowned at
+  // Winterfell.
+  saBran73: {
+    character: 'bran-stark',
+    type: {
+      en: 'Brother, King of the Six Kingdoms',
+      it: 'Fratello, re dei Sei Regni',
+    },
+    summary: {
+      en: 'Her younger brother. At the Dragonpit the lords and ladies chose Bran as king. Sansa said that Bran would be a good king, but declared that the North would be an independent kingdom again, and Bran agreed. Sansa was crowned Queen in the North at Winterfell.',
+      it: 'Suo fratello minore. Alla Fossa del Drago i lord e le lady riuniti hanno scelto Bran come re. Sansa ha detto che Bran sarebbe stato un buon re, ma ha dichiarato che il Nord sarebbe tornato un regno indipendente, e Bran ha acconsentito. Sansa è stata incoronata Regina del Nord a Grande Inverno.',
+    },
+  },
+  // "The Great Council": Sansa demands Jon from Grey Worm and warns him of
+  // the Northmen; "A dream of spring": she asks Jon's forgiveness at the
+  // harbour.
+  saJon73: {
+    character: 'jon-snow',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Raised as her half-brother. After Jon killed Daenerys, the Unsullied held him prisoner. At the Dragonpit Sansa demanded to know where Jon was, and warned Grey Worm that thousands of Northmen would not let Jon be harmed. King Bran sent Jon to the Night’s Watch, and at the harbour Sansa asked Jon to forgive her.',
+      it: 'Cresciuto come suo fratellastro. Dopo che Jon ha ucciso Daenerys, gli Immacolati lo hanno tenuto prigioniero. Alla Fossa del Drago Sansa ha preteso di sapere dove fosse Jon, e ha avvertito Verme Grigio che migliaia di uomini del Nord non avrebbero lasciato che a Jon venisse fatto del male. Re Bran ha mandato Jon ai Guardiani della notte, e al porto Sansa ha chiesto perdono a Jon.',
+    },
+  },
+  // "The Long Night" (70): Arya sends Sansa to the crypts; "The Great
+  // Council": Arya threatens Yara; "A dream of spring": Arya tells Jon at the
+  // harbour that she is sailing west.
+  saArya73: {
+    character: 'arya-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her younger sister. As the dead drew near the walls of Winterfell, Arya sent Sansa to the crypts with a dragonglass dagger. At the Dragonpit Arya threatened Yara Greyjoy, who demanded Jon’s death. When the Stark siblings said goodbye to Jon at the harbour, Arya said that she was sailing west of Westeros.',
+      it: 'Sua sorella minore. Quando i morti si sono avvicinati alle mura di Grande Inverno, Arya ha mandato Sansa nelle cripte con un pugnale di vetro di drago. Alla Fossa del Drago Arya ha minacciato Yara Greyjoy, che chiedeva la morte di Jon. Quando i fratelli Stark hanno salutato Jon al porto, Arya ha detto che sarebbe salpata a ovest di Westeros.',
+    },
+  },
+  // "Queen of the ashes": Arya warns Jon; "The Great Council": she threatens
+  // to cut Yara's throat; "A dream of spring": the farewell at the harbour.
+  aryJon73: {
+    character: 'jon-snow',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Raised as her half-brother. In King’s Landing Arya warned Jon that Daenerys knew who Jon really was, and would see him as a threat. After Jon killed Daenerys, Arya threatened to cut Yara Greyjoy’s throat when Yara demanded Jon’s death. At the harbour Arya told Jon that she was sailing west of Westeros; Jon asked whether she still had Needle, and they embraced.',
+      it: 'Cresciuto come suo fratellastro. Ad Approdo del Re Arya ha avvertito Jon che Daenerys sapeva chi era davvero Jon, e lo avrebbe visto come una minaccia. Dopo che Jon ha ucciso Daenerys, Arya ha minacciato di tagliare la gola a Yara Greyjoy, che chiedeva la morte di Jon. Al porto Arya ha detto a Jon che sarebbe salpata a ovest di Westeros; Jon le ha chiesto se aveva ancora Ago, e si sono abbracciati.',
+    },
+  },
+  // "The Long Night" (70): Arya sends Sansa to the crypts; "The Great
+  // Council" and "A dream of spring": Sansa wins the North's independence
+  // and is crowned.
+  arySansa73: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her elder sister. As the dead drew near the walls of Winterfell, Arya sent Sansa down to the crypts with a dragonglass dagger. At the Dragonpit Sansa won the North its independence from their brother Bran, the new king, and was crowned Queen in the North at Winterfell.',
+      it: 'Sua sorella maggiore. Quando i morti si sono avvicinati alle mura di Grande Inverno, Arya ha mandato Sansa nelle cripte con un pugnale di vetro di drago. Alla Fossa del Drago Sansa ha ottenuto dal fratello Bran, il nuovo re, l’indipendenza del Nord, ed è stata incoronata Regina del Nord a Grande Inverno.',
+    },
+  },
+  // "The Great Council": Tyrion proposes Bran, who names him Hand to make up
+  // for his mistakes, though Tyrion refuses at first.
+  brTyrion73: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand', it: 'Primo Cavaliere' },
+    summary: {
+      en: 'Tyrion Lannister, Daenerys’s former Hand. At the Dragonpit Tyrion, still a prisoner, proposed Bran as king, the boy who became the Three-Eyed Raven, and the lords and ladies there hailed Bran. Bran named Tyrion his Hand, though Tyrion did not want the office, so that Tyrion would spend the rest of his life making up for his mistakes.',
+      it: 'Tyrion Lannister, ex Primo Cavaliere di Daenerys. Alla Fossa del Drago Tyrion, ancora prigioniero, ha proposto come re Bran, il ragazzo diventato il Corvo con tre occhi, e i lord e le lady riuniti hanno acclamato Bran. Bran ha nominato Tyrion suo Primo Cavaliere, anche se Tyrion non voleva la carica, perché Tyrion passasse il resto della vita a rimediare ai propri errori.',
+    },
+  },
+  // "The Great Council": Sansa declares the North independent and Bran
+  // agrees; "A dream of spring": she is crowned at Winterfell.
+  brSansa73: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His elder sister. At the Dragonpit Sansa said that Bran would be a good king, but declared that the North would be an independent kingdom again, and Bran agreed. Sansa was crowned Queen in the North at Winterfell.',
+      it: 'Sua sorella maggiore. Alla Fossa del Drago Sansa ha detto che Bran sarebbe stato un buon re, ma ha dichiarato che il Nord sarebbe tornato un regno indipendente, e Bran ha acconsentito. Sansa è stata incoronata Regina del Nord a Grande Inverno.',
+    },
+  },
+  // "The Great Council": King Bran's compromise sends Jon to the Night's
+  // Watch; "A dream of spring": Jon kneels to Bran at the harbour.
+  brJon73: {
+    character: 'jon-snow',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Raised as his half-brother, the son of Lyanna and Rhaegar. After Jon killed Daenerys, King Bran sent Jon to the Night’s Watch, a compromise that pleased neither the Starks nor the Unsullied. At the harbour Jon knelt to Bran and said he was sorry he had not been there for Bran; Bran answered that Jon had been where he needed to be.',
+      it: 'Cresciuto come suo fratellastro, figlio di Lyanna e di Rhaegar. Dopo che Jon ha ucciso Daenerys, re Bran ha mandato Jon ai Guardiani della notte, un compromesso che non ha accontentato né gli Stark né gli Immacolati. Al porto Jon si è inginocchiato davanti a Bran e si è scusato di non esserci stato quando Bran aveva bisogno di lui; Bran ha risposto che Jon era stato dove doveva essere.',
+    },
+  },
+  // "A dream of spring": Bronn, Lord of Highgarden and master of coin, agrees
+  // to send food from Highgarden, then squabbles with Tyrion over sewers and
+  // brothels. Tyrion offered him Highgarden at 71 (#2634).
+  brnTyrion73: {
+    character: 'tyrion-lannister',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'Tyrion, now King Bran’s Hand, who had promised Bronn Highgarden. On the small council Bronn, Lord of Highgarden and master of coin, agreed to send food from Highgarden. Then Tyrion talked of sewers and Bronn of brothels, and the two squabbled.',
+      it: 'Tyrion, ormai Primo Cavaliere di re Bran, che aveva promesso Alto Giardino a Bronn. Nel concilio ristretto Bronn, lord di Alto Giardino e maestro del conio, ha accettato di mandare viveri da Alto Giardino. Poi Tyrion ha parlato di fogne e Bronn di bordelli, e i due hanno litigato.',
+    },
+  },
+  // "A Knight of the Seven Kingdoms" (69): the knighting by the fire (the Winterfell group's
+  // `podBrienne73`, whose words this card keeps); "A dream of spring":
+  // Brienne leads King Bran's Kingsguard, and Podrick is a knight in it.
+  podBrienne73: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squired for', it: 'Lady di cui era scudiero' },
+    summary: {
+      en: 'The woman he squired for. By the fire at Winterfell, when Jaime offered to knight her, Podrick gave her a nod, and Brienne knelt. Now Brienne is Lady Commander of King Bran’s Kingsguard, and Podrick a knight of it.',
+      it: 'La donna di cui era scudiero. Davanti al fuoco a Grande Inverno, quando Jaime si è offerto di nominarla cavaliere, Podrick le ha fatto un cenno, e Brienne si è inginocchiata. Ora Brienne è Lady Comandante della Guardia reale di re Bran, e Podrick ne è un cavaliere.',
+    },
+  },
+  // "A dream of spring": Bran leaves the small council with Podrick, now a
+  // knight, saying he will look for Drogon himself.
+  podBran73: {
+    character: 'bran-stark',
+    type: { en: 'King he guards', it: 'Re che protegge' },
+    summary: {
+      en: 'Bran Stark, chosen king at the Dragonpit. Podrick, now a knight of the Kingsguard, left the small council with King Bran when Bran said that he would look for Drogon himself.',
+      it: 'Bran Stark, scelto come re alla Fossa del Drago. Podrick, ormai cavaliere della Guardia reale, è uscito dal concilio ristretto con re Bran, quando Bran ha detto che avrebbe cercato Drogon di persona.',
+    },
+  },
+  // "A dream of spring": Sam, Grand Maester, presents Ebrose's history to the
+  // small council (the reverse of `ebSamwell73`, #2702, in
+  // season-8.relationships.ts). The season-7 scenes at the Citadel are
+  // Ebrose's cards' own.
+  smEbrose73: {
+    character: 'ebrose',
+    type: {
+      en: 'Archmaester he worked under',
+      it: 'Arcimaestro per cui ha lavorato',
+    },
+    summary: {
+      en: 'Archmaester Ebrose. At the Citadel Sam helped Ebrose dissect Maester Weyland’s body, cured Jorah’s greyscale against Ebrose’s orders, and was set to copying old manuscripts. As Grand Maester, Sam brought Ebrose’s history of the wars after King Robert’s death to the small council. Sam had helped Ebrose with its title.',
+      it: 'L’arcimaestro Ebrose. Alla Cittadella Sam ha aiutato Ebrose a sezionare il corpo del maestro Weyland, ha curato il morbo grigio di Jorah contro gli ordini di Ebrose, ed Ebrose ha messo Sam a copiare vecchi manoscritti. Da Gran Maestro, Sam ha portato al concilio ristretto la storia di Ebrose sulle guerre seguite alla morte di re Robert. Sam aveva aiutato Ebrose a sceglierne il titolo.',
+    },
+  },
+  // "The Great Council": the lords laugh at Sam's idea of a vote for all the
+  // people; Sam is the first to say aye to Bran. "A dream of spring": Sam is
+  // Grand Maester.
+  smBran73: {
+    character: 'bran-stark',
+    type: { en: 'King he serves', it: 'Re che serve' },
+    summary: {
+      en: 'Bran Stark, who told Sam whose son Jon was. At the Dragonpit the lords laughed at Sam’s idea of letting all the people choose the king, and Sam was then the first to say aye to Bran. Sam serves King Bran as Grand Maester.',
+      it: 'Bran Stark, che ha rivelato a Sam di chi era figlio Jon. Alla Fossa del Drago i lord hanno deriso la proposta di Sam di far scegliere il re a tutto il popolo, e poi Sam è stato il primo ad approvare Bran come re. Sam serve re Bran come Gran Maestro.',
+    },
+  },
+  // "The Great Council": Edmure rises to put himself forward, and Sansa asks
+  // him to sit down.
+  edmSansa73: {
+    character: 'sansa-stark',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Sansa Stark, his sister Catelyn’s daughter. At the Dragonpit, when Edmure rose to put himself forward as king, Sansa asked him to sit down, and Edmure sat back down. Sansa was crowned Queen in the North at Winterfell.',
+      it: 'Sansa Stark, figlia di sua sorella Catelyn. Alla Fossa del Drago, quando Edmure si è alzato per proporsi come re, Sansa gli ha chiesto di sedersi, ed Edmure si è rimesso a sedere. Sansa è stata incoronata Regina del Nord a Grande Inverno.',
+    },
+  },
+  // "A dream of spring": at Castle Black Jon finds Ghost again, missing an
+  // ear and scarred.
+  ghJon73: {
+    character: 'jon-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'Jon Snow. Sent back to the Night’s Watch, Jon reached Castle Black and found Ghost there again, scarred and missing an ear.',
+      it: 'Jon Snow. Rimandato ai Guardiani della notte, Jon è arrivato a Castello Nero e ha ritrovato Spettro, segnato dalle cicatrici e senza un orecchio.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -43081,17 +43375,19 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies in the throne
-    // room, after Tyrion resigns as her Hand; her death snapshot keeps her
-    // cards, reworded to stay true.
+    // room, after Tyrion resigns as her Hand. The aftermath (#2658): Jon kills
+    // her, Grey Worm is named her Master of War, and Drogon melts the throne
+    // and carries her away. Built on the page at 72; Cersei and Varys leave it
+    // for the five-card cap.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
-        roadSouth8.daeJon72,
-        roadSouth8.daeCersei72,
-        dragonstone7.daeTyrion73,
-        roadSouth8.daeVarys72,
+        aftermath8.daeJon73,
+        aftermath8.daeTyrion73,
+        aftermath8.daeGreyWorm73,
+        aftermath8.daeDrogon73,
         roadSouth8.daeMissandei71,
       ],
     },
@@ -46575,17 +46871,19 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Brienne becomes Lady Commander
-    // of Bran’s Kingsguard.
+    // of Bran’s Kingsguard. The aftermath (#2658): Bran is chosen king, Sansa
+    // wins the North's independence and says goodbye to Jon and Arya. Built on
+    // the page at 71; Brienne leaves it for the five-card cap.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
-        longNight8.saArya70,
-        roadSouth8.saTheon71,
+        aftermath8.saBran73,
+        aftermath8.saJon73,
+        aftermath8.saArya73,
         winterfell8.saDaenerys73,
-        north7.saJon71,
-        north7.saBrienne73,
+        roadSouth8.saTheon71,
       ],
     },
   ],
@@ -47391,6 +47689,20 @@ export const season1Relationships = {
         north7.aryJon71,
       ],
     },
+    // Season 8, the aftermath (#2658), "The Iron Throne" (73): Arya warns Jon,
+    // says goodbye to him and sails west. Built on the page at 72.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        aftermath8.aryJon73,
+        aftermath8.arySansa73,
+        kingsLanding8.arySandor72,
+        roadSouth8.aryGendry71,
+        longNight8.aryNightKing70,
+      ],
+    },
   ],
   // The show has Jaime push him at the end of episode 1, his gate; the
   // book does it in Bran II (chapter 9).
@@ -47858,6 +48170,22 @@ export const season1Relationships = {
         north7.brSamwell67,
       ],
     },
+    // Season 8, the aftermath (#2658), "The Iron Throne" (73): Bran is chosen
+    // king, names Tyrion his Hand, grants the North its independence and sends
+    // Jon to the Night's Watch. Built on the page at 70; Theon and Sam leave it
+    // for the five-card cap.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        aftermath8.brTyrion73,
+        aftermath8.brSansa73,
+        aftermath8.brJon73,
+        longNight8.brArya70,
+        longNight8.brNightKing70,
+      ],
+    },
   ],
   'benjen-stark': [
     { episode: 1, chapter: 6, value: [north.benJon, north.benEddard] },
@@ -48226,6 +48554,14 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [wall6.ghJon52, wall5.ghSam47, wall4.ghRast35],
+    },
+    // Season 8, the aftermath (#2658), "The Iron Throne" (73): Jon finds Ghost
+    // again at Castle Black.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [aftermath8.ghJon73, wall5.ghSam47, wall4.ghRast35],
     },
     {
       episode: 51,
@@ -51221,17 +51557,19 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies in the throne
-    // room.
+    // room. The aftermath (#2658): Jon kills her, is sent to the Night's Watch,
+    // says goodbye to his sisters and goes beyond the Wall with Tormund. Built
+    // on the page at 72; Sam, Cersei and Varys leave it for the five-card cap.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
-        winterfell8.jnSamwell68,
-        winterfell8.jnArya68,
-        dragonstone7.jnDaenerys73,
-        dragonstone7.jnCersei72,
-        roadSouth8.jnVarys72,
+        aftermath8.jnDaenerys73,
+        aftermath8.jnTyrion73,
+        aftermath8.jnArya73,
+        aftermath8.jnSansa73,
+        aftermath8.jnTormund73,
       ],
     },
     {
@@ -52422,6 +52760,22 @@ export const season1Relationships = {
         winterfell8.smJon68,
         winterfell8.smGilly69,
         oldtown7.smRandyll68,
+      ],
+    },
+    // Season 8, the aftermath (#2658), "The Iron Throne" (73): Sam says aye to
+    // King Bran, serves him as Grand Maester, and brings Ebrose's history to
+    // the small council. Built on the page at 70; Edd and Randyll leave it for
+    // the five-card cap.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        aftermath8.smEbrose73,
+        aftermath8.smBran73,
+        winterfell8.smJon68,
+        winterfell8.smGilly69,
+        longNight8.smJorah70,
       ],
     },
     {
@@ -54222,17 +54576,20 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies, after Tyrion
-    // resigns as her Hand.
+    // resigns as her Hand. The aftermath (#2658): Tyrion finds his siblings'
+    // bodies, proposes Bran, becomes his Hand, and hears of Ebrose's history.
+    // Built on the page at 72; Cersei and Varys leave it for the five-card
+    // cap.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
-        kingsLanding8.tyCersei72,
-        kingsLanding8.tyJaime72,
-        dragonstone7.tyDaenerys73,
-        dragonstone7.tyJon68,
-        roadSouth8.tyVarys72,
+        aftermath8.tyDaenerys73,
+        aftermath8.tyJon73,
+        aftermath8.tyJaime73,
+        aftermath8.tyBran73,
+        aftermath8.tyEbrose73,
       ],
     },
   ],
@@ -57201,14 +57558,15 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Tyrion is no longer Daenerys’s
-    // Hand, and Podrick is a knight.
+    // Hand, and Podrick is a knight. The aftermath (#2658): Bronn sits on King
+    // Bran's small council with Tyrion.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
         kingsLanding7.brnJaime67,
-        kingsLanding7.brnTyrion73,
+        aftermath8.brnTyrion73,
         kingsLanding7.brnPodrick73,
         south7.brnDaenerys71,
         kingsLanding8.brnQyburn68,
@@ -62012,17 +62370,19 @@ export const season1Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Tyrion is no longer Daenerys’s
-    // Hand, Podrick is a knight and Brienne leads Bran’s Kingsguard.
+    // Hand, Podrick is a knight and Brienne leads Bran’s Kingsguard. The
+    // aftermath (#2658): Podrick leaves the small council with King Bran.
+    // Tormund leaves the page for the five-card cap.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
-        winterfell8.podBrienne73,
+        aftermath8.podBrienne73,
+        aftermath8.podBran73,
         north7.podBronn68,
         north7.podTyrion73,
         north7.podSansa73,
-        north7.podTormund61,
       ],
     },
   ],
@@ -62266,6 +62626,21 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         riverlands6.edmWalder60,
+        riverlands6.edmJaime60,
+        riverlands6.edmBrynden58,
+        riverlands6.edmRoslin58,
+        riverlands3.edCatelyn29,
+      ],
+    },
+    // Season 8, the aftermath (#2658), "The Iron Throne" (73): Sansa cuts
+    // Edmure's speech short at the Dragonpit. Built on the page at 60; Walder
+    // Frey leaves it for the five-card cap.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        aftermath8.edmSansa73,
         riverlands6.edmJaime60,
         riverlands6.edmBrynden58,
         riverlands6.edmRoslin58,

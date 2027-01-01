@@ -34,16 +34,20 @@ const { archive } = loadedSeries('game-of-thrones')
  * returning characters (#2650),
  * thronesSeason8KingsLandingReturningRelationships.test.ts, and the road
  * south's returning characters (#2654),
- * thronesSeason8RoadSouthReturningRelationships.test.ts.
+ * thronesSeason8RoadSouthReturningRelationships.test.ts, and the aftermath's
+ * returning characters (#2658),
+ * thronesSeason8AftermathReturningRelationships.test.ts.
  */
 export const SEASON_8_PAGES: Record<string, number> = {
   'arya-stark': 68,
   'beric-dondarrion': 70,
   'bran-stark': 68,
+  'brienne-of-tarth': 73,
   'bronn': 68,
   'cersei-lannister': 71,
   'daenerys-targaryen': 68,
   'drogon': 72,
+  'edmure-tully': 73,
   'euron-greyjoy': 72,
   'gendry': 68,
   'grey-worm': 71,
@@ -53,12 +57,14 @@ export const SEASON_8_PAGES: Record<string, number> = {
   'lyanna-mormont': 69,
   'melisandre': 70,
   'missandei': 71,
+  'podrick-payne': 73,
   'qyburn': 68,
   'rhaegal': 71,
   'samwell-tarly': 70,
   'sandor-clegane': 70,
   'sansa-stark': 68,
   'theon-greyjoy': 69,
+  'tyrion-lannister': 73,
   'varys': 71,
 }
 

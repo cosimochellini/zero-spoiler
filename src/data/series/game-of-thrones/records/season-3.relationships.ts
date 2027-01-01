@@ -6439,31 +6439,12 @@ const dragonstone7 = {
       it: 'La regina che serve, sbarcata a Roccia del Drago. Accetta il piano di Tyrion di mandare Verme Grigio e gli Immacolati a Castel Granito.',
     },
   },
-  greDaenerys73: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Queen he served', it: 'Regina che serviva' },
-    summary: {
-      en: 'The queen he served, who landed on Dragonstone. She accepts Tyrion’s plan to send Grey Worm and the Unsullied to Casterly Rock.',
-      it: 'La regina che serviva, sbarcata a Roccia del Drago. Accetta il piano di Tyrion di mandare Verme Grigio e gli Immacolati a Castel Granito.',
-    },
-  },
   greTyrion63: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'The queen’s Hand. Through a tunnel Tyrion built, the Unsullied take Casterly Rock, but the castle was left almost empty.',
       it: 'Il Primo Cavaliere della regina. Da un passaggio costruito da Tyrion, gli Immacolati prendono Castel Granito, ma il castello era stato lasciato quasi vuoto.',
-    },
-  },
-  greTyrion73: {
-    character: 'tyrion-lannister',
-    type: {
-      en: 'Former Hand of the Queen',
-      it: 'Ex Primo Cavaliere della regina',
-    },
-    summary: {
-      en: 'Tyrion, then the queen’s Hand. Through a tunnel Tyrion built, the Unsullied take Casterly Rock, but the castle was left almost empty.',
-      it: 'Tyrion, allora Primo Cavaliere della regina. Da un passaggio costruito da Tyrion, gli Immacolati prendono Castel Granito, ma il castello era stato lasciato quasi vuoto.',
     },
   },
   greEuron63: {
@@ -6947,6 +6928,80 @@ const roadSouth8 = {
     summary: {
       en: 'Cersei Lannister. Taken captive in Euron’s ambush off Dragonstone, Missandei was brought before Cersei in chains. At the gates of King’s Landing Cersei told her to say her last words; Missandei cried “Dracarys”, and at Cersei’s nod the Mountain beheaded her.',
       it: 'Cersei Lannister. Catturata nell’agguato di Euron al largo di Roccia del Drago, Missandei è stata portata in catene davanti a Cersei. Alle porte di Approdo del Re Cersei le ha concesso le ultime parole; Missandei ha gridato “Dracarys”, e a un cenno di Cersei la Montagna l’ha decapitata.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Season 8, the aftermath (#2658): the snapshots of Grey Worm and Tormund at
+ * "The Iron Throne" (73), the show's last episode. The show only; chapter
+ * 344, the books' last, only orders each entry. Every fact is from the Game
+ * of Thrones Wiki's synopsis of the episode (revision 742992); earlier facts
+ * a card repeats come from the cards it replaces. The inventory is
+ * docs/content-provenance/game-of-thrones-season-8-aftermath.md. Daenerys
+ * dies here and Missandei at 71, so no card gives them a living title.
+ */
+const aftermath8 = {
+  // "Queen of the ashes": Grey Worm executes the prisoners on Daenerys's
+  // orders and is named Master of War; "The Great Council": he demands
+  // justice for her. Replaces `dragonstone7.greDaenerys73`.
+  greDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen he served. After the sack of King’s Landing, Grey Worm executed the Lannister prisoners on her orders, and Daenerys named him commander of all her forces and Master of War. When Jon killed her, Grey Worm demanded justice for her at the Dragonpit.',
+      it: 'La regina che serviva. Dopo il sacco di Approdo del Re, Verme Grigio ha giustiziato i prigionieri Lannister per ordine di Daenerys, e Daenerys lo ha nominato comandante di tutte le sue forze e maestro della guerra. Quando Jon ha ucciso Daenerys, alla Fossa del Drago Verme Grigio ha chiesto giustizia per lei.',
+    },
+  },
+  // "Queen of the ashes": Jon tries to stop the executions; "The Great
+  // Council": the Unsullied hold Jon, and Grey Worm insists he cannot go
+  // free; "A dream of spring": their eyes meet at the harbour as Grey Worm
+  // sails for Naath.
+  greJon73: {
+    character: 'jon-snow',
+    type: {
+      en: 'Man who killed his queen',
+      it: 'Uomo che ha ucciso la sua regina',
+    },
+    summary: {
+      en: 'Jon Snow. Jon tried to stop Grey Worm from executing the Lannister prisoners, and the Unsullied turned their spears on Jon. After Jon killed Daenerys, the Unsullied held him prisoner, and Grey Worm insisted that Jon could not go free. King Bran sent Jon to the Night’s Watch instead. At the harbour Jon’s and Grey Worm’s eyes met, before Grey Worm sailed for Naath.',
+      it: 'Jon Snow. Jon ha cercato di impedire a Verme Grigio di giustiziare i prigionieri Lannister, e gli Immacolati hanno puntato le lance contro Jon. Dopo che Jon ha ucciso Daenerys, gli Immacolati lo hanno tenuto prigioniero, e Verme Grigio ha insistito sul fatto che Jon non poteva essere lasciato libero. Re Bran ha invece mandato Jon ai Guardiani della notte. Al porto gli sguardi di Jon e di Verme Grigio si sono incrociati, prima che Verme Grigio salpasse per Naath.',
+    },
+  },
+  // "Queen of the ashes": the Unsullied lead Tyrion away; "The Great
+  // Council": Grey Worm brings him to the Dragonpit, and objects when Bran
+  // names him Hand. Replaces `dragonstone7.greTyrion73`.
+  greTyrion73: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand of the Queen',
+      it: 'Ex Primo Cavaliere della regina',
+    },
+    summary: {
+      en: 'Tyrion, then the queen’s Hand. When Tyrion resigned, the Unsullied led him away, and weeks later Grey Worm brought Tyrion, still a prisoner, to the Dragonpit. When King Bran named Tyrion his Hand, Grey Worm objected that Tyrion was a criminal who deserved justice.',
+      it: 'Tyrion, allora Primo Cavaliere della regina. Quando Tyrion si è dimesso, gli Immacolati lo hanno portato via, e settimane dopo Verme Grigio lo ha scortato, ancora prigioniero, alla Fossa del Drago. Quando re Bran ha nominato Tyrion suo Primo Cavaliere, Verme Grigio ha obiettato che Tyrion era un criminale e meritava giustizia.',
+    },
+  },
+  // "A dream of spring": Grey Worm sails with the Unsullied to Naath, keeping
+  // his promise to protect Missandei's people. Earlier facts from
+  // `roadSouth8.greMissandei71`.
+  greMissandei73: {
+    character: 'missandei',
+    type: { en: 'Late beloved', it: 'Amata defunta' },
+    summary: {
+      en: 'Missandei, then Daenerys’s interpreter. At Winterfell he promised to take her home to Naath. Off Dragonstone they were separated when Euron’s fleet attacked, and Grey Worm was there when Cersei had her beheaded at the gates of King’s Landing. After Daenerys’s death Grey Worm sailed with the Unsullied for Naath, to protect Missandei’s people.',
+      it: 'Missandei, allora interprete di Daenerys. A Grande Inverno Verme Grigio le ha promesso di riportarla a Naath. Al largo di Roccia del Drago i due sono stati separati quando la flotta di Euron ha attaccato, e Verme Grigio era presente quando Cersei ha fatto decapitare Missandei alle porte di Approdo del Re. Dopo la morte di Daenerys Verme Grigio è salpato con gli Immacolati per Naath, per proteggere il popolo di Missandei.',
+    },
+  },
+  // "A dream of spring": Jon reaches Castle Black, where Tormund is on the
+  // walls, and the two lead the free folk beyond the Wall. Replaces
+  // `beyond7.toJon68` from 73.
+  toJon73: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Jon Snow, who once led the Night’s Watch. Sent back to the Watch, Jon reached Castle Black, where Tormund was on the walls. Jon and Tormund led the free folk out through the gate and north, beyond the Wall.',
+      it: 'Jon Snow, un tempo lord comandante dei Guardiani della notte. Rimandato ai Guardiani, Jon è arrivato a Castello Nero, dove Tormund era sulle mura. Jon e Tormund hanno guidato insieme il popolo libero fuori dal cancello e a nord, oltre la Barriera.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -7543,16 +7598,18 @@ export const season3Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies, and Tyrion
-    // resigns as her Hand.
+    // resigns as her Hand. The aftermath (#2658): Grey Worm executes the
+    // prisoners, holds Jon and Tyrion, and sails for Naath. Built on the page
+    // at 72; Euron leaves it for the five-card cap.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
-        dragonstone7.greTyrion73,
-        roadSouth8.greEuron72,
-        roadSouth8.greMissandei71,
-        dragonstone7.greDaenerys73,
+        aftermath8.greDaenerys73,
+        aftermath8.greJon73,
+        aftermath8.greTyrion73,
+        aftermath8.greMissandei73,
         roadSouth8.greCersei72,
       ],
     },
@@ -9731,16 +9788,17 @@ export const season3Relationships = {
       ],
     },
     // Season 8 (#2634), "The Iron Throne" (73): Brienne leads Bran’s
-    // Kingsguard.
+    // Kingsguard. The aftermath (#2658): Tormund and Jon lead the free folk
+    // beyond the Wall.
     {
       episode: 73,
       chapter: 344,
       source: 'episode',
       value: [
+        aftermath8.toJon73,
         beyond7.toBeric70,
         beyond7.toNightKing70,
         beyond7.toSandor66,
-        beyond7.toJon68,
         beyond7.toBrienne73,
       ],
     },
