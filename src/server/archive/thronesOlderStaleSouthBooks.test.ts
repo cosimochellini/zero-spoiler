@@ -34,7 +34,8 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // a card the show rewords at its own episode of the same event, with a card
 // of its own (#2718, pinned in thronesOlderStaleSouth.test.ts): the books'
 // new type and words are held off the show only before it, and `show` pins
-// the show's old card only up to it.
+// the show's old card only up to it. `sameIn` lists the locales where the
+// show's own card there reads the same as the books', word for word.
 /** The show's card on a pin's person, over the episodes it spans. */
 interface ShowCard {
   from: number
@@ -49,6 +50,7 @@ interface StalePin {
   owner: string
   person: string
   retyped?: false
+  sameIn?: Locale[]
   show?: ShowCard
   showAt?: number
   snapshot?: true
@@ -664,6 +666,7 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 221,
     through: 344,
+    sameIn: ['it'],
     showAt: 40,
     snapshot: true,
     retyped: false,
@@ -687,6 +690,7 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 221,
     through: 325,
+    sameIn: ['it'],
     showAt: 40,
     retyped: false,
     type: { en: 'Brother', it: 'Fratello' },
@@ -713,6 +717,7 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 221,
     through: 325,
+    sameIn: ['en', 'it'],
     showAt: 40,
     type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
   },
@@ -733,6 +738,7 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 221,
     through: 343,
+    sameIn: ['en', 'it'],
     showAt: 40,
     type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
     words: {
@@ -1358,6 +1364,37 @@ describe.each(LOCALES)(
             `episode ${String(count)}`,
           ).not.toContain(said)
         }
+      },
+    )
+
+    // No episode, from the first to the last, shows the books' new card, but
+    // where the show says the same at its own event (`both`, `sameIn`).
+    it.each(
+      PINS.filter(
+        ({ both, sameIn }) =>
+          both !== true && sameIn?.includes(locale) !== true,
+      ),
+    )(
+      'keeps $owner’s chapter-$at card on $person out of the show',
+      ({ owner, person, at }) => {
+        const told = cardAt([owner, person], ['chapter', at], locale)
+
+        for (let count = 1; count <= SHOW_END; count += 1) {
+          expect(
+            cardAt([owner, person], ['episode', count], locale),
+            `episode ${String(count)}`,
+          ).not.toBe(told)
+        }
+      },
+    )
+
+    // `sameIn` is exact: the show's card at `showAt` is the books' card.
+    it.each(PINS.filter(({ sameIn }) => sameIn?.includes(locale) === true))(
+      'gives $owner’s card on $person the same words in both media',
+      ({ owner, person, at, showAt = 0 }) => {
+        expect(cardAt([owner, person], ['episode', showAt], locale)).toBe(
+          cardAt([owner, person], ['chapter', at], locale),
+        )
       },
     )
 

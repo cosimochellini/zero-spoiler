@@ -22091,7 +22091,7 @@ const kingsLanding4 = {
       it: 'Il fratello maggiore, allora Primo Cavaliere, ucciso da Tyrion con una balestra.',
     },
   },
-  // Older stale cards (#2720): the books’ card from kevTywinKilled.
+  // Older stale cards (#2720): the books’ card, beside the show’s kevTywin40.
   kevTywin221: {
     character: 'tywin-lannister',
     type: { en: 'Brother', it: 'Fratello' },
@@ -22135,7 +22135,7 @@ const kingsLanding4 = {
       it: 'Tywin, allora Primo Cavaliere, ucciso da Tyrion la notte della fuga.',
     },
   },
-  // Older stale cards (#2720): the books’ card from varTywinKilled.
+  // Older stale cards (#2720): the books’ card, beside the show’s varTywin40.
   varTywin221: {
     character: 'tywin-lannister',
     type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
@@ -22171,7 +22171,7 @@ const kingsLanding4 = {
       it: 'Il Primo Cavaliere che serviva, ucciso da Tyrion nella notte.',
     },
   },
-  // Older stale cards (#2720): the books’ card from pycTywinKilled.
+  // Older stale cards (#2720): the books’ card, beside the show’s pycTywin40.
   pycTywinLateBook: {
     character: 'tywin-lannister',
     type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },
@@ -22284,7 +22284,7 @@ const kingsLanding4 = {
       it: 'Tywin, allora Primo Cavaliere, nel cui letto Tyrion l’ha trovata. Tyrion lo ha ucciso quella stessa notte.',
     },
   },
-  // Older stale cards (#2720): the books’ card from shaTywinBed.
+  // Older stale cards (#2720): the books’ card, beside the show’s shaTywin40.
   shaTywin221: {
     character: 'tywin-lannister',
     type: { en: 'Late Hand of the King', it: 'Defunto Primo Cavaliere' },

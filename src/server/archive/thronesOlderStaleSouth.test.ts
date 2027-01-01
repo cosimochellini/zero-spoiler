@@ -31,7 +31,8 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // whole card are held off the books. `bookAt` marks a card whose event the
 // books tell too, at that site chapter, with a card of their own (#2720): the
 // show's card, words and type are held off the books only before it, and the
-// books' card must change there.
+// books' card must change there. `sameIn` lists the locales where the books'
+// own card there reads the same as the show's, word for word.
 interface StalePin {
   at: number
   bookAt?: number
@@ -39,6 +40,7 @@ interface StalePin {
   owner: string
   person: string
   retyped?: false
+  sameIn?: Locale[]
   snapshot?: true
   split?: number
   through: number
@@ -266,6 +268,7 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 40,
     bookAt: 221,
+    sameIn: ['it'],
     through: 73,
     snapshot: true,
     retyped: false,
@@ -280,13 +283,14 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 40,
     bookAt: 221,
+    sameIn: ['it'],
     through: 53,
     split: 221,
     retyped: false,
     type: { en: 'Brother', it: 'Fratello' },
     words: {
-      en: 'His elder brother, then Hand of the King,',
-      it: 'Il fratello maggiore, allora Primo Cavaliere,',
+      en: 'His elder brother, then Hand of the King, killed by Tyrion with a crossbow.',
+      it: 'Il fratello maggiore, allora Primo Cavaliere, ucciso da Tyrion con una balestra.',
     },
   },
   {
@@ -294,8 +298,13 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 40,
     bookAt: 221,
+    sameIn: ['en', 'it'],
     through: 52,
     type: LATE_HAND,
+    words: {
+      en: 'The Hand he served, killed by Tyrion in the night.',
+      it: 'Il Primo Cavaliere che serviva, ucciso da Tyrion nella notte.',
+    },
   },
   {
     owner: 'shae',
@@ -306,8 +315,8 @@ const PINS: StalePin[] = [
     split: 221,
     type: LATE_HAND,
     words: {
-      en: 'Tywin, then Hand, in whose bed Tyrion found her.',
-      it: 'Tywin, allora Primo Cavaliere, nel cui letto Tyrion l’ha trovata.',
+      en: 'Tywin, then Hand, in whose bed Tyrion found her. Tyrion killed him the same night.',
+      it: 'Tywin, allora Primo Cavaliere, nel cui letto Tyrion l’ha trovata. Tyrion lo ha ucciso quella stessa notte.',
     },
   },
   {
@@ -315,6 +324,7 @@ const PINS: StalePin[] = [
     person: 'tywin-lannister',
     at: 40,
     bookAt: 221,
+    sameIn: ['en', 'it'],
     through: 50,
     split: 221,
     type: LATE_HAND,
@@ -1141,14 +1151,16 @@ describe.each(LOCALES)(
     )
 
     // The books keep every page they had: no chapter, from the first to the
-    // last, shows the show's new card, its new words or its new type. Every
-    // count is read, so an entry that lost its `source` shows here.
-    it.each(PINS)(
+    // last, shows the show's new card, but where the books' own card at the
+    // same event reads the same (`sameIn`). Every count is read, so an entry
+    // that lost its `source` shows here. The books' own words and type may
+    // meet the show's from `bookAt`.
+    it.each(PINS.filter(({ sameIn }) => sameIn?.includes(locale) !== true))(
       'keeps $owner’s episode-$at card on $person out of the books',
-      ({ owner, person, at, bookAt }) => {
+      ({ owner, person, at }) => {
         const shown = cardAt([owner, person], ['episode', at], locale)
 
-        for (let count = 1; count < (bookAt ?? BOOKS_END + 1); count += 1) {
+        for (let count = 1; count <= BOOKS_END; count += 1) {
           expect(
             cardAt([owner, person], ['chapter', count], locale),
             `chapter ${String(count)}`,
@@ -1180,6 +1192,16 @@ describe.each(LOCALES)(
             `chapter ${String(count)}`,
           ).not.toBe(type[locale])
         }
+      },
+    )
+
+    // `sameIn` is exact: the books' card at `bookAt` is the show's card.
+    it.each(PINS.filter(({ sameIn }) => sameIn?.includes(locale) === true))(
+      'gives $owner’s card on $person the same words in both media',
+      ({ owner, person, at, bookAt = 0 }) => {
+        expect(cardAt([owner, person], ['chapter', bookAt], locale)).toBe(
+          cardAt([owner, person], ['episode', at], locale),
+        )
       },
     )
 
@@ -1221,11 +1243,11 @@ describe.each(LOCALES)(
       },
     )
 
-    // A split page is the books' page with one card swapped. Where the books
-    // reword the card at the same event (`bookAt`), the two may read alike.
+    // A split page is the books' page with one card swapped. The two cards
+    // read alike only where `sameIn` says so.
     it.each(SPLITS)(
       'shows $owner’s page at episode $at as the books’ at $split, but for $person',
-      ({ owner, person, at, split, bookAt }) => {
+      ({ owner, person, at, split, sameIn }) => {
         const page = (where: [Unit, number]): string[] =>
           people(owner, where, locale)
             .filter((id) => id !== person)
@@ -1236,10 +1258,9 @@ describe.each(LOCALES)(
         )
         expect(page(['episode', at])).toStrictEqual(page(['chapter', split]))
         expect(
-          bookAt === split
-            || cardAt([owner, person], ['episode', at], locale)
-              !== cardAt([owner, person], ['chapter', split], locale),
-        ).toBe(true)
+          cardAt([owner, person], ['episode', at], locale)
+            === cardAt([owner, person], ['chapter', split], locale),
+        ).toBe(sameIn?.includes(locale) ?? false)
       },
     )
   },
