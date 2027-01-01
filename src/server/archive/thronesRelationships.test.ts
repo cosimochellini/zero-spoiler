@@ -702,12 +702,19 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   },
   // Older book cards on the crown and the south (#2720), each page given
   // only the snapshot that rewords one card: Jacelyn's at Jaime IX (216),
-  // Addam's and Masha's at Tyrion XI (221). Eddard's at Tyrion VIII (204)
-  // is filed in #2717's row above.
+  // Addam's and Masha's at Tyrion XI (221), and the Tyrell cousins' at
+  // Tyrion VIII (204). Eddard's at Tyrion VIII is filed in #2717's row above.
   {
     group: 'Older book cards on the crown and the south',
     issue: '#2720',
-    owners: ['addam-marbrand', 'jacelyn-bywater', 'masha-heddle'],
+    owners: [
+      'addam-marbrand',
+      'alla-tyrell',
+      'elinor-tyrell',
+      'jacelyn-bywater',
+      'masha-heddle',
+      'megga-tyrell',
+    ],
   },
 ]
 
@@ -900,6 +907,14 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     group: 'Older show cards whose present state ended',
     issue: '#2725',
     owners: ['joffrey-baratheon', 'ygritte'],
+  },
+  // Older book pages whose present-state card ends in the fifth stage
+  // (#2726), each given only the snapshot that rewords it: Gregor's card on
+  // Oberyn at Cersei IV (243).
+  {
+    group: 'Older book cards whose present state ended',
+    issue: '#2726',
+    owners: ['gregor-clegane'],
   },
 ]
 
@@ -1148,11 +1163,19 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   },
   // Older book cards on the crown and the south (#2720), each page given
   // only the snapshots that reword its cards: Aurane's and Balman's at
-  // Cersei II (326), and Aurane's at the Epilogue (344).
+  // Cersei I (326), and Aurane's at the Epilogue (344).
   {
     group: 'Older book cards on the crown and the south',
     issue: '#2720',
     owners: ['aurane-waters', 'balman-byrch'],
+  },
+  // Older book pages whose present-state card ends in the sixth stage
+  // (#2726), each given only the snapshot that rewords it: Salladhor's card on
+  // Stannis at Davos I (281).
+  {
+    group: 'Older book cards whose present state ended',
+    issue: '#2726',
+    owners: ['salladhor-saan'],
   },
 ]
 

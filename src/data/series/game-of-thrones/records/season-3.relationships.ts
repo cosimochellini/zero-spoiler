@@ -1245,6 +1245,16 @@ const kingsLanding = {
       it: 'La cugina di cui è dama di compagnia ad Approdo del Re, la futura sposa del re.',
     },
   },
+  // Older stale cards (#2720): the books’ card from cousinMargaery, once
+  // Joffrey is dead.
+  cousinMargaery204: {
+    character: 'margaery-tyrell',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'The cousin she attends in King’s Landing, then the king’s bride to be.',
+      it: 'La cugina di cui è dama di compagnia ad Approdo del Re, allora futura sposa del re.',
+    },
+  },
   cousinSansaMet: {
     character: 'sansa-stark',
     type: { en: 'New friend', it: 'Nuova amica' },
@@ -4149,13 +4159,13 @@ const kingsLanding5 = {
       it: 'Il Gran Maestro, furibondo nel vedere Qyburn nominato lord e seduto al posto di Varys.',
     },
   },
-  // Older stale cards (#2720): the books’ card from qybPycelle243.
+  // Older stale cards (#2720): the books’ card from qybPycelle326.
   qybPycelle344: {
     character: 'pycelle',
     type: { en: 'Rival', it: 'Rivale' },
     summary: {
-      en: 'Pycelle, then Grand Maester, who was near apoplexy to see Qyburn raised to lord and seated in Varys’s place.',
-      it: 'Pycelle, allora Gran Maestro, che era furibondo nel vedere Qyburn nominato lord e seduto al posto di Varys.',
+      en: 'Pycelle, then Grand Maester, who governed the realm with Harys Swyft after Cersei’s fall. Their council dropped Qyburn, though Qyburn still runs the whisperers.',
+      it: 'Pycelle, allora Gran Maestro, che ha governato il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio ha estromesso Qyburn, che però dirige ancora i sussurratori.',
     },
   },
   qybGregor243: {
@@ -4221,6 +4231,15 @@ const kingsLanding5 = {
     summary: {
       en: 'The Grand Maester, who governs the realm with Harys Swyft after Cersei’s fall. Their council drops Qyburn, though Qyburn still runs the whisperers for them.',
       it: 'Il Gran Maestro, che governa il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio estromette Qyburn, che però per loro dirige ancora i sussurratori.',
+    },
+  },
+  // Present states (#2726), Cersei I (326): Kevan governs as Lord Regent.
+  qybPycelle326: {
+    character: 'pycelle',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The Grand Maester, who governed the realm with Harys Swyft after Cersei’s fall. Their council dropped Qyburn, though Qyburn still runs the whisperers.',
+      it: 'Il Gran Maestro, che ha governato il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio ha estromesso Qyburn, che però dirige ancora i sussurratori.',
     },
   },
   oleLoras44: {
@@ -8880,8 +8899,9 @@ export const season3Relationships = {
       ],
     },
   ],
-  // Books only: Sansa I (150), Sansa II (160, the cousins' ranks) and
-  // Sansa III (172, the wedding feast). Episodes only order them.
+  // Books only: Sansa I (150), Sansa II (160, the cousins' ranks), Sansa
+  // III (172, the wedding feast) and Tyrion VIII (204, Joffrey's death).
+  // Episodes only order them.
   'megga-tyrell': [
     ...COUSINS_BEFORE_THE_WEDDING,
     {
@@ -8890,6 +8910,20 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         kingsLanding.cousinMargaery,
+        kingsLanding.cousinSansaSnubbed,
+        kingsLanding.megElinor,
+        kingsLanding.megTommen,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion VIII (204): Joffrey dies at his
+    // wedding feast. Episode 32 only orders the entry; the page copies the
+    // one before, one card swapped.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding.cousinMargaery204,
         kingsLanding.cousinSansaSnubbed,
         kingsLanding.megElinor,
         kingsLanding.megTommen,
@@ -8904,6 +8938,19 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         kingsLanding.cousinMargaery,
+        kingsLanding.cousinSansaSnubbed,
+        kingsLanding.megElinor,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion VIII (204): Joffrey dies at his
+    // wedding feast. Episode 32 only orders the entry; the page copies the
+    // one before, one card swapped.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding.cousinMargaery204,
         kingsLanding.cousinSansaSnubbed,
         kingsLanding.megElinor,
       ],
@@ -8933,6 +8980,20 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         kingsLanding.cousinMargaery,
+        kingsLanding.cousinSansaSnubbed,
+        kingsLanding.eliMegga,
+        kingsLanding.eliAlla,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion VIII (204): Joffrey dies at his
+    // wedding feast. Episode 32 only orders the entry; the page copies the
+    // one before, one card swapped.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding.cousinMargaery204,
         kingsLanding.cousinSansaSnubbed,
         kingsLanding.eliMegga,
         kingsLanding.eliAlla,
@@ -10435,9 +10496,9 @@ export const season3Relationships = {
         kingsLanding5.qybGregor243,
       ],
     },
-    // Older stale cards (#2720), Cersei II (326): Cersei is no longer regent.
-    // Episode 48 only orders the entry; the page copies the one before, one
-    // card swapped.
+    // Present states (#2726), Cersei I (326): Kevan governs as Lord
+    // Regent. Older stale cards (#2720): Cersei is no longer regent. Episode
+    // 48 only orders it.
     {
       episode: 48,
       chapter: 326,
@@ -10445,7 +10506,7 @@ export const season3Relationships = {
       value: [
         kingsLanding5.qybCersei326,
         kingsLanding5.qybBlueBard269,
-        kingsLanding5.qybPycelle269,
+        kingsLanding5.qybPycelle326,
         kingsLanding5.qybFalyse258,
         kingsLanding5.qybGregor243,
       ],
@@ -10570,13 +10631,13 @@ export const season3Relationships = {
         kingsLanding6.qybCersei337,
         kingsLanding6.qybRobertStrong337,
         kingsLanding6.qybKevan337,
-        kingsLanding5.qybPycelle243,
+        kingsLanding5.qybPycelle326,
         kingsLanding5.qybGregor243,
       ],
     },
     // Older stale cards (#2720), the Epilogue (344): Varys kills Pycelle and
     // Kevan. Episode 60 only orders the entry; the page copies the one before,
-    // one card swapped.
+    // two cards swapped.
     {
       episode: 60,
       chapter: 344,

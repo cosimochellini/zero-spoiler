@@ -15,10 +15,10 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // in Sansa V (58); Renly is killed in Catelyn IV (107); Tywin takes over as
 // Hand from Tyrion in Tyrion XV (141); Joffrey dies in Tyrion VIII (204);
 // Tommen is king by Jaime IX (216); Tyrion kills Tywin in Tyrion XI (221);
-// Cersei is no longer regent in Cersei II (326); Varys kills Pycelle and
+// Cersei is no longer regent in Cersei I (326); Varys kills Pycelle and
 // Kevan in the Epilogue (344). The rows are in
 // docs/content-provenance/game-of-thrones-older-stale-cards.md, with the
-// sibling row on Robert's heir. Every pin is a book card: `at` is the
+// sibling rows on Robert's heir, Arya's sister and the Tyrell cousins. Every pin is a book card: `at` is the
 // chapter its new type or words open, `through` the last chapter the page
 // shows it. `snapshot` marks a book-only snapshot this issue files at `at`,
 // copying the book page before it with only the pinned cards swapped; a pin
@@ -29,7 +29,8 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // the same person, pinned word for word over the episodes it spans: the
 // card the books' old one shared, which the show keeps, unless `both` marks
 // a card the show rewords the same way, at its own episode, in a pin of its
-// own (#2717's in thronesOlderStaleCrown1.test.ts, or `show` here).
+// own (#2717's in thronesOlderStaleCrown1.test.ts, or `show` here);
+// `both: 'type'` marks one whose type alone the show shares.
 /** The show's card on a pin's person, over the episodes it spans. */
 interface ShowCard {
   from: number
@@ -40,7 +41,7 @@ interface ShowCard {
 
 interface StalePin {
   at: number
-  both?: true
+  both?: 'type' | true
   owner: string
   person: string
   retyped?: false
@@ -56,6 +57,12 @@ interface StalePin {
 const HEIR_CROWNED = {
   en: 'His heir, the queen’s eldest son, who took the throne when Robert died.',
   it: 'Il suo erede, primogenito della regina, salito al trono alla morte di Robert.',
+}
+
+/** The Tyrell cousins' card on Margaery once Joffrey is dead. */
+const MARGAERY_WIDOWED = {
+  en: 'The cousin she attends in King’s Landing, then the king’s bride to be.',
+  it: 'La cugina di cui è dama di compagnia ad Approdo del Re, allora futura sposa del re.',
 }
 
 const PINS: StalePin[] = [
@@ -77,6 +84,28 @@ const PINS: StalePin[] = [
       through: 31,
       type: { en: 'Heir', it: 'Erede' },
       words: HEIR_CROWNED,
+    },
+  },
+  {
+    owner: 'arya-stark',
+    person: 'sansa-stark',
+    at: 50,
+    through: 50,
+    snapshot: true,
+    retyped: false,
+    type: { en: 'Sister', it: 'Sorella' },
+    words: {
+      en: 'Her elder sister, promised to Joffrey, then the prince. The two quarrelled over what happened on the road.',
+      it: 'La sorella maggiore, promessa a Joffrey, allora principe. Le due hanno litigato per quanto era successo lungo la strada.',
+    },
+    show: {
+      from: 3,
+      through: 7,
+      type: { en: 'Sister', it: 'Sorella' },
+      words: {
+        en: 'Her elder sister, promised to the prince. The two quarrel over what happened on the road.',
+        it: 'La sorella maggiore, promessa al principe. Le due litigano per quanto è successo lungo la strada.',
+      },
     },
   },
   {
@@ -344,6 +373,36 @@ const PINS: StalePin[] = [
   },
   // Joffrey dies in Tyrion VIII (204); Davos brings word in Davos V (207).
   {
+    owner: 'megga-tyrell',
+    person: 'margaery-tyrell',
+    at: 204,
+    through: 344,
+    snapshot: true,
+    retyped: false,
+    type: { en: 'Cousin', it: 'Cugina' },
+    words: MARGAERY_WIDOWED,
+  },
+  {
+    owner: 'alla-tyrell',
+    person: 'margaery-tyrell',
+    at: 204,
+    through: 344,
+    snapshot: true,
+    retyped: false,
+    type: { en: 'Cousin', it: 'Cugina' },
+    words: MARGAERY_WIDOWED,
+  },
+  {
+    owner: 'elinor-tyrell',
+    person: 'margaery-tyrell',
+    at: 204,
+    through: 344,
+    snapshot: true,
+    retyped: false,
+    type: { en: 'Cousin', it: 'Cugina' },
+    words: MARGAERY_WIDOWED,
+  },
+  {
     owner: 'arys-oakheart',
     person: 'joffrey-baratheon',
     at: 204,
@@ -432,7 +491,7 @@ const PINS: StalePin[] = [
     person: 'joffrey-baratheon',
     at: 204,
     through: 257,
-    both: true,
+    both: 'type',
     type: { en: 'Late king', it: 'Re defunto' },
     words: {
       en: 'The king who married his sister. Joffrey died at the wedding feast.',
@@ -705,7 +764,7 @@ const PINS: StalePin[] = [
       },
     },
   },
-  // Cersei is no longer regent in Cersei II (326).
+  // Cersei is no longer regent in Cersei I (326).
   {
     owner: 'aurane-waters',
     person: 'cersei-lannister',
@@ -749,7 +808,7 @@ const PINS: StalePin[] = [
     person: 'cersei-lannister',
     at: 326,
     through: 336,
-    snapshot: true,
+    // Reworded in #2726's snapshot at 326, which swaps his card on Pycelle.
     retyped: false,
     type: { en: 'Queen he serves', it: 'Regina che serve' },
     words: {
@@ -943,8 +1002,8 @@ const PINS: StalePin[] = [
     retyped: false,
     type: { en: 'Rival', it: 'Rivale' },
     words: {
-      en: 'Pycelle, then Grand Maester, who was near apoplexy to see Qyburn raised to lord and seated in Varys’s place.',
-      it: 'Pycelle, allora Gran Maestro, che era furibondo nel vedere Qyburn nominato lord e seduto al posto di Varys.',
+      en: 'Pycelle, then Grand Maester, who governed the realm with Harys Swyft after Cersei’s fall. Their council dropped Qyburn, though Qyburn still runs the whisperers.',
+      it: 'Pycelle, allora Gran Maestro, che ha governato il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio ha estromesso Qyburn, che però dirige ancora i sussurratori.',
     },
   },
   {
@@ -1139,8 +1198,11 @@ const RETYPED = PINS.filter(({ retyped }) => retyped !== false)
 
 const WORDED = PINS.filter(({ words }) => words !== undefined)
 
-/** The pins whose card the show keeps as it was. */
-const BOOKS_ONLY = PINS.filter(({ both }) => both === undefined)
+/** The pins whose type the show keeps as it was. */
+const TYPE_BOOKS_ONLY = PINS.filter(({ both }) => both === undefined)
+
+/** The pins whose words the show keeps as they were. */
+const WORDS_BOOKS_ONLY = PINS.filter(({ both }) => both !== true)
 
 /** The pins whose show card is pinned, with it. */
 const SHOWN: { owner: string; person: string; show: ShowCard }[] = []
@@ -1278,7 +1340,7 @@ describe.each(LOCALES)(
     // episode, unless the show rewords the card the same way in a pin of its
     // own (`both`). Every episode is read, so an entry that lost its
     // `source` shows here.
-    it.each(BOOKS_ONLY.filter(({ retyped }) => retyped !== false))(
+    it.each(TYPE_BOOKS_ONLY.filter(({ retyped }) => retyped !== false))(
       'keeps $owner’s chapter-$at type on $person out of the show',
       ({ owner, person, type }) => {
         for (let count = 1; count <= SHOW_END; count += 1) {
@@ -1290,7 +1352,7 @@ describe.each(LOCALES)(
       },
     )
 
-    it.each(BOOKS_ONLY.filter(({ words }) => words !== undefined))(
+    it.each(WORDS_BOOKS_ONLY.filter(({ words }) => words !== undefined))(
       'keeps $owner’s chapter-$at words on $person out of the show',
       ({ owner, person, words }) => {
         const said = words?.[locale] ?? ''

@@ -4221,7 +4221,7 @@ export const season5Relationships = {
         kingsLanding.aurPycelle243,
       ],
     },
-    // Older stale cards (#2720), Cersei II (326): Cersei is no longer regent.
+    // Older stale cards (#2720), Cersei I (326): Cersei is no longer regent.
     // Episode 48 only orders the entry; the page copies the one before, one
     // card swapped.
     {
@@ -4485,7 +4485,7 @@ export const season5Relationships = {
         kingsLanding.balCersei258,
       ],
     },
-    // Older stale cards (#2720), Cersei II (326): Cersei is no longer regent.
+    // Older stale cards (#2720), Cersei I (326): Cersei is no longer regent.
     // Episode 48 only orders the entry; the page copies the one before, one
     // card swapped.
     {
