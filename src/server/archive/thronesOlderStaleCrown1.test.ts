@@ -682,13 +682,6 @@ describe.each(LOCALES)(
     )
 
     it.each(inBooks)(
-      'keeps $owner’s book card on $person at chapter $book',
-      ({ owner, person, book }) => {
-        expect(cardOn([owner, person], ['chapter', book], locale)).toBeDefined()
-      },
-    )
-
-    it.each(inBooks)(
       'keeps $owner’s old book words on $person at chapter $book',
       ({ owner, person, book, old }) => {
         expect(cardOn([owner, person], ['chapter', book], locale)).toContain(
