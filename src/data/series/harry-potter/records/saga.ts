@@ -48,6 +48,8 @@ export interface PotterVocabulary extends Vocabulary {
     | 'stadium'
     | 'station'
     | 'street'
+    | 'tower'
+    | 'train'
     | 'tree'
     | 'vessel'
     | 'village'

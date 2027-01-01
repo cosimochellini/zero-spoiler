@@ -165,6 +165,94 @@ export const philosophersStoneOmitted: Pick<
       },
       visual: { art: 'baruffio', tint: 'orange' },
     },
+    // Books: Neville talks about him at his first feast, and again on the train at 104. Films: no naming found.
+    {
+      id: 'great-uncle-algie',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 7,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Great-Uncle Algie', it: 'Prozio Algie' },
+      summary: {
+        en: 'The great-uncle of Neville Longbottom.',
+        it: 'Il prozio di Neville Paciock.',
+      },
+      visual: { art: 'great-uncle-algie', tint: 'ocher' },
+      // "Great" and "Uncle" are ordinary words.
+      shortNames: { drop: ['Great', 'Uncle'] },
+    },
+    // Books: Neville calls her Gran on the platform (quoted); he speaks of her again at 105, and Harry meets her at 117. Films: on the platform in the first. Show: no naming found.
+    {
+      id: 'nevilles-grandmother',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Neville’s grandmother', it: 'La nonna di Neville' },
+      summary: {
+        en: 'The grandmother of Neville Longbottom. She takes him to the train for Hogwarts.',
+        it: 'La nonna di Neville Paciock. Lo accompagna al treno per Hogwarts.',
+      },
+      visual: { art: 'nevilles-grandmother', tint: 'wine' },
+    },
+    // Books: the first journey. Films: the first. Show: the wiki lists it in episode 2.
+    {
+      id: 'hogwarts-express',
+      kind: 'place',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Hogwarts Express', it: 'Espresso per Hogwarts' },
+      summary: {
+        en: 'The red steam train that takes the students to Hogwarts and back.',
+        it: 'Il treno a vapore rosso che porta gli studenti a Hogwarts e li riporta indietro.',
+      },
+      visual: { art: 'hogwarts-express', tint: 'vermilion' },
+    },
+    // Books: Hagrid names it in the first one (quoted), and Harry first goes in at 110. Films: the first says only “pub”; the fifth names it and goes inside.
+    {
+      id: 'hogs-head',
+      kind: 'place',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 16,
+      revealedAtFilm: 5,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Hog’s Head', it: 'Testa di Porco' },
+      summary: {
+        en: 'A pub in the village near Hogwarts, where the guests are often strange.',
+        it: 'Un pub del villaggio vicino a Hogwarts, dove i clienti sono spesso strani.',
+      },
+      visual: { art: 'hogs-head', tint: 'teal' },
+    },
+    // Books: only the surname at the first Sorting (quoted); Hermione tells Harry his first name at 120. Films: no naming found.
+    {
+      id: 'theodore-nott',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 7,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Nott', it: 'Nott' },
+      summary: {
+        en: 'A Hogwarts student in the same year as Harry.',
+        it: 'Uno studente di Hogwarts dello stesso anno di Harry.',
+      },
+      visual: { art: 'theodore-nott', tint: 'blue' },
+    },
+    // Books: the first lessons; the story comes back to it at 14 and at 125. Films: seen in the third, with no naming found.
+    {
+      id: 'astronomy-tower',
+      kind: 'place',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 8,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Astronomy Tower', it: 'Torre di Astronomia' },
+      summary: {
+        en: 'The tallest tower of Hogwarts, where the Astronomy lessons take place.',
+        it: 'La torre più alta di Hogwarts, dove si tengono le lezioni di Astronomia.',
+      },
+      visual: { art: 'astronomy-tower', tint: 'violet' },
+    },
   ],
   dossiers: {
     'piers-polkiss': {
@@ -381,6 +469,74 @@ export const philosophersStoneOmitted: Pick<
       },
       status: [{ ...NOT_SHOWN, chapter: 10, value: 'unknown' }],
     },
+    'great-uncle-algie': {
+      role: { en: 'Neville’s great-uncle', it: 'Prozio di Neville' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 7,
+          value: { en: 'The Longbottom family', it: 'Famiglia Paciock' },
+        },
+      ],
+      log: {
+        en: 'He dropped Neville from an upstairs window by accident, and Neville bounced: he was a wizard.',
+        it: 'Fece cadere Neville per sbaglio da una finestra, e Neville rimbalzò: era un mago.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
+    },
+    'nevilles-grandmother': {
+      role: { en: 'Neville’s grandmother', it: 'Nonna di Neville' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 6,
+          film: 1,
+          value: { en: 'The Longbottom family', it: 'Famiglia Paciock' },
+        },
+      ],
+      log: {
+        en: 'Neville tells her on the platform that he has lost his toad again.',
+        it: 'Sul binario Neville le dice che ha perso di nuovo il rospo.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'theodore-nott': {
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 7,
+          value: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 120,
+          value: {
+            en: 'Hogwarts student, and the son of a Death Eater',
+            it: 'Studente di Hogwarts, figlio di un Mangiamorte',
+          },
+        },
+      ],
+      affiliation: [
+        { ...NOT_SHOWN, chapter: 7, value: { en: 'Hogwarts', it: 'Hogwarts' } },
+        {
+          ...NOT_SHOWN,
+          chapter: 120,
+          value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+      ],
+      log: {
+        en: 'Professor McGonagall calls his surname at the Sorting.',
+        it: 'La professoressa McGranitt dice il suo cognome allo Smistamento.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
+      epithet: [
+        {
+          ...NOT_SHOWN,
+          chapter: 120,
+          value: { en: 'Theodore Nott', it: 'Theodore Nott' },
+        },
+      ],
+    },
   },
 }
 
@@ -406,5 +562,38 @@ export const PHILOSOPHERS_STONE_OMITTED_PLACES: Record<
       'mark-evans',
       'mr-prentice',
     ],
+  },
+  'hogwarts-express': {
+    form: 'train',
+    region: 'elsewhere',
+    landmark: {
+      en: 'The compartments along the corridor',
+      it: 'Gli scompartimenti lungo il corridoio',
+    },
+    log: {
+      en: 'Harry and Ron share a compartment on their first journey to Hogwarts.',
+      it: 'Harry e Ron stanno nello stesso scompartimento nel loro primo viaggio verso Hogwarts.',
+    },
+    filedHere: [],
+  },
+  'hogs-head': {
+    form: 'pub',
+    region: 'elsewhere',
+    landmark: { en: 'The strange guests', it: 'I clienti strani' },
+    log: {
+      en: 'Hagrid won a dragon’s egg there from a stranger.',
+      it: 'Lì Hagrid ha vinto un uovo di drago da uno sconosciuto.',
+    },
+    filedHere: ['michael-corner', 'zacharias-smith'],
+  },
+  'astronomy-tower': {
+    form: 'tower',
+    region: 'school-grounds',
+    landmark: { en: 'The telescopes', it: 'I telescopi' },
+    log: {
+      en: 'The students go up at midnight to look at the stars and the planets.',
+      it: 'Gli studenti ci salgono a mezzanotte per osservare le stelle e i pianeti.',
+    },
+    filedHere: [],
   },
 }
