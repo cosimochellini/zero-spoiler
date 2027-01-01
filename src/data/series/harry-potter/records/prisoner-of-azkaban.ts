@@ -1,3 +1,4 @@
+import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { prisonerOfAzkabanCreatures } from './prisoner-of-azkaban-creatures'
 import { prisonerOfAzkabanHogwarts } from './prisoner-of-azkaban-hogwarts'
 import { prisonerOfAzkabanWizardingWorld } from './prisoner-of-azkaban-wizarding-world'
@@ -117,7 +118,10 @@ export const prisonerOfAzkaban: PotterSaga = {
     },
     'sybill-trelawney': {
       chronicle: prisonerOfAzkabanChronicles['sybill-trelawney'],
-      relationships: azkabanWorldRelationships['sybill-trelawney'],
+      relationships: [
+        ...azkabanWorldRelationships['sybill-trelawney'],
+        ...gobletReturningLaterRelationships['sybill-trelawney'],
+      ],
       role: { en: 'Divination teacher', it: 'Insegnante di Divinazione' },
       affiliation: [
         {

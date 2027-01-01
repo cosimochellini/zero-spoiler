@@ -1,5 +1,6 @@
 import { creatureRelationships } from './chamber-of-secrets-creatures.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
@@ -183,7 +184,10 @@ export const philosophersStoneCreatures: Pick<
     },
     'hedwig': {
       chronicle: chamberOfSecretsChronicles.hedwig,
-      relationships: creatureRelationships.hedwig,
+      relationships: [
+        ...creatureRelationships.hedwig,
+        ...gobletReturningLaterRelationships.hedwig,
+      ],
       role: { en: 'Harry’s owl', it: 'Civetta di Harry' },
       affiliation: [
         {

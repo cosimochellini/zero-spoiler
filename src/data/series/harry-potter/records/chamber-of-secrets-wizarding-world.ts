@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-world.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -368,6 +369,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       relationships: [
         ...wizardingWorldRelationships['molly-weasley'],
         ...azkabanReturningSecondRelationships['molly-weasley'],
+        ...gobletReturningLaterRelationships['molly-weasley'],
       ],
       role: { en: 'Ron’s mother', it: 'Madre di Ron' },
       affiliation: [
@@ -392,6 +394,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       relationships: [
         ...wizardingWorldRelationships['arthur-weasley'],
         ...azkabanReturningSecondRelationships['arthur-weasley'],
+        ...gobletReturningLaterRelationships['arthur-weasley'],
       ],
       role: {
         en: 'Ministry of Magic official',
@@ -416,6 +419,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
       relationships: [
         ...wizardingWorldRelationships['lucius-malfoy'],
         ...azkabanReturningSecondRelationships['lucius-malfoy'],
+        ...gobletReturningLaterRelationships['lucius-malfoy'],
       ],
       role: [
         {
@@ -526,7 +530,10 @@ export const chamberOfSecretsWizardingWorld: Pick<
     },
     'mundungus-fletcher': {
       chronicle: chamberOfSecretsChronicles['mundungus-fletcher'],
-      relationships: wizardingWorldRelationships['mundungus-fletcher'],
+      relationships: [
+        ...wizardingWorldRelationships['mundungus-fletcher'],
+        ...gobletReturningLaterRelationships['mundungus-fletcher'],
+      ],
       role: { en: 'Wizard', it: 'Mago' },
       affiliation: [
         {

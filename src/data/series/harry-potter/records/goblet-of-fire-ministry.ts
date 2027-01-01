@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { gobletMinistryRelationships } from './goblet-of-fire-ministry.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -280,6 +281,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
   ],
   dossiers: {
     'bertha-jorkins': {
+      relationships: gobletMinistryRelationships['bertha-jorkins'],
       role: {
         en: 'Ministry of Magic official',
         it: 'Funzionaria del Ministero della Magia',
@@ -298,6 +300,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 58, value: 'deceased' }],
     },
     'ludo-bagman': {
+      relationships: gobletMinistryRelationships['ludo-bagman'],
       role: [
         {
           ...NOT_SHOWN,
@@ -338,6 +341,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 62, value: 'alive' }],
     },
     'otto-bagman': {
+      relationships: gobletMinistryRelationships['otto-bagman'],
       role: { en: 'Ludo Bagman’s brother', it: 'Fratello di Ludo Bagman' },
       affiliation: [
         {
@@ -353,6 +357,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 62, value: 'alive' }],
     },
     'amos-diggory': {
+      relationships: gobletMinistryRelationships['amos-diggory'],
       role: {
         en: 'Ministry of Magic official, and Cedric’s father',
         it: 'Funzionario del Ministero della Magia e padre di Cedric',
@@ -372,6 +377,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 63, film: 4, value: 'alive' }],
     },
     'basil': {
+      relationships: gobletMinistryRelationships.basil,
       role: {
         en: 'Ministry of Magic official',
         it: 'Funzionario del Ministero della Magia',
@@ -390,6 +396,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'cuthbert-mockridge': {
+      relationships: gobletMinistryRelationships['cuthbert-mockridge'],
       role: {
         en: 'Head of the Goblin Liaison Office',
         it: 'Capo dell’Ufficio delle Relazioni con i Folletti',
@@ -408,6 +415,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'gilbert-wimple': {
+      relationships: gobletMinistryRelationships['gilbert-wimple'],
       role: {
         en: 'Member of the Committee on Experimental Charms',
         it: 'Membro del Comitato per gli Incantesimi Sperimentali',
@@ -426,6 +434,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'arnold-peasegood': {
+      relationships: gobletMinistryRelationships['arnold-peasegood'],
       role: { en: 'Obliviator', it: 'Obliviatore' },
       affiliation: [
         {
@@ -441,6 +450,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'bode': {
+      relationships: gobletMinistryRelationships.bode,
       role: {
         en: 'Unspeakable in the Department of Mysteries',
         it: 'Indicibile dell’Ufficio Misteri',
@@ -459,6 +469,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'croaker': {
+      relationships: gobletMinistryRelationships.croaker,
       role: {
         en: 'Unspeakable in the Department of Mysteries',
         it: 'Indicibile dell’Ufficio Misteri',
@@ -477,6 +488,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'ali-bashir': {
+      relationships: gobletMinistryRelationships['ali-bashir'],
       role: [
         {
           ...NOT_SHOWN,
@@ -506,6 +518,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'bulgarian-minister': {
+      relationships: gobletMinistryRelationships['bulgarian-minister'],
       role: {
         en: 'Bulgarian Minister for Magic',
         it: 'Ministro della Magia bulgaro',
@@ -527,6 +540,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'boris-the-bewildered': {
+      relationships: gobletMinistryRelationships['boris-the-bewildered'],
       role: {
         en: 'Wizard with a statue at Hogwarts',
         it: 'Mago con una statua a Hogwarts',
@@ -545,6 +559,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 80, value: 'unknown' }],
     },
     'bozo': {
+      relationships: gobletMinistryRelationships.bozo,
       role: {
         en: 'Photographer for the Daily Prophet',
         it: 'Fotografo della Gazzetta del Profeta',
@@ -563,6 +578,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 81, value: 'alive' }],
     },
     'aberforth-dumbledore': {
+      relationships: gobletMinistryRelationships['aberforth-dumbledore'],
       role: {
         en: 'Albus Dumbledore’s brother',
         it: 'Fratello di Albus Silente',
@@ -581,6 +597,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 81, value: 'alive' }],
     },
     'mrs-fudge': {
+      relationships: gobletMinistryRelationships['mrs-fudge'],
       role: {
         en: 'Cornelius Fudge’s wife',
         it: 'Moglie di Cornelius Caramell',
@@ -599,6 +616,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 85, value: 'unknown' }],
     },
     'bodrod-the-bearded': {
+      relationships: gobletMinistryRelationships['bodrod-the-bearded'],
       role: { en: 'Goblin rebel', it: 'Folletto ribelle' },
       affiliation: [
         {
@@ -614,6 +632,7 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 88, value: 'unknown' }],
     },
     'urg-the-unclean': {
+      relationships: gobletMinistryRelationships['urg-the-unclean'],
       role: { en: 'Goblin rebel', it: 'Folletto ribelle' },
       affiliation: [
         {

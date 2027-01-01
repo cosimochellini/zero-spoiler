@@ -1,5 +1,6 @@
 import { studentRelationships } from './chamber-of-secrets-students.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
@@ -89,7 +90,10 @@ export const chamberOfSecretsStudents: Pick<
   dossiers: {
     'colin-creevey': {
       chronicle: chamberOfSecretsChronicles['colin-creevey'],
-      relationships: studentRelationships['colin-creevey'],
+      relationships: [
+        ...studentRelationships['colin-creevey'],
+        ...gobletReturningLaterRelationships['colin-creevey'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -130,7 +134,10 @@ export const chamberOfSecretsStudents: Pick<
     },
     'ernie-macmillan': {
       chronicle: chamberOfSecretsChronicles['ernie-macmillan'],
-      relationships: studentRelationships['ernie-macmillan'],
+      relationships: [
+        ...studentRelationships['ernie-macmillan'],
+        ...gobletReturningLaterRelationships['ernie-macmillan'],
+      ],
       role: { en: 'Hufflepuff student', it: 'Studente di Tassorosso' },
       affiliation: [
         {
@@ -149,7 +156,10 @@ export const chamberOfSecretsStudents: Pick<
     },
     'miss-fawcett': {
       chronicle: chamberOfSecretsChronicles['miss-fawcett'],
-      relationships: studentRelationships['miss-fawcett'],
+      relationships: [
+        ...studentRelationships['miss-fawcett'],
+        ...gobletReturningLaterRelationships['miss-fawcett'],
+      ],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
         {

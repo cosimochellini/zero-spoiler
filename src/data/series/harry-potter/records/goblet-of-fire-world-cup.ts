@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { gobletWorldCupRelationships } from './goblet-of-fire-world-cup.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -426,6 +427,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
   ],
   dossiers: {
     'mr-roberts': {
+      relationships: gobletWorldCupRelationships['mr-roberts'],
       role: { en: 'Campsite manager', it: 'Gestore di un campeggio' },
       affiliation: [
         {
@@ -441,6 +443,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'mr-payne': {
+      relationships: gobletWorldCupRelationships['mr-payne'],
       role: { en: 'Campsite manager', it: 'Gestore di un campeggio' },
       affiliation: [
         {
@@ -456,6 +459,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'kevin': {
+      relationships: gobletWorldCupRelationships.kevin,
       role: {
         en: 'Child at the Quidditch World Cup',
         it: 'Bambino alla Coppa del Mondo di Quidditch',
@@ -474,6 +478,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'archie': {
+      relationships: gobletWorldCupRelationships.archie,
       role: {
         en: 'Wizard at the Quidditch World Cup',
         it: 'Mago alla Coppa del Mondo di Quidditch',
@@ -492,6 +497,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'mrs-finnigan': {
+      relationships: gobletWorldCupRelationships['mrs-finnigan'],
       role: { en: 'Seamus’s mother', it: 'Madre di Seamus' },
       affiliation: [
         {
@@ -507,6 +513,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'roddy-pontner': {
+      relationships: gobletWorldCupRelationships['roddy-pontner'],
       role: {
         en: 'Wizard who bets on the final',
         it: 'Mago che scommette sulla finale',
@@ -525,6 +532,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'agatha-timms': {
+      relationships: gobletWorldCupRelationships['agatha-timms'],
       role: { en: 'Eel farmer', it: 'Allevatrice di anguille' },
       affiliation: [
         {
@@ -540,6 +548,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'narcissa-malfoy': {
+      relationships: gobletWorldCupRelationships['narcissa-malfoy'],
       role: { en: 'Draco’s mother', it: 'Madre di Draco' },
       affiliation: [
         {
@@ -555,6 +564,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'veela': {
+      relationships: gobletWorldCupRelationships.veela,
       role: {
         en: 'Mascots of Bulgaria’s team',
         it: 'Mascotte della squadra bulgara',
@@ -576,6 +586,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'leprechauns': {
+      relationships: gobletWorldCupRelationships.leprechauns,
       role: {
         en: 'Mascots of Ireland’s team',
         it: 'Mascotte della squadra irlandese',
@@ -597,6 +608,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'dimitrov': {
+      relationships: gobletWorldCupRelationships.dimitrov,
       role: { en: 'Chaser for Bulgaria', it: 'Cacciatore della Bulgaria' },
       affiliation: [
         {
@@ -615,6 +627,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'ivanova': {
+      relationships: gobletWorldCupRelationships.ivanova,
       role: { en: 'Chaser for Bulgaria', it: 'Cacciatrice della Bulgaria' },
       affiliation: [
         {
@@ -633,6 +646,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'levski': {
+      relationships: gobletWorldCupRelationships.levski,
       role: { en: 'Chaser for Bulgaria', it: 'Cacciatore della Bulgaria' },
       affiliation: [
         {
@@ -651,6 +665,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'zograf': {
+      relationships: gobletWorldCupRelationships.zograf,
       role: { en: 'Keeper for Bulgaria', it: 'Portiere della Bulgaria' },
       affiliation: [
         {
@@ -669,6 +684,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'vulchanov': {
+      relationships: gobletWorldCupRelationships.vulchanov,
       role: { en: 'Beater for Bulgaria', it: 'Battitore della Bulgaria' },
       affiliation: [
         {
@@ -687,6 +703,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'volkov': {
+      relationships: gobletWorldCupRelationships.volkov,
       role: { en: 'Beater for Bulgaria', it: 'Battitore della Bulgaria' },
       affiliation: [
         {
@@ -705,6 +722,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'connolly': {
+      relationships: gobletWorldCupRelationships.connolly,
       role: { en: 'Beater for Ireland', it: 'Battitore dell’Irlanda' },
       affiliation: [
         {
@@ -723,6 +741,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'ryan': {
+      relationships: gobletWorldCupRelationships.ryan,
       role: { en: 'Keeper for Ireland', it: 'Portiere dell’Irlanda' },
       affiliation: [
         {
@@ -741,6 +760,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'troy': {
+      relationships: gobletWorldCupRelationships.troy,
       role: { en: 'Chaser for Ireland', it: 'Cacciatore dell’Irlanda' },
       affiliation: [
         {
@@ -759,6 +779,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'mullet': {
+      relationships: gobletWorldCupRelationships.mullet,
       role: { en: 'Chaser for Ireland', it: 'Cacciatrice dell’Irlanda' },
       affiliation: [
         {
@@ -777,6 +798,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'moran': {
+      relationships: gobletWorldCupRelationships.moran,
       role: { en: 'Chaser for Ireland', it: 'Cacciatrice dell’Irlanda' },
       affiliation: [
         {
@@ -795,6 +817,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'quigley': {
+      relationships: gobletWorldCupRelationships.quigley,
       role: { en: 'Beater for Ireland', it: 'Battitore dell’Irlanda' },
       affiliation: [
         {
@@ -813,6 +836,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'aidan-lynch': {
+      relationships: gobletWorldCupRelationships['aidan-lynch'],
       role: { en: 'Seeker for Ireland', it: 'Cercatore dell’Irlanda' },
       affiliation: [
         {
@@ -831,6 +855,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'hassan-mostafa': {
+      relationships: gobletWorldCupRelationships['hassan-mostafa'],
       role: {
         en: 'Referee of the Quidditch World Cup final',
         it: 'Arbitro della finale della Coppa del Mondo di Quidditch',
@@ -849,6 +874,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'mrs-roberts': {
+      relationships: gobletWorldCupRelationships['mrs-roberts'],
       role: { en: 'Mr Roberts’s wife', it: 'Moglie del signor Roberts' },
       affiliation: [
         {
@@ -864,6 +890,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 66, value: 'alive' }],
     },
     'joey-jenkins': {
+      relationships: gobletWorldCupRelationships['joey-jenkins'],
       role: {
         en: 'Beater for the Chudley Cannons',
         it: 'Battitore dei Cannoni di Chudley',

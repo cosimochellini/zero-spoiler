@@ -10,7 +10,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "minerva-mcgonagall": {
@@ -23,7 +25,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "rubeus-hagrid": {
@@ -37,7 +41,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "harry-potter": {
@@ -53,7 +59,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "lord-voldemort": {
@@ -68,7 +76,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "petunia-dursley": {
@@ -79,7 +89,8 @@
         "hp-en-The_Sorting_Hat-2049436.json",
         "hp-en-Petunia_Dursley-2048869.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "dudley-dursley": {
@@ -91,7 +102,8 @@
         "hp-en-Dudley_Dursley-2048870.json",
         "hp-en-Differences_between_the_Harry_Potter_and_the_Philosopher's_Stone_book_and_TV_series-2049096.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "vernon-dursley": {
@@ -104,7 +116,8 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "ollivander": {
@@ -113,7 +126,8 @@
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
         "hp-en-The_Boy_Who_Lived-2049348.json",
         "hp-en-The_Sorting_Hat-2049436.json",
-        "hp-en-Garrick_Ollivander-2048945.json"
+        "hp-en-Garrick_Ollivander-2048945.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "quirrell": {
@@ -137,7 +151,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "hermione-granger": {
@@ -151,7 +167,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "neville-longbottom": {
@@ -162,7 +180,9 @@
         "hp-en-The_Sorting_Hat-2049436.json",
         "hp-en-Neville_Longbottom-2048796.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "draco-malfoy": {
@@ -175,7 +195,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "crabbe": {
@@ -189,7 +211,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "goyle": {
@@ -202,7 +226,9 @@
         "hp-en-Neville_Longbottom-2048796.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "percy-weasley": {
@@ -215,7 +241,8 @@
         "hp-en-Ginevra_Weasley-2048801.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "fred-weasley": {
@@ -229,7 +256,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "george-weasley": {
@@ -243,7 +272,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "ginny-weasley": {
@@ -254,7 +285,9 @@
         "hp-en-The_Sorting_Hat-2049436.json",
         "hp-en-Ginevra_Weasley-2048801.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
-        "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json"
+        "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "severus-snape": {
@@ -268,7 +301,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "filch": {
@@ -280,7 +315,8 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "peeves": {
@@ -311,7 +347,8 @@
       "sources": [
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
-        "hp-en-Dobby-2046893.json"
+        "hp-en-Dobby-2046893.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "gilderoy-lockhart": {
@@ -327,7 +364,9 @@
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
         "hp-en-James_Potter_(I)-2048818.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "lily-potter": {
@@ -336,7 +375,9 @@
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
         "hp-en-Lily_Potter_(I)-2048866.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "cornelius-fudge": {
@@ -346,7 +387,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Cornelius_Fudge-2045514.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "madam-malkin": {
@@ -359,7 +402,8 @@
       "sources": [
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
-        "hp-en-William_Weasley-2048804.json"
+        "hp-en-William_Weasley-2048804.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "charlie-weasley": {
@@ -367,7 +411,8 @@
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
-        "hp-en-Charles_Weasley-2049282.json"
+        "hp-en-Charles_Weasley-2049282.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "mr-granger": {
@@ -409,7 +454,8 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Molly_Weasley-2048803.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "arthur-weasley": {
@@ -418,7 +464,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Arthur_Weasley-2048802.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "lucius-malfoy": {
@@ -427,7 +475,9 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Lucius_Malfoy-2048847.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "perkins": {
@@ -439,7 +489,8 @@
     "mundungus-fletcher": {
       "sources": [
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
-        "hp-en-Mundungus_Fletcher-2036328.json"
+        "hp-en-Mundungus_Fletcher-2036328.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "mr-borgin": {
@@ -466,7 +517,8 @@
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
         "hp-en-Poppy_Pomfrey-2049109.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "madam-hooch": {
@@ -520,7 +572,8 @@
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
         "hp-en-Fat_Lady-2048891.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "patrick-delaney-podmore": {
@@ -539,7 +592,9 @@
       "sources": [
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
-        "hp-en-Myrtle_Warren-2048816.json"
+        "hp-en-Myrtle_Warren-2048816.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "professor-binns": {
@@ -605,7 +660,8 @@
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
         "hp-en-Seamus_Finnigan-2048798.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "lavender-brown": {
@@ -613,7 +669,8 @@
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Lavender_Brown-2048797.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "hannah-abbott": {
@@ -626,7 +683,8 @@
       "sources": [
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
-        "hp-en-Justin_Finch-Fletchley-2048893.json"
+        "hp-en-Justin_Finch-Fletchley-2048893.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "terry-boot": {
@@ -647,7 +705,8 @@
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
         "hp-en-Oliver_Wood-2048873.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "parvati-patil": {
@@ -655,14 +714,17 @@
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
         "hp-en-Parvati_Patil-2048799.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "pansy-parkinson": {
       "sources": [
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
         "hp-en-Pansy_Parkinson-2049100.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "dean-thomas": {
@@ -677,7 +739,9 @@
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone_(film)-2046075.json",
         "hp-en-Angelina_Johnson-2049093.json",
-        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json"
+        "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "alicia-spinnet": {
@@ -724,19 +788,22 @@
       "sources": [
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
-        "hp-en-Colin_Creevey-2048872.json"
+        "hp-en-Colin_Creevey-2048872.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "ernie-macmillan": {
       "sources": [
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
-        "hp-en-Ernest_Macmillan-2048851.json"
+        "hp-en-Ernest_Macmillan-2048851.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "miss-fawcett": {
       "sources": [
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
-        "hp-en-S._Fawcett-2015772.json"
+        "hp-en-S._Fawcett-2015772.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "olive-hornby": {
@@ -785,7 +852,8 @@
       "sources": [
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
-        "hp-en-Hedwig-2049598.json"
+        "hp-en-Hedwig-2049598.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "errol": {
@@ -799,7 +867,8 @@
       "sources": [
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets_(film)-2044666.json",
-        "hp-en-Fawkes-2048862.json"
+        "hp-en-Fawkes-2048862.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "tom-riddle": {
@@ -812,7 +881,9 @@
     "tom-riddles-father": {
       "sources": [
         "hp-en-Harry_Potter_and_the_Chamber_of_Secrets-2026972.json",
-        "hp-en-Tom_Riddle_Senior-2040910.json"
+        "hp-en-Tom_Riddle_Senior-2040910.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "marvolo": {
@@ -846,7 +917,9 @@
         "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
-        "hp-en-Sirius_Black-2041428.json"
+        "hp-en-Sirius_Black-2041428.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "remus-lupin": {
@@ -860,7 +933,8 @@
       "sources": [
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
-        "hp-en-Sybill_Trelawney-2017943.json"
+        "hp-en-Sybill_Trelawney-2017943.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "aunt-marge": {
@@ -924,7 +998,9 @@
       "sources": [
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
-        "hp-en-Walden_Macnair-2018106.json"
+        "hp-en-Walden_Macnair-2018106.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "professor-kettleburn": {
@@ -949,7 +1025,9 @@
     "cedric-diggory": {
       "sources": [
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Cedric_Diggory-2041493.json"
+        "hp-en-Cedric_Diggory-2041493.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "derek": {
@@ -961,13 +1039,17 @@
     "cho-chang": {
       "sources": [
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Cho_Chang-2035372.json"
+        "hp-en-Cho_Chang-2035372.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "roger-davies": {
       "sources": [
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
-        "hp-en-Roger_Davies-2038764.json"
+        "hp-en-Roger_Davies-2038764.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
       ]
     },
     "warrington": {
@@ -1020,14 +1102,16 @@
       "sources": [
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
-        "hp-en-Dementor-2025873.json"
+        "hp-en-Dementor-2025873.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "buckbeak": {
       "sources": [
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
-        "hp-en-Buckbeak-2036353.json"
+        "hp-en-Buckbeak-2036353.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json"
       ]
     },
     "binky": {
@@ -1046,120 +1130,687 @@
       "sources": [
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban-2028050.json",
         "hp-en-Harry_Potter_and_the_Prisoner_of_Azkaban_(film)-2041263.json",
-        "hp-en-Peter_Pettigrew-2047713.json"
+        "hp-en-Peter_Pettigrew-2047713.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json"
+      ]
+    },
+    "viktor-krum": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Viktor_Krum-2022810.json"
+      ]
+    },
+    "mr-roberts": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Roberts_(20th_century)-2035187.json"
+      ]
+    },
+    "mr-payne": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Payne-1924255.json"
+      ]
+    },
+    "kevin": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Kevin_(wizard)-2044789.json"
+      ]
+    },
+    "archie": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Archie_Aymslowe-2034199.json"
+      ]
+    },
+    "mrs-finnigan": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Seamus_Finnigan's_mother-2018221.json"
+      ]
+    },
+    "roddy-pontner": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Roddy_Pontner-1925143.json"
+      ]
+    },
+    "agatha-timms": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Agatha_Timms-1838088.json"
+      ]
+    },
+    "narcissa-malfoy": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Narcissa_Malfoy-2040319.json"
+      ]
+    },
+    "veela": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Veela-2019089.json"
+      ]
+    },
+    "leprechauns": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Leprechaun-2036344.json"
+      ]
+    },
+    "dimitrov": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Vasily_Dimitrov-2021938.json"
+      ]
+    },
+    "ivanova": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Clara_Ivanova-2021796.json"
+      ]
+    },
+    "levski": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Alexei_Levski-2021773.json"
+      ]
+    },
+    "zograf": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Lev_Zograf-2021857.json"
+      ]
+    },
+    "vulchanov": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Pyotr_Vulchanov-2021885.json"
+      ]
+    },
+    "volkov": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Ivan_Volkov-2021837.json"
+      ]
+    },
+    "connolly": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Connolly-1344009.json"
+      ]
+    },
+    "ryan": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Barry_Ryan-2021780.json"
+      ]
+    },
+    "troy": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Troy-2021928.json"
+      ]
+    },
+    "mullet": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Mullet-2021874.json"
+      ]
+    },
+    "moran": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Moran-2021873.json"
+      ]
+    },
+    "quigley": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Quigley-1482923.json"
+      ]
+    },
+    "aidan-lynch": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Aidan_Lynch-2021768.json"
+      ]
+    },
+    "hassan-mostafa": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Hassan_Mostafa-1923788.json"
+      ]
+    },
+    "mrs-roberts": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Roberts's_wife-2034980.json"
+      ]
+    },
+    "joey-jenkins": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Joey_Jenkins-1841873.json"
+      ]
+    },
+    "bertha-jorkins": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Bertha_Jorkins-2039836.json"
+      ]
+    },
+    "barty-crouch": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Bartemius_Crouch_Senior-2028175.json"
+      ]
+    },
+    "ludo-bagman": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Ludovic_Bagman-2018216.json"
+      ]
+    },
+    "otto-bagman": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Otto_Bagman-2008668.json"
+      ]
+    },
+    "amos-diggory": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Amos_Diggory-2018450.json"
+      ]
+    },
+    "basil": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Basil-2018226.json"
+      ]
+    },
+    "cuthbert-mockridge": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Cuthbert_Mockridge-2035131.json"
+      ]
+    },
+    "gilbert-wimple": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Gilbert_Wimple-2039791.json"
+      ]
+    },
+    "arnold-peasegood": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Arnold_Peasegood-1924254.json"
+      ]
+    },
+    "bode": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Broderick_Bode-2040037.json"
+      ]
+    },
+    "croaker": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Saul_Croaker-1926713.json"
+      ]
+    },
+    "ali-bashir": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Ali_Bashir-2040184.json"
+      ]
+    },
+    "bulgarian-minister": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Oblansk-2030758.json"
+      ]
+    },
+    "rita-skeeter": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Rita_Skeeter-2035180.json"
+      ]
+    },
+    "boris-the-bewildered": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Boris_the_Bewildered-2018951.json"
+      ]
+    },
+    "bozo": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Bozo-2025686.json"
+      ]
+    },
+    "aberforth-dumbledore": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Aberforth_Dumbledore-2040328.json"
+      ]
+    },
+    "mrs-fudge": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Cornelius_Fudge's_wife-2039763.json"
+      ]
+    },
+    "bodrod-the-bearded": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Bodrod_the_Bearded-2041558.json"
+      ]
+    },
+    "urg-the-unclean": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Urg_the_Unclean-1842230.json"
+      ]
+    },
+    "pigwidgeon": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Pigwidgeon-2042009.json"
+      ]
+    },
+    "winky": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Winky-2047724.json"
+      ]
+    },
+    "alastor-moody": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Alastor_Moody-2040084.json"
+      ]
+    },
+    "dennis-creevey": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Dennis_Creevey-2038009.json"
+      ]
+    },
+    "stewart-ackerley": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Stewart_Ackerley-2014741.json"
+      ]
+    },
+    "malcolm-baddock": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Malcolm_Baddock-2014743.json"
+      ]
+    },
+    "eleanor-branstone": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Eleanor_Branstone-2014747.json"
+      ]
+    },
+    "owen-cauldwell": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Owen_Cauldwell-2014751.json"
+      ]
+    },
+    "emma-dobbs": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Emma_Dobbs-2009602.json"
+      ]
+    },
+    "laura-madley": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Laura_Madley-2014800.json"
+      ]
+    },
+    "natalie-mcdonald": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Natalie_McDonald-2014802.json"
+      ]
+    },
+    "graham-pritchard": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Graham_Pritchard-2014807.json"
+      ]
+    },
+    "orla-quirke": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Orla_Quirke-2014808.json"
+      ]
+    },
+    "kevin-whitby": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Kevin_Whitby-2009604.json"
+      ]
+    },
+    "eloise-midgen": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Eloise_Midgen-2001520.json"
+      ]
+    },
+    "summers": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Summers-1973237.json"
+      ]
+    },
+    "violet": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Violet-2042675.json"
+      ]
+    },
+    "giant-squid": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Hogwarts_Giant_Squid-2049195.json"
+      ]
+    },
+    "padma-patil": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Padma_Patil-2048900.json"
+      ]
+    },
+    "weird-sisters": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Weird_Sisters-2029817.json"
+      ]
+    },
+    "stebbins": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Stebbins_(1990s_Hogwarts_student)-2015855.json"
+      ]
+    },
+    "fridwulfa": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Fridwulfa-2016993.json"
+      ]
+    },
+    "professor-grubbly-plank": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Wilhelmina_Grubbly-Plank-2038437.json"
+      ]
+    },
+    "florence": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Florence_(Hogwarts_student)-1942689.json"
+      ]
+    },
+    "mrs-diggory": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Cedric_Diggory's_mother-2023539.json"
+      ]
+    },
+    "apollyon-pringle": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Apollyon_Pringle-2039803.json"
+      ]
+    },
+    "ogg": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Ogg-1945857.json"
+      ]
+    },
+    "igor-karkaroff": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Igor_Karkaroff-2035379.json"
+      ]
+    },
+    "fleur-delacour": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Fleur_Delacour-2042917.json"
+      ]
+    },
+    "madame-maxime": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Olympe_Maxime-2043573.json"
+      ]
+    },
+    "blast-ended-skrewts": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Blast-Ended_Skrewt-2026002.json"
+      ]
+    },
+    "poliakoff": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Poliakoff-2024389.json"
+      ]
+    },
+    "gregorovitch": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Mykew_Gregorovitch-2018088.json"
+      ]
+    },
+    "hungarian-horntail": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Hungarian_Horntail-2036619.json"
+      ]
+    },
+    "chinese-fireball": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Chinese_Fireball-2036268.json"
+      ]
+    },
+    "swedish-short-snout": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Swedish_Short-Snout-2036662.json"
+      ]
+    },
+    "common-welsh-green": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Common_Welsh_Green-2047762.json"
+      ]
+    },
+    "gabrielle-delacour": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Gabrielle_Delacour-2024576.json"
+      ]
+    },
+    "murcus": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Murcus-1962309.json"
+      ]
+    },
+    "maze-sphinx": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Sphinx_in_the_Triwizard_Maze-2018254.json"
+      ]
+    },
+    "frank-bryce": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Frank_Bryce-2037807.json"
+      ]
+    },
+    "dot": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Dot-2017960.json"
+      ]
+    },
+    "nagini": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Nagini-2042689.json"
+      ]
+    },
+    "mr-riddle": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Thomas_Riddle-2004030.json"
+      ]
+    },
+    "mrs-riddle": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Mary_Riddle-2004029.json"
+      ]
+    },
+    "mrs-figg": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Philosopher's_Stone-2044370.json",
+        "hp-en-Arabella_Figg-2048887.json"
+      ]
+    },
+    "mr-crouchs-son": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Bartemius_Crouch_Junior-2028177.json"
+      ]
+    },
+    "mrs-crouch": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Bartemius_Crouch_Junior's_mother-2034182.json"
+      ]
+    },
+    "evan-rosier": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Evan_Rosier-2044003.json"
+      ]
+    },
+    "wilkes": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Wilkes-1913635.json"
+      ]
+    },
+    "avery": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Avery_II-2018133.json"
+      ]
+    },
+    "mrs-lestrange": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Bellatrix_Lestrange-2040491.json"
+      ]
+    },
+    "mr-lestrange": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Rodolphus_Lestrange_(II)-2035902.json"
+      ]
+    },
+    "antonin-dolohov": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Antonin_Dolohov-2043668.json"
+      ]
+    },
+    "travers": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Travers-2023860.json"
+      ]
+    },
+    "mulciber": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Mulciber_II-2044095.json"
+      ]
+    },
+    "augustus-rookwood": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Augustus_Rookwood-2039800.json"
+      ]
+    },
+    "frank-longbottom": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Frank_Longbottom-2042284.json"
+      ]
+    },
+    "mr-crabbe": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Crabbe-2039804.json"
+      ]
+    },
+    "mr-goyle": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire_(film)-2044800.json",
+        "hp-en-Goyle-2031037.json"
+      ]
+    },
+    "mr-nott": {
+      "sources": [
+        "hp-en-Harry_Potter_and_the_Goblet_of_Fire-2031751.json",
+        "hp-en-Nott-2039805.json"
       ]
     }
   },
-  "pending": {
-    "viktor-krum": "#2793",
-    "mr-roberts": "#2793",
-    "mr-payne": "#2793",
-    "kevin": "#2793",
-    "archie": "#2793",
-    "mrs-finnigan": "#2793",
-    "roddy-pontner": "#2793",
-    "agatha-timms": "#2793",
-    "narcissa-malfoy": "#2793",
-    "veela": "#2793",
-    "leprechauns": "#2793",
-    "dimitrov": "#2793",
-    "ivanova": "#2793",
-    "levski": "#2793",
-    "zograf": "#2793",
-    "vulchanov": "#2793",
-    "volkov": "#2793",
-    "connolly": "#2793",
-    "ryan": "#2793",
-    "troy": "#2793",
-    "mullet": "#2793",
-    "moran": "#2793",
-    "quigley": "#2793",
-    "aidan-lynch": "#2793",
-    "hassan-mostafa": "#2793",
-    "mrs-roberts": "#2793",
-    "joey-jenkins": "#2793",
-    "bertha-jorkins": "#2793",
-    "barty-crouch": "#2793",
-    "ludo-bagman": "#2793",
-    "otto-bagman": "#2793",
-    "amos-diggory": "#2793",
-    "basil": "#2793",
-    "cuthbert-mockridge": "#2793",
-    "gilbert-wimple": "#2793",
-    "arnold-peasegood": "#2793",
-    "bode": "#2793",
-    "croaker": "#2793",
-    "ali-bashir": "#2793",
-    "bulgarian-minister": "#2793",
-    "rita-skeeter": "#2793",
-    "boris-the-bewildered": "#2793",
-    "bozo": "#2793",
-    "aberforth-dumbledore": "#2793",
-    "mrs-fudge": "#2793",
-    "bodrod-the-bearded": "#2793",
-    "urg-the-unclean": "#2793",
-    "pigwidgeon": "#2793",
-    "winky": "#2793",
-    "alastor-moody": "#2793",
-    "dennis-creevey": "#2793",
-    "stewart-ackerley": "#2793",
-    "malcolm-baddock": "#2793",
-    "eleanor-branstone": "#2793",
-    "owen-cauldwell": "#2793",
-    "emma-dobbs": "#2793",
-    "laura-madley": "#2793",
-    "natalie-mcdonald": "#2793",
-    "graham-pritchard": "#2793",
-    "orla-quirke": "#2793",
-    "kevin-whitby": "#2793",
-    "eloise-midgen": "#2793",
-    "summers": "#2793",
-    "violet": "#2793",
-    "giant-squid": "#2793",
-    "padma-patil": "#2793",
-    "weird-sisters": "#2793",
-    "stebbins": "#2793",
-    "fridwulfa": "#2793",
-    "professor-grubbly-plank": "#2793",
-    "florence": "#2793",
-    "mrs-diggory": "#2793",
-    "apollyon-pringle": "#2793",
-    "ogg": "#2793",
-    "igor-karkaroff": "#2793",
-    "fleur-delacour": "#2793",
-    "madame-maxime": "#2793",
-    "blast-ended-skrewts": "#2793",
-    "poliakoff": "#2793",
-    "gregorovitch": "#2793",
-    "hungarian-horntail": "#2793",
-    "chinese-fireball": "#2793",
-    "swedish-short-snout": "#2793",
-    "common-welsh-green": "#2793",
-    "gabrielle-delacour": "#2793",
-    "murcus": "#2793",
-    "maze-sphinx": "#2793",
-    "frank-bryce": "#2793",
-    "dot": "#2793",
-    "nagini": "#2793",
-    "mr-riddle": "#2793",
-    "mrs-riddle": "#2793",
-    "mrs-figg": "#2793",
-    "mr-crouchs-son": "#2793",
-    "mrs-crouch": "#2793",
-    "evan-rosier": "#2793",
-    "wilkes": "#2793",
-    "avery": "#2793",
-    "mrs-lestrange": "#2793",
-    "mr-lestrange": "#2793",
-    "antonin-dolohov": "#2793",
-    "travers": "#2793",
-    "mulciber": "#2793",
-    "augustus-rookwood": "#2793",
-    "frank-longbottom": "#2793",
-    "mr-crabbe": "#2793",
-    "mr-goyle": "#2793",
-    "mr-nott": "#2793"
-  },
+  "pending": {},
   "omitted": {
     "miranda-goshawk": "Through chapter 35 she is only the name on a schoolbook. She meets no character of the archive. Judged from hp-en-Miranda_Goshawk-2020103.json.",
     "celestina-warbeck": "Through chapter 35 she is only a voice on the radio at the Burrow. She meets no character of the archive. Judged from hp-en-Celestina_Warbeck-2028754.json.",

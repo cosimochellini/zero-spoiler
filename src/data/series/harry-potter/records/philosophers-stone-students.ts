@@ -1,5 +1,6 @@
 import { studentRelationships } from './chamber-of-secrets-students.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
@@ -320,6 +321,7 @@ export const philosophersStoneStudents: Pick<
       relationships: [
         ...studentRelationships['seamus-finnigan'],
         ...azkabanReturningSecondRelationships['seamus-finnigan'],
+        ...gobletReturningLaterRelationships['seamus-finnigan'],
       ],
       role: { en: 'Gryffindor student', it: 'Studente di Grifondoro' },
       affiliation: [
@@ -345,6 +347,7 @@ export const philosophersStoneStudents: Pick<
       relationships: [
         ...studentRelationships['lavender-brown'],
         ...azkabanReturningSecondRelationships['lavender-brown'],
+        ...gobletReturningLaterRelationships['lavender-brown'],
       ],
       role: { en: 'Gryffindor student', it: 'Studentessa di Grifondoro' },
       affiliation: [
@@ -399,7 +402,10 @@ export const philosophersStoneStudents: Pick<
     },
     'justin-finch-fletchley': {
       chronicle: chamberOfSecretsChronicles['justin-finch-fletchley'],
-      relationships: studentRelationships['justin-finch-fletchley'],
+      relationships: [
+        ...studentRelationships['justin-finch-fletchley'],
+        ...gobletReturningLaterRelationships['justin-finch-fletchley'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -483,6 +489,7 @@ export const philosophersStoneStudents: Pick<
       relationships: [
         ...studentRelationships['oliver-wood'],
         ...azkabanReturningSecondRelationships['oliver-wood'],
+        ...gobletReturningLaterRelationships['oliver-wood'],
       ],
       role: [
         {
@@ -537,6 +544,7 @@ export const philosophersStoneStudents: Pick<
       relationships: [
         ...studentRelationships['parvati-patil'],
         ...azkabanReturningSecondRelationships['parvati-patil'],
+        ...gobletReturningLaterRelationships['parvati-patil'],
       ],
       role: { en: 'Gryffindor student', it: 'Studentessa di Grifondoro' },
       affiliation: [
@@ -559,6 +567,7 @@ export const philosophersStoneStudents: Pick<
       relationships: [
         ...studentRelationships['pansy-parkinson'],
         ...azkabanReturningSecondRelationships['pansy-parkinson'],
+        ...gobletReturningLaterRelationships['pansy-parkinson'],
       ],
       role: { en: 'Slytherin student', it: 'Studentessa di Serpeverde' },
       affiliation: [
@@ -602,6 +611,7 @@ export const philosophersStoneStudents: Pick<
       relationships: [
         ...studentRelationships['angelina-johnson'],
         ...azkabanReturningSecondRelationships['angelina-johnson'],
+        ...gobletReturningLaterRelationships['angelina-johnson'],
       ],
       role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
       affiliation: [
