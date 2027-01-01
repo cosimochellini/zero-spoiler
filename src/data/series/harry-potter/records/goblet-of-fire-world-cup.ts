@@ -934,6 +934,7 @@ export const GOBLET_OF_FIRE_WORLD_CUP_PLACES: Record<
       it: 'Harry guarda qui la finale tra Irlanda e Bulgaria.',
     },
     filedHere: [
+      'winky',
       'bulgarian-minister',
       'narcissa-malfoy',
       'veela',
