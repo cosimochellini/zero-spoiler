@@ -2154,6 +2154,12 @@ describe.each(LOCALES)(
       projected(owner, bookmark, locale).find(
         (relation) => relation.person.id === person,
       )
+    // Yoren's whole card on Arya, type and words, at a bookmark.
+    const yorenOnArya = (bookmark: Bookmark): string => {
+      const view = card('yoren', 'arya-stark', bookmark)
+
+      return view === undefined ? '' : `${view.type} · ${view.summary}`
+    }
     // Ned's words on Jon's page, Jafer's type on Jaremy's, Jon's on Halder's.
     const ned = (bookmark: Bookmark): string | undefined =>
       card('jon-snow', 'eddard-stark', bookmark)?.summary
@@ -2238,6 +2244,19 @@ describe.each(LOCALES)(
       expect(people('yoren', ep(9))).not.toContain('gendry')
       expect(people('yoren', ep(10))).toContain('gendry')
       expect(people('yoren', ch(73))).not.toContain('gendry')
+    })
+
+    // The books' card on Arya at chapter 93 stays out of the show: an entry
+    // that lost its `source` would reach the episodes from 13.
+    it('keeps Yoren’s chapter-93 card on Arya out of the show', () => {
+      const books = yorenOnArya(ch(93))
+
+      expect(books).not.toBe('')
+      for (let count = 13; count <= 73; count += 1) {
+        expect(yorenOnArya(ep(count)), `episode ${String(count)}`).not.toBe(
+          books,
+        )
+      }
     })
 
     it('kills Jaremy by Jafer’s corpse in the books alone', () => {

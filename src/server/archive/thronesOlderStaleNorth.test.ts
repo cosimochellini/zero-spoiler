@@ -471,7 +471,6 @@ const PINS: StalePin[] = [
     person: 'jeor-mormont',
     at: 24,
     through: 73,
-    bookEvent: 177,
     type: LATE_LORD_COMMANDER,
     words: {
       en: 'Jeor Mormont, then head of the Night’s Watch, who took Halder’s group into the Watch and sent Halder to the builders.',
