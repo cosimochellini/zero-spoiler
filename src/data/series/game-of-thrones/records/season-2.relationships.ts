@@ -665,6 +665,15 @@ const kingsLanding = {
       it: 'Il principe più giovane, che la regina aveva mandato a nascondere a Rosby. Per ordine di Tyrion gli uomini di Jacelyn prendono il gruppo e lo tengono al sicuro lì.',
     },
   },
+  // Older stale cards (#2720): the books’ card from jacTommen.
+  jacTommen216: {
+    character: 'tommen-baratheon',
+    type: { en: 'Former prince', it: 'Ex principe' },
+    summary: {
+      en: 'Tommen, then the younger prince, whom the queen sent to Rosby to hide. On Tyrion’s orders Jacelyn’s men seized the party and kept Tommen safe there.',
+      it: 'Tommen, allora il principe più giovane, che la regina aveva mandato a nascondere a Rosby. Per ordine di Tyrion gli uomini di Jacelyn hanno preso il gruppo e hanno tenuto Tommen al sicuro lì.',
+    },
+  },
 
   // Hallyne (books only)
   halTyrion: {
@@ -1603,6 +1612,15 @@ const riverlands = {
     summary: {
       en: 'The Hand who answers Robb’s terms with his own, and sends him back with an escort of Lannister guards.',
       it: 'Il Primo Cavaliere che risponde alle condizioni di Robb con le sue, e lo rimanda indietro con una scorta di guardie Lannister.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from cleTyrion.
+  cleTyrion141: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former acting Hand', it: 'Ex Primo Cavaliere reggente' },
+    summary: {
+      en: 'Tyrion, then Hand, who answered Robb’s terms with his own, and sent Cleos back with an escort of Lannister guards.',
+      it: 'Tyrion, allora Primo Cavaliere, che ha risposto alle condizioni di Robb con le sue, e ha rimandato indietro Cleos con una scorta di guardie Lannister.',
     },
   },
   clePycelle: {
@@ -2781,12 +2799,13 @@ const stormlands = {
       it: 'Il cavaliere che abbatte e costringe ad arrendersi, per vincere il torneo.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   briRenlyDeadBook: {
     character: 'renly-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king she is arming when a shadow cuts his throat. His guards think she killed him.',
-      it: 'Il re che sta armando quando un’ombra gli taglia la gola. Le sue guardie credono che sia stata lei.',
+      en: 'Renly, then king, whom she is arming when a shadow cuts his throat. His guards think she killed him.',
+      it: 'Renly, allora re, che Brienne sta armando quando un’ombra gli taglia la gola. Le guardie di Renly credono che sia stata Brienne.',
     },
   },
   briCatelynFlight: {
@@ -5924,12 +5943,13 @@ const kingsLanding4 = {
   },
 
   // Garlan (books only)
+  // Older stale cards (#2720): reworded in its own book snapshot.
   garJoffreyDead: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king his sister married. He died at the wedding feast.',
-      it: 'Il re che ha sposato sua sorella. È morto al banchetto di nozze.',
+      en: 'The king his sister married. Joffrey died at the wedding feast.',
+      it: 'Il re che ha sposato sua sorella. Joffrey è morto al banchetto di nozze.',
     },
   },
 
@@ -5978,12 +5998,13 @@ const kingsLanding4 = {
   },
 
   // Round 2 (#1795)
+  // Older stale cards (#2720): reworded in its own book snapshot.
   macJoffreyDead: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king his daughter married. He died at the wedding feast.',
-      it: 'Il re che ha sposato sua figlia. È morto al banchetto di nozze.',
+      en: 'The king his daughter married. Joffrey died at the wedding feast.',
+      it: 'Il re che ha sposato sua figlia. Joffrey è morto al banchetto di nozze.',
     },
   },
   macTyrionCondemned: {
@@ -6912,12 +6933,13 @@ const wall4 = {
       it: 'Il bastardo del fratello Robert, che Davos fa portare via per nave prima che Melisandre possa bruciarlo.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   staJoffrey207: {
     character: 'joffrey-baratheon',
-    type: { en: 'Rival king', it: 'Re rivale' },
+    type: { en: 'Late rival king', it: 'Defunto re rivale' },
     summary: {
-      en: 'The boy king, whose death Davos brings him word of.',
-      it: 'Il re ragazzo, della cui morte Davos gli porta notizia.',
+      en: 'The late boy king, whose death Davos brings him word of.',
+      it: 'Il defunto re ragazzo, della cui morte Davos gli porta notizia.',
     },
   },
   staMance217: {
@@ -7061,12 +7083,13 @@ const wall4 = {
       it: 'Il pirata sulla cui nave Edric viene portato via.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   daJoffrey207: {
     character: 'joffrey-baratheon',
-    type: { en: 'Rival king', it: 'Re rivale' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The boy king. Davos brings Stannis word of Joffrey’s death.',
-      it: 'Il re ragazzo. Davos porta a Stannis la notizia della morte di Joffrey.',
+      en: 'The late boy king. Davos brings Stannis word of Joffrey’s death.',
+      it: 'Il defunto re ragazzo. Davos porta a Stannis la notizia della morte di Joffrey.',
     },
   },
   // Melisandre, the show
@@ -9552,12 +9575,13 @@ const kingsLanding6 = {
       it: 'La regina madre, non più reggente. Confessa all’Alto Septon alcuni peccati e attende il processo per gli altri.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   macKevan344: {
     character: 'kevan-lannister',
-    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    type: { en: 'Late Lord Regent', it: 'Defunto lord reggente' },
     summary: {
-      en: 'The Lord Regent, who will not spare Margaery a trial: defying the Faith, Kevan says, would drive the realm to Connington or Stannis. That night Varys kills Kevan.',
-      it: 'Il lord reggente, che non vuole risparmiare il processo a Margaery: sfidare la Fede, dice Kevan, spingerebbe il regno verso Connington o Stannis. Quella notte Varys uccide Kevan.',
+      en: 'Kevan, then Lord Regent, who will not spare Margaery a trial: defying the Faith, Kevan says, would drive the realm to Connington or Stannis. That night Varys kills Kevan.',
+      it: 'Kevan, allora lord reggente, che non vuole risparmiare il processo a Margaery: sfidare la Fede, dice Kevan, spingerebbe il regno verso Connington o Stannis. Quella notte Varys uccide Kevan.',
     },
   },
   macRobertStrong344: {
@@ -9601,12 +9625,13 @@ const kingsLanding6 = {
       it: 'La giovane regina, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   osmKevan344: {
     character: 'kevan-lannister',
-    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    type: { en: 'Late Lord Regent', it: 'Defunto lord reggente' },
     summary: {
-      en: 'The Lord Regent, who has the Kettleblacks still free seized for lying with the queen. If they confess they go to the Wall; if not, they face Ser Robert Strong. That night Varys kills Kevan.',
-      it: 'Il lord reggente, che fa arrestare i Kettleblack ancora liberi per essere andati a letto con la regina. Se confessano andranno alla Barriera; altrimenti affronteranno ser Robert Strong. Quella notte Varys uccide Kevan.',
+      en: 'Kevan, then Lord Regent, who has the Kettleblacks still free seized for lying with the queen. If they confess they go to the Wall; if not, they face Ser Robert Strong. That night Varys kills Kevan.',
+      it: 'Kevan, allora lord reggente, che fa arrestare i Kettleblack ancora liberi per essere andati a letto con la regina. Se confessano andranno alla Barriera; altrimenti affronteranno ser Robert Strong. Quella notte Varys uccide Kevan.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -12481,12 +12506,13 @@ const dorne6 = {
       it: 'Il lord di Alto Giardino, di cui Randyll guida l’avanguardia da molti anni.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   raKevan344: {
     character: 'kevan-lannister',
-    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    type: { en: 'Late Lord Regent', it: 'Defunto lord reggente' },
     summary: {
-      en: 'The Lord Regent, who made Randyll master of laws. At the council Kevan chides Randyll and Mace for their reluctance to march against the invaders in the stormlands. That night Varys kills Kevan.',
-      it: 'Il lord reggente, che ha nominato Randyll maestro delle leggi. Al concilio Kevan rimprovera Randyll e Mace per la riluttanza a marciare contro gli invasori nelle Terre della Tempesta. Quella notte Varys uccide Kevan.',
+      en: 'Kevan, then Lord Regent, who made Randyll master of laws. At the council Kevan chides Randyll and Mace for their reluctance to march against the invaders in the stormlands. That night Varys kills Kevan.',
+      it: 'Kevan, allora lord reggente, che ha nominato Randyll maestro delle leggi. Al concilio Kevan rimprovera Randyll e Mace per la riluttanza a marciare contro gli invasori nelle Terre della Tempesta. Quella notte Varys uccide Kevan.',
     },
   },
   raMace344: {
@@ -13802,6 +13828,18 @@ export const season2Relationships = {
         followUp4.jacTyrionFormer,
         kingsLanding.jacBoros,
         kingsLanding.jacTommen,
+      ],
+    },
+    // Older stale cards (#2720), Jaime IX (216): Tommen is king. Episode 35
+    // only orders the entry; the page copies the one before, one card swapped.
+    {
+      episode: 35,
+      chapter: 216,
+      source: 'chapter',
+      value: [
+        followUp4.jacTyrionFormer,
+        kingsLanding.jacBoros,
+        kingsLanding.jacTommen216,
       ],
     },
   ],
@@ -17607,6 +17645,19 @@ export const season2Relationships = {
       source: 'chapter',
       value: [
         riverlands.cleTyrion,
+        riverlands.clePycelle,
+        riverlands.cleRobbAnswer,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion XV (141): Tywin has taken over as Hand.
+    // Episode 20 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [
+        riverlands.cleTyrion141,
         riverlands.clePycelle,
         riverlands.cleRobbAnswer,
       ],

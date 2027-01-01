@@ -4149,6 +4149,15 @@ const kingsLanding5 = {
       it: 'Il Gran Maestro, furibondo nel vedere Qyburn nominato lord e seduto al posto di Varys.',
     },
   },
+  // Older stale cards (#2720): the books’ card from qybPycelle243.
+  qybPycelle344: {
+    character: 'pycelle',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Pycelle, then Grand Maester, who was near apoplexy to see Qyburn raised to lord and seated in Varys’s place.',
+      it: 'Pycelle, allora Gran Maestro, che era furibondo nel vedere Qyburn nominato lord e seduto al posto di Varys.',
+    },
+  },
   qybGregor243: {
     character: 'gregor-clegane',
     type: { en: 'Subject', it: 'Soggetto' },
@@ -4187,6 +4196,15 @@ const kingsLanding5 = {
     summary: {
       en: 'The queen regent, held by the Faith. He visits her cell, tells her who governs now and writes her plea to Jaime.',
       it: 'La regina reggente, prigioniera della Fede. Lui va a trovarla in cella, le dice chi governa ora e scrive per lei la supplica a Jaime.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from qybCersei269.
+  qybCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'Cersei, then queen regent, whom he visited in her cell while the Faith held her. He told her who governed and wrote her plea to Jaime.',
+      it: 'Cersei, allora regina reggente, che Qyburn è andato a trovare in cella mentre era prigioniera della Fede. Le ha detto chi governava e ha scritto per lei la supplica a Jaime.',
     },
   },
   qybBlueBard269: {
@@ -5108,6 +5126,15 @@ const kingsLanding6 = {
     summary: {
       en: 'Cersei’s uncle, the Lord Regent, whom Cersei asks to bring Qyburn a white cloak for Qyburn’s champion.',
       it: 'Lo zio di Cersei, lord reggente, a cui Cersei chiede di portare a Qyburn un mantello bianco per il campione di Qyburn.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from qybKevan337.
+  qybKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Late Lord Regent', it: 'Defunto lord reggente' },
+    summary: {
+      en: 'Cersei’s uncle Kevan, then Lord Regent, whom Cersei asked to bring Qyburn a white cloak for Qyburn’s champion.',
+      it: 'Lo zio di Cersei, Kevan, allora lord reggente, a cui Cersei ha chiesto di portare a Qyburn un mantello bianco per il campione di Qyburn.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -10408,6 +10435,21 @@ export const season3Relationships = {
         kingsLanding5.qybGregor243,
       ],
     },
+    // Older stale cards (#2720), Cersei II (326): Cersei is no longer regent.
+    // Episode 48 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding5.qybCersei326,
+        kingsLanding5.qybBlueBard269,
+        kingsLanding5.qybPycelle269,
+        kingsLanding5.qybFalyse258,
+        kingsLanding5.qybGregor243,
+      ],
+    },
     // Stage 6 (#1963), the show: "Oathbreaker" (53), "No One" (58) and
     // "The Winds of Winter" (60); the books: Cersei II (337).
     {
@@ -10529,6 +10571,21 @@ export const season3Relationships = {
         kingsLanding6.qybRobertStrong337,
         kingsLanding6.qybKevan337,
         kingsLanding5.qybPycelle243,
+        kingsLanding5.qybGregor243,
+      ],
+    },
+    // Older stale cards (#2720), the Epilogue (344): Varys kills Pycelle and
+    // Kevan. Episode 60 only orders the entry; the page copies the one before,
+    // one card swapped.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding6.qybCersei337,
+        kingsLanding6.qybRobertStrong337,
+        kingsLanding6.qybKevan344,
+        kingsLanding5.qybPycelle344,
         kingsLanding5.qybGregor243,
       ],
     },
