@@ -21,8 +21,8 @@ export const philosophersStoneCreatures: Pick<
       revealedAtFilm: 1,
       name: { en: 'Scabbers', it: 'Crosta' },
       summary: {
-        en: 'The rat that belongs to Ron Weasley.',
-        it: 'Il topo di Ron Weasley.',
+        en: 'The rat that Ron Weasley takes with him to Hogwarts.',
+        it: 'Il topo che Ron Weasley porta con sé a Hogwarts.',
       },
       visual: { art: 'scabbers', tint: 'sand' },
     },
@@ -75,13 +75,35 @@ export const philosophersStoneCreatures: Pick<
     'scabbers': {
       chronicle: chamberOfSecretsChronicles.scabbers,
       relationships: creatureRelationships.scabbers,
-      role: { en: 'Ron’s rat', it: 'Topo di Ron' },
+      role: [
+        {
+          episode: 2,
+          chapter: 6,
+          film: 1,
+          value: { en: 'Ron’s rat', it: 'Topo di Ron' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 54,
+          film: 3,
+          value: {
+            en: 'Peter Pettigrew, who hid as Ron’s rat',
+            it: 'Peter Minus, che si fingeva il topo di Ron',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 2,
           chapter: 6,
           film: 1,
           value: { en: 'The Weasley family', it: 'Famiglia Weasley' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 54,
+          film: 3,
+          value: { en: 'Lord Voldemort', it: 'Lord Voldemort' },
         },
       ],
       log: {
