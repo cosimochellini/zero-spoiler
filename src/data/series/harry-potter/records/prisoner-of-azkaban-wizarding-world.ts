@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanWorldRelationships } from './prisoner-of-azkaban-wizarding-world.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -315,7 +316,10 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 37, value: 'alive' }],
     },
     'stan-shunpike': {
-      chronicle: prisonerOfAzkabanChronicles['stan-shunpike'],
+      chronicle: [
+        ...prisonerOfAzkabanChronicles['stan-shunpike'],
+        ...orderOfThePhoenixChronicles['stan-shunpike'],
+      ],
       relationships: azkabanWorldRelationships['stan-shunpike'],
       role: {
         en: 'Conductor of the Knight Bus',
@@ -354,7 +358,10 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       status: [{ ...NOT_SHOWN, chapter: 38, film: 3, value: 'alive' }],
     },
     'madam-marsh': {
-      chronicle: prisonerOfAzkabanChronicles['madam-marsh'],
+      chronicle: [
+        ...prisonerOfAzkabanChronicles['madam-marsh'],
+        ...orderOfThePhoenixChronicles['madam-marsh'],
+      ],
       relationships: azkabanWorldRelationships['madam-marsh'],
       role: {
         en: 'Passenger on the Knight Bus',
@@ -450,6 +457,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       chronicle: [
         ...prisonerOfAzkabanChronicles.macnair,
         ...gobletOfFireChronicles.macnair,
+        ...orderOfThePhoenixChronicles.macnair,
       ],
       relationships: [
         ...azkabanWorldRelationships.macnair,

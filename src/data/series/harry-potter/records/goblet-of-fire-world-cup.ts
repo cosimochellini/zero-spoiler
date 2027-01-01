@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { gobletWorldCupRelationships } from './goblet-of-fire-world-cup.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -560,7 +561,10 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'narcissa-malfoy': {
-      chronicle: gobletOfFireChronicles['narcissa-malfoy'],
+      chronicle: [
+        ...gobletOfFireChronicles['narcissa-malfoy'],
+        ...orderOfThePhoenixChronicles['narcissa-malfoy'],
+      ],
       relationships: [
         ...gobletWorldCupRelationships['narcissa-malfoy'],
         ...phoenixReturningLaterRelationships['narcissa-malfoy'],

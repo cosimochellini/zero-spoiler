@@ -1,4 +1,5 @@
 import { phoenixPortraitsRelationships } from './order-of-the-phoenix-portraits.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -197,6 +198,7 @@ export const orderOfThePhoenixPortraits: Pick<
   ],
   dossiers: {
     'mrs-black': {
+      chronicle: orderOfThePhoenixChronicles['mrs-black'],
       relationships: phoenixPortraitsRelationships['mrs-black'],
       role: {
         en: 'Sirius’s mother, in a portrait',
@@ -219,6 +221,7 @@ export const orderOfThePhoenixPortraits: Pick<
       ],
     },
     'andromeda-tonks': {
+      chronicle: orderOfThePhoenixChronicles['andromeda-tonks'],
       relationships: phoenixPortraitsRelationships['andromeda-tonks'],
       role: { en: 'Tonks’s mother', it: 'Madre di Tonks' },
       affiliation: [
@@ -235,6 +238,7 @@ export const orderOfThePhoenixPortraits: Pick<
       status: [{ ...NOT_SHOWN, chapter: 100, value: 'alive' }],
     },
     'ted-tonks': {
+      chronicle: orderOfThePhoenixChronicles['ted-tonks'],
       relationships: phoenixPortraitsRelationships['ted-tonks'],
       role: { en: 'Tonks’s father', it: 'Padre di Tonks' },
       affiliation: [
@@ -251,6 +255,7 @@ export const orderOfThePhoenixPortraits: Pick<
       status: [{ ...NOT_SHOWN, chapter: 100, value: 'unknown' }],
     },
     'phineas-nigellus': {
+      chronicle: orderOfThePhoenixChronicles['phineas-nigellus'],
       relationships: phoenixPortraitsRelationships['phineas-nigellus'],
       role: [
         {
@@ -290,6 +295,7 @@ export const orderOfThePhoenixPortraits: Pick<
       status: [{ ...NOT_SHOWN, chapter: 100, film: 5, value: 'deceased' }],
     },
     'regulus-black': {
+      chronicle: orderOfThePhoenixChronicles['regulus-black'],
       relationships: phoenixPortraitsRelationships['regulus-black'],
       role: { en: 'Sirius’s brother', it: 'Fratello di Sirius' },
       affiliation: [
@@ -306,6 +312,7 @@ export const orderOfThePhoenixPortraits: Pick<
       status: [{ ...NOT_SHOWN, chapter: 100, value: 'deceased' }],
     },
     'alphard-black': {
+      chronicle: orderOfThePhoenixChronicles['alphard-black'],
       relationships: phoenixPortraitsRelationships['alphard-black'],
       role: { en: 'Sirius’s uncle', it: 'Zio di Sirius' },
       affiliation: [
@@ -322,6 +329,7 @@ export const orderOfThePhoenixPortraits: Pick<
       status: [{ ...NOT_SHOWN, chapter: 100, value: 'deceased' }],
     },
     'araminta-meliflua': {
+      chronicle: orderOfThePhoenixChronicles['araminta-meliflua'],
       relationships: phoenixPortraitsRelationships['araminta-meliflua'],
       role: {
         en: 'Cousin of Sirius’s mother',
@@ -341,6 +349,7 @@ export const orderOfThePhoenixPortraits: Pick<
       status: [{ ...NOT_SHOWN, chapter: 100, value: 'unknown' }],
     },
     'elladora-black': {
+      chronicle: orderOfThePhoenixChronicles['elladora-black'],
       relationships: phoenixPortraitsRelationships['elladora-black'],
       role: {
         en: 'Member of the Black family',
@@ -360,6 +369,7 @@ export const orderOfThePhoenixPortraits: Pick<
       status: [{ ...NOT_SHOWN, chapter: 100, value: 'unknown' }],
     },
     'everard': {
+      chronicle: orderOfThePhoenixChronicles.everard,
       relationships: phoenixPortraitsRelationships.everard,
       role: {
         en: 'Former headmaster of Hogwarts',
@@ -380,6 +390,7 @@ export const orderOfThePhoenixPortraits: Pick<
       status: [{ ...NOT_SHOWN, chapter: 116, film: 5, value: 'deceased' }],
     },
     'dilys-derwent': {
+      chronicle: orderOfThePhoenixChronicles['dilys-derwent'],
       relationships: phoenixPortraitsRelationships['dilys-derwent'],
       role: {
         en: 'Former headmistress of Hogwarts',
@@ -402,6 +413,7 @@ export const orderOfThePhoenixPortraits: Pick<
       status: [{ ...NOT_SHOWN, chapter: 116, value: 'deceased' }],
     },
     'elfrida-cragg': {
+      chronicle: orderOfThePhoenixChronicles['elfrida-cragg'],
       relationships: phoenixPortraitsRelationships['elfrida-cragg'],
       role: { en: 'Witch in a portrait', it: 'Strega in un ritratto' },
       affiliation: [
@@ -418,6 +430,7 @@ export const orderOfThePhoenixPortraits: Pick<
       status: [{ ...NOT_SHOWN, chapter: 116, value: 'unknown' }],
     },
     'urquhart-rackharrow': {
+      chronicle: orderOfThePhoenixChronicles['urquhart-rackharrow'],
       relationships: phoenixPortraitsRelationships['urquhart-rackharrow'],
       role: {
         en: 'Inventor of the Entrail-Expelling Curse',
@@ -437,6 +450,7 @@ export const orderOfThePhoenixPortraits: Pick<
       status: [{ ...NOT_SHOWN, chapter: 116, value: 'deceased' }],
     },
     'fortescue-headmaster': {
+      chronicle: orderOfThePhoenixChronicles['fortescue-headmaster'],
       relationships: phoenixPortraitsRelationships['fortescue-headmaster'],
       role: {
         en: 'Former headmaster of Hogwarts',

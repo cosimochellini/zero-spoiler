@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import { phoenixHogwartsRelationships } from './order-of-the-phoenix-hogwarts.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -387,6 +388,7 @@ export const orderOfThePhoenixHogwarts: Pick<
   ],
   dossiers: {
     'anthony-goldstein': {
+      chronicle: orderOfThePhoenixChronicles['anthony-goldstein'],
       relationships: phoenixHogwartsRelationships['anthony-goldstein'],
       role: { en: 'Ravenclaw prefect', it: 'Prefetto di Corvonero' },
       affiliation: [
@@ -411,6 +413,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 104, value: 'alive' }],
     },
     'euan-abercrombie': {
+      chronicle: orderOfThePhoenixChronicles['euan-abercrombie'],
       relationships: phoenixHogwartsRelationships['euan-abercrombie'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -427,6 +430,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 105, value: 'alive' }],
     },
     'rose-zeller': {
+      chronicle: orderOfThePhoenixChronicles['rose-zeller'],
       relationships: phoenixHogwartsRelationships['rose-zeller'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
@@ -443,6 +447,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 105, value: 'alive' }],
     },
     'patricia-stimpson': {
+      chronicle: orderOfThePhoenixChronicles['patricia-stimpson'],
       relationships: phoenixHogwartsRelationships['patricia-stimpson'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
@@ -459,6 +464,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 106, value: 'alive' }],
     },
     'kenneth-towler': {
+      chronicle: orderOfThePhoenixChronicles['kenneth-towler'],
       relationships: phoenixHogwartsRelationships['kenneth-towler'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -475,6 +481,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 106, value: 'alive' }],
     },
     'vicky-frobisher': {
+      chronicle: orderOfThePhoenixChronicles['vicky-frobisher'],
       relationships: phoenixHogwartsRelationships['vicky-frobisher'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
@@ -491,6 +498,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 107, value: 'alive' }],
     },
     'geoffrey-hooper': {
+      chronicle: orderOfThePhoenixChronicles['geoffrey-hooper'],
       relationships: phoenixHogwartsRelationships['geoffrey-hooper'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -507,6 +515,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 107, value: 'alive' }],
     },
     'griselda-marchbanks': {
+      chronicle: orderOfThePhoenixChronicles['griselda-marchbanks'],
       relationships: phoenixHogwartsRelationships['griselda-marchbanks'],
       role: [
         {
@@ -548,6 +557,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 109, value: 'alive' }],
     },
     'michael-corner': {
+      chronicle: orderOfThePhoenixChronicles['michael-corner'],
       relationships: phoenixHogwartsRelationships['michael-corner'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -572,6 +582,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 110, value: 'alive' }],
     },
     'zacharias-smith': {
+      chronicle: orderOfThePhoenixChronicles['zacharias-smith'],
       relationships: phoenixHogwartsRelationships['zacharias-smith'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -596,6 +607,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 110, value: 'alive' }],
     },
     'marietta-edgecombe': {
+      chronicle: orderOfThePhoenixChronicles['marietta-edgecombe'],
       relationships: phoenixHogwartsRelationships['marietta-edgecombe'],
       role: [
         {
@@ -641,6 +653,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       ],
     },
     'barnabas-the-barmy': {
+      chronicle: orderOfThePhoenixChronicles['barnabas-the-barmy'],
       relationships: phoenixHogwartsRelationships['barnabas-the-barmy'],
       role: {
         en: 'Wizard shown on a Hogwarts tapestry',
@@ -660,6 +673,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 112, value: 'unknown' }],
     },
     'andrew-kirke': {
+      chronicle: orderOfThePhoenixChronicles['andrew-kirke'],
       relationships: phoenixHogwartsRelationships['andrew-kirke'],
       role: { en: 'Gryffindor Beater', it: 'Battitore di Grifondoro' },
       affiliation: [
@@ -676,6 +690,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 115, value: 'alive' }],
     },
     'jack-sloper': {
+      chronicle: orderOfThePhoenixChronicles['jack-sloper'],
       relationships: phoenixHogwartsRelationships['jack-sloper'],
       role: { en: 'Gryffindor Beater', it: 'Battitore di Grifondoro' },
       affiliation: [
@@ -692,6 +707,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 115, value: 'alive' }],
     },
     'madam-puddifoot': {
+      chronicle: orderOfThePhoenixChronicles['madam-puddifoot'],
       relationships: phoenixHogwartsRelationships['madam-puddifoot'],
       role: { en: 'Owner of a tea shop', it: 'Proprietaria di una sala da tè' },
       affiliation: [
@@ -711,6 +727,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 119, value: 'alive' }],
     },
     'summerby': {
+      chronicle: orderOfThePhoenixChronicles.summerby,
       relationships: phoenixHogwartsRelationships.summerby,
       role: { en: 'Hufflepuff Seeker', it: 'Cercatore di Tassorosso' },
       affiliation: [
@@ -727,6 +744,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 120, value: 'alive' }],
     },
     'bradley': {
+      chronicle: orderOfThePhoenixChronicles.bradley,
       relationships: phoenixHogwartsRelationships.bradley,
       role: { en: 'Ravenclaw Chaser', it: 'Cacciatore di Corvonero' },
       affiliation: [
@@ -743,6 +761,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 124, value: 'alive' }],
     },
     'chambers': {
+      chronicle: orderOfThePhoenixChronicles.chambers,
       relationships: phoenixHogwartsRelationships.chambers,
       role: { en: 'Ravenclaw Chaser', it: 'Cacciatore di Corvonero' },
       affiliation: [
@@ -759,6 +778,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 125, value: 'alive' }],
     },
     'eddie-carmichael': {
+      chronicle: orderOfThePhoenixChronicles['eddie-carmichael'],
       relationships: phoenixHogwartsRelationships['eddie-carmichael'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -775,6 +795,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 125, value: 'alive' }],
     },
     'harold-dingle': {
+      chronicle: orderOfThePhoenixChronicles['harold-dingle'],
       relationships: phoenixHogwartsRelationships['harold-dingle'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
@@ -791,6 +812,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 125, value: 'alive' }],
     },
     'daphne-greengrass': {
+      chronicle: orderOfThePhoenixChronicles['daphne-greengrass'],
       relationships: phoenixHogwartsRelationships['daphne-greengrass'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
@@ -807,6 +829,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 125, value: 'alive' }],
     },
     'professor-tofty': {
+      chronicle: orderOfThePhoenixChronicles['professor-tofty'],
       relationships: phoenixHogwartsRelationships['professor-tofty'],
       role: { en: 'O.W.L. examiner', it: 'Esaminatore dei G.U.F.O.' },
       affiliation: [
@@ -826,6 +849,7 @@ export const orderOfThePhoenixHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 125, value: 'alive' }],
     },
     'stebbins-snapes-year': {
+      chronicle: orderOfThePhoenixChronicles['stebbins-snapes-year'],
       relationships: phoenixHogwartsRelationships['stebbins-snapes-year'],
       role: {
         en: 'Hogwarts student in James Potter’s time',

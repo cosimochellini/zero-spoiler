@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { gobletTournamentRelationships } from './goblet-of-fire-tournament.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -266,7 +267,10 @@ export const gobletOfFireTournament: Pick<PotterSaga, 'dossiers' | 'entries'> =
     ],
     dossiers: {
       'madame-maxime': {
-        chronicle: gobletOfFireChronicles['madame-maxime'],
+        chronicle: [
+          ...gobletOfFireChronicles['madame-maxime'],
+          ...orderOfThePhoenixChronicles['madame-maxime'],
+        ],
         relationships: [
           ...gobletTournamentRelationships['madame-maxime'],
           ...phoenixReturningLaterRelationships['madame-maxime'],

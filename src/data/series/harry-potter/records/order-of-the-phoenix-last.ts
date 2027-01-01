@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import { phoenixLastRelationships } from './order-of-the-phoenix-last.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -172,6 +173,7 @@ export const orderOfThePhoenixLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
   ],
   dossiers: {
     'ragnok': {
+      chronicle: orderOfThePhoenixChronicles.ragnok,
       relationships: phoenixLastRelationships.ragnok,
       role: { en: 'Goblin', it: 'Folletto' },
       affiliation: [
@@ -188,6 +190,7 @@ export const orderOfThePhoenixLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 99, value: 'alive' }],
     },
     'rabastan-lestrange': {
+      chronicle: orderOfThePhoenixChronicles['rabastan-lestrange'],
       relationships: phoenixLastRelationships['rabastan-lestrange'],
       role: [
         {
@@ -221,6 +224,7 @@ export const orderOfThePhoenixLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 100, value: 'alive' }],
     },
     'karkus': {
+      chronicle: orderOfThePhoenixChronicles.karkus,
       relationships: phoenixLastRelationships.karkus,
       role: { en: 'Chief of the giants', it: 'Capo dei giganti' },
       affiliation: [
@@ -237,6 +241,7 @@ export const orderOfThePhoenixLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 114, value: 'deceased' }],
     },
     'golgomath': {
+      chronicle: orderOfThePhoenixChronicles.golgomath,
       relationships: phoenixLastRelationships.golgomath,
       role: { en: 'Chief of the giants', it: 'Capo dei giganti' },
       affiliation: [
@@ -253,6 +258,7 @@ export const orderOfThePhoenixLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 114, value: 'alive' }],
     },
     'thestrals': {
+      chronicle: orderOfThePhoenixChronicles.thestrals,
       relationships: phoenixLastRelationships.thestrals,
       role: {
         en: 'Winged horses of Hogwarts',
@@ -273,6 +279,7 @@ export const orderOfThePhoenixLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 115, film: 5, value: 'alive' }],
     },
     'tenebrus': {
+      chronicle: orderOfThePhoenixChronicles.tenebrus,
       relationships: phoenixLastRelationships.tenebrus,
       role: { en: 'Thestral', it: 'Thestral' },
       affiliation: [
@@ -289,6 +296,7 @@ export const orderOfThePhoenixLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 115, value: 'alive' }],
     },
     'grawp': {
+      chronicle: orderOfThePhoenixChronicles.grawp,
       relationships: phoenixLastRelationships.grawp,
       role: { en: 'Hagrid’s half-brother', it: 'Fratellastro di Hagrid' },
       affiliation: [
@@ -306,6 +314,7 @@ export const orderOfThePhoenixLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 124, film: 5, value: 'alive' }],
     },
     'magorian': {
+      chronicle: orderOfThePhoenixChronicles.magorian,
       relationships: phoenixLastRelationships.magorian,
       role: { en: 'Centaur', it: 'Centauro' },
       affiliation: [
@@ -326,6 +335,7 @@ export const orderOfThePhoenixLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 124, film: 5, value: 'alive' }],
     },
     'jugson': {
+      chronicle: orderOfThePhoenixChronicles.jugson,
       relationships: phoenixLastRelationships.jugson,
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [

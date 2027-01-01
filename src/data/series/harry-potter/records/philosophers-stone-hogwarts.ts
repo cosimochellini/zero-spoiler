@@ -5,6 +5,7 @@ import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -263,6 +264,7 @@ export const philosophersStoneHogwarts: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['madam-pomfrey'],
         ...gobletOfFireChronicles['madam-pomfrey'],
+        ...orderOfThePhoenixChronicles['madam-pomfrey'],
       ],
       relationships: [
         ...hogwartsRelationships['madam-pomfrey'],
@@ -325,6 +327,7 @@ export const philosophersStoneHogwarts: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['nearly-headless-nick'],
         ...gobletOfFireChronicles['nearly-headless-nick'],
+        ...orderOfThePhoenixChronicles['nearly-headless-nick'],
       ],
       relationships: [
         ...hogwartsRelationships['nearly-headless-nick'],
@@ -410,6 +413,7 @@ export const philosophersStoneHogwarts: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['sorting-hat'],
         ...gobletOfFireChronicles['sorting-hat'],
+        ...orderOfThePhoenixChronicles['sorting-hat'],
       ],
       relationships: hogwartsRelationships['sorting-hat'],
       role: {

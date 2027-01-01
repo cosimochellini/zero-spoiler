@@ -5,6 +5,7 @@ import { orderOfThePhoenixLast } from './order-of-the-phoenix-last'
 import { orderOfThePhoenixMinistry } from './order-of-the-phoenix-ministry'
 import { orderOfThePhoenixOrder } from './order-of-the-phoenix-order'
 import { orderOfThePhoenixPortraits } from './order-of-the-phoenix-portraits'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { phoenixLeadRelationships } from './order-of-the-phoenix.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
@@ -143,6 +144,7 @@ export const orderOfThePhoenix: PotterSaga = {
   ],
   dossiers: {
     'nymphadora-tonks': {
+      chronicle: orderOfThePhoenixChronicles['nymphadora-tonks'],
       relationships: phoenixLeadRelationships['nymphadora-tonks'],
       role: AUROR_ROLE,
       affiliation: AUROR_AFFILIATION,
@@ -153,6 +155,7 @@ export const orderOfThePhoenix: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 97, film: 5, value: 'alive' }],
     },
     'kingsley-shacklebolt': {
+      chronicle: orderOfThePhoenixChronicles['kingsley-shacklebolt'],
       relationships: phoenixLeadRelationships['kingsley-shacklebolt'],
       role: AUROR_ROLE,
       affiliation: AUROR_AFFILIATION,
@@ -163,6 +166,7 @@ export const orderOfThePhoenix: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 97, film: 5, value: 'alive' }],
     },
     'kreacher': {
+      chronicle: orderOfThePhoenixChronicles.kreacher,
       relationships: phoenixLeadRelationships.kreacher,
       role: [
         {
@@ -213,6 +217,7 @@ export const orderOfThePhoenix: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 98, film: 5, value: 'alive' }],
     },
     'dolores-umbridge': {
+      chronicle: orderOfThePhoenixChronicles['dolores-umbridge'],
       relationships: phoenixLeadRelationships['dolores-umbridge'],
       role: [
         {
@@ -299,6 +304,7 @@ export const orderOfThePhoenix: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 102, film: 5, value: 'alive' }],
     },
     'luna-lovegood': {
+      chronicle: orderOfThePhoenixChronicles['luna-lovegood'],
       relationships: phoenixLeadRelationships['luna-lovegood'],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [

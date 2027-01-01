@@ -9,6 +9,7 @@ import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -72,6 +73,7 @@ export const chamberOfSecrets: PotterSaga = {
       chronicle: [
         ...chamberOfSecretsChronicles.dobby,
         ...gobletOfFireChronicles.dobby,
+        ...orderOfThePhoenixChronicles.dobby,
       ],
       relationships: [
         ...wizardingWorldRelationships.dobby,
@@ -132,7 +134,10 @@ export const chamberOfSecrets: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 19, film: 2, value: 'alive' }],
     },
     'gilderoy-lockhart': {
-      chronicle: chamberOfSecretsChronicles['gilderoy-lockhart'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['gilderoy-lockhart'],
+        ...orderOfThePhoenixChronicles['gilderoy-lockhart'],
+      ],
       relationships: [
         ...wizardingWorldRelationships['gilderoy-lockhart'],
         ...phoenixReturningLaterRelationships['gilderoy-lockhart'],

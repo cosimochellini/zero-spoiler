@@ -5,6 +5,7 @@ import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -177,6 +178,7 @@ export const chamberOfSecretsCreatures: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles.fawkes,
         ...gobletOfFireChronicles.fawkes,
+        ...orderOfThePhoenixChronicles.fawkes,
       ],
       relationships: [
         ...creatureRelationships.fawkes,
