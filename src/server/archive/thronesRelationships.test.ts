@@ -7405,13 +7405,14 @@ describe.each(LOCALES)(
     // its card.
     it('tells Mord’s card on Lysa in each medium’s words at 37 and 224', () => {
       const { show, books } = {
+        // The show tells her death as past, in its own words (#2716).
         en: {
-          show: 'The lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
+          show: 'Lysa Arryn, then lady of the Eyrie, whose sky cells he kept. She died at the Moon Door.',
           books:
             'Lysa Arryn, then lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
         },
         it: {
-          show: 'La signora del Nido dell’Aquila, di cui custodiva le celle del cielo. Muore alla Porta della Luna.',
+          show: 'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo. Lysa è morta alla Porta della Luna.',
           books:
             'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo. Lysa muore alla Porta della Luna.',
         },

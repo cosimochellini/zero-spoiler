@@ -334,25 +334,6 @@ const PINS: StalePin[] = [
       it: 'Yoren gli aveva portato la notizia che sua moglie aveva catturato Tyrion. Eddard è stato decapitato davanti alla folla ad Approdo del Re.',
     },
   },
-  // Joffrey, crowned in "You Win or You Die" (7): a sibling of the row on
-  // Robert’s card on Eddard, on the page the split at 7 swaps.
-  {
-    owner: 'robert-baratheon',
-    person: 'joffrey-baratheon',
-    at: 7,
-    through: 31,
-    bookEvent: 50,
-    book: 344,
-    old: {
-      en: 'His heir, the queen’s eldest son, who took the throne after Robert and died at his own wedding feast.',
-      it: 'Il suo erede, primogenito della regina, salito al trono dopo Robert e morto al banchetto delle proprie nozze.',
-    },
-    type: { en: 'Heir', it: 'Erede' },
-    words: {
-      en: 'His heir, the queen’s eldest son, who took the throne after Robert.',
-      it: 'Il suo erede, primogenito della regina, salito al trono dopo Robert.',
-    },
-  },
   // Drogo dies in "Fire and Blood" (10); the books reach it at site chapter 69.
   {
     owner: 'qotho',
@@ -1368,7 +1349,10 @@ const PINS: StalePin[] = [
 /**
  * The pages both media shared, split so that the show's half swaps the stale
  * cards and the books keep the rest: each as the episode and site chapter of
- * the pair, and the people whose cards differ.
+ * the pair, and the people whose cards differ. #2719 and #2720 split these
+ * pages for the books first; where the books' new card says word for word
+ * what the show's does (Jeor on Aemon's, Alliser's and Dareon's pages, Eddard on
+ * Benjen's and Jon's), the two halves match and the person is not listed.
  */
 const SPLITS: {
   chapter: number
@@ -1376,20 +1360,10 @@ const SPLITS: {
   owner: string
   persons: string[]
 }[] = [
-  {
-    owner: 'aemon',
-    persons: ['jeor-mormont', 'jon-snow'],
-    episode: 24,
-    chapter: 177,
-  },
-  {
-    owner: 'alliser-thorne',
-    persons: ['jeor-mormont'],
-    episode: 24,
-    chapter: 177,
-  },
-  { owner: 'benjen-stark', persons: ['eddard-stark'], episode: 9, chapter: 66 },
-  { owner: 'dareon', persons: ['jeor-mormont'], episode: 24, chapter: 177 },
+  { owner: 'aemon', persons: ['jon-snow'], episode: 24, chapter: 177 },
+  { owner: 'alliser-thorne', persons: [], episode: 24, chapter: 177 },
+  { owner: 'benjen-stark', persons: [], episode: 9, chapter: 66 },
+  { owner: 'dareon', persons: [], episode: 24, chapter: 177 },
   { owner: 'janos-slynt', persons: ['eddard-stark'], episode: 7, chapter: 50 },
   { owner: 'janos-slynt', persons: ['eddard-stark'], episode: 8, chapter: 58 },
   {
@@ -1410,11 +1384,11 @@ const SPLITS: {
     episode: 9,
     chapter: 66,
   },
-  { owner: 'jon-snow', persons: ['eddard-stark'], episode: 10, chapter: 71 },
+  { owner: 'jon-snow', persons: [], episode: 10, chapter: 71 },
   { owner: 'mord', persons: ['lysa-arryn'], episode: 37, chapter: 224 },
   {
     owner: 'robert-baratheon',
-    persons: ['eddard-stark', 'joffrey-baratheon'],
+    persons: ['eddard-stark'],
     episode: 7,
     chapter: 50,
   },
@@ -1498,8 +1472,12 @@ describe('Game of Thrones older stale cards on the North, the Wall and Essos', (
     'files a show-only snapshot for $owner at episode $at',
     ({ owner, at }) => {
       expect(shownEpisodes(owner)).toContain(at)
-      // An entry that lost its `source` would be told in the books too.
-      expect(sourcesAt(owner, at)).toStrictEqual(['episode'])
+      // An entry that lost its `source` would be told in the books too. A
+      // books' entry the later batches (#2719) order at the same episode is
+      // not the show's snapshot.
+      expect(
+        sourcesAt(owner, at).filter((source) => source !== 'chapter'),
+      ).toStrictEqual(['episode'])
     },
   )
 

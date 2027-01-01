@@ -28,7 +28,11 @@ import { cardOn, people, typeOn } from '~/test/thronesRelationships'
 // `opens` marks a card the books first wrote at `at`, so the type it keeps
 // is not the type of the card before it; `showType` marks a type the show
 // gives the same person on its own page, so only the whole card is kept out
-// of the show. `through` is the last site chapter that shows the card.
+// of the show. `showFrom` is the episode where the show rewords the same
+// card its own way (#2716): from there the show may share the type or words,
+// never before. `show.old` is the card the show gives at `episode`, word for
+// word: the card both media told before, or #2716's where the show rewords
+// it at that episode. `through` is the last site chapter that shows the card.
 interface StalePin {
   at: number
   chained?: true
@@ -37,6 +41,7 @@ interface StalePin {
   person: string
   retyped?: false
   show?: { episode: number; old: Record<Locale, string> }
+  showFrom?: number
   showType?: true
   snapshot?: true
   split?: true
@@ -125,6 +130,7 @@ const PINS: StalePin[] = [
     person: 'drogo',
     at: 69,
     through: 344,
+    showFrom: 10,
     snapshot: true,
     type: { en: 'Late khal', it: 'Khal defunto' },
     words: {
@@ -147,8 +153,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 7,
       old: {
-        en: 'Enemy · Robert’s Hand. He found out that her children are Jaime’s and told her to flee. When Robert dies, she has him seized.',
-        it: 'Nemico · Il Primo Cavaliere di Robert. Ha scoperto che i figli della regina sono di Jaime e le ha detto di fuggire. Alla morte di Robert lo fa arrestare.',
+        en: 'Enemy · Eddard Stark, then Robert’s Hand. He found out that her children are Jaime’s and told her to flee. When Robert dies, she has him seized.',
+        it: 'Nemico · Eddard Stark, allora Primo Cavaliere di Robert. Ha scoperto che i figli della regina sono di Jaime e le ha detto di fuggire. Alla morte di Robert, Cersei fa arrestare Eddard.',
       },
     },
   },
@@ -167,8 +173,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 9,
       old: {
-        en: 'Enemy · Robert’s Hand, who found out that her children are Jaime’s. Joffrey had him beheaded.',
-        it: 'Nemico · Il Primo Cavaliere di Robert, che aveva scoperto che i figli della regina sono di Jaime. Joffrey lo ha fatto decapitare.',
+        en: 'Enemy · Eddard Stark, then Robert’s Hand, who found out that her children are Jaime’s. Joffrey had him beheaded.',
+        it: 'Nemico · Eddard Stark, allora Primo Cavaliere di Robert, che aveva scoperto che i figli della regina sono di Jaime. Joffrey lo ha fatto decapitare.',
       },
     },
   },
@@ -177,6 +183,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 344,
+    showFrom: 9,
     retyped: false,
     opens: true,
     type: { en: 'Man he beheaded', it: 'Uomo decapitato da lui' },
@@ -187,8 +194,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 9,
       old: {
-        en: 'Man he beheaded · Robert’s Hand, whom he beheaded on Joffrey’s order with Eddard’s own sword.',
-        it: 'Uomo decapitato da lui · Il Primo Cavaliere di Robert, decapitato da lui per ordine di Joffrey con la spada dello stesso Eddard.',
+        en: 'Man he beheaded · Eddard Stark, Robert’s former Hand, whom he beheaded on Joffrey’s order with Eddard’s own sword.',
+        it: 'Uomo decapitato da lui · Eddard Stark, ex Primo Cavaliere di Robert, decapitato da Ilyn per ordine di Joffrey con la spada dello stesso Eddard.',
       },
     },
   },
@@ -208,8 +215,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 7,
       old: {
-        en: 'Man he betrayed · Robert’s Hand. In the throne room the men of the City Watch turned on him, and he was seized.',
-        it: 'Uomo tradito da lui · Il Primo Cavaliere di Robert. Nella sala del trono gli uomini della Guardia cittadina si sono rivoltati contro di lui, e lui è stato arrestato.',
+        en: 'Man he betrayed · Eddard Stark, then Robert’s Hand. In the throne room the men of the City Watch turned on him, and he was seized.',
+        it: 'Uomo tradito da lui · Eddard Stark, allora Primo Cavaliere di Robert. Nella sala del trono gli uomini della Guardia cittadina si sono rivoltati contro Eddard, che è stato arrestato.',
       },
     },
   },
@@ -229,8 +236,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 7,
       old: {
-        en: 'Traitor in his eyes · Robert’s Hand, who says the throne is not Joffrey’s. Joffrey has him seized for treason.',
-        it: 'Traditore ai suoi occhi · Il Primo Cavaliere di Robert, che sostiene che il trono non spetti a Joffrey. Joffrey lo fa arrestare per tradimento.',
+        en: 'Traitor in his eyes · Eddard Stark, then Robert’s Hand, who says the throne is not Joffrey’s. Joffrey has him seized for treason.',
+        it: 'Traditore ai suoi occhi · Eddard Stark, allora Primo Cavaliere di Robert, che sostiene che il trono non spetti a Joffrey. Joffrey lo fa arrestare per tradimento.',
       },
     },
   },
@@ -239,6 +246,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 109,
+    showFrom: 9,
     retyped: false,
     opens: true,
     type: { en: 'Man he had beheaded', it: 'Uomo fatto decapitare da lui' },
@@ -250,8 +258,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 9,
       old: {
-        en: 'Man he had beheaded · Robert’s Hand, who confessed to treason before the Great Sept. Joffrey had him beheaded instead of sending him to the Wall.',
-        it: 'Uomo fatto decapitare da lui · Il Primo Cavaliere di Robert, che ha confessato il tradimento davanti al Grande Tempio. Joffrey lo ha fatto decapitare invece di mandarlo alla Barriera.',
+        en: 'Man he had beheaded · Eddard Stark, Robert’s former Hand, who confessed to treason before the Great Sept. Joffrey had him beheaded instead of sending him to the Wall.',
+        it: 'Uomo fatto decapitare da lui · Eddard Stark, ex Primo Cavaliere di Robert, che ha confessato il tradimento davanti al Grande Tempio. Joffrey lo ha fatto decapitare invece di mandarlo alla Barriera.',
       },
     },
   },
@@ -260,6 +268,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 50,
     through: 65,
+    showFrom: 7,
     retyped: false,
     opens: true,
     type: { en: 'Prisoner', it: 'Prigioniero' },
@@ -270,8 +279,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 7,
       old: {
-        en: 'Prisoner · Robert’s Hand, seized for treason in the throne room after Robert’s death.',
-        it: 'Prigioniero · Il Primo Cavaliere di Robert, arrestato per tradimento nella sala del trono dopo la morte di Robert.',
+        en: 'Prisoner · Eddard Stark, Robert’s former Hand, seized for treason in the throne room after Robert’s death.',
+        it: 'Prigioniero · Eddard Stark, ex Primo Cavaliere di Robert, arrestato per tradimento nella sala del trono dopo la morte di Robert.',
       },
     },
   },
@@ -280,6 +289,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 98,
+    showFrom: 9,
     retyped: false,
     opens: true,
     type: { en: 'Prisoner', it: 'Prigioniero' },
@@ -290,8 +300,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 9,
       old: {
-        en: 'Prisoner · Robert’s Hand, seized for treason after Robert’s death and beheaded on Joffrey’s order.',
-        it: 'Prigioniero · Il Primo Cavaliere di Robert, arrestato per tradimento dopo la morte di Robert e decapitato per ordine di Joffrey.',
+        en: 'Prisoner · Eddard Stark, Robert’s former Hand, seized for treason after Robert’s death and beheaded on Joffrey’s order.',
+        it: 'Prigioniero · Eddard Stark, ex Primo Cavaliere di Robert, arrestato per tradimento dopo la morte di Robert e decapitato per ordine di Joffrey.',
       },
     },
   },
@@ -337,8 +347,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 7,
       old: {
-        en: 'Old friend · His Hand, whom he names Protector of the Realm as he lies dying.',
-        it: 'Vecchio amico · Il suo Primo Cavaliere, che lui nomina Protettore del Regno mentre sta morendo.',
+        en: 'Old friend · Eddard Stark, then his Hand, whom he named Protector of the Realm as he lay dying.',
+        it: 'Vecchio amico · Eddard Stark, allora suo Primo Cavaliere, che Robert ha nominato Protettore del Regno mentre stava morendo.',
       },
     },
   },
@@ -360,6 +370,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 81,
+    showFrom: 9,
     retyped: false,
     opens: true,
     type: { en: 'Prisoner', it: 'Prigioniero' },
@@ -371,8 +382,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 9,
       old: {
-        en: 'Prisoner · Robert’s Hand. Varys urged him to confess to save his daughters, and Joffrey had him beheaded all the same.',
-        it: 'Prigioniero · Il Primo Cavaliere di Robert. Varys lo aveva esortato a confessare per salvare le figlie, e Joffrey lo ha fatto decapitare lo stesso.',
+        en: 'Prisoner · Eddard Stark, Robert’s former Hand. Varys urged him to confess to save his daughters, and Joffrey had him beheaded all the same.',
+        it: 'Prigioniero · Eddard Stark, ex Primo Cavaliere di Robert. Varys lo aveva esortato a confessare per salvare le figlie, e Joffrey lo ha fatto decapitare lo stesso.',
       },
     },
   },
@@ -381,6 +392,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 344,
+    showFrom: 9,
     retyped: false,
     opens: true,
     type: { en: 'Brother', it: 'Fratello' },
@@ -392,8 +404,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 9,
       old: {
-        en: 'Brother · His elder brother, the lord of Winterfell, beheaded in the capital.',
-        it: 'Fratello · Il fratello maggiore, il lord di Grande Inverno, decapitato nella capitale.',
+        en: 'Brother · His elder brother, then lord of Winterfell, beheaded in the capital.',
+        it: 'Fratello · Il fratello maggiore, allora lord di Grande Inverno, decapitato nella capitale.',
       },
     },
   },
@@ -428,6 +440,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 71,
     through: 79,
+    showFrom: 9,
     retyped: false,
     opens: true,
     type: { en: 'Father', it: 'Padre' },
@@ -439,8 +452,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 10,
       old: {
-        en: 'Father · The Lord of Winterfell, beheaded in King’s Landing. When the news reaches the Wall, Jon tries to leave and join Robb.',
-        it: 'Padre · Il lord di Grande Inverno, decapitato ad Approdo del Re. Quando la notizia arriva alla Barriera, Jon tenta di partire per unirsi a Robb.',
+        en: 'Father · Eddard Stark, then Lord of Winterfell, beheaded in King’s Landing. When the news reaches the Wall, Jon tries to leave and join Robb.',
+        it: 'Padre · Eddard Stark, allora lord di Grande Inverno, decapitato ad Approdo del Re. Quando la notizia arriva alla Barriera, Jon tenta di partire per unirsi a Robb.',
       },
     },
   },
@@ -449,6 +462,7 @@ const PINS: StalePin[] = [
     person: 'eddard-stark',
     at: 66,
     through: 74,
+    showFrom: 9,
     type: {
       en: 'Late lord of Winterfell',
       it: 'Defunto lord di Grande Inverno',
@@ -461,8 +475,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 9,
       old: {
-        en: 'Lord of Winterfell · Yoren once rode to him with word that his wife had seized Tyrion. He was beheaded before a crowd in King’s Landing.',
-        it: 'Lord di Grande Inverno · Yoren gli aveva portato la notizia che sua moglie aveva catturato Tyrion. È stato decapitato davanti alla folla ad Approdo del Re.',
+        en: 'Late Lord of Winterfell · Yoren once rode to him with word that his wife had seized Tyrion. Eddard was beheaded before a crowd in King’s Landing.',
+        it: 'Defunto lord di Grande Inverno · Yoren gli aveva portato la notizia che sua moglie aveva catturato Tyrion. Eddard è stato decapitato davanti alla folla ad Approdo del Re.',
       },
     },
   },
@@ -471,6 +485,7 @@ const PINS: StalePin[] = [
     person: 'jeor-mormont',
     at: 177,
     through: 260,
+    showFrom: 24,
     retyped: false,
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
@@ -482,8 +497,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 24,
       old: {
-        en: 'Late Lord Commander · The head of the Night’s Watch, whose maester Aemon was.',
-        it: 'Defunto Lord comandante · Il capo dei Guardiani della notte, di cui Aemon era il maestro.',
+        en: 'Late Lord Commander · Jeor Mormont, then head of the Night’s Watch, whose maester Aemon was.',
+        it: 'Defunto Lord comandante · Jeor Mormont, allora capo dei Guardiani della notte, di cui Aemon era il maestro.',
       },
     },
   },
@@ -492,6 +507,7 @@ const PINS: StalePin[] = [
     person: 'jeor-mormont',
     at: 177,
     through: 344,
+    showFrom: 24,
     retyped: false,
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
@@ -503,8 +519,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 24,
       old: {
-        en: 'Late Lord Commander · The head of the Night’s Watch, who sent Alliser to King’s Landing with the dead man’s hand to ask the king for help.',
-        it: 'Defunto Lord comandante · Il capo dei Guardiani della notte, che aveva mandato Alliser ad Approdo del Re con la mano del morto, per chiedere aiuto al re.',
+        en: 'Late Lord Commander · Jeor Mormont, then head of the Night’s Watch, who sent Alliser to King’s Landing with the dead man’s hand to ask the king for help.',
+        it: 'Defunto Lord comandante · Jeor Mormont, allora capo dei Guardiani della notte, che aveva mandato Alliser ad Approdo del Re con la mano del morto, per chiedere aiuto al re.',
       },
     },
   },
@@ -565,6 +581,7 @@ const PINS: StalePin[] = [
     person: 'jeor-mormont',
     at: 177,
     through: 240,
+    showFrom: 24,
     retyped: false,
     opens: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
@@ -576,8 +593,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 24,
       old: {
-        en: 'Late Lord Commander · The head of the Night’s Watch, who took Dareon’s group of recruits into the Watch.',
-        it: 'Defunto Lord comandante · Il capo dei Guardiani della notte, che aveva accolto nei Guardiani il gruppo di reclute di Dareon.',
+        en: 'Late Lord Commander · Jeor Mormont, then head of the Night’s Watch, who took Dareon’s group of recruits into the Watch.',
+        it: 'Defunto Lord comandante · Jeor Mormont, allora capo dei Guardiani della notte, che aveva accolto nei Guardiani il gruppo di reclute di Dareon.',
       },
     },
   },
@@ -625,6 +642,7 @@ const PINS: StalePin[] = [
     person: 'jeor-mormont',
     at: 177,
     through: 344,
+    showFrom: 24,
     snapshot: true,
     showType: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
@@ -680,6 +698,7 @@ const PINS: StalePin[] = [
     person: 'jeor-mormont',
     at: 177,
     through: 344,
+    showFrom: 24,
     snapshot: true,
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     words: {
@@ -739,8 +758,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 24,
       old: {
-        en: 'Brother of the Watch · The Lord Commander’s steward, torn between his vows and his brother’s war. Aemon, a Targaryen by birth, tells him how he chose the Watch over his family.',
-        it: 'Confratello · L’attendente del lord comandante, diviso tra il giuramento e la guerra di suo fratello. Aemon gli rivela di essere un Targaryen e di aver scelto i Guardiani invece della propria famiglia.',
+        en: 'Brother of the Watch · Jon, then the Lord Commander’s steward, torn between his vows and his brother’s war. Aemon, a Targaryen by birth, told him how he chose the Watch over his family.',
+        it: 'Confratello · Jon, allora attendente del lord comandante, diviso tra il giuramento e la guerra di suo fratello. Aemon gli ha rivelato di essere un Targaryen e di aver scelto i Guardiani invece della propria famiglia.',
       },
     },
   },
@@ -884,8 +903,8 @@ const PINS: StalePin[] = [
     show: {
       episode: 37,
       old: {
-        en: 'Liege lady · The lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
-        it: 'Signora · La signora del Nido dell’Aquila, di cui custodiva le celle del cielo. Muore alla Porta della Luna.',
+        en: 'Liege lady · Lysa Arryn, then lady of the Eyrie, whose sky cells he kept. She died at the Moon Door.',
+        it: 'Signora · Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo. Lysa è morta alla Porta della Luna.',
       },
     },
   },
@@ -907,6 +926,7 @@ const PINS: StalePin[] = [
     person: 'lysa-arryn',
     at: 224,
     through: 344,
+    showFrom: 37,
     snapshot: true,
     retyped: false,
     type: { en: 'Liege lady', it: 'Signora' },
@@ -956,6 +976,7 @@ const PINS: StalePin[] = [
     person: 'mance-rayder',
     at: 282,
     through: 302,
+    showFrom: 41,
     snapshot: true,
     type: { en: 'Late king', it: 'Re defunto' },
     words: {
@@ -996,6 +1017,7 @@ const PINS: StalePin[] = [
     person: 'mance-rayder',
     at: 282,
     through: 302,
+    showFrom: 41,
     snapshot: true,
     type: { en: 'Late king', it: 'Re defunto' },
     words: {
@@ -1173,6 +1195,7 @@ const PINS: StalePin[] = [
     person: 'robb-stark',
     at: 195,
     through: 344,
+    showFrom: 29,
     type: { en: 'Late king', it: 'Re defunto' },
   },
   {
@@ -1180,6 +1203,7 @@ const PINS: StalePin[] = [
     person: 'robb-stark',
     at: 195,
     through: 344,
+    showFrom: 29,
     type: { en: 'Late king', it: 'Re defunto' },
   },
   {
@@ -1194,6 +1218,7 @@ const PINS: StalePin[] = [
     person: 'robb-stark',
     at: 195,
     through: 344,
+    showFrom: 29,
     type: { en: 'Late king', it: 'Re defunto' },
   },
   {
@@ -1494,12 +1519,12 @@ describe.each(LOCALES)(
     )
 
     // The show keeps every card it had: a new type or new words never reach
-    // an episode reader. Every episode is read, so an entry that lost its
-    // `source` shows here.
+    // an episode reader before `showFrom`. Every earlier episode is read, so
+    // an entry that lost its `source` shows here.
     it.each(RETYPED.filter(({ showType }) => showType === undefined))(
       'keeps $owner’s chapter-$at type on $person out of the show',
-      ({ owner, person, type }) => {
-        for (let count = 1; count <= SHOW_END; count += 1) {
+      ({ owner, person, type, showFrom }) => {
+        for (let count = 1; count < (showFrom ?? SHOW_END + 1); count += 1) {
           expect(
             typeOn([owner, person], ['episode', count], locale),
             `episode ${String(count)}`,
@@ -1510,8 +1535,8 @@ describe.each(LOCALES)(
 
     it.each(WORDED)(
       'keeps $owner’s chapter-$at words on $person out of the show',
-      ({ owner, person, words }) => {
-        for (let count = 1; count <= SHOW_END; count += 1) {
+      ({ owner, person, words, showFrom }) => {
+        for (let count = 1; count < (showFrom ?? SHOW_END + 1); count += 1) {
           expect(
             cardOn([owner, person], ['episode', count], locale) ?? '',
             `episode ${String(count)}`,
@@ -1522,10 +1547,10 @@ describe.each(LOCALES)(
 
     it.each(PINS)(
       'keeps $owner’s chapter-$at card on $person out of the show',
-      ({ owner, person, at }) => {
+      ({ owner, person, at, showFrom }) => {
         const card = cardAt([owner, person], ['chapter', at], locale)
 
-        for (let count = 1; count <= SHOW_END; count += 1) {
+        for (let count = 1; count < (showFrom ?? SHOW_END + 1); count += 1) {
           expect(
             cardAt([owner, person], ['episode', count], locale),
             `episode ${String(count)}`,

@@ -1732,14 +1732,6 @@ const links = {
       it: 'Un ranger del gruppo di suo zio, trovato morto oltre la Barriera. Il suo cadavere si rialza e attacca il lord comandante, e Jon lo distrugge con il fuoco.',
     },
   },
-  jonEddardDead: {
-    character: 'eddard-stark',
-    type: { en: 'Father', it: 'Padre' },
-    summary: {
-      en: 'The Lord of Winterfell, whose bastard son Jon is. Arrested for treason, he was beheaded in King’s Landing.',
-      it: 'Il lord di Grande Inverno, di cui Jon è il figlio bastardo. Arrestato per tradimento, è stato decapitato ad Approdo del Re.',
-    },
-  },
   // Older stale cards (#2716): Eddard dies in "Baelor" (9).
   jonEddard9: {
     character: 'eddard-stark',
@@ -1787,14 +1779,6 @@ const links = {
     summary: {
       en: 'Eddard’s heir, his half-brother. He has called the banners of the North and marched south against the Lannisters.',
       it: 'L’erede di Eddard, suo fratellastro. Ha chiamato a raccolta i vessilli del Nord e marcia verso sud contro i Lannister.',
-    },
-  },
-  jonEddardDesert: {
-    character: 'eddard-stark',
-    type: { en: 'Father', it: 'Padre' },
-    summary: {
-      en: 'The Lord of Winterfell, beheaded in King’s Landing. When the news reaches the Wall, Jon tries to leave and join Robb.',
-      it: 'Il lord di Grande Inverno, decapitato ad Approdo del Re. Quando la notizia arriva alla Barriera, Jon tenta di partire per unirsi a Robb.',
     },
   },
   // Older stale cards (#2716): Eddard dies in "Baelor" (9).
@@ -2191,14 +2175,6 @@ const links = {
     summary: {
       en: 'Eddard Stark’s younger daughter. When her father is executed, Yoren grabs her and takes her away from the crowd.',
       it: 'La figlia minore di Eddard Stark. Quando il padre viene giustiziato, Yoren la afferra e la porta via dalla folla.',
-    },
-  },
-  yorEddard: {
-    character: 'eddard-stark',
-    type: { en: 'Lord of Winterfell', it: 'Lord di Grande Inverno' },
-    summary: {
-      en: 'Yoren once rode to him with word that his wife had seized Tyrion. He was beheaded before a crowd in King’s Landing.',
-      it: 'Yoren gli aveva portato la notizia che sua moglie aveva catturato Tyrion. È stato decapitato davanti alla folla ad Approdo del Re.',
     },
   },
   // Older stale cards (#2716): Eddard dies in "Baelor" (9).
@@ -4124,14 +4100,6 @@ const north = {
     summary: {
       en: 'The queen’s brother, who rode north with him. Benjen feels he looks down on the Watch.',
       it: 'Il fratello della regina, che ha viaggiato con lui verso nord. Benjen pensa che guardi i Guardiani dall’alto in basso.',
-    },
-  },
-  benEddardDead: {
-    character: 'eddard-stark',
-    type: { en: 'Brother', it: 'Fratello' },
-    summary: {
-      en: 'His elder brother, the lord of Winterfell, beheaded in the capital.',
-      it: 'Il fratello maggiore, il lord di Grande Inverno, decapitato nella capitale.',
     },
   },
   // Older stale cards (#2716): Eddard dies in "Baelor" (9).
@@ -6749,14 +6717,6 @@ const crown = {
       it: 'La metalupa di Sansa Stark. Cersei ha preteso la morte di un lupo per il morso al braccio di Joffrey, e Lady è stata uccisa al posto di Nymeria.',
     },
   },
-  cerNed: {
-    character: 'eddard-stark',
-    type: { en: 'Enemy', it: 'Nemico' },
-    summary: {
-      en: 'Robert’s Hand. He found out that her children are Jaime’s and told her to flee. When Robert dies, she has him seized.',
-      it: 'Il Primo Cavaliere di Robert. Ha scoperto che i figli della regina sono di Jaime e le ha detto di fuggire. Alla morte di Robert lo fa arrestare.',
-    },
-  },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
   cerNed7: {
     character: 'eddard-stark',
@@ -6797,14 +6757,6 @@ const crown = {
     summary: {
       en: 'Her eldest son, fathered by Jaime. He takes the throne when Robert dies.',
       it: 'Il suo primogenito, figlio di Jaime. Sale al trono quando Robert muore.',
-    },
-  },
-  cerNedDead: {
-    character: 'eddard-stark',
-    type: { en: 'Enemy', it: 'Nemico' },
-    summary: {
-      en: 'Robert’s Hand, who found out that her children are Jaime’s. Joffrey had him beheaded.',
-      it: 'Il Primo Cavaliere di Robert, che aveva scoperto che i figli della regina sono di Jaime. Joffrey lo ha fatto decapitare.',
     },
   },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
@@ -7062,14 +7014,6 @@ const crown = {
       it: 'Sua madre, al suo fianco quando sale al trono.',
     },
   },
-  jofNed: {
-    character: 'eddard-stark',
-    type: { en: 'Traitor in his eyes', it: 'Traditore ai suoi occhi' },
-    summary: {
-      en: 'Robert’s Hand, who says the throne is not Joffrey’s. Joffrey has him seized for treason.',
-      it: 'Il Primo Cavaliere di Robert, che sostiene che il trono non spetti a Joffrey. Joffrey lo fa arrestare per tradimento.',
-    },
-  },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
   jofNed7: {
     character: 'eddard-stark',
@@ -7111,14 +7055,6 @@ const crown = {
     summary: {
       en: 'Eddard Stark’s daughter, still promised to him. Before the court she begs him to spare her father, and he promises mercy if Eddard confesses.',
       it: 'La figlia di Eddard Stark, ancora sua promessa sposa. Davanti alla corte lo supplica di risparmiare suo padre, e lui promette clemenza se Eddard confesserà.',
-    },
-  },
-  jofNedDead: {
-    character: 'eddard-stark',
-    type: { en: 'Man he had beheaded', it: 'Uomo fatto decapitare da lui' },
-    summary: {
-      en: 'Robert’s Hand, who confessed to treason before the Great Sept. Joffrey had him beheaded instead of sending him to the Wall.',
-      it: 'Il Primo Cavaliere di Robert, che ha confessato il tradimento davanti al Grande Tempio. Joffrey lo ha fatto decapitare invece di mandarlo alla Barriera.',
     },
   },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
@@ -7289,14 +7225,6 @@ const crown = {
       it: 'Il suo Primo Cavaliere. Si rifiuta di far uccidere Daenerys e rinuncia alla carica.',
     },
   },
-  robNedProtector: {
-    character: 'eddard-stark',
-    type: { en: 'Old friend', it: 'Vecchio amico' },
-    summary: {
-      en: 'His Hand, whom he names Protector of the Realm as he lies dying.',
-      it: 'Il suo Primo Cavaliere, che lui nomina Protettore del Regno mentre sta morendo.',
-    },
-  },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
   robNed7: {
     character: 'eddard-stark',
@@ -7376,14 +7304,6 @@ const crown = {
       it: 'Il fratello maggiore, il re defunto. Robert è morto per la ferita di un cinghiale durante una caccia.',
     },
   },
-  renNedOffer: {
-    character: 'eddard-stark',
-    type: { en: 'Councillor', it: 'Consigliere' },
-    summary: {
-      en: 'Robert’s Hand. As Robert lay dying, Renly offered him men to seize the queen’s children, and Eddard refused.',
-      it: 'Il Primo Cavaliere di Robert. Mentre Robert moriva, Renly gli ha offerto degli uomini per prendere i figli della regina, ed Eddard ha rifiutato.',
-    },
-  },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
   renNed7: {
     character: 'eddard-stark',
@@ -7399,14 +7319,6 @@ const crown = {
     summary: {
       en: 'Robert’s former Hand. As Robert lay dying, Renly offered him men to seize the queen’s children, and Eddard refused.',
       it: 'L’ex Primo Cavaliere di Robert. Mentre Robert moriva, Renly gli ha offerto degli uomini per prendere i figli della regina, ed Eddard ha rifiutato.',
-    },
-  },
-  renNedDead: {
-    character: 'eddard-stark',
-    type: { en: 'Councillor', it: 'Consigliere' },
-    summary: {
-      en: 'Robert’s Hand, who refused the men Renly offered him to seize the queen’s children. Joffrey had him beheaded.',
-      it: 'Il Primo Cavaliere di Robert, che aveva rifiutato gli uomini offerti da Renly per prendere i figli della regina. Joffrey lo ha fatto decapitare.',
     },
   },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
@@ -7727,14 +7639,6 @@ const crown = {
       it: 'Il re defunto, di cui eseguiva le condanne a morte. Robert è morto per la ferita di un cinghiale durante una caccia.',
     },
   },
-  ilyNed: {
-    character: 'eddard-stark',
-    type: { en: 'Man he beheaded', it: 'Uomo decapitato da lui' },
-    summary: {
-      en: 'Robert’s Hand, whom he beheaded on Joffrey’s order with Eddard’s own sword.',
-      it: 'Il Primo Cavaliere di Robert, decapitato da lui per ordine di Joffrey con la spada dello stesso Eddard.',
-    },
-  },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
   ilyNed9: {
     character: 'eddard-stark',
@@ -7990,14 +7894,6 @@ const crown = {
       it: 'L’ex Primo Cavaliere di Robert, ora prigioniero. Varys lo va a trovare nelle segrete e lo esorta a confessare per il bene delle figlie.',
     },
   },
-  varNedDead: {
-    character: 'eddard-stark',
-    type: { en: 'Prisoner', it: 'Prigioniero' },
-    summary: {
-      en: 'Robert’s Hand. Varys urged him to confess to save his daughters, and Joffrey had him beheaded all the same.',
-      it: 'Il Primo Cavaliere di Robert. Varys lo aveva esortato a confessare per salvare le figlie, e Joffrey lo ha fatto decapitare lo stesso.',
-    },
-  },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
   varNed9: {
     character: 'eddard-stark',
@@ -8065,14 +7961,6 @@ const crown = {
       it: 'Il re di cui è stato gran maestro. Robert è morto per la ferita di un cinghiale durante una caccia.',
     },
   },
-  pycNedSeized: {
-    character: 'eddard-stark',
-    type: { en: 'Prisoner', it: 'Prigioniero' },
-    summary: {
-      en: 'Robert’s Hand, seized for treason in the throne room after Robert’s death.',
-      it: 'Il Primo Cavaliere di Robert, arrestato per tradimento nella sala del trono dopo la morte di Robert.',
-    },
-  },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
   pycNed7: {
     character: 'eddard-stark',
@@ -8088,14 +7976,6 @@ const crown = {
     summary: {
       en: 'Robert’s former Hand, seized for treason in the throne room after Robert’s death.',
       it: 'L’ex Primo Cavaliere di Robert, arrestato per tradimento nella sala del trono dopo la morte di Robert.',
-    },
-  },
-  pycNedDead: {
-    character: 'eddard-stark',
-    type: { en: 'Prisoner', it: 'Prigioniero' },
-    summary: {
-      en: 'Robert’s Hand, seized for treason after Robert’s death and beheaded on Joffrey’s order.',
-      it: 'Il Primo Cavaliere di Robert, arrestato per tradimento dopo la morte di Robert e decapitato per ordine di Joffrey.',
     },
   },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
@@ -8199,14 +8079,6 @@ const crown = {
     summary: {
       en: 'Eddard Stark, who as Hand lends him twenty of his own guards while the city is full for the tourney.',
       it: 'Eddard Stark, che da Primo Cavaliere gli presta venti delle sue guardie mentre la città è piena per il torneo.',
-    },
-  },
-  janNedBetrayed: {
-    character: 'eddard-stark',
-    type: { en: 'Man he betrayed', it: 'Uomo tradito da lui' },
-    summary: {
-      en: 'Robert’s Hand. In the throne room the men of the City Watch turned on him, and he was seized.',
-      it: 'Il Primo Cavaliere di Robert. Nella sala del trono gli uomini della Guardia cittadina si sono rivoltati contro di lui, e lui è stato arrestato.',
     },
   },
   // Older stale cards (#2716): Eddard is seized and Robert dies in "You Win or You Die" (7).
@@ -17258,14 +17130,6 @@ const kingsLanding3 = {
       it: 'Suo marito. Passeggia con lui nei giardini e scherza su come vendicarsi di chi lo deride, prima che arrivi la notizia sulla sua famiglia.',
     },
   },
-  sanRobbDead: {
-    character: 'robb-stark',
-    type: { en: 'Brother', it: 'Fratello' },
-    summary: {
-      en: 'Her brother, the King in the North. She learns that he was killed at a wedding.',
-      it: 'Suo fratello, il Re del Nord. Viene a sapere che è stato ucciso durante un matrimonio.',
-    },
-  },
   // Older stale cards (#2716): Robb dies in "The Rains of Castamere" (29).
   sanRobb30: {
     character: 'robb-stark',
@@ -19667,14 +19531,6 @@ const wall3 = {
   },
 
   // Maester Aemon
-  aeJeorPast: {
-    character: 'jeor-mormont',
-    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
-    summary: {
-      en: 'The head of the Night’s Watch, whose maester Aemon was.',
-      it: 'Il capo dei Guardiani della notte, di cui Aemon era il maestro.',
-    },
-  },
   // Older stale cards (#2716): Jeor dies in "And Now His Watch Is Ended" (24).
   aeJeor24: {
     character: 'jeor-mormont',
@@ -19718,14 +19574,6 @@ const wall3 = {
   },
 
   // Jeor in the past tense on the pages of those who served under him
-  alJeorPast: {
-    character: 'jeor-mormont',
-    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
-    summary: {
-      en: 'The head of the Night’s Watch, who sent Alliser to King’s Landing with the dead man’s hand to ask the king for help.',
-      it: 'Il capo dei Guardiani della notte, che aveva mandato Alliser ad Approdo del Re con la mano del morto, per chiedere aiuto al re.',
-    },
-  },
   // Older stale cards (#2716): Jeor dies in "And Now His Watch Is Ended" (24).
   alJeor24: {
     character: 'jeor-mormont',
@@ -19741,14 +19589,6 @@ const wall3 = {
     summary: {
       en: 'Jeor Mormont, then head of the Night’s Watch, who sent Alliser to King’s Landing with the dead man’s hand to ask the king for help.',
       it: 'Jeor Mormont, allora capo dei Guardiani della notte, che aveva mandato Alliser ad Approdo del Re con la mano del morto, per chiedere aiuto al re.',
-    },
-  },
-  daJeorPast: {
-    character: 'jeor-mormont',
-    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
-    summary: {
-      en: 'The head of the Night’s Watch, who took Dareon’s group of recruits into the Watch.',
-      it: 'Il capo dei Guardiani della notte, che aveva accolto nei Guardiani il gruppo di reclute di Dareon.',
     },
   },
   // Older stale cards (#2716): Jeor dies in "And Now His Watch Is Ended" (24).
@@ -23570,14 +23410,6 @@ const eyrie4 = {
     summary: {
       en: 'Lysa Arryn, then lady of the Eyrie, for whom he held the Gates of the Moon. She dies at the Moon Door.',
       it: 'Lysa Arryn, allora signora del Nido dell’Aquila, per cui Nestor teneva le Porte della Luna. Lysa muore alla Porta della Luna.',
-    },
-  },
-  morLysaDead: {
-    character: 'lysa-arryn',
-    type: { en: 'Liege lady', it: 'Signora' },
-    summary: {
-      en: 'The lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
-      it: 'La signora del Nido dell’Aquila, di cui custodiva le celle del cielo. Muore alla Porta della Luna.',
     },
   },
   // Older stale cards (#2716): Lysa dies in "Mockingbird" (37).
@@ -62092,6 +61924,19 @@ export const season1Relationships = {
         wall4.jaTyrion31,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Mother’s Mercy" (50): Stannis dies.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall5.jaJon43,
+        wall5.jaOlly43,
+        wall5.jaAlliser43,
+        wall5.jaStannis50,
+        wall4.jaTyrion31,
+      ],
+    },
     // Older stale cards (#2716), the show’s, "Oathbreaker" (53): Jon gives
     // up his command.
     {
@@ -62100,19 +61945,6 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         wall5.jaJon53,
-        wall5.jaOlly43,
-        wall5.jaAlliser43,
-        wall5.jaStannis50,
-        wall4.jaTyrion31,
-      ],
-    },
-    // Older stale cards (#2718), the show’s, "Mother’s Mercy" (50): Stannis dies.
-    {
-      episode: 50,
-      chapter: 344,
-      source: 'episode',
-      value: [
-        wall5.jaJon43,
         wall5.jaOlly43,
         wall5.jaAlliser43,
         wall5.jaStannis50,
