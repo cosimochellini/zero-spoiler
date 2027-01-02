@@ -26,45 +26,37 @@ const LUPIN_CASE: Stroke[] = [
  * film was viewed. A chapter is the site's: book 3 starts at 36.
  */
 export const AZKABAN_WORLD_DRAWINGS = {
-  // Homework in secret, at night, under the blankets, the light in tint:
-  // chapter 36. Where the light comes from is not shown: the book and the
-  // film differ.
-  'the-prisoner-of-azkaban': [
-    {
-      d: 'M42 138 Q45.6 114.6 60 102 Q65.4 64.2 96 51.6 Q126.6 62.4 132 98.4 Q146.4 114.6 150 138',
-    },
-    {
-      d: 'M69 138 Q72.6 102 96 76.8 Q119.4 102 123 138 M96 111 V98.4 M84.3 112.8 L78.9 103.8 M107.7 112.8 L113.1 103.8',
-      role: 'accent',
-    },
-    {
-      d: 'M76.2 134.4 V122.7 Q87 115.5 96 121.8 Q105 115.5 115.8 122.7 V134.4 Q105 128.1 96 134.4 Q87 128.1 76.2 134.4 ZM96 121.8 V134.4',
-    },
-    {
-      d: 'M96 51.6 Q93.3 64.2 96 76.8 M79.8 62.4 Q70.8 78.6 69 100.2 M112.2 60.6 Q123 76.8 124.8 98.4 M60 102 Q61.8 120 54.6 138 M132 98.4 Q130.2 118.2 137.4 138',
-      role: 'soft',
-    },
-    { d: 'M41 138 H24 Q14 138 17 128 Q14 116 26 117 L47 113' },
-    {
-      d: 'M12 178 V82 M4 178 V82 M4 82 H12 M8 82 V76 M12 138 H152 M12 156 H144 M144 178 V120 H152 V178',
-    },
-    {
-      d: 'M26 147 H48 M64 147 H90 M106 147 H132 M22 126 L28 128',
-      role: 'soft',
-    },
-    { d: 'M67 93 l6 -12 M118 82 l-5 -11 M49 131 l5 -11', role: 'ambient' },
-    {
-      d: dots([
-        [26, 46],
-        [44, 26],
-        [112, 22],
-        [136, 50],
-        [146, 84],
-      ]),
-      role: 'ambient',
-    },
-    shadow(80, 186, 60),
-  ],
+  // Azkaban (third title, chapter 36), a fortress out in the North Sea.
+  // The shape of the stronghold and the surge against its rocks are ours.
+  'the-prisoner-of-azkaban': moved(
+    [
+      { d: 'M33 131L36 66L61 54L81 62V124M36 66L54 74L81 62M54 74L51 118' },
+      { d: 'M67 56V33L95 20L119 29L121 74M67 33L90 41L119 29M90 41L91 73' },
+      { d: 'M81 77L105 68L136 79L139 135M105 68L105 107M81 86L105 77L136 88' },
+      {
+        d: 'M33 131L47 117L65 121L75 110L96 112L104 106L124 117L139 113L151 139M47 117L54 132L51 135M75 110L69 133L78 141M96 112L89 127M124 117L117 129',
+        role: 'soft',
+      },
+      {
+        d: 'M74 42V53M82 46V56M100 45V62M110 41V58M43 82V99M62 84V100M71 80V96M95 92V103M115 91V105M126 96V109',
+      },
+      {
+        d: 'M92 51L96 47M94 61L98 57M94 69L98 65M112 87L130 94M57 108L75 101M57 114L68 110M110 114L115 120M131 120L136 126',
+        role: 'ambient',
+      },
+      {
+        d: 'M7 149Q17 151 23 141Q36 117 62 145Q42 137 46 151C57 170 85 158 97 142Q120 115 148 145Q127 134 122 149Q119 160 152 160M12 169Q25 157 39 166Q74 186 102 161Q117 151 130 171',
+        role: 'accent',
+      },
+      {
+        d: 'M10 137Q15 124 25 124M21 147L30 141M77 149L88 141M108 143L115 139M135 152L147 154',
+        role: 'soft',
+      },
+      { d: 'M14 49Q30 42 39 49Q45 36 58 38M8 57H28M124 50Q138 43 152 52' },
+      { d: 'M31 177L51 181M83 181L101 173M115 179H139', role: 'ambient' },
+    ],
+    'translate(21 24) scale(0.74)',
+  ),
   // Sirius as a young man when named in chapter 1, dark hair swept back.
   'sirius-black': [
     {
