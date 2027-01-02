@@ -458,7 +458,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '72:344': {
       source: EPISODE_72,
-      note: 'Show: the In King’s Landing synopsis (GOT805) and the Euron Greyjoy page, season 8: the fleet waiting in the bay, Daenerys striking from the sun, the scorpions missing, Drogon burning the ships and the Silence, Euron’s leap into the water, the meeting with Jaime on the rocks beneath the keep, Jaime’s appeal for help to save Cersei, Euron’s refusal and challenge, Jaime stabbed several times, Euron run through the belly, and his death with a smile, boasting of killing Jaime, who in fact dies later under the keep. Euron’s deceased step is at 72; Jaime’s telling of the fight is #2774’s. Chapter 344 only orders it.',
+      note: 'Show: the In King’s Landing synopsis (GOT805) and the Euron Greyjoy page, season 8: the fleet waiting in the bay, Daenerys striking from the sun, the scorpions missing, Drogon burning the ships and the Silence, Euron’s leap into the water, the meeting with Jaime on the shore below the keep, Jaime’s appeal for help to save Cersei, Euron’s refusal and challenge, Jaime stabbed several times, Euron run through the belly, and his death with a smile, boasting of killing Jaime, who in fact dies later under the keep. Euron’s deceased step is at 72; Jaime’s telling of the fight is #2774’s. Chapter 344 only orders it.',
     },
   },
   // Winterfell and the North (#2767).
