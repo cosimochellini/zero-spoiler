@@ -1,14 +1,15 @@
 import type { PlaceDossier } from '~/data/types'
 
-import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { chronicled, type ThronesSaga, type ThronesVocabulary } from './saga'
+import { season7Chronicles } from './season-7.chronicle'
 import { season7Relationships } from './season-7.relationships'
 
 /**
  * Season 7 of the show: the seventh stage (#2548), episodes 61 to 67. It is
  * the first stage past the books, so every record and step it files is the
  * show's alone (`source: 'episode'`), and its chapter, 344, the books' last
- * site chapter, only orders it (#852). It gets no chronicles (owner,
- * 2026-12-16, #2075), so it has no `season-7.chronicle.ts`. Its places are
+ * site chapter, only orders it (#852). Its new cast's stories are in
+ * `season-7.chronicle.ts` (#2763), show-only too. Its places are
  * filed (#2551); each cast group's filing child (#2552) adds its new
  * characters here. A character an earlier season filed keeps its dossier
  * and its new dated steps in the module that filed it.
@@ -30,7 +31,7 @@ export const season7: ThronesSaga = {
     },
     visual: { art: 'season-7', tint: 'wine' },
   },
-  dossiers: {
+  dossiers: chronicled(season7Chronicles, {
     // #2561: Winterfell and the North. Every fact is the show's alone, told
     // at the record's gate.
     // "Dragonstone" (episode 61): Jon Snow will not take Last Hearth from the
@@ -46,6 +47,10 @@ export const season7: ThronesSaga = {
       },
       status: [
         { episode: 61, chapter: 344, source: 'episode', value: 'alive' },
+        // Stage 8 (#2633), the show's alone: Edd, Tormund and Beric find his
+        // corpse pinned to a wall at Last Hearth, and Beric burns it when it
+        // rises, "Winterfell" (episode 68). Chapter 344 only orders it.
+        { episode: 68, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         {
@@ -195,7 +200,7 @@ export const season7: ThronesSaga = {
       ],
     },
     // #2601 end.
-  },
+  }),
   entries: [
     // #2551: the seventh stage's places. Each is a place season 7 first
     // visits, gated at the first episode that says its name aloud, even

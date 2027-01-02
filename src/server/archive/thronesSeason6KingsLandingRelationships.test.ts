@@ -637,6 +637,15 @@ const PINS: RelationshipPin[] = [
     order: 344,
     words: { en: 'apologises', it: 'gli chiede scusa' },
   },
+  // Present states (#2726): Kevan governs as Lord Regent in Cersei I (326).
+  {
+    owner: 'qyburn',
+    person: 'pycelle',
+    unit: 'chapter',
+    at: 326,
+    order: 48,
+    words: { en: 'governed the realm', it: 'ha governato il regno' },
+  },
   {
     owner: 'qyburn',
     person: 'robert-strong',
@@ -851,6 +860,72 @@ const PINS: RelationshipPin[] = [
     words: {
       en: 'Margaery’s place as queen',
       it: 'posto di Margaery come regina',
+    },
+  },
+  // Older book cards on the crown and the south (#2720): Cersei is no longer
+  // regent in Cersei I (326), and Varys kills Pycelle and Kevan in the
+  // Epilogue (344). Each snapshot copies the book page before it with those
+  // cards swapped.
+  {
+    owner: 'lancel-lannister',
+    person: 'cersei-lannister',
+    unit: 'chapter',
+    at: 326,
+    order: 48,
+    words: {
+      en: 'His cousin Cersei, then queen regent',
+      it: 'La cugina Cersei, allora regina reggente',
+    },
+  },
+  {
+    owner: 'qyburn',
+    person: 'cersei-lannister',
+    unit: 'chapter',
+    at: 326,
+    order: 48,
+    words: {
+      en: 'Cersei, then queen regent',
+      it: 'Cersei, allora regina reggente',
+    },
+  },
+  {
+    owner: 'qyburn',
+    person: 'kevan-lannister',
+    unit: 'chapter',
+    at: 344,
+    order: 60,
+    words: { en: 'Kevan, then Lord Regent', it: 'Kevan, allora lord reggente' },
+  },
+  {
+    owner: 'qyburn',
+    person: 'pycelle',
+    unit: 'chapter',
+    at: 344,
+    order: 60,
+    // The show's card opens "Pycelle, then Grand Maester." too, at his death
+    // in "The Winds of Winter" (60) (#2718): the pin takes the books' clause.
+    words: {
+      en: 'Pycelle, then Grand Maester, who governed the realm',
+      it: 'Pycelle, allora Gran Maestro, che ha governato il regno',
+    },
+  },
+  {
+    owner: 'unella',
+    person: 'kevan-lannister',
+    unit: 'chapter',
+    at: 344,
+    order: 60,
+    words: { en: 'Kevan, then Lord Regent', it: 'Kevan, allora lord reggente' },
+  },
+  {
+    owner: 'gregor-clegane',
+    person: 'pycelle',
+    unit: 'chapter',
+    at: 344,
+    order: 60,
+    words: {
+      en: 'Pycelle, then Grand Maester',
+      it: 'Pycelle, allora Gran Maestro',
     },
   },
 ]

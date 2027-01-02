@@ -17,6 +17,7 @@ import { SEASON_4_PLACES } from './records/season-4'
 import { SEASON_5_PLACES } from './records/season-5'
 import { SEASON_6_PLACES } from './records/season-6'
 import { SEASON_7_PLACES } from './records/season-7'
+import { SEASON_8_PLACES } from './records/season-8'
 import { sagas as seasons } from './sagas'
 
 /**
@@ -270,21 +271,50 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   'season-7': [
     // Winterfell and the North (#2561): the sister who rules the North while
     // Jon is away, the sister and the brother who come home, and the lord
-    // they put on trial. Season 7 has no chronicles (#2075), so each is
-    // waived in `coverage.json`'s `leadsNamed`.
+    // they put on trial. Season 7's Winterfell and North stories (#2767)
+    // name all four, so none is waived in `coverage.json`'s `leadsNamed`.
     'sansa-stark',
     'arya-stark',
     'bran-stark',
     'petyr-baelish',
     // The war in the south (#2570): the ironborn princess and the Dornish
     // lady whose fleet Euron takes, the lady of Highgarden, and the lord who
-    // turns from the Tyrells to the Lannisters. Season 7 has no chronicles
-    // (#2075), so the first three are waived in `coverage.json`'s
-    // `leadsNamed`; a chapter-344 story already names Randyll.
+    // turns from the Tyrells to the Lannisters. Season 7's Dragonstone
+    // (#2765) and King's Landing (#2766) stories name all four, so none is
+    // waived in `coverage.json`'s `leadsNamed`.
     'asha-greyjoy',
     'ellaria-sand',
     'olenna-tyrell',
     'randyll-tarly',
+  ],
+  // The eighth stage's cast row (#2631), added with its first record
+  // (#2647). Until #2763 writes season 8's chronicles, each lead is waived in
+  // `coverage.json`'s `leadsNamed`, but Jaime, Cersei, Varys and Tyrion, whom a
+  // chapter-344 story already names.
+  'season-8': [
+    // Winterfell before the battle (#2639): the two claimants to the throne,
+    // and the knight on trial and the knight he makes.
+    'jon-snow',
+    'daenerys-targaryen',
+    'jaime-lannister',
+    'brienne-of-tarth',
+    // The Long Night (#2643): the girl who kills the Night King, and him.
+    'arya-stark',
+    'night-king',
+    // King's Landing (#2647): the queen on the throne and the king of the
+    // Iron Islands at her side.
+    'cersei-lannister',
+    'euron-greyjoy',
+    // The road south and the fall (#2651): the master of whisperers and the
+    // queen's adviser; a chapter-344 story already names Varys. Jaime, whose
+    // return the group also tells, is Winterfell's lead (#2639).
+    'varys',
+    'missandei',
+    // The aftermath (#2655): the king the Dragonpit council chooses, the
+    // Hand he names, and the queen of the independent North.
+    'bran-stark',
+    'tyrion-lannister',
+    'sansa-stark',
   ],
 }
 
@@ -298,6 +328,7 @@ const { core } = sagaArchive({
     ...SEASON_5_PLACES,
     ...SEASON_6_PLACES,
     ...SEASON_7_PLACES,
+    ...SEASON_8_PLACES,
   },
   redrawings: REDRAWINGS,
   sagas,

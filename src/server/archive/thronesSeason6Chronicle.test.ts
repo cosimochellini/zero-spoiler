@@ -4324,17 +4324,26 @@ describe.each(LOCALES)('the chronicles of the sixth stage in %s', (locale) => {
     },
   )
 
-  // Pinned by hand: none of these characters has a story past the stage, so
-  // its first episode and chapter after the stage open nothing. A later
-  // stage that files one changes this test.
-  it.each(OWNERS)('opens nothing in %s’s chronicle past the stage', (id) => {
+  // The seventh stage's show stories (#2763) may open at episode 61, and
+  // no story opens past chapter 344; a story of this stage moved past it
+  // fails here.
+  it.each(OWNERS)('adds nothing to %s’s chronicle past the stage', (id) => {
     const owner = recordIn(archive, id)
-    const lastEpisode = at(owner, ep(STAGE_6.episode))
-    const nextEpisode = at(owner, ep(STAGE_6.episode + 1))
+    const owned = ALL.filter((row) => row.id === id)
+    const shownBy = (episode: number): string[] =>
+      owned
+        .filter((row) => row.medium !== 'books' && row.episode <= episode)
+        .map((row) => titleIn(row, locale))
+        .toSorted(byString())
     const lastChapter = at(owner, ch(STAGE_6.chapter))
     const nextChapter = at(owner, ch(STAGE_6.chapter + 1))
 
-    expect(opened(lastEpisode, nextEpisode)).toStrictEqual([])
+    expect(at(owner, ep(STAGE_6.episode))).toStrictEqual(
+      shownBy(STAGE_6.episode),
+    )
+    expect(at(owner, ep(STAGE_6.episode + 1))).toStrictEqual(
+      shownBy(STAGE_6.episode + 1),
+    )
     expect(opened(lastChapter, nextChapter)).toStrictEqual([])
   })
 })

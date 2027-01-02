@@ -25,21 +25,26 @@
   },
   "game-of-thrones": {
     "chronicle": {
-      "ned-umber": "ruling:#2075",
-      "lyanna-stark": "ruling:#2075",
-      "rhaegar-targaryen": "ruling:#2075",
-      "dickon-tarly": "ruling:#2075",
-      "weyland": "ruling:#2075"
+      "lyanna-stark": "#2763",
+      "rhaegar-targaryen": "#2763",
+      "dickon-tarly": "#2763",
+      "weyland": "#2763",
+      "eddie": "#2763",
+      "alanna": "#2763",
+      "martha": "#2763",
+      "ebrose": "#2763"
     },
-    "arcFields": { "season-7:chronicle": "ruling:#2075" },
+    "arcFields": { "season-8:chronicle": "#2763" },
     "leadsNamed": {
-      "season-7:sansa-stark": "ruling:#2075",
-      "season-7:arya-stark": "ruling:#2075",
-      "season-7:bran-stark": "ruling:#2075",
-      "season-7:petyr-baelish": "ruling:#2075",
-      "season-7:asha-greyjoy": "ruling:#2075",
-      "season-7:ellaria-sand": "ruling:#2075",
-      "season-7:olenna-tyrell": "ruling:#2075"
+      "season-8:jon-snow": "#2763",
+      "season-8:daenerys-targaryen": "#2763",
+      "season-8:brienne-of-tarth": "#2763",
+      "season-8:arya-stark": "#2763",
+      "season-8:night-king": "#2763",
+      "season-8:euron-greyjoy": "#2763",
+      "season-8:missandei": "#2763",
+      "season-8:bran-stark": "#2763",
+      "season-8:sansa-stark": "#2763"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
@@ -50,9 +55,11 @@
     }
   },
   "harry-potter": {
-    "chronicle": "#2586",
-    "featured": "#2586",
     "features": "ruling:#2576",
-    "leadsNamed": "#2586"
+    "deathDrawing": {
+      "sirius-black": "#2819",
+      "bode": "#2821",
+      "mrs-black": "#2820"
+    }
   }
 }

@@ -233,8 +233,12 @@ const GOBLET: Stroke[] = [
  * beside his father by #2571, and its named corpses (#2601), Weyland in
  * `oldtown.ts` by #2565 and Sally, filed in `season-4.ts`, in
  * `riverlands.ts` by #2568. So every seventh-stage record has its own
- * drawing too. The houses and sworn bodies filed as factions (#2024) are
- * drawn in `factions.ts`.
+ * drawing too. The eighth stage's King's Landing cast (#2647) is drawn in
+ * `court.ts` by #2669, its road south and the fall (#2651), Martha, in
+ * `south.ts` beside Varys by #2652, and its aftermath (#2655), Ebrose, in
+ * `oldtown.ts` beside Weyland by #2656. So every eighth-stage record has
+ * its own drawing, and no placeholder is left. The houses and sworn bodies
+ * filed as factions (#2024) are drawn in `factions.ts`.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */

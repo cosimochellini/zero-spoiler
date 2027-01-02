@@ -339,6 +339,12 @@ describe('the season’s leads', () => {
   })
 })
 
+/** The show's last episode of stage 6. */
+const STAGE_EDGE = 60
+
+/** The records whose deaths season 8 files after the stage's edge (#2633). */
+const DIE_LATER = new Set<string>(['night-king'])
+
 /** The reader at the end of this medium, who has reached all of it. */
 function atTheEnd(unit: Unit): Reader {
   return unit === 'chapter' ?
@@ -357,14 +363,25 @@ describe('the new records’ drawings', () => {
   })
 
   // No other step changes how the Night King looks inside the stage: his
-  // role and affiliation are filed at his gate (#1952).
+  // role and affiliation are filed at his gate (#1952). His death drawing is
+  // season 8's, pinned in `thronesSeason8Pins.test.ts` (#2633), so the show
+  // keeps the first drawing to the stage's edge, episode 60, and the books
+  // to their end.
   it.each(byUnit(RECORDS))(
-    'keeps $id’s first drawing by $unit to the end of that medium',
+    'keeps $id’s first drawing by $unit to the stage’s edge',
     ({ id, unit }) => {
-      expect(REDRAWINGS[id]).toBeUndefined()
-      expect(drawingOf(character(id), atTheEnd(unit)).strokes).toStrictEqual(
-        DRAWINGS[id],
-      )
+      const later = DIE_LATER.has(id)
+      const edge =
+        unit === 'episode' && later ?
+          reader('episode', STAGE_EDGE)
+        : atTheEnd(unit)
+
+      expect(
+        (later ?
+          REDRAWINGS[id]?.filter(({ episode }) => episode <= STAGE_EDGE)
+        : REDRAWINGS[id]) ?? [],
+      ).toStrictEqual([])
+      expect(drawingOf(character(id), edge).strokes).toStrictEqual(DRAWINGS[id])
     },
   )
 })

@@ -7,7 +7,7 @@ import type { Reveal } from '~/data/reveal'
 import type { Locale } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Series } from '~/lib/progress/series'
-import type { Gated, Source } from '~/lib/progress/spoiler'
+import type { Gated, Medium, Source } from '~/lib/progress/spoiler'
 import type { ChartPoint } from '~/lib/view/chart'
 import type { MapRegionView } from '~/lib/view/map'
 import type {
@@ -326,7 +326,7 @@ export interface CharacterDossier<V extends Vocabulary = Vocabulary> {
   epithet?: Timeline<LocalizedText>
   /**
    * The log an episode reader reads in place of `log`, which is then the
-   * chapter reader's alone: for a record both media tell whose two gates
+   * chapter and film readers’ alone: for a record both media tell whose two gates
    * open on scenes the other medium lacks (Tyene Sand, #2599). Frozen at the
    * record's episode gate, as `log` is at its own. Each copy of the archive
    * keeps only its reader's (`~/data/source`).
@@ -471,7 +471,7 @@ export interface PlaceDossier<V extends Vocabulary = Vocabulary> {
    * copy of the archive leaves the record out of `filedHere`
    * (`~/data/source`).
    */
-  filedHereIn?: Record<string, Source>
+  filedHereIn?: Record<string, Medium>
   /**
    * The times the story comes back after the place's own arc: the crew, or
    * one of them, on screen there again, or a scene there that moves the

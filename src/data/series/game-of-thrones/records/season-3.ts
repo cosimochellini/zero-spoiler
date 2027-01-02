@@ -223,6 +223,18 @@ export const season3: ThronesSaga = {
             en: 'Commander of the Unsullied, on the council ruling Meereen',
           },
         },
+        // Stage 8 (#2633), the show's alone: after Daenerys's death he sails with
+        // the Unsullied for Naath, "The Iron Throne" (episode 73). Chapter 344
+        // only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Comandante degli Immacolati, salpato per Naath',
+            en: 'Commander of the Unsullied, sailed for Naath',
+          },
+        },
       ],
       log: {
         it: 'Quando Daenerys libera gli Immacolati, loro scelgono i propri ufficiali, e lui è tra questi. Gli schiavisti davano agli Immacolati nomi da schiavi; Daenerys li lascia scegliere, e lui tiene il nome che aveva il giorno in cui lei lo ha liberato.',
@@ -622,6 +634,19 @@ export const season3: ThronesSaga = {
           value: {
             it: 'Prigioniera della regina Cersei',
             en: 'Queen Cersei’s prisoner',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: Cersei dies in the fall of King's
+        // Landing, "The Bells" (episode 72), so "Queen Cersei's prisoner" no
+        // longer holds. Ellaria's own fate is never told. Chapter 344 only orders
+        // it.
+        {
+          episode: 72,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Fatta prigioniera dalla regina Cersei',
+            en: 'Taken prisoner by Queen Cersei',
           },
         },
       ],
@@ -1164,6 +1189,41 @@ export const season3: ThronesSaga = {
           value: {
             it: 'Capo dei bruti, di nuovo sulla Barriera a Forte Orientale',
             en: 'Wildling chief, back on the Wall at Eastwatch',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he leads Eastwatch's survivors south
+        // to Last Hearth, "Winterfell" (episode 68), and on to Winterfell, "A
+        // Knight of the Seven Kingdoms" (episode 69). Chapter 344 only orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, sceso a sud con i superstiti di Forte Orientale',
+            en: 'Wildling chief, come south with Eastwatch’s survivors',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he leaves Winterfell to lead the free
+        // folk back north, "The Last of the Starks" (episode 71), and goes beyond
+        // the Wall with Jon, "The Iron Throne" (episode 73). Chapter 344 only
+        // orders both.
+        {
+          episode: 71,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, diretto con il popolo libero verso casa, oltre la Barriera',
+            en: 'Wildling chief, taking the free folk home beyond the Wall',
+          },
+        },
+        // Stage 8 (#2633), the show's alone, as above.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, andato oltre la Barriera con Jon Snow',
+            en: 'Wildling chief, gone beyond the Wall with Jon Snow',
           },
         },
       ],
@@ -3690,6 +3750,22 @@ export const SEASON_3_PLACES: Record<
     },
     log: { it: 'È un castello del Nord.', en: 'It is a castle in the North.' },
     filedHere: [],
+    // #2635: the first visit, the show's alone, "Winterfell" (episode 68;
+    // Game of Thrones Wiki, the episode's "At Last Hearth" and Last Hearth's
+    // season-8 history). The books never go there, so chapter 344 orders
+    // it. The overrun castle is already a drawing stage at 68 in
+    // `../art/places.ts` (#1667).
+    visits: [
+      {
+        episode: 68,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'Tormund, Beric Dondarrion e i superstiti di Forte Orientale hanno trovato il castello deserto e sporco di sangue, e lì hanno incontrato Eddison Tollett con gli uomini del Castello Nero. Nella sala il corpo di Ned Umber era inchiodato a un muro, al centro di una spirale di arti mozzati. Il corpo si è rialzato come uno dei morti, e Beric lo ha bruciato.',
+          en: 'Tormund, Beric Dondarrion and the survivors of Eastwatch found the castle abandoned and bloodstained, and met Eddison Tollett there with the men of Castle Black. In the hall Ned Umber’s body was pinned to a wall, at the centre of a spiral of severed limbs. The body rose as one of the dead, and Beric burned it.',
+        },
+      },
+    ],
   },
   'mummers-ford': {
     form: 'river',

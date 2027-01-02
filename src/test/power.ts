@@ -1,7 +1,7 @@
 import type { Description, Holding, PowerBody, Seat } from '~/data/features'
 import { aroundGates } from '~/data/sweep'
 import type { SeriesArchive } from '~/data/types'
-import { LOCALES } from '~/i18n/locales'
+import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Gated, Source } from '~/lib/progress/spoiler'
 import { powerPage } from '~/server/archive/power.server'
@@ -363,7 +363,22 @@ export function seatsOf(
   id: string,
   bookmark: Bookmark,
 ): string[] | undefined {
-  const page = powerPage(readerFor(series.archive, bookmark, 'en'))
+  return seatsIn(series, id, { bookmark, locale: 'en' })
+}
+
+/** Where `seatsIn` reads a body: a bookmark, in a locale. */
+export interface SeatsInOptions {
+  bookmark: Bookmark
+  locale: Locale
+}
+
+/** `seatsOf` as a reader in a locale gets them. */
+export function seatsIn(
+  series: LoadedSeries,
+  id: string,
+  { bookmark, locale }: SeatsInOptions,
+): string[] | undefined {
+  const page = powerPage(readerFor(series.archive, bookmark, locale))
 
   return page.bodies
     .find((body) => body.id === id)

@@ -5,7 +5,7 @@
 <h1 align="center">Zero Spoiler</h1>
 
 <p align="center">
-  <strong>The wiki without spoilers for One Piece, Hunter x Hunter and Game of Thrones.</strong>
+  <strong>The wiki without spoilers for One Piece, Hunter x Hunter, Game of Thrones and Harry Potter.</strong>
   <br>
   Set a bookmark at the last episode or chapter you reached. Every entry after it stays under fog.
 </p>
@@ -57,18 +57,23 @@ site.
   characters, places and Nen abilities that first appear in it. Each of about
   ten factions, such as the Phantom Troupe, has a page with its current and
   former members.
-- **Game of Thrones**, the first six seasons and all five books, with the
-  seventh season being filed: about 300 characters and 140 places. Each season
-  of the show has a page with the characters and places that first appear in it.
+- **Game of Thrones**, the first seven seasons and all five books, with the
+  eighth season being filed: about 300 characters and 140 places. Each season of
+  the show has a page with the characters and places that first appear in it.
   Eighteen factions, the great houses and groups such as the Night's Watch, have
   a page with their current and former members, in the show or in the books.
+- **Harry Potter**, the first four stories: books 1 to 4, films 1 to 4, and the
+  first two episodes of the HBO show. The fifth story, book 5 and film 5, is
+  being filed. So far there are 360 characters, 79 places and the four houses.
+  You can set your bookmark by book, by film or by episode, and an entry your
+  version has not told stays hidden.
 
 Every entry has its own line drawing, made for this project, except the newest
-Game of Thrones characters, which show a placeholder until theirs is drawn;
-there is no official artwork. Some are redrawn from the episode or chapter in
-which the story changes them. Search finds only the entries you have reached.
-Each series counts in its own units (episodes, seasons, chapters or books), and
-the wiki is in English and Italian.
+Game of Thrones and Harry Potter entries, which show a placeholder until theirs
+is drawn; there is no official artwork. Some are redrawn from the episode or
+chapter in which the story changes them. Search finds only the entries you have
+reached. Each series counts in its own units (episodes, seasons, chapters, books
+or films), and the wiki is in English and Italian.
 
 |                                                                                                                                                                                                                                               |                                                                                                                                                                                                      |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -101,5 +106,6 @@ Cloudflare Workers. Seven runtime dependencies, each pinned to an exact version.
 [MIT](LICENSE) © 2026 Cosimo Chellini, for the software and original technical
 documentation; [LICENSE-SCOPE.md](LICENSE-SCOPE.md) says what it leaves out.
 This is an unofficial fan project, not endorsed by the rights holders of One
-Piece, Hunter x Hunter or Game of Thrones. Credits, the rights contact, privacy
-and sources are on the [legal page](https://zerospoiler.app/en/legal).
+Piece, Hunter x Hunter, Game of Thrones or Harry Potter. Credits, the rights
+contact, privacy and sources are on the
+[legal page](https://zerospoiler.app/en/legal).

@@ -13,6 +13,7 @@ import {
 } from './draft'
 import {
   absoluteEpisodeOf,
+  atLastEpisode,
   type Bookmark,
   bookmarkValue,
   modeOf,
@@ -20,7 +21,11 @@ import {
   serialiseBookmark,
   thresholdValue,
 } from './episode'
-import { ONE_PIECE_BOOKMARK } from './series'
+import {
+  GAME_OF_THRONES_SERIES,
+  HUNTER_X_HUNTER_SERIES,
+  ONE_PIECE_BOOKMARK,
+} from './series'
 
 describe('parseBookmark', () => {
   it('reads a bare integer as an anime episode, as older cookies hold it', () => {
@@ -154,6 +159,30 @@ describe('absoluteEpisodeOf', () => {
     expect(
       absoluteEpisodeOf({ mode: 'chapter', chapter: 1044 }, ONE_PIECE_BOOKMARK),
     ).toBeNull()
+  })
+})
+
+// Game of Thrones' show ends at episode 73, season 8 episode 6 (#2662).
+describe('atLastEpisode', () => {
+  it.each<[Bookmark, boolean]>([
+    [{ mode: 'episode', episode: 73 }, true],
+    [{ mode: 'season', season: 8, episode: 6 }, true],
+    [{ mode: 'episode', episode: 72 }, false],
+    [{ mode: 'season', season: 8, episode: 5 }, false],
+    [{ mode: 'chapter', chapter: 344 }, false],
+    [{ mode: 'chapter', chapter: 73 }, false],
+    [null, false],
+  ])('reads %o as the end of the show: %s', (bookmark, end) => {
+    expect(atLastEpisode(bookmark, GAME_OF_THRONES_SERIES)).toBe(end)
+  })
+
+  it('finds no end while the last season is airing', () => {
+    expect(
+      atLastEpisode({ mode: 'episode', episode: 1300 }, ONE_PIECE_BOOKMARK),
+    ).toBe(false)
+    expect(
+      atLastEpisode({ mode: 'episode', episode: 148 }, HUNTER_X_HUNTER_SERIES),
+    ).toBe(true)
   })
 })
 

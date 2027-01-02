@@ -241,6 +241,12 @@ function byId(a: string, b: string): number {
 const SHOW_END = 73
 const BOOKS_END = 344
 
+/**
+ * The last episode before the sweep rewords Dickon's card on Jaime, who
+ * leaves Cersei's armies at 67 (#2634, thronesSeason8StaleCards.test.ts).
+ */
+const REWORDED = 66
+
 describe.each(LOCALES)(
   'Game of Thrones seventh-stage war in the south relationships in %s',
   (locale) => {
@@ -303,14 +309,14 @@ describe.each(LOCALES)(
       expect(people(OWNER, ['chapter', BOOKS_END], locale)).toStrictEqual([])
     })
 
-    it('keeps the cards dickon-tarly died with to the end of the show', () => {
+    it('keeps the cards dickon-tarly died with until season 8 rewords one', () => {
       const shown = STEPS.at(-1)?.shown ?? []
 
       expect(shown).not.toStrictEqual([])
       for (const person of shown) {
         const opened = cardOn([OWNER, person], ['episode', DEATH], locale)
 
-        for (let count = DEATH + 1; count <= SHOW_END; count += 1) {
+        for (let count = DEATH + 1; count <= REWORDED; count += 1) {
           expect(
             cardOn([OWNER, person], ['episode', count], locale),
             `${person} at episode ${String(count)}`,

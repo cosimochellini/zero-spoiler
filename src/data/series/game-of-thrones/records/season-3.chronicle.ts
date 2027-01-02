@@ -268,6 +268,47 @@ export const season3Chronicles = {
         en: 'Missandei is the only one who helps [[barristan-selmy|Ser Barristan]] tend [[quentyn-martell|Quentyn Martell]], burned by the dragons, in the queen’s bed; none of the cupbearers is willing, and the healers never come. After three days Quentyn dies. Missandei asks what is to be done with his body, and Barristan answers that they will find a way to send him home to Dorne. She tells him to get some sleep, as he sleeps very little.',
       },
     ),
+    // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
+    onScreen(
+      [61, 344],
+      { it: 'Un passo indietro', en: 'Holding back' },
+      {
+        it: 'Missandei sbarca a Roccia del Drago con [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] e [[grey-worm|Verme Grigio]], sotto i tre draghi della regina. Daenerys si inginocchia a toccare la terra, e tutti salgono con gli Immacolati fino al castello vuoto. Nella sala del trono, quando Verme Grigio fa per mettersi accanto alla regina, Missandei lo trattiene, e aspettano mentre Daenerys guarda il trono da sola. Poi la regina passa davanti al trono ed entra nella sala della tavola dipinta.',
+        en: 'Missandei comes ashore on Dragonstone with [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] and [[grey-worm|Grey Worm]], under the queen’s three dragons. Daenerys kneels to touch the ground, and they climb with the Unsullied to the empty castle. In the throne room, when Grey Worm moves to stand beside the queen, Missandei holds him back, and they wait while Daenerys looks at the throne alone. Then the queen walks past it, to the chamber of the painted table.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Prima di Castel Granito', en: 'Before Casterly Rock' },
+      {
+        it: 'Quando [[melisandre|Melisandre]] parla a [[daenerys-targaryen|Daenerys]] del principe promesso, Missandei spiega che in alto valyriano la parola vale tanto per un principe quanto per una principessa. Più tardi va a salutare [[grey-worm|Verme Grigio]] prima che parta per Castel Granito. Verme Grigio le racconta come i padroni di Astapor costringevano gli Immacolati ad affrontare le loro paure, e che non aveva paura di niente finché non l’ha conosciuta; lei è la sua debolezza. Missandei risponde che anche lei ha paura, e lo bacia. Si spoglia e comincia a spogliare anche lui; Verme Grigio esita, poi cede, e fanno l’amore.',
+        en: 'When [[melisandre|Melisandre]] tells [[daenerys-targaryen|Daenerys]] of the prince who was promised, Missandei explains that the High Valyrian word means a prince or a princess alike. Later she visits [[grey-worm|Grey Worm]] to say goodbye before he leaves for Casterly Rock. Grey Worm tells her how the masters of Astapor made the Unsullied face their fears, and that he feared nothing until he met her; she is his weakness. Missandei answers that she is afraid too, and kisses him. She undresses and begins to undress him; he hesitates but gives in, and they make love.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'I titoli della regina', en: 'The queen’s titles' },
+      {
+        it: 'Missandei e [[tyrion-lannister|Tyrion]] accolgono [[jon-snow|Jon Snow]] e [[davos-seaworth|Davos]] sulla spiaggia, e Missandei chiede loro di consegnare le armi. Salendo al castello racconta a Davos di venire da Naath. Quando due draghi passano bassi sul sentiero, gli ospiti si gettano a terra, mentre Missandei e Tyrion guardano divertiti. Nella sala del trono annuncia [[daenerys-targaryen|Daenerys]] con tutti i suoi titoli, e più tardi la regina la incarica di dare cibo e alloggio a Jon e ai suoi uomini. Alla tavola dipinta Missandei si unisce a Tyrion per sconsigliare alla regina di volare a caccia della flotta di [[euron-greyjoy|Euron]]: basterebbe una freccia vagante per ucciderla.',
+        en: 'Missandei and [[tyrion-lannister|Tyrion]] meet [[jon-snow|Jon Snow]] and [[davos-seaworth|Davos]] on the beach, and she asks them to give up their weapons. On the walk to the castle she tells Davos that she comes from Naath. When two dragons swoop low over the path, the visitors throw themselves down, while Missandei and Tyrion look on, amused. In the throne room she announces [[daenerys-targaryen|Daenerys]] by all her titles, and later the queen asks her to see that Jon and his party are fed and housed. At the painted table Missandei joins Tyrion in arguing against the queen flying out to hunt [[euron-greyjoy|Euron]]’s fleet: one stray arrow could kill her.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'Per scelta', en: 'By choice' },
+      {
+        it: 'Scendendo verso la spiaggia, Missandei confida a [[daenerys-targaryen|Daenerys]] di essere in pensiero per [[grey-worm|Verme Grigio]], perché da Castel Granito non arrivano notizie. Quando la regina le chiede che cosa sia successo tra loro, Missandei sorride e risponde che sono successe molte cose. Più tardi, sulla strada rialzata, chiede a [[jon-snow|Jon]] perché si chiami Snow, e Jon spiega di essere un bastardo. A Naath, racconta a [[davos-seaworth|Davos]], il matrimonio non esiste, e quindi nemmeno i bastardi. Alcuni schiavisti l’hanno portata via dall’isola, e anni dopo Daenerys l’ha liberata. Lei e gli altri liberti servono la regina per scelta: se Missandei volesse tornare a casa, la regina le darebbe una nave.',
+        en: 'On the way down to the beach, Missandei tells [[daenerys-targaryen|Daenerys]] that she is worried about [[grey-worm|Grey Worm]], since no news has come from Casterly Rock. When the queen asks what happened between them, Missandei smiles and says that many things did. Later, on the causeway, she asks [[jon-snow|Jon]] why he is called Snow, and he explains that he is a bastard. On Naath, she tells [[davos-seaworth|Davos]], there is no marriage, so no bastards. Slavers took her from the island, and Daenerys freed her years later. She and the other freed people serve the queen by choice: if Missandei wished to go home, the queen would give her a ship.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Con il seguito della regina', en: 'With the queen’s court' },
+      {
+        it: 'Missandei arriva in nave ad Approdo del Re con [[tyrion-lannister|Tyrion]], [[varys|Varys]], [[jon-snow|Jon]] e [[davos-seaworth|Davos]], oltre la flotta di [[euron-greyjoy|Euron]], mentre [[grey-worm|Verme Grigio]] e gli Immacolati si schierano fuori dalle mura. Alla Fossa del Drago sta con il seguito di [[daenerys-targaryen|Daenerys]] mentre [[sandor-clegane|il Mastino]] mostra a [[cersei-lannister|Cersei]] un non morto. Cersei se ne va quando Jon dichiara di aver giurato fedeltà a Daenerys, poi torna dopo aver parlato con Tyrion, e promette di mandare a nord il suo esercito contro i morti.',
+        en: 'Missandei sails into King’s Landing with [[tyrion-lannister|Tyrion]], [[varys|Varys]], [[jon-snow|Jon]] and [[davos-seaworth|Davos]], past [[euron-greyjoy|Euron]]’s fleet, while [[grey-worm|Grey Worm]] and the Unsullied line up outside the walls. At the Dragonpit she stands with [[daenerys-targaryen|Daenerys]]’s court as [[sandor-clegane|the Hound]] shows [[cersei-lannister|Cersei]] a wight. Cersei walks out when Jon says he has pledged himself to Daenerys, then comes back after Tyrion talks with her, and promises to send her army north against the dead.',
+      },
+    ),
   ],
   'kraznys-mo-nakloz': [
     inBooks(
@@ -451,6 +492,39 @@ export const season3Chronicles = {
       {
         it: 'Verme Grigio siede nel consiglio che governa Meereen in assenza della regina, sotto [[barristan-selmy|ser Barristan]], con i capitani delle compagnie di liberti e [[strong-belwas|Belwas il Forte]]. Vengono a sapere che [[quentyn-martell|Quentyn Martell]] è morto, e tengono chiuse le arene perché il rumore e il sangue non attirino i draghi. Poiché Yunkai non accetterà altro che la morte dei draghi, preparano la battaglia: dove schierare gli uomini, che cosa colpire e come usare al meglio gli Immacolati.',
         en: 'Grey Worm sits on the council that rules Meereen in the queen’s absence, under [[barristan-selmy|Ser Barristan]], with the captains of the freedmen’s companies and [[strong-belwas|Strong Belwas]]. They learn that [[quentyn-martell|Quentyn Martell]] has died, and keep the fighting pits closed so that the noise and the blood do not draw the dragons. Since Yunkai will accept nothing but the dragons’ deaths, they plan battle: where to send their men, what to strike, and how best to use the Unsullied.',
+      },
+    ),
+    // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
+    onScreen(
+      [61, 344],
+      { it: 'Il castello vuoto', en: 'The empty castle' },
+      {
+        it: 'Verme Grigio sbarca a Roccia del Drago con [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] e [[missandei|Missandei]], e con altri Immacolati scorta la regina mentre sale al castello. Passano per porte senza guardie ed entrano in un cortile deserto. Nella sala del trono vuota Verme Grigio fa per mettersi accanto alla regina, ma Missandei lo trattiene. Aspettano mentre Daenerys osserva il trono dei Targaryen; poi la regina passa davanti al trono ed entra nella sala della tavola dipinta.',
+        en: 'Grey Worm lands on Dragonstone with [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] and [[missandei|Missandei]], and with other Unsullied he guards the queen as she climbs to the castle. They pass through unguarded gates into a deserted yard. In the empty throne room Grey Worm moves to stand beside the queen, but Missandei holds him back. They wait while Daenerys studies the throne of the Targaryens; then she walks past it, into the chamber of the painted table.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'La sua debolezza', en: 'His weakness' },
+      {
+        it: 'Prima che Verme Grigio salpi per Castel Granito, [[missandei|Missandei]] va a salutarlo. Verme Grigio le racconta che i padroni di Astapor costringevano gli Immacolati ad affrontare le loro paure peggiori, e che lui non è mai stato il più grosso, il più veloce o il più forte, ma non aveva paura di niente finché non ha conosciuto lei. Missandei è la sua debolezza, le dice. Lei risponde che anche lei ha paura, e lo bacia. Verme Grigio esita a spogliarsi davanti a lei, poi cede, e fanno l’amore.',
+        en: 'Before Grey Worm sails for Casterly Rock, [[missandei|Missandei]] comes to bid him farewell. He tells her that the masters of Astapor made the Unsullied face their worst fears, and that he was never the biggest, fastest or strongest, but was without fear until he met her. She is his weakness, he says. Missandei answers that she is afraid too, and kisses him. Grey Worm is reluctant to undress before her, then gives in, and they make love.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'La presa di Castel Granito', en: 'The taking of Casterly Rock' },
+      {
+        it: 'Verme Grigio guida gli Immacolati contro Castel Granito. Le porte e le mura resistono, ma un gruppo di Immacolati entra dal passaggio che [[tyrion-lannister|Tyrion]] costruì da giovane, e dopo una lotta feroce prendono il castello. Verme Grigio trova solo una piccola guarnigione. Interrogando un soldato Lannister ferito sul grosso dell’esercito Lannister, capisce che è altrove, e che gli Immacolati sono caduti in una trappola. Poi la flotta di [[euron-greyjoy|Euron]] arriva alle spalle delle navi degli Immacolati e ne incendia molte.',
+        en: 'Grey Worm leads the Unsullied against Casterly Rock. The gates and walls hold, but a force of Unsullied gets in through the tunnel [[tyrion-lannister|Tyrion]] built in his youth, and after fierce fighting they take the castle. Grey Worm finds only a small garrison. Questioning a wounded Lannister soldier about the main Lannister army, he realises that it is elsewhere, and that the Unsullied have walked into a trap. Then [[euron-greyjoy|Euron]]’s fleet comes up behind the Unsullied ships and sets many of them on fire.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Fuori dalle mura', en: 'Outside the walls' },
+      {
+        it: 'Verme Grigio schiera gli Immacolati in formazione serrata fuori dalle mura di Approdo del Re, e nessuno di loro batte ciglio mentre centinaia di dothraki gli passano accanto a cavallo. Dalle mura, [[jaime-lannister|Jaime]] e [[bronn|Bronn]] li osservano. Alla Fossa del Drago [[daenerys-targaryen|Daenerys]] ottiene da [[cersei-lannister|Cersei]] la promessa dell’esercito Lannister contro i morti. A Roccia del Drago, poi, la regina stabilisce che gli Immacolati vadano per mare con [[jon-snow|Jon]] fino a Porto Bianco, mentre i dothraki cavalcano verso nord per raggiungerli lì.',
+        en: 'Grey Worm draws up the Unsullied in close ranks before the walls of King’s Landing, and none of them blinks as the Dothraki ride past in their hundreds. From the walls, [[jaime-lannister|Jaime]] and [[bronn|Bronn]] watch them. At the Dragonpit [[daenerys-targaryen|Daenerys]] wins [[cersei-lannister|Cersei]]’s promise of the Lannister army against the dead. Back on Dragonstone the queen’s plan is for the Unsullied to sail with [[jon-snow|Jon]] to White Harbor, while the Dothraki ride north to meet them there.',
       },
     ),
   ],
@@ -1731,6 +1805,38 @@ export const season3Chronicles = {
       {
         it: 'Il giorno dei processi, Qyburn attende in una stanza il Gran Maestro [[pycelle|Pycelle]], condotto lì da uno degli uccelletti di Qyburn. Qyburn si scusa per il disturbo, e i bambini pugnalano Pycelle a morte. Sotto il Grande Tempio, gli uccelletti di Qyburn hanno lasciato candele che si consumano verso l’altofuoco. Dopo la distruzione del Grande Tempio e la morte di re [[tommen-baratheon|Tommen]], [[cersei-lannister|Cersei]] ordina a Qyburn di far bruciare il corpo del re e seppellirne le ceneri dove sorgeva il tempio. Nella sala del trono Qyburn, ora suo Primo Cavaliere, proclama Cersei regina dei Sette Regni e le pone la corona sul capo.',
         en: 'On the day of the trials, Qyburn waits in a room for Grand Maester [[pycelle|Pycelle]], led there by one of Qyburn’s little birds. Qyburn apologises for the inconvenience, and the children stab Pycelle to death. Beneath the Great Sept, Qyburn’s little birds have left candles burning down toward the wildfire. After the Great Sept is destroyed and King [[tommen-baratheon|Tommen]] is dead, [[cersei-lannister|Cersei]] orders Qyburn to have the king’s body burned and the ashes buried where the sept stood. In the throne room Qyburn, now her Hand, proclaims Cersei Queen of the Seven Kingdoms and sets the crown on her head.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Una soluzione', en: 'A solution' },
+      {
+        it: 'Quando lord [[randyll-tarly|Randyll Tarly]] fa notare alla corte di [[cersei-lannister|Cersei]] che [[daenerys-targaryen|Daenerys]] ha tre draghi, Qyburn risponde che sta lavorando a una soluzione. Porta Cersei sotto la Fortezza Rossa, tra i teschi dei draghi dei Targaryen. Le spie di Qyburn riferiscono che a Meereen uno dei draghi di Daenerys è stato ferito da una lancia: i draghi non sono invincibili. Qyburn mostra a Cersei uno scorpione, un’arma che scaglia dardi da lontano, e glielo fa provare: il dardo trapassa il teschio di Balerion, il drago di Aegon il Conquistatore. Cersei ne è soddisfatta.',
+        en: 'When Lord [[randyll-tarly|Randyll Tarly]] points out to [[cersei-lannister|Cersei]]’s court that [[daenerys-targaryen|Daenerys]] has three dragons, Qyburn answers that he is looking for a way to deal with them. He takes Cersei beneath the Red Keep, among the skulls of the Targaryen dragons. His spies report that one of Daenerys’s dragons was wounded by a spear in Meereen, so the beasts are not invincible. He shows Cersei a scorpion, a weapon that shoots bolts from afar, and when Cersei tries it, the bolt pierces the skull of Balerion, the dragon of Aegon the Conqueror. Cersei is pleased.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Il nome del veleno', en: 'The poison’s name' },
+      {
+        it: 'Qyburn va con [[cersei-lannister|Cersei]] e ser [[gregor-clegane|Gregor]] nella cella dove sono incatenate [[ellaria-sand|Ellaria]] e [[tyene-sand|Tyene]]. Cersei bacia Tyene con il veleno che Ellaria ha usato su [[myrcella-baratheon|Myrcella]], e quando Cersei ne sbaglia il nome, Qyburn la corregge: è il lungo addio. Quanto tempo ci metta, spiega Qyburn a Cersei, dipende dalla costituzione della vittima: ore o giorni. Ma la morte della ragazza è certa. Cersei lascia in vita Ellaria perché guardi morire la figlia.',
+        en: 'Qyburn goes with [[cersei-lannister|Cersei]] and Ser [[gregor-clegane|Gregor]] to the cell where [[ellaria-sand|Ellaria]] and [[tyene-sand|Tyene]] are chained. Cersei kisses Tyene with the poison that Ellaria used on [[myrcella-baratheon|Myrcella]], and when Cersei misnames it, Qyburn gives its name: the long farewell. How long it takes, he tells Cersei, depends on the victim’s constitution: hours or days. But the girl’s death is certain. Cersei leaves Ellaria alive to watch her daughter die.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Una notizia per la regina', en: 'News for the queen' },
+      {
+        it: 'Dopo che [[jaime-lannister|Jaime]] è tornato sconfitto e ha incontrato [[tyrion-lannister|Tyrion]] in segreto sotto la Fortezza Rossa, Qyburn va da [[cersei-lannister|Cersei]] nelle stanze della regina e le rivela che è incinta. Quando entra Jaime, Cersei congeda Qyburn. Rimasta sola con Jaime, Cersei gli rivela che è lui il padre.',
+        en: 'After [[jaime-lannister|Jaime]] comes back defeated and meets [[tyrion-lannister|Tyrion]] in secret beneath the Red Keep, Qyburn visits [[cersei-lannister|Cersei]] in her chambers and tells her that she is pregnant. When Jaime walks in, Cersei sends Qyburn away. Alone with Jaime, Cersei tells him that the child is his.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Il non morto', en: 'The wight' },
+      {
+        it: 'Qyburn annuncia a [[cersei-lannister|Cersei]] che la delegazione di [[daenerys-targaryen|Daenerys]] è arrivata ad Approdo del Re, ma di Daenerys non c’è traccia. Va con Cersei, [[jaime-lannister|Jaime]] ed [[euron-greyjoy|Euron]] all’incontro alla Fossa del Drago. Lì [[sandor-clegane|Sandor]] libera un non morto dalla cassa, lo taglia in due e gli mozza una mano. I Lannister arretrano, ma Qyburn, affascinato, si avvicina a esaminare la mano mozzata, prima che [[jon-snow|Jon Snow]] mostri come il fuoco e il vetro di drago distruggano i morti.',
+        en: 'Qyburn tells [[cersei-lannister|Cersei]] that [[daenerys-targaryen|Daenerys]]’s party has arrived in King’s Landing, though with no sign of Daenerys herself. He goes with Cersei, [[jaime-lannister|Jaime]] and [[euron-greyjoy|Euron]] to the meeting at the Dragonpit. There [[sandor-clegane|Sandor]] lets a wight loose from its crate, cuts it in half and slices off one of its hands. The Lannisters recoil, but Qyburn, fascinated, steps up to examine the severed hand, before [[jon-snow|Jon Snow]] shows how fire and dragonglass destroy the dead.',
       },
     ),
     inBooks(

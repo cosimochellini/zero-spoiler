@@ -217,6 +217,26 @@ describe('the sitemap', () => {
     }
   })
 
+  it('lists the opened Harry Potter pages, its houses among them, and no arc', () => {
+    for (const locale of ['en', 'it']) {
+      const root = `${SITE_ORIGIN}/harry-potter/${locale}`
+      for (const path of [
+        '',
+        '/characters',
+        '/places',
+        '/factions',
+        '/characters/harry-potter',
+        '/places/diagon-alley',
+        '/factions/ravenclaw',
+      ]) {
+        expect(locations()).toContain(`${root}${path}`)
+      }
+      for (const path of ['/arcs', '/ranks', '/fruits', '/filler']) {
+        expect(locations()).not.toContain(`${root}${path}`)
+      }
+    }
+  })
+
   it('is a sitemap document with the alternates namespace declared', () => {
     expect(document.startsWith('<?xml version="1.0" encoding="UTF-8"?>')).toBe(
       true,
@@ -306,7 +326,7 @@ describe('the sitemap', () => {
     }
   })
 
-  it('lists Game of Thrones’ seven seasons with their pictures, show material as it is (#2002, #2038)', () => {
+  it('lists Game of Thrones’ eight seasons with their pictures, show material as it is (#2002, #2038)', () => {
     const entries = document.split('<url>')
     for (const locale of ['en', 'it']) {
       expect(locations()).toContain(
@@ -317,7 +337,7 @@ describe('the sitemap', () => {
       )
 
       expect(pages).toStrictEqual(
-        [1, 2, 3, 4, 5, 6, 7].map(
+        [1, 2, 3, 4, 5, 6, 7, 8].map(
           (season) =>
             `${SITE_ORIGIN}/game-of-thrones/${locale}/arcs/season-${String(season)}`,
         ),

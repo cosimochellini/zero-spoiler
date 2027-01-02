@@ -281,6 +281,15 @@ const kingsLanding = {
       it: 'Il Gran Maestro, che sconsiglia alla regina di rinviare i debiti della Corona per pagare la flotta.',
     },
   },
+  // Older stale cards (#2720): the books’ card from aurPycelle243.
+  aurPycelle344: {
+    character: 'pycelle',
+    type: { en: 'Fellow councillor', it: 'Collega del concilio' },
+    summary: {
+      en: 'Pycelle, then Grand Maester, who warned the queen against putting off the Crown’s debts to pay for the fleet.',
+      it: 'Pycelle, allora Gran Maestro, che ha sconsigliato alla regina di rinviare i debiti della Corona per pagare la flotta.',
+    },
+  },
   aurHarys243: {
     character: 'harys-swyft',
     type: { en: 'Fellow councillor', it: 'Collega del concilio' },
@@ -319,6 +328,15 @@ const kingsLanding = {
     summary: {
       en: 'The queen regent, who lets him launch his new dromonds in case Lord Tyrell marches on the city. Once the Faith holds her, Aurane sails off with the fleet.',
       it: 'La regina reggente, che gli permette di varare i nuovi dromoni nel caso lord Tyrell marci sulla città. Quando la Fede la imprigiona, Aurane salpa con la flotta.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from aurCersei269.
+  aurCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'Cersei, then queen regent, who let him launch his new dromonds in case Lord Tyrell marched on the city. Once the Faith held her, Aurane sailed off with the fleet.',
+      it: 'Cersei, allora regina reggente, che gli ha permesso di varare i nuovi dromoni nel caso lord Tyrell marciasse sulla città. Quando la Fede ha imprigionato Cersei, Aurane è salpato con la flotta.',
     },
   },
   aurMace269: {
@@ -667,6 +685,15 @@ const kingsLanding = {
       it: 'La regina reggente, le cui allusioni hanno spinto Balman contro Bronn.',
     },
   },
+  // Older stale cards (#2720): the books’ card from balCersei258.
+  balCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Former queen regent', it: 'Ex regina reggente' },
+    summary: {
+      en: 'Cersei, then queen regent, whose hint sent Balman against Bronn.',
+      it: 'Cersei, allora regina reggente, le cui allusioni hanno spinto Balman contro Bronn.',
+    },
+  },
   // The Blue Bard, the books: Cersei IX (265), his gate, and Cersei X
   // (269).
   bbCersei265: {
@@ -994,6 +1021,15 @@ const dorne = {
       it: 'Il fratello di Cersei, che entra nei Giardini dell’Acqua in vesti dorniane per riportare Myrcella a casa. Le guardie di Doran arrestano Jaime.',
     },
   },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  dorJaime50: {
+    character: 'jaime-lannister',
+    type: { en: 'Lannister guest', it: 'Ospite Lannister' },
+    summary: {
+      en: 'Jaime, Cersei’s brother, whom Doran received instead of having Jaime beheaded. Doran drank to King Tommen and let Jaime take Myrcella home, with Trystane.',
+      it: 'Jaime, il fratello di Cersei, che Doran ha ricevuto invece di farlo decapitare. Doran ha brindato a re Tommen e ha lasciato che Jaime riportasse a casa Myrcella, insieme a Trystane.',
+    },
+  },
   dorJaime49: {
     character: 'jaime-lannister',
     type: { en: 'Lannister guest', it: 'Ospite Lannister' },
@@ -1008,6 +1044,24 @@ const dorne = {
     summary: {
       en: 'His son, sent to King’s Landing with Myrcella to take Oberyn’s seat on the small council. The betrothal stands.',
       it: 'Il figlio, mandato ad Approdo del Re con Myrcella a prendere il posto di Oberyn nel concilio ristretto. Il fidanzamento resta valido.',
+    },
+  },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  tryJaime50: {
+    character: 'jaime-lannister',
+    type: { en: 'Myrcella’s uncle', it: 'Zio di Myrcella' },
+    summary: {
+      en: 'Myrcella’s uncle, who agreed to Doran’s terms: Myrcella would go home, and Trystane would go with her.',
+      it: 'Lo zio di Myrcella, che ha accettato le condizioni di Doran: Myrcella sarebbe tornata a casa, e Trystane sarebbe partito con lei.',
+    },
+  },
+  // Myrcella dies in "Mother’s Mercy" (50) (#2718).
+  dorTrystane50: {
+    character: 'trystane-martell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, who sails for King’s Landing with Myrcella to take Oberyn’s seat on the small council.',
+      it: 'Il figlio, che salpa con Myrcella per Approdo del Re, dove prenderà il posto di Oberyn nel concilio ristretto.',
     },
   },
   dorMyrcella49: {
@@ -1034,9 +1088,13 @@ const dorne = {
       it: 'La figlia maggiore di Oberyn, portata dalle celle nel cortile con Ellaria e le altre Serpi delle Sabbie. Ellaria giura fedeltà a Doran e viene perdonata.',
     },
   },
+  // Myrcella dies in "Mother’s Mercy" (50) (#2718).
   dorMyrcella50: {
     character: 'myrcella-baratheon',
-    type: { en: 'Son’s betrothed', it: 'Promessa sposa del figlio' },
+    type: {
+      en: 'Son’s late betrothed',
+      it: 'Defunta promessa sposa del figlio',
+    },
     summary: {
       en: 'Cersei’s daughter, who bids Doran farewell at the harbour and sails for King’s Landing with Trystane. Myrcella dies on the voyage, poisoned by Ellaria’s kiss.',
       it: 'La figlia di Cersei, che saluta Doran al porto e salpa per Approdo del Re con Trystane. Myrcella muore durante il viaggio, avvelenata dal bacio di Ellaria.',
@@ -1207,6 +1265,15 @@ const dorne = {
       it: 'Il cavaliere mercenario che ha colpito Trystane. Areo porta Bronn dalle celle al principe, poi stende Bronn con una gomitata: è il prezzo che Trystane chiede per lasciare andare Bronn.',
     },
   },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  areJaime50: {
+    character: 'jaime-lannister',
+    type: { en: 'Lannister guest', it: 'Ospite Lannister' },
+    summary: {
+      en: 'Jaime, Cersei’s brother, whom Areo escorted to the prince. Doran let Jaime take Myrcella home.',
+      it: 'Jaime, il fratello di Cersei, che Areo ha accompagnato dal principe. Doran ha lasciato che Jaime riportasse Myrcella a casa.',
+    },
+  },
   areJaime49: {
     character: 'jaime-lannister',
     type: { en: 'Lannister guest', it: 'Ospite Lannister' },
@@ -1371,9 +1438,10 @@ const dorne = {
       it: 'Lo zio di Myrcella, che accetta le condizioni di Doran: Myrcella torna a casa, e Trystane parte con lei.',
     },
   },
+  // Myrcella dies in "Mother’s Mercy" (50) (#2718).
   tryMyrcella50: {
     character: 'myrcella-baratheon',
-    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    type: { en: 'Late betrothed', it: 'Defunta promessa sposa' },
     summary: {
       en: 'His betrothed, who sails with Trystane for King’s Landing. Myrcella dies on the voyage, poisoned by Ellaria’s farewell kiss.',
       it: 'La promessa sposa, che salpa con Trystane per Approdo del Re. Myrcella muore durante il viaggio, avvelenata dal bacio d’addio di Ellaria.',
@@ -2640,6 +2708,15 @@ const kingsLanding6 = {
       it: 'Il giovane re, che va a trovare Margaery in cella e finisce per darle ragione sull’Alto Passero. Sui gradini del Grande Tempio di Baelor Tommen annuncia l’alleanza tra la Corona e la Fede.',
     },
   },
+  // Tommen dies in "The Winds of Winter" (60) (#2717).
+  hsTommen60: {
+    character: 'tommen-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Tommen, then the young king, who visits Margaery in her cell and comes to agree with her about the High Sparrow. On the steps of the Great Sept Tommen announces that the Crown and the Faith are allies.',
+      it: 'Tommen, allora giovane re, che va a trovare Margaery in cella e finisce per darle ragione sull’Alto Passero. Sui gradini del Grande Tempio di Baelor Tommen annuncia l’alleanza tra la Corona e la Fede.',
+    },
+  },
   hsMargaery56: {
     character: 'margaery-tyrell',
     type: { en: 'Queen', it: 'Regina' },
@@ -2648,12 +2725,13 @@ const kingsLanding6 = {
       it: 'La giovane regina, che ha portato il re alla Fede. L’Alto Passero annulla la camminata dell’espiazione di Margaery.',
     },
   },
+  // Tommen dismisses Jaime from the Kingsguard in "Blood of My Blood" (56) (#2718).
   hsJaime56: {
     character: 'jaime-lannister',
     type: { en: 'Kingslayer', it: 'Sterminatore di Re' },
     summary: {
-      en: 'The Lord Commander, who comes with the Tyrell army to free Margaery and Loras. The High Sparrow faces him down, and the king strips Jaime of his white cloak.',
-      it: 'Il Lord Comandante, che arriva con l’esercito Tyrell per liberare Margaery e Loras. L’Alto Passero gli tiene testa, e il re toglie a Jaime il mantello bianco.',
+      en: 'Jaime, then Lord Commander, who comes with the Tyrell army to free Margaery and Loras. The High Sparrow faces him down, and the king strips Jaime of his white cloak.',
+      it: 'Jaime, allora Lord Comandante, che arriva con l’esercito Tyrell per liberare Margaery e Loras. L’Alto Passero gli tiene testa, e il re toglie a Jaime il mantello bianco.',
     },
   },
   hsLoras60: {
@@ -2664,20 +2742,22 @@ const kingsLanding6 = {
       it: 'Il Cavaliere di Fiori, che al processo confessa e rinuncia al proprio nome e ad Alto Giardino per servire la Fede. I passeri gli incidono la stella sulla fronte.',
     },
   },
+  // Margaery dies in "The Winds of Winter" (60) (#2718).
   hsMargaery60: {
     character: 'margaery-tyrell',
-    type: { en: 'Queen', it: 'Regina' },
+    type: { en: 'Late queen', it: 'Regina defunta' },
     summary: {
-      en: 'The young queen, who warns him that Cersei’s absence is a trap. He does not listen, and the wildfire beneath the Great Sept burns them all.',
-      it: 'La giovane regina, che lo avverte che l’assenza di Cersei è una trappola. Lui non le dà ascolto, e l’altofuoco sotto il Grande Tempio di Baelor li brucia tutti.',
+      en: 'Margaery, then the young queen, who warns him that Cersei’s absence is a trap. He does not listen, and the wildfire beneath the Great Sept burns them all.',
+      it: 'Margaery, allora giovane regina, che lo avverte che l’assenza di Cersei è una trappola. L’Alto Passero non le dà ascolto, e l’altofuoco sotto il Grande Tempio di Baelor li brucia tutti.',
     },
   },
+  // Cersei is crowned in "The Winds of Winter" (60) (#2718).
   hsCersei60: {
     character: 'cersei-lannister',
     type: { en: 'Accused', it: 'Accusata' },
     summary: {
-      en: 'The king’s mother, who does not come to her trial.',
-      it: 'La madre del re, che non si presenta al processo.',
+      en: 'Cersei, then the king’s mother, who does not come to her trial.',
+      it: 'Cersei, allora madre del re, che non si presenta al processo.',
     },
   },
   hsLancel60: {
@@ -2753,20 +2833,22 @@ const kingsLanding6 = {
       it: 'Il Gran Maestro, che Cersei annovera, insieme a Harys, tra chi l’ha tradita.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   harKevan344: {
     character: 'kevan-lannister',
     type: { en: 'Son-in-law', it: 'Genero' },
     summary: {
-      en: 'His son-in-law, the Lord Regent, who suggests Harys go to the Iron Bank in Braavos in person. That night Varys kills Kevan.',
-      it: 'Il genero, lord reggente, che suggerisce a Harys di andare di persona alla Banca di Ferro di Braavos. Quella notte Varys uccide Kevan.',
+      en: 'His son-in-law Kevan, then Lord Regent, who suggests Harys go to the Iron Bank in Braavos in person. That night Varys kills Kevan.',
+      it: 'Il genero Kevan, allora lord reggente, che suggerisce a Harys di andare di persona alla Banca di Ferro di Braavos. Quella notte Varys uccide Kevan.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   harPycelle344: {
     character: 'pycelle',
-    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    type: { en: 'Late Grand Maester', it: 'Defunto Gran Maestro' },
     summary: {
-      en: 'The Grand Maester, whose plan to buy off the Golden Company Harys rejects: the treasury is nearly empty. That night Kevan finds Pycelle dead.',
-      it: 'Il Gran Maestro, di cui Harys respinge l’idea di comprare la Compagnia Dorata: il tesoro è quasi vuoto. Quella notte Kevan trova Pycelle morto.',
+      en: 'Pycelle, then Grand Maester, whose plan to buy off the Golden Company Harys rejects: the treasury is nearly empty. That night Kevan finds Pycelle dead.',
+      it: 'Pycelle, allora Gran Maestro, di cui Harys respinge l’idea di comprare la Compagnia Dorata: il tesoro è quasi vuoto. Quella notte Kevan trova Pycelle morto.',
     },
   },
   // Osney, books only: Cersei I (326).
@@ -2975,12 +3057,13 @@ const riverlands6 = {
       it: 'Il marito, che si lamentava perché l’assedio avrebbe danneggiato Delta delle Acque, ora concessa a Emmon. Genna ha mandato via Emmon per parlare da sola con Jaime.',
     },
   },
+  // Older stale cards (#2716): Balon dies in "Home" (52).
   eurBalon55: {
     character: 'balon-greyjoy',
     type: { en: 'Brother he killed', it: 'Fratello che ha ucciso' },
     summary: {
-      en: 'His brother the king, whom Euron threw from a rope bridge at Pyke. At the kingsmoot Euron admits the killing: his only regret is not doing it sooner.',
-      it: 'Il fratello re, che Euron ha gettato da un ponte di corda di Pyke. All’acclamazione di re Euron ammette l’omicidio: rimpiange solo di non averlo fatto prima.',
+      en: 'His brother, then king, whom Euron threw from a rope bridge at Pyke. At the kingsmoot Euron admits the killing: his only regret is not doing it sooner.',
+      it: 'Il fratello, allora re, che Euron ha gettato da un ponte di corda di Pyke. All’acclamazione di re Euron ammette l’omicidio: rimpiange solo di non averlo fatto prima.',
     },
   },
   eurYara55: {
@@ -3213,12 +3296,13 @@ const wall6 = {
       it: 'Il Lord Comandante che ha pugnalato, il cui corpo i confratelli fedeli hanno difeso dietro una porta sbarrata.',
     },
   },
+  // Older stale cards (#2716): Jon gives up his command in "Oathbreaker" (53).
   olJon53: {
     character: 'jon-snow',
-    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
     summary: {
-      en: 'The Lord Commander he stabbed, alive again. On the gallows Olly says nothing and glares at Jon, who cuts the rope himself.',
-      it: 'Il Lord Comandante che ha pugnalato, di nuovo vivo. Sul patibolo Olly non dice nulla e fissa Jon con odio, e Jon taglia la corda di persona.',
+      en: 'Jon, then the Lord Commander he stabbed, alive again. On the gallows Olly says nothing and glares at Jon, who cuts the rope himself.',
+      it: 'Jon, allora il Lord Comandante pugnalato da Olly, di nuovo vivo. Sul patibolo Olly non dice nulla e fissa Jon con odio, e Jon taglia la corda di persona.',
     },
   },
   olAlliser53: {
@@ -3337,12 +3421,13 @@ const dorne6 = {
     },
   },
   // Areo, the show: "The Red Woman" (51), his death.
+  // Doran dies in "The Red Woman" (51) (#2718).
   areDoran51: {
     character: 'doran-martell',
-    type: { en: 'Prince', it: 'Principe' },
+    type: { en: 'Late prince', it: 'Principe defunto' },
     summary: {
-      en: 'The Prince of Dorne, whom Areo guards in the Water Gardens. As Ellaria stabs Doran, Areo is stabbed in the back and killed.',
-      it: 'Il principe di Dorne, che Areo scorta nei Giardini dell’Acqua. Mentre Ellaria pugnala Doran, Areo viene pugnalato alle spalle e ucciso.',
+      en: 'Doran, then Prince of Dorne, whom Areo guards in the Water Gardens. As Ellaria stabs Doran, Areo is stabbed in the back and killed.',
+      it: 'Doran, allora principe di Dorne, che Areo scorta nei Giardini dell’Acqua. Mentre Ellaria pugnala Doran, Areo viene pugnalato alle spalle e ucciso.',
     },
   },
   areEllaria51: {
@@ -3411,12 +3496,13 @@ const dorne6 = {
       it: 'La promessa sposa, avvelenata dal bacio d’addio di Ellaria. Myrcella è morta durante il viaggio verso Approdo del Re.',
     },
   },
+  // Doran dies in "The Red Woman" (51) (#2718).
   tryDoran51: {
     character: 'doran-martell',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'The Prince of Dorne, killed by Ellaria in the Water Gardens.',
-      it: 'Il principe di Dorne, ucciso da Ellaria nei Giardini dell’Acqua.',
+      en: 'His father Doran, then Prince of Dorne, killed by Ellaria in the Water Gardens.',
+      it: 'Suo padre Doran, allora principe di Dorne, ucciso da Ellaria nei Giardini dell’Acqua.',
     },
   },
   // Obara, the show: "The Red Woman" (51) and "The Winds of Winter" (60).
@@ -3436,12 +3522,13 @@ const dorne6 = {
       it: 'L’amante di Oberyn, che manda Obara a uccidere Trystane mentre lei stessa uccide il principe Doran.',
     },
   },
+  // Doran dies in "The Red Woman" (51) (#2718).
   obaDoran51: {
     character: 'doran-martell',
     type: { en: 'Uncle', it: 'Zio' },
     summary: {
-      en: 'Her uncle, the Prince of Dorne, killed by Ellaria in the Water Gardens.',
-      it: 'Lo zio, il principe di Dorne, ucciso da Ellaria nei Giardini dell’Acqua.',
+      en: 'Her uncle Doran, then Prince of Dorne, killed by Ellaria in the Water Gardens.',
+      it: 'Lo zio Doran, allora principe di Dorne, ucciso da Ellaria nei Giardini dell’Acqua.',
     },
   },
   obaBronn51: {
@@ -3688,12 +3775,228 @@ const dorne7 = {
       it: 'La regina, ad Approdo del Re, la cui figlia Myrcella è stata avvelenata da Ellaria con un bacio. Euron le porta Tyene in dono, e nella cella Cersei bacia Tyene con lo stesso veleno.',
     },
   },
+  tyeCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'Cersei, then queen in King’s Landing, whose daughter Myrcella Ellaria poisoned with a kiss. Euron brings Tyene to her as a gift, and in the cell Cersei kisses Tyene with the same poison.',
+      it: 'Cersei, allora regina ad Approdo del Re, la cui figlia Myrcella è stata avvelenata da Ellaria con un bacio. Euron le porta Tyene in dono, e nella cella Cersei bacia Tyene con lo stesso veleno.',
+    },
+  },
   tyeEuron63: {
     character: 'euron-greyjoy',
     type: { en: 'Captor', it: 'Carceriere' },
     summary: {
       en: 'The ironborn whose fleet falls on his niece’s ships at sea. His men overpower Tyene below decks as she defends her mother, and he parades the two through King’s Landing to the Red Keep.',
       it: 'L’uomo di ferro la cui flotta attacca in mare le navi della nipote. I suoi uomini sopraffanno Tyene sottocoperta mentre difende la madre, e lui le fa sfilare entrambe per Approdo del Re fino alla Fortezza Rossa.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 7, King's Landing (#2614): Euron's season-7 snapshots, the show's
+ * alone. "Dragonstone" (61): his suit to Cersei. "Stormborn" (62): his fleet
+ * falls on Yara's. "The Queen's Justice" (63): his gift to Cersei. "The Dragon
+ * and the Wolf" (67): the Dragonpit. Every fact is from the Game of Thrones
+ * Wiki's pages of those episodes and of Euron Greyjoy, read through its API;
+ * chapter 344 only orders each entry. The inventory is
+ * docs/content-provenance/game-of-thrones-season-7-kings-landing.md.
+ */
+const kingsLanding7 = {
+  eurCersei61: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he courts', it: 'Regina che corteggia' },
+    summary: {
+      en: 'The queen in King’s Landing, who invited him to an alliance. Euron offered her his fleet and asked for her hand; she refused him for his broken oaths and his murdered brother. He left promising to come back with a gift.',
+      it: 'La regina di Approdo del Re, che lo ha invitato ad allearsi. Euron le ha offerto la sua flotta e le ha chiesto la mano; lei lo ha rifiutato per i giuramenti traditi e il fratello assassinato. Euron se n’è andato promettendo di tornare con un dono.',
+    },
+  },
+  eurJaime61: {
+    character: 'jaime-lannister',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Cersei’s brother. Before the throne Jaime doubted Euron’s word; Euron praised his swordsmanship and hinted that a man with one hand was no use in the wars ahead.',
+      it: 'Il fratello di Cersei. Davanti al trono Jaime ha messo in dubbio la parola di Euron; Euron ha lodato l’abilità di Jaime con la spada e ha lasciato intendere che un uomo con una mano sola non serviva nelle guerre a venire.',
+    },
+  },
+  eurYara62: {
+    character: 'asha-greyjoy',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s daughter. By night Euron’s fleet ambushed hers; he boarded her ship, beat her in a fight with axes and took her prisoner.',
+      it: 'La figlia di Balon. Di notte la flotta di Euron ha teso un’imboscata alla sua; Euron è salito sulla nave di Yara, l’ha battuta in un duello d’asce e l’ha fatta prigioniera.',
+    },
+  },
+  eurTheon62: {
+    character: 'theon-greyjoy',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s son, aboard his sister’s ship. Holding Yara, Euron goaded him to come and save her; Theon leapt overboard instead, and Euron laughed.',
+      it: 'Il figlio di Balon, sulla nave della sorella. Tenendo Yara in pugno, Euron lo ha sfidato a venire a salvarla; Theon invece si è gettato in mare, ed Euron ha riso.',
+    },
+  },
+  eurEllaria62: {
+    character: 'ellaria-sand',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Oberyn’s paramour, sailing with Yara’s fleet. Euron’s men overpowered her below decks; she asked for a quick death, and they took her prisoner instead.',
+      it: 'L’amante di Oberyn, in viaggio con la flotta di Yara. Gli uomini di Euron l’hanno sopraffatta sottocoperta; lei ha chiesto una morte rapida, ma l’hanno fatta prigioniera.',
+    },
+  },
+  eurObara62: {
+    character: 'obara-sand',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Oberyn’s eldest daughter. On Yara’s ship she fought Euron; he broke her spear and killed her with it, then displayed her body on his ship’s prow.',
+      it: 'La figlia maggiore di Oberyn. Sulla nave di Yara ha affrontato Euron; lui le ha spezzato la lancia e l’ha uccisa con quella, poi ne ha esposto il corpo sulla prua della sua nave.',
+    },
+  },
+  eurCersei63: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he courts', it: 'Regina che corteggia' },
+    summary: {
+      en: 'The queen, to whom Euron brought his gift: Ellaria Sand and her daughter Tyene, paraded through King’s Landing. Cersei made him commander of her fleet, and promised to marry him once the war was won.',
+      it: 'La regina, a cui Euron ha portato il suo dono: Ellaria Sand e la figlia Tyene, fatte sfilare per Approdo del Re. Cersei lo ha nominato comandante della sua flotta, e ha promesso di sposarlo a guerra vinta.',
+    },
+  },
+  eurJaime63: {
+    character: 'jaime-lannister',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Cersei’s brother. Jaime muttered that Euron’s head belonged on a spike; Euron answered by asking him what Cersei likes in bed.',
+      it: 'Il fratello di Cersei. Jaime ha mormorato che la testa di Euron starebbe bene su una picca; Euron gli ha risposto chiedendogli che cosa piace a Cersei a letto.',
+    },
+  },
+  eurEllaria63: {
+    character: 'ellaria-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Oberyn’s paramour, taken at sea. Euron paraded her through King’s Landing in chains and gave her to Cersei, the gift he had promised.',
+      it: 'L’amante di Oberyn, catturata in mare. Euron l’ha fatta sfilare in catene per Approdo del Re e l’ha data a Cersei, il dono che le aveva promesso.',
+    },
+  },
+  eurTyene63: {
+    character: 'tyene-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Ellaria’s daughter, taken with her mother at sea. Euron paraded the two through King’s Landing and gave them to Cersei.',
+      it: 'La figlia di Ellaria, catturata in mare con la madre. Euron le ha fatte sfilare entrambe per Approdo del Re e le ha date a Cersei.',
+    },
+  },
+  eurCersei67: {
+    character: 'cersei-lannister',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The queen, his ally. At the Dragonpit, after seeing the wight, Euron announced that he was taking his fleet home. In truth he sailed to Essos for her, to bring back the Golden Company.',
+      it: 'La regina, sua alleata. Alla Fossa del Drago, dopo aver visto il non morto, Euron ha annunciato che avrebbe riportato a casa la sua flotta. In realtà è salpato per Essos per lei, a prendere la Compagnia Dorata.',
+    },
+  },
+  eurTheon67: {
+    character: 'theon-greyjoy',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s son, at the Dragonpit with Daenerys’s party. Euron threatened to kill Yara unless Theon yielded to him, and Theon answered his taunts.',
+      it: 'Il figlio di Balon, alla Fossa del Drago con la delegazione di Daenerys. Euron ha minacciato di uccidere Yara se Theon non si fosse arreso a lui, e Theon ha risposto alle sue provocazioni.',
+    },
+  },
+  eurTyrion67: {
+    character: 'tyrion-lannister',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Daenerys’s Hand. At the Dragonpit Euron mocked him for a dwarf: on the Iron Islands he would have been killed at birth. Jaime, then Cersei, ordered Euron to sit down.',
+      it: 'Il Primo Cavaliere di Daenerys. Alla Fossa del Drago Euron lo ha deriso per la sua statura: alle Isole di Ferro lo avrebbero ucciso alla nascita. Jaime, poi Cersei, hanno ordinato a Euron di sedersi.',
+    },
+  },
+  eurTyrion72: {
+    character: 'tyrion-lannister',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Tyrion Lannister, who came to the Dragonpit as Daenerys’s Hand. There Euron mocked him for a dwarf: on the Iron Islands he would have been killed at birth. Jaime, then Cersei, ordered Euron to sit down.',
+      it: 'Tyrion Lannister, venuto alla Fossa del Drago come Primo Cavaliere di Daenerys. Lì Euron lo ha deriso per la sua statura: alle Isole di Ferro lo avrebbero ucciso alla nascita. Jaime, poi Cersei, hanno ordinato a Euron di sedersi.',
+    },
+  },
+  eurDaenerys67: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy queen', it: 'Regina nemica' },
+    summary: {
+      en: 'The dragon queen. Leaving the Dragonpit, Euron told her to go back to her island and come find him when they were the last two alive.',
+      it: 'La regina dei draghi. Andandosene dalla Fossa del Drago, Euron le ha detto di tornare sulla sua isola e di venirlo a cercare quando fossero rimasti vivi solo loro due.',
+    },
+  },
+  eurDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Daenerys Targaryen. Leaving the Dragonpit, Euron told her to go back to her island and come find him when they were the last two alive.',
+      it: 'Daenerys Targaryen. Andandosene dalla Fossa del Drago, Euron le ha detto di tornare sulla sua isola e di venirlo a cercare quando fossero rimasti vivi solo loro due.',
+    },
+  },
+  eurJon67: {
+    character: 'jon-snow',
+    type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
+    summary: {
+      en: 'Jon Snow, whose party brought a wight to the Dragonpit. Euron asked him whether the dead can swim; told no, he announced that he was going home.',
+      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Euron gli ha chiesto se i morti sanno nuotare; sentito di no, ha annunciato che sarebbe tornato a casa.',
+    },
+  },
+  eurJon72: {
+    character: 'jon-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Jon Snow, whose party brought a wight to the Dragonpit. Euron asked him whether the dead can swim; told no, he announced that he was going home.',
+      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Euron gli ha chiesto se i morti sanno nuotare; sentito di no, ha annunciato che sarebbe tornato a casa.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 8, King's Landing (#2650): Euron's season-8 snapshots, the show's
+ * alone, from "Winterfell" (68) to "The Bells" (72), where Jaime kills him;
+ * chapter 344 only orders each entry. Every fact is from the Game of Thrones
+ * Wiki's synopses of "Winterfell" (68), "The Last of the Starks" (71) and
+ * "The Bells" (72), read through its API. A card that replaces one of
+ * #2634's keeps that card's opening words and type.
+ */
+const kingsLanding8 = {
+  // "Winterfell" (68): Euron presents the Golden Company, propositions
+  // Cersei as his reward, asks how he compares with Robert and Jaime, and
+  // leaves boasting that he will give her a prince.
+  eurCersei68: {
+    character: 'cersei-lannister',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The queen, his ally. Euron brought the Golden Company back from Essos for her, and asked to share her bed as his reward; she accepted. Afterwards he asked how he compared with Robert, and with Jaime, and boasted that he would give her a prince.',
+      it: 'La regina, sua alleata. Euron ha riportato per lei da Essos la Compagnia Dorata, e come ricompensa le ha chiesto di dividere il letto con lei; Cersei ha accettato. Poi Euron le ha chiesto un paragone con Robert, e con Jaime, e si è vantato che le avrebbe dato un principe.',
+    },
+  },
+  // "The Last of the Starks" (71), "After the ambush".
+  eurCersei71: {
+    character: 'cersei-lannister',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The queen, his ally, who took him into her bed after he brought back the Golden Company. After his attack on Daenerys’s fleet she told him that the lion would rule the land, the kraken the sea, and their child all of it. Surprised, Euron looked to Qyburn, who nodded.',
+      it: 'La regina, sua alleata, che lo ha preso nel suo letto dopo il ritorno con la Compagnia Dorata. Dopo l’attacco di Euron alla flotta di Daenerys, Cersei gli ha detto che il leone avrebbe regnato sulla terra, il kraken sul mare, e il loro figlio su tutto. Sorpreso, Euron ha guardato Qyburn, che ha annuito.',
+    },
+  },
+  // "The Bells" (72). #2634's card at 72 opened "Cersei, his ally"; this one
+  // keeps those words and its type.
+  eurCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Cersei, his ally. Euron brought the Golden Company back from Essos for her, and she took him into her bed. After his attack on Daenerys’s fleet she told him that the lion would rule the land, the kraken the sea, and their child all of it.',
+      it: 'Cersei, sua alleata. Euron ha riportato per lei da Essos la Compagnia Dorata, e Cersei lo ha preso nel suo letto. Dopo l’attacco di Euron alla flotta di Daenerys, Cersei gli ha detto che il leone avrebbe regnato sulla terra, il kraken sul mare, e il loro figlio su tutto.',
+    },
+  },
+  // "The Bells" (72): Drogon burns the Iron Fleet and Euron jumps into the
+  // sea; below the Red Keep he meets Jaime, refuses to help save Cersei, and
+  // dies of the wound Jaime gives him, claiming to have killed Jaime.
+  eurJaime72: {
+    character: 'jaime-lannister',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Cersei’s brother. Below the Red Keep, as the city burned, Jaime came upon Euron and asked his help to save Cersei. Euron answered that she was lost and fought him, wounding him again and again, until Jaime ran him through. Euron died smiling, claiming to have killed Jaime.',
+      it: 'Il fratello di Cersei. Sotto la Fortezza Rossa, mentre la città bruciava, Jaime si è imbattuto in Euron e gli ha chiesto di aiutarlo a salvare Cersei. Euron ha risposto che Cersei era perduta e ha affrontato Jaime, ferendolo più volte, finché Jaime lo ha trafitto con la spada. Euron è morto sorridendo, sostenendo di aver ucciso Jaime.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -3848,7 +4151,7 @@ export const season5Relationships = {
         kingsLanding6.hsMargaery60,
         kingsLanding6.hsCersei60,
         kingsLanding6.hsLancel60,
-        kingsLanding6.hsTommen56,
+        kingsLanding6.hsTommen60,
       ],
     },
     {
@@ -3965,6 +4268,34 @@ export const season5Relationships = {
         kingsLanding.aurMace269,
         kingsLanding.aurLoras262,
         kingsLanding.aurPycelle243,
+      ],
+    },
+    // Older stale cards (#2720), Cersei I (326): Cersei is no longer regent.
+    // Episode 48 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding.aurCersei326,
+        kingsLanding.aurMace269,
+        kingsLanding.aurLoras262,
+        kingsLanding.aurPycelle243,
+      ],
+    },
+    // Older stale cards (#2720), the Epilogue (344): Pycelle is killed. Episode
+    // 60 only orders the entry; the page copies the one before, one card
+    // swapped.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding.aurCersei326,
+        kingsLanding.aurMace269,
+        kingsLanding.aurLoras262,
+        kingsLanding.aurPycelle344,
       ],
     },
   ],
@@ -4203,6 +4534,19 @@ export const season5Relationships = {
         kingsLanding.balCersei258,
       ],
     },
+    // Older stale cards (#2720), Cersei I (326): Cersei is no longer regent.
+    // Episode 48 only orders the entry; the page copies the one before, one
+    // card swapped.
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding.balBronn258,
+        kingsLanding.balFalyse258,
+        kingsLanding.balCersei326,
+      ],
+    },
   ],
   // Books only: Cersei IX (265), his gate; Cersei X (269), the Faith.
   'blue-bard': [
@@ -4355,8 +4699,8 @@ export const season5Relationships = {
       value: [
         dorne.dorMyrcella50,
         dorne.dorEllaria50,
-        dorne.dorTrystane49,
-        dorne.dorJaime49,
+        dorne.dorTrystane50,
+        dorne.dorJaime50,
         dorne.dorObara49,
       ],
     },
@@ -4450,6 +4794,19 @@ export const season5Relationships = {
         dorne.areObara49,
       ],
     },
+    // Older stale cards (#2718), the show’s, "Mother’s Mercy" (50): Myrcella leaves Dorne and dies.
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne.areDoran49,
+        dorne.areJaime50,
+        dorne.areBronn49,
+        dorne.areEllaria49,
+        dorne.areObara49,
+      ],
+    },
     {
       episode: 46,
       chapter: 228,
@@ -4527,7 +4884,7 @@ export const season5Relationships = {
       value: [
         dorne.tryMyrcella50,
         dorne.tryDoran49,
-        dorne.tryJaime49,
+        dorne.tryJaime50,
         dorne.tryBronn49,
       ],
     },
@@ -4709,6 +5066,18 @@ export const season5Relationships = {
         dorne7.tyeEllaria63,
         dorne7.tyeOberyn63,
         dorne7.tyeCersei63,
+        dorne7.tyeEuron63,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne7.tyeEllaria63,
+        dorne7.tyeOberyn63,
+        dorne7.tyeCersei72,
         dorne7.tyeEuron63,
       ],
     },
@@ -5175,6 +5544,99 @@ export const season5Relationships = {
         riverlands6.eurTheon55,
         riverlands6.eurAeron55,
         riverlands6.eurDaenerys55,
+      ],
+    },
+    // Stage 7, King's Landing (#2614), the show: "Dragonstone" (61) to "The
+    // Dragon and the Wolf" (67).
+    {
+      episode: 61,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.eurCersei61,
+        kingsLanding7.eurJaime61,
+        riverlands6.eurYara55,
+        riverlands6.eurTheon55,
+        riverlands6.eurBalon55,
+      ],
+    },
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.eurYara62,
+        kingsLanding7.eurTheon62,
+        kingsLanding7.eurEllaria62,
+        kingsLanding7.eurObara62,
+        kingsLanding7.eurCersei61,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.eurCersei63,
+        kingsLanding7.eurJaime63,
+        kingsLanding7.eurEllaria63,
+        kingsLanding7.eurTyene63,
+        kingsLanding7.eurYara62,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.eurCersei67,
+        kingsLanding7.eurTheon67,
+        kingsLanding7.eurTyrion67,
+        kingsLanding7.eurDaenerys67,
+        kingsLanding7.eurJon67,
+      ],
+    },
+    // Season 8, King's Landing (#2650), "Winterfell" (68): he brings the
+    // Golden Company to Cersei, and she takes him to bed.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding8.eurCersei68,
+        kingsLanding7.eurTheon67,
+        kingsLanding7.eurTyrion67,
+        kingsLanding7.eurDaenerys67,
+        kingsLanding7.eurJon67,
+      ],
+    },
+    // "The Last of the Starks" (71): Cersei tells him of their child.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding8.eurCersei71,
+        kingsLanding7.eurTheon67,
+        kingsLanding7.eurTyrion67,
+        kingsLanding7.eurDaenerys67,
+        kingsLanding7.eurJon67,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Jaime kills Euron; his death snapshot
+    // keeps his cards, reworded to stay true through 73.
+    // #2650: he fights Jaime below the Red Keep. Theon leaves his page for
+    // the five-card cap.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding8.eurCersei72,
+        kingsLanding8.eurJaime72,
+        kingsLanding7.eurTyrion72,
+        kingsLanding7.eurDaenerys72,
+        kingsLanding7.eurJon72,
       ],
     },
   ],

@@ -1,6 +1,143 @@
-import type { PlaceDossier } from '~/data/types'
+import type {
+  Affiliation,
+  LocalizedText,
+  PlaceDossier,
+  Timeline,
+} from '~/data/types'
 
+import { returningRelationships } from './chamber-of-secrets-returning.relationships'
+import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
+import { gobletReturningRelationships } from './goblet-of-fire-returning.relationships'
+import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningRelationships } from './order-of-the-phoenix-returning.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
+import { philosophersStoneCreatures } from './philosophers-stone-creatures'
+import { philosophersStoneHogwarts } from './philosophers-stone-hogwarts'
+import { philosophersStoneLater } from './philosophers-stone-later'
+import { philosophersStoneOmitted } from './philosophers-stone-omitted'
+import { philosophersStoneOverlooked } from './philosophers-stone-overlooked'
+import { philosophersStoneStudents } from './philosophers-stone-students'
+import { philosophersStoneStudentChronicles } from './philosophers-stone-students.chronicle'
+import { philosophersStoneWizardingWorld } from './philosophers-stone-wizarding-world'
+import { philosophersStoneChronicles } from './philosophers-stone.chronicle'
+import { philosophersStoneRelationships } from './philosophers-stone.relationships'
+import { azkabanReturningRelationships } from './prisoner-of-azkaban-returning.relationships'
+import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
+
+/** The role of a boy in Harry's year, one step for each school year told. */
+const BOY_AT_HOGWARTS: Timeline<LocalizedText> = [
+  {
+    episode: 2,
+    chapter: 6,
+    film: 1,
+    value: {
+      en: 'First-year at Hogwarts',
+      it: 'Studente del primo anno a Hogwarts',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 22,
+    film: 2,
+    value: {
+      en: 'Second-year at Hogwarts',
+      it: 'Studente del secondo anno a Hogwarts',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 40,
+    film: 3,
+    value: {
+      en: 'Third-year at Hogwarts',
+      it: 'Studente del terzo anno a Hogwarts',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 68,
+    film: 4,
+    value: {
+      en: 'Fourth-year at Hogwarts',
+      it: 'Studente del quarto anno a Hogwarts',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 104,
+    film: 5,
+    value: {
+      en: 'Fifth-year at Hogwarts',
+      it: 'Studente del quinto anno a Hogwarts',
+    },
+  },
+]
+
+/** Crabbe and Goyle, whose years go the same way. */
+const CRABBE_AND_GOYLE: Timeline<LocalizedText> = [
+  ...BOY_AT_HOGWARTS,
+  {
+    ...NOT_SHOWN,
+    chapter: 113,
+    value: {
+      en: 'Fifth-year and Slytherin Beater',
+      it: 'Studente del quinto anno e Battitore di Serpeverde',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 126,
+    film: 5,
+    value: {
+      en: 'Fifth-year and member of the Inquisitorial Squad',
+      it: 'Studente del quinto anno e membro della Squadra d’Inquisizione',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 132,
+    value: {
+      en: 'Fifth-year and Slytherin Beater',
+      it: 'Studente del quinto anno e Battitore di Serpeverde',
+    },
+  },
+]
+
+/** Fred and George, who do everything together. */
+const WEASLEY_TWINS: Affiliation<PotterVocabulary>[] = [
+  {
+    episode: 2,
+    chapter: 6,
+    film: 1,
+    factions: ['gryffindor'],
+    value: { en: 'Gryffindor', it: 'Grifondoro' },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 112,
+    film: 5,
+    factions: ['gryffindor'],
+    value: {
+      en: 'Gryffindor, and Dumbledore’s Army',
+      it: 'Grifondoro ed Esercito di Silente',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 123,
+    film: 5,
+    value: {
+      en: 'None. He has left Hogwarts',
+      it: 'Nessuna. Ha lasciato Hogwarts',
+    },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 124,
+    value: { en: 'Weasleys’ Wizard Wheezes', it: 'Tiri Vispi Weasley' },
+  },
+]
 
 /**
  * The first story: book 1 (chapters 1 to 17), film 1 and the show's episodes
@@ -22,7 +159,7 @@ export const philosophersStone: PotterSaga = {
     visual: { art: 'philosophers-stone', tint: 'red' },
   },
   entries: [
-    // Books: he answers McGonagall by his name on the wall of Privet Drive. Show: the same night.
+    // Books: McGonagall says his name in Privet Drive. Show: the same night.
     {
       id: 'albus-dumbledore',
       kind: 'character',
@@ -134,7 +271,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'vernon-dursley', tint: 'wine' },
     },
-    // Books: Hagrid names the only place for wands. Show: Harry buys his wand.
+    // Books: his name is on the sign of his shop. Show: Harry buys his wand.
     {
       id: 'ollivander',
       kind: 'character',
@@ -157,12 +294,12 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Quirrell', it: 'Raptor' },
       summary: {
-        en: 'One of the teachers at Hogwarts.',
-        it: 'Uno degli insegnanti di Hogwarts.',
+        en: 'A teacher Harry meets before his first year at Hogwarts.',
+        it: 'Un insegnante che Harry incontra prima del suo primo anno a Hogwarts.',
       },
       visual: { art: 'quirrell', tint: 'violet' },
     },
-    // Books: his mother says his name on the platform. Show: he meets Harry on the train; no source read says he is named at breakfast in episode 1.
+    // Books: he gives his name on the train. Show: he meets Harry on the train; no source read says he is named at breakfast in episode 1.
     {
       id: 'ron-weasley',
       kind: 'character',
@@ -199,8 +336,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Neville Longbottom', it: 'Neville Paciock' },
       summary: {
-        en: 'A first-year who loses his toad on the way to Hogwarts.',
-        it: 'Uno studente del primo anno che perde il rospo durante il viaggio per Hogwarts.',
+        en: 'A boy who loses his toad on the way to Hogwarts.',
+        it: 'Un ragazzo che perde il rospo mentre va a Hogwarts.',
       },
       visual: { art: 'neville-longbottom', tint: 'sand' },
     },
@@ -246,7 +383,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'goyle', tint: 'teal' },
     },
-    // Books: his mother sends him through the barrier first. Show: he leads the first-years in episode 2; no source read says he is named at breakfast in episode 1.
+    // Books: Ron names him on the train, among his older brothers. Show: he leads the first-years in episode 2; no source read says he is named at breakfast in episode 1.
     {
       id: 'percy-weasley',
       kind: 'character',
@@ -255,8 +392,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Percy Weasley', it: 'Percy Weasley' },
       summary: {
-        en: 'Ron’s older brother, a prefect at Hogwarts.',
-        it: 'Il fratello maggiore di Ron, prefetto a Hogwarts.',
+        en: 'Ron’s older brother, a prefect when Harry starts at Hogwarts.',
+        it: 'Il fratello maggiore di Ron, prefetto quando Harry arriva a Hogwarts.',
       },
       visual: { art: 'percy-weasley', tint: 'ocher' },
     },
@@ -274,7 +411,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'fred-weasley', tint: 'vermilion' },
     },
-    // Books: he gives his name at the barrier. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.
+    // Books: Fred jokes at the barrier that he is George. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.
     {
       id: 'george-weasley',
       kind: 'character',
@@ -299,7 +436,7 @@ export const philosophersStone: PotterSaga = {
       summary: { en: 'Ron’s younger sister.', it: 'La sorella minore di Ron.' },
       visual: { art: 'ginny-weasley', tint: 'flamingo' },
     },
-    // Books: Percy names him at the feast; who says his first name is not checked. Show: Ron says it at the feast.
+    // Books: Percy names him at the feast; his first name is first found at chapter 13. Show: Ron says it at the feast.
     {
       id: 'severus-snape',
       kind: 'character',
@@ -308,8 +445,8 @@ export const philosophersStone: PotterSaga = {
       revealedAtFilm: 1,
       name: { en: 'Severus Snape', it: 'Severus Piton' },
       summary: {
-        en: 'A Hogwarts teacher who stares at Harry during the first feast.',
-        it: 'Un insegnante di Hogwarts che fissa Harry durante il primo banchetto.',
+        en: 'A Hogwarts teacher who stares at Harry on his first evening there.',
+        it: 'Un insegnante di Hogwarts che fissa Harry la sera del suo arrivo.',
       },
       visual: { art: 'severus-snape', tint: 'blue' },
     },
@@ -328,7 +465,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'filch', tint: 'sand' },
     },
-    // Books: Percy says his name on the way to the common room. Films: cut from the first one. Show: the wiki lists a mention in episode 2, which no page read describes.
+    // Books: the ghosts say his name before the Sorting. Films: cut from the first one. Show: the wiki lists a mention in episode 2, which no page read describes.
     {
       id: 'peeves',
       kind: 'character',
@@ -484,7 +621,7 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'leaky-cauldron', tint: 'ocher' },
     },
-    // Books: Hagrid names it on the way to London. Show: Harry and Hagrid visit it.
+    // Books: Hagrid names it in the hut, before they leave for London. Show: Harry and Hagrid visit it.
     {
       id: 'gringotts',
       kind: 'place',
@@ -553,8 +690,8 @@ export const philosophersStone: PotterSaga = {
       untold: NOT_SHOWN.untold,
       name: { en: 'Third-floor corridor', it: 'Corridoio del terzo piano' },
       summary: {
-        en: 'A corridor of Hogwarts that is closed to students.',
-        it: 'Un corridoio di Hogwarts vietato agli studenti.',
+        en: 'A corridor of Hogwarts that is closed to students in Harry’s first year.',
+        it: 'Un corridoio di Hogwarts vietato agli studenti durante il primo anno di Harry.',
       },
       visual: { art: 'third-floor-corridor', tint: 'wine' },
     },
@@ -573,9 +710,30 @@ export const philosophersStone: PotterSaga = {
       },
       visual: { art: 'forbidden-forest', tint: 'teal' },
     },
+    ...philosophersStoneWizardingWorld.entries,
+    ...philosophersStoneHogwarts.entries,
+    ...philosophersStoneStudents.entries,
+    ...philosophersStoneCreatures.entries,
+    ...philosophersStoneLater.entries,
+    ...philosophersStoneOverlooked.entries,
+    ...philosophersStoneOmitted.entries,
   ],
   dossiers: {
     'albus-dumbledore': {
+      chronicle: [
+        ...philosophersStoneChronicles['albus-dumbledore'],
+        ...chamberOfSecretsChronicles['albus-dumbledore'],
+        ...prisonerOfAzkabanChronicles['albus-dumbledore'],
+        ...gobletOfFireChronicles['albus-dumbledore'],
+        ...orderOfThePhoenixChronicles['albus-dumbledore'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['albus-dumbledore'],
+        ...returningRelationships['albus-dumbledore'],
+        ...azkabanReturningRelationships['albus-dumbledore'],
+        ...gobletReturningRelationships['albus-dumbledore'],
+        ...phoenixReturningRelationships['albus-dumbledore'],
+      ],
       role: [
         {
           episode: 1,
@@ -589,6 +747,34 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           value: { en: 'Headmaster of Hogwarts', it: 'Preside di Hogwarts' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 31,
+          film: 2,
+          value: {
+            en: 'Suspended headmaster of Hogwarts',
+            it: 'Preside di Hogwarts, sospeso',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 35,
+          film: 2,
+          value: { en: 'Headmaster of Hogwarts', it: 'Preside di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 121,
+          value: {
+            en: 'Former headmaster of Hogwarts, on the run from the Ministry of Magic',
+            it: 'Ex preside di Hogwarts, in fuga dal Ministero della Magia',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: { en: 'Headmaster of Hogwarts', it: 'Preside di Hogwarts' },
+        },
       ],
       affiliation: [
         {
@@ -596,6 +782,28 @@ export const philosophersStone: PotterSaga = {
           chapter: 4,
           film: 1,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          film: 5,
+          value: {
+            en: 'Hogwarts, and the Order of the Phoenix',
+            it: 'Hogwarts e Ordine della Fenice',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 121,
+          value: { en: 'The Order of the Phoenix', it: 'Ordine della Fenice' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: {
+            en: 'Hogwarts, and the Order of the Phoenix',
+            it: 'Hogwarts e Ordine della Fenice',
+          },
         },
       ],
       log: {
@@ -605,6 +813,19 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'minerva-mcgonagall': {
+      chronicle: [
+        ...philosophersStoneChronicles['minerva-mcgonagall'],
+        ...prisonerOfAzkabanChronicles['minerva-mcgonagall'],
+        ...gobletOfFireChronicles['minerva-mcgonagall'],
+        ...orderOfThePhoenixChronicles['minerva-mcgonagall'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['minerva-mcgonagall'],
+        ...returningRelationships['minerva-mcgonagall'],
+        ...azkabanReturningRelationships['minerva-mcgonagall'],
+        ...gobletReturningRelationships['minerva-mcgonagall'],
+        ...phoenixReturningRelationships['minerva-mcgonagall'],
+      ],
       role: [
         {
           episode: 1,
@@ -616,6 +837,23 @@ export const philosophersStone: PotterSaga = {
           episode: 2,
           chapter: 4,
           film: 1,
+          value: {
+            en: 'Deputy headmistress of Hogwarts',
+            it: 'Vicepreside di Hogwarts',
+          },
+        },
+        // Told at 32, though it starts at 31. No page read says it of film 2.
+        {
+          ...NOT_SHOWN,
+          chapter: 32,
+          value: {
+            en: 'Acting headmistress of Hogwarts',
+            it: 'Preside provvisoria di Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 35,
           value: {
             en: 'Deputy headmistress of Hogwarts',
             it: 'Vicepreside di Hogwarts',
@@ -637,6 +875,20 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'rubeus-hagrid': {
+      chronicle: [
+        ...philosophersStoneChronicles['rubeus-hagrid'],
+        ...chamberOfSecretsChronicles['rubeus-hagrid'],
+        ...prisonerOfAzkabanChronicles['rubeus-hagrid'],
+        ...gobletOfFireChronicles['rubeus-hagrid'],
+        ...orderOfThePhoenixChronicles['rubeus-hagrid'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['rubeus-hagrid'],
+        ...returningRelationships['rubeus-hagrid'],
+        ...azkabanReturningRelationships['rubeus-hagrid'],
+        ...gobletReturningRelationships['rubeus-hagrid'],
+        ...phoenixReturningRelationships['rubeus-hagrid'],
+      ],
       role: [
         {
           episode: 1,
@@ -656,6 +908,78 @@ export const philosophersStone: PotterSaga = {
             it: 'Custode delle Chiavi e dei Luoghi a Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 31,
+          film: 2,
+          value: { en: 'Prisoner in Azkaban', it: 'Prigioniero ad Azkaban' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 35,
+          film: 2,
+          value: {
+            en: 'Keeper of Keys and Grounds at Hogwarts',
+            it: 'Custode delle Chiavi e dei Luoghi a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: {
+            en: 'Keeper of Keys and Grounds, and Care of Magical Creatures teacher',
+            it: 'Custode delle Chiavi e dei Luoghi e insegnante di Cura delle Creature Magiche',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 80,
+          value: {
+            en: 'Keeper of Keys and Grounds, teacher, and a half-giant',
+            it: 'Custode delle Chiavi e dei Luoghi, insegnante e mezzogigante',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 105,
+          value: {
+            en: 'Keeper of Keys and Grounds, away from Hogwarts, and a half-giant',
+            it: 'Custode delle Chiavi e dei Luoghi, lontano da Hogwarts, e mezzogigante',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 113,
+          value: {
+            en: 'Keeper of Keys and Grounds, teacher, and a half-giant',
+            it: 'Custode delle Chiavi e dei Luoghi, insegnante e mezzogigante',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 119,
+          value: {
+            en: 'Keeper of Keys and Grounds, teacher on probation, and a half-giant',
+            it: 'Custode delle Chiavi e dei Luoghi, insegnante in verifica e mezzogigante',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 125,
+          value: {
+            en: 'Half-giant on the run from the Ministry of Magic',
+            it: 'Mezzogigante in fuga dal Ministero della Magia',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: {
+            en: 'Keeper of Keys and Grounds, teacher, and a half-giant',
+            it: 'Custode delle Chiavi e dei Luoghi, insegnante e mezzogigante',
+          },
+        },
       ],
       affiliation: [
         {
@@ -663,6 +987,15 @@ export const philosophersStone: PotterSaga = {
           chapter: 4,
           film: 1,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 103,
+          film: 5,
+          value: {
+            en: 'Hogwarts, and the first Order of the Phoenix',
+            it: 'Hogwarts e primo Ordine della Fenice',
+          },
         },
       ],
       log: {
@@ -672,12 +1005,26 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'harry-potter': {
+      chronicle: [
+        ...philosophersStoneChronicles['harry-potter'],
+        ...chamberOfSecretsChronicles['harry-potter'],
+        ...prisonerOfAzkabanChronicles['harry-potter'],
+        ...gobletOfFireChronicles['harry-potter'],
+        ...orderOfThePhoenixChronicles['harry-potter'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['harry-potter'],
+        ...returningRelationships['harry-potter'],
+        ...azkabanReturningRelationships['harry-potter'],
+        ...gobletReturningRelationships['harry-potter'],
+        ...phoenixReturningRelationships['harry-potter'],
+      ],
       role: [
         {
           episode: 1,
           chapter: 1,
           film: 1,
-          value: { en: 'The boy who survived', it: 'Il bambino sopravvissuto' },
+          value: { en: 'The boy who lived', it: 'Il bambino sopravvissuto' },
         },
         {
           episode: 2,
@@ -697,6 +1044,68 @@ export const philosophersStone: PotterSaga = {
             it: 'Studente del primo anno e Cercatore di Grifondoro',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 22,
+          film: 2,
+          value: {
+            en: 'Second-year and Gryffindor Seeker',
+            it: 'Studente del secondo anno e Cercatore di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: {
+            en: 'Third-year and Gryffindor Seeker',
+            it: 'Studente del terzo anno e Cercatore di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 68,
+          film: 4,
+          value: {
+            en: 'Fourth-year at Hogwarts',
+            it: 'Studente del quarto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 74,
+          film: 4,
+          value: {
+            en: 'Fourth-year and Triwizard champion',
+            it: 'Studente del quarto anno e campione del Torneo Tremaghi',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          film: 5,
+          value: {
+            en: 'Fifth-year at Hogwarts',
+            it: 'Studente del quinto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          value: {
+            en: 'Fifth-year who teaches Dumbledore’s Army',
+            it: 'Studente del quinto anno che insegna all’Esercito di Silente',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 121,
+          film: 5,
+          value: {
+            en: 'Fifth-year who taught Dumbledore’s Army',
+            it: 'Studente del quinto anno che ha insegnato all’Esercito di Silente',
+          },
+        },
       ],
       affiliation: [
         {
@@ -712,21 +1121,79 @@ export const philosophersStone: PotterSaga = {
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
+        },
       ],
       log: {
-        en: 'He is a baby when Lord Voldemort attacks his family. It leaves him with a scar shaped like a bolt of lightning.',
-        it: 'È molto piccolo quando Lord Voldemort attacca la sua famiglia. Gli resta una cicatrice a forma di saetta.',
+        en: 'He is a baby when Lord Voldemort attacks his family. His parents die, and he survives.',
+        it: 'È molto piccolo quando Lord Voldemort attacca la sua famiglia. I suoi genitori muoiono, e lui sopravvive.',
       },
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'lord-voldemort': {
-      role: { en: 'Dark wizard', it: 'Mago oscuro' },
+      chronicle: [
+        ...philosophersStoneChronicles['lord-voldemort'],
+        ...chamberOfSecretsChronicles['lord-voldemort'],
+        ...gobletOfFireChronicles['lord-voldemort'],
+        ...orderOfThePhoenixChronicles['lord-voldemort'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['lord-voldemort'],
+        ...returningRelationships['lord-voldemort'],
+        ...azkabanReturningRelationships['lord-voldemort'],
+        ...gobletReturningRelationships['lord-voldemort'],
+        ...phoenixReturningRelationships['lord-voldemort'],
+      ],
+      role: [
+        {
+          episode: 1,
+          chapter: 1,
+          film: 1,
+          value: { en: 'Dark wizard', it: 'Mago oscuro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 89,
+          film: 4,
+          value: {
+            en: 'Dark wizard, back in a body of his own',
+            it: 'Mago oscuro, di nuovo con un corpo',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 1,
           chapter: 1,
           film: 1,
           value: { en: 'None known', it: 'Nessuna nota' },
+        },
+        // Hagrid tells Harry, in the second film the diary’s owner does.
+        {
+          ...NOT_SHOWN,
+          chapter: 5,
+          film: 2,
+          value: {
+            en: 'None known. At school he was a Slytherin',
+            it: 'Nessuna nota. A scuola era un Serpeverde',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 66,
+          film: 4,
+          value: {
+            en: 'The Death Eaters, his followers',
+            it: 'I Mangiamorte, i suoi seguaci',
+          },
         },
       ],
       log: {
@@ -739,6 +1206,18 @@ export const philosophersStone: PotterSaga = {
       ],
     },
     'petunia-dursley': {
+      chronicle: [
+        ...philosophersStoneStudentChronicles['petunia-dursley'],
+        ...chamberOfSecretsChronicles['petunia-dursley'],
+        ...gobletOfFireChronicles['petunia-dursley'],
+        ...orderOfThePhoenixChronicles['petunia-dursley'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['petunia-dursley'],
+        ...azkabanReturningRelationships['petunia-dursley'],
+        ...gobletReturningRelationships['petunia-dursley'],
+        ...phoenixReturningRelationships['petunia-dursley'],
+      ],
       role: { en: 'Harry Potter’s aunt', it: 'Zia di Harry Potter' },
       affiliation: [
         {
@@ -755,6 +1234,17 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'dudley-dursley': {
+      chronicle: [
+        ...philosophersStoneStudentChronicles['dudley-dursley'],
+        ...gobletOfFireChronicles['dudley-dursley'],
+        ...orderOfThePhoenixChronicles['dudley-dursley'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['dudley-dursley'],
+        ...azkabanReturningRelationships['dudley-dursley'],
+        ...gobletReturningRelationships['dudley-dursley'],
+        ...phoenixReturningRelationships['dudley-dursley'],
+      ],
       role: { en: 'Harry Potter’s cousin', it: 'Cugino di Harry Potter' },
       affiliation: [
         {
@@ -771,6 +1261,20 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'vernon-dursley': {
+      chronicle: [
+        ...philosophersStoneStudentChronicles['vernon-dursley'],
+        ...chamberOfSecretsChronicles['vernon-dursley'],
+        ...prisonerOfAzkabanChronicles['vernon-dursley'],
+        ...gobletOfFireChronicles['vernon-dursley'],
+        ...orderOfThePhoenixChronicles['vernon-dursley'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['vernon-dursley'],
+        ...returningRelationships['vernon-dursley'],
+        ...azkabanReturningRelationships['vernon-dursley'],
+        ...gobletReturningRelationships['vernon-dursley'],
+        ...phoenixReturningRelationships['vernon-dursley'],
+      ],
       role: { en: 'Harry Potter’s uncle', it: 'Zio di Harry Potter' },
       affiliation: [
         {
@@ -787,6 +1291,14 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 1, chapter: 2, film: 1, value: 'alive' }],
     },
     'ollivander': {
+      chronicle: [
+        ...philosophersStoneChronicles.ollivander,
+        ...gobletOfFireChronicles.ollivander,
+      ],
+      relationships: [
+        ...philosophersStoneRelationships.ollivander,
+        ...gobletReturningRelationships.ollivander,
+      ],
       role: { en: 'Wandmaker', it: 'Fabbricante di bacchette' },
       affiliation: [
         {
@@ -806,6 +1318,12 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 5, film: 1, value: 'alive' }],
     },
     'quirrell': {
+      chronicle: [
+        ...philosophersStoneChronicles.quirrell,
+        ...gobletOfFireChronicles.quirrell,
+        ...orderOfThePhoenixChronicles.quirrell,
+      ],
+      relationships: philosophersStoneRelationships.quirrell,
       role: [
         {
           episode: 2,
@@ -856,10 +1374,39 @@ export const philosophersStone: PotterSaga = {
       ],
     },
     'ron-weasley': {
-      role: {
-        en: 'First-year at Hogwarts',
-        it: 'Studente del primo anno a Hogwarts',
-      },
+      chronicle: [
+        ...philosophersStoneStudentChronicles['ron-weasley'],
+        ...chamberOfSecretsChronicles['ron-weasley'],
+        ...prisonerOfAzkabanChronicles['ron-weasley'],
+        ...gobletOfFireChronicles['ron-weasley'],
+        ...orderOfThePhoenixChronicles['ron-weasley'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['ron-weasley'],
+        ...returningRelationships['ron-weasley'],
+        ...azkabanReturningRelationships['ron-weasley'],
+        ...gobletReturningRelationships['ron-weasley'],
+        ...phoenixReturningRelationships['ron-weasley'],
+      ],
+      role: [
+        ...BOY_AT_HOGWARTS,
+        {
+          ...NOT_SHOWN,
+          chapter: 105,
+          value: {
+            en: 'Fifth-year and Gryffindor prefect',
+            it: 'Studente del quinto anno e prefetto di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 107,
+          value: {
+            en: 'Fifth-year, Gryffindor prefect and Keeper',
+            it: 'Studente del quinto anno, prefetto e portiere di Grifondoro',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 2,
@@ -867,6 +1414,16 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -876,10 +1433,75 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'hermione-granger': {
-      role: {
-        en: 'First-year at Hogwarts',
-        it: 'Studentessa del primo anno a Hogwarts',
-      },
+      chronicle: [
+        ...philosophersStoneStudentChronicles['hermione-granger'],
+        ...chamberOfSecretsChronicles['hermione-granger'],
+        ...prisonerOfAzkabanChronicles['hermione-granger'],
+        ...gobletOfFireChronicles['hermione-granger'],
+        ...orderOfThePhoenixChronicles['hermione-granger'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['hermione-granger'],
+        ...returningRelationships['hermione-granger'],
+        ...azkabanReturningRelationships['hermione-granger'],
+        ...gobletReturningRelationships['hermione-granger'],
+        ...phoenixReturningRelationships['hermione-granger'],
+      ],
+      role: [
+        {
+          episode: 2,
+          chapter: 6,
+          film: 1,
+          value: {
+            en: 'First-year at Hogwarts',
+            it: 'Studentessa del primo anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 22,
+          film: 2,
+          value: {
+            en: 'Second-year at Hogwarts',
+            it: 'Studentessa del secondo anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: {
+            en: 'Third-year at Hogwarts',
+            it: 'Studentessa del terzo anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 68,
+          film: 4,
+          value: {
+            en: 'Fourth-year at Hogwarts',
+            it: 'Studentessa del quarto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          film: 5,
+          value: {
+            en: 'Fifth-year at Hogwarts',
+            it: 'Studentessa del quinto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 105,
+          value: {
+            en: 'Fifth-year and Gryffindor prefect',
+            it: 'Studentessa del quinto anno e prefetta di Grifondoro',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 2,
@@ -887,6 +1509,16 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -896,10 +1528,19 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'neville-longbottom': {
-      role: {
-        en: 'First-year at Hogwarts',
-        it: 'Studente del primo anno a Hogwarts',
-      },
+      chronicle: [
+        ...philosophersStoneStudentChronicles['neville-longbottom'],
+        ...prisonerOfAzkabanChronicles['neville-longbottom'],
+        ...gobletOfFireChronicles['neville-longbottom'],
+        ...orderOfThePhoenixChronicles['neville-longbottom'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['neville-longbottom'],
+        ...azkabanReturningRelationships['neville-longbottom'],
+        ...gobletReturningRelationships['neville-longbottom'],
+        ...phoenixReturningRelationships['neville-longbottom'],
+      ],
+      role: BOY_AT_HOGWARTS,
       affiliation: [
         {
           episode: 2,
@@ -907,6 +1548,16 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -916,10 +1567,92 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'draco-malfoy': {
-      role: {
-        en: 'First-year at Hogwarts',
-        it: 'Studente del primo anno a Hogwarts',
-      },
+      chronicle: [
+        ...philosophersStoneStudentChronicles['draco-malfoy'],
+        ...chamberOfSecretsChronicles['draco-malfoy'],
+        ...prisonerOfAzkabanChronicles['draco-malfoy'],
+        ...gobletOfFireChronicles['draco-malfoy'],
+        ...orderOfThePhoenixChronicles['draco-malfoy'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['draco-malfoy'],
+        ...returningRelationships['draco-malfoy'],
+        ...azkabanReturningRelationships['draco-malfoy'],
+        ...gobletReturningRelationships['draco-malfoy'],
+        ...phoenixReturningRelationships['draco-malfoy'],
+      ],
+      role: [
+        {
+          episode: 2,
+          chapter: 6,
+          film: 1,
+          value: {
+            en: 'First-year at Hogwarts',
+            it: 'Studente del primo anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 22,
+          film: 2,
+          value: {
+            en: 'Second-year at Hogwarts',
+            it: 'Studente del secondo anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 24,
+          film: 2,
+          value: {
+            en: 'Second-year and Slytherin Seeker',
+            it: 'Studente del secondo anno e Cercatore di Serpeverde',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: {
+            en: 'Third-year and Slytherin Seeker',
+            it: 'Studente del terzo anno e Cercatore di Serpeverde',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 68,
+          film: 4,
+          value: {
+            en: 'Fourth-year at Hogwarts',
+            it: 'Studente del quarto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          value: {
+            en: 'Fifth-year and Slytherin prefect',
+            it: 'Studente del quinto anno e prefetto di Serpeverde',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 122,
+          film: 5,
+          value: {
+            en: 'Fifth-year and member of the Inquisitorial Squad',
+            it: 'Studente del quinto anno e membro della Squadra d’Inquisizione',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 132,
+          value: {
+            en: 'Fifth-year and Slytherin prefect',
+            it: 'Studente del quinto anno e prefetto di Serpeverde',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 2,
@@ -936,10 +1669,21 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'crabbe': {
-      role: {
-        en: 'First-year at Hogwarts',
-        it: 'Studente del primo anno a Hogwarts',
-      },
+      chronicle: [
+        ...philosophersStoneStudentChronicles.crabbe,
+        ...chamberOfSecretsChronicles.crabbe,
+        ...prisonerOfAzkabanChronicles.crabbe,
+        ...gobletOfFireChronicles.crabbe,
+        ...orderOfThePhoenixChronicles.crabbe,
+      ],
+      relationships: [
+        ...philosophersStoneRelationships.crabbe,
+        ...returningRelationships.crabbe,
+        ...azkabanReturningRelationships.crabbe,
+        ...gobletReturningRelationships.crabbe,
+        ...phoenixReturningRelationships.crabbe,
+      ],
+      role: CRABBE_AND_GOYLE,
       affiliation: [
         {
           episode: 2,
@@ -956,10 +1700,21 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'goyle': {
-      role: {
-        en: 'First-year at Hogwarts',
-        it: 'Studente del primo anno a Hogwarts',
-      },
+      chronicle: [
+        ...philosophersStoneStudentChronicles.goyle,
+        ...chamberOfSecretsChronicles.goyle,
+        ...prisonerOfAzkabanChronicles.goyle,
+        ...gobletOfFireChronicles.goyle,
+        ...orderOfThePhoenixChronicles.goyle,
+      ],
+      relationships: [
+        ...philosophersStoneRelationships.goyle,
+        ...returningRelationships.goyle,
+        ...azkabanReturningRelationships.goyle,
+        ...gobletReturningRelationships.goyle,
+        ...phoenixReturningRelationships.goyle,
+      ],
+      role: CRABBE_AND_GOYLE,
       affiliation: [
         {
           episode: 2,
@@ -976,7 +1731,49 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'percy-weasley': {
-      role: { en: 'Gryffindor prefect', it: 'Prefetto di Grifondoro' },
+      chronicle: [
+        ...philosophersStoneStudentChronicles['percy-weasley'],
+        ...prisonerOfAzkabanChronicles['percy-weasley'],
+        ...gobletOfFireChronicles['percy-weasley'],
+        ...orderOfThePhoenixChronicles['percy-weasley'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['percy-weasley'],
+        ...returningRelationships['percy-weasley'],
+        ...azkabanReturningRelationships['percy-weasley'],
+        ...gobletReturningRelationships['percy-weasley'],
+        ...phoenixReturningRelationships['percy-weasley'],
+      ],
+      role: [
+        {
+          episode: 2,
+          chapter: 6,
+          film: 1,
+          value: { en: 'Gryffindor prefect', it: 'Prefetto di Grifondoro' },
+        },
+        // The book alone: no page read has the badge in the third film.
+        {
+          ...NOT_SHOWN,
+          chapter: 36,
+          value: { en: 'Head Boy of Hogwarts', it: 'Caposcuola di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 60,
+          value: {
+            en: 'Ministry of Magic official',
+            it: 'Funzionario del Ministero della Magia',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          value: {
+            en: 'Junior Assistant to the Minister for Magic',
+            it: 'Assistente junior del Ministro della Magia',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 2,
@@ -984,6 +1781,11 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 60,
+          value: { en: 'Ministry of Magic', it: 'Ministero della Magia' },
         },
       ],
       log: {
@@ -993,16 +1795,46 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'fred-weasley': {
-      role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
-      affiliation: [
+      chronicle: [
+        ...philosophersStoneStudentChronicles['fred-weasley'],
+        ...chamberOfSecretsChronicles['fred-weasley'],
+        ...prisonerOfAzkabanChronicles['fred-weasley'],
+        ...gobletOfFireChronicles['fred-weasley'],
+        ...orderOfThePhoenixChronicles['fred-weasley'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['fred-weasley'],
+        ...returningRelationships['fred-weasley'],
+        ...azkabanReturningRelationships['fred-weasley'],
+        ...gobletReturningRelationships['fred-weasley'],
+        ...phoenixReturningRelationships['fred-weasley'],
+      ],
+      role: [
         {
           episode: 2,
           chapter: 6,
           film: 1,
-          factions: ['gryffindor'],
-          value: { en: 'Gryffindor', it: 'Grifondoro' },
+          value: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 123,
+          film: 5,
+          value: {
+            en: 'Joke-maker who left Hogwarts with George',
+            it: 'Inventore di scherzi, ha lasciato Hogwarts con George',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 124,
+          value: {
+            en: 'Owner of a joke shop, with George',
+            it: 'Proprietario di un negozio di scherzi, con George',
+          },
         },
       ],
+      affiliation: WEASLEY_TWINS,
       log: {
         en: 'He and George are hard to tell apart.',
         it: 'Lui e George sono difficili da distinguere.',
@@ -1010,16 +1842,46 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'george-weasley': {
-      role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
-      affiliation: [
+      chronicle: [
+        ...philosophersStoneStudentChronicles['george-weasley'],
+        ...chamberOfSecretsChronicles['george-weasley'],
+        ...prisonerOfAzkabanChronicles['george-weasley'],
+        ...gobletOfFireChronicles['george-weasley'],
+        ...orderOfThePhoenixChronicles['george-weasley'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['george-weasley'],
+        ...returningRelationships['george-weasley'],
+        ...azkabanReturningRelationships['george-weasley'],
+        ...gobletReturningRelationships['george-weasley'],
+        ...phoenixReturningRelationships['george-weasley'],
+      ],
+      role: [
         {
           episode: 2,
           chapter: 6,
           film: 1,
-          factions: ['gryffindor'],
-          value: { en: 'Gryffindor', it: 'Grifondoro' },
+          value: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 123,
+          film: 5,
+          value: {
+            en: 'Joke-maker who left Hogwarts with Fred',
+            it: 'Inventore di scherzi, ha lasciato Hogwarts con Fred',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 124,
+          value: {
+            en: 'Owner of a joke shop, with Fred',
+            it: 'Proprietario di un negozio di scherzi, con Fred',
+          },
         },
       ],
+      affiliation: WEASLEY_TWINS,
       log: {
         en: 'He goes to Hogwarts with Fred, Percy and Ron.',
         it: 'Va a Hogwarts con Fred, Percy e Ron.',
@@ -1027,13 +1889,93 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'ginny-weasley': {
-      role: { en: 'Ron’s sister', it: 'Sorella di Ron' },
+      chronicle: [
+        ...philosophersStoneStudentChronicles['ginny-weasley'],
+        ...chamberOfSecretsChronicles['ginny-weasley'],
+        ...gobletOfFireChronicles['ginny-weasley'],
+        ...orderOfThePhoenixChronicles['ginny-weasley'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['ginny-weasley'],
+        ...returningRelationships['ginny-weasley'],
+        ...gobletReturningRelationships['ginny-weasley'],
+        ...phoenixReturningRelationships['ginny-weasley'],
+      ],
+      role: [
+        {
+          episode: 2,
+          chapter: 6,
+          film: 1,
+          value: { en: 'Ron’s sister', it: 'Sorella di Ron' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 22,
+          film: 2,
+          value: {
+            en: 'First-year at Hogwarts',
+            it: 'Studentessa del primo anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 40,
+          film: 3,
+          value: {
+            en: 'Second-year at Hogwarts',
+            it: 'Studentessa del secondo anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 68,
+          film: 4,
+          value: {
+            en: 'Third-year at Hogwarts',
+            it: 'Studentessa del terzo anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 104,
+          film: 5,
+          value: {
+            en: 'Fourth-year at Hogwarts',
+            it: 'Studentessa del quarto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 115,
+          value: {
+            en: 'Fourth-year and Gryffindor Seeker',
+            it: 'Studentessa del quarto anno e Cercatrice di Grifondoro',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 2,
           chapter: 6,
           film: 1,
           value: { en: 'The Weasley family', it: 'Famiglia Weasley' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 22,
+          film: 2,
+          factions: ['gryffindor'],
+          value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 112,
+          film: 5,
+          factions: ['gryffindor'],
+          value: {
+            en: 'Gryffindor, and Dumbledore’s Army',
+            it: 'Grifondoro ed Esercito di Silente',
+          },
         },
       ],
       log: {
@@ -1043,6 +1985,20 @@ export const philosophersStone: PotterSaga = {
       status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
     },
     'severus-snape': {
+      chronicle: [
+        ...philosophersStoneChronicles['severus-snape'],
+        ...chamberOfSecretsChronicles['severus-snape'],
+        ...prisonerOfAzkabanChronicles['severus-snape'],
+        ...gobletOfFireChronicles['severus-snape'],
+        ...orderOfThePhoenixChronicles['severus-snape'],
+      ],
+      relationships: [
+        ...philosophersStoneRelationships['severus-snape'],
+        ...returningRelationships['severus-snape'],
+        ...azkabanReturningRelationships['severus-snape'],
+        ...gobletReturningRelationships['severus-snape'],
+        ...phoenixReturningRelationships['severus-snape'],
+      ],
       role: [
         {
           episode: 2,
@@ -1065,6 +2021,15 @@ export const philosophersStone: PotterSaga = {
             it: 'Insegnante di Pozioni, che ha protetto Harry da Raptor',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 87,
+          film: 4,
+          value: {
+            en: 'Potions teacher, once a Death Eater and then a spy against Voldemort',
+            it: 'Insegnante di Pozioni, un tempo Mangiamorte e poi spia contro Voldemort',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1074,15 +2039,54 @@ export const philosophersStone: PotterSaga = {
           factions: ['slytherin'],
           value: { en: 'Slytherin', it: 'Serpeverde' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 98,
+          film: 5,
+          factions: ['slytherin'],
+          value: {
+            en: 'Slytherin, and the Order of the Phoenix',
+            it: 'Serpeverde e Ordine della Fenice',
+          },
+        },
       ],
       log: {
-        en: 'When their eyes meet, Harry’s scar hurts.',
-        it: 'Quando i loro sguardi si incrociano, a Harry fa male la cicatrice.',
+        en: 'He stares at Harry, and Harry’s scar hurts.',
+        it: 'Fissa Harry, e a Harry fa male la cicatrice.',
       },
       status: [{ episode: 2, chapter: 7, film: 1, value: 'alive' }],
     },
     'filch': {
-      role: { en: 'Caretaker', it: 'Custode' },
+      chronicle: [
+        ...philosophersStoneChronicles.filch,
+        ...chamberOfSecretsChronicles.filch,
+        ...gobletOfFireChronicles.filch,
+        ...orderOfThePhoenixChronicles.filch,
+      ],
+      relationships: [
+        ...philosophersStoneRelationships.filch,
+        ...returningRelationships.filch,
+        ...azkabanReturningRelationships.filch,
+        ...gobletReturningRelationships.filch,
+        ...phoenixReturningRelationships.filch,
+      ],
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 7,
+          film: 1,
+          value: { en: 'Caretaker', it: 'Custode' },
+        },
+        // The second film leaves this out.
+        {
+          ...NOT_SHOWN,
+          chapter: 26,
+          value: {
+            en: 'Caretaker, from a family of wizards but without magic',
+            it: 'Custode, di famiglia magica ma senza poteri',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -1092,12 +2096,24 @@ export const philosophersStone: PotterSaga = {
         },
       ],
       log: {
-        en: 'At the first feast Dumbledore passes on a warning from him to the whole school.',
-        it: 'Al primo banchetto Silente riferisce a tutta la scuola un suo avvertimento.',
+        en: 'On the first evening Dumbledore passes on a warning from him to the whole school.',
+        it: 'La prima sera Silente riferisce a tutta la scuola un suo avvertimento.',
       },
       status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'alive' }],
     },
     'peeves': {
+      chronicle: [
+        ...philosophersStoneChronicles.peeves,
+        ...chamberOfSecretsChronicles.peeves,
+        ...gobletOfFireChronicles.peeves,
+        ...orderOfThePhoenixChronicles.peeves,
+      ],
+      relationships: [
+        ...philosophersStoneRelationships.peeves,
+        ...returningRelationships.peeves,
+        ...azkabanReturningRelationships.peeves,
+        ...phoenixReturningRelationships.peeves,
+      ],
       role: { en: 'Poltergeist', it: 'Poltergeist' },
       affiliation: [
         { ...NOT_SHOWN, chapter: 7, value: { en: 'Hogwarts', it: 'Hogwarts' } },
@@ -1109,6 +2125,15 @@ export const philosophersStone: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
     },
     'flitwick': {
+      chronicle: [
+        ...philosophersStoneChronicles.flitwick,
+        ...orderOfThePhoenixChronicles.flitwick,
+      ],
+      relationships: [
+        ...philosophersStoneRelationships.flitwick,
+        ...azkabanReturningRelationships.flitwick,
+        ...phoenixReturningRelationships.flitwick,
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -1138,7 +2163,30 @@ export const philosophersStone: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 9, film: 1, value: 'alive' }],
     },
     'firenze': {
-      role: { en: 'Centaur', it: 'Centauro' },
+      chronicle: [
+        ...philosophersStoneChronicles.firenze,
+        ...orderOfThePhoenixChronicles.firenze,
+      ],
+      relationships: [
+        ...philosophersStoneRelationships.firenze,
+        ...phoenixReturningRelationships.firenze,
+      ],
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 15,
+          film: 1,
+          value: { en: 'Centaur', it: 'Centauro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 120,
+          value: {
+            en: 'Centaur, and Divination teacher',
+            it: 'Centauro e insegnante di Divinazione',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -1149,6 +2197,14 @@ export const philosophersStone: PotterSaga = {
             it: 'I centauri della Foresta Proibita',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 121,
+          value: {
+            en: 'Hogwarts. The centaurs have banished him',
+            it: 'Hogwarts. I centauri lo hanno bandito',
+          },
+        },
       ],
       log: {
         en: 'He drives away the figure that is drinking a unicorn’s blood.',
@@ -1156,6 +2212,13 @@ export const philosophersStone: PotterSaga = {
       },
       status: [{ ...NOT_SHOWN, chapter: 15, film: 1, value: 'alive' }],
     },
+    ...philosophersStoneWizardingWorld.dossiers,
+    ...philosophersStoneHogwarts.dossiers,
+    ...philosophersStoneStudents.dossiers,
+    ...philosophersStoneCreatures.dossiers,
+    ...philosophersStoneLater.dossiers,
+    ...philosophersStoneOverlooked.dossiers,
+    ...philosophersStoneOmitted.dossiers,
   },
 }
 
@@ -1288,12 +2351,12 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
     form: 'corridor',
     region: 'school-grounds',
     landmark: {
-      en: 'The right-hand side, which is out of bounds',
-      it: 'Il lato destro, dove è vietato andare',
+      en: 'The right-hand side, forbidden that year',
+      it: 'Il lato destro, vietato quell’anno',
     },
     log: {
-      en: 'Dumbledore warns the whole school to stay away from it this year.',
-      it: 'Silente avverte tutta la scuola di starne alla larga per quest’anno.',
+      en: 'At the first feast of Harry’s first year, Dumbledore warns the whole school to stay away from it.',
+      it: 'Al primo banchetto del primo anno di Harry, Silente avverte tutta la scuola di starne alla larga.',
     },
     filedHere: [],
   },
@@ -1308,6 +2371,6 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
       en: 'Harry, Hermione and Draco serve a detention here with Hagrid, who is looking for a wounded unicorn.',
       it: 'Harry, Hermione e Draco scontano qui una punizione con Hagrid, che cerca un unicorno ferito.',
     },
-    filedHere: ['firenze'],
+    filedHere: ['firenze', 'aragog'],
   },
 }

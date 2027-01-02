@@ -3503,6 +3503,25 @@ export const season1: ThronesSaga = {
             en: 'Ruling the North while Jon Snow is away',
           },
         },
+        // Stage 8 (#2633), the show's alone: Jon comes home to Winterfell, where
+        // she welcomes Daenerys and keeps the stores, "Winterfell" (episode 68);
+        // Theon asks for "Lady Stark" in "A Knight of the Seven Kingdoms" (69).
+        // Chapter 344 only orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Signora di Grande Inverno', en: 'Lady of Winterfell' },
+        },
+        // Stage 8 (#2633), the show's alone: she declares the North independent in
+        // the Dragonpit and is crowned at Winterfell, "The Iron Throne" (episode
+        // 73). Chapter 344 only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Regina del Nord', en: 'Queen in the North' },
+        },
       ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Il re propone a suo padre di darla in sposa al principe ereditario.',
@@ -3677,6 +3696,50 @@ export const season1: ThronesSaga = {
             en: 'Home at Winterfell, with Sansa and Bran',
           },
         },
+        // Stage 8 (#2633), the show's alone: she kills the Night King in the
+        // godswood, "The Long Night" (episode 70); she rides south after Cersei
+        // with Sandor Clegane, "The Last of the Starks" (71); she leaves the burning
+        // city alive, "The Bells" (72); she sails west of Westeros, "The Iron
+        // Throne" (73). Chapter 344 only orders all four.
+        {
+          episode: 70,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Tornata a Grande Inverno, dove ha ucciso il Re della Notte',
+            en: 'Home at Winterfell, where she killed the Night King',
+          },
+        },
+        // Stage 8 (#2633), the show's alone, as above.
+        {
+          episode: 71,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Partita verso sud con Sandor Clegane per uccidere Cersei',
+            en: 'Gone south with Sandor Clegane to kill Cersei',
+          },
+        },
+        // Stage 8 (#2633), the show's alone, as above.
+        {
+          episode: 72,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Sopravvissuta all’incendio di Approdo del Re',
+            en: 'Survivor of the burning of King’s Landing',
+          },
+        },
+        // Stage 8 (#2633), the show's alone, as above.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'In viaggio per mare a ovest di Westeros',
+            en: 'Sailing west of Westeros',
+          },
+        },
       ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Come i suoi fratelli, tiene uno dei cuccioli di meta-lupo.',
@@ -3831,6 +3894,18 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Il Corvo con tre occhi, tornato a Grande Inverno',
             en: 'The Three-Eyed Raven, back at Winterfell',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: the lords in the Dragonpit choose him
+        // king and hail him Bran the Broken, "The Iron Throne" (episode 73).
+        // Chapter 344 only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Bran lo Spezzato, re degli Andali e dei Primi Uomini',
+            en: 'Bran the Broken, King of the Andals and the First Men',
           },
         },
       ],
@@ -4009,6 +4084,32 @@ export const season1: ThronesSaga = {
           source: 'episode',
           value: { it: 'Re del Nord', en: 'King in the North' },
         },
+        // Stage 8 (#2633), the show's alone: the lords rebuke him for bending the
+        // knee to Daenerys although they named him King in the North, and Sam tells
+        // him in the crypts that his father was Rhaegar Targaryen, "Winterfell"
+        // (episode 68). Chapter 344 only orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Ex Re del Nord, venuto a sapere di essere figlio di Rhaegar Targaryen',
+            en: 'Former King in the North, told he is Rhaegar Targaryen’s son',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: after he kills Daenerys, King Bran
+        // sends him to the Night's Watch, and he rides beyond the Wall with
+        // Tormund and the wildlings, "The Iron Throne" (episode 73). Chapter 344
+        // only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Di nuovo confratello dei Guardiani della notte, andato oltre la Barriera con il popolo libero',
+            en: 'Brother of the Night’s Watch again, gone beyond the Wall with the free folk',
+          },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
       // chapter 2. Show: season 1 episode 1 (GOT101): Jon’s praise for Bran, the
@@ -4089,6 +4190,20 @@ export const season1: ThronesSaga = {
             it: 'Casa Stark, fedele a Daenerys Targaryen',
             en: 'House Stark, pledged to Daenerys Targaryen',
           },
+        },
+        // Stage 8 (#2659), the show's alone: King Bran sends him to the
+        // Night's Watch, and he arrives at Castle Black and dons the black
+        // cloak again, "The Iron Throne" (episode 73; Game of Thrones Wiki,
+        // Jon Snow). Chapter 344 only orders it. The Night's Watch alone, as
+        // at his first arrival (episode 3): joining the Watch ends his House
+        // Stark membership, and the parentage told at 68 is never tagged
+        // (#2495).
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          factions: ['nights-watch'],
+          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
     },
@@ -4464,6 +4579,29 @@ export const season1: ThronesSaga = {
           value: {
             it: 'A capo degli uomini di ferro superstiti della sorella, deciso a salvarla',
             en: 'At the head of his sister’s surviving ironborn, set on saving her',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he frees his sister from Euron's ship
+        // and she lets him go to help the Starks defend Winterfell, "Winterfell"
+        // (episode 68); he reaches it and asks to fight, "A Knight of the Seven
+        // Kingdoms" (episode 69). Chapter 344 only orders both.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Salvatore della sorella, diretto a Grande Inverno',
+            en: 'His sister’s rescuer, bound for Winterfell',
+          },
+        },
+        // Stage 8 (#2633), the show's alone, as above.
+        {
+          episode: 69,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Tornato a Grande Inverno a combattere per gli Stark',
+            en: 'Come back to Winterfell to fight for the Starks',
           },
         },
       ],
@@ -5024,6 +5162,18 @@ export const season1: ThronesSaga = {
             en: 'Brother of the Night’s Watch, come to Winterfell',
           },
         },
+        // Stage 8 (#2633), the show's alone: he votes for Bran in the Dragonpit
+        // and comes to the small council as Grand Maester, "The Iron Throne"
+        // (episode 73). Chapter 344 only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Gran Maestro nel Concilio ristretto di re Bran',
+            en: 'Grand Maester on King Bran’s small council',
+          },
+        },
       ],
       log: {
         it: 'Arriva a Castello Nero grasso, impacciato e incapace di combattere. Alliser Thorne lo umilia nel cortile, e Jon prende le sue difese. Racconta che è stato suo padre a mandarlo alla Barriera.',
@@ -5036,6 +5186,17 @@ export const season1: ThronesSaga = {
           chapter: 27,
           factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+        // Stage 8 (#2659), the show's alone: see his role at 73. As Grand
+        // Maester he serves King Bran, and the Game of Thrones Wiki (Samwell
+        // Tarly) gives the Night's Watch as his former side, so his membership
+        // ends here. Chapter 344 only orders it. His seat is the ranks page's
+        // (#2660).
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Al servizio di re Bran', en: 'King Bran’s service' },
         },
       ],
     },
@@ -5436,6 +5597,41 @@ export const season1: ThronesSaga = {
             en: 'Gone from King’s Landing alone to fight the dead',
           },
         },
+        // Stage 8 (#2633), the show's alone: he rides into Winterfell to keep his
+        // promise to fight the dead, "Winterfell" (episode 68); Daenerys lets him
+        // stay once Brienne vouches for him, "A Knight of the Seven Kingdoms"
+        // (episode 69). Chapter 344 only orders both.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Giunto da solo a Grande Inverno per combattere i morti',
+            en: 'Come to Winterfell alone to fight the dead',
+          },
+        },
+        // Stage 8 (#2633), the show's alone, as above.
+        {
+          episode: 69,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Risparmiato da Daenerys a Grande Inverno, sulla parola di Brienne',
+            en: 'Spared at Winterfell by Daenerys, on Brienne’s word',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he leaves Brienne at night to go back
+        // to Cersei, "The Last of the Starks" (episode 71). Chapter 344 only
+        // orders it.
+        {
+          episode: 71,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Ripartito da Grande Inverno per tornare da Cersei',
+            en: 'Gone from Winterfell to return to Cersei',
+          },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
@@ -5496,6 +5692,18 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Secondi Figli, nato in Casa Lannister',
             en: 'Second Sons, born into House Lannister',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: see his role at 73. His birth house
+        // stays, as in the step before (#2495).
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          factions: ['house-lannister'],
+          value: {
+            it: 'Al servizio di re Bran, nato in Casa Lannister',
+            en: 'King Bran’s service, born into House Lannister',
           },
         },
       ],
@@ -5722,6 +5930,18 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Arruolato nei Secondi Figli, mercenari al soldo di Yunkai',
             en: 'Enlisted in the Second Sons, sellswords in Yunkai’s pay',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he resigns as Daenerys's Hand and is
+        // arrested, and King Bran names him his Hand, "The Iron Throne" (episode
+        // 73). Chapter 344 only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Primo Cavaliere di re Bran',
+            en: 'Hand of the King to Bran',
           },
         },
       ],
@@ -6151,6 +6371,17 @@ export const season1: ThronesSaga = {
           source: 'chapter',
           value: { it: 'Casa Stokeworth', en: 'House Stokeworth' },
         },
+        // Stage 8 (#2659), the show's alone: after Bran is chosen king, Bronn
+        // is made Lord of Highgarden and master of coin, and sits at the first
+        // small council, "The Iron Throne" (episode 73; Game of Thrones Wiki,
+        // Bronn). Chapter 344 only orders it. His House Lannister membership
+        // ends here; his seats are the ranks page's (#2660).
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Al servizio di re Bran', en: 'King Bran’s service' },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 4 and site
       // chapter 32. Show: season 1 episode 4 (GOT104): the sellsword Bronn at
@@ -6294,6 +6525,40 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Cavaliere al seguito di Jaime e dell’esercito Lannister',
             en: 'Knight riding with Jaime and the Lannister army',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: Qyburn pays him in Cersei's name to
+        // kill Tyrion and Jaime, "Winterfell" (episode 68); he spares them when
+        // Tyrion promises him Highgarden, "The Last of the Starks" (71); he sits
+        // on the small council as Lord of Highgarden and Master of Coin, "The
+        // Iron Throne" (73). Chapter 344 only orders all three.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere assoldato da Cersei per uccidere i fratelli di lei',
+            en: 'Knight hired by Cersei to kill her brothers',
+          },
+        },
+        // Stage 8 (#2633), the show's alone, as above.
+        {
+          episode: 71,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere a cui Tyrion ha promesso Alto Giardino',
+            en: 'Knight promised Highgarden by Tyrion',
+          },
+        },
+        // Stage 8 (#2633), the show's alone, as above.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord di Alto Giardino e maestro del conio',
+            en: 'Lord of Highgarden and master of coin',
           },
         },
       ],
@@ -6853,6 +7118,15 @@ export const season1: ThronesSaga = {
             en: 'Adviser to Daenerys on Dragonstone',
           },
         },
+        // Stage 8 (#2633), the show's alone: he has come north to Winterfell with
+        // Daenerys, "Winterfell" (episode 68), so "on Dragonstone" no longer
+        // holds. Chapter 344 only orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Consigliere di Daenerys', en: 'Adviser to Daenerys' },
+        },
       ],
       log: {
         it: 'Siede nel Concilio ristretto, e i suoi informatori gli riferiscono ciò che accade in città. Sa che Catelyn è arrivata in segreto e si unisce al suo incontro con Ditocorto per esaminare il pugnale.',
@@ -7034,6 +7308,30 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Giunto ad Approdo del Re con il non morto catturato oltre la Barriera',
             en: 'Come to King’s Landing with the wight captured beyond the Wall',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he rides into Winterfell with Jon's
+        // and Daenerys's host, "Winterfell" (episode 68). Chapter 344 only
+        // orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Giunto a Grande Inverno con Jon Snow e Daenerys',
+            en: 'Come to Winterfell with Jon Snow and Daenerys',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: he rides down the Kingsroad for his
+        // unfinished business with Gregor, "The Last of the Starks" (episode 71).
+        // Chapter 344 only orders it.
+        {
+          episode: 71,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Partito verso sud per fare i conti con il fratello Gregor',
+            en: 'Gone south to settle things with his brother Gregor',
           },
         },
       ],
@@ -7226,6 +7524,19 @@ export const season1: ThronesSaga = {
             en: 'Smith who has joined Jon Snow',
           },
         },
+        // Stage 8 (#2633), the show's alone: at the feast Daenerys legitimizes him
+        // as Gendry Baratheon and makes him Lord of Storm's End, "The Last of the
+        // Starks" (episode 71). Chapter 344 only orders it. His affiliation
+        // waits for the stage's factions child (#2659).
+        {
+          episode: 71,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord di Capo Tempesta, legittimato come Baratheon da Daenerys',
+            en: 'Lord of Storm’s End, made a Baratheon by Daenerys',
+          },
+        },
       ],
       log: {
         it: 'Lavora nella bottega di un armaiolo di Approdo del Re. Eddard Stark va a trovarlo seguendo le tracce del precedente Primo Cavaliere e ammira un elmo che il ragazzo si è forgiato da solo. Guardandolo in viso, ci riconosce i tratti del re.',
@@ -7279,6 +7590,17 @@ export const season1: ThronesSaga = {
           chapter: 196,
           source: 'episode',
           value: { it: 'Nessuna fedeltà', en: 'No allegiance' },
+        },
+        // Stage 8 (#2659), the show's alone: Daenerys legitimizes him as
+        // Gendry Baratheon, Lord of Storm's End, and he tells Arya so, "The
+        // Last of the Starks" (episode 71; Game of Thrones Wiki, Gendry).
+        // Chapter 344 only orders it. The lordship is the ranks page's.
+        {
+          episode: 71,
+          chapter: 344,
+          source: 'episode',
+          factions: ['house-baratheon'],
+          value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
     },
@@ -7606,6 +7928,39 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Regina diretta a Grande Inverno con Jon Snow',
             en: 'Queen bound for Winterfell with Jon Snow',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: she rides into Winterfell beside Jon,
+        // "Winterfell" (episode 68). Chapter 344 only orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Regina giunta a Grande Inverno con Jon Snow',
+            en: 'Queen come to Winterfell with Jon Snow',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: she sails back to Dragonstone, "The
+        // Last of the Starks" (episode 71), and burns King's Landing after its
+        // bells ring, "The Bells" (episode 72). Chapter 344 only orders both.
+        {
+          episode: 71,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Regina tornata a Roccia del Drago',
+            en: 'Queen back on Dragonstone',
+          },
+        },
+        // Stage 8 (#2633), the show's alone, as above.
+        {
+          episode: 72,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Regina che ha dato alle fiamme Approdo del Re',
+            en: 'Queen who burned King’s Landing',
           },
         },
       ],
@@ -8546,6 +8901,18 @@ export const season1: ThronesSaga = {
             en: 'Master of Deepwood Motte, sworn to Jon Snow, King in the North',
           },
         },
+        // Stage 8 (#2633), the show's alone: Sansa tells Jon that Lord Glover will
+        // stay at Deepwood Motte rather than join the muster, in protest at Jon
+        // bending the knee, "Winterfell" (episode 68). Chapter 344 only orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Signore di Deepwood Motte, rimasto fuori dall’adunata di Grande Inverno',
+            en: 'Master of Deepwood Motte, who held back from the muster at Winterfell',
+          },
+        },
       ],
       log: {
         it: 'Appartiene a Casa Glover, una casata del Nord.',
@@ -9071,6 +9438,19 @@ export const season1: ThronesSaga = {
             en: 'Knight of the Kingsguard',
           },
         },
+        // Stage 8 (#2660), the show's alone: King Bran's Kingsguard is
+        // Brienne and Podrick, "The Iron Throne" (episode 73), so he is no
+        // longer of it. The episode does not name him, so no death is filed.
+        // Chapter 344 only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Ex cavaliere della Guardia reale',
+            en: 'Former knight of the Kingsguard',
+          },
+        },
       ],
       log: {
         it: 'Fa parte della Guardia reale e veste il mantello bianco dei suoi confratelli. Presta servizio nella Fortezza Rossa, accanto al re.',
@@ -9105,6 +9485,14 @@ export const season1: ThronesSaga = {
           source: 'chapter',
           factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
+        },
+        // Stage 8 (#2660), the show's alone: see his role.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          formerFactions: ['kingsguard'],
+          value: { it: 'Ex Guardia reale', en: 'Formerly of the Kingsguard' },
         },
       ],
     },
@@ -9950,6 +10338,30 @@ export const season1: ThronesSaga = {
             en: 'Travelling with Brienne of Tarth',
           },
         },
+        // Stage 8 (#2633), the show's alone: he comes back to Winterfell with
+        // Brienne, in the background of "Winterfell" (episode 68; Game of
+        // Thrones Wiki, the episode's notes). Chapter 344 only orders it.
+        {
+          episode: 68,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'A Grande Inverno con Brienne di Tarth',
+            en: 'At Winterfell with Brienne of Tarth',
+          },
+        },
+        // Stage 8 (#2633), the show's alone: now a knight, he leaves the small
+        // council with King Bran, "The Iron Throne" (episode 73). Chapter 344
+        // only orders it.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere al servizio di re Bran',
+            en: 'Knight in King Bran’s service',
+          },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 19 and
       // site chapter 63, which tell different battles, so the story keeps only
@@ -9980,6 +10392,17 @@ export const season1: ThronesSaga = {
             it: 'Casa Payne, al servizio di Casa Lannister',
             en: 'House Payne, in House Lannister’s service',
           },
+        },
+        // Stage 8 (#2659), the show's alone: after Bran is chosen king,
+        // Podrick is knighted and made a member of the Kingsguard, "The Iron
+        // Throne" (episode 73; Game of Thrones Wiki, Podrick Payne). Chapter
+        // 344 only orders it. House Payne is no faction.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          factions: ['kingsguard'],
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
     },
@@ -10091,6 +10514,18 @@ export const season1: ThronesSaga = {
             en: 'Son of Lord Hoster Tully, back in a cell of the Freys',
           },
         },
+        // Stage 8 (#2633), the show's alone, with his status: he sits with the
+        // lords who choose a king in the Dragonpit, "The Iron Throne" (episode
+        // 73). Chapter 344 only orders both.
+        {
+          episode: 73,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Figlio di lord Hoster Tully, tra i lord riuniti nella Fossa del Drago',
+            en: 'Son of Lord Hoster Tully, among the lords in the Dragonpit',
+          },
+        },
       ],
       log: {
         it: 'È il figlio di Hoster Tully e il fratello di Catelyn Stark e Lysa Arryn. Si trova a Delta delle Acque, il seggio della sua famiglia, insieme a Robb Stark e ai suoi alleati.',
@@ -10103,6 +10538,8 @@ export const season1: ThronesSaga = {
         // Tywin tells Tyrion that Lord Frey keeps him hostage, in Tyrion VI
         // of A Storm of Swords (chapter 197, #1635).
         { episode: 30, chapter: 197, value: 'captured' },
+        // Stage 8 (#2633), the show's alone: see his role.
+        { episode: 73, chapter: 344, source: 'episode', value: 'alive' },
       ],
       affiliation: [
         {

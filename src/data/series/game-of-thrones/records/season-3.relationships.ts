@@ -180,6 +180,14 @@ const essos = {
       it: 'L’interprete di Daenerys, che lo annuncia nell’accampamento della regina.',
     },
   },
+  graMissandei71: {
+    character: 'missandei',
+    type: { en: 'Late interpreter', it: 'Interprete defunta' },
+    summary: {
+      en: 'Missandei, then Daenerys’s interpreter, who announces him in the queen’s camp.',
+      it: 'Missandei, allora interprete di Daenerys. Annuncia Grazdan nell’accampamento della regina.',
+    },
+  },
   // Grazdan mo Eraz, the books
   graDaenerysBooks: {
     character: 'daenerys-targaryen',
@@ -207,6 +215,14 @@ const essos = {
       it: 'La regina che Yunkai ha pagato la sua compagnia per combattere. Alla trattativa la deride, rifiuta di cambiare parte e se ne va con il suo vino. Tornato al campo, progetta di farla uccidere.',
     },
   },
+  merDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'The queen Yunkai hired his company to fight. At the parley he mocks her, refuses to change sides and leaves with her wine. Back in camp he plans to have her killed.',
+      it: 'La regina che Yunkai ha pagato la sua compagnia per combattere. Alla trattativa la deride, rifiuta di cambiare parte e se ne va con il suo vino. Tornato al campo, progetta di farla uccidere.',
+    },
+  },
   merDaario: {
     character: 'daario-naharis',
     type: { en: 'Lieutenant', it: 'Luogotenente' },
@@ -221,6 +237,14 @@ const essos = {
     summary: {
       en: 'Daenerys’s interpreter, whom he gropes at the parley.',
       it: 'L’interprete di Daenerys, su cui allunga le mani alla trattativa.',
+    },
+  },
+  merMissandei71: {
+    character: 'missandei',
+    type: { en: 'Late interpreter', it: 'Interprete defunta' },
+    summary: {
+      en: 'Missandei, then Daenerys’s interpreter, whom he gropes at the parley.',
+      it: 'Missandei, allora interprete di Daenerys. Alla trattativa Mero allunga le mani su Missandei.',
     },
   },
   merGreyWorm: {
@@ -252,10 +276,10 @@ const essos = {
   },
   daaMero: {
     character: 'mero',
-    type: { en: 'Captain', it: 'Capitano' },
+    type: { en: 'Late captain', it: 'Capitano defunto' },
     summary: {
-      en: 'The captain of the Second Sons, who had him draw the coin to kill Daenerys. Daario killed him and took his head to her.',
-      it: 'Il capitano dei Secondi Figli, che gli ha fatto pescare la moneta per uccidere Daenerys. Daario lo ha ucciso e ha portato a lei la sua testa.',
+      en: 'Mero, then captain of the Second Sons, who had him draw the coin to kill Daenerys. Daario killed him and took his head to her.',
+      it: 'Mero, allora capitano dei Secondi Figli, che ha fatto pescare a Daario la moneta per uccidere Daenerys. Daario lo ha ucciso e ha portato a lei la testa di Mero.',
     },
   },
   daaMissandei: {
@@ -292,10 +316,10 @@ const essos = {
   },
   daaMeroDead: {
     character: 'mero',
-    type: { en: 'Captain', it: 'Capitano' },
+    type: { en: 'Late captain', it: 'Capitano defunto' },
     summary: {
-      en: 'The captain of the Second Sons, who sent him to kill Daenerys. Daario killed him and took his head to her.',
-      it: 'Il capitano dei Secondi Figli, che lo aveva mandato a uccidere Daenerys. Daario lo ha ucciso e ha portato a lei la sua testa.',
+      en: 'Mero, then captain of the Second Sons, who sent him to kill Daenerys. Daario killed him and took his head to her.',
+      it: 'Mero, allora capitano dei Secondi Figli, che aveva mandato Daario a uccidere Daenerys. Daario lo ha ucciso e ha portato a lei la testa di Mero.',
     },
   },
   // Daario Naharis, the books
@@ -309,7 +333,10 @@ const essos = {
   },
   daaPrendahl: {
     character: 'prendahl-na-ghezn',
-    type: { en: 'Fellow captain', it: 'Altro capitano' },
+    type: {
+      en: 'Late fellow captain',
+      it: 'Capitano defunto della sua compagnia',
+    },
     summary: {
       en: 'Another captain of the Stormcrows, who turned down Daenerys’s offer. Daario killed him and took his head to her.',
       it: 'Un altro capitano dei Corvi della Tempesta, che ha respinto l’offerta di Daenerys. Daario lo ha ucciso e ha portato a lei la sua testa.',
@@ -542,7 +569,7 @@ const riverlands = {
   },
   rolCatelynDead: {
     character: 'catelyn-stark',
-    type: { en: 'King’s mother', it: 'Madre del re' },
+    type: { en: 'Late king’s mother', it: 'Madre del re defunto' },
     summary: {
       en: 'Robb’s mother, who had Robb send Rolph away from court. She was killed with her son at the Twins.',
       it: 'La madre di Robb, che aveva fatto allontanare Rolph dalla corte. È stata uccisa con il figlio alle Torri Gemelle.',
@@ -608,7 +635,7 @@ const riverlands = {
   },
   rayCatelynDead: {
     character: 'catelyn-stark',
-    type: { en: 'King’s mother', it: 'Madre del re' },
+    type: { en: 'Late king’s mother', it: 'Madre del re defunto' },
     summary: {
       en: 'Robb’s mother, who rode beside him to the Twins. She was killed with him there.',
       it: 'La madre di Robb, che aveva cavalcato al suo fianco fino alle Torri Gemelle. È stata uccisa lì insieme a lui.',
@@ -1028,7 +1055,7 @@ const riverlands = {
   },
   rymCatelynFeast: {
     character: 'catelyn-stark',
-    type: { en: 'King’s mother', it: 'Madre del re' },
+    type: { en: 'Late king’s mother', it: 'Madre del re defunto' },
     summary: {
       en: 'Robb’s mother, seated beside Ryman at the wedding feast. She was killed in the hall.',
       it: 'La madre di Robb, seduta accanto a Ryman al banchetto di nozze. È stata uccisa nella sala.',
@@ -1036,7 +1063,7 @@ const riverlands = {
   },
   rymRobbDead: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king whose host Ryman met on the road. He was killed at the wedding feast.',
       it: 'Il re di cui Ryman era andato incontro all’esercito sulla strada. È stato ucciso alla festa nuziale.',
@@ -1116,6 +1143,15 @@ const kingsLanding = {
     summary: {
       en: 'The Stark girl who would carry the North to whoever marries her. After Varys’s warning, the Tyrells mean to wed her to Loras.',
       it: 'La ragazza Stark che porterebbe il Nord a chi la sposa. Dopo l’avvertimento di Varys, i Tyrell vogliono darla in moglie a Loras.',
+    },
+  },
+  // "The Climb" (26): Olenna consents to Loras and Cersei (#2725).
+  oleSansaMatch26: {
+    character: 'sansa-stark',
+    type: { en: 'Bride she wanted', it: 'Sposa che voleva' },
+    summary: {
+      en: 'The Stark girl who would carry the North to whoever marries her. After Varys’s warning, the Tyrells meant to wed her to Loras.',
+      it: 'La ragazza Stark che porterebbe il Nord a chi la sposa. Dopo l’avvertimento di Varys, i Tyrell volevano darla in moglie a Loras.',
     },
   },
   oleCersei: {
@@ -1207,6 +1243,16 @@ const kingsLanding = {
     summary: {
       en: 'The cousin she attends in King’s Landing, the king’s bride to be.',
       it: 'La cugina di cui è dama di compagnia ad Approdo del Re, la futura sposa del re.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from cousinMargaery, once
+  // Joffrey is dead.
+  cousinMargaery204: {
+    character: 'margaery-tyrell',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'The cousin she attends in King’s Landing, then Joffrey’s bride to be.',
+      it: 'La cugina di cui è dama di compagnia ad Approdo del Re, allora futura sposa di Joffrey.',
     },
   },
   cousinSansaMet: {
@@ -1732,6 +1778,15 @@ const wall = {
       it: 'Il Re oltre la Barriera, per cui faceva da esploratore con la sua aquila.',
     },
   },
+  // Older stale cards (#2716): Mance dies in "The Wars to Come" (41).
+  orMance41: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, for whom he scouted with his eagle.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, per cui Orell faceva da esploratore con la sua aquila.',
+    },
+  },
   // Orell, the books: he opens dead, the watcher Jon killed in A Clash of
   // Kings.
   orJonBook: {
@@ -1774,6 +1829,22 @@ const wall = {
     summary: {
       en: 'The King-Beyond-the-Wall, who sends him and Jarl to climb the Wall, with Jon to tell them what he knows of the Watch.',
       it: 'Il Re oltre la Barriera, che manda lui e Jarl a scalare la Barriera, con Jon a dire loro quello che sa dei Guardiani della notte.',
+    },
+  },
+  styManceFistB282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who sent him and Jarl to climb the Wall, with Jon to tell them what he knew of the Watch.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che ha mandato Styr e Jarl a scalare la Barriera, con Jon a dire loro quello che sapeva dei Guardiani della notte.',
+    },
+  },
+  styManceFistB282B303: {
+    character: 'mance-rayder',
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who sent him and Jarl to climb the Wall, with Jon to tell them what he knew of the Watch.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che ha mandato Styr e Jarl a scalare la Barriera, con Jon a dire loro quello che sapeva dei Guardiani della notte.',
     },
   },
   styJonFist: {
@@ -1950,6 +2021,22 @@ const wall = {
       it: 'Il Re oltre la Barriera, che lo aveva mandato a scalarla.',
     },
   },
+  jarManceDeadB282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who sent him to climb it.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che lo aveva mandato a scalarla.',
+    },
+  },
+  jarManceDeadB282B303: {
+    character: 'mance-rayder',
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who sent him to climb it.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che lo aveva mandato a scalarla.',
+    },
+  },
 
   // Small Paul (books only)
   spaChett: {
@@ -2000,6 +2087,14 @@ const wall = {
       it: 'Il lord comandante di cui Paul voleva il corvo. Jeor ha guidato i sopravvissuti fuori dal Pugno.',
     },
   },
+  spaJeorDeadB177: {
+    character: 'jeor-mormont',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'Jeor Mormont, then Lord Commander, whose raven Paul wanted. Jeor led the survivors out of the Fist.',
+      it: 'Jeor Mormont, allora lord comandante, di cui Paul voleva il corvo. Jeor ha guidato i sopravvissuti fuori dal Pugno.',
+    },
+  },
 
   // Dirk, Ollo Lophand and Clubfoot Karl (books only)
   plotChett: {
@@ -2030,8 +2125,8 @@ const wall = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, who cried that there was no worse crime than murder at a host’s table. Ollo stabbed him.',
-      it: 'Il lord comandante, che ha gridato che non c’è delitto peggiore di un omicidio alla tavola di chi ti ospita. Ollo lo ha pugnalato.',
+      en: 'Jeor Mormont, then Lord Commander, who cried that there was no worse crime than murder at a host’s table. Ollo stabbed him.',
+      it: 'Jeor Mormont, allora lord comandante, che ha gridato che non c’è delitto peggiore di un omicidio alla tavola di chi ti ospita. Ollo lo ha pugnalato.',
     },
   },
   dirOllo: {
@@ -2057,8 +2152,8 @@ const wall = {
       it: 'Lord comandante che ha pugnalato',
     },
     summary: {
-      en: 'The Lord Commander, who cried out against the murder of their host at his own table. Ollo stabbed him.',
-      it: 'Il lord comandante, che ha gridato contro l’omicidio del loro ospite alla sua stessa tavola. Ollo lo ha pugnalato.',
+      en: 'Jeor Mormont, then Lord Commander, who cried out against the murder of their host at his own table. Ollo stabbed him.',
+      it: 'Jeor Mormont, allora lord comandante, che ha gridato contro l’omicidio del loro ospite alla sua stessa tavola. Ollo lo ha pugnalato.',
     },
   },
   olCraster: {
@@ -2100,8 +2195,8 @@ const wall = {
     character: 'jeor-mormont',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander, stabbed by Ollo in the mutiny that followed.',
-      it: 'Il lord comandante, pugnalato da Ollo nell’ammutinamento che è seguito.',
+      en: 'Jeor Mormont, then Lord Commander, stabbed by Ollo in the mutiny that followed.',
+      it: 'Jeor Mormont, allora lord comandante, pugnalato da Ollo nell’ammutinamento che è seguito.',
     },
   },
   kaDirk: {
@@ -2648,9 +2743,10 @@ const dorne4 = {
       it: 'La madre di Joffrey, che alle nozze disprezza le origini di Ellaria. Oberyn le ricorda che sua figlia Myrcella si trova a Dorne.',
     },
   },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   obeJoffrey32: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king whose wedding he attends in his brother’s place. Joffrey dies at the feast.',
       it: 'Il re alle cui nozze partecipa al posto del fratello. Joffrey muore al banchetto.',
@@ -2829,6 +2925,14 @@ const dorne4 = {
       it: 'La figlia di Tywin, che ha scelto la Montagna come suo campione contro Tyrion.',
     },
   },
+  obeCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'Tywin’s daughter, who chose the Mountain as her champion against Tyrion.',
+      it: 'La figlia di Tywin, che ha scelto la Montagna come suo campione contro Tyrion.',
+    },
+  },
 
   // Ellaria, the show
   ellOberynShow: {
@@ -2855,9 +2959,10 @@ const dorne4 = {
       it: 'Il padre di Cersei, che è cortese con lei quando Oberyn gliela presenta alle nozze.',
     },
   },
+  // Joffrey dies in "The Lion and the Rose" (32) (#2717).
   ellJoffrey32: {
     character: 'joffrey-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king whose wedding she attends with Oberyn. Joffrey dies at the feast.',
       it: 'Il re alle cui nozze partecipa con Oberyn. Joffrey muore al banchetto.',
@@ -3520,7 +3625,7 @@ const wall4 = {
   },
   maMag40: {
     character: 'mag-the-mighty',
-    type: { en: 'King of the giants', it: 'Re dei giganti' },
+    type: { en: 'Late king of the giants', it: 'Re dei giganti defunto' },
     summary: {
       en: 'The king of the giants, last of an ancient line, who died in the tunnel beneath the Wall. Mance and Jon drink to him.',
       it: 'Il re dei giganti, ultimo di una stirpe antichissima, morto nel tunnel sotto la Barriera. Mance e Jon brindano alla sua memoria.',
@@ -3722,6 +3827,14 @@ const wall4 = {
       it: 'Suo marito, prigioniero a Castello Nero. Dalla muore dando alla luce il figlio di Mance.',
     },
   },
+  dlMance219B282: {
+    character: 'mance-rayder',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, then a prisoner at Castle Black. She died giving birth to his son.',
+      it: 'Suo marito, allora prigioniero a Castello Nero. Dalla è morta dando alla luce il figlio di Mance.',
+    },
+  },
   dlVal219: {
     character: 'val',
     type: { en: 'Sister', it: 'Sorella' },
@@ -3745,6 +3858,22 @@ const wall4 = {
     summary: {
       en: 'The King-Beyond-the-Wall, whose host he follows south at the head of the giants.',
       it: 'Il Re oltre la Barriera, di cui segue l’esercito verso sud alla testa dei giganti.',
+    },
+  },
+  mgMance159B282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host he followed south at the head of the giants.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, di cui Mag ha seguito l’esercito verso sud alla testa dei giganti.',
+    },
+  },
+  mgMance159B282B303: {
+    character: 'mance-rayder',
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, whose host he followed south at the head of the giants.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, di cui Mag ha seguito l’esercito verso sud alla testa dei giganti.',
     },
   },
   mgTormund159: {
@@ -3786,6 +3915,15 @@ const wall4 = {
     summary: {
       en: 'The King-Beyond-the-Wall, who tells Jon after the battle that the giant who never came out of the tunnel was Mag the Mighty, king of the giants, and drinks to him.',
       it: 'Il Re oltre la Barriera, che dopo la battaglia dice a Jon che il gigante mai uscito dal tunnel era Mag il Possente, re dei giganti, e brinda alla sua memoria.',
+    },
+  },
+  // Older stale cards (#2716): Mance dies in "The Wars to Come" (41).
+  mgMance41: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'Mance Rayder, then King-Beyond-the-Wall, who told Jon after the battle that the giant who never came out of the tunnel was Mag the Mighty, king of the giants, and drank to him.',
+      it: 'Mance Rayder, allora Re oltre la Barriera, che dopo la battaglia ha detto a Jon che il gigante mai uscito dal tunnel era Mag il Possente, re dei giganti, e ha brindato alla sua memoria.',
     },
   },
   mgGrenn40: {
@@ -4103,6 +4241,15 @@ const kingsLanding5 = {
       it: 'Il Gran Maestro, furibondo nel vedere Qyburn nominato lord e seduto al posto di Varys.',
     },
   },
+  // Older stale cards (#2720): the books’ card from qybPycelle326.
+  qybPycelle344: {
+    character: 'pycelle',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Pycelle, then Grand Maester, who governed the realm with Harys Swyft after Cersei’s fall. Their council dropped Qyburn, though Qyburn still runs the whisperers.',
+      it: 'Pycelle, allora Gran Maestro, che ha governato il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio ha estromesso Qyburn, che però dirige ancora i sussurratori.',
+    },
+  },
   qybGregor243: {
     character: 'gregor-clegane',
     type: { en: 'Subject', it: 'Soggetto' },
@@ -4143,6 +4290,15 @@ const kingsLanding5 = {
       it: 'La regina reggente, prigioniera della Fede. Lui va a trovarla in cella, le dice chi governa ora e scrive per lei la supplica a Jaime.',
     },
   },
+  // Older stale cards (#2720): the books’ card from qybCersei269.
+  qybCersei326: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'Cersei, then queen regent, whom he visited in her cell while the Faith held her. He told her who governed and wrote her plea to Jaime.',
+      it: 'Cersei, allora regina reggente, che Qyburn è andato a trovare in cella mentre era prigioniera della Fede. Le ha detto chi governava e ha scritto per lei la supplica a Jaime.',
+    },
+  },
   qybBlueBard269: {
     character: 'blue-bard',
     type: { en: 'Prisoner', it: 'Prigioniero' },
@@ -4157,6 +4313,15 @@ const kingsLanding5 = {
     summary: {
       en: 'The Grand Maester, who governs the realm with Harys Swyft after Cersei’s fall. Their council drops Qyburn, though Qyburn still runs the whisperers for them.',
       it: 'Il Gran Maestro, che governa il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio estromette Qyburn, che però per loro dirige ancora i sussurratori.',
+    },
+  },
+  // Present states (#2726), Cersei I (326): Kevan governs as Lord Regent.
+  qybPycelle326: {
+    character: 'pycelle',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The Grand Maester, who governed the realm with Harys Swyft after Cersei’s fall. Their council dropped Qyburn, though Qyburn still runs the whisperers.',
+      it: 'Il Gran Maestro, che ha governato il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio ha estromesso Qyburn, che però dirige ancora i sussurratori.',
     },
   },
   oleLoras44: {
@@ -4281,6 +4446,15 @@ const dorne5 = {
       it: 'Il fratello di Cersei, che arriva per primo da Myrcella e viene arrestato con le Serpi delle Sabbie.',
     },
   },
+  // Myrcella leaves Dorne in "Mother’s Mercy" (50) (#2718).
+  ellDoran50: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'Oberyn’s brother, who drank to King Tommen and let Myrcella leave for home. Ellaria called Doran spineless. In the courtyard she had to swear Doran allegiance or die, and knelt.',
+      it: 'Il fratello di Oberyn, che ha brindato a re Tommen e ha lasciato partire Myrcella verso casa. Ellaria ha accusato Doran di non avere spina dorsale. Nel cortile Ellaria ha dovuto giurare fedeltà a Doran o morire, e si è inginocchiata.',
+    },
+  },
   ellDoran49: {
     character: 'doran-martell',
     type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
@@ -4337,12 +4511,13 @@ const dorne5 = {
  * Dragons' in the books, so no book card tells them.
  */
 const wall5 = {
+  // Older stale cards (#2716): Mance dies in "The Wars to Come" (41).
   toMance41: {
     character: 'mance-rayder',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The King-Beyond-the-Wall. Stannis has Mance burned for refusing to kneel, and an arrow from Jon ends it.',
-      it: 'Il Re oltre la Barriera. Stannis fa bruciare Mance perché rifiuta di inginocchiarsi, e una freccia di Jon pone fine a tutto.',
+      en: 'Mance Rayder, then King-Beyond-the-Wall. Stannis has Mance burned for refusing to kneel, and an arrow from Jon ends it.',
+      it: 'Mance Rayder, allora Re oltre la Barriera. Stannis fa bruciare Mance perché rifiuta di inginocchiarsi, e una freccia di Jon pone fine a tutto.',
     },
   },
   toJon45: {
@@ -4940,12 +5115,13 @@ const kingsLanding6 = {
       it: 'Il figlio, morto con i figli nel Grande Tempio di Baelor.',
     },
   },
+  // Cersei is crowned in "The Winds of Winter" (60) (#2718).
   oleCersei60: {
     character: 'cersei-lannister',
-    type: { en: 'Queen mother', it: 'Regina madre' },
+    type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'The queen mother, who has the Great Sept burned with Olenna’s family inside, and takes the Iron Throne.',
-      it: 'La regina madre, che fa bruciare il Grande Tempio di Baelor con dentro la famiglia di Olenna, e sale sul Trono di Spade.',
+      en: 'Cersei, then queen mother, who has the Great Sept burned with Olenna’s family inside, and takes the Iron Throne.',
+      it: 'Cersei, allora regina madre, che fa bruciare il Grande Tempio di Baelor con dentro la famiglia di Olenna, e sale sul Trono di Spade.',
     },
   },
   oleMargaery326: {
@@ -5015,20 +5191,22 @@ const kingsLanding6 = {
       it: 'La regina che serve. Dopo che il Grande Tempio di Baelor brucia, Qyburn diventa Primo Cavaliere di Cersei e la incorona regina dei Sette Regni.',
     },
   },
+  // Pycelle dies in "The Winds of Winter" (60) (#2718).
   qybPycelle60: {
     character: 'pycelle',
     type: { en: 'Rival', it: 'Rivale' },
     summary: {
-      en: 'The Grand Maester. On the day of the trial Qyburn has a child bring Pycelle to him, apologises, and lets the little birds stab Pycelle to death.',
-      it: 'Il Gran Maestro. Il giorno del processo Qyburn lo fa attirare da un bambino, gli chiede scusa e lascia che gli uccelletti lo uccidano a coltellate.',
+      en: 'Pycelle, then Grand Maester. On the day of the trial Qyburn has a child bring Pycelle to him, apologises, and lets the little birds stab Pycelle to death.',
+      it: 'Pycelle, allora Gran Maestro. Il giorno del processo Qyburn lo fa attirare da un bambino, gli chiede scusa e lascia che gli uccelletti lo uccidano a coltellate.',
     },
   },
+  // Tommen dies in "The Winds of Winter" (60) (#2717).
   qybTommen60: {
     character: 'tommen-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The young king, who steps from a window after the Great Sept burns. Qyburn stands with Cersei over his body.',
-      it: 'Il giovane re, che si getta da una finestra dopo che il Grande Tempio di Baelor brucia. Qyburn è accanto a Cersei davanti al corpo di Tommen.',
+      en: 'Tommen, then the young king, who steps from a window after the Great Sept burns. Qyburn stands with Cersei over his body.',
+      it: 'Tommen, allora giovane re, che si getta da una finestra dopo che il Grande Tempio di Baelor brucia. Qyburn è accanto a Cersei davanti al corpo di Tommen.',
     },
   },
   qybLancel60: {
@@ -5061,6 +5239,15 @@ const kingsLanding6 = {
     summary: {
       en: 'Cersei’s uncle, the Lord Regent, whom Cersei asks to bring Qyburn a white cloak for Qyburn’s champion.',
       it: 'Lo zio di Cersei, lord reggente, a cui Cersei chiede di portare a Qyburn un mantello bianco per il campione di Qyburn.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from qybKevan337.
+  qybKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Late Lord Regent', it: 'Defunto lord reggente' },
+    summary: {
+      en: 'Cersei’s uncle Kevan, then Lord Regent, whom Cersei asked to bring Qyburn a white cloak for Qyburn’s champion.',
+      it: 'Lo zio di Cersei, Kevan, allora lord reggente, a cui Cersei ha chiesto di portare a Qyburn un mantello bianco per il campione di Qyburn.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -5157,12 +5344,34 @@ const meereen6 = {
       it: 'La regina che ama, che lascia Daario e i Secondi Figli a mantenere la pace a Meereen mentre lei salpa per Westeros. Daario la supplica di portarlo con sé, e capisce che è stato Tyrion a consigliarla.',
     },
   },
+  daaDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: {
+      en: 'Late queen and former lover',
+      it: 'Regina defunta ed ex amante',
+    },
+    summary: {
+      en: 'The queen Daario loved. When Daenerys sailed for Westeros, she left him and the Second Sons to keep the peace in Meereen. Daario begged to come, and saw that Tyrion had advised her.',
+      it: 'La regina amata da Daario. Quando è salpata per Westeros, Daenerys ha lasciato lui e i Secondi Figli a mantenere la pace a Meereen. Daario l’ha supplicata di portarlo con sé, e ha capito che era stato Tyrion a consigliare la regina.',
+    },
+  },
   daaTyrion60: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     summary: {
       en: 'Tyrion Lannister, whom the queen has named her Hand. Daario sees that Tyrion advised her to leave Daario behind.',
       it: 'Tyrion Lannister, che la regina ha nominato suo Primo Cavaliere. Daario capisce che è stato Tyrion a consigliarle di lasciare Daario a Meereen.',
+    },
+  },
+  daaTyrion73: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand of the Queen',
+      it: 'Ex Primo Cavaliere della regina',
+    },
+    summary: {
+      en: 'Tyrion Lannister, whom the queen named her Hand. Daario saw that Tyrion had advised her to leave Daario behind.',
+      it: 'Tyrion Lannister, che la regina aveva nominato suo Primo Cavaliere. Daario ha capito che era stato Tyrion a consigliare alla regina di lasciare Daario a Meereen.',
     },
   },
   daaGreyWorm60: {
@@ -5414,6 +5623,14 @@ const meereen6 = {
       it: 'Il consigliere della regina a Meereen, che a lui e agli altri padroni ha offerto sette anni per mettere fine alla schiavitù, con un compenso per le perdite, se le loro città smettono di finanziare i Figli dell’Arpia.',
     },
   },
+  graTyrion73: {
+    character: 'tyrion-lannister',
+    type: { en: 'Queen’s former adviser', it: 'Ex consigliere della regina' },
+    summary: {
+      en: 'Tyrion, then the queen’s adviser in Meereen, who offered him and the other masters seven years to end slavery, with payment for their losses, if their cities stop funding the Sons of the Harpy.',
+      it: 'Tyrion, allora consigliere della regina a Meereen, che a lui e agli altri padroni ha offerto sette anni per mettere fine alla schiavitù, con un compenso per le perdite, se le loro città smettono di finanziare i Figli dell’Arpia.',
+    },
+  },
   graDaenerys54: {
     character: 'daenerys-targaryen',
     type: { en: 'Invader', it: 'Invasora' },
@@ -5428,6 +5645,14 @@ const meereen6 = {
     summary: {
       en: 'The dragon queen, back in Meereen. When he offered to let her leave if she gave up her Unsullied, her interpreter and her dragons, she rode Drogon against the masters’ fleet. After the battle Grey Worm cut his throat.',
       it: 'La regina dei draghi, tornata a Meereen. Quando lui le ha offerto di lasciarla andare se rinunciava agli Immacolati, alla sua interprete e ai draghi, lei ha cavalcato Drogon contro la flotta dei padroni. Dopo la battaglia Verme Grigio gli ha tagliato la gola.',
+    },
+  },
+  graDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Daenerys, then the dragon queen, back in Meereen. When he offered to let her leave if she gave up her Unsullied, her interpreter and her dragons, she rode Drogon against the masters’ fleet. After the battle Grey Worm cut his throat.',
+      it: 'Daenerys, allora regina dei draghi, tornata a Meereen. Quando lui le ha offerto di lasciarla andare se rinunciava agli Immacolati, alla sua interprete e ai draghi, lei ha cavalcato Drogon contro la flotta dei padroni. Dopo la battaglia Verme Grigio gli ha tagliato la gola.',
     },
   },
   graGreyWorm59: {
@@ -5669,6 +5894,14 @@ const riverlands6 = {
       it: 'Il lord che ha sposato alle Torri Gemelle, padre di suo figlio. Dopo aver ceduto Delta delle Acque, Edmure è di nuovo nelle segrete delle Torri Gemelle.',
     },
   },
+  rosEdmure73: {
+    character: 'edmure-tully',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'The lord she married at the Twins, the father of her son. After yielding Riverrun, Edmure went back to the dungeons of the Twins, and was later freed.',
+      it: 'Il lord che ha sposato alle Torri Gemelle, padre di suo figlio. Dopo aver ceduto Delta delle Acque, Edmure è tornato nelle segrete delle Torri Gemelle, e in seguito è stato liberato.',
+    },
+  },
   rosWalder60: {
     character: 'walder-frey',
     type: { en: 'Late father', it: 'Padre defunto' },
@@ -5762,8 +5995,8 @@ const wall6 = {
     character: 'smalljon-umber',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'The lord of Last Hearth, fighting for Ramsay. Tormund tears out his throat with his teeth and stabs him to death.',
-      it: 'Il lord di Ultimo Focolare, che combatte per Ramsay. Tormund gli strappa la gola a morsi e lo finisce a pugnalate.',
+      en: 'Smalljon Umber, then lord of Last Hearth, who fought for Ramsay. Tormund tears out his throat with his teeth and stabs him to death.',
+      it: 'Smalljon Umber, allora lord di Ultimo Focolare, che combatteva per Ramsay. Tormund gli strappa la gola a morsi e lo finisce a pugnalate.',
     },
   },
   toDavos59: {
@@ -5942,18 +6175,18 @@ const wall6 = {
   },
   toMance325: {
     character: 'mance-rayder',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     summary: {
-      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Tormund believes Mance burned at Castle Black.',
-      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. Tormund crede che Mance sia bruciato a Castello Nero.',
+      en: 'The former King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Tormund believes Mance burned at Castle Black.',
+      it: 'L’ex Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. Tormund crede che Mance sia bruciato a Castello Nero.',
     },
   },
   toMance341: {
     character: 'mance-rayder',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
     summary: {
-      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
-      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
+      en: 'The former King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
+      it: 'L’ex Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
     },
   },
   toStannis325: {
@@ -6010,6 +6243,14 @@ const wall6 = {
     summary: {
       en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk.',
       it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero.',
+    },
+  },
+  toMance272B303: {
+    character: 'mance-rayder',
+    type: { en: 'Former King-Beyond-the-Wall', it: 'Ex Re oltre la Barriera' },
+    summary: {
+      en: 'The former King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk.',
+      it: 'L’ex Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero.',
     },
   },
   toStannis272: {
@@ -6206,6 +6447,14 @@ const south7 = {
       it: 'La regina Targaryen, al cui consiglio Olenna siede a Roccia del Drago. Olenna l’avverte che deve farsi temere oltre che amare. Poi, da sola con lei, Olenna dubita che una pace possa durare, e le dice che i lord sono pecore, e lei è un drago.',
     },
   },
+  oleDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen she backed', it: 'Regina che sosteneva' },
+    summary: {
+      en: 'Daenerys Targaryen, whose council Olenna joins on Dragonstone. Olenna warns her that she must be feared as well as loved. Afterwards, alone with her, Olenna doubts that any peace will last, and tells her that the lords are sheep, and she is a dragon.',
+      it: 'Daenerys Targaryen, al cui consiglio Olenna siede a Roccia del Drago. Olenna l’avverte che deve farsi temere oltre che amare. Poi, da sola con lei, Olenna dubita che una pace possa durare, e le dice che i lord sono pecore, e lei è un drago.',
+    },
+  },
   oleTyrion62: {
     character: 'tyrion-lannister',
     type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
@@ -6254,6 +6503,14 @@ const south7 = {
       it: 'La regina il cui esercito prende Alto Giardino. Jaime racconta che Cersei voleva Olenna frustata e decapitata, o scorticata viva, e che lui l’ha dissuasa. Olenna chiama Cersei un mostro, e avverte Jaime che sarà la sua fine.',
     },
   },
+  oleCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'Cersei, whose army took Highgarden. Jaime said that Cersei had wanted Olenna whipped and beheaded, or flayed alive, and that he had talked Cersei out of it. Olenna called Cersei a monster, and warned Jaime that Cersei would be the end of him.',
+      it: 'Cersei, il cui esercito ha preso Alto Giardino. Jaime ha raccontato che Cersei voleva Olenna frustata e decapitata, o scorticata viva, e che lui aveva dissuaso Cersei. Olenna ha chiamato Cersei un mostro, e ha avvertito Jaime che Cersei sarebbe stata la sua fine.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 /**
@@ -6281,6 +6538,14 @@ const dragonstone7 = {
       it: 'La regina che serve. Quando Melisandre parla del principe promesso, Missandei spiega che in alto valyriano la parola vuol dire principe o principessa.',
     },
   },
+  misDaenerys71: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen she served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen she served. When Melisandre speaks of the prince who was promised, Missandei explains that in High Valyrian the word means a prince or a princess.',
+      it: 'La regina che serviva. Quando Melisandre parla del principe promesso, Missandei spiega che in alto valyriano la parola vuol dire principe o principessa.',
+    },
+  },
   misGreyWorm64: {
     character: 'grey-worm',
     type: { en: 'Beloved', it: 'Amato' },
@@ -6297,12 +6562,28 @@ const dragonstone7 = {
       it: 'Il Re del Nord, che incontra a Roccia del Drago. Gli chiede perché si chiama Snow, e lui le dice di essere un bastardo.',
     },
   },
+  misJon68: {
+    character: 'jon-snow',
+    type: { en: 'Acquaintance', it: 'Conoscente' },
+    summary: {
+      en: 'Jon Snow, whom she meets on Dragonstone. She asks him why he is called Snow, and he tells her he is a bastard.',
+      it: 'Jon Snow, che Missandei incontra a Roccia del Drago. Gli chiede perché si chiama Snow, e lui le dice di essere un bastardo.',
+    },
+  },
   misDavos64: {
     character: 'davos-seaworth',
     type: { en: 'Jon’s adviser', it: 'Consigliere di Jon' },
     summary: {
       en: 'Jon’s adviser. She tells him that slavers took her from Naath; when he asks if she has only changed masters, she answers that she serves Daenerys by choice.',
       it: 'Il consigliere di Jon. Gli racconta che i mercanti di schiavi l’hanno portata via da Naath; quando lui le chiede se ha solo cambiato padrone, risponde che serve Daenerys per scelta.',
+    },
+  },
+  misDavos71: {
+    character: 'davos-seaworth',
+    type: { en: 'Acquaintance', it: 'Conoscente' },
+    summary: {
+      en: 'Davos Seaworth, then Jon’s adviser. Missandei tells Davos that slavers took her from Naath; when he asks if she has only changed masters, she answers that she serves Daenerys by choice.',
+      it: 'Davos Seaworth, allora consigliere di Jon. Missandei racconta a Davos che i mercanti di schiavi l’hanno portata via da Naath; quando lui le chiede se ha solo cambiato padrone, lei risponde che serve Daenerys per scelta.',
     },
   },
   greMissandei62: {
@@ -6345,6 +6626,180 @@ const dragonstone7 = {
       it: 'L’uomo di ferro la cui flotta sorprende alle spalle gli Immacolati a Castel Granito e dà fuoco alle loro navi.',
     },
   },
+  misTyrion71: {
+    character: 'tyrion-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Tyrion Lannister, who ruled Meereen with Missandei’s help while the queen was gone, and whom the queen named her Hand.',
+      it: 'Tyrion Lannister, che ha governato Meereen con l’aiuto di Missandei mentre la regina era lontana, e che la regina ha nominato suo Primo Cavaliere.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 7, King's Landing (#2614): the season-7 snapshots of Qyburn and
+ * Ellaria, the show's alone. "Stormborn" (62): Qyburn's scorpion, and
+ * Ellaria at Daenerys's council and taken at sea by Euron. "The Queen's
+ * Justice" (63): Ellaria and her daughter in Cersei's cell, where Ellaria's
+ * page ends. "The Dragon and the Wolf" (67): Qyburn at the Dragonpit. Every
+ * fact is from the Game of Thrones Wiki's pages of those episodes and of
+ * Qyburn and Ellaria Sand, read through its API; chapter 344 only orders each
+ * entry. The inventory is
+ * docs/content-provenance/game-of-thrones-season-7-kings-landing.md.
+ */
+const kingsLanding7 = {
+  qybCersei62: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. When the lords of the Reach raised Daenerys’s dragons, Qyburn said he was working on a solution, and beneath the Red Keep he showed Cersei his scorpion: its bolt pierced the skull of the dragon Balerion.',
+      it: 'La regina che serve come Primo Cavaliere. Quando i lord dell’Altopiano hanno citato i draghi di Daenerys, Qyburn ha detto di essere al lavoro su una soluzione, e sotto la Fortezza Rossa ha mostrato a Cersei il suo scorpione: il dardo ha trapassato il teschio del drago Balerion.',
+    },
+  },
+  qybDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy queen', it: 'Regina nemica' },
+    summary: {
+      en: 'The Targaryen queen and her dragons. Qyburn’s spies told him that one of them was wounded by a spear in Meereen, proof that the dragons can be hurt, and he readied a scorpion against them.',
+      it: 'La regina Targaryen e i suoi draghi. Le spie di Qyburn gli hanno riferito che uno di loro è stato ferito da una lancia a Meereen, prova che i draghi si possono ferire, e lui ha preparato uno scorpione contro di loro.',
+    },
+  },
+  qybDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Daenerys Targaryen and her dragons. Qyburn’s spies told him that one of them was wounded by a spear in Meereen, proof that the dragons can be hurt, and he readied a scorpion against them.',
+      it: 'Daenerys Targaryen e i suoi draghi. Le spie di Qyburn gli hanno riferito che uno di loro è stato ferito da una lancia a Meereen, prova che i draghi si possono ferire, e lui ha preparato uno scorpione contro di loro.',
+    },
+  },
+  qybEllaria63: {
+    character: 'ellaria-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Myrcella’s poisoner, brought to King’s Landing in chains by Euron. Qyburn worked out the poison she used. In the cell, after Cersei kissed Tyene with it, Qyburn gagged the girl again and confirmed that she would die, though not when.',
+      it: 'L’avvelenatrice di Myrcella, portata in catene ad Approdo del Re da Euron. Qyburn ha scoperto quale veleno Ellaria aveva usato. Nella cella, dopo che Cersei ha baciato Tyene con quel veleno, Qyburn ha imbavagliato di nuovo la ragazza e ha confermato che sarebbe morta, senza poter dire quando.',
+    },
+  },
+  qybCersei67: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves as Hand. Qyburn helped her arrange the meeting at the Dragonpit, told her when Daenerys’s party arrived, and went there with her.',
+      it: 'La regina che serve come Primo Cavaliere. Qyburn l’ha aiutata a organizzare l’incontro alla Fossa del Drago, le ha annunciato l’arrivo della delegazione di Daenerys, e l’ha accompagnata lì.',
+    },
+  },
+  qybJon67: {
+    character: 'jon-snow',
+    type: { en: 'Daenerys’s ally', it: 'Alleato di Daenerys' },
+    summary: {
+      en: 'Jon Snow, whose party brought a wight to the Dragonpit. Qyburn examined its severed hand with fascination, then Jon took it and showed how fire and dragonglass destroy the dead.',
+      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Qyburn ne ha esaminato affascinato la mano mozzata, poi Jon l’ha presa e ha mostrato come il fuoco e il vetro di drago distruggono i morti.',
+    },
+  },
+  qybJon72: {
+    character: 'jon-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Jon Snow, whose party brought a wight to the Dragonpit. Qyburn examined its severed hand with fascination, then Jon took it and showed how fire and dragonglass destroy the dead.',
+      it: 'Jon Snow. La sua delegazione ha portato un non morto alla Fossa del Drago. Qyburn ne ha esaminato affascinato la mano mozzata, poi Jon l’ha presa e ha mostrato come il fuoco e il vetro di drago distruggono i morti.',
+    },
+  },
+  qybGregor62: {
+    character: 'gregor-clegane',
+    type: { en: 'Subject', it: 'Soggetto' },
+    summary: {
+      en: 'The Mountain, remade by Qyburn’s work into Cersei’s silent guard in her Queensguard.',
+      it: 'La Montagna, trasformata dal lavoro di Qyburn nella guardia silenziosa di Cersei nella Guardia della regina.',
+    },
+  },
+  ellDaenerys62: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen she backs', it: 'Regina che sostiene' },
+    summary: {
+      en: 'The Targaryen queen. At her council on Dragonstone Ellaria urged an attack on King’s Landing, but Daenerys would not lay waste to the city, and told Ellaria to respect her Hand.',
+      it: 'La regina Targaryen. Al suo consiglio a Roccia del Drago Ellaria ha chiesto di attaccare Approdo del Re, ma Daenerys non ha voluto devastare la città, e le ha detto di rispettare il suo Primo Cavaliere.',
+    },
+  },
+  ellTyrion62: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Daenerys’s Hand. When Ellaria mocked his lack of stomach for war, Tyrion answered that her one deed had been to poison his niece Myrcella. She did not deny it, and said she regretted that Oberyn died fighting for him.',
+      it: 'Il Primo Cavaliere di Daenerys. Quando Ellaria lo ha deriso per la sua poca voglia di combattere, Tyrion le ha risposto che l’unica impresa di Ellaria era stata avvelenare Myrcella, la nipote di lui. Lei non lo ha negato, e ha detto di rimpiangere che Oberyn sia morto combattendo per lui.',
+    },
+  },
+  ellYara62: {
+    character: 'asha-greyjoy',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Yara Greyjoy, whose fleet was to carry Ellaria home to Dorne. The two drank and flirted aboard Yara’s ship until Euron’s fleet attacked, and both were taken.',
+      it: 'Yara Greyjoy, la cui flotta doveva riportare Ellaria a Dorne. Le due hanno bevuto e flirtato sulla nave di Yara finché la flotta di Euron non le ha attaccate, e sono state catturate entrambe.',
+    },
+  },
+  ellEuron62: {
+    character: 'euron-greyjoy',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Yara’s uncle. His fleet fell on theirs by night, and Euron killed Obara and one of her sisters. When his men overpowered Ellaria below decks, she asked for a quick death, but they took her prisoner.',
+      it: 'Lo zio di Yara. Di notte la sua flotta ha attaccato la loro, ed Euron ha ucciso Obara e una delle sorelle di lei. Quando i suoi uomini hanno sopraffatto Ellaria sottocoperta, lei ha chiesto una morte rapida, ma l’hanno fatta prigioniera.',
+    },
+  },
+  ellObara62: {
+    character: 'obara-sand',
+    type: { en: 'Oberyn’s daughter', it: 'Figlia di Oberyn' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, sailing with Ellaria on Yara’s fleet. When Euron’s men boarded, Obara fought Euron, and he killed her with her own spear.',
+      it: 'La figlia maggiore di Oberyn, in viaggio con Ellaria sulla flotta di Yara. Quando gli uomini di Euron sono saliti a bordo, Obara ha affrontato Euron, e lui l’ha uccisa con la sua stessa lancia.',
+    },
+  },
+  ellCersei63: {
+    character: 'cersei-lannister',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The queen, whose daughter Myrcella Ellaria poisoned. In the throne room Ellaria spat at her feet. In the cell, where Ellaria and her daughter were chained to opposite walls, Cersei kissed Tyene with the same poison, and said Ellaria would be kept alive to watch her die.',
+      it: 'La regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove Ellaria e la figlia erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardare morire la figlia.',
+    },
+  },
+  ellCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Cersei, then queen, whose daughter Myrcella Ellaria poisoned. In the throne room Ellaria spat at her feet. In the cell, where Ellaria and her daughter were chained to opposite walls, Cersei kissed Tyene with the same poison, and said Ellaria would be kept alive to watch her die.',
+      it: 'Cersei, allora regina, la cui figlia Myrcella è stata avvelenata da Ellaria. Nella sala del trono Ellaria le ha sputato ai piedi. Nella cella, dove Ellaria e la figlia erano incatenate a pareti opposte, Cersei ha baciato Tyene con lo stesso veleno, e ha detto che Ellaria sarebbe stata tenuta in vita per guardare morire la figlia.',
+    },
+  },
+  ellTyene63: {
+    character: 'tyene-sand',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'Her daughter by Oberyn, taken with her at sea. Cersei poisoned Tyene with a kiss and left the two chained to opposite walls of their cell, too far apart to touch.',
+      it: 'La figlia avuta da Oberyn, catturata con lei in mare. Cersei ha avvelenato Tyene con un bacio e le ha lasciate incatenate alle pareti opposte della cella, troppo lontane per toccarsi.',
+    },
+  },
+  ellEuron63: {
+    character: 'euron-greyjoy',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Yara’s uncle. His men took Ellaria at sea, and Euron paraded her through King’s Landing, pelted by the crowd, then gave her to Cersei as a gift.',
+      it: 'Lo zio di Yara. I suoi uomini hanno catturato Ellaria in mare, ed Euron l’ha fatta sfilare per Approdo del Re, bersagliata dalla folla, poi l’ha data in dono a Cersei.',
+    },
+  },
+  ellGregor63: {
+    character: 'gregor-clegane',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The Mountain, who killed Oberyn and by then guarded Cersei. Ellaria was horrified at the sight of him in the throne room. In the cell Cersei recalled how he crushed Oberyn’s skull, and said she had thought of having him crush Ellaria’s the same way.',
+      it: 'La Montagna, che ha ucciso Oberyn e allora faceva da guardia a Cersei. Nella sala del trono Ellaria è rimasta inorridita alla sua vista. Nella cella Cersei ha ricordato come lui aveva schiacciato il cranio di Oberyn, e ha detto di aver pensato di fargli schiacciare allo stesso modo quello di Ellaria.',
+    },
+  },
+  ellYara63: {
+    character: 'asha-greyjoy',
+    type: { en: 'Captured with her', it: 'Catturata con lei' },
+    summary: {
+      en: 'Yara Greyjoy, taken with her at sea and paraded with her in chains through King’s Landing.',
+      it: 'Yara Greyjoy, catturata con lei in mare e fatta sfilare con lei in catene per Approdo del Re.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 /**
@@ -6370,7 +6825,15 @@ const beyond7 = {
     type: { en: 'Woman he admires', it: 'Donna che ammira' },
     summary: {
       en: 'Sansa’s sworn sword. At Winterfell Tormund flirts with her while she spars with Podrick.',
-      it: 'La spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre si allena con Podrick.',
+      it: 'La spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre lei si allena con Podrick.',
+    },
+  },
+  toBrienne73: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he admires', it: 'Donna che ammira' },
+    summary: {
+      en: 'Brienne, then Sansa’s sworn sword. At Winterfell Tormund flirts with her while she spars with Podrick.',
+      it: 'Brienne, allora spada giurata di Sansa. A Grande Inverno Tormund flirta con lei mentre lei si allena con Podrick.',
     },
   },
   toJon65: {
@@ -6405,6 +6868,14 @@ const beyond7 = {
       it: 'Jon, che oltre la Barriera gli racconta che Daenerys vuole che Jon pieghi il ginocchio. Tormund lo avverte che l’orgoglio è costato troppe vite a Mance e al popolo libero.',
     },
   },
+  toJon68: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Jon, who tells him beyond the Wall that Daenerys wants Jon to bend the knee. Tormund warns that pride cost Mance and the free folk too many lives.',
+      it: 'Jon, che oltre la Barriera gli racconta che Daenerys vuole che Jon pieghi il ginocchio. Tormund lo avverte che l’orgoglio è costato troppe vite a Mance e al popolo libero.',
+    },
+  },
   toSandor66: {
     character: 'sandor-clegane',
     type: { en: 'Companion', it: 'Compagno' },
@@ -6429,12 +6900,279 @@ const beyond7 = {
       it: 'Il lord della Fratellanza, che ha dato la caccia al non morto con lui. In cima alla Barriera al Forte Orientale vedono arrivare i morti, e Viserion, cavalcato dal Re della Notte, abbattere un tratto della Barriera.',
     },
   },
+  toBeric70: {
+    character: 'beric-dondarrion',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Beric Dondarrion, who led the Brotherhood and hunted the wight with him. On top of the Wall at Eastwatch they see the dead arrive, and Viserion, ridden by the Night King, bring down part of the Wall.',
+      it: 'Beric Dondarrion, che guidava la Fratellanza e ha dato la caccia al non morto con lui. In cima alla Barriera al Forte Orientale vedono arrivare i morti, e Viserion, cavalcato dal Re della Notte, abbattere un tratto della Barriera.',
+    },
+  },
   toNightKing67: {
     character: 'night-king',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'The leader of the White Walkers, whom Tormund saw at Hardhome. He comes to Eastwatch on the dead dragon Viserion, whose fire brings down part of the Wall. Tormund shouts for everyone to run.',
       it: 'Il capo degli Estranei, che Tormund ha visto ad Aspra Dimora. Arriva al Forte Orientale in groppa al drago morto Viserion, il cui fuoco abbatte un tratto della Barriera. Tormund grida a tutti di scappare.',
+    },
+  },
+  toNightKing70: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'He led the White Walkers, and Tormund saw him at Hardhome. He comes to Eastwatch on the dead dragon Viserion, whose fire brings down part of the Wall. Tormund shouts for everyone to run.',
+      it: 'Guidava gli Estranei, e Tormund lo ha visto ad Aspra Dimora. Arriva al Forte Orientale in groppa al drago morto Viserion, il cui fuoco abbatte un tratto della Barriera. Tormund grida a tutti di scappare.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 8, King's Landing (#2650): Qyburn's season-8 snapshots, the show's
+ * alone, from "Winterfell" (68) to "The Bells" (72), where the Mountain kills
+ * him; chapter 344 only orders each entry. Every fact is from the Game of
+ * Thrones Wiki's synopses of "Winterfell" (68), "The Last of the Starks" (71)
+ * and "The Bells" (72), read through its API. A card that replaces one of
+ * #2634's keeps that card's opening words and type.
+ */
+const kingsLanding8 = {
+  // "Winterfell" (68): Qyburn brings Bronn Cersei's commission, a wagon of
+  // gold and Joffrey's crossbow, to kill Tyrion and Jaime.
+  qybBronn68: {
+    character: 'bronn',
+    type: { en: 'Sellsword he hired', it: 'Mercenario da lui ingaggiato' },
+    summary: {
+      en: 'The sellsword, whom Qyburn found with three women. On Cersei’s behalf Qyburn offered him the gold, castle and wife he had once been promised, paid him in advance with a wagon of gold, and gave him Joffrey’s crossbow: Bronn was to kill Tyrion and Jaime if they survived the war against the dead.',
+      it: 'Il mercenario, che Qyburn ha trovato con tre donne. A nome di Cersei, Qyburn gli ha offerto l’oro, il castello e la moglie che gli erano stati promessi, lo ha pagato in anticipo con un carro d’oro e gli ha consegnato la balestra di Joffrey: Bronn doveva uccidere Tyrion e Jaime, se fossero sopravvissuti alla guerra contro i morti.',
+    },
+  },
+  // "The Last of the Starks" (71), "At the gates of King's Landing".
+  qybTyrion71: {
+    character: 'tyrion-lannister',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Tyrion Lannister, who came to the gates of King’s Landing to demand Cersei’s surrender. Qyburn went out alone to meet him and asked for Daenerys’s surrender instead, pointing to the city’s new defences. Tyrion walked past him to plead with Cersei herself.',
+      it: 'Tyrion Lannister, venuto alle porte di Approdo del Re a chiedere la resa di Cersei. Qyburn è uscito da solo a incontrarlo e ha chiesto invece la resa di Daenerys, indicando le nuove difese della città. Tyrion lo ha superato per supplicare direttamente Cersei.',
+    },
+  },
+  // "The Last of the Starks" (71): from the Red Keep they watch the refugees
+  // fill the city, Cersei's shields. "The Bells" (72): Qyburn convinces her
+  // that all is lost and leads her out with her Queensguard. #2634's card at
+  // 72 opened "The queen he served as Hand"; this one keeps those words and
+  // its type.
+  qybCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen he served as Hand. From the Red Keep he watched with her as refugees filled the city, her shields against Daenerys. As the city burned he convinced Cersei that all was lost and led her out with her guards, until the Mountain killed him.',
+      it: 'La regina che serviva come Primo Cavaliere. Dalla Fortezza Rossa Qyburn ha guardato con lei i profughi riempire la città, scudi di Cersei contro Daenerys. Mentre la città bruciava Qyburn ha convinto Cersei che era tutto perduto e l’ha condotta fuori con le sue guardie, finché la Montagna non ha ucciso Qyburn.',
+    },
+  },
+  // "The Bells" (72): Sandor's taunts break Cersei's and Qyburn's control of
+  // Gregor; when Qyburn repeats her order, Gregor smashes his head against a
+  // wall.
+  qybGregor72: {
+    character: 'gregor-clegane',
+    type: { en: 'Subject', it: 'Soggetto' },
+    summary: {
+      en: 'The Mountain, remade by Qyburn’s work into Cersei’s silent guard. In the Red Keep Sandor’s taunts broke the hold Cersei and Qyburn had on Gregor, and Gregor defied Cersei’s order to protect her. When Qyburn repeated it, the Mountain smashed Qyburn’s head against a wall.',
+      it: 'La Montagna, trasformata dal lavoro di Qyburn nella guardia silenziosa di Cersei. Nella Fortezza Rossa le provocazioni di Sandor hanno spezzato il controllo che Cersei e Qyburn avevano su Gregor, e Gregor non ha obbedito all’ordine di proteggere Cersei. Quando Qyburn lo ha ripetuto, la Montagna ha fracassato la testa di Qyburn contro un muro.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 8, Winterfell before the battle (#2642): the season-8 snapshots of
+ * the group's returning characters, from "Winterfell" (68) and "A Knight of
+ * the Seven Kingdoms" (69). The show only; chapter 344, the books' last, only
+ * orders each entry. Every fact is from the Game of Thrones Wiki's synopses of
+ * the two episodes; the inventory is
+ * docs/content-provenance/game-of-thrones-season-8-winterfell.md. Each card is
+ * worded to stay true through "The Iron Throne" (73).
+ */
+const winterfell8 = {
+  greMissandei69: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Daenerys’s interpreter. Before he sailed for Casterly Rock he told her that she was his one weakness. At Winterfell, where the Northerners were hostile to her, he promised to take her home to Naath once the war was done, and to have the Unsullied protect her people.',
+      it: 'L’interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le ha detto che lei era la sua unica debolezza. A Grande Inverno, dove gli uomini del Nord le erano ostili, le ha promesso di riportarla a Naath a guerra finita, e di far proteggere la sua gente dagli Immacolati.',
+    },
+  },
+  misGreyWorm69: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'Grey Worm, the Unsullied commander. At Winterfell, where the Northerners were hostile to her, he asked whether she wanted to stay in Westeros. She said she would like to see the beaches of Naath again, and he promised to take her there once the war was done. Before the battle she kissed him goodbye.',
+      it: 'Verme Grigio, il comandante degli Immacolati. A Grande Inverno, dove gli uomini del Nord le erano ostili, Verme Grigio le ha chiesto se voleva restare a Westeros. Missandei ha risposto che le sarebbe piaciuto rivedere le spiagge di Naath, e lui ha promesso di portarla lì a guerra finita. Prima della battaglia lei lo ha salutato con un bacio.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Season 8, the road south and the fall (#2654): the snapshots of Grey Worm
+ * and Missandei at "The Last of the Starks" (71) and "The Bells" (72). The
+ * show only; chapter 344, the books' last, only orders each entry. Every fact
+ * is from the Game of Thrones Wiki's synopses of the two episodes; the
+ * inventory is docs/content-provenance/game-of-thrones-season-8-road-south.md.
+ * Each card is worded to stay true through "The Iron Throne" (73). Missandei
+ * dies at 71, so her cards are in the past tense. A card that replaces one of
+ * the season-8 sweep's (#2634) keeps its id, opening words and type.
+ */
+const roadSouth8 = {
+  // "The Last of the Starks" (71): they hold hands as Dragonstone comes into
+  // view; in the ambush he urges her to the skiff, and they are separated;
+  // at the gates Gregor beheads her. Replaces #2634's card of the same id,
+  // keeping its opening words and type.
+  greMissandei71: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Missandei, then Daenerys’s interpreter. Before he sailed for Casterly Rock he told her that she was his one weakness, and at Winterfell he promised to take her home to Naath. Off Dragonstone, when Euron’s fleet attacked, he urged her to flee in a skiff, and they were separated. Grey Worm was there when Cersei had her beheaded at the gates of King’s Landing.',
+      it: 'Missandei, allora interprete di Daenerys. Prima di salpare per Castel Granito Verme Grigio le ha detto che lei era la sua unica debolezza, e a Grande Inverno le ha promesso di riportarla a Naath. Al largo di Roccia del Drago, quando la flotta di Euron ha attaccato, Verme Grigio l’ha esortata a fuggire su una scialuppa, e i due sono stati separati. Verme Grigio era presente quando Cersei l’ha fatta decapitare alle porte di Approdo del Re.',
+    },
+  },
+  // "The Last of the Starks" (71): Euron's fleet ambushes Daenerys's off
+  // Dragonstone, and takes Missandei.
+  greEuron71: {
+    character: 'euron-greyjoy',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Euron Greyjoy, whose fleet came up behind the Unsullied at Casterly Rock and burned their ships. Off Dragonstone the same fleet ambushed Daenerys’s, killed Rhaegal and took Missandei captive.',
+      it: 'Euron Greyjoy, la cui flotta ha sorpreso alle spalle gli Immacolati a Castel Granito e ha dato fuoco alle loro navi. Al largo di Roccia del Drago la stessa flotta ha teso un agguato a quella di Daenerys, ha ucciso Rhaegal e ha catturato Missandei.',
+    },
+  },
+  // "The Last of the Starks" (71), "At the gates of King's Landing".
+  greCersei71: {
+    character: 'cersei-lannister',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Cersei Lannister, who held Missandei captive. At the gates of King’s Landing she let Missandei say her last words, then had the Mountain behead her.',
+      it: 'Cersei Lannister, che teneva prigioniera Missandei. Alle porte di Approdo del Re ha concesso a Missandei le ultime parole, poi l’ha fatta decapitare dalla Montagna.',
+    },
+  },
+  // "The Bells" (72): Cersei and Euron die; the same scenes, retyped.
+  greCersei72: {
+    character: 'cersei-lannister',
+    type: { en: 'Late enemy', it: 'Nemica defunta' },
+    summary: {
+      en: 'Cersei Lannister, who held Missandei captive. At the gates of King’s Landing she let Missandei say her last words, then had the Mountain behead her.',
+      it: 'Cersei Lannister, che teneva prigioniera Missandei. Alle porte di Approdo del Re ha concesso a Missandei le ultime parole, poi l’ha fatta decapitare dalla Montagna.',
+    },
+  },
+  greEuron72: {
+    character: 'euron-greyjoy',
+    type: { en: 'Late enemy', it: 'Nemico defunto' },
+    summary: {
+      en: 'Euron Greyjoy, whose fleet came up behind the Unsullied at Casterly Rock and burned their ships. Off Dragonstone the same fleet ambushed Daenerys’s, killed Rhaegal and took Missandei captive.',
+      it: 'Euron Greyjoy, la cui flotta ha sorpreso alle spalle gli Immacolati a Castel Granito e ha dato fuoco alle loro navi. Al largo di Roccia del Drago la stessa flotta ha teso un agguato a quella di Daenerys, ha ucciso Rhaegal e ha catturato Missandei.',
+    },
+  },
+  // "The Bells" (72): Grey Worm and his men arrest Varys; at King's Landing
+  // the army charges through the broken gates, and after the bells Grey Worm
+  // kills the Lannister captain who surrendered. #2634's card at 73 opens
+  // "The queen he served".
+  greDaenerys72: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen he serves. On Dragonstone Grey Worm arrested Varys, and Daenerys had Varys burned. At King’s Landing Grey Worm charged with the army through the broken gates. When the bells rang in surrender, Daenerys burned the city, and Grey Worm killed a Lannister captain who had laid down his arms, starting the slaughter of the soldiers who had surrendered.',
+      it: 'La regina che serve. A Roccia del Drago Verme Grigio ha arrestato Varys, e Daenerys ha fatto bruciare Varys. Ad Approdo del Re Verme Grigio è entrato con l’esercito dalle porte abbattute. Quando le campane hanno suonato la resa, Daenerys ha bruciato la città, e Verme Grigio ha ucciso un capitano Lannister che aveva deposto le armi, dando inizio al massacro dei soldati che si erano arresi.',
+    },
+  },
+  // "The Last of the Starks" (71).
+  misGreyWorm71: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'Grey Worm, the Unsullied commander. At Winterfell he promised to take her home to Naath once the war was done. As they sailed to Dragonstone they held hands; when Euron’s fleet attacked, Grey Worm urged her to flee in a skiff, and they were separated.',
+      it: 'Verme Grigio, il comandante degli Immacolati. A Grande Inverno le ha promesso di riportarla a Naath a guerra finita. Durante la navigazione verso Roccia del Drago si sono tenuti per mano; quando la flotta di Euron ha attaccato, Verme Grigio l’ha esortata a fuggire su una scialuppa, e i due sono stati separati.',
+    },
+  },
+  // "The Last of the Starks" (71), "After the ambush" and "At the gates of
+  // King's Landing": her one word is the episode's.
+  misCersei71: {
+    character: 'cersei-lannister',
+    type: {
+      en: 'Woman who had her killed',
+      it: 'Donna che l’ha fatta uccidere',
+    },
+    summary: {
+      en: 'Cersei Lannister. Taken captive in Euron’s ambush off Dragonstone, Missandei was brought before Cersei in chains. At the gates of King’s Landing Cersei told her to say her last words; Missandei cried “Dracarys”, and at Cersei’s nod the Mountain beheaded her.',
+      it: 'Cersei Lannister. Catturata nell’agguato di Euron al largo di Roccia del Drago, Missandei è stata portata in catene davanti a Cersei. Alle porte di Approdo del Re Cersei le ha concesso le ultime parole; Missandei ha gridato “Dracarys”, e a un cenno di Cersei la Montagna l’ha decapitata.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Season 8, the aftermath (#2658): the snapshots of Grey Worm and Tormund at
+ * "The Iron Throne" (73), the show's last episode. The show only; chapter
+ * 344, the books' last, only orders each entry. Every fact is from the Game
+ * of Thrones Wiki's synopsis of the episode (revision 742992); earlier facts
+ * a card repeats come from the cards it replaces. The inventory is
+ * docs/content-provenance/game-of-thrones-season-8-aftermath.md. Daenerys
+ * dies here and Missandei at 71, so no card gives them a living title.
+ */
+const aftermath8 = {
+  // "Queen of the ashes": Grey Worm executes the prisoners on Daenerys's
+  // orders and is named Master of War; "The Great Council": he demands
+  // justice for her. Replaces `dragonstone7.greDaenerys73`.
+  greDaenerys73: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
+    summary: {
+      en: 'The queen he served. After the sack of King’s Landing, Grey Worm executed the Lannister prisoners on her orders, and Daenerys named him commander of all her forces and Master of War. When Jon killed her, Grey Worm demanded justice for her at the Dragonpit.',
+      it: 'La regina che serviva. Dopo il sacco di Approdo del Re, Verme Grigio ha giustiziato i prigionieri Lannister per ordine di Daenerys, e Daenerys lo ha nominato comandante di tutte le sue forze e maestro della guerra. Quando Jon ha ucciso Daenerys, alla Fossa del Drago Verme Grigio ha chiesto giustizia per lei.',
+    },
+  },
+  // "Queen of the ashes": Jon tries to stop the executions; "The Great
+  // Council": the Unsullied hold Jon, and Grey Worm insists he cannot go
+  // free; "A dream of spring": their eyes meet at the harbour as Grey Worm
+  // sails for Naath.
+  greJon73: {
+    character: 'jon-snow',
+    type: {
+      en: 'Man who killed his queen',
+      it: 'Uomo che ha ucciso la sua regina',
+    },
+    summary: {
+      en: 'Jon Snow. Jon tried to stop Grey Worm from executing the Lannister prisoners, and the Unsullied turned their spears on Jon. After Jon killed Daenerys, the Unsullied held him prisoner, and Grey Worm insisted that Jon could not go free. King Bran sent Jon to the Night’s Watch instead. At the harbour Jon’s and Grey Worm’s eyes met, before Grey Worm sailed for Naath.',
+      it: 'Jon Snow. Jon ha cercato di impedire a Verme Grigio di giustiziare i prigionieri Lannister, e gli Immacolati hanno puntato le lance contro Jon. Dopo che Jon ha ucciso Daenerys, gli Immacolati lo hanno tenuto prigioniero, e Verme Grigio ha insistito sul fatto che Jon non poteva essere lasciato libero. Re Bran ha invece mandato Jon ai Guardiani della notte. Al porto gli sguardi di Jon e di Verme Grigio si sono incrociati, prima che Verme Grigio salpasse per Naath.',
+    },
+  },
+  // "Queen of the ashes": the Unsullied lead Tyrion away; "The Great
+  // Council": Grey Worm brings him to the Dragonpit, and objects when Bran
+  // names him Hand. Replaces `dragonstone7.greTyrion73`.
+  greTyrion73: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand of the Queen',
+      it: 'Ex Primo Cavaliere della regina',
+    },
+    summary: {
+      en: 'Tyrion, then the queen’s Hand. When Tyrion resigned, the Unsullied led him away, and weeks later Grey Worm brought Tyrion, still a prisoner, to the Dragonpit. When King Bran named Tyrion his Hand, Grey Worm objected that Tyrion was a criminal who deserved justice.',
+      it: 'Tyrion, allora Primo Cavaliere della regina. Quando Tyrion si è dimesso, gli Immacolati lo hanno portato via, e settimane dopo Verme Grigio lo ha scortato, ancora prigioniero, alla Fossa del Drago. Quando re Bran ha nominato Tyrion suo Primo Cavaliere, Verme Grigio ha obiettato che Tyrion era un criminale e meritava giustizia.',
+    },
+  },
+  // "A dream of spring": Grey Worm sails with the Unsullied to Naath, keeping
+  // his promise to protect Missandei's people. Earlier facts from
+  // `roadSouth8.greMissandei71`.
+  greMissandei73: {
+    character: 'missandei',
+    type: { en: 'Late beloved', it: 'Amata defunta' },
+    summary: {
+      en: 'Missandei, then Daenerys’s interpreter. At Winterfell he promised to take her home to Naath. Off Dragonstone they were separated when Euron’s fleet attacked, and Grey Worm was there when Cersei had her beheaded at the gates of King’s Landing. After Daenerys’s death Grey Worm sailed with the Unsullied for Naath, to protect Missandei’s people.',
+      it: 'Missandei, allora interprete di Daenerys. A Grande Inverno Verme Grigio le ha promesso di riportarla a Naath. Al largo di Roccia del Drago i due sono stati separati quando la flotta di Euron ha attaccato, e Verme Grigio era presente quando Cersei ha fatto decapitare Missandei alle porte di Approdo del Re. Dopo la morte di Daenerys Verme Grigio è salpato con gli Immacolati per Naath, per proteggere il popolo di Missandei.',
+    },
+  },
+  // "A dream of spring": Jon reaches Castle Black, where Tormund is on the
+  // walls, and the two lead the free folk beyond the Wall. Replaces
+  // `beyond7.toJon68` from 73.
+  toJon73: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Jon Snow, who once led the Night’s Watch. Sent back to the Watch, Jon reached Castle Black, where Tormund was on the walls. Jon and Tormund led the free folk out through the gate and north, beyond the Wall.',
+      it: 'Jon Snow, un tempo lord comandante dei Guardiani della notte. Rimandato ai Guardiani, Jon è arrivato a Castello Nero, dove Tormund era sulle mura. Jon e Tormund hanno guidato insieme il popolo libero fuori dal cancello e a nord, oltre la Barriera.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -6660,6 +7398,49 @@ export const season3Relationships = {
         dragonstone7.misDavos64,
         dragonstone7.misDaenerys62,
         meereen6.misTyrion60,
+      ],
+    },
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.misGreyWorm64,
+        dragonstone7.misJon68,
+        dragonstone7.misDavos64,
+        dragonstone7.misDaenerys62,
+        meereen6.misTyrion60,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Grey Worm
+    // promises to take Missandei home to Naath.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.misGreyWorm69,
+        dragonstone7.misJon68,
+        dragonstone7.misDavos64,
+        dragonstone7.misDaenerys62,
+        meereen6.misTyrion60,
+      ],
+    },
+    // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed;
+    // her death snapshot keeps her cards, reworded to stay true through 73.
+    // #2654: the ambush, and Cersei. Jon leaves the page for the five-card cap.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        roadSouth8.misGreyWorm71,
+        roadSouth8.misCersei71,
+        dragonstone7.misDavos71,
+        dragonstone7.misDaenerys71,
+        dragonstone7.misTyrion71,
       ],
     },
     {
@@ -6944,6 +7725,65 @@ export const season3Relationships = {
         meereen6.greDaario60,
       ],
     },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Grey Worm
+    // promises to take Missandei home to Naath.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greTyrion63,
+        dragonstone7.greEuron63,
+        winterfell8.greMissandei69,
+        dragonstone7.greDaenerys62,
+        meereen6.greDaario60,
+      ],
+    },
+    // Season 8 (#2634), "The Last of the Starks" (71): Missandei is executed.
+    // #2654: Euron's fleet takes her, and Cersei has her beheaded. Daario
+    // leaves the page for the five-card cap.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greTyrion63,
+        roadSouth8.greEuron71,
+        roadSouth8.greMissandei71,
+        dragonstone7.greDaenerys62,
+        roadSouth8.greCersei71,
+      ],
+    },
+    // Season 8, the road south (#2654), "The Bells" (72): Grey Worm arrests
+    // Varys, and the sack of King's Landing.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dragonstone7.greTyrion63,
+        roadSouth8.greEuron72,
+        roadSouth8.greMissandei71,
+        roadSouth8.greDaenerys72,
+        roadSouth8.greCersei72,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies, and Tyrion
+    // resigns as her Hand. The aftermath (#2658): Grey Worm executes the
+    // prisoners, holds Jon and Tyrion, and sails for Naath. Built on the page
+    // at 72; Euron leaves it for the five-card cap.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        aftermath8.greDaenerys73,
+        aftermath8.greJon73,
+        aftermath8.greTyrion73,
+        aftermath8.greMissandei73,
+        roadSouth8.greCersei72,
+      ],
+    },
     {
       episode: 55,
       chapter: 302,
@@ -7011,6 +7851,30 @@ export const season3Relationships = {
         essos.graMissandei,
       ],
     },
+    // Season 8 (#2692), "The Last of the Starks" (71): Missandei dies.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.graDaenerys59,
+        meereen6.graGreyWorm59,
+        meereen6.graTyrion54,
+        essos.graMissandei71,
+      ],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.graDaenerys73,
+        meereen6.graGreyWorm59,
+        meereen6.graTyrion73,
+        essos.graMissandei71,
+      ],
+    },
     // The books: Dance tells nothing of him, so an opening at 272 only
     // moves the queen out of her camp outside Yunkai.
     {
@@ -7031,6 +7895,30 @@ export const season3Relationships = {
         essos.merDaenerysShow,
         essos.merDaario,
         essos.merMissandei,
+        essos.merGreyWorm,
+      ],
+    },
+    // Season 8 (#2692), "The Last of the Starks" (71): Missandei dies.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        essos.merDaenerysShow,
+        essos.merDaario,
+        essos.merMissandei71,
+        essos.merGreyWorm,
+      ],
+    },
+    // Older stale cards (#2732), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        essos.merDaenerys73,
+        essos.merDaario,
+        essos.merMissandei71,
         essos.merGreyWorm,
       ],
     },
@@ -7281,6 +8169,19 @@ export const season3Relationships = {
       value: [
         meereen6.daaDaenerys60,
         meereen6.daaTyrion60,
+        meereen6.daaGreyWorm60,
+        meereen6.daaJorah55,
+      ],
+    },
+    // Season 8 (#2692), "The Iron Throne" (73): Daenerys dies, and Tyrion is no
+    // longer her Hand.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.daaDaenerys73,
+        meereen6.daaTyrion73,
         meereen6.daaGreyWorm60,
         meereen6.daaJorah55,
       ],
@@ -7702,6 +8603,20 @@ export const season3Relationships = {
         riverlands.rosTalisa,
       ],
     },
+    // Season 8 (#2692), "The Iron Throne" (73): Edmure, freed, sits on the
+    // Dragonpit council.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.rosEdmure73,
+        riverlands6.rosWalder60,
+        riverlands.rosRobbShow,
+        riverlands.rosCatelynShow,
+        riverlands.rosTalisa,
+      ],
+    },
   ],
   // Books only: Catelyn VI (193) and VII (195).
   'ryman-frey': [
@@ -7805,7 +8720,7 @@ export const season3Relationships = {
         kingsLanding.oleCerseiBride,
         kingsLanding.oleLorasBetrothed,
         kingsLanding.oleTyrion,
-        kingsLanding.oleSansaMatch,
+        kingsLanding.oleSansaMatch26,
       ],
     },
     {
@@ -8059,9 +8974,36 @@ export const season3Relationships = {
         kingsLanding6.oleMargaery60,
       ],
     },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.oleJaime63,
+        south7.oleJoffrey63,
+        south7.oleCersei72,
+        south7.oleDaenerys62,
+        kingsLanding6.oleMargaery60,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Daenerys dies.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        south7.oleJaime63,
+        south7.oleJoffrey63,
+        south7.oleCersei72,
+        south7.oleDaenerys73,
+        kingsLanding6.oleMargaery60,
+      ],
+    },
   ],
-  // Books only: Sansa I (150), Sansa II (160, the cousins' ranks) and
-  // Sansa III (172, the wedding feast). Episodes only order them.
+  // Books only: Sansa I (150), Sansa II (160, the cousins' ranks), Sansa
+  // III (172, the wedding feast) and Tyrion VIII (204, Joffrey's death).
+  // Episodes only order them.
   'megga-tyrell': [
     ...COUSINS_BEFORE_THE_WEDDING,
     {
@@ -8070,6 +9012,20 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         kingsLanding.cousinMargaery,
+        kingsLanding.cousinSansaSnubbed,
+        kingsLanding.megElinor,
+        kingsLanding.megTommen,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion VIII (204): Joffrey dies at his
+    // wedding feast. Episode 32 only orders the entry; the page copies the
+    // one before, one card swapped.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding.cousinMargaery204,
         kingsLanding.cousinSansaSnubbed,
         kingsLanding.megElinor,
         kingsLanding.megTommen,
@@ -8084,6 +9040,19 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         kingsLanding.cousinMargaery,
+        kingsLanding.cousinSansaSnubbed,
+        kingsLanding.megElinor,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion VIII (204): Joffrey dies at his
+    // wedding feast. Episode 32 only orders the entry; the page copies the
+    // one before, one card swapped.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding.cousinMargaery204,
         kingsLanding.cousinSansaSnubbed,
         kingsLanding.megElinor,
       ],
@@ -8113,6 +9082,20 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         kingsLanding.cousinMargaery,
+        kingsLanding.cousinSansaSnubbed,
+        kingsLanding.eliMegga,
+        kingsLanding.eliAlla,
+      ],
+    },
+    // Older stale cards (#2720), Tyrion VIII (204): Joffrey dies at his
+    // wedding feast. Episode 32 only orders the entry; the page copies the
+    // one before, one card swapped.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding.cousinMargaery204,
         kingsLanding.cousinSansaSnubbed,
         kingsLanding.eliMegga,
         kingsLanding.eliAlla,
@@ -8228,6 +9211,19 @@ export const season3Relationships = {
         dorne4.obeCerseiChampion,
       ],
     },
+    // Season 8 (#2692), "The Bells" (72): Cersei dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne4.obeGregorKiller,
+        dorne4.obeTyrionFought,
+        dorne4.obeEllariaWatched,
+        dorne4.obeTywinBlamed,
+        dorne4.obeCersei72,
+      ],
+    },
   ],
   // Tyrion V (182); episode 32, her show gate, only orders the entry.
   'ellaria-sand': [
@@ -8331,7 +9327,7 @@ export const season3Relationships = {
       source: 'episode',
       value: [
         dorne5.ellMyrcella50,
-        dorne5.ellDoran49,
+        dorne5.ellDoran50,
         dorne5.ellJaime49,
         dorne5.ellObara49,
         dorne4.ellOberynKilled,
@@ -8362,6 +9358,45 @@ export const season3Relationships = {
         dorne6.ellObara51,
         dorne6.ellDoran51,
         dorne6.ellTrystane51,
+      ],
+    },
+    // Stage 7, King's Landing (#2614), the show: "Stormborn" (62) and "The
+    // Queen's Justice" (63), her last scene.
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.ellDaenerys62,
+        kingsLanding7.ellTyrion62,
+        kingsLanding7.ellYara62,
+        kingsLanding7.ellEuron62,
+        kingsLanding7.ellObara62,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.ellCersei63,
+        kingsLanding7.ellTyene63,
+        kingsLanding7.ellEuron63,
+        kingsLanding7.ellGregor63,
+        kingsLanding7.ellYara63,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Cersei dies in the Red Keep.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.ellCersei72,
+        kingsLanding7.ellTyene63,
+        kingsLanding7.ellEuron63,
+        kingsLanding7.ellGregor63,
+        kingsLanding7.ellYara63,
       ],
     },
     {
@@ -8949,6 +9984,49 @@ export const season3Relationships = {
         beyond7.toBrienne61,
       ],
     },
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toBeric67,
+        beyond7.toNightKing67,
+        beyond7.toSandor66,
+        beyond7.toJon68,
+        beyond7.toBrienne61,
+      ],
+    },
+    // Season 8 (#2634), "The Long Night" (70): Beric dies saving Arya, and the
+    // Night King is destroyed.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond7.toBeric70,
+        beyond7.toNightKing70,
+        beyond7.toSandor66,
+        beyond7.toJon68,
+        beyond7.toBrienne61,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Brienne leads Bran’s
+    // Kingsguard. The aftermath (#2658): Tormund and Jon lead the free folk
+    // beyond the Wall.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        aftermath8.toJon73,
+        beyond7.toBeric70,
+        beyond7.toNightKing70,
+        beyond7.toSandor66,
+        beyond7.toBrienne73,
+      ],
+    },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
     // made true for the whole stretch before the next snapshot.
     {
@@ -8981,7 +10059,7 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         wall6.toJon272,
-        wall6.toMance272,
+        wall6.toMance272B303,
         wall6.toStannis272,
         wall4.toYgritte199,
       ],
@@ -9051,6 +10129,13 @@ export const season3Relationships = {
       source: 'episode',
       value: [wall.orJon29, wall.orTormund29, wall.orYgritte29, wall.orMance29],
     },
+    // Older stale cards (#2716), the show’s, "The Wars to Come" (41): Mance dies.
+    {
+      episode: 41,
+      chapter: 344,
+      source: 'episode',
+      value: [wall.orJon29, wall.orTormund29, wall.orYgritte29, wall.orMance41],
+    },
     {
       episode: 22,
       chapter: 151,
@@ -9114,6 +10199,34 @@ export const season3Relationships = {
         wall.styManceFist,
       ],
     },
+    // Older stale cards (#2719), Jon III (282): Mance burns, as the books tell
+    // it there. Episode 52 only orders the entry.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall4.stJon199,
+        wall4.stNoye199,
+        wall4.stYgritte199,
+        wall.styJarlDead,
+        wall.styManceFistB282,
+      ],
+    },
+    // Older stale cards (#2719), Melisandre I (303): Mance is alive, no longer
+    // king. Episode 55 only orders the entry.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall4.stJon199,
+        wall4.stNoye199,
+        wall4.stYgritte199,
+        wall.styJarlDead,
+        wall.styManceFistB282B303,
+      ],
+    },
   ],
   // Books only: Jon I (151).
   'dalla': [
@@ -9136,6 +10249,14 @@ export const season3Relationships = {
       chapter: 219,
       source: 'chapter',
       value: [wall4.dlMance219, wall4.dlVal219, wall4.dlGilly219],
+    },
+    // Older stale cards (#2719), Jon III (282): Mance burns, as the books tell
+    // it there. Episode 52 only orders the entry.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [wall4.dlMance219B282, wall4.dlVal219, wall4.dlGilly219],
     },
   ],
   // Books only: Jon I (151), and Jarl in the past tense from his fall in Jon
@@ -9270,6 +10391,32 @@ export const season3Relationships = {
         wall.jarManceDead,
       ],
     },
+    // Older stale cards (#2719), Jon III (282): Mance burns, as the books tell
+    // it there. Episode 52 only orders the entry.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall.jarStyrDead,
+        wall.jarJonDead,
+        wall.jarValDead,
+        wall.jarManceDeadB282,
+      ],
+    },
+    // Older stale cards (#2719), Melisandre I (303): Mance is alive, no longer
+    // king. Episode 55 only orders the entry.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall.jarStyrDead,
+        wall.jarJonDead,
+        wall.jarValDead,
+        wall.jarManceDeadB282B303,
+      ],
+    },
   ],
   // Books only: the prologue (144), and Samwell I (162), where he dies.
   'small-paul': [
@@ -9284,6 +10431,19 @@ export const season3Relationships = {
       chapter: 162,
       source: 'chapter',
       value: [wall.spaSam, wall.spaGrenn, wall.spaChettDead, wall.spaJeorDead],
+    },
+    // Older stale cards (#2719), Samwell II (177): Jeor dies at Craster’s Keep,
+    // and Jon is no longer his steward. Episode 24 only orders the entry.
+    {
+      episode: 24,
+      chapter: 177,
+      source: 'chapter',
+      value: [
+        wall.spaSam,
+        wall.spaGrenn,
+        wall.spaChettDead,
+        wall.spaJeorDeadB177,
+      ],
     },
   ],
   // Books only: the prologue (144) and the mutiny in Samwell II (177).
@@ -9520,6 +10680,21 @@ export const season3Relationships = {
         kingsLanding5.qybGregor243,
       ],
     },
+    // Present states (#2726), Cersei I (326): Kevan governs as Lord
+    // Regent. Older stale cards (#2720): Cersei is no longer regent. Episode
+    // 48 only orders it.
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [
+        kingsLanding5.qybCersei326,
+        kingsLanding5.qybBlueBard269,
+        kingsLanding5.qybPycelle326,
+        kingsLanding5.qybFalyse258,
+        kingsLanding5.qybGregor243,
+      ],
+    },
     // Stage 6 (#1963), the show: "Oathbreaker" (53), "No One" (58) and
     // "The Winds of Winter" (60); the books: Cersei II (337).
     {
@@ -9554,6 +10729,84 @@ export const season3Relationships = {
         kingsLanding6.qybGregor53,
       ],
     },
+    // Stage 7, King's Landing (#2614), the show: "Stormborn" (62), "The
+    // Queen's Justice" (63) and "The Dragon and the Wolf" (67).
+    {
+      episode: 62,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.qybCersei62,
+        kingsLanding7.qybDaenerys62,
+        kingsLanding7.qybGregor62,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.qybEllaria63,
+        kingsLanding7.qybCersei62,
+        kingsLanding7.qybDaenerys62,
+        kingsLanding7.qybGregor62,
+      ],
+    },
+    {
+      episode: 67,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.qybCersei67,
+        kingsLanding7.qybJon67,
+        kingsLanding7.qybEllaria63,
+        kingsLanding7.qybDaenerys62,
+        kingsLanding7.qybGregor62,
+      ],
+    },
+    // Season 8, King's Landing (#2650), "Winterfell" (68): he brings Bronn
+    // Cersei's commission. Ellaria leaves his page for the five-card cap.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.qybCersei67,
+        kingsLanding7.qybJon67,
+        kingsLanding8.qybBronn68,
+        kingsLanding7.qybDaenerys62,
+        kingsLanding7.qybGregor62,
+      ],
+    },
+    // "The Last of the Starks" (71): he meets Tyrion at the gates. Bronn
+    // leaves his page for the five-card cap.
+    {
+      episode: 71,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding7.qybCersei67,
+        kingsLanding7.qybJon67,
+        kingsLanding8.qybTyrion71,
+        kingsLanding7.qybDaenerys62,
+        kingsLanding7.qybGregor62,
+      ],
+    },
+    // Season 8 (#2634), "The Bells" (72): Gregor kills Qyburn; his death
+    // snapshot keeps his cards, reworded to stay true through 73.
+    // #2650 adds Tyrion at the gates and the Mountain turning on him.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding8.qybCersei72,
+        kingsLanding7.qybJon72,
+        kingsLanding8.qybTyrion71,
+        kingsLanding7.qybDaenerys72,
+        kingsLanding8.qybGregor72,
+      ],
+    },
     {
       episode: 50,
       chapter: 337,
@@ -9562,7 +10815,22 @@ export const season3Relationships = {
         kingsLanding6.qybCersei337,
         kingsLanding6.qybRobertStrong337,
         kingsLanding6.qybKevan337,
-        kingsLanding5.qybPycelle243,
+        kingsLanding5.qybPycelle326,
+        kingsLanding5.qybGregor243,
+      ],
+    },
+    // Older stale cards (#2720), the Epilogue (344): Varys kills Pycelle and
+    // Kevan. Episode 60 only orders the entry; the page copies the one before,
+    // two cards swapped.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding6.qybCersei337,
+        kingsLanding6.qybRobertStrong337,
+        kingsLanding6.qybKevan344,
+        kingsLanding5.qybPycelle344,
         kingsLanding5.qybGregor243,
       ],
     },
@@ -9795,11 +11063,44 @@ export const season3Relationships = {
         wall4.mgTormund159,
       ],
     },
+    // Older stale cards (#2719), Jon III (282): Mance burns, as the books tell
+    // it there. Episode 52 only orders the entry.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall4.mgNoye208,
+        wall4.mgJon208,
+        wall4.mgMance159B282,
+        wall4.mgTormund159,
+      ],
+    },
+    // Older stale cards (#2719), Melisandre I (303): Mance is alive, no longer
+    // king. Episode 55 only orders the entry.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall4.mgNoye208,
+        wall4.mgJon208,
+        wall4.mgMance159B282B303,
+        wall4.mgTormund159,
+      ],
+    },
     {
       episode: 40,
       chapter: 208,
       source: 'episode',
       value: [wall4.mgMance40, wall4.mgGrenn40, wall4.mgJon40],
+    },
+    // Older stale cards (#2716), the show’s, "The Wars to Come" (41): Mance dies.
+    {
+      episode: 41,
+      chapter: 344,
+      source: 'episode',
+      value: [wall4.mgMance41, wall4.mgGrenn40, wall4.mgJon40],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>

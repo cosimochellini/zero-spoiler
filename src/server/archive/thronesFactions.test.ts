@@ -71,10 +71,12 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['alliser-thorne', [3, 53], [20]],
     ['grenn', [3, 39], [20]],
     ['pypar', [3, 39], [20]],
-    ['jon-snow', [3, 50, 52, 53], [20]],
+    // Stage 8 (#2659): sent back to the Watch, the show's alone.
+    ['jon-snow', [3, 50, 52, 53, 73], [20]],
     ['aemon', [3, 47], [22, 261]],
     ['rast', [3, 24], [27, 199]],
-    ['samwell-tarly', [4], [27]],
+    // Stage 8 (#2659): Grand Maester, the show's alone.
+    ['samwell-tarly', [4, 73], [27]],
     ['stiv', [6, 6], [38, 38]],
     ['wallen', [6, 6], [38, 38]],
     ['dareon', [7], [20, 252]],
@@ -121,7 +123,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['arya-stark', [1], [5]],
     ['bran-stark', [1], [2]],
     ['rickon-stark', [1, 59], [5]],
-    ['jon-snow', [1, 3, 53], [2, 20]],
+    // Stage 8 (#2659): leaves for the Watch again, the show's alone.
+    ['jon-snow', [1, 3, 53, 73], [2, 20]],
     ['benjen-stark', [1, 66], [6]],
     ['jory-cassel', [1, 5], [2, 36]],
     ['luwin', [1, 20], [7, 143]],
@@ -157,6 +160,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['cortnay-penrose', [], [116, 118]],
     // Stage 3 (#2028).
     ['edric-storm', [], [180]],
+    // Stage 8 (#2659): legitimized, the show's alone.
+    ['gendry', [71], []],
   ],
   'house-greyjoy': [
     ['theon-greyjoy', [1, 70], [2]],
@@ -177,7 +182,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['jaime-lannister', [1, 72], [5]],
     ['lancel-lannister', [3, 60], [31]],
     ['sandor-clegane', [4, 8], [5, 58]],
-    ['bronn', [6], [41, 262]],
+    // Stage 8 (#2659): King Bran's service at 73, the show's alone.
+    ['bronn', [6, 73], [41, 262]],
     ['tywin-lannister', [7, 40], [57, 221]],
     ['kevan-lannister', [8, 60], [57, 344]],
     // Stage 2 (#2027).
@@ -188,6 +194,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     // Stage 5 (#2030).
     ['genna-lannister', [], [259]],
     ['daven-lannister', [], [259]],
+    // Stage 8 (#2659), the show's alone.
+    ['eddie', [68], []],
   ],
   'house-targaryen': [
     ['daenerys-targaryen', [1, 73], [4]],
@@ -201,7 +209,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['barristan-selmy', [3, 8], [16, 58]],
     ['meryn-trant', [8, 50], [30]],
     ['sandor-clegane', [8, 19], [58, 136]],
-    ['boros-blount', [19], [34, 123, 156]],
+    // Stage 8 (#2660): out of King Bran's guard, the show's alone.
+    ['boros-blount', [19, 73], [34, 123, 156]],
     ['mandon-moore', [19, 19], [52, 141]],
     ['arys-oakheart', [], [58, 247]],
     // Stage 2 (#2027).
@@ -212,6 +221,9 @@ const MEMBERS: Record<string, FactionMember[]> = {
     // Stage 6 (#2031).
     ['robert-strong', [], [337]],
     ['gregor-clegane', [58, 72], []],
+    // Stage 8 (#2659), the show's alone.
+    ['brienne-of-tarth', [73], []],
+    ['podrick-payne', [73], []],
     // Filed with the ranks page's Kingsguard (#2507), books only: on the
     // drawbridge in Sansa II of A Clash of Kings, killed in the riot.
     ['preston-greenfield', [], [92, 115]],
@@ -487,11 +499,11 @@ describe('the factions of Game of Thrones', () => {
       countsAt(archive, readerAt('episode', TAGGED.episode)),
     ).toStrictEqual({
       'nights-watch': '6/23/0',
-      'house-stark': '7/13/0',
-      'house-baratheon': '0/9/0',
-      'house-lannister': '2/9/0',
+      'house-stark': '6/14/0',
+      'house-baratheon': '1/9/0',
+      'house-lannister': '2/10/0',
       'house-targaryen': '0/4/0',
-      'kingsguard': '1/6/0',
+      'kingsguard': '2/7/0',
       'house-arryn': '2/2/0',
       'house-greyjoy': '2/4/0',
       'house-tyrell': '0/4/0',

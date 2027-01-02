@@ -3,9 +3,19 @@ import { describe, expect, it } from 'vitest'
 import { toldIn } from '~/data/reveal'
 import { DRAWINGS, REDRAWINGS } from '~/data/series/harry-potter/art'
 import type { Bookmark } from '~/lib/progress/episode'
+import { FIFTH_RECORDS } from '~/test/harryPotterFifthStory'
+import { FOURTH_RECORDS } from '~/test/harryPotterFourthStory'
+import {
+  CREATURE_RECORDS,
+  HOGWARTS_RECORDS,
+  STUDENT_RECORDS,
+  WIZARDING_WORLD_RECORDS,
+} from '~/test/harryPotterSecondStory'
+import { THIRD_RECORDS } from '~/test/harryPotterThirdStory'
 import { loadedSeries } from '~/test/series'
 
 import { characterPage } from './pages.server'
+import { placePage } from './placePage.server'
 import { drawingOf } from './project.server'
 import { type Reader, readerFor } from './reader.server'
 
@@ -62,6 +72,15 @@ const RECORDS: [
   ['great-hall', 7, 2, 1],
   ['third-floor-corridor', 7, null, 1],
   ['forbidden-forest', 15, null, 1],
+  ['dobby', 19, null, 2],
+  ['gilderoy-lockhart', 20, null, 2],
+  ...WIZARDING_WORLD_RECORDS,
+  ...HOGWARTS_RECORDS,
+  ...STUDENT_RECORDS,
+  ...CREATURE_RECORDS,
+  ...THIRD_RECORDS,
+  ...FOURTH_RECORDS,
+  ...FIFTH_RECORDS,
 ]
 
 /** A bookmark at this count of a medium; `null`, nothing read, at 0. */
@@ -114,11 +133,20 @@ function sent(id: string, medium: Medium, count: number): string {
   return JSON.stringify(characterPage(id, readerAt(medium, count)))
 }
 
-describe('the first story of Harry Potter', () => {
+/** What the headmaster's office's page sends a reader, as text. */
+function office(medium: Medium, count: number): string {
+  return JSON.stringify(
+    placePage('headmasters-office', readerAt(medium, count)),
+  )
+}
+
+describe('the records of Harry Potter', () => {
   it('pins every record filed, once', () => {
     const pinned = RECORDS.map(([id]) => id)
 
-    expect(pinned).toHaveLength(39)
+    expect(pinned).toHaveLength(
+      146 + THIRD_RECORDS.length + FOURTH_RECORDS.length + FIFTH_RECORDS.length,
+    )
     expect(new Set(archive.entities.map(({ id }) => id))).toStrictEqual(
       new Set(pinned),
     )
@@ -140,6 +168,118 @@ describe('the first story of Harry Potter', () => {
   it('sends a film reader nothing of a character the films cut', () => {
     expect(characterPage('peeves', readerAt('film', 8))).toBeUndefined()
     expect(sent('peeves', 'chapter', 7)).toContain('Poltergeist')
+  })
+})
+
+describe('the second story of Harry Potter', () => {
+  it('opens its heading with its first record, and never by episode', () => {
+    const heading = archive.arcs.find(
+      ({ id }) => id === 'the-chamber-of-secrets',
+    )
+
+    expect(heading).toMatchObject({
+      revealedAtChapter: 18,
+      revealedAtFilm: 2,
+      untold: 'episode',
+    })
+  })
+
+  // The show has the Sorting and the portrait, and not these two scenes (#2680).
+  it.each([
+    {
+      id: 'sorting-hat',
+      told: 'Harry asks it not to put him in Slytherin',
+      shown: 'It puts Harry, Ron and Hermione in Gryffindor.',
+    },
+    {
+      id: 'fat-lady',
+      told: 'She lets in only those who know the password.',
+      shown: 'She tells Harry that his parents were in Gryffindor too.',
+    },
+  ])('gives the show’s reader a log of its own: $id', ({ id, told, shown }) => {
+    expect(sent(id, 'episode', LAST.episode)).toContain(shown)
+    expect(sent(id, 'episode', LAST.episode)).not.toContain(told)
+
+    for (const medium of ['chapter', 'film'] as const) {
+      expect(sent(id, medium, LAST[medium])).toContain(told)
+      expect(sent(id, medium, LAST[medium])).not.toContain(shown)
+    }
+  })
+
+  it('has Dippet met in the headmaster’s office in the books alone', () => {
+    expect(office('chapter', 30)).toContain('professor-dippet')
+    expect(office('film', 2)).toContain('headmasters-office')
+    expect(office('film', 2)).not.toContain('professor-dippet')
+  })
+
+  it('heads its cast with the leads', () => {
+    expect(archive.leads['the-chamber-of-secrets']).toStrictEqual([
+      'harry-potter',
+      'ron-weasley',
+      'hermione-granger',
+      'albus-dumbledore',
+      'rubeus-hagrid',
+      'dobby',
+      'gilderoy-lockhart',
+      'ginny-weasley',
+      'draco-malfoy',
+    ])
+  })
+
+  it.each([
+    ['dobby', 35, 'Malfoy'],
+    ['dobby', 35, 'Free house-elf'],
+    ['gilderoy-lockhart', 21, 'Defence Against'],
+    ['gilderoy-lockhart', 33, 'took credit'],
+    ['gilderoy-lockhart', 34, 'lost his memory'],
+    ['gilderoy-lockhart', 35, 'left Hogwarts'],
+  ])('keeps of %s, until chapter %i: %s', (id, chapter, late) => {
+    expect(sent(id, 'chapter', chapter - 1)).not.toContain(late)
+    expect(sent(id, 'chapter', chapter)).toContain(late)
+  })
+
+  it.each([
+    ['dobby', 35, 'Serviva i Malfoy'],
+    ['albus-dumbledore', 31, 'sospeso'],
+    ['minerva-mcgonagall', 32, 'Preside provvisoria'],
+    ['rubeus-hagrid', 31, 'Prigioniero ad Azkaban'],
+    ['filch', 26, 'senza poteri'],
+    ['draco-malfoy', 24, 'Cercatore di Serpeverde'],
+    ['ron-weasley', 22, 'secondo anno'],
+    ['ginny-weasley', 22, 'Studentessa del primo anno'],
+    ['gilderoy-lockhart', 33, 'imprese altrui'],
+    ['gilderoy-lockhart', 34, 'perso la memoria'],
+    ['gilderoy-lockhart', 35, 'lasciato Hogwarts'],
+  ])('keeps of %s in Italian, until chapter %i: %s', (id, chapter, late) => {
+    const page = (count: number): string => {
+      const reader = readerFor(archive, bookmarkAt('chapter', count), 'it')
+
+      return JSON.stringify(characterPage(id, reader))
+    }
+
+    expect(page(chapter - 1)).not.toContain(late)
+    expect(page(chapter)).toContain(late)
+  })
+})
+
+describe('what the first story says of its own year', () => {
+  it.each([
+    ['quirrell', 'One of the teachers'],
+    ['neville-longbottom', 'A first-year who'],
+  ])('no longer says of %s: %s', (id, stale) => {
+    expect(sent(id, 'chapter', 35)).not.toContain(stale)
+    expect(sent(id, 'film', 2)).not.toContain(stale)
+  })
+
+  it('dates the ban on the third-floor corridor', () => {
+    expect(sent('filch', 'film', 2)).toContain('out of bounds that year')
+
+    const reader = readerFor(archive, bookmarkAt('chapter', 35), 'en')
+    const page = JSON.stringify(placePage('third-floor-corridor', reader))
+
+    expect(page).toContain('closed to students in Harry’s first year')
+    expect(page).toContain('forbidden that year')
+    expect(page).toContain('At the first feast of Harry’s first year')
   })
 })
 
@@ -180,6 +320,7 @@ describe('what the first story keeps for its end', () => {
     ['hogwarts', 'chapter', 6],
     ['hogwarts', 'episode', 2],
     ['third-floor-corridor', 'chapter', 9],
+    ['dobby', 'chapter', 35],
   ] as const)('redraws %s at %s %i, not before', (id, medium, at) => {
     const strokes = (count: number): unknown =>
       drawingOf(entityOf(id), readerAt(medium, count)).strokes

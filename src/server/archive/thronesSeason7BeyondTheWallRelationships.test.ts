@@ -8,6 +8,7 @@ import {
   checkPins,
   people,
   type RelationshipPin,
+  SEASON_8_PAGES,
   typeOn,
 } from '~/test/thronesRelationships'
 
@@ -375,7 +376,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'At Winterfell Tormund flirts with her while she spars with Podrick',
-      it: 'A Grande Inverno Tormund flirta con lei mentre si allena con Podrick',
+      it: 'A Grande Inverno Tormund flirta con lei mentre lei si allena con Podrick',
     },
   },
   {
@@ -849,17 +850,17 @@ const CARRIED: {
     owner: 'sandor-clegane',
     person: 'beric-dondarrion',
     from: 66,
-    through: 73,
+    through: 69,
   },
   { owner: 'sandor-clegane', person: 'thoros-of-myr', from: 66, through: 73 },
-  { owner: 'sandor-clegane', person: 'gregor-clegane', from: 67, through: 73 },
+  { owner: 'sandor-clegane', person: 'gregor-clegane', from: 67, through: 71 },
   {
     owner: 'sandor-clegane',
     person: 'brienne-of-tarth',
     from: 67,
-    through: 73,
+    through: 69,
   },
-  { owner: 'sandor-clegane', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'sandor-clegane', person: 'jon-snow', from: 67, through: 67 },
   { owner: 'beric-dondarrion', person: 'thoros-of-myr', from: 25, through: 65 },
   { owner: 'beric-dondarrion', person: 'arya-stark', from: 58, through: 64 },
   { owner: 'beric-dondarrion', person: 'gendry', from: 58, through: 64 },
@@ -871,43 +872,43 @@ const CARRIED: {
     through: 65,
   },
   { owner: 'beric-dondarrion', person: 'thoros-of-myr', from: 66, through: 73 },
-  { owner: 'beric-dondarrion', person: 'jon-snow', from: 66, through: 73 },
+  { owner: 'beric-dondarrion', person: 'jon-snow', from: 66, through: 67 },
   {
     owner: 'beric-dondarrion',
     person: 'sandor-clegane',
     from: 66,
-    through: 73,
+    through: 69,
   },
   { owner: 'beric-dondarrion', person: 'gendry', from: 66, through: 73 },
-  { owner: 'beric-dondarrion', person: 'tormund', from: 67, through: 73 },
+  { owner: 'beric-dondarrion', person: 'tormund', from: 67, through: 69 },
   { owner: 'thoros-of-myr', person: 'beric-dondarrion', from: 25, through: 65 },
   { owner: 'thoros-of-myr', person: 'arya-stark', from: 27, through: 64 },
   { owner: 'thoros-of-myr', person: 'melisandre', from: 58, through: 64 },
   { owner: 'thoros-of-myr', person: 'gendry', from: 58, through: 64 },
   { owner: 'thoros-of-myr', person: 'sandor-clegane', from: 61, through: 65 },
-  { owner: 'thoros-of-myr', person: 'jon-snow', from: 65, through: 73 },
+  { owner: 'thoros-of-myr', person: 'jon-snow', from: 65, through: 67 },
   { owner: 'thoros-of-myr', person: 'sandor-clegane', from: 66, through: 73 },
-  { owner: 'thoros-of-myr', person: 'beric-dondarrion', from: 66, through: 73 },
+  { owner: 'thoros-of-myr', person: 'beric-dondarrion', from: 66, through: 69 },
   { owner: 'thoros-of-myr', person: 'jorah-mormont', from: 66, through: 73 },
   { owner: 'thoros-of-myr', person: 'gendry', from: 66, through: 73 },
   { owner: 'tormund', person: 'mance-rayder', from: 51, through: 65 },
   { owner: 'tormund', person: 'davos-seaworth', from: 59, through: 64 },
   { owner: 'tormund', person: 'smalljon-umber', from: 59, through: 64 },
   { owner: 'tormund', person: 'jon-snow', from: 61, through: 64 },
-  { owner: 'tormund', person: 'brienne-of-tarth', from: 61, through: 73 },
+  { owner: 'tormund', person: 'brienne-of-tarth', from: 61, through: 72 },
   { owner: 'tormund', person: 'sandor-clegane', from: 66, through: 73 },
-  { owner: 'tormund', person: 'jon-snow', from: 66, through: 73 },
-  { owner: 'tormund', person: 'beric-dondarrion', from: 67, through: 73 },
-  { owner: 'tormund', person: 'night-king', from: 67, through: 73 },
+  { owner: 'tormund', person: 'jon-snow', from: 66, through: 67 },
+  { owner: 'tormund', person: 'beric-dondarrion', from: 67, through: 69 },
+  { owner: 'tormund', person: 'night-king', from: 67, through: 69 },
   { owner: 'gendry', person: 'robert-baratheon', from: 27, through: 65 },
   { owner: 'gendry', person: 'melisandre', from: 30, through: 64 },
   { owner: 'gendry', person: 'stannis-baratheon', from: 30, through: 64 },
   { owner: 'gendry', person: 'davos-seaworth', from: 30, through: 64 },
-  { owner: 'gendry', person: 'jon-snow', from: 66, through: 73 },
+  { owner: 'gendry', person: 'jon-snow', from: 66, through: 67 },
   { owner: 'gendry', person: 'davos-seaworth', from: 66, through: 73 },
   { owner: 'gendry', person: 'tormund', from: 66, through: 73 },
   { owner: 'gendry', person: 'sandor-clegane', from: 66, through: 73 },
-  { owner: 'gendry', person: 'beric-dondarrion', from: 66, through: 73 },
+  { owner: 'gendry', person: 'beric-dondarrion', from: 66, through: 67 },
   { owner: 'benjen-stark', person: 'eddard-stark', from: 9, through: 73 },
   { owner: 'benjen-stark', person: 'three-eyed-crow', from: 56, through: 73 },
   { owner: 'benjen-stark', person: 'meera-reed', from: 60, through: 65 },
@@ -979,11 +980,14 @@ function seasonSevenSteps(owner: string): number[] {
     throw new Error(`${owner} is not a character`)
   }
 
-  return archive
-    .datedOf(entity, 'relationships')
-    .filter((entry) => toldIn(entry, 'episode'))
-    .map(({ episode }) => episode)
-    .filter((episode) => episode >= 61 && episode <= SHOW_END)
+  return (
+    archive
+      .datedOf(entity, 'relationships')
+      .filter((entry) => toldIn(entry, 'episode'))
+      .map(({ episode }) => episode)
+      // Season 7 alone: season 8 rewords some of these pages (#2634).
+      .filter((episode) => episode >= 61 && episode <= 67)
+  )
 }
 
 const OWNERS = Object.entries(STEPS).map(([owner, steps]) => ({ owner, steps }))
@@ -1026,7 +1030,8 @@ describe.each(LOCALES)(
       'shows $owner’s season-7 cards from each snapshot to the next',
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
-          const next = steps[index + 1]?.at ?? SHOW_END + 1
+          const next =
+            steps[index + 1]?.at ?? SEASON_8_PAGES[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(

@@ -48,6 +48,19 @@ const PINS: RelationshipPin[] = [
     order: 344,
     words: { en: 'Jon gave up the command', it: 'Jon ha lasciato il comando' },
   },
+  // Janos's last show page, reworded where Jon gives up the command
+  // (#2716): his card on Jon names the Lord Commander Jon then was.
+  {
+    owner: 'janos-slynt',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: {
+      en: 'Jon, then Lord Commander, whose order',
+      it: 'Jon, allora Lord Comandante, di cui Janos',
+    },
+  },
   {
     owner: 'mance-rayder',
     person: 'jon-snow',
@@ -3181,7 +3194,7 @@ const REFRESHED: Refreshed[] = [
     at: 303,
     fresh: {
       en: 'giving his face to the Lord of Bones',
-      it: 'dando il suo volto al Lord delle Ossa',
+      it: 'dando il volto di Mance al Lord delle Ossa',
     },
     stale: {
       en: ['hides under a glamour', 'She sends Mance'],

@@ -49,11 +49,20 @@ const KEVANS_COUNCIL = { episode: 48, chapter: 326, source: 'chapter' } as const
 const THE_SEPT = { episode: 60, chapter: 344, source: 'episode' } as const
 
 /**
- * Cersei and Qyburn die in "The Bells" (episode 72), past the books and the
- * stage, through their status steps. Daenerys never sits the Iron Throne
- * within the stage, so the seats stay vacant.
+ * Cersei and Qyburn die in "The Bells" (episode 72), past the books, through
+ * their status steps. Daenerys takes the city but is never crowned, and dies
+ * in the next episode: a claimant takes no seat, so the seats stay vacant.
  */
 const THE_BELLS = { episode: 72, chapter: 344, source: 'episode' } as const
+
+/**
+ * King Bran's council, the show's alone (owner, #2660): the lords in the
+ * Dragonpit hail him king, he names Tyrion his Hand, and the council meets
+ * with Bronn as master of coin, Davos as master of ships and Sam as Grand
+ * Maester, "The Iron Throne" (episode 73). Bran says the council still lacks
+ * masters of whisperers and laws. Their role steps share the pair.
+ */
+const THE_COUNCIL = { episode: 73, chapter: 344, source: 'episode' } as const
 
 /**
  * The Iron Throne and the small council (#2506): the king or queen on the
@@ -74,6 +83,11 @@ const THE_BELLS = { episode: 72, chapter: 344, source: 'episode' } as const
  * Season 7 (#2574) moves no seat: Cersei keeps the throne, with Qyburn as
  * Hand, and names no one else to her council. Euron commands her fleet,
  * not as master of ships, and Tyrion is Daenerys's Hand, not the crown's.
+ *
+ * Season 8 (#2660): the throne and the Hand fall vacant at 72, and King
+ * Bran's council fills five seats at 73. The new description says what the
+ * finale makes of the body: an elected crown of six kingdoms, its throne
+ * melted.
  */
 export const IRON_THRONE: PowerBody<ThronesVocabulary> = {
   ...NAMED,
@@ -86,6 +100,15 @@ export const IRON_THRONE: PowerBody<ThronesVocabulary> = {
       value: {
         en: 'The throne of the Seven Kingdoms, with the Hand and the small council who govern the realm in the crown’s name.',
         it: 'Il trono dei Sette Regni, con il Primo Cavaliere e il Concilio ristretto che governano il reame in nome della corona.',
+      },
+    },
+    // A dragon melts the throne, the North leaves the realm, and the lords
+    // choose the king, hailed Lord of the Six Kingdoms: "The Iron Throne".
+    {
+      ...THE_COUNCIL,
+      value: {
+        en: 'The crown of the Six Kingdoms, now chosen by the lords, with the Hand and the small council who govern the realm in the king’s name. A dragon melted the throne itself.',
+        it: 'La corona dei Sei Regni, ora scelta dai lord, con il Primo Cavaliere e il Concilio ristretto che governano il reame in nome del re. Il trono vero e proprio è stato fuso da un drago.',
       },
     },
   ],
@@ -107,6 +130,7 @@ export const IRON_THRONE: PowerBody<ThronesVocabulary> = {
         // Tommen dies after the sept burns, and Qyburn crowns Cersei.
         { ...THE_SEPT, value: 'cersei-lannister' },
         { ...THE_BELLS, value: null },
+        { ...THE_COUNCIL, value: 'bran-stark' },
       ],
     },
     {
@@ -148,6 +172,8 @@ export const IRON_THRONE: PowerBody<ThronesVocabulary> = {
         // Cersei (The Winds of Winter's synopsis).
         { ...THE_SEPT, value: 'qyburn' },
         { ...THE_BELLS, value: null },
+        // Daenerys's Hand resigns and is arrested; Bran names him his own.
+        { ...THE_COUNCIL, value: 'tyrion-lannister' },
       ],
     },
     {
@@ -171,6 +197,8 @@ export const IRON_THRONE: PowerBody<ThronesVocabulary> = {
         // Gyles dies, and Cersei makes Harys her lord treasurer.
         { ...REMADE, value: 'harys-swyft' },
         { ...THE_SEPT, value: null },
+        // Lord of Highgarden too, among the Lords Paramount.
+        { ...THE_COUNCIL, value: 'bronn' },
       ],
     },
     {
@@ -219,6 +247,8 @@ export const IRON_THRONE: PowerBody<ThronesVocabulary> = {
         { ...KEVANS_COUNCIL, value: 'paxter-redwyne' },
         // Mace burns in the sept.
         { ...THE_SEPT, value: null },
+        // Euron commanded Cersei's fleet without the office (#2574).
+        { ...THE_COUNCIL, value: 'davos-seaworth' },
       ],
     },
     {
@@ -232,6 +262,7 @@ export const IRON_THRONE: PowerBody<ThronesVocabulary> = {
         // He dies in the sept in the show, and at Varys's hand in the books'
         // epilogue: his status step.
         { episode: 60, chapter: 344, value: null },
+        { ...THE_COUNCIL, value: 'samwell-tarly' },
       ],
     },
   ],

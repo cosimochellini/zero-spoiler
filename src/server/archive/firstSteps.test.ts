@@ -72,6 +72,7 @@ const TOLD_LATER: Record<string, Told[]> = {
     ['crabbe', 7],
     ['goyle', 7],
     ['severus-snape', 8],
+    ['gilderoy-lockhart', 21],
   ],
 }
 

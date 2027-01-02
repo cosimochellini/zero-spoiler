@@ -9,8 +9,8 @@ import type { OwnCopy } from '~/i18n/types'
 export const harryPotterEn = {
   'characters.bookLede':
     'Every character in the wiki, grouped by the story they first appear in.',
-  // Blank: the wiki files one story so far, and the dialog would name it for
-  // every number past it. The line keeps its height.
+  // Blank: the wiki files two stories so far, and the dialog would name the last
+  // for every number past it. The line keeps its height.
   'dialog.saga': '',
   'onboarding.arcs': 'Stories',
   'characters.sectionFogged': 'Story under fog',

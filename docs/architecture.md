@@ -205,10 +205,13 @@ with the issue that will author them
 Thrones inventory accounts for every archived character through authored
 selections or documented deliberate omissions; a character filed later waits
 under `pending` with the issue that will author it
-(`docs/content-provenance/game-of-thrones-relationships.json`). No relationships
-are inferred. Character archive-order navigation and nearby recommendations have
-been retired, and so has the place page's previous and next stop; a place's map
-names the reached places around it instead. The fruit rails remain.
+(`docs/content-provenance/game-of-thrones-relationships.json`). Harry Potter’s
+keeps the same account
+(`docs/content-provenance/harry-potter-relationships.json`); a film reader gets
+only the snapshots that name a film. No relationships are inferred. Character
+archive-order navigation and nearby recommendations have been retired, and so
+has the place page's previous and next stop; a place's map names the reached
+places around it instead. The fruit rails remain.
 
 The authoring contract and provenance requirements are in
 [Contributing](../CONTRIBUTING.md#authoring-relationship-selections). Selection
@@ -240,7 +243,7 @@ region route), never with more or less open. See
 
 ## Series and routing
 
-All three series are open to readers. Hunter x Hunter files the verified Hunter
+All four series are open to readers. Hunter x Hunter files the verified Hunter
 Exam coverage through episode 26 / chapter 43, including the manga's chapter-one
 characters introduced later by the anime, the Heavens Arena characters and place
 up to episode 34 / chapter 59 (#896), and Yorknew City through episode 58 /
@@ -381,16 +384,35 @@ Island (#2094), Chimera Ant (#2095, #2146, #2147), Election (#2096) and Kakin
 (#2097, #2162) abilities. The synthetic records in `src/test/abilities.ts` also
 exercise the ability pages and their user gates.
 
-Harry Potter is filed closed (#2576): one wiki with three bookmarks, the seven
-books, the eight films and the HBO show. It is the first series with films
-(`BookmarkSeries.films`): a record or a dated step says after which film it is
-safe (`revealedAtFilm`, `film`), and one with no film is never sent to a film
-reader. A thing two of the three media tell names the one that has not told it
-yet (`untold`), and no reader of that medium is sent it. It files the first
-story, headed by its own `heading`: 25 characters, ten places and the four
-houses, as factions. It files no arc page, chronicle, relationship, rank or map.
-Its inventory is `docs/content-provenance/harry-potter-first-story.md`. The dial
-of its landing page offers films as a third unit.
+Harry Potter is open to readers (#2588), filed in #2576: one wiki with three
+bookmarks, the seven books, the eight films and the HBO show. It is the first
+series with films (`BookmarkSeries.films`): a record or a dated step says after
+which film it is safe (`revealedAtFilm`, `film`), and one with no film is never
+sent to a film reader. A thing two of the three media tell names the one that
+has not told it yet (`untold`), and no reader of that medium is sent it. It
+files the first story, headed by its own `heading`: 25 characters, ten places
+and the four houses, as factions. Every one of those characters has relationship
+cards (#2585) and a chronicle (#2586). The people #2679 to #2682 add under it
+have theirs from #2687 and #2688, those of the third story from #2744 and #2745,
+and those of the fourth from #2793 and #2794. The second story (#2674) has its
+two leads (#2677), its families, shops and officials (#2679), Hogwarts’ staff
+and ghosts (#2680), the students (#2681) and the creatures (#2682), each with
+its own drawing (#2683 to #2686). The third (#2734) has its three leads (#2736),
+the wizarding world and Hogsmeade (#2738), Hogwarts (#2739) and the creatures
+(#2740), each with its own drawing (#2741 to #2743). The fourth (#2779) has its
+six leads (#2781), the World Cup (#2783), the Ministry and the press (#2784),
+Hogwarts (#2785), the tournament (#2786) and the last characters (#2787), each
+with its own drawing (#2788 to #2792). The fifth (#2810) is being filed: its
+five leads first (#2812), then the Order and its headquarters (#2814), a family
+and the portraits (#2815), the Ministry and the hospital (#2816), Hogwarts
+(#2817) and the last characters (#2818). Until their drawings (#2819 to #2823)
+its entries show a placeholder. What an earlier story already names is filed
+with that story, in its `-later`, `-overlooked` or `-omitted` module. Harry
+Potter files no arc page, rank or map. Its inventories are
+`docs/content-provenance/harry-potter-first-story.md`, and
+`harry-potter-second-story.md`, `harry-potter-third-story.md`,
+`harry-potter-fourth-story.md` and `harry-potter-fifth-story.md` beside it. The
+dial of its landing page offers films as a third unit.
 
 Game of Thrones is open to readers (#856), filed in #849: its description (the
 show's seasons, the five books, the season 1 / first-book demo), its copy, its
@@ -467,7 +489,8 @@ holds at an episode and a chapter, and one only a single medium tells, or tells
 its own way, carries `source`, so it never reaches a reader of the other. Their
 notes are in `scripts/chronicle-sources-got.mjs` (the fifth stage's in
 `scripts/chronicle-sources-got-5.mjs`, the sixth's in
-`scripts/chronicle-sources-got-6.mjs`), and the chronicle lede is the series'
+`scripts/chronicle-sources-got-6.mjs`, the seventh's and eighth's in
+`scripts/chronicle-sources-got-7.mjs`), and the chronicle lede is the series'
 own copy, since a story starts at an episode or a chapter. The second stage,
 season 2 and _A Clash of Kings_ (episodes 11–20, site chapters 74–143), was
 filed under #1455. `records/season-2.ts` holds its heading, the characters filed
@@ -804,14 +827,14 @@ Snakes and Ser Balon's hunt for Gerold Dayne. The check of the earlier records
 (60), and rewords Myrcella's shared role at 49 / 310. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-dorne-and-the-reach.md`.
 
-The seventh stage, season 7 (episodes 61–67), is being filed under #2548 in
+The seventh stage, season 7 (episodes 61–67), was filed under #2548 in
 `records/season-7.ts` and its `SEASON_7_PLACES`. It is the first stage past the
 books, so every record and step it files is the show's alone
-(`source: 'episode'`), with chapter 344 only to order it, and it has no
-chronicles. The heading's drawing, a ship at sea, is in `art/seasons.ts` and
-stayed out of the archive until the season filed its first record (#2549). Every
-record is the show's, so its heading is too: a book reader never meets it, and
-chapter 344 stays season 6's.
+(`source: 'episode'`), with chapter 344 only to order it, and so are its
+chronicles (#2763). The heading's drawing, a ship at sea, is in `art/seasons.ts`
+and stayed out of the archive until the season filed its first record (#2549).
+Every record is the show's, so its heading is too: a book reader never meets it,
+and chapter 344 stays season 6's.
 
 The stage's places (#2551) add the one place season 7 first visits and names:
 the Dragonpit, named by a soldier in episode 61 and visited at the summit of
@@ -832,8 +855,8 @@ aloud or in a caption. Its inventory is
 
 Its Oldtown and Citadel group (#2564) files no new character either; Weyland is
 filed later as a named corpse (#2601, below). Ebrose, its only unfiled newcomer
-seen in more than one episode, stays pending: no page read shows his name said
-aloud or in a caption. Its inventory is
+seen in more than one episode, stayed pending there; #2655 files him at 73,
+where Sam names him (below). Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-oldtown.md`.
 
 Its Beyond the Wall group (#2567) files no new character. The wight hunt's and
@@ -846,16 +869,18 @@ Its Winterfell and North group (#2561) files Ned Umber at 61, where Jon calls
 him forward to swear fealty, and Lyanna Stark and Rhaegar Targaryen at 67, where
 Bran names them both as Jon's parents and sees their wedding. #2562 draws them
 in `art/north.ts`: Ned's shield and sword, Lyanna's crown of winter roses and
-Rhaegar's silver hair. The season has no chronicles, so `coverage.json` waives
-their stories and the season's leads. Its inventory is
+Rhaegar's silver hair. Season 7's Winterfell and North chronicles (#2767) give
+Ned Umber his story and name the season's leads, so `coverage.json` waives only
+Lyanna's and Rhaegar's stories. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-north.md`.
 
 Its war in the south group (#2570) files Dickon Tarly at 62, where he gives
 Jaime his name at Cersei's court, with his death at 65. #2571 draws him in
 `art/oldtown.ts` beside his father: the Tarly standard, burnt from 65. The
-season has no chronicles, so `coverage.json` waives his stories and the leads no
-story names. Harrag and three of the Lannister soldiers Arya meets stay pending.
-Its inventory is `docs/content-provenance/game-of-thrones-season-7-south.md`.
+season's chronicles come with #2763; until then `coverage.json` waives his
+stories and the leads no story names. Harrag and three of the Lannister soldiers
+Arya meets stay pending. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-south.md`.
 
 Two named corpses (#2601) follow the owner's ruling that a corpse named on
 screen counts as a character. Weyland, the maester the archmaester names over
@@ -864,13 +889,84 @@ the Hound meet in season 4, is filed in `season-4.ts` at 33, where her father
 names her, with her death at 61, where the Brotherhood find her body. #2565
 draws Weyland in `art/oldtown.ts`, his body under a sheet with a maester's
 chain, and #2568 draws Sally in `art/riverlands.ts`, a pot of rabbit stew that
-is cold and empty from 61. With them no record shows the placeholder bust any
-more, and `PERSON` is gone. `coverage.json` waives Weyland's stories under
-#2075; #2605 wrote Sally's season-4 story.
+is cold and empty from 61. With them no record showed the placeholder bust any
+more, and `PERSON` was removed until the eighth stage. `coverage.json` waives
+Weyland's stories under #2763; #2605 wrote Sally's season-4 story.
 
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). The
 stage's factions child (#2573) tags Lyanna and Rhaegar with their birth houses.
+
+The eighth and last stage, season 8 (episodes 68–73), is being filed under #2631
+in `records/season-8.ts` and its `SEASON_8_PLACES`. Like season 7 it is the
+show's alone (`source: 'episode'`), with chapter 344 only to order it, and so
+are its chronicles (#2763). The heading's drawing, snow over Winterfell, is in
+`art/seasons.ts` and has been in the archive since the season's first record
+(#2632, #2647).
+
+Its Winterfell group (#2639), Winterfell before the battle (68–70), files no new
+character. Qhono, Teela and Fergus, its only unfiled named newcomers, stay
+pending: no page read shows their names said aloud or in a caption, and Teela's
+comes only from the subtitles, transcripts and credits. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-winterfell.md`.
+
+The stage's places (#2635) file no new place: every place season 8 shows is
+already filed (Last Hearth as named only, the rest visited earlier), inside a
+filed place, a road, or never named on screen (the Sunset Sea), so
+`SEASON_8_PLACES` stays empty. Last Hearth, filed as named only, takes its first
+visit (68) as a show-only `visits` entry in `season-3.ts`. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-places.md`.
+
+Its Long Night group (#2643), the battle of Winterfell (70), files no new
+character. Martha, the episode's only First, is first named in 72, so the road
+south and the fall (#2651) files her. Qhono dies in the battle with his name
+said in no episode, as far as the pages read show. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-long-night.md`.
+
+Its King's Landing group (#2647), episodes 68–72, files the season's first
+records, and so its heading, page and cast row: Eddie (68), a Lannister soldier
+named in a woman's speech as burned by Drogon, and Alanna (72), a named corpse
+(#2601) whose husband searches for her during the battle for the city. Each is
+the show's alone, drawn in `art/court.ts`. Craya, Dirah and Nora stay pending:
+no page read shows their names said aloud or in a caption, only in narration and
+the credits. Harry Strickland stays the books' record alone. When filed, the
+cast row (`LEADS_BY_SEASON['season-8']`) held the Winterfell, Long Night and
+King's Landing groups' leads, all returning. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-kings-landing.md`.
+
+Its sweep (#2633) adds season-8 steps, the show's alone, to 29 characters filed
+earlier, with drawing stages for the deaths of Ned Umber (68), Lyanna Mormont
+and the Night King (70). The inventory is
+`docs/content-provenance/game-of-thrones-season-8-earlier-records.md`.
+
+Its road south and the fall group (#2651), episodes 71–72, files Martha, show
+only, at 72 ("The Bells"), where Varys says her name on Dragonstone. #2652 draws
+her in `art/south.ts`, Varys's songbird on a winter branch. Willa and Sarra, the
+Winterfell feast's newcomers of 71, stay pending: their names come only from the
+credits. It adds Varys and Missandei to the cast row. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-road-south.md`.
+
+The stage's stale-card sweep (#2634) rewords 93 season-7 cards on 39 owners that
+season 8 makes untrue, each in a show-only snapshot at the episode that changes
+it. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-stale-cards.md`. A second
+sweep (#2692) does the same for the cards from before season 7: 36 of them, on
+31 owners. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-older-cards.md`.
+
+Its aftermath group (#2655), episode 73 ("The Iron Throne"), files Ebrose, show
+only, at 73, where Sam names the archmaester at the small council; he was seen,
+unnamed, at the Citadel from 61. #2656 draws him in `art/oldtown.ts`, his
+history shut under a maester's chain; with Martha drawn, no record shows the
+placeholder bust, and `PERSON` is gone from `art/index.ts`. The Prince of Dorne
+and Lord Une, the episode's Firsts, are omitted: the show never says a name for
+either. It adds Bran, Tyrion and Sansa to the cast row. Its inventory is
+`docs/content-provenance/game-of-thrones-season-8-aftermath.md`.
+
+The stage's factions child (#2659) tags Eddie with House Lannister, and adds the
+season's changes of side for returning characters: Gendry joins House Baratheon
+(71); at 73 Brienne and Podrick join the Kingsguard, Jon goes back to the
+Night's Watch, and Samwell and Bronn leave their sides for King Bran's service.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -939,19 +1035,20 @@ arc in both units; past the demo, and for an arc one source alone tells, at the
 arc's own first appearance (owner, 2026-12-13, #2043). The banner then says how
 far the bands open (`visitor.arc`). Under the bands come the chronicle stories
 told in the arc (#1999): every story the reader has reached whose gate lies in
-the stretch, in the reader's unit, in story order. Stories several chronicles
-file at the same gate under the same `event` key (#2046), or without one the
-same English title, are one event, sent once with every character whose
-chronicle tells it: the first story filed is the one shown, and the subjects
-stand in the order filed. So stories that share a title and gate must be one
-scene, with one shared text or a group pinned in `SAME_SCENE_GROUPS` in
-`src/data/archive.test.ts` (#2136), and stories that share a key must be one
-scene at one gate. The key never leaves the server. The home page gathers its
-stories, and ranks its cast, by the same rule (`eventsOf`, #2244, #2245).
-Markers resolve as on a character's chronicle. The first five come with the page
-and the rest through `loadArcStories` on the reader's click. A covered story is
-in no list and no count, as on a character's page, so the fog block counts the
-bands alone.
+the stretch, in the reader's unit, in story order; in a series with films, where
+a film or an episode opens several chapters at once, the chapter breaks the tie
+(`inTellingOrder`, #2586). Stories several chronicles file at the same gate
+under the same `event` key (#2046), or without one the same English title, are
+one event, sent once with every character whose chronicle tells it: the first
+story filed is the one shown, and the subjects stand in the order filed. So
+stories that share a title and gate must be one scene, with one shared text or a
+group pinned in `SAME_SCENE_GROUPS` in `src/data/archive.test.ts` (#2136), and
+stories that share a key must be one scene at one gate. The key never leaves the
+server. The home page gathers its stories, and ranks its cast, by the same rule
+(`eventsOf`, #2244, #2245). Markers resolve as on a character's chronicle. The
+first five come with the page and the rest through `loadArcStories` on the
+reader's click. A covered story is in no list and no count, as on a character's
+page, so the fog block counts the bands alone.
 
 Factions (#2005) are records of kind `faction`, whose id is the group's: the one
 its members' affiliation entries tag (`Affiliation.factions`) and its body of
@@ -982,9 +1079,9 @@ saga's in `<saga>.factions.ts`, as
 [the Whole Cake Island saga's](content-provenance/one-piece-factions-whole-cake.md)
 (#2420). Both open the pages (#2022, #2008). Game of Thrones files eighteen:
 eleven houses, two sworn bodies and five other bodies, with gates and drawings
-and the tags of all six stages and season 7
+and the tags of all six stages and seasons 7 and 8
 ([its inventory](content-provenance/game-of-thrones-factions.md), #2024); each
-stage tags their members (#2026 to #2031, #2573), and its pages are open
+stage tags their members (#2026 to #2031, #2573, #2659), and its pages are open
 (#2032), worded "factions" because seven of the eighteen are no house. Filing
 and opening are separate: a series lists `faction` in its `kinds` with its first
 record, and `features.factionPages` opens `/{series}/{locale}/factions` and
@@ -1063,9 +1160,14 @@ its bit parts may go untold (owner, 2026-12-16, #2073). The `chronicle` rule of
 `src/data/coverage.test.ts` holds both, and a gap is waived by character in
 `docs/content-provenance/coverage.json` with the issue that fills it.
 
-Game of Thrones' chronicles end with the books. Its status and role steps of
-seasons 7 and 8 (episodes 61–73) stay, and need no story: a show reader there
-may see a change no chronicle tells (owner, 2026-12-16, #2075).
+Game of Thrones' chronicles of seasons 7 and 8 (episodes 61–73) are the show's
+alone, at their episode and at chapter 344, which only orders them, so a book
+reader at 344 meets none (owner, 2027-01-01, #2763, reversing #2075).
+`records/season-7.chronicle.ts` and `season-8.chronicle.ts` hold the new cast's
+stories, which `chronicled` in `records/saga.ts` hands to each dossier; a
+returning character's stay in the module that first filed them. Their notes are
+in `scripts/chronicle-sources-got-7.mjs`. Until a season's stories are written,
+`coverage.json` waives its gaps under #2763.
 
 ### Bookmark sync
 
@@ -1457,32 +1559,32 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 500                                                                                     |
-| Characters             | 344                                                                                     |
+| Records                | 504                                                                                     |
+| Characters             | 348                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
-| Saga modules           | 7                                                                                       |
-| Line drawings          | 507, one per record and 7 for the seasons' headings, plus 312 redrawings of 223 records |
-| Chronicle stories      | 3092, for 339 characters                                                                |
-| Dated timelines        | 1749                                                                                    |
-| Affiliation steps      | 433                                                                                     |
-| Status steps           | 668                                                                                     |
-| Later visits to places | 53                                                                                      |
+| Saga modules           | 8                                                                                       |
+| Line drawings          | 512, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
+| Chronicle stories      | 3217, for 340 characters                                                                |
+| Dated timelines        | 1765                                                                                    |
+| Affiliation steps      | 445                                                                                     |
+| Status steps           | 677                                                                                     |
+| Later visits to places | 54                                                                                      |
 
 ### `harry-potter`
 
-| Thing             | Count                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------- |
-| Records           | 39                                                                                 |
-| Characters        | 25                                                                                 |
-| Factions          | 4                                                                                  |
-| Places            | 10                                                                                 |
-| Saga modules      | 1                                                                                  |
-| Line drawings     | 40, one per record and 1 for the seasons' headings, plus 4 redrawings of 3 records |
-| Chronicle stories | 0, for 0 characters                                                                |
-| Dated timelines   | 60                                                                                 |
-| Affiliation steps | 27                                                                                 |
-| Status steps      | 27                                                                                 |
+| Thing             | Count                                                                                 |
+| ----------------- | ------------------------------------------------------------------------------------- |
+| Records           | 443                                                                                   |
+| Characters        | 360                                                                                   |
+| Factions          | 4                                                                                     |
+| Places            | 79                                                                                    |
+| Saga modules      | 5                                                                                     |
+| Line drawings     | 448, one per record and 5 for the seasons' headings, plus 46 redrawings of 37 records |
+| Chronicle stories | 1266, for 360 characters                                                              |
+| Dated timelines   | 1582                                                                                  |
+| Affiliation steps | 457                                                                                   |
+| Status steps      | 375                                                                                   |
 
 <!-- End of the generated counts. -->

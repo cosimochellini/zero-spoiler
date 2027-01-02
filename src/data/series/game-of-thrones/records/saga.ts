@@ -3,6 +3,8 @@ import type {
   Affiliation,
   Entity,
   Saga,
+  Story,
+  Timeline,
   Visual,
   Vocabulary,
 } from '~/data/types'
@@ -80,6 +82,25 @@ export interface ThronesVocabulary extends Vocabulary {
  */
 export interface ThronesSaga extends Saga<ThronesVocabulary> {
   entries: ThronesEntity[]
+}
+
+/**
+ * A season's own dossiers, each with its chronicle once one is written. The
+ * seventh and eighth stages (#2763) file their new cast's stories by id in
+ * `season-N.chronicle.ts`, so a story reaches its dossier with no
+ * `chronicle:` line, and a record with none yet keeps its dossier as filed.
+ */
+export function chronicled(
+  stories: Partial<Record<string, Timeline<Story>>>,
+  dossiers: ThronesSaga['dossiers'],
+): ThronesSaga['dossiers'] {
+  return Object.fromEntries(
+    Object.entries(dossiers).map(([id, dossier]) => {
+      const chronicle = stories[id]
+
+      return [id, chronicle === undefined ? dossier : { ...dossier, chronicle }]
+    }),
+  )
 }
 
 /** The pair of a mutineer's role step (`mutineer`). */

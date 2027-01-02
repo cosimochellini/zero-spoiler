@@ -1,0 +1,748 @@
+import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
+import type { Stroke } from '~/lib/view/records'
+
+/**
+ * The Weasleys and the wizarding world (#2683), from the books' descriptions
+ * as the Harry Potter Wiki gives them. No frame of a film or of the show was
+ * viewed. A chapter is the site's: book 2 starts at 18.
+ */
+export const WIZARDING_WORLD_DRAWINGS = {
+  // The unruly hair and glasses in the mirror (chapter 12).
+  'james-potter': [
+    {
+      d: 'M38 80L21 50L32 51L14 25L43 31L37 12L66 26L86 13L96 26L130 16L121 37L145 39L124 74L119 51L107 66L82 46L86 62L59 46L55 64L43 58Z',
+    },
+    {
+      d: 'M39 84a18 18 0 1 0 36 0a18 18 0 1 0 -36 0M85 84a18 18 0 1 0 36 0a18 18 0 1 0 -36 0M75 82Q80 78 85 82M39 82L30 77M121 82L129 77',
+      role: 'accent',
+    },
+    {
+      d: 'M44 97L49 116L71 137L91 135L110 113L116 98M48 84Q57 77 65 84M94 84Q102 77 111 84M57 82V86M102 82V86M79 88L74 104L81 106M66 115Q81 122 94 111',
+    },
+    {
+      d: 'M59 126L57 142L21 155L14 174M100 126L103 141L136 153L144 174M44 147L59 165L79 150L58 138M116 146L101 165L79 150L102 138',
+    },
+    { d: 'M73 156L68 174M86 156L93 174M33 37L45 47', role: 'soft' },
+    shadow(80, 188, 46),
+  ],
+  // Lily’s red hair in the mirror (chapter 12).
+  'lily-potter': [
+    {
+      d: 'M56 133Q37 151 11 133C40 101 10 17 74 20C132 5 124 78 132 105Q134 120 149 130Q125 151 100 132M34 117Q38 58 86 39Q108 53 119 93',
+      role: 'accent',
+    },
+    {
+      d: 'M42 81Q49 124 79 135Q112 126 116 83M53 73Q62 66 72 71M88 71Q97 66 106 72M51 82Q60 73 71 82Q62 92 51 82ZM89 82Q99 73 109 82Q98 92 89 82ZM61 80V84M99 80V84M80 86L76 99L81 100M66 111Q80 121 94 110',
+    },
+    {
+      d: 'M65 129L63 142Q24 149 19 174M95 127L97 142Q135 149 141 174M53 145Q80 182 107 145',
+    },
+    {
+      d: 'M68 33Q38 40 36 78M94 33Q124 48 122 103M45 115Q40 130 29 133M115 114L126 132',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // The Standard Book of Spells she writes, for a first-year's list, its
+  // clasp in tint, a wand on the cover: chapter 5.
+  'miranda-goshawk': [
+    { d: 'M34 46 L104 34 L122 142 L52 156 Z' },
+    { d: 'M34 46 Q24 50 26 60 L42 158 Q44 166 52 164 L52 156' },
+    { d: 'M52 164 L126 150 L122 142 M28 66 L34 46' },
+    { d: 'M42 160 L124 146 M46 163 L125 148', role: 'soft' },
+    { d: 'M44 54 L98 44 L113 134 L58 145 Z', role: 'soft' },
+    { d: 'M62 118 L96 66 L99 68 L66 121 Z' },
+    { d: 'M98 60 L101 50 M103 65 L112 59 M91 61 L88 52 M104 72 L113 74' },
+    {
+      d: 'M110 78 L124 75 Q132 74 133 82 L135 96 Q135 102 128 103 L114 106 Z M120 86 L124 85 L126 95 L122 96 Z',
+      role: 'accent',
+    },
+    { d: 'M54 128 l8 -10 M58 136 l10 -14 M98 128 l8 -10', role: 'ambient' },
+    shadow(82, 174, 50),
+  ],
+  // The Minister’s lime-green bowler (chapter 31).
+  'cornelius-fudge': [
+    {
+      d: 'M41 54Q40 13 80 13Q120 13 119 54M42 43Q80 53 118 43M21 45Q79 67 139 45Q148 66 80 67Q12 66 21 45Z',
+      role: 'accent',
+    },
+    {
+      d: 'M34 61L26 75L39 72L29 90L41 87Q33 115 56 130Q80 144 106 128Q127 113 119 89L132 92L123 75L136 76L124 61',
+    },
+    {
+      d: 'M47 77L66 74M94 74L113 78M49 85Q57 81 67 86M94 86Q103 81 111 85M74 81Q58 105 81 102Q99 103 87 88M58 111Q83 122 104 110M72 124H89',
+    },
+    {
+      d: 'M54 129L21 143L10 174M107 129L140 143L150 174M54 129L80 149L62 162L42 134M107 129L80 149L98 162L118 134M72 156L76 174M88 156L84 174',
+    },
+    {
+      d: 'M31 146L23 171M43 149L37 172M130 146L138 171M118 149L124 172',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // A school robe on the footstool where the customers stand, half pinned,
+  // the turned hem in tint: chapter 5.
+  'madam-malkin': [
+    { d: 'M64 20 Q80 32 96 20 L108 26 L104 142 M64 20 L52 26 L56 142' },
+    {
+      d: 'M52 26 Q34 44 26 98 L44 104 L54 70 M108 26 Q126 44 134 98 L116 104 L106 70',
+    },
+    { d: 'M64 20 L78 56 V142 M96 20 L82 56 V142' },
+    { d: 'M55 130 Q80 138 105 130 L108 148 Q80 156 52 148 Z', role: 'accent' },
+    { d: 'M60 126 L62 138 M72 128 L73 140 M90 128 L89 140 M100 126 L98 138' },
+    {
+      d: dots([
+        [60, 123],
+        [72, 125],
+        [90, 125],
+        [100, 123],
+      ]),
+    },
+    { d: 'M29 88 L46 94 M131 88 L114 94', role: 'soft' },
+    { d: 'M64 80 Q62 104 66 124 M96 76 Q98 104 94 124', role: 'soft' },
+    { d: 'M38 160 H122 V170 H38 Z M46 170 L40 188 M114 170 L120 188' },
+    { d: 'M54 153 V160 M106 153 V160', role: 'soft' },
+    { d: 'M98 60 l6 -10 M98 72 l7 -12 M108 168 l6 -6', role: 'ambient' },
+    shadow(80, 192, 52),
+  ],
+  // The eldest Weasley (chapter 6), ponytail and fang earring.
+  'bill-weasley': [
+    {
+      d: 'M38 81Q20 25 70 21Q116 2 128 65L115 87M43 69L48 109L77 137L106 115L116 64Q90 51 78 36Q68 57 43 69ZM44 73Q25 66 34 85L45 90M115 73Q135 63 123 89L112 94M121 93Q145 106 133 133L149 150Q116 144 114 123ZM65 128L61 141L17 159L10 174M95 125L101 142L123 155L130 174',
+    },
+    {
+      d: 'M48 75L68 79M90 78L110 73M54 82L67 84M92 83L104 81M78 80L72 99L81 101M65 111Q83 119 94 107',
+    },
+    {
+      d: 'M34 90L43 91Q45 109 33 120ZM37 59Q43 34 72 29M89 29Q112 36 118 54M124 108Q131 111 128 128',
+      role: 'accent',
+    },
+    {
+      d: 'M61 141L80 168L101 142M49 148L43 165L69 159M109 148L116 165L92 159M54 93L57 95M98 92L101 90',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // The stocky former Seeker (chapter 9), with a face full of freckles.
+  'charlie-weasley': [
+    {
+      d: 'M32 73L23 45L33 48L23 29L47 35L51 17L65 28L81 12L90 24L118 14L110 34L139 30L126 52L134 56L123 79L112 56L93 59L73 46L57 58L44 54ZM35 74Q16 66 28 90L38 94L45 115Q80 144 116 115L124 94Q149 78 128 73M36 73L38 94M124 94L123 78M47 117L38 132Q10 132 4 174M113 117L122 132Q150 132 156 174',
+    },
+    {
+      d: 'M45 68L68 74M115 68L92 74M47 82Q56 75 66 82M94 82Q104 75 114 82M76 78L70 96L87 95M55 103Q76 113 107 102Q85 132 55 103Z',
+    },
+    {
+      d: 'M45 89H47M54 94H56M60 88H62M49 98H51M64 96H66M94 96H96M98 88H100M104 94H106M113 89H115M109 98H111M37 45L48 42M84 34L100 26',
+      role: 'accent',
+    },
+    {
+      d: 'M37 132Q80 170 123 132M31 138Q80 184 129 138M23 154L19 170M137 154L141 170',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // Hermione's father at work, a dentist: chapter 12. The mask, in tint, and
+  // the little mirror are any dentist's: the books do not say how he looks.
+  'mr-granger': [
+    { d: 'M48 76 Q40 28 76 24 Q114 22 108 76' },
+    { d: 'M52 74 Q52 56 62 48 Q82 58 98 46 Q105 58 104 74' },
+    {
+      d: 'M48 74 Q40 74 43 86 Q45 94 52 92 M108 74 Q116 74 113 86 Q111 94 104 92',
+    },
+    { d: 'M79 66 L76 79' },
+    {
+      d: 'M53 88 Q78 76 103 88 Q105 112 92 124 Q78 134 64 124 Q51 112 53 88 Z M53 90 L45 80 M103 90 L111 80',
+      role: 'accent',
+    },
+    { d: 'M59 99 Q78 92 97 99 M60 110 Q78 104 96 110', role: 'soft' },
+    { d: 'M66 128 V142 M90 128 V142' },
+    { d: 'M66 140 Q30 146 20 190 M90 140 Q108 144 116 156' },
+    {
+      d: 'M66 140 L78 162 L90 140 M66 140 L58 152 L70 166 M90 140 L98 152 L86 166 M78 162 V190',
+    },
+    { d: 'M126 190 L123 162 Q122 152 132 152 H140 Q148 153 146 162 L143 190' },
+    { d: 'M123 160 H146 M124 168 H145', role: 'soft' },
+    { d: `M133 152 L131 112 M137 152 L135 112 ${circle(133, 100, 12)}` },
+    {
+      d: 'M127 102 l8 -9 M40 178 l8 -12 M46 182 l8 -12 M60 38 l8 -6',
+      role: 'ambient',
+    },
+  ],
+  // A back tooth and the mirror held up to it, its rim in tint: Hermione's
+  // mother is a dentist too, chapter 12.
+  'mrs-granger': [
+    {
+      d: 'M30 62 Q30 34 52 36 Q66 38 72 44 Q80 38 94 36 Q111 36 113.5 57 M106 98 Q102 112 100 134 Q98 152 90 150 Q84 148 82 128 Q80 112 72 112 Q64 112 62 128 Q60 148 54 150 Q46 152 44 134 Q42 112 38 98 Q30 84 30 62',
+    },
+    { d: 'M52 50 Q62 60 72 54 Q82 60 92 50 M72 54 V64', role: 'soft' },
+    { d: 'M40 92 Q56 102 72 98 Q90 102 104 92', role: 'soft' },
+    { d: ellipse(122, 78, 19, 21), role: 'accent' },
+    { d: ellipse(122, 78, 14, 16), role: 'soft' },
+    { d: 'M124 99 L128 124 M130 98 L133 123' },
+    { d: 'M126 124 L136 122 L144 172 Q140 178 134 174 Z' },
+    {
+      d: 'M128 134 L138 132 M129 141 L139 139 M130 148 L140 146',
+      role: 'soft',
+    },
+    { d: 'M116 82 l10 -13 M122 86 l7 -9', role: 'ambient' },
+    { d: 'M40 74 l8 -14 M46 80 l6 -10 M50 134 l5 -9', role: 'ambient' },
+    shadow(80, 184, 60),
+  ],
+  // A golf ball on its tee, in tint, and the club behind it. Petunia calls
+  // him a wonderful golfer: chapter 18.
+  'mr-mason': [
+    { d: circle(66, 96, 32), role: 'accent' },
+    {
+      d: dots([
+        [54, 80],
+        [66, 76],
+        [78, 80],
+        [48, 92],
+        [60, 90],
+        [72, 90],
+        [84, 92],
+        [54, 103],
+        [66, 103],
+        [78, 103],
+        [62, 115],
+        [74, 115],
+      ]),
+      role: 'soft',
+    },
+    { d: 'M52 130 Q66 138 80 130 L70 142 V172 L66 178 L62 172 V142 Z' },
+    { d: 'M144 14 L118 132 M150 15 L124 133' },
+    { d: 'M118 132 Q96 138 92 152 Q92 162 106 162 L130 160 L124 133' },
+    { d: 'M100 146 L122 142 M98 152 L124 149 M100 157 L126 155', role: 'soft' },
+    { d: 'M139 38 L145 39 M136 50 L142 51 M141 26 L147 27', role: 'soft' },
+    { d: 'M80 118 l10 -14 M84 108 l8 -12', role: 'ambient' },
+    { d: 'M12 172 H52 M80 172 H148', role: 'ambient' },
+    { d: 'M24 172 l-3 -10 M28 172 l2 -12 M34 172 l5 -9 M138 172 l3 -10' },
+    shadow(80, 186, 60),
+  ],
+  // Her hair done for the dinner, seen from behind, and the letter that an
+  // owl drops on it, in tint: chapter 19.
+  'mrs-mason': [
+    {
+      d: 'M44 14 L104 4 L111 40 L51 50 Z M44 14 L81 29 L104 4',
+      role: 'accent',
+    },
+    { d: 'M62 70 Q60 54 80 54 Q100 54 98 70 Q96 80 80 80 Q64 80 62 70' },
+    { d: 'M68 72 Q74 60 90 62 M72 76 Q82 66 94 70', role: 'soft' },
+    {
+      d: 'M66 78 Q44 86 48 112 Q50 128 66 134 H94 Q110 128 112 112 Q116 86 94 78',
+    },
+    {
+      d: 'M72 82 Q60 100 64 130 M80 82 V132 M88 82 Q100 100 96 130',
+      role: 'soft',
+    },
+    {
+      d: 'M49 104 Q40 102 42 112 Q44 120 51 118 M111 104 Q120 102 118 112 Q116 120 109 118',
+    },
+    {
+      d: dots([
+        [46, 124],
+        [114, 124],
+      ]),
+    },
+    { d: 'M68 134 V146 M92 134 V146' },
+    {
+      d: 'M66 143 Q34 148 24 190 M94 143 Q126 148 136 190 M52 154 Q80 176 108 154',
+    },
+    { d: 'M30 28 L22 22 M34 42 L24 42 M122 14 L132 8 M124 30 L136 32' },
+    { d: 'M104 180 l9 -14 M114 184 l8 -13 M100 122 l6 -12', role: 'ambient' },
+  ],
+  // The warning from the Ministry, unrolled, its seal in tint: chapter 19.
+  'mafalda-hopkirk': [
+    { d: 'M36 40 H120 V146 M36 40 V132' },
+    {
+      d: 'M36 40 Q24 40 24 30 Q24 20 36 20 H120 Q132 20 132 30 Q132 40 120 40',
+    },
+    { d: 'M36 20 Q46 22 46 30 Q46 40 36 40', role: 'soft' },
+    { d: 'M36 132 Q22 132 22 144 Q22 156 36 156 H108 Q120 156 120 146' },
+    { d: 'M36 132 Q46 134 46 144 Q46 154 36 156', role: 'soft' },
+    {
+      d: 'M50 54 H84 M50 66 H106 M50 76 H106 M50 86 H102 M50 96 H106 M50 106 H78',
+      role: 'soft',
+    },
+    {
+      d: 'M98 108 Q106 102 112 110 Q122 112 118 122 Q120 132 110 132 Q102 138 96 130 Q86 128 90 118 Q88 110 98 108',
+      role: 'accent',
+    },
+    { d: 'M98 120 L103 114 L109 120 L104 126 Z' },
+    { d: 'M96 132 L92 150 L99 146 L104 153 L108 133' },
+    {
+      d: 'M112 62 l5 -8 M112 78 l5 -8 M54 152 l8 -8 M64 152 l8 -8',
+      role: 'ambient',
+    },
+    shadow(78, 174, 54),
+  ],
+  // Red hair above her flowered apron at the Burrow (chapter 20).
+  'molly-weasley': [
+    {
+      d: 'M39 99C4 105 27 81 16 70Q9 55 27 49Q17 27 47 28Q57 12 76 24Q88 5 107 26Q136 23 130 46Q153 50 141 71C129 88 159 99 121 105L118 65Q100 71 87 46Q80 62 62 64L64 54L41 69Z',
+      role: 'accent',
+    },
+    {
+      d: 'M40 81Q22 112 65 130Q80 138 97 130Q138 114 119 79M59 128L57 139Q81 155 102 139L101 129M57 139Q15 135 7 175M102 139Q143 133 153 175',
+    },
+    {
+      d: 'M48 76Q58 67 69 75M91 75Q104 66 114 77M48 86Q58 78 69 86M92 86Q103 78 113 86M60 83V89M102 83V89M74 90Q62 105 86 100M60 110Q80 129 103 107M49 103L55 99M107 99L113 104',
+    },
+    { d: 'M37 141L41 174H120L124 141M48 139L50 154H111L114 139' },
+    {
+      d: 'M46 47Q47 37 61 35M110 35L119 50M63 164C57 150 45 166 57 166C47 176 69 176 63 166Q78 161 63 164M99 164Q104 152 108 164Q121 163 109 169Q104 179 101 168Q89 166 99 164',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // Receding hairline and spectacles at the Burrow (chapter 20).
+  'arthur-weasley': [
+    {
+      d: 'M42 75Q39 23 79 19Q123 20 120 74M40 75Q21 67 31 94L44 100L51 118L74 135H88L108 118L117 99Q133 98 131 74L119 78M41 78L44 100M119 78L117 99',
+    },
+    {
+      d: 'M43 69L55 55L50 60L59 32L43 41L36 54L29 48L36 72ZM118 70L106 57L111 61L102 32L121 42L127 57L135 50L124 72Z',
+      role: 'accent',
+    },
+    {
+      d: `${circle(56, 81, 16)} ${circle(104, 81, 16)} M72 81Q80 75 88 81M38 81L32 78M121 81L128 78`,
+    },
+    {
+      d: 'M48 80Q56 74 64 80M97 80Q104 74 112 80M57 79V85M103 79V85M80 86L73 106L84 106M64 114Q81 126 100 111M62 128L61 141L28 152L14 173M99 127L99 141L131 153L145 174M61 141L81 155L99 141M42 148L63 167L81 155L98 167L117 148M74 160L79 168L75 175M87 160L82 168L86 175',
+    },
+    {
+      d: 'M65 45Q80 41 96 45M65 51Q79 47 96 51M46 99L56 103M112 98L102 103',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // Draco’s father (chapter 20), with the same pale hair and pointed face.
+  'lucius-malfoy': [
+    {
+      d: 'M39 87Q21 39 61 24Q84 11 109 26Q144 41 125 82L117 55Q94 54 79 38Q63 52 46 56ZM43 47Q55 34 71 32M89 29Q111 31 122 48',
+      role: 'accent',
+    },
+    {
+      d: 'M39 81Q24 68 29 94L40 99L55 120L83 138L108 115L119 95Q135 90 132 72L123 79M40 77L40 99M123 76L119 95',
+    },
+    {
+      d: 'M46 65L71 73M93 70L113 61M47 75L70 79L60 82ZM92 78L115 71L103 80ZM80 72L88 98L78 101M67 112Q80 108 95 110M73 119H88',
+    },
+    {
+      d: 'M45 106L26 95L31 133L10 146L3 173M115 103L140 91L134 131L153 148L157 173M31 133L66 162L82 140L94 160L135 130M81 148L74 175M84 149L89 175',
+    },
+    {
+      d: 'M48 89L62 92M51 97L62 104M96 91L111 85M107 94L97 102M40 125L54 140M126 120L105 143',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // The Weasleys' old wireless, which announces her in the kitchen, the
+  // sound of it in tint: chapter 20.
+  'celestina-warbeck': [
+    { d: 'M28 164 V96 Q28 56 72 56 Q116 56 116 96 V164 Z' },
+    { d: 'M116 96 L128 90 V156 L116 164 M72 56 L86 52 Q126 54 128 90' },
+    { d: 'M44 118 V96 Q46 72 72 72 Q98 72 100 96 V118 Z' },
+    { d: 'M56 118 V78 M72 118 V72 M88 118 V78', role: 'soft' },
+    { d: `${circle(50, 142, 8)} ${circle(94, 142, 8)}` },
+    { d: 'M50 142 V136 M94 142 L99 138 M64 134 H80 V150 H64 Z' },
+    {
+      d: `M104 38 V12 L126 6 V32 M104 20 L126 14 ${ellipse(99, 39, 5, 4)} ${ellipse(121, 33, 5, 4)}`,
+      role: 'accent',
+    },
+    { d: 'M70 42 Q80 30 92 30 M58 38 Q66 22 82 16', role: 'soft' },
+    { d: 'M34 164 V170 H48 V164 M98 164 V170 H112 V164' },
+    { d: 'M119 112 l7 -8 M119 126 l7 -8 M119 140 l7 -8', role: 'ambient' },
+    shadow(78, 180, 54),
+  ],
+  // An old wizard at his desk beside Ron's father, seen from behind:
+  // chapter 20. His hair, in tint, is ours: the first two books only call
+  // him old.
+  'perkins': [
+    {
+      d: 'M44 74 Q30 70 34 56 Q26 44 40 38 Q42 22 58 26 Q66 12 80 20 Q94 12 102 26 Q118 22 120 38 Q134 44 126 56 Q130 70 116 74 Q118 88 106 90 Q80 98 54 90 Q42 88 44 74',
+      role: 'accent',
+    },
+    {
+      d: 'M54 46 Q60 38 68 44 M78 36 Q86 30 92 40 M100 52 Q108 48 110 58 M60 66 Q66 60 74 66 M86 64 Q94 58 98 68',
+      role: 'soft',
+    },
+    {
+      d: 'M50 78 Q40 76 42 90 Q44 98 52 96 M110 78 Q120 76 118 90 Q116 98 108 96',
+    },
+    { d: 'M64 94 V108 M96 94 V108' },
+    { d: 'M64 104 Q34 110 24 142 M96 104 Q126 110 136 142' },
+    { d: 'M60 108 Q80 122 100 108 M80 116 V142', role: 'soft' },
+    { d: 'M10 142 H150 V152 H10 Z M20 152 V184 M140 152 V184' },
+    {
+      d: 'M24 142 V130 H56 V142 M26 130 V122 H52 V130 M112 142 V126 H134 V142',
+    },
+    { d: 'M30 136 H50 M118 132 H128', role: 'soft' },
+    {
+      d: 'M108 136 l8 -13 M100 138 l8 -13 M126 178 l8 -12 M126 164 l6 -9',
+      role: 'ambient',
+    },
+    shadow(80, 192, 64),
+  ],
+  // The box the Ministry carries his ferrets away in, its label in tint:
+  // chapter 20. The box is ours: Ron's father only tells of the ferrets.
+  'mortlake': [
+    { d: 'M20 82 L96 96 V164 L20 146 Z' },
+    { d: 'M20 82 L62 64 L138 76 L96 96 M138 76 V140 L96 164' },
+    { d: 'M34 95 L82 104 V150 L34 139 Z' },
+    { d: 'M44 97 V141 M54 99 V143 M64 101 V146 M73 102 V148' },
+    {
+      d: 'M58 78 Q56 46 80 46 Q104 48 102 82 M64 79 Q64 54 80 53 Q96 55 96 82',
+    },
+    { d: 'M96 110 L138 90 M96 150 L138 128', role: 'soft' },
+    { d: 'M107 112 L128 102 V130 L107 140 Z', role: 'accent' },
+    { d: 'M112 117 L122 112 M112 125 L122 120', role: 'soft' },
+    { d: 'M42 134 Q46 122 58 126 M50 138 Q56 128 68 132 M56 122 L62 114' },
+    { d: 'M130 98 l5 -7 M100 158 l8 -10 M112 152 l8 -10', role: 'ambient' },
+    shadow(80, 180, 58),
+  ],
+  // A wand round the corner of a wall, the hex in tint: he waits until Ron's
+  // father has turned his back. Chapter 20.
+  'mundungus-fletcher': [
+    { d: 'M92 12 V188 M92 12 H156 M92 188 H156' },
+    {
+      d: 'M92 44 H156 M92 76 H156 M92 108 H156 M92 140 H156 M92 172 H156 M124 12 V44 M112 44 V76 M136 76 V108 M112 108 V140 M136 140 V172',
+      role: 'soft',
+    },
+    {
+      d: 'M92 88 L74 90 Q64 88 66 97 Q56 97 60 106 Q54 110 62 114 L78 118 L92 122',
+    },
+    { d: 'M66 97 L80 99 M60 106 L78 108', role: 'soft' },
+    { d: 'M68 92 L30 66 L28 69 L64 96' },
+    {
+      d: 'M22 62 L6 52 M24 56 L18 38 M30 54 L36 40 M18 68 L4 72 M22 74 L14 88',
+      role: 'accent',
+    },
+    { d: 'M92 82 L84 84 L86 124 L92 128 M84 92 L78 96 M85 104 L79 106' },
+    {
+      d: 'M98 40 l8 -10 M98 56 l10 -12 M98 158 l10 -12 M98 170 l12 -14 M98 134 l8 -10',
+      role: 'ambient',
+    },
+    { d: 'M20 184 H88', role: 'ambient' },
+    shadow(60, 192, 44),
+  ],
+  // The stooping man behind the counter, smoothing his greasy hair back, in
+  // tint: chapter 21.
+  'mr-borgin': [
+    {
+      d: 'M40 74 Q36 50 58 42 Q82 34 100 52 Q110 64 106 84 Q92 62 66 62 Q50 62 40 74',
+      role: 'accent',
+    },
+    {
+      d: 'M44 70 Q40 78 34 90 Q30 96 38 98 L42 112 Q46 122 60 118 Q72 116 78 108',
+    },
+    { d: 'M54 58 Q74 48 98 66 M50 52 Q72 42 96 56', role: 'soft' },
+    { d: 'M80 78 Q90 74 90 86 Q88 94 80 92' },
+    { d: 'M100 74 Q116 72 128 92 Q142 112 144 144 M66 118 Q56 132 54 144' },
+    {
+      d: 'M120 144 Q136 116 122 88 L112 66 Q108 50 92 42 L72 36 Q66 36 68 41 L80 46 L66 46 Q61 48 65 52 L82 54 L72 57 Q69 61 74 63 L94 64 L104 76',
+    },
+    { d: 'M110 144 Q118 122 108 100', role: 'soft' },
+    { d: 'M8 144 H152 V154 H8 Z M16 154 V186 M144 154 V186' },
+    {
+      d: 'M20 144 V136 H42 V144 M25 136 Q25 126 31 126 Q37 126 37 136 M31 126 V122',
+    },
+    { d: 'M48 154 V184 M80 154 V184 M112 154 V184', role: 'soft' },
+    {
+      d: 'M126 138 l8 -14 M130 126 l6 -11 M120 178 l10 -14 M88 178 l10 -14',
+      role: 'ambient',
+    },
+    shadow(80, 192, 64),
+  ],
+  // The washing she is hanging out when a car goes over, one sheet in tint:
+  // chapter 22.
+  'hetty-bayliss': [
+    { d: 'M14 184 V26 M6 36 H24 M146 184 V26 M136 36 H154' },
+    { d: 'M14 42 Q80 62 146 42' },
+    { d: 'M30 48 Q34 90 28 126 Q48 134 74 128 Q80 90 76 54', role: 'accent' },
+    { d: 'M44 54 Q48 90 42 128 M60 56 Q64 92 58 128', role: 'soft' },
+    { d: 'M32 42 V54 M74 47 V59 M92 46 V58 M124 40 V52' },
+    {
+      d: 'M90 54 L84 70 L92 76 L94 108 H122 L122 72 L132 64 L126 48 Q108 64 90 54',
+    },
+    { d: 'M108 62 V108', role: 'soft' },
+    { d: 'M50 158 H112 L104 184 H58 Z M50 158 Q80 146 112 158' },
+    {
+      d: 'M54 166 H109 M56 175 H106 M70 158 L74 184 M92 158 L88 184',
+      role: 'soft',
+    },
+    { d: 'M66 120 l6 -12 M66 106 l7 -14 M112 102 l7 -12', role: 'ambient' },
+    { d: 'M8 186 H48 M112 186 H152', role: 'ambient' },
+    shadow(80, 194, 60),
+  ],
+  // The telephone he tells the police on about the flying car, the receiver
+  // in tint: chapter 22.
+  'angus-fleet': [
+    {
+      d: 'M20 66 Q20 44 44 42 Q80 30 116 42 Q140 44 140 66 V76 H112 V64 Q80 54 48 64 V76 H20 Z',
+      role: 'accent',
+    },
+    { d: 'M58 62 V78 M102 62 V78 M52 78 H66 M94 78 H108' },
+    { d: 'M56 82 Q80 74 104 82 L132 142 V158 H28 V142 Z' },
+    { d: 'M28 142 H132', role: 'soft' },
+    { d: `${circle(80, 112, 23)} ${circle(80, 112, 8)}` },
+    {
+      d: `${circle(80, 96, 3)} ${circle(92, 101, 3)} ${circle(96, 113, 3)} ${circle(91, 124, 3)} ${circle(80, 128, 3)} ${circle(69, 124, 3)} ${circle(64, 113, 3)} ${circle(68, 101, 3)}`,
+      role: 'soft',
+    },
+    {
+      d: 'M28 152 Q12 152 12 162 Q14 172 22 166 Q26 158 32 166 Q36 176 42 168 Q46 162 52 170',
+    },
+    { d: 'M28 68 H40 M120 68 H132', role: 'soft' },
+    { d: 'M112 138 l8 -12 M104 136 l6 -9 M118 156 l8 -8', role: 'ambient' },
+    shadow(84, 178, 56),
+  ],
+  // A bottle of the whisky that has his name, the plain label in tint, and
+  // a glass: chapter 23.
+  'ogden': [
+    {
+      d: 'M50 22 H72 V34 H50 Z M52 34 V58 Q52 68 40 76 Q30 84 30 96 V176 H92 V96 Q92 84 82 76 Q70 68 70 58 V34',
+    },
+    { d: 'M52 50 H70 M52 44 H70', role: 'soft' },
+    { d: 'M30 108 H92 V150 H30 Z', role: 'accent' },
+    { d: 'M38 116 H84 V142 H38 Z', role: 'soft' },
+    {
+      d: 'M61 120 Q72 130 66 138 Q60 142 56 136 Q53 130 58 127 Q59 131 62 130 Q63 125 61 120',
+    },
+    {
+      d: `${ellipse(120, 128, 18, 5)} M102 128 L106 174 Q120 180 134 174 L138 128`,
+    },
+    { d: 'M104 150 Q120 157 136 150' },
+    { d: 'M118 118 Q112 108 120 100 Q128 92 122 82', role: 'soft' },
+    { d: 'M40 90 Q40 86 46 82', role: 'soft' },
+    {
+      d: 'M78 104 l8 -10 M80 170 l8 -12 M70 172 l8 -12 M122 172 l8 -12',
+      role: 'ambient',
+    },
+    shadow(82, 184, 60),
+  ],
+  // The signed photograph Lockhart has for her, in its envelope, a blank
+  // figure with his wavy hair, in tint: chapter 24.
+  'gladys-gudgeon': [
+    { d: 'M44 18 H116 V104 M44 18 V104' },
+    { d: 'M52 26 H108 V100 M52 26 V100', role: 'soft' },
+    {
+      d: 'M66 58 Q58 48 66 42 Q66 34 76 34 Q86 28 92 38 Q100 42 96 52 Q98 58 92 62 Q92 50 82 48 Q72 48 66 58',
+      role: 'accent',
+    },
+    { d: 'M67 56 Q66 72 74 78 Q80 82 86 78 Q94 72 92 58' },
+    { d: 'M74 80 Q58 84 56 100 M86 80 Q102 84 104 100' },
+    { d: 'M22 92 V164 H138 V92 M22 92 L80 136 L138 92' },
+    { d: 'M22 164 L66 126 M138 164 L94 126', role: 'soft' },
+    { d: 'M22 92 L44 78 M138 92 L116 78' },
+    {
+      d: 'M112 158 l12 -14 M122 160 l10 -12 M102 158 l10 -12',
+      role: 'ambient',
+    },
+    shadow(80, 178, 58),
+  ],
+  // The envelope Harry is writing out for her when he jumps, the blot over
+  // the street in tint: chapter 24.
+  'veronica-smethley': [
+    { d: 'M14 78 L122 56 L142 138 L34 162 Z' },
+    { d: 'M34 162 L36 168 L144 144 L142 138', role: 'soft' },
+    { d: 'M42 92 L74 85 M46 124 L70 119 M49 136 L84 129', role: 'soft' },
+    {
+      d: 'M70 102 Q74 88 86 94 Q96 84 104 96 Q118 96 112 108 Q120 118 106 120 Q100 130 90 122 Q78 128 76 116 Q62 112 70 102',
+      role: 'accent',
+    },
+    {
+      d: dots([
+        [60, 100],
+        [64, 118],
+        [122, 104],
+        [98, 134],
+        [120, 122],
+      ]),
+    },
+    { d: 'M104 70 L118 67 L121 80 L107 83 Z' },
+    {
+      d: 'M92 106 L128 30 M128 30 Q130 12 148 8 Q156 24 144 44 Q134 58 114 62',
+    },
+    { d: 'M128 30 L146 14 M124 40 L146 32 M120 50 L136 50', role: 'soft' },
+    { d: 'M44 154 l10 -12 M54 152 l10 -12 M122 134 l8 -10', role: 'ambient' },
+    shadow(88, 184, 54),
+  ],
+  // A flask of her Scintillation Solution, the sparkle in tint: chapter 25.
+  'madam-nettles': [
+    {
+      d: 'M66 62 V88 Q34 100 34 134 Q36 168 80 168 Q124 168 126 134 Q126 100 94 88 V62',
+    },
+    { d: 'M60 54 H100 V62 H60 Z' },
+    { d: 'M37 122 Q58 114 80 122 Q102 130 123 122' },
+    {
+      d: 'M80 10 L84 24 L98 28 L84 32 L80 46 L76 32 L62 28 L76 24 Z M116 34 L118 42 L126 44 L118 46 L116 54 L114 46 L106 44 L114 42 Z M44 30 L46 38 L54 40 L46 42 L44 50 L42 42 L34 40 L42 38 Z',
+      role: 'accent',
+    },
+    {
+      d: `${circle(62, 142, 5)} ${circle(84, 150, 4)} ${circle(98, 138, 6)} ${circle(76, 132, 3)}`,
+    },
+    { d: 'M72 68 V90 Q50 98 44 114', role: 'soft' },
+    { d: 'M66 74 H94', role: 'soft' },
+    { d: 'M108 154 l10 -14 M98 160 l12 -16 M112 142 l8 -10', role: 'ambient' },
+    { d: 'M20 40 h0.01 M136 22 h0.01 M104 16 h0.01 M58 14 h0.01' },
+    shadow(80, 182, 48),
+  ],
+  // The envelope of the course by post, in tint, its lessons sliding out,
+  // and the wand it is meant for: chapter 25.
+  'warlock-prod': [
+    { d: 'M30 92 H130 V166 H30 Z M30 92 L80 134 L130 92', role: 'accent' },
+    { d: 'M30 92 L36 82 M130 92 L124 82' },
+    { d: 'M40 100 V44 L104 34 L114 104' },
+    { d: 'M104 34 L120 50 L122 98 M104 34 L106 52 L120 50' },
+    {
+      d: 'M50 56 L94 49 M50 67 L106 59 M50 78 L107 71 M50 89 L108 82',
+      role: 'soft',
+    },
+    { d: 'M50 98 L58 97 M50 105 L62 103', role: 'soft' },
+    { d: 'M16 178 L136 152 L138 156 L18 182 Z' },
+    { d: 'M16 178 L40 172 L42 177 M30 175 L32 179', role: 'soft' },
+    { d: 'M144 146 L152 138 M146 154 L156 154 M142 160 L148 168' },
+    { d: 'M108 148 l10 -14 M118 146 l8 -11 M100 150 l8 -11', role: 'ambient' },
+    shadow(80, 192, 58),
+  ],
+  // The Weasleys' house, floor on floor, all of it crooked, the red roof in
+  // tint, boots and a rusty cauldron at the door: chapter 20, film 2.
+  'the-burrow': [
+    { d: 'M42 40 L78 18 L120 36 L114 48 L46 50 Z', role: 'accent' },
+    { d: 'M52 50 L48 82 H106 L108 48' },
+    { d: 'M36 84 L112 80 L118 90 L32 94 Z' },
+    { d: 'M40 94 L44 122 H122 L114 90' },
+    { d: 'M28 124 L132 120 L136 130 L26 134 Z M34 134 V172 H128 V130' },
+    {
+      d: 'M56 30 V12 H64 V26 M84 20 V6 H92 V24 M102 28 V12 H110 V32 M114 80 V62 H122 V90',
+    },
+    {
+      d: 'M62 58 H76 V72 H62 Z M86 56 H98 V70 H86 Z M56 100 H70 V114 H56 Z M90 98 H106 V112 H90 Z M96 140 H116 V156 H96 Z',
+    },
+    {
+      d: 'M69 58 V72 M92 56 V70 M63 100 V114 M98 98 V112 M106 140 V156',
+      role: 'soft',
+    },
+    { d: 'M58 172 V142 Q67 134 76 142 V172 M72 158 h0.01' },
+    {
+      d: 'M36 172 V160 H42 V168 L48 172 Z M140 160 Q136 176 146 178 Q156 176 152 160 Z M137 160 H155',
+    },
+    { d: 'M8 178 V150 M-2 140 L22 136 L24 148 L0 152 Z' },
+    {
+      d: 'M108 76 l-6 -10 M116 116 l-6 -9 M120 168 l-7 -10 M46 90 l6 -4',
+      role: 'ambient',
+    },
+    shadow(82, 186, 62),
+  ],
+  // Books as large as paving stones, the one in the middle in tint: chapter
+  // 5. The front window they stand in is ours.
+  'flourish-and-blotts': [
+    { d: 'M8 36 H152 V52 H8 Z M14 52 V178 M146 52 V178' },
+    { d: 'M24 62 H136 V152 H24 Z' },
+    { d: 'M52 148 V78 L104 72 V148 Z M52 78 L46 82 V148', role: 'accent' },
+    { d: 'M62 88 L94 84 V136 H62 Z' },
+    {
+      d: 'M78 96 L82 106 L92 108 L84 114 L86 124 L78 118 L70 124 L72 114 L64 108 L74 106 Z',
+      role: 'soft',
+    },
+    {
+      d: 'M28 152 V96 L40 94 V152 M34 95 V152 M110 152 V90 H120 V152 M120 152 V98 H132 V152',
+    },
+    {
+      d: 'M28 106 H40 M28 140 H40 M110 100 H120 M110 142 H120 M120 108 H132 M120 144 H132',
+      role: 'soft',
+    },
+    { d: 'M20 152 H140 V160 H20 Z M24 160 V178 H136 V160' },
+    { d: 'M24 72 H46 M108 72 H136', role: 'soft' },
+    {
+      d: 'M28 88 l12 -14 M124 86 l9 -11 M112 84 l9 -11 M96 140 l6 -8',
+      role: 'ambient',
+    },
+    { d: 'M4 178 H156' },
+    shadow(80, 188, 66),
+  ],
+  // The racing broom behind the glass, its tail in tint: chapter 5. The balls
+  // beside it are ours.
+  'quality-quidditch-supplies': [
+    { d: 'M16 60 Q80 10 144 60 V160 H16 Z' },
+    { d: 'M24 64 Q80 22 136 64 V152 H24 Z', role: 'soft' },
+    { d: 'M32 72 L98 108 M30 77 L95 113' },
+    {
+      d: 'M95 113 Q92 124 112 136 L134 142 Q136 128 128 118 Q114 104 98 108 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M100 114 L128 134 M104 110 L132 126 M100 120 L118 134',
+      role: 'soft',
+    },
+    { d: 'M92 104 L88 112 M97 107 L92 116' },
+    { d: circle(50, 128, 17) },
+    { d: 'M34 122 Q50 132 66 122 M50 111 Q44 128 50 145', role: 'soft' },
+    { d: circle(104, 70, 6) },
+    {
+      d: 'M98 68 Q88 58 78 62 Q84 70 98 72 M110 68 Q120 58 130 64 Q124 71 110 72',
+    },
+    { d: 'M10 160 H150 V170 H10 Z M18 170 V184 M142 170 V184' },
+    {
+      d: 'M30 98 l12 -16 M30 110 l8 -10 M112 92 l12 -16 M122 94 l10 -13',
+      role: 'ambient',
+    },
+    shadow(80, 192, 62),
+  ],
+  // The dark alley of the Dark Arts, narrow and bent, and the poisonous
+  // candles a shop there sells, their flames in tint: chapter 21. The stall
+  // is ours.
+  'knockturn-alley': [
+    { d: 'M8 184 V22 L44 10 L38 56 L56 88 L50 184' },
+    { d: 'M152 184 V16 L110 6 L118 50 L100 86 L108 184' },
+    { d: 'M56 88 Q68 60 60 30 M100 86 Q88 58 96 28', role: 'soft' },
+    {
+      d: 'M14 54 L32 50 V78 L14 84 Z M23 52 V81 M126 48 L144 52 V84 L126 78 Z M135 50 V81',
+    },
+    { d: 'M53 100 H76 M60 100 V108 M72 100 V108 M56 108 H80 V120 H56 Z' },
+    { d: 'M54 156 H106 V164 H54 Z M60 164 V184 M100 164 V184' },
+    { d: 'M62 156 V144 H68 V156 M77 156 V138 H83 V156 M92 156 V146 H98 V156' },
+    {
+      d: 'M65 140 Q60 134 65 126 Q70 134 65 140 M80 134 Q75 128 80 124 Q85 128 80 134 M95 142 Q90 136 95 128 Q100 136 95 142',
+      role: 'accent',
+    },
+    {
+      d: 'M14 118 l12 -14 M14 136 l22 -26 M14 154 l30 -36 M14 172 l32 -38 M146 118 l-12 -14 M146 136 l-22 -26 M146 154 l-30 -36 M146 172 l-32 -38',
+      role: 'ambient',
+    },
+    { d: 'M4 184 H156', role: 'ambient' },
+    shadow(80, 194, 50),
+  ],
+  // The Hand of Glory on its cushion, the candle's flame in tint, and masks
+  // on the wall behind it: chapter 21, film 2.
+  'borgin-and-burkes': [
+    { d: 'M80 30 Q70 20 80 6 Q92 20 80 30', role: 'accent' },
+    { d: 'M74 74 V34 H87 V72 M74 42 Q78 46 78 54 M87 40 Q84 46 84 50' },
+    {
+      d: 'M62 140 V118 Q50 108 48 92 L42 74 Q42 66 49 68 L58 88 L56 58 Q58 50 64 56 L70 84 M92 82 L98 56 Q104 50 106 58 L104 88 L114 78 Q122 76 120 84 L104 112 L98 122 V140',
+    },
+    { d: 'M70 84 Q72 72 80 72 Q90 72 92 82 Q82 92 70 84' },
+    {
+      d: 'M66 104 Q80 98 96 104 M72 112 V134 M84 112 V134 M92 114 V130',
+      role: 'soft',
+    },
+    {
+      d: 'M24 148 Q18 134 34 138 Q80 128 126 138 Q142 134 136 148 Q142 170 126 166 Q80 174 34 166 Q18 170 24 148',
+    },
+    {
+      d: 'M62 140 Q80 148 98 140 M40 146 Q50 152 58 150 M120 146 Q110 152 102 150',
+      role: 'soft',
+    },
+    {
+      d: 'M12 26 Q24 18 36 26 Q38 48 24 60 Q10 48 12 26 M124 26 Q136 18 148 26 Q150 48 136 60 Q122 48 124 26',
+    },
+    {
+      d: 'M24 28 V44 M17 30 Q24 24 31 30 M136 28 V44 M129 30 Q136 24 143 30',
+      role: 'soft',
+    },
+    { d: 'M110 162 l10 -12 M120 162 l8 -10 M100 164 l8 -10', role: 'ambient' },
+    shadow(80, 184, 60),
+  ],
+} satisfies Record<string, Stroke[]>

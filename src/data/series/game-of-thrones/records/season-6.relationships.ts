@@ -89,12 +89,21 @@ const kingsLanding = {
       it: 'Il cavaliere gigantesco che fa da guardia a Cersei. Nella segreta si toglie l’elmo, e Unella urla mentre Cersei li lascia soli.',
     },
   },
+  unGregor72: {
+    character: 'gregor-clegane',
+    type: { en: 'Torturer', it: 'Torturatore' },
+    summary: {
+      en: 'The giant knight who then guarded Cersei. In the dungeon he takes off his helm, and Unella screams as Cersei leaves the two of them alone.',
+      it: 'Il cavaliere gigantesco che allora faceva da guardia a Cersei. Nella segreta si toglie l’elmo, e Unella urla mentre Cersei li lascia soli.',
+    },
+  },
+  // The High Sparrow dies in "The Winds of Winter" (60) (#2718).
   unHighSparrow60: {
     character: 'high-sparrow',
-    type: { en: 'High Septon', it: 'Alto Septon' },
+    type: { en: 'Late High Septon', it: 'Defunto Alto Septon' },
     summary: {
-      en: 'The High Septon she served, burned to death when wildfire destroys the Great Sept.',
-      it: 'L’Alto Septon che serviva, morto bruciato quando l’altofuoco distrugge il Grande Tempio di Baelor.',
+      en: 'The High Sparrow, then the High Septon she served, burned to death when wildfire destroys the Great Sept.',
+      it: 'L’Alto Passero, allora l’Alto Septon che Unella serviva, morto bruciato quando l’altofuoco distrugge il Grande Tempio di Baelor.',
     },
   },
   unMargaery60: {
@@ -129,6 +138,15 @@ const kingsLanding = {
     summary: {
       en: 'Cersei’s uncle, the Lord Regent. Once the High Septon allows Cersei visitors, Unella summons Kevan to her.',
       it: 'Lo zio di Cersei, lord reggente. Quando l’Alto Septon concede visite a Cersei, Unella va a chiamare Kevan.',
+    },
+  },
+  // Older stale cards (#2720): the books’ card from unKevan326.
+  unKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Visitor', it: 'Visitatore' },
+    summary: {
+      en: 'Cersei’s uncle Kevan, then Lord Regent. Once the High Septon allowed Cersei visitors, Unella summoned Kevan to her.',
+      it: 'Lo zio di Cersei, Kevan, allora lord reggente. Quando l’Alto Septon ha concesso visite a Cersei, Unella è andata a chiamare Kevan.',
     },
   },
   unCersei337: {
@@ -175,12 +193,13 @@ const kingsLanding = {
       it: 'La regina, che sceglie il processo per combattimento e nomina lui suo campione.',
     },
   },
+  // Older stale cards (#2720): reworded in its own book snapshot.
   rsKevan344: {
     character: 'kevan-lannister',
-    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    type: { en: 'Late Lord Regent', it: 'Defunto lord reggente' },
     summary: {
-      en: 'The Lord Regent, who tells the small council that Ser Robert will fight for Cersei, and silences their doubts about the knight. That night Varys kills Kevan.',
-      it: 'Il lord reggente, che annuncia al concilio ristretto che ser Robert combatterà per Cersei e mette a tacere i dubbi sul cavaliere. Quella notte Varys uccide Kevan.',
+      en: 'Kevan, then Lord Regent, who tells the small council that Ser Robert will fight for Cersei, and silences their doubts about the knight. That night Varys kills Kevan.',
+      it: 'Kevan, allora lord reggente, che annuncia al concilio ristretto che ser Robert combatterà per Cersei e mette a tacere i dubbi sul cavaliere. Quella notte Varys uccide Kevan.',
     },
   },
   rsMace344: {
@@ -1778,6 +1797,14 @@ const north7 = {
       it: 'Il suo re, che vuole salpare per Roccia del Drago e incontrare Daenerys. Lyanna lo esorta a restare nel Nord, ma lui parte.',
     },
   },
+  lyJon68: {
+    character: 'jon-snow',
+    type: { en: 'King she hailed', it: 'Re che lei ha acclamato' },
+    summary: {
+      en: 'Jon, whom she hailed as king. He means to sail to Dragonstone and meet Daenerys. Lyanna urges him to stay in the North, but he goes.',
+      it: 'Jon, che lei ha acclamato re. Jon vuole salpare per Roccia del Drago e incontrare Daenerys. Lyanna lo esorta a restare nel Nord, ma lui parte.',
+    },
+  },
   // Wolkan: Cersei's letter in "Dragonstone" (61), Bran's chair in "The
   // Spoils of War" (64), Petyr's letter and Bran's ravens in "Eastwatch"
   // (65), and Petyr's trial in "The Dragon and the Wolf" (67).
@@ -1789,12 +1816,28 @@ const north7 = {
       it: 'Il Re del Nord. Wolkan gli porta una lettera di Cersei, che pretende che il Nord si sottometta a lei.',
     },
   },
+  woJon68: {
+    character: 'jon-snow',
+    type: { en: 'Former King in the North', it: 'Ex Re del Nord' },
+    summary: {
+      en: 'Jon Snow. Wolkan brings him a letter from Cersei, who demands that the North bend the knee to her.',
+      it: 'Jon Snow. Wolkan gli porta una lettera di Cersei, che pretende che il Nord si sottometta a lei.',
+    },
+  },
   woSansa61: {
     character: 'sansa-stark',
     type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
     summary: {
-      en: 'Jon’s half-sister, who is with him when Wolkan brings Cersei’s letter, and warns him not to underestimate Cersei.',
-      it: 'La sorellastra di Jon, che è con lui quando Wolkan porta la lettera di Cersei, e lo avverte di non sottovalutare Cersei.',
+      en: 'Jon’s half-sister, who is with him when Wolkan brings Cersei’s letter, and warns Jon not to underestimate Cersei.',
+      it: 'La sorellastra di Jon, che è con lui quando Wolkan porta la lettera di Cersei, e avverte Jon di non sottovalutare Cersei.',
+    },
+  },
+  woSansa73: {
+    character: 'sansa-stark',
+    type: { en: 'Queen in the North', it: 'Regina del Nord' },
+    summary: {
+      en: 'Jon’s half-sister, who is with him when Wolkan brings Cersei’s letter, and warns Jon not to underestimate Cersei.',
+      it: 'La sorellastra di Jon, che è con lui quando Wolkan porta la lettera di Cersei, e avverte Jon di non sottovalutare Cersei.',
     },
   },
   woBran64: {
@@ -1827,6 +1870,85 @@ const north7 = {
     summary: {
       en: 'Littlefinger, on trial in Winterfell’s great hall. Wolkan is there when Sansa sentences him to death and Arya cuts his throat.',
       it: 'Ditocorto, sotto processo nella sala grande di Grande Inverno. Wolkan è presente quando Sansa lo condanna a morte e Arya gli taglia la gola.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 8, Winterfell before the battle (#2642): the season-8 snapshots of
+ * the group's returning characters, from "Winterfell" (68) and "A Knight of
+ * the Seven Kingdoms" (69). The show only; chapter 344, the books' last, only
+ * orders each entry. Every fact is from the Game of Thrones Wiki's synopses of
+ * the two episodes; the inventory is
+ * docs/content-provenance/game-of-thrones-season-8-winterfell.md. Each card is
+ * worded to stay true through "The Iron Throne" (73).
+ */
+const winterfell8 = {
+  lyJorah69: {
+    character: 'jorah-mormont',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Jorah Mormont, her cousin. Before the battle he urged Lyanna to stay in the crypts, as the future of their house. She refused: she would fight with the rest.',
+      it: 'Jorah Mormont, suo cugino. Prima della battaglia Jorah ha esortato Lyanna a restare nelle cripte, perché era il futuro della loro casata. Lei ha rifiutato: avrebbe combattuto con gli altri.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Season 8, the Long Night (#2646): the snapshots of the returning characters
+ * of the Long Night group, at "The Long Night" (70), the battle of Winterfell.
+ * The show only; chapter 344, the books' last, only orders each entry. Every
+ * fact is from the Game of Thrones Wiki's page for the episode (its synopsis
+ * and Quotes). Each card is worded to stay true through "The Iron Throne"
+ * (73), and the later season-8 snapshots of #2634 carry it.
+ */
+const longNight8 = {
+  lyNightKing70: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'He led the White Walkers. When the dead attacked Winterfell, one of his dead giants broke through the gate and crushed Lyanna in its hand; she stabbed it in the eye with dragonglass and killed it, then died of her wounds. The Night King raised her with the fallen.',
+      it: 'Guidava gli Estranei. Quando i morti hanno attaccato Grande Inverno, uno dei giganti morti del Re della Notte ha sfondato la porta e ha stritolato Lyanna nel pugno; Lyanna ha piantato il vetro di drago nell’occhio del gigante, uccidendolo, ed è morta delle ferite. Il Re della Notte l’ha rianimata insieme agli altri caduti.',
+    },
+  },
+  nkArya70: {
+    character: 'arya-stark',
+    type: { en: 'Girl who killed him', it: 'Ragazza che lo ha ucciso' },
+    summary: {
+      en: 'Arya Stark. In the godswood of Winterfell, as he drew his sword on Bran, Arya leapt on the Night King from behind. He caught her by the throat, but she dropped the dagger into her free hand and drove it into his chest. He shattered, and the White Walkers and the dead fell with him.',
+      it: 'Arya Stark. Nel parco degli dei di Grande Inverno, mentre sguainava la spada davanti a Bran, il Re della Notte è stato assalito alle spalle da Arya. L’ha afferrata per la gola, ma Arya ha fatto cadere il pugnale nell’altra mano e lo ha piantato nel petto del Re della Notte, che è andato in frantumi; con lui sono caduti gli Estranei e i morti.',
+    },
+  },
+  nkBran70: {
+    character: 'bran-stark',
+    type: { en: 'Marked boy', it: 'Ragazzo marchiato' },
+    summary: {
+      en: 'Bran, who walked among the army of the dead in a vision. The Night King grabbed his arm, and the mark let the dead into the cave that hid him. At Winterfell Bran waited for him in the godswood. The Night King reached Bran and drew his sword, but was killed before he could strike.',
+      it: 'Bran, che in una visione ha camminato tra l’esercito dei morti. Il Re della Notte gli ha afferrato il braccio, e il segno ha aperto ai morti la grotta che lo nascondeva. A Grande Inverno Bran lo ha atteso nel parco degli dei. Il Re della Notte ha raggiunto Bran e ha sguainato la spada, ma è stato ucciso prima di poter colpire.',
+    },
+  },
+  nkTheon70: {
+    character: 'theon-greyjoy',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Theon Greyjoy, the last of Bran’s guards in the godswood of Winterfell. Theon charged the Night King with a spear; the Night King snapped it and killed Theon with one of its halves.',
+      it: 'Theon Greyjoy, l’ultimo rimasto a difendere Bran nel parco degli dei di Grande Inverno. Theon si è lanciato con una lancia contro il Re della Notte, che l’ha spezzata e ha ucciso Theon con uno dei due pezzi.',
+    },
+  },
+  nkViserion70: {
+    character: 'viserion',
+    type: { en: 'Dragon he raised', it: 'Drago che ha rianimato' },
+    summary: {
+      en: 'One of Daenerys’s dragons, whom the Night King killed beyond the Wall and raised from the dead. He rode Viserion against Winterfell, until Drogon struck them and threw him off. Viserion fell for good when the Night King died.',
+      it: 'Uno dei draghi di Daenerys: il Re della Notte lo ha ucciso oltre la Barriera e lo ha riportato in vita. Lo ha cavalcato contro Grande Inverno, finché Drogon non li ha travolti e ha disarcionato il Re della Notte. Viserion è caduto per sempre quando è morto il Re della Notte.',
+    },
+  },
+  nkDaenerys70: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Daenerys, whose dragon he took. Riding Viserion over Winterfell, the Night King chased her and Drogon; later she had Drogon burn him, and he came out of the fire unharmed.',
+      it: 'Daenerys, a cui ha preso un drago. In groppa a Viserion, il Re della Notte ha inseguito Daenerys e Drogon sopra Grande Inverno; più tardi Daenerys ha ordinato a Drogon di bruciare il Re della Notte, che è uscito illeso dal fuoco.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -1879,6 +2001,18 @@ export const season6Relationships = {
         kingsLanding.unMargaery60,
       ],
     },
+    // Season 8 (#2692), "The Bells" (72): Gregor dies.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        kingsLanding.unCersei60,
+        kingsLanding.unGregor72,
+        kingsLanding.unHighSparrow60,
+        kingsLanding.unMargaery60,
+      ],
+    },
     // Her book entries sit at her episode gate (51), which floors the
     // number that orders them.
     {
@@ -1899,6 +2033,19 @@ export const season6Relationships = {
         kingsLanding.unCersei337,
         kingsLanding.unHighSparrow326,
         kingsLanding.unKevan326,
+      ],
+    },
+    // Older stale cards (#2720), the Epilogue (344): Varys kills Kevan. Episode
+    // 60 only orders the entry; the page copies the one before, one card
+    // swapped.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        kingsLanding.unCersei337,
+        kingsLanding.unHighSparrow326,
+        kingsLanding.unKevan344,
       ],
     },
   ],
@@ -2446,6 +2593,34 @@ export const season6Relationships = {
         north.woRamsay59,
       ],
     },
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.woPetyr67,
+        north7.woBran65,
+        north7.woJon68,
+        north7.woSansa61,
+        north.woRamsay59,
+      ],
+    },
+    // Season 8 (#2634), "The Iron Throne" (73): Sansa is crowned Queen in the
+    // North.
+    {
+      episode: 73,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.woPetyr67,
+        north7.woBran65,
+        north7.woJon68,
+        north7.woSansa73,
+        north.woRamsay59,
+      ],
+    },
   ],
   'harald-karstark': [
     // Show only: "Oathbreaker" (53), his gate, and "Battle of the Bastards"
@@ -2526,6 +2701,49 @@ export const season6Relationships = {
         north7.lyRobett61,
         north.lyWyman60,
         north.lyDavos57,
+        north.lyMaege57,
+      ],
+    },
+    // Season 8 (#2634), "Winterfell" (68): Jon has given up his crown to
+    // Daenerys.
+    {
+      episode: 68,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.lyJon68,
+        north7.lyRobett61,
+        north.lyWyman60,
+        north.lyDavos57,
+        north.lyMaege57,
+      ],
+    },
+    // Season 8 (#2642), "A Knight of the Seven Kingdoms" (69): Lyanna refuses
+    // Jorah’s counsel to stay in the crypts.
+    {
+      episode: 69,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        winterfell8.lyJorah69,
+        north7.lyJon68,
+        north7.lyRobett61,
+        north.lyWyman60,
+        north.lyMaege57,
+      ],
+    },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Lyanna dies
+    // killing a giant; her death snapshot keeps her cards true through 73.
+    // Built on the Winterfell group's (#2642) page at 69.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        longNight8.lyNightKing70,
+        winterfell8.lyJorah69,
+        north7.lyJon68,
+        north7.lyRobett61,
         north.lyMaege57,
       ],
     },
@@ -2744,6 +2962,20 @@ export const season6Relationships = {
         beyondTheWall.nkCrow55,
         beyondTheWall.nkMeera55,
         beyondTheWall.nkHodor55,
+      ],
+    },
+    // Season 8, the Long Night (#2646), "The Long Night" (70): Arya kills the
+    // Night King in the godswood.
+    {
+      episode: 70,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        longNight8.nkArya70,
+        longNight8.nkBran70,
+        longNight8.nkTheon70,
+        longNight8.nkViserion70,
+        longNight8.nkDaenerys70,
       ],
     },
   ],

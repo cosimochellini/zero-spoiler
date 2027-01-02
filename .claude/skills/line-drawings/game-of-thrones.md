@@ -70,8 +70,9 @@ a reason (owner, #851). Every other record takes another tint.
   with the engraving redraw, #2356):
   `src/data/series/index.test.ts` fails on a filed season with no drawing, and
   `game-of-thrones/archive.ts` keeps the drawing of a season with no record
-  out of the archive, so the `unfiled Game of Thrones seasons` test in
-  `src/data/series/index.test.ts` holds it to the house style until then. It
+  out of the archive, so an `unfiled Game of Thrones seasons` test in
+  `src/data/series/index.test.ts` held it to the house style until then (gone
+  since season 8 filed its first record, #2647). It
   has no stages: a heading has no dated timeline, and the frame shows a
   season only while the reader is in it or it is the latest filed one, so a
   later change to its landmark (the throne melted in episode 73) is never

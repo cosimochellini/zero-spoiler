@@ -429,24 +429,23 @@ export const waterSevenArt = {
     shadow(80, 188, 46),
   ],
 
-  // Gonbe, the rabbit who lives with her at the station, sitting side on at
-  // the edge of the station platform: long ears up, a cotton tail, no face.
-  // The station's signal stands beside him over the sea (229).
+  // Upright pigtails at the station (229).
   'chimney': [
-    { d: 'M4 146 H112 V152 H4', role: 'ambient' },
-    { d: 'M128 150 V58 M120 150 h16' },
-    { d: 'M118 24 h20 v38 h-20z' },
-    { d: `${circle(128, 34, 5)} ${circle(128, 51, 5)}`, role: 'soft' },
     {
-      d: 'M44 146 C34 140 34 116 46 104 C50 100 56 98 60 98 C56 92 56 84 62 80 C70 76 80 82 80 92 C80 100 74 104 70 106 C80 112 84 126 80 140 C78 144 74 146 70 146 Z',
+      d: 'M40 74Q23 50 8 52L16 41L7 28L24 32L32 10L37 29L52 25L47 43L57 51Q80 41 103 51L113 43L108 25L123 29L128 10L136 32L153 28L144 41L152 52Q137 50 120 74M38 71C12 133 143 148 123 72Q82 22 38 71ZM38 80Q17 72 26 94L39 98M123 80Q144 73 135 94L122 98',
+    },
+    {
+      d: 'M45 73L59 82L68 70L82 77L91 67L104 78L115 72M48 90Q57 80 67 90M94 90Q104 80 113 90M55 97Q80 105 106 97Q81 137 55 97ZM62 106Q81 111 99 106',
+    },
+    {
+      d: 'M35 55L51 44M110 44L125 55M57 124L35 138L43 173H118L125 138L104 124Q85 146 57 124ZM52 143H109V173M64 142V129M98 142V130',
       role: 'accent',
     },
     {
-      d: 'M62 82 C58 64 60 44 66 36 C70 46 70 64 68 80 M72 84 C74 66 80 50 86 44 C88 56 82 72 76 86',
+      d: 'M23 39L32 47M135 40L129 47M36 138L17 161M123 138L145 161M62 154H100M62 164H100',
+      role: 'soft',
     },
-    { d: 'M38 128 c-6 -2 -8 6 -2 8', role: 'soft' },
-    { d: 'M58 146 c4 -8 10 -10 14 -8', role: 'soft' },
-    ...SEA.slice(1),
+    shadow(80, 188, 46),
   ],
 
   'kaku': [...KAKU_HEAD, shadow(80, 188, 47)],
@@ -691,41 +690,42 @@ export const waterSevenArt = {
     shadow(80, 188, 46),
   ],
 
-  // His khakkhara standing on its butt: the long shaft, the pointed loop at
-  // the head with its rings hung at different heights, and one long lock of
-  // his hair over the shaft, falling to the floor in a single wave (264).
+  // Kabuki makeup framed by the mane (264).
   'kumadori': [
-    { d: 'M77 180 V60 M85 180 V60' },
-    { d: 'M77 60 C62 52 60 30 72 20 L81 8 L90 20 C102 30 100 52 85 60' },
-    { d: 'M81 56 V16', role: 'soft' },
-    { d: `${circle(66, 50, 5)} ${circle(97, 36, 5)} ${circle(97, 50, 5)}` },
-    { d: 'M77 124 h8 M77 128 h8', role: 'soft' },
     {
-      d: 'M86 66 C120 66 124 96 104 112 C86 126 116 138 124 158 C128 168 136 176 150 182 C132 180 120 172 114 160 C106 138 80 124 96 110 C112 98 110 78 86 76',
+      d: 'M53 167C19 180 5 151 21 131Q0 117 17 96Q1 75 28 56Q9 25 58 26L70 8L80 20L101 8L105 25Q149 17 134 57Q158 66 143 96Q164 124 137 137Q150 171 105 170M43 69Q51 38 79 46Q109 36 120 68L109 118L83 147L59 127ZM48 141L80 172L118 140',
+    },
+    {
+      d: 'M48 75L72 84L56 84ZM91 83L115 74L104 84ZM78 79L69 103L86 107M65 118L79 112L96 118L81 124ZM68 118H93',
+    },
+    {
+      d: 'M50 58L72 73L65 58L78 77M111 54L92 72L97 57L85 77M49 89L65 94L55 103L67 110M113 88L95 94L106 102L93 111M74 128L82 140L89 127',
       role: 'accent',
     },
-    { d: 'M100 92 q8 8 2 18 M108 140 q8 10 10 24', role: 'soft' },
-    { d: 'M85 90 l6 -4 M85 140 l6 -4', role: 'ambient' },
-    shadow(90, 188, 40),
+    {
+      d: 'M46 40Q22 75 37 102Q42 124 30 134M117 37Q140 67 124 107Q120 129 133 136M34 151L52 147M110 149L126 158',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // A zip pulled shut, its tape curving as if round something, the teeth
-  // locked down the middle, the slider seen from its corner and the pull tab
-  // hanging. He wears it where his mouth should be (264).
+  // Round cheeks and a closed zipper (264).
   'fukurou': [
-    { d: 'M12 92 Q64 72 114 86 M12 136 Q64 116 114 130' },
-    { d: 'M12 92 Q6 114 12 136', role: 'soft' },
     {
-      d: 'M18 116 l4 -6 l4 6 l4 -7 l4 7 l4 -7 l4 7 l4 -7 l4 7 l4 -7 l4 7 l4 -7 l4 7 l4 -7 l4 7 l4 -6 l4 6 l4 -6 l4 6 l4 -6 l4 6',
+      d: 'M11 103C10 64 43 48 53 30L50 15L65 23L76 9L86 22L105 13L106 33C119 55 151 59 150 102C148 166 14 169 11 103ZM49 146L29 155L21 176M111 146L131 155L139 176',
+    },
+    {
+      d: 'M44 70a10 12 0 1 0 20 0a10 12 0 1 0 -20 0M96 70a10 12 0 1 0 20 0a10 12 0 1 0 -20 0M54 68V73M106 68V73M75 81L81 85L87 81M52 147L68 172L80 157L92 172L108 147',
+    },
+    {
+      d: 'M22 94Q80 114 138 94L137 106Q80 129 23 106ZM36 99V110M46 101V113M56 103V115M66 105V116M76 105V117M86 105V117M96 104V116M106 103V114M116 101V112M126 99V109M23 95L13 116L24 121L31 105',
       role: 'accent',
     },
-    { d: 'M18 110 Q60 92 102 104 M18 122 Q60 104 102 116', role: 'soft' },
-    { d: 'M104 96 L126 98 L128 124 L104 126 Z' },
-    { d: 'M126 98 L136 92 L138 118 L128 124' },
-    { d: 'M130 102 l4 -3 M130 110 l5 -3 M130 118 l5 -3', role: 'ambient' },
-    { d: 'M110 126 L108 156 Q108 162 114 162 H120 Q126 162 124 156 L122 126' },
-    { d: 'M112 148 q4 4 8 0', role: 'soft' },
-    shadow(74, 180, 58),
+    {
+      d: 'M52 46Q80 35 108 46M34 79L27 83M127 79L134 83M62 131Q80 137 98 131',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Oimo's club leaning on the wall by the island gate, taller than the
@@ -961,36 +961,23 @@ export const waterSevenArt = {
     { d: 'M-4 156 H164', role: 'ambient', dashed: true },
     ...SEA.slice(1),
   ],
-  // Hattori side on, facing the other way from the one on Lucci's brim:
-  // plump, beak out, one wing raised like an arm in the middle of a sentence,
-  // the little tie the accent, standing on the curve of a shoulder whose far
-  // side is hatched. He moves his wings in time with the voice (232, ch. 327).
-  // No eye.
+  // The shipwright’s pigeon, still without the hat (232).
   'hattori': [
-    { d: 'M-4 156 C40 140 100 136 164 148' },
-    { d: 'M-4 170 C40 154 100 150 164 162', role: 'soft' },
-    { d: 'M110 150 l6 -8 M126 152 l6 -8 M142 154 l6 -8', role: 'ambient' },
     {
-      d: 'M64 52 C64 40 80 36 88 46 C92 52 92 60 90 66 C104 70 120 84 126 104 L148 126 L124 122 C112 136 92 142 76 138 C58 132 50 116 54 98 C56 86 62 78 70 72 C64 66 62 60 64 52 Z',
-    },
-    { d: 'M64 54 L50 58 L64 62', role: 'soft' },
-    {
-      d: 'M92 82 C104 70 112 54 108 36 C120 44 124 64 116 84 C112 94 104 100 96 102',
+      d: 'M52 67C29 55 37 18 67 19Q99 19 97 55L111 64L95 70Q89 76 101 92C132 135 103 162 65 160Q27 154 30 115Q32 95 52 67ZM50 157L42 173M80 160L82 173M30 176L42 173L50 177M70 177L82 173L91 176',
     },
     {
-      d: 'M110 46 C114 56 114 68 108 80 M116 60 C116 72 112 82 104 92',
-      role: 'soft',
+      d: 'M97 55L85 58L95 70M88 61L107 64M62 46a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M72 44V49M43 95Q25 123 61 128Q72 125 59 118Q77 119 61 108Q65 99 50 96M103 101L139 137L117 136L130 147L103 145',
     },
     {
-      d: 'M66 72 L76 70 L74 76 L68 76 Z M70 76 L64 104 L72 112 L78 102 L74 76',
+      d: 'M48 75Q74 91 94 77L96 86Q73 101 43 83ZM73 92L90 91L85 104H78ZM78 104L72 137L84 149L94 137L85 104Z',
       role: 'accent',
     },
-    { d: 'M98 132 l6 -6 M110 126 l6 -6 M64 120 l6 -6', role: 'ambient' },
     {
-      d: 'M78 138 V146 l-6 4 M78 146 l6 3 M94 138 V144 l-6 4 M94 144 l6 3',
+      d: 'M52 41Q54 30 68 28M40 132L55 141M99 117L104 128M77 128L89 121',
       role: 'soft',
     },
-    shadow(84, 178, 40),
+    shadow(80, 188, 46),
   ],
   // His dark glasses folded on a plank in Dock One: the narrow lenses in
   // 3/4, the accent, hatched because they are dark, the far one smaller, the
@@ -1350,6 +1337,33 @@ export const waterSevenArt = {
     shadow(76, 176, 56),
   ],
 } satisfies Drawings
+
+const HATTORI_SIDE: Stroke[] = [
+  { d: 'M-4 156 C40 140 100 136 164 148' },
+  { d: 'M-4 170 C40 154 100 150 164 162', role: 'soft' },
+  { d: 'M110 150 l6 -8 M126 152 l6 -8 M142 154 l6 -8', role: 'ambient' },
+  {
+    d: 'M64 52 C64 40 80 36 88 46 C92 52 92 60 90 66 C104 70 120 84 126 104 L148 126 L124 122 C112 136 92 142 76 138 C58 132 50 116 54 98 C56 86 62 78 70 72 C64 66 62 60 64 52 Z',
+  },
+  { d: 'M64 54 L50 58 L64 62', role: 'soft' },
+  {
+    d: 'M92 82 C104 70 112 54 108 36 C120 44 124 64 116 84 C112 94 104 100 96 102',
+  },
+  {
+    d: 'M110 46 C114 56 114 68 108 80 M116 60 C116 72 112 82 104 92',
+    role: 'soft',
+  },
+  {
+    d: 'M66 72 L76 70 L74 76 L68 76 Z M70 76 L64 104 L72 112 L78 102 L74 76',
+    role: 'accent',
+  },
+  { d: 'M98 132 l6 -6 M110 126 l6 -6 M64 120 l6 -6', role: 'ambient' },
+  {
+    d: 'M78 138 V146 l-6 4 M78 146 l6 3 M94 138 V144 l-6 4 M94 144 l6 3',
+    role: 'soft',
+  },
+  shadow(84, 178, 40),
+]
 
 const KOKORO_BOTTLE: Stroke[] = [
   {
@@ -1992,7 +2006,7 @@ export const waterSevenRedrawn: Redrawings = {
       episode: 886,
       chapter: 907,
       value: [
-        ...waterSevenArt.hattori,
+        ...HATTORI_SIDE,
         {
           d: 'M-7 -2.6 A12 3.2 0 0 0 -12 0 A12 3.2 0 0 0 12 0 A12 3.2 0 0 0 7 -2.6',
           transform: ON_HEAD,

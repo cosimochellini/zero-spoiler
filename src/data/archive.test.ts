@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { arcTableOf } from '~/data/arcs'
 import { vouches } from '~/data/chapterTable'
 import type { PowerBody } from '~/data/features'
-import { toldIn } from '~/data/reveal'
+import { gateKey, toldIn } from '~/data/reveal'
 import { archiveIn } from '~/data/source'
 import type {
   Dated,
@@ -915,9 +915,8 @@ const contentWords = (title: string, locale: 'en' | 'it'): string => {
     .join(' ')
 }
 
-/** A story's whole gate, its source included. */
-const gateOf = ({ gate }: FiledStory): string =>
-  `${String(gate.revealedAtEpisode)}:${String(gate.revealedAtChapter)}:${gate.source ?? ''}`
+/** A story's whole gate, as `eventsOf` keys it. */
+const gateOf = ({ gate }: FiledStory): string => gateKey(gate)
 
 /** Adds a value to the set kept under a key. */
 function addTo(
@@ -932,6 +931,9 @@ function addTo(
 const severalOf = (sets: Map<string, Set<string>>): string[] =>
   [...sets].filter(([, { size }]) => size > 1).map(([key]) => key)
 
+/** Every medium a reader counts in, and none: the reader with no bookmark. */
+const READERS = ['chapter', 'episode', 'film', null] as const
+
 describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
   const STORIES = archive.characters.flatMap((character) =>
     archive
@@ -940,6 +942,7 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
         chapter: entry.gate.revealedAtChapter,
         character,
         episode: entry.episode,
+        gate: entry.gate,
         label: `${character.id}.chronicle @${String(entry.episode)}`,
         source: entry.gate.source,
         story: entry.value,
@@ -976,7 +979,7 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
     const byKey = new Map<string, SeriesArchive['stories']>()
     for (const filed of archive.stories) {
       const { gate, story } = filed
-      const key = `${String(gate.revealedAtEpisode)}:${String(gate.revealedAtChapter)}:${gate.source ?? ''}:${story.title.en}`
+      const key = `${gateKey(gate)}:${story.title.en}`
       byKey.set(key, [...(byKey.get(key) ?? []), filed])
     }
     const differing: Record<string, string[]> = {}
@@ -1034,9 +1037,8 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
       const { at } = arcTableOf(archive)
       const eventsByTitle = new Map<string, Set<string>>()
       for (const { gate, story } of archive.stories) {
-        const { revealedAtChapter, revealedAtEpisode, source } = gate
-        const event = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${source ?? ''}:${story.event ?? story.title.en}`
-        const units = (['episode', 'chapter'] as const).filter((unit) =>
+        const event = `${gateKey(gate)}:${story.event ?? story.title.en}`
+        const units = (['episode', 'chapter', 'film'] as const).filter((unit) =>
           toldIn(gate, unit),
         )
         for (const unit of units) {
@@ -1058,7 +1060,17 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
 
   // Owner, #2273: no lawful page holds a scene of Napoleon at 816, so his
   // record opens there with no story until the sword at 818.
-  const LATER_FIRST_STORY = new Map([['napoleon', 818]])
+  // Mrs Figg, Dedalus Diggle, Piers Polkiss, Gordon and Malcolm: the show tells no story of
+  // theirs, so the ones they have are for book
+  // readers, filed at the last episode as what it has not told.
+  const LATER_FIRST_STORY = new Map([
+    ['napoleon', 818],
+    ['mrs-figg', 8],
+    ['dedalus-diggle', 8],
+    ['piers-polkiss', 8],
+    ['gordon', 8],
+    ['malcolm', 8],
+  ])
 
   /**
    * Where a chronicle opens, and where it must. A record both media tell
@@ -1131,10 +1143,12 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
       chapter,
       character,
       episode,
+      gate,
       label,
       source,
       story,
     } of STORIES) {
+      const readers = READERS.filter((reader) => toldIn(gate, reader))
       for (const id of markedIds(story.body.en)) {
         const linked = archive.getCharacter(id)
         const where = `${label} -> ${id}`
@@ -1148,12 +1162,14 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
           where,
         ).toBeLessThanOrEqual(episode)
         expect(linked?.revealedAtChapter, where).toBeLessThanOrEqual(chapter)
-        // A story both sources tell may not link a record one of them does
-        // not: an unresolved marker prints its id (`segmentsOf`).
+        // Every reader a story reaches must have the record it links: an
+        // unresolved marker prints its id (`segmentsOf`).
         expect(
-          linked !== undefined && toldIn(linked, source ?? null),
+          readers.filter(
+            (reader) => linked === undefined || !toldIn(linked, reader),
+          ),
           where,
-        ).toBe(true)
+        ).toStrictEqual([])
       }
     }
   })

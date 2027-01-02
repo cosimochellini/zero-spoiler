@@ -229,14 +229,28 @@ describe('the steps one medium alone tells', () => {
 })
 
 describe('Boros Blount’s white cloak', () => {
-  it('stays on him for a viewer, who never sees him dismissed', () => {
+  it('stays on him through episode 72, as the show never dismisses him', () => {
     const owner = character('boros-blount')
-    const viewer = otherAtTheEnd('chapter')
+    const viewer = reader('episode', 72)
 
     expect(archive.latestOf(viewer, owner, 'affiliation')?.en).toBe(
       'Kingsguard',
     )
     expect(archive.roleOf(viewer, owner)?.en).toBe('Knight of the Kingsguard')
+  })
+
+  // King Bran's guard is Brienne and Podrick alone (#2660), the show's
+  // alone: no death is filed.
+  it('leaves him out of King Bran’s guard at the show’s end', () => {
+    const owner = character('boros-blount')
+    const viewer = otherAtTheEnd('chapter')
+
+    expect(archive.latestOf(viewer, owner, 'affiliation')?.en).toBe(
+      'Formerly of the Kingsguard',
+    )
+    expect(archive.roleOf(viewer, owner)?.en).toBe(
+      'Former knight of the Kingsguard',
+    )
   })
 })
 

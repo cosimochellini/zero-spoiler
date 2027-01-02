@@ -8,6 +8,7 @@ import {
   checkPins,
   people,
   type RelationshipPin,
+  SEASON_8_PAGES,
   typeOn,
 } from '~/test/thronesRelationships'
 
@@ -478,6 +479,18 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
   {
     owner: 'jon-snow',
+    person: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    unit: 'episode',
+    at: 65,
+    order: 344,
+    words: {
+      en: 'catch a wight and show it to Cersei to win a truce',
+      it: 'catturare un non morto e mostrarlo a Cersei per ottenere una tregua',
+    },
+  },
+  {
+    owner: 'jon-snow',
     person: 'daenerys-targaryen',
     type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
     unit: 'episode',
@@ -510,18 +523,6 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     words: {
       en: 'riding away, Jon sees the dead overwhelm him',
       it: 'mentre fugge, Jon vede i morti travolgerlo',
-    },
-  },
-  {
-    owner: 'jon-snow',
-    person: 'beric-dondarrion',
-    type: { en: 'Companion', it: 'Compagno' },
-    unit: 'episode',
-    at: 66,
-    order: 344,
-    words: {
-      en: 'Jon that they were both brought back to fight for the living',
-      it: 'Jon che sono stati entrambi riportati indietro per combattere per i vivi',
     },
   },
   {
@@ -562,14 +563,14 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   },
   {
     owner: 'jon-snow',
-    person: 'theon-greyjoy',
-    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    person: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
     unit: 'episode',
     at: 67,
     order: 344,
     words: {
-      en: 'both, forgives him what he can, and urges him to save Yara',
-      it: 'due, gli perdona ciò che può, e lo spinge a salvare Yara',
+      en: 'lie a little, then goes alone to Cersei to save the truce',
+      it: 'un po’, poi va da solo da Cersei per salvare la tregua',
     },
   },
   {
@@ -809,7 +810,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'with her, Tyrion sees Jon go into her cabin, and walks away',
-      it: 'parlarle, Tyrion vede Jon entrare nella sua cabina, e se ne va',
+      it: 'parlarle, Tyrion vede Jon entrare nella cabina di lei, e se ne va',
     },
   },
   {
@@ -1133,7 +1134,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     order: 344,
     words: {
       en: 'too has a part to play, and urges her to meet him',
-      it: 'Daenerys che anche lui avrà un ruolo, e la esorta a incontrarlo',
+      it: 'Daenerys che anche Jon avrà un ruolo, e la esorta a incontrarlo',
     },
   },
   {
@@ -1312,8 +1313,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 62,
     order: 344,
     words: {
-      en: 'on Tyrion’s plan, her fleet is to take the Dornish home',
-      it: 'piano di Tyrion, la sua flotta deve riportare a casa i dorniani',
+      en: 'on Tyrion’s plan, Yara’s fleet is to take the Dornish home',
+      it: 'piano di Tyrion, la flotta di Yara deve riportare a casa i dorniani',
     },
   },
   {
@@ -1539,7 +1540,8 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
     },
   ],
   // Jon's page is one per episode across two groups: Winterfell (61, 62),
-  // Arya and Bran (65) and his parents (67) are the North's (#2615).
+  // Bran (65) and his parents (67) are the North's (#2615). Tyrion is back at
+  // 65 and 67 (#2724), in place of Arya (65), Beric (66) and Theon (67).
   'jon-snow': [
     {
       at: 61,
@@ -1586,7 +1588,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'daenerys-targaryen',
         'jorah-mormont',
         'gendry',
-        'arya-stark',
+        'tyrion-lannister',
         'bran-stark',
       ],
     },
@@ -1596,8 +1598,8 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
         'daenerys-targaryen',
         'jorah-mormont',
         'benjen-stark',
-        'beric-dondarrion',
         'gendry',
+        'tyrion-lannister',
       ],
     },
     {
@@ -1605,7 +1607,7 @@ const STEPS: Record<string, { at: number; shown: string[] }[]> = {
       shown: [
         'daenerys-targaryen',
         'cersei-lannister',
-        'theon-greyjoy',
+        'tyrion-lannister',
         'lyanna-stark',
         'rhaegar-targaryen',
       ],
@@ -1912,33 +1914,34 @@ const CARRIED: {
   through: number
 }[] = [
   { owner: 'daenerys-targaryen', person: 'varys', from: 62, through: 63 },
-  { owner: 'daenerys-targaryen', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'daenerys-targaryen', person: 'jon-snow', from: 67, through: 67 },
   {
     owner: 'daenerys-targaryen',
     person: 'cersei-lannister',
     from: 67,
-    through: 73,
+    through: 70,
   },
   {
     owner: 'daenerys-targaryen',
     person: 'tyrion-lannister',
     from: 67,
-    through: 73,
+    through: 71,
   },
   {
     owner: 'daenerys-targaryen',
     person: 'jorah-mormont',
     from: 67,
-    through: 73,
+    through: 67,
   },
-  { owner: 'daenerys-targaryen', person: 'viserion', from: 67, through: 73 },
+  { owner: 'daenerys-targaryen', person: 'viserion', from: 67, through: 67 },
   { owner: 'jon-snow', person: 'tyrion-lannister', from: 63, through: 64 },
+  { owner: 'jon-snow', person: 'tyrion-lannister', from: 65, through: 66 },
+  { owner: 'jon-snow', person: 'tyrion-lannister', from: 67, through: 70 },
   { owner: 'jon-snow', person: 'sansa-stark', from: 62, through: 64 },
-  { owner: 'jon-snow', person: 'daenerys-targaryen', from: 67, through: 73 },
-  { owner: 'jon-snow', person: 'cersei-lannister', from: 67, through: 73 },
-  { owner: 'jon-snow', person: 'theon-greyjoy', from: 67, through: 73 },
-  { owner: 'jon-snow', person: 'lyanna-stark', from: 67, through: 73 },
-  { owner: 'jon-snow', person: 'rhaegar-targaryen', from: 67, through: 73 },
+  { owner: 'jon-snow', person: 'daenerys-targaryen', from: 67, through: 70 },
+  { owner: 'jon-snow', person: 'cersei-lannister', from: 67, through: 67 },
+  { owner: 'jon-snow', person: 'lyanna-stark', from: 67, through: 68 },
+  { owner: 'jon-snow', person: 'rhaegar-targaryen', from: 67, through: 67 },
   { owner: 'tyrion-lannister', person: 'varys', from: 62, through: 64 },
   { owner: 'tyrion-lannister', person: 'jon-snow', from: 63, through: 64 },
   { owner: 'tyrion-lannister', person: 'grey-worm', from: 63, through: 64 },
@@ -1948,7 +1951,7 @@ const CARRIED: {
     from: 65,
     through: 66,
   },
-  { owner: 'tyrion-lannister', person: 'varys', from: 65, through: 73 },
+  { owner: 'tyrion-lannister', person: 'varys', from: 65, through: 70 },
   {
     owner: 'tyrion-lannister',
     person: 'davos-seaworth',
@@ -1959,28 +1962,28 @@ const CARRIED: {
     owner: 'tyrion-lannister',
     person: 'cersei-lannister',
     from: 67,
-    through: 73,
+    through: 70,
   },
   {
     owner: 'tyrion-lannister',
     person: 'jaime-lannister',
     from: 67,
-    through: 73,
+    through: 71,
   },
   {
     owner: 'tyrion-lannister',
     person: 'daenerys-targaryen',
     from: 67,
-    through: 73,
+    through: 70,
   },
-  { owner: 'tyrion-lannister', person: 'jon-snow', from: 67, through: 73 },
+  { owner: 'tyrion-lannister', person: 'jon-snow', from: 67, through: 67 },
   { owner: 'varys', person: 'daenerys-targaryen', from: 62, through: 64 },
   { owner: 'varys', person: 'tyrion-lannister', from: 62, through: 64 },
   { owner: 'varys', person: 'melisandre', from: 63, through: 73 },
-  { owner: 'varys', person: 'ellaria-sand', from: 63, through: 73 },
-  { owner: 'varys', person: 'illyrio-mopatis', from: 63, through: 73 },
-  { owner: 'varys', person: 'daenerys-targaryen', from: 65, through: 73 },
-  { owner: 'varys', person: 'tyrion-lannister', from: 65, through: 73 },
+  { owner: 'varys', person: 'ellaria-sand', from: 63, through: 71 },
+  { owner: 'varys', person: 'illyrio-mopatis', from: 63, through: 71 },
+  { owner: 'varys', person: 'daenerys-targaryen', from: 65, through: 70 },
+  { owner: 'varys', person: 'tyrion-lannister', from: 65, through: 70 },
   {
     owner: 'jorah-mormont',
     person: 'daenerys-targaryen',
@@ -1988,15 +1991,15 @@ const CARRIED: {
     through: 64,
   },
   { owner: 'jorah-mormont', person: 'jeor-mormont', from: 62, through: 65 },
-  { owner: 'jorah-mormont', person: 'samwell-tarly', from: 63, through: 73 },
-  { owner: 'jorah-mormont', person: 'jon-snow', from: 66, through: 73 },
-  { owner: 'jorah-mormont', person: 'thoros-of-myr', from: 66, through: 73 },
+  { owner: 'jorah-mormont', person: 'samwell-tarly', from: 63, through: 68 },
+  { owner: 'jorah-mormont', person: 'jon-snow', from: 66, through: 67 },
+  { owner: 'jorah-mormont', person: 'thoros-of-myr', from: 66, through: 68 },
   { owner: 'jorah-mormont', person: 'jeor-mormont', from: 66, through: 73 },
   {
     owner: 'jorah-mormont',
     person: 'daenerys-targaryen',
     from: 67,
-    through: 73,
+    through: 69,
   },
   { owner: 'theon-greyjoy', person: 'asha-greyjoy', from: 62, through: 66 },
   { owner: 'theon-greyjoy', person: 'euron-greyjoy', from: 62, through: 66 },
@@ -2004,62 +2007,62 @@ const CARRIED: {
     owner: 'theon-greyjoy',
     person: 'daenerys-targaryen',
     from: 62,
-    through: 73,
+    through: 68,
   },
-  { owner: 'theon-greyjoy', person: 'sansa-stark', from: 62, through: 73 },
+  { owner: 'theon-greyjoy', person: 'sansa-stark', from: 62, through: 68 },
   { owner: 'theon-greyjoy', person: 'jon-snow', from: 64, through: 66 },
-  { owner: 'theon-greyjoy', person: 'jon-snow', from: 67, through: 73 },
-  { owner: 'theon-greyjoy', person: 'asha-greyjoy', from: 67, through: 73 },
-  { owner: 'theon-greyjoy', person: 'euron-greyjoy', from: 67, through: 73 },
-  { owner: 'melisandre', person: 'daenerys-targaryen', from: 62, through: 73 },
-  { owner: 'melisandre', person: 'jon-snow', from: 62, through: 73 },
-  { owner: 'melisandre', person: 'davos-seaworth', from: 62, through: 73 },
-  { owner: 'melisandre', person: 'stannis-baratheon', from: 62, through: 73 },
-  { owner: 'melisandre', person: 'varys', from: 63, through: 73 },
+  { owner: 'theon-greyjoy', person: 'jon-snow', from: 67, through: 67 },
+  { owner: 'theon-greyjoy', person: 'asha-greyjoy', from: 67, through: 67 },
+  { owner: 'theon-greyjoy', person: 'euron-greyjoy', from: 67, through: 67 },
+  { owner: 'melisandre', person: 'daenerys-targaryen', from: 62, through: 69 },
+  { owner: 'melisandre', person: 'jon-snow', from: 62, through: 67 },
+  { owner: 'melisandre', person: 'davos-seaworth', from: 62, through: 69 },
+  { owner: 'melisandre', person: 'stannis-baratheon', from: 62, through: 69 },
+  { owner: 'melisandre', person: 'varys', from: 63, through: 69 },
   {
     owner: 'davos-seaworth',
     person: 'daenerys-targaryen',
     from: 63,
     through: 64,
   },
-  { owner: 'davos-seaworth', person: 'melisandre', from: 63, through: 73 },
+  { owner: 'davos-seaworth', person: 'melisandre', from: 63, through: 69 },
   {
     owner: 'davos-seaworth',
     person: 'shireen-baratheon',
     from: 63,
     through: 64,
   },
-  { owner: 'davos-seaworth', person: 'missandei', from: 64, through: 73 },
+  { owner: 'davos-seaworth', person: 'missandei', from: 64, through: 70 },
   {
     owner: 'davos-seaworth',
     person: 'tyrion-lannister',
     from: 65,
-    through: 73,
+    through: 72,
   },
   { owner: 'davos-seaworth', person: 'gendry', from: 66, through: 73 },
-  { owner: 'davos-seaworth', person: 'jon-snow', from: 66, through: 73 },
+  { owner: 'davos-seaworth', person: 'jon-snow', from: 66, through: 67 },
   { owner: 'asha-greyjoy', person: 'theon-greyjoy', from: 62, through: 73 },
   {
     owner: 'asha-greyjoy',
     person: 'daenerys-targaryen',
     from: 62,
-    through: 73,
+    through: 72,
   },
   { owner: 'asha-greyjoy', person: 'euron-greyjoy', from: 63, through: 73 },
-  { owner: 'asha-greyjoy', person: 'cersei-lannister', from: 63, through: 73 },
-  { owner: 'asha-greyjoy', person: 'ellaria-sand', from: 63, through: 73 },
+  { owner: 'asha-greyjoy', person: 'cersei-lannister', from: 63, through: 71 },
+  { owner: 'asha-greyjoy', person: 'ellaria-sand', from: 63, through: 67 },
   { owner: 'missandei', person: 'grey-worm', from: 62, through: 63 },
-  { owner: 'missandei', person: 'daenerys-targaryen', from: 62, through: 73 },
-  { owner: 'missandei', person: 'tyrion-lannister', from: 62, through: 73 },
+  { owner: 'missandei', person: 'daenerys-targaryen', from: 62, through: 70 },
+  { owner: 'missandei', person: 'tyrion-lannister', from: 62, through: 70 },
   { owner: 'missandei', person: 'daario-naharis', from: 62, through: 63 },
-  { owner: 'missandei', person: 'grey-worm', from: 64, through: 73 },
-  { owner: 'missandei', person: 'jon-snow', from: 64, through: 73 },
-  { owner: 'missandei', person: 'davos-seaworth', from: 64, through: 73 },
-  { owner: 'grey-worm', person: 'missandei', from: 62, through: 73 },
-  { owner: 'grey-worm', person: 'daenerys-targaryen', from: 62, through: 73 },
-  { owner: 'grey-worm', person: 'daario-naharis', from: 62, through: 73 },
-  { owner: 'grey-worm', person: 'tyrion-lannister', from: 63, through: 73 },
-  { owner: 'grey-worm', person: 'euron-greyjoy', from: 63, through: 73 },
+  { owner: 'missandei', person: 'grey-worm', from: 64, through: 68 },
+  { owner: 'missandei', person: 'jon-snow', from: 64, through: 67 },
+  { owner: 'missandei', person: 'davos-seaworth', from: 64, through: 70 },
+  { owner: 'grey-worm', person: 'missandei', from: 62, through: 68 },
+  { owner: 'grey-worm', person: 'daenerys-targaryen', from: 62, through: 71 },
+  { owner: 'grey-worm', person: 'daario-naharis', from: 62, through: 70 },
+  { owner: 'grey-worm', person: 'tyrion-lannister', from: 63, through: 72 },
+  { owner: 'grey-worm', person: 'euron-greyjoy', from: 63, through: 70 },
 ]
 
 /** The show's last episode. */
@@ -2079,11 +2082,14 @@ function seasonSevenSteps(owner: string): number[] {
     throw new Error(`${owner} is not a character`)
   }
 
-  return archive
-    .datedOf(entity, 'relationships')
-    .filter((entry) => toldIn(entry, 'episode'))
-    .map(({ episode }) => episode)
-    .filter((episode) => episode >= 61 && episode <= SHOW_END)
+  return (
+    archive
+      .datedOf(entity, 'relationships')
+      .filter((entry) => toldIn(entry, 'episode'))
+      .map(({ episode }) => episode)
+      // Season 7 alone: season 8 rewords some of these pages (#2634).
+      .filter((episode) => episode >= 61 && episode <= 67)
+  )
 }
 
 const OWNERS = Object.entries(STEPS).map(([owner, steps]) => ({ owner, steps }))
@@ -2126,7 +2132,8 @@ describe.each(LOCALES)(
       'shows $owner’s season-7 cards from each snapshot to the next',
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
-          const next = steps[index + 1]?.at ?? SHOW_END + 1
+          const next =
+            steps[index + 1]?.at ?? SEASON_8_PAGES[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(

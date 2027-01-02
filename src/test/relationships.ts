@@ -12,15 +12,23 @@ import { OP_ARCHIVE } from '~/test/archive'
 
 export interface RelationshipArchiveOptions {
   extraCharacters?: string[]
+  /** Whether both people are met in a first film. */
+  films?: boolean
   snapshots?: Timeline<Relationship[]>
   source?: Source
   targetOpens?: number
   targetSource?: Source
 }
 
+/** The first film, for a fixture that a film tells. */
+function inFilm(films: boolean): Pick<Entity, 'revealedAtFilm'> {
+  return films ? { revealedAtFilm: 1 } : {}
+}
+
 /** A tiny real dated-field archive, independent of the pilot's cast. */
 export function relationshipArchive({
   extraCharacters = [],
+  films = false,
   source,
   targetSource,
   targetOpens = 2,
@@ -33,6 +41,7 @@ export function relationshipArchive({
     name: { en: 'Owner', it: 'Persona' },
     revealedAtEpisode: 3,
     revealedAtChapter: 4,
+    ...inFilm(films),
     summary: text,
     visual: { art: 'owner', tint: 'yellow' },
   }
@@ -80,6 +89,8 @@ export function relationshipArchive({
     ...datedArchive({ characters: entities, entities, filed, gateOf }),
     entities,
     characters: entities,
+    // A film reader's shelves need a heading a film opens.
+    arcs: OP_ARCHIVE.arcs.map((arc) => ({ ...arc, ...inFilm(films) })),
     getCharacter: (id) => entities.find((entity) => entity.id === id),
     getEntity: (id) => entities.find((entity) => entity.id === id),
     dossierOf: (entity) => (entity.id === owner.id ? dossier : undefined),

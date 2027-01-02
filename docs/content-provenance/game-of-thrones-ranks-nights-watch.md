@@ -114,3 +114,12 @@ Commander, a title his wiki page gives as acting, so he takes no seat; every
 seat stays vacant from "Oathbreaker" (53). Pages read:
 [Lord Commander of the Night's Watch](https://gameofthrones.fandom.com/index.php?oldid=726974),
 [Eddison Tollett](https://gameofthrones.fandom.com/index.php?oldid=728493).
+
+## Season 8 (#2660)
+
+Episodes 68 to 73 change no seat. Edd dies in the battle of Winterfell (70) as
+acting Lord Commander, which held no seat. King Bran sends Jon back to the Watch
+in "The Iron Throne" (73) as a brother, his `role` step and Night's Watch tag,
+not as an officer, and the show names no officer. Pages read:
+[The Iron Throne](https://gameofthrones.fandom.com/index.php?oldid=742992),
+[Lord Commander of the Night's Watch](https://gameofthrones.fandom.com/index.php?oldid=726974).

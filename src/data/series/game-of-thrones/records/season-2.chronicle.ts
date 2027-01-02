@@ -1141,6 +1141,23 @@ export const season2Chronicles = {
         en: 'Melisandre performs the marriage of [[alys-karstark|Alys Karstark]] and [[sigorn|Sigorn]], the new Magnar of Thenn, at Castle Black. She asks each of them to share their fire with the other, and the bride and groom leap together across a burning ditch. Only a few brothers of the Night’s Watch attend, with Queen [[selyse-baratheon|Selyse]], her queen’s men and the few king’s men [[stannis-baratheon|Stannis]] has left behind. The match is Lord Commander [[jon-snow|Jon Snow]]’s plan.',
       },
     ),
+    // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
+    onScreen(
+      [62, 344],
+      { it: 'Il principe promesso', en: 'The prince who was promised' },
+      {
+        it: 'Melisandre arriva a Roccia del Drago, e [[varys|Varys]] la interroga su come ha servito [[stannis-baratheon|Stannis]]. Melisandre parla a [[daenerys-targaryen|Daenerys]] del principe promesso, che potrebbe essere la regina stessa; [[missandei|Missandei]] spiega che in alto valyriano la parola vale tanto per un principe quanto per una principessa. Quando Daenerys le chiede se ci crede, Melisandre risponde che la profezia può indicare Daenerys, oppure [[jon-snow|Jon Snow]], il Re del Nord, che ha riunito uomini del Nord e bruti contro un nemico condiviso. [[tyrion-lannister|Tyrion]] parla in favore di Jon, e Daenerys lo fa invitare a Roccia del Drago.',
+        en: 'Melisandre comes to Dragonstone, and [[varys|Varys]] questions her about her service to [[stannis-baratheon|Stannis]]. She tells [[daenerys-targaryen|Daenerys]] of the prince who was promised, who may be the queen herself; [[missandei|Missandei]] explains that in High Valyrian the word means a prince or a princess alike. Asked whether she believes it, Melisandre answers that the prophecy may point to Daenerys, or to [[jon-snow|Jon Snow]], now King in the North, who has united northerners and wildlings against a shared enemy. [[tyrion-lannister|Tyrion]] speaks up for Jon, and Daenerys has him invited to Dragonstone.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'In partenza per Volantis', en: 'Bound for Volantis' },
+      {
+        it: 'Sulla scogliera di Roccia del Drago, [[varys|Varys]] chiede a Melisandre perché non voglia incontrare il Re del Nord. Melisandre risponde che si è separata da [[jon-snow|Jon]] e da [[davos-seaworth|Davos]] in cattivi rapporti, per errori terribili che ha commesso. Ora che ha unito il ghiaccio e il fuoco, dice, smetterà di sussurrare all’orecchio dei re e partirà per Volantis. Varys le consiglia di stare lontana da Westeros per sempre. Melisandre risponde che dovrà tornare ancora una volta, perché è destinata a morire lì, come Varys.',
+        en: 'On the cliffs of Dragonstone, [[varys|Varys]] asks Melisandre why she will not meet the King in the North. She answers that she parted badly from [[jon-snow|Jon]] and [[davos-seaworth|Davos]], because of terrible mistakes she made. Her work of uniting ice and fire is done, she says, so she will stop whispering in the ears of kings and leave for Volantis. Varys advises her to stay away from Westeros for good. She answers that she must come back once more, because she is destined to die there, as Varys is.',
+      },
+    ),
   ],
   'davos-seaworth': [
     inBooks(
@@ -1443,6 +1460,58 @@ export const season2Chronicles = {
       {
         it: 'In attesa della morte nella Tana del Lupo, Davos scrive delle lettere ai figli. Poi [[robett-glover|Robett Glover]] lo guida per passaggi segreti fino a lord [[wyman-manderly|Wyman Manderly]], che rivela che al posto di Davos è stato decapitato un altro uomo. Wyman asseconda i Frey solo per liberare il figlio tenuto in ostaggio, e chiama assassinio la morte di [[wendel-manderly|Wendel]]. Giurerà fedeltà a [[stannis-baratheon|Stannis]] con Porto Bianco e le terre a est del Coltello Bianco, a un solo prezzo: non gli serve un re, ma un contrabbandiere, che riporti a casa [[rickon-stark|Rickon Stark]]. [[wex-pyke|Wex]], lo scudiero muto di [[theon-greyjoy|Theon]], lancia un pugnale sul punto della mappa dove è andato Rickon.',
         en: 'Awaiting death in the Wolf’s Den, Davos writes letters to his sons. Then [[robett-glover|Robett Glover]] leads him through secret passages to Lord [[wyman-manderly|Wyman Manderly]], who reveals that another man was beheaded in Davos’s place. Wyman plays along with the Freys only to free his son held hostage, and calls [[wendel-manderly|Wendel]]’s death murder. He will pledge White Harbor and the lands east of the White Knife to [[stannis-baratheon|Stannis]], at one price: he needs not a king but a smuggler, to bring home [[rickon-stark|Rickon Stark]]. [[wex-pyke|Wex]], [[theon-greyjoy|Theon]]’s mute squire, throws a dagger at the spot on the map where Rickon went.',
+      },
+    ),
+    // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
+    onScreen(
+      [62, 344],
+      {
+        it: 'Un invito da Roccia del Drago',
+        en: 'An invitation from Dragonstone',
+      },
+      {
+        it: 'A Grande Inverno Davos, [[jon-snow|Jon]] e [[sansa-stark|Sansa]] discutono di una lettera di [[tyrion-lannister|Tyrion]] che invita Jon a Roccia del Drago. Sansa teme una trappola, ma Davos pensa che [[daenerys-targaryen|Daenerys]] sarebbe una buona alleata contro gli Estranei: il fuoco uccide i non morti, e i draghi di Daenerys sputano fuoco. Più tardi, quando una lettera di [[samwell-tarly|Sam]] rivela che sotto Roccia del Drago c’è vetro di drago, Jon annuncia ai lord del Nord che ci andrà per mare con Davos partendo da Porto Bianco, e lascia a Sansa il governo del Nord in sua assenza. Davos parte a cavallo verso sud con Jon.',
+        en: 'At Winterfell, Davos, [[jon-snow|Jon]] and [[sansa-stark|Sansa]] discuss a letter from [[tyrion-lannister|Tyrion]] inviting Jon to Dragonstone. Sansa fears a trap, but Davos thinks [[daenerys-targaryen|Daenerys]] would be a good ally against the White Walkers: fire kills the wights, and her dragons breathe fire. Later, when a letter from [[samwell-tarly|Sam]] reveals dragonglass beneath Dragonstone, Jon tells the northern lords that he will sail there with Davos from White Harbor, and leaves Sansa to rule the North in his absence. Davos rides south with Jon.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Davanti alla regina dei draghi', en: 'Before the dragon queen' },
+      {
+        it: 'Davos arriva a Roccia del Drago con [[jon-snow|Jon]]. Mentre salgono al castello, [[missandei|Missandei]] gli racconta di venire da Naath, che Davos conosce per sentito dire come un paradiso pieno di palme, e due draghi passano così bassi che Davos e Jon si gettano a terra. Nella sala del trono Davos presenta Jon semplicemente come Re del Nord. Quando [[daenerys-targaryen|Daenerys]] dubita dell’avvertimento di Jon, Davos le racconta che Jon ha conquistato i bruti e ha combattuto gli Estranei, ma Jon lo interrompe prima che possa parlare dell’ammutinamento al Castello Nero. Non importa chi pieghi il ginocchio, dice Davos: se non affrontano i morti, moriranno tutti.',
+        en: 'Davos comes to Dragonstone with [[jon-snow|Jon]]. On the walk up, [[missandei|Missandei]] tells him that she comes from Naath, which Davos has heard is a paradise full of palm trees, and two dragons swoop so low that Davos and Jon throw themselves to the ground. In the throne room Davos presents Jon simply as King in the North. When [[daenerys-targaryen|Daenerys]] doubts Jon’s warning, Davos tells her how Jon won the wildlings to his side and faced the White Walkers, until Jon stops him before he can speak of the mutiny at Castle Black. Whoever bends the knee, Davos says, they will all die if they do not face the dead.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'La salita dalla spiaggia', en: 'The walk up from the beach' },
+      {
+        it: 'Risalendo al castello, Davos osserva che [[daenerys-targaryen|Daenerys]] sembra piacere a [[jon-snow|Jon]]. Jon risponde che non ha tempo per queste cose, e che al Nord restano forse meno di diecimila uomini. [[missandei|Missandei]] li raggiunge e chiede a Jon perché si chiami Snow. Davos le chiede di Naath, dove secondo lei il matrimonio non esiste, e del suo servizio presso Daenerys. Quando Davos le chiede che cosa succederebbe se Missandei volesse tornare a casa, Missandei risponde che la regina le darebbe una nave. Poi da una barca degli uomini di ferro sbarca [[theon-greyjoy|Theon]], e Jon lo risparmia soltanto perché Theon ha salvato [[sansa-stark|Sansa]].',
+        en: 'On the way back up, Davos says that [[jon-snow|Jon]] seems taken with [[daenerys-targaryen|Daenerys]]. Jon answers that he has no time for that, and that the North may have fewer than ten thousand men left. [[missandei|Missandei]] joins them and asks Jon why he is called Snow. Davos asks her about Naath, where she says there is no marriage, and about her service to Daenerys. When Davos asks what would happen if she wished to go home, Missandei answers that the queen would give her a ship. Then an ironborn boat lands [[theon-greyjoy|Theon]], and Jon spares him only for saving [[sansa-stark|Sansa]].',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Granchio fermentato', en: 'Fermented crab' },
+      {
+        it: 'Davos accetta di portare di nascosto [[tyrion-lannister|Tyrion]] ad Approdo del Re. Lì trova [[gendry|Gendry]] in una forgia del Fondo delle Pulci, e Gendry, che si stava preparando a un momento simile, parte subito con un martello da guerra. Sulla riva due cappe dorate li fermano; Davos si spaccia per contrabbandiere e le corrompe con monete e granchio fermentato, ma quando riconoscono Tyrion, Gendry le uccide entrambe con il martello. Tornato a Roccia del Drago, Davos salpa verso nord con [[jon-snow|Jon]]. Al Forte Orientale resta indietro quando gli altri partono oltre la Barriera, perché pensa che, alla sua età e poco abile a combattere, sarebbe solo un peso.',
+        en: 'Davos agrees to slip [[tyrion-lannister|Tyrion]] secretly into King’s Landing. There he finds [[gendry|Gendry]] at a forge in Flea Bottom, and Gendry, who has been preparing for such a moment, comes at once with a war hammer. On the shore two gold cloaks stop them; Davos passes himself off as a smuggler and bribes them with coins and fermented crab, but when they recognise Tyrion, Gendry kills both with his hammer. Back on Dragonstone Davos sails north with [[jon-snow|Jon]]. At Eastwatch he stays behind when the others set out beyond the Wall, judging that at his age, and no fighter, he would be a liability.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'Un corvo dal Forte Orientale', en: 'A raven from Eastwatch' },
+      {
+        it: 'Al Forte Orientale [[gendry|Gendry]] torna di corsa da oltre la Barriera e crolla davanti alla porta esterna. Davos e le guardie lo soccorrono, e Gendry dice a Davos di preparare un corvo; Davos manda a chiamare il maestro. Più tardi, sulla loro nave, Davos e Gendry tolgono i vestiti congelati a [[jon-snow|Jon]], tornato da oltre la Barriera mezzo morto di freddo, e gli curano le ferite, mentre [[daenerys-targaryen|Daenerys]] vede le cicatrici sul petto di Jon.',
+        en: 'At Eastwatch, [[gendry|Gendry]] runs back from beyond the Wall and collapses at the outer gate. Davos and the guards come to him, and Gendry tells Davos to prepare a raven; Davos sends for the maester. Later, aboard their ship, Davos and Gendry strip the frozen clothes off [[jon-snow|Jon]], who has come back from beyond the Wall half dead with cold, and tend his wounds, while [[daenerys-targaryen|Daenerys]] sees the scars on Jon’s chest.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Una torcia per Jon', en: 'A torch for Jon' },
+      {
+        it: 'Davos arriva in nave ad Approdo del Re con [[jon-snow|Jon]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] e [[missandei|Missandei]], oltre la flotta di [[euron-greyjoy|Euron]]. Alla Fossa del Drago rappresenta il Nord con Jon e [[brienne-of-tarth|Brienne]]. Quando [[sandor-clegane|il Mastino]] taglia in due il non morto, Davos passa a Jon la torcia con cui Jon ne brucia la mano mozzata. [[cersei-lannister|Cersei]] se ne va quando Jon dichiara di aver giurato fedeltà a [[daenerys-targaryen|Daenerys]], poi torna dopo aver parlato con Tyrion, e promette il suo esercito contro i morti.',
+        en: 'Davos sails into King’s Landing with [[jon-snow|Jon]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] and [[missandei|Missandei]], past [[euron-greyjoy|Euron]]’s fleet. At the Dragonpit he stands for the North with Jon and [[brienne-of-tarth|Brienne]]. When [[sandor-clegane|the Hound]] cuts the wight in half, Davos hands Jon the torch with which he burns its severed hand. [[cersei-lannister|Cersei]] walks out when Jon says he has pledged himself to [[daenerys-targaryen|Daenerys]], then comes back after Tyrion talks with her, and promises her army against the dead.',
       },
     ),
   ],
@@ -2118,6 +2187,39 @@ export const season2Chronicles = {
       {
         it: 'Lasciata Raventree Hall con un giovane Blackwood come ostaggio, [[jaime-lannister|Jaime]] cavalca fino a Pennytree, un villaggio che prende il nome da un’antica quercia con delle monete inchiodate al tronco. Lì Brienne lo trova. Ha il viso bendato, e con sé ha Giuramento, la spada che Jaime le ha dato. Dice a Jaime di aver trovato [[sansa-stark|Sansa]], e che deve venire con lei da solo, o [[sandor-clegane|il Mastino]] ucciderà la ragazza.',
         en: '[[jaime-lannister|Jaime]] leaves Raventree Hall with a young Blackwood as his hostage and rides to Pennytree, a village named for an ancient oak with pennies nailed to it. There Brienne finds him. Her face is bandaged, and she has Oathkeeper, the sword Jaime gave her. She tells Jaime that she has found [[sansa-stark|Sansa]], and that he must come with her alone, or [[sandor-clegane|the Hound]] will kill the girl.',
+      },
+    ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Allenamento nel cortile', en: 'Sparring in the yard' },
+      {
+        it: 'Al consiglio di [[jon-snow|Jon]], Brienne sorride quando [[lyanna-mormont|Lyanna Mormont]] promette di addestrare ogni ragazza dell’Isola dell’Orso. Più tardi allena [[podrick-payne|Podrick]] nel cortile di Grande Inverno. Quando [[tormund|Tormund]] la distrae, Podrick riesce a colpirla, e Brienne manda Podrick a terra. Vede [[petyr-baelish|Ditocorto]] con [[sansa-stark|Sansa]] su una balconata e si avvicina, e Petyr se ne va. Brienne chiede perché Petyr sia ancora a Grande Inverno. Sansa risponde che i cavalieri della Valle hanno aiutato a vincere la battaglia, e che sa bene che cosa vuole Petyr.',
+        en: 'At [[jon-snow|Jon]]’s council, Brienne smiles when [[lyanna-mormont|Lyanna Mormont]] promises to train every girl on Bear Island. Later she drills [[podrick-payne|Podrick]] in Winterfell’s yard. When [[tormund|Tormund]] distracts her, Podrick lands a blow, and Brienne knocks Podrick to the ground. She sees [[petyr-baelish|Littlefinger]] with [[sansa-stark|Sansa]] on a walkway and goes over, and Petyr leaves. Brienne wants to know why Petyr is still at Winterfell. Sansa answers that the knights of the Vale helped win the battle, and that she knows what Petyr wants.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'Pari con Arya', en: 'A draw with Arya' },
+      {
+        it: 'Da lontano, Brienne e [[podrick-payne|Podrick]] guardano [[sansa-stark|Sansa]], [[arya-stark|Arya]] e [[bran-stark|Bran]] attraversare insieme il cortile: i tre figli di Catelyn ancora in vita. Podrick dice che Catelyn sarebbe fiera di Brienne. Brienne risponde di non aver fatto quasi nulla, poi lo ringrazia. Più tardi, mentre Brienne allena Podrick, Arya chiede di battersi con la donna che ha sconfitto il Mastino. All’inizio Brienne si trattiene, poi combatte sul serio. Fa volare Ago di mano ad Arya, e Arya estrae il pugnale. Finiscono con ciascuna che punta una lama alla gola dell’altra. Brienne chiede ad Arya chi l’abbia addestrata, e Arya risponde: nessuno.',
+        en: 'From a distance, Brienne and [[podrick-payne|Podrick]] watch [[sansa-stark|Sansa]], [[arya-stark|Arya]] and [[bran-stark|Bran]] cross the yard together, Catelyn’s three surviving children. Podrick says Catelyn would be proud of Brienne. Brienne says she did almost nothing, then thanks Podrick. Later, while Brienne trains Podrick, Arya asks to spar with the woman who beat the Hound. Brienne holds back at first, then fights in earnest. She knocks Needle from Arya’s hand, and Arya draws the dagger. They end with each holding a blade to the other’s throat. Brienne asks who taught Arya, and Arya answers: no one.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'Mandata ad Approdo del Re', en: 'Sent to King’s Landing' },
+      {
+        it: 'Una lettera di [[cersei-lannister|Cersei]] arriva a Grande Inverno e chiede un incontro. Brienne consiglia a [[sansa-stark|Sansa]] di non andare, e Sansa decide di mandare Brienne ad Approdo del Re al suo posto, perché Brienne sa come ragionare con [[jaime-lannister|Jaime]]. Brienne non vuole lasciare Sansa sola con [[petyr-baelish|Ditocorto]], che forse sta già comprando le guardie di Sansa. Brienne si offre di lasciarle [[podrick-payne|Podrick]], che con la spada è migliorato, ma Sansa dice di sapersela cavare da sola.',
+        en: 'A letter from [[cersei-lannister|Cersei]] reaches Winterfell, calling for a parley. Brienne advises [[sansa-stark|Sansa]] not to go, and Sansa decides to send Brienne to King’s Landing in her place, since Brienne can reason with [[jaime-lannister|Jaime]]. Brienne does not want to leave Sansa alone with [[petyr-baelish|Littlefinger]], who may be buying off Sansa’s guards. Brienne offers to leave [[podrick-payne|Podrick]], whose swordplay has improved, but Sansa says she can look after herself.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Più dei troni', en: 'Bigger than thrones' },
+      {
+        it: 'Brienne arriva ad Approdo del Re con [[podrick-payne|Podrick]] per l’incontro alla Fossa del Drago. Lungo la strada lei e [[sandor-clegane|Sandor]] riconoscono di essersi battuti solo per proteggere [[arya-stark|Arya]], e Brienne dice a Sandor che ora Arya non ha bisogno di protezione: ne ha bisogno chi le sbarra la strada. All’incontro Brienne sta con il seguito di [[jon-snow|Jon]]. Quando [[cersei-lannister|Cersei]] se ne va infuriata, Brienne implora [[jaime-lannister|Jaime]] di far capire alla sorella che la posta in gioco è più grande delle casate e dei troni. Jaime si allontana, senza sapere che cosa potrebbe dire a Cersei.',
+        en: 'Brienne comes to King’s Landing with [[podrick-payne|Podrick]] for the meeting at the Dragonpit. On the way she and [[sandor-clegane|Sandor]] agree that each of them fought only to protect [[arya-stark|Arya]], and Brienne tells Sandor that Arya needs no protecting now: whoever gets in her way does. At the meeting Brienne is on [[jon-snow|Jon]]’s side. When [[cersei-lannister|Cersei]] storms out, Brienne begs [[jaime-lannister|Jaime]] to make his sister see that this is bigger than houses and thrones. Jaime walks away, unsure what he could say to Cersei.',
       },
     ),
   ],
@@ -3727,6 +3829,26 @@ export const season2Chronicles = {
         en: '[[benjen-stark|Benjen]] brings Meera and [[bran-stark|Bran]] to a weirwood within sight of the Wall, and goes no farther. The old spells of the Wall keep the dead from passing, Benjen explains, and he is one of the dead. He rides off to keep fighting for the living. Meera asks Bran whether he is ready, and Bran answers that he must be, now that he is the Three-Eyed Raven. Meera watches warily as Bran lays his hand on the tree and slips into another vision.',
       },
     ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      {
+        it: 'Il cancello sotto Castello Nero',
+        en: 'The gate beneath Castle Black',
+      },
+      {
+        it: 'Meera porta [[bran-stark|Bran]] al cancello sotto Castello Nero. [[eddison-tollett|Edd]] e alcuni confratelli armati dei Guardiani della notte chiedono se i due siano bruti. Meera dice di essere la figlia di Howland Reed, e dice chi è Bran. Edd vuole una prova, e Bran gliela dà: sa che cosa Edd ha visto al Pugno dei Primi Uomini e ad Aspra Dimora. Edd li lascia passare.',
+        en: 'Meera brings [[bran-stark|Bran]] to the gate beneath Castle Black. [[eddison-tollett|Edd]] and armed brothers of the Night’s Watch ask whether the two are wildlings. Meera says she is Howland Reed’s daughter, and names Bran too. Edd wants proof, and Bran gives it: Bran knows what Edd saw at Hardhome, and before that on the Fist of the First Men. Edd lets them pass.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'Addio a Bran', en: 'Goodbye to Bran' },
+      {
+        it: 'Meera trova [[bran-stark|Bran]] sulla sua nuova sedia a rotelle e gli dice che se ne va: vuole stare con la sua famiglia, all’Incollatura, quando arriveranno gli Estranei. Bran si limita a ringraziarla. Furiosa, Meera gli ricorda che Hodor, Estate e Jojen, il fratello di Meera, sono morti per lui. Bran risponde di non essere più davvero Bran Stark, ma solo il Corvo con tre occhi. In lacrime, Meera gli dice che Bran è morto nella caverna, e se ne va.',
+        en: 'Meera finds [[bran-stark|Bran]] in his new wheeled chair and tells him that she is leaving: she wants to be with her family in the Neck when the White Walkers come. Bran only thanks her. Angry, Meera reminds Bran that Hodor, Summer and her brother Jojen died for him. Bran answers that he is not really Bran Stark any more, only the Three-Eyed Raven. In tears, Meera tells him that Bran died in the cave, and leaves.',
+      },
+    ),
   ],
   'jojen-reed': [
     inBooks(
@@ -4403,6 +4525,15 @@ export const season2Chronicles = {
         en: 'Among the wildlings who have come to the Wall, nineteen girls and women are lodged in Hardin’s Tower, apart from the men, to avoid trouble; there has already been one incident, and three men are in the ice cells. [[jon-snow|Jon]] means to garrison three abandoned castles with wildlings, and to send a garrison made up almost entirely of women to Long Barrow, under Iron Emmett as commander and Edd as chief steward.',
       },
     ),
+    // Winterfell and the North (#2767).
+    onScreen(
+      [61, 344],
+      { it: 'Sconosciuti al cancello', en: 'Strangers at the gate' },
+      {
+        it: 'A capo dei Guardiani della notte a Castello Nero, Edd esce con alcuni confratelli armati incontro a due sconosciuti al cancello, e chiede se siano bruti. [[meera-reed|Meera Reed]] dice il suo nome e quello di [[bran-stark|Bran]], ma Edd chiede una prova. Bran sa che Edd era al Pugno dei Primi Uomini e ad Aspra Dimora, e che Edd ha visto l’esercito dei morti. Edd li fa entrare, con uno sguardo inquieto alle terre oltre la Barriera.',
+        en: 'At the head of the Night’s Watch at Castle Black, Edd goes out with armed brothers to meet two strangers at the gate, and asks whether they are wildlings. [[meera-reed|Meera Reed]] gives her name and [[bran-stark|Bran]]’s, but Edd asks for proof. Bran knows that Edd was at Hardhome, and before that on the Fist of the First Men, and that Edd has seen the army of the dead. So Edd lets them in, with an uneasy look at the lands beyond the Wall.',
+      },
+    ),
   ],
   'jarman-buckwell': [
     inBooks(
@@ -4722,6 +4853,23 @@ export const season2Chronicles = {
       {
         it: 'Gilly, il figlio e [[samwell-tarly|Sam]] arrivano a Vecchia Città mentre decine di corvi bianchi vengono liberati sulla città. A un banco della Cittadella Sam chiede di diventare maestro e, dopo aver spiegato le morti a Castello Nero, viene ammesso nella biblioteca. Ma quando Gilly e il bambino cercano di seguire Sam, il maestro al banco sbarra loro la strada, e Sam entra da solo nella biblioteca.',
         en: 'Gilly, her son and [[samwell-tarly|Sam]] reach Oldtown as dozens of white ravens are released over the city. At a desk in the Citadel, Sam asks to train as a maester, and after explaining the deaths at Castle Black, he is let into the library. But when Gilly and the boy try to follow Sam, the maester at the desk bars their way, and Sam goes into the library alone.',
+      },
+    ),
+    // The seventh stage, Oldtown and the Citadel (#2768): show-only, ordered at 344.
+    onScreen(
+      [61, 344],
+      { it: 'Un libro sulla Lunga Notte', en: 'A book on the Long Night' },
+      {
+        it: 'A Vecchia Città Gilly gioca con il figlio, che ormai cammina, mentre [[samwell-tarly|Sam]] studia i libri presi dal reparto chiuso della Cittadella. Quando Gilly chiede che cosa stia leggendo, Sam risponde che il libro parla della Lunga Notte. Sam ha scoperto che a Roccia del Drago c’è una montagna di vetro di drago, molto più di quanto [[stannis-baratheon|Stannis]] gli avesse detto, e si mette subito a scrivere a [[jon-snow|Jon]] per dargli la notizia.',
+        en: 'In Oldtown Gilly plays with her son, now a toddler, while [[samwell-tarly|Sam]] studies books taken from the Citadel’s locked section. When Gilly asks what he is reading, Sam says the book is about the Long Night. He has learned that a mountain of dragonglass lies at Dragonstone, far more than [[stannis-baratheon|Stannis]] once told him, and he sets about writing to [[jon-snow|Jon]] with the news.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Il diario dell’Alto Septon', en: 'The High Septon’s diary' },
+      {
+        it: 'Di notte, a Vecchia Città, Gilly legge ad alta voce il diario di un Alto Septon del passato, un diario che [[samwell-tarly|Sam]] deve copiare. Legge con orgoglio i piccoli fatti che vi sono annotati, come il numero dei gradini della Cittadella e quello delle finestre del Grande Tempio di Baelor. Poi legge di un principe il cui matrimonio l’Alto Septon annullò perché il principe potesse risposarsi a Dorne, ma Sam è troppo arrabbiato con i maestri per ascoltare Gilly. Più tardi Gilly aspetta con il figlio su un carro nel cortile della Cittadella. Chiede a Sam se è sicuro di voler rinunciare agli studi, e partono insieme nella notte.',
+        en: 'At night in Oldtown, Gilly reads aloud from a past High Septon’s diary, which [[samwell-tarly|Sam]] must copy. She proudly reads out the small facts it keeps, such as the Citadel’s steps and the Great Sept of Baelor’s windows, each one counted. Then she reads of a prince whose marriage the High Septon annulled so that the prince could wed again in Dorne, but Sam is too angry with the maesters to listen to Gilly. Later Gilly waits with her son in a wagon in the Citadel’s courtyard. She asks Sam whether he is sure he wants to give up his studies, and they ride off into the night.',
       },
     ),
   ],

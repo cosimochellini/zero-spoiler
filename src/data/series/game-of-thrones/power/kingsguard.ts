@@ -16,6 +16,12 @@ const NAMED = { revealedAtEpisode: 1, revealedAtChapter: 5 }
  */
 const DISMISSAL = { episode: 8, chapter: 58 }
 
+/**
+ * King Bran's Kingsguard, the show's alone: "The Iron Throne" (episode 73).
+ * Brienne's and Podrick's role steps and Kingsguard tags share the pair.
+ */
+const BRANS_GUARD = { episode: 73, chapter: 344, source: 'episode' } as const
+
 const BROTHER = { en: 'Sworn brother', it: 'Confratello giurato' }
 
 /** A sworn brother's seat, told with its first holder. */
@@ -31,11 +37,13 @@ function brother(told: Gated, ...holders: Holding[]): Seat {
  * a captive, a knight sent away or one missing keeps it, and an acting
  * commander takes none. The show and the books part after the Blackwater:
  * the books refill every seat by name, the show names only Gregor Clegane,
- * in Meryn Trant's, and dismisses Jaime with no one named after him. Nothing
- * is filed past episode 60 or chapter 344 (epic #2504), except a death
- * through its status step, which ends a holding (Gregor's, at 72). Season 7
- * (#2574) names no new knight and no Lord Commander. The scenes behind every
- * pin are in
+ * in Meryn Trant's, and dismisses Jaime with no one named after him. Past
+ * episode 60 or chapter 344 (epic #2504) only two things move a seat: a
+ * death, through its status step (Gregor's, at 72), and King Bran's guard.
+ * Season 7 (#2574) names no new knight and no Lord Commander. The finale
+ * (#2660, owner ruling) names two at 73: Brienne as Lady Commander and
+ * Podrick as a sworn brother, and they are the whole of King Bran's guard, so
+ * Boros's seat and the unnamed knight's fall vacant there. The scenes behind every pin are in
  * `docs/content-provenance/game-of-thrones-ranks-kingsguard.md`.
  */
 export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
@@ -74,6 +82,10 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
         // the white cloak from him, "Blood of My Blood" (56), and the show
         // names no one in his place. The books keep him Lord Commander.
         { episode: 56, chapter: 344, source: 'episode', value: null },
+        // The show alone: Brienne, the first Lady Commander of King Bran's
+        // Kingsguard, fills in Jaime's page of the Book of Brothers, "The
+        // Iron Throne" (73; owner, #2660). Her role step says so.
+        { ...BRANS_GUARD, value: 'brienne-of-tarth' },
       ],
     },
     brother(
@@ -89,6 +101,10 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
       // heroes of the Blackwater are presented, Sansa VIII (139). Episode 20
       // only orders it.
       { episode: 20, chapter: 139, source: 'chapter', value: 'loras-tyrell' },
+      // The show alone: Podrick, now a knight, leaves the small council with
+      // King Bran as one of his Kingsguard (owner, #2660). He takes the first
+      // seat the show left vacant, as Gregor took Meryn's.
+      { ...BRANS_GUARD, value: 'podrick-payne' },
     ),
     brother(
       { revealedAtEpisode: 8, revealedAtChapter: 30 },
@@ -115,6 +131,10 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
         source: 'chapter',
         value: 'osmund-kettleblack',
       },
+      // The show alone: King Bran's guard is Brienne and Podrick (#2660),
+      // so Cersei's last knight leaves the white. No death is filed: the
+      // episode does not name him.
+      { ...BRANS_GUARD, value: null },
     ),
     brother(
       { revealedAtEpisode: 19, revealedAtChapter: 52 },
@@ -147,6 +167,8 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
       },
       { episode: 31, chapter: 115, source: 'chapter', value: null },
       { episode: 31, chapter: 123, source: 'chapter', value: 'balon-swann' },
+      // The show alone: the unnamed knight is not among King Bran's guard.
+      { ...BRANS_GUARD, value: null },
     ),
     // The books alone: the show never names a seventh knight.
     brother(

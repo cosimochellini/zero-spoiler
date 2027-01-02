@@ -4,12 +4,43 @@ import type { SeriesArchive } from '~/data/types'
 import { HARRY_POTTER_SERIES as SERIES } from '~/lib/progress/harryPotterSeries'
 
 import { DRAWINGS, REDRAWINGS } from './art'
+import { chamberOfSecrets } from './records/chamber-of-secrets'
+import { CHAMBER_OF_SECRETS_CREATURES_PLACES } from './records/chamber-of-secrets-creatures'
+import { CHAMBER_OF_SECRETS_HOGWARTS_PLACES } from './records/chamber-of-secrets-hogwarts'
+import { CHAMBER_OF_SECRETS_LATER_PLACES } from './records/chamber-of-secrets-later'
+import { CHAMBER_OF_SECRETS_WORLD_PLACES } from './records/chamber-of-secrets-wizarding-world'
+import { gobletOfFire } from './records/goblet-of-fire'
+import { GOBLET_OF_FIRE_HOGWARTS_PLACES } from './records/goblet-of-fire-hogwarts'
+import { GOBLET_OF_FIRE_LAST_PLACES } from './records/goblet-of-fire-last'
+import { GOBLET_OF_FIRE_MINISTRY_PLACES } from './records/goblet-of-fire-ministry'
+import { GOBLET_OF_FIRE_OMITTED_PLACES } from './records/goblet-of-fire-omitted'
+import { GOBLET_OF_FIRE_TOURNAMENT_PLACES } from './records/goblet-of-fire-tournament'
+import { GOBLET_OF_FIRE_WORLD_CUP_PLACES } from './records/goblet-of-fire-world-cup'
+import { orderOfThePhoenix } from './records/order-of-the-phoenix'
+import { ORDER_OF_THE_PHOENIX_HOGWARTS_PLACES } from './records/order-of-the-phoenix-hogwarts'
+import { ORDER_OF_THE_PHOENIX_LAST_PLACES } from './records/order-of-the-phoenix-last'
+import { ORDER_OF_THE_PHOENIX_MINISTRY_PLACES } from './records/order-of-the-phoenix-ministry'
+import { ORDER_OF_THE_PHOENIX_ORDER_PLACES } from './records/order-of-the-phoenix-order'
 import {
   PHILOSOPHERS_STONE_PLACES,
   philosophersStone,
 } from './records/philosophers-stone'
+import { PHILOSOPHERS_STONE_HOGWARTS_PLACES } from './records/philosophers-stone-hogwarts'
+import { PHILOSOPHERS_STONE_LATER_PLACES } from './records/philosophers-stone-later'
+import { PHILOSOPHERS_STONE_OMITTED_PLACES } from './records/philosophers-stone-omitted'
+import { PHILOSOPHERS_STONE_OVERLOOKED_PLACES } from './records/philosophers-stone-overlooked'
+import { PHILOSOPHERS_STONE_WORLD_PLACES } from './records/philosophers-stone-wizarding-world'
+import { prisonerOfAzkaban } from './records/prisoner-of-azkaban'
+import { PRISONER_OF_AZKABAN_HOGWARTS_PLACES } from './records/prisoner-of-azkaban-hogwarts'
+import { PRISONER_OF_AZKABAN_WORLD_PLACES } from './records/prisoner-of-azkaban-wizarding-world'
 
-const sagas = [philosophersStone]
+const sagas = [
+  philosophersStone,
+  chamberOfSecrets,
+  prisonerOfAzkaban,
+  gobletOfFire,
+  orderOfThePhoenix,
+]
 
 /** The cast at the head of the landing chart and the featured row. */
 const LEADS = [
@@ -22,7 +53,30 @@ const LEADS = [
 
 const { core } = sagaArchive({
   featured: LEADS,
-  placeDossiers: PHILOSOPHERS_STONE_PLACES,
+  placeDossiers: {
+    ...PHILOSOPHERS_STONE_PLACES,
+    ...PHILOSOPHERS_STONE_WORLD_PLACES,
+    ...PHILOSOPHERS_STONE_HOGWARTS_PLACES,
+    ...CHAMBER_OF_SECRETS_WORLD_PLACES,
+    ...CHAMBER_OF_SECRETS_HOGWARTS_PLACES,
+    ...CHAMBER_OF_SECRETS_CREATURES_PLACES,
+    ...ORDER_OF_THE_PHOENIX_LAST_PLACES,
+    ...ORDER_OF_THE_PHOENIX_HOGWARTS_PLACES,
+    ...ORDER_OF_THE_PHOENIX_MINISTRY_PLACES,
+    ...GOBLET_OF_FIRE_OMITTED_PLACES,
+    ...ORDER_OF_THE_PHOENIX_ORDER_PLACES,
+    ...PHILOSOPHERS_STONE_OMITTED_PLACES,
+    ...GOBLET_OF_FIRE_LAST_PLACES,
+    ...GOBLET_OF_FIRE_TOURNAMENT_PLACES,
+    ...GOBLET_OF_FIRE_HOGWARTS_PLACES,
+    ...GOBLET_OF_FIRE_MINISTRY_PLACES,
+    ...PHILOSOPHERS_STONE_OVERLOOKED_PLACES,
+    ...GOBLET_OF_FIRE_WORLD_CUP_PLACES,
+    ...PHILOSOPHERS_STONE_LATER_PLACES,
+    ...PRISONER_OF_AZKABAN_HOGWARTS_PLACES,
+    ...PRISONER_OF_AZKABAN_WORLD_PLACES,
+    ...CHAMBER_OF_SECRETS_LATER_PLACES,
+  },
   redrawings: REDRAWINGS,
   sagas,
   series: SERIES,
@@ -49,6 +103,36 @@ export const HARRY_POTTER_ARCHIVE: SeriesArchive = {
       'draco-malfoy',
       'neville-longbottom',
       'minerva-mcgonagall',
+    ],
+    'the-chamber-of-secrets': [
+      ...LEADS,
+      'dobby',
+      'gilderoy-lockhart',
+      'ginny-weasley',
+      'draco-malfoy',
+    ],
+    'the-prisoner-of-azkaban': [
+      ...LEADS,
+      'sirius-black',
+      'remus-lupin',
+      'sybill-trelawney',
+      'severus-snape',
+    ],
+    'the-goblet-of-fire': [
+      ...LEADS,
+      'alastor-moody',
+      'viktor-krum',
+      'fleur-delacour',
+      'cedric-diggory',
+      'barty-crouch',
+    ],
+    'the-order-of-the-phoenix': [
+      ...LEADS,
+      'sirius-black',
+      'dolores-umbridge',
+      'luna-lovegood',
+      'nymphadora-tonks',
+      'kingsley-shacklebolt',
     ],
   },
 }

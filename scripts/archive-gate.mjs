@@ -119,10 +119,12 @@ export const EXTRA = {
 const SLUG_PATTERN = /^ {2}'(?<slug>[a-z\d-]{12,})':/gmu
 
 /**
- * A saga module that files nothing yet: no dossier and no entry, so its
- * name is all it holds.
+ * A module that files nothing yet: a saga with no dossier and no entry, whose
+ * name is all it holds, or a chronicle module with no story, an empty map
+ * (#2764).
  */
-const NO_ENTRIES = /^ {2}dossiers: \{\},\n {2}entries: \[\],$/mu
+const NO_ENTRIES =
+  /^ {2}dossiers: \{\},\n {2}entries: \[\],$|^export const \w+Chronicles = \{\} satisfies /mu
 
 /** A slug earns its place by being hyphenated: a bare word is a word. */
 const HYPHENATED = /-/u
@@ -263,9 +265,9 @@ export function proseCanaries(repositoryRoot, folder) {
     const phrase = canaryFrom(source)
 
     // `saga.ts` is the shape of a saga, not a saga, `media.ts` holds the
-    // helpers that build the chronicles' stories, not a story, and a saga
-    // that files no dossier and no entry yet holds only its name: no prose,
-    // nothing to say.
+    // helpers that build the chronicles' stories, not a story, a saga that
+    // files no dossier and no entry yet holds only its name, and a chronicle
+    // module with no story yet an empty map: no prose, nothing to say.
     if (
       phrase === null
       && (file.endsWith('saga.ts')

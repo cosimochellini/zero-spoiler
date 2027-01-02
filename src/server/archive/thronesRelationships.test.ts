@@ -64,27 +64,32 @@ function projected(
 /**
  * One stage's edge, its last episode and its last chapter, as pairs of
  * bookmarks: the stage's last number in each unit, and the first past it,
- * the next season's first episode among them.
+ * the next season's first episode among them. The last season has no next
+ * one, so its edge has no season pair.
  */
 function edgeBookmarks(edge: Edge): [Bookmark, Bookmark][] {
-  const season = archive.series.seasons.find(
-    ({ last }) => last === edge.episode,
-  )
+  const { seasons } = archive.series
+  const season = seasons.find(({ last }) => last === edge.episode)
   if (season === undefined) {
     throw new Error(`No season ends at episode ${String(edge.episode)}`)
   }
+  const hasNext = seasons.some(({ number }) => number === season.number + 1)
 
   return [
     [ep(edge.episode), ep(edge.episode + 1)],
     [ch(edge.chapter), ch(edge.chapter + 1)],
-    [
-      {
-        mode: 'season',
-        season: season.number,
-        episode: edge.episode - season.first + 1,
-      },
-      { mode: 'season', season: season.number + 1, episode: 1 },
-    ],
+    ...(hasNext ?
+      [
+        [
+          {
+            mode: 'season',
+            season: season.number,
+            episode: edge.episode - season.first + 1,
+          },
+          { mode: 'season', season: season.number + 1, episode: 1 },
+        ] satisfies [Bookmark, Bookmark],
+      ]
+    : []),
   ]
 }
 
@@ -103,6 +108,7 @@ const STAGES: (Edge & { stage: number })[] = [
   { stage: 5, episode: 50, chapter: 271 },
   { stage: 6, episode: 60, chapter: 344 },
   { stage: 7, episode: 67, chapter: 344 },
+  { stage: 8, episode: 73, chapter: 344 },
 ]
 
 /**
@@ -267,6 +273,15 @@ const STAGE_2_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'renly-baratheon',
       'loras-tyrell',
     ],
+  },
+  // Older book cards on the crown and the south (#2720): Kevan's page gets
+  // a snapshot at Tyrion XV (141), where Tywin takes over as Hand. The show's
+  // snapshot at "Valar Morghulis" (20), which rewords his card on Tyrion
+  // (#2718), falls in the same stage.
+  {
+    group: 'Older book cards on the crown and the south',
+    issue: '#2720',
+    owners: ['kevan-lannister'],
   },
 ]
 
@@ -491,6 +506,14 @@ const STAGE_3_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'dagmer',
     ],
   },
+  // The older book cards on the North, the Wall and Essos (#2719), a batch
+  // of #2709: the page it gives a first stage-3 snapshot, where Jeor dies
+  // in Samwell II (177).
+  {
+    group: 'Older book cards on the North, the Wall and Essos',
+    issue: '#2719',
+    owners: ['othor'],
+  },
 ]
 
 /**
@@ -678,6 +701,48 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'shireen-baratheon',
     ],
   },
+  // The pages from before season 7 whose only stage-4 snapshots reword a
+  // stale card: Eddard's card on Joffrey, at the king's death in "The Lion
+  // and the Rose" (32) in the show (#2717) and in Tyrion VIII (204) in the
+  // books (#2720).
+  {
+    group: 'Older stale cards on the crown',
+    issue: '#2717',
+    owners: ['eddard-stark'],
+  },
+  // The pages from before season 7 whose only snapshot in this stage rewords a
+  // stale show card (#2718): Amory’s card on Tywin, who dies in "The Children"
+  // (40). Addam’s show snapshot there is filed in #2720's row below.
+  {
+    group: 'Older stale cards on the crown and the south',
+    issue: '#2718',
+    owners: ['amory-lorch'],
+  },
+  // Older book cards on the crown and the south (#2720), each page given
+  // only the snapshot that rewords one card: Jacelyn's at Jaime IX (216),
+  // Addam's and Masha's at Tyrion XI (221), and the Tyrell cousins' at
+  // Tyrion VIII (204). Eddard's at Tyrion VIII is filed in #2717's row above.
+  // Addam's show snapshot at "The Children" (40) (#2718) is filed here too.
+  {
+    group: 'Older book cards on the crown and the south',
+    issue: '#2720',
+    owners: [
+      'addam-marbrand',
+      'alla-tyrell',
+      'elinor-tyrell',
+      'jacelyn-bywater',
+      'masha-heddle',
+      'megga-tyrell',
+    ],
+  },
+  // The older book cards on the North, the Wall and Essos (#2719), a batch
+  // of #2709: the pages it gives a first stage-4 snapshot, where Lysa dies
+  // in Sansa VII (224).
+  {
+    group: 'Older book cards on the North, the Wall and Essos',
+    issue: '#2719',
+    owners: ['hoster-tully', 'vardis-egen'],
+  },
 ]
 
 /**
@@ -861,6 +926,39 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'vargo-hoat',
       'raynald-westerling',
     ],
+  },
+  // Older show pages whose present-state card ends in season 5 (#2725), each
+  // given only the snapshot that rewords it: Joffrey's card on Sansa at 46,
+  // Ygritte's on Jon at 50.
+  {
+    group: 'Older show cards whose present state ended',
+    issue: '#2725',
+    owners: ['joffrey-baratheon', 'ygritte'],
+  },
+  // The pages from before season 7 whose only snapshot in this stage rewords a
+  // stale show card (#2718): Cressen’s card on Stannis, who dies in "Mother’s
+  // Mercy" (50), and Illyrio’s on Varys, gone from the Red Keep by "The House of
+  // Black and White" (42).
+  {
+    group: 'Older stale cards on the crown and the south',
+    issue: '#2718',
+    owners: ['cressen', 'illyrio-mopatis'],
+  },
+  // Older book pages whose present-state card ends in the fifth stage
+  // (#2726), each given only the snapshot that rewords it: Gregor's card on
+  // Oberyn at Cersei IV (243).
+  {
+    group: 'Older book cards whose present state ended',
+    issue: '#2726',
+    owners: ['gregor-clegane'],
+  },
+  // The show's older stale cards on the North, the Wall and Essos (#2716),
+  // the last batch of #2709: Mag's and Orell's first stage-5 snapshots,
+  // at Mance's death in "The Wars to Come" (41).
+  {
+    group: 'Older stale cards on the North, the Wall and Essos',
+    issue: '#2716',
+    owners: ['mag-the-mighty', 'orell'],
   },
 ]
 
@@ -1107,6 +1205,57 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'tyene-sand',
     ],
   },
+  // The pages from before season 7 whose only snapshot in this stage rewords a
+  // stale show card (#2718): Meryn’s card on Cersei, queen from that episode,
+  // and on Mace, who dies there.
+  {
+    group: 'Older stale cards on the crown and the south',
+    issue: '#2718',
+    owners: ['meryn-trant'],
+  },
+  // Older book cards on the crown and the south (#2720), each page given
+  // only the snapshots that reword its cards: Aurane's and Balman's at
+  // Cersei I (326), and Aurane's at the Epilogue (344).
+  {
+    group: 'Older book cards on the crown and the south',
+    issue: '#2720',
+    owners: ['aurane-waters', 'balman-byrch'],
+  },
+  // Older book pages whose present-state card ends in the sixth stage
+  // (#2726), each given only the snapshot that rewords it: Salladhor's card on
+  // Stannis at Davos I (281).
+  {
+    group: 'Older book cards whose present state ended',
+    issue: '#2726',
+    owners: ['salladhor-saan'],
+  },
+  // The show's older stale cards on the North, the Wall and Essos (#2716),
+  // the last batch of #2709: the first stage-6 snapshots of Aemon, where
+  // Jon gives up his command in "Oathbreaker" (53), of Othor and Jafer
+  // Flowers, where Benjen turns up beyond the Wall in "Blood of My Blood"
+  // (56), and of Catelyn, Robb, Stevron and Talisa, at Walder's death in "The
+  // Winds of Winter" (60).
+  {
+    group: 'Older stale cards on the North, the Wall and Essos',
+    issue: '#2716',
+    owners: [
+      'aemon',
+      'jafer-flowers',
+      'othor',
+      'catelyn-stark',
+      'robb-stark',
+      'stevron-frey',
+      'talisa-maegyr',
+    ],
+  },
+  // The older book cards on the North, the Wall and Essos (#2719), a batch
+  // of #2709: the pages it gives a first stage-6 snapshot, where Mance burns
+  // in Jon III (282) and is found alive in Melisandre I (303).
+  {
+    group: 'Older book cards on the North, the Wall and Essos',
+    issue: '#2719',
+    owners: ['dalla', 'jarl', 'mag-the-mighty', 'styr', 'ygritte'],
+  },
 ]
 
 /**
@@ -1114,8 +1263,9 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
  * cast group of #2548: its new characters and the earlier characters it
  * gives a stage-7 snapshot. Each child fills its own row's `owners`, and the
  * returning characters' children of #2603 add theirs (Dragonstone, #2613;
- * Beyond the Wall, #2616; the war in the south, #2618). The stage is the
- * show's alone, so its snapshots are all told in episodes.
+ * Beyond the Wall, #2616; the war in the south, #2618; King's Landing,
+ * #2614). The stage is the show's alone, so its snapshots are all told in
+ * episodes.
  */
 const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   {
@@ -1135,7 +1285,20 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'varys',
     ],
   },
-  { group: 'King’s Landing', issue: '#2560', owners: [] },
+  {
+    group: 'King’s Landing',
+    issue: '#2560, #2614',
+    // Jaime and Bronn are the war in the south's row (#2618), though their
+    // snapshots from 65, Jaime's at 61 and his cards on Cersei are this
+    // group's.
+    owners: [
+      'cersei-lannister',
+      'ellaria-sand',
+      'euron-greyjoy',
+      'gregor-clegane',
+      'qyburn',
+    ],
+  },
   {
     group: 'Winterfell and the North',
     issue: '#2563',
@@ -1195,6 +1358,175 @@ const STAGE_7_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   },
   // A stage-5 record whose show side opens in season 7.
   { group: 'Tyene Sand’s show side', issue: '#2599', owners: ['tyene-sand'] },
+]
+
+/**
+ * The owners each stage-8 relationships child authors (#2638), one row per
+ * cast group of #2631: its new characters' child and its returning
+ * characters' child fill the row's `owners` between them. The stage is the
+ * show's alone, so its snapshots are all told in episodes.
+ */
+const STAGE_8_GROUPS: { group: string; issue: string; owners: string[] }[] = [
+  {
+    group: 'Winterfell before the battle',
+    issue: '#2641, #2642',
+    // Arya's, Bran's, Daenerys's, Jorah's, Lyanna Mormont's, Sam's, Sansa's and
+    // Theon's snapshots at "The Long Night" (70) are the Long Night's
+    // (#2646), built on this group's pages at 69.
+    owners: [
+      'arya-stark',
+      'bran-stark',
+      'brienne-of-tarth',
+      'daenerys-targaryen',
+      'gendry',
+      'gilly',
+      'grey-worm',
+      'jaime-lannister',
+      'jon-snow',
+      'jorah-mormont',
+      'lyanna-mormont',
+      'missandei',
+      'podrick-payne',
+      'samwell-tarly',
+      'sansa-stark',
+      'theon-greyjoy',
+    ],
+  },
+  {
+    group: 'The Long Night',
+    issue: '#2645, #2646',
+    // Its returning characters' snapshots at "The Long Night" (70); Jorah's,
+    // Melisandre's and Sandor's merge into #2634's there. The owners it shares
+    // with Winterfell before the battle are filed in that row.
+    owners: [
+      'beric-dondarrion',
+      'davos-seaworth',
+      'eddison-tollett',
+      'melisandre',
+      'night-king',
+      'sandor-clegane',
+    ],
+  },
+  {
+    group: 'King’s Landing',
+    issue: '#2649, #2650',
+    // Arya's and Jaime's snapshots at "The Bells" (72) are this group's
+    // (#2650), built on their pages in Winterfell before the battle's row,
+    // and the Hound's on his page in the Long Night's.
+    owners: [
+      'alanna',
+      'bronn',
+      'cersei-lannister',
+      'eddie',
+      'euron-greyjoy',
+      'gregor-clegane',
+      'qyburn',
+      'tyrion-lannister',
+    ],
+  },
+  {
+    group: 'The road south and the fall',
+    issue: '#2653, #2654',
+    // Arya's, Brienne's, Daenerys's, Grey Worm's, Jaime's, Jon's, Missandei's
+    // and Sansa's snapshots at "The Last of the Starks" (71) and "The Bells"
+    // (72) are this group's (#2654), built on their pages in Winterfell before
+    // the battle's row, and Tyrion's on his page in King's Landing's.
+    owners: ['drogon', 'martha', 'rhaegal', 'varys'],
+  },
+  {
+    group: 'The aftermath',
+    issue: '#2657, #2658',
+    // Arya's, Bran's, Brienne's, Daenerys's, Grey Worm's, Jon's, Podrick's,
+    // Sam's and Sansa's snapshots at "The Iron Throne" (73) are this group's
+    // (#2658), built on their pages in Winterfell before the battle's row;
+    // Bronn's and Tyrion's on theirs in King's Landing's, Davos's in the Long
+    // Night's and Drogon's in the road south's.
+    owners: [
+      'asha-greyjoy',
+      'ebrose',
+      'edmure-tully',
+      'ghost-direwolf',
+      'tormund',
+    ],
+  },
+  // The season-7 pages season 8 makes untrue (#2634), each given only the
+  // snapshot that rewords its stale card. A group's child that authors one
+  // of these owners moves it into its own row.
+  {
+    group: 'Season-7 cards season 8 makes untrue',
+    issue: '#2634',
+    owners: [
+      'dickon-tarly',
+      'ellaria-sand',
+      'meera-reed',
+      'ned-umber',
+      'olenna-tyrell',
+      'petyr-baelish',
+      'randyll-tarly',
+      'robett-glover',
+      'thoros-of-myr',
+      'tyene-sand',
+      'wolkan',
+      'yohn-royce',
+    ],
+  },
+  // The pages from before season 7 that season 8 makes untrue (#2692), each
+  // given only the snapshot that rewords its stale card.
+  {
+    group: 'Older cards season 8 makes untrue',
+    issue: '#2692',
+    owners: [
+      'aeron-greyjoy',
+      'aggo',
+      'alton-lannister',
+      'barristan-selmy',
+      'brynden-tully',
+      'daario-naharis',
+      'eddard-stark',
+      'grazdan-mo-eraz',
+      'illyrio-mopatis',
+      'irri',
+      'jhiqui',
+      'kovarro',
+      'lady-direwolf',
+      'loras-tyrell',
+      'mace-tyrell',
+      'mago',
+      'malakho',
+      'mero',
+      'meryn-trant',
+      'oberyn-martell',
+      'othell-yarwyck',
+      'pycelle',
+      'qotho',
+      'rakharo',
+      'robert-baratheon',
+      'roslin-frey',
+      'salladhor-saan',
+      'three-eyed-crow',
+      'unella',
+      'walder-frey',
+      'wyman-manderly',
+    ],
+  },
+  // The older cards on castellans, captains and lesser lords (#2732), a
+  // batch of #2709: the one page it gives a first season-8 snapshot. Mero's
+  // snapshot at "The Iron Throne" (73) is the batch's too, on a page the
+  // #2692 row already lists.
+  {
+    group: 'Older cards on castellans, captains and lesser lords',
+    issue: '#2732',
+    owners: ['lancel-lannister'],
+  },
+  // The show's older stale cards on the North, the Wall and Essos (#2716),
+  // the last batch of #2709: Luwin's first stage-8 snapshot, at Theon's
+  // death in "The Long Night" (70), and Hot Pie's, where Jon has bent the
+  // knee, "Winterfell" (68).
+  {
+    group: 'Older stale cards on the North, the Wall and Essos',
+    issue: '#2716',
+    owners: ['luwin', 'hot-pie'],
+  },
 ]
 
 /** Ids in alphabetical order. */
@@ -1326,6 +1658,7 @@ describe('Game of Thrones relationship stages', () => {
     { stage: 5, groups: STAGE_5_GROUPS, early: STAGE_5_EARLY },
     { stage: 6, groups: STAGE_6_GROUPS, early: {} },
     { stage: 7, groups: STAGE_7_GROUPS, early: {} },
+    { stage: 8, groups: STAGE_8_GROUPS, early: {} },
   ])(
     'files every stage-$stage owner in exactly one group row',
     ({ stage, groups, early }) => {
@@ -1348,6 +1681,7 @@ describe('Game of Thrones relationship stages', () => {
     ...STAGE_5_GROUPS,
     ...STAGE_6_GROUPS,
     ...STAGE_7_GROUPS,
+    ...STAGE_8_GROUPS,
   ])('moves the $group group ($issue) out of pending', ({ owners: ids }) => {
     for (const id of ids) {
       expect(Object.keys(coverage.authored), id).toContain(id)
@@ -1391,6 +1725,7 @@ describe.each(LOCALES)(
       ...STAGE_5_GROUPS.map((row) => ({ ...row, stage: 5 })),
       ...STAGE_6_GROUPS.map((row) => ({ ...row, stage: 6 })),
       ...STAGE_7_GROUPS.map((row) => ({ ...row, stage: 7 })),
+      ...STAGE_8_GROUPS.map((row) => ({ ...row, stage: 8 })),
     ])(
       'holds the $group selections at the stage-$stage edge',
       ({ owners: ids, stage }) => {
@@ -1819,6 +2154,12 @@ describe.each(LOCALES)(
       projected(owner, bookmark, locale).find(
         (relation) => relation.person.id === person,
       )
+    // Yoren's whole card on Arya, type and words, at a bookmark.
+    const yorenOnArya = (bookmark: Bookmark): string => {
+      const view = card('yoren', 'arya-stark', bookmark)
+
+      return view === undefined ? '' : `${view.type} · ${view.summary}`
+    }
     // Ned's words on Jon's page, Jafer's type on Jaremy's, Jon's on Halder's.
     const ned = (bookmark: Bookmark): string | undefined =>
       card('jon-snow', 'eddard-stark', bookmark)?.summary
@@ -1859,7 +2200,24 @@ describe.each(LOCALES)(
       expect(ned(ep(9))).not.toBe(ned(ep(8)))
       expect(ned(ch(65))).toBeDefined()
       expect(ned(ch(66))).not.toBe(ned(ch(65)))
-      expect(ned(ep(9))).toBe(ned(ch(66)))
+      // The books name Ned by the lordship he held then and tell his arrest
+      // as its own sentence (#2719); the show names him the same way in its
+      // own words (#2716).
+      const { show, books } = {
+        en: {
+          show: 'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is. Arrested for treason, he was beheaded in King’s Landing.',
+          books:
+            'Eddard Stark, then Lord of Winterfell, whose bastard son Jon is. Eddard was arrested for treason and beheaded in King’s Landing.',
+        },
+        it: {
+          show: 'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Arrestato per tradimento, è stato decapitato ad Approdo del Re.',
+          books:
+            'Eddard Stark, allora lord di Grande Inverno, di cui Jon è il figlio bastardo. Eddard è stato arrestato per tradimento e decapitato ad Approdo del Re.',
+        },
+      }[locale]
+
+      expect(ned(ep(9))).toBe(show)
+      expect(ned(ch(66))).toBe(books)
     })
 
     it('gives Jeor the letter for Jon in the books alone', () => {
@@ -1886,6 +2244,19 @@ describe.each(LOCALES)(
       expect(people('yoren', ep(9))).not.toContain('gendry')
       expect(people('yoren', ep(10))).toContain('gendry')
       expect(people('yoren', ch(73))).not.toContain('gendry')
+    })
+
+    // The books' card on Arya at chapter 93 stays out of the show: an entry
+    // that lost its `source` would reach the episodes from 13.
+    it('keeps Yoren’s chapter-93 card on Arya out of the show', () => {
+      const books = yorenOnArya(ch(93))
+
+      expect(books).not.toBe('')
+      for (let count = 13; count <= 73; count += 1) {
+        expect(yorenOnArya(ep(count)), `episode ${String(count)}`).not.toBe(
+          books,
+        )
+      }
     })
 
     it('kills Jaremy by Jafer’s corpse in the books alone', () => {
@@ -5575,19 +5946,62 @@ describe.each(LOCALES)(
     })
 
     // The same card at both bookmarks, and not missing at either.
-    it.each([
-      { owner: 'joffrey-baratheon', person: 'tyrion-lannister' },
-      { owner: 'tyrion-lannister', person: 'joffrey-baratheon' },
-      { owner: 'cersei-lannister', person: 'joffrey-baratheon' },
-      { owner: 'meryn-trant', person: 'joffrey-baratheon' },
-      { owner: 'ilyn-payne', person: 'joffrey-baratheon' },
-    ])(
+    it.each([{ owner: 'joffrey-baratheon', person: 'tyrion-lannister' }])(
       'tells the king’s death on $owner’s one card for $person at 32 and 204',
       ({ owner, person }) => {
         const card = said(owner, person, ep(32))
 
         expect(card).toBeDefined()
         expect(said(owner, person, ch(204))).toBe(card)
+      },
+    )
+
+    // The show's cards name Joffrey as the king he then was (#2717), and the
+    // books' do the same from his death (#2720): each medium opens its card
+    // on its own count, pinned to the words it now opens with.
+    it.each([
+      {
+        owner: 'tyrion-lannister',
+        person: 'joffrey-baratheon',
+        words: {
+          en: 'His nephew Joffrey, then king.',
+          it: 'Suo nipote Joffrey, allora re.',
+        },
+      },
+      {
+        owner: 'cersei-lannister',
+        person: 'joffrey-baratheon',
+        words: { en: 'Her son, then king.', it: 'Suo figlio, allora re.' },
+      },
+      {
+        owner: 'meryn-trant',
+        person: 'joffrey-baratheon',
+        words: {
+          en: 'Joffrey, then the young king,',
+          it: 'Joffrey, allora giovane re,',
+        },
+      },
+      {
+        owner: 'ilyn-payne',
+        person: 'joffrey-baratheon',
+        words: {
+          en: 'Joffrey, then the young king,',
+          it: 'Joffrey, allora giovane re,',
+        },
+      },
+    ])(
+      'tells the king’s death on $owner’s card for $person at 32 and 204, in each medium',
+      ({ owner, person, words }) => {
+        const shown = said(owner, person, ep(32))
+        const told = said(owner, person, ch(204))
+        const death = { en: /\bdie[sd]\b/u, it: /\b(?:muore|morto)\b/u }[locale]
+
+        expect(shown).toMatch(death)
+        expect(told).toMatch(death)
+        expect(shown?.startsWith(words[locale])).toBe(true)
+        expect(told?.startsWith(words[locale])).toBe(true)
+        expect(said(owner, person, ep(31))).not.toBe(shown)
+        expect(said(owner, person, ch(203))).not.toBe(told)
       },
     )
 
@@ -6111,12 +6525,34 @@ describe.each(LOCALES)(
       ).toBeUndefined()
     })
 
-    it('tells Tywin’s death on Kevan’s one card in both media at 40 and 221', () => {
-      const card = said('kevan-lannister', 'tywin-lannister', ep(40))
+    // Each medium names Tywin as the Hand he then was, on a card of its
+    // own: the show's from #2718, the books' from #2720. Each is pinned to
+    // its own words, and the show's new words are kept off the books in
+    // thronesOlderStaleSouth.test.ts.
+    it('tells Tywin’s death on Kevan’s card in each medium at 40 and 221', () => {
+      const shown = said('kevan-lannister', 'tywin-lannister', ep(40))
+      const told = said('kevan-lannister', 'tywin-lannister', ch(221))
+      const killed = locale === 'it' ? /ucciso da Tyrion/u : /killed by Tyrion/u
+      const [show, book] =
+        locale === 'en' ?
+          [
+            'His elder brother, then Hand of the King,',
+            'His elder brother, then Hand,',
+          ]
+        : [
+            'Il fratello maggiore, allora Primo Cavaliere,',
+            'Il fratello maggiore, allora Primo Cavaliere,',
+          ]
 
-      expect(card).toBeDefined()
-      expect(card).not.toBe(said('kevan-lannister', 'tywin-lannister', ep(39)))
-      expect(said('kevan-lannister', 'tywin-lannister', ch(221))).toBe(card)
+      expect(shown).toMatch(killed)
+      expect(told).toMatch(killed)
+      expect(shown?.startsWith(show)).toBe(true)
+      expect(told?.startsWith(book)).toBe(true)
+      // The two read alike in Italian, where "then Hand" and "then Hand of
+      // the King" are one phrase.
+      expect(shown === told).toBe(locale === 'it')
+      expect(shown).not.toBe(said('kevan-lannister', 'tywin-lannister', ep(39)))
+      expect(told).not.toBe(said('kevan-lannister', 'tywin-lannister', ch(220)))
     })
 
     it.each([
@@ -6895,9 +7331,14 @@ describe.each(LOCALES)(
       }
     })
 
+    // The show rewords Marillion's card on Joffrey at the king's death, "The
+    // Lion and the Rose" (32), in thronesOlderStaleCrown1.test.ts (#2717).
     it('keeps the books’ Marillion of Sansa VI and VII off show pages', () => {
-      expect(projected('marillion', ep(40), locale)).toStrictEqual(
+      expect(projected('marillion', ep(31), locale)).toStrictEqual(
         projected('marillion', ep(30), locale),
+      )
+      expect(projected('marillion', ep(40), locale)).toStrictEqual(
+        projected('marillion', ep(32), locale),
       )
       expect(people('marillion', ch(212))).toContain('sansa-stark')
       expect(people('marillion', ch(224))).toContain('lysa-arryn')
@@ -6969,7 +7410,6 @@ describe.each(LOCALES)(
         chapter: 224,
       },
       { owner: 'robin-arryn', person: 'lysa-arryn', episode: 37, chapter: 224 },
-      { owner: 'mord', person: 'lysa-arryn', episode: 37, chapter: 224 },
     ] as const)(
       'tells $owner’s card for $person the same way at $episode and $chapter',
       ({ owner, person, episode, chapter }) => {
@@ -6979,6 +7419,28 @@ describe.each(LOCALES)(
         expect(said(owner, person, ch(chapter))).toBe(card)
       },
     )
+
+    // The books name Lysa by the title she held then (#2719); the show keeps
+    // its card.
+    it('tells Mord’s card on Lysa in each medium’s words at 37 and 224', () => {
+      const { show, books } = {
+        // The show tells her death as past, in its own words (#2716).
+        en: {
+          show: 'Lysa Arryn, then lady of the Eyrie, whose sky cells he kept. She died at the Moon Door.',
+          books:
+            'Lysa Arryn, then lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
+        },
+        it: {
+          show: 'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo. Lysa è morta alla Porta della Luna.',
+          books:
+            'Lysa Arryn, allora signora del Nido dell’Aquila, di cui Mord custodiva le celle del cielo. Lysa muore alla Porta della Luna.',
+        },
+      }[locale]
+
+      expect(said('mord', 'lysa-arryn', ep(37))).toBe(show)
+      expect(said('mord', 'lysa-arryn', showCeiling)).toBe(show)
+      expect(said('mord', 'lysa-arryn', ch(224))).toBe(books)
+    })
 
     it('splits the cousins’ quarrel and Petyr’s scapegoat by medium', () => {
       expect(said('sansa-stark', 'robin-arryn', ep(37))).toBeDefined()
@@ -10027,19 +10489,21 @@ const OTHELL_HELD: HeldRow[] = [
  * the owner's cards on that person from `at` to the end of the show.
  */
 const ENDED: (HeldRow & { gone: Record<Locale, string[]> })[] = [
-  // Sansa vanishes (32): no card keeps her match current (#1795 review).
+  // Tyrion weds Sansa, "Second Sons" (28): no card keeps the match to come
+  // current (#1795 review, #2725).
   {
     owner: 'bronn',
     person: 'tyrion-lannister',
     unit: 'episode',
-    at: 32,
+    at: 28,
     gone: { en: ['is to marry Sansa'], it: ['dovrà sposare Sansa'] },
   },
+  // Olenna consents to Loras and Cersei, "The Climb" (26, #2725).
   {
     owner: 'olenna-tyrell',
     person: 'sansa-stark',
     unit: 'episode',
-    at: 32,
+    at: 26,
     gone: { en: ['mean to wed her'], it: ['vogliono darla in moglie'] },
   },
   {
@@ -13262,6 +13726,8 @@ describe.each(LOCALES)(
       },
     )
 
+    // Trystane's card is retyped at his death, "The Red Woman" (51), on
+    // Myrcella's last page (#2718, thronesOlderStaleSouth.test.ts).
     it('keeps the cards Myrcella dies with in the show and Arys in the books', () => {
       expect(
         projected(
@@ -13269,7 +13735,10 @@ describe.each(LOCALES)(
           ep(archive.series.episodeCeiling),
           locale,
         ),
-      ).toStrictEqual(projected('myrcella-baratheon', ep(50), locale))
+      ).toStrictEqual(projected('myrcella-baratheon', ep(51), locale))
+      expect(people('myrcella-baratheon', ep(51))).toStrictEqual(
+        people('myrcella-baratheon', ep(50)),
+      )
       expect(
         projected('arys-oakheart', ch(archive.series.chapterCeiling), locale),
       ).toStrictEqual(projected('arys-oakheart', ch(247), locale))
@@ -14409,10 +14878,13 @@ describe.each(LOCALES)(
     })
 
     it('keeps the cards the Wall’s dead die with', () => {
+      // Janos's and Aemon's last show pages are the ones that name Jon as
+      // the Lord Commander he was until "Oathbreaker" (53, #2716).
       const keeps = [
         ['mance-rayder', 'episode', 41],
-        ['janos-slynt', 'episode', 43],
-        ['aemon', 'episode', 47],
+        // Stannis's card is retyped at his death (#2718).
+        ['janos-slynt', 'episode', 53],
+        ['aemon', 'episode', 53],
         ['aemon', 'chapter', 261],
         ['shireen-baratheon', 'episode', 49],
         ['selyse-baratheon', 'episode', 49],
@@ -15590,10 +16062,20 @@ describe.each(LOCALES)(
       }
     })
 
+    // Meryn's cards on Cersei and Mace name the titles they then held from
+    // "The Winds of Winter" (60) (#2718, thronesOlderStaleSouth.test.ts), and
+    // season 8 retypes his card on Cersei at her death, "The Bells" (72), in
+    // thronesSeason8OlderCards.test.ts (#2692).
     it('keeps the cards Meryn died with in the show', () => {
-      expect(
-        projected('meryn-trant', ep(archive.series.episodeCeiling), locale),
-      ).toStrictEqual(projected('meryn-trant', ep(50), locale))
+      expect(projected('meryn-trant', ep(59), locale)).toStrictEqual(
+        projected('meryn-trant', ep(50), locale),
+      )
+      expect(projected('meryn-trant', ep(71), locale)).toStrictEqual(
+        projected('meryn-trant', ep(60), locale),
+      )
+      expect(people('meryn-trant', ep(60))).toStrictEqual(
+        people('meryn-trant', ep(50)),
+      )
     })
 
     // The books' Meryn stays at court, and the books' Arya kills Dareon
@@ -16518,10 +17000,18 @@ describe.each(LOCALES)(
     })
 
     // Illyrio has no stage-5 scene: Varys names him in Pentos at 41, and
-    // A Feast for Crows does not show him.
-    it('gives Illyrio no stage-5 snapshot', () => {
-      expect(projected('illyrio-mopatis', ep(50), locale)).toStrictEqual(
+    // A Feast for Crows does not show him. His show page only rewords its
+    // card on Varys, gone from the Red Keep at "The House of Black and White"
+    // (42) (#2718, thronesOlderStaleSouth.test.ts).
+    it('gives Illyrio no stage-5 scene', () => {
+      expect(projected('illyrio-mopatis', ep(41), locale)).toStrictEqual(
         projected('illyrio-mopatis', ep(40), locale),
+      )
+      expect(projected('illyrio-mopatis', ep(50), locale)).toStrictEqual(
+        projected('illyrio-mopatis', ep(42), locale),
+      )
+      expect(people('illyrio-mopatis', ep(42))).toStrictEqual(
+        people('illyrio-mopatis', ep(41)),
       )
       expect(projected('illyrio-mopatis', ch(271), locale)).toStrictEqual(
         projected('illyrio-mopatis', ch(225), locale),
@@ -17052,10 +17542,12 @@ describe.each(LOCALES)(
       )
     })
 
+    // Season 8 retypes Barristan's card on Daenerys at her death, "The Iron
+    // Throne" (73), in thronesSeason8OlderCards.test.ts (#2692).
     it('keeps the cards Barristan and Hizdahr die with', () => {
       const end = ep(archive.series.episodeCeiling)
 
-      expect(projected('barristan-selmy', end, locale)).toStrictEqual(
+      expect(projected('barristan-selmy', ep(72), locale)).toStrictEqual(
         projected('barristan-selmy', ep(44), locale),
       )
       expect(projected('hizdahr-zo-loraq', end, locale)).toStrictEqual(

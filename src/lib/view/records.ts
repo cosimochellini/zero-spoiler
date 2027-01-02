@@ -529,7 +529,7 @@ export interface HomeStory extends ChronicleEntry {
  * cover and no handle to lift.
  */
 export interface HomeView {
-  /** The stories are the previous arc's, because this one has none yet. */
+  /** The stories are an earlier arc's, the latest that has any, because this one has none yet. */
   before: boolean
   /** The arc's leads the stories name most, most named first, at most six. */
   cast: CharacterView[]

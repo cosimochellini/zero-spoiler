@@ -5,8 +5,7 @@ import { describe, expect, it, vi } from 'vitest'
 import type { Redrawings } from '~/data/art/stroke'
 import type { PowerBody } from '~/data/features'
 import { toldIn } from '~/data/reveal'
-import { SEASON_DRAWINGS } from '~/data/series/game-of-thrones/art/seasons'
-import type { Dated, Entity, SeriesArchive } from '~/data/types'
+import type { Dated, Entity, SeriesArchive, Timeline } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import { FIRST_CHAPTER, FIRST_EPISODE } from '~/lib/progress/bounds'
 import type { Gated, Source } from '~/lib/progress/spoiler'
@@ -103,13 +102,6 @@ function isADrawing(id: string, strokes: Stroke[]): void {
   expect(distinct.size, id).toBe(keys.length)
 }
 
-// Empty seasons have no archive entry for the drawing checks below.
-describe('unfiled Game of Thrones seasons', () => {
-  it.each(['season-8'] as const)('checks the drawing for %s', (id) => {
-    expect.hasAssertions()
-    isADrawing(`game-of-thrones/${id}@first`, SEASON_DRAWINGS[id])
-  })
-})
 interface StageAtOptions {
   chapter?: number
   episode: number
@@ -470,6 +462,25 @@ function isArc(entity: Entity): boolean {
   return entity.kind === 'arc'
 }
 
+/**
+ * When the show tells each entry it has, as one number. A series the show
+ * retells in few episodes (one with films) tells several stories of a
+ * chronicle in one: there the chapter keeps them apart.
+ */
+function datesOf(
+  timeline: Timeline<unknown>,
+  label: string,
+  { films }: SeriesArchive['series'],
+): number[] {
+  const shown = timeline.filter((entry) => toldIn(entry, 'episode'))
+
+  const paired = films !== undefined && label.endsWith('.chronicle')
+
+  return shown.map(
+    ({ chapter = 0, episode }) => episode * 1000 + (paired ? chapter : 0),
+  )
+}
+
 describe.each(LOADED_SERIES)(
   'the archive of $slug',
   ({ archive, description, folder, lastAdaptedChapter, open }) => {
@@ -658,16 +669,14 @@ describe.each(LOADED_SERIES)(
       expect(timelines.length > 0 || archive.characters.length === 0).toBe(true)
 
       for (const { label, owner, timeline } of timelines) {
-        const episodes = timeline
-          .filter((entry) => toldIn(entry, 'episode'))
-          .map((entry) => entry.episode)
-        const distinct = new Set(episodes)
+        const dates = datesOf(timeline, label, archive.series)
+        const distinct = new Set(dates)
 
         expect(timeline.length, label).toBeGreaterThan(0)
         // Sorted and all distinct is the same statement as strictly ascending,
         // without a look back at the previous entry inside the loop.
-        expect(episodes, label).toStrictEqual(episodes.toSorted(byNumber()))
-        expect(distinct.size, label).toBe(episodes.length)
+        expect(dates, label).toStrictEqual(dates.toSorted(byNumber()))
+        expect(distinct.size, label).toBe(dates.length)
 
         // The manga-only entries a chapter reader walks obey the same rule in
         // chapters, where one names its chapter.

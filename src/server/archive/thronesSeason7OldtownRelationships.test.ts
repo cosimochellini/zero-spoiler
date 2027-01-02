@@ -8,6 +8,7 @@ import {
   checkPins,
   people,
   type RelationshipPin,
+  SEASON_8_PAGES,
   typeOn,
 } from '~/test/thronesRelationships'
 
@@ -247,9 +248,9 @@ const CARRIED: {
 }[] = [
   { owner: 'samwell-tarly', person: 'gilly', from: 61, through: 64 },
   { owner: 'samwell-tarly', person: 'jon-snow', from: 61, through: 66 },
-  { owner: 'samwell-tarly', person: 'jorah-mormont', from: 63, through: 73 },
+  { owner: 'samwell-tarly', person: 'jorah-mormont', from: 63, through: 68 },
   { owner: 'samwell-tarly', person: 'randyll-tarly', from: 56, through: 64 },
-  { owner: 'samwell-tarly', person: 'randyll-tarly', from: 65, through: 73 },
+  { owner: 'samwell-tarly', person: 'randyll-tarly', from: 65, through: 67 },
   { owner: 'samwell-tarly', person: 'aemon', from: 47, through: 64 },
   { owner: 'samwell-tarly', person: 'alliser-thorne', from: 53, through: 61 },
   { owner: 'gilly', person: 'samwell-tarly', from: 61, through: 64 },
@@ -286,11 +287,14 @@ function seasonSevenSteps(owner: string): number[] {
     throw new Error(`${owner} is not a character`)
   }
 
-  return archive
-    .datedOf(entity, 'relationships')
-    .filter((entry) => toldIn(entry, 'episode'))
-    .map(({ episode }) => episode)
-    .filter((episode) => episode >= 61 && episode <= SHOW_END)
+  return (
+    archive
+      .datedOf(entity, 'relationships')
+      .filter((entry) => toldIn(entry, 'episode'))
+      .map(({ episode }) => episode)
+      // Season 7 alone: season 8 rewords some of these pages (#2634).
+      .filter((episode) => episode >= 61 && episode <= 67)
+  )
 }
 
 const OWNERS = Object.entries(STEPS).map(([owner, steps]) => ({ owner, steps }))
@@ -333,7 +337,8 @@ describe.each(LOCALES)(
       'shows $owner’s season-7 cards from each snapshot to the next',
       ({ owner, steps }) => {
         for (const [index, { at, shown }] of steps.entries()) {
-          const next = steps[index + 1]?.at ?? SHOW_END + 1
+          const next =
+            steps[index + 1]?.at ?? SEASON_8_PAGES[owner] ?? SHOW_END + 1
 
           for (let count = at; count < next; count += 1) {
             expect(

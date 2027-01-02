@@ -47,20 +47,21 @@ the local archive's licensing scope. Source terms were rechecked against
 Fandom's primary policy and the CC legal code on 23 October 2026; the per-wiki
 and per-page evidence remains the dated #719 inventory, with its stated limits.
 
-Harry Potter is filed closed (#2576) and lists no entry reference. Its notice
-links the Harry Potter Wiki on Fandom (chapters, films and episodes), CC BY-SA
-3.0 Unported by default, and Italian Wikipedia (names of the films' dub), CC
-BY-SA 4.0, with Fandom's and Wikimedia's terms.
+Harry Potter (#2576) lists no entry reference. Its notice links the Harry Potter
+Wiki on Fandom (chapters, films and episodes), CC BY-SA 3.0 Unported by default,
+and Italian Wikipedia (names of the films' dub), CC BY-SA 4.0, with Fandom's and
+Wikimedia's terms. English Wikiquote, CC BY-SA 4.0, only served to check facts
+(#2693): no text comes from it, so the notice does not link it.
 
-Game of Thrones is filed closed (#849) and lists no entry reference. Its notice
-links A Wiki of Ice and Fire (book chapters) and the Game of Thrones Wiki on
-Fandom (episodes), both CC BY-SA 3.0 Unported by default, and Italian Wikipedia
-(dub names), CC BY-SA 4.0, with Fandom's and Wikimedia's terms. A Wiki of Ice
-and Fire's licence was read from its Copyrights page on 30 October 2026. The Ice
-and Fire Wiki on Fandom, accepted as a further source for book facts on 16
-November 2026, declares Fandom's licensing (CC BY-SA, per its site rights
-information read that day); it is not yet linked from the notice because no
-wording is adapted from it.
+Game of Thrones (#849) lists no entry reference. Its notice links A Wiki of Ice
+and Fire (book chapters) and the Game of Thrones Wiki on Fandom (episodes), both
+CC BY-SA 3.0 Unported by default, and Italian Wikipedia (dub names), CC BY-SA
+4.0, with Fandom's and Wikimedia's terms. A Wiki of Ice and Fire's licence was
+read from its Copyrights page on 30 October 2026. The Ice and Fire Wiki on
+Fandom, accepted as a further source for book facts on 16 November 2026,
+declares Fandom's licensing (CC BY-SA, per its site rights information read that
+day); it is not yet linked from the notice because no wording is adapted from
+it.
 
 ## Spoiler boundary
 

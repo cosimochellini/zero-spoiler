@@ -98,9 +98,9 @@ owner and episode (a card carried from the snapshot before is not listed):
 | Daenerys   | 67      | Jon (Lover), Cersei, Tyrion, Jorah, Viserion (raised)        |
 | Jon        | 63      | Daenerys, Tyrion, Davos                                      |
 | Jon        | 64      | Daenerys, Theon, Davos                                       |
-| Jon        | 65      | Daenerys, Jorah, Gendry                                      |
-| Jon        | 66      | Daenerys, Jorah (Longclaw), Benjen, Beric, Gendry            |
-| Jon        | 67      | Daenerys (Lover), Cersei, Theon                              |
+| Jon        | 65      | Daenerys, Jorah, Gendry, Tyrion (the wight)                  |
+| Jon        | 66      | Daenerys, Jorah (Longclaw), Benjen, Gendry                   |
+| Jon        | 67      | Daenerys (Lover), Cersei, Tyrion (lie a little)              |
 | Tyrion     | 62      | Daenerys, Jon, Ellaria, Grey Worm, Varys                     |
 | Tyrion     | 63      | Jon, Daenerys, Grey Worm, Missandei                          |
 | Tyrion     | 64      | Daenerys, Jaime                                              |
@@ -146,8 +146,14 @@ snapshot leaves the page there. Choices and omissions:
 - **Jon's cards on Sansa, Arya and Bran** are the North's (#2615), and so are
   Jon's snapshots at Winterfell (61, 62) and his cards on Lyanna and Rhaegar
   at 67. His 63 and 64 snapshots carry the North's card on Sansa from 62. At 65
-  the North's Arya and Bran take the places of Tyrion and Davos, and at 67
-  Lyanna and Rhaegar take Tyrion's, for the five-card cap.
+  the North's Arya and Bran took the places of Tyrion and Davos, and at 67
+  Lyanna and Rhaegar took Tyrion's, for the five-card cap (#2620).
+- **Tyrion back on Jon's page (#2724).** The owner chose Tyrion over Davos.
+  Tyrion's card at 65 (the wight for Cersei) is back, carried to 66, and his
+  card at 67 (lie a little, the truce) is back, carried to 70. Davos's card at
+  65 stays cut. To keep five cards, these give way: the North's card on Arya at
+  65 (Jon only hears she is home), Beric's at 66 (a talk on the hunt) and
+  Theon's at 67. The three cards are removed, since no page shows them.
 - **Olenna** leaves Daenerys's page at 63 and Varys's at 63, where she dies at
   Highgarden; no owner here learns of her death on screen before 64, and no card
   tells it.
