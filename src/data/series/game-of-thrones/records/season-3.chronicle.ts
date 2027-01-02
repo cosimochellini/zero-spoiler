@@ -579,6 +579,15 @@ export const season3Chronicles = {
         en: 'Grey Worm leads the Unsullied in the centre of the line before Winterfell. When the dead crash into them, the Unsullied hold their formations longer than anyone, and as the army falls back, Grey Worm has them cover the retreat. With the last of the host inside, he orders the trench set alight though his rearguard is still out by it, and brings down the bridge, leaving some of his men on the far side. When the fire arrows fail, [[melisandre|Melisandre]] lights the trench, and Grey Worm withdraws behind the gates with the survivors. The dead smother the flames and break into the castle, and Grey Worm fights them inside the walls until [[arya-stark|Arya]] kills the [[night-king|Night King]].',
       },
     ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Giustizia per la regina', en: 'Justice for the queen' },
+      {
+        it: 'Nelle strade di Approdo del Re Verme Grigio sta per giustiziare i prigionieri Lannister quando [[jon-snow|Jon]] gli afferra il braccio. Gli Immacolati puntano le lance contro Jon finché [[davos-seaworth|Davos]] non porta via Jon, e Verme Grigio taglia la gola ai prigionieri. Alle porte [[daenerys-targaryen|Daenerys]] nomina Verme Grigio maestro della guerra, al comando di tutte le forze della regina. Dopo che Jon l’ha uccisa, gli Immacolati tengono Jon prigioniero. Settimane dopo Verme Grigio conduce [[tyrion-lannister|Tyrion]] alla Fossa del Drago, ricambia le minacce di [[sansa-stark|Sansa]], rifiuta le terre dell’Altopiano offerte da Davos e chiede giustizia per la regina. Lascia ai lord la scelta di un sovrano, ma protesta quando re [[bran-stark|Bran]] nomina Tyrion Primo Cavaliere. Al porto Verme Grigio e Jon si scambiano uno sguardo duro, e gli Immacolati salpano per Naath, per proteggere il popolo di [[missandei|Missandei]].',
+        en: 'In the streets of King’s Landing Grey Worm is about to execute the Lannister prisoners when [[jon-snow|Jon]] grabs Grey Worm’s arm. The Unsullied turn their spears on Jon until [[davos-seaworth|Davos]] leads Jon away, and Grey Worm cuts the prisoners’ throats. At the gates [[daenerys-targaryen|Daenerys]] makes Grey Worm her Master of War, at the head of all her forces. After Jon kills her, the Unsullied keep Jon prisoner. Weeks later Grey Worm brings [[tyrion-lannister|Tyrion]] to the Dragonpit, trades threats with [[sansa-stark|Sansa]], turns down Davos’s offer of land in the Reach, and demands justice for the queen. He leaves the choice of a ruler to the lords, but objects when King [[bran-stark|Bran]] makes Tyrion his Hand. At the harbour Grey Worm and Jon exchange a hard look, and the Unsullied sail for Naath, to protect [[missandei|Missandei]]’s people.',
+      },
+    ),
   ],
   'grazdan-mo-eraz': [
     onScreen(
@@ -2435,6 +2444,15 @@ export const season3Chronicles = {
       {
         it: 'Tormund combatte per i vivi nella battaglia di Grande Inverno e aiuta a difendere il castello dall’esercito dei morti. Nel corso della notte i morti travolgono l’esercito fuori dalle mura, superano la trincea in fiamme e dilagano nel castello. Quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]], i non morti crollano all’istante e i vivi hanno vinto. Tormund è tra i sopravvissuti, ma molti sono caduti, tra cui [[jorah-mormont|Jorah]], [[lyanna-mormont|Lyanna Mormont]], [[beric-dondarrion|Beric]] e [[theon-greyjoy|Theon]].',
         en: 'Tormund fights for the living at the battle of Winterfell, helping to defend the castle against the army of the dead. Through the night the dead overrun the army outside the walls, cross the burning trench and swarm into the castle. When [[arya-stark|Arya]] kills the [[night-king|Night King]], the wights collapse at once and the living have won. Tormund is among the survivors, but many have fallen, among them [[jorah-mormont|Jorah]], [[lyanna-mormont|Lyanna Mormont]], [[beric-dondarrion|Beric]] and [[theon-greyjoy|Theon]].',
+      },
+    ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'A nord della Barriera', en: 'North of the Wall' },
+      {
+        it: 'Tormund è sulle mura di Castello Nero quando arriva [[jon-snow|Jon]], vestito del nero dei Guardiani della notte, mandato lì per aver ucciso [[daenerys-targaryen|Daenerys]]. Tormund rivolge a Jon uno sguardo partecipe, e Jon ritrova [[ghost-direwolf|Spettro]], che Tormund ha portato a nord. Poi Tormund e Jon guidano il popolo libero, uomini, donne e bambini, fuori dal cancello. Il cancello si chiude alle loro spalle, e il gruppo si incammina verso nord attraverso la foresta oltre la Barriera, dove la neve comincia a sciogliersi.',
+        en: 'Tormund is on the walls of Castle Black when [[jon-snow|Jon]] arrives, dressed in the black of the Night’s Watch, sent there for killing [[daenerys-targaryen|Daenerys]]. Tormund gives Jon a look of sympathy, and Jon is reunited with [[ghost-direwolf|Ghost]], whom Tormund took north. Then Tormund and Jon lead the free folk, men, women and children, out through the gate. The gate closes behind them, and they set off north through the forest beyond the Wall, where the snow is beginning to thaw.',
       },
     ),
   ],

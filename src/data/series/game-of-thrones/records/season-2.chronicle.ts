@@ -347,6 +347,15 @@ export const season2Chronicles = {
         en: 'Drogon carries [[daenerys-targaryen|Daenerys]] over the battle of Winterfell, and after the Dothraki charge is lost the two of them burn wights by the thousand. In the storm the [[night-king|Night King]] chases them on [[viserion|Viserion]], and Drogon escapes. Over the castle Drogon crashes down on Viserion from above, throwing the Night King to the ground, and bites into Viserion’s neck. At Daenerys’s command Drogon breathes fire on the Night King, who comes out of it unharmed, and Drogon dodges a spear of ice. He burns the wights around [[jon-snow|Jon]], but lingers on the ground too long: the dead swarm over him, and as Drogon takes off in pain, Daenerys falls. After the battle Drogon comes back and curls around Daenerys as she weeps over [[jorah-mormont|Jorah]].',
       },
     ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Il trono fuso', en: 'The melted throne' },
+      {
+        it: 'Drogon porta [[daenerys-targaryen|Daenerys]] alle porte di Approdo del Re, dove la regina parla al suo esercito. Più tardi, tra le rovine della Fortezza Rossa, il drago emerge dalla cenere mentre passa [[jon-snow|Jon]], lo fronteggia e torna a dormire. Dopo che Jon ha pugnalato Daenerys nella sala del trono, Drogon raggiunge il corpo di lei e cerca di svegliarla, invano. Si volta verso Jon ruggendo e sputa fuoco, ma risparmia Jon e rivolge le fiamme contro il Trono di Spade, che si fonde. Poi Drogon solleva con delicatezza il corpo di Daenerys e vola via portandolo con sé. Settimane dopo [[samwell-tarly|Sam]] riferisce al concilio ristretto che il drago è stato visto l’ultima volta volare a est, verso Volantis.',
+        en: 'Drogon brings [[daenerys-targaryen|Daenerys]] down at the gates of King’s Landing, where she speaks to her army. Later, in the ruins of the Red Keep, he rises out of the ash as [[jon-snow|Jon]] passes, faces Jon, and settles back to sleep. After Jon stabs Daenerys in the throne room, Drogon comes to her body and tries to wake her, in vain. He turns on Jon with a roar and pours out fire, but leaves Jon unharmed and turns the flames on the Iron Throne, which melts away. Then Drogon gently lifts Daenerys’s body and flies off with it. Weeks later [[samwell-tarly|Sam]] tells the small council that the dragon was last seen flying east, towards Volantis.',
+      },
+    ),
   ],
   'rhaegal': [
     inBooks(
@@ -1680,6 +1689,15 @@ export const season2Chronicles = {
         en: 'Davos commands a stretch of Winterfell’s walls. When [[melisandre|Melisandre]] rides in, he moves to kill her for [[shireen-baratheon|Shireen]], but lets her pass when she says she will be dead before dawn. As the army falls back, Davos gives the signal for the dragons to light the trench, but the storm hides it from [[daenerys-targaryen|Daenerys]]; the archers’ burning arrows die in the wind, and only Melisandre’s prayer sets the trench ablaze. On the ramparts he watches, astonished, as [[arya-stark|Arya]] cuts down wight after wight. Davos lives through the night. At dawn he follows Melisandre out of the gates, ready to kill her, and watches her take off her necklace, grow old and fall to dust in the snow.',
       },
     ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Fondi per la flotta', en: 'Funds for the fleet' },
+      {
+        it: 'Davos attraversa le ceneri di Approdo del Re con [[jon-snow|Jon]] e [[tyrion-lannister|Tyrion]]. Quando Jon afferra [[grey-worm|Verme Grigio]] per fermare l’esecuzione dei prigionieri Lannister e gli Immacolati puntano le lance contro gli uomini del Nord, Davos placa gli animi e dice a Jon che devono andare dalla regina. Settimane dopo, alla Fossa del Drago, Davos mette fine al litigio tra [[arya-stark|Arya]] e [[asha-greyjoy|Yara]], riconosce agli Immacolati il loro ruolo nella guerra contro i morti e offre loro terre nell’Altopiano, ma Verme Grigio rifiuta. Davos chiede a Tyrion chi debba essere re. Nel concilio ristretto di re [[bran-stark|Bran]] Davos chiede il denaro per ricostruire la flotta, e [[bronn|Bronn]] obietta.',
+        en: 'Davos walks through the ashes of King’s Landing with [[jon-snow|Jon]] and [[tyrion-lannister|Tyrion]]. When Jon grabs [[grey-worm|Grey Worm]] to stop the execution of the Lannister prisoners and the Unsullied turn their spears on the northerners, Davos calms things down and tells Jon they should go to the queen. Weeks later, at the Dragonpit, Davos ends the quarrel between [[arya-stark|Arya]] and [[asha-greyjoy|Yara]], credits the Unsullied with their part in the war against the dead, and offers them land in the Reach, which Grey Worm refuses. Davos asks Tyrion who should be king. On King [[bran-stark|Bran]]’s small council Davos asks for the money to rebuild the fleet, and [[bronn|Bronn]] objects.',
+      },
+    ),
   ],
   'cressen': [
     onScreen(
@@ -2404,6 +2422,15 @@ export const season2Chronicles = {
       {
         it: 'Brienne comanda il fianco sinistro fuori da Grande Inverno, con [[jaime-lannister|Jaime]], [[podrick-payne|Podrick]] e i cavalieri della Valle. Dopo che la carica dei dothraki si spegne nel buio, i morti si abbattono sulle sue file, e nel primo assalto Jaime la salva. Sopraffatti, i vivi ripiegano dietro le mura, e Brienne continua a combattere per tenere i non morti lontani dagli spalti. Quando Jaime sta per essere sommerso da una dozzina di loro, Brienne si apre la strada fino a lui con la sua spada d’acciaio di Valyria e lo salva. Sta ancora combattendo quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]] e i morti crollano.',
         en: 'Brienne commands the left flank outside Winterfell, with [[jaime-lannister|Jaime]], [[podrick-payne|Podrick]] and the knights of the Vale. After the Dothraki charge dies in the dark, the dead fall on her lines, and in the first onslaught Jaime saves her. Overwhelmed, the living fall back behind the walls, and Brienne fights on to keep the wights off the battlements. When Jaime is nearly buried under a dozen of them, Brienne cuts her way to him with her Valyrian steel sword and saves him. She is still fighting when [[arya-stark|Arya]] kills the [[night-king|Night King]] and the dead fall.',
+      },
+    ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Il Libro Bianco', en: 'The White Book' },
+      {
+        it: 'Settimane dopo il rogo di Approdo del Re, Brienne siede tra i lord e le lady alla Fossa del Drago e si unisce a loro nello scegliere [[bran-stark|Bran]] come re. Diventa la prima Lady Comandante della Guardia reale di re Bran. Nella Fortezza Rossa apre il Libro Bianco alla pagina di [[jaime-lannister|Jaime]], ne completa la voce e, con le lacrime agli occhi, scrive che Jaime è morto proteggendo la sua regina. Brienne è con il re e con [[podrick-payne|Podrick]], ormai cavaliere della Guardia reale, quando il concilio ristretto si riunisce per la prima volta. Quando [[bronn|Bronn]] parla di ricostruire i bordelli della città, Brienne obietta che la flotta conta di più.',
+        en: 'Weeks after the burning of King’s Landing, Brienne sits among the lords and ladies at the Dragonpit and joins them in choosing [[bran-stark|Bran]] as king. She becomes the first Lady Commander of King Bran’s Kingsguard. In the Red Keep she opens the White Book at the page of [[jaime-lannister|Jaime]], finishes his entry and, with tears in her eyes, writes that he died protecting his queen. Brienne is with the king and [[podrick-payne|Podrick]], now a knight of the Kingsguard, when the small council first meets. When [[bronn|Bronn]] talks of rebuilding the city’s brothels, Brienne objects that the fleet matters more.',
       },
     ),
   ],
@@ -3637,6 +3664,15 @@ export const season2Chronicles = {
       {
         it: 'Yara è prigioniera sul Silenzio mentre [[euron-greyjoy|Euron]] porta la Compagnia Dorata ad Approdo del Re. Chiede allo zio perché non l’abbia ancora uccisa; Euron risponde che sono gli ultimi Greyjoy, e si fa beffe di [[theon-greyjoy|Theon]], che per lui non conta più. Yara rifiuta il vino dello zio e lo avverte che ha scelto la parte perdente. Mentre Euron è nella Fortezza Rossa, gli uomini di Theon salgono a bordo e uccidono le guardie, e Theon la slega. Yara stende Theon con una testata per averla abbandonata, poi lo rimette in piedi, e fuggono insieme. Sulla loro nave Yara decide di riprendere le Isole di Ferro, come rifugio per [[daenerys-targaryen|Daenerys]] contro i morti, e lascia che Theon vada a nord a combattere per gli Stark.',
         en: 'Yara is held aboard the Silence as [[euron-greyjoy|Euron]] brings the Golden Company to King’s Landing. She asks her uncle why he has not killed her; Euron answers that they are the last Greyjoys, and mocks [[theon-greyjoy|Theon]], who in his eyes no longer counts. Yara turns down his wine and warns Euron that he has backed the losing side. While Euron is at the Red Keep, Theon’s men slip aboard and kill the guards, and Theon unties her. Yara knocks Theon down with a headbutt for abandoning her, then pulls him up, and they flee. On their own ship she resolves to retake the Iron Islands as a refuge for [[daenerys-targaryen|Daenerys]] against the dead, and lets Theon go north to fight for the Starks.',
+      },
+    ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Fedele a Daenerys', en: 'Loyal to Daenerys' },
+      {
+        it: 'Yara prende posto tra i lord e le lady nella Fossa del Drago. Quando [[sansa-stark|Sansa]] e [[grey-worm|Verme Grigio]] si scontrano su [[jon-snow|Jon]], Yara si schiera con Verme Grigio: ha giurato di seguire [[daenerys-targaryen|Daenerys]], che ha liberato Westeros da una tiranna, e Jon ha ucciso Daenerys. Yara chiede che gli Immacolati possano giustiziare Jon. [[arya-stark|Arya]] minaccia di tagliare la gola a Yara se Yara parlerà ancora di fare del male a Jon, e [[davos-seaworth|Davos]] calma le due donne. Quando [[tyrion-lannister|Tyrion]] propone [[bran-stark|Bran]] come re, Yara dà il suo assenso con gli altri.',
+        en: 'Yara takes her place among the lords and ladies in the Dragonpit. When [[sansa-stark|Sansa]] and [[grey-worm|Grey Worm]] clash over [[jon-snow|Jon]], Yara sides with Grey Worm: she swore to follow [[daenerys-targaryen|Daenerys]], who freed Westeros from a tyrant, and Jon killed Daenerys. Yara wants Jon handed to the Unsullied for execution. [[arya-stark|Arya]] threatens to cut Yara’s throat if Yara speaks of harming Jon again, and [[davos-seaworth|Davos]] calms the two women. When [[tyrion-lannister|Tyrion]] proposes [[bran-stark|Bran]] as king, Yara joins the others in giving her assent.',
       },
     ),
   ],
