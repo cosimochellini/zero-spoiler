@@ -121,6 +121,16 @@ export const philosophersStoneHogwarts: Pick<
       revealedAtFilm: 2,
       untold: NOT_SHOWN.untold,
       name: { en: 'Professor Sprout', it: 'Professoressa Sprite' },
+      // Another name, held to the chapter that tells it.
+      shortNames: {
+        add: [
+          {
+            episode: NOT_SHOWN.episode,
+            chapter: 154,
+            name: { en: 'Pomona', it: 'Pomona' },
+          },
+        ],
+      },
       summary: {
         en: 'A Hogwarts teacher who knows all about magical plants.',
         it: 'Un’insegnante di Hogwarts che sa tutto sulle piante magiche.',
@@ -459,6 +469,13 @@ export const philosophersStoneHogwarts: Pick<
         it: 'Insegna nelle serre della scuola.',
       },
       status: [{ ...NOT_SHOWN, chapter: 14, film: 2, value: 'alive' }],
+      epithet: [
+        {
+          ...NOT_SHOWN,
+          chapter: 154,
+          value: { en: 'Pomona Sprout', it: 'Pomona Sprite' },
+        },
+      ],
     },
     'fat-lady': {
       chronicle: [

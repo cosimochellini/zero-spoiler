@@ -179,6 +179,16 @@ export const chamberOfSecretsHogwarts: Pick<
       revealedAtFilm: 2,
       untold: NOT_SHOWN.untold,
       name: { en: 'Professor Dippet', it: 'Professor Dippet' },
+      // Another name, held to the chapter that tells it.
+      shortNames: {
+        add: [
+          {
+            episode: NOT_SHOWN.episode,
+            chapter: 152,
+            name: { en: 'Armando', it: 'Armando' },
+          },
+        ],
+      },
       summary: {
         en: 'The headmaster of Hogwarts fifty years ago.',
         it: 'Il preside di Hogwarts di cinquant’anni fa.',
@@ -567,6 +577,13 @@ export const chamberOfSecretsHogwarts: Pick<
         it: 'Harry lo vede in un ricordo custodito in un diario.',
       },
       status: [{ ...NOT_SHOWN, chapter: 30, film: 2, value: 'unknown' }],
+      epithet: [
+        {
+          ...NOT_SHOWN,
+          chapter: 152,
+          value: { en: 'Armando Dippet', it: 'Armando Dippet' },
+        },
+      ],
     },
   },
 }

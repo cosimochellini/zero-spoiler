@@ -392,6 +392,14 @@ export const gobletOfFire: PotterSaga = {
             it: 'Ex Mangiamorte in fuga',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 138,
+          value: {
+            en: 'Former Death Eater, killed while on the run',
+            it: 'Ex Mangiamorte, ucciso durante la fuga',
+          },
+        },
       ],
       affiliation: [
         {
@@ -413,7 +421,10 @@ export const gobletOfFire: PotterSaga = {
         en: 'He arrives at Hogwarts with his students and greets Dumbledore.',
         it: 'Arriva a Hogwarts con i suoi studenti e saluta Silente.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 72, film: 4, value: 'alive' }],
+      status: [
+        { ...NOT_SHOWN, chapter: 72, film: 4, value: 'alive' },
+        { ...NOT_SHOWN, chapter: 138, value: 'deceased' },
+      ],
     },
     'fleur-delacour': {
       chronicle: [
@@ -448,6 +459,14 @@ export const gobletOfFire: PotterSaga = {
           value: {
             en: 'Former champion of Beauxbatons, who works for Gringotts',
             it: 'Ex campionessa di Beauxbatons, lavora per la Gringott',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 137,
+          value: {
+            en: 'Former champion of Beauxbatons, who will marry Bill Weasley',
+            it: 'Ex campionessa di Beauxbatons, sposerà Bill Weasley',
           },
         },
       ],

@@ -140,7 +140,7 @@ export const HOGWARTS_FACTS: typeof WIZARDING_WORLD_FACTS = [
 export const STUDENT_RECORDS: typeof WIZARDING_WORLD_RECORDS = [
   ['lee-jordan', 6, null, 1],
   ['seamus-finnigan', 7, null, 1],
-  ['lavender-brown', 7, null, null],
+  ['lavender-brown', 7, null, 6],
   ['hannah-abbott', 7, null, null],
   ['susan-bones', 7, null, 1],
   ['justin-finch-fletchley', 7, null, 2],
@@ -148,7 +148,7 @@ export const STUDENT_RECORDS: typeof WIZARDING_WORLD_RECORDS = [
   ['millicent-bulstrode', 7, null, 2],
   ['oliver-wood', 9, null, 1],
   ['parvati-patil', 9, null, 1],
-  ['pansy-parkinson', 9, null, null],
+  ['pansy-parkinson', 9, null, 6],
   ['dean-thomas', 11, null, 1],
   ['angelina-johnson', 11, null, 1],
   ['alicia-spinnet', 11, null, 1],

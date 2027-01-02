@@ -56,8 +56,8 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Stan Shunpike', it: 'Stan Picchetto' },
       summary: {
-        en: 'The young conductor of a bus for witches and wizards.',
-        it: 'Il giovane bigliettaio di un autobus per streghe e maghi.',
+        en: 'The young conductor Harry meets on a bus for witches and wizards.',
+        it: 'Il giovane bigliettaio che Harry incontra su un autobus per streghe e maghi.',
       },
       visual: { art: 'stan-shunpike', tint: 'violet' },
     },
@@ -99,8 +99,8 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Florean Fortescue', it: 'Florian Fortebraccio' },
       summary: {
-        en: 'The owner of an ice cream parlour in Diagon Alley.',
-        it: 'Il proprietario di una gelateria di Diagon Alley.',
+        en: 'The ice cream maker Harry meets in Diagon Alley.',
+        it: 'Il gelataio che Harry incontra a Diagon Alley.',
       },
       visual: { art: 'florean-fortescue', tint: 'pink' },
     },
@@ -321,16 +321,36 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
         ...orderOfThePhoenixChronicles['stan-shunpike'],
       ],
       relationships: azkabanWorldRelationships['stan-shunpike'],
-      role: {
-        en: 'Conductor of the Knight Bus',
-        it: 'Bigliettaio del Nottetempo',
-      },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 38,
+          film: 3,
+          value: {
+            en: 'Conductor of the Knight Bus',
+            it: 'Bigliettaio del Nottetempo',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          value: {
+            en: 'Conductor arrested as a Death Eater',
+            it: 'Bigliettaio arrestato come Mangiamorte',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 38,
           film: 3,
           value: { en: 'The Knight Bus', it: 'Il Nottetempo' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          value: { en: 'None. He is in prison', it: 'Nessuna. È in prigione' },
         },
       ],
       log: {
@@ -383,7 +403,21 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
     'florean-fortescue': {
       chronicle: prisonerOfAzkabanChronicles['florean-fortescue'],
       relationships: azkabanWorldRelationships['florean-fortescue'],
-      role: { en: 'Ice cream maker', it: 'Gelataio' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 39,
+          value: { en: 'Ice cream maker', it: 'Gelataio' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 138,
+          value: {
+            en: 'Ice cream maker who was taken away',
+            it: 'Gelataio portato via con la forza',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -398,7 +432,10 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
         en: 'He helps Harry with his history essays and gives him free ice cream.',
         it: 'Aiuta Harry con i temi di storia e gli offre il gelato.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 39, value: 'alive' }],
+      status: [
+        { ...NOT_SHOWN, chapter: 39, value: 'alive' },
+        { ...NOT_SHOWN, chapter: 138, value: 'unknown' },
+      ],
     },
     'cassandra-vablatsky': {
       chronicle: prisonerOfAzkabanChronicles['cassandra-vablatsky'],
@@ -419,10 +456,25 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
     'madam-rosmerta': {
       chronicle: prisonerOfAzkabanChronicles['madam-rosmerta'],
       relationships: azkabanWorldRelationships['madam-rosmerta'],
-      role: {
-        en: 'Landlady of the Three Broomsticks',
-        it: 'Proprietaria dei Tre Manici di Scopa',
-      },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 45,
+          film: 3,
+          value: {
+            en: 'Landlady of the Three Broomsticks',
+            it: 'Proprietaria dei Tre Manici di Scopa',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 159,
+          value: {
+            en: 'Landlady of the Three Broomsticks, under the Imperius Curse',
+            it: 'Proprietaria dei Tre Manici di Scopa, sotto la Maledizione Imperius',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -547,8 +599,8 @@ export const PRISONER_OF_AZKABAN_WORLD_PLACES: Record<
     region: 'london',
     landmark: { en: 'The tables in the sun', it: 'I tavolini al sole' },
     log: {
-      en: 'Harry does his holiday homework here, outdoors.',
-      it: 'Harry fa qui i compiti delle vacanze, all’aperto.',
+      en: 'Harry does his homework here, outdoors, in the summer before his third year.',
+      it: 'Nell’estate prima del terzo anno Harry fa qui i compiti, all’aperto.',
     },
     filedHere: ['florean-fortescue'],
   },
@@ -609,8 +661,8 @@ export const PRISONER_OF_AZKABAN_WORLD_PLACES: Record<
       it: 'Gli scherzi in vendita',
     },
     log: {
-      en: 'It sells what a student needs to play a trick on someone.',
-      it: 'Vende quello che serve a uno studente per fare uno scherzo a qualcuno.',
+      en: 'In Harry’s third year it sells what a student needs to play a trick on someone.',
+      it: 'Al terzo anno di Harry vende quello che serve a uno studente per fare uno scherzo.',
     },
     filedHere: [],
   },

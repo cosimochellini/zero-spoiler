@@ -143,8 +143,8 @@ export const prisonerOfAzkabanHogwarts: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Montague', it: 'Montague' },
       summary: {
-        en: 'A Chaser on Slytherin’s Quidditch team.',
-        it: 'Un Cacciatore della squadra di Quidditch di Serpeverde.',
+        en: 'A Chaser on Slytherin’s Quidditch team in Harry’s third year.',
+        it: 'Un Cacciatore della squadra di Quidditch di Serpeverde al terzo anno di Harry.',
       },
       visual: { art: 'montague', tint: 'teal' },
     },
@@ -503,6 +503,14 @@ export const prisonerOfAzkabanHogwarts: Pick<
           value: {
             en: 'Captain and Chaser for Slytherin',
             it: 'Capitano e Cacciatore di Serpeverde',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 146,
+          value: {
+            en: 'Former captain of Slytherin',
+            it: 'Ex capitano di Serpeverde',
           },
         },
       ],

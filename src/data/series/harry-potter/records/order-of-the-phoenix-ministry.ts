@@ -36,6 +36,16 @@ export const orderOfThePhoenixMinistry: Pick<
       revealedAtChapter: 101,
       untold: NOT_SHOWN.untold,
       name: { en: 'Scrimgeour', it: 'Scrimgeour' },
+      // Another name, held to the chapter that tells it.
+      shortNames: {
+        add: [
+          {
+            episode: NOT_SHOWN.episode,
+            chapter: 133,
+            name: { en: 'Rufus', it: 'Rufus' },
+          },
+        ],
+      },
       summary: {
         en: 'A wizard who works at the Ministry of Magic.',
         it: 'Un mago che lavora al Ministero della Magia.',
@@ -418,10 +428,21 @@ export const orderOfThePhoenixMinistry: Pick<
     'rufus-scrimgeour': {
       chronicle: orderOfThePhoenixChronicles['rufus-scrimgeour'],
       relationships: phoenixMinistryRelationships['rufus-scrimgeour'],
-      role: {
-        en: 'Ministry of Magic official',
-        it: 'Funzionario del Ministero della Magia',
-      },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 101,
+          value: {
+            en: 'Ministry of Magic official',
+            it: 'Funzionario del Ministero della Magia',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 133,
+          value: { en: 'Minister for Magic', it: 'Ministro della Magia' },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -434,6 +455,13 @@ export const orderOfThePhoenixMinistry: Pick<
         it: 'Tonks racconta che lui fa strane domande a lei e a Kingsley.',
       },
       status: [{ ...NOT_SHOWN, chapter: 101, value: 'alive' }],
+      epithet: [
+        {
+          ...NOT_SHOWN,
+          chapter: 133,
+          value: { en: 'Rufus Scrimgeour', it: 'Rufus Scrimgeour' },
+        },
+      ],
     },
     'amelia-bones': {
       chronicle: orderOfThePhoenixChronicles['amelia-bones'],
@@ -456,6 +484,14 @@ export const orderOfThePhoenixMinistry: Pick<
             it: 'Capo dell’Ufficio Applicazione della Legge sulla Magia',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 133,
+          value: {
+            en: 'Former head of Magical Law Enforcement, murdered',
+            it: 'Ex capo dell’Applicazione della Legge sulla Magia, assassinata',
+          },
+        },
       ],
       affiliation: [
         {
@@ -469,7 +505,10 @@ export const orderOfThePhoenixMinistry: Pick<
         en: 'She is one of the people who will hear Harry’s case, and Tonks says that she is fair.',
         it: 'È tra le persone che giudicheranno Harry, e Tonks dice che è giusta.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 101, film: 5, value: 'alive' }],
+      status: [
+        { ...NOT_SHOWN, chapter: 101, film: 5, value: 'alive' },
+        { ...NOT_SHOWN, chapter: 133, value: 'deceased' },
+      ],
     },
     'eric-munch': {
       chronicle: orderOfThePhoenixChronicles['eric-munch'],
@@ -542,7 +581,22 @@ export const orderOfThePhoenixMinistry: Pick<
     'dawlish': {
       chronicle: orderOfThePhoenixChronicles.dawlish,
       relationships: phoenixMinistryRelationships.dawlish,
-      role: { en: 'Auror', it: 'Auror' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 121,
+          film: 5,
+          value: { en: 'Auror', it: 'Auror' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 149,
+          value: {
+            en: 'Auror sent to follow Dumbledore',
+            it: 'Auror incaricato di seguire Silente',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,

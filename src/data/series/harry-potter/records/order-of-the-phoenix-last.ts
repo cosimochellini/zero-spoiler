@@ -298,7 +298,22 @@ export const orderOfThePhoenixLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'grawp': {
       chronicle: orderOfThePhoenixChronicles.grawp,
       relationships: phoenixLastRelationships.grawp,
-      role: { en: 'Hagrid’s half-brother', it: 'Fratellastro di Hagrid' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 124,
+          film: 5,
+          value: { en: 'Hagrid’s half-brother', it: 'Fratellastro di Hagrid' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 162,
+          value: {
+            en: 'Hagrid’s half-brother, much calmer than before',
+            it: 'Fratellastro di Hagrid, molto più calmo di prima',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,

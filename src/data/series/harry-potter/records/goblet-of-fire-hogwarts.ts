@@ -205,8 +205,8 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       untold: NOT_SHOWN.untold,
       name: { en: 'Eloise Midgen', it: 'Eloise Midgen' },
       summary: {
-        en: 'A Hogwarts student whose looks other pupils talk about.',
-        it: 'Una studentessa di Hogwarts del cui aspetto parlano gli altri.',
+        en: 'A girl whose looks other Hogwarts pupils talk about.',
+        it: 'Una ragazza del cui aspetto parlano gli altri studenti di Hogwarts.',
       },
       visual: { art: 'eloise-midgen', tint: 'magenta' },
     },
@@ -688,13 +688,36 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'eloise-midgen': {
       chronicle: gobletOfFireChronicles['eloise-midgen'],
       relationships: gobletHogwartsRelationships['eloise-midgen'],
-      role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 70,
+          film: 4,
+          value: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          value: {
+            en: 'Former Hogwarts student',
+            it: 'Ex studentessa di Hogwarts',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 70,
           film: 4,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          value: {
+            en: 'None. Her father took her away from Hogwarts',
+            it: 'Nessuna. Il padre l’ha portata via da Hogwarts',
+          },
         },
       ],
       log: {

@@ -1537,6 +1537,41 @@ const SHORT_NAMES: {
 const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   {
     slug: 'harry-potter',
+    id: 'rufus-scrimgeour',
+    episode: 8,
+    chapter: 133,
+    name: { en: 'Rufus', it: 'Rufus' },
+  },
+  {
+    slug: 'harry-potter',
+    id: 'buckbeak',
+    episode: 8,
+    chapter: 135,
+    name: { en: 'Witherwings', it: 'Alisecco' },
+  },
+  {
+    slug: 'harry-potter',
+    id: 'nevilles-grandmother',
+    episode: 8,
+    chapter: 141,
+    name: { en: 'Augusta', it: 'Augusta' },
+  },
+  {
+    slug: 'harry-potter',
+    id: 'professor-dippet',
+    episode: 8,
+    chapter: 152,
+    name: { en: 'Armando', it: 'Armando' },
+  },
+  {
+    slug: 'harry-potter',
+    id: 'professor-sprout',
+    episode: 8,
+    chapter: 154,
+    name: { en: 'Pomona', it: 'Pomona' },
+  },
+  {
+    slug: 'harry-potter',
     id: 'mr-lestrange',
     episode: 8,
     chapter: 100,

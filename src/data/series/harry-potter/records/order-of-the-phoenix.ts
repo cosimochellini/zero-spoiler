@@ -146,7 +146,17 @@ export const orderOfThePhoenix: PotterSaga = {
     'nymphadora-tonks': {
       chronicle: orderOfThePhoenixChronicles['nymphadora-tonks'],
       relationships: phoenixLeadRelationships['nymphadora-tonks'],
-      role: AUROR_ROLE,
+      role: [
+        ...AUROR_ROLE,
+        {
+          ...NOT_SHOWN,
+          chapter: 140,
+          value: {
+            en: 'Auror on guard at Hogsmeade, and member of the Order of the Phoenix',
+            it: 'Auror di guardia a Hogsmeade e membro dell’Ordine della Fenice',
+          },
+        },
+      ],
       affiliation: AUROR_AFFILIATION,
       log: {
         en: 'She comes to Privet Drive with the guard that takes Harry away, and hates being called by her first name.',
@@ -157,7 +167,17 @@ export const orderOfThePhoenix: PotterSaga = {
     'kingsley-shacklebolt': {
       chronicle: orderOfThePhoenixChronicles['kingsley-shacklebolt'],
       relationships: phoenixLeadRelationships['kingsley-shacklebolt'],
-      role: AUROR_ROLE,
+      role: [
+        ...AUROR_ROLE,
+        {
+          ...NOT_SHOWN,
+          chapter: 133,
+          value: {
+            en: 'Auror who guards the Muggle Prime Minister',
+            it: 'Auror che protegge il Primo Ministro dei babbani',
+          },
+        },
+      ],
       affiliation: AUROR_AFFILIATION,
       log: {
         en: 'He is in the guard that comes to take Harry away from Privet Drive.',
@@ -195,6 +215,14 @@ export const orderOfThePhoenix: PotterSaga = {
             it: 'Elfo domestico che ha mentito a Harry su Sirius',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 135,
+          value: {
+            en: 'House-elf who belongs to Harry, and works at Hogwarts',
+            it: 'Elfo domestico di Harry, lavora a Hogwarts',
+          },
+        },
       ],
       affiliation: [
         {
@@ -208,6 +236,11 @@ export const orderOfThePhoenix: PotterSaga = {
           chapter: 100,
           film: 5,
           value: { en: 'The Black family', it: 'Famiglia Black' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 135,
+          value: { en: 'Harry Potter', it: 'Harry Potter' },
         },
       ],
       log: {
@@ -273,6 +306,14 @@ export const orderOfThePhoenix: PotterSaga = {
             it: 'Ex preside ed ex Inquisitore Supremo di Hogwarts',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 148,
+          value: {
+            en: 'Ministry of Magic official, once High Inquisitor of Hogwarts',
+            it: 'Funzionaria del Ministero della Magia, un tempo Inquisitore Supremo di Hogwarts',
+          },
+        },
       ],
       affiliation: [
         {
@@ -295,6 +336,11 @@ export const orderOfThePhoenix: PotterSaga = {
           chapter: 132,
           film: 5,
           value: { en: 'None known', it: 'Nessuna nota' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 148,
+          value: { en: 'Ministry of Magic', it: 'Ministero della Magia' },
         },
       ],
       log: {
