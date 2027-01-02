@@ -326,6 +326,15 @@ export const season3Chronicles = {
         en: 'At Winterfell Missandei greets two northern girls, who run away from her. [[grey-worm|Grey Worm]] sees how the northerners treat her, and asks whether she truly means to spend her life in such a place once [[daenerys-targaryen|Daenerys]] sits the throne. When he asks where she would go, Missandei says she longs to see Naath’s beaches once more, and he promises to take her there. That night she kisses Grey Worm goodbye before he leaves with the Unsullied.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Una parola per Daenerys', en: 'A word for Daenerys' },
+      {
+        it: 'Durante la battaglia Missandei si rifugia nelle cripte di Grande Inverno con [[sansa-stark|Sansa]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] e gli altri che non possono combattere. Quando Sansa dice a Tyrion che la fedeltà di Tyrion a [[daenerys-targaryen|Daenerys]] li dividerebbe, Missandei ribatte seccata che senza la regina sarebbero già tutti morti. Quando il [[night-king|Re della Notte]] risveglia i morti, i cadaveri sepolti nelle cripte escono dalle tombe e aggrediscono chi vi si nasconde. Missandei sopravvive alla notte.',
+        en: 'Missandei shelters in the crypts of Winterfell during the battle, with [[sansa-stark|Sansa]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] and the others who cannot fight. When Sansa tells Tyrion that Tyrion’s loyalty to [[daenerys-targaryen|Daenerys]] would stand between them, Missandei snaps back that without the queen they would all be dead already. When the [[night-king|Night King]] raises the dead, the corpses buried in the crypts break out of their tombs and attack the people hiding there. Missandei lives through the night.',
+      },
+    ),
   ],
   'kraznys-mo-nakloz': [
     inBooks(
@@ -559,6 +568,15 @@ export const season3Chronicles = {
       {
         it: 'Dopo il processo di [[jaime-lannister|Jaime]], Verme Grigio restituisce a Jaime la spada. Vedendo l’ostilità della gente del Nord verso [[missandei|Missandei]], le dice che a guerra vinta non ci sarà posto per loro a Westeros, e le chiede dove vorrebbe andare. Lei nomina le spiagge di Naath, e Verme Grigio promette di portarcela, con gli Immacolati a proteggere il suo popolo. Quella notte si baciano prima che lui guidi gli Immacolati fuori dalle porte ad aspettare i morti.',
         en: 'After [[jaime-lannister|Jaime]]’s trial, Grey Worm hands Jaime back his sword. Seeing the northerners’ hostility towards [[missandei|Missandei]], he tells her that there will be no place for them in Westeros once the war is won, and asks where she would like to go. She names the beaches of Naath, and Grey Worm promises to take her there, with the Unsullied to protect her people. That night they kiss before he leads the Unsullied out of the gates to await the dead.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'La retroguardia', en: 'The rearguard' },
+      {
+        it: 'Verme Grigio guida gli Immacolati al centro dello schieramento davanti a Grande Inverno. Quando i morti si abbattono su di loro, gli Immacolati tengono le formazioni più a lungo di tutti, e quando l’esercito ripiega, Verme Grigio ordina loro di coprire la ritirata. Rientrato il grosso dell’esercito, ordina di incendiare la trincea anche se la retroguardia è ancora fuori, e fa crollare il ponte, lasciando alcuni dei suoi uomini dall’altra parte. Quando le frecce infuocate falliscono, [[melisandre|Melisandre]] accende la trincea, e Verme Grigio si ritira oltre le porte con i superstiti. I morti soffocano le fiamme e irrompono nel castello, e Verme Grigio li combatte dentro le mura finché [[arya-stark|Arya]] non uccide il [[night-king|Re della Notte]].',
+        en: 'Grey Worm leads the Unsullied in the centre of the line before Winterfell. When the dead crash into them, the Unsullied hold their formations longer than anyone, and as the army falls back, Grey Worm has them cover the retreat. With the last of the host inside, he orders the trench set alight though his rearguard is still out by it, and brings down the bridge, leaving some of his men on the far side. When the fire arrows fail, [[melisandre|Melisandre]] lights the trench, and Grey Worm withdraws behind the gates with the survivors. The dead smother the flames and break into the castle, and Grey Worm fights them inside the walls until [[arya-stark|Arya]] kills the [[night-king|Night King]].',
       },
     ),
   ],
@@ -2380,6 +2398,15 @@ export const season3Chronicles = {
       {
         it: 'Tormund arriva a Grande Inverno con [[beric-dondarrion|Beric]] e [[eddison-tollett|Edd]], si butta addosso a [[jon-snow|Jon]] in un abbraccio pieno di gioia e lo avverte che i morti arriveranno prima dell’alba. Al consiglio di guerra dice che almeno moriranno tutti insieme. Quella notte raggiunge [[tyrion-lannister|Tyrion]], [[jaime-lannister|Jaime]], [[davos-seaworth|Davos]], [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]] davanti al fuoco, fa il galante con Brienne e racconta come si è guadagnato il suo nome: a dieci anni uccise un gigante e la moglie del gigante lo allattò per tre mesi. Scoperto che Brienne non è mai stata nominata cavaliere, Tormund dice che la nominerebbe cavaliere dieci volte, e applaude quando lo fa Jaime.',
         en: 'Tormund reaches Winterfell with [[beric-dondarrion|Beric]] and [[eddison-tollett|Edd]], tackles [[jon-snow|Jon]] in a joyful embrace and warns him that the dead will arrive before sunrise. At the war council he says that at least they will all die together. That night he joins [[tyrion-lannister|Tyrion]], [[jaime-lannister|Jaime]], [[davos-seaworth|Davos]], [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] by the fire, flirts with Brienne, and tells how he earned his name: he killed a giant at ten and was nursed by the giant’s wife for three months. Learning that Brienne was never knighted, Tormund says he would knight her “ten times over”, and he cheers when Jaime does it.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'La fine dei morti', en: 'The end of the dead' },
+      {
+        it: 'Tormund combatte per i vivi nella battaglia di Grande Inverno e aiuta a difendere il castello dall’esercito dei morti. Nel corso della notte i morti travolgono l’esercito fuori dalle mura, superano la trincea in fiamme e dilagano nel castello. Quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]], i non morti crollano all’istante e i vivi hanno vinto. Tormund è tra i sopravvissuti, ma molti sono caduti, tra cui [[jorah-mormont|Jorah]], [[lyanna-mormont|Lyanna Mormont]], [[beric-dondarrion|Beric]] e [[theon-greyjoy|Theon]].',
+        en: 'Tormund fights for the living at the battle of Winterfell, helping to defend the castle against the army of the dead. Through the night the dead overrun the army outside the walls, cross the burning trench and swarm into the castle. When [[arya-stark|Arya]] kills the [[night-king|Night King]], the wights collapse at once and the living have won. Tormund is among the survivors, but many have fallen, among them [[jorah-mormont|Jorah]], [[lyanna-mormont|Lyanna Mormont]], [[beric-dondarrion|Beric]] and [[theon-greyjoy|Theon]].',
       },
     ),
   ],
