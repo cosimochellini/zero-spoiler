@@ -7,6 +7,7 @@ import { withoutDrawings } from '~/test/archive'
 import { FIFTH_CAST } from '~/test/harryPotterFifthStory'
 import { FOURTH_CAST } from '~/test/harryPotterFourthStory'
 import { SECOND_CAST } from '~/test/harryPotterSecondStory'
+import { SIXTH_CAST } from '~/test/harryPotterSixthStory'
 import { THIRD_CAST } from '~/test/harryPotterThirdStory'
 import { loadedSeries } from '~/test/series'
 
@@ -45,7 +46,8 @@ const OWNERS = archive.characters
       !SECOND_CAST.has(id)
       && !THIRD_CAST.has(id)
       && !FOURTH_CAST.has(id)
-      && !FIFTH_CAST.has(id),
+      && !FIFTH_CAST.has(id)
+      && !SIXTH_CAST.has(id),
   )
 
 describe('Harry Potter relationship cards', () => {

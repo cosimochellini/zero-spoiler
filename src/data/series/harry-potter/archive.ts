@@ -16,6 +16,7 @@ import { GOBLET_OF_FIRE_MINISTRY_PLACES } from './records/goblet-of-fire-ministr
 import { GOBLET_OF_FIRE_OMITTED_PLACES } from './records/goblet-of-fire-omitted'
 import { GOBLET_OF_FIRE_TOURNAMENT_PLACES } from './records/goblet-of-fire-tournament'
 import { GOBLET_OF_FIRE_WORLD_CUP_PLACES } from './records/goblet-of-fire-world-cup'
+import { halfBloodPrince } from './records/half-blood-prince'
 import { orderOfThePhoenix } from './records/order-of-the-phoenix'
 import { ORDER_OF_THE_PHOENIX_HOGWARTS_PLACES } from './records/order-of-the-phoenix-hogwarts'
 import { ORDER_OF_THE_PHOENIX_LAST_PLACES } from './records/order-of-the-phoenix-last'
@@ -40,6 +41,7 @@ const sagas = [
   prisonerOfAzkaban,
   gobletOfFire,
   orderOfThePhoenix,
+  halfBloodPrince,
 ]
 
 /** The cast at the head of the landing chart and the featured row. */
@@ -133,6 +135,13 @@ export const HARRY_POTTER_ARCHIVE: SeriesArchive = {
       'luna-lovegood',
       'nymphadora-tonks',
       'kingsley-shacklebolt',
+    ],
+    'the-half-blood-prince': [
+      ...LEADS,
+      'draco-malfoy',
+      'severus-snape',
+      'horace-slughorn',
+      'ginny-weasley',
     ],
   },
 }

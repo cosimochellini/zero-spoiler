@@ -42,5 +42,25 @@
       "nen": "ruling:#921"
     }
   },
-  "harry-potter": { "features": "ruling:#2576" }
+  "harry-potter": {
+    "features": "ruling:#2576",
+    "chronicle": {
+      "horace-slughorn": "#2865",
+      "romilda-vane": "#2865",
+      "cormac-mclaggen": "#2865",
+      "merope-gaunt": "#2865",
+      "fenrir-greyback": "#2865"
+    },
+    "leadsNamed": {
+      "the-half-blood-prince:harry-potter": "#2865",
+      "the-half-blood-prince:ron-weasley": "#2865",
+      "the-half-blood-prince:hermione-granger": "#2865",
+      "the-half-blood-prince:albus-dumbledore": "#2865",
+      "the-half-blood-prince:rubeus-hagrid": "#2865",
+      "the-half-blood-prince:draco-malfoy": "#2865",
+      "the-half-blood-prince:severus-snape": "#2865",
+      "the-half-blood-prince:horace-slughorn": "#2865",
+      "the-half-blood-prince:ginny-weasley": "#2865"
+    }
+  }
 }

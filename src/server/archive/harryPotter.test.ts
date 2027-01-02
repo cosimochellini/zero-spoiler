@@ -11,6 +11,7 @@ import {
   STUDENT_RECORDS,
   WIZARDING_WORLD_RECORDS,
 } from '~/test/harryPotterSecondStory'
+import { SIXTH_RECORDS } from '~/test/harryPotterSixthStory'
 import { THIRD_RECORDS } from '~/test/harryPotterThirdStory'
 import { loadedSeries } from '~/test/series'
 
@@ -81,6 +82,7 @@ const RECORDS: [
   ...THIRD_RECORDS,
   ...FOURTH_RECORDS,
   ...FIFTH_RECORDS,
+  ...SIXTH_RECORDS,
 ]
 
 /** A bookmark at this count of a medium; `null`, nothing read, at 0. */
@@ -145,7 +147,11 @@ describe('the records of Harry Potter', () => {
     const pinned = RECORDS.map(([id]) => id)
 
     expect(pinned).toHaveLength(
-      146 + THIRD_RECORDS.length + FOURTH_RECORDS.length + FIFTH_RECORDS.length,
+      146
+        + THIRD_RECORDS.length
+        + FOURTH_RECORDS.length
+        + FIFTH_RECORDS.length
+        + SIXTH_RECORDS.length,
     )
     expect(new Set(archive.entities.map(({ id }) => id))).toStrictEqual(
       new Set(pinned),

@@ -18,6 +18,7 @@ import {
   RETURNING_CARD_PAGES,
   SECOND_STORY_CARD_PAGES,
 } from '~/test/harryPotterSecondCards'
+import { SIXTH_CAST } from '~/test/harryPotterSixthStory'
 import {
   THIRD_CARDLESS,
   THIRD_RETURNING_CARD_PAGES,
@@ -94,7 +95,8 @@ describe('Harry Potter card pages', () => {
           !CARDLESS.has(id)
           && !THIRD_CARDLESS.has(id)
           && !FOURTH_CARDLESS.has(id)
-          && !FIFTH_CARDLESS.has(id),
+          && !FIFTH_CARDLESS.has(id)
+          && !SIXTH_CAST.has(id),
       )
 
     expect(new Set(Object.keys(PAGES))).toStrictEqual(new Set(carded))
