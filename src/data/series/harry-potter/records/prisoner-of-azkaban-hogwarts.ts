@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { azkabanHogwartsRelationships } from './prisoner-of-azkaban-hogwarts.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -344,6 +345,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       relationships: [
         ...azkabanHogwartsRelationships['cho-chang'],
         ...gobletReturningLaterRelationships['cho-chang'],
+        ...phoenixReturningLaterRelationships['cho-chang'],
       ],
       role: [
         {
@@ -390,6 +392,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       relationships: [
         ...azkabanHogwartsRelationships['roger-davies'],
         ...gobletReturningLaterRelationships['roger-davies'],
+        ...phoenixReturningLaterRelationships['roger-davies'],
       ],
       role: [
         {
@@ -420,7 +423,10 @@ export const prisonerOfAzkabanHogwarts: Pick<
     },
     'warrington': {
       chronicle: prisonerOfAzkabanChronicles.warrington,
-      relationships: azkabanHogwartsRelationships.warrington,
+      relationships: [
+        ...azkabanHogwartsRelationships.warrington,
+        ...phoenixReturningLaterRelationships.warrington,
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -456,7 +462,10 @@ export const prisonerOfAzkabanHogwarts: Pick<
     },
     'montague': {
       chronicle: prisonerOfAzkabanChronicles.montague,
-      relationships: azkabanHogwartsRelationships.montague,
+      relationships: [
+        ...azkabanHogwartsRelationships.montague,
+        ...phoenixReturningLaterRelationships.montague,
+      ],
       role: [
         {
           ...NOT_SHOWN,

@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { gobletMinistryRelationships } from './goblet-of-fire-ministry.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -470,7 +471,10 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     },
     'bode': {
       chronicle: gobletOfFireChronicles.bode,
-      relationships: gobletMinistryRelationships.bode,
+      relationships: [
+        ...gobletMinistryRelationships.bode,
+        ...phoenixReturningLaterRelationships.bode,
+      ],
       role: [
         {
           ...NOT_SHOWN,

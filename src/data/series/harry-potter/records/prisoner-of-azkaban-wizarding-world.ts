@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { azkabanWorldRelationships } from './prisoner-of-azkaban-wizarding-world.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -453,6 +454,7 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
       relationships: [
         ...azkabanWorldRelationships.macnair,
         ...gobletReturningLaterRelationships.macnair,
+        ...phoenixReturningLaterRelationships.macnair,
       ],
       role: [
         {

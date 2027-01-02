@@ -419,8 +419,8 @@ export const studentLinks = {
     character: 'marcus-flint',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
-      en: 'Flint is the captain of Pucey’s Quidditch team.',
-      it: 'Flitt è il capitano della squadra di Quidditch di Pucey.',
+      en: 'Flint leads Slytherin’s Quidditch team when Harry starts to play. Pucey is on it.',
+      it: 'Flitt guida la squadra di Quidditch di Serpeverde quando Harry comincia a giocare. Pucey ne fa parte.',
     },
   },
   // bletchley

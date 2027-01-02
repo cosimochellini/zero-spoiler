@@ -4,6 +4,7 @@ import { hogwartsRelationships } from './chamber-of-secrets-hogwarts.relationshi
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -325,7 +326,10 @@ export const philosophersStoneHogwarts: Pick<
         ...chamberOfSecretsChronicles['nearly-headless-nick'],
         ...gobletOfFireChronicles['nearly-headless-nick'],
       ],
-      relationships: hogwartsRelationships['nearly-headless-nick'],
+      relationships: [
+        ...hogwartsRelationships['nearly-headless-nick'],
+        ...phoenixReturningLaterRelationships['nearly-headless-nick'],
+      ],
       role: [
         {
           ...NOT_SHOWN,

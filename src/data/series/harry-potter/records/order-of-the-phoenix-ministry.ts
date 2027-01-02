@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { phoenixMinistryRelationships } from './order-of-the-phoenix-ministry.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -397,6 +398,7 @@ export const orderOfThePhoenixMinistry: Pick<
   ],
   dossiers: {
     'millicent-bagnold': {
+      relationships: phoenixMinistryRelationships['millicent-bagnold'],
       role: { en: 'Former Minister for Magic', it: 'Ex Ministra della Magia' },
       affiliation: [
         {
@@ -412,6 +414,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 99, value: 'unknown' }],
     },
     'rufus-scrimgeour': {
+      relationships: phoenixMinistryRelationships['rufus-scrimgeour'],
       role: {
         en: 'Ministry of Magic official',
         it: 'Funzionario del Ministero della Magia',
@@ -430,6 +433,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 101, value: 'alive' }],
     },
     'amelia-bones': {
+      relationships: phoenixMinistryRelationships['amelia-bones'],
       role: [
         {
           ...NOT_SHOWN,
@@ -464,6 +468,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 101, film: 5, value: 'alive' }],
     },
     'eric-munch': {
+      relationships: phoenixMinistryRelationships['eric-munch'],
       role: {
         en: 'Watchwizard at the Ministry',
         it: 'Mago di guardia al Ministero',
@@ -489,6 +494,7 @@ export const orderOfThePhoenixMinistry: Pick<
       ],
     },
     'bob': {
+      relationships: phoenixMinistryRelationships.bob,
       role: {
         en: 'Ministry of Magic employee',
         it: 'Impiegato del Ministero della Magia',
@@ -508,6 +514,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 101, film: 5, value: 'alive' }],
     },
     'tiberius-ogden': {
+      relationships: phoenixMinistryRelationships['tiberius-ogden'],
       role: {
         en: 'Former member of the Wizengamot',
         it: 'Ex membro del Wizengamot',
@@ -526,6 +533,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 109, value: 'alive' }],
     },
     'dawlish': {
+      relationships: phoenixMinistryRelationships.dawlish,
       role: { en: 'Auror', it: 'Auror' },
       affiliation: [
         {
@@ -542,6 +550,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 121, film: 5, value: 'alive' }],
     },
     'madam-edgecombe': {
+      relationships: phoenixMinistryRelationships['madam-edgecombe'],
       role: {
         en: 'Floo Network official',
         it: 'Funzionaria della Metropolvere',
@@ -560,6 +569,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 121, value: 'alive' }],
     },
     'williamson': {
+      relationships: phoenixMinistryRelationships.williamson,
       role: { en: 'Auror', it: 'Auror' },
       affiliation: [
         {
@@ -575,6 +585,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 130, value: 'alive' }],
     },
     'dai-llewellyn': {
+      relationships: phoenixMinistryRelationships['dai-llewellyn'],
       role: {
         en: 'Wizard with a ward named after him',
         it: 'Mago a cui è intitolato un reparto',
@@ -593,6 +604,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 116, value: 'unknown' }],
     },
     'hippocrates-smethwyck': {
+      relationships: phoenixMinistryRelationships['hippocrates-smethwyck'],
       role: {
         en: 'Healer in charge of the ward for serious bites',
         it: 'Guaritore Responsabile del reparto per i morsi gravi',
@@ -611,6 +623,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 116, value: 'alive' }],
     },
     'augustus-pye': {
+      relationships: phoenixMinistryRelationships['augustus-pye'],
       role: { en: 'Trainee Healer', it: 'Guaritore tirocinante' },
       affiliation: [
         {
@@ -626,6 +639,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 116, value: 'alive' }],
     },
     'willy-widdershins': {
+      relationships: phoenixMinistryRelationships['willy-widdershins'],
       role: [
         {
           ...NOT_SHOWN,
@@ -658,6 +672,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 116, value: 'alive' }],
     },
     'janus-thickey': {
+      relationships: phoenixMinistryRelationships['janus-thickey'],
       role: {
         en: 'Wizard with a ward named after him',
         it: 'Mago a cui è intitolato un reparto',
@@ -676,6 +691,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 117, value: 'unknown' }],
     },
     'agnes': {
+      relationships: phoenixMinistryRelationships.agnes,
       role: {
         en: 'Patient at St Mungo’s Hospital',
         it: 'Paziente dell’Ospedale San Mungo',
@@ -694,6 +710,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 117, value: 'alive' }],
     },
     'miriam-strout': {
+      relationships: phoenixMinistryRelationships['miriam-strout'],
       role: {
         en: 'Healer suspended from St Mungo’s Hospital',
         it: 'Guaritrice sospesa dall’Ospedale San Mungo',
@@ -712,6 +729,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 119, value: 'alive' }],
     },
     'wilbert-slinkhard': {
+      relationships: phoenixMinistryRelationships['wilbert-slinkhard'],
       role: {
         en: 'Author of “Defensive Magical Theory”',
         it: 'Autore di “Teoria della Magia Difensiva”',
@@ -730,6 +748,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 103, value: 'unknown' }],
     },
     'doris-purkiss': {
+      relationships: phoenixMinistryRelationships['doris-purkiss'],
       role: {
         en: 'Witch interviewed by The Quibbler',
         it: 'Strega intervistata dal Cavillo',
@@ -748,6 +767,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 104, value: 'alive' }],
     },
     'stubby-boardman': {
+      relationships: phoenixMinistryRelationships['stubby-boardman'],
       role: { en: 'Retired singer', it: 'Cantante ritirato' },
       affiliation: [
         {
@@ -763,6 +783,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 104, value: 'unknown' }],
     },
     'inigo-imago': {
+      relationships: phoenixMinistryRelationships['inigo-imago'],
       role: {
         en: 'Author of “The Dream Oracle”',
         it: 'Autore de “L’Oracolo dei sogni”',
@@ -781,6 +802,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 106, value: 'unknown' }],
     },
     'lachlan-the-lanky': {
+      relationships: phoenixMinistryRelationships['lachlan-the-lanky'],
       role: {
         en: 'Wizard with a statue at Hogwarts',
         it: 'Mago con una statua a Hogwarts',
@@ -799,6 +821,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 107, value: 'unknown' }],
     },
     'wilfred-the-wistful': {
+      relationships: phoenixMinistryRelationships['wilfred-the-wistful'],
       role: {
         en: 'Wizard with a statue at Hogwarts',
         it: 'Mago con una statua a Hogwarts',
@@ -817,6 +840,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 108, value: 'unknown' }],
     },
     'cassandra-trelawney': {
+      relationships: phoenixMinistryRelationships['cassandra-trelawney'],
       role: {
         en: 'Seer and ancestor of Professor Trelawney',
         it: 'Veggente e antenata della professoressa Cooman',
@@ -835,6 +859,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 109, value: 'unknown' }],
     },
     'ladislaw-zamojski': {
+      relationships: phoenixMinistryRelationships['ladislaw-zamojski'],
       role: { en: 'Chaser for Poland', it: 'Cacciatore della Polonia' },
       affiliation: [
         {
@@ -853,6 +878,7 @@ export const orderOfThePhoenixMinistry: Pick<
       status: [{ ...NOT_SHOWN, chapter: 113, value: 'alive' }],
     },
     'pierre-bonaccord': {
+      relationships: phoenixMinistryRelationships['pierre-bonaccord'],
       role: { en: 'First Supreme Mugwump', it: 'Primo Supremo Pezzo Grosso' },
       affiliation: [
         {
