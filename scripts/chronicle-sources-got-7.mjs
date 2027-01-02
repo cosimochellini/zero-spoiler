@@ -33,7 +33,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
   'daenerys-targaryen': {
     '61:344': {
       source: EPISODE_61,
-      note: 'Show: the On Dragonstone synopsis of the episode page (GOT701): the landing with Tyrion, Varys, Missandei and Grey Worm, the three dragons circling overhead, Daenerys kneeling to touch the ground for the first time since her birth, the unguarded gates and deserted courtyard, the banner with Stannis’s fiery stag torn down, the throne hewn from volcanic rock passed by, the Chamber of the Painted Table with the markers from Stannis’s last use, and her turn to Tyrion (“Shall we begin?”, paraphrased). The books never reach it; chapter 344 only orders it (#852).',
+      note: 'Show: the On Dragonstone synopsis of the episode page (GOT701): the landing with Tyrion, Varys, Missandei and Grey Worm, the three dragons circling overhead, Daenerys kneeling to touch the ground for the first time since her birth, the unguarded gates and deserted courtyard, the banner with Stannis’s fiery stag torn down, Missandei holding Grey Worm back while Daenerys looks alone at the throne hewn from volcanic rock, the throne passed by, the Chamber of the Painted Table with the markers from Stannis’s last use, and her turn to Tyrion (“Shall we begin?”, paraphrased). The books never reach it; chapter 344 only orders it (#852).',
     },
     '62:344': {
       source: EPISODE_62,
@@ -45,11 +45,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '64:344': {
       source: EPISODE_64,
-      note: 'Show: the On Dragonstone and In the Reach synopses (GOT704): the dragonglass mine, the Children of the Forest’s carvings of the First Men and the White Walkers, the two peoples joining to drive them off, her demand that Jon bend the knee first, Tyrion and Varys with news of Casterly Rock taken and Highgarden sacked, her anger at Tyrion’s strategy, Jon’s warning against melting castles and burning cities; the battle: Drogon and the Dothraki against Jaime’s army, the wagon train burned, Bronn’s scorpion bolt in Drogon’s shoulder, Drogon grounded, Daenerys trying to remove the bolt, Jaime’s charge with a spear, Bronn tackling him into the river as Drogon breathes fire. Chapter 344 only orders it.',
+      note: 'Show: the On Dragonstone and In the Reach synopses (GOT704): the dragonglass mine, the Children of the Forest’s carvings of the First Men and the White Walkers, the two peoples joining to drive them off, her demand that Jon bend the knee first, Tyrion and Varys with news of Casterly Rock taken and Highgarden sacked, her anger at Tyrion’s strategy, Jon’s warning against melting castles and burning cities; the battle: Drogon and the Dothraki against Jaime’s army, the wagon train burned, Bronn’s scorpion bolt in Drogon’s shoulder, Drogon burning the scorpion, Drogon grounded, Daenerys trying to remove the bolt, Jaime’s charge with a spear, Bronn tackling him into the river as Drogon breathes fire. Chapter 344 only orders it.',
     },
     '65:344': {
       source: EPISODE_65,
-      note: 'Show: the In the Reach and On Dragonstone synopses (GOT705): Daenerys’s speech to the prisoners (not here to murder, the wheel), bend the knee or die, Drogon’s roar and the men kneeling, Randyll and Dickon refusing, Tyrion proposing the Wall and then the cells, both burned by Drogon; on Dragonstone Drogon letting Jon stroke his snout, Jorah’s return healed and her embrace, Tyrion’s plan to bring a wight to King’s Landing for a truce with Cersei, Jon volunteering to lead the expedition, her refusal of leave and his plea for trust, the farewell on the beach (“grown used to him”). Chapter 344 only orders it.',
+      note: 'Show: the In the Reach and On Dragonstone synopses (GOT705): Daenerys’s speech to the prisoners (not here to murder, the wheel), bend the knee or die, Drogon’s roar and the men kneeling, Randyll and Dickon refusing, Tyrion proposing the Wall and then the cells, both burned by Drogon and the remaining prisoners kneeling at once; on Dragonstone Drogon letting Jon stroke his snout, Jorah’s return healed and her embrace, Tyrion’s plan to bring a wight to King’s Landing for a truce with Cersei, Jon volunteering to lead the expedition, her refusal of leave and his plea for trust, the farewell on the beach (“grown used to him”). Chapter 344 only orders it.',
     },
     '66:344': {
       source: EPISODE_66,
@@ -155,7 +155,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '67:344': {
       source: EPISODE_67,
-      note: 'Show: the In King’s Landing synopsis (GOT707): Varys in the party (Tyrion, Varys, Missandei, Jon, Davos) that nervously sails past Euron’s fleet, Daenerys’s court at the Dragonpit, the wight shown to Cersei, her exit after Jon declares for Daenerys, Tyrion’s visit, and her return with the promise that the Lannister army will march north. Chapter 344 only orders it.',
+      note: 'Show: the In King’s Landing synopsis (GOT707): Varys in the party (Tyrion, Varys, Missandei, Jon, Davos) that nervously sails past Euron’s fleet, Daenerys’s court at the Dragonpit, the wight shown to Cersei, Sandor cutting it in two and Jon burning its severed hand, her exit after Jon declares for Daenerys, Tyrion’s visit, and her return with the promise that the Lannister army will march north. Chapter 344 only orders it.',
     },
     // Winterfell before the battle (#2771).
     '68:344': {
@@ -346,11 +346,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '65:344': {
       source: EPISODE_65,
-      note: 'Show: the On Dragonstone and At Eastwatch-by-the-Sea synopses (GOT705): Daenerys’s return on Drogon, the roar and Jon stroking his snout, Jorah’s return healed and Jon having served under Jorah’s father in the Night’s Watch, the news of Bran’s and Arya’s return and Bran’s warning that the army of the dead is getting closer, Tyrion’s plan to convince Cersei, Jon volunteering to lead the expedition, his plea for trust, Gendry arriving with Davos and Tyrion and blurting out his parentage, the departure for Eastwatch, the party that sets out: Jon, Jorah, Tormund, Gendry, Sandor, Beric and Thoros. Chapter 344 only orders it.',
+      note: 'Show: the On Dragonstone and At Eastwatch-by-the-Sea synopses (GOT705): Daenerys’s return on Drogon, the roar and Jon stroking his snout, Jorah’s return healed and Jon having served under Jorah’s father in the Night’s Watch, the news of Bran’s and Arya’s return and Bran’s warning that the army of the dead is getting closer, Tyrion’s plan to convince Cersei, Jon volunteering to lead the expedition, his plea for trust, Gendry arriving with Davos and Tyrion and blurting out his parentage, the departure for Eastwatch, the party that sets out: Jon, Jorah, Tormund, Gendry, Sandor, Beric and Thoros, the last three freed by Jon from the ice cells where the wildlings held them, while Davos stays at Eastwatch. Chapter 344 only orders it.',
     },
     '66:344': {
       source: EPISODE_66,
-      note: 'Show: the Wight hunt synopsis of the episode page (GOT706), with the Season 7 section of the Jon Snow page: Jon offering Longclaw back to Jorah and Jorah refusing it, the ambush on the White Walker’s patrol (Jon kills the Walker with Longclaw, most of its wights fall, one is captured), Gendry sent back to Eastwatch, the party stranded on the island in the frozen lake, Daenerys arriving with the dragons, the Night King’s spear killing Viserion, Jon dragged under the ice and left behind, Benjen saving him, and on the ship Jon apologising and offering to call her “My Queen” (bending the knee). Jon’s parentage stays out. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the Wight hunt synopsis of the episode page (GOT706), with the Season 7 section of the Jon Snow page: Jon offering Longclaw back to Jorah and Jorah refusing it, the ambush on the White Walker’s patrol (Jon kills the Walker with Longclaw, most of its wights fall, one is captured), Gendry sent back to Eastwatch, the party stranded on the island in the frozen lake, Daenerys arriving with the dragons, the Night King’s spear killing Viserion, Jon dragged under the ice and left behind, Benjen saving him, putting him on Benjen’s horse with the order to ride for the Wall, and staying behind to fall to the wights, and on the ship Jon apologising and offering to call her “My Queen” (bending the knee). Jon’s parentage stays out. No book tells it; chapter 344 only orders it (#852).',
     },
     '67:344': {
       source: EPISODE_67,
@@ -393,7 +393,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '63:344': {
       source: EPISODE_63,
-      note: 'Show: the King’s Landing synopsis (GOT703): Euron parading Yara, Ellaria and Tyene through the city to the Red Keep, Cersei accepting the gift and the alliance, the reward once the war is over, Euron named commander of her naval forces and Jaime of her armies; the cell with Gregor and Qyburn, Cersei kissing Tyene with the poison as justice for Myrcella, Qyburn confirming that the girl will die though not when, Ellaria kept alive to watch; the next morning the visitor from Braavos, the Iron Bank’s representative, and Cersei’s vow to pay the Crown’s debts in full within a fortnight. The banker is left unnamed: his record is pending (season-7 King’s Landing inventory). No book tells the season, so 344 orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT703): Euron parading Yara, Ellaria and Tyene through the city to the Red Keep, Cersei accepting the gift and the alliance, the reward once the war is over, Euron named commander of her naval forces and Jaime of her armies; the cell with Gregor and Qyburn, Cersei reminding Ellaria of Oberyn’s death at the Mountain’s hands, Cersei kissing Tyene with the poison as justice for Myrcella, Qyburn confirming that the girl will die though not when, Ellaria kept alive to watch; the next morning the visitor from Braavos, the Iron Bank’s representative, and Cersei’s vow to pay the Crown’s debts in full within a fortnight. The banker is left unnamed: his record is pending (season-7 King’s Landing inventory). No book tells the season, so 344 orders it.',
     },
     '64:344': {
       source: EPISODE_64,
@@ -432,7 +432,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '63:344': {
       source: EPISODE_63,
-      note: 'Show: the King’s Landing synopsis (GOT703) for the commands given to Euron and Jaime and Euron asking for tips about her tastes to Jaime’s silent fury; the Highgarden synopsis for Jaime, Randyll and Bronn leading the army, Olenna alone in her study, Casterly Rock a set-up with a token garrison and its stores emptied, Jaime having talked Cersei out of having her flayed or beheaded, the poison poured into her wine with the promise of a painless death, Olenna drinking, then her confession to Joffrey’s murder and her wish that Cersei know. Her death is her status step at 63; the story does not tell it. No book tells the season, so 344 orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT703) for the commands given to Euron and Jaime and Euron asking for tips about her tastes to Jaime’s silent fury; the Highgarden synopsis for Jaime, Randyll and Bronn leading the army, the Tyrell soldiers quickly cut down, Olenna alone in her study, Casterly Rock a set-up with a token garrison and its stores emptied, Euron’s fleet sent to destroy the Unsullied ships, Jaime having talked Cersei out of having her flayed or beheaded, the poison poured into her wine with the promise of a painless death, Olenna drinking, then her confession to Joffrey’s murder and her wish that Cersei know. Her death is her status step at 63; the story does not tell it. No book tells the season, so 344 orders it.',
     },
     '64:344': {
       source: EPISODE_64,
@@ -481,7 +481,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '67:344': {
       source: EPISODE_67,
-      note: 'Show: the King’s Landing synopsis (GOT707): Jaime and Bronn on the walls as the Unsullied line up and the Dothraki ride in, Bronn’s unease at soldiers who fight with no promise of sex; at the arrival Tyrion reconnecting with Bronn, who concedes it is good to see him, the two greeting Podrick, who came with Brienne, and Podrick going off with Bronn. No book tells the season, so 344 orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT707): Jaime and Bronn on the walls as the Unsullied line up and the Dothraki ride in, Bronn’s unease at soldiers who fight with no promise of sex; at the arrival Tyrion reconnecting with Bronn, who concedes it is good to see him, the two greeting Podrick, who came with Brienne, and Podrick going off with Bronn, with Brienne’s permission. No book tells the season, so 344 orders it.',
     },
     // King's Landing (#2773).
     '68:344': {
@@ -578,7 +578,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
   'sansa-stark': {
     '61:344': {
       source: EPISODE_61,
-      note: 'Show: the At Winterfell synopsis (GOT701): Sansa urging Jon to strip the Umbers and Karstarks of their castles (the Ned Umber page, season 7: she suggests giving Last Hearth to an ally of Jon), Jon’s refusal, his rebuke in private that questioning him before the lords undermines him, her wish that he be smarter than their father and Robb, her warning not to underestimate Cersei; Brienne and Podrick sparring, Petyr asking whether she is happy, her answer that she is safe at Winterfell with Brienne as her sworn shield and wants only peace and quiet, Petyr leaving as Brienne comes over, and her reply that the Knights of the Vale turned the battle and that she knows what Petyr wants. No book tells the season, so 344 orders it.',
+      note: 'Show: the At Winterfell synopsis (GOT701): Sansa urging Jon to strip the Umbers and Karstarks of their castles (the Ned Umber page, season 7: she suggests giving Last Hearth to an ally of Jon), Jon’s refusal, the young Umber and Karstark heirs kneeling to swear loyalty again, his rebuke in private that questioning him before the lords undermines him, her wish that he be smarter than their father and Robb, her warning not to underestimate Cersei; Brienne and Podrick sparring, Petyr asking whether she is happy, her answer that she is safe at Winterfell with Brienne as her sworn shield and wants only peace and quiet, Petyr leaving as Brienne comes over, and her reply that the Knights of the Vale turned the battle and that she knows what Petyr wants. No book tells the season, so 344 orders it.',
     },
     '62:344': {
       source: EPISODE_62,
@@ -752,7 +752,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '64:344': {
       source: EPISODE_64,
-      note: 'Show: the At Winterfell synopsis (GOT704): Brienne and Podrick seeing Catelyn’s three surviving children together, Pod’s compliment, her answer that she did next to nothing and her thanks; the practice with Podrick, Arya asking to spar with the woman who beat the Hound, Brienne going easy then in earnest, Needle knocked from Arya’s hand, the Valyrian steel dagger, the stalemate with a blade at each throat, and Arya’s answer “no one”. No book tells the season, so 344 orders it.',
+      note: 'Show: the At Winterfell synopsis (GOT704): Brienne and Podrick seeing Catelyn’s three surviving children together, Pod’s compliment, her answer that she did next to nothing and her thanks; the practice in which she knocks Podrick down, Arya asking to spar with the woman who beat the Hound, Brienne going easy then in earnest, Needle knocked from Arya’s hand, the Valyrian steel dagger, the stalemate with a blade at each throat, and Arya’s answer “no one”. No book tells the season, so 344 orders it.',
     },
     '66:344': {
       source: EPISODE_66,
@@ -1234,11 +1234,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '66:344': {
       source: EPISODE_66,
-      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Beric Dondarrion page: Eddard sending Beric after the Mountain, both men resurrected, the Lord of Light wanting them alive to fight death, the enemy that always wins; Beric setting the bear alight and cauterising Thoros’s wounds with his flaming sword; at morning the prayer over Thoros, dead in the night, and his burning; Beric proposing to kill the Night King, Jon refusing it as too dangerous, and Sandor reminding Beric that without his priest this is his last life. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Beric Dondarrion page: Eddard sending Beric after the Mountain, both men resurrected, the Lord of Light wanting them alive to fight death, the enemy that always wins; Beric setting the bear alight, the burning beast still attacking, Thoros mauled as he shields Sandor until Jorah kills it, and Beric cauterising Thoros’s wounds with his flaming sword; at morning the prayer over Thoros, dead in the night, and his burning; Beric proposing to kill the Night King, Jon refusing it as too dangerous, and Sandor reminding Beric that without his priest this is his last life. No book tells it; chapter 344 only orders it (#852).',
     },
     '67:344': {
       source: EPISODE_67,
-      note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Beric Dondarrion page: Beric remaining at Eastwatch with Tormund, the two atop the Wall seeing the dead leave the Haunted Forest and halt, the Night King arriving on the undead Viserion, blue fire on the scouting platforms and then the Wall, Beric and Tormund running, and the eastern end collapsing into the sea. Their fate after the fall is not told here. No book tells it; chapter 344 only orders it (#852).',
+      note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Beric Dondarrion page: Beric remaining at Eastwatch with Tormund, the two atop the Wall seeing the dead leave the Haunted Forest and halt, the Night King arriving on the undead Viserion, blue fire on the scouting platforms and then the Wall, Beric and Tormund running, and the eastern end collapsing into the sea, then the dead streaming through the breach. Their fate after the fall is not told here. No book tells it; chapter 344 only orders it (#852).',
     },
     // Winterfell before the battle (#2771).
     '68:344': {
