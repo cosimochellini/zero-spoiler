@@ -360,6 +360,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
   },
   'arya-stark': {
+    // The war in the south (#2770): Arya’s road.
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the In the Riverlands synopsis (GOT701): Walder Frey’s second feast in a fortnight for every Frey of the Red Wedding, the Arbor wine for the men and none for his wife, the thanks for slaughtering the Starks, the Freys choking on poisoned wine and dying, Arya removing the face, sparing the wife (Kitty Frey: no record, so “Walder’s young wife”) and the servants, “The North remembers” (three words); the soldiers singing, rabbit, the blackberry wine, homesickness, her plan to kill the queen and the shared laughter. The Arya Stark page (season 7) for the women given no wine. The soldiers stay unnamed: Eddie opens at 68, the others are pending. No book tells the season, so 344 orders it.',
+    },
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the In the Riverlands synopsis (GOT702): pie and ale from Hot Pie at the Crossroads inn, Brienne having found her, King’s Landing for the queen, Winterfell held by the Boltons, the Boltons dead and Jon Snow King in the North, Arya heading north, the meal free for a friend; the snowy forest camp, the wolves startling her horse, their leader Nymeria, the invitation to come home and Nymeria leaving with the pack. The Nymeria (direwolf) page for her being fully grown. Her Winterfell stories from 64 are #2767’s. No book tells the season, so 344 orders it.',
+    },
     '64:344': {
       source: EPISODE_64,
       note: 'Show: the At Winterfell synopsis (GOT704): the guards refusing to believe her, her asking for Luwin and Rodrik Cassel, then Jon, and hearing that Lady Stark is in charge, slipping away from the courtyard, Sansa finding her at their father’s statue in the crypts, the list; in the godswood Bran having seen her at the Crossroads and knowing Cersei is on her list, then giving her the dagger; the sparring with Brienne, Needle knocked away, the stalemate with each blade at the other’s throat, her answer “no one”, and her distrustful look up at Littlefinger. Arya’s road at 61 and 62 is the war in the south’s (#2770). No book tells the season, so 344 orders it.',
@@ -612,6 +621,115 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
   },
   // Oldtown and the Citadel end.
+  // The war in the south (#2770).
+  'hot-pie': {
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the In the Riverlands synopsis (GOT702): Hot Pie serving Arya pie and ale at the Inn at the Crossroads, his question about Brienne, her answer, King’s Landing for the queen, Cersei blowing up the Great Sept of Baelor, why not Winterfell, the Boltons killed by Jon Snow, now King in the North, Arya turning north, no payment from a friend, and his remark that she is pretty for someone he took for a boy. The Hot Pie page (season 7) for the refused coin. No book tells the season, so 344 orders it.',
+    },
+  },
+  'nymeria': {
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the In the Riverlands synopsis (GOT702): Arya setting up camp in a snowy forest, wolves startling her horse, the pack leader silencing them, Nymeria wary at first and then knowing her, Arya going home and asking her to come, Nymeria turning away with the pack. The Arya Stark page (season 7) for Needle drawn; the Nymeria (direwolf) page for her size and for her being the pack’s leader. Her last show story was at 2. No book tells the season, so 344 orders it.',
+    },
+  },
+  'asha-greyjoy': {
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the On Dragonstone and In Blackwater Bay synopses (GOT702): Yara and Ellaria pressing for an immediate assault on King’s Landing, Tyrion’s plan (the Greyjoy fleet to take Ellaria to Sunspear and ferry the Dornish up to the capital), accepted by Daenerys; the drinking and flirting with Ellaria, Theon as her adviser and protector once their uncle is dead, Euron’s Silence ramming her ship and boarding, the fight, Euron capturing her, goading Theon, Theon jumping overboard, her fleet burning. The Yara Greyjoy page (season 7) for the axe duel and the axe at her throat. Her captured status is at 62. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the In King’s Landing and On Dragonstone synopses (GOT703): Euron parading Yara, Ellaria and Tyene to the Red Keep, the crowd and the rotting fruit, Cersei accepting the gift and making Euron commander of her fleet; Varys telling Daenerys that Yara, Ellaria and Tyene were captured. The Yara Greyjoy page (season 7) for the chains, Euron’s jibe about a hero’s welcome, and the guards leading her away while Ellaria and Tyene stay with Cersei. No book tells the season, so 344 orders it.',
+    },
+  },
+  'theon-greyjoy': {
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the In Blackwater Bay synopsis (GOT702) and its Behind the scenes (the corpses on the prow of Yara’s ship): Theon aboard with Yara, Ellaria and the Sand Snakes, Ellaria’s invitation and Yara telling her to leave him be, Euron’s ambush, Euron capturing Yara and goading him, Euron’s men mutilating the wounded and the memory of Ramsay, the jump overboard, the driftwood, the bodies of Obara and Nymeria Sand (her record is the books’ alone, so “Obara’s half-sister”) on the prow, the ship carrying Yara disappearing into the night. The Theon Greyjoy page (season 7) for his fighting first. His role step at 62 makes him a survivor of the attack. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the On Dragonstone synopsis (GOT703): Theon fished out of the Narrow Sea near Dragonstone by a ship of Yara’s that survived, the captain (Harrag: pending, so unnamed) asking about Yara, Theon’s lie that he tried to save her, and the captain’s answer that he would not be among them if he had. No book tells the season, so 344 orders it.',
+    },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the On Dragonstone synopsis (GOT704): the lone ironborn ship from Yara’s fleet seen from the causeway, Theon and some of his men landing in a rowboat, his first sight of Jon since Jon left for the Night’s Watch, his question about Sansa, Jon grabbing his coat, saving Sansa as the only reason Jon spares him, Euron holding Yara, Theon come for Daenerys’s help, and Jon telling him she has just left. It agrees with Jon’s and Davos’s stories at 64. No book tells the season, so 344 orders it.',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the In King’s Landing and On Dragonstone synopses (GOT707): Euron threatening to kill Yara unless Theon yields; Theon and Jon after the meeting, torn between Greyjoy and Stark, Ned more a father than Balon, both a Greyjoy and a Stark, forgiveness for what Jon can forgive, Yara once trying to save him; the ironborn, the captain (Harrag, pending, so unnamed) calling him a coward and beating him, Theon rising again, the kick to the groin that does nothing, the captain beaten into submission, the crew accepting him, the wounds washed in the sea. The Theon Greyjoy page (season 7) for his refusal to Euron. His role step at 67 puts him at the head of her men. Jon’s parentage stays out. No book tells the season, so 344 orders it.',
+    },
+  },
+  'ellaria-sand': {
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the On Dragonstone and In Blackwater Bay synopses (GOT702): Ellaria and Yara for an immediate assault, Tyrion on her poisoning of his niece Myrcella, Ellaria not denying it and regretting that Oberyn died for Tyrion’s freedom, Daenerys telling her to respect her Hand, Ellaria and Olenna balking at using their own soldiers, the plan accepted; the ironborn liquor against Dornish wine, the kiss with Yara, Euron’s ambush, Tyene below decks protecting her mother (unnamed: Tyene’s show side opens at 63), both overwhelmed, Ellaria asking to be killed quickly, taken captive. Her captured status is at 62. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the In King’s Landing synopsis (GOT703): the parade with Yara and Tyene, the rotting fruit, Ellaria spitting at Cersei’s feet, the cell with both gagged and chained to opposite walls, Cersei recalling Oberyn’s death at Gregor’s hands and Myrcella’s murder, the kiss with the long farewell, Qyburn on when and how surely it kills, Ellaria kept alive to watch, force-fed if need be, the torches. The Ellaria Sand page (season 7) for the Red Keep’s dungeons and the chains too short to reach each other. It agrees with Cersei’s and Qyburn’s stories at 63. No book tells the season, so 344 orders it.',
+    },
+  },
+  'obara-sand': {
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the In Blackwater Bay synopsis (GOT702) and its Behind the scenes (the corpses on the prow of Yara’s ship): the Sand Snakes in their quarters arguing about killing Lannisters, Euron’s ambush, Obara fighting Euron and killed with her own spear, Nymeria Sand strangled with her whip (her record is the books’, so “Obara’s half-sister”), the corpses on the prow seen by Theon from the water. The Obara Sand page (season 7) for the teasing of Tyene (unnamed: her show side opens at 63), a wound to Euron and the disarming. Her deceased status is at 62. No book tells the season, so 344 orders it.',
+    },
+  },
+  'tyene-sand': {
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the In King’s Landing synopsis (GOT703): Tyene paraded with Yara and Ellaria, the rotting fruit, the cell with mother and daughter gagged and chained to opposite walls, Cersei praising her beauty and kissing her with the long farewell, Qyburn confirming a certain death at an uncertain time. The Tyene Sand page (season 7) for taken at sea (GOT702), her defiant stare, the gag removed for the kiss and replaced by Qyburn after she calls for her mother, and the chains too short. Her show side opens at 63 with her deceased status (#2599). No book tells the season, so 344 orders it.',
+    },
+  },
+  'olenna-tyrell': {
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the On Dragonstone synopsis (GOT702): the Painted Table, Daenerys not wishing to be Queen of the Ashes, Olenna’s sarcasm about asking politely, Margaery, loved by the people, dead in the Great Sept that Cersei destroyed, Olenna balking at using her soldiers for the siege, the plan agreed; alone, Daenerys knowing Olenna acts from revenge, her promise of peace, no lasting peace under any Targaryen, outlasting clever men by not listening to them, the lords as sheep, Daenerys a dragon. It agrees with Daenerys’s story at 62. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the At Highgarden synopsis (GOT703): Olenna on the balcony as the army of Jaime, Randyll and Bronn approaches, the swift battle, Jaime in her study, Casterly Rock as a set-up with a token garrison and empty stores, Euron’s fleet to destroy the attacking ships, Cersei as a monster who will be Jaime’s end, the whipping, beheading or flaying Jaime talked Cersei out of, the vial in the wine, the promise of no pain, Olenna drinking, her account of Joffrey’s death and her part in it, her wish that Cersei know. Her deceased status is at 63; it agrees with Jaime’s story. No book tells the season, so 344 orders it.',
+    },
+  },
+  'randyll-tarly': {
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the In King’s Landing synopsis (GOT702): Cersei urging the lords of the Reach, Randyll among them, to stay with the Iron Throne, his point about the three dragons, Qyburn’s answer; Jaime’s private offer of the generalship, Randyll unwilling to break fealty to Olenna and wary of the Red Wedding’s house, his oath to the throne, Cersei against Daenerys’s foreign armies, Warden of the South. The Dickon Tarly page (season 7) and the episode’s Behind the scenes for Dickon at court and Jaime calling him Rickard. It agrees with Jaime’s and Cersei’s stories at 62. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the At Highgarden synopsis (GOT703): Jaime, Randyll and Bronn leading the army on Highgarden, Olenna on the balcony, the swift battle and the Tyrell soldiers slaughtered. The Randyll Tarly page (season 7) for his siding with the Lannisters, and the Dickon Tarly page for Dickon at his side. His role and affiliation steps at 63 put him in the Lannister army. No book tells the season, so 344 orders it.',
+    },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the In the Reach synopsis (GOT704): Bronn helping Randyll and Dickon seize grain, the army at the river, Randyll urging the wagons across before the army is caught on both banks, the flogging of stragglers and Jaime’s warning first, the Dothraki and Drogon with Daenerys, Jaime and Randyll rallying the lines, the long hold and the break. The Randyll Tarly page (season 7) for the granaries and harvest and for the gold reaching King’s Landing. No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the In the Reach synopsis (GOT705): the prisoners before Daenerys and Drogon, the choice, most kneeling after Drogon’s roar, Randyll already having a queen, Tyrion on his late pledge to Cersei, “kinslayer” and the foreign invader, the Wall and his answer, Dickon insisting on dying too, Randyll horrified and nodding to Tyrion’s plea, Dickon refusing, the cells refused, the held hands, Drogon’s fire. His deceased status is at 65; it agrees with Daenerys’s and Tyrion’s stories. No book tells the season, so 344 orders it.',
+    },
+  },
+  'dickon-tarly': {
+    '62:344': {
+      source: EPISODE_62,
+      note: 'Show: the In King’s Landing synopsis (GOT702) for Cersei’s audience with the lords of the Reach and Jaime taking Randyll aside; the episode’s Behind the scenes (In King’s Landing) for Jaime calling him Rickard and his answer with his real name; the Dickon Tarly page (season 7) for his place at court beside his father. His record opens at 62 and its summary makes him Randyll’s younger son and Samwell’s brother. No book tells the season, so 344 orders it.',
+    },
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the At Highgarden synopsis (GOT703) for the army of Jaime, Randyll and Bronn, Olenna on the balcony and the swift battle; the Dickon Tarly page (season 7, citing the episode) for his following his father to the Lannisters and marching at his side, the Sack of Highgarden page for the Tarlys among its leaders, and the episode’s cast list (Tom Hopper as Dickon Tarly). His affiliation step at 63 puts him with Cersei. No book tells the season, so 344 orders it.',
+    },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the In the Reach synopsis (GOT704): Bronn helping Randyll and Dickon seize grain, Jaime asking about his first battle, glorious and then conflicted, the men he knew and hunted with, the blame on Olenna, the smell and Bronn’s jibe, the Dothraki and Drogon, the Dothraki whom Dickon stabs from behind to save Jaime. The Dickon Tarly page (season 7) for “Rickon” and for his horror at the burning men. It agrees with Jaime’s and Bronn’s stories at 64. No book tells the season, so 344 orders it.',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the In the Reach synopsis (GOT705): the prisoners before Daenerys with Drogon behind her, bend the knee or die, most kneeling at the roar, Randyll refusing, Dickon insisting he must be killed too, Randyll trying to silence him, Tyrion calling Dickon the future of House Tarly, Randyll’s nod, Dickon refusing, the cells refused, the held hands, Drogon burning both. His deceased status is at 65. No book tells the season, so 344 orders it.',
+    },
+  },
   // Beyond the Wall (#2769).
   'sandor-clegane': {
     '61:344': {

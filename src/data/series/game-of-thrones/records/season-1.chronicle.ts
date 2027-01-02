@@ -11874,6 +11874,15 @@ export const season1Chronicles = {
         en: 'Hot Pie is still baking at the inn when [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] stop there. He serves them a kidney pie and talks at length about the ingredients and the gravy. When Brienne says that she serves Lady [[catelyn-stark|Catelyn]] and is looking for [[sansa-stark|Sansa]], Hot Pie calls the Starks traitors and walks off. As the two are leaving, he comes back with a loaf shaped like a direwolf. He knows nothing of Sansa, he says, but he travelled with Sansa’s sister [[arya-stark|Arya]], and when he last saw Arya she was alive, with [[sandor-clegane|the Hound]].',
       },
     ),
+    // The war in the south (#2770).
+    onScreen(
+      [62, 344],
+      { it: 'Un pasto offerto', en: 'On the house' },
+      {
+        it: 'Frittella ora cucina alla locanda all’incrocio, e quando entra [[arya-stark|Arya]] le serve pasticcio e birra. Le chiede se [[brienne-of-tarth|Brienne]] l’abbia trovata, e Arya risponde di sì. Quando Arya dice di andare ad Approdo del Re per la regina, Frittella le racconta che [[cersei-lannister|Cersei]] ha fatto saltare in aria il Grande Tempio di Baelor, e le chiede perché non torni a Grande Inverno. Arya risponde che lì ci sono i Bolton, ma Frittella le spiega che sono morti, sconfitti da [[jon-snow|Jon Snow]], che ora è il Re del Nord. Arya decide di tornare a casa. Frittella non accetta il denaro di un’amica, e si chiede come abbia potuto un tempo scambiare Arya, una ragazza così carina, per un maschio.',
+        en: 'Hot Pie now cooks at the inn at the crossroads, and when [[arya-stark|Arya]] comes in he serves her pie and ale. He asks whether [[brienne-of-tarth|Brienne]] found her, and Arya says she did. When Arya names King’s Landing and the queen as her goal, Hot Pie relates that [[cersei-lannister|Cersei]] destroyed the Great Sept of Baelor, and is puzzled that Arya is not heading home to Winterfell. Arya answers that the Boltons are there, but Hot Pie explains that they are dead, defeated by [[jon-snow|Jon Snow]], who is now King in the North. Arya decides to go home. Hot Pie will take no money from a friend, and wonders how he once took Arya, a pretty girl, for a boy.',
+      },
+    ),
   ],
   // Yoren’s prisoners and Lommy, first told in the second stage (#1486).
   'lommy': [
@@ -14156,6 +14165,23 @@ export const season1Chronicles = {
         en: 'After a gathering of the Faceless Men, Arya is judged ready for her first killing for the temple. Her target is an old man who insures captains and shipowners. As Cat of the Canals she goes back to [[brusco|Brusco]] and sells his seafood at the harbour while she watches the old man. She decides to use poison, and the [[waif|waif]] helps her make it. The old priest and the waif take her below the temple for a new face, to a hall hung with the faces of the dead. Arya takes the face of an ugly girl. She slips a poisoned coin into the purse of one of the old man’s clients, knowing that the old man bites every coin. The priest makes her an acolyte. The next day she is to take another face and leave the temple.',
       },
     ),
+    // The war in the south (#2770).
+    onScreen(
+      [61, 344],
+      { it: 'Vino per i Frey', en: 'Wine for the Freys' },
+      {
+        it: 'Alle Torri Gemelle Arya, con il volto di [[walder-frey|Walder Frey]], raduna a un secondo banchetto tutti i Frey che hanno preso parte alle Nozze Rosse. Agli uomini fa versare il vino migliore, ma niente alla giovane moglie di Walder. Alzando la coppa, Arya ringrazia i Frey per aver massacrato gli Stark. Il vino è avvelenato, e i Frey muoiono soffocati intorno alla tavola. Arya si toglie il volto, risparmia la moglie e i servi, e dice alla donna di raccontare che il Nord ricorda. Diretta a sud, Arya trova alcuni giovani soldati Lannister intorno a un fuoco, mentre uno di loro canta. I soldati dividono con lei coniglio e vino di more, e confessano di avere nostalgia di casa. Quando Arya dice che va ad Approdo del Re per uccidere la regina, ridono, e Arya ride con loro.',
+        en: 'At the Twins, Arya wears [[walder-frey|Walder Frey]]’s face and holds a second feast, calling in every Frey who had a part in the Red Wedding. She has the best wine poured for the men, and not a drop for Walder’s young wife. Raising her cup, Arya thanks the Freys for butchering the Starks. The wine is poisoned, and the Freys choke and die around the table. Arya takes off the face, spares the wife and the servants, and tells the woman to say that the North remembers. Riding south, Arya comes upon young Lannister soldiers camped around a fire, one of them singing. They share rabbit and blackberry wine with her, and own that they miss home. When Arya says she is going to King’s Landing to kill the queen, they laugh, and Arya laughs with them.',
+      },
+    ),
+    onScreen(
+      [62, 344],
+      { it: 'Verso casa', en: 'Turning north' },
+      {
+        it: 'Alla locanda all’incrocio Arya ritrova [[hot-pie|Frittella]], che le porta pasticcio e birra. Frittella le chiede se [[brienne-of-tarth|Brienne]] l’abbia mai trovata, e Arya risponde di sì. Arya dice di essere diretta ad Approdo del Re, per la regina. Frittella si chiede perché non torni invece a Grande Inverno, e quando Arya risponde che il castello è dei Bolton, lui le racconta che i Bolton sono morti: li ha sconfitti [[jon-snow|Jon Snow]], che ora è il Re del Nord. Arya decide di andare a nord, e Frittella non vuole essere pagato. Più tardi, mentre Arya si accampa in un bosco innevato, un branco di lupi la circonda e spaventa il suo cavallo, e a guidare il branco c’è [[nymeria|Nymeria]], ormai adulta. Arya le chiede di tornare a casa con lei, ma Nymeria si volta e se ne va con il branco.',
+        en: 'At the inn at the crossroads, Arya finds [[hot-pie|Hot Pie]] again, and he brings her pie and ale. He asks whether [[brienne-of-tarth|Brienne]] ever found her, and Arya says yes. She tells him that she is bound for King’s Landing, for the queen. Hot Pie wonders why she is not going to Winterfell instead, and when Arya answers that the Boltons hold it, he tells her that the Boltons are dead: [[jon-snow|Jon Snow]] has defeated them and is now King in the North. Arya decides to ride north, and Hot Pie will not take her money. Later, as Arya makes camp in a snowy wood, a pack of wolves surrounds her and frightens her horse, and its leader is [[nymeria|Nymeria]], now fully grown. Arya asks her to come home with her, but Nymeria turns away and leaves with the pack.',
+      },
+    ),
     // Winterfell and the North (#2767).
     onScreen(
       [64, 344],
@@ -14514,6 +14540,15 @@ export const season1Chronicles = {
       {
         it: 'Lungo la strada verso sud il principe [[joffrey-baratheon|Joffrey]] minaccia con la spada [[mycah|Mycah]], il figlio del macellaio, e [[arya-stark|Arya]] colpisce Joffrey con la sua spada di legno. Quando Joffrey avanza contro Arya, Nymeria gli ferisce la mano della spada. Arya scaccia Nymeria a sassate perché la regina non possa farla uccidere. Quando la regina pretende la morte della meta-lupa, Nymeria è lontana, e al suo posto muore Lady.',
         en: 'On the road south Prince [[joffrey-baratheon|Joffrey]] threatens [[mycah|Mycah]], the butcher’s boy, with his sword, and [[arya-stark|Arya]] strikes the prince with her wooden sword. When Joffrey advances on Arya, Nymeria wounds his sword hand. Arya drives Nymeria away with stones so that the queen cannot have her killed. When the queen demands the direwolf’s death, Nymeria is far away, and Lady dies in her place.',
+      },
+    ),
+    // The war in the south (#2770).
+    onScreen(
+      [62, 344],
+      { it: 'Il branco', en: 'The pack' },
+      {
+        it: 'In un bosco innevato delle Terre dei Fiumi, [[arya-stark|Arya]], diretta a nord verso Grande Inverno, si ferma per la notte. Un branco di lupi la circonda e spaventa il suo cavallo, e Arya sguaina Ago. I lupi si fermano quando lo vuole il loro capo, una meta-lupa adulta: Nymeria. All’inizio la meta-lupa è diffidente, poi riconosce la sua vecchia padrona. Arya le dice che sta tornando a casa e le chiede di andare con lei. Nymeria si volta e sparisce nel bosco con il branco, e Arya la guarda allontanarsi.',
+        en: 'In a snowy wood of the Riverlands, [[arya-stark|Arya]], riding north for Winterfell, stops for the night. A pack of wolves surrounds her and frightens her horse, and Arya draws Needle. The wolves hold back at the will of their leader, a fully grown direwolf: Nymeria. At first the direwolf is wary, then she knows her old mistress again. Arya tells her that she is going home and asks her to come along. Nymeria turns and disappears into the wood with the pack, and Arya watches her go.',
       },
     ),
   ],
@@ -15444,6 +15479,39 @@ export const season1Chronicles = {
       {
         it: 'A Meereen Theon e [[asha-greyjoy|Yara]] offrono a [[daenerys-targaryen|Daenerys]] la loro flotta di cento navi, se lei li aiuterà contro il loro zio [[euron-greyjoy|Euron]] e sosterrà la pretesa di Yara sulle Isole di Ferro. [[tyrion-lannister|Tyrion]] diffida di Theon per ciò che ha fatto a Grande Inverno e agli Stark; Theon ribatte che ha già pagato per questo. Daenerys accetta di sostenere le Isole di Ferro se gli uomini di ferro smetteranno di razziare, saccheggiare e stuprare, e lei e Yara suggellano il patto.',
         en: 'In Meereen, Theon and [[asha-greyjoy|Yara]] offer [[daenerys-targaryen|Daenerys]] their fleet of a hundred ships, if she will help them against their uncle [[euron-greyjoy|Euron]] and back Yara’s claim to the Iron Islands. [[tyrion-lannister|Tyrion]] is wary of Theon for what he did at Winterfell and to the Starks; Theon insists that he has paid for it. Daenerys agrees to support the Iron Islands if the ironborn stop raiding, reaving and raping, and she and Yara seal the pact.',
+      },
+    ),
+    // The war in the south (#2770).
+    onScreen(
+      [62, 344],
+      { it: 'In mare', en: 'Overboard' },
+      {
+        it: 'Theon naviga con la sorella [[asha-greyjoy|Yara]] e con le alleate dorniane, [[ellaria-sand|Ellaria]] e le Serpi delle Sabbie. Mentre bevono, Ellaria invita Theon a unirsi a lei e a Yara, e Yara le dice di lasciarlo in pace. Quella notte la flotta di [[euron-greyjoy|Euron]] piomba sulla loro. Theon combatte, ma Euron sopraffà Yara, le punta un’ascia alla gola e sfida Theon a venire a salvarla. Vedendo gli uomini di Euron mutilare i feriti, Theon ricorda ciò che gli ha fatto [[ramsay-snow|Ramsay]], e si getta in mare. Aggrappato a un relitto, vede i corpi di [[obara-sand|Obara]] e della sorellastra di Obara sulla prua della nave di Yara, e guarda sparire nel buio la nave che porta via Yara.',
+        en: 'Theon sails with his sister [[asha-greyjoy|Yara]] and [[ellaria-sand|Ellaria]] and the Sand Snakes, allies from Dorne. Over drinks, Ellaria invites Theon to join her and Yara, and Yara tells her to leave him alone. That night [[euron-greyjoy|Euron]]’s fleet falls on theirs. Theon fights, but Euron overpowers Yara, holds an axe to her throat and dares Theon to come and save her. Seeing Euron’s men mutilate the wounded, Theon remembers what [[ramsay-snow|Ramsay]] did to him, and jumps overboard. Clinging to driftwood, he sees the bodies of [[obara-sand|Obara]] and Obara’s half-sister on the prow of Yara’s ship, and watches the ship that carries Yara vanish into the dark.',
+      },
+    ),
+    onScreen(
+      [63, 344],
+      { it: 'Ripescato', en: 'Out of the sea' },
+      {
+        it: 'Nel Mare Stretto, vicino a Roccia del Drago, Theon viene tirato a bordo da una delle poche navi della flotta di [[asha-greyjoy|Yara]] scampate a [[euron-greyjoy|Euron]]. Il capitano gli chiede che fine abbia fatto Yara. Theon mente: dice di aver cercato di salvarla, senza riuscirci. Il capitano non gli crede. Se Theon ci avesse provato davvero, gli dice, ora non sarebbe lì con loro.',
+        en: 'In the Narrow Sea near Dragonstone, Theon is hauled aboard one of the few ships of [[asha-greyjoy|Yara]]’s fleet that escaped [[euron-greyjoy|Euron]]. The captain asks him what happened to Yara. Theon lies: he says that he tried to save her and failed. The captain does not believe it. Had Theon really tried, the captain tells him, Theon would not be there with them now.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'Jon sulla spiaggia', en: 'Jon on the beach' },
+      {
+        it: 'Una nave solitaria della flotta di [[asha-greyjoy|Yara]] raggiunge Roccia del Drago, e Theon sbarca con alcuni dei suoi uomini da una scialuppa. Sulla riva ci sono [[davos-seaworth|Davos]] e [[jon-snow|Jon Snow]], che Theon non vede da quando Jon lasciò Grande Inverno per la Barriera. Theon chiede se [[sansa-stark|Sansa]] stia bene. Jon lo afferra per la giubba, furioso, poi lo lascia andare: solo perché Theon ha salvato Sansa dai Bolton, gli dice, Jon non lo uccide lì. Theon spiega che [[euron-greyjoy|Euron]] ha catturato Yara, e che è venuto a chiedere aiuto a [[daenerys-targaryen|Daenerys]]. Jon gli risponde che la regina è appena partita.',
+        en: 'A lone ship of [[asha-greyjoy|Yara]]’s fleet reaches Dragonstone, and Theon comes ashore in a rowboat with some of his men. On the beach are [[davos-seaworth|Davos]] and [[jon-snow|Jon Snow]], whom Theon has not seen since Jon left Winterfell for the Wall. Theon asks whether [[sansa-stark|Sansa]] is all right. Jon seizes him by the coat in fury, then lets go: only because Theon saved Sansa from the Boltons, Jon tells him, does Jon not kill Theon there. Theon explains that [[euron-greyjoy|Euron]] has taken Yara, and that Theon has come to ask [[daenerys-targaryen|Daenerys]] for help. Jon answers that the queen has just left.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Per Yara', en: 'For Yara' },
+      {
+        it: 'Alla Fossa del Drago [[euron-greyjoy|Euron]] minaccia Theon: [[asha-greyjoy|Yara]] morirà se Theon non si arrende a lui. Theon non cede. A Roccia del Drago Theon confida a [[jon-snow|Jon]] di essere sempre stato diviso tra i Greyjoy e gli Stark. Jon gli dice che [[eddard-stark|Ned Stark]] è stato per Theon più padre di [[balon-greyjoy|Balon]], che Theon è sia un Greyjoy sia uno Stark, e che Jon gli perdona ciò che può perdonare. Yara ha cercato di salvare Theon, e ora Theon vuole salvare lei. Sulla spiaggia gli uomini di ferro lo disprezzano, e il loro capitano lo chiama codardo e lo picchia. Theon si rialza ogni volta, resiste a un calcio all’inguine e colpisce il capitano finché questi non cede. Gli uomini accettano di seguire Theon, e Theon si lava le ferite nel mare.',
+        en: 'At the Dragonpit, [[euron-greyjoy|Euron]] threatens Theon: [[asha-greyjoy|Yara]] will die unless Theon yields to him. Theon does not give in. On Dragonstone, Theon tells [[jon-snow|Jon]] that he has always been torn between the Greyjoys and the Starks. Jon answers that [[eddard-stark|Ned Stark]] was a truer father to Theon than [[balon-greyjoy|Balon]], that Theon belongs to the Starks as well as to the Greyjoys, and that Jon forgives what he can. Yara once tried to rescue Theon, and now Theon means to rescue her. On the beach the ironborn scorn him, and their captain calls him a coward and beats him down. Theon gets up every time, shrugs off a kick to the groin and strikes the captain until the man gives in. The crew agrees to follow Theon, and he washes his wounds in the sea.',
       },
     ),
   ],
