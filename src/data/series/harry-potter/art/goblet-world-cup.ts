@@ -1,4 +1,4 @@
-import type { Redrawings } from '~/data/art/stroke'
+import { moved, type Redrawings } from '~/data/art/stroke'
 import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
@@ -60,37 +60,40 @@ const DIVE = 'rotate(55 80 100)'
 export const GOBLET_WORLD_CUP_DRAWINGS = {
   // The rough wooden goblet of chapter 73. The blue flames rise above
   // the rim before any name goes in.
-  'the-goblet-of-fire': [
-    { d: 'M31 79Q31 74 40 72M125 73Q129 75 129 79Q121 91 80 91Q39 91 31 79' },
-    {
-      d: 'M31 79L35 102L46 120L60 133L71 137Q78 141 89 137L105 130L119 114L126 95L129 79',
-    },
-    {
-      d: 'M33 87Q42 98 83 98Q115 98 127 87M43 105L49 116M113 101L107 117M69 118L74 131',
-      role: 'soft',
-    },
-    {
-      d: 'M46 81C19 46 63 48 48 22Q67 27 66 49C86 32 68 23 95 6Q88 27 102 37Q116 50 106 64Q121 58 122 42Q142 64 115 81M64 85Q51 72 67 59L68 70Q86 59 84 40C107 63 92 64 98 82M80 84L84 71',
-      role: 'accent',
-    },
-    {
-      d: 'M29 56Q21 49 25 40Q35 48 29 56ZM108 24Q104 15 112 10Q116 17 108 24Z',
-      role: 'soft',
-    },
-    {
-      d: 'M71 137L69 147L71 155L52 162L42 169L42 174Q78 184 118 174L118 169L108 161L89 155L91 147L89 137',
-    },
-    { d: 'M70 146Q79 150 90 146M71 155Q81 159 89 155M42 169Q78 177 118 169' },
-    {
-      d: 'M62 102Q55 115 67 122M76 104Q85 118 83 130M94 103C85 111 92 125 100 117Q104 109 98 105M98 110L96 114',
-      role: 'soft',
-    },
-    {
-      d: 'M41 96L47 106M50 101L57 117M55 101L58 109M56 166L65 163M103 166L108 167',
-      role: 'ambient',
-    },
-    shadow(80, 190, 49),
-  ],
+  'the-goblet-of-fire': moved(
+    [
+      { d: 'M31 79Q31 74 40 72M125 73Q129 75 129 79Q121 91 80 91Q39 91 31 79' },
+      {
+        d: 'M31 79L35 102L46 120L60 133L71 137Q78 141 89 137L105 130L119 114L126 95L129 79',
+      },
+      {
+        d: 'M33 87Q42 98 83 98Q115 98 127 87M43 105L49 116M113 101L107 117M69 118L74 131',
+        role: 'soft',
+      },
+      {
+        d: 'M46 81C19 46 63 48 48 22Q67 27 66 49C86 32 68 23 95 6Q88 27 102 37Q116 50 106 64Q121 58 122 42Q142 64 115 81M64 85Q51 72 67 59L68 70Q86 59 84 40C107 63 92 64 98 82M80 84L84 71',
+        role: 'accent',
+      },
+      {
+        d: 'M29 56Q21 49 25 40Q35 48 29 56ZM108 24Q104 15 112 10Q116 17 108 24Z',
+        role: 'soft',
+      },
+      {
+        d: 'M71 137L69 147L71 155L52 162L42 169L42 174Q78 184 118 174L118 169L108 161L89 155L91 147L89 137',
+      },
+      { d: 'M70 146Q79 150 90 146M71 155Q81 159 89 155M42 169Q78 177 118 169' },
+      {
+        d: 'M62 102Q55 115 67 122M76 104Q85 118 83 130M94 103C85 111 92 125 100 117Q104 109 98 105M98 110L96 114',
+        role: 'soft',
+      },
+      {
+        d: 'M41 96L47 106M50 101L57 117M55 101L58 109M56 166L65 163M103 166L108 167',
+        role: 'ambient',
+      },
+      shadow(80, 190, 49),
+    ],
+    'translate(21 24) scale(0.74)',
+  ),
   // The Seeker in profile: the large curved nose, the cropped dark hair and
   // the heavy black brow, in tint, that Harry sees in chapter 65.
   'viktor-krum': [...KRUM_HEAD, ...KRUM_ROBES, shadow(74, 188, 52)],

@@ -1,3 +1,4 @@
+import { moved } from '~/data/art/stroke'
 import { circle, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
@@ -8,30 +9,33 @@ import type { Stroke } from '~/lib/view/records'
 export const CHAMBER_OF_SECRETS_DRAWINGS = {
   // The second title (chapter 18). The stone arch and keyhole stand
   // for a secret, leaving the actual entrance for its own chapter.
-  'the-chamber-of-secrets': [
-    { d: 'M23 148V83Q23 39 80 13Q137 39 137 83V148' },
-    { d: 'M39 148V84Q39 49 80 31Q121 49 121 84V148Z' },
-    { d: 'M49 148V86Q49 56 85 34M49 148L39 139M39 84L49 88' },
-    {
-      d: 'M63 22L71 36M97 22L89 36M39 41L51 53M121 41L109 53M26 62L41 69M134 62L119 69',
-    },
-    {
-      d: 'M23 83H39M23 104H39L49 108M23 126H39L49 130M121 83H137M121 104H137M121 126H137',
-      role: 'soft',
-    },
-    { d: 'M80 36V65M80 132V148M59 66V87M59 113V144M109 65V140' },
-    {
-      d: 'M75 102A14 14 0 1 1 86 102L93 123H68ZM76 69L72 63M85 69L89 63M63 92L56 90M98 92L105 90',
-      role: 'accent',
-    },
-    { d: 'M23 148H137V156H23ZM23 156L12 164V174H148V164L137 156M12 164H148' },
-    { d: 'M30 157H55M90 169H125M100 48L105 51', role: 'soft' },
-    {
-      d: 'M42 92L46 98M42 101L46 107M43 69L48 74M30 132L34 137M126 109L132 115M83 45L89 41',
-      role: 'ambient',
-    },
-    shadow(80, 187, 61),
-  ],
+  'the-chamber-of-secrets': moved(
+    [
+      { d: 'M23 148V83Q23 39 80 13Q137 39 137 83V148' },
+      { d: 'M39 148V84Q39 49 80 31Q121 49 121 84V148Z' },
+      { d: 'M49 148V86Q49 56 85 34M49 148L39 139M39 84L49 88' },
+      {
+        d: 'M63 22L71 36M97 22L89 36M39 41L51 53M121 41L109 53M26 62L41 69M134 62L119 69',
+      },
+      {
+        d: 'M23 83H39M23 104H39L49 108M23 126H39L49 130M121 83H137M121 104H137M121 126H137',
+        role: 'soft',
+      },
+      { d: 'M80 36V65M80 132V148M59 66V87M59 113V144M109 65V140' },
+      {
+        d: 'M75 102A14 14 0 1 1 86 102L93 123H68ZM76 69L72 63M85 69L89 63M63 92L56 90M98 92L105 90',
+        role: 'accent',
+      },
+      { d: 'M23 148H137V156H23ZM23 156L12 164V174H148V164L137 156M12 164H148' },
+      { d: 'M30 157H55M90 169H125M100 48L105 51', role: 'soft' },
+      {
+        d: 'M42 92L46 98M42 101L46 107M43 69L48 74M30 132L34 137M126 109L132 115M83 45L89 41',
+        role: 'ambient',
+      },
+      shadow(80, 187, 61),
+    ],
+    'translate(21 24) scale(0.74)',
+  ),
   // Large eyes and bat-like ears in Harry’s room (chapter 19).
   'dobby': [
     {

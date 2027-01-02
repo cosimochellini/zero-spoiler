@@ -1,4 +1,4 @@
-import type { Redrawings, Stroke } from '~/data/art/stroke'
+import { moved, type Redrawings, type Stroke } from '~/data/art/stroke'
 import { NOT_SHOWN } from '~/data/series/harry-potter/records/saga'
 import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 
@@ -14,39 +14,44 @@ import { AZKABAN_WORLD_STAGES } from './azkaban-wizarding-world'
 export const PHOENIX_ORDER_DRAWINGS = {
   // The fifth title (chapter 95). A phoenix with a crested head and
   // long streaming tail, climbing out of fire. The pose is ours.
-  'the-order-of-the-phoenix': [
-    {
-      d: 'M60 88Q76 74 67 56Q61 38 78 30Q95 23 107 41Q99 37 91 45Q81 53 94 67Q108 84 94 111L82 126L62 107Z',
-    },
-    { d: 'M71 33Q59 35 48 18Q60 25 70 24L61 10Q77 12 82 24L88 8Q95 17 90 29' },
-    {
-      d: 'M91 45Q86 40 77 44M71 61Q79 68 86 60M70 77L78 83L87 77M68 92L76 98L82 92L89 98L95 92M76 108L82 114L87 108',
-    },
-    {
-      d: 'M63 72C43 63 29 33 23 10Q13 30 24 54L8 32Q5 64 26 81L10 73Q20 100 49 105L34 111Q49 119 66 112',
-    },
-    {
-      d: 'M94 67C110 62 132 32 137 10Q147 30 136 54L152 32Q155 64 134 81L150 73Q140 100 111 105L126 111Q109 119 94 111',
-    },
-    {
-      d: 'M24 54Q36 74 51 79M26 81Q40 92 54 94M136 54Q124 74 109 79M134 81Q120 92 106 94',
-      role: 'soft',
-    },
-    {
-      d: 'M66 112C72 137 28 151 55 187Q48 162 77 152C105 141 101 125 94 111M82 126C77 143 54 143 48 158M86 147C108 160 83 181 69 190Q81 174 72 154M101 127Q126 148 105 182Q105 159 94 153',
-      role: 'accent',
-    },
-    {
-      d: 'M33 177Q6 161 17 130Q20 145 33 145Q23 128 46 122Q34 138 40 155Q32 153 28 150Q25 163 33 177Z',
-    },
-    {
-      d: 'M126 177Q153 161 144 130Q140 143 128 145Q138 128 114 122Q126 138 121 155Q130 153 133 150Q136 163 126 177Z',
-    },
-    {
-      d: 'M29 38L39 55M130 38L121 55M47 98L54 100M113 98L106 100',
-      role: 'ambient',
-    },
-  ],
+  'the-order-of-the-phoenix': moved(
+    [
+      {
+        d: 'M60 88Q76 74 67 56Q61 38 78 30Q95 23 107 41Q99 37 91 45Q81 53 94 67Q108 84 94 111L82 126L62 107Z',
+      },
+      {
+        d: 'M71 33Q59 35 48 18Q60 25 70 24L61 10Q77 12 82 24L88 8Q95 17 90 29',
+      },
+      {
+        d: 'M91 45Q86 40 77 44M71 61Q79 68 86 60M70 77L78 83L87 77M68 92L76 98L82 92L89 98L95 92M76 108L82 114L87 108',
+      },
+      {
+        d: 'M63 72C43 63 29 33 23 10Q13 30 24 54L8 32Q5 64 26 81L10 73Q20 100 49 105L34 111Q49 119 66 112',
+      },
+      {
+        d: 'M94 67C110 62 132 32 137 10Q147 30 136 54L152 32Q155 64 134 81L150 73Q140 100 111 105L126 111Q109 119 94 111',
+      },
+      {
+        d: 'M24 54Q36 74 51 79M26 81Q40 92 54 94M136 54Q124 74 109 79M134 81Q120 92 106 94',
+        role: 'soft',
+      },
+      {
+        d: 'M66 112C72 137 28 151 55 187Q48 162 77 152C105 141 101 125 94 111M82 126C77 143 54 143 48 158M86 147C108 160 83 181 69 190Q81 174 72 154M101 127Q126 148 105 182Q105 159 94 153',
+        role: 'accent',
+      },
+      {
+        d: 'M33 177Q6 161 17 130Q20 145 33 145Q23 128 46 122Q34 138 40 155Q32 153 28 150Q25 163 33 177Z',
+      },
+      {
+        d: 'M126 177Q153 161 144 130Q140 143 128 145Q138 128 114 122Q126 138 121 155Q130 153 133 150Q136 163 126 177Z',
+      },
+      {
+        d: 'M29 38L39 55M130 38L121 55M47 98L54 100M113 98L106 100',
+        role: 'ambient',
+      },
+    ],
+    'translate(21 24) scale(0.74)',
+  ),
   // Her short, spiky hair, in tint, and her heart-shaped face: chapter 97.
   'nymphadora-tonks': [
     {

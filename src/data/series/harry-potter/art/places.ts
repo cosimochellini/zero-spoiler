@@ -1,3 +1,4 @@
+import { moved } from '~/data/art/stroke'
 import { circle, shadow, wave } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
@@ -5,28 +6,31 @@ import type { Stroke } from '~/lib/view/records'
 export const PLACE_DRAWINGS = {
   // The Hogwarts letter (chapter 3), with its wax seal, an owl feather
   // and Harry’s taped glasses (chapter 2).
-  'philosophers-stone': [
-    { d: 'M8 67L138 45L152 133L127 137M8 67L30 140' },
-    { d: 'M8 67L63 94M138 45L96 89M40 131L58 104M152 133L102 100' },
-    { d: 'M138 45L143 49L157 137L130 142', role: 'soft' },
-    {
-      d: 'M61 94Q58 84 69 82Q73 74 83 79Q94 76 96 87Q105 92 99 102Q102 114 90 115Q82 123 75 116Q65 120 62 110Q54 105 61 94ZM71 92L73 107M85 90L87 105M72 99L86 97',
-      role: 'accent',
-    },
-    {
-      d: 'M47 54Q40 30 74 18L68 28Q83 14 112 8Q105 28 87 36L92 37Q78 48 53 49',
-      role: 'soft',
-    },
-    { d: 'M34 59Q63 34 99 16' },
-    {
-      d: 'M55 41L60 32M67 37L78 36M25 100L31 120M123 119L133 127',
-      role: 'ambient',
-    },
-    { d: `${circle(49, 151, 22)} ${circle(110, 151, 22)}` },
-    { d: 'M71 147H88V156H71ZM77 147V156M27 150L15 142M132 150L143 145' },
-    { d: 'M35 147Q37 139 45 137M97 146Q100 139 107 137', role: 'soft' },
-    shadow(80, 187, 52),
-  ],
+  'philosophers-stone': moved(
+    [
+      { d: 'M8 67L138 45L152 133L127 137M8 67L30 140' },
+      { d: 'M8 67L63 94M138 45L96 89M40 131L58 104M152 133L102 100' },
+      { d: 'M138 45L143 49L157 137L130 142', role: 'soft' },
+      {
+        d: 'M61 94Q58 84 69 82Q73 74 83 79Q94 76 96 87Q105 92 99 102Q102 114 90 115Q82 123 75 116Q65 120 62 110Q54 105 61 94ZM71 92L73 107M85 90L87 105M72 99L86 97',
+        role: 'accent',
+      },
+      {
+        d: 'M47 54Q40 30 74 18L68 28Q83 14 112 8Q105 28 87 36L92 37Q78 48 53 49',
+        role: 'soft',
+      },
+      { d: 'M34 59Q63 34 99 16' },
+      {
+        d: 'M55 41L60 32M67 37L78 36M25 100L31 120M123 119L133 127',
+        role: 'ambient',
+      },
+      { d: `${circle(49, 151, 22)} ${circle(110, 151, 22)}` },
+      { d: 'M71 147H88V156H71ZM77 147V156M27 150L15 142M132 150L143 145' },
+      { d: 'M35 147Q37 139 45 137M97 146Q100 139 107 137', role: 'soft' },
+      shadow(80, 187, 52),
+    ],
+    'translate(21 24) scale(0.74)',
+  ),
   // Number four of a row of houses all alike, its door the only thing in
   // tint, a low wall and a street lamp in front: chapter 1, episode 1.
   'privet-drive': [
