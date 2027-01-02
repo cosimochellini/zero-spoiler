@@ -766,8 +766,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 62,
     order: 344,
     words: {
-      en: 'it, then displayed her body on his ship’s prow',
-      it: 'ha esposto il corpo sulla prua della sua nave',
+      en: 'it, then displayed her body on the prow of Yara’s ship',
+      it: 'ha esposto il corpo sulla prua della nave di Yara',
     },
   },
   {

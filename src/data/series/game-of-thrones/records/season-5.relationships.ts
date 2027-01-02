@@ -3847,8 +3847,8 @@ const kingsLanding7 = {
     character: 'obara-sand',
     type: { en: 'Enemy', it: 'Nemica' },
     summary: {
-      en: 'Oberyn’s eldest daughter. On Yara’s ship she fought Euron; he broke her spear and killed her with it, then displayed her body on his ship’s prow.',
-      it: 'La figlia maggiore di Oberyn. Sulla nave di Yara ha affrontato Euron; lui le ha spezzato la lancia e l’ha uccisa con quella, poi ne ha esposto il corpo sulla prua della sua nave.',
+      en: 'Oberyn’s eldest daughter. On Yara’s ship she fought Euron; he broke her spear and killed her with it, then displayed her body on the prow of Yara’s ship.',
+      it: 'La figlia maggiore di Oberyn. Sulla nave di Yara ha affrontato Euron; lui le ha spezzato la lancia e l’ha uccisa con quella, poi ne ha esposto il corpo sulla prua della nave di Yara.',
     },
   },
   eurCersei63: {
