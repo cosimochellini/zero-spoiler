@@ -3573,6 +3573,15 @@ export const season2Chronicles = {
         en: '[[euron-greyjoy|Euron]] leads Yara, chained, across King’s Landing, with [[ellaria-sand|Ellaria]] and [[tyene-sand|Tyene]], while the crowd pelts the captives with rotten fruit. Euron mocks his niece, calling it a hero’s welcome. At the Red Keep Euron offers the three women to [[cersei-lannister|Cersei]] as a gift. The queen accepts and makes Euron commander of her fleet. Ellaria and Tyene are left for Cersei to punish, and guards lead Yara away. On Dragonstone, [[varys|Varys]] tells [[daenerys-targaryen|Daenerys]] that Yara has been captured.',
       },
     ),
+    // King's Landing (#2773).
+    onScreen(
+      [68, 344],
+      { it: 'Ritorno alle Isole di Ferro', en: 'Back to the Iron Islands' },
+      {
+        it: 'Yara è prigioniera sul Silenzio mentre [[euron-greyjoy|Euron]] porta la Compagnia Dorata ad Approdo del Re. Chiede allo zio perché non l’abbia ancora uccisa; Euron risponde che sono gli ultimi Greyjoy, e si fa beffe di [[theon-greyjoy|Theon]], che per lui non conta più. Yara rifiuta il vino dello zio e lo avverte che ha scelto la parte perdente. Mentre Euron è nella Fortezza Rossa, gli uomini di Theon salgono a bordo e uccidono le guardie, e Theon la slega. Yara stende Theon con una testata per averla abbandonata, poi lo rimette in piedi, e fuggono insieme. Sulla loro nave decide di riprendere le Isole di Ferro, come rifugio per [[daenerys-targaryen|Daenerys]] contro i morti, e lascia che Theon vada a nord a combattere per gli Stark.',
+        en: 'Yara is held aboard the Silence as [[euron-greyjoy|Euron]] brings the Golden Company to King’s Landing. She asks her uncle why he has not killed her; Euron answers that they are the last Greyjoys, and mocks [[theon-greyjoy|Theon]], who in his eyes no longer counts. Yara turns down his wine and warns Euron that he has backed the losing side. While Euron is at the Red Keep, Theon’s men slip aboard and kill the guards, and Theon unties her. Yara knocks Theon down with a headbutt for abandoning her, then pulls him up, and they flee. On their own ship she resolves to retake the Iron Islands as a refuge for [[daenerys-targaryen|Daenerys]] against the dead, and lets Theon go north to fight for the Starks.',
+      },
+    ),
   ],
   'aeron-greyjoy': [
     inBooks(

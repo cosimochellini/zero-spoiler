@@ -1223,6 +1223,34 @@ export const season5Chronicles = {
         en: 'At the Dragonpit Euron sits with [[cersei-lannister|Cersei]]. He threatens [[theon-greyjoy|Theon]] that [[asha-greyjoy|Yara]] will die if Theon does not surrender to him, and mocks [[tyrion-lannister|Tyrion]]’s size. [[jaime-lannister|Jaime]] orders Euron to sit down, and he obeys only when Cersei repeats the order. After the wight is shown, Euron asks whether the dead can swim. [[jon-snow|Jon Snow]] says they cannot, and Euron announces that he is taking his fleet home to the Iron Islands: nothing has ever frightened him until now. As he leaves, he tells [[daenerys-targaryen|Daenerys]] to find him when they are the last two alive. Cersei later tells Jaime that Euron has in fact gone to Essos to bring back the Golden Company.',
       },
     ),
+    // King's Landing (#2773).
+    onScreen(
+      [68, 344],
+      { it: 'La compagnia consegnata', en: 'The company delivered' },
+      {
+        it: 'Euron riporta la Flotta di Ferro ad Approdo del Re con a bordo la Compagnia Dorata. Sul Silenzio va a trovare la nipote [[asha-greyjoy|Yara]], sua prigioniera, che rifiuta il suo vino e gli dice che ha scelto la parte perdente; Euron risponde che all’occorrenza lascerebbe la regina. Nella Fortezza Rossa presenta a [[cersei-lannister|Cersei]] il capitano della compagnia, e si lascia sfuggire di aver ucciso alcuni uomini per una partita a dadi. Rimasto solo con Cersei, Euron pretende una ricompensa per l’esercito e la flotta che le ha portato, e lei lo porta a letto. Dopo, Euron le chiede come se la cava rispetto a [[robert-baratheon|Robert]] e a [[jaime-lannister|Jaime]], e andandosene dice che le darà un principe. Mentre Euron è lontano, [[theon-greyjoy|Theon]] libera Yara dal Silenzio.',
+        en: 'Euron returns to King’s Landing with the Iron Fleet, the Golden Company aboard. On the Silence he visits his captive niece [[asha-greyjoy|Yara]], who refuses his wine and tells him he has backed the losing side; Euron answers that he would leave the queen if it came to that. At the Red Keep he presents the company’s captain to [[cersei-lannister|Cersei]], and lets slip that he killed some of the men over dice. Alone with Cersei, Euron demands a reward for the army and the fleet he has brought her, and she takes him to bed. Afterwards he asks how he compares with [[robert-baratheon|Robert]] and with [[jaime-lannister|Jaime]], and on his way out says he will father a prince with her. While he is away, [[theon-greyjoy|Theon]] frees Yara from the Silence.',
+      },
+    ),
+    onScreen(
+      [71, 344],
+      {
+        it: 'Scorpioni al largo di Roccia del Drago',
+        en: 'Scorpions off Dragonstone',
+      },
+      {
+        it: 'La flotta di Euron attende in agguato al largo di Roccia del Drago, con le navi armate di scorpioni. Mentre [[daenerys-targaryen|Daenerys]] vola verso l’isola con [[rhaegal|Rhaegal]], i dardi colpiscono Rhaegal al petto, all’ala e alla gola, e il drago precipita in mare e affonda. Daenerys lancia [[drogon|Drogon]] contro il Silenzio, la nave ammiraglia di Euron, ma la pioggia di dardi la respinge. Le navi di Euron fanno a pezzi la flotta di Daenerys e catturano [[missandei|Missandei]]. Ad Approdo del Re [[cersei-lannister|Cersei]] festeggia la vittoria con Euron e gli dice che aspetta un figlio da lui, e [[qyburn|Qyburn]] annuisce quando Euron lo guarda. Alla trattativa davanti alle porte Euron è accanto a Cersei sopra l’ingresso della città, mentre ser [[gregor-clegane|Gregor]] decapita Missandei.',
+        en: 'Euron’s fleet lies in wait off Dragonstone, its ships armed with scorpions. As [[daenerys-targaryen|Daenerys]] flies toward the island with [[rhaegal|Rhaegal]], bolts strike Rhaegal in the chest, the wing and the throat, and the dragon plunges into the sea and sinks. Daenerys turns [[drogon|Drogon]] on the Silence, Euron’s flagship, but the barrage drives her off. Euron’s ships smash her fleet and take [[missandei|Missandei]] prisoner. In King’s Landing [[cersei-lannister|Cersei]] celebrates the victory with him and says that she is carrying his child, and [[qyburn|Qyburn]] nods when Euron looks to him. At the parley Euron stands beside Cersei above the city gate while Ser [[gregor-clegane|Gregor]] beheads Missandei.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'Duello sulla riva', en: 'A duel on the shore' },
+      {
+        it: 'Nella Baia delle Acque Nere la Flotta di Ferro attende l’attacco, ma [[daenerys-targaryen|Daenerys]] piomba su di essa dal sole. Gli scorpioni non riescono a colpire [[drogon|Drogon]], e il suo fuoco brucia una nave dopo l’altra, compreso il Silenzio. Euron si getta in mare e raggiunge a fatica la riva sotto la Fortezza Rossa, dove incontra [[jaime-lannister|Jaime]], che cerca di arrivare da [[cersei-lannister|Cersei]]. Jaime gli chiede aiuto; Euron, vedendo che la città è perduta, lo attacca invece, deciso a essere lui a uccidere Jaime. Euron ferisce Jaime più volte, ma Jaime lo trafigge con la spada e si allontana. Euron muore sulla sabbia, sorridendo, convinto di aver ucciso Jaime.',
+        en: 'In Blackwater Bay the Iron Fleet waits for the attack, but [[daenerys-targaryen|Daenerys]] dives on it out of the sun. The scorpions cannot hit [[drogon|Drogon]], and his fire burns ship after ship, the Silence among them. Euron jumps into the sea and struggles ashore below the Red Keep, where he meets [[jaime-lannister|Jaime]], who is trying to reach [[cersei-lannister|Cersei]]. Jaime asks for his help; Euron, seeing that the city is lost, attacks him instead, eager to be the one who kills Jaime. Euron stabs Jaime more than once, but Jaime runs him through with his sword and walks away. Euron dies on the sand, smiling, sure that he has killed Jaime.',
+      },
+    ),
   ],
   // Meereen (#1871). Hizdahr opens on screen at 44 and in the books at 274,
   // past the stage; every story is the show's, each ordered by a Meereen
