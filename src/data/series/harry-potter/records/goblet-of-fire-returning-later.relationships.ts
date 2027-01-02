@@ -369,8 +369,8 @@ export const gobletLaterLinks = {
     character: 'harry-potter',
     type: { en: 'Godson he comes back for', it: 'Figlioccio per cui torna' },
     summary: {
-      en: 'Sirius lives on rats in a cave near Hogsmeade, to be close to Harry. Harry, Ron and Hermione bring him food.',
-      it: 'Sirius vive in una grotta vicino a Hogsmeade e mangia topi, per stare vicino a Harry. Harry, Ron e Hermione gli portano del cibo.',
+      en: 'During the Triwizard Tournament Sirius hides in a cave near Hogsmeade and eats rats, to be close to Harry. Harry, Ron and Hermione bring him food.',
+      it: 'Durante il Torneo Tremaghi Sirius si nasconde in una grotta vicino a Hogsmeade e mangia topi, per stare vicino a Harry. Harry, Ron e Hermione gli portano del cibo.',
     },
   },
   siriusCrouch4: {
@@ -788,7 +788,10 @@ export const gobletLaterLinks = {
   // ernie-macmillan
   ernieHarryCold4: {
     character: 'harry-potter',
-    type: { en: 'Champion he is cold to', it: 'Campione con cui è freddo' },
+    type: {
+      en: 'Champion he turns cold towards',
+      it: 'Campione con cui diventa freddo',
+    },
     summary: {
       en: 'Ernie is a Hufflepuff, like Cedric. When the Goblet of Fire names Harry too, Ernie turns cold towards him.',
       it: 'Ernie è un Tassorosso, come Cedric. Quando il Calice di Fuoco sceglie anche Harry, Ernie diventa freddo con lui.',
@@ -797,7 +800,7 @@ export const gobletLaterLinks = {
   // justin-finch-fletchley
   justinHarryCold4: {
     character: 'harry-potter',
-    type: { en: 'Champion he is cold to', it: 'Campione con cui è freddo' },
+    type: { en: 'Champion he laughs at', it: 'Campione di cui ride' },
     summary: {
       en: 'Justin is a Hufflepuff, like Cedric. When the Goblet of Fire names Harry too, Justin laughs at him in Herbology.',
       it: 'Justin è un Tassorosso, come Cedric. Quando il Calice di Fuoco sceglie anche Harry, Justin ride di lui a Erbologia.',
@@ -925,8 +928,8 @@ export const gobletLaterLinks = {
     character: 'sirius-black',
     type: { en: 'Godfather she flies to', it: 'Padrino da cui vola' },
     summary: {
-      en: 'Hedwig carries Harry’s letter to Sirius, who is hiding far away.',
-      it: 'Edvige porta la lettera di Harry a Sirius, che si nasconde lontano.',
+      en: 'In the summer before his fourth year at Hogwarts, Harry writes to Sirius, who is hiding far away. Hedwig carries the letter.',
+      it: 'Nell’estate prima del suo quarto anno a Hogwarts, Harry scrive a Sirius, che si nasconde lontano. Edvige porta la lettera.',
     },
   },
   hedwigPig4: {
@@ -1596,7 +1599,6 @@ export const gobletReturningLaterRelationships = {
       film: 4,
       value: [
         links.angelinaFred4,
-        students.angelinaWood,
         students.angelinaAlicia,
         students.angelinaKatie,
       ],

@@ -183,8 +183,8 @@ const links = {
       it: 'Strega scomparsa del suo ufficio',
     },
     summary: {
-      en: 'Bertha works for Ludo. She is not back from her holiday, and he thinks that she is only lost.',
-      it: 'Bertha lavora per Ludo. Non è tornata dalle vacanze, e lui pensa che si sia solo persa.',
+      en: 'Bertha, from Ludo’s office, does not come back from her holiday. He thinks that she is only lost.',
+      it: 'Bertha, dell’ufficio di Ludo, non torna dalle vacanze. Lui pensa che si sia solo persa.',
     },
   },
   ludoBagmanRoddy: {
@@ -321,10 +321,13 @@ const links = {
   },
   berthaJorkinsLudo: {
     character: 'ludo-bagman',
-    type: { en: 'Head of her office', it: 'Capo del suo ufficio' },
+    type: {
+      en: 'Boss who is not worried about her',
+      it: 'Capo che non si preoccupa per lei',
+    },
     summary: {
-      en: 'Bertha works for Ludo. When she does not come back from her holiday, he is not worried.',
-      it: 'Bertha lavora per Ludo. Quando non torna dalle vacanze, lui non si preoccupa.',
+      en: 'Bertha goes on holiday and does not come back to Ludo’s office. He is not worried.',
+      it: 'Bertha parte per le vacanze e non torna nell’ufficio di Ludo. Lui non si preoccupa.',
     },
   },
   berthaJorkinsSirius: {
@@ -486,12 +489,12 @@ const links = {
   croakerBode: {
     character: 'bode',
     type: {
-      en: 'Colleague with a secret job',
-      it: 'Collega con un lavoro segreto',
+      en: 'Wizard he is with at the World Cup',
+      it: 'Mago con cui è alla Coppa del Mondo',
     },
     summary: {
-      en: 'Croaker and Bode are at the World Cup together. Neither can say what his job is.',
-      it: 'Croaker e Bode sono insieme alla Coppa del Mondo. Nessuno dei due può dire che lavoro fa.',
+      en: 'Croaker and Bode walk past together at the World Cup. Arthur tells Harry and the others that both of them have secret jobs.',
+      it: 'Croaker e Bode passano insieme alla Coppa del Mondo. Arthur dice a Harry e agli altri che tutti e due fanno un lavoro segreto.',
     },
   },
   croakerArthur: {
@@ -517,8 +520,8 @@ const links = {
   aliBashirCrouch: {
     character: 'barty-crouch',
     type: {
-      en: 'Ministry wizard who deals with him',
-      it: 'Mago del Ministero che ha a che fare con lui',
+      en: 'Ministry wizard who talks about him',
+      it: 'Mago del Ministero che parla di lui',
     },
     summary: {
       en: 'Mr Crouch tells Arthur that Bashir is angry about the ban on flying carpets.',
@@ -590,10 +593,13 @@ const links = {
   // bozo
   bozoRita: {
     character: 'rita-skeeter',
-    type: { en: 'Reporter he works with', it: 'Giornalista con cui lavora' },
+    type: {
+      en: 'Reporter he comes to Hogsmeade with',
+      it: 'Giornalista con cui va a Hogsmeade',
+    },
     summary: {
-      en: 'Bozo takes the photographs for Rita’s articles. She asks him what he thinks of a story on Ludo Bagman.',
-      it: 'Bozo scatta le foto per gli articoli di Rita. Lei gli chiede che cosa pensa di un articolo su Ludo Bagman.',
+      en: 'Bozo is with Rita at the Three Broomsticks in Hogsmeade. She asks him what he thinks of a story on Ludo Bagman.',
+      it: 'Bozo è con Rita ai Tre Manici di Scopa, a Hogsmeade. Lei gli chiede che cosa pensa di un articolo su Ludo Bagman.',
     },
   },
   bozoFleur: {

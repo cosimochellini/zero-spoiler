@@ -380,7 +380,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         [
           'vernon-dursley: Husband',
           'dudley-dursley: Son',
-          'harry-potter: Nephew she keeps in the dark',
+          'harry-potter: Nephew she hid the truth from',
           'rubeus-hagrid: Visitor who frightens her',
         ],
       ],
@@ -391,7 +391,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         [
           'vernon-dursley: Husband',
           'dudley-dursley: Son',
-          'harry-potter: Nephew she keeps in the dark',
+          'harry-potter: Nephew she hid the truth from',
           'rubeus-hagrid: Visitor who frightens her',
         ],
       ],
@@ -402,7 +402,7 @@ export const HARRY_POTTER_CARD_PAGES: Record<
         [
           'vernon-dursley: Husband',
           'dudley-dursley: Son',
-          'harry-potter: Nephew she keeps in the dark',
+          'harry-potter: Nephew she hid the truth from',
           'rubeus-hagrid: Visitor who frightens her',
         ],
       ],

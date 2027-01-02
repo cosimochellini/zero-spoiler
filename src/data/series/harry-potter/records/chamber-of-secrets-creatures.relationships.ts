@@ -272,8 +272,8 @@ export const creatureLinks = {
     character: 'salazar-slytherin',
     type: { en: 'Ancestor', it: 'Antenato' },
     summary: {
-      en: 'Riddle is the heir of Slytherin, the only one who can control the monster of the Chamber.',
-      it: 'Riddle è l’erede di Serpeverde, l’unico che può controllare il mostro della Camera.',
+      en: 'Riddle is the heir of Slytherin, the only one who could control the monster of the Chamber.',
+      it: 'Riddle è l’erede di Serpeverde, l’unico che poteva controllare il mostro della Camera.',
     },
   },
   // tom-riddles-father
@@ -393,10 +393,13 @@ export const creatureLinks = {
   },
   monsterRiddle: {
     character: 'tom-riddle',
-    type: { en: 'Heir who commands it', it: 'Erede che lo comanda' },
+    type: {
+      en: 'Heir who sets it on Harry',
+      it: 'Erede che lo aizza contro Harry',
+    },
     summary: {
-      en: 'Riddle can give the Basilisk orders. In the Chamber he sets it on Harry.',
-      it: 'Riddle può dare ordini al Basilisco. Nella Camera lo aizza contro Harry.',
+      en: 'In the Chamber the Basilisk obeys Riddle, the heir of Slytherin, who sets it on Harry.',
+      it: 'Nella Camera il Basilisco ubbidisce a Riddle, l’erede di Serpeverde, che lo aizza contro Harry.',
     },
   },
   monsterHarry: {

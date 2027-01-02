@@ -838,12 +838,12 @@ export const azkabanWorldLinks = {
   rosmertaDementors: {
     character: 'dementors',
     type: {
-      en: 'Guards who scare her customers',
-      it: 'Guardie che spaventano i suoi clienti',
+      en: 'Creatures who scare her customers',
+      it: 'Creature che spaventano i suoi clienti',
     },
     summary: {
-      en: 'The Dementors search Hogsmeade for Sirius, and Madam Rosmerta is angry because they keep people away from her pub.',
-      it: 'I Dissennatori cercano Sirius a Hogsmeade, e Madama Rosmerta è arrabbiata perché tengono la gente lontana dal suo pub.',
+      en: 'In the year Sirius escapes, the Dementors search Hogsmeade for him. Madam Rosmerta is angry because they keep people away from her pub.',
+      it: 'Nell’anno in cui Sirius evade, i Dissennatori lo cercano a Hogsmeade. Madama Rosmerta è arrabbiata perché tengono la gente lontana dal suo pub.',
     },
   },
   rosmertaHarry: {

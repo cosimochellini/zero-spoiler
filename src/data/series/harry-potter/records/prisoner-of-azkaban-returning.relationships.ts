@@ -142,8 +142,8 @@ export const azkabanReturningLinks = {
     character: 'crookshanks',
     type: { en: 'Hermione’s cat', it: 'Gatto di Hermione' },
     summary: {
-      en: 'Crookshanks goes after Scabbers, and Ron cannot stand him.',
-      it: 'Grattastinchi dà la caccia a Crosta, e Ron non lo sopporta.',
+      en: 'Hermione’s new cat goes after Scabbers from the very first day, and Ron gets angry with him.',
+      it: 'Il nuovo gatto di Hermione dà la caccia a Crosta fin dal primo giorno, e Ron si arrabbia con lui.',
     },
   },
   ronCrookshanksOwl: {
@@ -609,10 +609,10 @@ export const azkabanReturningLinks = {
   },
   dracoHagrid: {
     character: 'rubeus-hagrid',
-    type: { en: 'Teacher he looks down on', it: 'Insegnante che disprezza' },
+    type: { en: 'Man he looks down on', it: 'Uomo che disprezza' },
     summary: {
-      en: 'Draco cannot accept that Hagrid is a teacher, and does not listen to him in class.',
-      it: 'Draco non accetta che Hagrid sia un insegnante, e a lezione non lo ascolta.',
+      en: 'When Hagrid becomes a teacher, Draco cannot accept it, and does not listen to him in class.',
+      it: 'Quando Hagrid diventa insegnante, Draco non lo accetta, e a lezione non lo ascolta.',
     },
   },
   dracoLuciusBuckbeak: {

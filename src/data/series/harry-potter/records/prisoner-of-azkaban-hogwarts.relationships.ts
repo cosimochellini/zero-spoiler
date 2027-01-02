@@ -50,12 +50,12 @@ export const azkabanHogwartsLinks = {
   cadoganNeville: {
     character: 'neville-longbottom',
     type: {
-      en: 'Student who cannot remember his passwords',
-      it: 'Studente che non ricorda le sue parole d’ordine',
+      en: 'Student who writes down his passwords',
+      it: 'Studente che si scrive le sue parole d’ordine',
     },
     summary: {
-      en: 'Sir Cadogan changes the password all the time. Neville cannot remember them all, so he writes a list.',
-      it: 'Sir Cadogan cambia di continuo la parola d’ordine. Neville non riesce a ricordarle tutte, così ne scrive una lista.',
+      en: 'While Sir Cadogan guards Gryffindor Tower, he changes the password all the time. Neville cannot remember them all, so he writes a list.',
+      it: 'Mentre fa la guardia alla Torre di Grifondoro, Sir Cadogan cambia di continuo la parola d’ordine. Neville non riesce a ricordarle tutte, così ne scrive una lista.',
     },
   },
   cadoganSirius: {
@@ -176,8 +176,8 @@ export const azkabanHogwartsLinks = {
   choWood: {
     character: 'oliver-wood',
     type: {
-      en: 'Captain who sees her as a threat',
-      it: 'Capitano che la teme',
+      en: 'Captain who warns his team about her',
+      it: 'Capitano che mette in guardia la squadra su di lei',
     },
     summary: {
       en: 'Before the match Wood warns his team about Cho, because she is a good Seeker.',
@@ -218,7 +218,7 @@ export const azkabanHogwartsLinks = {
   // warrington
   warringtonFlint: {
     character: 'marcus-flint',
-    type: { en: 'Captain', it: 'Capitano' },
+    type: { en: 'Captain who chooses him', it: 'Capitano che lo sceglie' },
     summary: {
       en: 'Flint puts Warrington in the team for the final against Gryffindor.',
       it: 'Flitt mette Warrington in squadra per la finale contro Grifondoro.',
@@ -274,7 +274,10 @@ export const azkabanHogwartsLinks = {
   // derrick
   derrickBole: {
     character: 'bole',
-    type: { en: 'The other Beater', it: 'L’altro Battitore' },
+    type: {
+      en: 'Beater he plays the final with',
+      it: 'Battitore con cui gioca la finale',
+    },
     summary: {
       en: 'Derrick and Bole fly at Harry from two sides. He slips away, and they crash into each other.',
       it: 'Derrick e Bole si lanciano su Harry da due parti. Lui sguscia via, e i due si scontrano.',
@@ -324,7 +327,10 @@ export const azkabanHogwartsLinks = {
   },
   boleDerrick: {
     character: 'derrick',
-    type: { en: 'The other Beater', it: 'L’altro Battitore' },
+    type: {
+      en: 'Beater he plays the final with',
+      it: 'Battitore con cui gioca la finale',
+    },
     summary: {
       en: 'Bole and Derrick both fly at Harry, and end up crashing into each other.',
       it: 'Bole e Derrick si lanciano tutti e due su Harry, e finiscono per scontrarsi.',

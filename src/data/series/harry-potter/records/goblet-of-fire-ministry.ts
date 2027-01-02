@@ -79,8 +79,8 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       untold: NOT_SHOWN.untold,
       name: { en: 'Basil', it: 'Basil' },
       summary: {
-        en: 'A Ministry of Magic wizard who works at the World Cup.',
-        it: 'Un mago del Ministero della Magia che lavora alla Coppa del Mondo.',
+        en: 'A Ministry of Magic wizard whom Arthur Weasley meets at the World Cup.',
+        it: 'Un mago del Ministero della Magia che Arthur Weasley incontra alla Coppa del Mondo.',
       },
       visual: { art: 'basil', tint: 'orange' },
     },
@@ -215,8 +215,8 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       untold: NOT_SHOWN.untold,
       name: { en: 'Bozo', it: 'Bozo' },
       summary: {
-        en: 'A photographer who works with Rita Skeeter.',
-        it: 'Un fotografo che lavora con Rita Skeeter.',
+        en: 'A photographer for the Daily Prophet.',
+        it: 'Un fotografo della Gazzetta del Profeta.',
       },
       visual: { art: 'bozo', tint: 'pink' },
     },

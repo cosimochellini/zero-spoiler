@@ -14,6 +14,25 @@ import { NOT_SHOWN } from './saga'
  * docs/content-provenance/harry-potter-relationships.json.
  */
 const links = {
+  hagridMotherDead5: {
+    character: 'fridwulfa',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Hagrid’s mother was a giantess, and left when he was small. In the mountains he learns that she died years ago.',
+      it: 'La madre di Hagrid era una gigantessa, e se ne andò quando lui era piccolo. Sulle montagne lui scopre che è morta da anni.',
+    },
+  },
+  mcgonagallDumbledoreFlees5: {
+    character: 'albus-dumbledore',
+    type: {
+      en: 'Headmaster she is ready to fight for',
+      it: 'Preside per cui è pronta a battersi',
+    },
+    summary: {
+      en: 'Fudge wants to arrest Dumbledore, and McGonagall is ready to fight at his side. Dumbledore tells her that Hogwarts needs her, and disappears.',
+      it: 'Caramell vuole arrestare Silente, e la McGranitt è pronta a battersi al suo fianco. Silente le dice che Hogwarts ha bisogno di lei, e scompare.',
+    },
+  },
   // harry-potter
   harryDudleySaved5: {
     character: 'dudley-dursley',
@@ -289,19 +308,19 @@ const links = {
     character: 'seamus-finnigan',
     type: { en: 'Classmate he stands up to', it: 'Compagno a cui tiene testa' },
     summary: {
-      en: 'Seamus does not believe what Harry says about Voldemort. Ron tells him to stop.',
-      it: 'Seamus non crede a quello che Harry dice di Voldemort. Ron gli dice di smetterla.',
+      en: 'When school starts again, Seamus does not believe what Harry says about Voldemort. Ron tells him to stop.',
+      it: 'Quando ricomincia la scuola, Seamus non crede a quello che Harry dice di Voldemort. Ron gli dice di smetterla.',
     },
   },
   ronDracoSquad5: {
     character: 'draco-malfoy',
     type: {
-      en: 'Student who helps Umbridge',
-      it: 'Studente che aiuta la Umbridge',
+      en: 'Student who catches him for Umbridge',
+      it: 'Studente che lo cattura per la Umbridge',
     },
     summary: {
-      en: 'Draco is in the group of students who serve Umbridge. They catch Ron and his friends, but Ron and the others get free.',
-      it: 'Draco fa parte degli studenti al servizio della Umbridge. Catturano Ron e i suoi amici, ma Ron e gli altri si liberano.',
+      en: 'Draco joins the group of students who help Umbridge. They catch Ron and his friends, but Ron and the others get free.',
+      it: 'Draco entra nel gruppo di studenti che aiutano la Umbridge. Catturano Ron e i suoi amici, ma Ron e gli altri si liberano.',
     },
   },
   ronHermioneLessons5: {
@@ -434,7 +453,10 @@ const links = {
   },
   nevilleHarryLessons5: {
     character: 'harry-potter',
-    type: { en: 'Classmate who teaches him', it: 'Compagno che gli insegna' },
+    type: {
+      en: 'Classmate whose secret group he joins',
+      it: 'Compagno nel cui gruppo segreto entra',
+    },
     summary: {
       en: 'In Harry’s secret lessons Neville learns to defend himself, and gets better and better.',
       it: 'Alle lezioni segrete di Harry Neville impara a difendersi, e diventa sempre più bravo.',
@@ -496,8 +518,8 @@ const links = {
     character: 'ginny-weasley',
     type: { en: 'Friend who comes with them', it: 'Amica che va con loro' },
     summary: {
-      en: 'Neville and Ginny belong to the secret group. They fly to the Ministry together, with Harry and the others.',
-      it: 'Neville e Ginny fanno parte del gruppo segreto. Volano insieme al Ministero, con Harry e gli altri.',
+      en: 'Neville and Ginny both learn to defend themselves in Harry’s secret lessons. They fly to the Ministry together, with Harry and the others.',
+      it: 'Neville e Ginny imparano tutti e due a difendersi alle lezioni segrete di Harry. Volano insieme al Ministero, con Harry e gli altri.',
     },
   },
   nevilleHarryEnd5: {
@@ -674,12 +696,12 @@ const links = {
   fredHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Friend who teaches him in secret',
-      it: 'Amico che gli insegna in segreto',
+      en: 'Friend whose secret group he joins',
+      it: 'Amico nel cui gruppo segreto entra',
     },
     summary: {
-      en: 'Umbridge’s lessons are useless. Fred goes with George to the ones that Harry gives in secret.',
-      it: 'Le lezioni della Umbridge non servono a niente. Fred va con George a quelle che Harry tiene in segreto.',
+      en: 'Umbridge’s lessons are useless. Fred and George join the ones that Harry gives in secret.',
+      it: 'Le lezioni della Umbridge non servono a niente. Fred e George si uniscono a quelle che Harry tiene in segreto.',
     },
   },
   fredArthurSnake5: {
@@ -765,8 +787,8 @@ const links = {
   georgeHarryArmy5: {
     character: 'harry-potter',
     type: {
-      en: 'Friend who teaches him in secret',
-      it: 'Amico che gli insegna in segreto',
+      en: 'Friend whose secret group he joins',
+      it: 'Amico nel cui gruppo segreto entra',
     },
     summary: {
       en: 'George joins Harry’s secret lessons, together with Fred and Ginny.',
@@ -1035,12 +1057,12 @@ const links = {
   dumbledoreFudgeEscape5: {
     character: 'cornelius-fudge',
     type: {
-      en: 'Minister who wants to arrest him',
-      it: 'Ministro che vuole arrestarlo',
+      en: 'Minister who tries to arrest him',
+      it: 'Ministro che cerca di arrestarlo',
     },
     summary: {
-      en: 'Dumbledore says that the secret group was his idea, to protect Harry. Fudge wants to arrest him, and he disappears.',
-      it: 'Silente dice che il gruppo segreto era una sua idea, per proteggere Harry. Caramell vuole arrestarlo, e lui scompare.',
+      en: 'Dumbledore says that the secret group was his idea, to protect Harry. Fudge tries to arrest him in his office, and he disappears.',
+      it: 'Silente dice che il gruppo segreto era una sua idea, per proteggere Harry. Caramell cerca di arrestarlo nel suo ufficio, e lui scompare.',
     },
   },
   dumbledoreFawkesFlight5: {
@@ -1128,10 +1150,10 @@ const links = {
   },
   mcgonagallUmbridgeArgues5: {
     character: 'dolores-umbridge',
-    type: { en: 'Colleague she stands up to', it: 'Collega a cui tiene testa' },
+    type: { en: 'Woman she stands up to', it: 'Donna a cui tiene testa' },
     summary: {
-      en: 'McGonagall does not accept the way Umbridge treats the students. The two of them argue openly.',
-      it: 'La McGranitt non accetta il modo in cui la Umbridge tratta gli studenti. Le due litigano apertamente.',
+      en: 'McGonagall tells Umbridge that she does not accept the way she treats the students. The two of them argue openly.',
+      it: 'La McGranitt dice alla Umbridge che non accetta il modo in cui tratta gli studenti. Le due litigano apertamente.',
     },
   },
   mcgonagallHagridStunned5: {
@@ -1208,10 +1230,13 @@ const links = {
   },
   hagridGrawpHidden5: {
     character: 'grawp',
-    type: { en: 'Half-brother he hides', it: 'Fratellastro che nasconde' },
+    type: {
+      en: 'Half-brother he brings back with him',
+      it: 'Fratellastro che porta con sé',
+    },
     summary: {
-      en: 'Hagrid brings his half-brother Grawp back from the mountains. He hides him in the forest, and tries to teach him to speak.',
-      it: 'Hagrid porta via dalle montagne il fratellastro Grop. Lo nasconde nella foresta, e cerca di insegnargli a parlare.',
+      en: 'Hagrid brings his half-brother Grawp back from the mountains. In secret, in the forest, he tries to teach him to speak.',
+      it: 'Hagrid porta via dalle montagne il fratellastro Grop. Di nascosto, nella foresta, cerca di insegnargli a parlare.',
     },
   },
   hagridUmbridgeAsks5: {
@@ -1340,8 +1365,8 @@ const links = {
   filchUmbridge5: {
     character: 'dolores-umbridge',
     type: {
-      en: 'Headmistress he is happy to serve',
-      it: 'Preside che serve volentieri',
+      en: 'Headmistress he is happy to help',
+      it: 'Preside che aiuta volentieri',
     },
     summary: {
       en: 'Umbridge believes in hard punishments, and so does Filch. He works for her gladly when she takes over the school.',
@@ -1355,8 +1380,8 @@ const links = {
       it: 'Studente che gli sfugge',
     },
     summary: {
-      en: 'Filch finally has permission to whip students. Fred and George fly away before he can use it.',
-      it: 'Gazza ha finalmente il permesso di frustare gli studenti. Fred e George volano via prima che possa usarlo.',
+      en: 'Umbridge at last gives Filch permission to whip students. Fred and George fly away before he can use it.',
+      it: 'La Umbridge dà finalmente a Gazza il permesso di frustare gli studenti. Fred e George volano via prima che possa usarlo.',
     },
   },
   // peeves
@@ -1531,8 +1556,8 @@ const links = {
     character: 'ron-weasley',
     type: { en: 'Keeper he makes fun of', it: 'Portiere che prende in giro' },
     summary: {
-      en: 'Ron is nervous when he plays. Draco and his friends make up a song about how badly he does it, and the Slytherins sing it during the match.',
-      it: 'Ron è nervoso quando gioca. Draco e i suoi amici inventano una canzone su quanto è scarso, e i Serpeverde la cantano durante la partita.',
+      en: 'Ron is nervous at his first match. Draco and his friends have made up a song about how badly he plays, and the Slytherins sing it from the stands.',
+      it: 'Alla sua prima partita Ron è nervoso. Draco e i suoi amici hanno inventato una canzone su quanto è scarso, e i Serpeverde la cantano dagli spalti.',
     },
   },
   dracoHarryFight5: {
@@ -1546,7 +1571,7 @@ const links = {
   dracoUmbridgeServes5: {
     character: 'dolores-umbridge',
     type: {
-      en: 'Headmistress he serves',
+      en: 'Headmistress he agrees to help',
       it: 'Preside al cui servizio si mette',
     },
     summary: {
@@ -1596,7 +1621,7 @@ const links = {
   crabbeUmbridge5: {
     character: 'dolores-umbridge',
     type: {
-      en: 'Headmistress he serves',
+      en: 'Headmistress he agrees to help',
       it: 'Preside al cui servizio si mette',
     },
     summary: {
@@ -1635,7 +1660,7 @@ const links = {
   goyleUmbridge5: {
     character: 'dolores-umbridge',
     type: {
-      en: 'Headmistress he serves',
+      en: 'Headmistress he agrees to help',
       it: 'Preside al cui servizio si mette',
     },
     summary: {
@@ -2394,6 +2419,17 @@ export const phoenixReturningRelationships = {
     },
     {
       ...NOT_SHOWN,
+      chapter: 121,
+      value: [
+        links.mcgonagallUmbridgeCold5,
+        links.mcgonagallTrelawneyComfort5,
+        links.mcgonagallHarryWarned5,
+        links.mcgonagallDumbledoreFlees5,
+        gobletReturning.mcgonagallFudge4,
+      ],
+    },
+    {
+      ...NOT_SHOWN,
       chapter: 123,
       film: 5,
       value: [
@@ -2435,7 +2471,7 @@ export const phoenixReturningRelationships = {
         links.hagridMaximeGiants5,
         links.hagridDumbledoreErrand5,
         links.hagridGolgomath5,
-        gobletReturning.hagridMother4,
+        links.hagridMotherDead5,
         gobletReturning.hagridHarryDragons4,
       ],
     },
@@ -2447,7 +2483,7 @@ export const phoenixReturningRelationships = {
         links.hagridUmbridgeMocks5,
         links.hagridDumbledoreErrand5,
         links.hagridGolgomath5,
-        gobletReturning.hagridMother4,
+        links.hagridMotherDead5,
       ],
     },
     {

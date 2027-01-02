@@ -221,8 +221,8 @@ export const gobletOfFire: PotterSaga = {
         },
       ],
       log: {
-        en: 'Percy Weasley works for him, and admires him so much that his brothers make fun of it.',
-        it: 'Percy Weasley lavora per lui e lo ammira tanto che i fratelli lo prendono in giro.',
+        en: 'At the Ministry Percy Weasley admires him so much that his brothers make fun of it.',
+        it: 'Al Ministero Percy Weasley lo ammira tanto che i fratelli lo prendono in giro.',
       },
       status: [
         { ...NOT_SHOWN, chapter: 62, film: 4, value: 'alive' },

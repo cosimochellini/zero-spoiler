@@ -219,8 +219,8 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       untold: NOT_SHOWN.untold,
       name: { en: 'Summers', it: 'Summers' },
       summary: {
-        en: 'A Hufflepuff student too young to enter the Triwizard Tournament.',
-        it: 'Uno studente di Tassorosso troppo giovane per iscriversi al Torneo Tremaghi.',
+        en: 'A Hufflepuff student who tries to enter the Triwizard Tournament, though he is too young.',
+        it: 'Uno studente di Tassorosso che cerca di iscriversi al Torneo Tremaghi, anche se è troppo giovane.',
       },
       visual: { art: 'summers', tint: 'cyan' },
     },

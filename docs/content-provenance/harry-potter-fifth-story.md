@@ -200,3 +200,14 @@ copied from them. The pages behind the rows are pinned in `sources.json` under
   them, or a newspaper does, and neither name nor credit them.
 - St Mungo’s: closed to the show’s readers. The wiki lists a mention in episode
   1, and no source confirms that the name is said.
+
+## Every card, at every count (#2836)
+
+After the fifth story was filed, every relationship card of the series was read
+against the whole stretch in which a page shows it: chapters 1 to 132, films 1
+to 5 and the filed episodes. Cards whose type or text stopped being true on the
+way were reworded, or changed at the chapter that ends them. A past scene told
+in the present tense, a family tie and a type that names a past deed are true at
+any count and stay. A change that no film tells leaves the film reader's card as
+it is. Each new story repeats this reading for all the cards, those of the
+characters it does not touch included.

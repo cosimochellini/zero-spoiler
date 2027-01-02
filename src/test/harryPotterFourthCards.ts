@@ -21,7 +21,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         72,
         [
-          'igor-karkaroff: Headmaster of his school',
+          'igor-karkaroff: Headmaster who brings him to Hogwarts',
           'ron-weasley: Fan at Hogwarts',
           'aidan-lynch: Seeker he tricks',
           'quigley: Player who breaks his nose',
@@ -30,7 +30,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         75,
         [
-          'igor-karkaroff: Headmaster of his school',
+          'igor-karkaroff: Headmaster who brings him to Hogwarts',
           'ron-weasley: Fan at Hogwarts',
           'gregorovitch: Maker of his wand',
           'aidan-lynch: Seeker he tricks',
@@ -41,7 +41,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         77,
         [
           'chinese-fireball: Dragon he faces',
-          'igor-karkaroff: Headmaster of his school',
+          'igor-karkaroff: Headmaster who brings him to Hogwarts',
           'ron-weasley: Fan at Hogwarts',
           'gregorovitch: Maker of his wand',
           'aidan-lynch: Seeker he tricks',
@@ -53,7 +53,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'hermione-granger: Girl he takes to the ball',
           'ron-weasley: Fan who becomes jealous',
           'chinese-fireball: Dragon he faces',
-          'igor-karkaroff: Headmaster of his school',
+          'igor-karkaroff: Headmaster who brings him to Hogwarts',
           'aidan-lynch: Seeker he tricks',
         ],
       ],
@@ -64,7 +64,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'harry-potter: Rival who helps him',
           'ron-weasley: Fan who becomes jealous',
           'chinese-fireball: Dragon he faces',
-          'igor-karkaroff: Headmaster of his school',
+          'igor-karkaroff: Headmaster who brings him to Hogwarts',
         ],
       ],
       [
@@ -74,7 +74,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'harry-potter: Rival he questions about Hermione',
           'barty-crouch: Man he meets near the forest',
           'ron-weasley: Fan who becomes jealous',
-          'igor-karkaroff: Headmaster of his school',
+          'igor-karkaroff: Headmaster who brings him to Hogwarts',
         ],
       ],
       [
@@ -84,7 +84,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'cedric-diggory: Rival he attacks in the maze',
           'harry-potter: Rival he questions about Hermione',
           'barty-crouch: Man he meets near the forest',
-          'igor-karkaroff: Headmaster of his school',
+          'igor-karkaroff: Headmaster who brings him to Hogwarts',
         ],
       ],
       [
@@ -94,7 +94,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'mr-crouchs-son: Death Eater who controls him',
           'ron-weasley: Fan who becomes jealous',
           'chinese-fireball: Dragon he faces',
-          'igor-karkaroff: Headmaster of his school',
+          'igor-karkaroff: Headmaster who brings him to Hogwarts',
         ],
       ],
       [
@@ -104,7 +104,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'mr-crouchs-son: Death Eater who controls him',
           'harry-potter: Rival he says goodbye to',
           'ron-weasley: Fan who gets his autograph',
-          'igor-karkaroff: Headmaster of his school',
+          'igor-karkaroff: Headmaster who brings him to Hogwarts',
         ],
       ],
     ],
@@ -117,7 +117,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'mr-crouchs-son: Death Eater who controls him',
           'ron-weasley: Fan who becomes jealous',
           'chinese-fireball: Dragon he faces',
-          'igor-karkaroff: Headmaster of his school',
+          'igor-karkaroff: Headmaster who brings him to Hogwarts',
         ],
       ],
     ],
@@ -208,7 +208,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'mr-crouchs-son: Son who kills him',
           'harry-potter: Boy he speaks to before he dies',
           'igor-karkaroff: Prisoner he makes a deal with',
-          'sirius-black: Man who has a low opinion of him',
+          'sirius-black: Man who tells Harry about him',
         ],
       ],
       [
@@ -230,7 +230,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'mr-crouchs-son: Son who kills him',
           'harry-potter: Boy he speaks to before he dies',
           'igor-karkaroff: Prisoner he makes a deal with',
-          'sirius-black: Man who has a low opinion of him',
+          'sirius-black: Man who tells Harry about him',
         ],
       ],
     ],
@@ -504,7 +504,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'lord-voldemort: Wizard who kills her',
           'peter-pettigrew: Servant who would have let her go',
           'frank-bryce: Man who hears of her death',
-          'ludo-bagman: Head of her office',
+          'ludo-bagman: Boss who is not worried about her',
         ],
       ],
       [
@@ -512,7 +512,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         [
           'lord-voldemort: Wizard who kills her',
           'peter-pettigrew: Servant who would have let her go',
-          'ludo-bagman: Head of her office',
+          'ludo-bagman: Boss who is not worried about her',
           'sirius-black: Man who knew her at school',
           'frank-bryce: Man who hears of her death',
         ],
@@ -521,7 +521,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         87,
         [
           'lord-voldemort: Wizard who kills her',
-          'ludo-bagman: Head of her office',
+          'ludo-bagman: Boss who is not worried about her',
           'sirius-black: Man who knew her at school',
           'albus-dumbledore: Headmaster who remembers her',
           'florence: Girl she gossiped about',
@@ -532,7 +532,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         [
           'lord-voldemort: Wizard who kills her',
           'peter-pettigrew: Wizard who leads her into a trap',
-          'ludo-bagman: Head of her office',
+          'ludo-bagman: Boss who is not worried about her',
           'sirius-black: Man who knew her at school',
           'albus-dumbledore: Headmaster who remembers her',
         ],
@@ -543,7 +543,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'lord-voldemort: Wizard who kills her',
           'peter-pettigrew: Wizard who leads her into a trap',
           'harry-potter: Boy she encourages',
-          'ludo-bagman: Head of her office',
+          'ludo-bagman: Boss who is not worried about her',
           'sirius-black: Man who knew her at school',
         ],
       ],
@@ -620,7 +620,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         64,
         [
-          'bode: Colleague with a secret job',
+          'bode: Wizard he is with at the World Cup',
           'arthur-weasley: Colleague who points him out',
         ],
       ],
@@ -634,7 +634,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         64,
         [
           'arthur-weasley: Ministry wizard who says no to him',
-          'barty-crouch: Ministry wizard who deals with him',
+          'barty-crouch: Ministry wizard who talks about him',
         ],
       ],
     ],
@@ -675,7 +675,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         81,
         [
-          'rita-skeeter: Reporter he works with',
+          'rita-skeeter: Reporter he comes to Hogsmeade with',
           'fleur-delacour: Champion he likes to photograph',
           'ludo-bagman: Man in Rita’s next story',
         ],
@@ -1177,8 +1177,8 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         92,
         [
-          'mr-crouchs-son: Man she looks after in secret',
-          'barty-crouch: Master whose secret she keeps',
+          'mr-crouchs-son: Man she looked after in secret',
+          'barty-crouch: Old master whose secret she kept',
           'mrs-crouch: Mistress whose wish she remembers',
           'bertha-jorkins: Visitor who overhears her',
           'dobby: Friend she works with',
@@ -1300,7 +1300,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         69,
         [
           'sorting-hat: Hat that chooses his house',
-          'orla-quirke: New student in his house',
+          'orla-quirke: Student sorted into the same house',
           'minerva-mcgonagall: Teacher who calls his name',
         ],
       ],
@@ -1317,7 +1317,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'fred-weasley: Gryffindor who hisses at him',
           'george-weasley: Gryffindor who hisses at him',
           'harry-potter: Boy who wonders about him',
-          'graham-pritchard: New student in his house',
+          'graham-pritchard: Student sorted into the same house',
         ],
       ],
     ],
@@ -1329,8 +1329,8 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         69,
         [
-          'laura-madley: New student in her house',
-          'owen-cauldwell: New student in her house',
+          'laura-madley: Student sorted into the same house',
+          'owen-cauldwell: Student sorted into the same house',
           'sorting-hat: Hat that chooses her house',
           'minerva-mcgonagall: Teacher who calls her name',
         ],
@@ -1346,8 +1346,8 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         [
           'sorting-hat: Hat that chooses his house',
           'minerva-mcgonagall: Teacher who calls his name',
-          'eleanor-branstone: New student in his house',
-          'kevin-whitby: New student in his house',
+          'eleanor-branstone: Student sorted into the same house',
+          'kevin-whitby: Student sorted into the same house',
         ],
       ],
     ],
@@ -1372,8 +1372,8 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         69,
         [
-          'eleanor-branstone: New student in her house',
-          'kevin-whitby: New student in her house',
+          'eleanor-branstone: Student sorted into the same house',
+          'kevin-whitby: Student sorted into the same house',
           'sorting-hat: Hat that chooses her house',
           'minerva-mcgonagall: Teacher who calls her name',
         ],
@@ -1388,7 +1388,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         69,
         [
           'nearly-headless-nick: Ghost who applauds her',
-          'dennis-creevey: New student in her house',
+          'dennis-creevey: Student sorted into the same house',
           'sorting-hat: Hat that chooses her house',
           'minerva-mcgonagall: Teacher who calls her name',
         ],
@@ -1402,7 +1402,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         69,
         [
-          'malcolm-baddock: New student in his house',
+          'malcolm-baddock: Student sorted into the same house',
           'sorting-hat: Hat that chooses his house',
           'minerva-mcgonagall: Teacher who calls his name',
         ],
@@ -1416,7 +1416,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         69,
         [
-          'stewart-ackerley: New student in her house',
+          'stewart-ackerley: Student sorted into the same house',
           'sorting-hat: Hat that chooses her house',
           'minerva-mcgonagall: Teacher who calls her name',
         ],
@@ -1432,8 +1432,8 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         [
           'sorting-hat: Hat that chooses his house',
           'minerva-mcgonagall: Teacher who calls his name',
-          'owen-cauldwell: New student in his house',
-          'laura-madley: New student in his house',
+          'owen-cauldwell: Student sorted into the same house',
+          'laura-madley: Student sorted into the same house',
         ],
       ],
     ],
@@ -1830,14 +1830,14 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         73,
         [
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
           'ron-weasley: Boy who cannot take his eyes off her',
         ],
       ],
       [
         74,
         [
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
           'harry-potter: Rival she calls a little boy',
           'ron-weasley: Boy who cannot take his eyes off her',
         ],
@@ -1845,7 +1845,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         75,
         [
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
           'harry-potter: Rival she calls a little boy',
           'ollivander: Wand maker who checks her wand',
           'ron-weasley: Boy who cannot take his eyes off her',
@@ -1855,7 +1855,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         77,
         [
           'common-welsh-green: Dragon she faces',
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
           'harry-potter: Rival she calls a little boy',
           'ollivander: Wand maker who checks her wand',
           'ron-weasley: Boy who cannot take his eyes off her',
@@ -1866,7 +1866,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         [
           'common-welsh-green: Dragon she faces',
           'ron-weasley: Boy who asks her to the ball',
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
           'harry-potter: Rival she calls a little boy',
           'ollivander: Wand maker who checks her wand',
         ],
@@ -1877,7 +1877,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'roger-davies: Partner at the Yule Ball',
           'ron-weasley: Boy who asks her to the ball',
           'common-welsh-green: Dragon she faces',
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
           'harry-potter: Rival she calls a little boy',
         ],
       ],
@@ -1887,7 +1887,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'gabrielle-delacour: Little sister',
           'harry-potter: Boy who saves her sister',
           'ron-weasley: Boy she kisses in thanks',
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
           'roger-davies: Partner at the Yule Ball',
         ],
       ],
@@ -1897,7 +1897,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'gabrielle-delacour: Little sister',
           'harry-potter: Boy who saves her sister',
           'bill-weasley: Young man she notices',
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
           'roger-davies: Partner at the Yule Ball',
         ],
       ],
@@ -1908,7 +1908,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'harry-potter: Boy who saves her sister',
           'mr-crouchs-son: Man who attacks her in the maze',
           'bill-weasley: Young man she notices',
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
         ],
       ],
       [
@@ -1918,7 +1918,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'gabrielle-delacour: Little sister',
           'mr-crouchs-son: Man who attacks her in the maze',
           'bill-weasley: Young man she notices',
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
         ],
       ],
     ],
@@ -1930,7 +1930,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'gabrielle-delacour: Little sister',
           'harry-potter: Boy who saves her sister',
           'ron-weasley: Boy she kisses in thanks',
-          'madame-maxime: Headmistress',
+          'madame-maxime: Headmistress who brings her to Hogwarts',
           'roger-davies: Partner at the Yule Ball',
         ],
       ],
@@ -2240,7 +2240,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'lord-voldemort: Wizard who kills him',
           'nagini: Snake that gives him away',
           'peter-pettigrew: Servant he overhears',
-          'mr-riddle: Man he works for',
+          'mr-riddle: Man he worked for',
           'dot: Villager who thinks he is guilty',
         ],
       ],
@@ -2251,7 +2251,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'harry-potter: Boy who dreams of his death',
           'nagini: Snake that gives him away',
           'peter-pettigrew: Servant he overhears',
-          'mr-riddle: Man he works for',
+          'mr-riddle: Man he worked for',
         ],
       ],
       [
@@ -2269,7 +2269,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'lord-voldemort: Wizard who kills him',
           'harry-potter: Boy he helps after his death',
           'nagini: Snake that gives him away',
-          'mr-riddle: Man he works for',
+          'mr-riddle: Man he worked for',
           'dot: Villager who thinks he is guilty',
         ],
       ],
@@ -2340,7 +2340,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
   },
   'mr-riddle': {
     chapter: [
-      [58, ['mrs-riddle: Wife', 'frank-bryce: Gardener who works for him']],
+      [58, ['mrs-riddle: Wife', 'frank-bryce: Gardener who worked for him']],
       [
         90,
         [
@@ -2355,7 +2355,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'tom-riddles-father: Son',
           'lord-voldemort: Grandson',
           'mrs-riddle: Wife',
-          'frank-bryce: Gardener who works for him',
+          'frank-bryce: Gardener who worked for him',
         ],
       ],
     ],
@@ -2455,7 +2455,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         92,
         [
-          'alastor-moody: Auror he pretends to be',
+          'alastor-moody: Auror whose place he takes',
           'harry-potter: Boy he sends into a trap',
           'lord-voldemort: Master he serves',
           'albus-dumbledore: Headmaster who unmasks him',
@@ -2465,7 +2465,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         93,
         [
-          'alastor-moody: Auror he pretends to be',
+          'alastor-moody: Auror whose place he takes',
           'harry-potter: Boy he sends into a trap',
           'barty-crouch: Father he kills',
           'mrs-crouch: Mother who dies in his place',
@@ -2478,7 +2478,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
       [
         4,
         [
-          'alastor-moody: Auror he pretends to be',
+          'alastor-moody: Auror whose place he takes',
           'harry-potter: Boy he sends into a trap',
           'lord-voldemort: Master he serves',
           'albus-dumbledore: Headmaster who unmasks him',
@@ -2525,7 +2525,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         [
           'severus-snape: School friend',
           'wilkes: Death Eater who dies in the same year',
-          'lord-voldemort: Master he serves',
+          'lord-voldemort: Master he served',
         ],
       ],
       [
@@ -2533,7 +2533,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         [
           'alastor-moody: Auror he wounds',
           'igor-karkaroff: Death Eater who gives his name',
-          'lord-voldemort: Master he serves',
+          'lord-voldemort: Master he served',
         ],
       ],
       [
@@ -2543,7 +2543,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
           'igor-karkaroff: Death Eater who gives his name',
           'severus-snape: School friend',
           'wilkes: Death Eater who dies in the same year',
-          'lord-voldemort: Master he serves',
+          'lord-voldemort: Master he served',
         ],
       ],
     ],
@@ -2554,7 +2554,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         [
           'alastor-moody: Auror he wounds',
           'igor-karkaroff: Death Eater who gives his name',
-          'lord-voldemort: Master he serves',
+          'lord-voldemort: Master he served',
         ],
       ],
     ],
@@ -2566,7 +2566,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         [
           'severus-snape: School friend',
           'evan-rosier: Companion killed in the same year',
-          'lord-voldemort: Master',
+          'lord-voldemort: Master he served',
         ],
       ],
     ],
@@ -2690,7 +2690,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         87,
         [
           'igor-karkaroff: Death Eater who exposes him',
-          'lord-voldemort: Master he spies for',
+          'lord-voldemort: Master he spied for',
           'barty-crouch: Judge surprised by his name',
         ],
       ],
@@ -2698,7 +2698,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         88,
         [
           'igor-karkaroff: Death Eater who exposes him',
-          'lord-voldemort: Master he spies for',
+          'lord-voldemort: Master he spied for',
           'ludo-bagman: Man he deceives',
           'barty-crouch: Judge surprised by his name',
         ],
@@ -2710,7 +2710,7 @@ export const FOURTH_STORY_CARD_PAGES: Pages = {
         4,
         [
           'igor-karkaroff: Death Eater who exposes him',
-          'lord-voldemort: Master he spies for',
+          'lord-voldemort: Master he spied for',
           'barty-crouch: Judge surprised by his name',
         ],
       ],
@@ -3132,7 +3132,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
           'hermione-granger: Girl who hits him',
           'lucius-malfoy: Father he goes to the World Cup with',
           'buckbeak: Hippogriff who hurts him',
-          'rubeus-hagrid: Teacher he looks down on',
+          'rubeus-hagrid: Man he looks down on',
         ],
       ],
       [
@@ -3142,7 +3142,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
           'harry-potter: Rival Seeker',
           'hermione-granger: Girl who hits him',
           'lucius-malfoy: Father he goes to the World Cup with',
-          'rubeus-hagrid: Teacher he looks down on',
+          'rubeus-hagrid: Man he looks down on',
         ],
       ],
       [
@@ -3152,7 +3152,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
           'alastor-moody: Teacher who turns him into a ferret',
           'hermione-granger: Girl his spell hits',
           'lucius-malfoy: Father he goes to the World Cup with',
-          'rubeus-hagrid: Teacher he looks down on',
+          'rubeus-hagrid: Man he looks down on',
         ],
       ],
       [
@@ -3172,7 +3172,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
           'mr-crouchs-son: Man who turned him into a ferret',
           'lucius-malfoy: Father he goes to the World Cup with',
           'hermione-granger: Girl who hits him',
-          'rubeus-hagrid: Teacher he looks down on',
+          'rubeus-hagrid: Man he looks down on',
         ],
       ],
       [
@@ -3205,7 +3205,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
           'mr-crouchs-son: Man who turned him into a ferret',
           'lucius-malfoy: Father he goes to the World Cup with',
           'hermione-granger: Girl who hits him',
-          'rubeus-hagrid: Teacher he looks down on',
+          'rubeus-hagrid: Man he looks down on',
         ],
       ],
     ],
@@ -3302,7 +3302,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
       [
         80,
         [
-          'barty-crouch: Boss he stands in for',
+          'barty-crouch: Boss whose place he takes at the tournament',
           'hermione-granger: Girl he argues with',
           'mundungus-fletcher: Wizard whose lie he spots',
           'penelope-clearwater: Girlfriend he bets with',
@@ -3841,7 +3841,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
         [
           'harry-potter: Champion she wishes luck',
           'roger-davies: Captain',
-          'oliver-wood: Captain who sees her as a threat',
+          'oliver-wood: Captain who warns his team about her',
         ],
       ],
       [
@@ -3850,7 +3850,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
           'cedric-diggory: Partner at the ball',
           'harry-potter: Boy she has to refuse',
           'roger-davies: Captain',
-          'oliver-wood: Captain who sees her as a threat',
+          'oliver-wood: Captain who warns his team about her',
         ],
       ],
       [
@@ -3859,7 +3859,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
           'cedric-diggory: Boy who brings her up from the lake',
           'harry-potter: Boy she has to refuse',
           'roger-davies: Captain',
-          'oliver-wood: Captain who sees her as a threat',
+          'oliver-wood: Captain who warns his team about her',
         ],
       ],
       [
@@ -3875,7 +3875,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
           'cedric-diggory: Boy she loses',
           'harry-potter: Boy she has to refuse',
           'roger-davies: Captain',
-          'oliver-wood: Captain who sees her as a threat',
+          'oliver-wood: Captain who warns his team about her',
         ],
       ],
     ],
@@ -4229,7 +4229,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
           'james-potter: Friend he betrays',
           'sirius-black: Friend he puts the blame on',
           'harry-potter: Boy he owes his life to',
-          'ron-weasley: Boy he lives with as a rat',
+          'ron-weasley: Boy he lived with as a rat',
         ],
       ],
       [
@@ -4659,7 +4659,6 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
         80,
         [
           'fred-weasley: Partner at the ball',
-          'oliver-wood: Captain',
           'alicia-spinnet: Chaser with her',
           'katie-bell: Chaser with her',
         ],
@@ -4681,7 +4680,6 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
         4,
         [
           'fred-weasley: Partner at the ball',
-          'oliver-wood: Captain',
           'alicia-spinnet: Chaser with her',
           'katie-bell: Chaser with her',
         ],
@@ -4758,7 +4756,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
       [
         75,
         [
-          'harry-potter: Champion he is cold to',
+          'harry-potter: Champion he turns cold towards',
           'justin-finch-fletchley: Friend he tells to hide',
           'hannah-abbott: Friend',
         ],
@@ -4772,7 +4770,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
       [
         75,
         [
-          'harry-potter: Champion he is cold to',
+          'harry-potter: Champion he laughs at',
           'nearly-headless-nick: Ghost found with him',
           'chamber-monster: Monster that petrifies him',
         ],
@@ -4859,7 +4857,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
         [
           'dudley-dursley: Son she is terrified for',
           'vernon-dursley: Husband',
-          'harry-potter: Nephew she keeps in the dark',
+          'harry-potter: Nephew she hid the truth from',
           'aunt-marge: Sister-in-law',
         ],
       ],
@@ -4907,7 +4905,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
           'fred-weasley: Patient with a beard',
           'harry-potter: Patient who keeps coming back',
           'ron-weasley: Patient with a broken leg',
-          'remus-lupin: Teacher who knows the cure',
+          'remus-lupin: Teacher who gives the right cure',
           'hermione-granger: Patient',
         ],
       ],
@@ -4918,7 +4916,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
           'fred-weasley: Patient with a beard',
           'harry-potter: Patient who keeps coming back',
           'ron-weasley: Patient with a broken leg',
-          'remus-lupin: Teacher who knows the cure',
+          'remus-lupin: Teacher who gives the right cure',
         ],
       ],
     ],
@@ -5056,7 +5054,7 @@ export const FOURTH_RETURNING_CARD_PAGES: Pages = {
         [
           'stebbins: Boy she is with at the ball',
           'severus-snape: Teacher who punishes her',
-          'gilderoy-lockhart: Teacher who runs the Duelling Club',
+          'gilderoy-lockhart: Teacher who opens the Duelling Club',
         ],
       ],
     ],
