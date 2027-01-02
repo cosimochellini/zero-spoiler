@@ -3,6 +3,7 @@ import type { LocalizedText, Timeline } from '~/data/types'
 import { orderOfThePhoenixHogwarts } from './order-of-the-phoenix-hogwarts'
 import { orderOfThePhoenixLast } from './order-of-the-phoenix-last'
 import { orderOfThePhoenixMinistry } from './order-of-the-phoenix-ministry'
+import { orderOfThePhoenixOmitted } from './order-of-the-phoenix-omitted'
 import { orderOfThePhoenixOrder } from './order-of-the-phoenix-order'
 import { orderOfThePhoenixPortraits } from './order-of-the-phoenix-portraits'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
@@ -141,6 +142,7 @@ export const orderOfThePhoenix: PotterSaga = {
     ...orderOfThePhoenixMinistry.entries,
     ...orderOfThePhoenixHogwarts.entries,
     ...orderOfThePhoenixLast.entries,
+    ...orderOfThePhoenixOmitted.entries,
   ],
   dossiers: {
     'nymphadora-tonks': {
@@ -381,5 +383,6 @@ export const orderOfThePhoenix: PotterSaga = {
     ...orderOfThePhoenixMinistry.dossiers,
     ...orderOfThePhoenixHogwarts.dossiers,
     ...orderOfThePhoenixLast.dossiers,
+    ...orderOfThePhoenixOmitted.dossiers,
   },
 }

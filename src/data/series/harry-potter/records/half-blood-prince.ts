@@ -1,3 +1,4 @@
+import { halfBloodPrinceMinistry } from './half-blood-prince-ministry'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -93,6 +94,7 @@ export const halfBloodPrince: PotterSaga = {
       },
       visual: { art: 'fenrir-greyback', tint: 'vermilion' },
     },
+    ...halfBloodPrinceMinistry.entries,
   ],
   dossiers: {
     'horace-slughorn': {
@@ -288,5 +290,6 @@ export const halfBloodPrince: PotterSaga = {
       },
       status: [{ ...NOT_SHOWN, chapter: 134, film: 6, value: 'alive' }],
     },
+    ...halfBloodPrinceMinistry.dossiers,
   },
 }

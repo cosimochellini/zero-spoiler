@@ -46,8 +46,8 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
           it: 'Una parente dei Dursley.',
         },
         visual: { art: 'aunt-marge', tint: 'magenta' },
-        // “Aunt” and “Zia” are ordinary words: Petunia is an aunt too.
-        shortNames: { drop: ['Aunt', 'Zia'] },
+        // “Aunt” is an ordinary word: Petunia is an aunt too.
+        shortNames: { drop: ['Aunt'] },
       },
       // Books: Hagrid calls him by name at the bar. Films: in the cast of the first one. Show: in the cast of episode 1; it waits for the pub, in episode 2.
       {
