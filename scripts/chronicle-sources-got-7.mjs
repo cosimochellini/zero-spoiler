@@ -59,6 +59,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing, On Dragonstone and On the Narrow Sea synopses (GOT707): Daenerys’s entrance on Drogon with Rhaegal overhead, the Hound’s wight, Jon destroying it with fire and dragonglass, her count of at least 100,000, Cersei storming out after Jon declares for Daenerys, Tyrion going to Cersei, Jon questioning her infertility (only Mirri Maz Duur’s word), Cersei’s return and promise of the Lannister army; Jorah’s suggestion that she fly, her choice to sail with Jon, and Jon entering her cabin. Jon’s parentage, told at Winterfell in the same episode, stays out. Chapter 344 only orders it; her role step at 67 says she is bound for Winterfell with Jon.',
     },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Winterfell synopsis (GOT801) and the Daenerys Targaryen page, season 8: the suspicious townsfolk, the two dragons overhead and her smile, the tense greeting with Sansa, Sansa’s question in the great hall about feeding the armies and the dragons, the Dothraki report that the dragons eat little, the ride on Drogon with Jon on Rhaegal, the waterfall and the kiss, the library with Jorah: thanks for the cure of his greyscale, the name Tarly, the executions of Randyll and Dickon, Sam leaving in tears. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the episode page (GOT802), all four synopses, and the Daenerys Targaryen page, season 8: her suspicion of Jaime and of Tyrion, Brienne vouching, Jon’s advice, the sword returned; her threat to find another Hand; Jorah’s advice on Tyrion and on Sansa; the talk with Sansa (love for Jon, the laugh, the question of the North, Wolkan’s interruption); Tyrion ordered to the crypts at the council; Lyanna Stark’s statue, Rhaegar and Lyanna wed in love, Jon her son; her realisation that his claim is stronger; the horn. Chapter 344 only orders it.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -94,6 +103,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing and On the Narrow Sea synopses (GOT707): sailing past Euron’s fleet, Bronn and Podrick greeted, Tyrion and Jon on the million people who would join the army of the dead, Jon’s declaration for Daenerys ending the truce, Tyrion’s advice to lie a little, his visit to Cersei escorted by Gregor, his dare that she have Gregor kill him, his service to Daenerys to curb her excesses, the realisation that Cersei is pregnant, Cersei’s agreement that the Lannister army will march north; Tyrion seeing Jon enter Daenerys’s cabin and walking away. Cersei’s later words to Jaime stay out: Tyrion does not hear them. Chapter 344 only orders it.',
     },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Winterfell synopsis (GOT801) and the Tyrion Lannister and Varys pages, season 8: the litter with Varys and the jokes about eunuchs before the silent northerners; his defence of Jon in the great hall and the lords’ renewed objections at the Lannister army; the talk with Sansa in the courtyard, the first since Joffrey’s wedding, and her reproach over trusting Cersei; watching Jon and Daenerys with Varys and Davos and the talk of a marriage-alliance. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the episode page (GOT802), all four synopses, and the Tyrion Lannister page, season 8: his attempt to step in at the trial, Daenerys stopping him and threatening to find another Hand, his joke to Jorah and Varys; the walk with Jaime and the pregnancy that was no lie; the trench signal overruled, the crypts for his safety, the chair beside Bran; the fireside with Jaime, Brienne, Podrick, Davos and Tormund, the knighting, the wine gone and his request for a song. Chapter 344 only orders it.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -120,6 +138,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707): Varys in the party (Tyrion, Varys, Missandei, Jon, Davos) that nervously sails past Euron’s fleet, Daenerys’s court at the Dragonpit, the wight shown to Cersei, her exit after Jon declares for Daenerys, Tyrion’s visit, and her return with the promise that the Lannister army will march north. Chapter 344 only orders it.',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Varys page, season 8 (GOT801): the litter through the winter town, Tyrion’s jokes about his castration and Varys’s answer about Tyrion’s own hatred of jokes about dwarfs; with Tyrion and Davos watching Jon and Daenerys inspect the defences, the marriage-alliance, and his remark that the decision does not lie with the older men; the At Winterfell synopsis of the episode page for the scene of the three. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Varys page, season 8 (GOT802): silent at Jaime’s trial in the great hall, following Daenerys out, stopping at Tyrion’s remark that Jorah or Varys might replace him as Hand, and nodding at the council when Daenerys keeps Tyrion in the crypts; the The dragon and the lion synopsis of the episode page for the exit and the remark. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -148,6 +175,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707): Missandei in the party that sails past Euron’s fleet, Grey Worm and the Unsullied in formation outside the walls, Daenerys’s court at the Dragonpit, the Hound’s wight, Cersei’s exit after Jon declares for Daenerys, Tyrion’s visit and her return with the promise of the Lannister army. Chapter 344 only orders it.',
     },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Missandei page, season 8 (GOT801): riding beside Grey Worm through the winter town, the wary northerners, the looks of distrust at the two of them, and the comforting look they share before reaching Winterfell; the At Winterfell synopsis for the army of Unsullied and Dothraki and the wary townsfolk. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Missandei page, season 8 (GOT802): the two northern girls running away, Grey Worm’s question about growing old there once Daenerys has the throne, her wish to see Naath again, his promise; the The princess and the queen and Night gathers synopses of the episode page for the prejudice and the goodbye kiss. Chapter 344 only orders it.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -170,6 +206,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing and On Dragonstone synopses (GOT707): a grim-faced Grey Worm leading the Unsullied in tight formation outside the walls, the Dothraki riding past while the Unsullied do not blink, Jaime and Bronn on the walls, Cersei’s promise at the Dragonpit, and the plan on Dragonstone for Jon and the Unsullied to cross by ship and meet the Dothraki at White Harbor. Chapter 344 only orders it.',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Grey Worm page, season 8 (GOT801): riding beside Missandei at the head of the Unsullied through the winter town, the suspicious and judgemental looks of the northerners at the two of them, and the comforting look before Winterfell; the At Winterfell synopsis for the wary townsfolk. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the The dragon and the lion, The princess and the queen and Night gathers synopses (GOT802) and the Grey Worm page, season 8: the sword returned to Jaime, the prejudice Missandei meets, no place for them in Westeros, her wish to see Naath again, his promise with the Unsullied to protect the Naathi, the kiss before he leads the Unsullied outside the gates. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -217,6 +262,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707): Davos in the party that sails past Euron’s fleet, Jon, Davos and Brienne representing the North at the Dragonpit, the Hound slicing the wight in half and cutting off its hand, Jon burning the hand with a torch provided by Davos, Cersei’s exit after Jon declares for Daenerys, Tyrion’s visit and her return with the promise of the Lannister army. Chapter 344 only orders it.',
     },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Davos Seaworth page, season 8 (GOT801): his return with Jon and Daenerys, the Karstarks’ arrival watched with Tyrion and Varys, his warning that she must earn the loyalty of northerners and wildlings, his suggestion of a marriage between Jon and Daenerys for peace; the At Winterfell synopsis of the episode page for the three watching the pair and the marriage-alliance. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Davos Seaworth page, season 8 (GOT802): the preparations, the food served to the gathered people, the girl who wants to fight, Davos and Gilly persuading her to defend the crypt (Teela page: her name is only in the subtitles, so she stays unnamed), the trench signal at the council, the hearth with Tyrion, Jaime, Brienne, Tormund and Podrick, the knighting, his refusal to sing; the Night gathers synopsis for the council and the fireside. Chapter 344 only orders it.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -251,6 +305,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing, On Dragonstone and On the Narrow Sea synopses (GOT707): the wight charging Cersei, Jon demonstrating fire and dragonglass, Cersei’s truce on condition that Jon stay out of her conflict with Daenerys, his answer that he cannot serve two queens and has declared for Daenerys, Cersei storming out, Tyrion’s advice to lie a little and Jon’s refusal, Cersei’s return and promise, Jon and Theon (both a Greyjoy and a Stark, forgiving what is his to forgive), and Jon entering Daenerys’s cabin. Jon’s parentage, told at Winterfell in the same episode, stays out. Chapter 344 only orders it.',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Winterfell synopsis of the episode page (GOT801) and the Jon Snow page, season 8: the march through the winter town, Bran kissed on the forehead, Sansa embraced, Daenerys introduced to her; Lyanna Mormont’s anger in the great hall at his bending the knee and his reply that the North needs allies; Arya in the godswood, Needle and Longclaw; the flight on Rhaegal and the waterfall; Sansa’s news of Glover staying at Deepwood Motte and her question about love; Sam in the crypts: Lyanna Stark and Rhaegar his parents, the throne his, Jon’s disbelief that Eddard lied. Chapter 344 only orders it; his role step at 68 drops the crown.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the episode page (GOT802) and the Jon Snow page, season 8: Daenerys asking his advice at Jaime’s trial, his answer, his avoiding her; the horn, Tormund’s tackle, Edd and Beric, Last Hearth fallen, the dead before daybreak; the council: the Night King as target, Bran as bait in the godswood, the dragons held back to spring the trap; the crypts, Lyanna’s statue, Daenerys on Rhaegar’s rape of Lyanna, his answer that they loved each other and wed, and that he is their son. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -310,6 +373,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the King’s Landing synopsis (GOT707): Jaime and Bronn on the walls watching the Unsullied and the Dothraki; at the Dragonpit Jaime ordering Euron to sit down, his horror at the wight, Cersei storming out and Brienne begging him to reconsider; Jaime meeting Tyrion on his way to Cersei, unable to convince her, wishing him luck; Cersei’s agreement to march north, then in the map room her revelation that Euron has gone for the Golden Company, Jaime’s resolve to honour the pledge, Gregor blocking his way, no order given, and Jaime riding out of the city as snow begins to fall. No book tells the season, so 344 orders it.',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Winterfell synopsis (GOT801) and the Jaime Lannister page, season 8: the journey north from King’s Landing, his promise to fight the White Walkers though Cersei abandons the North, hitching his horse, lowering his hood, the young man in the wheelchair watching him, his recognition of Bran, whom he threw from the tower, and his shock. Chapter 344 only orders it; his role step at 68 tells the same.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: The dragon and the lion, Reunions and Night gathers synopses of the episode page (GOT802), and the Jaime Lannister page, season 8: Cersei’s lie, the Golden Company and Euron’s fleet, no apology, the promise kept, Brienne’s testimony, Sansa’s consent, Jon’s advice, Grey Worm returning his sword; the apology to Bran in the godswood and Bran’s lack of anger; his request to serve under Brienne; the knighting by the fire. Chapter 344 only orders it; his role step at 69 tells the same.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -403,6 +475,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the At Winterfell synopsis (GOT707): Petyr telling Sansa to ask herself Arya’s worst possible motive, Arya brought to the great hall before Stark and Arryn men, Sansa’s charges against Petyr (Lysa’s murder, his use of Lysa to murder Jon Arryn, the betrayal of Eddard), Bran recalling Petyr’s words with the knife at Ned’s throat, Royce refusing to take Petyr to safety, Petyr pleading on his knees, Sansa sentencing him, Arya slitting his throat with the Valyrian steel dagger; on the battlements their father’s saying about lone wolves and the pack. Petyr’s death is his status step at 67. Jon’s parentage, told at Winterfell in the same episode, stays out. No book tells the season, so 344 orders it.',
     },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Winterfell synopsis (GOT801) and the Sansa Stark page, season 8: the ramparts and the dragons, the greeting in the courtyard, the civil but tense welcome of Daenerys, her question in the great hall about the stores and two full-grown dragons, the talk with Tyrion in the courtyard (Joffrey’s wedding, the folly of trusting Cersei, once the cleverest man she knew), the evening with Jon: Glover at Deepwood Motte, her shared anger, the question of love or the North. Chapter 344 only orders it; her role step at 68 makes her Lady of Winterfell.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the episode page (GOT802) and the Sansa Stark page, season 8: her stand with Daenerys against Jaime, Brienne’s testimony, her consent given without the queen’s approval; Royce and the gates in the library; the private talk with Daenerys: trust in Brienne, Tyrion’s decency, her fear that love leaves Jon open to manipulation, Daenerys’s love for Jon, the laugh, the question of the North; Wolkan and Theon, the embrace, the meal with Theon in the courtyard. Chapter 344 only orders it.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -435,6 +516,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the At Winterfell synopsis (GOT707): Arya brought to the great hall, Sansa turning to Petyr with the charges, Bran using the Sight, Petyr pleading, Sansa’s sentence and Arya slitting his throat with the Valyrian steel dagger; the Petyr Baelish and Arya Stark pages (season 7) for Arya reminding him that he told their mother the dagger was Tyrion’s; on the battlements Arya telling Sansa she could not have survived what Sansa did, Sansa calling her the strongest person she knows, and their father’s saying about lone wolves and the pack. Petyr’s death is his status step at 67. No book tells the season, so 344 orders it.',
     },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Winterfell synopsis (GOT801) and the Arya Stark page, season 8: the winter town, her smile at Jon, her worry at the Hound, her awe at the dragons; the godswood: sneaking up on Jon, the embrace, Needle and Longclaw (too heavy), her defence of Sansa and her reminder that he is family; the forge: Gendry’s dragonglass axe for the Hound, the gruff exchange, the Hound leaving on good terms; her request for a weapon of her own design (the Gendry Baratheon page: the drawing). Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Reunions and Night gathers synopses (GOT802) and the Arya Stark page, season 8: her demand for the weapon, the question about the dead, Gendry’s warning, the three dragonglass daggers in a tight group; her question at the council about dragonfire and the Night King; the Hound and Beric on the walls and her leaving; archery practice, the quarterstaff with dragonglass blades, Melisandre and the leeches, Robert’s bastard, her wish to know love before dying, the kiss and the night. Chapter 344 only orders it.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -461,6 +551,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the At Winterfell synopsis (GOT707): Sansa and Bran seated at the great table, Arya brought in, the charges turned on Petyr, Bran recalling Petyr’s words as he held the knife to Ned’s throat, Sansa’s sentence and Arya slitting Petyr’s throat. Bran’s talk with Sam and the vision of the wedding, in the same episode, stay out: Jon’s parentage is told in no season-7 story. No book tells the season, so 344 orders it.',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Winterfell synopsis (GOT801) and the Bran Stark and Samwell Tarly pages, season 8: Jon rushing to him and kissing his forehead, his interruption of Sansa and Daenerys (no time; the Night King has Viserion; the Wall breached), his word to Sam in the courtyard that Sam must tell Jon of his parents because Jon trusts him most, his wait for an old friend, and the hooded rider who is Jaime, shocked to see him. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the episode page (GOT802) and the Bran Stark page, season 8: his one line at the trial (quoted from the synopsis), Jaime’s apology in the godswood, Bran not angry and no longer Brandon Stark; at the council, the Night King’s aim to erase the memory of men, held by the Three-Eyed Raven, the mark that lets the Night King track him, Bran as bait in the godswood, Theon’s pledge to guard him; Tyrion pulling up a chair beside him afterwards. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -515,6 +614,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707): Podrick arrived earlier with Brienne, Brienne and Sandor agreeing that they fought only to protect Arya and her answer that Arya needs no looking out for, only whoever stands in her way; Brienne among those representing the North; Cersei storming out, Brienne begging Jaime to reconsider since this goes beyond houses, honour and thrones, and Jaime walking away, not knowing what he could say to his sister. The Brienne of Tarth page (season 7) has her stand with Jon’s party. No book tells the season, so 344 orders it.',
     },
+    // Winterfell before the battle (#2771).
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the The dragon and the lion, Reunions and Night gathers synopses (GOT802) and the Brienne of Tarth page, season 8: her testimony (the hand lost defending her from Locke and the Bolton men, the armour and the mission for her mother’s sake), Sansa won over; Podrick’s training, Jaime’s request to serve under her command and her acceptance; the fireside, tradition, Jaime on any knight making a knight, the kneeling, the knighting and her tearful smile. Locke has no record, so he stays unnamed. Chapter 344 only orders it; her role step at 69 makes her a knight.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -533,6 +637,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707): Podrick arrived earlier with Brienne, Tyrion and Bronn greeting him, and Pod going off with Bronn; the Podrick Payne page (season 7) for his being glad to see his former lord again, not attending the discussions, and leaving with Bronn with Brienne’s approval. No book tells the season, so 344 orders it.',
+    },
+    // Winterfell before the battle (#2771).
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Podrick Payne page, season 8 (GOT802): sparring outside the walls with Brienne observing (improved, much still to learn), the room with Tormund, Davos, Brienne and the Lannister brothers, the knighting witnessed, his song when the wine is gone; the Brienne of Tarth page for the half cup and Tyrion’s full one; the Night gathers synopsis for his smile and nod to Brienne and his soft singing at Tyrion’s request. The song’s subject has no record, so it stays unnamed. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -555,6 +664,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_61,
       note: 'Show: the At the Wall synopsis (GOT701): Acting Lord Commander Eddison Tollett and several armed black brothers greeting Bran and Meera at the gate beneath Castle Black, Edd asking if they are wildlings and for proof, Bran recognising him from the Fist of the First Men and Hardhome and observing that he has seen the army of the dead, and Edd bringing them inside, glancing nervously at the lands beyond the Wall. Bran’s 61 relationship card names Edd the acting Lord Commander. No book tells the season, so 344 orders it.',
     },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Last Hearth synopsis (GOT801) and the Eddison Tollett page, season 8: Edd following Jon’s message and leading Castle Black’s garrison to Winterfell, the near fight with Tormund, Beric and the Eastwatch survivors, the blue eyes (Tormund page), Ned Umber’s body in the hall, the horses to outpace the slow wights, Ned rising and Beric burning him. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Eddison Tollett page, season 8 (GOT802): the arrival, the warm welcome from Sam and Jon, his news of Tormund and Beric at Last Hearth and of the dead within hours; on the walls with Jon and Sam, his joke about Sam’s White Walker and woman as a sign of the end, the fallen brothers, and the last survivor burning the others; the Reunions synopsis of the episode page for the arrival. Chapter 344 only orders it.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -569,6 +687,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '62:344': {
       source: EPISODE_62,
       note: 'Show: the At Winterfell synopsis (GOT702): Jon announcing to the lords that he will sail to Dragonstone to meet Daenerys, Lyanna urging the King in the North to stay at home, Jon’s answer that the fight against the White Walkers needs Daenerys’s aid if the North is to be saved, and Sansa left to rule. The Lyanna Mormont page (season 7) has her say that with winter here the North needs its king. No book tells the season, so 344 orders it.',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Winterfell synopsis (GOT801) and the Lyanna Mormont page, season 8: her distrustful look at Daenerys in the courtyard; in the great hall her anger, for many lords, at Jon bending the knee after they named him King in the North, her questioning of what he is now, Jon’s answer that he promised to protect the North and needs allies, and her sitting down. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Night gathers synopsis (GOT802) and the Lyanna Mormont page, season 8: the argument with Jorah in the courtyard, his plea that she stay in the crypts with the women and children as the future of House Mormont, her refusal and wish to fight, his yielding, her good-luck wish and her leading her men away. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -592,6 +719,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the At Winterfell synopsis (GOT707): Royce among the lords in the great hall lined with Stark and Arryn men, Sansa’s charges against Petyr, the murder of Lysa first among them, Petyr demanding that Lord Royce take him, the Lord Protector of the Vale, to safety, Royce’s “I think not”, Petyr on his knees, Sansa’s sentence, Arya slitting his throat, and the Vale and northern men watching. The Yohn Royce page (season 7) has him watch the execution. No book tells the season, so 344 orders it.',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Yohn Royce page, season 8 (GOT801): present in the courtyard at Jon’s return, in the great hall giving Daenerys an icy, judgemental look with Lyanna Mormont, and greeting the young Karstark lady when her house arrives, with an offer to show her to her rooms. The lady is left unnamed: her record is the books’ alone. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Yohn Royce page, season 8 (GOT802): at Jaime’s trial among the northern lords, his advice to Sansa to seal the gates once the infantry are out on the field, her wish to keep them open for refugees, his bow and hostile look at Daenerys as he leaves, the war council; The princess and the queen synopsis of the episode page for the library scene. Chapter 344 only orders it.',
     },
   },
   'robett-glover': {
@@ -633,11 +769,21 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_66,
       note: 'Show: the At Winterfell synopsis (GOT706): the following morning Wolkan informing Sansa of a letter from Cersei, Sansa sending Brienne as her representative, Brienne’s warning about Petyr and Sansa’s insistence that she can take care of herself. Brienne’s role step at 66 sends her to King’s Landing. No book tells the season, so 344 orders it.',
     },
+    // Winterfell before the battle (#2771).
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the The princess and the queen synopsis (GOT802) and the Wolkan page, season 8: his interruption of Daenerys and Sansa after her question about the North, the news that Theon has arrived, Theon in the great hall and Sansa’s embrace. Chapter 344 only orders it.',
+    },
   },
   'ned-umber': {
     '61:344': {
       source: EPISODE_61,
       note: 'Show: the At Winterfell synopsis (GOT701): the council, the Umbers and Karstarks who fought alongside the Boltons, Sansa’s proposal, Jon refusing to punish children for their fathers’ crimes, Ned Umber and Alys Karstark (left unnamed: her record is the books’, and her name is said in narration only) summoned, terrified, asked to reaffirm their loyalty and kneeling. The Ned Umber page (season 7) for Sansa suggesting Last Hearth go to an ally of Jon, his fear, the two swearing fealty, and his keeping Last Hearth. His record opens at 61. No book tells the season, so 344 orders it.',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Ned Umber page, season 8 (GOT801): among the lords at the arrival, in the great hall sent by Sansa back to Last Hearth (nearest the breach) to gather his people, his awkward request for horses and wagons, granted; found pinned in a spiral of limbs with a knife in his hand, rising as a wight at Tormund, destroyed by Beric’s flaming sword; the At Last Hearth synopsis of the episode page for the discovery. Chapter 344 only orders it; his status step at 68 makes him deceased.',
     },
   },
   // Oldtown and the Citadel (#2768).
@@ -662,6 +808,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the Winterfell synopsis (GOT707) and the Samwell Tarly page, season 7: Sam and Gilly arriving at Winterfell, Sam calling on Bran on hearing he is back, their meeting at the Nightfort years earlier (the Samwell Tarly page: years before, Sam got Bran and the Reeds through the Wall), Bran glad but surprised to see him, Sam wanting to be of use to Jon in the fight with the Night King. Left out on purpose (#2763): everything Bran and Sam then say about Jon’s parents, the annulment and the vision of the wedding. No book tells the season, so 344 orders it.',
     },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Winterfell synopsis (GOT801) and the Samwell Tarly page, season 8: Daenerys and Jorah in the library, thanks for the greyscale cure, his request for a pardon for the Citadel’s books and the family sword, the executions of Randyll and then Dickon, his tearful exit; Bran in the courtyard saying that Sam must tell Jon; the crypts: Rhaegar and Lyanna as Jon’s parents, Jon the rightful heir, Jon’s refusal to believe Eddard lied. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Samwell Tarly page, season 8 (GOT802): welcoming Edd, Beric and Tormund with Jon, the dead before the next sunrise; his question at the council, volunteering against Jon’s advice; overhearing Jorah and Lyanna Mormont, Heartsbane given to Jorah in honour of Jeor, more a father to him than his own; the Night gathers synopsis for the council, the sword and the bed with Gilly and little Sam. Chapter 344 only orders it.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -676,6 +831,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '65:344': {
       source: EPISODE_65,
       note: 'Show: the Oldtown synopsis (GOT705) and the Gilly page, season 7: Gilly reading the High Septon’s diary aloud, proudly giving the facts it records (the steps of the Citadel, the windows of the Great Sept of Baelor), the annulment for a prince so that he could marry again in Dorne, Sam too frustrated with the maesters to pay attention; Gilly and her son waiting in a wagon in the Citadel’s courtyard, her question whether he is sure he wants to give up his studies, and the ride into the night. Left out on purpose (#2763, Jon’s parentage is not told in season 7): the prince’s name (“Prince Ragger”, the card giSam65 quotes it) and any word on the bride; the High Septon’s name, Maynard, which is also a One Piece record’s name. No book tells the season, so 344 orders it.',
+    },
+    // Winterfell before the battle (#2771).
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Gilly page, season 8 (GOT802): the food stalls for the northerners seeking sanctuary, the girl who wants to fight rather than go to the crypts, Gilly’s praise and her point that the crypts need protectors, the girl agreeing; lying with Sam and her little boy while they wait for the dead; the Davos Seaworth page for the girl speaking to Davos. The girl is named only in subtitles (Teela page), so she stays unnamed. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -708,6 +868,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the On Dragonstone synopsis (GOT707), with the Season 7 section of the Jorah Mormont page: Jorah seated beside Daenerys at the Dragonpit and not speaking; at the Painted Table Jorah’s point that the North is not safer for her, anyone remembering Robert’s Rebellion could end her with a single crossbow bolt, his advice to fly to Winterfell, Jon’s case for sailing so the North sees her as an ally, her choice to sail with Jon, and the look Jorah gives her, which she notices and avoids. No book tells it; chapter 344 only orders it (#852).',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Jorah Mormont page, season 8 (GOT801): his arrival with Daenerys’s army, the library visit to thank Sam for the greyscale cure, the Tarly executions, Jorah looking away from Sam’s sorrow, Sam excusing himself, and the irony that Sam saved Jorah while Daenerys killed his family; the At Winterfell synopsis of the episode page for the library scene. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the episode page (GOT802) and the Jorah Mormont page, season 8: Tyrion’s remark after the trial; Jorah vouching for Tyrion (mistakes, learning, her interests at heart, the right choice) and advising her on Sansa; the courtyard argument with Lyanna, the future of House Mormont, his yielding; Heartsbane from Sam and his promise to use it in his father’s memory; riding with the Dothraki scanning the horizon. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -755,6 +924,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing and On Dragonstone synopses (GOT707): Euron threatening to kill Yara unless Theon yields; Theon and Jon after the meeting, torn between Greyjoy and Stark, Ned more a father than Balon, both a Greyjoy and a Stark, forgiveness for what Jon can forgive, Yara once trying to save him; the ironborn, the captain (Harrag, pending, so unnamed) calling him a coward and beating him, Theon rising again, the kick to the groin that does nothing, the captain beaten into submission, the crew accepting him, the wounds washed in the sea. The Theon Greyjoy page (season 7) for his refusal to Euron. His role step at 67 puts him at the head of her men. Jon’s parentage stays out. No book tells the season, so 344 orders it.',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the In King’s Landing synopsis (GOT801) and the Theon Greyjoy page, season 8: the raid on the Silence while Euron is with Cersei, the guards killed with arrows, Yara untied, her headbutt and embrace, the escape; on their ship her plan to retake the Iron Islands with Euron’s loyalists away, as a fallback for Daenerys, and her leave for Theon to fight at Winterfell. Chapter 344 only orders it; his role steps at 68 and 69 tell the same.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the The princess and the queen and Night gathers synopses (GOT802) and the Theon Greyjoy page, season 8: his arrival with ironborn, Yara’s plan to retake the Iron Islands in Daenerys’s name, his plea to fight if Lady Stark will have him, Sansa’s embrace; his pledge at the council to defend Bran in the godswood as atonement for capturing Winterfell; the meal with Sansa in the courtyard. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -848,6 +1026,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707), with the Season 7 section of the Sandor Clegane page: Sandor checking the wight below decks, Brienne telling him Arya no longer needs looking out for (which amuses him), Sandor facing Gregor and promising he still intends to end him, bringing the crate, kicking it over, the wight charging Cersei, Sandor pulling it back on its chain, slicing it in half and cutting off a hand, and Jon using that hand and a torch to show fire stops them. No book tells it; chapter 344 only orders it (#852).',
     },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Sandor Clegane page, season 8 (GOT801): his arrival with the Unsullied army, the dragonglass axe at the forge, his snide remark to Gendry cut off by Arya, her having left him for dead, his recognition of how ruthless she has become and that it is why she lives; the At Winterfell synopsis for the surprise, the exchanged insults and his departure on good terms. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Sandor Clegane page, season 8 (GOT802): drinking alone on the walls, Arya’s question about fighting for a cause, his having fought for her once, Beric’s sermon on the Lord of Light, the threat to throw him off, Arya leaving, the Hound and Beric drinking on; the Night gathers synopsis for the same scene. Chapter 344 only orders it.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -870,6 +1057,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Beric Dondarrion page: Beric remaining at Eastwatch with Tormund, the two atop the Wall seeing the dead leave the Haunted Forest and halt, the Night King arriving on the undead Viserion, blue fire on the scouting platforms and then the Wall, Beric and Tormund running, and the eastern end collapsing into the sea. Their fate after the fall is not told here. No book tells it; chapter 344 only orders it (#852).',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Last Hearth synopsis (GOT801) and the Beric Dondarrion page, season 8: the ride to Last Hearth with Tormund and the Eastwatch survivors, the massacre without corpses, the near attack on Edd’s Night’s Watch men, Ned Umber pinned in a spiral of limbs, his reading of it as the Night King’s message, the plan to reach Winterfell, the wight’s scream and lunge at Tormund, his flaming sword setting the body and the spiral alight. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Reunions and Night gathers synopses (GOT802): the horn, Edd, Beric and the Night’s Watch dismounting, Last Hearth fallen and the dead before daybreak; on the walkway with Arya and the Hound, the sermon on the Lord of Light and the final battle of light and darkness, the Hound’s threat, Arya leaving; the Sandor Clegane page for Beric staying to drink. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -900,6 +1096,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_66,
       note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Gendry Baratheon page: Gendry, who has never seen snow, asking Tormund about life as a wildling, telling Thoros he is still angry about being sold to Melisandre and accepting a drink, taking down wights with his hammer in the ambush, Jon sending him back to Eastwatch as the fastest, the hammer left with Tormund, and Gendry collapsing at Eastwatch’s gates and telling Davos to prepare a raven for Daenerys. No book tells it; chapter 344 only orders it (#852).',
     },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Gendry Baratheon page, season 8 (GOT801): his journey north, the forge, the double-bladed dragonglass axe for the Hound and the Hound’s lack of interest in how hard it was to make, Arya defending him, their banter, the drawing of her weapon and his sceptical agreement; the Arya Stark page for the Valyrian steel dagger and his joke about highborn girls; the At Winterfell synopsis for his being flustered at how she has grown. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Reunions and Night gathers synopses (GOT802) and the Gendry Baratheon page, season 8: the tireless forge work, Arya’s demand and her question about the dead, his warning, the three dragonglass daggers thrown into one spot; the quarterstaff with dragonglass blades delivered at archery practice, Melisandre and the leech ritual, Robert’s bastard, Arya’s wish to know physical love before dying, the night together, Gendry asleep and Arya awake. Chapter 344 only orders it.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -928,6 +1133,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Tormund page: Tormund and Beric reviewing the defences atop the Wall, Tormund not yet used to the height, the dead emerging and halting, his relief, the Night King on the undead Viserion, the blue flame on the Wall, Tormund shouting for all to run, and the eastern end collapsing into the sea. His fate after the fall is not told. No book tells it; chapter 344 only orders it (#852).',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the At Last Hearth synopsis (GOT801) and the Tormund page, season 8: the march from Eastwatch with Beric, the empty castle with blood and no bodies, the near fight with Edd’s Night’s Watch men, Edd mistaking his blue eyes for a wight’s, Ned Umber pinned in the hall within a spiral of limbs, the Night King’s message, the horses combined to outpace the dead, Ned rising and striking at Tormund, Beric’s flaming sword. Chapter 344 only orders it.',
+    },
+    '69:344': {
+      source: EPISODE_69,
+      note: 'Show: the Tormund page, season 8 (GOT802): the arrival with Beric and Edd, the joyful greeting of Jon, the dead before tomorrow’s sunrise, dying together at the council; the fireside: his flirting with Brienne, the Giantsbane tale (a giant killed at ten, three months at the giant wife’s breast), his puzzlement that Brienne is no knight and his “ten times over” (quoted), the celebration of her knighting; the Reunions and Night gathers synopses of the episode page. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {
@@ -979,6 +1193,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707), with the Season 7 section of the Drogon page: the parties waiting at the Dragonpit, Cersei demanding to know where her rival is, Daenerys making her entrance on Drogon’s back, a show of force, with Rhaegal flying overhead, and her joining the meeting with Cersei and Jon. No book tells it; chapter 344 only orders it (#852).',
     },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Drogon page, season 8 (GOT801): flying over the winter town and the castle with Rhaegal, the northerners shocked and amazed, the cold and his poor appetite, Daenerys’s ride on him with Jon on Rhaegal, the waterfall and his glare at Jon; the Daenerys Targaryen page for the pit outside the walls and the snowy landscape. Chapter 344 only orders it.',
+    },
     // The Long Night (#2772).
     '70:344': {
       source: EPISODE_70,
@@ -1012,6 +1231,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707), with the Season 7 section of the Rhaegal page: Daenerys arriving at the Dragonpit on Drogon with Rhaegal circling overhead, and Cersei spotting that Viserion is missing and guessing he has come to harm, dismissing Jaime’s idea that he is with the fleet. No book tells it; chapter 344 only orders it (#852).',
+    },
+    // Winterfell before the battle (#2771).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Rhaegal page, season 8 (GOT801): over the winter town and the castle with Drogon, the cold and the poor appetite, Daenerys inviting Jon to ride him, Jon nearly falling as he follows Drogon through icy ravines and sheer drops, obeying when Jon turns towards a waterfall, both dragons staring at the kiss. Chapter 344 only orders it.',
     },
     // The Long Night (#2772).
     '70:344': {

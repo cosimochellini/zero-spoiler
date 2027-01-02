@@ -326,6 +326,15 @@ export const season2Chronicles = {
         en: 'At the Dragonpit of King’s Landing everyone waits for [[daenerys-targaryen|Daenerys]], and [[cersei-lannister|Cersei]] asks where the other queen has got to. Daenerys comes last, riding Drogon as a show of strength, while [[rhaegal|Rhaegal]] circles above them. Drogon lands among the ruins of the pit, and Daenerys climbs down to take her place at the meeting with Cersei and [[jon-snow|Jon]].',
       },
     ),
+    // Winterfell before the battle (#2771).
+    onScreen(
+      [68, 344],
+      { it: 'Sopra il borgo', en: 'Above the winter town' },
+      {
+        it: 'Drogon sorvola il borgo e Grande Inverno con [[rhaegal|Rhaegal]], spaventando e stupendo la gente del Nord. Il freddo del Nord pesa su entrambi i draghi, che mangiano meno del solito. [[daenerys-targaryen|Daenerys]] li raggiunge fuori dalle mura e sale su Drogon, mentre [[jon-snow|Jon]] monta Rhaegal. I draghi li portano sopra valli e montagne innevate fino a una cascata, e quando lì Daenerys e Jon si baciano, Drogon fissa Jon con ostilità.',
+        en: 'Drogon flies over the winter town and Winterfell with [[rhaegal|Rhaegal]], frightening and amazing the northerners below. The cold of the North troubles both dragons, and they are eating less than they should. [[daenerys-targaryen|Daenerys]] comes out to them beyond the walls and mounts Drogon, while [[jon-snow|Jon]] climbs onto Rhaegal. The dragons carry them over snowy valleys and mountains to a waterfall, and when Daenerys and Jon kiss there, Drogon glares at Jon.',
+      },
+    ),
     // The Long Night (#2772).
     onScreen(
       [70, 344],
@@ -449,6 +458,15 @@ export const season2Chronicles = {
       {
         it: 'Rhaegal vola ad Approdo del Re con [[daenerys-targaryen|Daenerys]], che arriva all’incontro della Fossa del Drago in groppa a [[drogon|Drogon]]. Rhaegal volteggia sopra la fossa mentre Drogon atterra. Vedendo soltanto due draghi, [[cersei-lannister|Cersei]] capisce che al terzo è successo qualcosa, e quando [[jaime-lannister|Jaime]] ipotizza che il terzo drago sia a guardia della flotta, Cersei respinge l’idea.',
         en: 'Rhaegal flies to King’s Landing with [[daenerys-targaryen|Daenerys]], who comes to the meeting at the Dragonpit riding [[drogon|Drogon]]. Rhaegal circles above the pit while Drogon lands. Seeing only two dragons, [[cersei-lannister|Cersei]] works out that something has happened to the third, and when [[jaime-lannister|Jaime]] suggests that the third dragon may be guarding the fleet, Cersei dismisses the idea.',
+      },
+    ),
+    // Winterfell before the battle (#2771).
+    onScreen(
+      [68, 344],
+      { it: 'Un nuovo cavaliere', en: 'A new rider' },
+      {
+        it: 'Rhaegal sorvola il borgo e Grande Inverno accanto a [[drogon|Drogon]]. Come il fratello, nel freddo del Nord mangia poco. Quando [[daenerys-targaryen|Daenerys]] porta fuori i draghi, invita [[jon-snow|Jon]] a montare Rhaegal, e il drago si lascia cavalcare. Jon rischia più volte di cadere mentre Rhaegal segue Drogon tra gole ghiacciate e strapiombi, ma il drago obbedisce quando Jon lo guida giù verso una cascata. Lì entrambi i draghi fissano Jon e Daenerys mentre si baciano.',
+        en: 'Rhaegal flies over the winter town and Winterfell beside [[drogon|Drogon]]. Like his brother, he is eating little in the northern cold. When [[daenerys-targaryen|Daenerys]] takes the dragons out, she invites [[jon-snow|Jon]] to ride Rhaegal, and the dragon lets Jon climb on. Jon nearly falls more than once while Rhaegal trails Drogon through frozen gorges and over sheer drops, but the dragon obeys when Jon turns him down towards a waterfall. There both dragons stare at Jon and Daenerys as they kiss.',
       },
     ),
     // The Long Night (#2772).
@@ -1636,6 +1654,23 @@ export const season2Chronicles = {
         en: 'Davos sails into King’s Landing with [[jon-snow|Jon]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] and [[missandei|Missandei]], past [[euron-greyjoy|Euron]]’s fleet. At the Dragonpit he stands for the North with Jon and [[brienne-of-tarth|Brienne]]. When [[sandor-clegane|the Hound]] cuts the wight in half, Davos hands Jon the torch with which he burns its severed hand. [[cersei-lannister|Cersei]] walks out when Jon says he has pledged himself to [[daenerys-targaryen|Daenerys]], then comes back after Tyrion talks with her, and promises her army against the dead.',
       },
     ),
+    // Winterfell before the battle (#2771).
+    onScreen(
+      [68, 344],
+      { it: 'Un matrimonio per la regina', en: 'A match for the queen' },
+      {
+        it: 'Davos arriva a Grande Inverno con [[jon-snow|Jon]] e [[daenerys-targaryen|Daenerys]]. Accanto a [[tyrion-lannister|Tyrion]] e [[varys|Varys]] guarda arrivare i Karstark, e avverte i due che la regina dovrà guadagnarsi la fedeltà sia della gente del Nord sia del popolo libero. Quando Jon e Daenerys passano insieme lungo le difese, Davos propone un rimedio: un matrimonio tra loro, che potrebbe portare la pace nei regni. Tyrion e Varys convengono che un’unione simile rafforzerebbe l’alleanza.',
+        en: 'Davos comes north to Winterfell with [[jon-snow|Jon]] and [[daenerys-targaryen|Daenerys]]. From beside [[tyrion-lannister|Tyrion]] and [[varys|Varys]] he watches the Karstarks ride in, and warns the two men that the queen will have to earn the loyalty of the northerners and the free folk alike. When Jon and Daenerys pass along the defences together, Davos offers a remedy: a marriage between the two, which could bring peace to the kingdoms. Tyrion and Varys agree that such a match would strengthen the alliance.',
+      },
+    ),
+    onScreen(
+      [69, 344],
+      { it: 'Il segnale per la trincea', en: 'The signal for the trench' },
+      {
+        it: 'Davos aiuta a preparare Grande Inverno all’assedio e serve da mangiare alla gente che vi trova rifugio. Una bambina gli dice di voler combattere i morti; Davos la osserva a lungo, e insieme a [[gilly|Gilly]] la convince ad aiutare invece a proteggere le cripte. Al consiglio di guerra Davos riceve il compito di dare il segnale per accendere la trincea. Quella notte si unisce a [[tyrion-lannister|Tyrion]], [[jaime-lannister|Jaime]], [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]] davanti al camino per scaldarsi, e dopo di lui arriva [[tormund|Tormund]]. Davos assiste all’investitura di Brienne da parte di Jaime, e rifiuta di cantare, dicendo di essere stonato.',
+        en: 'Davos helps ready Winterfell for the siege and serves food to the people sheltering there. A young girl tells him that she wants to fight the dead; Davos studies her, and he and [[gilly|Gilly]] persuade her to help guard the crypts instead. At the war council Davos is given the task of signalling when the trench must be lit. That night he joins [[tyrion-lannister|Tyrion]], [[jaime-lannister|Jaime]], [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] at the hearth to warm himself, and [[tormund|Tormund]] comes in after him. Davos watches Jaime knight Brienne, and declines to sing, saying that he sings badly.',
+      },
+    ),
     // The Long Night (#2772).
     onScreen(
       [70, 344],
@@ -2351,6 +2386,15 @@ export const season2Chronicles = {
       {
         it: 'Brienne arriva ad Approdo del Re con [[podrick-payne|Podrick]] per l’incontro alla Fossa del Drago. Lungo la strada lei e [[sandor-clegane|Sandor]] riconoscono di essersi battuti solo per proteggere [[arya-stark|Arya]], e Brienne dice a Sandor che ora Arya non ha bisogno di protezione: ne ha bisogno chi le sbarra la strada. All’incontro Brienne sta con il seguito di [[jon-snow|Jon]]. Quando [[cersei-lannister|Cersei]] se ne va infuriata, Brienne implora [[jaime-lannister|Jaime]] di far capire alla sorella che la posta in gioco è più grande delle casate e dei troni. Jaime si allontana, senza sapere che cosa potrebbe dire a Cersei.',
         en: 'Brienne comes to King’s Landing with [[podrick-payne|Podrick]] for the meeting at the Dragonpit. On the way she and [[sandor-clegane|Sandor]] agree that each of them fought only to protect [[arya-stark|Arya]], and Brienne tells Sandor that Arya needs no protecting now: whoever gets in her way does. At the meeting Brienne is on [[jon-snow|Jon]]’s side. When [[cersei-lannister|Cersei]] storms out, Brienne begs [[jaime-lannister|Jaime]] to make his sister see that this is bigger than houses and thrones. Jaime walks away, unsure what he could say to Cersei.',
+      },
+    ),
+    // Winterfell before the battle (#2771).
+    onScreen(
+      [69, 344],
+      { it: 'Ser Brienne', en: 'Ser Brienne' },
+      {
+        it: 'Al processo di [[jaime-lannister|Jaime]] Brienne prende le difese di Jaime: lui ha perso la mano per salvarla dagli uomini dei Bolton, e l’ha armata e mandata a cercare [[sansa-stark|Sansa]] per mantenere il giuramento che Jaime aveva fatto a [[catelyn-stark|Catelyn]]. La sua parola convince Sansa, e Jaime resta. Più tardi, mentre Brienne osserva [[podrick-payne|Podrick]] allenarsi fuori dalle mura, Jaime chiede di servire ai suoi ordini in battaglia, e lei accetta. Quella notte beve davanti al fuoco con i fratelli Lannister, Podrick, [[davos-seaworth|Davos]] e [[tormund|Tormund]], e ammette che la tradizione le ha impedito di diventare cavaliere. Jaime fa notare che un cavaliere può nominarne un altro. Brienne si inginocchia, e Jaime la nomina cavaliere; lei si rialza, sorridendo tra le lacrime.',
+        en: 'At [[jaime-lannister|Jaime]]’s trial Brienne stands up for him: he lost his hand saving her from the Bolton men, and he armed her and sent her to find [[sansa-stark|Sansa]] to keep his oath to [[catelyn-stark|Catelyn]]. Her word wins Sansa over, and Jaime stays. Later, while Brienne watches [[podrick-payne|Podrick]] train outside the walls, Jaime asks to fight under her in the coming battle, and she accepts. That night she drinks by the fire with the Lannister brothers, Podrick, [[davos-seaworth|Davos]] and [[tormund|Tormund]], and admits that tradition has kept her from knighthood. Jaime points out that a knight may make a knight himself. Brienne kneels, and Jaime knights her; she rises, smiling through tears.',
       },
     ),
     // The Long Night (#2772).
@@ -4691,6 +4735,23 @@ export const season2Chronicles = {
         en: 'At the head of the Night’s Watch at Castle Black, Edd goes out with armed brothers to meet two strangers at the gate, and asks whether they are wildlings. [[meera-reed|Meera Reed]] gives her name and [[bran-stark|Bran]]’s, but Edd asks for proof. Bran knows that Edd was at Hardhome, and before that on the Fist of the First Men, and that Edd has seen the army of the dead. So Edd lets them in, with an uneasy look at the lands beyond the Wall.',
       },
     ),
+    // Winterfell before the battle (#2771).
+    onScreen(
+      [68, 344],
+      { it: 'Da Castello Nero verso sud', en: 'South from Castle Black' },
+      {
+        it: 'Come [[jon-snow|Jon]] ha ordinato, Edd sta guidando gli uomini di Castello Nero a sud, verso Grande Inverno. A Ultimo Focolare i suoi confratelli per poco non si scontrano con [[tormund|Tormund]], [[beric-dondarrion|Beric]] e i superstiti del Forte Orientale, e Edd scambia gli occhi azzurri di Tormund per quelli di un non morto, finché Tormund non protesta. Edd mostra loro ciò che ha trovato nella sala: il giovane [[ned-umber|Ned Umber]], morto e inchiodato a un muro. I tre concordano che, mettendo insieme i cavalli, possono arrivare a Grande Inverno prima del lento esercito dei morti. Poi Ned si rialza come non morto, e Beric lo brucia.',
+        en: 'As [[jon-snow|Jon]] has ordered, Edd is leading the men of Castle Black south to Winterfell. At Last Hearth his brothers nearly clash with [[tormund|Tormund]], [[beric-dondarrion|Beric]] and the survivors of Eastwatch, and Edd mistakes Tormund’s blue eyes for a wight’s until Tormund protests. Edd shows them what he has found in the hall: young [[ned-umber|Ned Umber]], dead and pinned to a wall. The three agree that, pooling their horses, they can reach Winterfell before the slow army of the dead. Then Ned rises as a wight, and Beric burns him.',
+      },
+    ),
+    onScreen(
+      [69, 344],
+      { it: 'Tre confratelli sulle mura', en: 'Three brothers on the walls' },
+      {
+        it: 'Edd guida gli uomini dei Guardiani della notte a Grande Inverno insieme a [[tormund|Tormund]] e [[beric-dondarrion|Beric]], e [[samwell-tarly|Sam]] e [[jon-snow|Jon]] lo accolgono con calore. Racconta chi ha incontrato a Ultimo Focolare, e avverte che entro poche ore i morti saranno su Grande Inverno. Più tardi Edd monta la guardia sulle mura con Jon e Sam. Prende in giro Sam, dicendo che l’Estraneo ucciso da Sam e la donna che Sam si è trovato sono segni della fine del mondo, ricorda i confratelli perduti e rammenta agli altri due che chi sopravvivrà più a lungo dovrà bruciare gli altri.',
+        en: 'Edd leads the men of the Night’s Watch into Winterfell with [[tormund|Tormund]] and [[beric-dondarrion|Beric]], and [[samwell-tarly|Sam]] and [[jon-snow|Jon]] greet him warmly. He tells them whom he met at Last Hearth, and that the dead will be upon Winterfell within hours. Later Edd stands watch on the walls with Jon and Sam. He teases Sam that a slain White Walker and a woman of his own are signs of the world’s end, remembers the brothers they have lost, and reminds the other two that whoever lives longest will have to burn the rest.',
+      },
+    ),
     // The Long Night (#2772).
     onScreen(
       [70, 344],
@@ -5036,6 +5097,15 @@ export const season2Chronicles = {
       {
         it: 'Di notte, a Vecchia Città, Gilly legge ad alta voce il diario di un Alto Septon del passato, un diario che [[samwell-tarly|Sam]] deve copiare. Legge con orgoglio i piccoli fatti che vi sono annotati, come il numero dei gradini della Cittadella e quello delle finestre del Grande Tempio di Baelor. Poi legge di un principe il cui matrimonio l’Alto Septon annullò perché il principe potesse risposarsi a Dorne, ma Sam è troppo arrabbiato con i maestri per ascoltare Gilly. Più tardi Gilly aspetta con il figlio su un carro nel cortile della Cittadella. Chiede a Sam se è sicuro di voler rinunciare agli studi, e partono insieme nella notte.',
         en: 'At night in Oldtown, Gilly reads aloud from a past High Septon’s diary, which [[samwell-tarly|Sam]] must copy. She proudly reads out the small facts it keeps, such as the Citadel’s steps and the Great Sept of Baelor’s windows, each one counted. Then she reads of a prince whose marriage the High Septon annulled so that the prince could wed again in Dorne, but Sam is too angry with the maesters to listen to Gilly. Later Gilly waits with her son in a wagon in the Citadel’s courtyard. She asks Sam whether he is sure he wants to give up his studies, and they ride off into the night.',
+      },
+    ),
+    // Winterfell before the battle (#2771).
+    onScreen(
+      [69, 344],
+      { it: 'Difensori per le cripte', en: 'Protectors for the crypts' },
+      {
+        it: 'Mentre la gente del Nord si riversa a Grande Inverno in cerca di rifugio, nel cortile vengono allestiti banchi per sfamarla. Una bambina dice a [[davos-seaworth|Davos]] che vuole combattere i morti invece di nascondersi nelle cripte. Gilly loda il suo coraggio, ma le fa notare che anche le cripte avranno bisogno di difensori, e la bambina accetta di scendere con lei. Quella notte Gilly è a letto con [[samwell-tarly|Sam]] e suo figlio, in attesa che arrivino i morti.',
+        en: 'As northerners crowd into Winterfell for shelter, stalls in the courtyard feed them. A little girl tells [[davos-seaworth|Davos]] that she wants to fight the dead rather than hide in the crypts. Gilly praises her courage but points out that the crypts will need protectors too, and the girl agrees to go down there with her. That night Gilly lies in bed with [[samwell-tarly|Sam]] and her son, waiting for the dead to come.',
       },
     ),
     // The Long Night (#2772).

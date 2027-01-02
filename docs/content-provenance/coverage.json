@@ -34,7 +34,6 @@
       "ebrose": "#2763"
     },
     "arcFields": { "season-8:chronicle": "#2763" },
-    "leadsNamed": { "season-8:euron-greyjoy": "#2763" },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
       "factions": "ruling:src/lib/progress/series.ts",

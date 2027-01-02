@@ -288,9 +288,8 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'randyll-tarly',
   ],
   // The eighth stage's cast row (#2631), added with its first record
-  // (#2647). Until #2763 writes season 8's chronicles, each lead is waived in
-  // `coverage.json`'s `leadsNamed`, but Jaime, Cersei, Varys and Tyrion, whom a
-  // chapter-344 story already names.
+  // (#2647). Season 8's Winterfell stories (#2771) name every lead, so none
+  // is waived in `coverage.json`'s `leadsNamed`.
   'season-8': [
     // Winterfell before the battle (#2639): the two claimants to the throne,
     // and the knight on trial and the knight he makes.
