@@ -1,5 +1,6 @@
 import { halfBloodPrinceHogwarts } from './half-blood-prince-hogwarts'
 import { halfBloodPrinceMinistry } from './half-blood-prince-ministry'
+import { halfBloodPrincePast } from './half-blood-prince-past'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -97,6 +98,7 @@ export const halfBloodPrince: PotterSaga = {
     },
     ...halfBloodPrinceMinistry.entries,
     ...halfBloodPrinceHogwarts.entries,
+    ...halfBloodPrincePast.entries,
   ],
   dossiers: {
     'horace-slughorn': {
@@ -294,5 +296,6 @@ export const halfBloodPrince: PotterSaga = {
     },
     ...halfBloodPrinceMinistry.dossiers,
     ...halfBloodPrinceHogwarts.dossiers,
+    ...halfBloodPrincePast.dossiers,
   },
 }

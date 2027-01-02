@@ -90,6 +90,24 @@
       "montgomery-sisters": "#2865",
       "bertram-aubrey": "#2865",
       "merope-gaunt": "#2865",
+      "bob-ogden": "#2865",
+      "morfin-gaunt": "#2865",
+      "cecilia": "#2865",
+      "caractacus-burke": "#2865",
+      "mrs-cole": "#2865",
+      "martha": "#2865",
+      "billy-stubbs": "#2865",
+      "eric-whalley": "#2865",
+      "amy-benson": "#2865",
+      "dennis-bishop": "#2865",
+      "lestrange-riddles-year": "#2865",
+      "avery-riddles-year": "#2865",
+      "hokey": "#2865",
+      "hepzibah-smith": "#2865",
+      "rosier-riddles-circle": "#2865",
+      "mulciber-riddles-circle": "#2865",
+      "eileen-prince": "#2865",
+      "tobias-snape": "#2865",
       "fenrir-greyback": "#2865"
     },
     "leadsNamed": {
@@ -109,7 +127,8 @@
       "emmeline-vance": "#2860",
       "amelia-bones": "#2860",
       "igor-karkaroff": "#2863",
-      "marvolo": "#2862"
+      "marvolo": "#2862",
+      "morfin-gaunt": "#2862"
     }
   }
 }
