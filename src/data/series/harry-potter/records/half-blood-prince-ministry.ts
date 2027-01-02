@@ -803,6 +803,7 @@ export const HALF_BLOOD_PRINCE_MINISTRY_PLACES: Record<
       'barnabas-cuffe',
       'ambrosius-flume',
       'ciceron-harkiss',
+      'gwenog-jones',
     ],
   },
 }
