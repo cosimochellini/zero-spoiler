@@ -73,6 +73,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Daenerys Targaryen, Drogon and Night King pages: Daenerys and Jon waiting apart from the castle, her flight after the Dothraki are slaughtered, the blizzard, the Night King’s pursuit on Viserion, Drogon unseating him, the dragonfire that leaves him unharmed, the ice spear she escapes, Jon saved from the new wights, Drogon swarmed and Daenerys thrown, Jorah defending her and dying in her arms after the wights fall, and Drogon curling around them. Jorah’s deceased step is at 70. Chapter 344 only orders it (#852).',
     },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis of the episode page (GOT804), from the pyres to the gate: Jorah’s pyre, Gendry legitimised and given Storm’s End at the feast, her gloom as the hall praises Jon and her exit, her plea in Jon’s chamber to keep his birth secret even from his sisters and his refusal, the fleet for Dragonstone with Daenerys on Drogon beside Rhaegal, the three bolts that kill Rhaegal, the volley that turns Drogon back, the fleet sunk, Missandei taken; the Painted Table council (Grey Worm for an assault, Varys and Tyrion against) and her consent to offer surrender; the parley and Missandei’s execution, Daenerys turning away. Her role step at 71 puts her back on Dragonstone. Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the On Dragonstone and In King’s Landing synopses (GOT805): Tyrion naming Varys as the traitor, the execution on the shore with Jon and Tyrion present, the talk with Jon (fear rather than love, his declaration, the broken kiss), the bargain over the bells, the news that Jaime was caught passing her lines, the warning that Tyrion’s next failure will be his last; Drogon out of the sun against the Iron Fleet, the gate broken, the bells, the burning of the city and the Red Keep. The Daenerys page, season 8, for the same beats. Chapter 344 only orders it.',
+    },
   },
   'tyrion-lannister': {
     '61:344': {
@@ -117,6 +126,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), its opening and siege sections, with the Sansa Stark page: the wine casks taken from the provisions to the crypts, Tyrion’s wish to be on the battlements and his point that he and Varys could spot what others miss, as at the Blackwater, Sansa’s answer, the marriage exchange in indirect speech, Missandei’s defence of Daenerys, the dead rising in the crypts, the hiding place with Sansa behind a tomb, her dagger and his kiss on her hand, and the fall of the dead. Chapter 344 only orders it (#852).',
     },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis (GOT804): the drinking game with Jaime, Brienne and Podrick; Bronn at the inn with Joffrey’s crossbow, Cersei’s commission, Highgarden promised; Sansa on the walls; the talk with Varys below deck (Jon’s parentage, a marriage floated); the ambush, Tyrion overboard and ashore on Dragonstone; the council and the offer of surrender; Varys in the throne room and Tyrion’s plea; the parley, Tyrion pushing past Qyburn, the appeal for Cersei’s unborn child, Missandei beheaded. Jon’s card at 71 says Sansa told him the secret. Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the synopses (GOT805): Tyrion naming Varys to Daenerys, his confession on the shore and the execution, the bargain over the bells and her warning, the news of Jaime’s capture; at the camp his request to Davos, the key, Jaime’s release, the plan (surrender, the way down through the Red Keep, the boat to Pentos), the tearful farewell; his horror at the burning. His card at 72 for the key and Pentos. Chapter 344 only orders it.',
+    },
   },
   'varys': {
     '62:344': {
@@ -152,6 +170,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '70:344': {
       source: EPISODE_70,
       note: 'Show: the episode page’s siege synopsis (GOT803), with the Varys page: Varys among the non-combatants in the crypts, Tyrion’s remark that the two of them could still be of use as at the Blackwater, the dead rising from the tombs, Varys leading children into a shadowed alcove to hide them, and his survival. The girl who hides with him is Martha, whose record opens at 72, so she stays unnamed and out of the story. Chapter 344 only orders it (#852).',
+    },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis (GOT804): Varys alone in noticing the queen’s isolation at the feast; the talk below deck with Tyrion (the North and the Vale lost to Jon, no marriage, worry for her state of mind); ashore after the ambush; at the Painted Table, tyranny in storming a city of refugees; in the throne room, Jon the better ruler and the implied act against her, Tyrion’s plea; at the parley (Varys page, season 8). Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the On Dragonstone synopsis (GOT805) and the Varys page: the letters on Jon’s parentage, Martha’s report (the queen not eating, the guards alert), Martha sent back to the kitchen; Varys urging Jon to rule and Jon’s refusal; Grey Worm with shackles, the letter burned, no resistance; Tyrion’s confession on the shore, the farewell, Drogon’s fire at her command, as his status step at 72 says. Martha opens at 72. Chapter 344 only orders it.',
     },
   },
   'missandei': {
@@ -189,6 +216,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_70,
       note: 'Show: the episode page’s siege synopsis (GOT803), with the Missandei page: Missandei in the crypts with the non-combatants, her irritated reply to Sansa that they would be dead without Daenerys, the dead rising in the crypts, and her survival. Her deceased step is at 71. Chapter 344 only orders it (#852).',
     },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis and the Missandei page, season 8 (GOT804): at the war council; hand in hand with Grey Worm on deck; the ambush, the skiff, the separation, captured by Euron; in chains before Cersei in the Red Keep, the jibe at the breaker of chains; on the gatehouse with Cersei, Euron and Gregor during the parley, the invitation to last words, her look to Grey Worm and Daenerys, “Dracarys”, the beheading at Cersei’s nod, as her status step at 71 says. Chapter 344 only orders it.',
+    },
   },
   'grey-worm': {
     '61:344': {
@@ -220,6 +252,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '70:344': {
       source: EPISODE_70,
       note: 'Show: the episode page’s battle synopsis (GOT803), with the Grey Worm, Unsullied and Battle of Winterfell pages: the Unsullied phalanxes in the centre, the longest to hold, the rearguard covering the retreat, Grey Worm’s order to fire the trench with his men still outside, the collapsed bridge and the soldiers left beyond it, Melisandre lighting the trench, the withdrawal through the gates, the wights crossing the smothered fire, and his fight inside the walls until the Night King falls. Chapter 344 only orders it (#852).',
+    },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis (GOT804): half the Unsullied lost, reported at the war council; hand in hand with Missandei on deck; his order to the skiff, the separation, his discovery on the shore; his call at the Painted Table to storm the city; at the parley, turning his face from the beheading. Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the synopses (GOT805): Grey Worm and his men with shackles for Varys, the execution; Daenerys ordering the Unsullied to attack; the charge through the broken gate, the Golden Company routed, its captain speared in the back while fleeing (the show’s Harry Strickland, left unnamed: his record is the books’); the surrender and the bells, the spear thrown at the surrendered Lannister captain, the slaughter; the Grey Worm page for his disregard of Jon. Chapter 344 only orders it.',
     },
   },
   'melisandre': {
@@ -276,6 +317,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Davos Seaworth, Arya Stark and Battle of Winterfell pages: Davos in command of a section of the wall, his move to kill Melisandre for Shireen and her answer about dying before dawn, the signal to light the trench unseen by Daenerys in the storm, the arrows put out by wind and cold, the trench lit by Melisandre, his surprise at Arya on the ramparts, his survival, and at dawn his pursuit of her out of the gates and the sight of her aging and crumbling in the snow. Melisandre’s deceased step is at 70. Chapter 344 only orders it (#852).',
     },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis (GOT804): Davos, from the stormlands, first to toast Gendry Baratheon; the talk with Tyrion on Melisandre’s death and the power that helped them and left; the war council giving Jon and Davos the march south on the Kingsroad while the queen goes by ship to Dragonstone; the Davos page, season 8, for his ride with Jon. Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the In King’s Landing synopsis (GOT805): Davos preparing his men when Jon and Tyrion arrive, Tyrion’s request that he smuggle something, the boat for Jaime and Cersei that Tyrion arranged with Davos; the Davos page, season 8: into the city behind Jon, trying to bring people to safety, the wildfire, the retreat Jon orders. Chapter 344 only orders it.',
+    },
   },
   'jon-snow': {
     '61:344': {
@@ -319,6 +369,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '70:344': {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Jon Snow, Rhaegal and Longclaw pages: Jon and Daenerys holding back to wait for the Night King, Daenerys breaking away after the Dothraki are killed and Jon following, the snowstorm summoned by the White Walkers, the pursuit above the clouds, Jon’s attack on the Night King, Rhaegal’s forced landing and Jon thrown, the Night King raising the dead as Jon charges, Daenerys and Drogon burning the wights around him, Viserion cornering him in the courtyard, his defiant stand and Viserion’s collapse when Arya kills the Night King. Chapter 344 only orders it (#852).',
+    },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis (GOT804): Jon’s eulogy at the pyres, Tormund’s praise of Jon at the feast, Daenerys in his chamber asking that his parentage stay secret, Jon on one knee calling her his queen but holding that his sisters must be told; the war council where Jon overrides Sansa’s call for rest; the godswood oath and Bran given leave to tell; farewells to Tormund, Sam and the pregnant Gilly, Ghost sent north with Tormund; the Kingsroad march with Davos (Davos page, season 8). Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the synopses (GOT805): Jon on Dragonstone, Varys pressing him to take the throne and his refusal, the burning of Varys on the shore, the night talk with Daenerys and the kiss he breaks; Tyrion asking him to call off his men at the bells; the breach, the surrender, the burning, the slaughter of those who surrendered, Jon killing a soldier of his who attacked him over a woman, the wildfire, the retreat he orders, people led out with Davos. The Jon Snow page, season 8, for the same. Chapter 344 only orders it.',
     },
   },
   // Dragonstone end.
@@ -400,6 +459,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '70:344': {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Jaime Lannister, Brienne of Tarth and Widow’s Wail pages: Jaime in Brienne’s left flank, his rescue of her in the first onslaught, the many wights cut down with his Valyrian steel sword, the retreat inside the walls, Brienne saving him when a dozen wights close on him, and his survival to the Night King’s death. His deceased step is at 72. Chapter 344 only orders it (#852).',
+    },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis (GOT804): the drinking game, Jaime following Brienne to her chamber, Bronn at the inn and Jaime’s objection to Highgarden, Jaime to stay with Brienne, the raven from Varys, the night departure, Brienne’s plea that he is good, his list of deeds for Cersei and his answer that he is as hateful as she. His role step at 71 (gone back to Cersei). Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the synopses and the Jaime Lannister page, season 8 (GOT805): Jaime caught at the lines and chained, Tyrion’s release and the plan for the boat to Pentos; the fight with Euron below the Red Keep after Jaime asks his help, Jaime badly wounded and Euron run through, left dying on the shore; Jaime finding Cersei in the keep, the way down to the boat blocked by rubble, Cersei’s fear, the embrace and the collapse that kills them both, as his status step at 72 says. The wounds and the order of the finding follow the settled #2773 scene. Chapter 344 only orders it.',
     },
   },
   'bronn': {
@@ -550,6 +618,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_70,
       note: 'Show: the episode page’s siege and reinforcements synopsis (GOT803), with the Sansa Stark page: Sansa and Arya on the wall, the dragonglass dagger and the order to go below, the crypts with women, children and non-combatants, Tyrion’s frustration and Sansa’s answer about facing the truth, the marriage exchange told in indirect speech (the best of them, his loyalty to Daenerys), Missandei defending her queen, the dead Starks rising from their tombs, the hiding place behind a tomb, the dagger drawn and the kiss on her hand, and the survivors leaving the crypts when the dead fall. Chapter 344 only orders it (#852).',
     },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis and the Sansa Stark page, season 8 (GOT804): the direwolf pin on Theon at the pyres; the talk with the Hound at the feast; the war council and her call for rest; the oath in the godswood and Bran’s telling; on the walls with Tyrion, her fear for Jon in the south and her telling him Jon’s secret; the raven from Varys at Winterfell. Chapter 344 only orders it.',
+    },
   },
   'arya-stark': {
     // The war in the south (#2770): Arya’s road.
@@ -636,6 +709,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Bran Stark, Theon Greyjoy, Night King and Valyrian steel dagger pages: Bran taken to the godswood as bait, guarded by Theon and the ironborn, Theon’s apology cut short and Bran’s answer that it brought him home, Bran in the ravens spotting the Night King on Viserion, the guards killed, the Night King and the White Walkers, Bran’s thanks to Theon as a good man, Theon’s death, the Night King reaching for his sword, and Arya killing him with the dagger Bran had given her. Theon’s and the Night King’s deceased steps are at 70. Chapter 344 only orders it (#852).',
     },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis (GOT804): Tyrion at the feast on Bran as Ned’s heir, Bran’s answer that he will not be a lord, Tyrion’s envy and Bran’s life in memories; the godswood: Jon looks to Bran, Bran leaves the choice to him, the oath before the heart tree, Bran given leave to tell; the Sansa Stark page for what he told (Lyanna and Rhaegar). Chapter 344 only orders it.',
+    },
   },
   'petyr-baelish': {
     '61:344': {
@@ -694,6 +772,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Brienne of Tarth, Podrick Payne and Oathkeeper pages: Brienne in command of the left flank with Jaime, Podrick and the Vale knights, the Dothraki lost, Jaime saving her in the first clash, the retreat behind the walls and the fight against the climbing wights, Brienne reaching Jaime with her Valyrian steel sword when a dozen wights close on him, and the end of the battle with the Night King’s death. Her knighting is told at 69. Chapter 344 only orders it (#852).',
     },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis and the Brienne page, season 8 (GOT804): the drinking game, Tormund turned away, Tyrion’s guess, Jaime at her chamber and her first time; her choice to stay at Winterfell for Sansa and Arya, with Jaime; the raven from Varys; the night, Jaime saddling a horse, her plea that he is a good man, his departure and her tears. Chapter 344 only orders it.',
+    },
   },
   'podrick-payne': {
     '61:344': {
@@ -717,6 +800,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '70:344': {
       source: EPISODE_70,
       note: 'Show: the Podrick Payne page (GOT803), with the episode page’s synopsis: Podrick with Brienne, Jaime and the Vale knights on the left flank, the wights coming on after the Dothraki are lost, the head-on fight, the retreat behind the walls, his fighting on the walls and in the courtyard, the dead crumbling when Arya kills the Night King in the godswood, and his place among the few survivors. Chapter 344 only orders it (#852).',
+    },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the Podrick Payne page, season 8, and the synopsis (GOT804): at the pyres; at the feast with Tyrion, Jaime and Brienne for the drinking game; Jaime’s remark about Brienne and Renly, Brienne’s look at Pod, his smile and shrug, her drink; Pod leaving the hall arm in arm with two women. Chapter 344 only orders it.',
     },
   },
   'meera-reed': {
@@ -892,6 +980,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Samwell Tarly, Eddison Tollett and Heartsbane pages: the two dragonglass daggers, Sam in the left flank, Edd’s rescue in the retreat and his death in front of Sam, Jorah saving Sam with Heartsbane, which Sam lent him, Sam’s tears inside the walls as the dead gain ground, and his survival when the Night King dies. Edd’s and Jorah’s deceased steps are at 70. Chapter 344 only orders it (#852).',
     },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis and the Samwell Tarly page, season 8 (GOT804): Sam lighting Edd’s pyre, the feast, the farewell in the courtyard with Tormund and Gilly, Gilly’s pregnancy and the name Jon for a boy, the long embrace and their words on friendship, Jon riding out. Edd’s death saving Sam is the Long Night’s (70). Chapter 344 only orders it.',
+    },
   },
   'gilly': {
     '61:344': {
@@ -911,6 +1004,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '70:344': {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Gilly and Sam (her son) pages: Gilly and little Sam among those in the crypts, the Night King’s raising of the dead reaching the Stark tombs, the flight from the risen dead, and their survival and return above ground when Arya kills the Night King. Her son has no record, so he stays unnamed. Chapter 344 only orders it (#852).',
+    },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis and the Gilly page, season 8 (GOT804): the farewell in the courtyard, the hug that shows Jon she is pregnant by Sam, the name Jon if it is a boy, Jon’s hope for a girl, Gilly watching him ride out with Sam, Tormund and Ghost. Chapter 344 only orders it.',
     },
   },
   'jorah-mormont': {
@@ -1194,6 +1292,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Gendry Baratheon page: Gendry named among those joining Brienne’s left flank, the infantry watching the Dothraki flames go out, his fight in the front line with a mace against many wights, the retreat behind the walls, and his survival when the Night King dies. His legitimisation is told at 71 and stays out. Chapter 344 only orders it (#852).',
     },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis and the Gendry page, season 8 (GOT804): at the pyres; stopped by Daenerys at the feast, Robert’s son, Storm’s End without a lord, the bastard objection, legitimised as Gendry Baratheon; Davos’s toast; Arya at archery, the proposal on one knee, her kiss and refusal, his heartbreak. His role and affiliation steps at 71. Chapter 344 only orders it.',
+    },
   },
   'benjen-stark': {
     '66:344': {
@@ -1231,6 +1334,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '70:344': {
       source: EPISODE_70,
       note: 'Show: the Tormund page (GOT803), with the episode page’s synopsis: Tormund fighting in the defence of Winterfell, the army overrun outside, the trench crossed and the walls breached, the wights falling when Arya kills the Night King, and his survival among the living while Jorah, Lyanna Mormont, Beric and Theon die. Their deceased steps are all at 70. Chapter 344 only orders it (#852).',
+    },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the synopsis and the Tormund page, season 8 (GOT804): the toast to the Dragon Queen, the praise of Jon (friend of enemies, killed, returned, a dragon rider), Brienne’s rebuff and Jaime going after her, Tormund with the Hound and then the northern women; the next day the free folk bound for Castle Black and then beyond the Wall, Ghost given to him, the embrace, Jon riding out. His role step at 71. Chapter 344 only orders it.',
     },
   },
   'night-king': {
@@ -1287,6 +1395,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Drogon, Viserion and Dragonrider pages: the strafing runs after the Dothraki are lost, the snowstorm and the Night King’s pursuit, Drogon dropping onto Viserion and unseating the Night King, the bite to Viserion’s neck, Daenerys’s order to burn the Night King and his survival, the ice spear dodged, the wights burned around Jon, Drogon swarmed on the ground and Daenerys thrown, and his return after the battle to wrap himself around her as she mourns Jorah. Jorah’s deceased step is at 70. Chapter 344 only orders it (#852).',
     },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the Drogon and Rhaegal pages, season 8, and the synopsis (GOT804): the two dragons over Winterfell, Rhaegal still hurt; the flight south above the fleet, Rhaegal killed, the attack run on Euron’s ships broken off under the bolts, the fleet sunk; Drogon on the ground behind Daenerys at the parley, pacing, held back by the scorpions on the towers. Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the synopses and the Drogon page (GOT805): Varys burned at her command; the dive out of the sun on the Iron Fleet, the ships burned, Euron jumping into the sea; the scorpions on the walls, the gate blasted, the Golden Company scattered; Drogon on the wall, the surrender and the bells; the burning of the city, the wildfire caches, the Red Keep. Chapter 344 only orders it.',
+    },
   },
   'viserion': {
     '63:344': {
@@ -1326,12 +1443,22 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Rhaegal, Viserion and Dragonrider pages: Jon and Daenerys holding the two dragons back from the castle, Daenerys flying after the Dothraki are lost and Jon following, the strafing runs, the snowstorm that nearly makes the dragons collide, the clash with the undead Viserion above Winterfell (Rhaegal’s belly torn, part of Viserion’s jaw bitten off), Drogon’s strike from above, and Rhaegal’s forced landing in the snow, Jon thrown off. Rhaegal’s deceased step is at 71, so the story ends with him down and wounded. Chapter 344 only orders it (#852).',
     },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the Rhaegal page, season 8, and the Approaching Dragonstone synopsis (GOT804): Rhaegal flying again at Winterfell despite his torn wing; beside Daenerys and Drogon above the fleet; three bolts (chest, wing, throat) from Euron’s ships; the fall into the sea and the drowning, as his status step at 71 says. Chapter 344 only orders it.',
+    },
   },
   // The Long Night (#2772).
   'ghost-direwolf': {
     '70:344': {
       source: EPISODE_70,
       note: 'Show: the episode page’s cavalry-charge synopsis (GOT803), with the Ghost and Battle of Winterfell pages: the direwolf with the Dothraki under Jorah, Melisandre lighting the arakhs, the charge beside Jorah, the flames going out in the dark, and the few riders, Jorah and Ghost fleeing back; the Ghost page says he survives the battle, which ends with the Night King’s death. His ear wound is told at 71 and stays out. Chapter 344 only orders it (#852).',
+    },
+    // The road south (#2774).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the Ghost page, season 8, and the synopsis (GOT804): Ghost scarred and missing most of an ear at the pyres; in the courtyard as Jon leaves, sent north with Tormund because the south is no place for a direwolf; with Tormund, Sam and Gilly as Jon rides out. Chapter 344 only orders it.',
     },
   },
 }
