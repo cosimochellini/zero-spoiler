@@ -7056,6 +7056,31 @@ export const season1Chronicles = {
         en: 'Cersei waits for her trial in her chambers, where her uncle [[kevan-lannister|Kevan]] dines with her and King [[tommen-baratheon|Tommen]]. Since her walk she is calm and guarded. She asks humbly that [[taena-merryweather|Taena Merryweather]] may attend her again after the trial, and that Taena’s son come to court as a companion for Tommen. She asks after her brothers, but Kevan has no news of [[jaime-lannister|Jaime]] or [[tyrion-lannister|Tyrion]]. He tells her that he has imprisoned the Kettleblack brothers still free, for lying with a queen. If they confess they will go to the Wall; if not, they will face Ser [[robert-strong|Robert Strong]].',
       },
     ),
+    // King's Landing (#2773).
+    onScreen(
+      [68, 344],
+      { it: 'Niente elefanti', en: 'No elephants' },
+      {
+        it: 'Dalle mura di Approdo del Re Cersei guarda le navi di [[euron-greyjoy|Euron]] portare nella baia la Compagnia Dorata. [[qyburn|Qyburn]] le riferisce che l’esercito dei morti ha superato la Barriera, e la notizia le fa piacere. Nella sala del trono il capitano della compagnia annuncia ventimila uomini e duemila cavalli, ma nessun elefante, perché non avrebbero retto il viaggio per mare, e Cersei ne è delusa. Uscito il capitano, Euron pretende la sua ricompensa. Cersei lo respinge, poi cede e lo porta nel suo letto. Dopo, Euron si vanta che le darà un principe, e se ne va lasciandola sola e pensierosa davanti al vino.',
+        en: 'From the walls of King’s Landing Cersei watches [[euron-greyjoy|Euron]]’s ships bring the Golden Company into the bay. [[qyburn|Qyburn]] brings word that the army of the dead is past the Wall, and the news pleases her. In the throne room the company’s captain counts twenty thousand men and two thousand horses, but no elephants, which could not survive the voyage, and Cersei is disappointed. Once the captain has left, Euron demands his reward. Cersei rebuffs him, then gives in and takes him to her bed. Afterwards Euron boasts that he will father a prince with her, and leaves her alone and thoughtful over her wine.',
+      },
+    ),
+    onScreen(
+      [71, 344],
+      { it: 'Sopra la porta della città', en: 'Over the city gate' },
+      {
+        it: 'Cersei festeggia con [[euron-greyjoy|Euron]], che con un agguato al largo di Roccia del Drago ha ucciso [[rhaegal|Rhaegal]], uno dei draghi di [[daenerys-targaryen|Daenerys]], e ha portato in catene [[missandei|Missandei]]. Cersei apre la Fortezza Rossa a migliaia di popolani, perché Daenerys non possa attaccare senza ucciderli. Dice a Euron che aspetta un figlio da lui; [[qyburn|Qyburn]] conferma la gravidanza, ma il padre è [[jaime-lannister|Jaime]]. Poi Cersei si fa beffe di Missandei. Quando Daenerys arriva alle porte, Cersei è sulle mura con Euron, ser [[gregor-clegane|Gregor]] e Missandei. Quando [[tyrion-lannister|Tyrion]] avanza, gli arcieri di Cersei lo prendono di mira, ma lei fa abbassare gli archi, e Tyrion la supplica di arrendersi per amore del bambino. Cersei concede a Missandei un’ultima parola, e quando Missandei grida il comando che scatena il fuoco dei draghi, Cersei fa un cenno e Gregor decapita Missandei.',
+        en: 'Cersei celebrates with [[euron-greyjoy|Euron]], whose ambush off Dragonstone has killed [[rhaegal|Rhaegal]], one of [[daenerys-targaryen|Daenerys]]’s dragons, and brought back [[missandei|Missandei]] in chains. Cersei opens the Red Keep to thousands of smallfolk, so that Daenerys cannot attack without killing them. She tells Euron that she is carrying his child; [[qyburn|Qyburn]] confirms the pregnancy, though the father is [[jaime-lannister|Jaime]]. Then Cersei mocks Missandei. When Daenerys comes to the gates, Cersei stands on the walls with Euron, Ser [[gregor-clegane|Gregor]] and Missandei. When [[tyrion-lannister|Tyrion]] steps forward, her archers aim at him, but she has them lower their bows, and Tyrion begs Cersei to surrender for the child’s sake. Cersei lets Missandei speak a last word, and when Missandei cries out the command for dragonfire, Cersei nods and Gregor beheads Missandei.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'L’ultima via d’uscita', en: 'The last way out' },
+      {
+        it: 'Dalla Fortezza Rossa Cersei guarda gli eserciti radunarsi, scommettendo che [[daenerys-targaryen|Daenerys]] non brucerà una città piena di popolani. Poi [[drogon|Drogon]] distrugge la flotta di [[euron-greyjoy|Euron]] e le difese della città, i soldati di Cersei gettano le armi e le campane suonano, e Daenerys brucia la città lo stesso. Quando la fortezza comincia a crollare, [[qyburn|Qyburn]] convince Cersei a fuggire più in basso con le guardie della regina. Sulle scale [[sandor-clegane|Sandor]] uccide le guardie, ser [[gregor-clegane|Gregor]] ignora l’ordine di Cersei di proteggerla e uccide Qyburn, e Cersei passa da sola accanto ai due fratelli. Nella fortezza [[jaime-lannister|Jaime]], gravemente ferito, la trova e la guida in basso verso una barca, ma le macerie sbarrano il passaggio. Cersei crolla, terrorizzata per sé e per il bambino; Jaime la stringe a sé, e il soffitto crolla su di loro mentre si abbracciano.',
+        en: 'From the Red Keep Cersei watches the armies gather outside, betting that [[daenerys-targaryen|Daenerys]] will not burn a city full of smallfolk. Then [[drogon|Drogon]] destroys [[euron-greyjoy|Euron]]’s fleet and the city’s defences, Cersei’s soldiers throw down their arms and the bells ring, and Daenerys burns the city anyway. As the keep starts to fall apart, [[qyburn|Qyburn]] persuades Cersei to flee below with her guards. On the stairs [[sandor-clegane|Sandor]] kills the guards, Ser [[gregor-clegane|Gregor]] ignores Cersei’s order to protect her and kills Qyburn, and Cersei slips past the two brothers alone. In the keep [[jaime-lannister|Jaime]], badly wounded, finds her and leads her down toward a boat, but rubble blocks the way. Cersei breaks down in fear for herself and their child; Jaime holds her, and the ceiling collapses on them as they embrace.',
+      },
+    ),
   ],
   'joffrey-baratheon': [
     inBoth(
@@ -9554,6 +9579,23 @@ export const season1Chronicles = {
         en: 'Sandor fights in the front line outside Winterfell and falls back with the army when the dead overrun it. On the walls, once the trench is set alight, his fear of fire takes hold: he stops fighting and tells [[beric-dondarrion|Beric]] that death cannot be beaten. Beric points him to [[arya-stark|Arya]], who is fighting for her life, and Sandor goes after her. Inside the castle he and Beric save Arya from the wights; when Beric is stabbed holding them back, Sandor carries Arya away. In the great hall Beric dies, and Sandor stays there with [[melisandre|Melisandre]] after Arya leaves. When the dead fall and the night ends, he sees Melisandre go out of the gates without a word.',
       },
     ),
+    // King's Landing (#2773).
+    onScreen(
+      [71, 344],
+      { it: 'Un conto in sospeso', en: 'Unfinished business' },
+      {
+        it: 'Alla festa per la vittoria a Grande Inverno il Mastino beve da solo. [[tormund|Tormund]] si siede con lui a lamentarsi della propria sfortuna con [[brienne-of-tarth|Brienne]], poi se ne va con alcune servette, e il Mastino manda via un’altra donna. [[sansa-stark|Sansa]] lo raggiunge: è la prima volta che si parlano da quando il Mastino fuggì da Approdo del Re offrendole di portarla con sé. Il Mastino le dice che, se fosse venuta, si sarebbe risparmiata tutto quello che è successo dopo; Sansa risponde che proprio questo l’ha resa forte. Quando Sansa gli racconta come è morto [[ramsay-snow|Ramsay]], sbranato dai cani, il Mastino ride. Più tardi lascia Grande Inverno verso sud, e [[arya-stark|Arya]] lo raggiunge. Lui ha un conto in sospeso con il fratello [[gregor-clegane|Gregor]], Arya con [[cersei-lannister|Cersei]], e nessuno dei due pensa di tornare.',
+        en: 'At the victory feast in Winterfell the Hound drinks alone. [[tormund|Tormund]] sits with him to lament his luck with [[brienne-of-tarth|Brienne]], then leaves with some serving girls, and the Hound sends another woman away. [[sansa-stark|Sansa]] joins him: it is the first time they have spoken since he fled King’s Landing and offered to take her with him. He tells her that, had she come, she would have been spared all that followed; Sansa answers that it made her strong. When she tells him how [[ramsay-snow|Ramsay]] died, torn apart by hounds, the Hound laughs. Later he rides south from Winterfell, and [[arya-stark|Arya]] catches up with him. He has unfinished business with his brother [[gregor-clegane|Gregor]], she with [[cersei-lannister|Cersei]], and neither expects to come back.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'Giù tra le fiamme', en: 'Down into the flames' },
+      {
+        it: 'La notte prima dell’attacco, il Mastino e [[arya-stark|Arya]] ottengono il passaggio attraverso il campo del Nord fuori da Approdo del Re. All’inizio della battaglia si infilano nella Fortezza Rossa con la folla in cerca di riparo. Mentre i muri crollano, il Mastino dice ad Arya che [[cersei-lannister|Cersei]] morirà comunque, che lui ha passato la vita a inseguire la vendetta e che Arya deve tornare a casa. Arya lo ringrazia e per la prima volta lo chiama Sandor. Sulle scale il Mastino uccide le ultime guardie di Cersei e affronta il fratello [[gregor-clegane|Gregor]]. Fa saltare l’elmo a Gregor e lo trafigge, invano; Gregor lo strangola e cerca di cavargli gli occhi. Il Mastino pianta un pugnale nell’occhio di Gregor, poi si getta con lui attraverso un muro in rovina, e i due precipitano insieme tra le fiamme.',
+        en: 'The night before the attack, the Hound and [[arya-stark|Arya]] are let through the northern camp outside King’s Landing. As the battle begins they slip into the Red Keep among the smallfolk crowding in for shelter. With the walls coming down, the Hound tells Arya that [[cersei-lannister|Cersei]] will die anyway, that he has spent his whole life on revenge, and that Arya must go home. Arya thanks him and, for the first time, uses his name, Sandor. On the stairs he kills the last of Cersei’s guards and faces his brother [[gregor-clegane|Gregor]]. He knocks off Gregor’s helmet and stabs him, in vain; Gregor chokes him and goes for his eyes. The Hound drives a dagger into Gregor’s eye, then throws them both through a crumbling wall, and they fall together into the flames.',
+      },
+    ),
   ],
   'janos-slynt': [
     inBoth(
@@ -10724,6 +10766,31 @@ export const season1Chronicles = {
         en: 'Before the meeting at the Dragonpit, [[cersei-lannister|Cersei]] tells Gregor that should the meeting go wrong he must kill [[daenerys-targaryen|Daenerys]] first, then [[tyrion-lannister|Tyrion]], then [[jon-snow|Jon Snow]]. At the Dragonpit his brother [[sandor-clegane|Sandor]] faces him for the first time in years, wonders what has happened to him, and promises to end Gregor yet. Later Gregor escorts Tyrion to Cersei’s chambers and closes the door behind them, but Cersei does not give the order to kill Tyrion. When [[jaime-lannister|Jaime]] leaves to fight the dead, Gregor bars Jaime’s way, but Cersei does not give the order, and Jaime goes.',
       },
     ),
+    // King's Landing (#2773).
+    onScreen(
+      [68, 344],
+      { it: 'Accanto alla regina', en: 'Beside the queen' },
+      {
+        it: 'Ser Gregor è di guardia nella sala del trono quando [[euron-greyjoy|Euron]] conduce davanti a [[cersei-lannister|Cersei]] il capitano della Compagnia Dorata, che annuncia l’arrivo della compagnia senza gli elefanti. Finita l’udienza, Euron incalza Cersei per avere la sua ricompensa, e Gregor lo ferma con uno sguardo minaccioso. Più tardi, quando è Cersei stessa a portare Euron nel suo letto, Gregor non fa nulla per impedirlo.',
+        en: 'Ser Gregor stands guard in the throne room when [[euron-greyjoy|Euron]] brings the Golden Company’s captain before [[cersei-lannister|Cersei]], and the captain reports that the company has come without its elephants. When the audience is over, Euron presses Cersei for his reward, and Gregor checks him with a threatening glare. Later, when Cersei herself lets Euron into her bed, Gregor does nothing to stop it.',
+      },
+    ),
+    onScreen(
+      [71, 344],
+      { it: 'La spada sulle mura', en: 'The sword on the walls' },
+      {
+        it: 'Quando [[daenerys-targaryen|Daenerys]] arriva alle porte di Approdo del Re, ser Gregor è sopra l’ingresso accanto a [[cersei-lannister|Cersei]], a [[euron-greyjoy|Euron]] e a [[missandei|Missandei]] in catene. Sotto, [[qyburn|Qyburn]] e [[tyrion-lannister|Tyrion]] trattano, e Tyrion supplica Cersei di arrendersi. Cersei invece concede a Missandei un’ultima parola. Missandei risponde con una sfida, e a un cenno di Cersei Gregor decapita Missandei con un solo colpo di spada. Testa e corpo cadono ai piedi delle mura, sotto gli occhi di Daenerys e di [[grey-worm|Verme Grigio]].',
+        en: 'When [[daenerys-targaryen|Daenerys]] comes to the gates of King’s Landing, Ser Gregor stands above the gate beside [[cersei-lannister|Cersei]], [[euron-greyjoy|Euron]] and the chained [[missandei|Missandei]]. Below, [[qyburn|Qyburn]] and [[tyrion-lannister|Tyrion]] parley, and Tyrion begs Cersei to surrender. Instead Cersei grants Missandei a last word. Missandei answers with defiance, and at a nod from Cersei, Gregor strikes off Missandei’s head with a single blow of his sword. Her head and body fall to the ground below the walls, in sight of Daenerys and [[grey-worm|Grey Worm]].',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'I fratelli Clegane', en: 'The Clegane brothers' },
+      {
+        it: 'Ser Gregor fa la guardia a [[cersei-lannister|Cersei]] mentre [[drogon|Drogon]] incendia Approdo del Re, e ripara lei e [[qyburn|Qyburn]] dai detriti mentre fuggono per la Fortezza Rossa. Sulle scale il fratello [[sandor-clegane|Sandor]] uccide le ultime guardie e lo sfida. Cersei e Qyburn ordinano a Gregor di restare al fianco di Cersei; Gregor schiaccia Qyburn contro il muro, uccidendolo, e lascia andare Cersei. Sandor fa saltare l’elmo a Gregor e lo trafigge, ma Gregor non cade: estrae la lama, inchioda Sandor a una parete e comincia a cavargli gli occhi. Sandor pianta un pugnale nell’occhio di Gregor, e Gregor comincia a estrarre anche quello, finché Sandor non si getta con lui attraverso un muro in rovina e i due precipitano insieme nel fuoco.',
+        en: 'Ser Gregor guards [[cersei-lannister|Cersei]] as [[drogon|Drogon]] sets King’s Landing ablaze, and shields her and [[qyburn|Qyburn]] from falling debris as they flee through the Red Keep. On the stairs his brother [[sandor-clegane|Sandor]] kills the last guards and calls him out. Cersei and Qyburn order Gregor to stay at Cersei’s side; Gregor crushes Qyburn against the wall, killing him, and lets Cersei go. Sandor knocks off Gregor’s helmet and runs him through, but Gregor does not fall: he pulls out the blade, pins Sandor to a wall and starts to gouge his eyes. Sandor drives a dagger into Gregor’s eye, and Gregor begins to pull even that out, until Sandor hurls them both through a broken wall and they fall together into the fire below.',
+      },
+    ),
   ],
   'beric-dondarrion': [
     inBooks(
@@ -11740,6 +11807,23 @@ export const season1Chronicles = {
       {
         it: 'Dalle mura di Approdo del Re, Bronn e [[jaime-lannister|Jaime]] guardano gli Immacolati schierarsi fuori dalla città e i dothraki arrivare al galoppo. Bronn ha passato abbastanza tempo tra i soldati da sapere per che cosa combattono, e non capisce per che cosa possano combattere uomini privati della virilità. Quando arriva la delegazione di [[daenerys-targaryen|Daenerys]] per l’incontro, Bronn ritrova [[tyrion-lannister|Tyrion]] e ammette di essere contento di rivederlo. I due salutano [[podrick-payne|Podrick]], arrivato con [[brienne-of-tarth|Brienne]], e Bronn se ne va con Podrick.',
         en: 'From the walls of King’s Landing, Bronn and [[jaime-lannister|Jaime]] watch the Unsullied line up outside the city and the Dothraki ride in. Bronn has been among soldiers long enough to know what they fight for, and cannot see what men without their manhood would fight for. When [[daenerys-targaryen|Daenerys]]’s party arrives for the meeting, Bronn meets [[tyrion-lannister|Tyrion]] again and admits it is good to see him. The two greet [[podrick-payne|Podrick]], who has come with [[brienne-of-tarth|Brienne]], and Bronn goes off with Podrick.',
+      },
+    ),
+    // King's Landing (#2773).
+    onScreen(
+      [68, 344],
+      { it: 'Un carro d’oro', en: 'A wagon of gold' },
+      {
+        it: 'Ad Approdo del Re Bronn è a letto con tre donne che non smettono di spettegolare sui soldati bruciati dal drago nell’ultima battaglia; Bronn si vanta di aver ferito proprio quel drago, [[drogon|Drogon]]. [[qyburn|Qyburn]] li interrompe. A nome di [[cersei-lannister|Cersei]] offre a Bronn il castello, il titolo e la moglie di nobili natali che gli erano stati promessi e mai dati, con un carro d’oro fuori come anticipo. Bronn pensa che la regina voglia morta [[daenerys-targaryen|Daenerys]], ma Qyburn nomina i fratelli di Cersei, [[tyrion-lannister|Tyrion]] e [[jaime-lannister|Jaime]], se sopravvivranno alla lotta contro i morti. Poi Qyburn consegna a Bronn la balestra di [[joffrey-baratheon|Joffrey]], e Bronn resta senza parole.',
+        en: 'In King’s Landing Bronn is in bed with three women who keep gossiping about the soldiers the dragon burned in the last battle; Bronn boasts that he wounded that very dragon, [[drogon|Drogon]]. [[qyburn|Qyburn]] interrupts them. On [[cersei-lannister|Cersei]]’s behalf he offers Bronn the castle, the title and the highborn wife he was promised and never given, with a wagon of gold outside as an advance. Bronn assumes that the queen wants [[daenerys-targaryen|Daenerys]] killed, but Qyburn names Cersei’s brothers, [[tyrion-lannister|Tyrion]] and [[jaime-lannister|Jaime]], if they live through the fight against the dead. Then Qyburn gives Bronn the crossbow of [[joffrey-baratheon|Joffrey]], and Bronn is left without a word.',
+      },
+    ),
+    onScreen(
+      [71, 344],
+      { it: 'Il prezzo di Alto Giardino', en: 'The price of Highgarden' },
+      {
+        it: 'Dopo la battaglia contro i morti, Bronn arriva nel borgo fuori da Grande Inverno e, con la balestra di [[joffrey-baratheon|Joffrey]] puntata, irrompe in una locanda dove [[tyrion-lannister|Tyrion]] e [[jaime-lannister|Jaime]] stanno bevendo. Dà un pugno in faccia a Tyrion e dice ai due fratelli che [[cersei-lannister|Cersei]] gli ha promesso Delta delle Acque per ucciderli entrambi. Ma Bronn ha visto di cosa sono capaci i draghi e si aspetta la vittoria di [[daenerys-targaryen|Daenerys]], e una regina morta non paga nessuno. Tyrion gli ricorda la vecchia promessa di raddoppiare ogni offerta, e propone Alto Giardino. Jaime obietta che un tagliagole non l’avrà mai; con la balestra puntata alla testa di Jaime, Bronn risponde che ogni grande casata è nata da un tagliagole. Bronn accetta Alto Giardino, se ne va e avverte i due fratelli di non morire in guerra.',
+        en: 'After the battle against the dead, Bronn reaches the winter town outside Winterfell and, with [[joffrey-baratheon|Joffrey]]’s crossbow raised, bursts into an inn where [[tyrion-lannister|Tyrion]] and [[jaime-lannister|Jaime]] are drinking. He punches Tyrion in the face and says that [[cersei-lannister|Cersei]] will give him Riverrun for the lives of both brothers. But Bronn has seen what the dragons can do and expects [[daenerys-targaryen|Daenerys]] to win, and a dead queen pays nobody. Tyrion recalls his old promise to double any offer, and names Highgarden. Jaime objects that a cutthroat will never hold it; with the crossbow at Jaime’s head, Bronn answers that every great house began with one. Bronn accepts Highgarden, leaves, and warns the brothers not to die in the war.',
       },
     ),
   ],
@@ -14696,6 +14780,23 @@ export const season1Chronicles = {
       {
         it: 'Arya guarda la battaglia dalle mura con [[sansa-stark|Sansa]] e la manda nelle cripte con un pugnale di vetro di drago. Poi combatte i morti sugli spalti con l’arma che le ha forgiato [[gendry|Gendry]], finché un non morto la ferisce alla testa. Sanguinante, si nasconde dai non morti nella biblioteca, poi fugge. [[beric-dondarrion|Beric]] e il [[sandor-clegane|Mastino]] la salvano; Beric muore per le ferite nella sala grande. Lì [[melisandre|Melisandre]] ricorda ad Arya gli occhi che chiuderà, anche quelli azzurri, poi le chiede che cosa si dice al dio della morte, e Arya risponde: “Non oggi”. Nel parco degli dei Arya si lancia sul [[night-king|Re della Notte]] mentre lui sguaina la spada contro [[bran-stark|Bran]]; lui la afferra, ma Arya passa il pugnale d’acciaio di Valyria nella mano libera e glielo pianta nel petto, e il Re della Notte va in frantumi.',
         en: 'Arya watches the battle from Winterfell’s walls with [[sansa-stark|Sansa]], and sends Sansa down to the crypts with a dragonglass dagger. She fights the dead on the ramparts, wielding the dragonglass weapon that [[gendry|Gendry]] forged for her, until a wight wounds her head. Bleeding, she hides from the wights in the library, then runs. [[beric-dondarrion|Beric]] and [[sandor-clegane|the Hound]] save her; Beric dies of his wounds in the great hall. There [[melisandre|Melisandre]] reminds Arya of the eyes she will close, blue ones too, then asks what one says to the god of death, and Arya answers: “Not today.” In the godswood Arya leaps at the [[night-king|Night King]] as he draws his sword on [[bran-stark|Bran]]; he catches her, but she drops the Valyrian steel dagger into her free hand and drives it into his chest. He shatters.',
+      },
+    ),
+    // King's Landing (#2773).
+    onScreen(
+      [71, 344],
+      { it: 'A sud con il Mastino', en: 'South with the Hound' },
+      {
+        it: 'Ai roghi funebri fuori da Grande Inverno Arya accende quello di [[beric-dondarrion|Beric]]. Mentre nella sala grande [[daenerys-targaryen|Daenerys]] brinda a lei come all’eroina di Grande Inverno, Arya se ne sta lontana a tirare con l’arco. Lì [[gendry|Gendry]] le racconta di essere stato fatto lord da Daenerys, si inginocchia e le chiede di sposarlo; Arya lo bacia, ma lo respinge, perché non sarà mai una lady. Dopo il consiglio di guerra, nel parco degli dei, Arya dice a [[jon-snow|Jon]] che non si fida di Daenerys, che non è una di loro. Jon fa giurare ad Arya e a [[sansa-stark|Sansa]] di mantenere un segreto, e lascia che sia [[bran-stark|Bran]] a rivelarlo. Più tardi Arya raggiunge [[sandor-clegane|il Mastino]] sulla strada verso sud. Entrambi hanno un conto in sospeso laggiù, Arya con [[cersei-lannister|Cersei]], e nessuno dei due pensa di tornare.',
+        en: 'At the funeral pyres outside Winterfell, Arya lights [[beric-dondarrion|Beric]]’s. While [[daenerys-targaryen|Daenerys]] toasts her in the great hall as the hero of Winterfell, Arya keeps away and practises archery alone. There [[gendry|Gendry]] tells her that Daenerys has made him a lord, kneels and asks her to marry him; Arya kisses him, but turns him down, since she will never be a lady. After the war council, in the godswood, she tells [[jon-snow|Jon]] that she does not trust Daenerys, who is not one of them. Jon makes Arya and [[sansa-stark|Sansa]] swear to keep a secret, and lets [[bran-stark|Bran]] tell them. Later Arya catches up with [[sandor-clegane|the Hound]] on the road south. Each has unfinished business there, Arya with [[cersei-lannister|Cersei]], and neither expects to return.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'Un cavallo bianco', en: 'A white horse' },
+      {
+        it: 'La notte prima della battaglia, Arya e [[sandor-clegane|il Mastino]] raggiungono il campo del Nord fuori da Approdo del Re; Arya dice a un soldato di guardia di voler uccidere [[cersei-lannister|Cersei]], e il soldato li lascia passare. Si infilano nella Fortezza Rossa con la folla, ma quando il fuoco di [[daenerys-targaryen|Daenerys]] la fa crollare, il Mastino dice ad Arya di tornare a casa e di non sprecare la vita per la vendetta come lui. Arya lo ringrazia, lo chiama Sandor per la prima volta e torna indietro. In fuga per la città in fiamme, rischia di essere travolta e perde i sensi per un’esplosione. Rinvenuta, prova a salvare una madre e la figlia, ma muoiono entrambe nel fuoco. Al nuovo risveglio, tra cenere e cadaveri, trova un cavallo bianco e cavalca via dalle rovine.',
+        en: 'The night before the battle, Arya and [[sandor-clegane|the Hound]] reach the northern camp outside King’s Landing; Arya tells a guard that she has come to kill [[cersei-lannister|Cersei]], and the guard lets them through. They slip into the Red Keep with the crowds, but as [[daenerys-targaryen|Daenerys]]’s fire brings it down around them, the Hound tells Arya to go home and not to waste her life on revenge as he did. She thanks him and says his name, Sandor, for the first time, then turns back. Fleeing the burning city, Arya is nearly trampled, then knocked senseless by a blast. She comes to and tries to save a mother and her daughter, but both die in the fire. When she wakes again among ash and bodies, she finds a white horse and rides out of the ruins.',
       },
     ),
   ],

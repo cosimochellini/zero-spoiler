@@ -407,6 +407,19 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the King’s Landing synopsis (GOT707): Qyburn’s word of the arrival, Cersei’s order to Gregor to kill Daenerys, Tyrion and Jon if anything goes wrong; at the Dragonpit the wight charging Cersei before Sandor pulls it back on its chain, her offered terms for the war against the dead on condition that Jon stay out of her war with Daenerys, Jon’s declaration for Daenerys and Cersei storming out; Tyrion alone with her, Gregor at hand and no order given; her agreement to march the army north; then in the map room her telling Jaime that Euron has gone to Essos for the Golden Company, Gregor blocking Jaime, and no order given to kill him as he leaves. No book tells the season, so 344 orders it.',
     },
+    // King's Landing (#2773).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the In King’s Landing synopsis of the episode page (GOT801) and the Cersei Lannister and Qyburn pages, season 8: on the ramparts as the Iron Fleet carries the sellswords in, Qyburn’s report that the Wall has fallen and her pleased reply, the audience with the company’s captain (the numbers of men and horses, the missing elephants and her disappointment), Euron pressing for his reward, her refusal and then her consent, the night together, his boast about a prince, and the wine and her brooding look after he goes. The captain’s record (harry-strickland) is the books’ alone, so he stays unnamed. Chapter 344 only orders it.',
+    },
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the After the ambush and At the gates of King’s Landing synopses (GOT804) and the Cersei Lannister page, season 8: the victory shared with Euron after the ambush near Dragonstone, where Rhaegal died (Rhaegal’s deceased step is at 71), Missandei brought to her in chains and mocked, the refugees let into the Red Keep as a shield against an assault, the lie to Euron about the child and Qyburn’s nod (the child is Jaime’s, her 65 story), the parley with Cersei on the gatehouse beside Euron, Gregor and Missandei, Tyrion’s plea for the unborn child, the archers waved down, the offer of last words, Missandei’s “Dracarys” and the beheading at her nod. Missandei’s deceased step is at 71; her own story is #2774’s. Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the In King’s Landing synopsis (GOT805) and the Cersei Lannister page, season 8: her watch from the Red Keep over the smallfolk crowded in the path of the attack, the Iron Fleet and the defences destroyed, the surrender and the bells, the burning that follows, Qyburn talking her into leaving for Maegor’s Holdfast, the Queensguard cut down by Sandor, Gregor defying her and killing Qyburn, her flight past the brothers, Jaime found wounded after his fight with Euron, the passage to the boat blocked by rubble, her terror for herself and the unborn child, Jaime holding her, and the roof falling on them both. Her deceased step and Jaime’s are at 72; Jaime’s telling is #2774’s. The Queensguard stay unnamed: the wiki names five on its Deaths list, but their records carry no step at 72. Chapter 344 only orders it.',
+    },
   },
   'jaime-lannister': {
     '61:344': {
@@ -470,11 +483,33 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the King’s Landing synopsis (GOT707): Jaime and Bronn on the walls as the Unsullied line up and the Dothraki ride in, Bronn’s unease at soldiers who fight with no promise of sex; at the arrival Tyrion reconnecting with Bronn, who concedes it is good to see him, the two greeting Podrick, who came with Brienne, and Podrick going off with Bronn. No book tells the season, so 344 orders it.',
     },
+    // King's Landing (#2773).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Bronn page, season 8 (GOT801), and the In King’s Landing synopsis: the three women and their talk of the men burned on the Goldroad, his boast of having hit the dragon with a scorpion bolt, Qyburn’s interruption, the old promise of castle, lordship and noble wife, the gold paid up front, his guess that the target is Daenerys, the real targets, Cersei’s brothers, should they survive the dead, and Joffrey’s crossbow, which leaves him speechless. The synopsis and the Qyburn page disagree on the room (the Red Keep or a brothel), so the story says only King’s Landing. Chapter 344 only orders it.',
+    },
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the Departing Winterfell synopsis (GOT804) and the Bronn page, season 8: his arrival in the North after the battle, the tavern in the winter town, the crossbow levelled at the brothers, the blow to Tyrion’s face, Cersei’s offer of Riverrun for both their lives, his belief that the dragons will win and that a dead Cersei cannot pay, Tyrion’s old pledge to double any bribe and the offer of Highgarden, Jaime’s objection, the bolt aimed at Jaime’s head and Bronn’s reply that every great house was founded by such men, his acceptance, and his parting warning to stay alive. His role step “promised Highgarden by Tyrion” is at 71. Chapter 344 only orders it.',
+    },
   },
   'gregor-clegane': {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the King’s Landing synopsis (GOT707): Cersei’s order to Gregor to kill Daenerys, Tyrion and Jon, in that order, if anything goes wrong; at the Dragonpit Sandor face to face with his brother for the first time in years, wondering what has happened to him and promising to end him yet; Gregor escorting Tyrion into Cersei’s office and closing the door, Cersei refraining from the order; Gregor blocking Jaime in the map room, Cersei not giving the order, and Jaime leaving. No book tells the season, so 344 orders it.',
+    },
+    // King's Landing (#2773).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Gregor Clegane page, season 8 (GOT801), and the episode’s Appearances subpage, which lists him: present at the audience where Euron and the captain announce the sellswords, his glare that stops Euron’s advance, and his standing aside when Cersei later accepts Euron. The elephants are from the In King’s Landing synopsis. The captain stays unnamed (a books-only record). Chapter 344 only orders it.',
+    },
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the At the gates of King’s Landing synopsis (GOT804) and the Gregor Clegane page, season 8: on the gatehouse with Cersei, Euron and Missandei in chains, the parley between Qyburn and Tyrion below and Tyrion’s plea, the last words offered, Missandei’s defiant cry, the single sword stroke at Cersei’s nod, the body falling before the walls, Grey Worm turning away and Daenerys leaving. Missandei’s deceased step is at 71. Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the Gregor Clegane page, season 8 (GOT805), and the In King’s Landing synopsis: guarding Cersei through the burning, shielding her and Qyburn from debris, Sandor killing the Queensguard and taunting him, the order to stay with Cersei, Qyburn killed against the wall, Cersei let go, the duel (helmet knocked away, the sword through his body with no effect, the blade pulled out, Sandor choked against the wall and his eyes gouged, the dagger in Gregor’s left eye that he starts to draw out), and the tackle through the ruined wall, both falling into the flames. His deceased step and Sandor’s are at 72. Chapter 344 only orders it.',
     },
   },
   'qyburn': {
@@ -494,6 +529,19 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the King’s Landing synopsis (GOT707): Qyburn telling Cersei of the arrival of Daenerys’s party with no sign of Daenerys; Cersei, Jaime, Qyburn and Euron representing the Iron Throne at the Dragonpit; Sandor freeing the wight from its crate and slicing it in half, the Lannisters recoiling, a fascinated Qyburn briefly examining it before Jon shows fire and a dragonglass dagger destroying it. The episode says Sandor slices off one of the wight’s hands; the Qyburn page (season 7, its caption and text) says Qyburn examines the severed hand and gives it to Jon. No book tells the season, so 344 orders it.',
     },
+    // King's Landing (#2773).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Qyburn page, season 8 (GOT801), and the In King’s Landing synopsis: his report to Cersei on the ramparts about the Wall, his presence at the audience with Euron and the captain, the errand to Bronn (the three women, the castle, lordship and highborn wife, the wagon of gold paid in advance, Bronn’s guess about Daenerys, the true targets Tyrion and Jaime if they live through the fight in the North), and the gift of Joffrey’s crossbow, the weapon that killed Tywin. The captain stays unnamed (a books-only record). Chapter 344 only orders it.',
+    },
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the Qyburn page, season 8 (GOT804), and the After the ambush and At the gates of King’s Landing synopses: his report on the smallfolk sheltering in the Red Keep, whom Cersei keeps as human shields, his nod when Euron looks to him about the child, the parley outside the gates as Hand (role step at 60), Tyrion’s demand and Qyburn’s counter-demand, the exhausted northern and Targaryen armies set against the sellswords and the new scorpions on the towers, Tyrion pushing past him, and the beheading of Missandei that follows. Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the Qyburn page, season 8 (GOT805), and the In King’s Landing synopsis: the dragon tearing at the Red Keep, Qyburn urging Cersei to leave, Gregor guarding them from the debris, the encounter with Sandor, who kills the Queensguard and goads Gregor, Cersei’s order and Qyburn’s repetition of it, Gregor lifting him, smashing his head into the wall and flinging him onto the broken stone, and Cersei walking past his corpse. Qyburn’s deceased step is at 72. Chapter 344 only orders it.',
+    },
   },
   'euron-greyjoy': {
     '61:344': {
@@ -511,6 +559,19 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the King’s Landing synopsis (GOT707): Euron at the Dragonpit among those representing the Iron Throne, threatening to kill Yara unless Theon yields to him and deriding Tyrion’s dwarfism, Jaime ordering him to sit and Cersei repeating it before he obeys; after the wight, his question whether the dead can swim, Jon’s no, his announced withdrawal of his fleet to the Iron Islands, nothing having terrified him until now, and his parting words to Daenerys to find him when they are the only two left alive; Cersei later telling Jaime that Euron has gone to Essos to ferry the Golden Company back. No book tells the season, so 344 orders it.',
+    },
+    // King's Landing (#2773).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the In King’s Landing synopsis (GOT801) and the Euron Greyjoy and Yara Greyjoy pages, season 8: the fleet back from Essos with the sellswords, the visit to Yara in his quarters (her question, the wine she turns down, her warning that he chose the losers, his answer that he would walk away from the queen), the throne-room audience with the captain and the hint about the dice, his claim to a reward for fleet and army, the night with Cersei and his questions about Robert and Jaime, the promised prince, and Theon’s rescue of Yara while he is ashore. The captain’s record is the books’ alone, so he stays unnamed. Chapter 344 only orders it.',
+    },
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the Approaching Dragonstone, After the ambush and At the gates of King’s Landing synopses (GOT804) and the Euron Greyjoy page, season 8: the ambush with the improved scorpions, the three bolts in Rhaegal (chest, wing, throat) and his fall into the sea, where he drowns, Daenerys’s failed run at the Silence under the volleys, the fleet shattered and Missandei taken, the celebration with Cersei, the child she claims is his and Qyburn’s nod, and Euron on the gatehouse during the parley as Gregor executes Missandei. Rhaegal’s and Missandei’s deceased steps are at 71; their own stories are #2774’s. Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the In King’s Landing synopsis (GOT805) and the Euron Greyjoy page, season 8: the fleet waiting in the bay, Daenerys striking from the sun, the scorpions missing, Drogon burning the ships and the Silence, Euron’s leap into the water, the meeting with Jaime on the shore below the keep, Jaime’s appeal for help to save Cersei, Euron’s refusal and challenge, Jaime stabbed several times, Euron run through the belly, and his death with a smile, boasting of killing Jaime, who in fact dies later under the keep. Euron’s deceased step is at 72; Jaime’s telling of the fight is #2774’s. Chapter 344 only orders it.',
     },
   },
   // Winterfell and the North (#2767).
@@ -602,6 +663,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '70:344': {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Arya Stark, Night King and Valyrian steel dagger pages: Arya on the wall with Sansa, the dragonglass dagger given to Sansa with the order to go to the crypts, the fire arrows that fail to light the trench, her fight on the ramparts with the weapon Gendry made, the head wound, the library and the wights she hides from, the rescue by Beric and the Hound, Beric’s death in the great hall, Melisandre’s reminder of the blue eyes and Arya’s two-word answer (the relationship cards quote it too), and the godswood: the leap, the Night King’s grip, the dagger switched to her free hand and driven into his chest, his shattering. Her role step at 70 says she killed the Night King. Chapter 344 only orders it (#852).',
+    },
+    // King's Landing (#2773).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the Arya Stark page, season 8 (GOT804), and the episode page’s synopses of the pyres, the feast, the night after it, the war council and the departures: the torch to Beric’s pyre, Daenerys’s toast to the hero of Winterfell while Arya stays out of the celebration, Gendry finding her at archery, his new lordship, his kneeling proposal, her kiss and refusal, her silent agreement with Sansa at the council, the godswood talk (no trust in Daenerys, an outsider; the last of the Starks), the oath Jon asks of both sisters and Bran’s telling, and the road south with Sandor, each with a score to settle, neither meaning to come back. Her role step “Gone south with Sandor Clegane to kill Cersei” is at 71. Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the Arya Stark page, season 8 (GOT805), and the In King’s Landing synopsis: the northern camp and the guard told she means to kill Cersei, the way into the Red Keep with the refugees, Sandor turning her back from her revenge as the keep collapses, her thanks and his name said for the first time, her flight through the streets among the stampeding crowds, the blast that knocks her out, the mother and daughter she tries to lead to safety and later finds burned, the ruined streets, and the white horse she calms and rides out of the city. Neither the mother nor the daughter has a record. Her role step “Survivor of the burning of King’s Landing” is at 72. Chapter 344 only orders it.',
     },
   },
   'bran-stark': {
@@ -1005,6 +1075,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_63,
       note: 'Show: the In King’s Landing and On Dragonstone synopses (GOT703): Euron parading Yara, Ellaria and Tyene to the Red Keep, the crowd and the rotting fruit, Cersei accepting the gift and making Euron commander of her fleet; Varys telling Daenerys that Yara, Ellaria and Tyene were captured. The Yara Greyjoy page (season 7) for the chains, Euron’s jibe about a hero’s welcome, and the guards leading her away while Ellaria and Tyene stay with Cersei. No book tells the season, so 344 orders it.',
     },
+    // King's Landing (#2773).
+    '68:344': {
+      source: EPISODE_68,
+      note: 'Show: the Yara Greyjoy page, season 8 (GOT801), and the In King’s Landing synopsis: captive on Euron’s flagship, her question why she still lives, his reply about the last of the family and his sneer at Theon’s mutilation, the drink refused and her warning about the losing side; Theon’s night raid while Euron is ashore, the guards shot, the ropes cut, the headbutt for his desertion, the escape; on their ship her plan to win back the home islands as a last refuge for Daenerys, since the dead cannot cross the sea, and her leave for Theon to fight at Winterfell. Theon’s own telling is his 68 story; this is her side (#2773, cast note from #2771). Her role step “freed by her brother Theon” is at 68. Chapter 344 only orders it.',
+    },
   },
   'theon-greyjoy': {
     '62:344': {
@@ -1137,6 +1212,15 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '70:344': {
       source: EPISODE_70,
       note: 'Show: the episode page’s synopsis (GOT803), with the Sandor Clegane, Beric Dondarrion and Arya Stark pages: Sandor in the infantry, the retreat, his fear of fire when the trench burns and his words to Beric about death, Beric pointing out Arya, the rescue of Arya in the corridors, Arya carried off as Beric falls, Beric’s death in the great hall, Sandor left there with Melisandre, and his sight of her leaving after the battle. Beric’s deceased step is at 70. Chapter 344 only orders it (#852).',
+    },
+    // King's Landing (#2773).
+    '71:344': {
+      source: EPISODE_71,
+      note: 'Show: the At the Winterfell feast and Departing Winterfell synopses (GOT804) and the Sandor Clegane page, season 8: drinking alone at the feast, Tormund’s complaint about Brienne and his exit with the serving girls, the girl Sandor waves off, Sansa at his table for the first time since the Blackwater and his offer to smuggle her out, his view that she would have escaped what came after, her answer that it hardened her, her account of Ramsay’s end by hounds and his laughter, the ride down the Kingsroad, Arya joining him, the business each has in the south (his brother, her queen), and neither planning a return. His role step “Gone south to settle things with his brother Gregor” is at 71. Chapter 344 only orders it.',
+    },
+    '72:344': {
+      source: EPISODE_72,
+      note: 'Show: the Sandor Clegane and Arya Stark pages, season 8 (GOT805), and the In King’s Landing synopsis: the northern camp and the guard who lets them pass, their way into the Red Keep with the refugees, Sandor’s plea amid the falling stone (Cersei is doomed, his life spent on vengeance, Arya should go home), her thanks and the first use of his name, the Queensguard killed, the duel with Gregor (helmet off, a wound that does nothing, the choking and the gouging, the dagger through the left eye), and the leap through the broken wall into the fire. His deceased step and Gregor’s are at 72. Chapter 344 only orders it.',
     },
   },
   'beric-dondarrion': {
