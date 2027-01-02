@@ -424,10 +424,25 @@ export const chamberOfSecretsWizardingWorld: Pick<
         ...gobletReturningLaterRelationships['arthur-weasley'],
         ...phoenixReturningLaterRelationships['arthur-weasley'],
       ],
-      role: {
-        en: 'Ministry of Magic official',
-        it: 'Funzionario del Ministero della Magia',
-      },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 20,
+          film: 2,
+          value: {
+            en: 'Ministry of Magic official',
+            it: 'Funzionario del Ministero della Magia',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 137,
+          value: {
+            en: 'Head of a Ministry office against false magical protection',
+            it: 'Capo di un ufficio del Ministero contro le false protezioni magiche',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -513,6 +528,15 @@ export const chamberOfSecretsWizardingWorld: Pick<
             it: 'Padre di Draco, Mangiamorte rinchiuso ad Azkaban',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 134,
+          film: 6,
+          value: {
+            en: 'Draco’s father, a Death Eater in prison',
+            it: 'Padre di Draco, Mangiamorte in prigione',
+          },
+        },
       ],
       affiliation: [
         {
@@ -568,8 +592,8 @@ export const chamberOfSecretsWizardingWorld: Pick<
         },
       ],
       log: {
-        en: 'He and Ron’s father are the only two in their office.',
-        it: 'Lui e il padre di Ron sono gli unici due del loro ufficio.',
+        en: 'In Harry’s second year he and Ron’s father are the only two in their office.',
+        it: 'Al secondo anno di Harry, lui e il padre di Ron sono gli unici due del loro ufficio.',
       },
       status: [{ ...NOT_SHOWN, chapter: 20, value: 'alive' }],
     },
@@ -609,6 +633,22 @@ export const chamberOfSecretsWizardingWorld: Pick<
             it: 'Ladruncolo che lavora per l’Ordine della Fenice',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 144,
+          value: {
+            en: 'Thief who sells things from Sirius’s house',
+            it: 'Ladro che vende gli oggetti della casa di Sirius',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 153,
+          value: {
+            en: 'Thief held in Azkaban',
+            it: 'Ladro rinchiuso ad Azkaban',
+          },
+        },
       ],
       affiliation: [
         {
@@ -631,7 +671,21 @@ export const chamberOfSecretsWizardingWorld: Pick<
     'mr-borgin': {
       chronicle: chamberOfSecretsChronicles['mr-borgin'],
       relationships: wizardingWorldRelationships['mr-borgin'],
-      role: { en: 'Shopkeeper', it: 'Negoziante' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 21,
+          value: { en: 'Shopkeeper', it: 'Negoziante' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 138,
+          value: {
+            en: 'Shopkeeper whom Draco Malfoy threatens',
+            it: 'Negoziante minacciato da Draco Malfoy',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,

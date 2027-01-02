@@ -50,8 +50,8 @@ export const philosophersStoneStudents: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Lee Jordan', it: 'Lee Jordan' },
       summary: {
-        en: 'A Hogwarts student, older than Harry.',
-        it: 'Uno studente di Hogwarts, più grande di Harry.',
+        en: 'A Hogwarts student in Harry’s first years there, older than Harry.',
+        it: 'Uno studente di Hogwarts nei primi anni di Harry, più grande di lui.',
       },
       visual: { art: 'lee-jordan', tint: 'ocher' },
     },
@@ -70,12 +70,13 @@ export const philosophersStoneStudents: Pick<
       },
       visual: { art: 'seamus-finnigan', tint: 'orange' },
     },
-    // Books: called at the Sorting. Films: the second one has her in another house, so it does not open her. Show: seen in episode 2, not named by any source read.
+    // Books: named at the Sorting. Films: an unnamed extra until the sixth, which credits her.
     {
       id: 'lavender-brown',
       kind: 'character',
       revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 7,
+      revealedAtFilm: 6,
       untold: NOT_SHOWN.untold,
       name: { en: 'Lavender Brown', it: 'Lavanda Brown' },
       summary: {
@@ -93,8 +94,8 @@ export const philosophersStoneStudents: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Hannah Abbott', it: 'Hannah Abbott' },
       summary: {
-        en: 'A student of Hufflepuff.',
-        it: 'Una studentessa di Tassorosso.',
+        en: 'A girl of Hufflepuff house.',
+        it: 'Una ragazza della casa di Tassorosso.',
       },
       visual: { art: 'hannah-abbott', tint: 'yellow' },
     },
@@ -187,12 +188,13 @@ export const philosophersStoneStudents: Pick<
       },
       visual: { art: 'parvati-patil', tint: 'pink' },
     },
-    // Books: at the flying lesson. Films: at most an extra in the first two. Show: seen in episode 2, not named by any source read.
+    // Books: she speaks up at the first flying lesson. Films: in the cast of the sixth.
     {
       id: 'pansy-parkinson',
       kind: 'character',
       revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 9,
+      revealedAtFilm: 6,
       untold: NOT_SHOWN.untold,
       name: { en: 'Pansy Parkinson', it: 'Pansy Parkinson' },
       summary: {
@@ -226,8 +228,8 @@ export const philosophersStoneStudents: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Angelina Johnson', it: 'Angelina Johnson' },
       summary: {
-        en: 'A Chaser of the Gryffindor Quidditch team.',
-        it: 'Una Cacciatrice della squadra di Quidditch di Grifondoro.',
+        en: 'A Chaser of the Gryffindor Quidditch team when Harry joins it.',
+        it: 'Una Cacciatrice della squadra di Quidditch di Grifondoro quando arriva Harry.',
       },
       visual: { art: 'angelina-johnson', tint: 'vermilion' },
     },
@@ -241,8 +243,8 @@ export const philosophersStoneStudents: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Alicia Spinnet', it: 'Alicia Spinnet' },
       summary: {
-        en: 'A Chaser of the Gryffindor Quidditch team.',
-        it: 'Una Cacciatrice della squadra di Quidditch di Grifondoro.',
+        en: 'A Chaser of the Gryffindor Quidditch team when Harry joins it.',
+        it: 'Una Cacciatrice della squadra di Quidditch di Grifondoro quando arriva Harry.',
       },
       visual: { art: 'alicia-spinnet', tint: 'flamingo' },
     },
@@ -332,6 +334,14 @@ export const philosophersStoneStudents: Pick<
             it: 'Commentatore delle partite di Quidditch',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 146,
+          value: {
+            en: 'Former commentator of the Quidditch matches',
+            it: 'Ex commentatore delle partite di Quidditch',
+          },
+        },
       ],
       affiliation: [
         {
@@ -404,11 +414,36 @@ export const philosophersStoneStudents: Pick<
         ...gobletReturningLaterRelationships['lavender-brown'],
         ...phoenixReturningStudentRelationships['lavender-brown'],
       ],
-      role: { en: 'Gryffindor student', it: 'Studentessa di Grifondoro' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 7,
+          film: 6,
+          value: { en: 'Gryffindor student', it: 'Studentessa di Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 146,
+          value: {
+            en: 'Gryffindor student, and Ron’s girlfriend',
+            it: 'Studentessa di Grifondoro e ragazza di Ron',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 156,
+          film: 6,
+          value: {
+            en: 'Gryffindor student, once Ron’s girlfriend',
+            it: 'Studentessa di Grifondoro, ex ragazza di Ron',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 7,
+          film: 6,
           factions: ['gryffindor'],
           value: { en: 'Gryffindor', it: 'Grifondoro' },
         },
@@ -426,7 +461,7 @@ export const philosophersStoneStudents: Pick<
         en: 'She starts at Hogwarts in the same year as Harry.',
         it: 'Comincia Hogwarts nello stesso anno di Harry.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
+      status: [{ ...NOT_SHOWN, chapter: 7, film: 6, value: 'alive' }],
     },
     'hannah-abbott': {
       chronicle: [
@@ -449,6 +484,14 @@ export const philosophersStoneStudents: Pick<
           chapter: 104,
           value: { en: 'Hufflepuff prefect', it: 'Prefetta di Tassorosso' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          value: {
+            en: 'Former Hufflepuff prefect, whose mother was killed',
+            it: 'Ex prefetta di Tassorosso, a cui hanno ucciso la madre',
+          },
+        },
       ],
       affiliation: [
         {
@@ -464,6 +507,14 @@ export const philosophersStoneStudents: Pick<
           value: {
             en: 'Hufflepuff, and Dumbledore’s Army',
             it: 'Tassorosso ed Esercito di Silente',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          value: {
+            en: 'None. She has left Hogwarts',
+            it: 'Nessuna. Ha lasciato Hogwarts',
           },
         },
       ],
@@ -747,6 +798,7 @@ export const philosophersStoneStudents: Pick<
         {
           ...NOT_SHOWN,
           chapter: 9,
+          film: 6,
           value: { en: 'Slytherin student', it: 'Studentessa di Serpeverde' },
         },
         {
@@ -772,15 +824,16 @@ export const philosophersStoneStudents: Pick<
         {
           ...NOT_SHOWN,
           chapter: 9,
+          film: 6,
           factions: ['slytherin'],
           value: { en: 'Slytherin', it: 'Serpeverde' },
         },
       ],
       log: {
-        en: 'She makes fun of Parvati for standing up for Neville.',
-        it: 'Prende in giro Calì perché difende Neville.',
+        en: 'She is in the same house as Draco Malfoy.',
+        it: 'È nella stessa casa di Draco Malfoy.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 9, value: 'alive' }],
+      status: [{ ...NOT_SHOWN, chapter: 9, film: 6, value: 'alive' }],
     },
     'dean-thomas': {
       chronicle: [
@@ -793,7 +846,30 @@ export const philosophersStoneStudents: Pick<
         ...azkabanReturningSecondRelationships['dean-thomas'],
         ...phoenixReturningStudentRelationships['dean-thomas'],
       ],
-      role: { en: 'Gryffindor student', it: 'Studente di Grifondoro' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 11,
+          film: 1,
+          value: { en: 'Gryffindor student', it: 'Studente di Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 146,
+          value: {
+            en: 'Gryffindor student, Chaser in place of Katie Bell',
+            it: 'Studente di Grifondoro, Cacciatore al posto di Katie Bell',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 156,
+          value: {
+            en: 'Gryffindor student and reserve Chaser',
+            it: 'Studente di Grifondoro e Cacciatore di riserva',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -845,6 +921,14 @@ export const philosophersStoneStudents: Pick<
             it: 'Capitana e Cacciatrice di Grifondoro',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          value: {
+            en: 'Former captain and Chaser for Gryffindor',
+            it: 'Ex capitana e Cacciatrice di Grifondoro',
+          },
+        },
       ],
       affiliation: GRYFFINDOR_PLAYERS,
       log: {
@@ -863,7 +947,22 @@ export const philosophersStoneStudents: Pick<
         ...azkabanReturningSecondRelationships['alicia-spinnet'],
         ...phoenixReturningStudentRelationships['alicia-spinnet'],
       ],
-      role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 11,
+          film: 1,
+          value: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          value: {
+            en: 'Former Gryffindor Chaser',
+            it: 'Ex Cacciatrice di Grifondoro',
+          },
+        },
+      ],
       affiliation: GRYFFINDOR_PLAYERS,
       log: {
         en: 'She is on the pitch in Harry’s first match.',
@@ -878,7 +977,32 @@ export const philosophersStoneStudents: Pick<
         ...azkabanReturningSecondRelationships['katie-bell'],
         ...phoenixReturningStudentRelationships['katie-bell'],
       ],
-      role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 11,
+          film: 1,
+          value: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 144,
+          film: 6,
+          value: {
+            en: 'Gryffindor Chaser, hurt by a cursed necklace',
+            it: 'Cacciatrice di Grifondoro, colpita da una collana maledetta',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 156,
+          film: 6,
+          value: {
+            en: 'Gryffindor Chaser who recovered from a curse',
+            it: 'Cacciatrice di Grifondoro, guarita da una maledizione',
+          },
+        },
+      ],
       affiliation: GRYFFINDOR_PLAYERS,
       log: {
         en: 'She is on the team when Harry joins it.',

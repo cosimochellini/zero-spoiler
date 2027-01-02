@@ -70,6 +70,16 @@ export const prisonerOfAzkabanCreatures: Pick<
       revealedAtFilm: 3,
       untold: NOT_SHOWN.untold,
       name: { en: 'Buckbeak', it: 'Fierobecco' },
+      // Another name, held to the chapter that tells it.
+      shortNames: {
+        add: [
+          {
+            episode: NOT_SHOWN.episode,
+            chapter: 135,
+            name: { en: 'Witherwings', it: 'Alisecco' },
+          },
+        ],
+      },
       summary: {
         en: 'A hippogriff, half eagle and half horse, that Hagrid shows to his class.',
         it: 'Un ippogrifo, metà aquila e metà cavallo, che Hagrid mostra alla sua classe.',
@@ -239,6 +249,14 @@ export const prisonerOfAzkabanCreatures: Pick<
             it: 'Ippogrifo fuggito con Sirius Black',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 135,
+          value: {
+            en: 'Hippogriff who lives with Hagrid under another name',
+            it: 'Ippogrifo che vive da Hagrid sotto un altro nome',
+          },
+        },
       ],
       affiliation: [
         {
@@ -258,6 +276,7 @@ export const prisonerOfAzkabanCreatures: Pick<
           chapter: 129,
           value: { en: 'None known', it: 'Nessuna nota' },
         },
+        { ...NOT_SHOWN, chapter: 135, value: { en: 'Hagrid', it: 'Hagrid' } },
       ],
       log: {
         en: 'He bows to Harry and lets him ride.',
@@ -267,6 +286,13 @@ export const prisonerOfAzkabanCreatures: Pick<
         { ...NOT_SHOWN, chapter: 41, film: 3, value: 'alive' },
         { ...NOT_SHOWN, chapter: 51, film: 3, value: 'presumed-dead' },
         { ...NOT_SHOWN, chapter: 56, film: 3, value: 'alive' },
+      ],
+      epithet: [
+        {
+          ...NOT_SHOWN,
+          chapter: 135,
+          value: { en: 'Witherwings', it: 'Alisecco' },
+        },
       ],
     },
     'binky': {
@@ -330,6 +356,15 @@ export const prisonerOfAzkabanCreatures: Pick<
           value: {
             en: 'Servant of Lord Voldemort who hid as Ron’s rat',
             it: 'Servo di Lord Voldemort che si fingeva il topo di Ron',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 134,
+          film: 6,
+          value: {
+            en: 'Servant of Lord Voldemort, now at Snape’s house',
+            it: 'Servo di Lord Voldemort, ora a casa di Piton',
           },
         },
       ],

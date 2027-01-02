@@ -416,10 +416,24 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     'cuthbert-mockridge': {
       chronicle: gobletOfFireChronicles['cuthbert-mockridge'],
       relationships: gobletMinistryRelationships['cuthbert-mockridge'],
-      role: {
-        en: 'Head of the Goblin Liaison Office',
-        it: 'Capo dell’Ufficio delle Relazioni con i Folletti',
-      },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 64,
+          value: {
+            en: 'Head of the Goblin Liaison Office',
+            it: 'Capo dell’Ufficio delle Relazioni con i Folletti',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 136,
+          value: {
+            en: 'Former head of the Goblin Liaison Office',
+            it: 'Ex capo dell’Ufficio delle Relazioni con i Folletti',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,

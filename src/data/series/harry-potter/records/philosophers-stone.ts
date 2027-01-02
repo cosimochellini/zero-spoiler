@@ -102,6 +102,15 @@ const CRABBE_AND_GOYLE: Timeline<LocalizedText> = [
       it: 'Studente del quinto anno e Battitore di Serpeverde',
     },
   },
+  {
+    ...NOT_SHOWN,
+    chapter: 139,
+    film: 6,
+    value: {
+      en: 'Sixth-year at Hogwarts',
+      it: 'Studente del sesto anno a Hogwarts',
+    },
+  },
 ]
 
 /** Fred and George, who do everything together. */
@@ -775,6 +784,15 @@ export const philosophersStone: PotterSaga = {
           chapter: 132,
           value: { en: 'Headmaster of Hogwarts', it: 'Preside di Hogwarts' },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 159,
+          film: 6,
+          value: {
+            en: 'Former headmaster of Hogwarts, killed by Severus Snape',
+            it: 'Ex preside di Hogwarts, ucciso da Severus Piton',
+          },
+        },
       ],
       affiliation: [
         {
@@ -810,7 +828,10 @@ export const philosophersStone: PotterSaga = {
         en: 'He arrives in the Dursleys’ street at night and leaves the baby on their doorstep.',
         it: 'Arriva di notte nella strada dei Dursley e lascia il bambino davanti alla loro porta.',
       },
-      status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
+      status: [
+        { episode: 1, chapter: 1, film: 1, value: 'alive' },
+        { ...NOT_SHOWN, chapter: 159, film: 6, value: 'deceased' },
+      ],
     },
     'minerva-mcgonagall': {
       chronicle: [
@@ -857,6 +878,14 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'Deputy headmistress of Hogwarts',
             it: 'Vicepreside di Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 161,
+          value: {
+            en: 'Acting headmistress of Hogwarts',
+            it: 'Preside provvisoria di Hogwarts',
           },
         },
       ],
@@ -1106,6 +1135,41 @@ export const philosophersStone: PotterSaga = {
             it: 'Studente del quinto anno che ha insegnato all’Esercito di Silente',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 137,
+          value: {
+            en: 'Captain and Seeker for Gryffindor',
+            it: 'Capitano e Cercatore di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 139,
+          film: 6,
+          value: {
+            en: 'Sixth-year and captain of Gryffindor',
+            it: 'Studente del sesto anno e capitano di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 155,
+          film: 6,
+          value: {
+            en: 'Sixth-year who looks for Horcruxes with Dumbledore',
+            it: 'Studente del sesto anno che cerca gli Horcrux con Silente',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 162,
+          film: 6,
+          value: {
+            en: 'Student who leaves Hogwarts to look for the Horcruxes',
+            it: 'Studente che lascia Hogwarts per cercare gli Horcrux',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1166,6 +1230,15 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'Dark wizard, back in a body of his own',
             it: 'Mago oscuro, di nuovo con un corpo',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 155,
+          film: 6,
+          value: {
+            en: 'Dark wizard who hid pieces of his soul in Horcruxes',
+            it: 'Mago oscuro che ha nascosto pezzi della sua anima negli Horcrux',
           },
         },
       ],
@@ -1299,7 +1372,23 @@ export const philosophersStone: PotterSaga = {
         ...philosophersStoneRelationships.ollivander,
         ...gobletReturningRelationships.ollivander,
       ],
-      role: { en: 'Wandmaker', it: 'Fabbricante di bacchette' },
+      role: [
+        {
+          episode: 2,
+          chapter: 5,
+          film: 1,
+          value: { en: 'Wandmaker', it: 'Fabbricante di bacchette' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 138,
+          film: 6,
+          value: {
+            en: 'Wandmaker who has disappeared',
+            it: 'Fabbricante di bacchette scomparso',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 2,
@@ -1310,12 +1399,21 @@ export const philosophersStone: PotterSaga = {
             it: 'Il suo negozio a Diagon Alley',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 138,
+          film: 6,
+          value: { en: 'None known', it: 'Nessuna nota' },
+        },
       ],
       log: {
         en: 'He remembers every wand he has sold. The one that suits Harry has the same core as Voldemort’s.',
         it: 'Ricorda ogni bacchetta che ha venduto. Quella adatta a Harry ha lo stesso nucleo di quella di Voldemort.',
       },
-      status: [{ episode: 2, chapter: 5, film: 1, value: 'alive' }],
+      status: [
+        { episode: 2, chapter: 5, film: 1, value: 'alive' },
+        { ...NOT_SHOWN, chapter: 138, film: 6, value: 'unknown' },
+      ],
     },
     'quirrell': {
       chronicle: [
@@ -1404,6 +1502,41 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'Fifth-year, Gryffindor prefect and Keeper',
             it: 'Studente del quinto anno, prefetto e portiere di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 139,
+          film: 6,
+          value: {
+            en: 'Sixth-year at Hogwarts',
+            it: 'Studente del sesto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 140,
+          value: {
+            en: 'Sixth-year and Gryffindor prefect',
+            it: 'Studente del sesto anno e prefetto di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          film: 6,
+          value: {
+            en: 'Sixth-year and Gryffindor Keeper',
+            it: 'Studente del sesto anno e Portiere di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 162,
+          film: 6,
+          value: {
+            en: 'Student who will look for the Horcruxes with Harry',
+            it: 'Studente che cercherà gli Horcrux con Harry',
           },
         },
       ],
@@ -1501,6 +1634,32 @@ export const philosophersStone: PotterSaga = {
             it: 'Studentessa del quinto anno e prefetta di Grifondoro',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 139,
+          film: 6,
+          value: {
+            en: 'Sixth-year at Hogwarts',
+            it: 'Studentessa del sesto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 140,
+          value: {
+            en: 'Sixth-year and Gryffindor prefect',
+            it: 'Studentessa del sesto anno e prefetta di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 162,
+          film: 6,
+          value: {
+            en: 'Student who will look for the Horcruxes with Harry',
+            it: 'Studentessa che cercherà gli Horcrux con Harry',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1540,7 +1699,26 @@ export const philosophersStone: PotterSaga = {
         ...gobletReturningRelationships['neville-longbottom'],
         ...phoenixReturningRelationships['neville-longbottom'],
       ],
-      role: BOY_AT_HOGWARTS,
+      role: [
+        ...BOY_AT_HOGWARTS,
+        {
+          ...NOT_SHOWN,
+          chapter: 139,
+          film: 6,
+          value: {
+            en: 'Sixth-year at Hogwarts',
+            it: 'Studente del sesto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 161,
+          value: {
+            en: 'Sixth-year who was hurt fighting the Death Eaters',
+            it: 'Studente del sesto anno, ferito combattendo i Mangiamorte',
+          },
+        },
+      ],
       affiliation: [
         {
           episode: 2,
@@ -1652,6 +1830,33 @@ export const philosophersStone: PotterSaga = {
             it: 'Studente del quinto anno e prefetto di Serpeverde',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 139,
+          film: 6,
+          value: {
+            en: 'Sixth-year at Hogwarts',
+            it: 'Studente del sesto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 159,
+          film: 6,
+          value: {
+            en: 'Student who let the Death Eaters into Hogwarts',
+            it: 'Studente che ha fatto entrare i Mangiamorte a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 160,
+          film: 6,
+          value: {
+            en: 'Former student, on the run with Snape',
+            it: 'Ex studente in fuga con Piton',
+          },
+        },
       ],
       affiliation: [
         {
@@ -1660,6 +1865,12 @@ export const philosophersStone: PotterSaga = {
           film: 1,
           factions: ['slytherin'],
           value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 159,
+          film: 6,
+          value: { en: 'Lord Voldemort', it: 'Lord Voldemort' },
         },
       ],
       log: {
@@ -1833,8 +2044,28 @@ export const philosophersStone: PotterSaga = {
             it: 'Proprietario di un negozio di scherzi, con George',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 138,
+          film: 6,
+          value: {
+            en: 'Owner of a joke shop in Diagon Alley, with George',
+            it: 'Proprietario di un negozio di scherzi a Diagon Alley, con George',
+          },
+        },
       ],
-      affiliation: WEASLEY_TWINS,
+      affiliation: [
+        ...WEASLEY_TWINS,
+        {
+          ...NOT_SHOWN,
+          chapter: 138,
+          film: 6,
+          value: {
+            en: 'Weasleys’ Wizard Wheezes, in Diagon Alley',
+            it: 'Tiri Vispi Weasley, a Diagon Alley',
+          },
+        },
+      ],
       log: {
         en: 'He and George are hard to tell apart.',
         it: 'Lui e George sono difficili da distinguere.',
@@ -1880,8 +2111,28 @@ export const philosophersStone: PotterSaga = {
             it: 'Proprietario di un negozio di scherzi, con Fred',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 138,
+          film: 6,
+          value: {
+            en: 'Owner of a joke shop in Diagon Alley, with Fred',
+            it: 'Proprietario di un negozio di scherzi a Diagon Alley, con Fred',
+          },
+        },
       ],
-      affiliation: WEASLEY_TWINS,
+      affiliation: [
+        ...WEASLEY_TWINS,
+        {
+          ...NOT_SHOWN,
+          chapter: 138,
+          film: 6,
+          value: {
+            en: 'Weasleys’ Wizard Wheezes, in Diagon Alley',
+            it: 'Tiri Vispi Weasley, a Diagon Alley',
+          },
+        },
+      ],
       log: {
         en: 'He goes to Hogwarts with Fred, Percy and Ron.',
         it: 'Va a Hogwarts con Fred, Percy e Ron.',
@@ -1950,6 +2201,24 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'Fourth-year and Gryffindor Seeker',
             it: 'Studentessa del quarto anno e Cercatrice di Grifondoro',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 139,
+          film: 6,
+          value: {
+            en: 'Fifth-year at Hogwarts',
+            it: 'Studentessa del quinto anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          film: 6,
+          value: {
+            en: 'Fifth-year and Gryffindor Chaser',
+            it: 'Studentessa del quinto anno e Cacciatrice di Grifondoro',
           },
         },
       ],
@@ -2030,6 +2299,41 @@ export const philosophersStone: PotterSaga = {
             it: 'Insegnante di Pozioni, un tempo Mangiamorte e poi spia contro Voldemort',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 140,
+          film: 6,
+          value: {
+            en: 'Defence Against the Dark Arts teacher',
+            it: 'Insegnante di Difesa contro le Arti Oscure',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 157,
+          value: {
+            en: 'Defence teacher, who told Voldemort of the prophecy',
+            it: 'Insegnante di Difesa, ha riferito la profezia a Voldemort',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 159,
+          film: 6,
+          value: {
+            en: 'Teacher who killed Dumbledore',
+            it: 'Insegnante che ha ucciso Silente',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 160,
+          film: 6,
+          value: {
+            en: 'Killer of Dumbledore, who calls himself the Half-Blood Prince',
+            it: 'Assassino di Silente, dice di essere il Principe Mezzosangue',
+          },
+        },
       ],
       affiliation: [
         {
@@ -2047,6 +2351,15 @@ export const philosophersStone: PotterSaga = {
           value: {
             en: 'Slytherin, and the Order of the Phoenix',
             it: 'Serpeverde e Ordine della Fenice',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 160,
+          film: 6,
+          value: {
+            en: 'None. He has left Hogwarts',
+            it: 'Nessuna. Ha lasciato Hogwarts',
           },
         },
       ],

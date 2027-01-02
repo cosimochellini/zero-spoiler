@@ -44,7 +44,7 @@ export const chamberOfSecretsCreatures: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Fawkes', it: 'Fanny' },
       summary: {
-        en: 'The phoenix that belongs to Albus Dumbledore.',
+        en: 'Albus Dumbledore’s phoenix.',
         it: 'La fenice di Albus Silente.',
       },
       visual: { art: 'fawkes', tint: 'vermilion' },
@@ -105,8 +105,8 @@ export const chamberOfSecretsCreatures: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Aragog', it: 'Aragog' },
       summary: {
-        en: 'A giant spider that lives in the Forbidden Forest.',
-        it: 'Un ragno gigante che vive nella Foresta Proibita.',
+        en: 'A giant spider of the Forbidden Forest.',
+        it: 'Un ragno gigante della Foresta Proibita.',
       },
       visual: { art: 'aragog', tint: 'orange' },
     },
@@ -185,13 +185,38 @@ export const chamberOfSecretsCreatures: Pick<
         ...gobletReturningLaterRelationships.fawkes,
         ...phoenixReturningLaterRelationships.fawkes,
       ],
-      role: { en: 'Dumbledore’s phoenix', it: 'Fenice di Silente' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 29,
+          film: 2,
+          value: { en: 'Dumbledore’s phoenix', it: 'Fenice di Silente' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 161,
+          film: 6,
+          value: {
+            en: 'Dumbledore’s phoenix, who left after his death',
+            it: 'Fenice di Silente, andata via dopo la sua morte',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 29,
           film: 2,
           value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 161,
+          film: 6,
+          value: {
+            en: 'None. The phoenix has left Hogwarts',
+            it: 'Nessuna. Ha lasciato Hogwarts',
+          },
         },
       ],
       log: {
@@ -220,6 +245,15 @@ export const chamberOfSecretsCreatures: Pick<
           value: {
             en: 'The young Lord Voldemort',
             it: 'Lord Voldemort da giovane',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 155,
+          film: 6,
+          value: {
+            en: 'The young Lord Voldemort, who asks about Horcruxes',
+            it: 'Lord Voldemort da giovane, che chiede degli Horcrux',
           },
         },
       ],
@@ -289,7 +323,21 @@ export const chamberOfSecretsCreatures: Pick<
     'marvolo': {
       chronicle: chamberOfSecretsChronicles.marvolo,
       relationships: creatureRelationships.marvolo,
-      role: { en: 'Grandfather of Tom Riddle', it: 'Nonno di Tom Riddle' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 30,
+          value: { en: 'Grandfather of Tom Riddle', it: 'Nonno di Tom Riddle' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 142,
+          value: {
+            en: 'Grandfather of Lord Voldemort, and a descendant of Slytherin',
+            it: 'Nonno di Lord Voldemort e discendente di Serpeverde',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -301,15 +349,41 @@ export const chamberOfSecretsCreatures: Pick<
         en: 'Riddle’s middle name comes from him.',
         it: 'Il secondo nome di Riddle viene da lui.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 30, value: 'unknown' }],
+      status: [
+        { ...NOT_SHOWN, chapter: 30, value: 'unknown' },
+        { ...NOT_SHOWN, chapter: 142, value: 'deceased' },
+      ],
+      epithet: [
+        {
+          ...NOT_SHOWN,
+          chapter: 142,
+          value: { en: 'Marvolo Gaunt', it: 'Orvoloson Gaunt' },
+        },
+      ],
     },
     'aragog': {
       chronicle: chamberOfSecretsChronicles.aragog,
       relationships: creatureRelationships.aragog,
-      role: {
-        en: 'Head of the forest spiders',
-        it: 'Capo dei ragni della foresta',
-      },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 32,
+          film: 2,
+          value: {
+            en: 'Head of the forest spiders',
+            it: 'Capo dei ragni della foresta',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 154,
+          film: 6,
+          value: {
+            en: 'Former head of the forest spiders',
+            it: 'Ex capo dei ragni della foresta',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -322,7 +396,10 @@ export const chamberOfSecretsCreatures: Pick<
         en: 'Hagrid kept him at Hogwarts when he was a student there.',
         it: 'Hagrid lo teneva a Hogwarts quando era studente.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 32, film: 2, value: 'alive' }],
+      status: [
+        { ...NOT_SHOWN, chapter: 32, film: 2, value: 'alive' },
+        { ...NOT_SHOWN, chapter: 154, film: 6, value: 'deceased' },
+      ],
     },
     'mosag': {
       chronicle: chamberOfSecretsChronicles.mosag,

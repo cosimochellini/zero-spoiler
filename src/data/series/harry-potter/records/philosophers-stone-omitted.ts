@@ -195,6 +195,16 @@ export const philosophersStoneOmitted: Pick<
       revealedAtFilm: 1,
       untold: NOT_SHOWN.untold,
       name: { en: 'Neville’s grandmother', it: 'La nonna di Neville' },
+      // Another name, held to the chapter that tells it.
+      shortNames: {
+        add: [
+          {
+            episode: NOT_SHOWN.episode,
+            chapter: 141,
+            name: { en: 'Augusta', it: 'Augusta' },
+          },
+        ],
+      },
       summary: {
         en: 'The grandmother of Neville Longbottom. She takes him to the train for Hogwarts.',
         it: 'La nonna di Neville Paciock. Lo accompagna al treno per Hogwarts.',
@@ -557,6 +567,13 @@ export const philosophersStoneOmitted: Pick<
         it: 'Sul binario Neville le dice che ha perso di nuovo il rospo.',
       },
       status: [{ ...NOT_SHOWN, chapter: 6, film: 1, value: 'alive' }],
+      epithet: [
+        {
+          ...NOT_SHOWN,
+          chapter: 141,
+          value: { en: 'Augusta Longbottom', it: 'Augusta Paciock' },
+        },
+      ],
     },
     'theodore-nott': {
       chronicle: orderOfThePhoenixChronicles['theodore-nott'],

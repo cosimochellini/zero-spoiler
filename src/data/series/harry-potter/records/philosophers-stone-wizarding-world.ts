@@ -156,8 +156,8 @@ export const philosophersStoneWizardingWorld: Pick<
       revealedAtFilm: 2,
       name: { en: 'The Burrow', it: 'La Tana' },
       summary: {
-        en: 'The house where the Weasleys live.',
-        it: 'La casa dove vivono i Weasley.',
+        en: 'The house of the Weasley family.',
+        it: 'La casa della famiglia Weasley.',
       },
       visual: { art: 'the-burrow', tint: 'orange' },
     },
@@ -331,6 +331,15 @@ export const philosophersStoneWizardingWorld: Pick<
             it: 'Ministro della Magia che non voleva credere al ritorno di Voldemort',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 133,
+          film: 6,
+          value: {
+            en: 'Former Minister for Magic',
+            it: 'Ex Ministro della Magia',
+          },
+        },
       ],
       affiliation: [
         {
@@ -390,6 +399,22 @@ export const philosophersStoneWizardingWorld: Pick<
           value: {
             en: 'Ron’s brother, who works for Gringotts',
             it: 'Fratello di Ron, lavora per la Gringott',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 137,
+          value: {
+            en: 'Ron’s brother, who will marry Fleur Delacour',
+            it: 'Fratello di Ron, sposerà Fleur Delacour',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 161,
+          value: {
+            en: 'Ron’s brother, scarred by the werewolf Greyback',
+            it: 'Fratello di Ron, sfregiato dal lupo mannaro Greyback',
           },
         },
       ],

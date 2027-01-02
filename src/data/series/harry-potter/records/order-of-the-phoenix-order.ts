@@ -454,13 +454,24 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
               it: 'Membro dell’Ordine della Fenice',
             },
           },
+          {
+            ...NOT_SHOWN,
+            chapter: 133,
+            value: {
+              en: 'Member of the Order of the Phoenix, murdered',
+              it: 'Membro dell’Ordine della Fenice, assassinata',
+            },
+          },
         ],
         affiliation: ELPHIAS_DOGE_AFFILIATION,
         log: {
           en: 'During the flight Harry sees her with her wand out, looking out for danger.',
           it: 'Durante il volo Harry la vede con la bacchetta in mano, attenta a ogni pericolo.',
         },
-        status: [{ ...NOT_SHOWN, chapter: 97, film: 5, value: 'alive' }],
+        status: [
+          { ...NOT_SHOWN, chapter: 97, film: 5, value: 'alive' },
+          { ...NOT_SHOWN, chapter: 133, value: 'deceased' },
+        ],
       },
       'sturgis-podmore': {
         chronicle: orderOfThePhoenixChronicles['sturgis-podmore'],

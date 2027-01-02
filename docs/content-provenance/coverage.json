@@ -61,6 +61,14 @@
       "the-half-blood-prince:severus-snape": "#2865",
       "the-half-blood-prince:horace-slughorn": "#2865",
       "the-half-blood-prince:ginny-weasley": "#2865"
+    },
+    "deathDrawing": {
+      "albus-dumbledore": "#2863",
+      "aragog": "#2863",
+      "emmeline-vance": "#2860",
+      "amelia-bones": "#2860",
+      "igor-karkaroff": "#2863",
+      "marvolo": "#2862"
     }
   }
 }

@@ -425,7 +425,25 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
         ...gobletLastRelationships.nagini,
         ...phoenixReturningLaterRelationships.nagini,
       ],
-      role: { en: 'Lord Voldemort’s snake', it: 'Serpente di Lord Voldemort' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 58,
+          film: 4,
+          value: {
+            en: 'Lord Voldemort’s snake',
+            it: 'Serpente di Lord Voldemort',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 155,
+          value: {
+            en: 'Lord Voldemort’s snake, and perhaps a Horcrux',
+            it: 'Serpente di Lord Voldemort, forse un Horcrux',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -460,6 +478,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
           value: {
             en: 'Grandfather of Lord Voldemort',
             it: 'Nonno di Lord Voldemort',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 149,
+          value: {
+            en: 'Grandfather of Lord Voldemort, who killed him',
+            it: 'Nonno di Lord Voldemort, che lo ha ucciso',
           },
         },
       ],
@@ -497,6 +523,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
           value: {
             en: 'Grandmother of Lord Voldemort',
             it: 'Nonna di Lord Voldemort',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 149,
+          value: {
+            en: 'Grandmother of Lord Voldemort, who killed her',
+            it: 'Nonna di Lord Voldemort, che l’ha uccisa',
           },
         },
       ],

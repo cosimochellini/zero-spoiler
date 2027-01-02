@@ -206,8 +206,8 @@ export const orderOfThePhoenixHogwarts: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Andrew Kirke', it: 'Andrew Kirke' },
       summary: {
-        en: 'A Gryffindor student who plays Quidditch as a Beater.',
-        it: 'Uno studente di Grifondoro che gioca a Quidditch come Battitore.',
+        en: 'A Gryffindor Beater in Harry’s fifth year.',
+        it: 'Un Battitore di Grifondoro al quinto anno di Harry.',
       },
       visual: { art: 'andrew-kirke', tint: 'flamingo' },
     },
@@ -220,8 +220,8 @@ export const orderOfThePhoenixHogwarts: Pick<
       untold: NOT_SHOWN.untold,
       name: { en: 'Jack Sloper', it: 'Jack Sloper' },
       summary: {
-        en: 'A Gryffindor student who plays Quidditch as a Beater, next to Andrew Kirke.',
-        it: 'Uno studente di Grifondoro che gioca a Quidditch come Battitore, accanto ad Andrew Kirke.',
+        en: 'A Gryffindor Beater in Harry’s fifth year, next to Andrew Kirke.',
+        it: 'Un Battitore di Grifondoro al quinto anno di Harry, accanto ad Andrew Kirke.',
       },
       visual: { art: 'jack-sloper', tint: 'ocher' },
     },
@@ -584,7 +584,26 @@ export const orderOfThePhoenixHogwarts: Pick<
     'zacharias-smith': {
       chronicle: orderOfThePhoenixChronicles['zacharias-smith'],
       relationships: phoenixHogwartsRelationships['zacharias-smith'],
-      role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 110,
+          value: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 146,
+          value: {
+            en: 'Hufflepuff student and Quidditch commentator',
+            it: 'Studente di Tassorosso e commentatore di Quidditch',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 151,
+          value: { en: 'Hufflepuff student', it: 'Studente di Tassorosso' },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -675,7 +694,21 @@ export const orderOfThePhoenixHogwarts: Pick<
     'andrew-kirke': {
       chronicle: orderOfThePhoenixChronicles['andrew-kirke'],
       relationships: phoenixHogwartsRelationships['andrew-kirke'],
-      role: { en: 'Gryffindor Beater', it: 'Battitore di Grifondoro' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 115,
+          value: { en: 'Gryffindor Beater', it: 'Battitore di Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          value: {
+            en: 'Former Gryffindor Beater',
+            it: 'Ex Battitore di Grifondoro',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -692,7 +725,21 @@ export const orderOfThePhoenixHogwarts: Pick<
     'jack-sloper': {
       chronicle: orderOfThePhoenixChronicles['jack-sloper'],
       relationships: phoenixHogwartsRelationships['jack-sloper'],
-      role: { en: 'Gryffindor Beater', it: 'Battitore di Grifondoro' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 115,
+          value: { en: 'Gryffindor Beater', it: 'Battitore di Grifondoro' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 143,
+          value: {
+            en: 'Former Gryffindor Beater',
+            it: 'Ex Battitore di Grifondoro',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,

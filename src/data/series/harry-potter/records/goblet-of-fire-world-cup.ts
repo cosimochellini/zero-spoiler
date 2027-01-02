@@ -161,12 +161,13 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       },
       visual: { art: 'agatha-timms', tint: 'blue' },
     },
-    // Books: Lucius presents her before the final; the first one mentions Draco’s mother without a name. Films: not in the fourth.
+    // Books: she sits in the Top Box at the World Cup final. Films: in the cast of the sixth, where she goes to Snape.
     {
       id: 'narcissa-malfoy',
       kind: 'character',
       revealedAtEpisode: NOT_SHOWN.episode,
       revealedAtChapter: 65,
+      revealedAtFilm: 6,
       untold: NOT_SHOWN.untold,
       name: { en: 'Narcissa Malfoy', it: 'Narcissa Malfoy' },
       summary: {
@@ -569,19 +570,36 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
         ...gobletWorldCupRelationships['narcissa-malfoy'],
         ...phoenixReturningLaterRelationships['narcissa-malfoy'],
       ],
-      role: { en: 'Draco’s mother', it: 'Madre di Draco' },
+      role: [
+        {
+          ...NOT_SHOWN,
+          chapter: 65,
+          film: 6,
+          value: { en: 'Draco’s mother', it: 'Madre di Draco' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 134,
+          film: 6,
+          value: {
+            en: 'Draco’s mother, who asks Snape to protect him',
+            it: 'Madre di Draco, chiede a Piton di proteggerlo',
+          },
+        },
+      ],
       affiliation: [
         {
           ...NOT_SHOWN,
           chapter: 65,
+          film: 6,
           value: { en: 'The Malfoy family', it: 'Famiglia Malfoy' },
         },
       ],
       log: {
-        en: 'She sits in the Top Box with Lucius and Draco, and looks as if something smells bad.',
-        it: 'Siede in tribuna d’onore con Lucius e Draco, con l’aria di chi sente un cattivo odore.',
+        en: 'Her son Draco started at Hogwarts in the same year as Harry.',
+        it: 'Suo figlio Draco ha iniziato Hogwarts nello stesso anno di Harry.',
       },
-      status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
+      status: [{ ...NOT_SHOWN, chapter: 65, film: 6, value: 'alive' }],
     },
     'veela': {
       chronicle: gobletOfFireChronicles.veela,

@@ -110,6 +110,22 @@ export const prisonerOfAzkaban: PotterSaga = {
             it: 'Membro dell’Ordine della Fenice e lupo mannaro',
           },
         },
+        {
+          ...NOT_SHOWN,
+          chapter: 148,
+          value: {
+            en: 'Member of the Order of the Phoenix, a spy among the werewolves',
+            it: 'Membro dell’Ordine della Fenice, spia tra i lupi mannari',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 161,
+          value: {
+            en: 'Member of the Order of the Phoenix, and a werewolf',
+            it: 'Membro dell’Ordine della Fenice e lupo mannaro',
+          },
+        },
       ],
       affiliation: [
         {
@@ -173,6 +189,14 @@ export const prisonerOfAzkaban: PotterSaga = {
           value: {
             en: 'Divination teacher dismissed by Dolores Umbridge',
             it: 'Insegnante di Divinazione licenziata da Dolores Umbridge',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 147,
+          value: {
+            en: 'Divination teacher, who shares the classes with Firenze',
+            it: 'Insegnante di Divinazione, si divide le classi con Fiorenzo',
           },
         },
       ],
