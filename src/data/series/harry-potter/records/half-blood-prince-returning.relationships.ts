@@ -2149,7 +2149,6 @@ export const princeReturningRelationships = {
     {
       ...NOT_SHOWN,
       chapter: 144,
-      film: 6,
       value: [
         links.mcgonagallDracoDoubt6,
         links.mcgonagallHarryPotions6,

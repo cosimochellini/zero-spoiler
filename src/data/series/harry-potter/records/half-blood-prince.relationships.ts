@@ -511,17 +511,6 @@ const links = {
       it: 'Lumacorno dà a Ron un antidoto contro un filtro d’amore. Poi gli versa dell’idromele, e non sa che è avvelenato.',
     },
   },
-  horaceSlughornBezoar: {
-    character: 'harry-potter',
-    type: {
-      en: 'Student quicker than he is',
-      it: 'Studente più svelto di lui',
-    },
-    summary: {
-      en: 'Ron falls to the floor in Slughorn’s office. Slughorn does not know what to do, and it is Harry who saves Ron with a bezoar.',
-      it: 'Ron cade a terra nell’ufficio di Lumacorno. Lui non sa che cosa fare, ed è Harry a salvare Ron con un bezoar.',
-    },
-  },
   horaceSlughornMead: {
     character: 'albus-dumbledore',
     type: {
@@ -1127,7 +1116,6 @@ export const princeLeadRelationships = {
       chapter: 150,
       value: [
         links.horaceSlughornRon,
-        links.horaceSlughornBezoar,
         links.horaceSlughornMead,
         links.horaceSlughornAvoids,
         links.horaceSlughornRomilda,

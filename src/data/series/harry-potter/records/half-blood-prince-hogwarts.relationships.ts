@@ -1124,7 +1124,6 @@ export const princeHogwartsRelationships = {
     {
       ...NOT_SHOWN,
       chapter: 144,
-      film: 6,
       value: [links.leanneKatie, links.leanneHarry, links.leanneHagrid],
     },
     {
@@ -1140,7 +1139,6 @@ export const princeHogwartsRelationships = {
     {
       ...NOT_SHOWN,
       chapter: 156,
-      film: 6,
       value: [links.leanneKatieBack, links.leanneHarryAsks, links.leanneHagrid],
     },
     {

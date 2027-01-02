@@ -2239,7 +2239,6 @@ export const princeReturningLaterRelationships = {
     {
       ...NOT_SHOWN,
       chapter: 145,
-      film: 6,
       value: [
         links.riddleDumbledoreOrphan6,
         links.riddleMrsCole6,

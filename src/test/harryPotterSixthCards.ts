@@ -1016,7 +1016,6 @@ export const SIXTH_STORY_CARD_PAGES: Pages = {
         150,
         [
           'ron-weasley: Boy poisoned in his office',
-          'harry-potter: Student quicker than he is',
           'albus-dumbledore: Headmaster the mead was meant for',
           'harry-potter: Student he starts to avoid',
           'romilda-vane: Girl whose potion he cures',
