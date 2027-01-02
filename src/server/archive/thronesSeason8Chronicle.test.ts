@@ -20,7 +20,7 @@ const STORIES: ShowRow[] = [
   { episode: 70, id: 'arya-stark', title: 'The dagger in the godswood' },
   { episode: 70, id: 'beric-dondarrion', title: 'His purpose served' },
   { episode: 70, id: 'bran-stark', title: 'Bait in the godswood' },
-  { episode: 70, id: 'brienne-of-tarth', title: 'Holding the left flank' },
+  { episode: 70, id: 'brienne-of-tarth', title: 'The left flank' },
   { episode: 70, id: 'daenerys-targaryen', title: 'Fire from the sky' },
   { episode: 70, id: 'davos-seaworth', title: 'The signal no one sees' },
   { episode: 70, id: 'drogon', title: 'Fire against the Night King' },
