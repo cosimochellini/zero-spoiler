@@ -733,6 +733,26 @@ export const season1Chronicles = {
         en: 'Daenerys waits on [[drogon|Drogon]] with [[jon-snow|Jon]] away from Winterfell. When she sees her Dothraki slaughtered, she breaks from the plan and flies to burn the dead, and Jon follows. A blizzard blinds them, and the [[night-king|Night King]], riding [[viserion|Viserion]], chases her through the clouds. Later Drogon strikes Viserion and throws the Night King to the ground; Daenerys has Drogon burn him, but he comes out of the flames unharmed, and she flees his spear of ice. She saves Jon from the risen dead, then falls from Drogon when the wights swarm over the dragon. [[jorah-mormont|Jorah]] fights beside her until the dead drop, then dies of his wounds in her arms. Drogon curls around them as she weeps.',
       },
     ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      {
+        it: 'Due perdite sulla via del sud',
+        en: 'Two losses on the way south',
+      },
+      {
+        it: 'Daenerys accende la pira di [[jorah-mormont|Jorah]] fuori da Grande Inverno. Alla festa fa di [[gendry|Gendry]] un Baratheon legittimo e il lord di Capo Tempesta, ma si incupisce mentre la sala acclama [[jon-snow|Jon]], e se ne va. Quella notte supplica Jon di non rivelare a nessuno la verità sulla sua nascita, nemmeno alle sorelle, ma Jon insiste che loro devono sapere. La sua flotta salpa per Roccia del Drago e Daenerys la sorvola in groppa a [[drogon|Drogon]], accanto a [[rhaegal|Rhaegal]]. Al largo dell’isola le navi di [[euron-greyjoy|Euron]] uccidono Rhaegal con i dardi degli scorpioni, respingono Drogon e affondano la flotta, e [[missandei|Missandei]] viene catturata. Daenerys vuole assaltare Approdo del Re, ma accetta di offrire a [[cersei-lannister|Cersei]] un’ultima occasione di arrendersi. Alla porta della città Cersei fa decapitare Missandei, e Daenerys volta le spalle.',
+        en: 'Daenerys lights [[jorah-mormont|Jorah]]’s pyre outside Winterfell. At the feast she makes [[gendry|Gendry]] a lawful Baratheon and lord of Storm’s End, but sinks into gloom as the hall cheers [[jon-snow|Jon]], and leaves. That night she begs Jon to tell no one the truth of his birth, not even his sisters, but Jon insists that they must know. Her fleet sails for Dragonstone with her flying above it on [[drogon|Drogon]], beside [[rhaegal|Rhaegal]]. Off the island [[euron-greyjoy|Euron]]’s ships kill Rhaegal with scorpion bolts, drive Drogon back and sink her fleet, and [[missandei|Missandei]] is taken. Daenerys wants to storm King’s Landing, but agrees to offer [[cersei-lannister|Cersei]] a last chance to yield. At the city’s gate Cersei has Missandei beheaded, and Daenerys turns away.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'Le campane di Approdo del Re', en: 'The bells of King’s Landing' },
+      {
+        it: 'A Roccia del Drago [[tyrion-lannister|Tyrion]] rivela a Daenerys che [[varys|Varys]] l’ha tradita, e sulla spiaggia, davanti a Tyrion e a [[jon-snow|Jon]], Daenerys fa bruciare Varys da [[drogon|Drogon]]. Sola con Jon, dice che in Westeros ha la paura della gente invece dell’amore; Jon le dice di amarla, ma si sottrae al suo bacio. Tyrion la supplica di risparmiare la città, e Daenerys accetta di fermarsi se le campane suoneranno la resa, ma lo avverte che il prossimo errore di Tyrion sarà l’ultimo, e gli dice che gli uomini della regina hanno preso [[jaime-lannister|Jaime]]. Piombando su Drogon dalla direzione del sole, brucia la flotta di [[euron-greyjoy|Euron]] e sfonda una porta. Le campane suonano, ma Daenerys dà alle fiamme Approdo del Re con la sua gente e fa crollare la Fortezza Rossa.',
+        en: 'On Dragonstone [[tyrion-lannister|Tyrion]] tells Daenerys that [[varys|Varys]] has betrayed her, and on the shore, before Tyrion and [[jon-snow|Jon]], she has [[drogon|Drogon]] burn Varys. Alone with Jon, she says that in Westeros she has fear instead of love; Jon says he loves her, but pulls back from her kiss. Tyrion begs her to spare the city, and she agrees to halt if its bells ring in surrender, but warns Tyrion that his next failure will be his last, and tells him that her men have caught [[jaime-lannister|Jaime]]. Diving out of the sun on Drogon, she burns [[euron-greyjoy|Euron]]’s fleet and blasts open a gate. The bells ring, yet she burns King’s Landing, its people with it, and brings down the Red Keep.',
+      },
+    ),
   ],
   'viserys-targaryen': [
     inBoth(
@@ -2679,6 +2699,29 @@ export const season1Chronicles = {
         en: 'Jon waits on [[rhaegal|Rhaegal]] away from Winterfell with [[daenerys-targaryen|Daenerys]], meaning to strike only when the [[night-king|Night King]] shows himself. When the Dothraki are slaughtered, Daenerys will not wait, and Jon follows her to burn the dead. A blizzard raised by the White Walkers scatters them, and the Night King, on [[viserion|Viserion]], hunts them through the clouds. Over the castle Jon attacks the Night King, and Rhaegal, badly hurt, comes down outside the walls and throws Jon off. Jon runs at the Night King, who raises the fallen around Jon. Saved by Daenerys and [[drogon|Drogon]], Jon fights his way into the courtyard, where Viserion’s fire pins him down. He stands up to face the dragon’s jaws, and Viserion collapses: [[arya-stark|Arya]] has killed the Night King.',
       },
     ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      {
+        it: 'Il segreto nel parco degli dei',
+        en: 'The secret in the godswood',
+      },
+      {
+        it: 'Jon parla per i caduti davanti alle pire fuori da Grande Inverno. Alla festa [[tormund|Tormund]] lo elogia davanti a tutta la sala, e quella notte [[daenerys-targaryen|Daenerys]] lo supplica di non rivelare a nessuno la verità sulla sua nascita. Jon si inginocchia e giura che lei è la sua regina, ma dice che le sorelle devono sapere. Al consiglio di guerra dà torto a [[sansa-stark|Sansa]], che vorrebbe far riposare l’esercito, e si impegna a far marciare subito il Nord. Nel parco degli dei fa giurare a Sansa e ad [[arya-stark|Arya]] di mantenere il segreto, e lascia che sia [[bran-stark|Bran]] a raccontarlo. Nel cortile saluta [[samwell-tarly|Sam]], [[gilly|Gilly]], che è incinta, e Tormund, a cui chiede di portare [[ghost-direwolf|Spettro]] a nord. Poi Jon guida l’esercito verso sud lungo la Strada del Re con [[davos-seaworth|Davos]].',
+        en: 'Jon speaks for the dead at the pyres outside Winterfell. At the feast [[tormund|Tormund]] praises him before the hall, and that night [[daenerys-targaryen|Daenerys]] begs him to tell no one the truth of his birth. Jon kneels and swears she is his queen, but says his sisters must know. At the war council he overrules [[sansa-stark|Sansa]], who wants the army rested, and pledges the North to march at once. In the godswood he makes Sansa and [[arya-stark|Arya]] swear to keep the secret, and lets [[bran-stark|Bran]] tell them. In the courtyard he says goodbye to [[samwell-tarly|Sam]], to [[gilly|Gilly]], who is pregnant, and to Tormund, whom he asks to take [[ghost-direwolf|Ghost]] north. Then Jon leads the army south along the Kingsroad with [[davos-seaworth|Davos]].',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      {
+        it: 'Il richiamo degli uomini del Nord',
+        en: 'Calling off the northerners',
+      },
+      {
+        it: 'A Roccia del Drago [[varys|Varys]] lascia intendere che dovrebbe essere Jon a regnare al posto di [[daenerys-targaryen|Daenerys]]; Jon rifiuta, chiamandola la sua regina. Sulla spiaggia assiste mentre [[drogon|Drogon]] brucia Varys per ordine di Daenerys. Jon le dice di amarla, ma si ritrae dal suo bacio. Fuori da Approdo del Re [[tyrion-lannister|Tyrion]] gli chiede di richiamare i suoi uomini se suoneranno le campane. Jon guida gli uomini del Nord oltre le porte abbattute; i soldati Lannister gettano le armi e le campane suonano, ma Daenerys brucia la città, e l’esercito si avventa su chi si è arreso. Jon grida ai suoi di fermarsi, e deve uccidere un suo soldato che lo aggredisce perché Jon gli ha impedito di violentare una donna. Mentre l’altofuoco esplode intorno a loro, Jon e [[davos-seaworth|Davos]] ordinano la ritirata.',
+        en: 'On Dragonstone [[varys|Varys]] hints that Jon should rule in place of [[daenerys-targaryen|Daenerys]]; Jon refuses, calling her his queen. On the shore he watches [[drogon|Drogon]] burn Varys at her order. He tells Daenerys he loves her, but draws back from her kiss. Outside King’s Landing [[tyrion-lannister|Tyrion]] asks him to call off his men if the bells ring. Jon leads the northerners through the broken gates; the Lannister soldiers lay down their arms and the bells ring, but Daenerys burns the city, and the army falls on those who surrendered. Jon shouts at his men to stop, and has to kill one of his own soldiers, who attacks Jon when Jon pulls him off a woman. As wildfire bursts around them, he and [[davos-seaworth|Davos]] order the retreat.',
+      },
+    ),
   ],
   'jeor-mormont': [
     inBooks(
@@ -3432,6 +3475,15 @@ export const season1Chronicles = {
       {
         it: 'Sam esce con il fianco sinistro davanti a Grande Inverno, con un pugnale di vetro di drago in ciascuna mano, ed [[eddison-tollett|Edd]] lo trova tra le file. Quando i morti travolgono l’esercito, Sam rischia di morire nella ritirata; Edd lo salva, ma viene pugnalato alle spalle, e Sam vede morire Edd. Sam riesce a rientrare nelle mura. Mentre i non morti invadono il castello, [[jorah-mormont|Jorah]] salva Sam con la spada d’acciaio di Valyria dei Tarly, che Sam gli aveva donato. Sam scoppia a piangere mentre i vivi vengono sopraffatti poco a poco. Sopravvive quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]] e i morti crollano.',
         en: 'Sam goes out with the left flank before Winterfell, a dragonglass dagger in each hand, and [[eddison-tollett|Edd]] finds him in the ranks. When the dead overrun the army, Sam is nearly killed in the retreat; Edd saves him and is stabbed from behind, and Sam watches Edd die. Sam gets back inside the walls. As the wights swarm the castle, [[jorah-mormont|Jorah]] saves Sam with the Tarlys’ Valyrian steel sword, which Sam had given him. Sam breaks down in tears as the living are slowly overwhelmed. He survives when [[arya-stark|Arya]] kills the [[night-king|Night King]] and the dead fall.',
+      },
+    ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'Un figlio in arrivo', en: 'A child on the way' },
+      {
+        it: 'Fuori da Grande Inverno Sam accende la pira di [[eddison-tollett|Edd]], morto per salvarlo, e quella notte partecipa alla festa per la vittoria nella sala grande. Il giorno dopo [[jon-snow|Jon]] si prepara a partire verso sud con l’esercito, e Sam va a salutarlo con [[gilly|Gilly]] e [[tormund|Tormund]]. Jon scopre che Gilly aspetta un figlio da Sam; se sarà un maschio, Gilly spera di chiamarlo Jon. Sam e Jon si stringono a lungo, e ciascuno dice all’altro di essere stato per lui il migliore degli amici. Sam guarda dal cortile Jon che se ne va.',
+        en: 'Outside Winterfell Sam lights the pyre of [[eddison-tollett|Edd]], who died saving him, and that night he joins the victory feast in the great hall. The next day [[jon-snow|Jon]] makes ready to ride south with the army, and Sam comes to see him off with [[gilly|Gilly]] and [[tormund|Tormund]]. Jon learns that Gilly is carrying Sam’s child; if it is a boy, she hopes to name him Jon. Sam and Jon hold each other for a long time, and each tells the other that he has been the best of friends. Sam watches from the courtyard as Jon rides out.',
       },
     ),
   ],
@@ -5291,6 +5343,23 @@ export const season1Chronicles = {
         en: 'Before the battle Tyrion takes wine from the stores down into the crypts of Winterfell, where those who cannot fight take shelter. As the fighting rages overhead, he chafes at hiding; with [[varys|Varys]], he says, he could at least see what others miss, as he did at the Blackwater. [[sansa-stark|Sansa]] tells him they would change nothing up there. Tyrion wonders whether the two of them should have stayed married; Sansa grants that he was the best of her husbands, but his loyalty to [[daenerys-targaryen|Daenerys]] would come between them, and [[missandei|Missandei]] defends her queen. When the dead buried in the crypts rise, Tyrion hides behind a tomb with Sansa and, as she draws her dagger, kisses her hand. Then the dead fall.',
       },
     ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'Una supplica alla porta', en: 'A plea at the gate' },
+      {
+        it: 'Alla festa di Grande Inverno Tyrion conduce un gioco alcolico con [[jaime-lannister|Jaime]], [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]]. Più tardi [[bronn|Bronn]] sorprende i due fratelli in una locanda, mandato da [[cersei-lannister|Cersei]] a ucciderli, e li risparmia quando Tyrion gli promette Alto Giardino. Sulle mura [[sansa-stark|Sansa]] mette Tyrion a parte del segreto sulla nascita di [[jon-snow|Jon]]. Navigando verso sud Tyrion lo rivela a [[varys|Varys]] e ipotizza un matrimonio tra Jon e [[daenerys-targaryen|Daenerys]]. Quando le navi di [[euron-greyjoy|Euron]] affondano la flotta, Tyrion si getta in mare e arriva a riva a Roccia del Drago. Convince Daenerys a dare a Cersei la possibilità di cedere, e supplica Varys di non agire contro la regina. Alla porta di Approdo del Re scavalca [[qyburn|Qyburn]] per implorare Cersei di arrendersi per il figlio che aspetta; lei risponde facendo decapitare [[missandei|Missandei]].',
+        en: 'At the Winterfell feast Tyrion leads a drinking game with [[jaime-lannister|Jaime]], [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]]. Later [[bronn|Bronn]] bursts in on the brothers at an inn, sent by [[cersei-lannister|Cersei]] to kill them, and spares them when Tyrion promises him Highgarden. On the walls [[sansa-stark|Sansa]] lets Tyrion in on the secret of [[jon-snow|Jon]]’s birth. Sailing south he passes it to [[varys|Varys]] and floats a marriage between Jon and [[daenerys-targaryen|Daenerys]]. When [[euron-greyjoy|Euron]]’s ships sink the fleet, Tyrion jumps overboard and washes up on Dragonstone. He persuades Daenerys to give Cersei a chance to yield, and begs Varys not to move against the queen. At the gate of King’s Landing he slips past [[qyburn|Qyburn]] to urge Cersei to surrender for her unborn child; she answers by having [[missandei|Missandei]] beheaded.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'Una chiave per Jaime', en: 'A key for Jaime' },
+      {
+        it: 'Tyrion rivela a [[daenerys-targaryen|Daenerys]] che [[varys|Varys]] trama per mettere [[jon-snow|Jon]] sul trono. Sulla spiaggia Tyrion confessa a Varys che è stato Tyrion a denunciarlo, e guarda [[drogon|Drogon]] bruciarlo. Supplica Daenerys di risparmiare Approdo del Re; lei si fermerà se suoneranno le campane, ma lo avverte che il prossimo errore di Tyrion sarà l’ultimo, e gli dice che [[jaime-lannister|Jaime]] è stato catturato. All’accampamento Tyrion chiede a [[davos-seaworth|Davos]] di fargli passare di nascosto qualcosa, supera le guardie, entra nella tenda di Jaime e libera Jaime dalle catene. Jaime dovrà convincere [[cersei-lannister|Cersei]] ad arrendersi e portarla giù attraverso la Fortezza Rossa fino a una barca diretta a Pentos. I due fratelli si abbracciano in lacrime. Il giorno dopo le campane suonano, e Tyrion guarda inorridito Daenerys bruciare la città.',
+        en: 'Tyrion tells [[daenerys-targaryen|Daenerys]] that [[varys|Varys]] is plotting to put [[jon-snow|Jon]] on the throne. On the shore Tyrion confesses to Varys that it was Tyrion who turned him in, and watches [[drogon|Drogon]] burn Varys. He begs Daenerys to spare King’s Landing; she will stop if the bells ring, but warns that Tyrion’s next failure will be his last, and tells him that [[jaime-lannister|Jaime]] has been caught. At the camp Tyrion asks [[davos-seaworth|Davos]] to smuggle something for him, gets past the guards into Jaime’s tent and unlocks Jaime’s chains. Jaime is to persuade [[cersei-lannister|Cersei]] to surrender and take her down through the Red Keep to a boat bound for Pentos. The brothers embrace in tears. The next day the bells ring, and Tyrion watches in horror as Daenerys burns the city.',
+      },
+    ),
   ],
   // Chapter 5 only shows Jaime riding in beside the prince, so the book side
   // opens at chapter 9, where he acts.
@@ -5894,6 +5963,23 @@ export const season1Chronicles = {
       {
         it: 'Jaime è nel fianco sinistro agli ordini di [[brienne-of-tarth|Brienne]] fuori da Grande Inverno, e quando i morti travolgono le file la salva nel primo assalto. La spada d’acciaio di Valyria di Jaime abbatte un non morto dopo l’altro, ma i vivi vengono sopraffatti e ripiegano dentro le mura. Lì la lotta continua sugli spalti; una dozzina di non morti accerchia Jaime e quasi lo sommerge, finché Brienne non si apre la strada fino a lui e lo salva a sua volta. Jaime sopravvive e vede i morti crollare quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]].',
         en: 'Jaime stands in the left flank under [[brienne-of-tarth|Brienne]] outside Winterfell, and when the dead break over the lines he saves her in the first onslaught. His Valyrian steel sword cuts down wight after wight, but the living are overwhelmed and fall back inside the walls. There the fight goes on along the battlements; a dozen wights close in on Jaime and almost bury him, until Brienne cuts her way through to him and saves him in turn. Jaime lives to see the dead fall when [[arya-stark|Arya]] kills the [[night-king|Night King]].',
+      },
+    ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'Di nuovo da Cersei', en: 'Riding back to Cersei' },
+      {
+        it: 'Alla festa di Grande Inverno Jaime partecipa al gioco alcolico di [[tyrion-lannister|Tyrion]] con [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]]. Quando Brienne se ne va, Jaime la segue nella sua stanza, e passano la notte insieme. In una locanda [[bronn|Bronn]] tiene i due fratelli sotto tiro con una balestra per ordine di [[cersei-lannister|Cersei]]; Jaime ha da ridire quando Tyrion compra Bronn con Alto Giardino. Mentre gli eserciti scendono a sud, Jaime resterà a Grande Inverno con Brienne. Poi un corvo porta la notizia dell’agguato al largo di Roccia del Drago. Quella notte Jaime sella un cavallo per tornare da Cersei. Brienne lo supplica di restare, dicendogli che è un uomo buono; Jaime ricorda quello che ha fatto per Cersei, dice di essere odioso quanto lei, e parte, lasciando Brienne in lacrime.',
+        en: 'At the Winterfell feast Jaime joins [[tyrion-lannister|Tyrion]]’s drinking game with [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]]. When Brienne leaves, Jaime follows her to her room, and they sleep together. At an inn [[bronn|Bronn]] holds the brothers at crossbow point on [[cersei-lannister|Cersei]]’s orders; Jaime scoffs when Tyrion buys Bronn off with Highgarden. Jaime is to stay at Winterfell with Brienne while the armies go south. Then a raven brings news of the ambush off Dragonstone. That night Jaime saddles a horse to ride back to Cersei. Brienne begs him to stay, telling him he is a good man; Jaime recalls what he has done for Cersei, says he is as hateful as she is, and rides away, leaving Brienne in tears.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'La via verso la barca', en: 'The way to the boat' },
+      {
+        it: 'Catturato dagli uomini di [[daenerys-targaryen|Daenerys]] mentre torna da [[cersei-lannister|Cersei]], Jaime è tenuto in catene fuori da Approdo del Re. [[tyrion-lannister|Tyrion]] lo libera: Jaime dovrà convincere Cersei ad arrendersi e portarla giù attraverso la Fortezza Rossa fino a una barca diretta a Pentos. Mentre Daenerys brucia la città, Jaime raggiunge la riva sotto la Fortezza Rossa, dove incontra [[euron-greyjoy|Euron]]. Jaime gli chiede aiuto per salvare Cersei; Euron risponde che Cersei è perduta, e i due si battono. Euron ferisce gravemente Jaime, ma Jaime lo trafigge, lascia Euron morente sulla riva e prosegue. Jaime trova Cersei nella fortezza e la guida giù verso la barca, ma le macerie sbarrano il passaggio. Cersei implora di non morire; Jaime la stringe a sé, e muoiono insieme quando la volta crolla su di loro.',
+        en: 'Caught by [[daenerys-targaryen|Daenerys]]’s men on his way to [[cersei-lannister|Cersei]], Jaime is held in chains outside King’s Landing. [[tyrion-lannister|Tyrion]] frees him: Jaime is to persuade Cersei to surrender and take her down through the Red Keep to a boat bound for Pentos. As Daenerys burns the city, Jaime reaches the shore beneath the Red Keep, where he meets [[euron-greyjoy|Euron]]. Jaime asks for help to save Cersei; Euron says she is lost, and they fight. Euron wounds Jaime badly, but Jaime runs him through, leaves Euron dying on the shore and goes on. Jaime finds Cersei in the keep and leads her down towards the boat, but fallen stone blocks the way. Cersei begs not to die; Jaime holds her close, and they die together as the vault caves in on them.',
       },
     ),
   ],
@@ -8822,6 +8908,23 @@ export const season1Chronicles = {
         en: 'Varys waits out the battle of Winterfell in the crypts beneath the castle, among the women, the children and the others who cannot fight. [[tyrion-lannister|Tyrion]], restless beside him, says the two of them could be of more use on the walls. When the [[night-king|Night King]] raises the dead and the Starks buried in the crypts break out of their tombs, Varys gathers a group of children into a dark alcove and tries to keep them hidden from the wights. He lives through the night.',
       },
     ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'Dubbi sulla regina', en: 'Doubts about the queen' },
+      {
+        it: 'Alla festa di Grande Inverno Varys nota [[daenerys-targaryen|Daenerys]] in disparte, abbattuta, mentre la sala acclama [[jon-snow|Jon]]. Navigando verso sud, [[tyrion-lannister|Tyrion]] gli rivela che Jon è il figlio legittimo di [[rhaegar-targaryen|Rhaegar]]; Varys giudica che il Nord e la Valle si schiererebbero con Jon, scarta l’idea di un matrimonio tra i due, e dice di temere per la mente della regina. Quando la flotta di [[euron-greyjoy|Euron]] affonda la loro, Varys raggiunge la riva di Roccia del Drago. Alla tavola dipinta avverte Daenerys che assaltare una città piena di profughi sarebbe a sua volta tirannia. Solo con Tyrion nella sala del trono, sostiene che Jon regnerebbe meglio, e lascia capire che agirà contro di lei; Tyrion lo supplica di non farlo. Varys è alla porta di Approdo del Re quando [[cersei-lannister|Cersei]] fa decapitare [[missandei|Missandei]].',
+        en: 'At the Winterfell feast Varys notices [[daenerys-targaryen|Daenerys]] sitting apart, downcast, while the hall cheers [[jon-snow|Jon]]. Sailing south, [[tyrion-lannister|Tyrion]] tells him that Jon is the trueborn son of [[rhaegar-targaryen|Rhaegar]]; Varys judges that the North and the Vale would back Jon, rejects a marriage between the two, and says he fears for the queen’s mind. When [[euron-greyjoy|Euron]]’s fleet sinks theirs, Varys reaches the shore of Dragonstone. At the painted table he warns Daenerys that storming a city crowded with refugees would itself be tyranny. Alone with Tyrion in the throne room, he argues that Jon would rule better, and lets it be understood that he will act against her; Tyrion begs him not to. Varys is at the gate of King’s Landing when [[cersei-lannister|Cersei]] has [[missandei|Missandei]] beheaded.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'Fuoco sulla spiaggia', en: 'Fire on the shore' },
+      {
+        it: 'A Roccia del Drago Varys scrive lettere sulla nascita di [[jon-snow|Jon]]. [[martha|Martha]], che lavora nelle cucine e fa la spia per lui, riferisce che [[daenerys-targaryen|Daenerys]] non mangia da giorni e che i suoi soldati non abbassano mai la guardia; Varys rimanda Martha in cucina. Quando arriva Jon, Varys gli confida di temere ciò che farà Daenerys e lo esorta a prendere il trono; Jon rifiuta, chiamandola la sua regina. Quella notte, mentre [[grey-worm|Verme Grigio]] viene a prenderlo con gli Immacolati e le catene, Varys brucia la lettera che sta scrivendo e si lascia portare via. Sulla spiaggia [[tyrion-lannister|Tyrion]] ammette di essere stato lui a denunciarlo. Varys lo accetta con calma e dice addio a Tyrion. Poi, a un cenno di Daenerys, [[drogon|Drogon]] brucia Varys, che muore tra le fiamme.',
+        en: 'On Dragonstone Varys writes letters about [[jon-snow|Jon]]’s birth. [[martha|Martha]], who works in the kitchens and spies for him, reports that [[daenerys-targaryen|Daenerys]] has not eaten in days and that her soldiers never drop their guard; Varys sends Martha back to the kitchen. When Jon arrives, Varys tells him he fears what Daenerys will do and urges him to take the throne; Jon refuses, calling her his queen. That night, as [[grey-worm|Grey Worm]] comes for him with Unsullied and chains, Varys burns the letter he is writing and lets them lead him away. On the shore [[tyrion-lannister|Tyrion]] admits that it was he who gave Varys up. Varys takes it calmly and bids Tyrion farewell. Then, at Daenerys’s word, [[drogon|Drogon]] burns Varys to death.',
+      },
+    ),
   ],
   'pycelle': [
     inBoth(
@@ -9752,6 +9855,15 @@ export const season1Chronicles = {
       {
         it: 'Gendry è fuori da Grande Inverno nel fianco sinistro con [[brienne-of-tarth|Brienne]], [[jaime-lannister|Jaime]], [[podrick-payne|Podrick]], il [[sandor-clegane|Mastino]], [[eddison-tollett|Edd]] e [[samwell-tarly|Sam]]. Vede le fiamme della carica dei dothraki spegnersi nel buio prima che avanzino i morti. In prima linea maneggia una mazza e abbatte molti non morti, finché i vivi non sono costretti a ripiegare dietro le mura del castello. Gendry sopravvive quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]] e tutti i non morti crollano.',
         en: 'Gendry stands outside Winterfell in the left flank with [[brienne-of-tarth|Brienne]], [[jaime-lannister|Jaime]], [[podrick-payne|Podrick]], [[sandor-clegane|the Hound]], [[eddison-tollett|Edd]] and [[samwell-tarly|Sam]]. He watches the flames of the Dothraki charge vanish in the dark before the dead come on. In the front line he swings a mace and fells many wights, until the living are forced back behind the castle walls. He survives when [[arya-stark|Arya]] kills the [[night-king|Night King]] and every wight falls.',
+      },
+    ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'Lord di Capo Tempesta', en: 'Lord of Storm’s End' },
+      {
+        it: 'Gendry è tra i superstiti davanti alle pire fuori da Grande Inverno. Alla festa, mentre si alza per cercare [[arya-stark|Arya]], [[daenerys-targaryen|Daenerys]] lo chiama: è il figlio di [[robert-baratheon|Robert]], e lei chiede chi regga ora Capo Tempesta. Gendry risponde di essere solo un bastardo, e Daenerys lo proclama Gendry Baratheon, figlio legittimo di Robert e lord di Capo Tempesta. [[davos-seaworth|Davos]] guida la sala in un brindisi. Gendry trova Arya che si esercita da sola con l’arco, le dà la notizia e, in ginocchio, le chiede di sposarlo e di diventare la lady di Capo Tempesta. Arya lo bacia, ma gli dice che fare la lady non fa per lei, e Gendry resta con il cuore spezzato.',
+        en: 'Gendry is among the survivors at the pyres outside Winterfell. At the feast, as he gets up to look for [[arya-stark|Arya]], [[daenerys-targaryen|Daenerys]] calls him over: he is [[robert-baratheon|Robert]]’s son, and she asks who holds Storm’s End now. Gendry says he is only a bastard, and Daenerys names him Gendry Baratheon, Robert’s lawful son and lord of Storm’s End. [[davos-seaworth|Davos]] leads the hall in a toast. Gendry finds Arya practising her archery alone, tells her the news and, on one knee, asks her to marry him and be the lady of Storm’s End. Arya kisses him, but tells him that being a lady is not for her, and Gendry is left heartbroken.',
       },
     ),
   ],
@@ -12037,6 +12149,15 @@ export const season1Chronicles = {
         en: 'Podrick stands in the left flank before Winterfell with [[brienne-of-tarth|Brienne]], [[jaime-lannister|Jaime]] and the knights of the Vale. When the wights break through the Dothraki and come on, Podrick and his comrades meet them face to face, until the tide of dead drives everyone back behind the castle walls. He goes on fighting wight after wight on the ramparts and in the courtyard. Just as the dead seem about to win by numbers alone, they crumble: [[arya-stark|Arya]] has killed the [[night-king|Night King]] in the godswood. Podrick is one of the few who survive the battle.',
       },
     ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'Un gioco alla festa', en: 'A game at the feast' },
+      {
+        it: 'Podrick è tra i superstiti davanti alle pire accese fuori da Grande Inverno per i caduti della battaglia. Alla festa per la vittoria, nella sala grande, siede con [[tyrion-lannister|Tyrion]], [[jaime-lannister|Jaime]] e [[brienne-of-tarth|Brienne]] per il gioco alcolico di Tyrion. Quando Jaime ricorda che Brienne una volta ha ballato con [[renly-baratheon|Renly]], Brienne guarda Podrick, che si limita a sorridere e ad alzare le spalle, e Brienne deve bere. Più tardi Podrick lascia la sala a braccetto con due giovani donne di Grande Inverno.',
+        en: 'Podrick is among the survivors at the pyres lit outside Winterfell for those who fell in the battle. At the victory feast in the great hall he sits with [[tyrion-lannister|Tyrion]], [[jaime-lannister|Jaime]] and [[brienne-of-tarth|Brienne]] for Tyrion’s drinking game. When Jaime brings up that Brienne once danced with [[renly-baratheon|Renly]], Brienne looks to Podrick, who only smiles and shrugs, and she has to drink. Later in the evening Podrick leaves the hall arm in arm with two young women of Winterfell.',
+      },
+    ),
   ],
   'addam-marbrand': [
     onScreen(
@@ -13869,6 +13990,15 @@ export const season1Chronicles = {
         en: 'Sansa watches from Winterfell’s walls with [[arya-stark|Arya]] until Arya sends her down to the crypts with a dragonglass dagger. There [[tyrion-lannister|Tyrion]] frets at being useless; Sansa tells him they could change nothing up there, and that courage now means seeing things as they are. When Tyrion wonders whether they should have stayed married, Sansa grants that he was the best of her husbands, but says that Tyrion’s loyalty to [[daenerys-targaryen|Daenerys]] would stand between them, and [[missandei|Missandei]] answers back for her queen. When the [[night-king|Night King]] raises the dead, the Starks buried in the crypts climb out of their tombs. Sansa hides behind a tomb with Tyrion and draws the dagger; Tyrion kisses her hand. Then the dead fall, and the survivors climb out.',
       },
     ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'Parole sulle mura', en: 'Words on the walls' },
+      {
+        it: 'Davanti alle pire fuori da Grande Inverno Sansa piange su [[theon-greyjoy|Theon]] e gli appunta sul petto un metalupo degli Stark preso dal proprio abito. Alla festa siede con [[sandor-clegane|il Mastino]] e gli dice che ciò che ha sofferto l’ha resa forte. Al consiglio di guerra chiede a [[daenerys-targaryen|Daenerys]] di lasciar riposare gli uomini sfiniti, e le due donne si scontrano. Nel parco degli dei [[jon-snow|Jon]] fa giurare il segreto a Sansa e ad [[arya-stark|Arya]], e [[bran-stark|Bran]] rivela loro la verità sulla nascita di Jon. Sulle mura Sansa dice a [[tyrion-lannister|Tyrion]] di non volere che Jon vada a sud, poi gli lascia intendere che per il trono c’è qualcuno di meglio di Daenerys. Più tardi un corvo di [[varys|Varys]] le porta la notizia dell’agguato al largo di Roccia del Drago.',
+        en: 'At the pyres outside Winterfell Sansa weeps over [[theon-greyjoy|Theon]] and pins a Stark direwolf from her own gown on his chest. At the feast she sits with [[sandor-clegane|the Hound]] and tells him that what she suffered made her strong. At the war council she asks [[daenerys-targaryen|Daenerys]] to let the exhausted men rest, and the two women clash. In the godswood [[jon-snow|Jon]] makes Sansa and [[arya-stark|Arya]] swear secrecy, and [[bran-stark|Bran]] tells them the truth of Jon’s birth. On the walls Sansa tells [[tyrion-lannister|Tyrion]] she does not want Jon to go south, then hints that there is someone better than Daenerys for the throne. Later a raven from [[varys|Varys]] brings her word of the ambush off Dragonstone.',
+      },
+    ),
   ],
   'arya-stark': [
     inBoth(
@@ -15345,6 +15475,18 @@ export const season1Chronicles = {
         en: 'Bran waits beneath the heart tree, in the godswood, as bait for the [[night-king|Night King]], guarded by [[theon-greyjoy|Theon]] and his ironborn. When Theon tries to apologise for the past, Bran answers that everything Theon has done has led Theon home. Then Bran wargs into a flock of ravens and, through their eyes, finds the Night King on [[viserion|Viserion]]. When the Night King and the White Walkers reach the godswood, Bran thanks Theon and calls him a good man, and Theon dies charging the Night King. The Night King stands before Bran and reaches for his sword, but [[arya-stark|Arya]] leaps at the Night King and kills him with the Valyrian steel dagger Bran gave her.',
       },
     ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      {
+        it: 'Ciò che Bran rivela alle sorelle',
+        en: 'What Bran tells his sisters',
+      },
+      {
+        it: 'Alla festa [[tyrion-lannister|Tyrion]] ricorda a Bran che, come ultimo figlio legittimo di [[eddard-stark|Eddard]], dovrebbe essere il lord di Grande Inverno; Bran risponde che non sarà mai un lord. Quando Tyrion dice di invidiare i poteri di Bran, Bran gli spiega che vive soprattutto nel passato. Nel parco degli dei [[jon-snow|Jon]] si riunisce con Bran, [[sansa-stark|Sansa]] e [[arya-stark|Arya]]. Quando le sorelle insistono che Jon è loro fratello, Jon guarda Bran, che dice che la scelta di parlare spetta a Jon. Jon fa giurare a Sansa e ad Arya davanti all’albero del cuore di mantenere il segreto, poi lascia che sia Bran a rivelarlo: Jon è figlio di [[lyanna-stark|Lyanna Stark]] e di [[rhaegar-targaryen|Rhaegar Targaryen]].',
+        en: 'At the feast [[tyrion-lannister|Tyrion]] reminds Bran that, as [[eddard-stark|Eddard]]’s last trueborn son, Bran should be lord of Winterfell; Bran answers that he will never be a lord. When Tyrion says he envies Bran’s powers, Bran tells Tyrion not to, since Bran lives mostly in the past. In the godswood [[jon-snow|Jon]] meets Bran, [[sansa-stark|Sansa]] and [[arya-stark|Arya]]. When the sisters insist that Jon is their brother, Jon looks to Bran, who says that the choice to tell them is Jon’s. Jon makes Sansa and Arya swear before the heart tree to keep the secret, then lets Bran reveal it: Jon was born to [[lyanna-stark|Lyanna Stark]] and [[rhaegar-targaryen|Rhaegar Targaryen]].',
+      },
+    ),
   ],
   'rickon-stark': [
     inBoth(
@@ -16714,6 +16856,15 @@ export const season1Chronicles = {
       {
         it: 'Spettro attende fuori da Grande Inverno con la cavalleria dothraki guidata da [[jorah-mormont|Jorah]], mentre [[jon-snow|Jon]] resta lontano dal castello con i draghi. [[melisandre|Melisandre]] arriva a cavallo dal buio e dà fuoco agli arakh dei cavalieri. Spettro corre accanto a Jorah quando i dothraki caricano l’esercito dei morti. A una a una le loro fiamme si spengono nell’oscurità, e solo pochi cavalieri, Jorah e Spettro riescono a tornare verso il castello. Spettro sopravvive alla notte, che finisce quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]].',
         en: 'Ghost waits outside Winterfell with the Dothraki cavalry under [[jorah-mormont|Jorah]], while [[jon-snow|Jon]] keeps away from the castle with the dragons. [[melisandre|Melisandre]] rides out of the night and sets the riders’ arakhs alight. Ghost runs beside Jorah as the Dothraki ride at the dead. One by one their flames go out in the darkness, and only a handful of riders, Jorah and Ghost make it back towards the castle. Ghost lives through the night, which ends when [[arya-stark|Arya]] kills the [[night-king|Night King]].',
+      },
+    ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'A nord con Tormund', en: 'North with Tormund' },
+      {
+        it: 'Spettro esce dalla battaglia di Grande Inverno pieno di cicatrici, con buona parte di un orecchio perduta, ed è presente quando i caduti vengono bruciati sulle pire. Mentre [[jon-snow|Jon]] si prepara a partire verso sud, [[tormund|Tormund]] viene a salutarlo: riporta il popolo libero oltre la Barriera. Jon chiede a Tormund di prendere Spettro con sé, perché al sud un metalupo non ha posto. Spettro resta nel cortile con Tormund, [[samwell-tarly|Sam]] e [[gilly|Gilly]], e guarda Jon uscire a cavallo da Grande Inverno.',
+        en: 'Ghost comes through the battle of Winterfell scarred, with most of one ear gone, and is there when the fallen are burned on their pyres. As [[jon-snow|Jon]] makes ready to ride south, [[tormund|Tormund]] comes to say goodbye: he is taking the free folk back beyond the Wall. Jon asks Tormund to take Ghost with him, since the south is no place for a direwolf. Ghost stays in the courtyard with Tormund, [[samwell-tarly|Sam]] and [[gilly|Gilly]], and watches Jon ride out of Winterfell.',
       },
     ),
   ],
