@@ -1060,11 +1060,16 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
 
   // Owner, #2273: no lawful page holds a scene of Napoleon at 816, so his
   // record opens there with no story until the sword at 818.
-  // Mrs Figg: the show only mentions her, so every story of hers is for book
+  // Mrs Figg, Dedalus Diggle, Piers Polkiss, Gordon and Malcolm: the show tells no story of
+  // theirs, so the ones they have are for book
   // readers, filed at the last episode as what it has not told.
   const LATER_FIRST_STORY = new Map([
     ['napoleon', 818],
     ['mrs-figg', 8],
+    ['dedalus-diggle', 8],
+    ['piers-polkiss', 8],
+    ['gordon', 8],
+    ['malcolm', 8],
   ])
 
   /**

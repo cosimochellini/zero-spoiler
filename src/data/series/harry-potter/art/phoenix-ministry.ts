@@ -1,0 +1,1006 @@
+import type { Redrawings } from '~/data/art/stroke'
+import { NOT_SHOWN } from '~/data/series/harry-potter/records/saga'
+import { circle, ellipse, shadow } from '~/lib/svg/primitives'
+import type { Stroke } from '~/lib/view/records'
+
+/** Dolores Umbridge's broad, pouchy face under short curls, without the bow. */
+const UMBRIDGE_HEAD: Stroke[] = [
+  {
+    d: 'M38 84Q22 80 28 66Q18 54 32 46Q32 32 48 34Q56 24 70 30M90 30Q104 24 112 34Q128 32 128 46Q142 54 132 66Q138 80 122 84',
+  },
+  {
+    d: 'M40 76Q36 62 50 62Q52 50 66 55Q74 45 84 53Q96 46 104 57Q120 56 120 76',
+  },
+  { d: 'M40 76Q20 102 30 122Q46 144 80 144Q114 144 130 122Q140 102 120 76' },
+  {
+    d: 'M48 80Q58 72 69 80M91 80Q102 72 112 80M76 86Q68 100 80 101Q90 101 86 94',
+  },
+  {
+    d: 'M44 92L54 98M116 92L106 98M38 108L46 118M122 108L114 118M60 134L68 139M100 134L92 139M40 46Q46 40 52 45M108 45Q116 40 120 48',
+    role: 'soft',
+  },
+]
+
+const UMBRIDGE_BOW =
+  'M74 20L54 10Q48 22 54 36L74 27M86 20L106 10Q112 22 106 36L86 27M74 17H86V30H74Z'
+
+const UMBRIDGE_CARDIGAN: Stroke[] = [
+  { d: 'M36 130Q16 142 8 178M124 130Q144 142 152 178' },
+  {
+    d: 'M48 139Q44 148 53 151Q51 161 61 163Q61 173 73 177M112 139Q116 148 107 151Q109 161 99 163Q99 173 87 177',
+  },
+]
+
+/**
+ * The fifth story's Ministry, hospital, writers and names from history
+ * from the book as the Harry Potter Wiki gives it. No frame of a film
+ * or of the show was viewed. A chapter is the site's: book 5 starts at 95.
+ */
+export const PHOENIX_MINISTRY_DRAWINGS = {
+  // A squat witch with a broad, pouchy face and no neck, the small bow on her
+  // short curls in tint: chapter 102. The cardigan is from chapter 105.
+  'dolores-umbridge': [
+    ...UMBRIDGE_HEAD,
+    { d: UMBRIDGE_BOW, role: 'accent' },
+    ...UMBRIDGE_CARDIGAN,
+    {
+      d: 'M24 152Q29 154 28 160M136 152Q131 154 132 160M36 166Q41 168 40 174M124 166Q119 168 120 174',
+      role: 'soft',
+    },
+    shadow(80, 188, 54),
+  ],
+  // A retired Minister with her hair piled up under a small hat, its plume in
+  // tint. Chapter 99 has only her name; her looks are ours.
+  'millicent-bagnold': [
+    {
+      d: 'M96 44Q122 50 120 78Q126 96 108 104Q98 106 94 98M96 44Q70 36 54 50L50 66',
+    },
+    { d: 'M46 48L112 32L106 20Q98 8 82 14L62 20L58 36M40 50L118 31' },
+    {
+      d: 'M108 30Q126 30 136 14Q144 30 134 42Q148 44 150 58Q138 66 128 58Q118 50 108 30ZM112 32Q130 38 140 54',
+      role: 'accent',
+    },
+    {
+      d: 'M50 66L46 78L34 94L46 98L46 108L52 124L66 128L86 118M88 88Q98 78 102 90Q100 102 90 100',
+    },
+    { d: 'M52 74L66 70M44 96L50 92' },
+    {
+      d: 'M72 54Q90 54 96 70M84 48Q106 54 108 76M60 84L70 90M62 108L70 114',
+      role: 'soft',
+    },
+    { d: 'M62 127L54 140L74 156L112 132L104 104M74 156L70 178' },
+    { d: 'M54 140L26 150L14 178M112 132L138 148L148 178' },
+    { d: 'M84 124L94 138M74 128L84 144M38 154L32 174', role: 'soft' },
+    shadow(80, 188, 48),
+  ],
+  // A mane of hair in tint, heavy brows and wire spectacles, as the books
+  // describe him. Chapter 101 has only his name.
+  'rufus-scrimgeour': [
+    {
+      d: 'M50 132L34 140L36 128L18 130L28 114L14 108L26 94L16 82L28 72L22 56Q28 30 54 20L80 30L106 20Q132 30 138 56L132 72L144 82L134 94L146 108L132 114L142 130L124 128L126 140L110 132',
+      role: 'accent',
+    },
+    { d: 'M50 78Q46 58 60 46L80 30L100 46Q114 58 110 78' },
+    { d: 'M50 78L52 106L66 130L80 137L94 130L108 106L110 78' },
+    { d: 'M46 72L58 62L76 74L62 73ZM114 72L102 62L84 74L98 73Z' },
+    {
+      d: `${circle(64, 86, 10)} ${circle(96, 86, 10)} M74 85Q80 81 86 85M54 86H51M106 86H109`,
+    },
+    { d: 'M78 90L73 108L86 109' },
+    {
+      d: 'M58 30Q34 44 38 72Q40 90 34 104M46 50Q40 88 44 122M102 30Q126 44 122 72Q120 90 126 104M114 50Q120 88 116 122M58 108L66 120M102 108L94 120',
+      role: 'soft',
+    },
+    {
+      d: 'M64 130L60 144L22 154L12 178M96 130L100 144L138 154L148 178M60 144L80 166L100 144M80 166V178',
+    },
+    shadow(80, 188, 48),
+  ],
+  // A broad, square-jawed witch with very short hair, her monocle in tint:
+  // chapter 102. The collar is ours.
+  'amelia-bones': [
+    {
+      d: 'M42 74L36 50Q40 20 80 18Q120 20 124 50L118 74L112 54Q96 42 80 46Q64 42 48 54Z',
+    },
+    {
+      d: 'M44 72L42 108L56 132H104L118 108L116 72M42 76Q32 74 36 90L43 96M118 76Q128 74 124 90L117 96',
+    },
+    {
+      d: `${circle(97, 82, 14)} M109 90Q126 112 114 136Q108 150 116 164`,
+      role: 'accent',
+    },
+    { d: 'M52 76L72 79M84 64Q96 58 110 65M78 82L73 102L86 103' },
+    {
+      d: 'M50 34L54 42M62 27L65 36M76 24V33M90 25L88 34M104 30L100 38M114 40L108 46M54 112L62 122M106 112L98 122',
+      role: 'soft',
+    },
+    { d: 'M58 132L52 146L80 166L108 146L102 132M80 166V178' },
+    { d: 'M52 146L18 150L4 178M108 146L142 150L156 178' },
+    { d: 'M26 160L22 176M134 160L138 176', role: 'soft' },
+    shadow(80, 188, 54),
+  ],
+  // The golden fountain in its round pool: the centaur, the wizard, the witch,
+  // the goblin and the house-elf, the jets of water in tint: chapter 101.
+  'ministry-atrium': [
+    {
+      d: `${ellipse(80, 158, 74, 10)} M6 158V170Q40 184 80 184Q120 184 154 170V158`,
+    },
+    {
+      d: 'M52 50L64 20L74 50ZM46 51Q63 45 80 51M55 52V58Q63 68 71 58V52M56 64L49 90L46 152H77L74 86M70 64L80 50L86 54L74 80M83 52V24',
+    },
+    {
+      d: 'M84 80L92 58L100 80ZM80 81Q92 76 104 81M86 82V87Q92 94 98 87V82M86 92L82 112L80 152H103L101 104M98 92L107 78L111 82L101 102M109 80L114 62',
+    },
+    {
+      d: 'M30 88a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M34 96L28 106L26 116Q10 112 7 128L9 152H15L18 134L29 136L32 152H38L42 130L44 106L40 96M7 126Q0 136 4 148',
+    },
+    {
+      d: 'M107 112L118 84L128 112ZM108 113L105 123L112 130H122L129 123L127 113M112 130L107 153H127L122 130',
+    },
+    {
+      d: 'M135 116Q143 106 151 116L148 130H138ZM135 117L126 106L133 125M151 117L158 104L153 125M139 130L134 153H152L147 130',
+    },
+    {
+      d: 'M83 20Q72 2 54 8Q14 20 12 80M83 20Q92 2 112 8Q146 22 149 88',
+      role: 'accent',
+    },
+    {
+      d: 'M56 86L55 146M67 86L68 146M91 104L90 146M117 117V123M143 118V124',
+      role: 'soft',
+    },
+    {
+      d: 'M22 160H46M62 163H96M112 160H138M24 174Q80 186 136 174',
+      role: 'ambient',
+    },
+    shadow(80, 192, 66),
+  ],
+  // The badly shaven wizard at the security desk, and the brass scales where
+  // he weighs a wand, in tint: chapter 101. His untidy hair is ours.
+  'eric-munch': [
+    {
+      d: 'M34 72L28 56L32 50L26 40L38 38L40 24L54 28L66 16L74 26L90 20L92 34L104 38L98 48L100 60L94 68L88 52L74 56L70 46L58 56L50 50L44 62Z',
+    },
+    {
+      d: 'M34 70L36 98L50 120H78L92 98L94 66M34 74Q24 72 28 88L36 94M95 72Q104 72 100 86L92 92',
+    },
+    { d: 'M42 78L58 82M88 78L74 82M66 80L60 98L72 99' },
+    {
+      d: 'M42 102L44 106M48 108L50 112M56 112L57 116M64 110V115M72 112L71 116M79 108L77 112M85 102L83 106M54 104L55 107M74 104L73 107',
+      role: 'soft',
+    },
+    {
+      d: 'M52 120L48 132L18 142L8 162M76 120L80 132L96 138M48 132L64 148L80 132',
+    },
+    {
+      d: 'M96 118Q124 134 152 118M96 118H152M124 130V150M110 150H138L142 162H106ZM90 110L158 116',
+      role: 'accent',
+    },
+    { d: 'M4 162H156V180H4Z' },
+    { d: 'M24 144L20 160M64 148V160M14 171H146', role: 'ambient' },
+    shadow(80, 188, 64),
+  ],
+  // A big, bearded wizard with a box, and the fire that comes out of it in
+  // tint: chapter 101. The box's air holes are ours.
+  'bob': [
+    { d: 'M44 56Q34 18 66 14Q80 6 94 14Q126 18 116 56L106 36Q80 30 54 36Z' },
+    { d: 'M46 54Q42 62 48 72M114 54Q118 62 112 72M58 50L74 54M102 50L86 54' },
+    { d: 'M78 54Q68 70 80 71Q92 70 84 56' },
+    {
+      d: 'M48 70Q38 86 46 104L54 114M112 70Q122 86 114 104L106 114M48 70Q62 74 68 82Q80 74 92 82Q98 74 112 70',
+    },
+    {
+      d: 'M58 86Q54 98 60 108M72 88V104M88 88V104M102 86Q106 98 100 108',
+      role: 'soft',
+    },
+    {
+      d: 'M42 96Q16 102 8 132L16 168L36 164M118 96Q144 102 152 132L144 168L124 164',
+    },
+    { d: 'M36 130H124V180H36ZM36 130L28 118L56 122M124 130L132 118L104 122' },
+    {
+      d: 'M56 130Q48 116 60 104Q60 112 66 114Q66 100 78 92Q76 104 86 110Q92 106 90 98Q104 110 100 130M70 130Q68 120 78 114Q88 122 86 130',
+      role: 'accent',
+    },
+    {
+      d: `${circle(62, 156, 4)} ${circle(80, 156, 4)} ${circle(98, 156, 4)} M36 140H124M30 152Q40 148 44 154Q40 160 34 160M130 152Q120 148 116 154Q120 160 126 160`,
+      role: 'soft',
+    },
+    shadow(80, 188, 56),
+  ],
+  // The open cubicles with pictures of Dark wizards pinned to the walls, and
+  // the lopsided sign in tint: chapter 101. The desk is ours.
+  'auror-headquarters': [
+    { d: 'M10 46L74 32V150L10 176ZM74 32L150 46V176L74 150' },
+    { d: 'M52 14L118 26L114 46L48 34Z', role: 'accent' },
+    { d: 'M58 15L66 4M110 24L106 8', role: 'soft' },
+    {
+      d: 'M20 62L40 57V88L20 94ZM48 56L66 52V80L48 85ZM22 106L40 100V128L22 135Z',
+    },
+    {
+      d: 'M24 88Q24 78 30 76Q26 66 32 66Q37 68 33 75Q38 76 37 85M52 80Q52 72 57 70Q54 60 59 60Q63 63 60 69Q64 70 63 77M26 130Q26 120 31 118Q28 109 32 109Q37 110 34 117Q38 118 37 126',
+    },
+    { d: 'M86 58L110 62V94L86 88ZM120 66L140 70V98L120 94Z' },
+    {
+      d: 'M90 85Q90 77 96 76Q91 65 98 65Q105 68 101 77Q107 79 106 88M126 76L134 84M126 88L134 79',
+    },
+    { d: 'M84 122L138 134L124 148L74 134ZM84 142V166M124 148V180M138 134V172' },
+    {
+      d: 'M92 122L96 108L112 112L108 126M100 112L106 114M50 94L66 90M50 102L62 99',
+      role: 'soft',
+    },
+    { d: 'M30 168L74 158L124 170M44 162L50 170', role: 'ambient' },
+    shadow(80, 190, 62),
+  ],
+  // An old judge with his hat taken off and held to his chest, in tint, as he
+  // leaves the Wizengamot: chapter 109. His looks and the gesture are ours.
+  'tiberius-ogden': [
+    { d: 'M52 62Q46 16 80 14Q114 16 108 62' },
+    {
+      d: 'M52 50Q38 52 42 68L34 78L46 80L44 92L54 90M108 50Q122 52 118 68L126 78L114 80L116 92L106 90',
+    },
+    { d: 'M58 52Q66 46 74 54M102 52Q94 46 86 54M80 54L74 74L86 76' },
+    { d: 'M54 72Q66 76 80 82Q94 76 106 72Q114 98 106 122M54 72Q46 98 54 122' },
+    {
+      d: 'M62 30Q80 24 98 30M66 38Q80 34 94 38M66 88L64 108M80 90V100M94 88L96 108',
+      role: 'soft',
+    },
+    {
+      d: 'M48 156L60 132L74 106L86 118L82 124L98 134L112 156M36 160Q80 144 124 160Q126 170 80 168Q34 170 36 160Z',
+      role: 'accent',
+    },
+    { d: 'M46 106Q22 112 14 142L12 180M114 106Q138 112 146 142L148 180' },
+    {
+      d: 'M28 150L34 154Q42 150 48 156Q54 158 50 164Q50 172 42 172L26 176M132 150L126 154Q118 150 112 156Q106 158 110 164Q110 172 118 172L134 176',
+    },
+    {
+      d: 'M40 158L46 160M38 164L45 166M120 158L114 160M122 164L115 166M80 174V180',
+      role: 'soft',
+    },
+    shadow(80, 188, 54),
+  ],
+  // A tough wizard with very short, wiry hair, in tint, and his wand drawn:
+  // chapter 121. The collar is ours.
+  'dawlish': [
+    {
+      d: 'M44 64L38 46L44 44L42 34L50 36L50 26L58 30L60 20L68 26L72 17L80 24L88 17L92 26L100 20L102 30L110 26L110 36L118 34L116 44L122 46L116 64L110 48L96 44H64L50 48ZM56 36V42M66 32V39M76 30V38M86 30V38M96 32V39M105 36V42',
+      role: 'accent',
+    },
+    {
+      d: 'M46 62L40 92L50 122L66 132H94L110 122L120 92L114 62M44 68Q34 66 38 82L42 88M116 68Q126 66 122 82L118 88',
+    },
+    { d: 'M50 64L74 74M110 64L86 74M78 74L72 94L80 100L88 94' },
+    {
+      d: 'M52 98L60 116M108 98L100 116M56 54L60 60M104 54L100 60',
+      role: 'soft',
+    },
+    { d: 'M58 128L42 136L56 158L80 140L104 158L118 136L102 128' },
+    { d: 'M42 136L14 146L4 178M118 136L128 140M152 158L156 178M80 140V178' },
+    {
+      d: 'M124 166Q118 158 126 154L140 148Q152 152 148 162L142 172H128ZM133 148L128 96L132 95L139 147M128 172L126 180M142 172L144 180',
+    },
+    { d: 'M26 152L22 176M129 159L145 154M131 165L145 161', role: 'soft' },
+    shadow(80, 188, 54),
+  ],
+  // Her face among the flames of a fireplace, in tint: she helps to watch the
+  // school's fires, chapter 121. Her looks and the fireplace are ours.
+  'madam-edgecombe': [
+    { d: 'M6 20H154V36H6ZM14 36V178H34V60H126V178H146V36' },
+    { d: 'M34 60Q80 36 126 60' },
+    { d: 'M58 112Q46 92 56 76Q66 58 84 60Q106 60 106 84Q108 100 102 112' },
+    {
+      d: 'M62 88Q78 86 84 74Q90 86 100 90L98 112L88 124H74L64 112ZM68 98L77 99M95 99L87 98M82 98L79 108L84 109',
+    },
+    { d: 'M62 76Q70 66 82 68M96 72Q102 80 102 88', role: 'soft' },
+    {
+      d: 'M40 170Q34 140 48 120Q48 134 56 138Q54 122 60 116Q62 134 72 142Q80 132 78 126M122 170Q128 138 114 116Q114 132 106 136Q108 122 102 114Q100 134 90 142Q84 134 86 126M58 170Q56 154 68 148Q70 158 78 162Q82 154 82 146Q98 154 100 170',
+      role: 'accent',
+    },
+    { d: 'M44 176L112 168M48 168L116 177' },
+    {
+      d: 'M14 62H34M14 88H34M14 114H34M14 140H34M126 62H146M126 88H146M126 114H146M126 140H146M24 36V62M136 36V62M24 88V114M136 88V114',
+      role: 'ambient',
+    },
+    shadow(80, 188, 66),
+  ],
+  // An Auror in profile with his long ponytail, his bright robes in tint, one
+  // arm pointing back into the hall: chapter 130. The arm is ours.
+  'williamson': [
+    { d: 'M112 54Q114 22 82 18Q52 18 48 46Q54 62 72 66L80 54L98 46Z' },
+    {
+      d: 'M110 50L112 64L124 82L114 86L114 96L108 110L92 112L76 102M76 66Q64 60 62 74Q66 88 74 84',
+    },
+    { d: 'M50 38L38 34L34 46L48 50Z' },
+    { d: 'M36 36Q10 44 14 84Q18 112 8 136Q32 128 34 98Q32 64 38 48' },
+    {
+      d: 'M108 68L94 64M26 56Q22 84 24 112M94 30Q72 26 56 42M98 38Q78 38 64 54',
+      role: 'soft',
+    },
+    {
+      d: 'M98 124L110 136L124 132L142 118L150 130L130 154L116 156L124 180H26L32 142L56 122L76 148Z',
+      role: 'accent',
+    },
+    { d: 'M94 112L98 124M70 96L56 122M76 148V180' },
+    { d: 'M104 150L110 176M48 142L42 176M62 148L60 176', role: 'soft' },
+    {
+      d: 'M149 128L154 118L156 102Q152 98 150 104L148 110L146 94Q142 92 142 98L141 108L136 102Q132 104 134 110L141 119',
+    },
+    shadow(76, 189, 50),
+  ],
+  // The crossed wand and bone of the hospital's emblem, in tint, over a bottle
+  // and a roll of bandage. Chapter 65 has only its name; the emblem is from
+  // chapter 116. The bottle and the bandage are ours.
+  'st-mungos': [
+    {
+      d: 'M36 20L46 14L118 104L112 110ZM30 104Q20 98 26 90Q32 84 40 90L102 28Q98 18 108 14Q116 14 116 22Q126 22 124 32Q118 40 110 36L48 98Q52 108 44 114Q34 116 36 106Q32 108 30 104Z',
+      role: 'accent',
+    },
+    { d: 'M52 32L46 37M60 42L54 47', role: 'soft' },
+    {
+      d: 'M44 124H60V136Q74 142 74 158V180H30V158Q30 142 44 136ZM42 124V116H62V124',
+    },
+    { d: 'M30 158Q42 152 52 158Q62 164 74 158' },
+    { d: `${ellipse(104, 142, 20, 8)} M84 142V172Q104 186 124 172V142` },
+    { d: 'M124 166L146 172V182L112 179' },
+    { d: `${ellipse(104, 142, 9, 3.5)} M84 156Q104 168 124 156`, role: 'soft' },
+    { d: 'M38 164V174M46 166V174M92 154V172M98 156V175', role: 'ambient' },
+    { d: 'M14 181H24M134 188H150', role: 'ambient' },
+    shadow(80, 190, 62),
+  ],
+  // A wizard with a bite taken out of his hat, in tint. Chapter 116 has only
+  // his name, on the ward for serious bites; the hat and his looks are ours.
+  'dai-llewellyn': [
+    {
+      d: 'M46 54L52 14Q58 6 66 12M108 32L112 54M66 12Q66 22 74 20Q74 30 84 27Q86 36 95 31Q100 38 108 32',
+      role: 'accent',
+    },
+    { d: 'M12 58Q46 44 80 52Q114 44 150 56Q140 72 80 68Q22 74 12 58Z' },
+    { d: 'M47 44Q80 36 110 44', role: 'soft' },
+    { d: 'M48 71L46 92L54 116L80 138L106 116L114 92L112 69' },
+    {
+      d: 'M48 74L36 86L44 92L34 104L46 106M112 74L124 86L116 92L126 104L114 106',
+    },
+    { d: 'M56 82Q64 74 74 82M86 80Q96 70 106 78M80 82L72 100L84 102' },
+    {
+      d: 'M80 106Q68 102 60 112Q50 118 44 106M80 106Q92 102 100 112Q110 118 116 106M80 106V112',
+    },
+    { d: 'M94 90L104 98M98 88L95 98M103 91L99 101', role: 'soft' },
+    {
+      d: 'M66 127L62 142L26 148L10 178M94 127L98 142L134 148L150 178M62 142Q80 156 98 142L104 152Q80 168 56 152ZM72 160L62 180L76 176L84 162',
+    },
+    shadow(80, 188, 48),
+  ],
+  // A Healer, the wand and bone on his robes in tint: chapter 116. His bald
+  // head, his whiskers and his half spectacles are ours.
+  'hippocrates-smethwyck': [
+    { d: 'M50 64Q44 14 80 12Q116 14 110 64' },
+    {
+      d: 'M50 54Q36 58 40 76Q30 88 42 98Q40 110 56 112L58 92M110 54Q124 58 120 76Q130 88 118 98Q120 110 104 112L102 92',
+    },
+    { d: 'M58 92L62 114L80 128L98 114L102 92M50 64L54 82M110 64L106 82' },
+    {
+      d: 'M56 76H74Q72 88 65 88Q58 88 56 76ZM86 76H104Q102 88 95 88Q88 88 86 76ZM74 77Q80 73 86 77',
+    },
+    { d: 'M56 62L72 66M104 62L88 66M80 82L75 98L86 99' },
+    {
+      d: 'M64 28Q80 20 96 28M66 38Q80 32 94 38M44 84L50 90M116 84L110 90',
+      role: 'soft',
+    },
+    {
+      d: 'M66 118L62 134L22 142L10 178M94 118L98 134L138 142L150 178M62 134L80 148L98 134M80 148V178',
+    },
+    {
+      d: 'M98 150L102 148L128 174L125 177ZM99 174Q94 172 97 168L120 151Q119 146 124 147Q129 147 127 152Q128 156 123 155L102 172Q102 178 99 174Z',
+      role: 'accent',
+    },
+    { d: 'M32 152L26 176M52 150L50 176', role: 'soft' },
+    shadow(80, 188, 50),
+  ],
+  // A young trainee with his clipboard, in tint, which the Healers carry:
+  // chapter 116. His mop of hair, his ears and his big sleeves are ours.
+  'augustus-pye': [
+    {
+      d: 'M36 62Q20 52 32 40Q28 24 46 26Q52 10 66 18Q80 6 90 20Q108 14 108 32Q122 38 112 60L102 50L94 58L84 46L72 58L62 46L52 60L44 50Z',
+    },
+    {
+      d: 'M42 60L46 92L60 112L72 118L84 112L100 92L106 60M42 68Q24 58 26 78Q30 92 45 88M105 68Q122 58 120 78Q116 92 101 88',
+    },
+    { d: 'M52 72Q58 67 66 71M80 71Q88 67 94 72M73 74L68 90L77 91' },
+    {
+      d: 'M34 74Q38 76 38 82M112 74Q108 76 108 82M54 34Q62 28 70 34M82 32Q92 30 96 38',
+      role: 'soft',
+    },
+    { d: 'M62 113L60 128L26 138L12 180M84 113L86 128L112 136' },
+    { d: 'M60 128L73 142L86 128M73 142V180' },
+    {
+      d: 'M92 118L142 126L134 180L84 172ZM108 120L110 112L126 115L124 123M100 134L130 139M98 144L128 149M97 154L118 157',
+      role: 'accent',
+    },
+    {
+      d: 'M30 152Q48 148 66 158L86 160M34 180Q48 170 62 176L84 172M86 156H94Q98 160 94 163H86',
+    },
+    { d: 'M40 158L44 170M52 158L54 170M134 136L150 148L152 180', role: 'soft' },
+    shadow(80, 189, 54),
+  ],
+  // The toilet that exploded on him, its water in tint: chapter 116. What kind
+  // of toilet it was is ours.
+  'willy-widdershins': [
+    { d: 'M46 62H114L110 98H50ZM42 54H118V62H42Z' },
+    { d: 'M104 62V44M100 44H108M104 70H92V76', role: 'soft' },
+    { d: `${ellipse(80, 116, 42, 12)} ${ellipse(80, 115, 30, 7)}` },
+    { d: 'M38 117Q40 144 60 152L56 176H104L100 152Q120 144 122 117' },
+    { d: 'M54 98L50 107M106 98L110 107M50 176H110V182H50Z' },
+    {
+      d: 'M66 114Q60 70 34 44Q20 34 14 48M74 112Q72 58 56 22Q48 10 38 16M84 112Q88 54 100 20Q108 8 118 14M94 114Q100 76 126 48Q138 38 146 52M79 110L80 14',
+      role: 'accent',
+    },
+    {
+      d: 'M14 64Q8 74 14 76Q20 74 14 64ZM146 68Q140 78 146 80Q152 78 146 68ZM30 26Q24 36 30 38Q36 36 30 26ZM130 24Q124 34 130 36Q136 34 130 24Z',
+    },
+    {
+      d: 'M20 110L8 104L22 98L14 124ZM138 108L152 100L148 116ZM132 138L148 144L136 154ZM14 146L28 138L26 154Z',
+    },
+    {
+      d: 'M54 136L66 148M50 126L60 138M64 158L62 172M72 160V172',
+      role: 'ambient',
+    },
+    shadow(80, 188, 58),
+  ],
+  // The door of the ward named after him, with his head in profile on a
+  // plaque, in tint: chapter 117. The plaque and his looks are ours.
+  'janus-thickey': [
+    {
+      d: 'M26 180V100Q26 92 34 92H126Q134 92 134 100V180M38 180V104H122V180M80 104V180',
+    },
+    { d: circle(80, 50, 42) },
+    { d: circle(80, 50, 36), role: 'soft' },
+    {
+      d: 'M62 42Q58 20 82 20Q104 22 102 46Q108 58 98 66L100 76M62 42L54 54L62 57L61 66L70 72L78 70L76 80M62 42Q74 42 78 34Q84 48 92 50M86 50Q92 48 92 56Q90 62 85 59M85 59Q84 72 72 64',
+      role: 'accent',
+    },
+    { d: 'M46 114H72V138H46ZM88 114H114V138H88ZM59 114V138M101 114V138' },
+    { d: 'M74 148V156M86 148V156' },
+    { d: 'M46 148H68V172H46ZM92 148H114V172H92Z', role: 'soft' },
+    { d: 'M48 130L55 118M90 130L97 118M14 180H146', role: 'ambient' },
+    shadow(80, 188, 60),
+  ],
+  // A patient whose whole face is furry, the fur in tint: chapter 117. The
+  // shaggy cut, the dark nose, the ribbon and the shawl are ours.
+  'agnes': [
+    {
+      d: 'M80 34Q54 28 40 50Q26 74 30 104L18 116L32 118L26 134L42 130L42 146L56 136L64 148L72 136L80 150L88 136L96 148L104 136L118 146L118 130L134 134L128 118L142 116L130 104Q134 74 120 50Q106 28 80 34Z',
+      role: 'accent',
+    },
+    { d: 'M80 28L58 12Q52 24 58 36L80 28L102 12Q108 24 102 36Z' },
+    { d: 'M69 90Q80 82 91 90Q92 98 80 104Q68 98 69 90ZM80 104V114' },
+    {
+      d: 'M80 40Q66 54 50 84M80 40Q94 54 110 84M78 50L64 82M82 50L96 82M44 62L38 96M116 62L122 96',
+    },
+    {
+      d: 'M62 96Q50 104 48 122M98 96Q110 104 112 122M68 108L60 128M92 108L100 128M74 116L72 128M86 116L88 128M40 104L38 120M120 104L122 120',
+      role: 'soft',
+    },
+    {
+      d: 'M40 138Q18 146 10 178M120 138Q142 146 150 178M54 142L80 168L106 142M80 168L72 181M80 168L88 181',
+    },
+    {
+      d: 'M32 150L58 174M22 162L40 180M128 150L102 174M138 162L120 180',
+      role: 'soft',
+    },
+    shadow(80, 188, 52),
+  ],
+  // A motherly Healer with a wreath of tinsel in her hair, in tint: chapter
+  // 117, where Harry does not learn her name. The plait and the apron are ours.
+  'miriam-strout': [
+    {
+      d: 'M34 66L27 62L33 56L27 50L36 47L32 39L42 38L41 30L50 31L52 23L60 26L65 18L71 24L79 16L86 24L94 18L98 26L107 23L109 31L118 30L118 38L127 39L124 47L133 50L127 56L133 62L126 66L117 62L112 52L104 54L102 45L93 48L88 41L80 46L72 41L67 48L58 45L56 54L48 52L43 62Z',
+      role: 'accent',
+    },
+    { d: 'M44 24Q60 6 80 8Q100 6 116 24M68 12Q78 2 92 12' },
+    {
+      d: 'M40 62Q36 78 44 92M120 62Q124 78 116 92M44 72Q66 72 78 54Q94 72 116 72',
+    },
+    { d: 'M44 74Q34 100 50 116Q80 138 110 116Q126 100 116 74' },
+    {
+      d: 'M54 86Q62 80 70 86M90 86Q98 80 106 86M78 88Q70 102 80 103Q88 103 86 98',
+    },
+    { d: 'M50 102Q57 97 63 104M110 102Q103 97 97 104', role: 'soft' },
+    {
+      d: 'M118 88Q134 92 126 104Q138 110 128 122Q138 130 126 140L128 152L118 150Q112 138 120 130Q112 120 120 112Q112 104 117 94M126 104Q120 106 120 112M128 122Q120 124 120 130',
+    },
+    {
+      d: 'M58 122Q30 128 16 148L8 178M102 122L116 128M130 142L144 150L152 178',
+    },
+    {
+      d: 'M58 122Q56 140 80 144Q104 140 102 122M52 180L54 148Q66 144 80 144M108 180L106 138',
+    },
+    { d: 'M62 158H98V176H62ZM30 150L26 176M132 160L134 176', role: 'soft' },
+    shadow(80, 188, 54),
+  ],
+  // A thin, cautious writer, his book held like a shield, in tint: chapter
+  // 103. His looks, the pose and the shield on the cover are ours.
+  'wilbert-slinkhard': [
+    {
+      d: 'M52 50L64 24L88 12L112 16L122 30L102 26L108 50M40 54Q80 38 122 54Q118 62 80 58Q44 62 40 54Z',
+    },
+    {
+      d: 'M54 60L58 90L70 106M110 60L106 90L94 106M54 66Q44 66 48 80L57 86M110 66Q120 66 116 80L107 86',
+    },
+    { d: 'M60 72Q66 66 76 71M90 71Q98 66 104 72M82 72L77 94L88 95' },
+    {
+      d: 'M64 100Q82 90 100 100M70 98L74 112M94 98L90 112M56 46Q80 38 106 46M88 12L90 22',
+      role: 'soft',
+    },
+    {
+      d: 'M44 108L120 108V180H44ZM52 108V180M86 120L108 128V144Q106 160 86 170Q66 160 64 144V128Z',
+      role: 'accent',
+    },
+    { d: 'M120 108L128 114V186H52L44 180' },
+    {
+      d: 'M44 132Q32 128 34 138Q28 142 34 148Q28 154 36 158Q36 164 44 162M34 148H44M36 158H44',
+    },
+    { d: 'M128 132Q138 130 136 140Q142 146 136 150Q140 158 128 160' },
+    {
+      d: 'M44 116L22 124L10 156L20 176L44 164M128 118L142 126L152 156L142 176L128 164',
+    },
+    shadow(80, 191, 52),
+  ],
+  // Dreaming over the candle of the dinner that she tells The Quibbler about,
+  // in tint: chapter 104. Her looks are ours.
+  'doris-purkiss': [
+    {
+      d: 'M36 84Q18 72 30 54Q28 28 52 24Q62 10 80 20Q104 22 102 48Q114 58 106 72Q118 84 106 96Q114 110 104 120L92 116',
+    },
+    {
+      d: 'M40 62Q60 60 70 40Q78 56 96 62M40 62L42 88L56 110L70 116L86 106L94 88L96 62',
+    },
+    { d: 'M48 72Q55 64 64 71M76 71Q85 64 91 72M69 74L64 89L73 90' },
+    {
+      d: 'M44 46Q54 42 58 32M84 30Q92 38 92 48M100 76Q106 84 98 94M100 102L98 110',
+      role: 'soft',
+    },
+    {
+      d: 'M20 180L26 138L34 112Q26 100 32 88Q36 84 40 90L48 106Q54 110 50 118L46 124L48 142L54 180M33 110L44 114',
+    },
+    {
+      d: 'M28 132Q12 142 8 180M62 114L62 126L50 132M80 110L82 126L104 134L112 180M62 126Q72 140 82 126',
+    },
+    {
+      d: 'M130 50Q146 72 130 84Q114 72 130 50ZM130 74V92M122 92H138V146H122Z',
+      role: 'accent',
+    },
+    {
+      d: 'M114 146H146L140 156H120ZM130 156V172M114 180Q116 172 130 172Q144 172 146 180Z',
+    },
+    {
+      d: 'M126 92V104Q128 108 130 104V92M114 54L108 48M146 54L152 48M130 40V32',
+      role: 'soft',
+    },
+    { d: 'M4 181H156', role: 'ambient' },
+    shadow(80, 189, 62),
+  ],
+  // A singer with long hair at the moment the turnip hits his ear, in tint:
+  // chapter 104. His looks are ours.
+  'stubby-boardman': [
+    {
+      d: 'M70 24Q40 18 32 48Q20 70 30 96L16 120L36 116L40 132L54 118M70 24Q96 16 104 40L106 56',
+    },
+    {
+      d: 'M44 66Q62 60 68 40Q80 58 102 58M44 66L46 92L62 120H78L96 100L102 88',
+    },
+    {
+      d: 'M50 72L66 76M92 70L78 75M72 76L66 94L77 95M54 104L64 110M88 102L80 108',
+    },
+    { d: 'M42 42Q50 32 62 34M36 62L34 88M84 30Q94 36 96 46', role: 'soft' },
+    {
+      d: 'M108 72Q108 48 128 44Q150 48 148 68Q144 86 126 90Q112 88 108 72ZM108 72Q104 82 98 82M130 44Q126 28 136 14Q144 26 136 44M138 45Q146 32 156 30Q156 44 142 48M118 54Q128 62 144 56',
+      role: 'accent',
+    },
+    { d: 'M108 96L114 108M118 98L128 108M100 50L94 40M112 44L108 30' },
+    {
+      d: 'M62 120L58 134L20 144L8 178M80 120L86 132L126 142L142 178M58 134L74 166L86 132M74 166V178',
+    },
+    {
+      d: 'M58 134L44 140L56 158L48 162L70 178M86 132L102 138L92 156L100 160L80 178',
+    },
+    { d: 'M28 152L24 174M122 152L128 174', role: 'soft' },
+    shadow(80, 188, 48),
+  ],
+  // A sleeper in a nightcap, with his dream rising over him in tint: chapter
+  // 106. His looks and the dream are ours.
+  'inigo-imago': [
+    {
+      d: 'M92 44Q78 46 78 34Q80 22 92 24Q96 8 112 12Q126 4 134 18Q150 20 146 34Q144 46 130 44ZM112 17L114.5 24L122 24L116 28.5L118 36L112 31.5L106 36L108 28.5L102 24L109.5 24Z',
+      role: 'accent',
+    },
+    { d: `${circle(88, 56, 4)} ${circle(82, 66, 2)}` },
+    {
+      d: 'M34 92Q26 58 52 46Q34 44 22 58L14 86M34 92L36 104Q62 78 102 88L98 74Q84 52 52 46',
+    },
+    { d: circle(13, 93, 7) },
+    { d: 'M40 102L46 122L60 130M98 88L104 104L98 120L88 126' },
+    { d: 'M52 104Q60 110 68 103M80 100Q88 105 95 98M76 102L76 116L84 115' },
+    {
+      d: 'M60 128Q66 116 78 122Q90 114 96 122Q108 134 98 146Q92 152 82 162Q72 150 62 146Q54 138 60 128Z',
+    },
+    {
+      d: 'M70 130L74 146M82 128V150M92 130L90 144M44 64Q58 56 76 64M42 78Q62 66 88 74',
+      role: 'soft',
+    },
+    { d: 'M8 150Q4 112 30 110L42 112M108 110Q146 104 152 126Q156 140 152 150' },
+    {
+      d: 'M4 184Q2 154 30 150Q50 144 64 150M98 146Q130 140 152 150Q160 166 156 184ZM4 184H156',
+    },
+    {
+      d: 'M26 158L22 178M52 156L50 178M112 154L116 178M138 156L142 178',
+      role: 'ambient',
+    },
+    shadow(80, 191, 62),
+  ],
+  // His Chocolate Frog card, with a doctor's flat cap in tint: chapter 6. His
+  // looks and the card's frame are ours.
+  'paracelsus': [
+    { d: 'M26 18L122 8L138 168L42 180Z' },
+    { d: 'M34 25L115 17L129 161L48 171Z', role: 'soft' },
+    {
+      d: 'M44 62Q40 42 62 42Q78 28 98 36Q118 38 114 54Q112 62 98 58Q76 54 56 66Q46 70 44 62ZM66 44Q76 52 92 50',
+      role: 'accent',
+    },
+    { d: 'M54 67L58 92L70 110H86L100 94L104 60' },
+    {
+      d: 'M53 70Q40 78 48 88Q40 98 52 102L58 94M105 62Q118 70 112 82Q120 90 110 96L101 92',
+    },
+    { d: 'M62 76L74 76M88 74L98 72M80 76L76 92L86 92' },
+    { d: 'M64 99L72 101M88 100L96 96M78 110L79 116', role: 'soft' },
+    {
+      d: 'M70 110L68 122L50 130L46 152M86 110L90 120L110 124L122 144M68 122L80 134L90 120',
+    },
+    { d: 'M80 134L82 150M46 152Q84 142 124 144' },
+    { d: 'M138 168L144 166L128 10L122 8M42 180L48 183L144 170' },
+    {
+      d: 'M56 158L66 148M70 160L80 150M84 160L94 150M98 158L108 148',
+      role: 'ambient',
+    },
+    shadow(90, 190, 50),
+  ],
+  // His statue, bent in a bow with its hands together, in tint: chapter 9. The
+  // pose and the plinth are ours.
+  'gregory-the-smarmy': [
+    { d: 'M62 40Q56 22 40 22Q20 24 20 46L10 56L20 60L22 72L36 76L50 70' },
+    { d: 'M20 44Q34 46 42 36Q46 52 58 54Q66 60 76 56Q72 46 62 40' },
+    {
+      d: 'M46 54Q52 54 50 62Q46 66 44 60M22 50L32 50M26 30Q40 24 52 34',
+      role: 'soft',
+    },
+    {
+      d: 'M50 70L46 82M62 56Q98 48 116 78Q130 104 128 150H74L72 118L60 96L46 82',
+    },
+    { d: 'M84 74Q70 92 64 104L40 106M96 88Q88 112 68 120L42 116' },
+    {
+      d: 'M44 104Q34 92 24 92Q18 96 26 100L16 102Q12 108 22 110L18 116Q20 122 32 118L44 118ZM26 100L36 106M22 110L34 112',
+      role: 'accent',
+    },
+    { d: 'M86 120L82 148M100 100L98 148M114 96L116 148', role: 'soft' },
+    { d: 'M56 150H142V160H56ZM64 160V182H134V160' },
+    { d: 'M74 178L82 166M88 178L96 166M102 178L110 166', role: 'ambient' },
+    shadow(98, 189, 54),
+  ],
+  // Flat on the floor with the buffalo on his chest, its horns in tint:
+  // chapter 10. His hat and his raised arm are ours.
+  'baruffio': [
+    {
+      d: 'M58.7 66.7Q41.1 65 35.8 45.6Q37.6 38.6 42.9 40.3Q46.4 54.4 64 57.9M78.1 57.9Q95.7 54.4 99.2 40.3Q104.5 38.6 106.2 45.6Q101 65 83.4 66.7',
+      role: 'accent',
+    },
+    {
+      d: 'M60.5 59.7Q71 50.9 81.6 59.7L85.1 73.8L79.8 94.9Q71 103.7 62.2 94.9L57 73.8Z',
+    },
+    {
+      d: 'M57 72L44.6 75.5L55.2 82.6M85.1 72L97.4 75.5L86.9 82.6M64 89.6L67.5 91.4M78.1 89.6L74.6 91.4',
+    },
+    {
+      d: 'M105.4 50Q110.6 50 115 52.6Q145 54.4 150.2 79L148.5 116M85.1 91.4Q88.6 105.4 97.4 110.7H129.1',
+    },
+    {
+      d: 'M88.6 105.4L86.9 142.4H97.4L101 112.5M111.5 112.5L113.3 142.4H122.1L125.6 110.7M129.1 110.7L134.4 142.4H145L148.5 114.2',
+    },
+    {
+      d: 'M150.2 77.3Q159 87.8 155.5 109L152 116M67.5 101.9L71 114.2L76.3 101',
+    },
+    {
+      d: 'M101 57.9L97.4 70.2M109.8 57.9L106.2 72M120.3 59.7L116.8 70.2M139.7 70.2L143.2 84.3',
+      role: 'soft',
+    },
+    {
+      d: 'M52 156L46 148L40 149L35 137L30 148L25 150M52 168L46 175H26M26 138L22 181M24 145L4 158L23 176',
+    },
+    {
+      d: 'M52 168L54 176H124M52 156Q56 147 66 147M118 146Q124 148 126 154L140 156L142 138Q150 134 152 144L150 176H124L122 166',
+    },
+    {
+      d: 'M62 147L54 130L44 120M54 152L46 138L37 126M44 120L46 107L40 113L36 103L34 113L27 109L30 119L37 126',
+    },
+    {
+      d: 'M42 154L46 157M33 160Q40 156 41 163Q39 168 34 166M66 158L70 172M84 156V172M104 158L100 172M126 154L122 166',
+      role: 'soft',
+    },
+    { d: 'M2 178H158', role: 'ambient' },
+    shadow(80, 188, 66),
+  ],
+  // His statue, as tall and thin as his name, in a tall hat in tint: chapter
+  // 107. The hat, the staff and the plinth are ours.
+  'lachlan-the-lanky': [
+    {
+      d: 'M70 38L78 14L72 2L88 10L91 38ZM62 39Q80 32 98 39Q92 44 80 43Q66 44 62 39Z',
+      role: 'accent',
+    },
+    { d: 'M71 44L72 56L80 66L88 56L89 44M80 46L77 54L82 55' },
+    { d: 'M77 64V70M84 63V70M77 70L66 76L64 108H96L94 76L84 70' },
+    { d: 'M66 78L48 96L64 106M94 78L108 96L114 86' },
+    { d: 'M66 108L70 156H78L80 112L84 156H92L95 108' },
+    { d: 'M70 156L60 160H78V156M84 156V160H100L92 156' },
+    { d: 'M114 30V160M110 88H118M110 82Q106 86 110 92' },
+    {
+      d: 'M80 76V104M72 84L70 104M88 84L90 104M73 120L74 148M89 120L88 148',
+      role: 'soft',
+    },
+    { d: 'M50 160H124V168H50ZM56 168V184H118V168' },
+    { d: 'M64 182L70 172M78 182L84 172M92 182L98 172', role: 'ambient' },
+    shadow(86, 190, 46),
+  ],
+  // His statue, sitting with its chin in its hand, a flower in tint in the
+  // other: chapter 108. The pose, the flower and the plinth are ours.
+  'wilfred-the-wistful': [
+    {
+      d: 'M50 44Q48 20 74 18Q96 20 96 44Q100 60 90 68L84 56Q86 40 72 38L56 42Z',
+    },
+    { d: 'M54 42L50 54L42 62L50 66L52 76L64 80L80 72M58 50L66 48' },
+    { d: 'M80 72L84 82Q112 84 118 118L120 150M66 80L64 84' },
+    { d: 'M58 80Q54 72 48 78L46 88L50 98L50 124H62L64 98L68 88Q68 82 62 84Z' },
+    { d: 'M84 86Q76 100 74 122M42 128Q24 126 22 142L26 166H44L42 146H92' },
+    {
+      d: 'M104 102L100 126L62 124M116 130L98 142L52 138Q40 138 38 132Q40 124 50 126',
+    },
+    { d: 'M26 166L12 170V176H44V166' },
+    {
+      d: 'M44 130Q30 92 14 104M14 104Q8 106 8 114L4 120L10 120L14 126L18 120L24 120L20 112Q20 106 14 104ZM32 108Q36 100 42 104Q40 112 34 112',
+      role: 'accent',
+    },
+    {
+      d: 'M62 28Q76 24 86 34M92 94L88 112M108 112L110 128M32 138L34 158',
+      role: 'soft',
+    },
+    { d: 'M60 150H130V176H60M52 176H138V184H52Z' },
+    {
+      d: 'M70 172L78 156M86 172L94 156M102 172L110 156M116 172L124 156',
+      role: 'ambient',
+    },
+    shadow(80, 190, 60),
+  ],
+  // A Seer under a long veil with her crystal ball, in tint. Chapter 109 has
+  // only her name; the veil, the ball and her looks are ours.
+  'cassandra-trelawney': [
+    {
+      d: 'M80 10Q40 12 38 56Q38 96 14 130L8 168M80 10Q120 12 122 56Q122 96 146 130L152 168',
+    },
+    { d: 'M80 26Q54 30 54 60Q52 96 36 120M80 26Q106 30 106 60Q108 96 124 120' },
+    { d: 'M44 38L80 30L116 38M80 30L74 38L80 46L86 38Z' },
+    {
+      d: 'M56 60L62 88L80 102L98 88L104 60M80 46Q66 52 56 64M80 46Q94 52 104 64',
+    },
+    { d: 'M62 68Q68 63 75 68M85 68Q92 63 98 68M80 70L76 84L83 85' },
+    { d: `${circle(80, 136, 24)} M66 130Q70 120 80 119`, role: 'accent' },
+    {
+      d: 'M36 120Q28 140 42 154L62 164Q66 158 60 154L52 146L56 134Q52 128 48 136M124 120Q132 140 118 154L98 164Q94 158 100 154L108 146L104 134Q108 128 112 136',
+    },
+    { d: 'M62 166H98L104 178H56Z' },
+    {
+      d: 'M28 128L20 166M46 70Q44 90 36 106M132 128L140 166M114 70Q116 90 124 106',
+      role: 'soft',
+    },
+    { d: 'M74 148Q84 152 92 144M8 180H152', role: 'ambient' },
+    shadow(80, 189, 60),
+  ],
+  // A Chaser about to throw the Quaffle, in tint: chapter 113. His looks and
+  // the throw are ours.
+  'ladislaw-zamojski': [
+    {
+      d: `${circle(122, 34, 24)} M108 16Q122 30 142 22M114 28H115M126 36H127M110 38H111M138 34H139`,
+      role: 'accent',
+    },
+    {
+      d: 'M30 70L24 54L34 52L30 38L46 42L52 28L64 36L78 30L80 44L90 48L82 60L66 54L50 62L44 76Z',
+    },
+    {
+      d: 'M34 72L28 84L18 94L28 98L30 110L40 120L56 116L68 106M68 74Q78 68 80 80Q76 92 68 88M82 60L80 72',
+    },
+    { d: 'M32 82L46 78M40 106L48 104M44 46L50 54M62 42L64 50', role: 'soft' },
+    { d: 'M60 114L62 128M78 86L88 118L62 128L40 138L28 178' },
+    { d: 'M88 118L112 104L118 76L140 78L138 112Q132 136 110 146L112 178' },
+    {
+      d: 'M116 76L110 62Q104 56 102 48Q108 44 112 54L120 60M140 78L146 62Q150 54 148 46Q142 44 140 54M118 82L140 85',
+    },
+    { d: 'M62 128L70 146L88 118M66 146L62 178M44 154L60 158M112 158L100 162' },
+    { d: 'M122 92L120 106M52 142L46 176M98 140L96 176', role: 'soft' },
+    { d: 'M2 58H16M0 74H12M4 130H20M150 110H160M146 130H158', role: 'ambient' },
+    shadow(74, 189, 50),
+  ],
+  // His hand in a troll's huge one, in tint, since he wanted rights for
+  // trolls: chapter 125. The wig and the moustache are ours.
+  'pierre-bonaccord': [
+    {
+      d: 'M62 18Q46 8 38 24Q20 24 26 42Q12 50 22 62Q10 72 22 82Q12 94 26 102Q22 116 38 114M62 18Q78 8 86 24Q104 24 98 42Q112 50 102 62Q114 72 102 82Q112 94 98 100',
+    },
+    { d: 'M62 18V36Q44 40 42 62L46 86L62 102L78 86L82 62Q80 40 62 36' },
+    { d: 'M48 58Q53 53 59 58M66 58Q72 53 77 58M62 60L58 74L65 75' },
+    { d: 'M62 82Q52 76 44 84Q38 82 38 76M62 82Q72 76 80 84Q86 82 86 76' },
+    {
+      d: 'M34 34Q42 34 42 42M28 54Q36 54 36 62M28 74Q36 74 36 82M32 94Q38 92 40 100M90 34Q82 34 82 42M96 54Q88 54 88 62M96 74Q88 74 88 82',
+      role: 'soft',
+    },
+    { d: 'M52 94L50 110L62 120L74 110L72 94M62 120L52 140L62 146L70 138Z' },
+    {
+      d: 'M50 110L20 120L8 178M74 110L90 116M32 136L36 168L56 172L74 162M54 148L72 142M66 143L70 164',
+    },
+    {
+      d: 'M158 92L134 100Q110 94 94 106L76 124Q74 136 88 134L104 126M88 134Q74 136 76 144Q78 150 88 148Q76 150 78 158Q80 164 90 162Q82 164 84 172Q88 178 98 174L130 168L158 164M88 148L108 146M90 162L108 158',
+      role: 'accent',
+    },
+    {
+      d: 'M122 112Q126 118 124 126M132 120Q136 126 134 134M134 140Q138 146 134 152M78 118L84 122M148 110V150M30 176L28 158',
+      role: 'soft',
+    },
+    shadow(76, 189, 54),
+  ],
+} satisfies Record<string, Stroke[]>
+
+/** Dolores Umbridge with the clipboard of her inspections. */
+const UMBRIDGE_CLIPBOARD: Stroke[] = [
+  ...UMBRIDGE_HEAD,
+  { d: UMBRIDGE_BOW },
+  { d: 'M36 130Q16 142 8 178M124 130Q144 142 152 178' },
+  {
+    d: 'M52 146L112 146V186H52ZM72 146V138H92V146M60 156H104M60 165H104M60 174H88',
+    role: 'accent',
+  },
+  {
+    d: 'M52 160Q40 156 42 164Q36 168 42 172Q40 180 52 178M112 160Q124 156 122 164Q128 168 122 172Q124 180 112 178',
+  },
+  { d: 'M24 152Q29 154 28 160M136 152Q131 154 132 160', role: 'soft' },
+  shadow(80, 192, 54),
+]
+
+const SMALL = 'translate(30 72) scale(0.62)'
+
+/** Dolores Umbridge with a Dementor behind her. */
+const UMBRIDGE_DEMENTOR: Stroke[] = [
+  {
+    d: 'M50 84Q42 20 80 4Q118 20 110 84Q144 92 148 132L154 180L142 170L134 182L126 168M50 84Q16 92 12 132L6 180L18 170L26 182L34 168M60 76Q54 34 80 20Q106 34 100 76',
+    role: 'accent',
+  },
+  { d: 'M68 72V46M76 70V34M84 70V34M92 72V46', role: 'ambient' },
+  {
+    d: 'M54 60Q52 32 72 16M28 108L22 158M132 108L138 158M40 100L32 128M120 100L128 128',
+    role: 'soft',
+  },
+  ...[...UMBRIDGE_HEAD, { d: UMBRIDGE_BOW }, ...UMBRIDGE_CARDIGAN].map(
+    (stroke) => ({ ...stroke, transform: SMALL }),
+  ),
+  shadow(80, 191, 64),
+]
+
+/** The bandages that Willy Widdershins wore in the pub. */
+const WIDDERSHINS_BANDAGED: Stroke[] = [
+  { d: 'M44 78Q36 18 80 14Q124 18 116 78L110 112L92 134H68L50 112Z' },
+  {
+    d: 'M42 52Q80 30 117 46M43 66Q80 50 118 60M46 92Q80 102 115 88M50 110Q80 120 111 106M60 24Q90 30 110 34M62 128Q80 132 98 126',
+    role: 'accent',
+  },
+  { d: 'M45 74Q80 62 117 72L115 86Q80 96 46 86Z' },
+  { d: 'M54 78L72 80M106 77L88 80' },
+  { d: 'M114 92L128 98L122 104L134 114L118 112L110 106' },
+  { d: 'M70 134L66 146M90 134L94 146' },
+  { d: 'M66 142L40 148L60 170L80 156L100 170L120 148L94 142' },
+  { d: 'M40 148L16 154L6 180M120 148L144 154L154 180M80 156V180' },
+  {
+    d: 'M28 160L24 178M132 160L136 178M60 40L66 46M96 102L102 108',
+    role: 'soft',
+  },
+  shadow(80, 189, 52),
+]
+
+/** The empty shop that hides the hospital, with its dummy in the window. */
+const PURGE_AND_DOWSE: Stroke[] = [
+  { d: 'M10 178V12H150V178M4 12H156' },
+  { d: 'M18 56H142V76H18ZM24 84H98V160H24ZM108 84H136V178H108Z' },
+  {
+    d: 'M56 98Q56 90 62 90Q68 90 68 98Q67 105 62 106Q57 105 56 98ZM62 106V110M62 110L50 114L46 132L52 134M62 110L74 114L80 130L74 133M54 116L56 128L48 150H76L68 128L70 116M58 150V160M67 150V160',
+    role: 'accent',
+  },
+  { d: 'M28 22H52V46H28ZM68 22H92V46H68ZM108 22H132V46H108Z' },
+  {
+    d: 'M40 22V46M28 34H52M80 22V46M68 34H92M120 22V46M108 34H132',
+    role: 'soft',
+  },
+  { d: 'M112 90L132 110M112 110L132 90M130 134V140' },
+  {
+    d: 'M86 152L96 142V158ZM28 104L40 90M30 118L46 98M82 104L94 90',
+    role: 'soft',
+  },
+  {
+    d: 'M10 164H24M98 164H108M14 170H100M30 164V170M50 164V170M70 164V170M90 164V170M12 50H30M130 50H148M58 28H64M56 38H62M98 30H104M98 42H104M14 24H22M14 36H22M138 28H146M138 40H146',
+    role: 'ambient',
+  },
+  { d: 'M4 178H156', role: 'ambient' },
+  shadow(80, 187, 66),
+]
+
+/**
+ * His bed in the ward, made and empty. The folded robe and the wand on it are
+ * ours.
+ */
+const BODE_BED: Stroke[] = [
+  { d: 'M14 180V62Q14 52 24 52H62Q72 52 72 62V94M26 52V100M43 52V92M58 52V92' },
+  { d: 'M22 104Q20 92 34 92H60Q74 92 72 104Q48 112 22 104Z' },
+  {
+    d: 'M14 110H24M72 104L148 130V156L60 180L14 146M60 180V152L14 116M60 152L148 130',
+  },
+  { d: 'M148 176V106Q148 100 140 100L132 102V124M60 180V188' },
+  {
+    d: 'M78 122L112 112L132 122L98 134ZM78 122V130L98 142L132 130V122M98 134V142M78 126L98 138L132 126',
+    role: 'accent',
+  },
+  { d: 'M84 118L128 124L129 121L85 115Z' },
+  { d: 'M100 20H148V76H100ZM124 20V76M100 48H148' },
+  { d: 'M104 44L114 30M128 72L140 54', role: 'soft' },
+  { d: 'M24 138V146M32 144V154M40 150V160M48 156V168', role: 'ambient' },
+  shadow(82, 191, 64),
+]
+
+/**
+ * The fountain after the fight: the wizard headless and the water running out.
+ * The broken stumps and the crack in the pool are ours.
+ */
+const BROKEN_FOUNTAIN: Stroke[] = [
+  {
+    d: 'M6 150Q20 140 58 141L64 148L72 140Q130 138 154 150Q150 158 112 161L104 154L96 162Q20 164 6 150ZM6 150V164Q34 176 66 178L62 170L72 164M154 150V164Q134 174 104 177L108 168L98 162',
+  },
+  { d: 'M66 58L72 64L78 56L84 62L88 58L98 38L104 42L92 76L98 146H58L62 84Z' },
+  { d: 'M101 40L106 24L102 20L108 12' },
+  {
+    d: 'M14 142L18 116L24 122L30 112L34 142M120 140L122 124L128 130L134 118L139 142',
+  },
+  {
+    d: 'M134 172L110 180L132 190ZM136 168L133 193M135 174Q150 172 150 182Q148 191 134 189',
+  },
+  { d: 'M10 184L16 174L26 178L24 186ZM32 190L38 182L46 188Z' },
+  {
+    d: 'M72 164Q80 170 76 178Q66 186 52 184M98 162Q92 172 98 180Q104 188 92 192M84 164Q86 176 82 190M64 192H82',
+    role: 'accent',
+  },
+  { d: 'M70 80L66 138M80 78V138M88 84L90 138', role: 'soft' },
+  {
+    d: 'M24 152H48M108 150H134M20 128L30 130M122 136L134 134',
+    role: 'ambient',
+  },
+  shadow(80, 196, 66),
+]
+
+/** Their later stages, and those of earlier records in this group. */
+export const PHOENIX_MINISTRY_STAGES: Redrawings = {
+  // She starts to inspect the lessons; then she says what she did in the
+  // summer. The book alone, since a film reader gets her whole story at once.
+  'dolores-umbridge': [
+    { ...NOT_SHOWN, chapter: 109, value: UMBRIDGE_CLIPBOARD },
+    { ...NOT_SHOWN, chapter: 126, value: UMBRIDGE_DEMENTOR },
+  ],
+  // The fight in the hall breaks it. The book alone: the film is not known to
+  // show it broken.
+  'ministry-atrium': [{ ...NOT_SHOWN, chapter: 130, value: BROKEN_FOUNTAIN }],
+  // Harry visits it. The book alone.
+  'st-mungos': [{ ...NOT_SHOWN, chapter: 116, value: PURGE_AND_DOWSE }],
+  // He was the bandaged man who listened in the pub. The book alone.
+  'willy-widdershins': [
+    { ...NOT_SHOWN, chapter: 121, value: WIDDERSHINS_BANDAGED },
+  ],
+  // The newspaper tells of his death in hospital. The book alone.
+  'bode': [{ ...NOT_SHOWN, chapter: 119, value: BODE_BED }],
+}

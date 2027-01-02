@@ -1,5 +1,10 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { phoenixHogwartsRelationships } from './order-of-the-phoenix-hogwarts.relationships'
+import { phoenixLastRelationships } from './order-of-the-phoenix-last.relationships'
+import { phoenixMinistryRelationships } from './order-of-the-phoenix-ministry.relationships'
+import { phoenixOrderRelationships } from './order-of-the-phoenix-order.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -285,6 +290,8 @@ export const philosophersStoneOmitted: Pick<
   ],
   dossiers: {
     'piers-polkiss': {
+      chronicle: orderOfThePhoenixChronicles['piers-polkiss'],
+      relationships: phoenixOrderRelationships['piers-polkiss'],
       role: { en: 'Dudley’s best friend', it: 'Migliore amico di Dudley' },
       affiliation: [
         {
@@ -307,6 +314,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ episode: 1, chapter: 2, film: 5, value: 'alive' }],
     },
     'mrs-polkiss': {
+      chronicle: orderOfThePhoenixChronicles['mrs-polkiss'],
+      relationships: phoenixOrderRelationships['mrs-polkiss'],
       role: { en: 'Piers’s mother', it: 'Madre di Piers' },
       affiliation: [
         {
@@ -322,6 +331,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ ...NOT_SHOWN, chapter: 2, value: 'alive' }],
     },
     'mr-tibbles': {
+      chronicle: orderOfThePhoenixChronicles['mr-tibbles'],
+      relationships: phoenixOrderRelationships['mr-tibbles'],
       role: [
         {
           ...NOT_SHOWN,
@@ -351,6 +362,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ ...NOT_SHOWN, chapter: 2, value: 'alive' }],
     },
     'gordon': {
+      chronicle: orderOfThePhoenixChronicles.gordon,
+      relationships: phoenixOrderRelationships.gordon,
       role: {
         en: 'Member of Dudley’s gang',
         it: 'Membro della banda di Dudley',
@@ -369,6 +382,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ episode: 1, chapter: 3, value: 'alive' }],
     },
     'malcolm': {
+      chronicle: orderOfThePhoenixChronicles.malcolm,
+      relationships: phoenixOrderRelationships.malcolm,
       role: {
         en: 'Member of Dudley’s gang',
         it: 'Membro della banda di Dudley',
@@ -388,6 +403,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ episode: 1, chapter: 3, film: 5, value: 'alive' }],
     },
     'dennis': {
+      chronicle: orderOfThePhoenixChronicles.dennis,
+      relationships: phoenixOrderRelationships.dennis,
       role: {
         en: 'Member of Dudley’s gang',
         it: 'Membro della banda di Dudley',
@@ -406,6 +423,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ ...NOT_SHOWN, chapter: 3, value: 'alive' }],
     },
     'dedalus-diggle': {
+      chronicle: orderOfThePhoenixChronicles['dedalus-diggle'],
+      relationships: phoenixOrderRelationships['dedalus-diggle'],
       role: [
         {
           episode: 1,
@@ -445,6 +464,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
     },
     'paracelsus': {
+      chronicle: orderOfThePhoenixChronicles.paracelsus,
+      relationships: phoenixMinistryRelationships.paracelsus,
       role: {
         en: 'Wizard on a Chocolate Frog card',
         it: 'Mago su una figurina delle Cioccorane',
@@ -463,6 +484,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ ...NOT_SHOWN, chapter: 6, value: 'deceased' }],
     },
     'gregory-the-smarmy': {
+      chronicle: orderOfThePhoenixChronicles['gregory-the-smarmy'],
+      relationships: phoenixMinistryRelationships['gregory-the-smarmy'],
       role: {
         en: 'Wizard with a statue at Hogwarts',
         it: 'Mago con una statua a Hogwarts',
@@ -481,6 +504,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ ...NOT_SHOWN, chapter: 9, value: 'unknown' }],
     },
     'baruffio': {
+      chronicle: orderOfThePhoenixChronicles.baruffio,
+      relationships: phoenixMinistryRelationships.baruffio,
       role: {
         en: 'Wizard who mispronounced a spell',
         it: 'Mago che ha pronunciato male un incantesimo',
@@ -499,6 +524,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ ...NOT_SHOWN, chapter: 10, value: 'unknown' }],
     },
     'great-uncle-algie': {
+      chronicle: orderOfThePhoenixChronicles['great-uncle-algie'],
+      relationships: phoenixHogwartsRelationships['great-uncle-algie'],
       role: { en: 'Neville’s great-uncle', it: 'Prozio di Neville' },
       affiliation: [
         {
@@ -514,6 +541,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ ...NOT_SHOWN, chapter: 7, value: 'alive' }],
     },
     'nevilles-grandmother': {
+      chronicle: orderOfThePhoenixChronicles['nevilles-grandmother'],
+      relationships: phoenixHogwartsRelationships['nevilles-grandmother'],
       role: { en: 'Neville’s grandmother', it: 'Nonna di Neville' },
       affiliation: [
         {
@@ -530,6 +559,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ ...NOT_SHOWN, chapter: 6, film: 1, value: 'alive' }],
     },
     'theodore-nott': {
+      chronicle: orderOfThePhoenixChronicles['theodore-nott'],
+      relationships: phoenixHogwartsRelationships['theodore-nott'],
       role: [
         {
           ...NOT_SHOWN,
@@ -567,6 +598,8 @@ export const philosophersStoneOmitted: Pick<
       ],
     },
     'bane': {
+      chronicle: orderOfThePhoenixChronicles.bane,
+      relationships: phoenixLastRelationships.bane,
       role: { en: 'Centaur', it: 'Centauro' },
       affiliation: [
         {
@@ -586,6 +619,8 @@ export const philosophersStoneOmitted: Pick<
       status: [{ ...NOT_SHOWN, chapter: 15, film: 5, value: 'alive' }],
     },
     'ronan': {
+      chronicle: orderOfThePhoenixChronicles.ronan,
+      relationships: phoenixLastRelationships.ronan,
       role: { en: 'Centaur', it: 'Centauro' },
       affiliation: [
         {

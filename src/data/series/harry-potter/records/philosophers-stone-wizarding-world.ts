@@ -4,6 +4,8 @@ import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-worl
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -199,11 +201,13 @@ export const philosophersStoneWizardingWorld: Pick<
         ...chamberOfSecretsChronicles['james-potter'],
         ...prisonerOfAzkabanChronicles['james-potter'],
         ...gobletOfFireChronicles['james-potter'],
+        ...orderOfThePhoenixChronicles['james-potter'],
       ],
       relationships: [
         ...wizardingWorldRelationships['james-potter'],
         ...azkabanReturningSecondRelationships['james-potter'],
         ...gobletReturningLaterRelationships['james-potter'],
+        ...phoenixReturningLaterRelationships['james-potter'],
       ],
       role: [
         {
@@ -250,11 +254,13 @@ export const philosophersStoneWizardingWorld: Pick<
         ...chamberOfSecretsChronicles['lily-potter'],
         ...prisonerOfAzkabanChronicles['lily-potter'],
         ...gobletOfFireChronicles['lily-potter'],
+        ...orderOfThePhoenixChronicles['lily-potter'],
       ],
       relationships: [
         ...wizardingWorldRelationships['lily-potter'],
         ...azkabanReturningSecondRelationships['lily-potter'],
         ...gobletReturningLaterRelationships['lily-potter'],
+        ...phoenixReturningLaterRelationships['lily-potter'],
       ],
       role: { en: 'Harry’s mother', it: 'Madre di Harry' },
       affiliation: [
@@ -301,11 +307,13 @@ export const philosophersStoneWizardingWorld: Pick<
         ...chamberOfSecretsChronicles['cornelius-fudge'],
         ...prisonerOfAzkabanChronicles['cornelius-fudge'],
         ...gobletOfFireChronicles['cornelius-fudge'],
+        ...orderOfThePhoenixChronicles['cornelius-fudge'],
       ],
       relationships: [
         ...wizardingWorldRelationships['cornelius-fudge'],
         ...azkabanReturningSecondRelationships['cornelius-fudge'],
         ...gobletReturningLaterRelationships['cornelius-fudge'],
+        ...phoenixReturningLaterRelationships['cornelius-fudge'],
       ],
       role: [
         {
@@ -363,10 +371,12 @@ export const philosophersStoneWizardingWorld: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['bill-weasley'],
         ...gobletOfFireChronicles['bill-weasley'],
+        ...orderOfThePhoenixChronicles['bill-weasley'],
       ],
       relationships: [
         ...wizardingWorldRelationships['bill-weasley'],
         ...gobletReturningLaterRelationships['bill-weasley'],
+        ...phoenixReturningLaterRelationships['bill-weasley'],
       ],
       role: [
         {
@@ -412,6 +422,7 @@ export const philosophersStoneWizardingWorld: Pick<
       relationships: [
         ...wizardingWorldRelationships['charlie-weasley'],
         ...gobletReturningLaterRelationships['charlie-weasley'],
+        ...phoenixReturningLaterRelationships['charlie-weasley'],
       ],
       role: { en: 'Ron’s brother', it: 'Fratello di Ron' },
       affiliation: [

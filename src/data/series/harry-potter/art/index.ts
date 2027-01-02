@@ -46,7 +46,20 @@ import {
   STAFF_DRAWINGS,
 } from './hogwarts-staff'
 import { HOUSE_DRAWINGS } from './houses'
-import { ORDER_OF_THE_PHOENIX_DRAWINGS } from './order-of-the-phoenix'
+import {
+  PHOENIX_HOGWARTS_DRAWINGS,
+  PHOENIX_HOGWARTS_STAGES,
+} from './phoenix-hogwarts'
+import { PHOENIX_LAST_DRAWINGS, PHOENIX_LAST_STAGES } from './phoenix-last'
+import {
+  PHOENIX_MINISTRY_DRAWINGS,
+  PHOENIX_MINISTRY_STAGES,
+} from './phoenix-ministry'
+import { PHOENIX_ORDER_DRAWINGS, PHOENIX_ORDER_STAGES } from './phoenix-order'
+import {
+  PHOENIX_PORTRAITS_DRAWINGS,
+  PHOENIX_PORTRAITS_STAGES,
+} from './phoenix-portraits'
 import { HOGWARTS_CASTLE, LOCKED_DOOR, PLACE_DRAWINGS } from './places'
 import { STUDENT_DRAWINGS } from './students'
 import { WIZARDING_WORLD_DRAWINGS } from './wizarding-world'
@@ -62,7 +75,11 @@ export const DRAWINGS = {
   ...WIZARDING_WORLD_DRAWINGS,
   ...STUDENT_DRAWINGS,
   ...CREATURE_DRAWINGS,
-  ...ORDER_OF_THE_PHOENIX_DRAWINGS,
+  ...PHOENIX_ORDER_DRAWINGS,
+  ...PHOENIX_PORTRAITS_DRAWINGS,
+  ...PHOENIX_MINISTRY_DRAWINGS,
+  ...PHOENIX_HOGWARTS_DRAWINGS,
+  ...PHOENIX_LAST_DRAWINGS,
   ...GOBLET_WORLD_CUP_DRAWINGS,
   ...GOBLET_MINISTRY_DRAWINGS,
   ...GOBLET_HOGWARTS_DRAWINGS,
@@ -86,6 +103,11 @@ export const REDRAWINGS: Redrawings = {
   ...AZKABAN_HOGWARTS_STAGES,
   ...AZKABAN_CREATURE_STAGES,
   ...GOBLET_LAST_STAGES,
+  ...PHOENIX_ORDER_STAGES,
+  ...PHOENIX_PORTRAITS_STAGES,
+  ...PHOENIX_MINISTRY_STAGES,
+  ...PHOENIX_HOGWARTS_STAGES,
+  ...PHOENIX_LAST_STAGES,
   // He comes to Harry in the Chamber.
   'fawkes': [
     { episode: 8, chapter: 34, film: 2, untold: 'episode', value: PHOENIX },

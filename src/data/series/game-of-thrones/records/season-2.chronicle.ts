@@ -285,6 +285,47 @@ export const season2Chronicles = {
         en: 'Drogon has made his lair in a small cave on a hill in the Dothraki Sea, which [[daenerys-targaryen|Daenerys]] has named Dragonstone. She has flown him, but cannot make him carry her back to Meereen, and sets out south on foot. A Dothraki scout comes close to her, freezes as Drogon approaches, and flees. Daenerys calls Drogon as he flies over, and mounts him. Drogon catches and devours a horse, and Daenerys eats with him. That is how a khal and fifty of his riders find them.',
       },
     ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [63, 344],
+      { it: 'Radente sulla strada rialzata', en: 'Low over the causeway' },
+      {
+        it: 'Mentre [[jon-snow|Jon]] e [[davos-seaworth|Davos]] salgono verso il castello di Roccia del Drago con [[tyrion-lannister|Tyrion]] e [[missandei|Missandei]], Drogon e [[viserion|Viserion]] passano in volo radente sopra la strada rialzata. Jon e Davos si gettano a terra, mentre Tyrion e Missandei restano composti. Aiutando Jon a rialzarsi, Tyrion ammette che ai draghi non si abitua nessuno, tranne la loro madre, [[daenerys-targaryen|Daenerys]], che aspetta Jon nel castello. Più tardi Daenerys osserva i suoi draghi, e Jon la raggiunge.',
+        en: 'As [[jon-snow|Jon]] and [[davos-seaworth|Davos]] climb towards Dragonstone’s castle with [[tyrion-lannister|Tyrion]] and [[missandei|Missandei]], Drogon and [[viserion|Viserion]] sweep low over the causeway. Jon and Davos throw themselves flat, while Tyrion and Missandei stay composed. Helping Jon up, Tyrion admits that no one gets used to the dragons except their mother, [[daenerys-targaryen|Daenerys]], who is waiting for Jon in the castle. Later Daenerys watches over her dragons, and Jon joins her.',
+      },
+    ),
+    onScreen(
+      [64, 344],
+      { it: 'Il dardo dello scorpione', en: 'The scorpion bolt' },
+      {
+        it: '[[daenerys-targaryen|Daenerys]] porta Drogon in battaglia contro l’esercito Lannister nell’Altopiano, davanti ai dothraki. Al comando di Daenerys, Drogon apre un varco di fuoco tra le file nemiche, e una raffica di frecce rimbalza sulle scaglie del drago. [[bronn|Bronn]] usa lo scorpione di [[qyburn|Qyburn]]: il primo dardo manca il bersaglio, il secondo si pianta nella spalla di Drogon, che precipita prima di riprendersi. Drogon incenerisce lo scorpione e, a terra, lascia che Daenerys provi a estrargli il dardo. Quando [[jaime-lannister|Jaime]] carica Daenerys con una lancia, Drogon le fa scudo e sputa fuoco, e Bronn getta Jaime giù da cavallo, nel fiume.',
+        en: '[[daenerys-targaryen|Daenerys]] rides Drogon into battle against the Lannister army in the Reach, ahead of the Dothraki. At Daenerys’s command Drogon burns a lane through the enemy ranks, and a volley of arrows glances off the dragon’s scales. [[bronn|Bronn]] works [[qyburn|Qyburn]]’s scorpion: the first bolt misses, the second sticks in Drogon’s shoulder, and Drogon drops before pulling out of the fall. Drogon burns the scorpion and, grounded, lets Daenerys try to pull out the bolt. When [[jaime-lannister|Jaime]] charges Daenerys with a spear, Drogon shields her and breathes fire, and Bronn knocks Jaime off his horse into the river.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Una mano sul muso', en: 'A hand on his snout' },
+      {
+        it: 'Dopo la battaglia, Drogon sta alle spalle di [[daenerys-targaryen|Daenerys]] mentre i prigionieri dei Lannister e dei Tarly ascoltano le condizioni della regina: inginocchiarsi o morire. Pochi si inginocchiano, finché Drogon non ruggisce contro di loro. Quando lord [[randyll-tarly|Randyll Tarly]] e il figlio [[dickon-tarly|Dickon]] continuano a rifiutare, Drogon li brucia vivi entrambi all’ordine di Daenerys, e gli altri si inginocchiano subito. Tornato con Daenerys a Roccia del Drago, Drogon ruggisce davanti a [[jon-snow|Jon]], poi si lascia accarezzare il muso da Jon, con sorpresa di Daenerys.',
+        en: 'After the battle, Drogon looms behind [[daenerys-targaryen|Daenerys]] while the Lannister and Tarly prisoners hear the queen’s terms: kneel or die. Few kneel, until Drogon roars at them. When Lord [[randyll-tarly|Randyll Tarly]] and his son [[dickon-tarly|Dickon]] still refuse, Drogon burns them both alive at Daenerys’s word, and the rest kneel at once. Back on Dragonstone with Daenerys, Drogon roars at [[jon-snow|Jon]], then lets Jon stroke his snout, to Daenerys’s surprise.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'Il salvataggio sul lago', en: 'The rescue on the lake' },
+      {
+        it: '[[daenerys-targaryen|Daenerys]] vola oltre la Barriera in groppa a Drogon, insieme a [[rhaegal|Rhaegal]] e [[viserion|Viserion]], per salvare gli uomini di [[jon-snow|Jon]], bloccati dai morti su un’isola in mezzo a un lago ghiacciato. I draghi bruciano i non morti, e Drogon atterra sull’isola perché gli uomini possano salirgli in groppa con il non morto catturato. Quando la lancia del [[night-king|Re della Notte]] abbatte Viserion, Drogon e Rhaegal gridano, impotenti. Drogon riparte senza Jon, e schiva una seconda lancia. A Forte Orientale Daenerys manda Drogon e Rhaegal a cercare Jon tra le montagne.',
+        en: '[[daenerys-targaryen|Daenerys]] flies north of the Wall on Drogon, with [[rhaegal|Rhaegal]] and [[viserion|Viserion]], to rescue [[jon-snow|Jon]]’s party, trapped by the dead on an island in a frozen lake. The dragons burn the wights, and Drogon comes down on the island, where the men scramble onto his back with their captive wight. When the [[night-king|Night King]]’s spear brings Viserion down, Drogon and Rhaegal cry out, helpless. Drogon takes off without Jon, and dodges a second spear. At Eastwatch Daenerys sends Drogon and Rhaegal to search the mountains for Jon.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'L’arrivo alla Fossa del Drago', en: 'Arrival at the Dragonpit' },
+      {
+        it: 'Alla Fossa del Drago di Approdo del Re tutti aspettano [[daenerys-targaryen|Daenerys]], e [[cersei-lannister|Cersei]] chiede dove sia la sua rivale. Daenerys arriva per ultima, in groppa a Drogon, in una dimostrazione di forza, mentre [[rhaegal|Rhaegal]] volteggia sopra di loro. Drogon atterra tra le rovine della fossa, e Daenerys scende per prendere posto all’incontro con Cersei e [[jon-snow|Jon]].',
+        en: 'At the Dragonpit of King’s Landing everyone waits for [[daenerys-targaryen|Daenerys]], and [[cersei-lannister|Cersei]] asks where the other queen has got to. Daenerys comes last, riding Drogon as a show of strength, while [[rhaegal|Rhaegal]] circles above them. Drogon lands among the ruins of the pit, and Daenerys climbs down to take her place at the meeting with Cersei and [[jon-snow|Jon]].',
+      },
+    ),
   ],
   'rhaegal': [
     inBooks(
@@ -381,6 +422,23 @@ export const season2Chronicles = {
         en: 'Rhaegal and [[viserion|Viserion]] are loose in Meereen, and only the rain keeps the fires of their rampage from consuming the city. The pits are filled with livestock, and the dragons feed there; the Yunkai’i will free the hostages only if both dragons die.',
       },
     ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [66, 344],
+      { it: 'Un fratello nel lago', en: 'A brother in the lake' },
+      {
+        it: 'Rhaegal vola oltre la Barriera con [[viserion|Viserion]] e con [[drogon|Drogon]], cavalcato da [[daenerys-targaryen|Daenerys]], per salvare gli uomini di [[jon-snow|Jon]] dall’esercito dei morti. Mentre Drogon atterra sull’isola per far salire gli uomini, Rhaegal e Viserion bruciano i non morti dall’alto. Il [[night-king|Re della Notte]] abbatte Viserion con una lancia di ghiaccio; Rhaegal si getta dietro a Viserion, troppo tardi per aiutarlo, e grida mentre Viserion affonda sotto il ghiaccio. A Forte Orientale Daenerys manda Rhaegal e Drogon a cercare Jon tra le montagne.',
+        en: 'Rhaegal flies beyond the Wall with [[viserion|Viserion]] and with [[drogon|Drogon]], ridden by [[daenerys-targaryen|Daenerys]], to save [[jon-snow|Jon]]’s party from the army of the dead. While Drogon lands on the island to take the men up, Rhaegal and Viserion burn the wights from above. The [[night-king|Night King]] brings Viserion down with an ice spear; Rhaegal swoops after Viserion, too late to help, and cries out as Viserion sinks under the ice. At Eastwatch Daenerys sends Rhaegal and Drogon to search the mountains for Jon.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Sopra la Fossa del Drago', en: 'Above the Dragonpit' },
+      {
+        it: 'Rhaegal vola ad Approdo del Re con [[daenerys-targaryen|Daenerys]], che arriva all’incontro della Fossa del Drago in groppa a [[drogon|Drogon]]. Rhaegal volteggia sopra la fossa mentre Drogon atterra. Vedendo soltanto due draghi, [[cersei-lannister|Cersei]] capisce che al terzo è successo qualcosa, e quando [[jaime-lannister|Jaime]] ipotizza che il terzo drago sia a guardia della flotta, Cersei respinge l’idea.',
+        en: 'Rhaegal flies to King’s Landing with [[daenerys-targaryen|Daenerys]], who comes to the meeting at the Dragonpit riding [[drogon|Drogon]]. Rhaegal circles above the pit while Drogon lands. Seeing only two dragons, [[cersei-lannister|Cersei]] works out that something has happened to the third, and when [[jaime-lannister|Jaime]] suggests that the third dragon may be guarding the fleet, Cersei dismisses the idea.',
+      },
+    ),
   ],
   'viserion': [
     inBooks(
@@ -475,6 +533,31 @@ export const season2Chronicles = {
       {
         it: '[[rhaegal|Rhaegal]] e Viserion sono liberi per Meereen, e solo la pioggia impedisce che gli incendi della loro furia divorino la città. Le arene vengono riempite di bestiame, e i draghi si nutrono lì; quelli di Yunkai libereranno gli ostaggi solo se entrambi i draghi moriranno.',
         en: '[[rhaegal|Rhaegal]] and Viserion are loose in Meereen, and only the rain keeps the fires of their rampage from consuming the city. The pits are filled with livestock, and the dragons feed there; the Yunkai’i will free the hostages only if both dragons die.',
+      },
+    ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [63, 344],
+      { it: 'Il nome di un fratello', en: 'A brother’s name' },
+      {
+        it: 'Mentre [[jon-snow|Jon]] e [[davos-seaworth|Davos]] salgono al castello di Roccia del Drago, Viserion e [[drogon|Drogon]] sorvolano a bassa quota la strada rialzata, e i due uomini si gettano a terra. Più tardi, mentre [[daenerys-targaryen|Daenerys]] osserva i suoi draghi, Jon la raggiunge, e Daenerys racconta a Jon di aver chiamato Viserion e [[rhaegal|Rhaegal]] come i suoi fratelli morti, Viserys e Rhaegar. Daenerys aggiunge che anche Jon ha perso due fratelli, poi gli concede di estrarre il vetro di drago.',
+        en: 'As [[jon-snow|Jon]] and [[davos-seaworth|Davos]] climb to Dragonstone’s castle, Viserion and [[drogon|Drogon]] fly low over the causeway, and both men dive to the ground. Later, while [[daenerys-targaryen|Daenerys]] watches over her dragons, Jon joins her, and Daenerys tells Jon that she named Viserion and [[rhaegal|Rhaegal]] after her dead brothers, Viserys and Rhaegar. Daenerys adds that Jon has lost two brothers as well, then lets Jon mine the dragonglass.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'La lancia del Re della Notte', en: 'The Night King’s spear' },
+      {
+        it: 'Viserion vola oltre la Barriera con [[drogon|Drogon]] e [[rhaegal|Rhaegal]] quando [[daenerys-targaryen|Daenerys]] va a salvare gli uomini di [[jon-snow|Jon]], e brucia i non morti dall’alto mentre gli uomini salgono su Drogon. Il [[night-king|Re della Notte]] prende una lancia di ghiaccio da un Estraneo e la scaglia. La lancia trafigge il collo di Viserion, che precipita perdendo sangue e fuoco, sfonda il lago ghiacciato e affonda. Più tardi i non morti tirano fuori il corpo dall’acqua con delle catene. Il Re della Notte posa una mano sul muso di Viserion, e Viserion apre gli occhi, di un azzurro gelido.',
+        en: 'Viserion flies beyond the Wall with [[drogon|Drogon]] and [[rhaegal|Rhaegal]] when [[daenerys-targaryen|Daenerys]] comes to save [[jon-snow|Jon]]’s party, and burns wights from the air while the men climb onto Drogon. The [[night-king|Night King]] takes an ice spear from a White Walker and hurls it. The spear runs through Viserion’s neck; spilling blood and fire, Viserion falls, smashes through the frozen lake and sinks. Later the wights haul the body out of the water with chains. The Night King lays a hand on Viserion’s snout, and Viserion opens eyes of icy blue.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Fuoco azzurro sulla Barriera', en: 'Blue fire on the Wall' },
+      {
+        it: 'L’esercito dei morti si raduna davanti alla Barriera a Forte Orientale, e si ferma. Poi scende in picchiata Viserion, ormai morto, con il [[night-king|Re della Notte]] in groppa. Il fuoco azzurro di Viserion distrugge le piattaforme in cima alla Barriera, poi si rivolge contro la Barriera stessa, mentre [[tormund|Tormund]] urla a tutti di scappare. L’estremità orientale della Barriera crolla in mare. I morti passano per il varco, e Viserion e il Re della Notte volano sopra di loro.',
+        en: 'The army of the dead gathers before the Wall at Eastwatch, and stops short of it. Then Viserion swoops down, dead, with the [[night-king|Night King]] on Viserion’s back. Viserion’s blue flame wrecks the platforms on top of the Wall, then turns on the Wall itself, while [[tormund|Tormund]] shouts at everyone to run. The eastern end of the Wall crashes into the sea. The dead pour through the gap, with Viserion and the Night King flying over them.',
       },
     ),
   ],

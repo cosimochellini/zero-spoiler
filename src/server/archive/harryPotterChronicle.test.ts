@@ -5,7 +5,7 @@ import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Medium } from '~/lib/progress/spoiler'
 import type { ProseSegment } from '~/lib/view/records'
-import { FIFTH_CAST } from '~/test/harryPotterFifthStory'
+import { FIFTH_STORIES } from '~/test/harryPotterFifthStories'
 import { FOURTH_STORIES } from '~/test/harryPotterFourthStories'
 import { SECOND_STORIES } from '~/test/harryPotterSecondStories'
 import { HARRY_POTTER_STORIES, type StoryStep } from '~/test/harryPotterStories'
@@ -92,10 +92,7 @@ function storiesIn(owner: string, medium: Medium): StoryStep[] {
   return steps
 }
 
-// The fifth story’s stories come with its own issue.
-const OWNERS = archive.characters
-  .map(({ id }) => id)
-  .filter((id) => !FIFTH_CAST.has(id))
+const OWNERS = archive.characters.map(({ id }) => id)
 
 /** Every story's chronicle: a returning character's follows the earlier ones. */
 const STORIES: typeof HARRY_POTTER_STORIES = {}
@@ -104,6 +101,7 @@ for (const added of [
   SECOND_STORIES,
   THIRD_STORIES,
   FOURTH_STORIES,
+  FIFTH_STORIES,
 ]) {
   for (const [owner, { chapter, episode, film }] of Object.entries(added)) {
     const before = STORIES[owner]
@@ -146,6 +144,8 @@ describe('Harry Potter chronicles', () => {
     { bookmark: at.chapter(57), last: 57 },
     { bookmark: at.film(4), last: 94 },
     { bookmark: at.chapter(94), last: 94 },
+    { bookmark: at.film(5), last: 132 },
+    { bookmark: at.chapter(132), last: 132 },
   ])(
     'lists the home page’s stories last first at $bookmark',
     ({ bookmark, last }) => {
@@ -248,6 +248,30 @@ describe('Harry Potter chronicles', () => {
       last: 93,
       first: 94,
       said: /beetle|scarabeo|scarafaggio/u,
+    },
+    {
+      told: 'that prisoners escape from Azkaban together',
+      last: 118,
+      first: 119,
+      said: /Ten Death Eaters escape|Dieci Mangiamorte evadono/u,
+    },
+    {
+      told: 'who sent the Dementors',
+      last: 125,
+      first: 126,
+      said: /She gave the order|ordine lo ha dato lei/u,
+    },
+    {
+      told: 'how the fight at the Ministry ends',
+      last: 128,
+      first: 129,
+      said: /Sirius is dead|Sirius è morto/u,
+    },
+    {
+      told: 'whom the prophecy could mean',
+      last: 130,
+      first: 131,
+      said: /born at the end of July|nato alla fine di luglio/u,
     },
   ])(
     'keeps $told out of every story up to chapter $last',

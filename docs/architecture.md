@@ -394,21 +394,21 @@ files the first story, headed by its own `heading`: 25 characters, ten places
 and the four houses, as factions. Every one of those characters has relationship
 cards (#2585) and a chronicle (#2586). The people #2679 to #2682 add under it
 have theirs from #2687 and #2688, those of the third story from #2744 and #2745,
-and those of the fourth from #2793 and #2794. The second story (#2674) has its
-two leads (#2677), its families, shops and officials (#2679), Hogwarts’ staff
-and ghosts (#2680), the students (#2681) and the creatures (#2682), each with
-its own drawing (#2683 to #2686). The third (#2734) has its three leads (#2736),
-the wizarding world and Hogsmeade (#2738), Hogwarts (#2739) and the creatures
-(#2740), each with its own drawing (#2741 to #2743). The fourth (#2779) has its
-six leads (#2781), the World Cup (#2783), the Ministry and the press (#2784),
-Hogwarts (#2785), the tournament (#2786) and the last characters (#2787), each
-with its own drawing (#2788 to #2792). The fifth (#2810) is being filed: its
-five leads first (#2812), then the Order and its headquarters (#2814), a family
-and the portraits (#2815), the Ministry and the hospital (#2816), Hogwarts
-(#2817) and the last characters (#2818). Until their drawings (#2819 to #2823)
-its entries show a placeholder. What an earlier story already names is filed
-with that story, in its `-later`, `-overlooked` or `-omitted` module. Harry
-Potter files no arc page, rank or map. Its inventories are
+those of the fourth from #2793 and #2794, and those of the fifth from #2824 and
+#2825. The second story (#2674) has its two leads (#2677), its families, shops
+and officials (#2679), Hogwarts’ staff and ghosts (#2680), the students (#2681)
+and the creatures (#2682), each with its own drawing (#2683 to #2686). The third
+(#2734) has its three leads (#2736), the wizarding world and Hogsmeade (#2738),
+Hogwarts (#2739) and the creatures (#2740), each with its own drawing (#2741 to
+#2743). The fourth (#2779) has its six leads (#2781), the World Cup (#2783), the
+Ministry and the press (#2784), Hogwarts (#2785), the tournament (#2786) and the
+last characters (#2787), each with its own drawing (#2788 to #2792). The fifth
+(#2810) has its five leads (#2812), the Order and its headquarters (#2814), a
+family and the portraits (#2815), the Ministry and the hospital (#2816),
+Hogwarts (#2817) and the last characters (#2818), each with its own drawing
+(#2819 to #2823). What an earlier story already names is filed with that story,
+in its `-later`, `-overlooked` or `-omitted` module. Harry Potter files no arc
+page, rank or map. Its inventories are
 `docs/content-provenance/harry-potter-first-story.md`, and
 `harry-potter-second-story.md`, `harry-potter-third-story.md`,
 `harry-potter-fourth-story.md` and `harry-potter-fifth-story.md` beside it. The
@@ -876,11 +876,11 @@ Lyanna's and Rhaegar's stories. Its inventory is
 
 Its war in the south group (#2570) files Dickon Tarly at 62, where he gives
 Jaime his name at Cersei's court, with his death at 65. #2571 draws him in
-`art/oldtown.ts` beside his father: the Tarly standard, burnt from 65. Season
-7's war in the south chronicles (#2770) give him his stories, from 62 to 65, so
-`coverage.json` no longer waives them. Harrag and three of the Lannister
-soldiers Arya meets stay pending, so the stories leave them unnamed. Its
-inventory is `docs/content-provenance/game-of-thrones-season-7-south.md`.
+`art/oldtown.ts` beside his father: the Tarly standard, burnt from 65. The
+season's chronicles come with #2763; until then `coverage.json` waives his
+stories and the leads no story names. Harrag and three of the Lannister soldiers
+Arya meets stay pending. Its inventory is
+`docs/content-provenance/game-of-thrones-season-7-south.md`.
 
 Two named corpses (#2601) follow the owner's ruling that a corpse named on
 screen counts as a character. Weyland, the maester the archmaester names over
@@ -1566,7 +1566,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Places                 | 138                                                                                     |
 | Saga modules           | 8                                                                                       |
 | Line drawings          | 512, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
-| Chronicle stories      | 3241, for 341 characters                                                                |
+| Chronicle stories      | 3277, for 341 characters                                                                |
 | Dated timelines        | 1766                                                                                    |
 | Affiliation steps      | 445                                                                                     |
 | Status steps           | 677                                                                                     |
@@ -1581,9 +1581,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Factions          | 4                                                                                     |
 | Places            | 79                                                                                    |
 | Saga modules      | 5                                                                                     |
-| Line drawings     | 448, one per record and 5 for the seasons' headings, plus 46 redrawings of 37 records |
-| Chronicle stories | 833, for 251 characters                                                               |
-| Dated timelines   | 1363                                                                                  |
+| Line drawings     | 448, one per record and 5 for the seasons' headings, plus 62 redrawings of 51 records |
+| Chronicle stories | 1266, for 360 characters                                                              |
+| Dated timelines   | 1596                                                                                  |
 | Affiliation steps | 457                                                                                   |
 | Status steps      | 375                                                                                   |
 

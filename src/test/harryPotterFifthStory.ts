@@ -136,7 +136,7 @@ export const FIFTH_RECORDS: [
 /** Each dated step of its characters, and what it says. */
 export const FIFTH_STEPS: [
   id: string,
-  field: 'affiliation' | 'role' | 'status',
+  field: 'affiliation' | 'redrawing' | 'role' | 'status',
   chapter: number,
   episode: null | number,
   film: null | number,
@@ -835,6 +835,22 @@ export const FIFTH_STEPS: [
   ['magorian', 'status', 124, null, 5, 'alive'],
   ['jugson', 'affiliation', 129, null, null, 'Lord Voldemort'],
   ['jugson', 'status', 129, null, null, 'alive'],
+  ['bode', 'redrawing', 119, null, null, 'art'],
+  ['department-of-mysteries', 'redrawing', 128, null, 5, 'art'],
+  ['dolores-umbridge', 'redrawing', 109, null, null, 'art'],
+  ['dolores-umbridge', 'redrawing', 126, null, null, 'art'],
+  ['grimmauld-place', 'redrawing', 98, null, 5, 'art'],
+  ['hogs-head', 'redrawing', 110, null, 5, 'art'],
+  ['kreacher', 'redrawing', 131, null, null, 'art'],
+  ['marietta-edgecombe', 'redrawing', 121, null, null, 'art'],
+  ['ministry-atrium', 'redrawing', 130, null, null, 'art'],
+  ['mrs-black', 'redrawing', 99, null, null, 'art'],
+  ['mrs-lestrange', 'redrawing', 119, null, 5, 'art'],
+  ['nevilles-grandmother', 'redrawing', 42, null, 3, 'art'],
+  ['rabastan-lestrange', 'redrawing', 119, null, null, 'art'],
+  ['sirius-black', 'redrawing', 129, null, 5, 'art'],
+  ['st-mungos', 'redrawing', 116, null, null, 'art'],
+  ['willy-widdershins', 'redrawing', 121, null, null, 'art'],
 ]
 
 /** Its characters, whose cards and stories come with #2824 and #2825. */

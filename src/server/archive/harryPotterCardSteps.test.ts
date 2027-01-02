@@ -3,7 +3,11 @@ import { describe, expect, it } from 'vitest'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Medium } from '~/lib/progress/spoiler'
 import { type CardStep, HARRY_POTTER_CARD_PAGES } from '~/test/harryPotterCards'
-import { FIFTH_CAST } from '~/test/harryPotterFifthStory'
+import {
+  FIFTH_CARDLESS,
+  FIFTH_RETURNING_CARD_PAGES,
+  FIFTH_STORY_CARD_PAGES,
+} from '~/test/harryPotterFifthCards'
 import {
   FOURTH_CARDLESS,
   FOURTH_RETURNING_CARD_PAGES,
@@ -37,6 +41,7 @@ const PAGES: typeof HARRY_POTTER_CARD_PAGES = {
   ...SECOND_STORY_CARD_PAGES,
   ...THIRD_STORY_CARD_PAGES,
   ...FOURTH_STORY_CARD_PAGES,
+  ...FIFTH_STORY_CARD_PAGES,
 }
 for (const [owner, first] of Object.entries(HARRY_POTTER_CARD_PAGES)) {
   const added = RETURNING_CARD_PAGES[owner]
@@ -49,6 +54,7 @@ for (const [owner, first] of Object.entries(HARRY_POTTER_CARD_PAGES)) {
 for (const [owner, added] of [
   Object.entries(THIRD_RETURNING_CARD_PAGES),
   Object.entries(FOURTH_RETURNING_CARD_PAGES),
+  Object.entries(FIFTH_RETURNING_CARD_PAGES),
 ].flat()) {
   const before = PAGES[owner]
   PAGES[owner] = {
@@ -88,7 +94,7 @@ describe('Harry Potter card pages', () => {
           !CARDLESS.has(id)
           && !THIRD_CARDLESS.has(id)
           && !FOURTH_CARDLESS.has(id)
-          && !FIFTH_CAST.has(id),
+          && !FIFTH_CARDLESS.has(id),
       )
 
     expect(new Set(Object.keys(PAGES))).toStrictEqual(new Set(carded))

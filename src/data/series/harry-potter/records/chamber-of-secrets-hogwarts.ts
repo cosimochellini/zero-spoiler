@@ -4,6 +4,7 @@ import { hogwartsRelationships } from './chamber-of-secrets-hogwarts.relationshi
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -544,7 +545,10 @@ export const chamberOfSecretsHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 28, value: 'alive' }],
     },
     'professor-dippet': {
-      chronicle: chamberOfSecretsChronicles['professor-dippet'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['professor-dippet'],
+        ...orderOfThePhoenixChronicles['professor-dippet'],
+      ],
       relationships: hogwartsRelationships['professor-dippet'],
       role: {
         en: 'Headmaster of Hogwarts fifty years ago',

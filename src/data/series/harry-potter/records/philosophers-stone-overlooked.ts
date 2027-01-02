@@ -3,6 +3,8 @@ import type { PlaceDossier } from '~/data/types'
 import { gobletHogwartsRelationships } from './goblet-of-fire-hogwarts.relationships'
 import { gobletLastRelationships } from './goblet-of-fire-last.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -93,8 +95,14 @@ export const philosophersStoneOverlooked: Pick<
       status: [{ ...NOT_SHOWN, chapter: 16, value: 'alive' }],
     },
     'mrs-figg': {
-      chronicle: gobletOfFireChronicles['mrs-figg'],
-      relationships: gobletLastRelationships['mrs-figg'],
+      chronicle: [
+        ...gobletOfFireChronicles['mrs-figg'],
+        ...orderOfThePhoenixChronicles['mrs-figg'],
+      ],
+      relationships: [
+        ...gobletLastRelationships['mrs-figg'],
+        ...phoenixReturningLaterRelationships['mrs-figg'],
+      ],
       role: [
         {
           episode: 1,

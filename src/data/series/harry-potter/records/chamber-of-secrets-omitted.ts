@@ -1,3 +1,5 @@
+import { phoenixOrderRelationships } from './order-of-the-phoenix-order.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -25,6 +27,8 @@ export const chamberOfSecretsOmitted: Pick<PotterSaga, 'dossiers' | 'entries'> =
     ],
     dossiers: {
       hermes: {
+        chronicle: orderOfThePhoenixChronicles.hermes,
+        relationships: phoenixOrderRelationships.hermes,
         role: { en: 'Percy’s owl', it: 'Gufo di Percy' },
         affiliation: [
           {

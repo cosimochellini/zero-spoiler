@@ -2,6 +2,8 @@ import type { PlaceDossier } from '~/data/types'
 
 import { gobletLastRelationships } from './goblet-of-fire-last.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -419,7 +421,10 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     },
     'nagini': {
       chronicle: gobletOfFireChronicles.nagini,
-      relationships: gobletLastRelationships.nagini,
+      relationships: [
+        ...gobletLastRelationships.nagini,
+        ...phoenixReturningLaterRelationships.nagini,
+      ],
       role: { en: 'Lord Voldemort’s snake', it: 'Serpente di Lord Voldemort' },
       affiliation: [
         {
@@ -639,8 +644,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 84, value: 'deceased' }],
     },
     'avery': {
-      chronicle: gobletOfFireChronicles.avery,
-      relationships: gobletLastRelationships.avery,
+      chronicle: [
+        ...gobletOfFireChronicles.avery,
+        ...orderOfThePhoenixChronicles.avery,
+      ],
+      relationships: [
+        ...gobletLastRelationships.avery,
+        ...phoenixReturningLaterRelationships.avery,
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -683,8 +694,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 84, value: 'alive' }],
     },
     'mrs-lestrange': {
-      chronicle: gobletOfFireChronicles['mrs-lestrange'],
-      relationships: gobletLastRelationships['mrs-lestrange'],
+      chronicle: [
+        ...gobletOfFireChronicles['mrs-lestrange'],
+        ...orderOfThePhoenixChronicles['mrs-lestrange'],
+      ],
+      relationships: [
+        ...gobletLastRelationships['mrs-lestrange'],
+        ...phoenixReturningLaterRelationships['mrs-lestrange'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -734,8 +751,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'mr-lestrange': {
-      chronicle: gobletOfFireChronicles['mr-lestrange'],
-      relationships: gobletLastRelationships['mr-lestrange'],
+      chronicle: [
+        ...gobletOfFireChronicles['mr-lestrange'],
+        ...orderOfThePhoenixChronicles['mr-lestrange'],
+      ],
+      relationships: [
+        ...gobletLastRelationships['mr-lestrange'],
+        ...phoenixReturningLaterRelationships['mr-lestrange'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -780,8 +803,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'antonin-dolohov': {
-      chronicle: gobletOfFireChronicles['antonin-dolohov'],
-      relationships: gobletLastRelationships['antonin-dolohov'],
+      chronicle: [
+        ...gobletOfFireChronicles['antonin-dolohov'],
+        ...orderOfThePhoenixChronicles['antonin-dolohov'],
+      ],
+      relationships: [
+        ...gobletLastRelationships['antonin-dolohov'],
+        ...phoenixReturningLaterRelationships['antonin-dolohov'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -836,8 +865,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 87, value: 'alive' }],
     },
     'mulciber': {
-      chronicle: gobletOfFireChronicles.mulciber,
-      relationships: gobletLastRelationships.mulciber,
+      chronicle: [
+        ...gobletOfFireChronicles.mulciber,
+        ...orderOfThePhoenixChronicles.mulciber,
+      ],
+      relationships: [
+        ...gobletLastRelationships.mulciber,
+        ...phoenixReturningLaterRelationships.mulciber,
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -875,8 +910,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 87, value: 'alive' }],
     },
     'augustus-rookwood': {
-      chronicle: gobletOfFireChronicles['augustus-rookwood'],
-      relationships: gobletLastRelationships['augustus-rookwood'],
+      chronicle: [
+        ...gobletOfFireChronicles['augustus-rookwood'],
+        ...orderOfThePhoenixChronicles['augustus-rookwood'],
+      ],
+      relationships: [
+        ...gobletLastRelationships['augustus-rookwood'],
+        ...phoenixReturningLaterRelationships['augustus-rookwood'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -919,8 +960,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 87, film: 4, value: 'alive' }],
     },
     'frank-longbottom': {
-      chronicle: gobletOfFireChronicles['frank-longbottom'],
-      relationships: gobletLastRelationships['frank-longbottom'],
+      chronicle: [
+        ...gobletOfFireChronicles['frank-longbottom'],
+        ...orderOfThePhoenixChronicles['frank-longbottom'],
+      ],
+      relationships: [
+        ...gobletLastRelationships['frank-longbottom'],
+        ...phoenixReturningLaterRelationships['frank-longbottom'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -961,8 +1008,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 87, film: 4, value: 'alive' }],
     },
     'mr-crabbe': {
-      chronicle: gobletOfFireChronicles['mr-crabbe'],
-      relationships: gobletLastRelationships['mr-crabbe'],
+      chronicle: [
+        ...gobletOfFireChronicles['mr-crabbe'],
+        ...orderOfThePhoenixChronicles['mr-crabbe'],
+      ],
+      relationships: [
+        ...gobletLastRelationships['mr-crabbe'],
+        ...phoenixReturningLaterRelationships['mr-crabbe'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -995,7 +1048,10 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     },
     'mr-goyle': {
       chronicle: gobletOfFireChronicles['mr-goyle'],
-      relationships: gobletLastRelationships['mr-goyle'],
+      relationships: [
+        ...gobletLastRelationships['mr-goyle'],
+        ...phoenixReturningLaterRelationships['mr-goyle'],
+      ],
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -1012,8 +1068,14 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 90, film: 4, value: 'alive' }],
     },
     'mr-nott': {
-      chronicle: gobletOfFireChronicles['mr-nott'],
-      relationships: gobletLastRelationships['mr-nott'],
+      chronicle: [
+        ...gobletOfFireChronicles['mr-nott'],
+        ...orderOfThePhoenixChronicles['mr-nott'],
+      ],
+      relationships: [
+        ...gobletLastRelationships['mr-nott'],
+        ...phoenixReturningLaterRelationships['mr-nott'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
