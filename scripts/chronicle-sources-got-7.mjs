@@ -630,7 +630,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
   'theon-greyjoy': {
     '62:344': {
       source: EPISODE_62,
-      note: 'Show: the In Blackwater Bay synopsis (GOT702): Theon aboard with Yara, Ellaria and the Sand Snakes, Ellaria’s invitation and Yara telling her to leave him be, Euron’s ambush, Euron capturing Yara and goading him, Euron’s men mutilating the wounded and the memory of Ramsay, the jump overboard, the driftwood, the bodies of Obara and Nymeria Sand (her record is the books’ alone, so “Obara’s half-sister”) on the prow, the ship carrying Yara disappearing into the night. The Theon Greyjoy page (season 7) for his fighting first. His role step at 62 makes him a survivor of the attack. No book tells the season, so 344 orders it.',
+      note: 'Show: the In Blackwater Bay synopsis (GOT702) and its Behind the scenes (the corpses on the prow of Yara’s ship): Theon aboard with Yara, Ellaria and the Sand Snakes, Ellaria’s invitation and Yara telling her to leave him be, Euron’s ambush, Euron capturing Yara and goading him, Euron’s men mutilating the wounded and the memory of Ramsay, the jump overboard, the driftwood, the bodies of Obara and Nymeria Sand (her record is the books’ alone, so “Obara’s half-sister”) on the prow, the ship carrying Yara disappearing into the night. The Theon Greyjoy page (season 7) for his fighting first. His role step at 62 makes him a survivor of the attack. No book tells the season, so 344 orders it.',
     },
     '63:344': {
       source: EPISODE_63,
@@ -658,7 +658,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
   'obara-sand': {
     '62:344': {
       source: EPISODE_62,
-      note: 'Show: the In Blackwater Bay synopsis (GOT702): the Sand Snakes in their quarters arguing about killing Lannisters, Euron’s ambush, Obara fighting Euron and killed with her own spear, Nymeria Sand strangled with her whip (her record is the books’, so “Obara’s half-sister”), the corpses on the prow seen by Theon from the water. The Obara Sand page (season 7) for the teasing of Tyene (unnamed: her show side opens at 63), a wound to Euron and the disarming. Her deceased status is at 62. No book tells the season, so 344 orders it.',
+      note: 'Show: the In Blackwater Bay synopsis (GOT702) and its Behind the scenes (the corpses on the prow of Yara’s ship): the Sand Snakes in their quarters arguing about killing Lannisters, Euron’s ambush, Obara fighting Euron and killed with her own spear, Nymeria Sand strangled with her whip (her record is the books’, so “Obara’s half-sister”), the corpses on the prow seen by Theon from the water. The Obara Sand page (season 7) for the teasing of Tyene (unnamed: her show side opens at 63), a wound to Euron and the disarming. Her deceased status is at 62. No book tells the season, so 344 orders it.',
     },
   },
   'tyene-sand': {
