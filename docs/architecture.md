@@ -908,7 +908,10 @@ Its Winterfell group (#2639), Winterfell before the battle (68–70), files no n
 character. Qhono, Teela and Fergus, its only unfiled named newcomers, stay
 pending: no page read shows their names said aloud or in a caption, and Teela's
 comes only from the subtitles, transcripts and credits. Its inventory is
-`docs/content-provenance/game-of-thrones-season-8-winterfell.md`.
+`docs/content-provenance/game-of-thrones-season-8-winterfell.md`. Its chronicles
+(#2771) are returning characters' stories at 68 and 69, in the modules that
+first filed them; they name every season-8 lead, so `coverage.json` waives no
+`leadsNamed`. Episode 70 is the Long Night's (#2772).
 
 The stage's places (#2635) file no new place: every place season 8 shows is
 already filed (Last Hearth as named only, the rest visited earlier), inside a
@@ -1566,7 +1569,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Places                 | 138                                                                                     |
 | Saga modules           | 8                                                                                       |
 | Line drawings          | 512, one per record and 8 for the seasons' headings, plus 315 redrawings of 226 records |
-| Chronicle stories      | 3253, for 340 characters                                                                |
+| Chronicle stories      | 3302, for 340 characters                                                                |
 | Dated timelines        | 1765                                                                                    |
 | Affiliation steps      | 445                                                                                     |
 | Status steps           | 677                                                                                     |

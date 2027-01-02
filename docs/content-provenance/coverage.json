@@ -35,17 +35,6 @@
       "ebrose": "#2763"
     },
     "arcFields": { "season-8:chronicle": "#2763" },
-    "leadsNamed": {
-      "season-8:jon-snow": "#2763",
-      "season-8:daenerys-targaryen": "#2763",
-      "season-8:brienne-of-tarth": "#2763",
-      "season-8:arya-stark": "#2763",
-      "season-8:night-king": "#2763",
-      "season-8:euron-greyjoy": "#2763",
-      "season-8:missandei": "#2763",
-      "season-8:bran-stark": "#2763",
-      "season-8:sansa-stark": "#2763"
-    },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
       "factions": "ruling:src/lib/progress/series.ts",
