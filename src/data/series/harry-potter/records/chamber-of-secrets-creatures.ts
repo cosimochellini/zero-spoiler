@@ -4,6 +4,7 @@ import { creatureRelationships } from './chamber-of-secrets-creatures.relationsh
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -184,6 +185,7 @@ export const chamberOfSecretsCreatures: Pick<
         ...creatureRelationships.fawkes,
         ...gobletReturningLaterRelationships.fawkes,
         ...phoenixReturningLaterRelationships.fawkes,
+        ...princeReturningLaterRelationships.fawkes,
       ],
       role: [
         {
@@ -227,7 +229,10 @@ export const chamberOfSecretsCreatures: Pick<
     },
     'tom-riddle': {
       chronicle: chamberOfSecretsChronicles['tom-riddle'],
-      relationships: creatureRelationships['tom-riddle'],
+      relationships: [
+        ...creatureRelationships['tom-riddle'],
+        ...princeReturningLaterRelationships['tom-riddle'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -286,6 +291,7 @@ export const chamberOfSecretsCreatures: Pick<
       relationships: [
         ...creatureRelationships['tom-riddles-father'],
         ...gobletReturningLaterRelationships['tom-riddles-father'],
+        ...princeReturningLaterRelationships['tom-riddles-father'],
       ],
       role: [
         {
@@ -322,7 +328,10 @@ export const chamberOfSecretsCreatures: Pick<
     },
     'marvolo': {
       chronicle: chamberOfSecretsChronicles.marvolo,
-      relationships: creatureRelationships.marvolo,
+      relationships: [
+        ...creatureRelationships.marvolo,
+        ...princeReturningLaterRelationships.marvolo,
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -363,7 +372,10 @@ export const chamberOfSecretsCreatures: Pick<
     },
     'aragog': {
       chronicle: chamberOfSecretsChronicles.aragog,
-      relationships: creatureRelationships.aragog,
+      relationships: [
+        ...creatureRelationships.aragog,
+        ...princeReturningLaterRelationships.aragog,
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -403,7 +415,10 @@ export const chamberOfSecretsCreatures: Pick<
     },
     'mosag': {
       chronicle: chamberOfSecretsChronicles.mosag,
-      relationships: creatureRelationships.mosag,
+      relationships: [
+        ...creatureRelationships.mosag,
+        ...princeReturningLaterRelationships.mosag,
+      ],
       role: { en: 'Mate of Aragog', it: 'Compagna di Aragog' },
       affiliation: [
         {

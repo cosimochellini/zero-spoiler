@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { gobletWorldCupRelationships } from './goblet-of-fire-world-cup.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -569,6 +570,7 @@ export const gobletOfFireWorldCup: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       relationships: [
         ...gobletWorldCupRelationships['narcissa-malfoy'],
         ...phoenixReturningLaterRelationships['narcissa-malfoy'],
+        ...princeReturningLaterRelationships['narcissa-malfoy'],
       ],
       role: [
         {

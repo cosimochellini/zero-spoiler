@@ -4,6 +4,7 @@ import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-worl
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
@@ -208,6 +209,7 @@ export const philosophersStoneWizardingWorld: Pick<
         ...azkabanReturningSecondRelationships['james-potter'],
         ...gobletReturningLaterRelationships['james-potter'],
         ...phoenixReturningLaterRelationships['james-potter'],
+        ...princeReturningLaterRelationships['james-potter'],
       ],
       role: [
         {
@@ -261,6 +263,7 @@ export const philosophersStoneWizardingWorld: Pick<
         ...azkabanReturningSecondRelationships['lily-potter'],
         ...gobletReturningLaterRelationships['lily-potter'],
         ...phoenixReturningLaterRelationships['lily-potter'],
+        ...princeReturningLaterRelationships['lily-potter'],
       ],
       role: { en: 'Harry’s mother', it: 'Madre di Harry' },
       affiliation: [
@@ -314,6 +317,7 @@ export const philosophersStoneWizardingWorld: Pick<
         ...azkabanReturningSecondRelationships['cornelius-fudge'],
         ...gobletReturningLaterRelationships['cornelius-fudge'],
         ...phoenixReturningLaterRelationships['cornelius-fudge'],
+        ...princeReturningLaterRelationships['cornelius-fudge'],
       ],
       role: [
         {
@@ -357,7 +361,10 @@ export const philosophersStoneWizardingWorld: Pick<
     },
     'madam-malkin': {
       chronicle: chamberOfSecretsChronicles['madam-malkin'],
-      relationships: wizardingWorldRelationships['madam-malkin'],
+      relationships: [
+        ...wizardingWorldRelationships['madam-malkin'],
+        ...princeReturningLaterRelationships['madam-malkin'],
+      ],
       role: { en: 'Robe maker', it: 'Sarta' },
       affiliation: [
         {
@@ -386,6 +393,7 @@ export const philosophersStoneWizardingWorld: Pick<
         ...wizardingWorldRelationships['bill-weasley'],
         ...gobletReturningLaterRelationships['bill-weasley'],
         ...phoenixReturningLaterRelationships['bill-weasley'],
+        ...princeReturningLaterRelationships['bill-weasley'],
       ],
       role: [
         {
@@ -448,6 +456,7 @@ export const philosophersStoneWizardingWorld: Pick<
         ...wizardingWorldRelationships['charlie-weasley'],
         ...gobletReturningLaterRelationships['charlie-weasley'],
         ...phoenixReturningLaterRelationships['charlie-weasley'],
+        ...princeReturningLaterRelationships['charlie-weasley'],
       ],
       role: { en: 'Ron’s brother', it: 'Fratello di Ron' },
       affiliation: [

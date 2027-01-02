@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanWorldRelationships } from './prisoner-of-azkaban-wizarding-world.relationships'
@@ -320,7 +321,10 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
         ...prisonerOfAzkabanChronicles['stan-shunpike'],
         ...orderOfThePhoenixChronicles['stan-shunpike'],
       ],
-      relationships: azkabanWorldRelationships['stan-shunpike'],
+      relationships: [
+        ...azkabanWorldRelationships['stan-shunpike'],
+        ...princeReturningLaterRelationships['stan-shunpike'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -361,7 +365,10 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
     },
     'ernie-prang': {
       chronicle: prisonerOfAzkabanChronicles['ernie-prang'],
-      relationships: azkabanWorldRelationships['ernie-prang'],
+      relationships: [
+        ...azkabanWorldRelationships['ernie-prang'],
+        ...princeReturningLaterRelationships['ernie-prang'],
+      ],
       role: { en: 'Driver of the Knight Bus', it: 'Autista del Nottetempo' },
       affiliation: [
         {
@@ -402,7 +409,10 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
     },
     'florean-fortescue': {
       chronicle: prisonerOfAzkabanChronicles['florean-fortescue'],
-      relationships: azkabanWorldRelationships['florean-fortescue'],
+      relationships: [
+        ...azkabanWorldRelationships['florean-fortescue'],
+        ...princeReturningLaterRelationships['florean-fortescue'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -455,7 +465,10 @@ export const prisonerOfAzkabanWizardingWorld: Pick<
     },
     'madam-rosmerta': {
       chronicle: prisonerOfAzkabanChronicles['madam-rosmerta'],
-      relationships: azkabanWorldRelationships['madam-rosmerta'],
+      relationships: [
+        ...azkabanWorldRelationships['madam-rosmerta'],
+        ...princeReturningLaterRelationships['madam-rosmerta'],
+      ],
       role: [
         {
           ...NOT_SHOWN,

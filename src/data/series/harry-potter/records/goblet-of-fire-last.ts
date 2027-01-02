@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { gobletLastRelationships } from './goblet-of-fire-last.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -424,6 +425,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       relationships: [
         ...gobletLastRelationships.nagini,
         ...phoenixReturningLaterRelationships.nagini,
+        ...princeReturningLaterRelationships.nagini,
       ],
       role: [
         {
@@ -460,7 +462,10 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     },
     'mr-riddle': {
       chronicle: gobletOfFireChronicles['mr-riddle'],
-      relationships: gobletLastRelationships['mr-riddle'],
+      relationships: [
+        ...gobletLastRelationships['mr-riddle'],
+        ...princeReturningLaterRelationships['mr-riddle'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -505,7 +510,10 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     },
     'mrs-riddle': {
       chronicle: gobletOfFireChronicles['mrs-riddle'],
-      relationships: gobletLastRelationships['mrs-riddle'],
+      relationships: [
+        ...gobletLastRelationships['mrs-riddle'],
+        ...princeReturningLaterRelationships['mrs-riddle'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -735,6 +743,7 @@ export const gobletOfFireLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       relationships: [
         ...gobletLastRelationships['mrs-lestrange'],
         ...phoenixReturningLaterRelationships['mrs-lestrange'],
+        ...princeReturningLaterRelationships['mrs-lestrange'],
       ],
       role: [
         {

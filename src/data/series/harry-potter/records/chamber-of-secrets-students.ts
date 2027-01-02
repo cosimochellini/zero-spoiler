@@ -2,6 +2,7 @@ import { studentRelationships } from './chamber-of-secrets-students.relationship
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
@@ -158,6 +159,7 @@ export const chamberOfSecretsStudents: Pick<
         ...studentRelationships['ernie-macmillan'],
         ...gobletReturningLaterRelationships['ernie-macmillan'],
         ...phoenixReturningLaterRelationships['ernie-macmillan'],
+        ...princeReturningLaterRelationships['ernie-macmillan'],
       ],
       role: [
         {

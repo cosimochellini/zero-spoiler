@@ -4,6 +4,7 @@ import { hogwartsRelationships } from './chamber-of-secrets-hogwarts.relationshi
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
@@ -280,6 +281,7 @@ export const philosophersStoneHogwarts: Pick<
         ...hogwartsRelationships['madam-pomfrey'],
         ...azkabanReturningSecondRelationships['madam-pomfrey'],
         ...gobletReturningLaterRelationships['madam-pomfrey'],
+        ...princeReturningLaterRelationships['madam-pomfrey'],
       ],
       role: { en: 'Nurse of Hogwarts', it: 'Infermiera di Hogwarts' },
       affiliation: [
@@ -342,6 +344,7 @@ export const philosophersStoneHogwarts: Pick<
       relationships: [
         ...hogwartsRelationships['nearly-headless-nick'],
         ...phoenixReturningLaterRelationships['nearly-headless-nick'],
+        ...princeReturningLaterRelationships['nearly-headless-nick'],
       ],
       role: [
         {
@@ -383,7 +386,10 @@ export const philosophersStoneHogwarts: Pick<
     },
     'bloody-baron': {
       chronicle: chamberOfSecretsChronicles['bloody-baron'],
-      relationships: hogwartsRelationships['bloody-baron'],
+      relationships: [
+        ...hogwartsRelationships['bloody-baron'],
+        ...princeReturningLaterRelationships['bloody-baron'],
+      ],
       role: { en: 'Ghost of Slytherin', it: 'Fantasma di Serpeverde' },
       affiliation: [
         {
@@ -425,7 +431,10 @@ export const philosophersStoneHogwarts: Pick<
         ...gobletOfFireChronicles['sorting-hat'],
         ...orderOfThePhoenixChronicles['sorting-hat'],
       ],
-      relationships: hogwartsRelationships['sorting-hat'],
+      relationships: [
+        ...hogwartsRelationships['sorting-hat'],
+        ...princeReturningLaterRelationships['sorting-hat'],
+      ],
       role: {
         en: 'Sorts the students of Hogwarts',
         it: 'Smista gli studenti di Hogwarts',
@@ -454,7 +463,10 @@ export const philosophersStoneHogwarts: Pick<
         ...chamberOfSecretsChronicles['professor-sprout'],
         ...gobletOfFireChronicles['professor-sprout'],
       ],
-      relationships: hogwartsRelationships['professor-sprout'],
+      relationships: [
+        ...hogwartsRelationships['professor-sprout'],
+        ...princeReturningLaterRelationships['professor-sprout'],
+      ],
       role: { en: 'Herbology teacher', it: 'Insegnante di Erbologia' },
       affiliation: [
         {

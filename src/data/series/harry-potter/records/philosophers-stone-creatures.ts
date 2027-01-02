@@ -1,6 +1,7 @@
 import { creatureRelationships } from './chamber-of-secrets-creatures.relationships'
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
@@ -171,6 +172,7 @@ export const philosophersStoneCreatures: Pick<
       relationships: [
         ...creatureRelationships.fang,
         ...azkabanReturningSecondRelationships.fang,
+        ...princeReturningLaterRelationships.fang,
       ],
       role: { en: 'Hagrid’s dog', it: 'Cane di Hagrid' },
       affiliation: [

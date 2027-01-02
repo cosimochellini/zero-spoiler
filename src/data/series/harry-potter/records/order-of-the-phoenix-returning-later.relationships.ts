@@ -23,7 +23,7 @@ import { NOT_SHOWN } from './saga'
  * waits for an entry with no `film`. Facts and pinned revisions:
  * docs/content-provenance/harry-potter-relationships.json.
  */
-const links = {
+export const phoenixLaterLinks = {
   mundungusFredShop5: {
     character: 'fred-weasley',
     type: {
@@ -2095,6 +2095,8 @@ const links = {
     },
   },
 } satisfies Record<string, Relationship>
+
+const links = phoenixLaterLinks
 
 export const phoenixReturningLaterRelationships = {
   'arthur-weasley': [

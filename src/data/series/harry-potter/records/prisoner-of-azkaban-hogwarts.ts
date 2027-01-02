@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanHogwartsRelationships } from './prisoner-of-azkaban-hogwarts.relationships'
@@ -348,6 +349,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
         ...azkabanHogwartsRelationships['cho-chang'],
         ...gobletReturningLaterRelationships['cho-chang'],
         ...phoenixReturningLaterRelationships['cho-chang'],
+        ...princeReturningLaterRelationships['cho-chang'],
       ],
       role: [
         {
@@ -474,6 +476,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       relationships: [
         ...azkabanHogwartsRelationships.montague,
         ...phoenixReturningLaterRelationships.montague,
+        ...princeReturningLaterRelationships.montague,
       ],
       role: [
         {

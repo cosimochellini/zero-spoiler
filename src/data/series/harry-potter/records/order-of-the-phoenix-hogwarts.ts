@@ -1,8 +1,23 @@
-import type { PlaceDossier } from '~/data/types'
+import type { LocalizedText, PlaceDossier, Timeline } from '~/data/types'
 
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixHogwartsRelationships } from './order-of-the-phoenix-hogwarts.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
+
+/** Andrew Kirke and Jack Sloper lose their places in the same way. */
+const REPLACED_BEATER_ROLE: Timeline<LocalizedText> = [
+  {
+    ...NOT_SHOWN,
+    chapter: 115,
+    value: { en: 'Gryffindor Beater', it: 'Battitore di Grifondoro' },
+  },
+  {
+    ...NOT_SHOWN,
+    chapter: 143,
+    value: { en: 'Former Gryffindor Beater', it: 'Ex Battitore di Grifondoro' },
+  },
+]
 
 /**
  * The students, staff and rooms of Hogwarts in the fifth story (#2817):
@@ -558,7 +573,10 @@ export const orderOfThePhoenixHogwarts: Pick<
     },
     'michael-corner': {
       chronicle: orderOfThePhoenixChronicles['michael-corner'],
-      relationships: phoenixHogwartsRelationships['michael-corner'],
+      relationships: [
+        ...phoenixHogwartsRelationships['michael-corner'],
+        ...princeReturningLaterRelationships['michael-corner'],
+      ],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
         {
@@ -583,7 +601,10 @@ export const orderOfThePhoenixHogwarts: Pick<
     },
     'zacharias-smith': {
       chronicle: orderOfThePhoenixChronicles['zacharias-smith'],
-      relationships: phoenixHogwartsRelationships['zacharias-smith'],
+      relationships: [
+        ...phoenixHogwartsRelationships['zacharias-smith'],
+        ...princeReturningLaterRelationships['zacharias-smith'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -627,7 +648,10 @@ export const orderOfThePhoenixHogwarts: Pick<
     },
     'marietta-edgecombe': {
       chronicle: orderOfThePhoenixChronicles['marietta-edgecombe'],
-      relationships: phoenixHogwartsRelationships['marietta-edgecombe'],
+      relationships: [
+        ...phoenixHogwartsRelationships['marietta-edgecombe'],
+        ...princeReturningLaterRelationships['marietta-edgecombe'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -693,22 +717,11 @@ export const orderOfThePhoenixHogwarts: Pick<
     },
     'andrew-kirke': {
       chronicle: orderOfThePhoenixChronicles['andrew-kirke'],
-      relationships: phoenixHogwartsRelationships['andrew-kirke'],
-      role: [
-        {
-          ...NOT_SHOWN,
-          chapter: 115,
-          value: { en: 'Gryffindor Beater', it: 'Battitore di Grifondoro' },
-        },
-        {
-          ...NOT_SHOWN,
-          chapter: 143,
-          value: {
-            en: 'Former Gryffindor Beater',
-            it: 'Ex Battitore di Grifondoro',
-          },
-        },
+      relationships: [
+        ...phoenixHogwartsRelationships['andrew-kirke'],
+        ...princeReturningLaterRelationships['andrew-kirke'],
       ],
+      role: REPLACED_BEATER_ROLE,
       affiliation: [
         {
           ...NOT_SHOWN,
@@ -724,22 +737,11 @@ export const orderOfThePhoenixHogwarts: Pick<
     },
     'jack-sloper': {
       chronicle: orderOfThePhoenixChronicles['jack-sloper'],
-      relationships: phoenixHogwartsRelationships['jack-sloper'],
-      role: [
-        {
-          ...NOT_SHOWN,
-          chapter: 115,
-          value: { en: 'Gryffindor Beater', it: 'Battitore di Grifondoro' },
-        },
-        {
-          ...NOT_SHOWN,
-          chapter: 143,
-          value: {
-            en: 'Former Gryffindor Beater',
-            it: 'Ex Battitore di Grifondoro',
-          },
-        },
+      relationships: [
+        ...phoenixHogwartsRelationships['jack-sloper'],
+        ...princeReturningLaterRelationships['jack-sloper'],
       ],
+      role: REPLACED_BEATER_ROLE,
       affiliation: [
         {
           ...NOT_SHOWN,

@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { princeHogwartsRelationships } from './half-blood-prince-hogwarts.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -272,6 +273,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
     ],
     dossiers: {
       'gwenog-jones': {
+        relationships: princeHogwartsRelationships['gwenog-jones'],
         role: {
           en: 'Captain of the Holyhead Harpies',
           it: 'Capitano delle Holyhead Harpies',
@@ -290,6 +292,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 136, value: 'alive' }],
       },
       'marcus-belby': {
+        relationships: princeHogwartsRelationships['marcus-belby'],
         role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
         affiliation: [
           {
@@ -306,6 +309,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 139, film: 6, value: 'alive' }],
       },
       'demelza-robins': {
+        relationships: princeHogwartsRelationships['demelza-robins'],
         role: { en: 'Gryffindor Chaser', it: 'Cacciatrice di Grifondoro' },
         affiliation: [
           {
@@ -321,6 +325,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 143, value: 'alive' }],
       },
       'jimmy-peakes': {
+        relationships: princeHogwartsRelationships['jimmy-peakes'],
         role: { en: 'Gryffindor Beater', it: 'Battitore di Grifondoro' },
         affiliation: [
           {
@@ -336,6 +341,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 143, value: 'alive' }],
       },
       'ritchie-coote': {
+        relationships: princeHogwartsRelationships['ritchie-coote'],
         role: { en: 'Gryffindor Beater', it: 'Battitore di Grifondoro' },
         affiliation: [
           {
@@ -351,6 +357,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 143, value: 'alive' }],
       },
       'melinda-bobbin': {
+        relationships: princeHogwartsRelationships['melinda-bobbin'],
         role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
         affiliation: [
           {
@@ -366,6 +373,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 143, value: 'alive' }],
       },
       'leanne': {
+        relationships: princeHogwartsRelationships.leanne,
         role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
         affiliation: [
           {
@@ -382,6 +390,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 144, film: 6, value: 'alive' }],
       },
       'vaisey': {
+        relationships: princeHogwartsRelationships.vaisey,
         role: { en: 'Slytherin Chaser', it: 'Cacciatore di Serpeverde' },
         affiliation: [
           {
@@ -397,6 +406,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 146, value: 'alive' }],
       },
       'urquhart': {
+        relationships: princeHogwartsRelationships.urquhart,
         role: { en: 'Slytherin captain', it: 'Capitano di Serpeverde' },
         affiliation: [
           {
@@ -412,6 +422,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 146, value: 'alive' }],
       },
       'harper': {
+        relationships: princeHogwartsRelationships.harper,
         role: {
           en: 'Slytherin Seeker in Draco Malfoy’s place',
           it: 'Cercatore di Serpeverde al posto di Draco Malfoy',
@@ -430,6 +441,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 146, value: 'alive' }],
       },
       'eldred-worple': {
+        relationships: princeHogwartsRelationships['eldred-worple'],
         role: { en: 'Writer', it: 'Scrittore' },
         affiliation: [
           {
@@ -446,6 +458,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 147, film: 6, value: 'alive' }],
       },
       'sanguini': {
+        relationships: princeHogwartsRelationships.sanguini,
         role: { en: 'Vampire', it: 'Vampiro' },
         affiliation: [
           {
@@ -461,6 +474,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 147, value: 'unknown' }],
       },
       'fergus': {
+        relationships: princeHogwartsRelationships.fergus,
         role: { en: 'Seamus’s cousin', it: 'Cugino di Seamus' },
         affiliation: [
           {
@@ -476,6 +490,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 149, value: 'alive' }],
       },
       'galatea-merrythought': {
+        relationships: princeHogwartsRelationships['galatea-merrythought'],
         role: [
           {
             ...NOT_SHOWN,
@@ -517,6 +532,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         ],
       },
       'cadwallader': {
+        relationships: princeHogwartsRelationships.cadwallader,
         role: { en: 'Hufflepuff Chaser', it: 'Cacciatore di Tassorosso' },
         affiliation: [
           {
@@ -532,6 +548,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 151, value: 'alive' }],
       },
       'montgomery-sisters': {
+        relationships: princeHogwartsRelationships['montgomery-sisters'],
         role: { en: 'Hogwarts students', it: 'Studentesse di Hogwarts' },
         affiliation: [
           {
@@ -547,6 +564,7 @@ export const halfBloodPrinceHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 154, value: 'alive' }],
       },
       'bertram-aubrey': {
+        relationships: princeHogwartsRelationships['bertram-aubrey'],
         role: {
           en: 'Hogwarts student in James Potter’s time',
           it: 'Studente di Hogwarts ai tempi di James Potter',

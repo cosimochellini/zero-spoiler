@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { gobletHogwartsRelationships } from './goblet-of-fire-hogwarts.relationships'
 import { gobletLastRelationships } from './goblet-of-fire-last.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -102,6 +103,7 @@ export const philosophersStoneOverlooked: Pick<
       relationships: [
         ...gobletLastRelationships['mrs-figg'],
         ...phoenixReturningLaterRelationships['mrs-figg'],
+        ...princeReturningLaterRelationships['mrs-figg'],
       ],
       role: [
         {

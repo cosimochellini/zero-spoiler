@@ -2,6 +2,7 @@ import { halfBloodPrinceHogwarts } from './half-blood-prince-hogwarts'
 import { halfBloodPrinceLast } from './half-blood-prince-last'
 import { halfBloodPrinceMinistry } from './half-blood-prince-ministry'
 import { halfBloodPrincePast } from './half-blood-prince-past'
+import { princeLeadRelationships } from './half-blood-prince.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
 /**
@@ -104,6 +105,7 @@ export const halfBloodPrince: PotterSaga = {
   ],
   dossiers: {
     'horace-slughorn': {
+      relationships: princeLeadRelationships['horace-slughorn'],
       role: [
         {
           ...NOT_SHOWN,
@@ -145,6 +147,7 @@ export const halfBloodPrince: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 136, film: 6, value: 'alive' }],
     },
     'romilda-vane': {
+      relationships: princeLeadRelationships['romilda-vane'],
       role: [
         {
           ...NOT_SHOWN,
@@ -183,6 +186,7 @@ export const halfBloodPrince: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 139, film: 6, value: 'alive' }],
     },
     'cormac-mclaggen': {
+      relationships: princeLeadRelationships['cormac-mclaggen'],
       role: [
         {
           ...NOT_SHOWN,
@@ -223,6 +227,7 @@ export const halfBloodPrince: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 139, film: 6, value: 'alive' }],
     },
     'merope-gaunt': {
+      relationships: princeLeadRelationships['merope-gaunt'],
       role: [
         {
           ...NOT_SHOWN,
@@ -255,6 +260,7 @@ export const halfBloodPrince: PotterSaga = {
       status: [{ ...NOT_SHOWN, chapter: 142, value: 'deceased' }],
     },
     'fenrir-greyback': {
+      relationships: princeLeadRelationships['fenrir-greyback'],
       role: [
         {
           ...NOT_SHOWN,

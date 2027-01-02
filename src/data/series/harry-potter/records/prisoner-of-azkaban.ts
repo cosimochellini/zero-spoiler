@@ -1,5 +1,6 @@
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { prisonerOfAzkabanCreatures } from './prisoner-of-azkaban-creatures'
@@ -72,6 +73,7 @@ export const prisonerOfAzkaban: PotterSaga = {
       relationships: [
         ...azkabanWorldRelationships['remus-lupin'],
         ...phoenixReturningLaterRelationships['remus-lupin'],
+        ...princeReturningLaterRelationships['remus-lupin'],
       ],
       role: [
         {
@@ -166,6 +168,7 @@ export const prisonerOfAzkaban: PotterSaga = {
         ...azkabanWorldRelationships['sybill-trelawney'],
         ...gobletReturningLaterRelationships['sybill-trelawney'],
         ...phoenixReturningLaterRelationships['sybill-trelawney'],
+        ...princeReturningLaterRelationships['sybill-trelawney'],
       ],
       role: [
         {

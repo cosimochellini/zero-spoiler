@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixLastRelationships } from './order-of-the-phoenix-last.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -297,7 +298,10 @@ export const orderOfThePhoenixLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     },
     'grawp': {
       chronicle: orderOfThePhoenixChronicles.grawp,
-      relationships: phoenixLastRelationships.grawp,
+      relationships: [
+        ...phoenixLastRelationships.grawp,
+        ...princeReturningLaterRelationships.grawp,
+      ],
       role: [
         {
           ...NOT_SHOWN,

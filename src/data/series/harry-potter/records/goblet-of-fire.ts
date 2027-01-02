@@ -6,6 +6,7 @@ import { gobletOfFireTournament } from './goblet-of-fire-tournament'
 import { gobletOfFireWorldCup } from './goblet-of-fire-world-cup'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { gobletLeadRelationships } from './goblet-of-fire.relationships'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
@@ -238,6 +239,7 @@ export const gobletOfFire: PotterSaga = {
       relationships: [
         ...gobletLeadRelationships['rita-skeeter'],
         ...phoenixReturningLaterRelationships['rita-skeeter'],
+        ...princeReturningLaterRelationships['rita-skeeter'],
       ],
       role: [
         {
@@ -364,7 +366,10 @@ export const gobletOfFire: PotterSaga = {
     },
     'igor-karkaroff': {
       chronicle: gobletOfFireChronicles['igor-karkaroff'],
-      relationships: gobletLeadRelationships['igor-karkaroff'],
+      relationships: [
+        ...gobletLeadRelationships['igor-karkaroff'],
+        ...princeReturningLaterRelationships['igor-karkaroff'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -434,6 +439,7 @@ export const gobletOfFire: PotterSaga = {
       relationships: [
         ...gobletLeadRelationships['fleur-delacour'],
         ...phoenixReturningLaterRelationships['fleur-delacour'],
+        ...princeReturningLaterRelationships['fleur-delacour'],
       ],
       role: [
         {

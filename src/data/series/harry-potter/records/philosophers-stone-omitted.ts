@@ -1,5 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { princeHogwartsRelationships } from './half-blood-prince-hogwarts.relationships'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixHogwartsRelationships } from './order-of-the-phoenix-hogwarts.relationships'
 import { phoenixLastRelationships } from './order-of-the-phoenix-last.relationships'
 import { phoenixMinistryRelationships } from './order-of-the-phoenix-ministry.relationships'
@@ -315,6 +317,7 @@ export const philosophersStoneOmitted: Pick<
   ],
   dossiers: {
     'blaise-zabini': {
+      relationships: princeHogwartsRelationships['blaise-zabini'],
       role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
       affiliation: [
         {
@@ -592,7 +595,10 @@ export const philosophersStoneOmitted: Pick<
     },
     'nevilles-grandmother': {
       chronicle: orderOfThePhoenixChronicles['nevilles-grandmother'],
-      relationships: phoenixHogwartsRelationships['nevilles-grandmother'],
+      relationships: [
+        ...phoenixHogwartsRelationships['nevilles-grandmother'],
+        ...princeReturningLaterRelationships['nevilles-grandmother'],
+      ],
       role: { en: 'Neville’s grandmother', it: 'Nonna di Neville' },
       affiliation: [
         {
@@ -617,7 +623,10 @@ export const philosophersStoneOmitted: Pick<
     },
     'theodore-nott': {
       chronicle: orderOfThePhoenixChronicles['theodore-nott'],
-      relationships: phoenixHogwartsRelationships['theodore-nott'],
+      relationships: [
+        ...phoenixHogwartsRelationships['theodore-nott'],
+        ...princeReturningLaterRelationships['theodore-nott'],
+      ],
       role: [
         {
           ...NOT_SHOWN,

@@ -4,6 +4,7 @@ import { hogwartsRelationships } from './chamber-of-secrets-hogwarts.relationshi
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
@@ -393,6 +394,7 @@ export const chamberOfSecretsHogwarts: Pick<
       relationships: [
         ...hogwartsRelationships['moaning-myrtle'],
         ...gobletReturningLaterRelationships['moaning-myrtle'],
+        ...princeReturningLaterRelationships['moaning-myrtle'],
       ],
       role: [
         {
@@ -468,7 +470,10 @@ export const chamberOfSecretsHogwarts: Pick<
     },
     'helga-hufflepuff': {
       chronicle: chamberOfSecretsChronicles['helga-hufflepuff'],
-      relationships: hogwartsRelationships['helga-hufflepuff'],
+      relationships: [
+        ...hogwartsRelationships['helga-hufflepuff'],
+        ...princeReturningLaterRelationships['helga-hufflepuff'],
+      ],
       role: { en: 'Founder of Hufflepuff', it: 'Fondatrice di Tassorosso' },
       affiliation: [
         {
@@ -504,7 +509,10 @@ export const chamberOfSecretsHogwarts: Pick<
     },
     'salazar-slytherin': {
       chronicle: chamberOfSecretsChronicles['salazar-slytherin'],
-      relationships: hogwartsRelationships['salazar-slytherin'],
+      relationships: [
+        ...hogwartsRelationships['salazar-slytherin'],
+        ...princeReturningLaterRelationships['salazar-slytherin'],
+      ],
       role: { en: 'Founder of Slytherin', it: 'Fondatore di Serpeverde' },
       affiliation: [
         {
@@ -522,7 +530,10 @@ export const chamberOfSecretsHogwarts: Pick<
     },
     'madam-pince': {
       chronicle: chamberOfSecretsChronicles['madam-pince'],
-      relationships: hogwartsRelationships['madam-pince'],
+      relationships: [
+        ...hogwartsRelationships['madam-pince'],
+        ...princeReturningLaterRelationships['madam-pince'],
+      ],
       role: { en: 'Librarian of Hogwarts', it: 'Bibliotecaria di Hogwarts' },
       affiliation: [
         {
@@ -559,7 +570,10 @@ export const chamberOfSecretsHogwarts: Pick<
         ...chamberOfSecretsChronicles['professor-dippet'],
         ...orderOfThePhoenixChronicles['professor-dippet'],
       ],
-      relationships: hogwartsRelationships['professor-dippet'],
+      relationships: [
+        ...hogwartsRelationships['professor-dippet'],
+        ...princeReturningLaterRelationships['professor-dippet'],
+      ],
       role: {
         en: 'Headmaster of Hogwarts fifty years ago',
         it: 'Preside di Hogwarts cinquant’anni fa',

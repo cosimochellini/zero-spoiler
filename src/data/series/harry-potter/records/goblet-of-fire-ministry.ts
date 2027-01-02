@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { gobletMinistryRelationships } from './goblet-of-fire-ministry.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -650,7 +651,10 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     },
     'aberforth-dumbledore': {
       chronicle: gobletOfFireChronicles['aberforth-dumbledore'],
-      relationships: gobletMinistryRelationships['aberforth-dumbledore'],
+      relationships: [
+        ...gobletMinistryRelationships['aberforth-dumbledore'],
+        ...princeReturningLaterRelationships['aberforth-dumbledore'],
+      ],
       role: {
         en: 'Albus Dumbledore’s brother',
         it: 'Fratello di Albus Silente',
