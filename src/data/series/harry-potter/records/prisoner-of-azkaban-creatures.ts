@@ -1,6 +1,7 @@
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanCreatureRelationships } from './prisoner-of-azkaban-creatures.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
@@ -160,6 +161,7 @@ export const prisonerOfAzkabanCreatures: Pick<
       chronicle: [
         ...prisonerOfAzkabanChronicles.dementors,
         ...gobletOfFireChronicles.dementors,
+        ...orderOfThePhoenixChronicles.dementors,
       ],
       relationships: [
         ...azkabanCreatureRelationships.dementors,
@@ -205,6 +207,7 @@ export const prisonerOfAzkabanCreatures: Pick<
       chronicle: [
         ...prisonerOfAzkabanChronicles.buckbeak,
         ...gobletOfFireChronicles.buckbeak,
+        ...orderOfThePhoenixChronicles.buckbeak,
       ],
       relationships: [
         ...azkabanCreatureRelationships.buckbeak,

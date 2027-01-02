@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanCreatureRelationships } from './prisoner-of-azkaban-creatures.relationships'
 import { azkabanWorldRelationships } from './prisoner-of-azkaban-wizarding-world.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
@@ -110,6 +111,7 @@ export const philosophersStoneLater: Pick<PotterSaga, 'dossiers' | 'entries'> =
         chronicle: [
           ...prisonerOfAzkabanChronicles['sirius-black'],
           ...gobletOfFireChronicles['sirius-black'],
+          ...orderOfThePhoenixChronicles['sirius-black'],
         ],
         relationships: [
           ...azkabanWorldRelationships['sirius-black'],

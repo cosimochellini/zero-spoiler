@@ -3,6 +3,7 @@ import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { NOT_SHOWN, type PotterSaga } from './saga'
 
@@ -94,6 +95,7 @@ export const chamberOfSecretsStudents: Pick<
       chronicle: [
         ...chamberOfSecretsChronicles['colin-creevey'],
         ...gobletOfFireChronicles['colin-creevey'],
+        ...orderOfThePhoenixChronicles['colin-creevey'],
       ],
       relationships: [
         ...studentRelationships['colin-creevey'],
@@ -148,7 +150,10 @@ export const chamberOfSecretsStudents: Pick<
       status: [{ ...NOT_SHOWN, chapter: 23, film: 2, value: 'alive' }],
     },
     'ernie-macmillan': {
-      chronicle: chamberOfSecretsChronicles['ernie-macmillan'],
+      chronicle: [
+        ...chamberOfSecretsChronicles['ernie-macmillan'],
+        ...orderOfThePhoenixChronicles['ernie-macmillan'],
+      ],
       relationships: [
         ...studentRelationships['ernie-macmillan'],
         ...gobletReturningLaterRelationships['ernie-macmillan'],

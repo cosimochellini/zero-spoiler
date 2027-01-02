@@ -2,6 +2,7 @@ import { creatureRelationships } from './chamber-of-secrets-creatures.relationsh
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
@@ -163,7 +164,10 @@ export const philosophersStoneCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 8, film: 1, value: 'alive' }],
     },
     'fang': {
-      chronicle: chamberOfSecretsChronicles.fang,
+      chronicle: [
+        ...chamberOfSecretsChronicles.fang,
+        ...orderOfThePhoenixChronicles.fang,
+      ],
       relationships: [
         ...creatureRelationships.fang,
         ...azkabanReturningSecondRelationships.fang,
@@ -184,7 +188,10 @@ export const philosophersStoneCreatures: Pick<
       status: [{ ...NOT_SHOWN, chapter: 8, film: 1, value: 'alive' }],
     },
     'hedwig': {
-      chronicle: chamberOfSecretsChronicles.hedwig,
+      chronicle: [
+        ...chamberOfSecretsChronicles.hedwig,
+        ...orderOfThePhoenixChronicles.hedwig,
+      ],
       relationships: [
         ...creatureRelationships.hedwig,
         ...gobletReturningLaterRelationships.hedwig,

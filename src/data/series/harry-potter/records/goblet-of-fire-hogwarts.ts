@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { gobletHogwartsRelationships } from './goblet-of-fire-hogwarts.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -428,7 +429,10 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 62, value: 'alive' }],
     },
     'winky': {
-      chronicle: gobletOfFireChronicles.winky,
+      chronicle: [
+        ...gobletOfFireChronicles.winky,
+        ...orderOfThePhoenixChronicles.winky,
+      ],
       relationships: gobletHogwartsRelationships.winky,
       role: [
         {
@@ -480,7 +484,10 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 65, value: 'alive' }],
     },
     'dennis-creevey': {
-      chronicle: gobletOfFireChronicles['dennis-creevey'],
+      chronicle: [
+        ...gobletOfFireChronicles['dennis-creevey'],
+        ...orderOfThePhoenixChronicles['dennis-creevey'],
+      ],
       relationships: [
         ...gobletHogwartsRelationships['dennis-creevey'],
         ...phoenixReturningLaterRelationships['dennis-creevey'],
@@ -731,7 +738,10 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 74, value: 'unknown' }],
     },
     'padma-patil': {
-      chronicle: gobletOfFireChronicles['padma-patil'],
+      chronicle: [
+        ...gobletOfFireChronicles['padma-patil'],
+        ...orderOfThePhoenixChronicles['padma-patil'],
+      ],
       relationships: [
         ...gobletHogwartsRelationships['padma-patil'],
         ...phoenixReturningLaterRelationships['padma-patil'],
@@ -833,7 +843,10 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 81, value: 'unknown' }],
     },
     'professor-grubbly-plank': {
-      chronicle: gobletOfFireChronicles['professor-grubbly-plank'],
+      chronicle: [
+        ...gobletOfFireChronicles['professor-grubbly-plank'],
+        ...orderOfThePhoenixChronicles['professor-grubbly-plank'],
+      ],
       relationships: [
         ...gobletHogwartsRelationships['professor-grubbly-plank'],
         ...phoenixReturningLaterRelationships['professor-grubbly-plank'],

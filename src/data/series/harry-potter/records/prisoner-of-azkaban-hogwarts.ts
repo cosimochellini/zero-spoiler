@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanHogwartsRelationships } from './prisoner-of-azkaban-hogwarts.relationships'
 import { prisonerOfAzkabanChronicles } from './prisoner-of-azkaban.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -341,6 +342,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       chronicle: [
         ...prisonerOfAzkabanChronicles['cho-chang'],
         ...gobletOfFireChronicles['cho-chang'],
+        ...orderOfThePhoenixChronicles['cho-chang'],
       ],
       relationships: [
         ...azkabanHogwartsRelationships['cho-chang'],
@@ -388,6 +390,7 @@ export const prisonerOfAzkabanHogwarts: Pick<
       chronicle: [
         ...prisonerOfAzkabanChronicles['roger-davies'],
         ...gobletOfFireChronicles['roger-davies'],
+        ...orderOfThePhoenixChronicles['roger-davies'],
       ],
       relationships: [
         ...azkabanHogwartsRelationships['roger-davies'],
@@ -422,7 +425,10 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 48, film: 4, value: 'alive' }],
     },
     'warrington': {
-      chronicle: prisonerOfAzkabanChronicles.warrington,
+      chronicle: [
+        ...prisonerOfAzkabanChronicles.warrington,
+        ...orderOfThePhoenixChronicles.warrington,
+      ],
       relationships: [
         ...azkabanHogwartsRelationships.warrington,
         ...phoenixReturningLaterRelationships.warrington,
@@ -461,7 +467,10 @@ export const prisonerOfAzkabanHogwarts: Pick<
       status: [{ ...NOT_SHOWN, chapter: 50, value: 'alive' }],
     },
     'montague': {
-      chronicle: prisonerOfAzkabanChronicles.montague,
+      chronicle: [
+        ...prisonerOfAzkabanChronicles.montague,
+        ...orderOfThePhoenixChronicles.montague,
+      ],
       relationships: [
         ...azkabanHogwartsRelationships.montague,
         ...phoenixReturningLaterRelationships.montague,

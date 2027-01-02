@@ -3,6 +3,7 @@ import type { PlaceDossier } from '~/data/types'
 import { gobletMinistryRelationships } from './goblet-of-fire-ministry.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
+import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -470,7 +471,10 @@ export const gobletOfFireMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 64, value: 'alive' }],
     },
     'bode': {
-      chronicle: gobletOfFireChronicles.bode,
+      chronicle: [
+        ...gobletOfFireChronicles.bode,
+        ...orderOfThePhoenixChronicles.bode,
+      ],
       relationships: [
         ...gobletMinistryRelationships.bode,
         ...phoenixReturningLaterRelationships.bode,

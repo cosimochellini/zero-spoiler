@@ -26,6 +26,7 @@ import { HUNTER_X_HUNTER_SOURCES } from './chronicle-sources-hxh.mjs'
 import { HARRY_POTTER_AZKABAN_SOURCES } from './chronicle-sources-potter-azkaban.mjs'
 import { HARRY_POTTER_CHAMBER_SOURCES } from './chronicle-sources-potter-chamber.mjs'
 import { HARRY_POTTER_GOBLET_SOURCES } from './chronicle-sources-potter-goblet.mjs'
+import { HARRY_POTTER_PHOENIX_SOURCES } from './chronicle-sources-potter-phoenix.mjs'
 import { HARRY_POTTER_STUDENT_SOURCES } from './chronicle-sources-potter-students.mjs'
 import { HARRY_POTTER_SOURCES as HARRY_POTTER_STAFF } from './chronicle-sources-potter.mjs'
 import { CHRONICLE_SOURCES } from './chronicle-sources.mjs'
@@ -76,11 +77,11 @@ export const GAME_OF_THRONES_SOURCES = mergeSources(
 /** The series' name, as an error about its sources gives it. */
 const POTTER = 'Harry Potter'
 
-/** Every Harry Potter source, from all five files. */
+/** Every Harry Potter source, from all six files. */
 export const HARRY_POTTER_SOURCES = mergedPotterSources()
 
 /**
- * @returns {typeof HARRY_POTTER_STAFF} the sources of the five files as one
+ * @returns {typeof HARRY_POTTER_STAFF} the sources of the six files as one
  */
 function mergedPotterSources() {
   let merged = HARRY_POTTER_STAFF
@@ -89,6 +90,7 @@ function mergedPotterSources() {
     HARRY_POTTER_CHAMBER_SOURCES,
     HARRY_POTTER_AZKABAN_SOURCES,
     HARRY_POTTER_GOBLET_SOURCES,
+    HARRY_POTTER_PHOENIX_SOURCES,
   ]) {
     merged = mergeSources(merged, added, POTTER)
   }
@@ -110,7 +112,8 @@ const PREAMBLE = `# Chronicle verification
      the students in \`scripts/chronicle-sources-potter-students.mjs\`, the
      second story in \`scripts/chronicle-sources-potter-chamber.mjs\`, the
      third in \`scripts/chronicle-sources-potter-azkaban.mjs\`, the fourth
-     in \`scripts/chronicle-sources-potter-goblet.mjs\`) or
+     in \`scripts/chronicle-sources-potter-goblet.mjs\`, the fifth in
+     \`scripts/chronicle-sources-potter-phoenix.mjs\`) or
      \`scripts/chronicle-sources-got.mjs\` (Game of Thrones; the fifth stage in
      \`scripts/chronicle-sources-got-5.mjs\`, the sixth in
      \`scripts/chronicle-sources-got-6.mjs\`, the seventh and eighth in
