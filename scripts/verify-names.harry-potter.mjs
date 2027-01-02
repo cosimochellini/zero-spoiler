@@ -1,5 +1,6 @@
 import { HARRY_POTTER_FIFTH_TITLES } from './verify-names.harry-potter-fifth.mjs'
 import { HARRY_POTTER_FOURTH_TITLES } from './verify-names.harry-potter-fourth.mjs'
+import { HARRY_POTTER_SIXTH_TITLES } from './verify-names.harry-potter-sixth.mjs'
 
 /**
  * Harry Potter's rows (#2576) for `verify-names.mjs`, kept apart from the
@@ -105,6 +106,8 @@ export const HARRY_POTTER_TITLES = {
   'kreacher': 'Personaggi di Harry Potter#Kreacher',
   'dolores-umbridge': 'Personaggi di Harry Potter#Dolores Umbridge',
   'luna-lovegood': 'Personaggi di Harry Potter#Luna Lovegood',
+  'horace-slughorn': 'Personaggi di Harry Potter#Horace Lumacorno',
+  'fenrir-greyback': 'Personaggi di Harry Potter#Fenrir Greyback',
 }
 
 /**
@@ -227,4 +230,5 @@ export const HARRY_POTTER_NAMES_KEPT = {
   'hogwarts-lake': 'Lago di Hogwarts',
   ...HARRY_POTTER_FOURTH_TITLES,
   ...HARRY_POTTER_FIFTH_TITLES,
+  ...HARRY_POTTER_SIXTH_TITLES,
 }

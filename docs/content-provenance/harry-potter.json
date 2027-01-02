@@ -5266,5 +5266,60 @@
     "unverified": [
       "Neither the book nor the film was opened: every point is the wiki’s."
     ]
+  },
+  "horace-slughorn": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Horace_Slughorn",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_principe_mezzosangue"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "romilda-vane": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Romilda_Vane",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: the scene on the train, and the years between her and Harry, are the book’s."
+    ]
+  },
+  "cormac-mclaggen": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Cormac_McLaggen",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: the lunch on the train is the book’s."
+    ]
+  },
+  "merope-gaunt": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Merope_Riddle",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "fenrir-greyback": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Fenrir_Greyback",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: which chapter says the first name first. Draco Malfoy says it at 138 (quoted).",
+      "Film: whether anyone says his name; Snape’s words about him are the book’s."
+    ]
   }
 }

@@ -8,6 +8,7 @@ import type { ProseSegment } from '~/lib/view/records'
 import { FIFTH_STORIES } from '~/test/harryPotterFifthStories'
 import { FOURTH_STORIES } from '~/test/harryPotterFourthStories'
 import { SECOND_STORIES } from '~/test/harryPotterSecondStories'
+import { SIXTH_CAST } from '~/test/harryPotterSixthStory'
 import { HARRY_POTTER_STORIES, type StoryStep } from '~/test/harryPotterStories'
 import { THIRD_STORIES } from '~/test/harryPotterThirdStories'
 import { loadedSeries } from '~/test/series'
@@ -92,7 +93,10 @@ function storiesIn(owner: string, medium: Medium): StoryStep[] {
   return steps
 }
 
-const OWNERS = archive.characters.map(({ id }) => id)
+// The sixth story’s stories come with its own issue.
+const OWNERS = archive.characters
+  .map(({ id }) => id)
+  .filter((id) => !SIXTH_CAST.has(id))
 
 /** Every story's chronicle: a returning character's follows the earlier ones. */
 const STORIES: typeof HARRY_POTTER_STORIES = {}
