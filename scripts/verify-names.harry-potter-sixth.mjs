@@ -76,4 +76,11 @@ export const HARRY_POTTER_SIXTH_TITLES = {
   'mulciber-riddles-circle': 'Mulciber, tra i primi seguaci di Voldemort',
   'eileen-prince': 'Eileen Prince',
   'tobias-snape': 'Tobias Piton',
+  'yaxley': 'Yaxley',
+  'inferi': 'Inferi',
+  'arnold': 'Arnold',
+  'amycus-carrow': 'Amycus Carrow',
+  'alecto-carrow': 'Alecto Carrow',
+  'gibbon': 'Gibbon',
+  'white-tomb': 'La tomba bianca',
 }

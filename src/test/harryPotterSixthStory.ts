@@ -80,7 +80,14 @@ export const SIXTH_RECORDS: [
   ['mulciber-riddles-circle', 152, null, null],
   ['eileen-prince', 157, null, null],
   ['tobias-snape', 162, null, null],
+  ['yaxley', 134, null, null],
   ['fenrir-greyback', 134, null, 6],
+  ['inferi', 135, null, 6],
+  ['arnold', 139, null, null],
+  ['amycus-carrow', 159, null, 6],
+  ['alecto-carrow', 159, null, 6],
+  ['gibbon', 161, null, null],
+  ['white-tomb', 162, null, null],
 ]
 
 /** Each dated step of its characters, and what it says. */
@@ -352,6 +359,8 @@ export const SIXTH_STEPS: [
   ['eileen-prince', 'status', 157, null, null, 'unknown'],
   ['tobias-snape', 'affiliation', 162, null, null, 'The Snape family'],
   ['tobias-snape', 'status', 162, null, null, 'unknown'],
+  ['yaxley', 'affiliation', 134, null, null, 'Lord Voldemort'],
+  ['yaxley', 'status', 134, null, null, 'alive'],
   ['fenrir-greyback', 'role', 134, null, 6, 'Follower of Lord Voldemort'],
   [
     'fenrir-greyback',
@@ -371,6 +380,28 @@ export const SIXTH_STEPS: [
   ],
   ['fenrir-greyback', 'affiliation', 134, null, 6, 'Lord Voldemort'],
   ['fenrir-greyback', 'status', 134, null, 6, 'alive'],
+  ['inferi', 'role', 135, null, 6, 'Danger named in a Ministry leaflet'],
+  ['inferi', 'role', 136, null, 6, 'Dead bodies that obey a Dark wizard'],
+  [
+    'inferi',
+    'role',
+    158,
+    null,
+    6,
+    'Dead bodies that lie in the lake of a cave',
+  ],
+  ['inferi', 'affiliation', 135, null, 6, 'None known'],
+  ['inferi', 'affiliation', 136, null, 6, 'Lord Voldemort'],
+  ['inferi', 'status', 135, null, 6, 'unknown'],
+  ['inferi', 'status', 136, null, 6, 'deceased'],
+  ['arnold', 'affiliation', 139, null, null, 'Ginny Weasley'],
+  ['arnold', 'status', 139, null, null, 'alive'],
+  ['amycus-carrow', 'affiliation', 159, null, 6, 'Lord Voldemort'],
+  ['amycus-carrow', 'status', 159, null, 6, 'alive'],
+  ['alecto-carrow', 'affiliation', 159, null, 6, 'Lord Voldemort'],
+  ['alecto-carrow', 'status', 159, null, 6, 'alive'],
+  ['gibbon', 'affiliation', 161, null, null, 'Lord Voldemort'],
+  ['gibbon', 'status', 161, null, null, 'deceased'],
 ]
 
 /** Its characters, whose cards and stories come with #2864 and #2865. */
@@ -438,5 +469,11 @@ export const SIXTH_CAST = new Set([
   'mulciber-riddles-circle',
   'eileen-prince',
   'tobias-snape',
+  'yaxley',
   'fenrir-greyback',
+  'inferi',
+  'arnold',
+  'amycus-carrow',
+  'alecto-carrow',
+  'gibbon',
 ])

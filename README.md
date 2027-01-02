@@ -64,7 +64,7 @@ site.
   a page with their current and former members, in the show or in the books.
 - **Harry Potter**, the first five stories: books 1 to 5, films 1 to 5, and the
   first two episodes of the HBO show. The sixth story, book 6 and film 6, is
-  being filed. So far there are 424 characters, 88 places and the four houses.
+  being filed. So far there are 430 characters, 89 places and the four houses.
   You can set your bookmark by book, by film or by episode, and an entry your
   version has not told stays hidden.
 
