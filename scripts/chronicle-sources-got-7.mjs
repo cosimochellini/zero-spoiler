@@ -324,7 +324,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '72:344': {
       source: EPISODE_72,
-      note: 'Show: the In King’s Landing synopsis (GOT805): Davos preparing his men when Jon and Tyrion arrive, Tyrion’s request that he smuggle something, the boat for Jaime and Cersei that Tyrion arranged with Davos; the Davos page, season 8: into the city behind Jon, trying to bring people to safety, the wildfire, the retreat he and Jon order. Chapter 344 only orders it.',
+      note: 'Show: the In King’s Landing synopsis (GOT805): Davos preparing his men when Jon and Tyrion arrive, Tyrion’s request that he smuggle something, the boat for Jaime and Cersei that Tyrion arranged with Davos; the Davos page, season 8: into the city behind Jon, trying to bring people to safety, the wildfire, the retreat Jon orders. Chapter 344 only orders it.',
     },
   },
   'jon-snow': {
@@ -377,7 +377,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '72:344': {
       source: EPISODE_72,
-      note: 'Show: the synopses (GOT805): Jon on Dragonstone, Varys pressing him to take the throne and his refusal, the burning of Varys on the shore, the night talk with Daenerys and the kiss he breaks; Tyrion asking him to call off his men at the bells; the breach, the surrender, the burning, the slaughter of those who surrendered, Jon killing a soldier of his who attacked him over a woman, the wildfire and the retreat with Davos. The Jon Snow page, season 8, for the same. Chapter 344 only orders it.',
+      note: 'Show: the synopses (GOT805): Jon on Dragonstone, Varys pressing him to take the throne and his refusal, the burning of Varys on the shore, the night talk with Daenerys and the kiss he breaks; Tyrion asking him to call off his men at the bells; the breach, the surrender, the burning, the slaughter of those who surrendered, Jon killing a soldier of his who attacked him over a woman, the wildfire, the retreat he orders, people led out with Davos. The Jon Snow page, season 8, for the same. Chapter 344 only orders it.',
     },
   },
   // Dragonstone end.
@@ -560,7 +560,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     // The road south (#2774).
     '71:344': {
       source: EPISODE_71,
-      note: 'Show: the synopsis and the Sansa Stark page, season 8 (GOT804): the direwolf pin on Theon at the pyres; the talk with the Hound at the feast; the war council and her call for rest; the oath in the godswood and Bran’s telling; on the walls with Tyrion, her fear for Jon in the south and her hint of someone better; the raven from Varys at Winterfell. Chapter 344 only orders it.',
+      note: 'Show: the synopsis and the Sansa Stark page, season 8 (GOT804): the direwolf pin on Theon at the pyres; the talk with the Hound at the feast; the war council and her call for rest; the oath in the godswood and Bran’s telling; on the walls with Tyrion, her fear for Jon in the south and her telling him Jon’s secret; the raven from Varys at Winterfell. Chapter 344 only orders it.',
     },
   },
   'arya-stark': {
