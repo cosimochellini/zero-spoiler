@@ -28682,6 +28682,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040328",
       "contentSha256": "0b59de5832841ab7bea8b163d6633f5366d1702f4532ce41071ff32e548f04b7"
     },
+    "hp-en-Abraxas_Malfoy-2044009.json": {
+      "locale": "en",
+      "title": "Abraxas Malfoy",
+      "revision": 2044009,
+      "revisionDate": "2026-12-22T03:46:53Z",
+      "url": "https://harrypotter.fandom.com/wiki/Abraxas_Malfoy",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2044009",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2044009",
+      "contentSha256": "ce99c5f0e838873271767f2a5dd0a52683331339665f18eb6d1f3a51b801ea42"
+    },
     "hp-en-Adrian_Pucey-2048923.json": {
       "locale": "en",
       "title": "Adrian Pucey",
@@ -28741,6 +28751,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048948",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048948",
       "contentSha256": "1a54ac9ecc5172b2015d8d4dbc038617f46ae3c0c4ac06a45bd718c16f3e96d0"
+    },
+    "hp-en-Alecto_Carrow-2040204.json": {
+      "locale": "en",
+      "title": "Alecto Carrow",
+      "revision": 2040204,
+      "revisionDate": "2026-11-25T17:48:43Z",
+      "url": "https://harrypotter.fandom.com/wiki/Alecto_Carrow",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040204",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040204",
+      "contentSha256": "ad8d10ce466c8e50dc0483180024a0440c1d0fa9e25c1914cad119a9b8e000d7"
     },
     "hp-en-Alexei_Levski-2021773.json": {
       "locale": "en",
@@ -28831,6 +28851,26 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2018450",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018450",
       "contentSha256": "86d2b3f19d2083ef630fbff5ada61ea045777a211913bb7e78fe72af73cd9ff2"
+    },
+    "hp-en-Amy_Benson-2040630.json": {
+      "locale": "en",
+      "title": "Amy Benson",
+      "revision": 2040630,
+      "revisionDate": "2026-11-27T22:03:58Z",
+      "url": "https://harrypotter.fandom.com/wiki/Amy_Benson",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040630",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040630",
+      "contentSha256": "1031c9e6aa2ac74edf7a516031396dcbb58d5fc65bbf6879abf2acb1a7b81863"
+    },
+    "hp-en-Amycus_Carrow-2038115.json": {
+      "locale": "en",
+      "title": "Amycus Carrow",
+      "revision": 2038115,
+      "revisionDate": "2026-11-12T19:42:47Z",
+      "url": "https://harrypotter.fandom.com/wiki/Amycus_Carrow",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2038115",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2038115",
+      "contentSha256": "0c3f1f1ec441c597057690d983c8c37d48ad32d7cc1c9fc549fbbbf3b0dfdfe1"
     },
     "hp-en-Andrew_Kirke-2034557.json": {
       "locale": "en",
@@ -28972,6 +29012,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048808",
       "contentSha256": "08c224dca26cdbe0b9a2a0728693f6588817113f74b1ea1207715495b5730458"
     },
+    "hp-en-Arkie_Philpott-2040214.json": {
+      "locale": "en",
+      "title": "Arkie Philpott",
+      "revision": 2040214,
+      "revisionDate": "2026-11-25T18:29:16Z",
+      "url": "https://harrypotter.fandom.com/wiki/Arkie_Philpott",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040214",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040214",
+      "contentSha256": "4d08a64db9936b7cffd05321722847b1f2fc2de34eb158b3504706621ff5f113"
+    },
     "hp-en-Armando_Dippet-2044022.json": {
       "locale": "en",
       "title": "Armando Dippet",
@@ -28981,6 +29031,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2044022",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2044022",
       "contentSha256": "cc7dccc4545060c3fee39a0bc52a5bd0097b28a202815f0bd7b4bdc6c8334180"
+    },
+    "hp-en-Arnold_(Pygmy_Puff)-2040213.json": {
+      "locale": "en",
+      "title": "Arnold (Pygmy Puff)",
+      "revision": 2040213,
+      "revisionDate": "2026-11-25T18:23:57Z",
+      "url": "https://harrypotter.fandom.com/wiki/Arnold_(Pygmy_Puff)",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040213",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040213",
+      "contentSha256": "5a4ca3a11059ffc0f0862e9bd95e0189a68329959b4edb529acb3cea799d63da"
     },
     "hp-en-Arnold_Peasegood-1924254.json": {
       "locale": "en",
@@ -29062,6 +29122,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2031427",
       "contentSha256": "9f4555130e455ff5930f77058d536ac37f2ea8de53d7548da3546f1cd18ea849"
     },
+    "hp-en-Avery_I-2041987.json": {
+      "locale": "en",
+      "title": "Avery I",
+      "revision": 2041987,
+      "revisionDate": "2026-12-07T14:35:00Z",
+      "url": "https://harrypotter.fandom.com/wiki/Avery_I",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2041987",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2041987",
+      "contentSha256": "121b6c02e4c0be0910aaf39b89315e242361f5fa4e65f1632cabe5244be1591e"
+    },
     "hp-en-Avery_II-2018133.json": {
       "locale": "en",
       "title": "Avery II",
@@ -29091,6 +29161,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2046879",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2046879",
       "contentSha256": "27499212a751ba283e7bf71324b5d2f3f9a4f738fd139041e4710357302defe2"
+    },
+    "hp-en-Barnabas_Cuffe-2040206.json": {
+      "locale": "en",
+      "title": "Barnabas Cuffe",
+      "revision": 2040206,
+      "revisionDate": "2026-11-25T18:06:03Z",
+      "url": "https://harrypotter.fandom.com/wiki/Barnabas_Cuffe",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040206",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040206",
+      "contentSha256": "a0e0d7aa17545f73599570bb43822934e27272742d08d086904b3dea038a5495"
     },
     "hp-en-Barnabas_the_Barmy-2018916.json": {
       "locale": "en",
@@ -29232,6 +29312,26 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2039836",
       "contentSha256": "3ef35ec14d5ae07bc789cb1f41b73d81fd4ba34e83644cbf677ab8734f62a6e0"
     },
+    "hp-en-Bertie_Higgs-2040270.json": {
+      "locale": "en",
+      "title": "Bertie Higgs",
+      "revision": 2040270,
+      "revisionDate": "2026-11-25T20:51:32Z",
+      "url": "https://harrypotter.fandom.com/wiki/Bertie_Higgs",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040270",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040270",
+      "contentSha256": "0f001f3ecad5a57636143da67c2d84486ca51fee8f7e314ffafe2bdabd03a423"
+    },
+    "hp-en-Bertram_Aubrey-2040872.json": {
+      "locale": "en",
+      "title": "Bertram Aubrey",
+      "revision": 2040872,
+      "revisionDate": "2026-11-28T20:44:07Z",
+      "url": "https://harrypotter.fandom.com/wiki/Bertram_Aubrey",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040872",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040872",
+      "contentSha256": "637fdb0856cc7ed843556d3dec7fa5754fb8a216f0313d3aa9fea2f526b976c7"
+    },
     "hp-en-Bewitched_tea_set-1880811.json": {
       "locale": "en",
       "title": "Bewitched tea set",
@@ -29252,6 +29352,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2042824",
       "contentSha256": "7d47ff5fd38e5f3bae0b5a3e280b5e3026acc2fa0a38cbba5768a26790b2a91e"
     },
+    "hp-en-Billy_Stubbs-2040627.json": {
+      "locale": "en",
+      "title": "Billy Stubbs",
+      "revision": 2040627,
+      "revisionDate": "2026-11-27T21:59:27Z",
+      "url": "https://harrypotter.fandom.com/wiki/Billy_Stubbs",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040627",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040627",
+      "contentSha256": "0086faa4f4bed36956fa6e7f19b1b731077f089fb0b425a0a5f63a5ba4d74e4f"
+    },
     "hp-en-Binky-1931746.json": {
       "locale": "en",
       "title": "Binky",
@@ -29261,6 +29371,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1931746",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1931746",
       "contentSha256": "407874c197ee32c894062fbc54275f7fd35f666405529609318e78b1fbb9aa4e"
+    },
+    "hp-en-Blaise_Zabini-2037999.json": {
+      "locale": "en",
+      "title": "Blaise Zabini",
+      "revision": 2037999,
+      "revisionDate": "2026-11-12T13:02:08Z",
+      "url": "https://harrypotter.fandom.com/wiki/Blaise_Zabini",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2037999",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2037999",
+      "contentSha256": "f67c0fe64bc1c748ae5227864a0ea5d28bac7e29f56a499d1a30dbfd43105826"
     },
     "hp-en-Blast-Ended_Skrewt-2026002.json": {
       "locale": "en",
@@ -29291,6 +29411,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2018077",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018077",
       "contentSha256": "57012d7910a9fde122076fe26294bc7639c2023b879fdec96786f2ca2bd34e1e"
+    },
+    "hp-en-Bob_Ogden-2040615.json": {
+      "locale": "en",
+      "title": "Bob Ogden",
+      "revision": 2040615,
+      "revisionDate": "2026-11-27T20:57:37Z",
+      "url": "https://harrypotter.fandom.com/wiki/Bob_Ogden",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040615",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040615",
+      "contentSha256": "53cfd37674e649e2022445a40bf8ef4cd18e5a05b1130d454229d8f7221abacd"
     },
     "hp-en-Bodrod_the_Bearded-2041558.json": {
       "locale": "en",
@@ -29392,6 +29522,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2036353",
       "contentSha256": "2c94d7bb6c5ef195780466341accf7a059d877f36ecaafec731f383dea62e42f"
     },
+    "hp-en-Budleigh_Babberton-1973346.json": {
+      "locale": "en",
+      "title": "Budleigh Babberton",
+      "revision": 1973346,
+      "revisionDate": "2025-09-28T05:23:08Z",
+      "url": "https://harrypotter.fandom.com/wiki/Budleigh_Babberton",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1973346",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1973346",
+      "contentSha256": "3b2d418f6263fd3fa96bc3db8d0969a44450dd73917a4fba4faca6d4a01e319d"
+    },
     "hp-en-Bungy-1984308.json": {
       "locale": "en",
       "title": "Bungy",
@@ -29411,6 +29551,26 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2032551",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2032551",
       "contentSha256": "baec32ac32e0a39fa712bd75b904c08a161ce9c948ea6c85ec7f1e33b6a5a292"
+    },
+    "hp-en-Cadwallader-2040811.json": {
+      "locale": "en",
+      "title": "Cadwallader",
+      "revision": 2040811,
+      "revisionDate": "2026-11-28T15:56:20Z",
+      "url": "https://harrypotter.fandom.com/wiki/Cadwallader",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040811",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040811",
+      "contentSha256": "d7eb3c3464ec9ef1993866f86a7f434bb325ab4b3343fb4f2ca1d5b73c1a5da4"
+    },
+    "hp-en-Caractacus_Burke-2040622.json": {
+      "locale": "en",
+      "title": "Caractacus Burke",
+      "revision": 2040622,
+      "revisionDate": "2026-11-27T21:48:53Z",
+      "url": "https://harrypotter.fandom.com/wiki/Caractacus_Burke",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040622",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040622",
+      "contentSha256": "4aca65a9d15f700694341afcd6b5ee2d32abc8619dabe2303013bf17bb0525f8"
     },
     "hp-en-Caradoc_Dearborn-2039932.json": {
       "locale": "en",
@@ -29461,6 +29621,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2010984",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2010984",
       "contentSha256": "ea2f24eca24fcfd0a0aee6243f5fe6b0e9515485890c4a7c71ac51b55ffa3969"
+    },
+    "hp-en-Cecilia-2040891.json": {
+      "locale": "en",
+      "title": "Cecilia",
+      "revision": 2040891,
+      "revisionDate": "2026-11-29T00:16:10Z",
+      "url": "https://harrypotter.fandom.com/wiki/Cecilia",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040891",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040891",
+      "contentSha256": "cc77b316e500822a75dedb58e8506c9e61030a120f99198ae1167a0096d064a2"
     },
     "hp-en-Cedric_Diggory's_mother-2023539.json": {
       "locale": "en",
@@ -29542,6 +29712,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2035372",
       "contentSha256": "f300123810b0908514994e349eee8b7fb69a4e807a10a321c4b2a2ad674d8e88"
     },
+    "hp-en-Ciceron_Harkiss-1840346.json": {
+      "locale": "en",
+      "title": "Ciceron Harkiss",
+      "revision": 1840346,
+      "revisionDate": "2024-09-14T20:59:25Z",
+      "url": "https://harrypotter.fandom.com/wiki/Ciceron_Harkiss",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1840346",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1840346",
+      "contentSha256": "4639e52c3f426acb54d4b90489122affb043cb4a612e75fedb0220306973a819"
+    },
     "hp-en-Clara_Ivanova-2021796.json": {
       "locale": "en",
       "title": "Clara Ivanova",
@@ -29572,6 +29752,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1865503",
       "contentSha256": "a0005a648e2d7ee14339fbe8411b398209eb01815b5bf011e73fb928181a2889"
     },
+    "hp-en-Cole-2040625.json": {
+      "locale": "en",
+      "title": "Cole",
+      "revision": 2040625,
+      "revisionDate": "2026-11-27T21:57:31Z",
+      "url": "https://harrypotter.fandom.com/wiki/Cole",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040625",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040625",
+      "contentSha256": "5e3a885c9836287eb693bf6bc5b49572f22c488f62b168b863e14023af6f7b92"
+    },
     "hp-en-Colin_Creevey-2048872.json": {
       "locale": "en",
       "title": "Colin Creevey",
@@ -29601,6 +29791,26 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1344009",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1344009",
       "contentSha256": "6d250a130194dc0b9c4b7ef4b298bff47793faf16b623de09fce829c37396e17"
+    },
+    "hp-en-Corban_Yaxley-2044607.json": {
+      "locale": "en",
+      "title": "Corban Yaxley",
+      "revision": 2044607,
+      "revisionDate": "2026-12-25T12:57:59Z",
+      "url": "https://harrypotter.fandom.com/wiki/Corban_Yaxley",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2044607",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2044607",
+      "contentSha256": "2e6d5152aac9f1a046f0ef0bf7c58e20c7401c4be024403e09219210f90c00a4"
+    },
+    "hp-en-Cormac_McLaggen-2038048.json": {
+      "locale": "en",
+      "title": "Cormac McLaggen",
+      "revision": 2038048,
+      "revisionDate": "2026-11-12T17:51:23Z",
+      "url": "https://harrypotter.fandom.com/wiki/Cormac_McLaggen",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2038048",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2038048",
+      "contentSha256": "74f540deefeef952bcb3d067b1d05203d9647e3d1e8e41c87041d9079d8cda6d"
     },
     "hp-en-Cornelius_Fudge's_wife-2039763.json": {
       "locale": "en",
@@ -29682,6 +29892,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1920986",
       "contentSha256": "76f7853ee09f15c2a23895d28f41e954e01457f888dcb3755ddf63a19edd3c04"
     },
+    "hp-en-Damocles_Belby-2040256.json": {
+      "locale": "en",
+      "title": "Damocles Belby",
+      "revision": 2040256,
+      "revisionDate": "2026-11-25T20:22:53Z",
+      "url": "https://harrypotter.fandom.com/wiki/Damocles_Belby",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040256",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040256",
+      "contentSha256": "449c636e286ef55f588a86e6de79be8bc503e468df008bee570f5abbf716b667"
+    },
     "hp-en-Daphne_Greengrass-2038028.json": {
       "locale": "en",
       "title": "Daphne Greengrass",
@@ -29742,6 +29962,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2031991",
       "contentSha256": "979732c19dc4becdb142153e6a2d10f1afe1e108eb94d83b2599dca2e6289d71"
     },
+    "hp-en-Demelza_Robins-2049660.json": {
+      "locale": "en",
+      "title": "Demelza Robins",
+      "revision": 2049660,
+      "revisionDate": "2026-12-30T23:19:53Z",
+      "url": "https://harrypotter.fandom.com/wiki/Demelza_Robins",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2049660",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049660",
+      "contentSha256": "b94bedb14a6317d9e781267b57849e4002211564bd15eedef00c90f0d1105bd8"
+    },
     "hp-en-Dementor-2025873.json": {
       "locale": "en",
       "title": "Dementor",
@@ -29771,6 +30001,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2047553",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2047553",
       "contentSha256": "dfc5ad911fc8d0519f5a8b75f2495dc56d465259388de4be1b18119b6b7e6fec"
+    },
+    "hp-en-Dennis_Bishop-2040631.json": {
+      "locale": "en",
+      "title": "Dennis Bishop",
+      "revision": 2040631,
+      "revisionDate": "2026-11-27T22:04:39Z",
+      "url": "https://harrypotter.fandom.com/wiki/Dennis_Bishop",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040631",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040631",
+      "contentSha256": "ad1e6906cc20463672bf34a5295e40115340f1b8912bd42bcbf7255000937dc8"
     },
     "hp-en-Dennis_Creevey-2038009.json": {
       "locale": "en",
@@ -29841,6 +30081,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2037804",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2037804",
       "contentSha256": "3fef125b7d1fb3709a3ba066ef3c334d430aeaca36d79c05a85a9b8ffc1b3a8d"
+    },
+    "hp-en-Dirk_Cresswell-2041416.json": {
+      "locale": "en",
+      "title": "Dirk Cresswell",
+      "revision": 2041416,
+      "revisionDate": "2026-12-02T15:46:00Z",
+      "url": "https://harrypotter.fandom.com/wiki/Dirk_Cresswell",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2041416",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2041416",
+      "contentSha256": "e66ce4cade728d5d12d7104b830e3ac16c5bf07a959c1adc5f8558e73d305f67"
     },
     "hp-en-Divination_Classroom-2019193.json": {
       "locale": "en",
@@ -30002,6 +30252,26 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2033358",
       "contentSha256": "9734c643a81d85de9a28d97c0d5cb3681e6df8522b18d4e39dff6194762139c4"
     },
+    "hp-en-Eileen_Prince-2040047.json": {
+      "locale": "en",
+      "title": "Eileen Prince",
+      "revision": 2040047,
+      "revisionDate": "2026-11-24T20:55:30Z",
+      "url": "https://harrypotter.fandom.com/wiki/Eileen_Prince",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040047",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040047",
+      "contentSha256": "04f51340c9106ea0017bb7f5ba3099e93563dcb5a45c206df4d197f338710371"
+    },
+    "hp-en-Eldred_Worple-2040636.json": {
+      "locale": "en",
+      "title": "Eldred Worple",
+      "revision": 2040636,
+      "revisionDate": "2026-11-27T22:13:19Z",
+      "url": "https://harrypotter.fandom.com/wiki/Eldred_Worple",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040636",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040636",
+      "contentSha256": "2569c3a6f99f97204ef56093a5647f4621cc45be7d773cdb00878de0e66a6a0d"
+    },
     "hp-en-Eleanor_Branstone-2014747.json": {
       "locale": "en",
       "title": "Eleanor Branstone",
@@ -30081,6 +30351,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2018223",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018223",
       "contentSha256": "51fe96de5df8064261fa6cb7b32a1336f009587d7368eff5924147498be9a136"
+    },
+    "hp-en-Eric_Whalley-2040628.json": {
+      "locale": "en",
+      "title": "Eric Whalley",
+      "revision": 2040628,
+      "revisionDate": "2026-11-27T22:00:12Z",
+      "url": "https://harrypotter.fandom.com/wiki/Eric_Whalley",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040628",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040628",
+      "contentSha256": "fb772df0189b4d52cea65f4ebecdb6e8cdd554df75d66d52fadb6142ba8e2135"
     },
     "hp-en-Ernest_Macmillan-2048851.json": {
       "locale": "en",
@@ -30191,6 +30471,26 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048862",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048862",
       "contentSha256": "756b06018e5d867180619413014edf65ba37d6b19fe5b25db8691f9aac9b82f7"
+    },
+    "hp-en-Fenrir_Greyback-2040019.json": {
+      "locale": "en",
+      "title": "Fenrir Greyback",
+      "revision": 2040019,
+      "revisionDate": "2026-11-24T17:39:54Z",
+      "url": "https://harrypotter.fandom.com/wiki/Fenrir_Greyback",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040019",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040019",
+      "contentSha256": "f25bc2c9ca7a60ff3dda8b44a17c030666241f26bcbcd82dc9e3f39a32cc3268"
+    },
+    "hp-en-Fergus-2040801.json": {
+      "locale": "en",
+      "title": "Fergus",
+      "revision": 2040801,
+      "revisionDate": "2026-11-28T15:18:58Z",
+      "url": "https://harrypotter.fandom.com/wiki/Fergus",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040801",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040801",
+      "contentSha256": "8e3b1f63665ceff9d425c7fbb7e1fa01b52bee59a411c74743b9711370f7b008"
     },
     "hp-en-Filius_Flitwick-2048812.json": {
       "locale": "en",
@@ -30342,6 +30642,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2024576",
       "contentSha256": "b9f125869aeed1cc62d4b5ef0e50f5c3b75a6aa4dff72b89527f1306e7c38667"
     },
+    "hp-en-Galatea_Merrythought-2038165.json": {
+      "locale": "en",
+      "title": "Galatea Merrythought",
+      "revision": 2038165,
+      "revisionDate": "2026-11-13T04:39:31Z",
+      "url": "https://harrypotter.fandom.com/wiki/Galatea_Merrythought",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2038165",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2038165",
+      "contentSha256": "ad1d18c4183ab5a4dec5d3571ec9f6bdeeb811c0910f6664d143143055be1f21"
+    },
     "hp-en-Garrick_Ollivander-2048945.json": {
       "locale": "en",
       "title": "Garrick Ollivander",
@@ -30351,6 +30661,26 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048945",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048945",
       "contentSha256": "cd8bc9020b2497c83d5d7cb67df60d0b768f4cbaf086dbd608179b6ae65c5566"
+    },
+    "hp-en-Gaunt_Shack-2024108.json": {
+      "locale": "en",
+      "title": "Gaunt Shack",
+      "revision": 2024108,
+      "revisionDate": "2026-07-31T01:33:03Z",
+      "url": "https://harrypotter.fandom.com/wiki/Gaunt_Shack",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2024108",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2024108",
+      "contentSha256": "c630ad5c7bd66369b7cc3ebe1674453dfb4cc968ebe11be890f7fbd985ef55ff"
+    },
+    "hp-en-Gawain_Robards-2040784.json": {
+      "locale": "en",
+      "title": "Gawain Robards",
+      "revision": 2040784,
+      "revisionDate": "2026-11-28T14:01:10Z",
+      "url": "https://harrypotter.fandom.com/wiki/Gawain_Robards",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040784",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040784",
+      "contentSha256": "edfc9005aa0c41a8932139392e2b29e140b600e373f372fca44e08f372509b6a"
     },
     "hp-en-Geoffrey_Hooper-2040021.json": {
       "locale": "en",
@@ -30371,6 +30701,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048838",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048838",
       "contentSha256": "dc5878137e91dde69cec39d313bdab1103162ae8649650ffc0d1e0a535d9b727"
+    },
+    "hp-en-Gibbon-2034189.json": {
+      "locale": "en",
+      "title": "Gibbon",
+      "revision": 2034189,
+      "revisionDate": "2026-10-21T02:00:23Z",
+      "url": "https://harrypotter.fandom.com/wiki/Gibbon",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2034189",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2034189",
+      "contentSha256": "855b2f375f8bf2a98c491ccaa328423d7e72fa3dc04a4eb9b9fd7540a160a829"
     },
     "hp-en-Gideon_Prewett-2040694.json": {
       "locale": "en",
@@ -30592,6 +30932,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048928",
       "contentSha256": "b43f204e1e68f1d0dee0b30c57866323a878fd9dd627e810048e07c30540b860"
     },
+    "hp-en-Gwenog_Jones-2010590.json": {
+      "locale": "en",
+      "title": "Gwenog Jones",
+      "revision": 2010590,
+      "revisionDate": "2026-04-27T22:47:22Z",
+      "url": "https://harrypotter.fandom.com/wiki/Gwenog_Jones",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2010590",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2010590",
+      "contentSha256": "251e63a399b0133c8a7fd2f93f3a82e2fab94af1a21366eadb87bfae79780068"
+    },
     "hp-en-Hagrid's_Hut-2049043.json": {
       "locale": "en",
       "title": "Hagrid's Hut",
@@ -30631,6 +30981,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1841458",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1841458",
       "contentSha256": "ab45b35942e21bc264a0fb1fc9a304cc535f891a1465a8b008c2617c64cc5f21"
+    },
+    "hp-en-Harper-2038022.json": {
+      "locale": "en",
+      "title": "Harper",
+      "revision": 2038022,
+      "revisionDate": "2026-11-12T16:50:15Z",
+      "url": "https://harrypotter.fandom.com/wiki/Harper",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2038022",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2038022",
+      "contentSha256": "37e9c84607aba2618380c39c7f5e23549965122bcb288167dd780704b0e02c37"
     },
     "hp-en-Harry_Potter-2048767.json": {
       "locale": "en",
@@ -30691,6 +31051,36 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2044800",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2044800",
       "contentSha256": "a6b446a8a4f636bc662d1e19e8e3d0676ed11dd70f3af943c99bad4ed53af3f8"
+    },
+    "hp-en-Harry_Potter_and_the_Half-Blood_Prince-2035824.json": {
+      "locale": "en",
+      "title": "Harry Potter and the Half-Blood Prince",
+      "revision": 2035824,
+      "revisionDate": "2026-10-30T02:28:18Z",
+      "url": "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2035824",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2035824",
+      "contentSha256": "6c2944dba3bfad6c53a8ffe499e806442153690437ea7f27d463242216761b6f"
+    },
+    "hp-en-Harry_Potter_and_the_Half-Blood_Prince_(character_index)-2003390.json": {
+      "locale": "en",
+      "title": "Harry Potter and the Half-Blood Prince (character index)",
+      "revision": 2003390,
+      "revisionDate": "2026-03-16T11:52:23Z",
+      "url": "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(character_index)",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2003390",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2003390",
+      "contentSha256": "e7247b62428e199eb50beb93a5461f62644f03095c7c8331cdb62744f4cccc19"
+    },
+    "hp-en-Harry_Potter_and_the_Half-Blood_Prince_(film)-2045726.json": {
+      "locale": "en",
+      "title": "Harry Potter and the Half-Blood Prince (film)",
+      "revision": 2045726,
+      "revisionDate": "2026-12-26T12:21:36Z",
+      "url": "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2045726",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2045726",
+      "contentSha256": "eec79cc33200a576a05a04c3d999e9b40b619bc284ceab4337fcd36e85a1b3fb"
     },
     "hp-en-Harry_Potter_and_the_Order_of_the_Phoenix-2024896.json": {
       "locale": "en",
@@ -30812,6 +31202,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049151",
       "contentSha256": "d346adc4b95c98b26f24ce85f52ec388fbea5f61b33498e682f934718cd7c9ba"
     },
+    "hp-en-Hector_Dagworth-Granger-2044519.json": {
+      "locale": "en",
+      "title": "Hector Dagworth-Granger",
+      "revision": 2044519,
+      "revisionDate": "2026-12-25T12:11:44Z",
+      "url": "https://harrypotter.fandom.com/wiki/Hector_Dagworth-Granger",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2044519",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2044519",
+      "contentSha256": "0e4a3fb5ea7a39cd7470af1f10b0768ecc7025a73d0170285f2f48b8c7147091"
+    },
     "hp-en-Hedwig-2049598.json": {
       "locale": "en",
       "title": "Hedwig",
@@ -30831,6 +31231,36 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2028821",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2028821",
       "contentSha256": "02dffd34d7ee3bf628c6237db69591a1e8420c5cc71dfda871db44d17782da63"
+    },
+    "hp-en-Hepzibah_Smith's_house-1954393.json": {
+      "locale": "en",
+      "title": "Hepzibah Smith's house",
+      "revision": 1954393,
+      "revisionDate": "2025-07-13T02:17:48Z",
+      "url": "https://harrypotter.fandom.com/wiki/Hepzibah_Smith's_house",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1954393",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1954393",
+      "contentSha256": "3df85838280a2d48fbbdfde91b1178ce56427da649ffe8b9cbe89ea4802526fb"
+    },
+    "hp-en-Hepzibah_Smith-2040813.json": {
+      "locale": "en",
+      "title": "Hepzibah Smith",
+      "revision": 2040813,
+      "revisionDate": "2026-11-28T16:05:36Z",
+      "url": "https://harrypotter.fandom.com/wiki/Hepzibah_Smith",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040813",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040813",
+      "contentSha256": "084f5fa4440673de20673f975f7af4d4df1a0f795d16fb484577be1bbf328d3a"
+    },
+    "hp-en-Herbert_Chorley-2040201.json": {
+      "locale": "en",
+      "title": "Herbert Chorley",
+      "revision": 2040201,
+      "revisionDate": "2026-11-25T17:36:22Z",
+      "url": "https://harrypotter.fandom.com/wiki/Herbert_Chorley",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040201",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040201",
+      "contentSha256": "366a0aaca11fa7c5448ceb7def03fd34370cb82b63da6fd8e8aba1525ae32af4"
     },
     "hp-en-Hermes-2048957.json": {
       "locale": "en",
@@ -31002,6 +31432,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2022625",
       "contentSha256": "3c0e5b4200fb745efa35e2571c62451ef707da03824182e4754c104898958960"
     },
+    "hp-en-Hokey-2040812.json": {
+      "locale": "en",
+      "title": "Hokey",
+      "revision": 2040812,
+      "revisionDate": "2026-11-28T16:01:46Z",
+      "url": "https://harrypotter.fandom.com/wiki/Hokey",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040812",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040812",
+      "contentSha256": "d527865c0dca31a44e0e35976979f443b1971d9146700ff96a08e9a0668ed899"
+    },
     "hp-en-Honeydukes-2038812.json": {
       "locale": "en",
       "title": "Honeydukes",
@@ -31011,6 +31451,26 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2038812",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2038812",
       "contentSha256": "d69f1942ea01f134ed04c68fd244f1d0f1a2be3e0395a46da4962d7eefb61df0"
+    },
+    "hp-en-Horace_Slughorn's_second_office-2029236.json": {
+      "locale": "en",
+      "title": "Horace Slughorn's second office",
+      "revision": 2029236,
+      "revisionDate": "2026-09-20T17:06:59Z",
+      "url": "https://harrypotter.fandom.com/wiki/Horace_Slughorn's_second_office",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2029236",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2029236",
+      "contentSha256": "be1002e872947504c59da8dac371b7e439a9fb8b1fcbf8d7c3f83b2b50dde5b7"
+    },
+    "hp-en-Horace_Slughorn-2042396.json": {
+      "locale": "en",
+      "title": "Horace Slughorn",
+      "revision": 2042396,
+      "revisionDate": "2026-12-09T18:13:33Z",
+      "url": "https://harrypotter.fandom.com/wiki/Horace_Slughorn",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2042396",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2042396",
+      "contentSha256": "c96e751c8356b68e2d6a90aafa90b2f8320c99537f2502143bb2720f429040d5"
     },
     "hp-en-Hospital_Wing-2037682.json": {
       "locale": "en",
@@ -31032,6 +31492,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2047513",
       "contentSha256": "91942179500b31db9ae7236b8ec1ee5d59eebe046a8c2a8043ee46248b0566f2"
     },
+    "hp-en-Humphrey_Belcher-2040616.json": {
+      "locale": "en",
+      "title": "Humphrey Belcher",
+      "revision": 2040616,
+      "revisionDate": "2026-11-27T21:26:01Z",
+      "url": "https://harrypotter.fandom.com/wiki/Humphrey_Belcher",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040616",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040616",
+      "contentSha256": "1a007589bbede5fce0fdba7133d9dc426d1976c7dd20a4b0b448283e6fa8036c"
+    },
     "hp-en-Hungarian_Horntail-2036619.json": {
       "locale": "en",
       "title": "Hungarian Horntail",
@@ -31051,6 +31521,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2035379",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2035379",
       "contentSha256": "5580dee19d83396be0687fbbda847770b12877ed55ee6aad13f74f4015fd217c"
+    },
+    "hp-en-Inferius-2036655.json": {
+      "locale": "en",
+      "title": "Inferius",
+      "revision": 2036655,
+      "revisionDate": "2026-11-05T08:49:45Z",
+      "url": "https://harrypotter.fandom.com/wiki/Inferius",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2036655",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2036655",
+      "contentSha256": "3a84f50814a4d44e731c0771aa1b213d4ec7a11fd2bec735b776e964a5cc7847"
     },
     "hp-en-Inigo_Imago-2039940.json": {
       "locale": "en",
@@ -31111,6 +31591,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1919425",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1919425",
       "contentSha256": "e67a8dbc05128c87cfcd24c034530c35f7842e6397533e006e49d19e2d566d94"
+    },
+    "hp-en-Jimmy_Peakes-2049666.json": {
+      "locale": "en",
+      "title": "Jimmy Peakes",
+      "revision": 2049666,
+      "revisionDate": "2026-12-31T00:27:20Z",
+      "url": "https://harrypotter.fandom.com/wiki/Jimmy_Peakes",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2049666",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049666",
+      "contentSha256": "af2eaea52d010f0d487f7da70b472cbd1a342d3df7bf06e45ca5064f1d1ccb0f"
     },
     "hp-en-Joey_Jenkins-1841873.json": {
       "locale": "en",
@@ -31312,6 +31802,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048911",
       "contentSha256": "15b8737e0b3d7d2591b12a2bec1695da48739a75efa1a5b82f354ac765ffc154"
     },
+    "hp-en-Leanne-2018211.json": {
+      "locale": "en",
+      "title": "Leanne",
+      "revision": 2018211,
+      "revisionDate": "2026-06-27T21:27:59Z",
+      "url": "https://harrypotter.fandom.com/wiki/Leanne",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2018211",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018211",
+      "contentSha256": "1b39b6ffac09cfebf19c4e323ac82a2c09b90146e639b9585e8c5b0d6d9494fd"
+    },
     "hp-en-Lee_Jordan-2048888.json": {
       "locale": "en",
       "title": "Lee Jordan",
@@ -31332,6 +31832,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2036344",
       "contentSha256": "34a4b292dc97aeaeea2e4c0171c13c3a0f392c3ff1ff7723b65857e72914acf2"
     },
+    "hp-en-Lestrange-2040802.json": {
+      "locale": "en",
+      "title": "Lestrange",
+      "revision": 2040802,
+      "revisionDate": "2026-11-28T15:24:44Z",
+      "url": "https://harrypotter.fandom.com/wiki/Lestrange",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040802",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040802",
+      "contentSha256": "28ba6d46bfeb13ec6b1eb91ca1fccbe05c04e8e908e471f546eeb2485c73b3b7"
+    },
     "hp-en-Lev_Zograf-2021857.json": {
       "locale": "en",
       "title": "Lev Zograf",
@@ -31341,6 +31851,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2021857",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021857",
       "contentSha256": "9dd489151119aa9142f73c06f50bc84fea5358eb3781620b9656984be902209f"
+    },
+    "hp-en-Libatius_Borage-2040276.json": {
+      "locale": "en",
+      "title": "Libatius Borage",
+      "revision": 2040276,
+      "revisionDate": "2026-11-25T21:04:47Z",
+      "url": "https://harrypotter.fandom.com/wiki/Libatius_Borage",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040276",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040276",
+      "contentSha256": "d85d46786bcffe413c84421b5801901484b7b67c90933fc4971fd916ed1cdb1b"
     },
     "hp-en-Lily_Potter_(I)-2048866.json": {
       "locale": "en",
@@ -31492,6 +32012,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048998",
       "contentSha256": "a6436e37d17cc013582f906e4416381b05712368bec7e411a7ffe839a2925829"
     },
+    "hp-en-Marcus_Belby-2040217.json": {
+      "locale": "en",
+      "title": "Marcus Belby",
+      "revision": 2040217,
+      "revisionDate": "2026-11-25T19:34:32Z",
+      "url": "https://harrypotter.fandom.com/wiki/Marcus_Belby",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040217",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040217",
+      "contentSha256": "d42a52de0be4f2401c25b874988fe52b62fd02827de37bcb7024a1a7bd8da854"
+    },
     "hp-en-Marcus_Flint-2048845.json": {
       "locale": "en",
       "title": "Marcus Flint",
@@ -31552,6 +32082,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1847087",
       "contentSha256": "16b012444dd35734a298e5a70f683bd36890ddd91b7dd3bd0a9edaa73216e6d9"
     },
+    "hp-en-Martha_(British_Muggle)-2040626.json": {
+      "locale": "en",
+      "title": "Martha (British Muggle)",
+      "revision": 2040626,
+      "revisionDate": "2026-11-27T21:58:44Z",
+      "url": "https://harrypotter.fandom.com/wiki/Martha_(British_Muggle)",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040626",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040626",
+      "contentSha256": "4aba3bf16bc3a8bcb43c6e65019769d50751016e014f7ec4a360aa2f75222033"
+    },
     "hp-en-Mary_Dorkins-1984306.json": {
       "locale": "en",
       "title": "Mary Dorkins",
@@ -31591,6 +32131,26 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2009589",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2009589",
       "contentSha256": "d2b466fb434297800d13bafc0bf17946805b8f02baa3c4d6064ece56751ea783"
+    },
+    "hp-en-Melinda_Bobbin-2040618.json": {
+      "locale": "en",
+      "title": "Melinda Bobbin",
+      "revision": 2040618,
+      "revisionDate": "2026-11-27T21:29:07Z",
+      "url": "https://harrypotter.fandom.com/wiki/Melinda_Bobbin",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040618",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040618",
+      "contentSha256": "b8ce6a5661196d9c666ab1452a3aefbf3a1f735843e0823cb929b536abb3e9a5"
+    },
+    "hp-en-Merope_Riddle-2040611.json": {
+      "locale": "en",
+      "title": "Merope Riddle",
+      "revision": 2040611,
+      "revisionDate": "2026-11-27T18:50:02Z",
+      "url": "https://harrypotter.fandom.com/wiki/Merope_Riddle",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040611",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040611",
+      "contentSha256": "900038f613ff44f9285caefb4691be45919396d734d33cde52ed55d7fd08f9cc"
     },
     "hp-en-Merpeople_village-1837541.json": {
       "locale": "en",
@@ -31702,6 +32262,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048803",
       "contentSha256": "00ac11f32dea18a2f9217e5aaf23532af1fb1fc1aa5cd23d04c018c377751828"
     },
+    "hp-en-Montgomery_sisters-2040861.json": {
+      "locale": "en",
+      "title": "Montgomery sisters",
+      "revision": 2040861,
+      "revisionDate": "2026-11-28T17:49:34Z",
+      "url": "https://harrypotter.fandom.com/wiki/Montgomery_sisters",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040861",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040861",
+      "contentSha256": "10c69e3179fb87231988d9908a11ad8a29e45c4d01123e6f4b49712b98a6bf5a"
+    },
     "hp-en-Moran-2021873.json": {
       "locale": "en",
       "title": "Moran",
@@ -31711,6 +32281,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2021873",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021873",
       "contentSha256": "e31294afaffcfbaef987c1bd1f7cf174afa078de03a4e3eba8c1646a30dd5f91"
+    },
+    "hp-en-Morfin_Gaunt-2040610.json": {
+      "locale": "en",
+      "title": "Morfin Gaunt",
+      "revision": 2040610,
+      "revisionDate": "2026-11-27T18:47:37Z",
+      "url": "https://harrypotter.fandom.com/wiki/Morfin_Gaunt",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040610",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040610",
+      "contentSha256": "c65d902c7e5a52a99670e1813044ac4952562cfe32f8a88f291b7f92f093e53c"
     },
     "hp-en-Mortlake-1887489.json": {
       "locale": "en",
@@ -31752,6 +32332,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2022682",
       "contentSha256": "f35624a82283cee37330d09fd5ab55017106b7766a3cab6b1732c01bc408ad10"
     },
+    "hp-en-Mulciber_I-2002857.json": {
+      "locale": "en",
+      "title": "Mulciber I",
+      "revision": 2002857,
+      "revisionDate": "2026-03-14T22:46:59Z",
+      "url": "https://harrypotter.fandom.com/wiki/Mulciber_I",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2002857",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2002857",
+      "contentSha256": "e3088ff1b9c3497757d31365a321301bc2be51e0b95a676b81a3a8744e830253"
+    },
     "hp-en-Mulciber_II-2044095.json": {
       "locale": "en",
       "title": "Mulciber II",
@@ -31791,6 +32381,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1962309",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1962309",
       "contentSha256": "f44d486885013398b9d7b152261e742595d32108d7de528a4c98bd6e26d060e7"
+    },
+    "hp-en-Muriel-2039585.json": {
+      "locale": "en",
+      "title": "Muriel",
+      "revision": 2039585,
+      "revisionDate": "2026-11-21T11:48:41Z",
+      "url": "https://harrypotter.fandom.com/wiki/Muriel",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2039585",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2039585",
+      "contentSha256": "3dcf34d1526a83d42aae49160211560a1b37472f469bda9d435517f1fc314c09"
     },
     "hp-en-Mykew_Gregorovitch-2018088.json": {
       "locale": "en",
@@ -31891,6 +32491,26 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2030758",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2030758",
       "contentSha256": "5d53fd9c6138e9005af2459e192f5bffbaaf1a1963a35587cbe6a97e91465898"
+    },
+    "hp-en-Octavius_Pepper-2040814.json": {
+      "locale": "en",
+      "title": "Octavius Pepper",
+      "revision": 2040814,
+      "revisionDate": "2026-11-28T16:36:50Z",
+      "url": "https://harrypotter.fandom.com/wiki/Octavius_Pepper",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040814",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040814",
+      "contentSha256": "b67fd79cd7a7c07a9cca81b041b7a88fb6ae20d6e9e640b3fbe74d9714cb20b4"
+    },
+    "hp-en-Odo-1934270.json": {
+      "locale": "en",
+      "title": "Odo",
+      "revision": 1934270,
+      "revisionDate": "2025-05-17T21:06:51Z",
+      "url": "https://harrypotter.fandom.com/wiki/Odo",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1934270",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1934270",
+      "contentSha256": "b29969683844d0fde6266b78389182a1086405ed7b5373d2e5bcee3bd27855cd"
     },
     "hp-en-Ogden-2034326.json": {
       "locale": "en",
@@ -32262,6 +32882,26 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1884636",
       "contentSha256": "e9af78427fbe9a26c316ea5d6423566800ae3842e9035acc8e002de486470ba8"
     },
+    "hp-en-Prime_Minister's_office-2035911.json": {
+      "locale": "en",
+      "title": "Prime Minister's office",
+      "revision": 2035911,
+      "revisionDate": "2026-10-30T16:52:50Z",
+      "url": "https://harrypotter.fandom.com/wiki/Prime_Minister's_office",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2035911",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2035911",
+      "contentSha256": "2ee84c27b4e043dbfab5a2bf7cf52e353e4b6fff9a02019bf254dc6f726b9439"
+    },
+    "hp-en-Proudfoot_(Auror)-2040275.json": {
+      "locale": "en",
+      "title": "Proudfoot (Auror)",
+      "revision": 2040275,
+      "revisionDate": "2026-11-25T20:55:55Z",
+      "url": "https://harrypotter.fandom.com/wiki/Proudfoot_(Auror)",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040275",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040275",
+      "contentSha256": "af1f4251e72aa09c621dcf4c43e43200da0f4836784b0cf3802cc8cafad21e8e"
+    },
     "hp-en-Puddifoot-2018052.json": {
       "locale": "en",
       "title": "Puddifoot",
@@ -32422,6 +33062,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2035180",
       "contentSha256": "f6ea1a519364b2a9def69ca1647a1bb5caa65dfd1f4d0bb2d6734450d2a845d3"
     },
+    "hp-en-Ritchie_Coote-2038097.json": {
+      "locale": "en",
+      "title": "Ritchie Coote",
+      "revision": 2038097,
+      "revisionDate": "2026-11-12T18:16:34Z",
+      "url": "https://harrypotter.fandom.com/wiki/Ritchie_Coote",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2038097",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2038097",
+      "contentSha256": "a2bae9fa52c9d8fcbe81b7e61b17e3eb24ff43c2c182a55800f67053ad550248"
+    },
     "hp-en-Roberts's_wife-2034980.json": {
       "locale": "en",
       "title": "Roberts's wife",
@@ -32482,6 +33132,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048899",
       "contentSha256": "7be8706af589e87001f65457a2596c99966084b75076c9198903fe7cb8cfd522"
     },
+    "hp-en-Romilda_Vane-2041138.json": {
+      "locale": "en",
+      "title": "Romilda Vane",
+      "revision": 2041138,
+      "revisionDate": "2026-11-30T19:40:19Z",
+      "url": "https://harrypotter.fandom.com/wiki/Romilda_Vane",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2041138",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2041138",
+      "contentSha256": "4406ec4a4045d0c1591eccd3f58c75e19a21b05d3f814e247fa43072e053a507"
+    },
     "hp-en-Ronald_Weasley-2048766.json": {
       "locale": "en",
       "title": "Ronald Weasley",
@@ -32522,6 +33182,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2030346",
       "contentSha256": "f6d5459b315860d22a8ca06ce9ecac56d49a35f8a7b4f90eefb495e09b0f08a6"
     },
+    "hp-en-Rosalind_Bungs-2040887.json": {
+      "locale": "en",
+      "title": "Rosalind Bungs",
+      "revision": 2040887,
+      "revisionDate": "2026-11-28T21:36:10Z",
+      "url": "https://harrypotter.fandom.com/wiki/Rosalind_Bungs",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040887",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040887",
+      "contentSha256": "f0785dfcd0256c4a93d03e4746f1e4b102269f275d63cfbbd029873feb92aef7"
+    },
     "hp-en-Rose_Zeller-2039939.json": {
       "locale": "en",
       "title": "Rose Zeller",
@@ -32531,6 +33201,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2039939",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2039939",
       "contentSha256": "df5af2d934310c5ad2858d3680cbdf4c04cf9a96bc7b24910a22a98e4897da53"
+    },
+    "hp-en-Rosier_(early_Death_Eater)-2015646.json": {
+      "locale": "en",
+      "title": "Rosier (early Death Eater)",
+      "revision": 2015646,
+      "revisionDate": "2026-06-01T00:19:30Z",
+      "url": "https://harrypotter.fandom.com/wiki/Rosier_(early_Death_Eater)",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2015646",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2015646",
+      "contentSha256": "e2960b20ca57e55af1e8823234844b2c7bd6458348d65a077db1d813b875a97e"
     },
     "hp-en-Rosmerta-2030960.json": {
       "locale": "en",
@@ -32572,6 +33252,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2039879",
       "contentSha256": "fa54a83da79c518f576564338d878893f28dd4920ad4c3e5c206bc26bd35ceb0"
     },
+    "hp-en-Rupert_Brookstanton-2040888.json": {
+      "locale": "en",
+      "title": "Rupert Brookstanton",
+      "revision": 2040888,
+      "revisionDate": "2026-11-28T21:36:43Z",
+      "url": "https://harrypotter.fandom.com/wiki/Rupert_Brookstanton",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040888",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040888",
+      "contentSha256": "bc1c6fde9f964166f015b3413d66d5a3d8f04f379f01dbd82a33b9f85e372481"
+    },
     "hp-en-S._Fawcett-2015772.json": {
       "locale": "en",
       "title": "S. Fawcett",
@@ -32592,6 +33282,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2026361",
       "contentSha256": "10b6abfc2cba21f8046bc41790ea4729ed2f01d33e2b96af5f4f5a9fd571f35b"
     },
+    "hp-en-Sanguini-1888801.json": {
+      "locale": "en",
+      "title": "Sanguini",
+      "revision": 1888801,
+      "revisionDate": "2025-01-09T20:18:22Z",
+      "url": "https://harrypotter.fandom.com/wiki/Sanguini",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1888801",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1888801",
+      "contentSha256": "51ae58c1e4a25ca3b0b8d803c290347648000c11166d23cf96090a8631a68beb"
+    },
     "hp-en-Sarah_Granger-2048978.json": {
       "locale": "en",
       "title": "Sarah Granger",
@@ -32611,6 +33311,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=1926713",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1926713",
       "contentSha256": "645fbd807d5195d48e3dac7baffda3776e4a55c4ef634928775e5f3935fc1a4e"
+    },
+    "hp-en-Savage-2040273.json": {
+      "locale": "en",
+      "title": "Savage",
+      "revision": 2040273,
+      "revisionDate": "2026-11-25T20:54:36Z",
+      "url": "https://harrypotter.fandom.com/wiki/Savage",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040273",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040273",
+      "contentSha256": "2075dce6c17049e0269c034bf98812011b7a319e1d06d76b72836448841e43db"
     },
     "hp-en-Seamus_Finnigan's_mother-2018221.json": {
       "locale": "en",
@@ -32761,6 +33471,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2018254",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018254",
       "contentSha256": "6581e78429f4e052b234f5db87c369c519ad059d51697d5a379b667d05291cab"
+    },
+    "hp-en-Spinner's_End-2040202.json": {
+      "locale": "en",
+      "title": "Spinner's End",
+      "revision": 2040202,
+      "revisionDate": "2026-11-25T17:45:55Z",
+      "url": "https://harrypotter.fandom.com/wiki/Spinner's_End",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040202",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040202",
+      "contentSha256": "59e8ec5372d4415441cc4c3f8b86c9702e4e84b785a3abf8d06f45a241465b9a"
     },
     "hp-en-St_Mungo's_Hospital_for_Magical_Maladies_and_Injuries-2049120.json": {
       "locale": "en",
@@ -32942,6 +33662,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048860",
       "contentSha256": "8e9385a7c27a73eb0fc455190d3da1c8f1024b71745002dcfd3e4c947fbcd80a"
     },
+    "hp-en-The_Cave-2013143.json": {
+      "locale": "en",
+      "title": "The Cave",
+      "revision": 2013143,
+      "revisionDate": "2026-05-16T16:31:56Z",
+      "url": "https://harrypotter.fandom.com/wiki/The_Cave",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2013143",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2013143",
+      "contentSha256": "f3556a9a5d2614562f74b2ba3f4957e6649beaad87a3c5c510768f25a1e0f79c"
+    },
     "hp-en-The_Hanged_Man-1887584.json": {
       "locale": "en",
       "title": "The Hanged Man",
@@ -33012,6 +33742,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2036987",
       "contentSha256": "51644adc42a4f205998e972609ba84385168211b301ecaff11fbdda23f0792a6"
     },
+    "hp-en-Tiberius-2042416.json": {
+      "locale": "en",
+      "title": "Tiberius",
+      "revision": 2042416,
+      "revisionDate": "2026-12-09T18:30:25Z",
+      "url": "https://harrypotter.fandom.com/wiki/Tiberius",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2042416",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2042416",
+      "contentSha256": "493cae04295a2528078bf43c3376450bf7f2e4b731fb2c0fa3b307b5b9f62cc1"
+    },
     "hp-en-Tiberius_Ogden-2041896.json": {
       "locale": "en",
       "title": "Tiberius Ogden",
@@ -33031,6 +33771,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048979",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048979",
       "contentSha256": "b982c108c8eff57deecfafedb453d8a2c1b1d523650d1acd489c2b453feb35be"
+    },
+    "hp-en-Tobias_Snape-2040046.json": {
+      "locale": "en",
+      "title": "Tobias Snape",
+      "revision": 2040046,
+      "revisionDate": "2026-11-24T20:53:31Z",
+      "url": "https://harrypotter.fandom.com/wiki/Tobias_Snape",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040046",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040046",
+      "contentSha256": "0e1ca1657502b67689ec4511d91e434830db78d94c58f9996f51201d06f5dcd9"
     },
     "hp-en-Tofty-2040053.json": {
       "locale": "en",
@@ -33132,6 +33882,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1842230",
       "contentSha256": "dbf63d1805683ec7657ad3bf4b2b86fe2f6ab7065f3b629316885e1040d158a1"
     },
+    "hp-en-Urquhart-2040635.json": {
+      "locale": "en",
+      "title": "Urquhart",
+      "revision": 2040635,
+      "revisionDate": "2026-11-27T22:10:58Z",
+      "url": "https://harrypotter.fandom.com/wiki/Urquhart",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040635",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040635",
+      "contentSha256": "b48a0c30651faeb11c8381742d04671b8620d928efd6f30ef9a706f3ad109d35"
+    },
     "hp-en-Urquhart_Rackharrow-2040038.json": {
       "locale": "en",
       "title": "Urquhart Rackharrow",
@@ -33141,6 +33901,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040038",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040038",
       "contentSha256": "942578101abb7a74cdb979b5371e4c63862a20d9cbe22ae6374e59938c8a82fc"
+    },
+    "hp-en-Vaisey-2040634.json": {
+      "locale": "en",
+      "title": "Vaisey",
+      "revision": 2040634,
+      "revisionDate": "2026-11-27T22:09:47Z",
+      "url": "https://harrypotter.fandom.com/wiki/Vaisey",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040634",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040634",
+      "contentSha256": "ce7e0af82556d76669fe035bcc56eb2b0dd7327c57f3f56d9e9ad65baa3dd37d"
     },
     "hp-en-Vasily_Dimitrov-2021938.json": {
       "locale": "en",
@@ -33161,6 +33931,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2019089",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2019089",
       "contentSha256": "40b257e62491e991be9309e1a717ed68f30a045ed9edc432e318d3e9c3792b37"
+    },
+    "hp-en-Verity-2048140.json": {
+      "locale": "en",
+      "title": "Verity",
+      "revision": 2048140,
+      "revisionDate": "2026-12-29T00:31:28Z",
+      "url": "https://harrypotter.fandom.com/wiki/Verity",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2048140",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2048140",
+      "contentSha256": "526da48aa2038606f09b06312bac5dd2d0c30bd7f90e020dd2592b2a1c143d23"
     },
     "hp-en-Vernon_Dursley-2048863.json": {
       "locale": "en",
@@ -33262,6 +34042,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1890721",
       "contentSha256": "560bfa5d9b693fe8a5292a7b457236b525efef606be15f6028e9c23cece6b5c1"
     },
+    "hp-en-Weasleys'_Wizard_Wheezes-2028794.json": {
+      "locale": "en",
+      "title": "Weasleys' Wizard Wheezes",
+      "revision": 2028794,
+      "revisionDate": "2026-09-17T17:51:07Z",
+      "url": "https://harrypotter.fandom.com/wiki/Weasleys'_Wizard_Wheezes",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2028794",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2028794",
+      "contentSha256": "d83b0c7a78256867c5f0df028b93b60846f3991dac07d82d1604705cbbfc550b"
+    },
     "hp-en-Weird_Sisters-2029817.json": {
       "locale": "en",
       "title": "Weird Sisters",
@@ -33281,6 +34071,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2023002",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2023002",
       "contentSha256": "382d31022b058367152576f4d192cb570ae7886a09793cfeb3b16cf7a93a3db7"
+    },
+    "hp-en-White_Tomb-2043541.json": {
+      "locale": "en",
+      "title": "White Tomb",
+      "revision": 2043541,
+      "revisionDate": "2026-12-17T17:09:40Z",
+      "url": "https://harrypotter.fandom.com/wiki/White_Tomb",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2043541",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2043541",
+      "contentSha256": "83e8e6d0286b590ae944bf6b187f017be9845399c71e9e145b18f5a1b37d6588"
     },
     "hp-en-Whomping_Willow-2039898.json": {
       "locale": "en",
@@ -33332,6 +34132,16 @@
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1913635",
       "contentSha256": "f4cf9f895777719cfe37e77b0fb4b92dc465350069a80debdd641b37a61005c7"
     },
+    "hp-en-Wilkie_Twycross-2040810.json": {
+      "locale": "en",
+      "title": "Wilkie Twycross",
+      "revision": 2040810,
+      "revisionDate": "2026-11-28T15:54:36Z",
+      "url": "https://harrypotter.fandom.com/wiki/Wilkie_Twycross",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2040810",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2040810",
+      "contentSha256": "71878bcda2c22a459a5242b7f27ad5a5fc54a38e862c95d447cb4148ac1436d6"
+    },
     "hp-en-Will-1945803.json": {
       "locale": "en",
       "title": "Will",
@@ -33381,6 +34191,16 @@
       "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2047724",
       "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2047724",
       "contentSha256": "d6c319433a0b405904773c35d891688a7ba87e769b3e32517f9399390a6aaebb"
+    },
+    "hp-en-Wool's_Orphanage-2025632.json": {
+      "locale": "en",
+      "title": "Wool's Orphanage",
+      "revision": 2025632,
+      "revisionDate": "2026-08-20T19:48:37Z",
+      "url": "https://harrypotter.fandom.com/wiki/Wool's_Orphanage",
+      "revisionUrl": "https://harrypotter.fandom.com/index.php?oldid=2025632",
+      "apiUrl": "https://harrypotter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2025632",
+      "contentSha256": "78c6b8f89a7e4eb925a7c54a7902cf80cb9ea80db1d5daa3fbec98b3530fbed3"
     },
     "hp-en-Z._Nettles-2017959.json": {
       "locale": "en",
