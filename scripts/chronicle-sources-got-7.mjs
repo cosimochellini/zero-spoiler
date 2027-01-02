@@ -346,7 +346,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '65:344': {
       source: EPISODE_65,
-      note: 'Show: the On Dragonstone and At Eastwatch-by-the-Sea synopses (GOT705): Daenerys’s return on Drogon, the roar and Jon stroking his snout, Jorah’s return healed and Jon having served under Jorah’s father in the Night’s Watch, the news of Bran’s and Arya’s return and Bran’s warning that the army of the dead is getting closer, Tyrion’s plan to convince Cersei, Jon volunteering to lead the expedition, his plea for trust, Gendry arriving with Davos and Tyrion and blurting out his parentage, the departure for Eastwatch, the party that sets out: Jon, Jorah, Tormund, Gendry, Sandor, Beric and Thoros, the last three freed by Jon from the ice cells where the wildlings held them, while Davos stays at Eastwatch. Chapter 344 only orders it.',
+      note: 'Show: the On Dragonstone and At Eastwatch-by-the-Sea synopses (GOT705): Daenerys’s return on Drogon, the roar and Jon stroking his snout, Jorah’s return healed and Jon having served under Jorah’s father in the Night’s Watch, the news of Bran’s and Arya’s return and Bran’s warning that the army of the dead is getting closer, Tyrion’s plan to convince Cersei, Jon volunteering to lead the expedition, his plea for trust, Gendry arriving with Davos and Tyrion and blurting out his parentage, the departure for Eastwatch, the party that sets out: Jon, Jorah, Tormund, Gendry, Sandor, Beric and Thoros, the last three freed from the ice cells where the wildlings held them, while Davos stays at Eastwatch; the Thoros of Myr page, season 7: Jon is the one who frees them. Chapter 344 only orders it.',
     },
     '66:344': {
       source: EPISODE_66,
@@ -481,7 +481,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '67:344': {
       source: EPISODE_67,
-      note: 'Show: the King’s Landing synopsis (GOT707): Jaime and Bronn on the walls as the Unsullied line up and the Dothraki ride in, Bronn’s unease at soldiers who fight with no promise of sex; at the arrival Tyrion reconnecting with Bronn, who concedes it is good to see him, the two greeting Podrick, who came with Brienne, and Podrick going off with Bronn, with Brienne’s permission. No book tells the season, so 344 orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT707): Jaime and Bronn on the walls as the Unsullied line up and the Dothraki ride in, Bronn’s unease at soldiers who fight with no promise of sex; at the arrival Tyrion reconnecting with Bronn, who concedes it is good to see him, the two greeting Podrick, who came with Brienne, and Podrick going off with Bronn; the Podrick Payne page, season 7: he leaves with Brienne’s approval. No book tells the season, so 344 orders it.',
     },
     // King's Landing (#2773).
     '68:344': {
