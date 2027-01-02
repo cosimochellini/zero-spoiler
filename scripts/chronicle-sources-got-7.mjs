@@ -658,7 +658,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
   'obara-sand': {
     '62:344': {
       source: EPISODE_62,
-      note: 'Show: the In Blackwater Bay synopsis (GOT702): the Sand Snakes in their quarters arguing about killing Lannisters, Euron’s ambush, Obara fighting Euron and killed with her own spear, Nymeria Sand strangled with her whip (her record is the books’, so “Obara’s half-sister”), the corpses on the prow seen by Theon from the water. The Obara Sand page (season 7) for the teasing of Tyene (unnamed: her show side opens at 63), the wound to Euron’s side and the disarming. Her deceased status is at 62. No book tells the season, so 344 orders it.',
+      note: 'Show: the In Blackwater Bay synopsis (GOT702): the Sand Snakes in their quarters arguing about killing Lannisters, Euron’s ambush, Obara fighting Euron and killed with her own spear, Nymeria Sand strangled with her whip (her record is the books’, so “Obara’s half-sister”), the corpses on the prow seen by Theon from the water. The Obara Sand page (season 7) for the teasing of Tyene (unnamed: her show side opens at 63), a wound to Euron and the disarming. Her deceased status is at 62. No book tells the season, so 344 orders it.',
     },
   },
   'tyene-sand': {
@@ -684,7 +684,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '63:344': {
       source: EPISODE_63,
-      note: 'Show: the At Highgarden synopsis (GOT703): Jaime, Randyll and Bronn leading the army on Highgarden, Olenna on the balcony, the swift battle and the Tyrell soldiers slaughtered. The Randyll Tarly page (season 7) for his siding with the Lannisters, and the Dickon Tarly page for Dickon at his side; the episode page of 64 for the Tarlys as Tyrell vassals for generations. His role and affiliation steps at 63 put him in the Lannister army. No book tells the season, so 344 orders it.',
+      note: 'Show: the At Highgarden synopsis (GOT703): Jaime, Randyll and Bronn leading the army on Highgarden, Olenna on the balcony, the swift battle and the Tyrell soldiers slaughtered. The Randyll Tarly page (season 7) for his siding with the Lannisters, and the Dickon Tarly page for Dickon at his side. His role and affiliation steps at 63 put him in the Lannister army. No book tells the season, so 344 orders it.',
     },
     '64:344': {
       source: EPISODE_64,
@@ -702,7 +702,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     },
     '63:344': {
       source: EPISODE_63,
-      note: 'Show: the At Highgarden synopsis (GOT703) for the army of Jaime, Randyll and Bronn, Olenna on the balcony and the swift battle; the Dickon Tarly page (season 7, citing the episode) for his following his father to the Lannisters and riding at his side, and the Sack of Highgarden page for the Tarlys among its leaders. His affiliation step at 63 puts him with Cersei. No book tells the season, so 344 orders it.',
+      note: 'Show: the At Highgarden synopsis (GOT703) for the army of Jaime, Randyll and Bronn, Olenna on the balcony and the swift battle; the Dickon Tarly page (season 7, citing the episode) for his following his father to the Lannisters and marching at his side, the Sack of Highgarden page for the Tarlys among its leaders, and the episode’s cast list (Tom Hopper as Dickon Tarly). His affiliation step at 63 puts him with Cersei. No book tells the season, so 344 orders it.',
     },
     '64:344': {
       source: EPISODE_64,
