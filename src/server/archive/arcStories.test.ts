@@ -84,6 +84,8 @@ const SCENES = new Map<
   number,
   [(count: number) => NonNullable<Bookmark>, [string, string]]
 >([
+  // Season 8 (show only): episode 68, "Winterfell" (#2777).
+  [68, [episode, ['bran-stark', 'jaime-lannister']]],
   [11, [episode, ['sansa-stark', 'sandor-clegane']]],
   [142, [chapter, ['jon-snow', 'ghost-direwolf']]],
   [23, [episode, ['mance-rayder', 'tormund']]],
@@ -345,6 +347,22 @@ describe('an arc page’s stories', () => {
   )
 
   it.each([
+    // Season 8 (show only): episode 68, "Winterfell", where Bran waits in the
+    // courtyard and the hooded rider who comes in at last is Jaime.
+    {
+      locale: 'en',
+      season: 'season-8',
+      count: 68,
+      shown: 'Waiting in the courtyard',
+      other: 'The hooded rider',
+    },
+    {
+      locale: 'it',
+      season: 'season-8',
+      count: 68,
+      shown: 'L’attesa nel cortile',
+      other: 'Il cavaliere incappucciato',
+    },
     {
       locale: 'en',
       season: 'season-2',

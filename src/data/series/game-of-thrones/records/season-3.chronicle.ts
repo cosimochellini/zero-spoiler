@@ -311,7 +311,7 @@ export const season3Chronicles = {
     ),
     // Winterfell before the battle (#2771).
     onScreen(
-      [68, 344],
+      [68, 344, 'through-the-winter-town'],
       { it: 'Attraverso il borgo', en: 'Through the winter town' },
       {
         it: 'Missandei attraversa il borgo accanto a [[grey-worm|Verme Grigio]], con l’esercito straniero di [[daenerys-targaryen|Daenerys]] diretto a Grande Inverno. La gente del Nord guarda passare gli Immacolati e i dothraki con diffidenza, e riserva a Missandei e a Verme Grigio gli sguardi più sospettosi. I due si scambiano un’occhiata di conforto prima di arrivare al castello.',
@@ -319,7 +319,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [69, 344],
+      [69, 344, 'far-from-home'],
       { it: 'Lontano da casa', en: 'Far from home' },
       {
         it: 'A Grande Inverno Missandei saluta due bambine del Nord, che scappano via. [[grey-worm|Verme Grigio]] vede come la tratta la gente del posto, e le chiede se davvero vuole passare la vita in un luogo simile quando [[daenerys-targaryen|Daenerys]] avrà il trono. Quando le chiede dove andrebbe, Missandei dice che le piacerebbe rivedere le spiagge di Naath, e lui promette di portarcela. Quella notte Missandei bacia Verme Grigio per salutarlo prima che parta con gli Immacolati.',
@@ -328,7 +328,7 @@ export const season3Chronicles = {
     ),
     // The Long Night (#2772).
     onScreen(
-      [70, 344],
+      [70, 344, 'in-the-crypts'],
       { it: 'Una parola per Daenerys', en: 'A word for Daenerys' },
       {
         it: 'Durante la battaglia Missandei si rifugia nelle cripte di Grande Inverno con [[sansa-stark|Sansa]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] e gli altri che non possono combattere. Quando Sansa dice a Tyrion che la fedeltà di Tyrion a [[daenerys-targaryen|Daenerys]] li dividerebbe, Missandei ribatte seccata che senza la regina sarebbero già tutti morti. Quando il [[night-king|Re della Notte]] risveglia i morti, i cadaveri sepolti nelle cripte escono dalle tombe e aggrediscono chi vi si nasconde. Missandei sopravvive alla notte.',
@@ -564,7 +564,7 @@ export const season3Chronicles = {
     ),
     // Winterfell before the battle (#2771).
     onScreen(
-      [68, 344],
+      [68, 344, 'through-the-winter-town'],
       { it: 'Sguardi diffidenti', en: 'Wary eyes' },
       {
         it: 'Verme Grigio guida gli Immacolati attraverso il borgo sulla strada per Grande Inverno, accanto a [[missandei|Missandei]]. La gente del Nord guarda passare l’esercito di [[daenerys-targaryen|Daenerys]] con sospetto, e gli sguardi più freddi e severi cadono su Verme Grigio e Missandei. Prima di arrivare al castello, i due si scambiano un’occhiata rassicurante.',
@@ -572,7 +572,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [69, 344],
+      [69, 344, 'far-from-home'],
       { it: 'Le spiagge di Naath', en: 'The beaches of Naath' },
       {
         it: 'Dopo il processo di [[jaime-lannister|Jaime]], Verme Grigio restituisce a Jaime la spada. Vedendo l’ostilità della gente del Nord verso [[missandei|Missandei]], le dice che a guerra vinta non ci sarà posto per loro a Westeros, e le chiede dove vorrebbe andare. Lei nomina le spiagge di Naath, e Verme Grigio promette di portarcela, con gli Immacolati a proteggere il suo popolo. Quella notte si baciano prima che lui guidi gli Immacolati fuori dalle porte ad aspettare i morti.',
@@ -1970,7 +1970,7 @@ export const season3Chronicles = {
     ),
     // King's Landing (#2773).
     onScreen(
-      [68, 344],
+      [68, 344, 'a-wagon-of-gold'],
       { it: 'La balestra di Joffrey', en: 'Joffrey’s crossbow' },
       {
         it: 'Sulle mura di Approdo del Re Qyburn riferisce a [[cersei-lannister|Cersei]] che l’esercito dei morti ha superato la Barriera, e assiste all’udienza con [[euron-greyjoy|Euron]] e il capitano della Compagnia Dorata. Su ordine di Cersei, Qyburn trova poi [[bronn|Bronn]] a letto con tre donne. Gli offre il castello, il titolo di lord e la sposa nobile che un tempo gli erano stati promessi, con un carro d’oro che attende Bronn fuori come anticipo. Quando Bronn immagina che il bersaglio sia [[daenerys-targaryen|Daenerys]], Qyburn lo corregge: Cersei vuole morti i propri fratelli, [[tyrion-lannister|Tyrion]] e [[jaime-lannister|Jaime]], se sopravvivranno alla guerra nel Nord. Qyburn consegna a Bronn la balestra che era di [[joffrey-baratheon|Joffrey]], quella con cui Tyrion uccise [[tywin-lannister|Tywin]].',
@@ -1978,7 +1978,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [71, 344],
+      [71, 344, 'over-the-city-gate'],
       { it: 'Condizioni alle porte', en: 'Terms at the gate' },
       {
         it: 'Qyburn riferisce a [[cersei-lannister|Cersei]] che migliaia di popolani hanno accettato l’offerta di rifugiarsi nella Fortezza Rossa: Cersei li vuole come scudo contro un attacco di [[daenerys-targaryen|Daenerys]]. Quando Cersei dice a [[euron-greyjoy|Euron]] che aspetta un figlio da lui, Euron si volta verso Qyburn, che annuisce. Da Primo Cavaliere della regina, Qyburn esce da solo dalle porte della città per trattare con [[tyrion-lannister|Tyrion]]. Tyrion chiede la resa incondizionata di Cersei; Qyburn risponde che Cersei chiede lo stesso a Daenerys, i cui eserciti sono sfiniti, mentre la città ha la Compagnia Dorata e gli scorpioni sulle torri. Tyrion oltrepassa Qyburn per supplicare Cersei, e la trattativa si chiude con l’esecuzione di [[missandei|Missandei]] sulle mura.',
@@ -2448,7 +2448,7 @@ export const season3Chronicles = {
     ),
     // Winterfell before the battle (#2771).
     onScreen(
-      [68, 344],
+      [68, 344, 'the-burning-spiral'],
       { it: 'La spirale di Ultimo Focolare', en: 'The spiral at Last Hearth' },
       {
         it: 'Tormund e [[beric-dondarrion|Beric]] guidano a sud i superstiti del Forte Orientale fino a Ultimo Focolare, e trovano il castello degli Umber vuoto, pieno di sangue e senza cadaveri. Per poco non si scontrano con [[eddison-tollett|Edd]] e i suoi confratelli dei Guardiani della notte, e Edd scambia gli occhi azzurri di Tormund per quelli di un non morto. Nella sala trovano il giovane [[ned-umber|Ned Umber]] inchiodato a un muro al centro di una spirale di membra mozzate, che secondo Beric è un messaggio del [[night-king|Re della Notte]]. Tormund calcola che, mettendo insieme i cavalli, possono arrivare a Grande Inverno prima dei morti. Poi il ragazzo si risveglia come non morto e si avventa su Tormund, e Beric lo brucia.',
@@ -2474,7 +2474,7 @@ export const season3Chronicles = {
     ),
     // The road south (#2774).
     onScreen(
-      [71, 344],
+      [71, 344, 'the-secret-in-the-godswood'],
       { it: 'Casa oltre la Barriera', en: 'Home beyond the Wall' },
       {
         it: 'Alla festa dopo la battaglia Tormund alza il corno in onore di [[daenerys-targaryen|Daenerys]], la Regina dei Draghi, poi elogia [[jon-snow|Jon]] davanti alla sala: Jon si è fatto amici i nemici, è morto per questo, è tornato, ed è andato in battaglia in groppa a un drago. Tormund corteggia [[brienne-of-tarth|Brienne]], ma lei lascia la sala e [[jaime-lannister|Jaime]] la segue. Abbattuto, Tormund beve accanto al [[sandor-clegane|Mastino]] finché alcune donne del Nord non portano via Tormund. Il giorno dopo Tormund dice a Jon che il popolo libero andrà al Castello Nero e, quando la neve si scioglierà, tornerà oltre la Barriera, a casa. Jon gli chiede di portare con sé [[ghost-direwolf|Spettro]], che al sud non ha posto. I due si abbracciano, e Tormund guarda Jon partire.',
@@ -2483,7 +2483,7 @@ export const season3Chronicles = {
     ),
     // The aftermath (#2775).
     onScreen(
-      [73, 344],
+      [73, 344, 'sent-back-to-the-wall'],
       { it: 'A nord della Barriera', en: 'North of the Wall' },
       {
         it: 'Tormund è sulle mura di Castello Nero quando arriva [[jon-snow|Jon]], vestito del nero dei Guardiani della notte, mandato lì per aver ucciso [[daenerys-targaryen|Daenerys]]. Tormund rivolge a Jon uno sguardo partecipe, e Jon ritrova [[ghost-direwolf|Spettro]], che Tormund ha portato a nord. Poi Tormund e Jon guidano il popolo libero, uomini, donne e bambini, fuori dal cancello. Il cancello si chiude alle loro spalle, e il gruppo si incammina verso nord attraverso la foresta oltre la Barriera, dove la neve comincia a sciogliersi.',

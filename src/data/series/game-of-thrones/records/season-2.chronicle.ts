@@ -328,7 +328,7 @@ export const season2Chronicles = {
     ),
     // Winterfell before the battle (#2771).
     onScreen(
-      [68, 344],
+      [68, 344, 'above-the-winter-town'],
       { it: 'Sopra il borgo', en: 'Above the winter town' },
       {
         it: 'Drogon sorvola il borgo e Grande Inverno con [[rhaegal|Rhaegal]], spaventando e stupendo la gente del Nord. Il freddo del Nord pesa su entrambi i draghi, che mangiano meno del solito. [[daenerys-targaryen|Daenerys]] li raggiunge fuori dalle mura e sale su Drogon, mentre [[jon-snow|Jon]] monta Rhaegal. I draghi li portano sopra valli e montagne innevate fino a una cascata, e quando lì Daenerys e Jon si baciano, Drogon fissa Jon con ostilità.',
@@ -337,7 +337,7 @@ export const season2Chronicles = {
     ),
     // The Long Night (#2772).
     onScreen(
-      [70, 344],
+      [70, 344, 'fire-from-the-sky'],
       {
         it: 'Fuoco contro il Re della Notte',
         en: 'Fire against the Night King',
@@ -349,7 +349,7 @@ export const season2Chronicles = {
     ),
     // The road south (#2774).
     onScreen(
-      [71, 344],
+      [71, 344, 'two-losses-on-the-way-south'],
       { it: 'Fuori tiro', en: 'Out of range' },
       {
         it: 'Drogon sorvola Grande Inverno con [[rhaegal|Rhaegal]], ancora ferito dalla battaglia. Portando [[daenerys-targaryen|Daenerys]] verso sud sopra la sua flotta, vola accanto a Rhaegal quando appare Roccia del Drago, finché i dardi degli scorpioni delle navi nascoste di [[euron-greyjoy|Euron]] non abbattono Rhaegal in mare. Daenerys lancia Drogon contro le navi, ma una pioggia di dardi costringe il drago a virare, e la flotta di Euron affonda quella di Daenerys. A una porta di Approdo del Re, dove sulle torri sono comparsi nuovi scorpioni, Drogon resta a terra dietro Daenerys, camminando avanti e indietro, mentre [[cersei-lannister|Cersei]] fa decapitare [[missandei|Missandei]] sulle mura.',
@@ -357,7 +357,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [72, 344],
+      [72, 344, 'the-bells-of-kings-landing'],
       { it: 'Dal sole', en: 'Out of the sun' },
       {
         it: 'Sulla spiaggia di Roccia del Drago Drogon brucia [[varys|Varys]] per ordine di [[daenerys-targaryen|Daenerys]]. Sopra la Baia delle Acque Nere piomba sulla Flotta di Ferro con il sole alle spalle, troppo veloce per gli scorpioni, e dà fuoco alle navi; [[euron-greyjoy|Euron]] si salva gettandosi in mare. Drogon brucia gli scorpioni sulle mura di Approdo del Re e sfonda una porta, disperdendo la Compagnia Dorata, poi si posa sulle mura sopra i soldati Lannister, che gettano le armi. Le campane suonano la resa. Daenerys lo fa alzare di nuovo in volo, e Drogon brucia la città strada dopo strada, facendo esplodere l’altofuoco nascosto e squarciando la Fortezza Rossa, mentre soldati e popolani muoiono tra le fiamme.',
@@ -488,7 +488,7 @@ export const season2Chronicles = {
     ),
     // Winterfell before the battle (#2771).
     onScreen(
-      [68, 344],
+      [68, 344, 'above-the-winter-town'],
       { it: 'Un nuovo cavaliere', en: 'A new rider' },
       {
         it: 'Rhaegal sorvola il borgo e Grande Inverno accanto a [[drogon|Drogon]]. Come il fratello, nel freddo del Nord mangia poco. Quando [[daenerys-targaryen|Daenerys]] porta fuori i draghi, invita [[jon-snow|Jon]] a montare Rhaegal, e il drago si lascia cavalcare. Jon rischia più volte di cadere mentre Rhaegal segue Drogon tra gole ghiacciate e strapiombi, ma il drago obbedisce quando Jon lo guida giù verso una cascata. Lì entrambi i draghi fissano Jon e Daenerys mentre si baciano.',
@@ -1326,11 +1326,11 @@ export const season2Chronicles = {
     ),
     // The Long Night (#2772).
     onScreen(
-      [70, 344],
+      [70, 344, 'before-dawn'],
       { it: 'Prima dell’alba', en: 'Before dawn' },
       {
-        it: 'Melisandre arriva a cavallo dal buio fino ai dothraki e chiede a [[jorah-mormont|Jorah]] di far alzare gli arakh ai cavalieri; alla sua preghiera al Signore della Luce, tutte le lame prendono fuoco. Dentro le mura [[davos-seaworth|Davos]] fa per ucciderla, ma Melisandre gli dice di non darsi pena: sarà morta prima dell’alba. Quando le frecce non riescono ad accendere la trincea, Melisandre vi posa le mani e prega finché la trincea non prende fuoco. Nella sala grande, dopo la morte di [[beric-dondarrion|Beric]], dice ad [[arya-stark|Arya]] che il dio aveva riportato in vita Beric per questo, le ricorda gli occhi azzurri e le chiede che cosa si dice al dio della morte. All’alba esce dalle porte, lascia cadere la collana, invecchia di colpo e si sgretola in polvere sotto gli occhi di Davos.',
-        en: 'Melisandre rides out of the dark to the Dothraki lines and asks [[jorah-mormont|Jorah]] to have the riders raise their arakhs; at her prayer to the Lord of Light, every blade catches fire. Inside the walls [[davos-seaworth|Davos]] comes to kill her, but she tells him not to bother: she will be dead before dawn. When the arrows fail to light the trench, Melisandre lays her hands on it and prays until it bursts into flame. In the great hall, after [[beric-dondarrion|Beric]] dies, she tells [[arya-stark|Arya]] that the god brought Beric back for this, reminds her of the blue eyes, and asks what one says to the god of death. At dawn she walks out of the gates, drops her necklace, turns old, and crumbles to dust as Davos watches.',
+        it: 'Melisandre arriva a cavallo dal buio fino ai dothraki e chiede a [[jorah-mormont|Jorah]] di far alzare gli arakh ai cavalieri; alla sua preghiera al Signore della Luce, tutte le lame prendono fuoco. Dentro le mura [[davos-seaworth|Davos]] fa per ucciderla, ma Melisandre gli dice di non darsi pena: sarà morta prima dell’alba. Quando il segnale di Davos si perde nella tempesta e le frecce non riescono ad accendere la trincea, Melisandre vi posa le mani e prega finché la trincea non prende fuoco. Nella sala grande, dopo la morte di [[beric-dondarrion|Beric]], dice ad [[arya-stark|Arya]] che il dio aveva riportato in vita Beric per questo, le ricorda gli occhi azzurri e le chiede che cosa si dice al dio della morte. All’alba esce dalle porte, lascia cadere la collana, invecchia e si sgretola in polvere sotto gli occhi di Davos.',
+        en: 'Melisandre rides out of the dark to the Dothraki lines and asks [[jorah-mormont|Jorah]] to have the riders raise their arakhs; at her prayer to the Lord of Light, every blade catches fire. Inside the walls [[davos-seaworth|Davos]] comes to kill her, but she tells him not to bother: she will be dead before dawn. When Davos’s signal is lost in the storm and the arrows fail to light the trench, Melisandre lays her hands on it and prays until it bursts into flame. In the great hall, after [[beric-dondarrion|Beric]] dies, she tells [[arya-stark|Arya]] that the god brought Beric back for this, reminds her of the blue eyes, and asks what one says to the god of death. At dawn she walks out of the gates, drops her necklace, turns old, and crumbles to dust as Davos watches.',
       },
     ),
   ],
@@ -1691,11 +1691,11 @@ export const season2Chronicles = {
     ),
     // Winterfell before the battle (#2771).
     onScreen(
-      [68, 344],
+      [68, 344, 'an-old-marriage'],
       { it: 'Un matrimonio per la regina', en: 'A match for the queen' },
       {
-        it: 'Davos arriva a Grande Inverno con [[jon-snow|Jon]] e [[daenerys-targaryen|Daenerys]]. Accanto a [[tyrion-lannister|Tyrion]] e [[varys|Varys]] guarda arrivare i Karstark, e avverte i due che la regina dovrà guadagnarsi la fedeltà sia della gente del Nord sia del popolo libero. Quando Jon e Daenerys passano insieme lungo le difese, Davos propone un rimedio: un matrimonio tra loro, che potrebbe portare la pace nei regni. Tyrion e Varys convengono che un’unione simile rafforzerebbe l’alleanza.',
-        en: 'Davos comes north to Winterfell with [[jon-snow|Jon]] and [[daenerys-targaryen|Daenerys]]. From beside [[tyrion-lannister|Tyrion]] and [[varys|Varys]] he watches the Karstarks ride in, and warns the two men that the queen will have to earn the loyalty of the northerners and the free folk alike. When Jon and Daenerys pass along the defences together, Davos offers a remedy: a marriage between the two, which could bring peace to the kingdoms. Tyrion and Varys agree that such a match would strengthen the alliance.',
+        it: 'Davos arriva a Grande Inverno con [[jon-snow|Jon]] e [[daenerys-targaryen|Daenerys]]. Accanto a [[tyrion-lannister|Tyrion]] e [[varys|Varys]] guarda arrivare i Karstark, e avverte i due che la regina dovrà guadagnarsi la fedeltà sia della gente del Nord sia del popolo libero. Quando Jon e Daenerys passano insieme lungo le difese, Davos propone un rimedio: un matrimonio tra loro, che potrebbe portare la pace nei regni. Tyrion conviene che un’unione simile rafforzerebbe l’alleanza.',
+        en: 'Davos comes north to Winterfell with [[jon-snow|Jon]] and [[daenerys-targaryen|Daenerys]]. From beside [[tyrion-lannister|Tyrion]] and [[varys|Varys]] he watches the Karstarks ride in, and warns the two men that the queen will have to earn the loyalty of the northerners and the free folk alike. When Jon and Daenerys pass along the defences together, Davos offers a remedy: a marriage between the two, which could bring peace to the kingdoms. Tyrion agrees that such a match would strengthen the alliance.',
       },
     ),
     onScreen(
@@ -1708,7 +1708,7 @@ export const season2Chronicles = {
     ),
     // The Long Night (#2772).
     onScreen(
-      [70, 344],
+      [70, 344, 'before-dawn'],
       { it: 'Il segnale che nessuno vede', en: 'The signal no one sees' },
       {
         it: 'Davos comanda un tratto delle mura di Grande Inverno. Quando arriva [[melisandre|Melisandre]], fa per ucciderla per vendicare [[shireen-baratheon|Shireen]], ma la lascia passare quando lei dice che sarà morta prima dell’alba. Mentre l’esercito ripiega, Davos dà il segnale perché i draghi accendano la trincea, ma la tormenta lo nasconde a [[daenerys-targaryen|Daenerys]]; le frecce infuocate degli arcieri si spengono nel vento, e solo la preghiera di Melisandre incendia la trincea. Sugli spalti Davos guarda stupito [[arya-stark|Arya]] abbattere un non morto dopo l’altro. Sopravvive alla notte. All’alba segue Melisandre fuori dalle porte, pronto a ucciderla, e la vede togliersi la collana, invecchiare e cadere in polvere nella neve.',
@@ -2451,7 +2451,7 @@ export const season2Chronicles = {
     ),
     // Winterfell before the battle (#2771).
     onScreen(
-      [69, 344],
+      [69, 344, 'before-the-queen'],
       { it: 'Ser Brienne', en: 'Ser Brienne' },
       {
         it: 'Al processo di [[jaime-lannister|Jaime]] Brienne prende le difese di Jaime: lui ha perso la mano per salvarla dagli uomini dei Bolton, e l’ha armata e mandata a cercare [[sansa-stark|Sansa]] per mantenere il giuramento che Jaime aveva fatto a [[catelyn-stark|Catelyn]]. La sua parola convince Sansa, e Jaime resta. Più tardi, mentre Brienne osserva [[podrick-payne|Podrick]] allenarsi fuori dalle mura, Jaime chiede di servire ai suoi ordini in battaglia, e lei accetta. Quella notte beve davanti al fuoco con i fratelli Lannister, Podrick, [[davos-seaworth|Davos]] e [[tormund|Tormund]], e ammette che la tradizione le ha impedito di diventare cavaliere. Jaime fa notare che un cavaliere può nominarne un altro. Brienne si inginocchia, e Jaime la nomina cavaliere; lei si rialza, sorridendo tra le lacrime.',
@@ -2460,7 +2460,7 @@ export const season2Chronicles = {
     ),
     // The Long Night (#2772).
     onScreen(
-      [70, 344],
+      [70, 344, 'side-by-side-with-brienne'],
       { it: 'Il fianco sinistro', en: 'The left flank' },
       {
         it: 'Brienne comanda il fianco sinistro fuori da Grande Inverno, con [[jaime-lannister|Jaime]], [[podrick-payne|Podrick]] e i cavalieri della Valle. Dopo che la carica dei dothraki si spegne nel buio, i morti si abbattono sulle sue file, e nel primo assalto Jaime la salva. Sopraffatti, i vivi ripiegano dietro le mura, e Brienne continua a combattere per tenere i non morti lontani dagli spalti. Quando Jaime sta per essere sommerso da una dozzina di loro, Brienne si apre la strada fino a lui con la sua spada d’acciaio di Valyria e lo salva. Sta ancora combattendo quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]] e i morti crollano.',
@@ -2469,7 +2469,7 @@ export const season2Chronicles = {
     ),
     // The road south (#2774).
     onScreen(
-      [71, 344],
+      [71, 344, 'riding-back-to-cersei'],
       { it: 'Lasciata a Grande Inverno', en: 'Left behind at Winterfell' },
       {
         it: 'Alla festa Brienne partecipa al gioco alcolico di [[tyrion-lannister|Tyrion]] con [[jaime-lannister|Jaime]] e [[podrick-payne|Podrick]], e respinge le avances di [[tormund|Tormund]]. Quando Tyrion indovina che Brienne è vergine, lei si alza dal tavolo; Jaime la segue nella sua stanza, e passano la notte insieme, la prima per Brienne. Brienne intende restare a Grande Inverno per proteggere [[sansa-stark|Sansa]] e [[arya-stark|Arya]], e Jaime resterà con lei. Poi un corvo di [[varys|Varys]] porta la notizia dell’agguato al largo di Roccia del Drago. Quella notte Brienne si sveglia sola e corre fuori, dove trova Jaime che sella un cavallo per tornare da [[cersei-lannister|Cersei]]. Lo supplica di restare, dicendogli che è un uomo buono, ma Jaime parte, e Brienne resta in lacrime.',
@@ -3711,7 +3711,7 @@ export const season2Chronicles = {
     ),
     // King's Landing (#2773).
     onScreen(
-      [68, 344],
+      [68, 344, 'aboard-the-silence'],
       { it: 'Ritorno alle Isole di Ferro', en: 'Back to the Iron Islands' },
       {
         it: 'Yara è prigioniera sul Silenzio mentre [[euron-greyjoy|Euron]] porta la Compagnia Dorata ad Approdo del Re. Chiede allo zio perché non l’abbia ancora uccisa; Euron risponde che sono gli ultimi Greyjoy, e si fa beffe di [[theon-greyjoy|Theon]], che per lui non conta più. Yara rifiuta il vino dello zio e lo avverte che ha scelto la parte perdente. Mentre Euron è nella Fortezza Rossa, gli uomini di Theon salgono a bordo e uccidono le guardie, e Theon la slega. Yara stende Theon con una testata per averla abbandonata, poi lo rimette in piedi, e fuggono insieme. Sulla loro nave Yara decide di riprendere le Isole di Ferro, come rifugio per [[daenerys-targaryen|Daenerys]] contro i morti, e lascia che Theon vada a nord a combattere per gli Stark.',
@@ -4834,7 +4834,7 @@ export const season2Chronicles = {
     ),
     // Winterfell before the battle (#2771).
     onScreen(
-      [68, 344],
+      [68, 344, 'the-burning-spiral'],
       { it: 'Da Castello Nero verso sud', en: 'South from Castle Black' },
       {
         it: 'Come [[jon-snow|Jon]] ha ordinato, Edd sta guidando gli uomini di Castello Nero a sud, verso Grande Inverno. A Ultimo Focolare i suoi confratelli per poco non si scontrano con [[tormund|Tormund]], [[beric-dondarrion|Beric]] e i superstiti del Forte Orientale, e Edd scambia gli occhi azzurri di Tormund per quelli di un non morto, finché Tormund non protesta. Edd mostra loro ciò che ha trovato nella sala: il giovane [[ned-umber|Ned Umber]], morto e inchiodato a un muro. I tre concordano che, mettendo insieme i cavalli, possono arrivare a Grande Inverno prima del lento esercito dei morti. Poi Ned si rialza come non morto, e Beric lo brucia.',
@@ -5216,7 +5216,7 @@ export const season2Chronicles = {
     ),
     // The road south (#2774).
     onScreen(
-      [71, 344],
+      [71, 344, 'the-secret-in-the-godswood'],
       { it: 'La notizia di Gilly', en: 'Gilly’s news' },
       {
         it: 'Dopo la battaglia Gilly è nel cortile di Grande Inverno con [[samwell-tarly|Sam]] quando [[jon-snow|Jon]] si prepara a marciare verso sud con l’esercito. Abbraccia Jon per salutarlo, e Jon si accorge che Gilly è di nuovo incinta, questa volta di Sam. Gilly gli dice che, se sarà un maschio, spera di chiamarlo Jon; Jon risponde che spera in una femmina. Gilly guarda con Sam, [[tormund|Tormund]] e [[ghost-direwolf|Spettro]] Jon che esce dalle porte a cavallo.',
