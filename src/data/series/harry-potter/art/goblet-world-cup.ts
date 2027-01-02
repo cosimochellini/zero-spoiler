@@ -58,28 +58,38 @@ const DIVE = 'rotate(55 80 100)'
 
 /** The characters, creatures and places of the Quidditch World Cup. */
 export const GOBLET_WORLD_CUP_DRAWINGS = {
-  // The Goblet: a rough wooden cup full of blue flames, in tint, chapter 73.
+  // The rough wooden goblet of chapter 73. The blue flames rise above
+  // the rim before any name goes in.
   'the-goblet-of-fire': [
+    { d: 'M31 79Q31 74 40 72M125 73Q129 75 129 79Q121 91 80 91Q39 91 31 79' },
     {
-      d: 'M38 82 L39 99 L45 113 L50 128 L61 137 L72 142 L69 150 L71 158 L57 163 L45 171 L44 179 L80 177 L116 179 L115 170 L101 163 L90 158 L91 149 L88 142 L102 136 L111 126 L115 112 L121 98 L122 82',
+      d: 'M31 79L35 102L46 120L60 133L71 137Q78 141 89 137L105 130L119 114L126 95L129 79',
     },
     {
-      d: 'M38 82 Q46 73 58 75 M104 75 Q116 74 122 82 Q104 94 78 92 Q50 92 38 82',
+      d: 'M33 87Q42 98 83 98Q115 98 127 87M43 105L49 116M113 101L107 117M69 118L74 131',
+      role: 'soft',
     },
     {
-      d: 'M50 83 Q38 62 52 46 Q53 58 62 60 Q54 32 78 10 Q76 34 90 42 Q96 36 94 26 Q112 44 104 62 Q112 58 113 50 Q122 68 110 83 M66 85 Q58 68 76 50 Q78 64 88 66 Q98 76 92 85',
+      d: 'M46 81C19 46 63 48 48 22Q67 27 66 49C86 32 68 23 95 6Q88 27 102 37Q116 50 106 64Q121 58 122 42Q142 64 115 81M64 85Q51 72 67 59L68 70Q86 59 84 40C107 63 92 64 98 82M80 84L84 71',
       role: 'accent',
     },
     {
-      d: 'M54 98 L58 120 M70 101 L72 130 M88 100 L86 118 M104 98 L98 124 M72 142 Q80 145 88 142 M70 158 Q80 162 90 158',
+      d: 'M29 56Q21 49 25 40Q35 48 29 56ZM108 24Q104 15 112 10Q116 17 108 24Z',
       role: 'soft',
     },
     {
-      d: 'M62 108 Q66 112 63 117 M92 108 Q97 113 93 118 M58 174 H76',
+      d: 'M71 137L69 147L71 155L52 162L42 169L42 174Q78 184 118 174L118 169L108 161L89 155L91 147L89 137',
+    },
+    { d: 'M70 146Q79 150 90 146M71 155Q81 159 89 155M42 169Q78 177 118 169' },
+    {
+      d: 'M62 102Q55 115 67 122M76 104Q85 118 83 130M94 103C85 111 92 125 100 117Q104 109 98 105M98 110L96 114',
       role: 'soft',
     },
-    { d: 'M110 98 L106 114 M114 100 L111 112', role: 'ambient' },
-    shadow(80, 188, 48),
+    {
+      d: 'M41 96L47 106M50 101L57 117M55 101L58 109M56 166L65 163M103 166L108 167',
+      role: 'ambient',
+    },
+    shadow(80, 190, 49),
   ],
   // The Seeker in profile: the large curved nose, the cropped dark hair and
   // the heavy black brow, in tint, that Harry sees in chapter 65.
