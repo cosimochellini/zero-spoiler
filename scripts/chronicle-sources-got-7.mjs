@@ -341,7 +341,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     // The aftermath (#2775).
     '73:344': {
       source: EPISODE_73,
-      note: 'Show: the synopsis (GOT806), all three sections, with the Jon Snow page: the clash with Grey Worm over the prisoners and Davos stepping in, Tyrion’s case in the cell that Daenerys will not stop and that Jon must choose, the plea for mercy and the stabbing in the throne room, Drogon sparing him, Tyrion bringing word of the Night’s Watch, the farewell at the harbour, Ghost at Castle Black and the march north with Tormund and the free folk. His role and affiliation steps at 73 put him back in the Watch and beyond the Wall; his cards on Daenerys, Tyrion, Arya, Sansa and Tormund tell the same scenes. Chapter 344 only orders it.',
+      note: 'Show: the synopsis (GOT806), all three sections, with the Jon Snow page: the clash with Grey Worm over the prisoners and Davos stepping in, Tyrion’s case in the cell that Daenerys will not stop and that Jon must choose, the plea for mercy and the stabbing in the throne room, Drogon sparing him, the Unsullied taking him prisoner, Tyrion bringing word of the Night’s Watch, the farewell at the harbour, Ghost at Castle Black and the march north with Tormund and the free folk. His role and affiliation steps at 73 put him back in the Watch and beyond the Wall; his cards on Daenerys, Tyrion, Arya, Sansa and Tormund tell the same scenes. Chapter 344 only orders it.',
     },
   },
   // Dragonstone end.
@@ -677,7 +677,7 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     // The aftermath (#2775).
     '73:344': {
       source: EPISODE_73,
-      note: 'Show: the synopsis (GOT806), with the Bran Stark and Great Council in the Dragonpit pages: Bran among the Starks at the Dragonpit, Tyrion proposing the Three-Eyed Raven as king, his acceptance, the acclamation, the North’s independence granted at Sansa’s demand, Tyrion named Hand and Jon sent to the Watch; Jon’s apology at the harbour and Bran’s reply; the small council, his question about Drogon and his exit with Podrick to search for the dragon. His role step at 73 gives his royal style; his cards on Tyrion, Sansa and Jon agree. Chapter 344 only orders it.',
+      note: 'Show: the synopsis (GOT806), with the Bran Stark and Great Council in the Dragonpit pages: Bran among the Starks at the Dragonpit, Tyrion proposing the Three-Eyed Raven as king, his acceptance, the North’s independence granted at Sansa’s demand, then the acclamation, Tyrion named Hand and Jon sent to the Watch; Jon’s apology at the harbour and Bran’s reply; the small council, his question about Drogon and his exit with Podrick to search for the dragon. His role step at 73 gives his royal style; his cards on Tyrion, Sansa and Jon agree. Chapter 344 only orders it.',
     },
   },
   'petyr-baelish': {
