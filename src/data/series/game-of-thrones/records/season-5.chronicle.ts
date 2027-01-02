@@ -911,7 +911,7 @@ export const season5Chronicles = {
     ),
     // The war in the south (#2770).
     onScreen(
-      [63, 344],
+      [63, 344, 'eurons-gift'],
       { it: 'Un bacio nella cella', en: 'A kiss in the cell' },
       {
         it: 'Catturata in mare con la madre, [[ellaria-sand|Ellaria]], Tyene viene fatta sfilare da [[euron-greyjoy|Euron]] per Approdo del Re insieme a [[asha-greyjoy|Yara]], sotto il lancio di frutta marcia, e lasciata ai piedi di [[cersei-lannister|Cersei]], che Tyene fissa con aria di sfida. In una cella della Fortezza Rossa, Tyene ed Ellaria vengono imbavagliate e incatenate a pareti opposte. Cersei loda la bellezza di Tyene, le toglie il bavaglio e la bacia sulle labbra. Tyene chiama la madre prima che [[qyburn|Qyburn]] la imbavagli di nuovo. Il bacio portava il veleno con cui Ellaria ha ucciso [[myrcella-baratheon|Myrcella]]: Qyburn dice che Tyene morirà di certo, ma nessuno sa quando. Rimaste sole, madre e figlia cercano di raggiungersi, ma le catene le tengono separate.',

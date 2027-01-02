@@ -270,7 +270,7 @@ export const season3Chronicles = {
     ),
     // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
     onScreen(
-      [61, 344],
+      [61, 344, 'landing-on-dragonstone'],
       { it: 'Un passo indietro', en: 'Holding back' },
       {
         it: 'Missandei sbarca a Roccia del Drago con [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] e [[grey-worm|Verme Grigio]], sotto i tre draghi della regina. Daenerys si inginocchia a toccare la terra, e tutti salgono con gli Immacolati fino al castello vuoto. Nella sala del trono, quando Verme Grigio fa per mettersi accanto alla regina, Missandei lo trattiene, e aspettano mentre Daenerys guarda il trono da sola. Poi la regina passa davanti al trono ed entra nella sala della tavola dipinta.',
@@ -278,7 +278,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [62, 344],
+      [62, 344, 'before-casterly-rock'],
       { it: 'Prima di Castel Granito', en: 'Before Casterly Rock' },
       {
         it: 'Quando [[melisandre|Melisandre]] parla a [[daenerys-targaryen|Daenerys]] del principe promesso, Missandei spiega che in alto valyriano la parola vale tanto per un principe quanto per una principessa. Più tardi va a salutare [[grey-worm|Verme Grigio]] prima che parta per Castel Granito. Verme Grigio le racconta come i padroni di Astapor costringevano gli Immacolati ad affrontare le loro paure, e che non aveva paura di niente finché non l’ha conosciuta; lei è la sua debolezza. Missandei risponde che anche lei ha paura, e lo bacia. Si spoglia e comincia a spogliare anche lui; Verme Grigio esita, poi cede, e fanno l’amore.',
@@ -302,7 +302,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'past-eurons-fleet'],
       { it: 'Con il seguito della regina', en: 'With the queen’s court' },
       {
         it: 'Missandei arriva in nave ad Approdo del Re con [[tyrion-lannister|Tyrion]], [[varys|Varys]], [[jon-snow|Jon]] e [[davos-seaworth|Davos]], oltre la flotta di [[euron-greyjoy|Euron]], mentre [[grey-worm|Verme Grigio]] e gli Immacolati si schierano fuori dalle mura. Alla Fossa del Drago sta con il seguito di [[daenerys-targaryen|Daenerys]] mentre [[sandor-clegane|il Mastino]] mostra a [[cersei-lannister|Cersei]] un non morto. Cersei se ne va quando Jon dichiara di aver giurato fedeltà a Daenerys, poi torna dopo aver parlato con Tyrion, e promette di mandare a nord il suo esercito contro i morti.',
@@ -531,7 +531,7 @@ export const season3Chronicles = {
     ),
     // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
     onScreen(
-      [61, 344],
+      [61, 344, 'landing-on-dragonstone'],
       { it: 'Il castello vuoto', en: 'The empty castle' },
       {
         it: 'Verme Grigio sbarca a Roccia del Drago con [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] e [[missandei|Missandei]], e con altri Immacolati scorta la regina mentre sale al castello. Passano per porte senza guardie ed entrano in un cortile deserto. Nella sala del trono vuota Verme Grigio fa per mettersi accanto alla regina, ma Missandei lo trattiene. Aspettano mentre Daenerys osserva il trono dei Targaryen; poi la regina passa davanti al trono ed entra nella sala della tavola dipinta.',
@@ -539,7 +539,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [62, 344],
+      [62, 344, 'before-casterly-rock'],
       { it: 'La sua debolezza', en: 'His weakness' },
       {
         it: 'Prima che Verme Grigio salpi per Castel Granito, [[missandei|Missandei]] va a salutarlo. Verme Grigio le racconta che i padroni di Astapor costringevano gli Immacolati ad affrontare le loro paure peggiori, e che lui non è mai stato il più grosso, il più veloce o il più forte, ma non aveva paura di niente finché non ha conosciuto lei. Missandei è la sua debolezza, le dice. Lei risponde che anche lei ha paura, e lo bacia. Verme Grigio esita a spogliarsi davanti a lei, poi cede, e fanno l’amore.',
@@ -1035,7 +1035,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [63, 344],
+      [63, 344, 'wine-with-olenna'],
       { it: 'L’ultima coppa', en: 'The last cup' },
       {
         it: 'Da un balcone di Alto Giardino Olenna guarda arrivare l’esercito Lannister, guidato da [[jaime-lannister|Jaime]], [[randyll-tarly|Randyll Tarly]] e [[bronn|Bronn]]. I soldati dei Tyrell cadono in fretta. Jaime trova Olenna sola nello studio e le spiega che Castel Granito, svuotato e difeso da pochi uomini, era un’esca per gli Immacolati, e che la flotta di [[euron-greyjoy|Euron]] si occuperà delle loro navi. Olenna chiama [[cersei-lannister|Cersei]] un mostro e avverte Jaime che l’amore per la sorella lo rovinerà. Jaime dice di aver dissuaso Cersei da morti più crudeli, versa del veleno in una coppa di vino e promette a Olenna che non soffrirà. Olenna beve. Poi racconta a Jaime come [[joffrey-baratheon|Joffrey]] è morto soffocando, perché è stata Olenna ad avvelenarlo, e vuole che Jaime lo dica a Cersei.',
@@ -1308,7 +1308,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [63, 344],
+      [63, 344, 'eurons-gift'],
       { it: 'Catene in una cella', en: 'Chains in a cell' },
       {
         it: '[[euron-greyjoy|Euron]] fa sfilare Ellaria per Approdo del Re con [[tyene-sand|Tyene]] e [[asha-greyjoy|Yara]], sotto una pioggia di frutta marcia, e getta Ellaria e Tyene ai piedi di [[cersei-lannister|Cersei]]. Ellaria sputa davanti alla regina. In una cella della Fortezza Rossa, Ellaria e Tyene vengono imbavagliate e incatenate a due pareti opposte. Cersei tormenta Ellaria ricordandole come [[oberyn-martell|Oberyn]] è morto per mano di ser [[gregor-clegane|Gregor]], e l’assassinio di [[myrcella-baratheon|Myrcella]]. Poi Cersei bacia Tyene sulle labbra, con lo stesso veleno che Ellaria ha usato su Myrcella. [[qyburn|Qyburn]] conferma che Tyene morirà, anche se non si sa quando. Ellaria sarà tenuta in vita, nutrita a forza se serve, per vedere la figlia morire e disfarsi. Uscita Cersei, madre e figlia si tendono l’una verso l’altra, ma le catene sono troppo corte.',
@@ -1929,7 +1929,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [62, 344],
+      [62, 344, 'lords-of-the-reach'],
       { it: 'Una soluzione', en: 'A solution' },
       {
         it: 'Quando lord [[randyll-tarly|Randyll Tarly]] fa notare alla corte di [[cersei-lannister|Cersei]] che [[daenerys-targaryen|Daenerys]] ha tre draghi, Qyburn risponde che sta lavorando a una soluzione. Porta Cersei sotto la Fortezza Rossa, tra i teschi dei draghi dei Targaryen. Le spie di Qyburn riferiscono che a Meereen uno dei draghi di Daenerys è stato ferito da una lancia: i draghi non sono invincibili. Qyburn mostra a Cersei uno scorpione, un’arma che scaglia dardi da lontano, e glielo fa provare: il dardo trapassa il teschio di Balerion, il drago di Aegon il Conquistatore. Cersei ne è soddisfatta.',
@@ -1937,7 +1937,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [63, 344],
+      [63, 344, 'eurons-gift'],
       { it: 'Il nome del veleno', en: 'The poison’s name' },
       {
         it: 'Qyburn va con [[cersei-lannister|Cersei]] e ser [[gregor-clegane|Gregor]] nella cella dove sono incatenate [[ellaria-sand|Ellaria]] e [[tyene-sand|Tyene]]. Cersei bacia Tyene con il veleno che Ellaria ha usato su [[myrcella-baratheon|Myrcella]], e quando Cersei ne sbaglia il nome, Qyburn la corregge: è il lungo addio. Quanto tempo ci metta, spiega Qyburn a Cersei, dipende dalla costituzione della vittima: ore o giorni. Ma la morte della ragazza è certa. Cersei lascia in vita Ellaria perché guardi morire la figlia.',
@@ -1945,7 +1945,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'fight-to-the-end'],
       { it: 'Una notizia per la regina', en: 'News for the queen' },
       {
         it: 'Dopo che [[jaime-lannister|Jaime]] è tornato sconfitto e ha incontrato [[tyrion-lannister|Tyrion]] in segreto sotto la Fortezza Rossa, Qyburn va da [[cersei-lannister|Cersei]] nelle stanze della regina e le rivela che è incinta. Quando entra Jaime, Cersei congeda Qyburn. Rimasta sola con Jaime, Cersei gli rivela che è lui il padre.',
@@ -2423,7 +2423,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'a-wight-for-cersei'],
       { it: 'Le celle di ghiaccio', en: 'The ice cells' },
       {
         it: 'A Forte Orientale Tormund accoglie [[jon-snow|Jon]], [[jorah-mormont|Jorah]], [[gendry|Gendry]] e [[davos-seaworth|Davos]], e giudica un suicidio il loro piano di catturare un non morto da mostrare alle due regine. Tormund dice che non sono gli unici a essere arrivati, e porta Jon alle celle di ghiaccio, dove i bruti tengono [[sandor-clegane|Sandor]], [[beric-dondarrion|Beric]] e [[thoros-of-myr|Thoros]]. Sentito il nome di Jorah, Tormund ricorda che [[jeor-mormont|Jeor]], il padre di Jorah, dava la caccia al popolo libero; Jorah ribatte che i bruti facevano lo stesso con i Guardiani della notte. Alla fine Tormund parte oltre la Barriera con Jon, Jorah, Gendry e i tre prigionieri, mentre Davos resta a Forte Orientale.',
@@ -2439,7 +2439,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'on-the-walls-of-eastwatch'],
       { it: 'In cima alla Barriera', en: 'On top of the Wall' },
       {
         it: 'Tormund e [[beric-dondarrion|Beric]] ispezionano le difese in cima alla Barriera a Forte Orientale; Tormund ammette che all’altezza non si è ancora abituato. L’esercito dei morti esce dalla foresta e si ferma prima della Barriera, e Tormund è sollevato, perché i morti non hanno modo di superare la Barriera. Poi arriva il [[night-king|Re della Notte]] in groppa a [[viserion|Viserion]], ormai morto, e il fuoco azzurro del drago si abbatte sulla Barriera. Tormund urla a tutti di scappare, e con Beric vede l’estremità orientale della Barriera crollare in mare.',
