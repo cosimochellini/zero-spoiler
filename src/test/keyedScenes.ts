@@ -414,7 +414,6 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'two-losses-on-the-way-south': 'daenerys-targaryen drogon',
     'over-the-city-gate': 'cersei-lannister gregor-clegane qyburn',
     'riding-back-to-cersei': 'jaime-lannister brienne-of-tarth',
-    'a-plea-at-the-gate': 'tyrion-lannister varys',
     'the-bells-of-kings-landing': 'daenerys-targaryen drogon',
     'down-into-the-flames': 'sandor-clegane gregor-clegane',
     'chosen-at-the-dragonpit': 'bran-stark podrick-payne',
