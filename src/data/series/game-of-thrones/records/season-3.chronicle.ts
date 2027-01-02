@@ -335,6 +335,15 @@ export const season3Chronicles = {
         en: 'Missandei shelters in the crypts of Winterfell during the battle, with [[sansa-stark|Sansa]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] and the others who cannot fight. When Sansa tells Tyrion that Tyrion’s loyalty to [[daenerys-targaryen|Daenerys]] would stand between them, Missandei snaps back that without the queen they would all be dead already. When the [[night-king|Night King]] raises the dead, the corpses buried in the crypts break out of their tombs and attack the people hiding there. Missandei lives through the night.',
       },
     ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'In catene alla porta', en: 'In chains at the gate' },
+      {
+        it: 'Missandei è accanto a [[daenerys-targaryen|Daenerys]] al consiglio di guerra di Grande Inverno. Durante il viaggio verso Roccia del Drago tiene per mano [[grey-worm|Verme Grigio]] sul ponte. Quando le navi di [[euron-greyjoy|Euron]] uccidono [[rhaegal|Rhaegal]] e aprono il fuoco sulla flotta, Verme Grigio la manda verso una scialuppa, e i due si perdono nel caos. Euron la fa prigioniera, e ad Approdo del Re Missandei viene portata in catene davanti a [[cersei-lannister|Cersei]], che si fa beffe del titolo di Daenerys, Distruttrice di catene. A una porta della città Cersei tiene Missandei sulle mura accanto alla [[gregor-clegane|Montagna]] mentre [[tyrion-lannister|Tyrion]] implora dal basso, poi dice a Missandei di pronunciare le sue ultime parole. Missandei guarda Verme Grigio e la sua regina e grida “Dracarys”. A un cenno di Cersei la Montagna le taglia la testa, e Missandei muore.',
+        en: 'Missandei stands by [[daenerys-targaryen|Daenerys]] at the war council in Winterfell. On the voyage to Dragonstone she holds hands with [[grey-worm|Grey Worm]] on deck. When [[euron-greyjoy|Euron]]’s ships kill [[rhaegal|Rhaegal]] and open fire on the fleet, Grey Worm sends her to a skiff, and they lose each other in the chaos. Euron takes her captive, and in King’s Landing she is brought in chains before [[cersei-lannister|Cersei]], who mocks Daenerys’s title of breaker of chains. At a gate of the city Cersei keeps Missandei on the walls beside [[gregor-clegane|the Mountain]] while [[tyrion-lannister|Tyrion]] pleads below, then tells Missandei to say her last words. Missandei looks to Grey Worm and to her queen and cries “Dracarys”. At Cersei’s nod the Mountain cuts off her head, and Missandei dies.',
+      },
+    ),
   ],
   'kraznys-mo-nakloz': [
     inBooks(
@@ -577,6 +586,23 @@ export const season3Chronicles = {
       {
         it: 'Verme Grigio guida gli Immacolati al centro dello schieramento davanti a Grande Inverno. Quando i morti si abbattono su di loro, gli Immacolati tengono le formazioni più a lungo di tutti, e quando l’esercito ripiega, Verme Grigio ordina loro di coprire la ritirata. Rientrato il grosso dell’esercito, ordina di incendiare la trincea anche se la retroguardia è ancora fuori, e fa crollare il ponte, lasciando alcuni dei suoi uomini dall’altra parte. Quando le frecce infuocate falliscono, [[melisandre|Melisandre]] accende la trincea, e Verme Grigio si ritira oltre le porte con i superstiti. I morti soffocano le fiamme e irrompono nel castello, e Verme Grigio li combatte dentro le mura finché [[arya-stark|Arya]] non uccide il [[night-king|Re della Notte]].',
         en: 'Grey Worm leads the Unsullied in the centre of the line before Winterfell. When the dead crash into them, the Unsullied hold their formations longer than anyone, and as the army falls back, Grey Worm has them cover the retreat. With the last of the host inside, he orders the trench set alight though his rearguard is still out by it, and brings down the bridge, leaving some of his men on the far side. When the fire arrows fail, [[melisandre|Melisandre]] lights the trench, and Grey Worm withdraws behind the gates with the survivors. The dead smother the flames and break into the castle, and Grey Worm fights them inside the walls until [[arya-stark|Arya]] kills the [[night-king|Night King]].',
+      },
+    ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'La scialuppa', en: 'The skiff' },
+      {
+        it: 'Al consiglio di guerra Verme Grigio riferisce che circa metà degli Immacolati è caduta in battaglia. Durante la navigazione verso Roccia del Drago tiene per mano [[missandei|Missandei]] sul ponte. Quando le navi di [[euron-greyjoy|Euron]] aprono il fuoco sulla flotta, Verme Grigio la spinge verso una scialuppa, ma lo scontro li separa, e sulla riva di Roccia del Drago scopre che Missandei non è tra i superstiti. Alla tavola dipinta vuole assaltare subito Approdo del Re. A una porta della città guarda [[cersei-lannister|Cersei]] tenere Missandei sulle mura, e quando la [[gregor-clegane|Montagna]] la decapita a un cenno di Cersei, Verme Grigio distoglie lo sguardo.',
+        en: 'At the war council Grey Worm reports that about half the Unsullied fell in the battle. Sailing for Dragonstone, he holds [[missandei|Missandei]]’s hand on deck. When [[euron-greyjoy|Euron]]’s ships open fire on the fleet, he urges her into a skiff, but the fighting tears them apart, and on the shore of Dragonstone he finds that she is not among the survivors. At the painted table he wants to storm King’s Landing at once. At a gate of the city he watches [[cersei-lannister|Cersei]] hold Missandei on the walls, and when [[gregor-clegane|the Mountain]] beheads her at Cersei’s nod, Grey Worm turns his face away.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'Dopo la resa', en: 'After the surrender' },
+      {
+        it: 'A Roccia del Drago Verme Grigio e i suoi Immacolati vanno a prendere [[varys|Varys]] con le catene e lo portano sulla spiaggia, dove [[drogon|Drogon]] lo brucia per ordine di [[daenerys-targaryen|Daenerys]]. Daenerys ordina a Verme Grigio di preparare gli Immacolati all’attacco contro Approdo del Re. Quando Drogon sfonda una porta, Verme Grigio guida l’esercito oltre la breccia e fa strage della Compagnia Dorata, trafiggendo alla schiena il suo comandante in fuga. Nelle strade i soldati Lannister depongono le armi e le campane suonano. Ma Daenerys comincia a bruciare la città, e Verme Grigio scaglia la lancia contro il capitano Lannister che si è arreso, uccidendolo. L’esercito si avventa su soldati e cittadini, e Verme Grigio continua a uccidere, incurante di [[jon-snow|Jon]], che cerca di trattenere i propri uomini.',
+        en: 'On Dragonstone Grey Worm and his Unsullied come for [[varys|Varys]] with shackles and take him to the shore, where [[drogon|Drogon]] burns him at [[daenerys-targaryen|Daenerys]]’s command. Daenerys orders Grey Worm to ready the Unsullied for the attack on King’s Landing. When Drogon blasts a gate open, Grey Worm leads the army through and cuts down the Golden Company, spearing its fleeing captain in the back. In the streets the Lannister soldiers lay down their weapons and the bells ring. But Daenerys begins to burn the city, and Grey Worm hurls his spear into the Lannister captain, who has surrendered. The army falls on soldiers and townsfolk alike, and Grey Worm keeps killing, ignoring [[jon-snow|Jon]], who tries to hold his own men back.',
       },
     ),
     // The aftermath (#2775).
@@ -2444,6 +2470,15 @@ export const season3Chronicles = {
       {
         it: 'Tormund combatte per i vivi nella battaglia di Grande Inverno e aiuta a difendere il castello dall’esercito dei morti. Nel corso della notte i morti travolgono l’esercito fuori dalle mura, superano la trincea in fiamme e dilagano nel castello. Quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]], i non morti crollano all’istante e i vivi hanno vinto. Tormund è tra i sopravvissuti, ma molti sono caduti, tra cui [[jorah-mormont|Jorah]], [[lyanna-mormont|Lyanna Mormont]], [[beric-dondarrion|Beric]] e [[theon-greyjoy|Theon]].',
         en: 'Tormund fights for the living at the battle of Winterfell, helping to defend the castle against the army of the dead. Through the night the dead overrun the army outside the walls, cross the burning trench and swarm into the castle. When [[arya-stark|Arya]] kills the [[night-king|Night King]], the wights collapse at once and the living have won. Tormund is among the survivors, but many have fallen, among them [[jorah-mormont|Jorah]], [[lyanna-mormont|Lyanna Mormont]], [[beric-dondarrion|Beric]] and [[theon-greyjoy|Theon]].',
+      },
+    ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'Casa oltre la Barriera', en: 'Home beyond the Wall' },
+      {
+        it: 'Alla festa dopo la battaglia Tormund alza il corno in onore di [[daenerys-targaryen|Daenerys]], la Regina dei Draghi, poi elogia [[jon-snow|Jon]] davanti alla sala: Jon si è fatto amici i nemici, è morto per questo, è tornato, ed è andato in battaglia in groppa a un drago. Tormund corteggia [[brienne-of-tarth|Brienne]], ma lei lascia la sala e [[jaime-lannister|Jaime]] la segue. Abbattuto, Tormund beve accanto al [[sandor-clegane|Mastino]] finché alcune donne del Nord non portano via Tormund. Il giorno dopo Tormund dice a Jon che il popolo libero andrà al Castello Nero e, quando la neve si scioglierà, tornerà oltre la Barriera, a casa. Jon gli chiede di portare con sé [[ghost-direwolf|Spettro]], che al sud non ha posto. I due si abbracciano, e Tormund guarda Jon partire.',
+        en: 'At the feast after the battle Tormund raises his horn to [[daenerys-targaryen|Daenerys]] as the Dragon Queen, then praises [[jon-snow|Jon]] to the hall: Jon made friends of his enemies, died for it, came back, and rode a dragon into battle. Tormund courts [[brienne-of-tarth|Brienne]], but she leaves the hall and [[jaime-lannister|Jaime]] follows her. Downcast, Tormund drinks beside [[sandor-clegane|the Hound]] until some northern women lead Tormund away. The next day Tormund tells Jon that the free folk will go to Castle Black and, once the snows clear, back beyond the Wall, where they belong. Jon asks him to take [[ghost-direwolf|Ghost]], who has no place in the south. They embrace, and Tormund watches Jon ride out.',
       },
     ),
     // The aftermath (#2775).

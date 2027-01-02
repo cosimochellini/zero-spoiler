@@ -347,6 +347,23 @@ export const season2Chronicles = {
         en: 'Drogon carries [[daenerys-targaryen|Daenerys]] over the battle of Winterfell, and after the Dothraki charge is lost the two of them burn wights by the thousand. In the storm the [[night-king|Night King]] chases them on [[viserion|Viserion]], and Drogon escapes. Over the castle Drogon crashes down on Viserion from above, throwing the Night King to the ground, and bites into Viserion’s neck. At Daenerys’s command Drogon breathes fire on the Night King, who comes out of it unharmed, and Drogon dodges a spear of ice. He burns the wights around [[jon-snow|Jon]], but lingers on the ground too long: the dead swarm over him, and as Drogon takes off in pain, Daenerys falls. After the battle Drogon comes back and curls around Daenerys as she weeps over [[jorah-mormont|Jorah]].',
       },
     ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'Fuori tiro', en: 'Out of range' },
+      {
+        it: 'Drogon sorvola Grande Inverno con [[rhaegal|Rhaegal]], ancora ferito dalla battaglia. Portando [[daenerys-targaryen|Daenerys]] verso sud sopra la sua flotta, vola accanto a Rhaegal quando appare Roccia del Drago, finché i dardi degli scorpioni delle navi nascoste di [[euron-greyjoy|Euron]] non abbattono Rhaegal in mare. Daenerys lancia Drogon contro le navi, ma una pioggia di dardi costringe il drago a virare, e la flotta di Euron affonda quella di Daenerys. A una porta di Approdo del Re, dove sulle torri sono comparsi nuovi scorpioni, Drogon resta a terra dietro Daenerys, camminando avanti e indietro, mentre [[cersei-lannister|Cersei]] fa decapitare [[missandei|Missandei]] sulle mura.',
+        en: 'Drogon flies over Winterfell with [[rhaegal|Rhaegal]], who is still hurt from the battle. Carrying [[daenerys-targaryen|Daenerys]] south above her fleet, he flies beside Rhaegal as Dragonstone comes into view, until scorpion bolts from [[euron-greyjoy|Euron]]’s hidden ships bring Rhaegal down into the sea. Daenerys turns Drogon on the ships, but a hail of bolts forces them to veer away, and Euron’s fleet sinks hers. At a gate of King’s Landing, where new scorpions stand on the towers, Drogon stays back on the ground behind Daenerys, pacing, while [[cersei-lannister|Cersei]] has [[missandei|Missandei]] beheaded on the walls.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'Dal sole', en: 'Out of the sun' },
+      {
+        it: 'Sulla spiaggia di Roccia del Drago Drogon brucia [[varys|Varys]] per ordine di [[daenerys-targaryen|Daenerys]]. Sopra la Baia delle Acque Nere piomba sulla Flotta di Ferro con il sole alle spalle, troppo veloce per gli scorpioni, e dà fuoco alle navi; [[euron-greyjoy|Euron]] si salva gettandosi in mare. Drogon brucia gli scorpioni sulle mura di Approdo del Re e sfonda una porta, disperdendo la Compagnia Dorata, poi si posa sulle mura sopra i soldati Lannister, che gettano le armi. Le campane suonano la resa. Daenerys lo fa alzare di nuovo in volo, e Drogon brucia la città strada dopo strada, facendo esplodere l’altofuoco nascosto e squarciando la Fortezza Rossa, mentre soldati e popolani muoiono tra le fiamme.',
+        en: 'On the shore of Dragonstone Drogon burns [[varys|Varys]] at [[daenerys-targaryen|Daenerys]]’s command. Over Blackwater Bay he dives on the Iron Fleet with the sun behind him, too fast for the scorpions, and sets the ships ablaze; [[euron-greyjoy|Euron]] escapes into the sea. Drogon burns the scorpions on the walls of King’s Landing and blasts open a gate, scattering the Golden Company, then lands on the walls above the Lannister soldiers, who throw down their arms. The bells ring in surrender. Daenerys takes him up again, and Drogon burns the city street by street, setting off hidden wildfire and tearing into the Red Keep, while soldiers and common people die in the flames.',
+      },
+    ),
     // The aftermath (#2775).
     onScreen(
       [73, 344],
@@ -485,6 +502,15 @@ export const season2Chronicles = {
       {
         it: '[[jon-snow|Jon]] cavalca Rhaegal nella battaglia di Grande Inverno. In attesa lontano dal castello con [[drogon|Drogon]], Rhaegal segue Drogon quando [[daenerys-targaryen|Daenerys]] si alza in volo per bruciare i morti, e i due draghi incendiano i non morti finché una tormenta non li acceca e per poco non li fa scontrare. Sopra Grande Inverno Jon lancia Rhaegal contro il [[night-king|Re della Notte]], e Rhaegal si avvinghia in volo al morto [[viserion|Viserion]]. Viserion lacera il ventre di Rhaegal, e Rhaegal strappa a Viserion parte della mascella. Quando Drogon colpisce Viserion dall’alto, Rhaegal, gravemente ferito, precipita nella neve fuori dalle mura, e Jon viene sbalzato di sella.',
         en: '[[jon-snow|Jon]] rides Rhaegal in the battle of Winterfell. Waiting away from the castle with [[drogon|Drogon]], Rhaegal follows when [[daenerys-targaryen|Daenerys]] takes off to burn the dead, and the two dragons scorch the wights until a blizzard blinds them and nearly sends them into each other. Over Winterfell Jon turns Rhaegal on the [[night-king|Night King]], and Rhaegal grapples with the dead [[viserion|Viserion]] in the air. Viserion tears open Rhaegal’s belly, and Rhaegal bites away part of Viserion’s jaw. When Drogon strikes Viserion from above, the badly wounded Rhaegal comes down hard in the snow outside the walls, and Jon is thrown from his back.',
+      },
+    ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'I dardi di Roccia del Drago', en: 'Bolts off Dragonstone' },
+      {
+        it: 'Ancora convalescente per le ferite della battaglia, Rhaegal vola incerto sopra Grande Inverno accanto a [[drogon|Drogon]]. Quando [[daenerys-targaryen|Daenerys]] parte per Roccia del Drago, Rhaegal vola con lei e con Drogon sopra la flotta. Appena l’isola compare all’orizzonte, un enorme dardo di scorpione colpisce Rhaegal al petto, un secondo gli squarcia un’ala e un terzo gli trapassa la gola. I dardi vengono dalle navi di [[euron-greyjoy|Euron]], appostate al largo dell’isola. Rhaegal precipita in mare, affonda e annega.',
+        en: 'Still healing from the wounds of the battle, Rhaegal flies unsteadily over Winterfell beside [[drogon|Drogon]]. When [[daenerys-targaryen|Daenerys]] leaves for Dragonstone, he flies with her and Drogon above her fleet. As the island comes into view, a huge scorpion bolt strikes Rhaegal in the chest, a second tears through his wing and a third pierces his throat. The bolts come from [[euron-greyjoy|Euron]]’s ships, lying in wait off the island. Rhaegal falls into the sea, sinks and drowns.',
       },
     ),
   ],
@@ -1689,6 +1715,23 @@ export const season2Chronicles = {
         en: 'Davos commands a stretch of Winterfell’s walls. When [[melisandre|Melisandre]] rides in, he moves to kill her for [[shireen-baratheon|Shireen]], but lets her pass when she says she will be dead before dawn. As the army falls back, Davos gives the signal for the dragons to light the trench, but the storm hides it from [[daenerys-targaryen|Daenerys]]; the archers’ burning arrows die in the wind, and only Melisandre’s prayer sets the trench ablaze. On the ramparts he watches, astonished, as [[arya-stark|Arya]] cuts down wight after wight. Davos lives through the night. At dawn he follows Melisandre out of the gates, ready to kill her, and watches her take off her necklace, grow old and fall to dust in the snow.',
       },
     ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'Un brindisi al nuovo lord', en: 'A toast to the new lord' },
+      {
+        it: 'Alla festa dopo la battaglia, quando [[daenerys-targaryen|Daenerys]] fa di [[gendry|Gendry]] un Baratheon legittimo e il lord di Capo Tempesta, Davos, uomo delle terre della tempesta, è il primo a brindare a Gendry, e la sala lo segue. Racconta a [[tyrion-lannister|Tyrion]] che [[melisandre|Melisandre]] è morta prima che Davos potesse ucciderla, e si chiede perché la potenza che lei serviva abbia aiutato i vivi, solo per andarsene appena passato il pericolo. Al consiglio di guerra si stabilisce che Davos e [[jon-snow|Jon]] guideranno verso sud, lungo la Strada del Re, gli eserciti del Nord e gran parte delle truppe di terra della regina, mentre lei salperà per Roccia del Drago. Davos lascia Grande Inverno con Jon.',
+        en: 'At the feast after the battle, when [[daenerys-targaryen|Daenerys]] makes [[gendry|Gendry]] a lawful Baratheon and lord of Storm’s End, Davos, a man of the stormlands, is the first to drink to Gendry, and the hall follows. He tells [[tyrion-lannister|Tyrion]] how [[melisandre|Melisandre]] died before Davos could kill her, and wonders why the power she served helped the living only to leave once the danger was past. At the war council it is settled that Davos and [[jon-snow|Jon]] will lead the northern armies and most of the queen’s land forces south by the Kingsroad, while the queen sails for Dragonstone. Davos rides out of Winterfell with Jon.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      { it: 'Un favore per Tyrion', en: 'A favour for Tyrion' },
+      {
+        it: 'Davos sta preparando le truppe del Nord davanti ad Approdo del Re quando arrivano [[tyrion-lannister|Tyrion]] e [[jon-snow|Jon]], e Tyrion chiede a Davos, un vecchio contrabbandiere, di fargli passare di nascosto qualcosa; con l’aiuto di Davos una barca aspetterà [[jaime-lannister|Jaime]] e [[cersei-lannister|Cersei]]. Al mattino, dopo che [[daenerys-targaryen|Daenerys]] ha sfondato una porta con [[drogon|Drogon]], Davos segue Jon in città. I soldati Lannister si arrendono e le campane suonano, ma Daenerys dà fuoco alla città e l’esercito si scaglia su soldati e cittadini. Davos cerca di mettere in salvo la gente. Quando intorno a loro esplodono depositi di altofuoco, Jon ordina agli uomini del Nord di ripiegare, e con Davos porta in fretta la gente fuori dalla città.',
+        en: 'Davos is preparing the northern troops before King’s Landing when [[tyrion-lannister|Tyrion]] and [[jon-snow|Jon]] arrive, and Tyrion asks Davos, an old smuggler, to smuggle something for him; with Davos’s help a boat will wait for [[jaime-lannister|Jaime]] and [[cersei-lannister|Cersei]]. In the morning, after [[daenerys-targaryen|Daenerys]] breaks a gate with [[drogon|Drogon]], Davos follows Jon into the city. The Lannister soldiers surrender and the bells ring, but Daenerys sets the city ablaze and the army turns on soldiers and townsfolk. Davos tries to lead people to safety. When caches of wildfire explode around them, Jon orders the northerners back, and he and Davos hurry the people out of the city.',
+      },
+    ),
     // The aftermath (#2775).
     onScreen(
       [73, 344],
@@ -2422,6 +2465,15 @@ export const season2Chronicles = {
       {
         it: 'Brienne comanda il fianco sinistro fuori da Grande Inverno, con [[jaime-lannister|Jaime]], [[podrick-payne|Podrick]] e i cavalieri della Valle. Dopo che la carica dei dothraki si spegne nel buio, i morti si abbattono sulle sue file, e nel primo assalto Jaime la salva. Sopraffatti, i vivi ripiegano dietro le mura, e Brienne continua a combattere per tenere i non morti lontani dagli spalti. Quando Jaime sta per essere sommerso da una dozzina di loro, Brienne si apre la strada fino a lui con la sua spada d’acciaio di Valyria e lo salva. Sta ancora combattendo quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]] e i morti crollano.',
         en: 'Brienne commands the left flank outside Winterfell, with [[jaime-lannister|Jaime]], [[podrick-payne|Podrick]] and the knights of the Vale. After the Dothraki charge dies in the dark, the dead fall on her lines, and in the first onslaught Jaime saves her. Overwhelmed, the living fall back behind the walls, and Brienne fights on to keep the wights off the battlements. When Jaime is nearly buried under a dozen of them, Brienne cuts her way to him with her Valyrian steel sword and saves him. She is still fighting when [[arya-stark|Arya]] kills the [[night-king|Night King]] and the dead fall.',
+      },
+    ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'Lasciata a Grande Inverno', en: 'Left behind at Winterfell' },
+      {
+        it: 'Alla festa Brienne partecipa al gioco alcolico di [[tyrion-lannister|Tyrion]] con [[jaime-lannister|Jaime]] e [[podrick-payne|Podrick]], e respinge le avances di [[tormund|Tormund]]. Quando Tyrion indovina che Brienne è vergine, lei si alza dal tavolo; Jaime la segue nella sua stanza, e passano la notte insieme, la prima per Brienne. Brienne intende restare a Grande Inverno per proteggere [[sansa-stark|Sansa]] e [[arya-stark|Arya]], e Jaime resterà con lei. Poi un corvo di [[varys|Varys]] porta la notizia dell’agguato al largo di Roccia del Drago. Quella notte Brienne si sveglia sola e corre fuori, dove trova Jaime che sella un cavallo per tornare da [[cersei-lannister|Cersei]]. Lo supplica di restare, dicendogli che è un uomo buono, ma Jaime parte, e Brienne resta in lacrime.',
+        en: 'At the feast Brienne joins [[tyrion-lannister|Tyrion]]’s drinking game with [[jaime-lannister|Jaime]] and [[podrick-payne|Podrick]], and turns away [[tormund|Tormund]]’s advances. When Tyrion guesses that she is a virgin, she leaves the table; Jaime follows her to her room, and they sleep together, her first time. Brienne means to stay at Winterfell to protect [[sansa-stark|Sansa]] and [[arya-stark|Arya]], and Jaime is to stay with her. Then a raven from [[varys|Varys]] brings word of the ambush off Dragonstone. That night Brienne wakes alone and runs out to find Jaime saddling a horse to ride back to [[cersei-lannister|Cersei]]. She begs him to stay, telling him he is a good man, but Jaime rides away, and Brienne is left weeping.',
       },
     ),
     // The aftermath (#2775).
@@ -5160,6 +5212,15 @@ export const season2Chronicles = {
       {
         it: 'Gilly e il suo bambino si rifugiano nelle cripte di Grande Inverno con gli altri che non possono combattere, mentre sopra di loro infuria la battaglia. Quando il [[night-king|Re della Notte]] risveglia i caduti, il suo potere arriva anche nelle cripte: gli Stark morti escono dalle tombe e si avventano su chi vi ha trovato riparo. Gilly fugge nel buio con gli altri per sottrarsi ai cadaveri risvegliati. Quando [[arya-stark|Arya]] uccide il Re della Notte, i morti crollano, e Gilly e il bambino risalgono vivi dalle cripte.',
         en: 'Gilly and her young son shelter in Winterfell’s crypts with the others who cannot fight, while the battle goes on above them. When the [[night-king|Night King]] raises the fallen, his power reaches the crypts too: the dead Starks in their tombs break free and fall on the people sheltering there. Gilly flees with the others through the dark from the risen corpses. When [[arya-stark|Arya]] kills the Night King, the dead collapse, and Gilly and her son come up out of the crypts alive.',
+      },
+    ),
+    // The road south (#2774).
+    onScreen(
+      [71, 344],
+      { it: 'La notizia di Gilly', en: 'Gilly’s news' },
+      {
+        it: 'Dopo la battaglia Gilly è nel cortile di Grande Inverno con [[samwell-tarly|Sam]] quando [[jon-snow|Jon]] si prepara a marciare verso sud con l’esercito. Abbraccia Jon per salutarlo, e Jon si accorge che Gilly è di nuovo incinta, questa volta di Sam. Gilly gli dice che, se sarà un maschio, spera di chiamarlo Jon; Jon risponde che spera in una femmina. Gilly guarda con Sam, [[tormund|Tormund]] e [[ghost-direwolf|Spettro]] Jon che esce dalle porte a cavallo.',
+        en: 'After the battle Gilly is in Winterfell’s courtyard with [[samwell-tarly|Sam]] when [[jon-snow|Jon]] makes ready to march south with the army. She hugs Jon goodbye, and he realises that she is with child again, this time by Sam. Gilly tells him that if the baby is a boy, she hopes to name him Jon; Jon answers that he hopes for a girl. Gilly watches with Sam, [[tormund|Tormund]] and [[ghost-direwolf|Ghost]] as Jon rides out of the gates.',
       },
     ),
   ],

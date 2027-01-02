@@ -102,6 +102,43 @@ const STORIES: ShowRow[] = [
   { episode: 70, id: 'varys', title: 'Children in the dark' },
   { episode: 70, id: 'viserion', title: 'Ridden against Winterfell' },
   // The Long Night end.
+  // The road south and the fall (#2774): episodes 71 and 72.
+  { id: 'bran-stark', episode: 71, title: 'What Bran tells his sisters' },
+  { id: 'brienne-of-tarth', episode: 71, title: 'Left behind at Winterfell' },
+  {
+    id: 'daenerys-targaryen',
+    episode: 71,
+    title: 'Two losses on the way south',
+  },
+  { id: 'davos-seaworth', episode: 71, title: 'A toast to the new lord' },
+  { id: 'drogon', episode: 71, title: 'Out of range' },
+  { id: 'gendry', episode: 71, title: 'Lord of Storm’s End' },
+  { id: 'ghost-direwolf', episode: 71, title: 'North with Tormund' },
+  { id: 'gilly', episode: 71, title: 'Gilly’s news' },
+  { id: 'grey-worm', episode: 71, title: 'The skiff' },
+  { id: 'jaime-lannister', episode: 71, title: 'Riding back to Cersei' },
+  { id: 'jon-snow', episode: 71, title: 'The secret in the godswood' },
+  { id: 'missandei', episode: 71, title: 'In chains at the gate' },
+  { id: 'podrick-payne', episode: 71, title: 'A game at the feast' },
+  { id: 'rhaegal', episode: 71, title: 'Bolts off Dragonstone' },
+  { id: 'samwell-tarly', episode: 71, title: 'A child on the way' },
+  { id: 'sansa-stark', episode: 71, title: 'Words on the walls' },
+  { id: 'tormund', episode: 71, title: 'Home beyond the Wall' },
+  { id: 'tyrion-lannister', episode: 71, title: 'A plea at the gate' },
+  { id: 'varys', episode: 71, title: 'Doubts about the queen' },
+  {
+    id: 'daenerys-targaryen',
+    episode: 72,
+    title: 'The bells of King’s Landing',
+  },
+  { id: 'davos-seaworth', episode: 72, title: 'A favour for Tyrion' },
+  { id: 'drogon', episode: 72, title: 'Out of the sun' },
+  { id: 'grey-worm', episode: 72, title: 'After the surrender' },
+  { id: 'jaime-lannister', episode: 72, title: 'The way to the boat' },
+  { id: 'jon-snow', episode: 72, title: 'Calling off the northerners' },
+  { id: 'tyrion-lannister', episode: 72, title: 'A key for Jaime' },
+  { id: 'varys', episode: 72, title: 'Fire on the shore' },
+  // The road south end.
   // King's Landing (#2773): Cersei's court, Bronn, Yara at 68, and Arya and the
   // Hound at 71 and 72, each in the module that first filed them.
   { id: 'cersei-lannister', episode: 68, title: 'No elephants' },
