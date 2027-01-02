@@ -17,6 +17,21 @@ export const philosophersStoneOmitted: Pick<
   'dossiers' | 'entries'
 > = {
   entries: [
+    // Books: the first Sorting; Harry meets him again at 139. Films: in the cast of the sixth. Show: no naming found in episodes 1 and 2.
+    {
+      id: 'blaise-zabini',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 7,
+      revealedAtFilm: 6,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Blaise Zabini', it: 'Blaise Zabini' },
+      summary: {
+        en: 'A Slytherin student in the same year as Harry.',
+        it: 'Uno studente di Serpeverde dello stesso anno di Harry.',
+      },
+      visual: { art: 'blaise-zabini', tint: 'teal' },
+    },
     // Books: Harry’s life with the Dursleys in the first one. Films: the first one. Show: the wiki lists it in episodes 1 and 2.
     {
       id: 'little-whinging',
@@ -299,6 +314,31 @@ export const philosophersStoneOmitted: Pick<
     },
   ],
   dossiers: {
+    'blaise-zabini': {
+      role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 7,
+          film: 6,
+          value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 139,
+          film: 6,
+          value: {
+            en: 'Slytherin, and the Slug Club',
+            it: 'Serpeverde e Lumaclub',
+          },
+        },
+      ],
+      log: {
+        en: 'He is in the same house as Draco Malfoy.',
+        it: 'È nella stessa casa di Draco Malfoy.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 7, film: 6, value: 'alive' }],
+    },
     'piers-polkiss': {
       chronicle: orderOfThePhoenixChronicles['piers-polkiss'],
       relationships: phoenixOrderRelationships['piers-polkiss'],

@@ -5614,5 +5614,220 @@
       "Book: whether he is still alive is not said.",
       "Italian: the nickname in the Italian book; the texts keep the English one."
     ]
+  },
+  "gwenog-jones": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Gwenog_Jones",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether chapter 136 says that she is the captain, or only chapter 146."
+    ]
+  },
+  "blaise-zabini": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Blaise_Zabini",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Philosopher's_Stone",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: whether anyone says his name; the Sorting scene is the book’s."
+    ]
+  },
+  "marcus-belby": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Marcus_Belby",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: the lunch on the train is the book’s."
+    ]
+  },
+  "demelza-robins": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Demelza_Robins",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether a character says her name at 143, or only the narration."
+    ]
+  },
+  "jimmy-peakes": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Jimmy_Peakes",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether a character says his name at 143, or only the narration."
+    ]
+  },
+  "ritchie-coote": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Ritchie_Coote",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether a character says his name at 143, or only the narration."
+    ]
+  },
+  "melinda-bobbin": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Melinda_Bobbin",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "House: not told in the book."
+    ]
+  },
+  "slughorns-office": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Horace_Slughorn's_second_office",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_principe_mezzosangue"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "A plain description; the book’s narration calls it Slughorn’s office."
+    ]
+  },
+  "leanne": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Leanne",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "House: only the film shows one, Hufflepuff, so the page gives none.",
+      "Film: whether anyone says her name."
+    ]
+  },
+  "vaisey": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Vaisey",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: who says his name at 146."
+    ]
+  },
+  "urquhart": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Urquhart",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Not Urquhart Rackharrow, who has his own record.",
+      "Book: whether a character says his name at 146, or only the narration."
+    ]
+  },
+  "harper": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Harper",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether it tells his year; the library gives no source for it."
+    ]
+  },
+  "eldred-worple": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Eldred_Worple",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Film: that he writes, and what he offers Harry, are the book’s."
+    ]
+  },
+  "sanguini": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Sanguini",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Status: the book does not say whether a vampire counts as alive.",
+      "Film: whether the closing credits name him."
+    ]
+  },
+  "fergus": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Fergus",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "galatea-merrythought": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Galatea_Merrythought",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_principe_mezzosangue"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Italian: the surname is the Italian wiki’s; the dub’s word was not heard."
+    ]
+  },
+  "cadwallader": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Cadwallader",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "montgomery-sisters": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Montgomery_sisters",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_principe_mezzosangue"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "House and first names: not told in the book.",
+      "Italian: a plain translation, with no Italian page."
+    ]
+  },
+  "bertram-aubrey": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Bertram_Aubrey",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "House: not told in the book."
+    ]
   }
 }
