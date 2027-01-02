@@ -7,6 +7,17 @@ import {
 } from '~/data/art/stroke'
 import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 
+const KASTRO_HAIR: Stroke[] = [
+  {
+    d: 'M22 48 Q18 -23 36 -39 Q54 -67 93 -58 Q143 -54 134 -5 L120 -17 L127 44 L109 26 L102 -12 L96 -35 L86 -36 L84 -20 L79 -34 L71 -34 L60 -7 L55 -15 L53 31 L44 18 L39 1 Z',
+  },
+  { d: 'M55 -7 Q76 44 102 -8 M67 12 V32 M92 12 V32' },
+  {
+    d: 'M34 14 Q27 -35 65 -46 M48 -9 Q48 -42 81 -52 M102 -43 L113 -7 M114 -35 L126 -9',
+    role: 'soft',
+  },
+]
+
 /** The outline of Kastro's cloak, in tint. */
 const KASTRO_CLOAK_EDGE: Stroke = {
   d: 'M64 32 C46 36 30 44 24 58 L12 166 C30 172 48 172 60 166 L62 40 M96 32 C114 36 130 44 136 58 L148 166 C130 172 112 172 100 166 L98 40',
@@ -343,10 +354,19 @@ export const HEAVENS_ARENA_DRAWINGS = {
   // he is named, chapter 52.
   'kastro': [
     ...moved(
-      [KASTRO_DOUBLE],
-      'translate(46 76) scale(0.6) translate(-80 -100)',
+      [
+        KASTRO_DOUBLE,
+        ...KASTRO_HAIR.map((stroke): Stroke => ({
+          ...stroke,
+          role: 'ambient',
+        })),
+      ],
+      'translate(46 90) scale(0.53) translate(-80 -100)',
     ),
-    ...moved(KASTRO, 'translate(110 84) scale(0.62) translate(-80 -100)'),
+    ...moved(
+      [...KASTRO, ...KASTRO_HAIR],
+      'translate(110 95) scale(0.56) translate(-80 -100)',
+    ),
     ...moved(
       softened(TIGER_BITE_HANDS),
       'translate(58 156) scale(0.44) translate(-70 -118)',

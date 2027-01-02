@@ -64,6 +64,17 @@ const BENJAMIN_JACKET: Stroke[] = [
  * her back, the side turned away hatched, her shoulders beneath.
  */
 const CAMILLA_UPDO: Stroke[] = [
+  {
+    d: 'M55 60 C28 55 18 86 31 104 S41 129 25 129 Q39 143 50 126 C57 109 22 89 51 77 M102 59 C137 53 141 87 127 103 S116 129 134 126 Q120 143 108 126 C96 106 135 90 107 75',
+  },
+  {
+    d: 'M51 97 C65 126 36 144 47 171 Q32 159 43 140 M108 96 C96 124 126 147 111 171 Q129 163 115 138',
+  },
+  {
+    d: 'M43 69 Q20 84 41 106 Q50 116 43 124 M114 67 Q139 84 117 105 Q108 116 116 123 M67 40 Q49 42 65 54 M99 39 Q106 49 96 54',
+    role: 'soft',
+  },
+
   { d: 'M50 106 C44 76 54 54 76 50 C98 48 112 68 108 102' },
   { d: 'M56 62 C46 44 58 30 74 34 C84 26 100 30 104 44 C110 52 106 60 100 62' },
   {
@@ -505,6 +516,23 @@ const BEYOND: Stroke[] = [
  * Izunavi from the collar down in 3/4, tall and broad: the shoulders and
  * arms, the hem, the legs beneath, the far side hatched.
  */
+const IZUNAVI_HEAD: Stroke[] = [
+  {
+    d: 'M42 84 L49 62 L37 66 L45 45 L37 48 L47 27 L40 24 L64 17 L59 9 L80 14 L93 6 L94 13 L119 15 L114 20 L131 41 L122 39 L127 62 L119 58 L123 81 L110 73 L107 40 L95 31 L85 39 L86 30 L72 37 L73 30 L60 42 L56 75 Z',
+  },
+  {
+    d: 'M56 59 L65 68 L68 64 L77 72 L84 69 L94 72 L103 62 L104 69 L110 59 L104 80 L94 85 L92 90 L85 87 L78 92 L73 86 L64 85 Z',
+  },
+  {
+    d: 'M66 58 l2 4 M72 61 l2 5 M80 63 l1 4 M89 63 l-2 4 M95 60 l-2 5 M101 57 l-2 4',
+    role: 'soft',
+  },
+  {
+    d: 'M45 51 l12 -11 M49 55 l7 -6 M49 38 l20 -16 M68 29 l12 -10 M81 27 l14 -11 M94 24 l9 -7 M111 36 l6 -5 M113 46 l6 -5 M113 54 l6 -5 M70 77 l5 -4 M77 81 l8 -6 M87 83 l10 -9',
+    role: 'ambient',
+  },
+]
+
 const IZUNAVI_FIGURE: Stroke[] = [
   {
     d: 'M74 42 C52 46 36 54 30 70 C24 96 20 124 20 150 M104 40 C118 44 128 52 132 66 C136 92 138 120 138 146',
@@ -520,13 +548,19 @@ const IZUNAVI_FIGURE: Stroke[] = [
  * jacket's collar and open front in tint, the undershirt's neck.
  */
 const IZUNAVI_JACKET: Stroke[] = [
-  ...IZUNAVI_FIGURE,
-  {
-    d: 'M74 42 L64 66 L80 84 L76 150 M104 40 L112 62 L98 84 L104 150',
-    role: 'accent',
-  },
-  { d: 'M78 44 Q90 54 100 44', role: 'soft' },
-  { d: 'M126 84 l6 -4 M128 102 l6 -4 M128 120 l6 -4', role: 'ambient' },
+  ...IZUNAVI_HEAD,
+  ...moved(
+    [
+      ...IZUNAVI_FIGURE,
+      {
+        d: 'M74 42 L64 66 L80 84 L76 150 M104 40 L112 62 L98 84 L104 150',
+        role: 'accent',
+      },
+      { d: 'M78 44 Q90 54 100 44', role: 'soft' },
+      { d: 'M126 84 l6 -4 M128 102 l6 -4 M128 120 l6 -4', role: 'ambient' },
+    ],
+    'translate(0 53) scale(0.93 0.72)',
+  ),
 ]
 
 /**
@@ -535,29 +569,47 @@ const IZUNAVI_JACKET: Stroke[] = [
  * the suit hatched dark.
  */
 const IZUNAVI_SUIT: Stroke[] = [
-  ...IZUNAVI_FIGURE,
-  {
-    d: 'M74 42 L60 100 L74 106 L88 150 L100 104 L112 98 L104 40',
-    role: 'soft',
-  },
-  { d: 'M74 42 L80 62 L88 54 L96 62 L104 40', role: 'soft' },
-  {
-    d: 'M84 56 H94 L92 68 H86 Z M86 68 L82 128 L89 138 L96 128 L92 68',
-    role: 'accent',
-  },
-  {
-    d: 'M42 90 l10 -6 M40 110 l12 -7 M40 130 l12 -7 M114 92 l10 -6 M116 112 l10 -6 M116 132 l10 -6 M104 120 l6 -4 M70 124 l-6 -4',
-    role: 'ambient',
-  },
+  ...IZUNAVI_HEAD,
+  ...moved(
+    [
+      ...IZUNAVI_FIGURE,
+      {
+        d: 'M74 42 L60 100 L74 106 L88 150 L100 104 L112 98 L104 40',
+        role: 'soft',
+      },
+      { d: 'M74 42 L80 62 L88 54 L96 62 L104 40', role: 'soft' },
+      {
+        d: 'M84 56 H94 L92 68 H86 Z M86 68 L82 128 L89 138 L96 128 L92 68',
+        role: 'accent',
+      },
+      {
+        d: 'M42 90 l10 -6 M40 110 l12 -7 M40 130 l12 -7 M114 92 l10 -6 M116 112 l10 -6 M116 132 l10 -6 M104 120 l6 -4 M70 124 l-6 -4',
+        role: 'ambient',
+      },
+    ],
+    'translate(0 53) scale(0.93 0.72)',
+  ),
 ]
 
 /**
- * Nasubi's head from behind, shaped like an eggplant, narrow at the crown
- * and heavy at the jowls, the top knot in tint, the fold of his thick neck
- * and the collar of his robe, the far side hatched. His eyes, brows and
- * moustache are on his face, so they are not drawn.
+ * Nasubi's head with its narrow crown, broad jowls and upturned moustache.
  */
 const NASUBI_HEAD: Stroke[] = [
+  {
+    d: 'M81 86 C63 70 42 110 24 83 C23 107 52 114 82 92 C112 114 140 107 138 83 C120 110 101 70 81 86 Z',
+  },
+  {
+    d: 'M41 101 Q56 106 76 89 M90 89 Q112 106 125 101 M49 63 Q58 49 69 47 M96 47 Q106 50 113 64',
+    role: 'soft',
+  },
+  {
+    d: 'M32 107 l5 7 -5 7 -5 -7 Z M132 107 l5 7 -5 7 -5 -7 Z M81 149 L94 163 L81 181 L68 163 Z M46 141 L61 184 M116 141 L101 184',
+  },
+  {
+    d: 'M81 156 l6 7 -6 9 -6 -9 Z M22 164 L40 149 L49 184 M140 164 L122 149 L113 184',
+    role: 'soft',
+  },
+
   {
     d: 'M50 124 C36 104 40 76 54 60 C60 46 68 36 82 36 C96 36 104 46 110 60 C124 76 128 104 114 126',
   },
@@ -868,7 +920,7 @@ export const KAKIN_PHASE_1_DRAWINGS = {
     shadow(76, 166, 52),
   ],
 
-  // The King's head from behind, his top knot in tint, over the collar of
+  // The King's head, his top knot in tint, over the collar of
   // his robe: the King who announces the voyage in a video, chapter 340.
   'nasubi-hui-guo-rou': NASUBI_HEAD,
 

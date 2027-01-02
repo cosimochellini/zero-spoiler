@@ -474,15 +474,17 @@ export const KAKIN_PHASE_5_DRAWINGS = {
   // make-up round his eyes is on his face, which is not drawn.
   'hinrigh': [
     {
-      d: 'M58 62 C58 46 68 38 80 38 C92 38 102 46 102 62 C104 82 98 98 80 100 C62 98 56 82 58 62 Z',
-    },
-    {
-      d: 'M58 54 C52 70 56 82 50 96 C46 108 54 118 48 130 M102 54 C108 70 104 82 110 96 C114 108 106 118 112 130 M58 54 C60 38 100 36 102 54',
+      d: 'M80 14 C41 6 36 37 37 58 C36 80 13 83 28 111 Q34 122 24 132 Q49 130 44 103 Q38 91 55 69 M80 14 C106 5 130 34 121 60 C118 82 144 88 132 110 Q127 119 137 132 Q111 130 116 105 Q122 93 105 69',
       role: 'accent',
     },
-    { d: 'M100 52 C90 48 74 48 64 54 C58 58 60 64 66 62', role: 'soft' },
     {
-      d: 'M54 70 C52 84 56 96 54 110 M106 70 C108 84 104 96 106 110',
+      d: 'M55 69 L55 49 Q69 29 94 43 Q106 48 105 69 L102 84 L89 99 L72 99 L58 84 Z',
+    },
+    {
+      d: 'M102 39 C82 19 51 31 60 59 Q68 72 76 57 Q63 62 70 47 M52 83 Q39 95 54 115 M108 83 Q121 95 106 115',
+    },
+    {
+      d: 'M44 76 Q31 88 35 104 M114 70 Q112 24 91 24 M120 84 Q130 94 123 113 M47 56 Q41 30 71 21',
       role: 'soft',
     },
     { d: 'M70 98 V116 M90 98 V116' },
@@ -569,24 +571,29 @@ export const KAKIN_PHASE_5_DRAWINGS = {
     ...TURNED_BODY,
   ],
 
-  // Bill's messy fair hair from behind and a little to his left, pointing
-  // upward, its outline in tint, over the collar of his black suit: the
+  // Bill's messy fair hair spiking above the black suit of the
   // Hunter guarding Woble who explains parasitic Nen to Kurapika, chapter
   // 360. The lean of the tufts is a convention.
   'bill': [
-    { d: TURNED_SKULL },
     {
-      d: 'M51 80 C44 66 40 52 44 40 C48 48 52 50 56 48 C52 36 54 24 62 14 C62 26 66 32 72 34 C72 22 78 14 88 8 C84 20 86 28 92 32 C98 24 106 22 114 22 C106 30 104 38 106 44 C112 44 116 46 120 50 C112 54 108 58 106 64',
+      d: 'M44 70 L35 35 L45 44 L43 20 L56 34 L59 13 L70 26 L82 5 L86 25 L105 11 L101 32 L119 23 L113 46 L125 37 L114 74 L105 58 L99 49 L86 54 L82 47 L68 55 L62 49 L53 55 Z',
       role: 'accent',
     },
     {
-      d: 'M56 64 C56 56 60 48 66 42 M68 58 C70 48 76 38 84 30 M82 56 C86 48 92 42 100 38 M94 62 C100 56 106 54 112 52',
+      d: 'M46 69 Q30 59 42 86 L49 89 L64 110 L94 110 L111 90 Q130 65 113 72 M53 96 L54 117 L22 133 Q11 140 7 180 M105 96 L106 117 L138 133 Q149 140 153 180',
+    },
+    {
+      d: 'M54 111 L80 132 L106 111 M51 118 L62 148 L80 132 L98 148 L109 118 M68 143 L74 151 L68 181 M92 143 L86 151 L92 181 M74 151 H86 M41 124 L28 149 L43 152 L38 162 L53 183 M118 124 L132 149 L117 152 L122 162 L107 183',
+    },
+    {
+      d: 'M49 53 L49 42 M62 43 L59 33 M74 45 L80 27 M89 43 L99 31 M104 44 L110 38 M58 94 L66 104 M96 98 L91 104',
       role: 'soft',
     },
-    { d: TURNED_EAR },
-    { d: 'M104 76 l5 -4 M106 90 l5 -4', role: 'ambient' },
-    { d: TURNED_COLLAR, role: 'soft' },
-    ...TURNED_BODY,
+    {
+      d: 'M16 156 l12 -9 M14 165 l15 -10 M14 173 l19 -13 M24 176 l10 -7 M130 162 l10 -7 M130 172 l15 -10',
+      role: 'ambient',
+    },
+    shadow(80, 190, 61),
   ],
 
   // Shimanu's oval head from behind and a little to her left, her long hair

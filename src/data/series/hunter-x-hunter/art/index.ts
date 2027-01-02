@@ -1065,18 +1065,35 @@ export const DRAWINGS = {
   // them, in episode 6 and chapter 12. No face, no sushi (the 2011 anime
   // drops the sushi test).
   'menchi': [
-    ...moved(
-      MENCHI_KNIFE.map((stroke, index) =>
-        index === 2 ? { ...stroke, role: 'accent' as const } : stroke,
-      ),
-      'translate(76 52) rotate(-24)',
-    ),
-    ...moved(MENCHI_KNIFE, 'translate(50 118) rotate(-150) scale(0.85)'),
-    ...moved(MENCHI_KNIFE, 'translate(118 116) rotate(70) scale(0.85)'),
+    // Five wrapped tufts and a broad headband.
     {
-      d: 'M30 46 A54 54 0 0 1 128 30 M140 70 A54 54 0 0 1 132 150 M28 142 A54 54 0 0 1 20 84',
-      role: 'ambient',
+      d: 'M43 69 Q36 30 76 26 Q122 25 116 73 L108 62 L105 91 L99 50 L89 42 L91 65 L80 45 H66 L57 48 L53 90 L48 62 Z M56 68 Q80 107 102 68',
     },
+    {
+      d: 'M68 29 L62 8 L78 5 L81 26 M45 49 L16 32 L25 21 L53 41 M105 36 L134 14 L142 26 L113 48 M44 67 L13 79 L19 90 L46 76 M117 64 L148 68 L146 80 L113 74',
+    },
+    { d: 'M67 39 H82 M66 45 L68 30 M87 31 L90 45' },
+    {
+      d: 'M65 16 L78 9 M68 24 L80 16 M27 38 L34 28 M35 43 L42 33 M116 29 L124 39 M125 22 L134 32 M23 75 L29 86 M34 71 L40 82 M126 66 L123 75 M137 67 L133 77 M53 47 L59 36 M96 35 L111 54',
+      role: 'soft',
+    },
+    ...moved(
+      [
+        ...moved(
+          MENCHI_KNIFE.map((stroke, index) =>
+            index === 2 ? { ...stroke, role: 'accent' as const } : stroke,
+          ),
+          'translate(76 52) rotate(-24)',
+        ),
+        ...moved(MENCHI_KNIFE, 'translate(50 118) rotate(-150) scale(0.85)'),
+        ...moved(MENCHI_KNIFE, 'translate(118 116) rotate(70) scale(0.85)'),
+        {
+          d: 'M30 46 A54 54 0 0 1 128 30 M140 70 A54 54 0 0 1 132 150 M28 142 A54 54 0 0 1 20 84',
+          role: 'ambient',
+        },
+      ],
+      'translate(31 75) scale(0.61)',
+    ),
     shadow(80, 182, 46),
   ],
 
