@@ -94,6 +94,7 @@ const SCENES = new Map<
   [235, [chapter, ['brienne-of-tarth', 'podrick-payne']]],
   [52, [episode, ['arya-stark', 'jaqen-hghar']]],
   [290, [chapter, ['tyrion-lannister', 'griff']]],
+  [63, [episode, ['jon-snow', 'davos-seaworth']]],
 ])
 
 /** The unit and the two tellers of the merged scene tested at a count. */
@@ -484,6 +485,20 @@ describe('an arc page’s stories', () => {
       shown: 'Nebbia sul fiume',
       other: 'Uomini di pietra nella nebbia',
     },
+    {
+      locale: 'en',
+      season: 'season-7',
+      count: 63,
+      shown: 'Not yet a prisoner',
+      other: 'Before the dragon queen',
+    },
+    {
+      locale: 'it',
+      season: 'season-7',
+      count: 63,
+      shown: 'Non ancora prigioniero',
+      other: 'Davanti alla regina dei draghi',
+    },
   ] as const)(
     'tells a scene two chronicles title apart once ($locale, $season, $count)',
     ({ locale, season, count, shown, other }) => {
@@ -503,7 +518,9 @@ describe('an arc page’s stories', () => {
       // catches Podrick following her. Season 6: episode 52, "Home", where
       // Jaqen stops the temple girl's blow and takes the blind Arya back to the
       // temple, and chapter 290, Tyrion V of A Dance with Dragons, where stone
-      // men drag Tyrion into the river.
+      // men drag Tyrion into the river. Season 7 (show only): episode 63, "The
+      // Queen's Justice", where Jon and Davos land on Dragonstone and Jon will
+      // not bend the knee to Daenerys.
       // The first filed telling is shown, with both subjects.
       const [at, tellers] = sceneAt(count)
       const stories = thronesStories(season, at(count), locale)

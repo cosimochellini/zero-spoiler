@@ -288,7 +288,7 @@ export const season6Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'ravens-beyond-the-wall'],
       { it: 'Visto dai corvi', en: 'Seen by the ravens' },
       {
         it: 'Con gli occhi di uno stormo di corvi, [[bran-stark|Bran]] vola oltre la Barriera e trova l’esercito dei morti in marcia verso Forte Orientale, guidato dagli Estranei e dal Re della Notte in persona. Il Re della Notte alza lo sguardo verso i corvi, e Bran interrompe subito la visione. Nel parco degli dei di Grande Inverno, Bran dice al maestro [[wolkan|Wolkan]] di mandare corvi senza perdere tempo.',
@@ -304,7 +304,7 @@ export const season6Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'on-the-walls-of-eastwatch'],
       { it: 'Attraverso la Barriera', en: 'Through the Wall' },
       {
         it: 'L’esercito del Re della Notte esce dalla Foresta Stregata e si ferma davanti alla Barriera a Forte Orientale, dove [[tormund|Tormund]] e [[beric-dondarrion|Beric]] guardano dall’alto. Poi il Re della Notte arriva in volo in groppa a [[viserion|Viserion]], ormai morto. Il fuoco azzurro di Viserion squarcia la Barriera finché l’estremità orientale crolla in mare, e gli Estranei guidano i morti attraverso il varco, mentre il Re della Notte li sorvola.',
@@ -344,7 +344,7 @@ export const season6Chronicles = {
     ),
     // Winterfell and the North (#2767).
     onScreen(
-      [61, 344],
+      [61, 344, 'the-first-council'],
       { it: 'Una lettera della regina', en: 'A letter from the queen' },
       {
         it: 'Il maestro Wolkan ora serve Casa Stark a Grande Inverno. Dopo il primo consiglio di [[jon-snow|Jon]], Wolkan porta a Jon e a [[sansa-stark|Sansa]] una lettera della regina [[cersei-lannister|Cersei]], che pretende che il Nord pieghi il ginocchio davanti a lei. Jon ha in mente il Re della Notte, e Sansa avverte Jon di non sottovalutare Cersei.',
@@ -498,7 +498,7 @@ export const season6Chronicles = {
     ),
     // Winterfell and the North (#2767).
     onScreen(
-      [61, 344],
+      [61, 344, 'arming-the-girls'],
       {
         it: 'Ogni ragazza dell’Isola dell’Orso',
         en: 'Every girl on Bear Island',
@@ -509,7 +509,7 @@ export const season6Chronicles = {
       },
     ),
     onScreen(
-      [62, 344],
+      [62, 344, 'a-letter-from-tyrion'],
       { it: 'Resta nel Nord', en: 'Stay in the North' },
       {
         it: 'Quando [[jon-snow|Jon]] annuncia ai lord, nella sala grande di Grande Inverno, che andrà per mare a Roccia del Drago per incontrare [[daenerys-targaryen|Daenerys]], Lyanna esorta il re a restare: l’inverno è arrivato, e il Nord ha bisogno del suo re a casa. Jon risponde che deve andare, se il Nord vuole sopravvivere, e affida a [[sansa-stark|Sansa]] il governo in sua vece.',

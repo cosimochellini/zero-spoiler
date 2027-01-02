@@ -16,7 +16,7 @@ export const season7Chronicles = {
   // Winterfell and the North (#2767).
   'ned-umber': [
     onScreen(
-      [61, 344],
+      [61, 344, 'the-first-council'],
       { it: 'La fedeltà rinnovata', en: 'Fealty renewed' },
       {
         it: 'Ned Umber, un ragazzo, siede tra i lord al primo consiglio di [[jon-snow|Jon]] a Grande Inverno. La sua casata ha combattuto per i Bolton, e [[sansa-stark|Sansa]] chiede a Jon di dare Ultimo Focolare a una famiglia fedele, ma Jon non vuole punire un figlio per la scelta del padre. Jon chiama avanti Ned Umber insieme a una giovane Karstark, e i due ragazzi si presentano al re, spaventati. Jon chiede loro di giurare di nuovo fedeltà a Casa Stark. Il ragazzo e la ragazza si inginocchiano e giurano, e Ned Umber conserva Ultimo Focolare.',
@@ -36,7 +36,7 @@ export const season7Chronicles = {
   // The war in the south (#2770).
   'dickon-tarly': [
     onScreen(
-      [62, 344],
+      [62, 344, 'faith-with-the-tyrells'],
       { it: 'Un nome a corte', en: 'A name at court' },
       {
         it: 'Dickon, il figlio minore di lord [[randyll-tarly|Randyll Tarly]] e fratello di [[samwell-tarly|Sam]], è con il padre tra i lord dell’Altopiano nella sala del trono di Approdo del Re. [[cersei-lannister|Cersei]] chiede loro di restare fedeli al Trono di Spade invece di seguire Casa Tyrell nel sostegno a [[daenerys-targaryen|Daenerys]]. Quando [[jaime-lannister|Jaime]] si avvicina per prendere da parte Randyll, chiama il giovane Rickard, e Dickon gli dice il suo vero nome.',
@@ -44,7 +44,7 @@ export const season7Chronicles = {
       },
     ),
     onScreen(
-      [63, 344],
+      [63, 344, 'against-highgarden'],
       { it: 'Al fianco del padre', en: 'At his father’s side' },
       {
         it: 'Dickon segue il padre, [[randyll-tarly|Randyll]], quando Randyll rompe con i Tyrell e passa dalla parte dei Lannister. Dickon marcia accanto a Randyll, uno dei generali dell’esercito che [[jaime-lannister|Jaime]] e [[bronn|Bronn]] guidano contro Alto Giardino. Da un balcone [[olenna-tyrell|Olenna]] vede avvicinarsi l’armata. Lo scontro è breve, i soldati dei Tyrell vengono massacrati, e il castello cade in mano ai Lannister.',
@@ -60,7 +60,7 @@ export const season7Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'fire-for-the-tarlys'],
       { it: 'Accanto al padre', en: 'Beside his father' },
       {
         it: 'Dopo la battaglia Dickon e il padre, [[randyll-tarly|Randyll]], sono tra i prigionieri portati davanti a [[daenerys-targaryen|Daenerys]], con [[drogon|Drogon]] alle spalle della regina. Daenerys offre una scelta: inginocchiarsi o morire. Quasi tutti si inginocchiano quando Drogon ruggisce, ma Randyll rifiuta, e quando i dothraki vengono a prenderlo Dickon prende la parola per condividere la sorte del padre. Randyll gli ordina di tacere. [[tyrion-lannister|Tyrion]] esorta Dickon a inginocchiarsi per il bene di Casa Tarly, di cui il ragazzo è il futuro, e Randyll annuisce, ma Dickon non cede. Tyrion chiede che i due vengano tenuti in cella, ma Daenerys rifiuta. Padre e figlio si prendono per mano, e Drogon li brucia entrambi.',

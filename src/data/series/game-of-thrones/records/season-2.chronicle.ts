@@ -295,7 +295,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [64, 344],
+      [64, 344, 'drogons-wound'],
       { it: 'Il dardo dello scorpione', en: 'The scorpion bolt' },
       {
         it: '[[daenerys-targaryen|Daenerys]] porta Drogon in battaglia contro l’esercito Lannister nell’Altopiano, davanti ai dothraki. Al comando di Daenerys, Drogon apre un varco di fuoco tra le file nemiche, e una raffica di frecce rimbalza sulle scaglie del drago. [[bronn|Bronn]] usa lo scorpione di [[qyburn|Qyburn]]: il primo dardo manca il bersaglio, il secondo si pianta nella spalla di Drogon, che precipita prima di riprendersi. Drogon incenerisce lo scorpione e, a terra, lascia che Daenerys provi a estrargli il dardo. Quando [[jaime-lannister|Jaime]] carica Daenerys con una lancia, Drogon le fa scudo e sputa fuoco, e Bronn getta Jaime giù da cavallo, nel fiume.',
@@ -303,7 +303,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'fire-for-the-tarlys'],
       { it: 'Una mano sul muso', en: 'A hand on his snout' },
       {
         it: 'Dopo la battaglia, Drogon sta alle spalle di [[daenerys-targaryen|Daenerys]] mentre i prigionieri dei Lannister e dei Tarly ascoltano le condizioni della regina: inginocchiarsi o morire. Pochi si inginocchiano, finché Drogon non ruggisce contro di loro. Quando lord [[randyll-tarly|Randyll Tarly]] e il figlio [[dickon-tarly|Dickon]] continuano a rifiutare, Drogon li brucia vivi entrambi all’ordine di Daenerys, e gli altri si inginocchiano subito. Tornato con Daenerys a Roccia del Drago, Drogon ruggisce davanti a [[jon-snow|Jon]], poi si lascia accarezzare il muso da Jon, con sorpresa di Daenerys.',
@@ -311,7 +311,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [66, 344],
+      [66, 344, 'the-rescue-on-the-lake'],
       { it: 'Il salvataggio sul lago', en: 'The rescue on the lake' },
       {
         it: '[[daenerys-targaryen|Daenerys]] vola oltre la Barriera in groppa a Drogon, insieme a [[rhaegal|Rhaegal]] e [[viserion|Viserion]], per salvare gli uomini di [[jon-snow|Jon]], bloccati dai morti su un’isola in mezzo a un lago ghiacciato. I draghi bruciano i non morti, e Drogon atterra sull’isola perché gli uomini possano salirgli in groppa con il non morto catturato. Quando la lancia del [[night-king|Re della Notte]] abbatte Viserion, Drogon e Rhaegal gridano, impotenti. Drogon riparte senza Jon, e schiva una seconda lancia. A Forte Orientale Daenerys manda Drogon e Rhaegal a cercare Jon tra le montagne.',
@@ -319,7 +319,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'arrival-at-the-dragonpit'],
       { it: 'L’arrivo alla Fossa del Drago', en: 'Arrival at the Dragonpit' },
       {
         it: 'Alla Fossa del Drago di Approdo del Re tutti aspettano [[daenerys-targaryen|Daenerys]], e [[cersei-lannister|Cersei]] chiede dove sia la sua rivale. Daenerys arriva per ultima, in groppa a Drogon, in una dimostrazione di forza, mentre [[rhaegal|Rhaegal]] volteggia sopra di loro. Drogon atterra tra le rovine della fossa, e Daenerys scende per prendere posto all’incontro con Cersei e [[jon-snow|Jon]].',
@@ -462,7 +462,7 @@ export const season2Chronicles = {
     ),
     // Beyond the Wall (#2769).
     onScreen(
-      [66, 344],
+      [66, 344, 'the-rescue-on-the-lake'],
       { it: 'Un fratello nel lago', en: 'A brother in the lake' },
       {
         it: 'Rhaegal vola oltre la Barriera con [[viserion|Viserion]] e con [[drogon|Drogon]], cavalcato da [[daenerys-targaryen|Daenerys]], per salvare gli uomini di [[jon-snow|Jon]] dall’esercito dei morti. Mentre Drogon atterra sull’isola per far salire gli uomini, Rhaegal e Viserion bruciano i non morti dall’alto. Il [[night-king|Re della Notte]] abbatte Viserion con una lancia di ghiaccio; Rhaegal si getta dietro a Viserion, troppo tardi per aiutarlo, e grida mentre Viserion affonda sotto il ghiaccio. A Forte Orientale Daenerys manda Rhaegal e Drogon a cercare Jon tra le montagne.',
@@ -470,7 +470,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'arrival-at-the-dragonpit'],
       { it: 'Sopra la Fossa del Drago', en: 'Above the Dragonpit' },
       {
         it: 'Rhaegal vola ad Approdo del Re con [[daenerys-targaryen|Daenerys]], che arriva all’incontro della Fossa del Drago in groppa a [[drogon|Drogon]]. Rhaegal volteggia sopra la fossa mentre Drogon atterra. Vedendo soltanto due draghi, [[cersei-lannister|Cersei]] capisce che al terzo è successo qualcosa, e quando [[jaime-lannister|Jaime]] ipotizza che il terzo drago sia a guardia della flotta, Cersei respinge l’idea.',
@@ -618,7 +618,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'on-the-walls-of-eastwatch'],
       { it: 'Fuoco azzurro sulla Barriera', en: 'Blue fire on the Wall' },
       {
         it: 'L’esercito dei morti si raduna davanti alla Barriera a Forte Orientale, e si ferma. Poi scende in picchiata Viserion, ormai morto, con il [[night-king|Re della Notte]] in groppa. Il fuoco azzurro di Viserion distrugge le piattaforme in cima alla Barriera, poi si rivolge contro la Barriera stessa, mentre [[tormund|Tormund]] urla a tutti di scappare. L’estremità orientale della Barriera crolla in mare. I morti passano per il varco, e Viserion e il Re della Notte volano sopra di loro.',
@@ -1630,7 +1630,7 @@ export const season2Chronicles = {
     ),
     // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
     onScreen(
-      [62, 344],
+      [62, 344, 'a-letter-from-tyrion'],
       {
         it: 'Un invito da Roccia del Drago',
         en: 'An invitation from Dragonstone',
@@ -1641,7 +1641,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [63, 344],
+      [63, 344, 'not-yet-a-prisoner'],
       { it: 'Davanti alla regina dei draghi', en: 'Before the dragon queen' },
       {
         it: 'Davos arriva a Roccia del Drago con [[jon-snow|Jon]]. Mentre salgono al castello, [[missandei|Missandei]] gli racconta di venire da Naath, che Davos conosce per sentito dire come un paradiso pieno di palme, e due draghi passano così bassi che Davos e Jon si gettano a terra. Nella sala del trono Davos presenta Jon semplicemente come Re del Nord. Quando [[daenerys-targaryen|Daenerys]] dubita dell’avvertimento di Jon, Davos le racconta che Jon ha conquistato i bruti e ha combattuto gli Estranei, ma Jon lo interrompe prima che possa parlare dell’ammutinamento al Castello Nero. Non importa chi pieghi il ginocchio, dice Davos: se non affrontano i morti, moriranno tutti.',
@@ -1673,7 +1673,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'past-eurons-fleet'],
       { it: 'Una torcia per Jon', en: 'A torch for Jon' },
       {
         it: 'Davos arriva in nave ad Approdo del Re con [[jon-snow|Jon]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] e [[missandei|Missandei]], oltre la flotta di [[euron-greyjoy|Euron]]. Alla Fossa del Drago rappresenta il Nord con Jon e [[brienne-of-tarth|Brienne]]. Quando [[sandor-clegane|il Mastino]] taglia in due il non morto, Davos passa a Jon la torcia con cui Jon ne brucia la mano mozzata. [[cersei-lannister|Cersei]] se ne va quando Jon dichiara di aver giurato fedeltà a [[daenerys-targaryen|Daenerys]], poi torna dopo aver parlato con Tyrion, e promette il suo esercito contro i morti.',
@@ -2408,11 +2408,11 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [64, 344],
+      [64, 344, 'a-draw-with-arya'],
       { it: 'Pari con Arya', en: 'A draw with Arya' },
       {
-        it: 'Da lontano, Brienne e [[podrick-payne|Podrick]] guardano [[sansa-stark|Sansa]], [[arya-stark|Arya]] e [[bran-stark|Bran]] attraversare insieme il cortile: i tre figli di Catelyn ancora in vita. Podrick dice che Catelyn sarebbe fiera di Brienne. Brienne risponde di non aver fatto quasi nulla, poi lo ringrazia. Più tardi, mentre Brienne allena Podrick, Arya chiede di battersi con la donna che ha sconfitto il Mastino. All’inizio Brienne si trattiene, poi combatte sul serio. Fa volare Ago di mano ad Arya, e Arya estrae il pugnale. Finiscono con ciascuna che punta una lama alla gola dell’altra. Brienne chiede ad Arya chi l’abbia addestrata, e Arya risponde: nessuno.',
-        en: 'From a distance, Brienne and [[podrick-payne|Podrick]] watch [[sansa-stark|Sansa]], [[arya-stark|Arya]] and [[bran-stark|Bran]] cross the yard together, Catelyn’s three surviving children. Podrick says Catelyn would be proud of Brienne. Brienne says she did almost nothing, then thanks Podrick. Later, while Brienne trains Podrick, Arya asks to spar with the woman who beat the Hound. Brienne holds back at first, then fights in earnest. She knocks Needle from Arya’s hand, and Arya draws the dagger. They end with each holding a blade to the other’s throat. Brienne asks who taught Arya, and Arya answers: no one.',
+        it: 'Da lontano, Brienne e [[podrick-payne|Podrick]] guardano [[sansa-stark|Sansa]], [[arya-stark|Arya]] e [[bran-stark|Bran]] attraversare insieme il cortile: i tre figli di Catelyn ancora in vita. Podrick dice che Catelyn sarebbe fiera di Brienne. Brienne risponde di non aver fatto quasi nulla, poi lo ringrazia. Più tardi Brienne atterra Podrick durante l’allenamento, e Arya chiede di battersi con la donna che ha sconfitto il Mastino. All’inizio Brienne si trattiene, poi combatte sul serio. Fa volare Ago di mano ad Arya, e Arya estrae il pugnale. Finiscono con ciascuna che punta una lama alla gola dell’altra. Brienne chiede ad Arya chi l’abbia addestrata, e Arya risponde: nessuno.',
+        en: 'From a distance, Brienne and [[podrick-payne|Podrick]] watch [[sansa-stark|Sansa]], [[arya-stark|Arya]] and [[bran-stark|Bran]] cross the yard together, Catelyn’s three surviving children. Podrick says Catelyn would be proud of Brienne. Brienne says she did almost nothing, then thanks Podrick. Later Brienne knocks Podrick down in training, and Arya asks to spar with the woman who beat the Hound. Brienne holds back at first, then fights in earnest. She knocks Needle from Arya’s hand, and Arya draws the dagger. They end with each holding a blade to the other’s throat. Brienne asks who taught Arya, and Arya answers: no one.',
       },
     ),
     onScreen(
@@ -4093,7 +4093,7 @@ export const season2Chronicles = {
     ),
     // Winterfell and the North (#2767).
     onScreen(
-      [61, 344],
+      [61, 344, 'at-the-wall'],
       {
         it: 'Il cancello sotto Castello Nero',
         en: 'The gate beneath Castle Black',
@@ -4789,7 +4789,7 @@ export const season2Chronicles = {
     ),
     // Winterfell and the North (#2767).
     onScreen(
-      [61, 344],
+      [61, 344, 'at-the-wall'],
       { it: 'Sconosciuti al cancello', en: 'Strangers at the gate' },
       {
         it: 'A capo dei Guardiani della notte a Castello Nero, Edd esce con alcuni confratelli armati incontro a due sconosciuti al cancello, e chiede se siano bruti. [[meera-reed|Meera Reed]] dice il suo nome e quello di [[bran-stark|Bran]], ma Edd chiede una prova. Bran sa che Edd era al Pugno dei Primi Uomini e ad Aspra Dimora, e che Edd ha visto l’esercito dei morti. Edd li fa entrare, con uno sguardo inquieto alle terre oltre la Barriera.',
@@ -5579,7 +5579,7 @@ export const season2Chronicles = {
     ),
     // The war in the south (#2770).
     onScreen(
-      [62, 344],
+      [62, 344, 'faith-with-the-tyrells'],
       { it: 'La fedeltà ai Tyrell', en: 'Faith with the Tyrells' },
       {
         it: 'Lord Randyll Tarly arriva ad Approdo del Re con il figlio [[dickon-tarly|Dickon]], tra i lord dell’Altopiano che [[cersei-lannister|Cersei]] convoca nella sala del trono. La regina chiede loro di restare fedeli al Trono di Spade e di non seguire Casa Tyrell dalla parte di [[daenerys-targaryen|Daenerys]]. Randyll fa notare che Daenerys ha tre draghi, e [[qyburn|Qyburn]] risponde che ci sta lavorando. Poi [[jaime-lannister|Jaime]] sbaglia il nome di Dickon e chiede a Randyll un colloquio in privato. Jaime vuole Randyll come proprio generale. Randyll non vuole rompere il giuramento fatto a [[olenna-tyrell|Olenna]], e non si fida dei Lannister dopo le Nozze Rosse. Jaime gli ricorda che Randyll ha giurato anche al trono, contrappone Cersei a una regina straniera con eserciti stranieri e promette a Randyll il titolo di Protettore del Sud.',
@@ -5587,7 +5587,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [63, 344],
+      [63, 344, 'against-highgarden'],
       { it: 'Contro Alto Giardino', en: 'Against Highgarden' },
       {
         it: 'Randyll ha rotto il giuramento ai Tyrell e si è schierato con i Lannister. Con [[jaime-lannister|Jaime]] e [[bronn|Bronn]] guida l’esercito Lannister contro Alto Giardino, con il figlio [[dickon-tarly|Dickon]] al suo fianco, mentre [[olenna-tyrell|Olenna]] guarda arrivare l’esercito da un balcone. La battaglia è rapida, e i soldati dei Tyrell vengono massacrati. Cade Alto Giardino, la sede degli antichi signori di Randyll.',
@@ -5603,7 +5603,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'fire-for-the-tarlys'],
       { it: 'Non è la sua regina', en: 'Not his queen' },
       {
         it: 'Randyll è tra i prigionieri portati davanti a [[daenerys-targaryen|Daenerys]] dopo la battaglia. La regina offre loro di piegare il ginocchio o morire, e quando [[drogon|Drogon]] ruggisce quasi tutti si inginocchiano. Randyll no: ha già una regina. [[tyrion-lannister|Tyrion]] gli fa notare che Randyll ha scelto [[cersei-lannister|Cersei]] solo di recente, e Randyll chiama Tyrion parricida al servizio di un’invasora straniera. Tyrion propone la Barriera, ma Randyll risponde che Daenerys non è la sua regina e non può mandarcelo. Il figlio [[dickon-tarly|Dickon]] vuole morire con il padre, e Randyll, inorridito, cerca di zittire il ragazzo, poi annuisce quando Tyrion esorta Dickon a inginocchiarsi. Dickon rifiuta. Daenerys non vuole saperne delle celle, e Randyll prende per mano il figlio mentre Drogon li brucia.',

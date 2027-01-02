@@ -652,11 +652,11 @@ export const season1Chronicles = {
     ),
     // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
     onScreen(
-      [61, 344],
+      [61, 344, 'landing-on-dragonstone'],
       { it: 'Lo sbarco a Roccia del Drago', en: 'Landing on Dragonstone' },
       {
-        it: 'Daenerys sbarca a Roccia del Drago con [[tyrion-lannister|Tyrion]], [[varys|Varys]], [[missandei|Missandei]] e [[grey-worm|Verme Grigio]], mentre i suoi tre draghi volano in cerchio sopra di loro. Sulla spiaggia si inginocchia e tocca la terra di Westeros per la prima volta da quando è nata. Il castello non ha guardie e il cortile è deserto. All’interno Daenerys strappa uno stendardo con il cervo fiammeggiante di [[stannis-baratheon|Stannis]]. Nella sala del trono vuota guarda il trono dei Targaryen, scolpito nella roccia vulcanica dell’isola, poi gli passa davanti ed entra nella sala della tavola dipinta. Davanti ai segnalini lasciati da Stannis, si volta verso Tyrion e gli chiede se vogliono cominciare.',
-        en: 'Daenerys lands on Dragonstone with [[tyrion-lannister|Tyrion]], [[varys|Varys]], [[missandei|Missandei]] and [[grey-worm|Grey Worm]], as her three dragons circle overhead. On the shore she kneels and touches the ground of Westeros for the first time since her birth. The castle is unguarded and its yard deserted. Inside, Daenerys tears down a banner with [[stannis-baratheon|Stannis]]’s fiery stag. In the empty throne room she looks at the throne of the Targaryens, carved from the island’s volcanic rock, then walks past it to the chamber of the painted table. Over the markers Stannis left there, she turns to Tyrion and asks whether they should begin.',
+        it: 'Daenerys sbarca a Roccia del Drago con [[tyrion-lannister|Tyrion]], [[varys|Varys]], [[missandei|Missandei]] e [[grey-worm|Verme Grigio]], mentre i suoi tre draghi volano in cerchio sopra di loro. Sulla spiaggia si inginocchia e tocca la terra di Westeros per la prima volta da quando è nata. Il castello non ha guardie e il cortile è deserto. All’interno Daenerys strappa uno stendardo con il cervo fiammeggiante di [[stannis-baratheon|Stannis]]. Nella sala del trono vuota, mentre Missandei trattiene Verme Grigio, Daenerys guarda il trono dei Targaryen, scolpito nella roccia vulcanica dell’isola, poi passa oltre ed entra nella sala della tavola dipinta. Davanti ai segnalini lasciati da Stannis, si volta verso Tyrion e gli chiede se vogliono cominciare.',
+        en: 'Daenerys lands on Dragonstone with [[tyrion-lannister|Tyrion]], [[varys|Varys]], [[missandei|Missandei]] and [[grey-worm|Grey Worm]], as her three dragons circle overhead. On the shore she kneels and touches the ground of Westeros for the first time since her birth. The castle is unguarded and its yard deserted. Inside, Daenerys tears down a banner with [[stannis-baratheon|Stannis]]’s fiery stag. In the empty throne room, while Missandei holds Grey Worm back, Daenerys looks at the throne of the Targaryens, carved from the island’s volcanic rock, then walks past it to the chamber of the painted table. Over the markers Stannis left there, she turns to Tyrion and asks whether they should begin.',
       },
     ),
     onScreen(
@@ -676,15 +676,15 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [64, 344],
+      [64, 344, 'drogons-wound'],
       { it: 'La ferita di Drogon', en: 'Drogon’s wound' },
       {
-        it: '[[jon-snow|Jon]] mostra a Daenerys la miniera di vetro di drago e le incisioni lasciate dai Figli della Foresta, che respinsero gli Estranei solo combattendo insieme ai Primi Uomini. Daenerys combatterà per il Nord quando Jon avrà piegato il ginocchio. [[tyrion-lannister|Tyrion]] e [[varys|Varys]] portano la notizia che i Lannister hanno saccheggiato Alto Giardino. Daenerys dà la colpa ai piani di Tyrion; Jon la avverte che se brucerà le città non sarà diversa da chi l’ha preceduta. Daenerys vola su [[drogon|Drogon]] con i suoi dothraki contro l’esercito di [[jaime-lannister|Jaime]] e ne brucia il convoglio. [[bronn|Bronn]] ferisce Drogon con il dardo di uno scorpione, e il drago si posa a terra. Mentre Daenerys cerca di estrarre il dardo, Jaime la carica con una lancia, e Bronn lo getta nel fiume un attimo prima del fuoco di Drogon.',
-        en: '[[jon-snow|Jon]] shows Daenerys the dragonglass mine and the carvings left there by the Children of the Forest, who drove off the White Walkers only by fighting beside the First Men. Daenerys will fight for the North once Jon bends the knee. [[tyrion-lannister|Tyrion]] and [[varys|Varys]] bring news that the Lannisters have sacked Highgarden. Daenerys blames Tyrion’s plans; Jon warns her that burning cities would make her no different from those before her. She flies [[drogon|Drogon]] with her Dothraki against [[jaime-lannister|Jaime]]’s army and burns its wagon train. [[bronn|Bronn]] wounds Drogon with a scorpion bolt, and Drogon comes down. While Daenerys tries to pull the bolt out, Jaime charges her with a spear, and Bronn knocks him into the river just before Drogon’s fire.',
+        it: '[[jon-snow|Jon]] mostra a Daenerys la miniera di vetro di drago e le incisioni lasciate dai Figli della Foresta, che respinsero gli Estranei solo combattendo insieme ai Primi Uomini. Daenerys combatterà per il Nord quando Jon avrà piegato il ginocchio. [[tyrion-lannister|Tyrion]] e [[varys|Varys]] portano la notizia che i Lannister hanno saccheggiato Alto Giardino. Daenerys dà la colpa ai piani di Tyrion; Jon la avverte che se brucerà le città non sarà diversa da chi l’ha preceduta. Daenerys vola su [[drogon|Drogon]] con i suoi dothraki contro l’esercito di [[jaime-lannister|Jaime]] e ne brucia il convoglio. [[bronn|Bronn]] ferisce Drogon con il dardo di uno scorpione; il drago brucia lo scorpione e si posa a terra. Mentre Daenerys cerca di estrarre il dardo, Jaime la carica con una lancia, e Bronn lo getta nel fiume un attimo prima del fuoco di Drogon.',
+        en: '[[jon-snow|Jon]] shows Daenerys the dragonglass mine and the carvings left there by the Children of the Forest, who drove off the White Walkers only by fighting beside the First Men. Daenerys will fight for the North once Jon bends the knee. [[tyrion-lannister|Tyrion]] and [[varys|Varys]] bring news that the Lannisters have sacked Highgarden. Daenerys blames Tyrion’s plans; Jon warns her that burning cities would make her no different from those before her. She flies [[drogon|Drogon]] with her Dothraki against [[jaime-lannister|Jaime]]’s army and burns its wagon train. [[bronn|Bronn]] wounds Drogon with a scorpion bolt; Drogon burns the scorpion and comes down. While Daenerys tries to pull the bolt out, Jaime charges her with a spear, and Bronn knocks him into the river just before Drogon’s fire.',
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'fire-for-the-tarlys'],
       { it: 'Il fuoco sui Tarly', en: 'Fire for the Tarlys' },
       {
         it: 'Sul campo di battaglia Daenerys dice ai prigionieri Lannister che è venuta a spezzare la ruota, non a uccidere, e offre loro una scelta: piegare il ginocchio o morire. [[drogon|Drogon]] ruggisce, e quasi tutti si inginocchiano. [[randyll-tarly|Randyll Tarly]] e suo figlio [[dickon-tarly|Dickon]] rifiutano, e anche se [[tyrion-lannister|Tyrion]] propone la Barriera o le celle, Daenerys li fa bruciare entrambi da Drogon. A Roccia del Drago, Drogon si lascia accarezzare il muso da [[jon-snow|Jon]]. [[jorah-mormont|Jorah]] ritorna guarito, e Daenerys lo abbraccia. Tyrion propone di portare un non morto ad Approdo del Re per convincere [[cersei-lannister|Cersei]] a una tregua, e Jon si offre di guidare la spedizione che dovrà catturarlo. Daenerys non vorrebbe lasciar partire Jon, ma lui le chiede di fidarsi. Daenerys lo saluta alla partenza, dicendogli che ormai si è abituata a lui.',
@@ -700,7 +700,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'sailing-north-with-jon'],
       { it: 'In viaggio con Jon verso nord', en: 'Sailing north with Jon' },
       {
         it: 'Alla Fossa del Drago di Approdo del Re, Daenerys arriva in groppa a [[drogon|Drogon]], con [[rhaegal|Rhaegal]] che vola sopra di loro, per incontrare [[cersei-lannister|Cersei]]. Dopo che [[sandor-clegane|il Mastino]] ha liberato un non morto e [[jon-snow|Jon]] lo ha distrutto, Daenerys dice ai Lannister che l’esercito dei morti conta almeno centomila uomini. Cersei se ne va quando Jon dichiara di aver già giurato fedeltà a Daenerys. Mentre [[tyrion-lannister|Tyrion]] va a parlare con la sorella, Jon mette in dubbio che Daenerys non possa davvero avere figli. Cersei torna e promette di mandare il suo esercito a nord. A Roccia del Drago [[jorah-mormont|Jorah]] esorta Daenerys a volare fino a Grande Inverno, ma lei sceglie di andarci per mare con Jon. Durante il viaggio Jon va nella cabina di Daenerys, e i due fanno l’amore.',
@@ -1357,7 +1357,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'sailing-north-with-jon'],
       { it: 'In volo, non per mare', en: 'Fly, not sail' },
       {
         it: 'Alla Fossa del Drago Jorah siede accanto a [[daenerys-targaryen|Daenerys]] e non dice una parola. Tornati a Roccia del Drago, mentre la corte prepara il viaggio verso nord, Jorah avverte che il Nord non è più sicuro di qualsiasi altro posto per la regina: chiunque ricordi la ribellione di Robert potrebbe ucciderla con un solo dardo di balestra. Jorah le consiglia di volare fino a Grande Inverno. [[jon-snow|Jon]] sostiene invece che Daenerys debba navigare con lui, perché il Nord la veda arrivare come un’alleata, e Daenerys decide di andare per mare con Jon. Jorah le lancia un’occhiata, che Daenerys nota ma evita.',
@@ -2615,7 +2615,7 @@ export const season1Chronicles = {
     ),
     // Winterfell and the North (#2767).
     onScreen(
-      [61, 344],
+      [61, 344, 'the-first-council'],
       { it: 'Il primo consiglio', en: 'The first council' },
       {
         it: 'A Grande Inverno Jon tiene il suo primo consiglio da Re del Nord. Mette i maestri a cercare vetro di drago, chiede a [[tormund|Tormund]] e al popolo libero di difendere il Forte Orientale e ordina che ogni uomo e ragazzo tra i dieci e i sessant’anni impari a combattere contro i morti, e con loro ogni donna e ragazza. [[sansa-stark|Sansa]] gli chiede di togliere Ultimo Focolare e Karhold agli Umber e ai Karstark, che hanno combattuto per i Bolton, ma Jon non vuole punire i figli per le colpe dei padri. [[ned-umber|Ned Umber]] e una giovane Karstark si inginocchiano e giurano di nuovo fedeltà agli Stark. In privato Jon chiede a Sansa di non contraddirlo davanti ai lord. Il maestro [[wolkan|Wolkan]] porta una lettera di [[cersei-lannister|Cersei]], che pretende la sottomissione del Nord.',
@@ -2623,7 +2623,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [62, 344],
+      [62, 344, 'a-letter-from-tyrion'],
       { it: 'Una lettera di Tyrion', en: 'A letter from Tyrion' },
       {
         it: 'Una lettera di [[tyrion-lannister|Tyrion]] invita Jon a Roccia del Drago per incontrare [[daenerys-targaryen|Daenerys]], e Jon la sa autentica da una frase che Tyrion gli disse quando si conobbero. [[sansa-stark|Sansa]] trova il viaggio troppo rischioso. Quando [[samwell-tarly|Sam]] scrive dalla Cittadella che sotto Roccia del Drago c’è vetro di drago, Jon annuncia ai lord che ci andrà per mare da Porto Bianco con [[davos-seaworth|Davos]]. [[yohn-royce|Yohn Royce]] e [[robett-glover|Robett Glover]] dicono che di un Targaryen non ci si può fidare, e [[lyanna-mormont|Lyanna Mormont]] chiede al re di restare, ma Jon affida a Sansa il governo del Nord finché starà via. Nelle cripte [[petyr-baelish|Ditocorto]] confessa a Jon di amare Sansa. Jon afferra Petyr per la gola e giura che ucciderà Petyr con le proprie mani se toccherà Sansa. Poi Jon parte verso sud.',
@@ -2632,7 +2632,7 @@ export const season1Chronicles = {
     ),
     // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
     onScreen(
-      [63, 344],
+      [63, 344, 'not-yet-a-prisoner'],
       { it: 'Non ancora prigioniero', en: 'Not yet a prisoner' },
       {
         it: 'Jon e [[davos-seaworth|Davos]] sbarcano a Roccia del Drago, dove li accolgono [[tyrion-lannister|Tyrion]] e [[missandei|Missandei]] e vengono loro tolte le armi. Mentre salgono, [[drogon|Drogon]] e [[viserion|Viserion]] passano bassi e Jon si getta a terra. [[daenerys-targaryen|Daenerys]] chiede a Jon di piegare il ginocchio, come fece Torrhen Stark davanti ad Aegon il Conquistatore. Jon rifiuta, ricorda che il padre di Daenerys ha bruciato il nonno e lo zio di Jon, e le dice che il vero nemico è l’esercito dei morti. Quando Davos comincia a parlare dell’ammutinamento al Castello Nero, Jon lo interrompe. Daenerys trattiene Jon sull’isola, ma quando lui chiede aiuto gli permette di estrarre il vetro di drago che c’è sotto, con uomini e attrezzi.',
@@ -2640,7 +2640,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [64, 344],
+      [64, 344, 'the-cave-carvings'],
       { it: 'Le incisioni nella grotta', en: 'The cave carvings' },
       {
         it: 'Jon mostra a [[daenerys-targaryen|Daenerys]] la miniera di vetro di drago e le incisioni lasciate dai Figli della Foresta: i Primi Uomini e gli Estranei, e tra questi il [[night-king|Re della Notte]]. I Figli e i Primi Uomini, le spiega Jon, respinsero gli Estranei solo combattendo insieme. Daenerys combatterà per il Nord quando Jon avrà piegato il ginocchio; Jon risponde che il Nord non accetterà più un sovrano del sud. Quando arrivano notizie da Alto Giardino e Daenerys gli chiede un parere, Jon la avverte che se brucerà le città non sarà diversa da chi l’ha preceduta. Più tardi [[theon-greyjoy|Theon]] sbarca sull’isola. Jon lo afferra con rabbia, ma lo risparmia perché Theon ha salvato [[sansa-stark|Sansa]], e gli dice che Daenerys è appena partita.',
@@ -2648,20 +2648,20 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'a-wight-for-cersei'],
       { it: 'Un non morto per Cersei', en: 'A wight for Cersei' },
       {
-        it: 'Jon è a Roccia del Drago quando [[daenerys-targaryen|Daenerys]] torna in groppa a [[drogon|Drogon]]. Il drago gli ruggisce contro, poi si lascia accarezzare il muso da Jon. [[jorah-mormont|Jorah]] ritorna guarito, e Jon gli racconta di aver servito sotto il padre di Jorah nei Guardiani della notte. Arriva la notizia che [[bran-stark|Bran]] e [[arya-stark|Arya]] sono tornati a Grande Inverno, e che i morti si stanno avvicinando. Per convincere [[cersei-lannister|Cersei]] a una tregua, Jon si offre di guidare una spedizione oltre la Barriera per catturare un non morto, e chiede a Daenerys di fidarsi di lui. [[gendry|Gendry]] arriva con [[davos-seaworth|Davos]], dice a Jon di essere il bastardo di [[robert-baratheon|Robert]] e si unisce a lui. Al Forte Orientale Jon parte oltre la Barriera con Jorah, Gendry, [[tormund|Tormund]], [[sandor-clegane|il Mastino]], [[beric-dondarrion|Beric]] e [[thoros-of-myr|Thoros]].',
-        en: 'Jon is on Dragonstone when [[daenerys-targaryen|Daenerys]] returns on [[drogon|Drogon]]. The dragon roars at him, then lets Jon stroke his snout. [[jorah-mormont|Jorah]] comes back cured, and Jon tells him that he served under Jorah’s father in the Night’s Watch. Word comes that [[bran-stark|Bran]] and [[arya-stark|Arya]] are home at Winterfell, and that the dead are coming. To win [[cersei-lannister|Cersei]] to a truce, Jon offers to lead a party beyond the Wall to catch a wight, and asks Daenerys to trust him. [[gendry|Gendry]] arrives with [[davos-seaworth|Davos]], introduces himself to Jon as [[robert-baratheon|Robert]]’s bastard, and joins him. At Eastwatch Jon sets out beyond the Wall with Jorah, Gendry, [[tormund|Tormund]], [[sandor-clegane|the Hound]], [[beric-dondarrion|Beric]] and [[thoros-of-myr|Thoros]].',
+        it: 'Jon è a Roccia del Drago quando [[daenerys-targaryen|Daenerys]] torna in groppa a [[drogon|Drogon]]. Il drago gli ruggisce contro, poi si lascia accarezzare il muso da Jon. [[jorah-mormont|Jorah]] ritorna guarito, e Jon gli racconta di aver servito sotto il padre di Jorah nei Guardiani della notte. Arriva la notizia che [[bran-stark|Bran]] e [[arya-stark|Arya]] sono tornati a Grande Inverno, e che i morti avanzano. Per convincere [[cersei-lannister|Cersei]] a una tregua, Jon si offre di guidare una spedizione oltre la Barriera per catturare un non morto, e chiede a Daenerys di fidarsi di lui. [[gendry|Gendry]] arriva con [[davos-seaworth|Davos]], dice a Jon di essere il bastardo di [[robert-baratheon|Robert]] e si unisce a lui. Al Forte Orientale Jon libera [[sandor-clegane|il Mastino]], [[beric-dondarrion|Beric]] e [[thoros-of-myr|Thoros]] dalle celle di ghiaccio, e parte oltre la Barriera con loro, Jorah, Gendry e [[tormund|Tormund]], mentre Davos resta indietro.',
+        en: 'Jon is on Dragonstone when [[daenerys-targaryen|Daenerys]] returns on [[drogon|Drogon]]. The dragon roars at him, then lets Jon stroke his snout. [[jorah-mormont|Jorah]] comes back cured, and Jon tells him that he served under Jorah’s father in the Night’s Watch. Word comes that [[bran-stark|Bran]] and [[arya-stark|Arya]] are home at Winterfell, and that the dead are coming. To win [[cersei-lannister|Cersei]] to a truce, Jon offers to lead a party beyond the Wall to catch a wight, and asks Daenerys to trust him. [[gendry|Gendry]] arrives with [[davos-seaworth|Davos]], introduces himself to Jon as [[robert-baratheon|Robert]]’s bastard, and joins him. At Eastwatch Jon frees [[sandor-clegane|the Hound]], [[beric-dondarrion|Beric]] and [[thoros-of-myr|Thoros]] from the wildlings’ ice cells, and sets out beyond the Wall with them, Jorah, Gendry and [[tormund|Tormund]], while Davos stays behind.',
       },
     ),
     // Beyond the Wall (#2769).
     onScreen(
-      [66, 344],
+      [66, 344, 'the-wight-hunt'],
       { it: 'La caccia al non morto', en: 'The wight hunt' },
       {
-        it: 'Oltre la Barriera, Jon offre di restituire Lungo Artiglio a [[jorah-mormont|Jorah]], che rifiuta. Il gruppo tende un agguato a una pattuglia guidata da un Estraneo: Jon uccide l’Estraneo, quasi tutti i suoi non morti crollano, e resta un solo non morto da catturare. Mentre i morti si avvicinano, Jon rimanda indietro [[gendry|Gendry]] a Forte Orientale, e gli altri restano bloccati su un’isola in mezzo a un lago ghiacciato. [[daenerys-targaryen|Daenerys]] arriva con i draghi, ma il [[night-king|Re della Notte]] uccide [[viserion|Viserion]], e Jon, trascinato sotto il ghiaccio, resta indietro. [[benjen-stark|Benjen]] salva Jon. Sulla nave Jon si scusa con Daenerys, e si offre di chiamarla sua regina.',
-        en: 'Beyond the Wall, Jon tries to return Longclaw to [[jorah-mormont|Jorah]], who refuses it. The party springs a trap on a patrol led by a White Walker: Jon kills the Walker, almost all of its wights drop, and a single wight is left to be taken. As the dead close in, Jon sends [[gendry|Gendry]] back to Eastwatch, and the rest are stranded on an island in a frozen lake. [[daenerys-targaryen|Daenerys]] comes with her dragons, but the [[night-king|Night King]] kills [[viserion|Viserion]], and Jon, pulled under the ice, is left behind. [[benjen-stark|Benjen]] saves Jon. On the ship Jon apologizes to Daenerys, and offers to call her his queen.',
+        it: 'Oltre la Barriera, Jon offre di restituire Lungo Artiglio a [[jorah-mormont|Jorah]], che rifiuta. Il gruppo tende un agguato a una pattuglia guidata da un Estraneo: Jon uccide l’Estraneo, quasi tutti i suoi non morti crollano, e resta un solo non morto da catturare. Mentre i morti si avvicinano, Jon rimanda indietro [[gendry|Gendry]] a Forte Orientale, e gli altri restano bloccati su un’isola in mezzo a un lago ghiacciato. [[daenerys-targaryen|Daenerys]] arriva con i draghi, ma il [[night-king|Re della Notte]] uccide [[viserion|Viserion]], e Jon, trascinato sotto il ghiaccio, resta indietro. [[benjen-stark|Benjen]] salva Jon, ordina a Jon di fuggire verso la Barriera sul cavallo di Benjen e muore trattenendo i morti. Sulla nave Jon si scusa con Daenerys, e si offre di chiamarla sua regina.',
+        en: 'Beyond the Wall, Jon tries to return Longclaw to [[jorah-mormont|Jorah]], who refuses it. The party springs a trap on a patrol led by a White Walker: Jon kills the Walker, almost all of its wights drop, and a single wight is left to be taken. As the dead close in, Jon sends [[gendry|Gendry]] back to Eastwatch, and the rest are stranded on an island in a frozen lake. [[daenerys-targaryen|Daenerys]] comes with her dragons, but the [[night-king|Night King]] kills [[viserion|Viserion]], and Jon, pulled under the ice, is left behind. [[benjen-stark|Benjen]] saves Jon, orders Jon to ride for the Wall on Benjen’s horse, and dies holding back the dead. On the ship Jon apologizes to Daenerys, and offers to call her his queen.',
       },
     ),
     // The seventh stage, Dragonstone (#2765), continued.
@@ -5262,7 +5262,7 @@ export const season1Chronicles = {
     ),
     // The seventh stage, Dragonstone (#2765): show-only, ordered at 344.
     onScreen(
-      [61, 344],
+      [61, 344, 'landing-on-dragonstone'],
       { it: 'Alla tavola dipinta', en: 'At the painted table' },
       {
         it: 'Tyrion sbarca a Roccia del Drago accanto a [[daenerys-targaryen|Daenerys]], con [[varys|Varys]], [[missandei|Missandei]] e [[grey-worm|Verme Grigio]], mentre i tre draghi della regina volano in cerchio sopra l’isola. Salgono i gradini fino al castello e ne trovano le porte senza guardie e il cortile deserto. All’interno Daenerys strappa uno stendardo di [[stannis-baratheon|Stannis]] e passa davanti al trono dei Targaryen senza sedersi. Nella sala della tavola dipinta, davanti ai segnalini lasciati da Stannis, Daenerys si volta verso Tyrion e gli chiede se vogliono cominciare.',
@@ -5892,11 +5892,11 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [63, 344],
+      [63, 344, 'wine-with-olenna'],
       { it: 'Vino con Olenna', en: 'Wine with Olenna' },
       {
-        it: '[[cersei-lannister|Cersei]] nomina Jaime comandante dei propri eserciti ed [[euron-greyjoy|Euron]] comandante della propria flotta. Euron chiede a Jaime che cosa piaccia a Cersei a letto, e Jaime ascolta in silenzio, furioso. Poi Jaime, [[bronn|Bronn]] e [[randyll-tarly|Randyll Tarly]] guidano l’esercito che prende Alto Giardino. Jaime trova [[olenna-tyrell|Olenna]] sola nello studio e le spiega che Castel Granito, svuotato in anticipo, era un’esca per gli Immacolati. Ha convinto Cersei a rinunciare a far scorticare o decapitare Olenna, e versa del veleno in una coppa di vino per Olenna, promettendole una morte senza dolore. Olenna beve. Poi rivela a Jaime di aver avvelenato lei [[joffrey-baratheon|Joffrey]], e vuole che Cersei lo sappia.',
-        en: '[[cersei-lannister|Cersei]] names Jaime commander of her armies and [[euron-greyjoy|Euron]] commander of her fleet. Euron asks Jaime what pleases Cersei in bed, and Jaime listens in silent fury. Then Jaime, [[bronn|Bronn]] and [[randyll-tarly|Randyll Tarly]] lead the army that takes Highgarden. Jaime finds [[olenna-tyrell|Olenna]] alone in her study and explains that Casterly Rock, emptied in advance, was bait for the Unsullied. He talked Cersei out of having Olenna flayed or beheaded, and pours poison into a cup of wine for Olenna, promising a painless death. Olenna drinks it. Then she tells him that she poisoned [[joffrey-baratheon|Joffrey]], and that she wants Cersei to know.',
+        it: '[[cersei-lannister|Cersei]] nomina Jaime comandante dei propri eserciti ed [[euron-greyjoy|Euron]] comandante della propria flotta. Euron chiede a Jaime che cosa piaccia a Cersei a letto, e Jaime ascolta in silenzio, furioso. Poi Jaime, [[bronn|Bronn]] e [[randyll-tarly|Randyll Tarly]] guidano l’esercito che fa strage dei soldati Tyrell e prende Alto Giardino. Jaime trova [[olenna-tyrell|Olenna]] sola nello studio e le spiega che Castel Granito, svuotato in anticipo, era un’esca per gli Immacolati, e che la flotta di Euron penserà alle loro navi. Ha convinto Cersei a rinunciare a far scorticare o decapitare Olenna, e versa del veleno in una coppa di vino per Olenna, promettendole una morte senza dolore. Olenna beve. Poi rivela a Jaime di aver avvelenato lei [[joffrey-baratheon|Joffrey]], e vuole che Cersei lo sappia.',
+        en: '[[cersei-lannister|Cersei]] names Jaime commander of her armies and [[euron-greyjoy|Euron]] commander of her fleet. Euron asks Jaime what pleases Cersei in bed, and Jaime listens in silent fury. Then Jaime, [[bronn|Bronn]] and [[randyll-tarly|Randyll Tarly]] lead the army that cuts down the Tyrell soldiers and takes Highgarden. Jaime finds [[olenna-tyrell|Olenna]] alone in her study and explains that Casterly Rock, emptied in advance, was bait for the Unsullied, and that Euron’s fleet will see to their ships. He talked Cersei out of having Olenna flayed or beheaded, and pours poison into a cup of wine for Olenna, promising a painless death. Olenna drinks it. Then she tells him that she poisoned [[joffrey-baratheon|Joffrey]], and that she wants Cersei to know.',
       },
     ),
     onScreen(
@@ -5908,7 +5908,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'beneath-the-red-keep'],
       { it: 'Sotto la Fortezza Rossa', en: 'Beneath the Red Keep' },
       {
         it: '[[bronn|Bronn]] tira fuori Jaime dal fiume. Ad Approdo del Re Jaime dice a [[cersei-lannister|Cersei]] che non possono sconfiggere [[daenerys-targaryen|Daenerys]], e che [[olenna-tyrell|Olenna]] ha confessato di aver avvelenato [[joffrey-baratheon|Joffrey]]. Cersei combatterà comunque. Poi Bronn porta Jaime sotto la Fortezza Rossa, tra i teschi dei draghi, dove ad aspettare Jaime c’è [[tyrion-lannister|Tyrion]]. Jaime è furioso: Tyrion ha ucciso il loro padre. Tyrion risponde che [[tywin-lannister|Tywin]] sapeva che Tyrion era innocente e l’ha condannato lo stesso, poi riferisce le condizioni di Daenerys. Quando Jaime racconta l’incontro a Cersei, lei lo sa già. Cersei rivela a Jaime di essere incinta di lui, e gli intima di non tradirla mai più.',
@@ -6993,7 +6993,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [62, 344],
+      [62, 344, 'lords-of-the-reach'],
       { it: 'I lord dell’Altopiano', en: 'Lords of the Reach' },
       {
         it: 'Nella sala del trono Cersei esorta i lord dell’Altopiano, tra cui lord [[randyll-tarly|Randyll Tarly]], a restare fedeli al Trono di Spade e a non seguire Casa Tyrell dalla parte di [[daenerys-targaryen|Daenerys]]. I dothraki e gli Immacolati di Daenerys, avverte, saccheggerebbero le loro terre. Quando Randyll fa notare che Daenerys ha tre draghi, [[qyburn|Qyburn]] risponde che sta lavorando a una soluzione. Più tardi Qyburn accompagna Cersei sotto la Fortezza Rossa, tra i teschi dei draghi dei Targaryen. Le spie di Qyburn riferiscono che a Meereen uno dei draghi di Daenerys è stato ferito da una lancia. Qyburn mostra a Cersei uno scorpione e glielo fa provare: il dardo trapassa il teschio di Balerion, il drago di Aegon il Conquistatore. Cersei ne è soddisfatta.',
@@ -7001,11 +7001,11 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [63, 344],
+      [63, 344, 'eurons-gift'],
       { it: 'Il dono di Euron', en: 'Euron’s gift' },
       {
-        it: '[[euron-greyjoy|Euron]] fa sfilare per Approdo del Re, fino alla Fortezza Rossa, le sue prigioniere: [[asha-greyjoy|Yara]], [[ellaria-sand|Ellaria]] e [[tyene-sand|Tyene]]. Cersei accetta il dono, nomina Euron comandante della propria flotta e [[jaime-lannister|Jaime]] comandante dei propri eserciti, e promette a Euron la ricompensa a guerra vinta. Con ser [[gregor-clegane|Gregor]] e [[qyburn|Qyburn]], Cersei va nella cella dove Ellaria e Tyene sono incatenate. Per vendicare [[myrcella-baratheon|Myrcella]] bacia Tyene con il veleno che Ellaria ha usato su Myrcella, e Qyburn conferma che la ragazza morirà, anche se nessuno può dire quando. Ellaria dovrà vivere e guardare. Il mattino dopo un emissario della Banca di Ferro viene a parlare dei debiti della Corona, e Cersei promette di saldarli per intero entro due settimane.',
-        en: '[[euron-greyjoy|Euron]] parades his captives, [[asha-greyjoy|Yara]], [[ellaria-sand|Ellaria]] and [[tyene-sand|Tyene]], through King’s Landing to the Red Keep. Cersei accepts the gift, makes Euron commander of her fleet and [[jaime-lannister|Jaime]] commander of her armies, and tells Euron he will have his reward when the war is won. With Ser [[gregor-clegane|Gregor]] and [[qyburn|Qyburn]], Cersei visits Ellaria and Tyene, chained in a cell. To avenge [[myrcella-baratheon|Myrcella]], she kisses Tyene with the poison Ellaria used on Myrcella, and Qyburn confirms that the girl will die, though no one can say when. Ellaria is to live and watch. The next morning an envoy of the Iron Bank comes about the Crown’s debts, and Cersei promises to pay them in full within a fortnight.',
+        it: '[[euron-greyjoy|Euron]] fa sfilare per Approdo del Re, fino alla Fortezza Rossa, le sue prigioniere: [[asha-greyjoy|Yara]], [[ellaria-sand|Ellaria]] e [[tyene-sand|Tyene]]. Cersei accetta il dono, nomina Euron comandante della propria flotta e [[jaime-lannister|Jaime]] comandante dei propri eserciti, e promette a Euron la ricompensa a guerra vinta. Con ser [[gregor-clegane|Gregor]] e [[qyburn|Qyburn]], Cersei va nella cella dove Ellaria e Tyene sono incatenate. Cersei tormenta Ellaria con la morte di [[oberyn-martell|Oberyn]] per mano di Gregor; poi, per vendicare [[myrcella-baratheon|Myrcella]], bacia Tyene con il veleno che Ellaria ha usato su Myrcella, e Qyburn conferma che la ragazza morirà, anche se nessuno può dire quando. Ellaria dovrà vivere e guardare. Il mattino dopo un emissario della Banca di Ferro viene a parlare dei debiti della Corona, e Cersei promette di saldarli per intero entro due settimane.',
+        en: '[[euron-greyjoy|Euron]] parades his captives, [[asha-greyjoy|Yara]], [[ellaria-sand|Ellaria]] and [[tyene-sand|Tyene]], through King’s Landing to the Red Keep. Cersei accepts the gift, makes Euron commander of her fleet and [[jaime-lannister|Jaime]] commander of her armies, and tells Euron he will have his reward when the war is won. With Ser [[gregor-clegane|Gregor]] and [[qyburn|Qyburn]], Cersei visits Ellaria and Tyene, chained in a cell. She taunts Ellaria with [[oberyn-martell|Oberyn]]’s death at Gregor’s hands, then, to avenge [[myrcella-baratheon|Myrcella]], kisses Tyene with the poison Ellaria used on Myrcella, and Qyburn confirms that the girl will die, though no one can say when. Ellaria is to live and watch. The next morning an envoy of the Iron Bank comes about the Crown’s debts, and Cersei promises to pay them in full within a fortnight.',
       },
     ),
     onScreen(
@@ -7017,7 +7017,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'fight-to-the-end'],
       { it: 'Combattere fino alla fine', en: 'Fight to the end' },
       {
         it: '[[jaime-lannister|Jaime]] torna dalla battaglia perduta e dice a Cersei che non possono sconfiggere [[daenerys-targaryen|Daenerys]]: nessun soldato che possano assoldare terrà testa ai dothraki, e lo scorpione di [[qyburn|Qyburn]] ha solo fatto infuriare il drago. Le rivela anche che [[olenna-tyrell|Olenna]] ha confessato di aver avvelenato [[joffrey-baratheon|Joffrey]], quindi [[tyrion-lannister|Tyrion]] è innocente. Cersei dice che Olenna avrebbe dovuto morire urlando, e giura di combattere piuttosto che cedere il trono. Più tardi Jaime trova Qyburn con Cersei nelle stanze della regina; quando Qyburn se n’è andato, Jaime racconta di aver incontrato Tyrion: Daenerys vuole una tregua per affrontare l’esercito dei morti. Cersei sa già che è stato [[bronn|Bronn]] a organizzare l’incontro. Rivela di essere incinta di Jaime, e ordina al fratello di non tradirla mai più.',
@@ -8495,7 +8495,7 @@ export const season1Chronicles = {
     ),
     // Winterfell and the North (#2767).
     onScreen(
-      [61, 344],
+      [61, 344, 'last-hearth-and-karhold'],
       { it: 'Accanto a Sansa', en: 'Beside Sansa' },
       {
         it: 'Petyr osserva [[jon-snow|Jon]] lasciare i loro castelli a [[ned-umber|Ned Umber]] e a una giovane Karstark, in cambio della loro fedeltà. Più tardi, mentre [[brienne-of-tarth|Brienne]] allena [[podrick-payne|Podrick]] nel cortile, Petyr raggiunge [[sansa-stark|Sansa]] su una balconata e le chiede se è felice. Sansa risponde che a Grande Inverno è al sicuro, con Brienne che ha giurato di proteggerla, e che vuole solo tranquillità. Quando Brienne si avvicina, Petyr se ne va.',
@@ -8503,7 +8503,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [62, 344],
+      [62, 344, 'a-letter-from-tyrion'],
       { it: 'Nelle cripte', en: 'In the crypts' },
       {
         it: 'Petyr è nella sala grande quando [[jon-snow|Jon]] affida a [[sansa-stark|Sansa]] il governo del Nord. Nelle cripte trova Jon davanti alla tomba di Eddard e gli assicura che di Tyrion ci si può fidare. Quando Jon gli dice di andarsene, Petyr risponde che Jon dovrebbe essere grato a Petyr per averlo salvato da Ramsay. Poi Petyr dice di amare Sansa, come amava la madre di Sansa. Jon afferra Petyr per la gola, lo sbatte contro il muro e giura di ucciderlo se mai toccherà Sansa. Risalito dalle cripte, Petyr guarda Sansa mentre Jon parte.',
@@ -8511,7 +8511,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [63, 344],
+      [63, 344, 'bran-comes-home'],
       { it: 'Combattere ogni battaglia', en: 'Fight every battle' },
       {
         it: 'Petyr è con [[sansa-stark|Sansa]] quando il maestro [[wolkan|Wolkan]] riferisce quanto poco grano ci sia a Grande Inverno. Passeggiando con lei, Petyr parla del pericolo che rappresenta [[cersei-lannister|Cersei]], e consiglia a Sansa di combattere ogni battaglia e di guardarsi dalle minacce da ogni lato. Una guardia li interrompe: qualcuno è arrivato al cancello. È [[bran-stark|Bran]].',
@@ -8527,7 +8527,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'under-the-mattress'],
       { it: 'L’unica copia', en: 'The only copy' },
       {
         it: '[[arya-stark|Arya]] segue Petyr per Grande Inverno. Petyr parla con una serva, poi, alla porta della propria stanza, chiede al maestro [[wolkan|Wolkan]] se quella sia l’unica copia, e Wolkan gli assicura di sì. Petyr esce di nuovo, e Arya fruga nella stanza. Sotto il materasso trova la lettera che [[sansa-stark|Sansa]] scrisse un tempo a Robb per esortarlo a sottomettersi a Joffrey. Mentre Arya sgattaiola via con la lettera, Petyr la osserva da dietro un muro, sorridendo.',
@@ -8543,7 +8543,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'the-trial-in-the-great-hall'],
       { it: 'Le accuse', en: 'The charges' },
       {
         it: 'Petyr dice a [[sansa-stark|Sansa]] di immaginare il motivo peggiore che [[arya-stark|Arya]] potrebbe avere, e Sansa convoca Arya nella sala grande. Petyr guarda la scena sorridendo, finché Sansa non gli chiede come risponda alle accuse. Lo accusa di aver ucciso Lysa Arryn, di aver fatto assassinare Jon Arryn da Lysa e di aver tradito Eddard. Petyr nega il tradimento, ma [[bran-stark|Bran]] ripete le parole che Petyr disse con un coltello alla gola di Eddard. Petyr ordina a [[yohn-royce|Yohn Royce]] di riportarlo al Nido dell’Aquila, e Royce rifiuta. In ginocchio, Petyr giura di aver amato Catelyn e di amare Sansa. Sansa lo condanna a morte, e Arya gli taglia la gola con il pugnale d’acciaio di Valyria.',
@@ -8900,7 +8900,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'past-eurons-fleet'],
       { it: 'Oltre la flotta di Euron', en: 'Past Euron’s fleet' },
       {
         it: 'Varys arriva in nave ad Approdo del Re con [[tyrion-lannister|Tyrion]], [[missandei|Missandei]], [[jon-snow|Jon]] e [[davos-seaworth|Davos]], passando nervosamente accanto alle navi della flotta di [[euron-greyjoy|Euron]]. Alla Fossa del Drago sta con il seguito di [[daenerys-targaryen|Daenerys]], senza parlare, mentre a [[cersei-lannister|Cersei]] viene mostrato un non morto. Cersei se ne va quando Jon dichiara di aver giurato fedeltà a Daenerys, e torna soltanto dopo che Tyrion è andato da lei da solo. Cersei promette di mandare a nord l’esercito Lannister a combattere i morti.',
@@ -9522,7 +9522,7 @@ export const season1Chronicles = {
     ),
     // Beyond the Wall (#2769).
     onScreen(
-      [61, 344],
+      [61, 344, 'the-farmhouse-in-the-snow'],
       { it: 'La fattoria nella neve', en: 'The farmhouse in the snow' },
       {
         it: 'In viaggio verso nord nella neve con la Fratellanza, Sandor riconosce la fattoria dove un tempo passò una notte con [[arya-stark|Arya]], e dice che non è un posto sicuro. [[beric-dondarrion|Beric]] fa accampare lì gli uomini lo stesso. Dentro giacciono il contadino e [[sally|Sally]]: a quanto pare il contadino ha ucciso la figlia e poi se stesso, per non morire di fame. Sandor chiede perché il Signore della Luce continui a riportare in vita proprio Beric, e Beric ammette di non saperlo. [[thoros-of-myr|Thoros]] convince Sandor a guardare nel fuoco, e Sandor vi scorge la Barriera, un castello sul mare, una montagna a punta di freccia e i morti in marcia. Quella notte Sandor seppellisce il contadino e Sally, con l’aiuto di Thoros, e dice loro che meritavano di meglio.',
@@ -9530,7 +9530,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'a-wight-for-cersei'],
       { it: 'Fuori dalle celle di ghiaccio', en: 'Out of the ice cells' },
       {
         it: 'Arrivati a Forte Orientale, Sandor, [[beric-dondarrion|Beric]] e [[thoros-of-myr|Thoros]] vengono presi dai bruti e rinchiusi nelle celle di ghiaccio. [[jon-snow|Jon]], che ricorda Sandor da una visita a Grande Inverno di tanti anni prima, scende da loro con [[tormund|Tormund]], [[jorah-mormont|Jorah]] e [[gendry|Gendry]]. Mentre Beric spiega che il Signore della Luce li ha riuniti, Sandor, annoiato, interrompe Beric e chiede a Jon se i tre prigionieri partono con loro. Jon risponde che sono tutti dalla stessa parte, dato che respirano ancora, e Sandor parte oltre la Barriera con il gruppo.',
@@ -10896,7 +10896,7 @@ export const season1Chronicles = {
     ),
     // Beyond the Wall (#2769).
     onScreen(
-      [61, 344],
+      [61, 344, 'the-farmhouse-in-the-snow'],
       { it: 'Un riparo dalla neve', en: 'Shelter from the snow' },
       {
         it: 'In viaggio verso nord con la Fratellanza, Beric ignora i timori di [[sandor-clegane|Sandor]] su una fattoria deserta e fa accampare lì gli uomini; dentro trovano un contadino e la figlia, morti da tempo. Accanto al fuoco Sandor, che ricorda Beric da un torneo, chiede perché il Signore della Luce continui a riportare in vita un uomo così comune. Beric ammette di non sapere che cosa voglia da lui il suo dio. Sandor ribatte che non c’è giustizia, se la figlia del contadino è morta e Beric vive. Poi [[thoros-of-myr|Thoros]] fa guardare Sandor nelle fiamme, e Sandor vi vede la Barriera e i morti in marcia. Beric chiede a Sandor se ora crede che siano lì per una ragione.',
@@ -10904,7 +10904,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'a-wight-for-cersei'],
       { it: 'Prigionieri dei bruti', en: 'Prisoners of the wildlings' },
       {
         it: 'Diretti a nord, Beric, [[thoros-of-myr|Thoros]] e [[sandor-clegane|Sandor]] vengono catturati dai bruti che presidiano Forte Orientale e chiusi nelle celle di ghiaccio. Lì arriva [[jon-snow|Jon]] con [[tormund|Tormund]], [[jorah-mormont|Jorah]] e [[gendry|Gendry]]. Gendry non ha perdonato a Beric e a Thoros di averlo venduto a [[melisandre|Melisandre]]. Beric dice che il Signore della Luce li ha riuniti tutti lì. Jon decide che i vivi stanno dalla stessa parte, e libera i tre prigionieri. Beric, Thoros e Sandor si uniscono al gruppo di Jon e partono oltre la Barriera per catturare un non morto.',
@@ -10912,19 +10912,19 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [66, 344],
+      [66, 344, 'death-the-enemy'],
       { it: 'La morte, il nemico', en: 'Death, the enemy' },
       {
-        it: 'Oltre la Barriera, Beric racconta a [[jon-snow|Jon]] che fu lord [[eddard-stark|Eddard]] a mandare Beric a caccia della Montagna, e che sia Beric sia Jon sono stati riportati indietro dalla morte. Secondo Beric, il Signore della Luce li vuole vivi per combattere la morte, il nemico che vince sempre. Quando un orso morto attacca, Beric gli dà fuoco, e poi cauterizza con la spada in fiamme le ferite di [[thoros-of-myr|Thoros]]. All’alba, sul lago ghiacciato, Beric prega su Thoros, morto nella notte, e ne brucia il corpo. Beric esorta Jon a uccidere il [[night-king|Re della Notte]], ma Jon rifiuta, e [[sandor-clegane|Sandor]] ricorda a Beric che questa è la sua ultima vita.',
-        en: 'Beyond the Wall, Beric tells [[jon-snow|Jon]] that it was Lord [[eddard-stark|Eddard]] who sent Beric after the Mountain, and that Beric and Jon have both been brought back from death. The Lord of Light, Beric says, wants them alive to fight death, the enemy that always wins. When a dead bear attacks, Beric sets it alight, and later seals [[thoros-of-myr|Thoros]]’s wounds with his burning sword. At dawn on the frozen lake, Beric prays over Thoros, who has died in the night, and burns the body. Beric urges Jon to kill the [[night-king|Night King]], but Jon refuses, and [[sandor-clegane|Sandor]] reminds Beric that this life is his last.',
+        it: 'Oltre la Barriera, Beric racconta a [[jon-snow|Jon]] che fu lord [[eddard-stark|Eddard]] a mandare Beric a caccia della Montagna, e che sia Beric sia Jon sono stati riportati indietro dalla morte. Secondo Beric, il Signore della Luce li vuole vivi per combattere la morte, il nemico che vince sempre. Quando un orso morto attacca, [[thoros-of-myr|Thoros]] si para davanti alla bestia e viene azzannato; Beric dà fuoco all’orso, [[jorah-mormont|Jorah]] abbatte la bestia, e Beric cauterizza con la spada in fiamme le ferite di Thoros. All’alba, sul lago ghiacciato, Beric prega su Thoros, morto nella notte, e ne brucia il corpo. Beric esorta Jon a uccidere il [[night-king|Re della Notte]], ma Jon rifiuta, e [[sandor-clegane|Sandor]] ricorda a Beric che questa è la sua ultima vita.',
+        en: 'Beyond the Wall, Beric tells [[jon-snow|Jon]] that it was Lord [[eddard-stark|Eddard]] who sent Beric after the Mountain, and that Beric and Jon have both been brought back from death. The Lord of Light, Beric says, wants them alive to fight death, the enemy that always wins. When a dead bear attacks, [[thoros-of-myr|Thoros]] throws himself in its way and is mauled; Beric sets the bear alight, [[jorah-mormont|Jorah]] finishes it, and Beric seals Thoros’s wounds with his burning sword. At dawn on the frozen lake, Beric prays over Thoros, who has died in the night, and burns the body. Beric urges Jon to kill the [[night-king|Night King]], but Jon refuses, and [[sandor-clegane|Sandor]] reminds Beric that this life is his last.',
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'on-the-walls-of-eastwatch'],
       { it: 'Sulle mura di Forte Orientale', en: 'On the walls of Eastwatch' },
       {
-        it: 'Beric resta a Forte Orientale con [[tormund|Tormund]] mentre gli altri vanno a sud. Dall’alto della Barriera i due vedono i morti uscire dalla Foresta Stregata e fermarsi a una certa distanza dal muro di ghiaccio. Poi arriva in volo il [[night-king|Re della Notte]], in groppa a [[viserion|Viserion]], ormai morto. Il fuoco azzurro di Viserion colpisce le piattaforme in cima e poi la Barriera stessa. Beric e Tormund corrono per mettersi in salvo, e vedono l’estremità orientale della Barriera crollare in mare.',
-        en: 'Beric stays at Eastwatch with [[tormund|Tormund]] while the others go south. From the top of the Wall the two men see the dead come out of the Haunted Forest and halt a short way from the ice. Then the [[night-king|Night King]] flies in, riding the dead [[viserion|Viserion]]. Viserion’s blue fire strikes the platforms on the top, and then the Wall itself. Beric and Tormund run for their lives, and see the eastern end of the Wall come down into the sea.',
+        it: 'Beric resta a Forte Orientale con [[tormund|Tormund]] mentre gli altri vanno a sud. Dall’alto della Barriera i due vedono i morti uscire dalla Foresta Stregata e fermarsi a una certa distanza dal muro di ghiaccio. Poi arriva in volo il [[night-king|Re della Notte]], in groppa a [[viserion|Viserion]], ormai morto. Il fuoco azzurro di Viserion colpisce le piattaforme in cima e poi la Barriera stessa. Beric e Tormund corrono per mettersi in salvo, e vedono l’estremità orientale della Barriera crollare in mare e i morti riversarsi attraverso il varco.',
+        en: 'Beric stays at Eastwatch with [[tormund|Tormund]] while the others go south. From the top of the Wall the two men see the dead come out of the Haunted Forest and halt a short way from the ice. Then the [[night-king|Night King]] flies in, riding the dead [[viserion|Viserion]]. Viserion’s blue fire strikes the platforms on the top, and then the Wall itself. Beric and Tormund run for their lives, and see the eastern end of the Wall come down into the sea, and the dead pour through the gap.',
       },
     ),
     // Winterfell before the battle (#2771).
@@ -11055,7 +11055,7 @@ export const season1Chronicles = {
     ),
     // Beyond the Wall (#2769).
     onScreen(
-      [61, 344],
+      [61, 344, 'the-farmhouse-in-the-snow'],
       { it: 'Guarda nel fuoco', en: 'Look into the fire' },
       {
         it: 'Thoros si ripara con la Fratellanza in una fattoria dove un tempo si fermò [[sandor-clegane|Sandor]], e dove ora giacciono morti un contadino e la figlia. Accanto al fuoco Thoros dice a Sandor, che ha paura delle fiamme, di guardarci dentro, perché solo il fuoco mostra ciò che il Signore della Luce vuole far vedere. Alla fine Sandor scorge la Barriera, un castello sul mare e i morti in marcia. Più tardi quella notte Thoros trova Sandor che scava una fossa, intuisce che Sandor conosceva i morti, e lo aiuta a seppellirli. Sandor nega di averli conosciuti, e non riesce a ricordare tutta la preghiera dei Sette.',
@@ -11063,7 +11063,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'a-wight-for-cersei'],
       { it: 'Un vecchio compagno', en: 'An old comrade' },
       {
         it: 'Thoros è rinchiuso con [[beric-dondarrion|Beric]] e [[sandor-clegane|Sandor]] nelle celle di ghiaccio di Forte Orientale quando scende [[jon-snow|Jon]] con [[jorah-mormont|Jorah]], [[tormund|Tormund]] e [[gendry|Gendry]]. Gendry avverte Jon di non fidarsi di Thoros, perché la Fratellanza vendette Gendry a [[melisandre|Melisandre]]. Thoros si stupisce di rivedere Jorah, che conobbe all’assedio di Pyke. Messi da parte i rancori, Jon libera i prigionieri, e Thoros lascia Forte Orientale con il gruppo che va oltre la Barriera a prendere un non morto.',
@@ -11071,7 +11071,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [66, 344],
+      [66, 344, 'death-the-enemy'],
       { it: 'L’orso nella tormenta', en: 'The bear in the storm' },
       {
         it: 'Oltre la Barriera, Thoros chiede a [[gendry|Gendry]] se sia ancora arrabbiato con la Fratellanza, e gli offre da bere. In una tormenta un orso morto attacca il gruppo; quando la bestia punta [[sandor-clegane|Sandor]], paralizzato dal fuoco, Thoros le si para davanti e viene azzannato, finché [[jorah-mormont|Jorah]] non la uccide. [[beric-dondarrion|Beric]] cauterizza le ferite di Thoros con la spada in fiamme. Riprendendo il cammino, Thoros confessa a Jorah che all’assedio di Pyke era troppo ubriaco per ricordare la sua famosa carica. Durante la notte sul lago ghiacciato Thoros muore per le ferite e il freddo, e Beric ne brucia il corpo.',
@@ -11794,7 +11794,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'beneath-the-red-keep'],
       { it: 'Fuori dal fiume', en: 'Out of the river' },
       {
         it: 'Bronn tira fuori [[jaime-lannister|Jaime]] dal fiume e lo porta a riva. Dice di averlo salvato solo perché nessuno può uccidere Jaime prima che Bronn abbia avuto la sua ricompensa. Jaime, sconvolto, teme ciò che potrebbero fare tre draghi; Bronn conta di essere altrove, e pensa che sarebbe più sicuro ributtarsi nel fiume che affrontare [[cersei-lannister|Cersei]]. Ad Approdo del Re Bronn propone a Jaime di allenarsi con la spada sotto la Fortezza Rossa, tra i teschi dei draghi. Lì però ad aspettare Jaime c’è [[tyrion-lannister|Tyrion]]: è un incontro che Bronn ha organizzato in segreto, e Jaime se la prende con Bronn.',
@@ -11802,11 +11802,11 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'on-the-walls'],
       { it: 'Sulle mura', en: 'On the walls' },
       {
-        it: 'Dalle mura di Approdo del Re, Bronn e [[jaime-lannister|Jaime]] guardano gli Immacolati schierarsi fuori dalla città e i dothraki arrivare al galoppo. Bronn ha passato abbastanza tempo tra i soldati da sapere per che cosa combattono, e non capisce per che cosa possano combattere uomini privati della virilità. Quando arriva la delegazione di [[daenerys-targaryen|Daenerys]] per l’incontro, Bronn ritrova [[tyrion-lannister|Tyrion]] e ammette di essere contento di rivederlo. I due salutano [[podrick-payne|Podrick]], arrivato con [[brienne-of-tarth|Brienne]], e Bronn se ne va con Podrick.',
-        en: 'From the walls of King’s Landing, Bronn and [[jaime-lannister|Jaime]] watch the Unsullied line up outside the city and the Dothraki ride in. Bronn has been among soldiers long enough to know what they fight for, and cannot see what men without their manhood would fight for. When [[daenerys-targaryen|Daenerys]]’s party arrives for the meeting, Bronn meets [[tyrion-lannister|Tyrion]] again and admits it is good to see him. The two greet [[podrick-payne|Podrick]], who has come with [[brienne-of-tarth|Brienne]], and Bronn goes off with Podrick.',
+        it: 'Dalle mura di Approdo del Re, Bronn e [[jaime-lannister|Jaime]] guardano gli Immacolati schierarsi fuori dalla città e i dothraki arrivare al galoppo. Bronn ha passato abbastanza tempo tra i soldati da sapere per che cosa combattono, e non capisce per che cosa possano combattere uomini privati della virilità. Quando arriva la delegazione di [[daenerys-targaryen|Daenerys]] per l’incontro, Bronn ritrova [[tyrion-lannister|Tyrion]] e ammette di essere contento di rivederlo. I due salutano [[podrick-payne|Podrick]], arrivato con [[brienne-of-tarth|Brienne]], e, con il permesso di Brienne, Bronn se ne va con Podrick.',
+        en: 'From the walls of King’s Landing, Bronn and [[jaime-lannister|Jaime]] watch the Unsullied line up outside the city and the Dothraki ride in. Bronn has been among soldiers long enough to know what they fight for, and cannot see what men without their manhood would fight for. When [[daenerys-targaryen|Daenerys]]’s party arrives for the meeting, Bronn meets [[tyrion-lannister|Tyrion]] again and admits it is good to see him. The two greet [[podrick-payne|Podrick]], who has come with [[brienne-of-tarth|Brienne]], and with Brienne’s leave Bronn goes off with Podrick.',
       },
     ),
     // King's Landing (#2773).
@@ -12197,7 +12197,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [64, 344],
+      [64, 344, 'a-draw-with-arya'],
       { it: 'I figli di Catelyn', en: 'Catelyn’s children' },
       {
         it: 'Con [[brienne-of-tarth|Brienne]], Podrick vede [[sansa-stark|Sansa]], [[arya-stark|Arya]] e [[bran-stark|Bran]] insieme nel cortile. Dice a Brienne che Catelyn sarebbe fiera di Brienne. Quando Brienne risponde di aver fatto ben poco, Podrick non è d’accordo e la chiama mia signora. Brienne fa per correggerlo, poi si ferma e lo ringrazia. Più tardi, in allenamento, Brienne manda a terra Podrick quando Podrick si sbilancia, e Arya chiede di battersi lei stessa con Brienne.',
@@ -12205,7 +12205,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'on-the-walls'],
       { it: 'Vecchi amici', en: 'Old friends' },
       {
         it: 'Podrick arriva ad Approdo del Re con [[brienne-of-tarth|Brienne]] per l’incontro alla Fossa del Drago. In città Podrick ritrova [[bronn|Bronn]] e poi il suo vecchio signore, [[tyrion-lannister|Tyrion]], e Podrick è felice di rivedere Tyrion. Podrick non assiste ai colloqui: con il permesso di Brienne, se ne va con Bronn.',
@@ -12961,7 +12961,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [62, 344],
+      [62, 344, 'a-letter-from-tyrion'],
       { it: 'Nessun Targaryen', en: 'No Targaryen' },
       {
         it: 'Quando [[jon-snow|Jon]] annuncia nella sala grande che andrà a Roccia del Drago per incontrare [[daenerys-targaryen|Daenerys]], Yohn Royce e [[robett-glover|Robett Glover]] obiettano che di un Targaryen non ci si può fidare, e ricordano i crimini del padre di Daenerys, il Re Folle. Jon parte comunque, e affida a [[sansa-stark|Sansa]] il governo del Nord.',
@@ -12969,7 +12969,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'regent-not-queen'],
       { it: 'Un re lontano', en: 'A king who leaves' },
       {
         it: 'Al consiglio che [[sansa-stark|Sansa]] presiede in assenza di [[jon-snow|Jon]], Yohn Royce e [[robett-glover|Robett Glover]] dicono che il Re del Nord dovrebbe restare nel Nord, e che forse i lord hanno scelto il sovrano sbagliato. Lasciano intendere che Sansa dovrebbe prendere il posto di Jon. Sansa rifiuta: Jon è il loro re, e lei è solo la sua reggente.',
@@ -12977,7 +12977,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'the-trial-in-the-great-hall'],
       { it: 'L’ordine del Lord Protettore', en: 'The Lord Protector’s order' },
       {
         it: 'Yohn Royce è tra gli uomini della Valle nella sala grande di Grande Inverno quando [[sansa-stark|Sansa]] accusa [[petyr-baelish|Ditocorto]] dell’assassinio di Lysa Arryn, e di altri crimini. Da Lord Protettore della Valle, Petyr ordina a Yohn di metterlo in salvo. Yohn rifiuta. Petyr cade in ginocchio e, dopo che Sansa lo ha condannato a morte, [[arya-stark|Arya]] gli taglia la gola. Yohn guarda Petyr morire.',
@@ -13990,15 +13990,15 @@ export const season1Chronicles = {
     ),
     // Winterfell and the North (#2767).
     onScreen(
-      [61, 344],
+      [61, 344, 'last-hearth-and-karhold'],
       { it: 'Ultimo Focolare e Karhold', en: 'Last Hearth and Karhold' },
       {
-        it: 'Al primo consiglio di [[jon-snow|Jon]], Sansa gli chiede di dare Ultimo Focolare e Karhold a famiglie fedeli agli Stark, perché gli Umber e i Karstark hanno combattuto per i Bolton. Jon rifiuta: i figli non pagheranno per i padri. Rimasto solo con Sansa, Jon le dice che contraddirlo davanti ai lord lo indebolisce. Sansa risponde che vuole che Jon sia più accorto di quanto furono il padre e Robb, e lo avverte di non sottovalutare [[cersei-lannister|Cersei]]. Più tardi, mentre [[brienne-of-tarth|Brienne]] allena [[podrick-payne|Podrick]], [[petyr-baelish|Ditocorto]] chiede a Sansa se è felice. Sansa dice che a Grande Inverno è al sicuro e che vuole solo tranquillità. Brienne si avvicina, e Petyr se ne va. Sansa spiega a Brienne che i cavalieri della Valle hanno aiutato a vincere la battaglia, e che sa bene che cosa vuole Petyr.',
-        en: 'At [[jon-snow|Jon]]’s first council, Sansa asks him to give Last Hearth and Karhold to families loyal to the Starks, since the Umbers and the Karstarks fought for the Boltons. Jon refuses: the children will not pay for their fathers. Alone with Sansa, Jon tells her that questioning him in front of the lords undermines him. She answers that she wants him to be wiser than their father and Robb were, and warns him not to underestimate [[cersei-lannister|Cersei]]. Later, as [[brienne-of-tarth|Brienne]] trains [[podrick-payne|Podrick]], [[petyr-baelish|Littlefinger]] asks Sansa whether she is happy. She says she is safe at Winterfell and wants nothing but quiet. Brienne comes over, and Petyr leaves. Sansa tells Brienne that the knights of the Vale helped win the battle, and that she knows what Petyr wants.',
+        it: 'Al primo consiglio di [[jon-snow|Jon]], Sansa gli chiede di dare Ultimo Focolare e Karhold a famiglie fedeli agli Stark, perché gli Umber e i Karstark hanno combattuto per i Bolton. Jon rifiuta: i figli, che giurano fedeltà agli Stark, non pagheranno per i padri. Rimasto solo con Sansa, Jon le dice che contraddirlo davanti ai lord lo indebolisce. Sansa risponde che vuole che Jon sia più accorto di quanto furono il padre e Robb, e lo avverte di non sottovalutare [[cersei-lannister|Cersei]]. Più tardi, mentre [[brienne-of-tarth|Brienne]] allena [[podrick-payne|Podrick]], [[petyr-baelish|Ditocorto]] chiede a Sansa se è felice. Sansa dice che a Grande Inverno è al sicuro e che vuole solo tranquillità. Brienne si avvicina, e Petyr se ne va. Sansa spiega a Brienne che i cavalieri della Valle hanno aiutato a vincere la battaglia, e che sa bene che cosa vuole Petyr.',
+        en: 'At [[jon-snow|Jon]]’s first council, Sansa asks him to give Last Hearth and Karhold to families loyal to the Starks, since the Umbers and the Karstarks fought for the Boltons. Jon refuses: the children, who swear fealty to the Starks, will not pay for their fathers. Alone with Sansa, Jon tells her that questioning him in front of the lords undermines him. She answers that she wants him to be wiser than their father and Robb were, and warns him not to underestimate [[cersei-lannister|Cersei]]. Later, as [[brienne-of-tarth|Brienne]] trains [[podrick-payne|Podrick]], [[petyr-baelish|Littlefinger]] asks Sansa whether she is happy. She says she is safe at Winterfell and wants nothing but quiet. Brienne comes over, and Petyr leaves. Sansa tells Brienne that the knights of the Vale helped win the battle, and that she knows what Petyr wants.',
       },
     ),
     onScreen(
-      [62, 344],
+      [62, 344, 'a-letter-from-tyrion'],
       { it: 'Al posto di Jon', en: 'Ruling in Jon’s place' },
       {
         it: 'Una lettera di [[tyrion-lannister|Tyrion]] invita [[jon-snow|Jon]] a Roccia del Drago. Sansa ricorda che Tyrion fu gentile con lei, ma dubita che l’abbia scritta davvero, e trova il viaggio troppo rischioso. Quando Jon annuncia ai lord, nella sala grande, che andrà a incontrare [[daenerys-targaryen|Daenerys]], Sansa si oppone di nuovo. Jon risponde affidandole il governo del Nord in sua assenza, e Sansa accetta. Jon e Sansa si salutano, e dagli spalti Sansa guarda Jon partire verso sud con [[davos-seaworth|Davos]]. Risalito dalle cripte, [[petyr-baelish|Ditocorto]] la osserva.',
@@ -14006,7 +14006,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [63, 344],
+      [63, 344, 'bran-comes-home'],
       { it: 'Bran torna a casa', en: 'Bran comes home' },
       {
         it: 'Il maestro [[wolkan|Wolkan]] conta nei magazzini di Grande Inverno circa quattromila staia di grano, e Sansa capisce che non basteranno a sfamare il Nord per tutto l’inverno. Ordina di costruire granai e dice a [[yohn-royce|Yohn Royce]] di far foderare di cuoio le armature dei soldati contro il freddo. Passeggiando con lei, [[petyr-baelish|Ditocorto]] le consiglia di combattere ogni battaglia e di guardarsi dalle minacce da ogni lato. Una guardia annuncia un visitatore al cancello: è [[bran-stark|Bran]], con [[meera-reed|Meera Reed]]. Sansa abbraccia il fratello. Nel parco degli dei gli dice che ora il lord di Grande Inverno è lui, ma Bran rifiuta: è il Corvo con tre occhi. Per mostrarle che cosa significa, Bran rievoca la prima notte di nozze di Sansa con [[ramsay-snow|Ramsay]]. Sansa se ne va in lacrime.',
@@ -14014,7 +14014,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [64, 344],
+      [64, 344, 'arya-in-the-crypts'],
       { it: 'Arya nelle cripte', en: 'Arya in the crypts' },
       {
         it: 'Due guardie dicono a Sansa che al cancello c’è una ragazza che sostiene di essere Arya e ha chiesto del maestro Luwin e di ser Rodrik. Sansa capisce subito dove è andata la sorella, e trova [[arya-stark|Arya]] nelle cripte, davanti alla statua del padre. Le due si abbracciano. Arya chiede se è stata Sansa a uccidere Joffrey, e Sansa risponde che avrebbe voluto. Arya parla della sua lista di nomi e, quando Sansa tace su Rickon, capisce che è morto. Nel parco degli dei [[bran-stark|Bran]] dà ad Arya il pugnale che gli ha regalato [[petyr-baelish|Ditocorto]], e Sansa osserva che Petyr non dà mai niente senza volere qualcosa in cambio. Più tardi, accanto a Petyr su una balconata, Sansa guarda Arya battersi alla pari con [[brienne-of-tarth|Brienne]], turbata dall’abilità della sorella.',
@@ -14022,7 +14022,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'regent-not-queen'],
       { it: 'Reggente, non regina', en: 'Regent, not queen' },
       {
         it: 'A un consiglio a Grande Inverno, [[robett-glover|Robett Glover]] e [[yohn-royce|Yohn Royce]] dicono che Jon ha sbagliato a lasciare il Nord, e lasciano intendere che dovrebbe governare Sansa al suo posto. Sansa difende [[jon-snow|Jon]]: il re è lui, e lei è la sua reggente. Dopo, [[arya-stark|Arya]] le dice che non dovrebbe permettere ai lord di parlare contro Jon, e lascia intendere che si potrebbero uccidere. Sansa non vuole sentirne parlare. Arya le fa notare che Sansa occupa le stanze dei loro genitori, e insinua che una parte di Sansa voglia il Nord per sé. Ferita, Sansa chiude il discorso: ha da fare.',
@@ -14030,7 +14030,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [66, 344],
+      [66, 344, 'the-letter-and-the-faces'],
       { it: 'La lettera e i volti', en: 'The letter and the faces' },
       {
         it: '[[arya-stark|Arya]] mette Sansa di fronte alla lettera che Sansa scrisse da ragazza per esortare Robb a piegare il ginocchio davanti a Joffrey. Sansa dice che fu Cersei a costringerla, e che nemmeno Arya fece nulla per salvare il padre. Teme che i lord del Nord le si rivoltino contro, se la lettera verrà fuori. Sansa chiede consiglio a [[petyr-baelish|Ditocorto]], che le ricorda che [[brienne-of-tarth|Brienne]] ha giurato di proteggere entrambe le figlie di Catelyn. Quando una lettera di [[cersei-lannister|Cersei]] chiede un incontro, Sansa manda Brienne ad Approdo del Re al suo posto, e rifiuta l’offerta di lasciarle [[podrick-payne|Podrick]]. Nella stanza di Arya, Sansa trova una custodia piena di volti. Arya racconta di essersi addestrata con gli Uomini senza volto, fantastica di indossare il volto di Sansa, poi le consegna il pugnale ed esce.',
@@ -14038,7 +14038,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'the-trial-in-the-great-hall'],
       {
         it: 'Il processo nella sala grande',
         en: 'The trial in the great hall',
@@ -14713,7 +14713,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [62, 344],
+      [62, 344, 'turning-north'],
       { it: 'Verso casa', en: 'Turning north' },
       {
         it: 'Alla locanda all’incrocio Arya ritrova [[hot-pie|Frittella]], che le porta pasticcio e birra. Frittella le chiede se [[brienne-of-tarth|Brienne]] l’abbia mai trovata, e Arya risponde di sì. Arya dice di essere diretta ad Approdo del Re, per la regina. Frittella si chiede perché non torni invece a Grande Inverno, e quando Arya risponde che il castello è dei Bolton, lui le racconta che i Bolton sono morti: li ha sconfitti [[jon-snow|Jon Snow]], che ora è il Re del Nord. Arya decide di andare a nord, e Frittella non vuole essere pagato. Più tardi, mentre Arya si accampa in un bosco innevato, un branco di lupi la circonda e spaventa il suo cavallo, e a guidare il branco c’è [[nymeria|Nymeria]], ormai adulta. Arya le chiede di tornare a casa con lei, ma Nymeria si volta e se ne va con il branco.',
@@ -14722,7 +14722,7 @@ export const season1Chronicles = {
     ),
     // Winterfell and the North (#2767).
     onScreen(
-      [64, 344],
+      [64, 344, 'arya-in-the-crypts'],
       { it: 'A casa', en: 'Home' },
       {
         it: 'Arya arriva a Grande Inverno, ma le guardie al cancello non le credono. Lei chiede del maestro Luwin e di ser Rodrik, poi di Jon, e scopre che ora il castello è retto da Lady Stark. Lasciata ad aspettare nel cortile, sgattaiola via nelle cripte, dove [[sansa-stark|Sansa]] la trova davanti alla statua del padre. Arya racconta alla sorella della sua lista. Nel parco degli dei [[bran-stark|Bran]] dice di aver visto Arya alla locanda all’incrocio e di sapere che Cersei è nella sua lista, poi le dà il pugnale d’acciaio di Valyria. Più tardi Arya chiede a [[brienne-of-tarth|Brienne]] di battersi con lei, e lo scontro finisce con ciascuna che punta una lama alla gola dell’altra. Quando Brienne le chiede chi l’abbia addestrata, Arya risponde: nessuno. Poi Arya alza lo sguardo su [[petyr-baelish|Ditocorto]], diffidente.',
@@ -14730,7 +14730,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'under-the-mattress'],
       { it: 'Sotto il materasso', en: 'Under the mattress' },
       {
         it: 'Arya assiste al consiglio in cui alcuni lord parlano contro [[jon-snow|Jon]] davanti a [[sansa-stark|Sansa]]. Dopo, dice alla sorella di non permetterlo, lascia intendere che quei lord si potrebbero uccidere, e insinua che Sansa voglia il Nord per sé. Più tardi Arya segue [[petyr-baelish|Ditocorto]] per Grande Inverno e lo sente chiedere al maestro [[wolkan|Wolkan]] se quella sia l’unica copia. Quando Petyr esce, Arya fruga nella sua stanza e trova, nascosta sotto il materasso, una lettera che Sansa scrisse tempo fa a Robb per esortarlo a piegare il ginocchio davanti a Joffrey. Arya esce con la lettera, senza sapere che Petyr la sta osservando.',
@@ -14738,7 +14738,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [66, 344],
+      [66, 344, 'the-letter-and-the-faces'],
       { it: 'La rabbia e la paura', en: 'Anger over fear' },
       {
         it: 'Arya racconta a [[sansa-stark|Sansa]] di quando, da bambina, tirava con l’arco di Bran nel cortile finché non colpì il bersaglio, e il padre, che la guardava, applaudì. Poi le legge la lettera a Robb. Sansa dice che fu Cersei a fargliela scrivere; Arya ribatte che Sansa non fu torturata, e che Arya la vide all’esecuzione del padre. Arya dice di preferire la rabbia alla paura. Più tardi Arya trova Sansa nella stanza di Arya con una custodia piena di volti, tra cui quello di Walder Frey. Arya le parla degli Uomini senza volto e si chiede ad alta voce che effetto farebbe indossare il volto di Sansa. Le si avvicina con il pugnale, poi lo consegna a Sansa ed esce.',
@@ -14746,7 +14746,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [67, 344],
+      [67, 344, 'the-trial-in-the-great-hall'],
       { it: 'Un processo rovesciato', en: 'A trial turned around' },
       {
         it: '[[sansa-stark|Sansa]] fa portare Arya nella sala grande di Grande Inverno, come se l’imputata fosse Arya. Poi Sansa si rivolge a [[petyr-baelish|Ditocorto]] e lo accusa di crimini contro la loro famiglia, e [[bran-stark|Bran]] conferma le accuse con ciò che ha visto. Arya ricorda a Petyr che fu Petyr, un tempo, a dire alla loro madre che il pugnale era di Tyrion. Quando Petyr implora per la propria vita, Sansa lo condanna a morte, e Arya gli taglia la gola con il pugnale d’acciaio di Valyria. Più tardi, sugli spalti, Arya dice a Sansa che Arya non sarebbe sopravvissuta a ciò che ha passato Sansa, e Sansa la chiama la persona più forte che conosca. Le due ricordano le parole del padre: il lupo solitario muore, ma il branco sopravvive.',
@@ -15128,7 +15128,7 @@ export const season1Chronicles = {
     ),
     // The war in the south (#2770).
     onScreen(
-      [62, 344],
+      [62, 344, 'turning-north'],
       { it: 'Il branco', en: 'The pack' },
       {
         it: 'In un bosco innevato delle Terre dei Fiumi, [[arya-stark|Arya]], diretta a nord verso Grande Inverno, si ferma per la notte. Un branco di lupi la circonda e spaventa il suo cavallo, e Arya sguaina Ago. I lupi si fermano quando lo vuole il loro capo, una meta-lupa adulta: Nymeria. All’inizio la meta-lupa è diffidente, poi riconosce la sua vecchia padrona. Arya le dice che sta tornando a casa e le chiede di andare con lei. Nymeria si volta e sparisce nel bosco con il branco, e Arya la guarda allontanarsi.',
@@ -15511,7 +15511,7 @@ export const season1Chronicles = {
     ),
     // Winterfell and the North (#2767).
     onScreen(
-      [61, 344],
+      [61, 344, 'at-the-wall'],
       { it: 'Alla Barriera', en: 'At the Wall' },
       {
         it: 'Bran e [[meera-reed|Meera Reed]] arrivano al cancello sotto Castello Nero. [[eddison-tollett|Edd]], che ora guida i Guardiani della notte, esce con alcuni confratelli armati e chiede se siano bruti. Meera dice chi sono, ma Edd vuole una prova. Bran gli dice di sapere che Edd era al Pugno dei Primi Uomini e ad Aspra Dimora, e che Edd ha visto l’esercito dei morti. Edd li fa entrare.',
@@ -15535,7 +15535,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'ravens-beyond-the-wall'],
       { it: 'Corvi oltre la Barriera', en: 'Ravens beyond the Wall' },
       {
         it: 'Nel parco degli dei Bran entra nella mente di uno stormo di corvi e vola a nord, oltre la Barriera. Con i loro occhi vede l’esercito dei morti, guidato dagli Estranei e dal [[night-king|Re della Notte]], in marcia verso il Forte Orientale. Quando il Re della Notte alza lo sguardo sui corvi, Bran spezza il legame. Poi dice al maestro [[wolkan|Wolkan]] che bisogna mandare subito dei corvi.',
@@ -16121,7 +16121,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [64, 344],
+      [64, 344, 'the-cave-carvings'],
       { it: 'Jon sulla spiaggia', en: 'Jon on the beach' },
       {
         it: 'Una nave solitaria della flotta di [[asha-greyjoy|Yara]] raggiunge Roccia del Drago, e Theon sbarca con alcuni dei suoi uomini da una scialuppa. Sulla riva ci sono [[davos-seaworth|Davos]] e [[jon-snow|Jon Snow]], che Theon non vede da quando Jon lasciò Grande Inverno per la Barriera. Theon chiede se [[sansa-stark|Sansa]] stia bene. Jon lo afferra per la giubba, furioso, poi lo lascia andare: solo perché Theon ha salvato Sansa dai Bolton, gli dice, Jon non lo uccide lì. Theon spiega che [[euron-greyjoy|Euron]] ha catturato Yara, e che è venuto a chiedere aiuto a [[daenerys-targaryen|Daenerys]]. Jon gli risponde che la regina è appena partita.',
@@ -17024,7 +17024,7 @@ export const season1Chronicles = {
     ),
     // Beyond the Wall (#2769).
     onScreen(
-      [66, 344],
+      [66, 344, 'the-wight-hunt'],
       { it: 'L’ultima difesa', en: 'The last stand' },
       {
         it: 'Rimasto indietro sul lago ghiacciato, [[jon-snow|Jon]] riemerge dall’acqua e viene subito inseguito da un’orda di non morti. Benjen arriva al galoppo con un mazzafrusto in fiamme, abbattendo i morti, e si scopre il volto davanti a Jon, sbalordito. Benjen fa salire Jon sul proprio cavallo e gli ordina di tornare alla Barriera. Jon chiede a Benjen di venire con lui, ma non c’è tempo, e Benjen resta solo a trattenere i non morti. Mentre si allontana, Jon vede i morti sopraffare Benjen, che muore lì.',
@@ -18340,7 +18340,7 @@ export const season1Chronicles = {
     ),
     // Winterfell and the North (#2767).
     onScreen(
-      [61, 344],
+      [61, 344, 'arming-the-girls'],
       { it: 'Armare le ragazze', en: 'Arming the girls' },
       {
         it: 'Al consiglio di [[jon-snow|Jon]], Robett Glover si oppone all’ordine del re di addestrare alla guerra donne e ragazze insieme agli uomini, perché vorrebbe dire armare la sua nipotina. [[lyanna-mormont|Lyanna Mormont]] risponde che addestrerà ogni ragazza dell’Isola dell’Orso, e Robett ritira l’obiezione. Poi appoggia la scelta di Jon di lasciare i loro castelli a [[ned-umber|Ned Umber]] e a una giovane Karstark.',
@@ -18348,7 +18348,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [62, 344],
+      [62, 344, 'a-letter-from-tyrion'],
       { it: 'Contro il viaggio', en: 'Against the journey' },
       {
         it: 'Quando [[jon-snow|Jon]] annuncia ai lord che [[samwell-tarly|Sam]] ha trovato vetro di drago sotto Roccia del Drago, e che Jon stesso ci andrà per incontrare [[daenerys-targaryen|Daenerys]], Robett Glover e [[yohn-royce|Yohn Royce]] avvertono che di un Targaryen non ci si può fidare. Jon parte comunque, e [[sansa-stark|Sansa]] governa il Nord in sua assenza.',
@@ -18356,7 +18356,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [65, 344],
+      [65, 344, 'regent-not-queen'],
       { it: 'Il posto del re', en: 'The king’s place' },
       {
         it: 'Al consiglio di [[sansa-stark|Sansa]], Robett Glover dice che [[jon-snow|Jon]] ha sbagliato a partire, che un Re del Nord dovrebbe restare nel Nord, e insieme a [[yohn-royce|Yohn Royce]] lascia intendere che Sansa dovrebbe prendere il posto di Jon. Sansa risponde che Jon è il loro re e che lei governa solo come sua reggente. [[arya-stark|Arya]] assiste, irritata che i lord parlino contro Jon.',
