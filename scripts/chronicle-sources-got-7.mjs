@@ -209,6 +209,10 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_65,
       note: 'Show: the On Dragonstone and At Eastwatch-by-the-Sea synopses (GOT705): Daenerys’s return on Drogon, the roar and Jon stroking his snout, Jorah’s return healed and Jon having served under Jorah’s father in the Night’s Watch, the news of Bran’s and Arya’s return and Bran’s warning that the army of the dead is getting closer, Tyrion’s plan to convince Cersei, Jon volunteering to lead the expedition, his plea for trust, Gendry arriving with Davos and Tyrion and blurting out his parentage, the departure for Eastwatch, the party that sets out: Jon, Jorah, Tormund, Gendry, Sandor, Beric and Thoros. Chapter 344 only orders it.',
     },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis of the episode page (GOT706), with the Season 7 section of the Jon Snow page: Jon offering Longclaw back to Jorah and Jorah refusing it, the ambush on the White Walker’s patrol (Jon kills the Walker with Longclaw, most of its wights fall, one is captured), Gendry sent back to Eastwatch, the party stranded on the island in the frozen lake, Daenerys arriving with the dragons, the Night King’s spear killing Viserion, Jon dragged under the ice and left behind, Benjen saving him, and on the ship Jon apologising and offering to call her “My Queen” (bending the knee). Jon’s parentage stays out. No book tells it; chapter 344 only orders it (#852).',
+    },
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing, On Dragonstone and On the Narrow Sea synopses (GOT707): the wight charging Cersei, Jon demonstrating fire and dragonglass, Cersei’s truce on condition that Jon stay out of her conflict with Daenerys, his answer that he cannot serve two queens and has declared for Daenerys, Cersei storming out, Tyrion’s advice to lie a little and Jon’s refusal, Cersei’s return and promise, Jon and Theon (both a Greyjoy and a Stark, forgiving what is his to forgive), and Jon entering Daenerys’s cabin. Jon’s parentage, told at Winterfell in the same episode, stays out. Chapter 344 only orders it.',
@@ -593,6 +597,168 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_63,
       note: 'Show: the Oldtown synopsis (GOT703) and the Jorah Mormont page, season 7: the archmaester finding the infection no longer active and letting Jorah go, Jorah crediting rest, the archmaester realizing someone (Sam) treated him; Jorah telling Sam he is returning to Daenerys and thanking him for saving him, Sam’s answer about Jeor Mormont, Jorah moved to take the offered handshake, having expected never to touch another person again, and leaving. His arrival on Dragonstone (65) is Beyond the Wall’s (#2769). The archmaester stays unnamed (filed at 73). No book tells the season, so 344 orders it.',
     },
+    // Beyond the Wall (#2769), from his return to Daenerys.
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the On Dragonstone and At Eastwatch-by-the-Sea synopses (GOT705), with the Season 7 section of the Jorah Mormont page: the return of a recently-healed Jorah, Daenerys accepting his service and hugging him, Jon having served under Jeor in the Night’s Watch, the plan to bring a wight to Cersei, Jorah volunteering to go north, Daenerys’s quip that farewells ought to be familiar to them by now, leaving with Jon, Davos and Gendry, Thoros recognising Jorah from the Siege of Pyke, and Tormund’s grievance over Jeor hunting the wildlings, with Jorah’s answer. His cure at the Citadel (61–63) is Oldtown’s (#2768). No book tells it; chapter 344 only orders it (#852).',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Jorah Mormont page: Jon and Jorah on their fathers, Jon offering Longclaw and Jorah refusing it for the shame he brought on his house, Jeor having given it to Jon; Jorah killing the wight bear with a dragonglass dagger as it mauls Thoros; Jorah asking Thoros about his charge at Pyke; Jorah fighting with a pair of dragonglass daggers on the lake; at Eastwatch, Jorah telling Daenerys it is time to leave, Daenerys waiting, and Jon riding in. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the On Dragonstone synopsis (GOT707), with the Season 7 section of the Jorah Mormont page: Jorah seated beside Daenerys at the Dragonpit and not speaking; at the Painted Table Jorah’s point that the North is not safer for her, anyone remembering Robert’s Rebellion could end her with a single crossbow bolt, his advice to fly to Winterfell, Jon’s case for sailing so the North sees her as an ally, her choice to sail with Jon, and the look Jorah gives her, which she notices and avoids. No book tells it; chapter 344 only orders it (#852).',
+    },
   },
   // Oldtown and the Citadel end.
+  // Beyond the Wall (#2769).
+  'sandor-clegane': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the In the Riverlands synopsis (GOT701), with the Season 7 section of the Sandor Clegane page: riding north with the Brotherhood, Sandor recognising the farmhouse of the farmer and Sally and calling it unsafe, Beric ordering camp, the bodies (the father apparently killed his daughter and himself rather than starve), Sandor asking why Beric keeps being resurrected and Beric not knowing, Thoros making him look into the fire, the vision (the Wall, a castle on the coast at the Wall’s end, an arrowhead-shaped peak, the dead marching), the burial with Thoros, the forgotten prayer, and the dead deserving better. Sally is a record (#2601). No book tells it; chapter 344 only orders it (#852).',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Eastwatch-by-the-Sea synopsis (GOT705), with the Season 7 section of the Sandor Clegane page: Sandor and the Brotherhood apprehended by the wildlings and held in the ice cells, Jon recognising Sandor from his visit to Winterfell, Beric’s speech about R’hllor uniting them cut short by a bored Sandor asking Jon whether the prisoners may come along, Jon answering that breathing puts them all on one side, and the party leaving Eastwatch. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Sandor Clegane page: Sandor telling Gendry to stop complaining, shooting down Tormund’s hopes about Brienne, freezing at the burning bear while Thoros is mauled protecting him, recognising the mountain of his vision, helping bind the wight, throwing rocks until one skids across the refrozen ice, saving Tormund from being dragged under, loading the wight into the boat at Eastwatch, and answering Beric’s “we will meet again” that he hopes not. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the In King’s Landing synopsis (GOT707), with the Season 7 section of the Sandor Clegane page: Sandor checking the wight below decks, Brienne telling him Arya no longer needs looking out for (which amuses him), Sandor facing Gregor and promising he still intends to end him, bringing the crate, kicking it over, the wight charging Cersei, Sandor pulling it back on its chain, slicing it in half and cutting off a hand, and Jon using that hand and a torch to show fire stops them. No book tells it; chapter 344 only orders it (#852).',
+    },
+  },
+  'beric-dondarrion': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the In the Riverlands synopsis (GOT701), with the Season 7 section of the Beric Dondarrion page: Beric dismissing Sandor’s unease and ordering camp at the farmhouse, the dead farmer and daughter, Sandor recalling Beric at a tournament and asking why he keeps being resurrected with nothing special about him, Beric not knowing what the Lord of Light wants, Sandor on divine justice (Beric should be dead in their places), Thoros’s fire and Sandor’s vision, and Beric asking Sandor whether he now believes they are here for a reason. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Eastwatch-by-the-Sea synopsis (GOT705), with the Season 7 section of the Beric Dondarrion page: Beric, Thoros and Sandor captured by Tormund’s wildlings and held in the ice cells, Jon arriving with Jorah, Tormund and Gendry, Gendry’s anger at being sold to Melisandre, Beric’s claim that R’hllor had united them (Sandor page), Jon deciding they are on the same side and freeing them, and the three joining the party north to capture a wight. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Beric Dondarrion page: Eddard sending Beric after the Mountain, both men resurrected, the Lord of Light wanting them alive to fight death, the enemy that always wins; Beric setting the bear alight and cauterising Thoros’s wounds with his flaming sword; at morning the prayer over Thoros, dead in the night, and his burning; Beric proposing to kill the Night King, Jon refusing it as too dangerous, and Sandor reminding Beric that without his priest this is his last life. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Beric Dondarrion page: Beric remaining at Eastwatch with Tormund, the two atop the Wall seeing the dead leave the Haunted Forest and halt, the Night King arriving on the undead Viserion, blue fire on the scouting platforms and then the Wall, Beric and Tormund running, and the eastern end collapsing into the sea. Their fate after the fall is not told here. No book tells it; chapter 344 only orders it (#852).',
+    },
+  },
+  'thoros-of-myr': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the In the Riverlands synopsis (GOT701), with the Season 7 section of the Thoros page: the farmhouse Sandor had stopped at, the dead farmer and daughter, Thoros telling Sandor (who fears flames) to look into the fire since only the flames reveal what R’hllor means him to see, the vision of the Wall, the castle by the sea and the dead, Thoros finding Sandor burying the bodies, deducing that he knew them, Sandor denying it, the two burying them together, and the forgotten verse of the Seven. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Eastwatch-by-the-Sea synopsis (GOT705), with the Season 7 section of the Thoros page: Thoros held in the ice cells with Beric and Sandor, Jon arriving with Jorah, Tormund and Gendry, Gendry’s distrust of Thoros, whose Brotherhood sold Gendry to Melisandre, Thoros surprised to see Jorah, an old comrade from the Siege of Pyke, differences set aside, the prisoners freed, and the party leaving to capture a wight. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Thoros page: Thoros asking Gendry whether he is still upset about being sold, offering him a drink; the wight bear in the snowstorm, Thoros stepping between the bear and Sandor, who is frozen by the flames, mauled until Jorah kills it; Beric cauterising his wounds; Thoros admitting to Jorah that he was too drunk at Pyke to remember his charge; and Thoros dying of his wounds in the night on the lake, his body burned by Beric. No book tells it; chapter 344 only orders it (#852).',
+    },
+  },
+  'gendry': {
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the In King’s Landing and On Dragonstone synopses (GOT705), with the Season 7 section of the Gendry Baratheon page: Davos finding Gendry at a forge on the Street of Steel, Gendry unhappy in the service of his father’s killers and ready for the moment, taking his war hammer instead of a sword, the two gold cloaks recognising Tyrion and Gendry killing them with the hammer, Gendry at once telling Jon he is Robert Baratheon’s bastard and volunteering to go north, and at Eastwatch warning Jon not to trust the Brotherhood, who sold him to Melisandre. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Gendry Baratheon page: Gendry, who has never seen snow, asking Tormund about life as a wildling, telling Thoros he is still angry about being sold to Melisandre and accepting a drink, taking down wights with his hammer in the ambush, Jon sending him back to Eastwatch as the fastest, the hammer left with Tormund, and Gendry collapsing at Eastwatch’s gates and telling Davos to prepare a raven for Daenerys. No book tells it; chapter 344 only orders it (#852).',
+    },
+  },
+  'benjen-stark': {
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Benjen Stark page: Jon climbing out of the ice, pursued by a horde, Benjen riding in with his flaming flail and slaying wights, uncovering his face to the stunned Jon, heaving Jon onto his horse and sending him to the Wall, refusing to come (no time), staying to buy time, and Jon watching him overwhelmed by the undead. His status step is deceased at 66. No book tells it; chapter 344 only orders it (#852).',
+    },
+  },
+  'tormund': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At Winterfell synopsis (GOT701), with the Season 7 section of the Tormund page: Jon asking Tormund and his people to man Eastwatch-by-the-Sea, as they were at Hardhome and saw the Night King, Tormund agreeing; Tormund telling Podrick during his sparring with Brienne that he has long to go, flirting with Brienne, and calling Podrick a lucky man as Brienne knocks him down. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Eastwatch-by-the-Sea synopsis (GOT705), with the Season 7 section of the Tormund page: Tormund meeting Jon and his band, judging the plan suicidal and asking which queen (both), quipping that they are not the only ones, taking them to the ice cells holding Beric, Thoros and Sandor, learning Jorah’s name and recalling Jeor hunting the wildlings, Jorah’s retort that the wildlings did the same, and the party setting out together. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Tormund page: Tormund on pride costing lives, citing Mance Rayder, confiding his infatuation with Brienne to a bewildered Sandor, telling Gendry to leave his hammer, almost dragged under by two wights and saved by Sandor, Daenerys and her dragons rescuing the party, and Tormund helping load the wight into the boat at Eastwatch. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Tormund page: Tormund and Beric reviewing the defences atop the Wall, Tormund not yet used to the height, the dead emerging and halting, his relief, the Night King on the undead Viserion, the blue flame on the Wall, Tormund shouting for all to run, and the eastern end collapsing into the sea. His fate after the fall is not told. No book tells it; chapter 344 only orders it (#852).',
+    },
+  },
+  'night-king': {
+    '61:344': {
+      source: EPISODE_61,
+      note: 'Show: the At the Wall and At Winterfell synopses (GOT701), with the Season 7 section of the Night King page: the Night King leading his army out of the Land of Always Winter towards the Wall through a snowstorm, White Walkers on undead horses leading a horde with at least three undead giants; Jon organising the North’s defence against the Night King (training, the search for dragonglass) and Sansa warning him not to underestimate Cersei. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the At Winterfell synopsis (GOT705), with the Season 7 section of the Night King page: Bran warging into a flock of ravens beyond the Wall, seeing the dead, with the Walkers and the Night King at their head, bound for Eastwatch, the Night King looking up, Bran breaking the connection, and Bran in the godswood telling Wolkan to send ravens at once. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Night King page: the Night King arriving on horseback and watching the trapped party, Beric’s proposal to kill him and Jon rejecting it as too dangerous, the ice javelin from a lieutenant killing Viserion, a second spear at Drogon, which dodges it, the wights hauling Viserion out with chains, and the Night King’s hand on the snout, the eyes opening icy blue. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Night King page: the army out of the Haunted Forest gathering at Eastwatch-by-the-Sea, Tormund and Beric atop the Wall, the Night King on the reanimated Viserion, the blue fire bringing down the eastern end of the Wall into the sea, and the White Walkers leading the dead through while the Night King flies overhead. No book tells it; chapter 344 only orders it (#852).',
+    },
+  },
+  'drogon': {
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the On Dragonstone synopsis (GOT703): Drogon and Viserion passing low above the causeway, Jon and Davos diving to the ground while Missandei and Tyrion keep their composure, Tyrion helping Jon up and saying no one is used to the dragons except their mother, who waits within; later Daenerys watching over her dragons and Jon joining her. The Drogon page says all three flew overhead; the story keeps the two the synopsis names. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '64:344': {
+      source: EPISODE_64,
+      note: 'Show: the In the Reach synopsis (GOT704), with the Season 7 section of the Drogon page: Daenerys riding Drogon ahead of the Dothraki, the fire through the Lannister ranks at “Dracarys”, the arrow volley bouncing off his belly, Bronn’s first scorpion bolt missing and the second impaling Drogon’s shoulder, the fall and recovery, Drogon burning the scorpion, Daenerys dismounting to remove the bolt, Jaime’s charge with a spear, Drogon shielding her and breathing fire, and Bronn tackling Jaime off his horse into the river. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '65:344': {
+      source: EPISODE_65,
+      note: 'Show: the In the Reach and On Dragonstone synopses (GOT705), with the Season 7 section of the Drogon page: Drogon perched behind Daenerys as she offers the prisoners to bend the knee or die, his roar making most yield, Randyll and Dickon Tarly refusing and burned alive, the rest kneeling; on Dragonstone Drogon landing with Daenerys, roaring at Jon, and letting Jon stroke his snout, to her surprise. The page’s guess about why is left out. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Drogon page: Daenerys flying north with all three dragons, the dragons burning the wights, Daenerys landing Drogon on the island and the men climbing on with the wight, the Night King’s javelin bringing Viserion down, Drogon and Rhaegal crying out, Drogon leaving Jon behind and dodging the second spear, and at Eastwatch Daenerys sending Drogon and Rhaegal to scour the mountains for Jon. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the In King’s Landing synopsis (GOT707), with the Season 7 section of the Drogon page: the parties waiting at the Dragonpit, Cersei demanding to know where her rival is, Daenerys making her entrance on Drogon’s back, a show of force, with Rhaegal flying overhead, and her joining the meeting with Cersei and Jon. No book tells it; chapter 344 only orders it (#852).',
+    },
+  },
+  'viserion': {
+    '63:344': {
+      source: EPISODE_63,
+      note: 'Show: the On Dragonstone synopsis (GOT703), with the Season 7 section of the Viserion page: Drogon and Viserion passing low above the causeway and Jon and Davos diving to the ground; Daenerys watching over her dragons, telling Jon that Rhaegal and Viserion carry the names of her dead brothers, remarking that Jon has lost two brothers himself, and allowing him to mine the dragonglass. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Viserion page: Viserion flying north with his brothers, burning wights while the men mount Drogon, the Night King taking a javelin from a lieutenant and hurling it, the spear through the neck, blood and fire, the fall through the frozen lake, the wights hauling the corpse out with chains, and the Night King’s hand on the snout, the eyes opening icy blue. His status step is deceased at 66. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Viserion page: the army of the dead halting before the Wall at Eastwatch, the undead Viserion swooping down with the Night King on his back, blue flame destroying the scouting platforms and then the Wall, Tormund shouting to run, the eastern end crashing into the sea, and the dead marching through with Viserion and the Night King overhead. No book tells it; chapter 344 only orders it (#852).',
+    },
+  },
+  'rhaegal': {
+    '66:344': {
+      source: EPISODE_66,
+      note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Rhaegal page: Rhaegal flying north with Drogon and Viserion, Viserion and Rhaegal giving covering fire while Drogon lands, the Night King’s spear bringing Viserion down, Rhaegal swooping after him too late and crying out as he sinks, and at Eastwatch Daenerys sending Drogon and Rhaegal to scour the mountains for Jon. No book tells it; chapter 344 only orders it (#852).',
+    },
+    '67:344': {
+      source: EPISODE_67,
+      note: 'Show: the In King’s Landing synopsis (GOT707), with the Season 7 section of the Rhaegal page: Daenerys arriving at the Dragonpit on Drogon with Rhaegal circling overhead, and Cersei spotting that Viserion is missing and guessing he has come to harm, dismissing Jaime’s idea that he is with the fleet. No book tells it; chapter 344 only orders it (#852).',
+    },
+  },
 }

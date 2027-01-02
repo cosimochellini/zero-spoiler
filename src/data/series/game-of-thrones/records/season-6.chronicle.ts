@@ -278,6 +278,39 @@ export const season6Chronicles = {
         en: 'When [[bran-stark|Bran]] enters a vision alone, he walks among the army of the dead to where the Night King stands with three other White Walkers. The Night King sees Bran and grabs him by the arm, leaving a mark. Through it the Night King finds the cave of the [[three-eyed-crow|Three-Eyed Raven]], and the cave’s magic no longer keeps him out. He comes with three White Walkers and the dead. The wights overrun the Children of the Forest, and the Night King enters the cave and kills the Raven with his blade, while [[meera-reed|Meera]] and [[hodor|Hodor]] get Bran away.',
       },
     ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [61, 344],
+      { it: 'La marcia verso sud', en: 'The march south' },
+      {
+        it: 'In una tormenta oltre la Barriera, l’esercito del Re della Notte lascia le Terre dell’Eterno Inverno e si dirige a sud, finalmente verso la Barriera: Estranei su cavalli morti cavalcano in testa a un’orda di non morti, tra cui almeno tre giganti. A Grande Inverno [[jon-snow|Jon]] ordina a tutto il Nord di addestrarsi e di cercare vetro di drago contro il Re della Notte, mentre [[sansa-stark|Sansa]] avverte Jon che anche [[cersei-lannister|Cersei]] è un pericolo.',
+        en: 'Through a snowstorm beyond the Wall, the Night King’s army leaves the Land of Always Winter and heads south, towards the Wall at last: White Walkers on dead horses ride at the front of a horde of wights, at least three giants among them. At Winterfell [[jon-snow|Jon]] orders the whole North to train and to look for dragonglass against the Night King, while [[sansa-stark|Sansa]] warns Jon that [[cersei-lannister|Cersei]] is a danger too.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Visto dai corvi', en: 'Seen by the ravens' },
+      {
+        it: 'Con gli occhi di uno stormo di corvi, [[bran-stark|Bran]] vola oltre la Barriera e trova l’esercito dei morti in marcia verso Forte Orientale, guidato dagli Estranei e dal Re della Notte in persona. Il Re della Notte alza lo sguardo verso i corvi, e Bran interrompe subito la visione. Nel parco degli dei di Grande Inverno, Bran dice al maestro [[wolkan|Wolkan]] di mandare corvi senza perdere tempo.',
+        en: 'Through the eyes of a flock of ravens, [[bran-stark|Bran]] flies beyond the Wall and finds the army of the dead marching on Eastwatch, led by the White Walkers and by the Night King himself. The Night King looks up at the ravens, and Bran breaks off the vision at once. In the godswood of Winterfell, Bran tells Maester [[wolkan|Wolkan]] to send ravens without delay.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'La lancia di ghiaccio', en: 'The ice spear' },
+      {
+        it: 'Il Re della Notte arriva a cavallo dove il suo esercito tiene bloccati gli uomini di [[jon-snow|Jon]] su un’isola in un lago ghiacciato, e li osserva da in mezzo ai morti. [[beric-dondarrion|Beric]] propone di uccidere il Re della Notte per distruggere tutti i non morti in un colpo, ma Jon lo ritiene troppo pericoloso. Quando arriva [[daenerys-targaryen|Daenerys]] con i draghi, il Re della Notte prende una lancia di ghiaccio da un Estraneo e abbatte [[viserion|Viserion]]. Scaglia una seconda lancia contro [[drogon|Drogon]], che la schiva. Poi il Re della Notte fa tirare fuori Viserion dal lago, gli posa una mano sul muso, e Viserion apre gli occhi, azzurri.',
+        en: 'The Night King rides up where his army has [[jon-snow|Jon]]’s party trapped on an island in a frozen lake, and watches the men from among the dead. [[beric-dondarrion|Beric]] proposes killing the Night King to destroy every wight at a stroke, but Jon judges it too dangerous. When [[daenerys-targaryen|Daenerys]] comes with her dragons, the Night King takes an ice spear from a White Walker and brings [[viserion|Viserion]] down. He hurls a second spear at [[drogon|Drogon]], who dodges it. Afterwards the Night King has Viserion pulled out of the lake, lays a hand on the dragon’s snout, and Viserion opens his eyes, blue.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Attraverso la Barriera', en: 'Through the Wall' },
+      {
+        it: 'L’esercito del Re della Notte esce dalla Foresta Stregata e si ferma davanti alla Barriera a Forte Orientale, dove [[tormund|Tormund]] e [[beric-dondarrion|Beric]] guardano dall’alto. Poi il Re della Notte arriva in volo in groppa a [[viserion|Viserion]], ormai morto. Il fuoco azzurro di Viserion squarcia la Barriera finché l’estremità orientale crolla in mare, e gli Estranei guidano i morti attraverso il varco, mentre il Re della Notte li sorvola.',
+        en: 'The Night King’s army comes out of the Haunted Forest and halts before the Wall at Eastwatch, where [[tormund|Tormund]] and [[beric-dondarrion|Beric]] watch from the top. Then the Night King flies in on the dead [[viserion|Viserion]]. Viserion’s blue fire tears into the Wall until its eastern end collapses into the sea, and the White Walkers lead the dead through the gap, while the Night King flies above them.',
+      },
+    ),
   ],
   // Winterfell and the North (#1974).
   'wolkan': [

@@ -1290,6 +1290,34 @@ export const season1Chronicles = {
         en: 'In the morning the archmaester finds that Jorah’s greyscale is no longer active, and lets Jorah out of the cell. Jorah says rest must have healed him, but the archmaester sees that [[samwell-tarly|Sam]] treated Jorah. Before going, Jorah says that he is returning to [[daenerys-targaryen|Daenerys]], and thanks Sam for saving him. Sam answers that it is the least Sam can do after all Jorah’s father did for Sam. Jorah, who thought he would never touch anyone again, takes the hand Sam holds out, and leaves the Citadel.',
       },
     ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [65, 344],
+      {
+        it: 'Di nuovo al servizio della regina',
+        en: 'Back in the queen’s service',
+      },
+      {
+        it: 'Guarito, Jorah torna a Roccia del Drago. [[daenerys-targaryen|Daenerys]] accetta di nuovo il suo servizio e lo abbraccia, e Jorah conosce [[jon-snow|Jon]], che ha servito nei Guardiani della notte sotto [[jeor-mormont|Jeor]], il padre di Jorah. Quando si decide di portare un non morto a [[cersei-lannister|Cersei]], Jorah si offre di andare a nord. Prima che salpi con Jon, [[davos-seaworth|Davos]] e [[gendry|Gendry]], Daenerys osserva che lei e Jorah dovrebbero ormai essere abituati agli addii. A Forte Orientale Jorah riconosce in cella [[thoros-of-myr|Thoros]], che combatté con lui all’assedio di Pyke, e [[tormund|Tormund]] rinfaccia a Jorah le cacce di Jeor ai bruti. Poi Jorah parte oltre la Barriera con Jon, Gendry, Tormund, Thoros, [[beric-dondarrion|Beric]] e il [[sandor-clegane|Mastino]], mentre Davos resta a Forte Orientale.',
+        en: 'Healed, Jorah comes back to Dragonstone. [[daenerys-targaryen|Daenerys]] takes him into her service again and embraces him, and Jorah meets [[jon-snow|Jon]], who served in the Night’s Watch under Jorah’s father, [[jeor-mormont|Jeor]]. When the council settles on bringing a wight to [[cersei-lannister|Cersei]], Jorah volunteers to go north. Before Jorah sails with Jon, [[davos-seaworth|Davos]] and [[gendry|Gendry]], Daenerys remarks that she and Jorah ought to be used to farewells by now. At Eastwatch Jorah knows [[thoros-of-myr|Thoros]] in the cells from the siege of Pyke, and [[tormund|Tormund]] holds Jeor’s hunts of the free folk against Jorah. Then Jorah, Jon, Gendry, Tormund, Thoros, [[beric-dondarrion|Beric]] and [[sandor-clegane|the Hound]] set out beyond the Wall, while Davos stays at Eastwatch.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'La spada dei Mormont', en: 'The Mormont sword' },
+      {
+        it: 'Oltre la Barriera, [[jon-snow|Jon]] e Jorah parlano dei loro padri, e Jon si offre di restituire Lungo Artiglio, la spada dei Mormont. Jorah rifiuta: ha disonorato la sua casata e non vi ha più diritto, e [[jeor-mormont|Jeor]] l’ha data a Jon. Quando un orso morto azzanna [[thoros-of-myr|Thoros]], è Jorah a finire la bestia con un pugnale di vetro di drago. Più avanti Jorah ricorda a Thoros la carica di Thoros all’assedio di Pyke. Sul lago ghiacciato Jorah si batte contro i morti con due pugnali di vetro di drago, finché non arriva [[daenerys-targaryen|Daenerys]]. A Forte Orientale Jorah esorta la regina a partire, ma Daenerys aspetta ancora, e Jon arriva a cavallo.',
+        en: 'Beyond the Wall, [[jon-snow|Jon]] and Jorah talk about their fathers, and Jon offers to return Longclaw, the Mormont sword. Jorah refuses: he has shamed his house and has no right to it, and [[jeor-mormont|Jeor]] gave it to Jon. When a dead bear mauls [[thoros-of-myr|Thoros]], it is Jorah who finishes the beast with a dragonglass dagger. Further on he reminds Thoros of Thoros’s charge at the siege of Pyke. On the frozen lake Jorah fights the dead with two dragonglass daggers until [[daenerys-targaryen|Daenerys]] arrives. At Eastwatch Jorah urges the queen to leave, but Daenerys waits a little longer, and Jon rides in.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'In volo, non per mare', en: 'Fly, not sail' },
+      {
+        it: 'Alla Fossa del Drago Jorah siede accanto a [[daenerys-targaryen|Daenerys]] e non dice una parola. Tornati a Roccia del Drago, mentre la corte prepara il viaggio verso nord, Jorah avverte che il Nord non è più sicuro di qualsiasi altro posto per la regina: chiunque ricordi la ribellione di Robert potrebbe ucciderla con un solo dardo di balestra. Jorah le consiglia di volare fino a Grande Inverno. [[jon-snow|Jon]] sostiene invece che Daenerys debba navigare con lui, perché il Nord la veda arrivare come un’alleata, e Daenerys decide di andare per mare con Jon. Jorah le lancia un’occhiata, che Daenerys nota ma evita.',
+        en: 'At the Dragonpit Jorah sits beside [[daenerys-targaryen|Daenerys]] and says nothing. Back on Dragonstone, as the court plans the journey north, Jorah warns that the North is no safer for the queen than anywhere else: anyone who remembers Robert’s Rebellion could kill her with a single crossbow bolt. Jorah advises her to fly to Winterfell. [[jon-snow|Jon]] argues instead that Daenerys should sail with him, so that the North sees her arrive as an ally, and Daenerys decides to go by sea with Jon. Jorah gives her a look, which Daenerys notices but avoids.',
+      },
+    ),
   ],
   'illyrio-mopatis': [
     inBoth(
@@ -2555,6 +2583,16 @@ export const season1Chronicles = {
         en: 'Jon is on Dragonstone when [[daenerys-targaryen|Daenerys]] returns on [[drogon|Drogon]]. The dragon roars at him, then lets Jon stroke his snout. [[jorah-mormont|Jorah]] comes back cured, and Jon tells him that he served under Jorah’s father in the Night’s Watch. Word comes that [[bran-stark|Bran]] and [[arya-stark|Arya]] are home at Winterfell, and that the dead are coming. To win [[cersei-lannister|Cersei]] to a truce, Jon offers to lead a party beyond the Wall to catch a wight, and asks Daenerys to trust him. [[gendry|Gendry]] arrives with [[davos-seaworth|Davos]], introduces himself to Jon as [[robert-baratheon|Robert]]’s bastard, and joins him. At Eastwatch Jon sets out beyond the Wall with Jorah, Gendry, [[tormund|Tormund]], [[sandor-clegane|the Hound]], [[beric-dondarrion|Beric]] and [[thoros-of-myr|Thoros]].',
       },
     ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [66, 344],
+      { it: 'La caccia al non morto', en: 'The wight hunt' },
+      {
+        it: 'Oltre la Barriera, Jon offre di restituire Lungo Artiglio a [[jorah-mormont|Jorah]], che rifiuta. Il gruppo tende un agguato a una pattuglia guidata da un Estraneo: Jon uccide l’Estraneo, quasi tutti i suoi non morti crollano, e resta un solo non morto da catturare. Mentre i morti si avvicinano, Jon rimanda indietro [[gendry|Gendry]] a Forte Orientale, e gli altri restano bloccati su un’isola in mezzo a un lago ghiacciato. [[daenerys-targaryen|Daenerys]] arriva con i draghi, ma il [[night-king|Re della Notte]] uccide [[viserion|Viserion]], e Jon, trascinato sotto il ghiaccio, resta indietro. [[benjen-stark|Benjen]] salva Jon. Sulla nave Jon si scusa con Daenerys, e si offre di chiamarla sua regina.',
+        en: 'Beyond the Wall, Jon tries to return Longclaw to [[jorah-mormont|Jorah]], who refuses it. The party springs a trap on a patrol led by a White Walker: Jon kills the Walker, almost all of its wights drop, and a single wight is left to be taken. As the dead close in, Jon sends [[gendry|Gendry]] back to Eastwatch, and the rest are stranded on an island in a frozen lake. [[daenerys-targaryen|Daenerys]] comes with her dragons, but the [[night-king|Night King]] kills [[viserion|Viserion]], and Jon, pulled under the ice, is left behind. [[benjen-stark|Benjen]] saves Jon. On the ship Jon apologizes to Daenerys, and offers to call her his queen.',
+      },
+    ),
+    // The seventh stage, Dragonstone (#2765), continued.
     onScreen(
       [67, 344],
       { it: 'Due regine', en: 'Two queens' },
@@ -9172,6 +9210,39 @@ export const season1Chronicles = {
         en: 'Sandor comes upon four men at a campfire, men from the raid on the village among them, and kills them all, asking the last where the one in the yellow cloak is. In a clearing he finds the Brotherhood, led by [[beric-dondarrion|Beric Dondarrion]] and [[thoros-of-myr|Thoros of Myr]], about to hang the man in the yellow cloak and two others for the massacre. Sandor wants to kill them himself. Beric lets him hang two of them, but Thoros will not let him butcher them. Sandor kicks the blocks from under two of the men and takes the boots of the yellow-cloaked one. Over a meal Beric asks him to join the Brotherhood, which is fighting things that would destroy all life, and tells him it is not too late to help.',
       },
     ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [61, 344],
+      { it: 'La fattoria nella neve', en: 'The farmhouse in the snow' },
+      {
+        it: 'In viaggio verso nord nella neve con la Fratellanza, Sandor riconosce la fattoria dove un tempo passò una notte con [[arya-stark|Arya]], e dice che non è un posto sicuro. [[beric-dondarrion|Beric]] fa accampare lì gli uomini lo stesso. Dentro giacciono il contadino e [[sally|Sally]]: a quanto pare il contadino ha ucciso la figlia e poi se stesso, per non morire di fame. Sandor chiede perché il Signore della Luce continui a riportare in vita proprio Beric, e Beric ammette di non saperlo. [[thoros-of-myr|Thoros]] convince Sandor a guardare nel fuoco, e Sandor vi scorge la Barriera, un castello sul mare, una montagna a punta di freccia e i morti in marcia. Quella notte Sandor seppellisce il contadino e Sally, con l’aiuto di Thoros, e dice loro che meritavano di meglio.',
+        en: 'Riding north through the snow with the Brotherhood, Sandor knows the farmhouse where he and [[arya-stark|Arya]] once spent a night, and says it is not safe. [[beric-dondarrion|Beric]] has the men camp there anyway. Inside lie the farmer and [[sally|Sally]]: it seems the farmer killed his daughter and then himself rather than starve. Sandor asks why the Lord of Light keeps bringing Beric of all men back, and Beric admits he does not know. [[thoros-of-myr|Thoros]] gets Sandor to look into the fire, and Sandor sees the Wall, a castle by the sea, a mountain shaped like an arrowhead and the dead on the march. That night Sandor buries the farmer and Sally, with Thoros’s help, and tells them they deserved better.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Fuori dalle celle di ghiaccio', en: 'Out of the ice cells' },
+      {
+        it: 'Arrivati a Forte Orientale, Sandor, [[beric-dondarrion|Beric]] e [[thoros-of-myr|Thoros]] vengono presi dai bruti e rinchiusi nelle celle di ghiaccio. [[jon-snow|Jon]], che ricorda Sandor da una visita a Grande Inverno di tanti anni prima, scende da loro con [[tormund|Tormund]], [[jorah-mormont|Jorah]] e [[gendry|Gendry]]. Mentre Beric spiega che il Signore della Luce li ha riuniti, Sandor, annoiato, interrompe Beric e chiede a Jon se i tre prigionieri partono con loro. Jon risponde che sono tutti dalla stessa parte, dato che respirano ancora, e Sandor parte oltre la Barriera con il gruppo.',
+        en: 'Reaching Eastwatch with [[beric-dondarrion|Beric]] and [[thoros-of-myr|Thoros]], Sandor is taken by the wildlings and locked in the ice cells. [[jon-snow|Jon]], who remembers Sandor from a visit to Winterfell years before, comes down to them with [[tormund|Tormund]], [[jorah-mormont|Jorah]] and [[gendry|Gendry]]. As Beric explains that the Lord of Light has brought them together, a bored Sandor cuts in and asks Jon whether the three of them are coming along. Jon answers that they are all on one side, since they are all still breathing, and Sandor heads beyond the Wall with the party.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'Sassi sul ghiaccio', en: 'Stones on the ice' },
+      {
+        it: 'Oltre la Barriera, Sandor zittisce le lamentele di [[gendry|Gendry]] e deride le speranze di [[tormund|Tormund]] di conquistare [[brienne-of-tarth|Brienne]]. Sandor riconosce la montagna della sua visione, e il gruppo si dirige lì. Quando un orso morto attacca avvolto dalle fiamme, Sandor resta paralizzato, e [[thoros-of-myr|Thoros]] viene azzannato al posto di Sandor. Poi Sandor aiuta a legare il non morto catturato. Bloccato sul lago ghiacciato, Sandor lancia sassi contro i non morti, finché uno scivola sul ghiaccio e mostra che ora regge il loro peso. Nella lotta che segue Sandor strappa Tormund all’acqua. A Forte Orientale Sandor carica il non morto su una barca, e a [[beric-dondarrion|Beric]], che dice che si rivedranno, risponde che spera di no.',
+        en: 'Beyond the Wall, Sandor silences [[gendry|Gendry]]’s complaints and scoffs at [[tormund|Tormund]]’s hopes of winning [[brienne-of-tarth|Brienne]]. Sandor knows the mountain from his vision, and the party makes for it. When a dead bear attacks in flames, Sandor freezes, and [[thoros-of-myr|Thoros]] is mauled in Sandor’s place. Then Sandor helps tie up the captured wight. Stranded on the frozen lake, Sandor throws stones at the wights until one slides across the ice and shows that it now holds their weight. In the fight that follows Sandor drags Tormund back from the water. At Eastwatch Sandor loads the wight onto a boat, and when [[beric-dondarrion|Beric]] says they will meet again, Sandor answers that he hopes not.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'La cassa', en: 'The crate' },
+      {
+        it: 'Sandor va per mare ad Approdo del Re con il non morto catturato, e scende sottocoperta a controllarlo. Vicino alla Fossa del Drago, [[brienne-of-tarth|Brienne]] gli dice che [[arya-stark|Arya]] non ha più bisogno di protezione, e la notizia lo diverte. All’incontro Sandor affronta il fratello [[gregor-clegane|Gregor]], e giura che prima o poi lo ucciderà. Poi Sandor porta la cassa, la rovescia con un calcio, e il non morto si avventa su [[cersei-lannister|Cersei]]. Sandor lo trattiene per la catena, lo taglia in due, e gli stacca una mano, che [[jon-snow|Jon]] usa per mostrare come il fuoco distrugga i morti.',
+        en: 'Sandor sails to King’s Landing with the captured wight, and goes below decks to check on it. Near the Dragonpit, [[brienne-of-tarth|Brienne]] tells Sandor that [[arya-stark|Arya]] no longer needs protecting, and the news amuses him. At the meeting Sandor faces his brother [[gregor-clegane|Gregor]] and swears that he will still finish Gregor. Then Sandor brings in the crate, kicks it over, and the wight throws itself at [[cersei-lannister|Cersei]]. Sandor hauls it back by its chain, cuts it in half, and lops off a hand, which [[jon-snow|Jon]] uses to show how fire destroys the dead.',
+      },
+    ),
   ],
   'janos-slynt': [
     inBoth(
@@ -9430,6 +9501,23 @@ export const season1Chronicles = {
       {
         it: 'Gendry è il fabbro della locanda all’incrocio, dove vivono anche degli orfani. Quando arrivano [[brienne-of-tarth|Brienne di Tarth]] e i suoi compagni, Brienne resta colpita da quanto Gendry somigli a [[renly-baratheon|Renly]]. Gendry non si unisce alla preghiera di septon Meribald, e un ragazzo orfano dice che è perché Gendry venera il Signore della Luce. Brienne porta da mangiare a Gendry e gli fa notare quanto somigli a re [[robert-baratheon|Robert]], ma arrivano dei cavalieri. Gendry dice che sono amici, ma tra loro Brienne riconosce [[biter|Mordente]]. Mentre Mordente attacca Brienne, Gendry lo uccide con una lancia attraverso la testa, come Brienne viene a sapere più tardi.',
         en: 'Gendry is the smith at the inn at the crossroads, where orphans live too. When [[brienne-of-tarth|Brienne of Tarth]] and her companions arrive, Brienne is struck by how much Gendry looks like [[renly-baratheon|Renly]]. Gendry does not join Septon Meribald’s prayer, and an orphan boy says it is because Gendry worships the Lord of Light. Brienne brings Gendry food and remarks on how like King [[robert-baratheon|Robert]] he looks, but riders arrive. Gendry says they are friends, but among them Brienne recognizes [[biter|Biter]]. While Biter is attacking Brienne, Gendry kills him with a spear through the head, as Brienne later learns.',
+      },
+    ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [65, 344],
+      { it: 'Via dal Fondo delle Pulci', en: 'Out of Flea Bottom' },
+      {
+        it: '[[davos-seaworth|Davos]] trova Gendry in una bottega di fabbro ad Approdo del Re. Stanco di servire la famiglia che gli ha ucciso il padre, Gendry aspettava quel momento, e al posto di una spada prende un martello da guerra. Sulla riva due cappe dorate riconoscono [[tyrion-lannister|Tyrion]], e Gendry le uccide entrambe con il martello. A Roccia del Drago Gendry dice subito a [[jon-snow|Jon]] di essere il bastardo di re [[robert-baratheon|Robert]], e chiede di andare a nord con Jon. A Forte Orientale Gendry mette Jon in guardia dalla Fratellanza, che vendette Gendry a [[melisandre|Melisandre]], ma parte oltre la Barriera con il gruppo di Jon, mentre Davos resta indietro.',
+        en: '[[davos-seaworth|Davos]] finds Gendry at a smithy in King’s Landing. Tired of serving the family that killed his father, Gendry has been waiting for this, and takes a war hammer in place of a sword. On the shore two gold cloaks recognize [[tyrion-lannister|Tyrion]], and Gendry kills both with the hammer. On Dragonstone Gendry tells [[jon-snow|Jon]] straight away that he is King [[robert-baratheon|Robert]]’s bastard, and asks to go north with Jon. At Eastwatch Gendry warns Jon against the Brotherhood, who sold Gendry to [[melisandre|Melisandre]], but sets out beyond the Wall with Jon’s party, while Davos stays behind.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'La corsa verso Forte Orientale', en: 'The run to Eastwatch' },
+      {
+        it: 'Oltre la Barriera, Gendry, che non aveva mai visto la neve, chiede a [[tormund|Tormund]] come faccia il popolo libero a sopportare il freddo, e dice a [[thoros-of-myr|Thoros]] di essere ancora arrabbiato per essere stato venduto a [[melisandre|Melisandre]], prima di accettare un sorso. Nell’agguato alla pattuglia dei morti, Gendry abbatte dei non morti con il martello. Catturato il non morto, l’esercito dei morti si avvicina, e [[jon-snow|Jon]] rimanda Gendry, il più veloce, a Forte Orientale; Gendry lascia il martello a Tormund. Gendry corre fino alla porta e crolla sulla neve, e dice a [[davos-seaworth|Davos]] di mandare un corvo a [[daenerys-targaryen|Daenerys]].',
+        en: 'Beyond the Wall, Gendry, who had never seen snow, asks [[tormund|Tormund]] how the free folk stand the cold, and tells [[thoros-of-myr|Thoros]] that he is still angry about being sold to [[melisandre|Melisandre]], before he accepts a drink. In the ambush on the patrol of the dead, Gendry brings down wights with his hammer. Once the wight is taken, the army of the dead closes in, and [[jon-snow|Jon]] sends Gendry, the fastest of them, back to Eastwatch; Gendry leaves his hammer with Tormund. Gendry runs all the way to the gate and collapses in the snow, and tells [[davos-seaworth|Davos]] to send a raven to [[daenerys-targaryen|Daenerys]].',
       },
     ),
   ],
@@ -10393,6 +10481,39 @@ export const season1Chronicles = {
         en: 'In a clearing, Beric and [[thoros-of-myr|Thoros]] are hanging three men of the Brotherhood who have raided a village building a sept and killed its people, staining the Brotherhood’s good name. [[sandor-clegane|Sandor Clegane]], who lived in that village, arrives and demands to kill the men himself. Out of respect for his loss, Beric lets him hang two of them, though not butcher them, and kicks away the block of the third man himself. Over a meal Beric recalls their old fight and asks Sandor to join the Brotherhood: they need good men, cold winds are rising in the North, and it is not too late for Sandor to help.',
       },
     ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [61, 344],
+      { it: 'Un riparo dalla neve', en: 'Shelter from the snow' },
+      {
+        it: 'In viaggio verso nord con la Fratellanza, Beric ignora i timori di [[sandor-clegane|Sandor]] su una fattoria deserta e fa accampare lì gli uomini; dentro trovano un contadino e la figlia, morti da tempo. Accanto al fuoco Sandor, che ricorda Beric da un torneo, chiede perché il Signore della Luce continui a riportare in vita un uomo così comune. Beric ammette di non sapere che cosa voglia da lui il suo dio. Sandor ribatte che non c’è giustizia, se la figlia del contadino è morta e Beric vive. Poi [[thoros-of-myr|Thoros]] fa guardare Sandor nelle fiamme, e Sandor vi vede la Barriera e i morti in marcia. Beric chiede a Sandor se ora crede che siano lì per una ragione.',
+        en: 'Riding north with the Brotherhood, Beric brushes off [[sandor-clegane|Sandor]]’s unease about an empty farmhouse and has the men camp there; inside they find a farmer and his daughter, long dead. By the fire Sandor, who remembers Beric from a tourney, asks why the Lord of Light keeps raising so ordinary a man. Beric admits that he does not know what his god wants of him. Sandor retorts that there is no justice when the farmer’s daughter is dead and Beric lives. Then [[thoros-of-myr|Thoros]] has Sandor look into the flames, and Sandor sees the Wall and the dead on the march. Beric asks Sandor whether he now believes they are there for a reason.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Prigionieri dei bruti', en: 'Prisoners of the wildlings' },
+      {
+        it: 'Diretti a nord, Beric, [[thoros-of-myr|Thoros]] e [[sandor-clegane|Sandor]] vengono catturati dai bruti che presidiano Forte Orientale e chiusi nelle celle di ghiaccio. Lì arriva [[jon-snow|Jon]] con [[tormund|Tormund]], [[jorah-mormont|Jorah]] e [[gendry|Gendry]]. Gendry non ha perdonato a Beric e a Thoros di averlo venduto a [[melisandre|Melisandre]]. Beric dice che il Signore della Luce li ha riuniti tutti lì. Jon decide che i vivi stanno dalla stessa parte, e libera i tre prigionieri. Beric, Thoros e Sandor si uniscono al gruppo di Jon e partono oltre la Barriera per catturare un non morto.',
+        en: 'Heading north, Beric, [[thoros-of-myr|Thoros]] and [[sandor-clegane|Sandor]] are caught by the wildlings who hold Eastwatch, and shut in its ice cells. There [[jon-snow|Jon]] comes to them with [[tormund|Tormund]], [[jorah-mormont|Jorah]] and [[gendry|Gendry]]. Gendry has not forgiven Beric and Thoros for selling him to [[melisandre|Melisandre]]. Beric says the Lord of Light has brought them all there. Jon decides that the living are on one side, and frees the three prisoners. Beric, Thoros and Sandor join Jon’s party and set out beyond the Wall to take a wight.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'La morte, il nemico', en: 'Death, the enemy' },
+      {
+        it: 'Oltre la Barriera, Beric racconta a [[jon-snow|Jon]] che fu lord [[eddard-stark|Eddard]] a mandare Beric a caccia della Montagna, e che sia Beric sia Jon sono stati riportati indietro dalla morte. Secondo Beric, il Signore della Luce li vuole vivi per combattere la morte, il nemico che vince sempre. Quando un orso morto attacca, Beric gli dà fuoco, e poi cauterizza con la spada in fiamme le ferite di [[thoros-of-myr|Thoros]]. All’alba, sul lago ghiacciato, Beric prega su Thoros, morto nella notte, e ne brucia il corpo. Beric esorta Jon a uccidere il [[night-king|Re della Notte]], ma Jon rifiuta, e [[sandor-clegane|Sandor]] ricorda a Beric che questa è la sua ultima vita.',
+        en: 'Beyond the Wall, Beric tells [[jon-snow|Jon]] that it was Lord [[eddard-stark|Eddard]] who sent Beric after the Mountain, and that Beric and Jon have both been brought back from death. The Lord of Light, Beric says, wants them alive to fight death, the enemy that always wins. When a dead bear attacks, Beric sets it alight, and later seals [[thoros-of-myr|Thoros]]’s wounds with his burning sword. At dawn on the frozen lake, Beric prays over Thoros, who has died in the night, and burns the body. Beric urges Jon to kill the [[night-king|Night King]], but Jon refuses, and [[sandor-clegane|Sandor]] reminds Beric that this life is his last.',
+      },
+    ),
+    onScreen(
+      [67, 344],
+      { it: 'Sulle mura di Forte Orientale', en: 'On the walls of Eastwatch' },
+      {
+        it: 'Beric resta a Forte Orientale con [[tormund|Tormund]] mentre gli altri vanno a sud. Dall’alto della Barriera i due vedono i morti uscire dalla Foresta Stregata e fermarsi a una certa distanza dal muro di ghiaccio. Poi arriva in volo il [[night-king|Re della Notte]], in groppa a [[viserion|Viserion]], ormai morto. Il fuoco azzurro di Viserion colpisce le piattaforme in cima e poi la Barriera stessa. Beric e Tormund corrono per mettersi in salvo, e vedono l’estremità orientale della Barriera crollare in mare.',
+        en: 'Beric stays at Eastwatch with [[tormund|Tormund]] while the others go south. From the top of the Wall the two men see the dead come out of the Haunted Forest and halt a short way from the ice. Then the [[night-king|Night King]] flies in, riding the dead [[viserion|Viserion]]. Viserion’s blue fire strikes the platforms on the top, and then the Wall itself. Beric and Tormund run for their lives, and see the eastern end of the Wall come down into the sea.',
+      },
+    ),
   ],
   'thoros-of-myr': [
     inBooks(
@@ -10491,6 +10612,31 @@ export const season1Chronicles = {
       {
         it: 'Thoros aiuta [[beric-dondarrion|Beric]] a impiccare tre uomini della Fratellanza che hanno assalito una comunità che costruiva un tempio e ne hanno massacrato gli abitanti. Arriva [[sandor-clegane|Sandor Clegane]], che ha dato la caccia al loro capo, e Thoros gli chiede che cosa ci faccia lì. Quando a Sandor viene concesso di uccidere due degli uomini e lui mette mano all’ascia, Thoros lo ferma: la Fratellanza non è fatta di macellai, e quegli uomini saranno impiccati. Sandor ne impicca due. Più tardi Thoros dice a Sandor che Beric e lo stesso Sandor sono sopravvissuti entrambi per una ragione.',
         en: 'Thoros helps [[beric-dondarrion|Beric]] hang three men of the Brotherhood who have raided a community building a sept and slaughtered its people. [[sandor-clegane|Sandor Clegane]] arrives, having hunted their leader down, and Thoros asks him what he is doing there. When Sandor is allowed to kill two of the men and reaches for his axe, Thoros stops him: the Brotherhood are not butchers, and the men will hang. Sandor hangs two of them. Later Thoros tells Sandor that Beric and Sandor himself have both survived for a reason.',
+      },
+    ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [61, 344],
+      { it: 'Guarda nel fuoco', en: 'Look into the fire' },
+      {
+        it: 'Thoros si ripara con la Fratellanza in una fattoria dove un tempo si fermò [[sandor-clegane|Sandor]], e dove ora giacciono morti un contadino e la figlia. Accanto al fuoco Thoros dice a Sandor, che ha paura delle fiamme, di guardarci dentro, perché solo il fuoco mostra ciò che il Signore della Luce vuole far vedere. Alla fine Sandor scorge la Barriera, un castello sul mare e i morti in marcia. Più tardi quella notte Thoros trova Sandor che scava una fossa, intuisce che Sandor conosceva i morti, e lo aiuta a seppellirli. Sandor nega di averli conosciuti, e non riesce a ricordare tutta la preghiera dei Sette.',
+        en: 'Thoros shelters with the Brotherhood at a farmhouse where [[sandor-clegane|Sandor]] once stopped, and where a farmer and his daughter now lie dead. By the fire Thoros tells Sandor, who fears flames, to look into them, since only the fire shows what the Lord of Light means to be seen. In the end Sandor sees the Wall, a castle by the sea and the dead on the march. Later that night Thoros finds Sandor digging a grave, guesses that Sandor knew the dead, and helps him bury them. Sandor says he did not know them, and cannot remember the whole prayer of the Seven.',
+      },
+    ),
+    onScreen(
+      [65, 344],
+      { it: 'Un vecchio compagno', en: 'An old comrade' },
+      {
+        it: 'Thoros è rinchiuso con [[beric-dondarrion|Beric]] e [[sandor-clegane|Sandor]] nelle celle di ghiaccio di Forte Orientale quando scende [[jon-snow|Jon]] con [[jorah-mormont|Jorah]], [[tormund|Tormund]] e [[gendry|Gendry]]. Gendry avverte Jon di non fidarsi di Thoros, perché la Fratellanza vendette Gendry a [[melisandre|Melisandre]]. Thoros si stupisce di rivedere Jorah, che conobbe all’assedio di Pyke. Messi da parte i rancori, Jon libera i prigionieri, e Thoros lascia Forte Orientale con il gruppo che va oltre la Barriera a prendere un non morto.',
+        en: 'Thoros is held with [[beric-dondarrion|Beric]] and [[sandor-clegane|Sandor]] in the ice cells of Eastwatch when [[jon-snow|Jon]] comes down with [[jorah-mormont|Jorah]], [[tormund|Tormund]] and [[gendry|Gendry]]. Gendry warns Jon not to trust Thoros, since the Brotherhood sold Gendry to [[melisandre|Melisandre]]. Thoros is surprised to see Jorah again, whom he knew at the siege of Pyke. With their grudges set aside, Jon frees the prisoners, and Thoros leaves Eastwatch with the party going beyond the Wall to fetch a wight.',
+      },
+    ),
+    onScreen(
+      [66, 344],
+      { it: 'L’orso nella tormenta', en: 'The bear in the storm' },
+      {
+        it: 'Oltre la Barriera, Thoros chiede a [[gendry|Gendry]] se sia ancora arrabbiato con la Fratellanza, e gli offre da bere. In una tormenta un orso morto attacca il gruppo; quando la bestia punta [[sandor-clegane|Sandor]], paralizzato dal fuoco, Thoros le si para davanti e viene azzannato, finché [[jorah-mormont|Jorah]] non la uccide. [[beric-dondarrion|Beric]] cauterizza le ferite di Thoros con la spada in fiamme. Riprendendo il cammino, Thoros confessa a Jorah che all’assedio di Pyke era troppo ubriaco per ricordare la sua famosa carica. Durante la notte sul lago ghiacciato Thoros muore per le ferite e il freddo, e Beric ne brucia il corpo.',
+        en: 'Beyond the Wall, Thoros asks [[gendry|Gendry]] whether Gendry is still angry with the Brotherhood, and offers him a drink. In a snowstorm a dead bear falls on the party; when the beast goes for [[sandor-clegane|Sandor]], frozen by the fire, Thoros throws himself in its way and is mauled until [[jorah-mormont|Jorah]] kills it. [[beric-dondarrion|Beric]] seals Thoros’s wounds with his flaming sword. Walking on, Thoros confesses to Jorah that he was too drunk at the siege of Pyke to remember his famous charge. In the night on the frozen lake Thoros dies of his wounds and the cold, and Beric burns Thoros’s body.',
       },
     ),
   ],
@@ -16137,6 +16283,15 @@ export const season1Chronicles = {
       {
         it: 'Benjen porta [[bran-stark|Bran]] e [[meera-reed|Meera]] presso un albero-diga in vista della Barriera, e non va oltre. Spiega che la Barriera è stata innalzata con incantesimi che impediscono ai morti di attraversarla, e che ormai lui è uno dei morti. Benjen dice che continuerà a combattere per i vivi finché potrà. Bran lo ringrazia, e Benjen si allontana a cavallo.',
         en: 'Benjen brings [[bran-stark|Bran]] and [[meera-reed|Meera]] to a weirwood within sight of the Wall, and goes no farther. The Wall was raised with spells that keep the dead from crossing it, he explains, and he is one of the dead now. Benjen says he will go on fighting for the living for as long as he can. Bran thanks him, and Benjen rides off.',
+      },
+    ),
+    // Beyond the Wall (#2769).
+    onScreen(
+      [66, 344],
+      { it: 'L’ultima difesa', en: 'The last stand' },
+      {
+        it: 'Rimasto indietro sul lago ghiacciato, [[jon-snow|Jon]] riemerge dall’acqua e viene subito inseguito da un’orda di non morti. Benjen arriva al galoppo con un mazzafrusto in fiamme, abbattendo i morti, e si scopre il volto davanti a Jon, sbalordito. Benjen fa salire Jon sul proprio cavallo e gli ordina di tornare alla Barriera. Jon chiede a Benjen di venire con lui, ma non c’è tempo, e Benjen resta solo a trattenere i non morti. Mentre si allontana, Jon vede i morti sopraffare Benjen, che muore lì.',
+        en: 'Left behind on the frozen lake, [[jon-snow|Jon]] climbs out of the water and is soon chased by a horde of wights. Benjen rides in with a flaming flail, cutting down the dead, and uncovers his face before the stunned Jon. Benjen puts Jon on his own horse and orders Jon to ride for the Wall. Jon asks Benjen to come too, but there is no time, and Benjen stays alone to hold the wights back. As Jon rides away, he sees the dead overwhelm Benjen, who dies there.',
       },
     ),
   ],
