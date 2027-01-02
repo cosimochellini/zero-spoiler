@@ -19,7 +19,7 @@ const STORIES: ShowRow[] = [
   // The Long Night (#2772): every story of the battle, episode 70.
   { episode: 70, id: 'arya-stark', title: 'The dagger in the godswood' },
   { episode: 70, id: 'beric-dondarrion', title: 'His purpose served' },
-  { episode: 70, id: 'bran-stark', title: 'Bait in the godswood' },
+  { episode: 70, id: 'bran-stark', title: 'Waiting for the Night King' },
   { episode: 70, id: 'brienne-of-tarth', title: 'The left flank' },
   { episode: 70, id: 'daenerys-targaryen', title: 'Fire from the sky' },
   { episode: 70, id: 'davos-seaworth', title: 'The signal no one sees' },
