@@ -753,6 +753,15 @@ export const season1Chronicles = {
         en: 'On Dragonstone [[tyrion-lannister|Tyrion]] tells Daenerys that [[varys|Varys]] has betrayed her, and on the shore, before Tyrion and [[jon-snow|Jon]], she has [[drogon|Drogon]] burn Varys. Alone with Jon, she says that in Westeros she has fear instead of love; Jon says he loves her, but pulls back from her kiss. Tyrion begs her to spare the city, and she agrees to halt if its bells ring in surrender, but warns Tyrion that his next failure will be his last, and tells him that her men have caught [[jaime-lannister|Jaime]]. Diving out of the sun on Drogon, she burns [[euron-greyjoy|Euron]]’s fleet and blasts open a gate. The bells ring, yet she burns King’s Landing, its people with it, and brings down the Red Keep.',
       },
     ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Davanti al Trono di Spade', en: 'Before the Iron Throne' },
+      {
+        it: 'Daenerys atterra con [[drogon|Drogon]] alle porte della città bruciata e parla ai dothraki e agli Immacolati. Nomina [[grey-worm|Verme Grigio]] maestro della guerra, al comando di tutte le forze della regina, e promette di portare la liberazione al mondo intero. Accusa di tradimento [[tyrion-lannister|Tyrion]] per aver liberato [[jaime-lannister|Jaime]]; Tyrion getta via la spilla di Primo Cavaliere, e Daenerys fa arrestare Tyrion. Nella sala del trono la regina si trova finalmente davanti al Trono di Spade, e allunga una mano per toccarlo. [[jon-snow|Jon]] la supplica di perdonare Tyrion e la gente di Approdo del Re, ma Daenerys rifiuta e chiede a Jon di aiutarla a spezzare la ruota. Jon le dice che è la sua regina, e mentre si baciano la pugnala al cuore. Daenerys muore tra le braccia di Jon.',
+        en: 'Daenerys flies in on [[drogon|Drogon]] to the gates of the burned city and speaks to her Dothraki and Unsullied. She raises [[grey-worm|Grey Worm]] to Master of War, at the head of all her forces, and promises to bring liberation to the whole world. She accuses [[tyrion-lannister|Tyrion]] of treason for freeing [[jaime-lannister|Jaime]]; Tyrion throws away his Hand’s pin, and Daenerys has Tyrion arrested. In the throne room she stands before the Iron Throne at last, and reaches out to touch it. [[jon-snow|Jon]] begs her to pardon Tyrion and the people of King’s Landing, but Daenerys refuses and asks Jon to help her break the wheel. Jon tells her that she is his queen, and stabs her through the heart as they kiss. Daenerys dies in Jon’s arms.',
+      },
+    ),
   ],
   'viserys-targaryen': [
     inBoth(
@@ -2722,6 +2731,15 @@ export const season1Chronicles = {
         en: 'On Dragonstone [[varys|Varys]] hints that Jon should rule in place of [[daenerys-targaryen|Daenerys]]; Jon refuses, calling her his queen. On the shore he watches [[drogon|Drogon]] burn Varys at her order. He tells Daenerys he loves her, but draws back from her kiss. Outside King’s Landing [[tyrion-lannister|Tyrion]] asks him to call off his men if the bells ring. Jon leads the northerners through the broken gates; the Lannister soldiers lay down their arms and the bells ring, but Daenerys burns the city, and the army falls on those who surrendered. Jon shouts at his men to stop, and has to kill one of his own soldiers, who attacks Jon when Jon pulls him off a woman. As wildfire bursts around them, Jon orders the retreat and, with [[davos-seaworth|Davos]], hurries people out of the city.',
       },
     ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Rimandato alla Barriera', en: 'Sent back to the Wall' },
+      {
+        it: 'Tra le ceneri di Approdo del Re Jon cerca di impedire a [[grey-worm|Verme Grigio]] di giustiziare i prigionieri Lannister, e gli Immacolati puntano le lance contro Jon finché [[davos-seaworth|Davos]] non li calma. Dalla cella [[tyrion-lannister|Tyrion]] sostiene che [[daenerys-targaryen|Daenerys]] non si fermerà mai, e che Jon deve scegliere. Nella sala del trono Jon implora pietà; quando Daenerys rifiuta, Jon le dice che è la sua regina e la pugnala mentre si baciano. [[drogon|Drogon]] ruggisce, ma non brucia Jon, e gli Immacolati fanno prigioniero Jon. Settimane dopo Tyrion, ormai Primo Cavaliere di re [[bran-stark|Bran]], porta a Jon la sentenza del re: i Guardiani della notte. Al porto Jon saluta [[sansa-stark|Sansa]], [[arya-stark|Arya]] e Bran. A Castello Nero Jon ritrova [[ghost-direwolf|Spettro]], e con [[tormund|Tormund]] guida il popolo libero oltre la Barriera.',
+        en: 'In the ashes of King’s Landing Jon tries to stop [[grey-worm|Grey Worm]] from executing the Lannister prisoners, and the Unsullied turn their spears on Jon until [[davos-seaworth|Davos]] calms them. In his cell [[tyrion-lannister|Tyrion]] argues that [[daenerys-targaryen|Daenerys]] will never stop, and that Jon has to choose. In the throne room Jon pleads with her for mercy; when she refuses, Jon tells her that she is his queen and stabs her as they kiss. [[drogon|Drogon]] roars, but leaves Jon unburned, and the Unsullied take Jon prisoner. Weeks later Tyrion, now Hand to King [[bran-stark|Bran]], brings Jon the king’s sentence: the Night’s Watch. At the harbour Jon takes leave of [[sansa-stark|Sansa]], [[arya-stark|Arya]] and Bran. At Castle Black Jon finds [[ghost-direwolf|Ghost]] again, and with [[tormund|Tormund]] leads the free folk out beyond the Wall.',
+      },
+    ),
   ],
   'jeor-mormont': [
     inBooks(
@@ -3484,6 +3502,15 @@ export const season1Chronicles = {
       {
         it: 'Fuori da Grande Inverno Sam accende la pira di [[eddison-tollett|Edd]], morto per salvarlo, e quella notte partecipa alla festa per la vittoria nella sala grande. Il giorno dopo [[jon-snow|Jon]] si prepara a partire verso sud con l’esercito, e Sam va a salutarlo con [[gilly|Gilly]] e [[tormund|Tormund]]. Jon scopre che Gilly aspetta un figlio da Sam; se sarà un maschio, Gilly spera di chiamarlo Jon. Sam e Jon si stringono a lungo, e ciascuno dice all’altro di essere stato per lui il migliore degli amici. Sam guarda dal cortile Jon che se ne va.',
         en: 'Outside Winterfell Sam lights the pyre of [[eddison-tollett|Edd]], who died saving him, and that night he joins the victory feast in the great hall. The next day [[jon-snow|Jon]] makes ready to ride south with the army, and Sam comes to see him off with [[gilly|Gilly]] and [[tormund|Tormund]]. Jon learns that Gilly is carrying Sam’s child; if it is a boy, she hopes to name him Jon. Sam and Jon hold each other for a long time, and each tells the other that he has been the best of friends. Sam watches from the courtyard as Jon rides out.',
+      },
+    ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Il primo sì', en: 'The first aye' },
+      {
+        it: 'Alla Fossa del Drago Sam propone che il nuovo sovrano sia scelto da tutto il popolo del regno, e non dai soli lord, e i presenti scoppiano a ridere; [[edmure-tully|Edmure]] e [[yohn-royce|Yohn Royce]] paragonano l’idea a dare il voto ai cavalli e ai cani. Quando [[tyrion-lannister|Tyrion]] propone [[bran-stark|Bran]], Sam è il primo ad approvare. Ora Gran Maestro nel concilio ristretto di re Bran, Sam porta a Tyrion la storia di [[ebrose|Ebrose]] sulle guerre seguite alla morte di re Robert, di cui Sam ha aiutato a scegliere il titolo, e gli dice che Tyrion non vi compare. Quando il re chiede notizie di [[drogon|Drogon]], Sam risponde che il drago è stato visto l’ultima volta volare a est, verso Volantis.',
+        en: 'At the Dragonpit Sam suggests that the new ruler be chosen by all the people of the realm, not by the lords alone, and the gathering laughs at him; [[edmure-tully|Edmure]] and [[yohn-royce|Yohn Royce]] liken it to giving horses and dogs a vote. When [[tyrion-lannister|Tyrion]] proposes [[bran-stark|Bran]], Sam is the first to say aye. Now Grand Maester on King Bran’s small council, Sam brings Tyrion [[ebrose|Ebrose]]’s history of the wars that followed King Robert’s death, which Sam helped to title, and tells Tyrion that Tyrion is not in it. When the king asks after [[drogon|Drogon]], Sam says that the dragon was last seen flying east, towards Volantis.',
       },
     ),
   ],
@@ -5358,6 +5385,15 @@ export const season1Chronicles = {
       {
         it: 'Tyrion rivela a [[daenerys-targaryen|Daenerys]] che [[varys|Varys]] trama per mettere [[jon-snow|Jon]] sul trono. Sulla spiaggia Tyrion confessa a Varys che è stato Tyrion a denunciarlo, e guarda [[drogon|Drogon]] bruciarlo. Supplica Daenerys di risparmiare Approdo del Re; lei si fermerà se suoneranno le campane, ma lo avverte che il prossimo errore di Tyrion sarà l’ultimo, e gli dice che [[jaime-lannister|Jaime]] è stato catturato. All’accampamento Tyrion chiede a [[davos-seaworth|Davos]] di fargli passare di nascosto qualcosa, supera le guardie, entra nella tenda di Jaime e libera Jaime dalle catene. Jaime dovrà convincere [[cersei-lannister|Cersei]] ad arrendersi e portarla giù attraverso la Fortezza Rossa fino a una barca diretta a Pentos. I due fratelli si abbracciano in lacrime. Il giorno dopo le campane suonano, e Tyrion guarda inorridito Daenerys bruciare la città.',
         en: 'Tyrion tells [[daenerys-targaryen|Daenerys]] that [[varys|Varys]] is plotting to put [[jon-snow|Jon]] on the throne. On the shore Tyrion confesses to Varys that it was Tyrion who turned him in, and watches [[drogon|Drogon]] burn Varys. He begs Daenerys to spare King’s Landing; she will stop if the bells ring, but warns that Tyrion’s next failure will be his last, and tells him that [[jaime-lannister|Jaime]] has been caught. At the camp Tyrion asks [[davos-seaworth|Davos]] to smuggle something for him, gets past the guards into Jaime’s tent and unlocks Jaime’s chains. Jaime is to persuade [[cersei-lannister|Cersei]] to surrender and take her down through the Red Keep to a boat bound for Pentos. The brothers embrace in tears. The next day the bells ring, and Tyrion watches in horror as Daenerys burns the city.',
+      },
+    ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Di nuovo Primo Cavaliere', en: 'A Hand once more' },
+      {
+        it: 'Tra le rovine della Fortezza Rossa Tyrion trova la mano d’oro di [[jaime-lannister|Jaime]], sgombra le macerie e, scoperti i corpi di [[cersei-lannister|Cersei]] e di Jaime, piange. Alla porta della città [[daenerys-targaryen|Daenerys]] accusa Tyrion di tradimento; Tyrion getta via la spilla di Primo Cavaliere e viene portato via prigioniero. Dalla cella esorta [[jon-snow|Jon]] a fermare la regina. Settimane dopo [[grey-worm|Verme Grigio]] conduce Tyrion alla Fossa del Drago, dove Tyrion chiede ai lord e alle lady di scegliere un sovrano e propone [[bran-stark|Bran]]. Re Bran nomina Tyrion suo Primo Cavaliere, perché Tyrion passi il resto della vita a rimediare ai propri errori. Nella cella di Jon, Tyrion comunica a Jon la sentenza del re. Nel concilio ristretto [[samwell-tarly|Sam]] mostra a Tyrion la storia di [[ebrose|Ebrose]] sulle guerre seguite alla morte di re Robert, e Tyrion non vi compare.',
+        en: 'Searching the ruined Red Keep, Tyrion finds [[jaime-lannister|Jaime]]’s golden hand, clears the rubble and, finding the bodies of [[cersei-lannister|Cersei]] and Jaime, weeps. At the city gate [[daenerys-targaryen|Daenerys]] accuses Tyrion of treason; he throws away his Hand’s pin and is led off a prisoner. From his cell he urges [[jon-snow|Jon]] to stop her. Weeks later [[grey-worm|Grey Worm]] brings Tyrion to the Dragonpit, where Tyrion asks the lords and ladies to choose a ruler and puts forward [[bran-stark|Bran]]. King Bran names Tyrion his Hand, so that Tyrion will spend the rest of his life making up for his mistakes. In Jon’s cell Tyrion tells Jon of the king’s sentence. On the small council [[samwell-tarly|Sam]] shows Tyrion [[ebrose|Ebrose]]’s history of the wars that followed King Robert’s death, and Tyrion is not in it.',
       },
     ),
   ],
@@ -9908,6 +9944,15 @@ export const season1Chronicles = {
         en: 'Gendry is among the survivors at the pyres outside Winterfell. At the feast, as he gets up to look for [[arya-stark|Arya]], [[daenerys-targaryen|Daenerys]] calls him over: he is [[robert-baratheon|Robert]]’s son, and she asks who holds Storm’s End now. Gendry says he is only a bastard, and Daenerys names him Gendry Baratheon, Robert’s lawful son and lord of Storm’s End. [[davos-seaworth|Davos]] leads the hall in a toast. Gendry finds Arya practising her archery alone, tells her the news and, on one knee, asks her to marry him and be the lady of Storm’s End. Arya kisses him, but tells him that being a lady is not for her, and Gendry is left heartbroken.',
       },
     ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Un lord alla Fossa del Drago', en: 'A lord at the Dragonpit' },
+      {
+        it: 'Settimane dopo il rogo di Approdo del Re, Gendry, ormai lord di Capo Tempesta, prende posto tra i lord e le lady riuniti nella Fossa del Drago. [[grey-worm|Verme Grigio]] fa entrare [[tyrion-lannister|Tyrion]] come prigioniero, ma gli Immacolati tengono per sé [[jon-snow|Jon]], che ha ucciso [[daenerys-targaryen|Daenerys]]. Poiché sul trono non c’è nessuno a giudicarli, Tyrion chiede ai presenti di scegliere un sovrano tra loro, e propone [[bran-stark|Bran]]. Gendry dà il suo assenso con gli altri, e Bran viene acclamato re.',
+        en: 'Weeks after the burning of King’s Landing, Gendry, now Lord of Storm’s End, takes his seat among the lords and ladies gathered in the Dragonpit. [[grey-worm|Grey Worm]] brings in [[tyrion-lannister|Tyrion]] as a prisoner, but the Unsullied keep [[jon-snow|Jon]], who killed [[daenerys-targaryen|Daenerys]]. With no one on the throne to judge them, Tyrion asks the gathering to choose a ruler from among themselves, and puts forward [[bran-stark|Bran]]. Gendry gives his assent with the others, and Bran is hailed as king.',
+      },
+    ),
   ],
   'ilyn-payne': [
     inBoth(
@@ -11354,6 +11399,15 @@ export const season1Chronicles = {
         en: '[[jaime-lannister|Jaime]] tells the captive Edmure that [[roslin-frey|Roslin]] has borne him a son. If Edmure makes Riverrun yield, Jaime will send him, Roslin and the boy to a comfortable captivity at Casterly Rock, and the boy will be trained and given a keep of his own. Edmure, who has spent years in a Frey cell and never seen his son, scorns the offer and asks how Jaime can live with himself. Jaime answers that he would kill every Tully to get back to [[cersei-lannister|Cersei]], and will catapult the baby over the walls if the castle holds out. Edmure goes to the gates and has the garrison let him in as their lord, against [[brynden-tully|Brynden]]’s orders. He orders his men to surrender, to open the castle to the Lannisters and the Freys, and to seize his uncle.',
       },
     ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Una candidatura stroncata', en: 'A claim cut short' },
+      {
+        it: 'Settimane dopo il rogo di Approdo del Re, Edmure è tra i lord e le lady riuniti nella Fossa del Drago. Quando [[tyrion-lannister|Tyrion]] chiede loro di scegliere un nuovo sovrano, Edmure si alza per proporsi, ricordando le guerre che ha combattuto, ma la nipote [[sansa-stark|Sansa]] gli chiede di sedersi, ed Edmure si rimette a sedere, imbarazzato. Quando [[samwell-tarly|Sam]] propone che a scegliere sia tutto il popolo, Edmure deride l’idea con [[yohn-royce|Yohn Royce]], paragonandola a dare il voto ai cavalli e ai cani. Alla fine Edmure si unisce agli altri nel fare re [[bran-stark|Bran]].',
+        en: 'Weeks after the burning of King’s Landing, Edmure is among the lords and ladies gathered in the Dragonpit. When [[tyrion-lannister|Tyrion]] asks them to choose a new ruler, Edmure rises to put himself forward, citing the wars he has fought, but his niece [[sansa-stark|Sansa]] asks him to sit down, and Edmure sits back down, embarrassed. When [[samwell-tarly|Sam]] proposes that all the people should choose, Edmure mocks the idea with [[yohn-royce|Yohn Royce]], likening it to giving horses and dogs a vote. In the end Edmure agrees with the others to make [[bran-stark|Bran]] king.',
+      },
+    ),
   ],
   'hoster-tully': [
     inBooks(
@@ -11826,6 +11880,15 @@ export const season1Chronicles = {
         en: 'After the battle against the dead, Bronn reaches the winter town outside Winterfell and, with [[joffrey-baratheon|Joffrey]]’s crossbow raised, bursts into an inn where [[tyrion-lannister|Tyrion]] and [[jaime-lannister|Jaime]] are drinking. He punches Tyrion in the face and says that [[cersei-lannister|Cersei]] will give him Riverrun for the lives of both brothers. But Bronn has seen what the dragons can do and expects [[daenerys-targaryen|Daenerys]] to win, and a dead queen pays nobody. Tyrion recalls his old promise to double any offer, and names Highgarden. Jaime objects that a cutthroat will never hold it; with the crossbow at Jaime’s head, Bronn answers that every great house began with one. Bronn accepts Highgarden, leaves, and warns the brothers not to die in the war.',
       },
     ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Lord di Alto Giardino', en: 'Lord of Highgarden' },
+      {
+        it: 'Bronn prende posto nel concilio ristretto di re [[bran-stark|Bran]] come lord di Alto Giardino, il castello che [[tyrion-lannister|Tyrion]] gli aveva promesso, e come maestro del conio. Quando [[samwell-tarly|Sam]] riferisce che [[drogon|Drogon]] è stato visto l’ultima volta volare a est, Bronn interrompe Sam. Uscito il re, Tyrion chiede a Bronn di mandare viveri da Alto Giardino alla città, e Bronn accetta. Quando [[davos-seaworth|Davos]] chiede fondi per ricostruire la flotta, Bronn vuole sapere come verrà speso il denaro. Bronn preferirebbe ricostruire i bordelli di Approdo del Re, [[brienne-of-tarth|Brienne]] disapprova e Tyrion parla di fogne, finché il Primo Cavaliere e il maestro del conio finiscono a litigare.',
+        en: 'Bronn takes his seat on King [[bran-stark|Bran]]’s small council as Lord of Highgarden, the castle [[tyrion-lannister|Tyrion]] once promised him, and as master of coin. When [[samwell-tarly|Sam]] reports that [[drogon|Drogon]] was last seen flying east, Bronn cuts Sam short. Once the king has left, Tyrion asks Bronn to send food from Highgarden to the city, and Bronn agrees. When [[davos-seaworth|Davos]] asks for funds to rebuild the fleet, Bronn wants to know how the money will be spent. Bronn would rather see the brothels of King’s Landing rebuilt, [[brienne-of-tarth|Brienne]] disapproves, and Tyrion talks of sewers, until the Hand and the master of coin are squabbling.',
+      },
+    ),
   ],
   'shae': [
     onScreen(
@@ -12240,6 +12303,15 @@ export const season1Chronicles = {
       {
         it: 'Podrick è tra i superstiti davanti alle pire accese fuori da Grande Inverno per i caduti della battaglia. Alla festa per la vittoria, nella sala grande, siede con [[tyrion-lannister|Tyrion]], [[jaime-lannister|Jaime]] e [[brienne-of-tarth|Brienne]] per il gioco alcolico di Tyrion. Quando Jaime ricorda che Brienne una volta ha ballato con [[renly-baratheon|Renly]], Brienne guarda Podrick, che si limita a sorridere e ad alzare le spalle, e Brienne deve bere. Più tardi Podrick lascia la sala a braccetto con due giovani donne di Grande Inverno.',
         en: 'Podrick is among the survivors at the pyres lit outside Winterfell for those who fell in the battle. At the victory feast in the great hall he sits with [[tyrion-lannister|Tyrion]], [[jaime-lannister|Jaime]] and [[brienne-of-tarth|Brienne]] for Tyrion’s drinking game. When Jaime brings up that Brienne once danced with [[renly-baratheon|Renly]], Brienne looks to Podrick, who only smiles and shrugs, and she has to drink. Later in the evening Podrick leaves the hall arm in arm with two young women of Winterfell.',
+      },
+    ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Cavaliere della Guardia reale', en: 'A knight of the Kingsguard' },
+      {
+        it: 'Podrick, un tempo scudiero, è ora cavaliere della Guardia reale di re [[bran-stark|Bran]], agli ordini di [[brienne-of-tarth|Brienne]], la sua Lady Comandante. Podrick accompagna il re e Brienne quando il concilio ristretto si riunisce per la prima volta, con [[tyrion-lannister|Tyrion]] come Primo Cavaliere e con [[davos-seaworth|Davos]], [[bronn|Bronn]] e [[samwell-tarly|Sam]]. Bran chiede dove sia andato [[drogon|Drogon]], e Sam sa dire soltanto che il drago è stato visto l’ultima volta volare a est. Bran decide di cercare Drogon di persona, e Podrick porta il re fuori dalla sala, lasciando il concilio ai suoi affari.',
+        en: 'Podrick, once a squire, is now a knight of the Kingsguard of King [[bran-stark|Bran]], under [[brienne-of-tarth|Brienne]], its Lady Commander. He is with the king and Brienne when the small council first meets, with [[tyrion-lannister|Tyrion]] as Hand and with [[davos-seaworth|Davos]], [[bronn|Bronn]] and [[samwell-tarly|Sam]]. Bran asks where [[drogon|Drogon]] has gone, and Sam can only say that the dragon was last seen flying east. Bran decides to look for Drogon himself, and Podrick takes the king out of the chamber, leaving the council to its business.',
       },
     ),
   ],
@@ -12847,6 +12919,15 @@ export const season1Chronicles = {
         en: 'At Runestone, Robin practises archery under [[yohn-royce|Yohn Royce]], and is as poor with a bow as with a sword. [[petyr-baelish|Petyr Baelish]] arrives with a falcon as a belated name-day gift, to Robin’s delight. Petyr accuses Royce of betraying the route of the journey he made with Robin’s cousin [[sansa-stark|Sansa]], and asks Robin to judge. Robin asks whether they should throw Royce from the Moon Door, and the knights present, Royce’s men among them, ready themselves. Royce swears loyalty to Robin and is spared on Petyr’s advice. Robin and Petyr decide to muster the knights of the Vale to march north and aid Sansa.',
       },
     ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Giù dalla Valle', en: 'Down from the Vale' },
+      {
+        it: 'Robin arriva ad Approdo del Re con [[yohn-royce|Yohn Royce]] e siede tra i lord e le lady nella Fossa del Drago, riuniti per decidere la sorte di [[tyrion-lannister|Tyrion]] e di [[jon-snow|Jon]]. Robin segue con attenzione chi parla, anche se sta seduto in modo più rilassato dei lord che lo circondano. Quando [[sansa-stark|Sansa]] stronca la candidatura al trono di [[edmure-tully|Edmure]], zio di Robin, Robin non riesce a guardare Edmure. Quando Tyrion propone [[bran-stark|Bran]], cugino di Robin, Robin conviene con gli altri che Bran debba essere re.',
+        en: 'Robin comes to King’s Landing with [[yohn-royce|Yohn Royce]] and sits among the lords and ladies in the Dragonpit, where they meet to decide the fates of [[tyrion-lannister|Tyrion]] and [[jon-snow|Jon]]. Robin follows the talk closely, though he sits more at ease than the lords around him. When [[sansa-stark|Sansa]] cuts short the bid of [[edmure-tully|Edmure]], Robin’s uncle, for the crown, Robin cannot bring himself to look at Edmure. When Tyrion puts forward Robin’s cousin [[bran-stark|Bran]], Robin agrees with the others that Bran should be king.',
+      },
+    ),
   ],
   'hugh-of-the-vale': [
     inBoth(
@@ -12999,6 +13080,15 @@ export const season1Chronicles = {
       {
         it: 'Yohn Royce siede con i lord del Nord al processo di [[jaime-lannister|Jaime]]. In biblioteca consiglia a [[sansa-stark|Sansa]] di chiudere le porte di Grande Inverno non appena i fanti saranno usciti sul campo, mentre Sansa vuole tenerle aperte finché arrivano profughi. Quando [[daenerys-targaryen|Daenerys]] chiede di parlare da sola con Sansa, Royce si inchina alla regina, con uno sguardo ostile, e se ne va. Più tardi partecipa al consiglio di guerra.',
         en: 'Yohn Royce sits with the northern lords at [[jaime-lannister|Jaime]]’s trial. In the library he advises [[sansa-stark|Sansa]] to shut Winterfell’s gates as soon as the foot soldiers have marched out to the field, while Sansa wants them kept open as long as refugees are still coming. When [[daenerys-targaryen|Daenerys]] asks to speak with Sansa alone, Royce bows to the queen, with a hostile look, and leaves. Later he attends the war council.',
+      },
+    ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Nessuno sul trono', en: 'No one on the throne' },
+      {
+        it: 'Yohn Royce arriva ad Approdo del Re con [[robin-arryn|Robin Arryn]] e prende posto tra i lord e le lady nella Fossa del Drago. Quando [[tyrion-lannister|Tyrion]] dice a [[grey-worm|Verme Grigio]] che solo un nuovo re o una nuova regina può decidere la sorte di [[jon-snow|Jon]], Yohn fa notare che non ce n’è nessuno. Quando [[samwell-tarly|Sam]] propone che voti tutto il popolo, Yohn si unisce a [[edmure-tully|Edmure]] nel deridere l’idea, paragonandola a dare il voto ai cavalli e ai cani. Dopo che Tyrion ha proposto [[bran-stark|Bran]], Yohn dà il suo assenso.',
+        en: 'Yohn Royce comes to King’s Landing with [[robin-arryn|Robin Arryn]] and takes his place among the lords and ladies in the Dragonpit. When [[tyrion-lannister|Tyrion]] tells [[grey-worm|Grey Worm]] that only a new king or queen may decide the fate of [[jon-snow|Jon]], Yohn points out that there is none. When [[samwell-tarly|Sam]] proposes a vote for all the people, Yohn joins [[edmure-tully|Edmure]] in mocking it, likening it to giving horses and dogs a vote. After Tyrion puts forward [[bran-stark|Bran]], Yohn gives his assent.',
       },
     ),
   ],
@@ -14083,6 +14173,15 @@ export const season1Chronicles = {
         en: 'At the pyres outside Winterfell Sansa weeps over [[theon-greyjoy|Theon]] and pins a Stark direwolf from her own gown on his chest. At the feast she sits with [[sandor-clegane|the Hound]] and tells him that what she suffered made her strong. At the war council she asks [[daenerys-targaryen|Daenerys]] to let the exhausted men rest, and the two women clash. In the godswood [[jon-snow|Jon]] makes Sansa and [[arya-stark|Arya]] swear secrecy, and [[bran-stark|Bran]] tells them the truth of Jon’s birth. On the walls Sansa tells [[tyrion-lannister|Tyrion]] she does not want Jon to go south, then breaks her oath and tells Tyrion the secret: there is someone better than Daenerys for the throne. Later a raven from [[varys|Varys]] brings her word of the ambush off Dragonstone.',
       },
     ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Regina del Nord', en: 'Queen in the North' },
+      {
+        it: 'Alla Fossa del Drago Sansa pretende di sapere dove sia [[jon-snow|Jon]], e avverte [[grey-worm|Verme Grigio]] che migliaia di uomini del Nord non tollereranno che a Jon venga fatto del male. Quando lo zio [[edmure-tully|Edmure]] si alza per proporsi come re, Sansa gli chiede di sedersi. [[tyrion-lannister|Tyrion]] propone [[bran-stark|Bran]], e i lord e le lady acconsentono, ma Sansa esita. Dice al fratello che sarà un buon re, poi dichiara che il Nord tornerà a essere un regno indipendente, e Bran acconsente. Al porto Sansa chiede perdono a Jon, e i due si abbracciano prima che Jon parta per i Guardiani della notte. A Grande Inverno Sansa viene incoronata Regina del Nord.',
+        en: 'At the Dragonpit Sansa demands to know where [[jon-snow|Jon]] is, and warns [[grey-worm|Grey Worm]] that thousands of northerners will not stand for Jon being harmed. When her uncle [[edmure-tully|Edmure]] rises to put himself forward as king, Sansa asks him to sit down. [[tyrion-lannister|Tyrion]] proposes [[bran-stark|Bran]], and the lords and ladies agree, but Sansa holds back. She tells her brother that he will be a good king, then declares that the North will be an independent kingdom again, and Bran agrees. At the harbour Sansa asks Jon to forgive her, and the two embrace before Jon leaves for the Night’s Watch. At Winterfell Sansa is crowned Queen in the North.',
+      },
+    ),
   ],
   'arya-stark': [
     inBoth(
@@ -14797,6 +14896,15 @@ export const season1Chronicles = {
       {
         it: 'La notte prima della battaglia, Arya e [[sandor-clegane|il Mastino]] raggiungono il campo del Nord fuori da Approdo del Re; Arya dice a un soldato di guardia di voler uccidere [[cersei-lannister|Cersei]], e il soldato li lascia passare. Si infilano nella Fortezza Rossa con la folla, ma quando il fuoco di [[daenerys-targaryen|Daenerys]] la fa crollare, il Mastino dice ad Arya di tornare a casa e di non sprecare la vita per la vendetta come lui. Arya lo ringrazia, lo chiama Sandor per la prima volta e torna indietro. In fuga per la città in fiamme, rischia di essere travolta e perde i sensi per un’esplosione. Rinvenuta, prova a salvare una madre e la figlia, ma muoiono entrambe nel fuoco. Al nuovo risveglio, tra cenere e cadaveri, trova un cavallo bianco e cavalca via dalle rovine.',
         en: 'The night before the battle, Arya and [[sandor-clegane|the Hound]] reach the northern camp outside King’s Landing; Arya tells a guard that she has come to kill [[cersei-lannister|Cersei]], and the guard lets them through. They slip into the Red Keep with the crowds, but as [[daenerys-targaryen|Daenerys]]’s fire brings it down around them, the Hound tells Arya to go home and not to waste her life on revenge as he did. She thanks him and says his name, Sandor, for the first time, then turns back. Fleeing the burning city, Arya is nearly trampled, then knocked senseless by a blast. She comes to and tries to save a mother and her daughter, but both die in the fire. When she wakes again among ash and bodies, she finds a white horse and rides out of the ruins.',
+      },
+    ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Verso ovest', en: 'Sailing west' },
+      {
+        it: 'Coperta di cenere e di sangue, Arya sta alle spalle dei dothraki in festa fuori dalla città bruciata, e guarda [[daenerys-targaryen|Daenerys]] parlare all’esercito. Poi avverte [[jon-snow|Jon]] che Daenerys conosce la verità sulla nascita di Jon, e lo vedrà come una minaccia. Settimane dopo, alla Fossa del Drago, quando [[asha-greyjoy|Yara]] chiede la morte di Jon, Arya minaccia di tagliarle la gola. Al porto, prima che Jon parta per i Guardiani della notte, Arya dice a Jon che lei non tornerà al Nord: salperà a ovest di Westeros. Jon le chiede se ha ancora Ago, e i due si abbracciano. Arya prende il mare su una nave tutta sua, sotto lo stendardo degli Stark.',
+        en: 'Covered in ash and blood, Arya stands behind the cheering Dothraki outside the burned city and watches [[daenerys-targaryen|Daenerys]] speak to her army. She warns [[jon-snow|Jon]] that Daenerys knows the truth of his birth and will see him as a threat. Weeks later, at the Dragonpit, when [[asha-greyjoy|Yara]] demands Jon’s death, Arya threatens to cut Yara’s throat. At the harbour, before Jon leaves for the Night’s Watch, Arya tells him that she is not going north: she is sailing west of Westeros. Jon asks whether she still has Needle, and they embrace. Arya sets out on a ship of her own, under the Stark banner.',
       },
     ),
   ],
@@ -15586,6 +15694,15 @@ export const season1Chronicles = {
       {
         it: 'Alla festa [[tyrion-lannister|Tyrion]] ricorda a Bran che, come ultimo figlio legittimo di [[eddard-stark|Eddard]], dovrebbe essere il lord di Grande Inverno; Bran risponde che non sarà mai un lord. Quando Tyrion dice di invidiare i poteri di Bran, Bran gli risponde di non farlo, perché Bran vive soprattutto nel passato. Nel parco degli dei [[jon-snow|Jon]] si riunisce con Bran, [[sansa-stark|Sansa]] e [[arya-stark|Arya]]. Quando le sorelle insistono che Jon è loro fratello, Jon guarda Bran, che dice che la scelta di parlare spetta a Jon. Jon fa giurare a Sansa e ad Arya davanti all’albero del cuore di mantenere il segreto, poi lascia che sia Bran a rivelarlo: Jon è figlio di [[lyanna-stark|Lyanna Stark]] e di [[rhaegar-targaryen|Rhaegar Targaryen]].',
         en: 'At the feast [[tyrion-lannister|Tyrion]] reminds Bran that, as [[eddard-stark|Eddard]]’s last trueborn son, Bran should be lord of Winterfell; Bran answers that he will never be a lord. When Tyrion says he envies Bran’s powers, Bran tells Tyrion not to, since Bran lives mostly in the past. In the godswood [[jon-snow|Jon]] meets Bran, [[sansa-stark|Sansa]] and [[arya-stark|Arya]]. When the sisters insist that Jon is their brother, Jon looks to Bran, who says that the choice to tell them is Jon’s. Jon makes Sansa and Arya swear before the heart tree to keep the secret, then lets Bran reveal it: Jon was born to [[lyanna-stark|Lyanna Stark]] and [[rhaegar-targaryen|Rhaegar Targaryen]].',
+      },
+    ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Scelto alla Fossa del Drago', en: 'Chosen at the Dragonpit' },
+      {
+        it: 'Bran siede con [[sansa-stark|Sansa]] e [[arya-stark|Arya]] alla Fossa del Drago, dove i lord e le lady si riuniscono per decidere la sorte di [[tyrion-lannister|Tyrion]] e di [[jon-snow|Jon]]. Tyrion propone come re Bran, il ragazzo diventato il Corvo con tre occhi; Bran accetta, e i lord e le lady approvano. Su richiesta di Sansa Bran acconsente che il Nord sia indipendente, e i presenti acclamano re Bran lo Spezzato. Re Bran nomina Tyrion suo Primo Cavaliere, e rimanda Jon ai Guardiani della notte. Al porto Jon si inginocchia e si scusa con Bran di non esserci stato, e Bran risponde che Jon era dove doveva essere. Nel concilio ristretto Bran chiede dove sia andato [[drogon|Drogon]], ed esce con [[podrick-payne|Podrick]] per cercare il drago di persona.',
+        en: 'Bran sits with [[sansa-stark|Sansa]] and [[arya-stark|Arya]] at the Dragonpit, where the lords and ladies meet to decide the fates of [[tyrion-lannister|Tyrion]] and [[jon-snow|Jon]]. Tyrion puts Bran forward as king, the boy who became the Three-Eyed Raven; Bran accepts, and the lords and ladies agree. At Sansa’s demand Bran agrees that the North will be independent, and the gathering hails Bran the Broken as king. King Bran names Tyrion his Hand, and sends Jon back to the Night’s Watch. At the harbour Jon kneels and apologises for not being there for Bran, and Bran answers that Jon was where Jon needed to be. On the small council Bran asks where [[drogon|Drogon]] has gone, and leaves with [[podrick-payne|Podrick]] to look for the dragon himself.',
       },
     ),
   ],
@@ -16966,6 +17083,18 @@ export const season1Chronicles = {
       {
         it: 'Spettro esce dalla battaglia di Grande Inverno pieno di cicatrici, con buona parte di un orecchio perduta, ed è presente quando i caduti vengono bruciati sulle pire. Mentre [[jon-snow|Jon]] si prepara a partire verso sud, [[tormund|Tormund]] viene a salutarlo: riporta il popolo libero oltre la Barriera. Jon chiede a Tormund di prendere Spettro con sé, perché al sud un metalupo non ha posto. Spettro resta nel cortile con Tormund, [[samwell-tarly|Sam]] e [[gilly|Gilly]], e guarda Jon uscire a cavallo da Grande Inverno.',
         en: 'Ghost comes through the battle of Winterfell scarred, with most of one ear gone, and is there when the fallen are burned on their pyres. As [[jon-snow|Jon]] makes ready to ride south, [[tormund|Tormund]] comes to say goodbye: he is taking the free folk back beyond the Wall. Jon asks Tormund to take Ghost with him, since the south is no place for a direwolf. Ghost stays in the courtyard with Tormund, [[samwell-tarly|Sam]] and [[gilly|Gilly]], and watches Jon ride out of Winterfell.',
+      },
+    ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      {
+        it: 'Di nuovo insieme a Castello Nero',
+        en: 'Reunited at Castle Black',
+      },
+      {
+        it: 'Spettro è a Castello Nero con [[tormund|Tormund]] e il popolo libero quando arriva [[jon-snow|Jon]], di nuovo vestito del nero dei Guardiani della notte. Il metalupo porta ancora le cicatrici della battaglia di Grande Inverno, e gli manca quasi tutto un orecchio; Jon e Spettro sono di nuovo insieme. Quando Jon e Tormund guidano il popolo libero fuori dal cancello di Castello Nero, Spettro va con loro, a nord, nelle terre oltre la Barriera.',
+        en: 'Ghost is at Castle Black with [[tormund|Tormund]] and the free folk when [[jon-snow|Jon]] arrives, dressed in the black of the Night’s Watch once more. The direwolf is still scarred from the battle of Winterfell, with most of one ear gone, and Jon and Ghost are together again. When Jon and Tormund lead the free folk out through the gate of Castle Black, Ghost goes with them, north into the lands beyond the Wall.',
       },
     ),
   ],

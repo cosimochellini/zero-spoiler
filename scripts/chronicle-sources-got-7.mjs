@@ -7,7 +7,6 @@
 // scripts/chronicle-verification.mjs merges the four files and fails on a key
 // two of them hold, so a season-7 or season-8 note goes here alone.
 
-/* eslint-disable @typescript-eslint/no-unused-vars -- cited by the season-7 and season-8 chronicles of #2763 */
 const SHOW = 'https://gameofthrones.fandom.com/wiki/'
 // Seasons 7 and 8. Each title is the Game of Thrones Wiki's episode page, as
 // `npm run provenance:pin -- --series game-of-thrones` pinned it; a title a
@@ -25,7 +24,6 @@ const EPISODE_70 = `${SHOW}The_Long_Night`
 const EPISODE_71 = `${SHOW}The_Last_of_the_Starks`
 const EPISODE_72 = `${SHOW}The_Bells`
 const EPISODE_73 = `${SHOW}The_Iron_Throne`
-/* eslint-enable @typescript-eslint/no-unused-vars -- back on after the episode pages */
 
 /** The notes of seasons 7 and 8, by character; each cast group's child adds its own. */
 export const GAME_OF_THRONES_STAGE_7_SOURCES = {
@@ -82,6 +80,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_72,
       note: 'Show: the On Dragonstone and In King’s Landing synopses (GOT805): Tyrion naming Varys as the traitor, the execution on the shore with Jon and Tyrion present, the talk with Jon (fear rather than love, his declaration, the broken kiss), the bargain over the bells, the news that Jaime was caught passing her lines, the warning that Tyrion’s next failure will be his last; Drogon out of the sun against the Iron Fleet, the gate broken, the bells, the burning of the city and the Red Keep. The Daenerys page, season 8, for the same beats. Chapter 344 only orders it.',
     },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis of the episode page (GOT806), its first section, with the Daenerys Targaryen page and the Assassination of Daenerys Targaryen page: Drogon landing her at the city gate, her speech to the Dothraki and the Unsullied, Grey Worm raised to Master of War over all her forces, her vow to free the wider world, the treason charge against Tyrion for freeing Jaime, the pin thrown away, the arrest; the throne room, her hand reaching for the throne, Jon’s plea for Tyrion and the city, her refusal, her wish that Jon help her break the wheel, his answer that she is his queen, the knife through her heart during the kiss, her death. Her deceased step is at 73, and her card on Jon tells the killing the same way. Chapter 344 only orders it (#852).',
+    },
   },
   'tyrion-lannister': {
     '61:344': {
@@ -134,6 +137,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '72:344': {
       source: EPISODE_72,
       note: 'Show: the synopses (GOT805): Tyrion naming Varys to Daenerys, his confession on the shore and the execution, the bargain over the bells and her warning, the news of Jaime’s capture; at the camp his request to Davos, the key, Jaime’s release, the plan (surrender, the way down through the Red Keep, the boat to Pentos), the tearful farewell; his horror at the burning. His card at 72 for the key and Pentos. Chapter 344 only orders it.',
+    },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Tyrion Lannister page: the search of the ruined keep, the golden hand, the bodies of Cersei and Jaime, his tears; the charge of treason at the gate, the pin cast aside, the arrest; his counsel to Jon from the cell; the Dragonpit, where he asks the lords to pick a ruler and names Bran; Bran making him Hand to mend his mistakes; the visit to Jon’s cell; the small council, where Sam shows him Ebrose’s history and he finds himself left out. His role step at 73 makes him Bran’s Hand; his cards on Jaime, Bran and Ebrose agree. Chapter 344 only orders it.',
     },
   },
   'varys': {
@@ -262,6 +270,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_72,
       note: 'Show: the synopses (GOT805): Grey Worm and his men with shackles for Varys, the execution; Daenerys ordering the Unsullied to attack; the charge through the broken gate, the Golden Company routed, its captain speared in the back while fleeing (the show’s Harry Strickland, left unnamed: his record is the books’); the surrender and the bells, the spear thrown at the surrendered Lannister captain, the slaughter; the Grey Worm page for his disregard of Jon. Chapter 344 only orders it.',
     },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Grey Worm page and the Great Council in the Dragonpit page: the executions begun and Jon seizing his arm, the spears lowered at Jon, Davos taking Jon away, the throats cut; his promotion at the gate; Jon held by the Unsullied; Tyrion brought to the Dragonpit, the exchange of threats with Sansa, Davos’s offer of land in the Reach refused, the call for justice, the choice of ruler left to the lords, his objection to Tyrion as Hand; the look at Jon from the harbour and the voyage to Naath for Missandei’s people. His role step at 73 says he sailed for Naath; his card on Missandei gives the reason. Chapter 344 only orders it.',
+    },
   },
   'melisandre': {
     '62:344': {
@@ -326,6 +339,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_72,
       note: 'Show: the In King’s Landing synopsis (GOT805): Davos preparing his men when Jon and Tyrion arrive, Tyrion’s request that he smuggle something, the boat for Jaime and Cersei that Tyrion arranged with Davos; the Davos page, season 8: into the city behind Jon, trying to bring people to safety, the wildfire, the retreat Jon orders. Chapter 344 only orders it.',
     },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Davos Seaworth and Great Council in the Dragonpit pages: the walk through the ash with Jon and Tyrion, the stand-off over the prisoners and his suggestion that they see the queen; at the Dragonpit the quarrel between Arya and Yara ended, his thanks to the Unsullied and the offer of land in the Reach, refused; his question to Tyrion about the next king; at the small council his request for money for the fleet, and Bronn’s objection from the Bronn page. His role step at 73 puts him on the council; his cards on Jon and Tyrion agree. Chapter 344 only orders it.',
+    },
   },
   'jon-snow': {
     '61:344': {
@@ -378,6 +396,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '72:344': {
       source: EPISODE_72,
       note: 'Show: the synopses (GOT805): Jon on Dragonstone, Varys pressing him to take the throne and his refusal, the burning of Varys on the shore, the night talk with Daenerys and the kiss he breaks; Tyrion asking him to call off his men at the bells; the breach, the surrender, the burning, the slaughter of those who surrendered, Jon killing a soldier of his who attacked him over a woman, the wildfire, the retreat he orders, people led out with Davos. The Jon Snow page, season 8, for the same. Chapter 344 only orders it.',
+    },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), all three sections, with the Jon Snow page: the clash with Grey Worm over the prisoners and Davos stepping in, Tyrion’s case in the cell that Daenerys will not stop and that Jon must choose, the plea for mercy and the stabbing in the throne room, Drogon sparing him, the Unsullied taking him prisoner, Tyrion bringing word of the Night’s Watch, the farewell at the harbour, Ghost at Castle Black and the march north with Tormund and the free folk. His role and affiliation steps at 73 put him back in the Watch and beyond the Wall; his cards on Daenerys, Tyrion, Arya, Sansa and Tormund tell the same scenes. Chapter 344 only orders it.',
     },
   },
   // Dragonstone end.
@@ -491,6 +514,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '71:344': {
       source: EPISODE_71,
       note: 'Show: the Departing Winterfell synopsis (GOT804) and the Bronn page, season 8: his arrival in the North after the battle, the tavern in the winter town, the crossbow levelled at the brothers, the blow to Tyrion’s face, Cersei’s offer of Riverrun for both their lives, his belief that the dragons will win and that a dead Cersei cannot pay, Tyrion’s old pledge to double any bribe and the offer of Highgarden, Jaime’s objection, the bolt aimed at Jaime’s head and Bronn’s reply that every great house was founded by such men, his acceptance, and his parting warning to stay alive. His role step “promised Highgarden by Tyrion” is at 71. Chapter 344 only orders it.',
+    },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Bronn page: his seat on the small council as Lord of Highgarden and master of coin, the castle Tyrion promised him at 71; his interruption of Sam’s report on Drogon; food from Highgarden agreed after the king leaves; his doubts on the fleet money; brothels against sewers, Brienne’s disapproval, the squabble with Tyrion. His role and affiliation steps at 73 agree, as does his card on Tyrion. His line about the dragon is not quoted. Chapter 344 only orders it.',
     },
   },
   'gregor-clegane': {
@@ -623,6 +651,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_71,
       note: 'Show: the synopsis and the Sansa Stark page, season 8 (GOT804): the direwolf pin on Theon at the pyres; the talk with the Hound at the feast; the war council and her call for rest; the oath in the godswood and Bran’s telling; on the walls with Tyrion, her fear for Jon in the south and her telling him Jon’s secret; the raven from Varys at Winterfell. Chapter 344 only orders it.',
     },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806) and the Great Council in the Dragonpit page: Sansa asking for Jon and warning Grey Worm of the northern army, Edmure told to sit, her hesitation over Bran, her praise of him as king and her claim of independence for the North, Bran’s consent; the apology and embrace at the harbour; the coronation at Winterfell. Her role step at 73 names her Queen in the North, and her cards on Bran, Jon and Arya tell the same council. Chapter 344 only orders it.',
+    },
   },
   'arya-stark': {
     // The war in the south (#2770): Arya’s road.
@@ -673,6 +706,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_72,
       note: 'Show: the Arya Stark page, season 8 (GOT805), and the In King’s Landing synopsis: the northern camp and the guard told she means to kill Cersei, the way into the Red Keep with the refugees, Sandor turning her back from her revenge as the keep collapses, her thanks and his name said for the first time, her flight through the streets among the stampeding crowds, the blast that knocks her out, the mother and daughter she tries to lead to safety and later finds burned, the ruined streets, and the white horse she calms and rides out of the city. Neither the mother nor the daughter has a record. Her role step “Survivor of the burning of King’s Landing” is at 72. Chapter 344 only orders it.',
     },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Arya Stark page: Arya coming out of the ruins in ash and blood, watching the speech from behind the Dothraki, her warning to Jon about what Daenerys knows; at the Dragonpit her threat to Yara; at the harbour her plan to sail west of Westeros, Needle and the embrace; her ship under the Stark banner. Her role step at 73 says she is sailing west of Westeros, and her cards on Jon and Sansa agree. Chapter 344 only orders it.',
+    },
   },
   'bran-stark': {
     '61:344': {
@@ -713,6 +751,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '71:344': {
       source: EPISODE_71,
       note: 'Show: the synopsis (GOT804): Tyrion at the feast on Bran as Ned’s heir, Bran’s answer that he will not be a lord, Tyrion’s envy and Bran’s life in memories; the godswood: Jon looks to Bran, Bran leaves the choice to him, the oath before the heart tree, Bran given leave to tell; the Sansa Stark page for what he told (Lyanna and Rhaegar). Chapter 344 only orders it.',
+    },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Bran Stark and Great Council in the Dragonpit pages: Bran among the Starks at the Dragonpit, Tyrion proposing the Three-Eyed Raven as king, his acceptance, the North’s independence granted at Sansa’s demand, then the acclamation, Tyrion named Hand and Jon sent to the Watch; Jon’s apology at the harbour and Bran’s reply; the small council, his question about Drogon and his exit with Podrick to search for the dragon. His role step at 73 gives his royal style; his cards on Tyrion, Sansa and Jon agree. Chapter 344 only orders it.',
     },
   },
   'petyr-baelish': {
@@ -777,6 +820,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_71,
       note: 'Show: the synopsis and the Brienne page, season 8 (GOT804): the drinking game, Tormund turned away, Tyrion’s guess, Jaime at her chamber and her first time; her choice to stay at Winterfell for Sansa and Arya, with Jaime; the raven from Varys; the night, Jaime saddling a horse, her plea that he is a good man, his departure and her tears. Chapter 344 only orders it.',
     },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Brienne of Tarth and Book of Brothers pages: her assent at the Dragonpit, her office as Lady Commander, Jaime’s entry finished in the White Book with the words that he died protecting his queen, her arrival at the small council with Bran and Podrick, her objection to the brothels in favour of the fleet. Her role and affiliation steps at 73 put her at the head of the Kingsguard; her cards on Jaime, Bran and Podrick agree. Chapter 344 only orders it.',
+    },
   },
   'podrick-payne': {
     '61:344': {
@@ -805,6 +853,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '71:344': {
       source: EPISODE_71,
       note: 'Show: the Podrick Payne page, season 8, and the synopsis (GOT804): at the pyres; at the feast with Tyrion, Jaime and Brienne for the drinking game; Jaime’s remark about Brienne and Renly, Brienne’s look at Pod, his smile and shrug, her drink; Pod leaving the hall arm in arm with two women. Chapter 344 only orders it.',
+    },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Podrick Payne and Brienne of Tarth pages: Podrick made a knight of the Kingsguard under Brienne; at the first small council Bran’s question about Drogon, Sam’s answer, Bran’s decision to look for the dragon, and Podrick taking him out. He is not at the Dragonpit (his page), so the story leaves it out. His role and affiliation steps at 73 and his cards on Brienne and Bran agree. Chapter 344 only orders it.',
     },
   },
   'meera-reed': {
@@ -887,6 +940,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_69,
       note: 'Show: the Yohn Royce page, season 8 (GOT802): at Jaime’s trial among the northern lords, his advice to Sansa to seal the gates once the infantry are out on the field, her wish to keep them open for refugees, his bow and hostile look at Daenerys as he leaves, the war council; The princess and the queen synopsis of the episode page for the library scene. Chapter 344 only orders it.',
     },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Yohn Royce and Great Council in the Dragonpit pages: Lord Royce arriving with Robin, his remark that there is no king or queen to judge Jon, the mockery of Sam’s idea with Edmure (horses and dogs), his assent to Bran. He has no step at 73. Chapter 344 only orders it.',
+    },
   },
   'robett-glover': {
     '61:344': {
@@ -931,6 +989,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '69:344': {
       source: EPISODE_69,
       note: 'Show: the The princess and the queen synopsis (GOT802) and the Wolkan page, season 8: his interruption of Daenerys and Sansa after her question about the North, the news that Theon has arrived, Theon in the great hall and Sansa’s embrace. Chapter 344 only orders it.',
+    },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), its last section, with the Wolkan page: after Daenerys is killed and Bran chosen to rule, Maester Wolkan places the crown of the Queen in the North on Sansa at Winterfell. The Dragonpit beats (Bran chosen, the North made independent at her demand) are told as in Sansa’s and Bran’s 73 stories. His role step at 73 is Maester of Winterfell serving Queen Sansa. Chapter 344 only orders it.',
     },
   },
   'ned-umber': {
@@ -984,6 +1047,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '71:344': {
       source: EPISODE_71,
       note: 'Show: the synopsis and the Samwell Tarly page, season 8 (GOT804): Sam lighting Edd’s pyre, the feast, the farewell in the courtyard with Tormund and Gilly, Gilly’s pregnancy and the name Jon for a boy, the long embrace and their words on friendship, Jon riding out. Edd’s death saving Sam is the Long Night’s (70). Chapter 344 only orders it.',
+    },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Samwell Tarly, Great Council in the Dragonpit and A Song of Ice and Fire (Ebrose) pages: his proposal that the whole realm vote, the laughter and the jibe by Edmure and Yohn about horses and dogs, his aye as the first; as Grand Maester, the history by Ebrose of the wars since Robert’s death, the title he helped with, Tyrion’s absence from it; his report on Drogon flying east toward Volantis. His role step at 73 is Grand Maester; his cards on Ebrose and Bran agree. The book’s title stays out, as on Ebrose’s log. Chapter 344 only orders it.',
     },
   },
   'gilly': {
@@ -1079,6 +1147,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '68:344': {
       source: EPISODE_68,
       note: 'Show: the Yara Greyjoy page, season 8 (GOT801), and the In King’s Landing synopsis: captive on Euron’s flagship, her question why she still lives, his reply about the last of the family and his sneer at Theon’s mutilation, the drink refused and her warning about the losing side; Theon’s night raid while Euron is ashore, the guards shot, the ropes cut, the headbutt for his desertion, the escape; on their ship her plan to win back the home islands as a last refuge for Daenerys, since the dead cannot cross the sea, and her leave for Theon to fight at Winterfell. Theon’s own telling is his 68 story; this is her side (#2773, cast note from #2771). Her role step “freed by her brother Theon” is at 68. Chapter 344 only orders it.',
+    },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Yara Greyjoy and Great Council in the Dragonpit pages: Yara among the lords at the Dragonpit, her support for Grey Worm because of her oath to Daenerys, her argument that Daenerys ended a tyrant and that Jon killed her, her demand that the Unsullied put Jon to death, Arya’s threat, Davos calming them, her assent to Bran. Her card on Daenerys at 73 tells the same scene. Her title of Lady of the Iron Islands rests on a script citation, so it stays out. Chapter 344 only orders it.',
     },
   },
   'theon-greyjoy': {
@@ -1297,6 +1370,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_71,
       note: 'Show: the synopsis and the Gendry page, season 8 (GOT804): at the pyres; stopped by Daenerys at the feast, Robert’s son, Storm’s End without a lord, the bastard objection, legitimised as Gendry Baratheon; Davos’s toast; Arya at archery, the proposal on one knee, her kiss and refusal, his heartbreak. His role and affiliation steps at 71. Chapter 344 only orders it.',
     },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Gendry Baratheon and Great Council in the Dragonpit pages: Gendry at the Dragonpit as Lord of Storm’s End, his role step at 71; Tyrion brought in as a prisoner while the Unsullied hold Jon; Tyrion’s call to choose a ruler and his naming of Bran; Gendry’s assent and the acclamation. Chapter 344 only orders it.',
+    },
   },
   'benjen-stark': {
     '66:344': {
@@ -1339,6 +1417,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '71:344': {
       source: EPISODE_71,
       note: 'Show: the synopsis and the Tormund page, season 8 (GOT804): the toast to the Dragon Queen, the praise of Jon (friend of enemies, killed, returned, a dragon rider), Brienne’s rebuff and Jaime going after her, Tormund with the Hound and then the northern women; the next day the free folk bound for Castle Black and then beyond the Wall, Ghost given to him, the embrace, Jon riding out. His role step at 71. Chapter 344 only orders it.',
+    },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Tormund and Ghost pages: Tormund on the walls of Castle Black as Jon arrives in the black, the look between them, Jon and Ghost together again, the free folk led out through the gate and north, the gate closing, the thawing snow. His role step at 73 says he went beyond the Wall with Jon, and his card on Jon agrees. Ghost in his care follows from the 71 story. Chapter 344 only orders it.',
     },
   },
   'night-king': {
@@ -1404,6 +1487,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_72,
       note: 'Show: the synopses and the Drogon page (GOT805): Varys burned at her command; the dive out of the sun on the Iron Fleet, the ships burned, Euron jumping into the sea; the scorpions on the walls, the gate blasted, the Golden Company scattered; Drogon on the wall, the surrender and the bells; the burning of the city, the wildfire caches, the Red Keep. Chapter 344 only orders it.',
     },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Drogon and Iron Throne pages: Drogon landing Daenerys at the gate for her speech, rising from the ash in the Red Keep before Jon and lying down again, his attempt to wake her body, the roar and the fire that spare Jon and melt the Iron Throne, the flight with her body; at the small council Sam’s report that he was last seen heading east, toward Volantis. His role step at 73 says he flew away with her body, as his cards on Daenerys and Jon do. Chapter 344 only orders it.',
+    },
   },
   'viserion': {
     '63:344': {
@@ -1459,6 +1547,25 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '71:344': {
       source: EPISODE_71,
       note: 'Show: the Ghost page, season 8, and the synopsis (GOT804): Ghost scarred and missing most of an ear at the pyres; in the courtyard as Jon leaves, sent north with Tormund because the south is no place for a direwolf; with Tormund, Sam and Gilly as Jon rides out. Chapter 344 only orders it.',
+    },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Ghost and Jon Snow pages: Ghost at Castle Black when Jon returns to the Night’s Watch, the scars and the lost ear from the battle, told at 71, the reunion, and the direwolf going north beyond the Wall with Jon, Tormund and the free folk. His card on Jon at 73 agrees. Chapter 344 only orders it.',
+    },
+  },
+  // The aftermath (#2775).
+  'edmure-tully': {
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Edmure Tully and Great Council in the Dragonpit pages: Edmure at the Dragonpit, his speech for himself on the strength of two wars, Sansa telling him to sit, his embarrassment, the mockery of Sam’s idea with Yohn (horses and dogs), his consent to Bran. His status and role steps at 73 place him in the Dragonpit; his card on Sansa agrees. How he left captivity is not told, so it stays out. Chapter 344 only orders it.',
+    },
+  },
+  // The aftermath (#2775).
+  'robin-arryn': {
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), with the Robin Arryn page: the journey to King’s Landing with Lord Royce, the council at the Dragonpit on the fates of Jon and Tyrion, his attentive but relaxed bearing, his discomfort when his uncle Edmure is told to sit, his agreement that his cousin Bran be king. He has no step at 73. Chapter 344 only orders it.',
     },
   },
 }

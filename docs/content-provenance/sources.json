@@ -21382,6 +21382,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=708335",
       "contentSha256": "bf2630d98a865e327ad3bcb53b239258a9fabbfb7c44168d5d98b747fff5e3a9"
     },
+    "got-en-Assassination_of_Daenerys_Targaryen-742921.json": {
+      "locale": "en",
+      "title": "Assassination of Daenerys Targaryen",
+      "revision": 742921,
+      "revisionDate": "2026-07-08T14:08:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Assassination_of_Daenerys_Targaryen",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742921",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742921",
+      "contentSha256": "b7b2cc7481978caea4797984c1c55c62be5d4a192f77c23588c7e16bf8f9ca8d"
+    },
     "got-en-Astapor-721925.json": {
       "locale": "en",
       "title": "Astapor",
@@ -21781,6 +21791,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=727971",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=727971",
       "contentSha256": "d21281ed044f55c5a45dd56c8c5f520b8833797484b1a9d9d93d3b33622a2497"
+    },
+    "got-en-Book_of_Brothers-727298.json": {
+      "locale": "en",
+      "title": "Book of Brothers",
+      "revision": 727298,
+      "revisionDate": "2026-02-02T11:23:03Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Book_of_Brothers",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=727298",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=727298",
+      "contentSha256": "306e890eb189db20ec49330a216e80a7763e107aef1a0d78d70d1deba95f6da3"
     },
     "got-en-Book_of_the_Stranger-748989.json": {
       "locale": "en",
@@ -23751,6 +23771,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748595",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748595",
       "contentSha256": "5afa4eb4b6622ac26d114efe61971fbf7b5a79da166a00842b440aa03b9888b5"
+    },
+    "got-en-Iron_Throne-748800.json": {
+      "locale": "en",
+      "title": "Iron Throne",
+      "revision": 748800,
+      "revisionDate": "2026-09-20T14:49:05Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Iron_Throne",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748800",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748800",
+      "contentSha256": "cc08fe0bb594e5d83e58c965abaad3806baa1ed3c4a74a6a8806a5df65b15710"
     },
     "got-en-Irri-728190.json": {
       "locale": "en",

@@ -160,6 +160,30 @@ const STORIES: ShowRow[] = [
   { id: 'gregor-clegane', episode: 72, title: 'The Clegane brothers' },
   { id: 'sandor-clegane', episode: 72, title: 'Down into the flames' },
   { id: 'arya-stark', episode: 72, title: 'A white horse' },
+  // The aftermath (#2775): every story of episode 73, Daenerys's end, the
+  // Dragonpit, King Bran's small council, the North and the Wall.
+  { episode: 73, id: 'arya-stark', title: 'Sailing west' },
+  { episode: 73, id: 'asha-greyjoy', title: 'Loyal to Daenerys' },
+  { episode: 73, id: 'bran-stark', title: 'Chosen at the Dragonpit' },
+  { episode: 73, id: 'brienne-of-tarth', title: 'The White Book' },
+  { episode: 73, id: 'bronn', title: 'Lord of Highgarden' },
+  { episode: 73, id: 'daenerys-targaryen', title: 'Before the Iron Throne' },
+  { episode: 73, id: 'davos-seaworth', title: 'Funds for the fleet' },
+  { episode: 73, id: 'drogon', title: 'The melted throne' },
+  { episode: 73, id: 'edmure-tully', title: 'A claim cut short' },
+  { episode: 73, id: 'gendry', title: 'A lord at the Dragonpit' },
+  { episode: 73, id: 'ghost-direwolf', title: 'Reunited at Castle Black' },
+  { episode: 73, id: 'grey-worm', title: 'Justice for the queen' },
+  { episode: 73, id: 'jon-snow', title: 'Sent back to the Wall' },
+  { episode: 73, id: 'podrick-payne', title: 'A knight of the Kingsguard' },
+  { episode: 73, id: 'robin-arryn', title: 'Down from the Vale' },
+  { episode: 73, id: 'samwell-tarly', title: 'The first aye' },
+  { episode: 73, id: 'sansa-stark', title: 'Queen in the North' },
+  { episode: 73, id: 'tormund', title: 'North of the Wall' },
+  { episode: 73, id: 'tyrion-lannister', title: 'A Hand once more' },
+  { episode: 73, id: 'wolkan', title: 'A crown for Sansa' },
+  { episode: 73, id: 'yohn-royce', title: 'No one on the throne' },
+  // The aftermath end.
 ]
 
 /** Each new character's first story, at its own gate. */

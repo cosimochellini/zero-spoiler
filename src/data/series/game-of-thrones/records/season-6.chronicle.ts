@@ -400,6 +400,15 @@ export const season6Chronicles = {
         en: 'Maester Wolkan is at Winterfell as the castle prepares for the dead. In the library he interrupts [[daenerys-targaryen|Daenerys]] and [[sansa-stark|Sansa]] just after Sansa has asked what will become of the North once the war is over, to tell them that [[theon-greyjoy|Theon]] has arrived. In the great hall Theon asks leave to fight for Winterfell, and Sansa embraces him.',
       },
     ),
+    // The aftermath (#2775).
+    onScreen(
+      [73, 344],
+      { it: 'Una corona per Sansa', en: 'A crown for Sansa' },
+      {
+        it: 'Wolkan è al servizio di Grande Inverno mentre ad Approdo del Re, dopo la morte di [[daenerys-targaryen|Daenerys]], i lord e le lady riuniti nella Fossa del Drago scelgono [[bran-stark|Bran]] come re. Lì [[sansa-stark|Sansa]] ha ottenuto l’indipendenza del Nord, e Bran ha acconsentito. Quando Sansa torna a Grande Inverno, è Wolkan a incoronarla Regina del Nord, e il Nord torna a essere un regno a sé.',
+        en: 'Wolkan serves at Winterfell while, in King’s Landing, after the death of [[daenerys-targaryen|Daenerys]], the lords and ladies gathered in the Dragonpit choose [[bran-stark|Bran]] as king. There [[sansa-stark|Sansa]] has won the North its independence, and Bran has agreed. When Sansa comes home to Winterfell, it is Wolkan who crowns her Queen in the North, and the North stands as a kingdom of its own once more.',
+      },
+    ),
   ],
   'harald-karstark': [
     onScreen(
