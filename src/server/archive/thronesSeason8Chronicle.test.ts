@@ -181,6 +181,7 @@ const STORIES: ShowRow[] = [
   { episode: 73, id: 'sansa-stark', title: 'Queen in the North' },
   { episode: 73, id: 'tormund', title: 'North of the Wall' },
   { episode: 73, id: 'tyrion-lannister', title: 'A Hand once more' },
+  { episode: 73, id: 'wolkan', title: 'A crown for Sansa' },
   { episode: 73, id: 'yohn-royce', title: 'No one on the throne' },
   // The aftermath end.
 ]

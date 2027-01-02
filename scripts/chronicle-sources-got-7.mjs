@@ -990,6 +990,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_69,
       note: 'Show: the The princess and the queen synopsis (GOT802) and the Wolkan page, season 8: his interruption of Daenerys and Sansa after her question about the North, the news that Theon has arrived, Theon in the great hall and Sansa’s embrace. Chapter 344 only orders it.',
     },
+    // The aftermath (#2775).
+    '73:344': {
+      source: EPISODE_73,
+      note: 'Show: the synopsis (GOT806), its last section, with the Wolkan page: after Daenerys is killed and Bran chosen to rule, Maester Wolkan places the crown of the Queen in the North on Sansa at Winterfell. The Dragonpit beats (Bran chosen, the North made independent at her demand) are told as in Sansa’s and Bran’s 73 stories. His role step at 73 is Maester of Winterfell serving Queen Sansa. Chapter 344 only orders it.',
+    },
   },
   'ned-umber': {
     '61:344': {
