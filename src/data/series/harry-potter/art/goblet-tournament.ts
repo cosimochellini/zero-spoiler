@@ -80,11 +80,6 @@ const FLEUR_FACE: Stroke[] = [
   shadow(80, 188, 46),
 ]
 
-const MAXIME_OPALS: Stroke = {
-  d: `${ellipse(55, 137, 6, 5)} ${ellipse(69, 145, 7, 6)} ${ellipse(86, 147, 8, 7)} ${ellipse(103, 142, 7, 6)} ${ellipse(91, 94, 4, 6)}`,
-  role: 'accent',
-}
-
 /** Her whole height, and two students beside her. */
 const MAXIME_TALL: Stroke[] = [
   {
@@ -157,33 +152,58 @@ const MAZE_GROWN: Stroke[] = [
 ]
 
 export const GOBLET_TOURNAMENT_DRAWINGS = {
-  // The short white hair, the goatee that ends in a curl, in tint, and the
-  // sleek silver furs he arrives in: chapter 72.
-  'igor-karkaroff': KARKAROFF,
-  // The long sheet of silvery hair, in tint, that falls almost to her waist:
-  // chapter 73. The cut of the robes is ours.
-  'fleur-delacour': [{ d: FLEUR_HAIR, role: 'accent' }, ...FLEUR_FACE],
-  // The beaky nose, the hair drawn back in a shining knob at the nape, and
-  // her opals, in tint, as she is first seen: chapter 72.
+  // Cold eyes, curled goatee and silver fur, chapter 72.
+  'igor-karkaroff': [
+    {
+      d: 'M39 68Q29 19 74 17L68 10Q132 10 118 72L111 54L115 37L89 46L76 39L46 52L50 72ZM39 68Q24 65 34 89L45 96L55 121L69 132M118 72Q133 62 127 87L115 97L105 122L93 132M52 67L71 71M91 71L110 66M51 80L70 78Q64 86 51 80ZM92 78L110 79Q98 86 92 78ZM62 79V82M101 79V82M80 76L72 101L85 100M57 104Q79 119 104 103Q83 137 57 104Z',
+    },
+    {
+      d: 'M51 116L29 123L34 128L13 139L17 146L5 163L22 160L39 175L57 168L70 175M108 116L135 125L130 133L152 146L146 151L155 165L136 163L124 174L111 167L99 175',
+    },
+    {
+      d: 'M67 126L83 123L95 126Q81 155 105 145Q92 167 78 149ZM77 131L82 144',
+      role: 'accent',
+    },
+    {
+      d: 'M46 40L68 28M85 26L102 27M52 91L65 89M95 88L108 90M61 99L55 103M100 97L107 103M36 137L25 148M123 139L137 152M48 150L60 158',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // Long silver hair and school robes, chapter 73.
+  'fleur-delacour': [
+    {
+      d: 'M41 64Q37 109 66 129Q89 126 108 95Q126 94 119 76L109 77M44 76Q52 72 62 77Q54 86 47 81L42 76M75 77Q86 68 99 72L103 69Q96 84 80 81ZM53 76V80M88 74V79M66 83L61 96L67 98M61 109Q68 113 81 106',
+    },
+    {
+      d: 'M56 120L53 141L20 155L12 175M93 114L98 136L139 150L150 175M45 145L66 169L112 141M53 141L68 156L98 136M66 169V175',
+    },
+    {
+      d: 'M28 151C46 106 5 54 46 27Q58 16 73 19C144 0 124 86 136 119L148 142M33 87Q42 47 73 33Q82 59 111 70M48 113L43 143M109 95L119 141',
+      role: 'accent',
+    },
+    {
+      d: 'M44 66Q52 60 60 66M75 65Q86 57 98 62M34 59Q42 33 63 29M90 32Q97 48 116 57M124 76Q124 120 131 136M56 157L45 173M85 162L99 173',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+  // Swept hair, beaked nose and opals, chapter 72.
   'madame-maxime': [
     {
-      d: 'M54 46L50 62Q38 68 32 84Q38 88 47 85L44 93L48 97L46 102Q46 118 62 120L84 112M56 61L68 57',
-    },
-    { d: 'M54 46Q56 20 86 18Q120 22 118 62Q117 76 106 84' },
-    { d: `${circle(121, 94, 16)} M113 88Q120 82 128 88M113 98Q121 104 130 97` },
-    { d: 'M84 84Q82 72 92 74Q100 80 92 88' },
-    { d: 'M60 119L56 130M106 112L110 132' },
-    { d: 'M52 138Q24 144 8 174M110 132Q142 140 154 174' },
-    MAXIME_OPALS,
-    {
-      d: 'M58 44Q84 34 110 78M66 32Q96 28 114 66M54 52Q72 46 84 62',
-      role: 'soft',
+      d: 'M38 76Q17 51 39 31Q59 7 100 19Q136 30 126 80L116 76Q81 58 79 36Q64 66 44 69L42 85Q25 78 33 97L46 102L61 124L88 138L112 124L124 103L126 80M53 75Q67 65 80 74M99 74Q112 65 120 74M53 84Q66 76 80 84Q69 100 53 84ZM97 84Q108 75 119 83Q108 99 97 84ZM65 82V88M68 82V88M107 82V88M110 82V87M90 84L101 104L87 105M78 114L89 112L104 113Q94 124 78 114Z',
     },
     {
-      d: 'M34 156L28 172M128 152L136 170M60 158L58 174M112 158L116 174',
+      d: 'M54 115L48 132Q8 142 5 174M117 118L122 134Q151 147 155 174M30 141L48 175M139 146L128 175',
+    },
+    {
+      d: 'M81 162L90 152L99 162L90 174ZM65 152L71 146L79 154L72 162ZM101 154L109 145L115 152L108 161ZM51 139L56 134L64 142L58 148ZM116 143L122 136L128 142L121 149ZM61 145L67 150M76 155L84 159M97 159L103 156M113 150L118 145',
+      role: 'accent',
+    },
+    {
+      d: 'M41 57Q59 46 64 32M39 46L50 34M94 30Q103 50 119 58M105 32L120 48M61 98L71 99M89 127L97 125',
       role: 'soft',
     },
-    { d: 'M66 128L70 120M96 126L100 116', role: 'ambient' },
     shadow(80, 188, 46),
   ],
   // The palace and the fountain of its park, in tint. The school is named at

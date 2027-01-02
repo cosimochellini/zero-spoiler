@@ -40,14 +40,23 @@ const CURTAIN_ROD: Stroke[] = [
 ]
 
 export const PHOENIX_PORTRAITS_DRAWINGS = {
-  // The old house-elf, bent, with a snout of a nose, white hair in his ears
-  // and a rag for clothes. Harry sees him in chapter 100.
+  // Folded skin, hairy ears and a snout, chapter 100.
   'kreacher': [
-    ...KREACHER_HEAD,
-    ...KREACHER_BODY,
     {
-      d: 'M98 104Q84 112 78 126L58 140Q48 142 46 150L52 149L50 157L57 152L58 159L66 148L88 134L104 120',
+      d: 'M35 67C41 9 114 4 125 67L152 42Q156 97 120 103Q121 121 97 133Q84 151 64 135Q39 128 38 102Q8 95 6 40ZM35 67L38 102M125 67L120 103M45 73L70 85Q50 104 45 73ZM91 85L114 72Q110 103 91 85ZM57 81V87M103 81V87M73 80Q74 91 64 97C51 119 111 120 96 97L87 81M64 124Q77 116 96 123',
     },
+    {
+      d: 'M59 133L40 144L30 174M100 133L120 143L131 174M48 143Q76 169 111 138L108 157L74 175L57 163L50 166Z',
+    },
+    {
+      d: 'M70 105L75 103L76 107ZM85 106L88 102L91 105ZM32 84L17 65M31 89L19 83M128 85L144 62M128 90L142 81',
+      role: 'accent',
+    },
+    {
+      d: 'M55 45Q79 34 106 45M49 56Q72 44 112 56M47 64L69 73M93 72L113 63M44 97L55 103M104 101L116 96M48 112Q53 122 59 123M69 130L84 132M100 121L113 109',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // The life-size portrait of an old woman in a black cap, as its velvet
   // curtains fly apart: chapter 98. Her raised hands are ours.

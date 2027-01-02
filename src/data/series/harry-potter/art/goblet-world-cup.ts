@@ -21,15 +21,6 @@ const KRUM_HEAD: Stroke[] = [
   { d: 'M46 60 L60 34 M50 76 L74 32 M62 66 L86 32', role: 'ambient' },
 ]
 
-/** The round shoulders he carries on the ground. */
-const KRUM_ROBES: Stroke[] = [
-  { d: 'M54 112 L46 130 Q12 138 7 174 M92 139 L95 152 Q126 152 134 174' },
-  {
-    d: 'M46 130 L42 142 L78 168 L100 160 L95 152 M50 134 L78 156 L95 152 M78 168 V176',
-  },
-  { d: 'M26 150 L22 172 M116 162 L119 174', role: 'soft' },
-]
-
 /** The cloak of matted fur that he wears over them. */
 const KRUM_FUR: Stroke[] = [
   {
@@ -94,9 +85,24 @@ export const GOBLET_WORLD_CUP_DRAWINGS = {
     ],
     'translate(21 24) scale(0.74)',
   ),
-  // The Seeker in profile: the large curved nose, the cropped dark hair and
-  // the heavy black brow, in tint, that Harry sees in chapter 65.
-  'viktor-krum': [...KRUM_HEAD, ...KRUM_ROBES, shadow(74, 188, 52)],
+  // Stooped shoulders, hooked nose and heavy brows, chapter 65.
+  'viktor-krum': [
+    {
+      d: 'M29 84L22 42L36 45L33 27L51 31L65 14L74 21L103 16L98 24L121 32L119 50L134 64L119 66L104 50L102 61L72 45L74 55L50 49L45 83Q25 65 29 88L41 103L54 120L95 145L110 134L117 112M116 64L118 86L132 105L116 112L105 109',
+    },
+    {
+      d: 'M70 84L91 89Q75 97 70 84M81 87V91M110 91L119 87M114 89V92M92 124L111 121M43 106Q11 105 7 162M45 110L35 128L82 175L115 151L111 137M115 144Q142 143 151 174',
+    },
+    {
+      d: 'M57 62L78 69L95 81L73 76ZM106 82L117 71L124 74L115 82Z',
+      role: 'accent',
+    },
+    {
+      d: 'M34 58L39 66M48 41L57 34M78 32L93 27M62 93L77 102M88 112L94 106M46 124L85 159L106 145M25 144L40 165',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
   // The steep hill with its rabbit holes, and the old boot on the top, in
   // tint and larger than life, with The Burrow far below: chapter 63.
   'stoatshead-hill': [
@@ -340,29 +346,23 @@ export const GOBLET_WORLD_CUP_DRAWINGS = {
     },
     shadow(80, 188, 56),
   ],
-  // Draco's mother, tall, slim and fair, her hair in tint and her nose turned
-  // up as if at a bad smell: chapter 65. Her collar is ours.
+  // Long blonde hair and a turned-up nose, chapter 65.
   'narcissa-malfoy': [
     {
-      d: 'M64 42 Q54 50 54 62 L40 70 Q36 74 42 77 L49 79 L46 86 L50 91 L48 98 Q50 106 62 106 L82 98',
+      d: 'M46 61Q48 81 30 88L41 95L46 112L59 128L95 112L110 90Q127 85 121 66L110 70M48 73L55 74M60 75Q74 75 84 68L90 63M63 75Q69 84 79 74M68 76V79M56 64L79 59M42 92L51 90M44 105L65 102L70 105M51 109L60 108',
     },
     {
-      d: 'M64 42 Q74 24 94 28 Q124 34 124 72 Q122 112 136 150 Q122 156 108 148 Q96 124 98 92 Q96 66 78 54 Q70 50 64 42 Z',
+      d: 'M73 122L72 139L33 151L14 174M103 100L110 138L142 154L149 175M45 147L41 130L72 150L121 124L117 141L84 174M55 153L64 174',
+    },
+    {
+      d: 'M26 150Q37 121 31 94M32 79C18 14 82 3 114 25Q136 40 133 92L145 146M37 67Q63 44 73 33Q91 62 112 68M118 90L123 122',
       role: 'accent',
     },
     {
-      d: 'M84 44 Q106 54 108 86 Q108 120 120 146 M92 36 Q114 46 115 78 Q114 112 128 146',
+      d: 'M41 51Q49 36 62 29M85 28Q103 49 120 53M127 72L132 125M79 88L95 78M64 135L63 126M79 159L106 143',
       role: 'soft',
     },
-    {
-      d: 'M58 57 Q66 52 74 58 M50 73 Q54 72 54 78 M84 72 Q92 68 92 80 Q90 88 84 84',
-    },
-    {
-      d: 'M70 104 L68 144 M98 110 L98 142 M68 144 L58 118 L52 148 L24 158 L14 176 M98 142 L106 148 M128 154 L142 160 L150 176',
-    },
-    { d: 'M52 148 L80 172 L108 148 M68 144 L80 158 L98 142 M80 172 V178' },
-    { d: 'M36 160 L32 174 M88 118 L88 136', role: 'ambient' },
-    shadow(80, 188, 52),
+    shadow(80, 188, 46),
   ],
   // One of them as she dances, her white-gold hair, in tint, fanned out with
   // no wind to lift it: chapter 65. Her dress is ours.

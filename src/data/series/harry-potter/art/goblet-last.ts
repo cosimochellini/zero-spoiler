@@ -1,5 +1,5 @@
 import { moved, type Redrawings } from '~/data/art/stroke'
-import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
+import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
 import { AZKABAN_CREATURE_STAGES } from './azkaban-creatures'
@@ -256,75 +256,39 @@ export const GOBLET_LAST_DRAWINGS = {
     },
     shadow(80, 192, 66),
   ],
-  // The neighbour with her album of photographs, in tint, and a crutch for the
-  // leg she breaks: chapter 2. The waved hair, the glasses and the shawl are
-  // ours.
+  // Mrs Figg with her cat album, chapter 2.
   'mrs-figg': [
     {
-      d: 'M48 66Q34 66 36 52Q32 38 46 34Q50 18 66 20Q80 10 92 20Q108 18 112 34Q126 40 120 54Q122 66 110 66Q108 50 94 48Q80 56 66 46Q52 50 48 66Z',
+      d: 'M29 78Q11 59 30 41Q26 26 46 30Q50 11 67 21Q84 6 96 23Q119 11 122 39Q147 39 132 61Q151 84 127 95L121 74Q102 70 95 50Q82 62 68 50Q60 67 40 65L37 79ZM35 78L39 108Q30 127 57 128L73 140L96 134L117 123L124 92M42 86A15 15 0 1 0 72 86A15 15 0 1 0 42 86ZM87 86A15 15 0 1 0 117 86A15 15 0 1 0 87 86ZM72 84L87 84M42 84L35 81M117 84L122 81M55 84V88M103 84V88M79 88L72 107L83 109M67 119L80 116L91 121',
     },
-    { d: 'M49 66Q46 92 62 104Q79 113 96 104Q112 92 109 66' },
+    { d: 'M55 130L22 145L10 175M113 128L139 147L149 175M40 137L73 175L85 157' },
     {
-      d: `${circle(66, 72, 9)} ${circle(92, 72, 9)} M75 71Q79 68 83 71M57 71L49 68M101 71L109 68`,
-    },
-    { d: 'M79 78L75 90Q80 94 85 90' },
-    {
-      d: 'M52 84L59 87M106 84L99 87M68 98L72 102M90 98L86 102M58 32Q66 26 72 34M84 32Q92 26 100 34',
-      role: 'soft',
-    },
-    { d: 'M68 108L66 116M90 108L92 116' },
-    { d: 'M66 114L79 128L92 114M66 114L36 126L20 146L14 180M92 114L118 124' },
-    {
-      d: 'M78 136Q56 126 30 134V176Q56 168 78 178Q100 168 122 176V134Q100 126 78 136ZM78 136V178',
+      d: 'M84 148L132 134L143 164L95 178ZM92 147L101 175M109 158L107 148L115 151L122 144L126 154Q121 166 109 158Z',
       role: 'accent',
     },
     {
-      d: 'M38 140L52 138V151L38 153ZM57 146L71 148V163L57 161ZM85 142L99 139V153L85 156ZM103 150L116 151V165L103 164Z',
+      d: 'M25 74Q7 74 9 56M38 40Q8 34 14 22M120 45Q138 23 144 32M41 54L81 20M58 48L92 26M86 46L108 28M52 27L69 43M72 24L94 45M94 29L120 57M46 105L56 109M102 108L111 103M45 143L65 170',
+      role: 'soft',
     },
-    { d: 'M28 148Q20 150 24 156Q18 160 24 164Q22 170 30 170' },
-    {
-      d: 'M122 112Q138 104 154 110L153 118Q138 113 124 120ZM130 118L137 190M148 116L143 190M133 144H146',
-    },
-    { d: 'M20 172l6 -12M44 126l10 -6', role: 'ambient' },
-    shadow(80, 194, 52),
+    shadow(80, 188, 46),
   ],
-  // A boy with straw-coloured hair, in tint, over a freckled face, in the
-  // chained chair of his trial: chapters 84 and 87.
+  // The frightened boy with straw hair and freckles, chapter 87.
   'mr-crouchs-son': [
     {
-      d: 'M44 96L36 74Q30 42 54 28L50 18L66 22Q92 12 110 28Q130 42 124 72L116 96L110 70L104 100L94 68L86 90L78 64L70 100L60 70L54 98Z',
+      d: 'M37 76Q20 65 29 91L40 98L49 119L74 139L96 134L118 103Q139 90 132 76L122 78L115 60M40 77L40 98M118 103L122 78M47 73L67 64M92 63Q103 72 115 71M49 85Q55 71 70 82Q69 97 55 92ZM89 81Q104 72 112 83Q102 97 91 89ZM62 81V85M100 80V84M76 99L83 101M69 121Q77 104 94 118L90 124Z',
+    },
+    {
+      d: 'M57 126L54 142L19 157L10 175M104 126L112 143L140 153L149 175M38 150L66 171L76 151L99 174L121 147M76 151L60 139',
+    },
+    {
+      d: 'M35 75L24 48L35 50L32 32L51 31Q59 13 83 21L108 12L103 24Q138 23 126 67L116 60L108 40L93 55L91 38L67 61L71 39L43 69L43 56Z',
       role: 'accent',
     },
-    { d: 'M45 96L51 110L68 126H88L106 110L114 96' },
-    { d: 'M81 92L77 102L85 104' },
     {
-      d: dots([
-        [58, 104],
-        [63, 108],
-        [69, 106],
-        [90, 106],
-        [95, 109],
-        [100, 105],
-      ]),
-    },
-    { d: 'M68 126V138M88 126V138M70 114L74 118M90 114L86 118' },
-    { d: 'M68 136L42 142L30 158M88 136L114 142L126 158M68 136L78 148L88 136' },
-    {
-      d: 'M20 180V72Q20 60 28 58M136 180V72Q136 60 128 58M28 180V84M128 180V84',
-    },
-    {
-      d: `${ellipse(35, 162, 7, 4)} ${ellipse(48, 165, 7, 4)} ${ellipse(61, 167, 7, 4)} ${ellipse(74, 168, 7, 4)} ${ellipse(87, 168, 7, 4)} ${ellipse(100, 167, 7, 4)} ${ellipse(113, 165, 7, 4)} ${ellipse(124, 162, 6, 4)}`,
-    },
-    {
-      d: 'M50 44Q44 56 48 72M70 32Q60 44 64 60M88 30Q96 42 92 56M108 40Q116 54 112 66',
+      d: 'M48 97H49M54 102H55M61 99H62M100 97H101M107 99H108M95 102H96M42 41L52 37M82 28L75 33M112 30L118 40M52 114L57 119M102 113L106 108',
       role: 'soft',
     },
-    { d: 'M46 154V146M110 154V146M46 174V180M110 174V180', role: 'soft' },
-    {
-      d: 'M21 100l6 -8M21 124l6 -8M21 148l6 -8M129 100l6 -8M129 124l6 -8M129 148l6 -8',
-      role: 'ambient',
-    },
-    shadow(78, 192, 58),
+    shadow(80, 188, 46),
   ],
   // A frail, wispy witch with a handkerchief, in tint, for the son she visits
   // in prison: chapters 84 and 87.
@@ -430,30 +394,23 @@ export const GOBLET_LAST_DRAWINGS = {
     },
     shadow(74, 192, 52),
   ],
-  // Thick dark hair, in tint, and the bars of Azkaban behind her: chapter 84.
-  // Her looks are ahead of the record, from chapter 87.
+  // Thick dark hair and haughty bearing from chapter 87.
   'mrs-lestrange': [
     {
-      d: 'M78 26Q52 16 40 44Q28 62 32 92Q20 116 30 140Q22 150 14 152Q34 160 48 146Q56 128 50 108Q46 86 56 66Q72 56 78 26Q86 56 104 66Q114 86 108 108Q104 128 112 146Q126 160 146 152Q138 150 130 140Q140 116 128 92Q132 62 118 44Q104 16 78 26Z',
+      d: 'M42 77Q57 69 69 42Q86 61 115 59L112 96Q107 126 86 136Q56 129 42 77ZM48 78L68 83M89 80L107 71M53 86Q61 94 69 88M90 85Q100 89 104 79M63 87V90M96 83V86M80 86L86 100L80 102M73 114Q83 108 95 108',
+    },
+    {
+      d: 'M64 124L61 141L23 157L12 175M101 125L104 138L135 149L149 175M46 148L70 168L87 156L102 167L120 145M87 156V175',
+    },
+    {
+      d: 'M34 159Q6 153 23 125C-2 86 37 79 21 59Q19 33 46 31C62 3 82 24 96 16Q131 15 130 55C154 77 125 96 143 115Q155 144 133 146M44 147Q55 132 42 117Q31 103 43 90M121 137Q109 123 119 108M70 42Q81 24 104 31',
       role: 'accent',
     },
-    { d: 'M54 72Q48 96 62 112L72 124H88L98 112Q110 96 106 72' },
-    { d: 'M57 82L62 76L75 78M103 82L98 76L85 78M80 80L77 97L84 99' },
-    { d: 'M60 98L68 108M100 98L92 108', role: 'soft' },
-    { d: 'M72 124L70 140M88 124L90 140' },
-    { d: 'M70 138L50 146M90 138L110 146M70 138L80 164L90 138M80 164V180' },
-    { d: 'M40 156L28 180M120 156L132 180' },
     {
-      d: 'M44 52Q36 74 42 96Q32 118 40 138M116 52Q124 74 118 96Q128 118 120 138M60 40Q54 50 52 62M100 40Q106 50 108 62',
+      d: 'M35 75Q26 57 45 46M41 69Q53 62 57 43M88 38Q96 48 116 47M122 56Q138 79 121 95M28 105Q26 119 35 128L31 140M62 99L71 101M91 95L101 89M80 118L88 115',
       role: 'soft',
     },
-    { d: 'M12 8V144M148 8V144M34 8V42M126 8V42M58 8V18M102 8V18M4 8H156' },
-    { d: 'M12 160V180M148 160V180' },
-    {
-      d: 'M44 176l8 -16M108 160l7 16M34 104l4 -8M122 104l4 -8',
-      role: 'ambient',
-    },
-    shadow(80, 192, 56),
+    shadow(80, 188, 46),
   ],
   // A thickset man behind the bars of Azkaban, the one cuff in tint: chapter
   // 84. His looks are ahead of the record, from chapter 87. The cuff is ours.

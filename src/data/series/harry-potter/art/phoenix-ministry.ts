@@ -37,17 +37,23 @@ const UMBRIDGE_CARDIGAN: Stroke[] = [
  * or of the show was viewed. A chapter is the site's: book 5 starts at 95.
  */
 export const PHOENIX_MINISTRY_DRAWINGS = {
-  // A squat witch with a broad, pouchy face and no neck, the small bow on her
-  // short curls in tint: chapter 102. The cardigan is from chapter 105.
+  // Short curls and a bow, chapter 102. Cardigan from chapter 105.
   'dolores-umbridge': [
-    ...UMBRIDGE_HEAD,
-    { d: UMBRIDGE_BOW, role: 'accent' },
-    ...UMBRIDGE_CARDIGAN,
     {
-      d: 'M24 152Q29 154 28 160M136 152Q131 154 132 160M36 166Q41 168 40 174M124 166Q119 168 120 174',
+      d: 'M25 75C9 66 16 48 28 47Q19 29 44 26Q55 10 69 21Q84 7 99 23C121 13 144 42 135 59Q151 71 135 83M32 77Q40 77 42 59Q54 64 66 49Q84 61 96 48Q103 61 118 56L133 80C158 145 77 159 32 127Q9 106 32 77Z',
+    },
+    {
+      d: 'M37 81Q49 70 60 81Q50 94 37 81ZM98 81Q108 71 119 81Q109 94 98 81ZM49 80V83M108 80V83M72 96Q79 92 85 96M45 106Q77 117 115 105Q81 136 45 106ZM40 133Q13 140 9 175M121 133Q145 141 150 175M46 135Q77 178 113 136M79 157V175',
+    },
+    {
+      d: 'M110 31Q102 13 88 10L84 34L106 39Q106 28 118 31L121 40L109 42L106 39M118 31Q129 20 143 23L138 47L121 40',
+      role: 'accent',
+    },
+    {
+      d: 'M33 48Q45 57 49 41Q45 33 39 40M62 36Q78 44 78 30M44 70L56 68M100 67L113 69M60 130Q81 137 99 129M42 146Q74 182 117 145M32 94L41 95M116 95L125 93',
       role: 'soft',
     },
-    shadow(80, 188, 54),
+    shadow(80, 188, 46),
   ],
   // A retired Minister with her hair piled up under a small hat, its plume in
   // tint. Chapter 99 has only her name; her looks are ours.
