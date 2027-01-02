@@ -862,6 +862,15 @@ export const season5Chronicles = {
         en: 'Freed from the Spear Tower by Prince [[doran-martell|Doran]], Obara is at the feast in Sunspear where Ser [[balon-swann|Balon Swann]] brings the skull of Ser [[gregor-clegane|Gregor Clegane]], and she does not join the toast to King [[tommen-baratheon|Tommen]]. Afterwards Obara wheels Doran to his solar, too roughly for his liking, and gives the skull a mocking kiss. When Obara calls the Mountain’s death a start and speaks for war with the Lannisters, [[ellaria-sand|Ellaria]] is alarmed. Doran has Obara and her sisters swear loyalty to him before he tells them of [[cersei-lannister|Cersei]]’s plot against Doran’s youngest son. Then Doran orders Obara to lead Ser Balon to High Hermitage, to hunt down [[gerold-dayne|Gerold Dayne]].',
       },
     ),
+    // The war in the south (#2770).
+    onScreen(
+      [62, 344],
+      { it: 'La sua stessa lancia', en: 'Her own spear' },
+      {
+        it: 'Obara è in mare con le sorellastre e con [[ellaria-sand|Ellaria]], sulla flotta di [[asha-greyjoy|Yara]] diretta a Dorne. Sotto coperta Obara e una delle sorelle scherzano sull’uccidere i Lannister e prendono in giro la terza, la figlia di Ellaria. Quando di notte le navi di [[euron-greyjoy|Euron]] attaccano, Obara affronta Euron con la lancia e lo ferisce. Euron la disarma e la trafigge con la sua stessa lancia, poi strangola la sorellastra di Obara con la frusta della sorellastra stessa. I corpi delle due sorelle restano sulla prua della nave di Yara, dove [[theon-greyjoy|Theon]], in acqua, li vede.',
+        en: 'Obara is at sea with her half-sisters and [[ellaria-sand|Ellaria]], on [[asha-greyjoy|Yara]]’s fleet, bound for Dorne. Below deck Obara and one sister joke about killing Lannisters and tease the third, Ellaria’s daughter. When [[euron-greyjoy|Euron]]’s ships attack by night, Obara faces Euron with her spear and wounds him. Euron disarms her and runs her through with her own spear, then strangles Obara’s half-sister with the half-sister’s whip. The two sisters’ bodies are left on the prow of Yara’s ship, where [[theon-greyjoy|Theon]], in the water, sees them.',
+      },
+    ),
   ],
   'nymeria-sand': [
     inBooks(
@@ -898,6 +907,15 @@ export const season5Chronicles = {
       {
         it: 'Liberata con le sorelle dalla Torre della Lancia, Tyene è al banchetto di Lancia del Sole quando ser [[balon-swann|Balon Swann]] porta al principe [[doran-martell|Doran]] il teschio di ser [[gregor-clegane|Gregor Clegane]]. Tyene è contenta di sapere che la Montagna ha urlato per giorni prima che il veleno lo uccidesse, e quando si brinda a re [[tommen-baratheon|Tommen]] declina con un mormorio. Più tardi, nel solario di Doran, il principe si fa giurare fedeltà da Tyene, da [[obara-sand|Obara]] e da [[nymeria-sand|lady Nym]] prima di rivelare i suoi piani. Tyene andrà ad Approdo del Re con Nym e, vestita da septa, cercherà di conquistare la fiducia del nuovo Alto Septon.',
         en: 'Freed with her sisters from the Spear Tower, Tyene is at the feast in Sunspear when Ser [[balon-swann|Balon Swann]] brings Prince [[doran-martell|Doran]] the skull of Ser [[gregor-clegane|Gregor Clegane]]. Tyene is pleased to learn that the Mountain screamed for days before the poison killed him, and when a toast is raised to King [[tommen-baratheon|Tommen]], she declines with a murmur. Afterwards, in Doran’s solar, the prince has Tyene, [[obara-sand|Obara]] and [[nymeria-sand|Lady Nym]] swear their loyalty before he shares his plans. Tyene is to go to King’s Landing with Nym and, dressed as a septa, win the confidence of the new High Septon.',
+      },
+    ),
+    // The war in the south (#2770).
+    onScreen(
+      [63, 344],
+      { it: 'Un bacio nella cella', en: 'A kiss in the cell' },
+      {
+        it: 'Catturata in mare con la madre, [[ellaria-sand|Ellaria]], Tyene viene fatta sfilare da [[euron-greyjoy|Euron]] per Approdo del Re insieme a [[asha-greyjoy|Yara]], sotto il lancio di frutta marcia, e lasciata ai piedi di [[cersei-lannister|Cersei]], che Tyene fissa con aria di sfida. In una cella della Fortezza Rossa, Tyene ed Ellaria vengono imbavagliate e incatenate a pareti opposte. Cersei loda la bellezza di Tyene, le toglie il bavaglio e la bacia sulle labbra. Tyene chiama la madre prima che [[qyburn|Qyburn]] la imbavagli di nuovo. Il bacio portava il veleno con cui Ellaria ha ucciso [[myrcella-baratheon|Myrcella]]: Qyburn dice che Tyene morirà di certo, ma nessuno sa quando. Rimaste sole, madre e figlia cercano di raggiungersi, ma le catene le tengono separate.',
+        en: 'Taken at sea with her mother, [[ellaria-sand|Ellaria]], Tyene is paraded through King’s Landing by [[euron-greyjoy|Euron]] along with [[asha-greyjoy|Yara]], pelted with rotten fruit, and left at the feet of [[cersei-lannister|Cersei]], at whom Tyene stares in defiance. In a cell of the Red Keep, Tyene and Ellaria are gagged and chained to facing walls. Cersei praises Tyene’s beauty, removes Tyene’s gag and kisses her on the lips. Tyene cries out to her mother until [[qyburn|Qyburn]] puts the gag back. The kiss carried the poison Ellaria used to kill [[myrcella-baratheon|Myrcella]]: Qyburn says that Tyene will surely die, though no one knows when. Left alone, mother and daughter try to reach each other, but the chains keep them apart.',
       },
     ),
   ],

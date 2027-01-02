@@ -189,12 +189,39 @@ const STORIES: ShowRow[] = [
   { id: 'jorah-mormont', episode: 62, title: 'One more day' },
   { id: 'jorah-mormont', episode: 63, title: 'Healed' },
   // Oldtown and the Citadel end.
+  // The war in the south (#2770): Dickon Tarly is the group’s one new character.
+  { id: 'arya-stark', episode: 61, title: 'Wine for the Freys' },
+  { id: 'arya-stark', episode: 62, title: 'Turning north' },
+  { id: 'hot-pie', episode: 62, title: 'On the house' },
+  { id: 'nymeria', episode: 62, title: 'The pack' },
+  { id: 'asha-greyjoy', episode: 62, title: 'The burning fleet' },
+  { id: 'asha-greyjoy', episode: 63, title: 'Through the capital' },
+  { id: 'theon-greyjoy', episode: 62, title: 'Overboard' },
+  { id: 'theon-greyjoy', episode: 63, title: 'Out of the sea' },
+  { id: 'theon-greyjoy', episode: 64, title: 'Jon on the beach' },
+  { id: 'theon-greyjoy', episode: 67, title: 'For Yara' },
+  { id: 'ellaria-sand', episode: 62, title: 'Taken at sea' },
+  { id: 'ellaria-sand', episode: 63, title: 'Chains in a cell' },
+  { id: 'obara-sand', episode: 62, title: 'Her own spear' },
+  { id: 'tyene-sand', episode: 63, title: 'A kiss in the cell' },
+  { id: 'olenna-tyrell', episode: 62, title: 'Be a dragon' },
+  { id: 'olenna-tyrell', episode: 63, title: 'The last cup' },
+  { id: 'randyll-tarly', episode: 62, title: 'Faith with the Tyrells' },
+  { id: 'randyll-tarly', episode: 63, title: 'Against Highgarden' },
+  { id: 'randyll-tarly', episode: 64, title: 'The wagons and the river' },
+  { id: 'randyll-tarly', episode: 65, title: 'Not his queen' },
+  { id: 'dickon-tarly', episode: 62, title: 'A name at court' },
+  { id: 'dickon-tarly', episode: 63, title: 'At his father’s side' },
+  { id: 'dickon-tarly', episode: 64, title: 'A first battle' },
+  { id: 'dickon-tarly', episode: 65, title: 'Beside his father' },
 ]
 
 /** Each new character's first story, at its own gate. */
 const FIRST: FirstStory[] = [
   // Winterfell and the North (#2767).
   { id: 'ned-umber', episode: 61 },
+  // The war in the south (#2770).
+  { id: 'dickon-tarly', episode: 62 },
 ]
 
 describeShowStage({

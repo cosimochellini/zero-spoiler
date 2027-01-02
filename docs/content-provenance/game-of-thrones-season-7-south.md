@@ -75,8 +75,9 @@ Counts: 1 filed, 4 pending, the rest omitted or other groups'.
   (`THRONES_STAGE_7_KEPT`).
 - **Drawing and stories.** #2571 draws him in `art/oldtown.ts`, beside his
   father: the Tarly standard with its striding huntsman, burnt off below the
-  huntsman from his death at 65. The season has no chronicles (#2075), so
-  `coverage.json` waives his stories. His relationships are #2572's.
+  huntsman from his death at 65. His stories, at 62 to 65, are #2770's (the
+  owner reversed #2075 for seasons 7 and 8 in #2763). His relationships are
+  #2572's.
 
 ## Pending
 
