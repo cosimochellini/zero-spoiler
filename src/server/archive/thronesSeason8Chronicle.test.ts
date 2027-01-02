@@ -102,6 +102,27 @@ const STORIES: ShowRow[] = [
   { episode: 70, id: 'varys', title: 'Children in the dark' },
   { episode: 70, id: 'viserion', title: 'Ridden against Winterfell' },
   // The Long Night end.
+  // King's Landing (#2773): Cersei's court, Bronn, Yara at 68, and Arya and the
+  // Hound at 71 and 72, each in the module that first filed them.
+  { id: 'cersei-lannister', episode: 68, title: 'No elephants' },
+  { id: 'euron-greyjoy', episode: 68, title: 'The company delivered' },
+  { id: 'qyburn', episode: 68, title: 'Joffrey’s crossbow' },
+  { id: 'bronn', episode: 68, title: 'A wagon of gold' },
+  { id: 'gregor-clegane', episode: 68, title: 'Beside the queen' },
+  { id: 'asha-greyjoy', episode: 68, title: 'Back to the Iron Islands' },
+  { id: 'cersei-lannister', episode: 71, title: 'Over the city gate' },
+  { id: 'euron-greyjoy', episode: 71, title: 'Scorpions off Dragonstone' },
+  { id: 'qyburn', episode: 71, title: 'Terms at the gate' },
+  { id: 'gregor-clegane', episode: 71, title: 'The sword on the walls' },
+  { id: 'bronn', episode: 71, title: 'The price of Highgarden' },
+  { id: 'arya-stark', episode: 71, title: 'South with the Hound' },
+  { id: 'sandor-clegane', episode: 71, title: 'Unfinished business' },
+  { id: 'cersei-lannister', episode: 72, title: 'The last way out' },
+  { id: 'euron-greyjoy', episode: 72, title: 'A duel on the shore' },
+  { id: 'qyburn', episode: 72, title: 'An order the Mountain ignores' },
+  { id: 'gregor-clegane', episode: 72, title: 'The Clegane brothers' },
+  { id: 'sandor-clegane', episode: 72, title: 'Down into the flames' },
+  { id: 'arya-stark', episode: 72, title: 'A white horse' },
 ]
 
 /** Each new character's first story, at its own gate. */

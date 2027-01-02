@@ -1933,6 +1933,34 @@ export const season3Chronicles = {
         en: '[[cersei-lannister|Cersei]] ends her walk of atonement, naked through the city, by collapsing in the yard of the Red Keep. Her uncle, [[kevan-lannister|Kevan]], orders her covered, and a giant knight in the armour and white cloak of the Kingsguard picks her up. Qyburn presents him as Ser [[robert-strong|Robert Strong]], the champion of the queen and of her son, and Cersei is greatly pleased.',
       },
     ),
+    // King's Landing (#2773).
+    onScreen(
+      [68, 344],
+      { it: 'La balestra di Joffrey', en: 'Joffrey’s crossbow' },
+      {
+        it: 'Sulle mura di Approdo del Re Qyburn riferisce a [[cersei-lannister|Cersei]] che l’esercito dei morti ha superato la Barriera, e assiste all’udienza con [[euron-greyjoy|Euron]] e il capitano della Compagnia Dorata. Su ordine di Cersei, Qyburn trova poi [[bronn|Bronn]] a letto con tre donne. Gli offre il castello, il titolo di lord e la sposa nobile che un tempo gli erano stati promessi, con un carro d’oro che attende Bronn fuori come anticipo. Quando Bronn immagina che il bersaglio sia [[daenerys-targaryen|Daenerys]], Qyburn lo corregge: Cersei vuole morti i propri fratelli, [[tyrion-lannister|Tyrion]] e [[jaime-lannister|Jaime]], se sopravvivranno alla guerra nel Nord. Qyburn consegna a Bronn la balestra che era di [[joffrey-baratheon|Joffrey]], quella con cui Tyrion uccise [[tywin-lannister|Tywin]].',
+        en: 'On the walls of King’s Landing Qyburn tells [[cersei-lannister|Cersei]] that the army of the dead is through the Wall, and he attends her audience with [[euron-greyjoy|Euron]] and the Golden Company’s captain. Sent by Cersei, Qyburn then finds [[bronn|Bronn]] in bed with three women. He offers Bronn the castle, the lordship and the noble bride once promised him, with a wagon of gold waiting outside as an advance. When Bronn guesses that the target is [[daenerys-targaryen|Daenerys]], Qyburn corrects him: Cersei wants her brothers, [[tyrion-lannister|Tyrion]] and [[jaime-lannister|Jaime]], dead, should they survive the war in the North. Qyburn hands Bronn the crossbow that was [[joffrey-baratheon|Joffrey]]’s, the one Tyrion killed [[tywin-lannister|Tywin]] with.',
+      },
+    ),
+    onScreen(
+      [71, 344],
+      { it: 'Condizioni alle porte', en: 'Terms at the gate' },
+      {
+        it: 'Qyburn riferisce a [[cersei-lannister|Cersei]] che migliaia di popolani hanno accettato l’offerta di rifugiarsi nella Fortezza Rossa: Cersei li vuole come scudo contro un attacco di [[daenerys-targaryen|Daenerys]]. Quando Cersei dice a [[euron-greyjoy|Euron]] che aspetta un figlio da lui, Euron si volta verso Qyburn, che annuisce. Da Primo Cavaliere della regina, Qyburn esce da solo dalle porte della città per trattare con [[tyrion-lannister|Tyrion]]. Tyrion chiede la resa incondizionata di Cersei; Qyburn risponde che Cersei chiede lo stesso a Daenerys, i cui eserciti sono sfiniti, mentre la città ha la Compagnia Dorata e gli scorpioni sulle torri. Tyrion oltrepassa Qyburn per supplicare Cersei, e la trattativa si chiude con l’esecuzione di [[missandei|Missandei]] sulle mura.',
+        en: 'Qyburn tells [[cersei-lannister|Cersei]] that thousands of smallfolk have taken up her offer of shelter in the Red Keep; she means them as a shield against an attack by [[daenerys-targaryen|Daenerys]]. When Cersei tells [[euron-greyjoy|Euron]] that she is carrying his child, Euron turns to Qyburn, and Qyburn nods. As Hand of the Queen, Qyburn goes out of the city gates alone to parley with [[tyrion-lannister|Tyrion]]. Tyrion asks for Cersei’s unconditional surrender; Qyburn replies that Cersei asks the same of Daenerys, whose armies are worn out, while the city holds the Golden Company and scorpions on its towers. Tyrion steps past Qyburn to plead with Cersei, and the parley ends with [[missandei|Missandei]]’s execution on the walls.',
+      },
+    ),
+    onScreen(
+      [72, 344],
+      {
+        it: 'Un ordine che la Montagna ignora',
+        en: 'An order the Mountain ignores',
+      },
+      {
+        it: 'Mentre [[drogon|Drogon]] brucia Approdo del Re e fa crollare parti della Fortezza Rossa, Qyburn convince [[cersei-lannister|Cersei]] a lasciare le sue stanze per mettersi al sicuro più in basso. Scende con lei e con le guardie, e ser [[gregor-clegane|Gregor]] li ripara dalle pietre che cadono. Sulle scale incontrano [[sandor-clegane|Sandor]], che abbatte le guardie e sfida il fratello. Cersei ordina a Gregor di restare con lei, ma Gregor vuole combattere, e Qyburn ripete l’ordine. Gregor afferra Qyburn, lo sbatte contro il muro e lo scaglia sulle macerie, uccidendolo. Cersei fugge oltre il corpo di Qyburn.',
+        en: 'As [[drogon|Drogon]] burns King’s Landing and brings down parts of the Red Keep, Qyburn convinces [[cersei-lannister|Cersei]] that she must leave her chambers for safety below. He goes with her and her guards, and Ser [[gregor-clegane|Gregor]] shields them from falling stone. On the stairs they meet [[sandor-clegane|Sandor]], who cuts down the guards and calls on his brother to fight. Cersei orders Gregor to stay with her, but Gregor wants the fight, and Qyburn repeats the order. Gregor seizes Qyburn, smashes him against the wall and hurls him onto the rubble, killing him. Cersei flees past Qyburn’s body.',
+      },
+    ),
   ],
   'steelshanks-walton': [
     inBooks(
