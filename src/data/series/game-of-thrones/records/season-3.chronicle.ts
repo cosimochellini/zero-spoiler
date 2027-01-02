@@ -309,6 +309,15 @@ export const season3Chronicles = {
         en: 'Missandei sails into King’s Landing with [[tyrion-lannister|Tyrion]], [[varys|Varys]], [[jon-snow|Jon]] and [[davos-seaworth|Davos]], past [[euron-greyjoy|Euron]]’s fleet, while [[grey-worm|Grey Worm]] and the Unsullied line up outside the walls. At the Dragonpit she stands with [[daenerys-targaryen|Daenerys]]’s court as [[sandor-clegane|the Hound]] shows [[cersei-lannister|Cersei]] a wight. Cersei walks out when Jon says he has pledged himself to Daenerys, then comes back after Tyrion talks with her, and promises to send her army north against the dead.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Una parola per Daenerys', en: 'A word for Daenerys' },
+      {
+        it: 'Durante la battaglia Missandei si rifugia nelle cripte di Grande Inverno con [[sansa-stark|Sansa]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] e gli altri che non possono combattere. Quando Sansa dice a Tyrion che la fedeltà di Tyrion a [[daenerys-targaryen|Daenerys]] li dividerebbe, Missandei ribatte seccata che senza la regina sarebbero già tutti morti. Quando il [[night-king|Re della Notte]] risveglia i morti, i cadaveri sepolti nelle cripte escono dalle tombe e aggrediscono chi vi si nasconde. Missandei sopravvive alla notte.',
+        en: 'Missandei shelters in the crypts of Winterfell during the battle, with [[sansa-stark|Sansa]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] and the others who cannot fight. When Sansa tells Tyrion that Tyrion’s loyalty to [[daenerys-targaryen|Daenerys]] would stand between them, Missandei snaps back that without the queen they would all be dead already. When the [[night-king|Night King]] raises the dead, the corpses buried in the crypts break out of their tombs and attack the people hiding there. Missandei lives through the night.',
+      },
+    ),
   ],
   'kraznys-mo-nakloz': [
     inBooks(
@@ -525,6 +534,15 @@ export const season3Chronicles = {
       {
         it: 'Verme Grigio schiera gli Immacolati in formazione serrata fuori dalle mura di Approdo del Re, e nessuno di loro batte ciglio mentre centinaia di dothraki gli passano accanto a cavallo. Dalle mura, [[jaime-lannister|Jaime]] e [[bronn|Bronn]] li osservano. Alla Fossa del Drago [[daenerys-targaryen|Daenerys]] ottiene da [[cersei-lannister|Cersei]] la promessa dell’esercito Lannister contro i morti. A Roccia del Drago, poi, la regina stabilisce che gli Immacolati vadano per mare con [[jon-snow|Jon]] fino a Porto Bianco, mentre i dothraki cavalcano verso nord per raggiungerli lì.',
         en: 'Grey Worm draws up the Unsullied in close ranks before the walls of King’s Landing, and none of them blinks as the Dothraki ride past in their hundreds. From the walls, [[jaime-lannister|Jaime]] and [[bronn|Bronn]] watch them. At the Dragonpit [[daenerys-targaryen|Daenerys]] wins [[cersei-lannister|Cersei]]’s promise of the Lannister army against the dead. Back on Dragonstone the queen’s plan is for the Unsullied to sail with [[jon-snow|Jon]] to White Harbor, while the Dothraki ride north to meet them there.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'La retroguardia', en: 'The rearguard' },
+      {
+        it: 'Verme Grigio guida gli Immacolati al centro dello schieramento davanti a Grande Inverno. Quando i morti si abbattono su di loro, gli Immacolati tengono le formazioni più a lungo di tutti, e quando l’esercito ripiega, Verme Grigio ordina loro di coprire la ritirata. Rientrato il grosso dell’esercito, ordina di incendiare il fossato anche se la retroguardia è ancora fuori, e fa crollare il ponte, lasciando alcuni dei suoi uomini dall’altra parte. Quando le frecce infuocate falliscono, [[melisandre|Melisandre]] accende il fossato, e Verme Grigio si ritira oltre le porte con i superstiti. I morti soffocano le fiamme e irrompono nel castello, e Verme Grigio li combatte dentro le mura finché [[arya-stark|Arya]] non uccide il [[night-king|Re della Notte]].',
+        en: 'Grey Worm leads the Unsullied in the centre of the line before Winterfell. When the dead crash into them, the Unsullied hold their formations longer than anyone, and as the army falls back, Grey Worm has them cover the retreat. With the last of the host inside, he orders the trench set alight though his rearguard is still out by it, and brings down the bridge, leaving some of his men on the far side. When the fire arrows fail, [[melisandre|Melisandre]] lights the trench, and Grey Worm withdraws behind the gates with the survivors. The dead smother the flames and break into the castle, and Grey Worm fights them inside the walls until [[arya-stark|Arya]] kills the [[night-king|Night King]].',
       },
     ),
   ],
@@ -2295,6 +2313,15 @@ export const season3Chronicles = {
       {
         it: 'Tormund e [[beric-dondarrion|Beric]] ispezionano le difese in cima alla Barriera a Forte Orientale; Tormund ammette che all’altezza non si è ancora abituato. L’esercito dei morti esce dalla foresta e si ferma prima della Barriera, e Tormund è sollevato, perché i morti non hanno modo di superare la Barriera. Poi arriva il [[night-king|Re della Notte]] in groppa a [[viserion|Viserion]], ormai morto, e il fuoco azzurro del drago si abbatte sulla Barriera. Tormund urla a tutti di scappare, e con Beric vede l’estremità orientale della Barriera crollare in mare.',
         en: 'Tormund and [[beric-dondarrion|Beric]] inspect the defences on top of the Wall at Eastwatch; Tormund admits that he is not yet used to the height. The army of the dead comes out of the forest and halts short of the Wall, and Tormund is relieved, since the dead have no way over the Wall. Then the [[night-king|Night King]] arrives on the dead [[viserion|Viserion]], and the dragon’s blue fire pours onto the Wall. Tormund shouts at everyone to run, and with Beric sees the eastern end of the Wall fall into the sea.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'La fine dei morti', en: 'The end of the dead' },
+      {
+        it: 'Tormund combatte per i vivi nella battaglia di Grande Inverno e aiuta a difendere il castello dall’esercito dei morti. Nel corso della notte i morti travolgono l’esercito fuori dalle mura, superano il fossato in fiamme e dilagano nel castello. Quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]], i non morti crollano all’istante e i vivi hanno vinto. Tormund è tra i sopravvissuti, ma molti sono caduti, tra cui [[jorah-mormont|Jorah]], [[lyanna-mormont|Lyanna Mormont]], [[beric-dondarrion|Beric]] e [[theon-greyjoy|Theon]].',
+        en: 'Tormund fights for the living at the battle of Winterfell, helping to defend the castle against the army of the dead. Through the night the dead overrun the army outside the walls, cross the burning trench and swarm into the castle. When [[arya-stark|Arya]] kills the [[night-king|Night King]], the wights collapse at once and the living have won. Tormund is among the survivors, but many have fallen, among them [[jorah-mormont|Jorah]], [[lyanna-mormont|Lyanna Mormont]], [[beric-dondarrion|Beric]] and [[theon-greyjoy|Theon]].',
       },
     ),
   ],

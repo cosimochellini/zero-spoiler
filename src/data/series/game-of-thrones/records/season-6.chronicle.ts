@@ -311,6 +311,18 @@ export const season6Chronicles = {
         en: 'The Night King’s army comes out of the Haunted Forest and halts before the Wall at Eastwatch, where [[tormund|Tormund]] and [[beric-dondarrion|Beric]] watch from the top. Then the Night King flies in on the dead [[viserion|Viserion]]. Viserion’s blue fire tears into the Wall until its eastern end collapses into the sea, and the White Walkers lead the dead through the gap, while the Night King flies above them.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      {
+        it: 'L’ultima marcia su Grande Inverno',
+        en: 'The last march on Winterfell',
+      },
+      {
+        it: 'Il Re della Notte guida l’esercito dei morti contro Grande Inverno in groppa a [[viserion|Viserion]]. Quando [[melisandre|Melisandre]] incendia il fossato, il Re della Notte soffoca le fiamme con i corpi dei non morti. Sopra il castello [[jon-snow|Jon]] lo attacca in sella a [[rhaegal|Rhaegal]], e [[drogon|Drogon]] si scaglia contro Viserion e fa cadere a terra il Re della Notte. Il fuoco di Drogon, al comando di [[daenerys-targaryen|Daenerys]], non lo scalfisce. Risveglia i caduti, poi entra nel parco degli dei con gli Estranei, uccide [[theon-greyjoy|Theon]] e sguaina la spada contro [[bran-stark|Bran]]. [[arya-stark|Arya]] si lancia sul Re della Notte alle spalle; lui la afferra, ma Arya passa il pugnale nella mano libera e gli pianta la lama nel petto. Il Re della Notte va in frantumi, e con lui cadono gli Estranei e i morti.',
+        en: 'From the back of [[viserion|Viserion]], the Night King leads his dead against Winterfell. When [[melisandre|Melisandre]] sets the trench alight, he smothers the flames with the bodies of his wights. Over the castle [[jon-snow|Jon]] attacks him on [[rhaegal|Rhaegal]], and [[drogon|Drogon]] slams into Viserion and throws the Night King to the ground. [[daenerys-targaryen|Daenerys]] has Drogon burn him, but he walks out of the fire unhurt. He raises every fallen defender, then enters the godswood with the White Walkers, kills [[theon-greyjoy|Theon]] and draws his sword on [[bran-stark|Bran]]. [[arya-stark|Arya]] leaps at the Night King from behind; he seizes her, but she switches the dagger to her free hand and stabs him in the chest. He shatters, and the White Walkers and the dead fall with him.',
+      },
+    ),
   ],
   // Winterfell and the North (#1974).
   'wolkan': [
@@ -493,6 +505,15 @@ export const season6Chronicles = {
       {
         it: 'Quando [[jon-snow|Jon]] annuncia ai lord, nella sala grande di Grande Inverno, che andrà per mare a Roccia del Drago per incontrare [[daenerys-targaryen|Daenerys]], Lyanna esorta il re a restare: l’inverno è arrivato, e il Nord ha bisogno del suo re a casa. Jon risponde che deve andare, se il Nord vuole sopravvivere, e affida a [[sansa-stark|Sansa]] il governo in sua vece.',
         en: 'When [[jon-snow|Jon]] tells the lords in Winterfell’s great hall that he will sail to Dragonstone to meet [[daenerys-targaryen|Daenerys]], Lyanna urges the king to stay: winter is here, and the North needs its king at home. Jon answers that he must go if the North is to survive, and leaves [[sansa-stark|Sansa]] to rule in his place.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Il gigante alla porta', en: 'The giant at the gate' },
+      {
+        it: 'Lyanna Mormont comanda la difesa del cortile principale di Grande Inverno. Quando i morti superano il fossato in fiamme e assaltano le mura, un gigante morto sfonda la porta, e Lyanna viene scaraventata da parte mentre i non morti si riversano dentro. Ferita, si rialza, afferra una lama di vetro di drago e corre urlando contro il gigante. Il gigante la solleva e la stritola nel pugno. Con le ultime forze Lyanna gli pianta il vetro di drago in un occhio, e il gigante cade morto. Lyanna scivola dalla mano del gigante e muore per le ferite. Quando il [[night-king|Re della Notte]] risveglia i caduti, anche lei si rialza tra loro.',
+        en: 'Lyanna Mormont commands the defence of Winterfell’s main courtyard. When the dead cross the burning trench and swarm the walls, a dead giant smashes through the gate, and Lyanna is flung aside as the wights pour in behind it. Hurt, she gets up, takes a dragonglass blade and runs at the giant with a cry. It snatches her up and crushes her in its fist. With her last strength Lyanna drives the dragonglass into its eye, and the giant falls dead. Lyanna drops from its hand and dies of her injuries. When the [[night-king|Night King]] raises the fallen, she rises among them.',
       },
     ),
   ],

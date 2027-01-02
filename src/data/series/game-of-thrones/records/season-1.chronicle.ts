@@ -707,6 +707,15 @@ export const season1Chronicles = {
         en: 'At the Dragonpit of King’s Landing, Daenerys arrives on [[drogon|Drogon]], with [[rhaegal|Rhaegal]] overhead, to meet [[cersei-lannister|Cersei]]. After [[sandor-clegane|the Hound]] lets loose a wight and [[jon-snow|Jon]] destroys it, Daenerys tells the Lannisters that the dead are at least a hundred thousand strong. Cersei leaves when Jon says he has pledged himself to Daenerys. While [[tyrion-lannister|Tyrion]] goes to reason with his sister, Jon questions whether Daenerys truly cannot have children. Cersei returns and promises to send her army north. On Dragonstone [[jorah-mormont|Jorah]] urges Daenerys to fly to Winterfell, but she chooses to sail there with Jon. During the voyage Jon comes to her cabin, and they make love.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Fuoco dal cielo', en: 'Fire from the sky' },
+      {
+        it: 'Daenerys aspetta in sella a [[drogon|Drogon]] con [[jon-snow|Jon]] lontano da Grande Inverno. Quando vede massacrare i suoi dothraki, rompe il piano e vola a bruciare i morti, e Jon la segue. Una tormenta li acceca, e il [[night-king|Re della Notte]], in groppa a [[viserion|Viserion]], la insegue tra le nuvole. Poi Drogon colpisce Viserion e fa cadere a terra il Re della Notte; Daenerys ordina a Drogon di bruciarlo, ma il Re della Notte esce illeso dalle fiamme, e Daenerys sfugge alla sua lancia di ghiaccio. Salva Jon dai morti risvegliati, poi cade da Drogon quando i non morti si arrampicano sul drago. [[jorah-mormont|Jorah]] combatte al fianco di Daenerys finché i morti non crollano, poi muore per le ferite tra le braccia di Daenerys. Drogon si avvolge intorno a loro mentre Daenerys piange.',
+        en: 'Daenerys waits on [[drogon|Drogon]] with [[jon-snow|Jon]] away from Winterfell. When she sees her Dothraki slaughtered in the dark, she breaks from the plan and flies to burn the dead, and Jon follows. A blizzard blinds them, and the [[night-king|Night King]], riding [[viserion|Viserion]], chases her through the clouds. Later Drogon strikes Viserion and throws the Night King to the ground; Daenerys has Drogon burn him, but he comes out of the flames unharmed, and she flees his spear of ice. She saves Jon from the risen dead, then falls from Drogon when the wights swarm over the dragon. [[jorah-mormont|Jorah]] fights beside her until the dead drop, then dies of his wounds in her arms. Drogon curls around them as she weeps.',
+      },
+    ),
   ],
   'viserys-targaryen': [
     inBoth(
@@ -1316,6 +1325,15 @@ export const season1Chronicles = {
       {
         it: 'Alla Fossa del Drago Jorah siede accanto a [[daenerys-targaryen|Daenerys]] e non dice una parola. Tornati a Roccia del Drago, mentre la corte prepara il viaggio verso nord, Jorah avverte che il Nord non è più sicuro di qualsiasi altro posto per la regina: chiunque ricordi la ribellione di Robert potrebbe ucciderla con un solo dardo di balestra. Jorah le consiglia di volare fino a Grande Inverno. [[jon-snow|Jon]] sostiene invece che Daenerys debba navigare con lui, perché il Nord la veda arrivare come un’alleata, e Daenerys decide di andare per mare con Jon. Jorah le lancia un’occhiata, che Daenerys nota ma evita.',
         en: 'At the Dragonpit Jorah sits beside [[daenerys-targaryen|Daenerys]] and says nothing. Back on Dragonstone, as the court plans the journey north, Jorah warns that the North is no safer for the queen than anywhere else: anyone who remembers Robert’s Rebellion could kill her with a single crossbow bolt. Jorah advises her to fly to Winterfell. [[jon-snow|Jon]] argues instead that Daenerys should sail with him, so that the North sees her arrive as an ally, and Daenerys decides to go by sea with Jon. Jorah gives her a look, which Daenerys notices but avoids.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Per la sua regina', en: 'For his queen' },
+      {
+        it: 'Jorah guida la cavalleria dothraki davanti a Grande Inverno. [[melisandre|Melisandre]] gli chiede di far alzare gli arakh ai cavalieri, e la preghiera di Melisandre li incendia tutti. Jorah carica con i dothraki nel buio, ed è tra i pochi che tornano indietro. Più tardi, con la spada d’acciaio di Valyria dei Tarly che gli ha prestato [[samwell-tarly|Sam]], Jorah salva Sam dai morti. Sul campo vede [[daenerys-targaryen|Daenerys]] sbalzata da [[drogon|Drogon]] in mezzo ai non morti e corre da lei. Jorah la difende dai morti finché non viene trafitto più e più volte. Quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]] i non morti crollano, e Jorah muore per le ferite tra le braccia di Daenerys, che piange.',
+        en: 'Jorah leads the Dothraki cavalry before Winterfell. [[melisandre|Melisandre]] asks him to have the riders lift their arakhs, and her prayer sets them all alight. Jorah charges into the dark with the Dothraki, and is among the few who ride back. Later, with the Tarlys’ Valyrian steel sword that [[samwell-tarly|Sam]] lent him, Jorah saves Sam from the dead. Out on the field he sees [[daenerys-targaryen|Daenerys]] thrown from [[drogon|Drogon]] among the wights, and runs to her. Jorah holds the dead off her until he is stabbed again and again. When [[arya-stark|Arya]] kills the [[night-king|Night King]] the wights drop, and Jorah dies of his wounds in Daenerys’s arms as she weeps.',
       },
     ),
   ],
@@ -2601,6 +2619,15 @@ export const season1Chronicles = {
         en: 'At the Dragonpit of King’s Landing, [[sandor-clegane|the Hound]]’s wight lunges at [[cersei-lannister|Cersei]], and Jon shows how fire and dragonglass destroy it. Cersei offers a truce if Jon keeps out of her war with [[daenerys-targaryen|Daenerys]], but Jon answers that he cannot serve two queens, as he has already pledged himself to Daenerys, and Cersei walks out. [[tyrion-lannister|Tyrion]] tells Jon to learn to lie a little; Jon refuses. Cersei returns and promises her army for the North. On Dragonstone Jon tells [[theon-greyjoy|Theon]] that Theon is a Stark as well as a Greyjoy, and that Jon forgives what is his to forgive. During the voyage Jon knocks at Daenerys’s cabin, and they make love.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Inchiodato nel cortile', en: 'Pinned in the courtyard' },
+      {
+        it: 'Jon aspetta in sella a [[rhaegal|Rhaegal]] lontano da Grande Inverno con [[daenerys-targaryen|Daenerys]], per colpire solo quando si mostrerà il [[night-king|Re della Notte]]. Quando i dothraki vengono massacrati, Daenerys non vuole più aspettare, e Jon la segue a bruciare i morti. Una tormenta evocata dagli Estranei li separa, e il Re della Notte, su [[viserion|Viserion]], li bracca tra le nuvole. Sopra il castello Jon attacca il Re della Notte, e Rhaegal, gravemente ferito, precipita fuori dalle mura e disarciona Jon. Jon corre verso il Re della Notte, che risveglia i caduti intorno a Jon. Salvato da Daenerys e [[drogon|Drogon]], Jon si apre la strada fino al cortile, dove il fuoco di Viserion lo inchioda. Jon si alza davanti alle fauci del drago, e Viserion crolla: [[arya-stark|Arya]] ha ucciso il Re della Notte.',
+        en: 'Jon waits on [[rhaegal|Rhaegal]] away from Winterfell with [[daenerys-targaryen|Daenerys]], meaning to strike only when the [[night-king|Night King]] shows himself. When the Dothraki are slaughtered, Daenerys will not wait, and Jon follows her to burn the dead. A blizzard raised by the White Walkers scatters them, and the Night King, on [[viserion|Viserion]], hunts them through the clouds. Over the castle Jon attacks the Night King, and Rhaegal, badly hurt, comes down outside the walls and throws Jon off. Jon runs at the Night King, who raises the fallen around Jon. Saved by Daenerys and [[drogon|Drogon]], Jon fights his way into the courtyard, where Viserion’s fire pins him down. He stands up to face the dragon’s jaws, and Viserion collapses: [[arya-stark|Arya]] has killed the Night King.',
+      },
+    ),
   ],
   'jeor-mormont': [
     inBooks(
@@ -3328,6 +3355,15 @@ export const season1Chronicles = {
       {
         it: 'Sam arriva a Grande Inverno con [[gilly|Gilly]] e il figlio di lei. Saputo che [[bran-stark|Bran]] è tornato a casa, Sam va a trovarlo. Sam ha visto Bran l’ultima volta anni prima, al Forte della Notte, quando ha aiutato Bran e i suoi compagni a passare la Barriera. Bran è contento di rivedere Sam, anche se sorpreso di trovarlo lì. Sam dice di essere venuto per aiutare [[jon-snow|Jon]] nella guerra contro i morti.',
         en: 'Sam reaches Winterfell with [[gilly|Gilly]] and her son. Hearing that [[bran-stark|Bran]] is home, Sam goes to see him. Sam last met Bran years before at the Nightfort, when Sam helped Bran and his companions through the Wall. Bran is glad to see Sam, though surprised to find him at Winterfell. Sam says he has come to help [[jon-snow|Jon]] in the war against the dead.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Salvato due volte', en: 'Saved twice' },
+      {
+        it: 'Sam esce con il fianco sinistro davanti a Grande Inverno, con un pugnale di vetro di drago in ciascuna mano, ed [[eddison-tollett|Edd]] lo trova tra le file. Quando i morti travolgono l’esercito, Sam rischia di morire nella ritirata; Edd lo salva, ma viene colpito alle spalle, e Sam vede morire Edd. Sam riesce a rientrare nelle mura. Mentre i non morti invadono il castello, [[jorah-mormont|Jorah]] salva Sam con la spada d’acciaio di Valyria dei Tarly, che Sam gli aveva prestato. Sam scoppia a piangere mentre i vivi vengono sopraffatti poco a poco. Sopravvive quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]] e i morti crollano.',
+        en: 'Sam goes out with the left flank before Winterfell, a dragonglass dagger in each hand, and [[eddison-tollett|Edd]] finds him in the ranks. When the dead overrun the army, Sam is nearly killed in the retreat; Edd saves him and is stabbed from behind, and Sam watches Edd die. Sam gets back inside the walls. As the wights swarm the castle, [[jorah-mormont|Jorah]] saves Sam with the Tarlys’ Valyrian steel sword, which Sam had lent him. Sam breaks down in tears as the living are slowly overwhelmed. He survives when [[arya-stark|Arya]] kills the [[night-king|Night King]] and the dead fall.',
       },
     ),
   ],
@@ -5161,6 +5197,15 @@ export const season1Chronicles = {
         en: 'Tyrion sails into King’s Landing past [[euron-greyjoy|Euron]]’s fleet, and greets [[bronn|Bronn]] and [[podrick-payne|Podrick]] on the way to the Dragonpit. There he and [[jon-snow|Jon]] warn [[cersei-lannister|Cersei]] that the city’s million people would become soldiers of the dead. When Jon’s honesty costs them the truce, Tyrion tells him to learn to lie a little, and goes to Cersei alone. He dares her to have [[gregor-clegane|Gregor]] kill him, and she does not. He tells her that he serves [[daenerys-targaryen|Daenerys]] to rein in her excesses, and realises that Cersei is pregnant. Cersei agrees to send her army north. Later, at sea, Tyrion sees Jon enter Daenerys’s cabin, and walks away.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Tra chi non può combattere', en: 'Among those who cannot fight' },
+      {
+        it: 'Prima della battaglia Tyrion porta del vino dalle provviste nelle cripte di Grande Inverno, dove si rifugia chi non può combattere. Mentre sopra infuria la battaglia, Tyrion non sopporta di restare nascosto: con [[varys|Varys]], dice, potrebbe almeno vedere ciò che sfugge agli altri, come alle Acque Nere. [[sansa-stark|Sansa]] gli risponde che lassù non cambierebbero nulla. Tyrion si chiede se loro due non avrebbero fatto meglio a restare sposati; Sansa ammette che Tyrion era il migliore dei suoi mariti, ma la fedeltà di Tyrion a [[daenerys-targaryen|Daenerys]] li dividerebbe, e [[missandei|Missandei]] difende la regina. Quando i morti sepolti nelle cripte si risvegliano, Tyrion si nasconde dietro una tomba con Sansa e, quando Sansa impugna il pugnale, le bacia la mano. Poi i morti crollano.',
+        en: 'Before the battle Tyrion takes wine from the stores down into the crypts of Winterfell, where those who cannot fight take shelter. As the fighting rages overhead, he chafes at hiding; with [[varys|Varys]], he says, he could at least see what others miss, as he did at the Blackwater. [[sansa-stark|Sansa]] tells him they would change nothing up there. Tyrion wonders whether the two of them should have stayed married; Sansa grants that he was the best of her husbands, but his loyalty to [[daenerys-targaryen|Daenerys]] would come between them, and [[missandei|Missandei]] defends her queen. When the dead buried in the crypts rise, Tyrion hides behind a tomb with Sansa and, as she draws her dagger, kisses her hand. Then the dead fall.',
+      },
+    ),
   ],
   // Chapter 5 only shows Jaime riding in beside the prince, so the book side
   // opens at chapter 9, where he acts.
@@ -5738,6 +5783,15 @@ export const season1Chronicles = {
       {
         it: 'Nella sua cella [[cersei-lannister|Cersei]] si chiede quando Jaime verrà a prenderla, e non vuole credere che l’abbia abbandonata. Quando lo zio [[kevan-lannister|Kevan]] va a trovarla, le dice che Jaime è scomparso. Dopo aver lasciato Raventree Hall è sparito con una donna, che credono sia [[brienne-of-tarth|Brienne]], e da allora nessuno lo ha più visto.',
         en: 'In her cell, [[cersei-lannister|Cersei]] wonders when Jaime will come for her, and will not believe that he has abandoned her. When her uncle [[kevan-lannister|Kevan]] visits her, he tells her that Jaime is missing. Since leaving Raventree Hall he has vanished with a woman, whom they take to be [[brienne-of-tarth|Brienne]], and no one has seen him since.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Al fianco di Brienne', en: 'Side by side with Brienne' },
+      {
+        it: 'Jaime è nel fianco sinistro agli ordini di [[brienne-of-tarth|Brienne]] fuori da Grande Inverno, e quando i morti travolgono le file la salva nel primo assalto. La spada d’acciaio di Valyria di Jaime abbatte un non morto dopo l’altro, ma i vivi vengono sopraffatti e ripiegano dentro le mura. Lì la lotta continua sugli spalti; una dozzina di non morti accerchia Jaime e quasi lo sommerge, finché Brienne non si apre la strada fino a lui e lo salva a sua volta. Jaime sopravvive e vede i morti crollare quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]].',
+        en: 'Jaime stands in the left flank under [[brienne-of-tarth|Brienne]] outside Winterfell, and when the dead break over the lines he saves her in the first onslaught. His Valyrian steel sword cuts down wight after wight, but the living are overwhelmed and fall back inside the walls. There the fight goes on along the battlements; a dozen wights close in on Jaime and almost bury him, until Brienne cuts her way through to him and saves him in turn. Jaime lives to see the dead fall when [[arya-stark|Arya]] kills the [[night-king|Night King]].',
       },
     ),
   ],
@@ -8640,6 +8694,15 @@ export const season1Chronicles = {
         en: 'Varys sails into King’s Landing with [[tyrion-lannister|Tyrion]], [[missandei|Missandei]], [[jon-snow|Jon]] and [[davos-seaworth|Davos]], nervously passing the ships of [[euron-greyjoy|Euron]]’s fleet. At the Dragonpit he stands with [[daenerys-targaryen|Daenerys]]’s court, and does not speak, while a wight is shown to [[cersei-lannister|Cersei]]. Cersei walks out when Jon says that he has pledged himself to Daenerys, and returns only after Tyrion goes to her alone. She promises to send the Lannister army north to fight the dead.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Bambini nel buio', en: 'Children in the dark' },
+      {
+        it: 'Varys aspetta la fine della battaglia di Grande Inverno nelle cripte sotto il castello, tra le donne, i bambini e chi non può combattere. [[tyrion-lannister|Tyrion]], inquieto, dice che loro due sarebbero più utili sulle mura. Quando il [[night-king|Re della Notte]] risveglia i morti e gli Stark sepolti nelle cripte escono dalle tombe, Varys raduna alcuni bambini in una nicchia buia e cerca di tenerli nascosti ai non morti. Varys sopravvive alla notte.',
+        en: 'Varys waits out the battle of Winterfell in the crypts beneath the castle, among the women, the children and the others who cannot fight. [[tyrion-lannister|Tyrion]], restless beside him, says the two of them could be of more use on the walls. When the [[night-king|Night King]] raises the dead and the Starks buried in the crypts break out of their tombs, Varys gathers a group of children into a dark alcove and tries to keep them hidden from the wights. He lives through the night.',
+      },
+    ),
   ],
   'pycelle': [
     inBoth(
@@ -9243,6 +9306,15 @@ export const season1Chronicles = {
         en: 'Sandor sails to King’s Landing with the captured wight, and goes below decks to check on it. Near the Dragonpit, [[brienne-of-tarth|Brienne]] tells Sandor that [[arya-stark|Arya]] no longer needs protecting, and the news amuses him. At the meeting Sandor faces his brother [[gregor-clegane|Gregor]] and swears that he will still finish Gregor. Then Sandor brings in the crate, kicks it over, and the wight throws itself at [[cersei-lannister|Cersei]]. Sandor hauls it back by its chain, cuts it in half, and lops off a hand, which [[jon-snow|Jon]] uses to show how fire destroys the dead.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Paralizzato dal fuoco', en: 'Frozen by the fire' },
+      {
+        it: 'Sandor combatte in prima linea fuori da Grande Inverno e ripiega con l’esercito quando i morti lo travolgono. Sulle mura, quando il fossato prende fuoco, la paura delle fiamme lo paralizza: smette di combattere e dice a [[beric-dondarrion|Beric]] che la morte non si può battere. Beric gli indica [[arya-stark|Arya]], che sta lottando per la vita, e Sandor corre da lei. Nel castello Sandor e Beric salvano Arya dai non morti; quando Beric viene trafitto mentre li trattiene, Sandor porta via Arya di peso. Nella sala grande Beric muore, e Sandor resta lì con [[melisandre|Melisandre]] dopo che Arya se ne va. Quando i morti crollano e la notte finisce, Sandor vede Melisandre uscire dalle porte senza una parola.',
+        en: 'Sandor fights in the front line outside Winterfell and falls back with the army when the dead overrun it. On the walls, once the trench is set alight, his fear of fire takes hold: he stops fighting and tells [[beric-dondarrion|Beric]] that death cannot be beaten. Beric points him to [[arya-stark|Arya]], who is fighting for her life, and Sandor goes after her. Inside the castle he and Beric save Arya from the wights; when Beric is stabbed holding them back, Sandor carries Arya away. In the great hall Beric dies, and Sandor stays there with [[melisandre|Melisandre]] after Arya leaves. When the dead fall and the night ends, he sees Melisandre go out of the gates without a word.',
+      },
+    ),
   ],
   'janos-slynt': [
     inBoth(
@@ -9518,6 +9590,15 @@ export const season1Chronicles = {
       {
         it: 'Oltre la Barriera, Gendry, che non aveva mai visto la neve, chiede a [[tormund|Tormund]] come faccia il popolo libero a sopportare il freddo, e dice a [[thoros-of-myr|Thoros]] di essere ancora arrabbiato per essere stato venduto a [[melisandre|Melisandre]], prima di accettare un sorso. Nell’agguato alla pattuglia dei morti, Gendry abbatte dei non morti con il martello. Catturato il non morto, l’esercito dei morti si avvicina, e [[jon-snow|Jon]] rimanda Gendry, il più veloce, a Forte Orientale; Gendry lascia il martello a Tormund. Gendry corre fino alla porta e crolla sulla neve, e dice a [[davos-seaworth|Davos]] di mandare un corvo a [[daenerys-targaryen|Daenerys]].',
         en: 'Beyond the Wall, Gendry, who had never seen snow, asks [[tormund|Tormund]] how the free folk stand the cold, and tells [[thoros-of-myr|Thoros]] that he is still angry about being sold to [[melisandre|Melisandre]], before he accepts a drink. In the ambush on the patrol of the dead, Gendry brings down wights with his hammer. Once the wight is taken, the army of the dead closes in, and [[jon-snow|Jon]] sends Gendry, the fastest of them, back to Eastwatch; Gendry leaves his hammer with Tormund. Gendry runs all the way to the gate and collapses in the snow, and tells [[davos-seaworth|Davos]] to send a raven to [[daenerys-targaryen|Daenerys]].',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Una mazza contro i morti', en: 'A mace against the dead' },
+      {
+        it: 'Gendry è fuori da Grande Inverno nel fianco sinistro con [[brienne-of-tarth|Brienne]], [[jaime-lannister|Jaime]], [[podrick-payne|Podrick]], il [[sandor-clegane|Mastino]], [[eddison-tollett|Edd]] e [[samwell-tarly|Sam]]. Vede le fiamme della carica dei dothraki spegnersi nel buio prima che avanzino i morti. In prima linea maneggia una mazza e abbatte molti non morti, finché i vivi non sono costretti a ripiegare dietro le mura del castello. Gendry sopravvive quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]] e tutti i non morti crollano.',
+        en: 'Gendry stands outside Winterfell in the left flank with [[brienne-of-tarth|Brienne]], [[jaime-lannister|Jaime]], [[podrick-payne|Podrick]], [[sandor-clegane|the Hound]], [[eddison-tollett|Edd]] and [[samwell-tarly|Sam]]. He watches the flames of the Dothraki charge vanish in the dark before the dead come on. In the front line he swings a mace and fells many wights, until the living are forced back behind the castle walls. He survives when [[arya-stark|Arya]] kills the [[night-king|Night King]] and every wight falls.',
       },
     ),
   ],
@@ -10512,6 +10593,15 @@ export const season1Chronicles = {
       {
         it: 'Beric resta a Forte Orientale con [[tormund|Tormund]] mentre gli altri vanno a sud. Dall’alto della Barriera i due vedono i morti uscire dalla Foresta Stregata e fermarsi a una certa distanza dal muro di ghiaccio. Poi arriva in volo il [[night-king|Re della Notte]], in groppa a [[viserion|Viserion]], ormai morto. Il fuoco azzurro di Viserion colpisce le piattaforme in cima e poi la Barriera stessa. Beric e Tormund corrono per mettersi in salvo, e vedono l’estremità orientale della Barriera crollare in mare.',
         en: 'Beric stays at Eastwatch with [[tormund|Tormund]] while the others go south. From the top of the Wall the two men see the dead come out of the Haunted Forest and halt a short way from the ice. Then the [[night-king|Night King]] flies in, riding the dead [[viserion|Viserion]]. Viserion’s blue fire strikes the platforms on the top, and then the Wall itself. Beric and Tormund run for their lives, and see the eastern end of the Wall come down into the sea.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Lo scopo compiuto', en: 'His purpose served' },
+      {
+        it: 'Beric combatte sulle mura di Grande Inverno accanto al [[sandor-clegane|Mastino]]. Quando il fossato prende fuoco, Sandor resta paralizzato davanti alle fiamme e dice che la morte non si può battere; Beric gli indica [[arya-stark|Arya]], che sta ancora combattendo, e Sandor corre da lei. Nel castello i due trovano Arya a terra sotto un non morto, e Beric lo trafigge lanciandogli la spada in fiamme. Arrivano altri non morti; Beric viene ferito a una gamba, poi, mentre trattiene i morti per far fuggire Arya e Sandor, viene trafitto più e più volte. Si trascina dietro di loro nella sala grande e lì muore per le ferite. [[melisandre|Melisandre]] dice ad Arya che il Signore della Luce aveva riportato in vita Beric per questo scopo, e che ora lo scopo è compiuto.',
+        en: 'Beric fights on Winterfell’s walls beside [[sandor-clegane|the Hound]]. When the trench burns, Sandor freezes at the fire and says they cannot beat death; Beric points to [[arya-stark|Arya]], still fighting, and Sandor goes after her. In the castle the two find Arya pinned by a wight, and Beric throws his flaming sword into it. More wights pour in; Beric is stabbed in the leg, then, holding the dead back so that Arya and Sandor can get away, he is stabbed again and again. He drags himself after them into the great hall and dies there of his wounds. [[melisandre|Melisandre]] tells Arya that the Lord of Light brought Beric back for this purpose, and that it is done.',
       },
     ),
   ],
@@ -11754,6 +11844,15 @@ export const season1Chronicles = {
       {
         it: 'Podrick arriva ad Approdo del Re con [[brienne-of-tarth|Brienne]] per l’incontro alla Fossa del Drago. In città Podrick ritrova [[bronn|Bronn]] e poi il suo vecchio signore, [[tyrion-lannister|Tyrion]], e Podrick è felice di rivedere Tyrion. Podrick non assiste ai colloqui: con il permesso di Brienne, se ne va con Bronn.',
         en: 'Podrick comes to King’s Landing with [[brienne-of-tarth|Brienne]] for the meeting at the Dragonpit. In the city Podrick meets [[bronn|Bronn]] again, and then his old lord [[tyrion-lannister|Tyrion]], whom he is glad to see. Podrick does not attend the talks: with Brienne’s leave, he goes off with Bronn.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Tra i pochi sopravvissuti', en: 'Among the few' },
+      {
+        it: 'Podrick è nel fianco sinistro davanti a Grande Inverno con [[brienne-of-tarth|Brienne]], [[jaime-lannister|Jaime]] e i cavalieri della Valle. Quando i non morti travolgono i dothraki e avanzano, Podrick e i suoi compagni li affrontano a viso aperto, finché la marea dei morti non costringe tutti a ripiegare dietro le mura del castello. Podrick continua a combattere un non morto dopo l’altro sugli spalti e nel cortile. Proprio quando i morti sembrano sul punto di vincere per il solo numero, crollano: [[arya-stark|Arya]] ha ucciso il [[night-king|Re della Notte]] nel parco degli dei. Podrick è tra i pochi che sopravvivono alla battaglia.',
+        en: 'Podrick stands in the left flank before Winterfell with [[brienne-of-tarth|Brienne]], [[jaime-lannister|Jaime]] and the knights of the Vale. When the wights break through the Dothraki and come on, Podrick and his comrades meet them face to face, until the tide of dead drives everyone back behind the castle walls. He goes on fighting wight after wight on the ramparts and in the courtyard. Just as the dead seem about to win by numbers alone, they crumble: [[arya-stark|Arya]] has killed the [[night-king|Night King]] in the godswood. Podrick is one of the few who survive the battle.',
       },
     ),
   ],
@@ -13536,6 +13635,15 @@ export const season1Chronicles = {
         en: '[[petyr-baelish|Littlefinger]] urges Sansa to imagine the worst of [[arya-stark|Arya]]’s motives. Sansa summons Arya to the great hall, before the northern and Vale lords, but the charges she reads out are against Petyr: the killing of Lysa Arryn, the murder of Jon Arryn through Lysa, and the betrayal of their father. When Petyr denies the betrayal, [[bran-stark|Bran]] repeats the words Petyr spoke while holding a knife to Eddard’s throat. [[yohn-royce|Yohn Royce]] will not take Petyr to safety. Petyr kneels and begs, but Sansa sentences him to death, and Arya cuts his throat with the Valyrian steel dagger. On the battlements the sisters recall their father’s words: a wolf alone dies, while the pack lives on.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Nelle cripte', en: 'In the crypts' },
+      {
+        it: 'Sansa osserva dalle mura di Grande Inverno con [[arya-stark|Arya]] finché Arya non la manda nelle cripte con un pugnale di vetro di drago. Lì [[tyrion-lannister|Tyrion]] si rode di essere inutile; Sansa gli dice che lassù non cambierebbero nulla, e che adesso il coraggio è guardare le cose come stanno. Quando Tyrion si chiede se non avrebbero fatto meglio a restare sposati, Sansa ammette che Tyrion era il migliore dei suoi mariti, ma che la fedeltà di Tyrion a [[daenerys-targaryen|Daenerys]] li dividerebbe, e [[missandei|Missandei]] ribatte in difesa della regina. Quando il [[night-king|Re della Notte]] risveglia i morti, gli Stark sepolti nelle cripte escono dalle tombe. Sansa si nasconde dietro una tomba con Tyrion e impugna il pugnale; Tyrion le bacia la mano. Poi i morti crollano, e chi è sopravvissuto risale.',
+        en: 'Sansa watches from Winterfell’s walls with [[arya-stark|Arya]] until Arya sends her down to the crypts with a dragonglass dagger. There [[tyrion-lannister|Tyrion]] frets at being useless; Sansa tells him they could change nothing up there, and that courage now means seeing things as they are. When Tyrion wonders whether they should have stayed married, Sansa grants that he was the best of her husbands, but says that Tyrion’s loyalty to [[daenerys-targaryen|Daenerys]] would stand between them, and [[missandei|Missandei]] answers back for her queen. When the [[night-king|Night King]] raises the dead, the Starks buried in the crypts climb out of their tombs. Sansa hides behind a tomb with Tyrion and draws the dagger; Tyrion kisses her hand. Then the dead fall, and the survivors climb out.',
+      },
+    ),
   ],
   'arya-stark': [
     inBoth(
@@ -14187,6 +14295,18 @@ export const season1Chronicles = {
       {
         it: '[[sansa-stark|Sansa]] fa portare Arya nella sala grande di Grande Inverno, come se l’imputata fosse Arya. Poi Sansa si rivolge a [[petyr-baelish|Ditocorto]] e lo accusa di crimini contro la loro famiglia, e [[bran-stark|Bran]] conferma le accuse con ciò che ha visto. Arya ricorda a Petyr che fu Petyr, un tempo, a dire alla loro madre che il pugnale era di Tyrion. Quando Petyr implora per la propria vita, Sansa lo condanna a morte, e Arya gli taglia la gola con il pugnale d’acciaio di Valyria. Più tardi, sugli spalti, Arya dice a Sansa che Arya non sarebbe sopravvissuta a ciò che ha passato Sansa, e Sansa la chiama la persona più forte che conosca. Le due ricordano le parole del padre: il lupo solitario muore, ma il branco sopravvive.',
         en: '[[sansa-stark|Sansa]] summons Arya to Winterfell’s great hall as if Arya were on trial. Then Sansa turns to [[petyr-baelish|Littlefinger]] and charges him with crimes against their family, and [[bran-stark|Bran]] bears her out with what he has seen. Arya reminds Petyr that he once told their mother the dagger was Tyrion’s. When Petyr begs for his life, Sansa sentences him to death, and Arya cuts his throat with the Valyrian steel dagger. Afterwards, on the battlements, Arya tells Sansa that she herself could not have survived what Sansa went through, and Sansa calls her the strongest person she knows. They recall their father’s words: a wolf alone dies, while the pack lives on.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      {
+        it: 'Il pugnale nel parco degli dei',
+        en: 'The dagger in the godswood',
+      },
+      {
+        it: 'Arya guarda la battaglia dalle mura con [[sansa-stark|Sansa]] e la manda nelle cripte con un pugnale di vetro di drago. Poi combatte i morti sugli spalti con l’arma di vetro di drago che le ha fatto [[gendry|Gendry]], finché un non morto la ferisce alla testa. Sanguinante, si nasconde dai non morti nella biblioteca, poi fugge. [[beric-dondarrion|Beric]] e il [[sandor-clegane|Mastino]] la salvano; Beric muore per le ferite nella sala grande. Lì [[melisandre|Melisandre]] ricorda ad Arya gli occhi che chiuderà, anche quelli azzurri, e Arya risponde: “Non oggi”. Nel parco degli dei Arya si lancia sul [[night-king|Re della Notte]] mentre lui sguaina la spada contro [[bran-stark|Bran]]; lui la afferra, ma Arya passa il pugnale d’acciaio di Valyria nella mano libera e glielo pianta nel petto, e il Re della Notte va in frantumi.',
+        en: 'Arya watches the battle from Winterfell’s walls with [[sansa-stark|Sansa]], and sends Sansa down to the crypts with a dragonglass dagger. She fights the dead on the ramparts, wielding the dragonglass weapon that [[gendry|Gendry]] forged for her, until a wight wounds her head. Bleeding, she hides from the wights in the library, then runs. [[beric-dondarrion|Beric]] and [[sandor-clegane|the Hound]] save her; Beric dies of his wounds in the great hall. There [[melisandre|Melisandre]] reminds Arya of the eyes she will close, blue ones too, and Arya answers: “Not today.” In the godswood Arya leaps at the [[night-king|Night King]] as he draws his sword on [[bran-stark|Bran]]; he catches her, but she drops the Valyrian steel dagger into her free hand and drives it into his chest. He shatters.',
       },
     ),
   ],
@@ -14931,6 +15051,15 @@ export const season1Chronicles = {
         en: 'Bran sits beside [[sansa-stark|Sansa]] in the great hall when she turns what looks like a trial of [[arya-stark|Arya]] into a trial of [[petyr-baelish|Littlefinger]]. When Petyr denies betraying Eddard, Bran repeats the words Petyr spoke as he held a knife to Eddard’s throat. Bran watches as Sansa sentences Petyr to death and Arya cuts Petyr’s throat.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'L’esca nel parco degli dei', en: 'Bait in the godswood' },
+      {
+        it: 'Bran aspetta sotto l’albero del cuore, nel parco degli dei, come esca per il [[night-king|Re della Notte]], sorvegliato da [[theon-greyjoy|Theon]] e dagli uomini di ferro. Quando Theon prova a chiedergli perdono per il passato, Bran risponde che tutto ciò che Theon ha fatto ha riportato Theon a casa. Poi Bran entra nella mente di uno stormo di corvi e con i loro occhi trova il Re della Notte in groppa a [[viserion|Viserion]]. Quando arriva il Re della Notte con gli Estranei, Bran dice a Theon che è un brav’uomo e lo ringrazia, e Theon muore caricando il Re della Notte. Il Re della Notte si ferma davanti a Bran e mette mano alla spada, ma [[arya-stark|Arya]] gli salta addosso e lo uccide con il pugnale d’acciaio di Valyria che Bran le ha regalato.',
+        en: 'Bran is wheeled into the godswood to wait beneath the heart tree as bait for the [[night-king|Night King]], guarded by [[theon-greyjoy|Theon]] and his ironborn. When Theon tries to apologise for the past, Bran answers that everything Theon has done has led Theon home. Then Bran wargs into a flock of ravens and, through their eyes, finds the Night King on [[viserion|Viserion]] above the battle. When the Night King and the White Walkers reach the godswood, Bran thanks Theon and calls him a good man, and Theon dies charging the Night King. The Night King stands before Bran and reaches for his sword, but [[arya-stark|Arya]] leaps at the Night King and kills him with the Valyrian steel dagger Bran gave her.',
+      },
+    ),
   ],
   'rickon-stark': [
     inBoth(
@@ -15444,6 +15573,18 @@ export const season1Chronicles = {
       {
         it: 'A Meereen Theon e [[asha-greyjoy|Yara]] offrono a [[daenerys-targaryen|Daenerys]] la loro flotta di cento navi, se lei li aiuterà contro il loro zio [[euron-greyjoy|Euron]] e sosterrà la pretesa di Yara sulle Isole di Ferro. [[tyrion-lannister|Tyrion]] diffida di Theon per ciò che ha fatto a Grande Inverno e agli Stark; Theon ribatte che ha già pagato per questo. Daenerys accetta di sostenere le Isole di Ferro se gli uomini di ferro smetteranno di razziare, saccheggiare e stuprare, e lei e Yara suggellano il patto.',
         en: 'In Meereen, Theon and [[asha-greyjoy|Yara]] offer [[daenerys-targaryen|Daenerys]] their fleet of a hundred ships, if she will help them against their uncle [[euron-greyjoy|Euron]] and back Yara’s claim to the Iron Islands. [[tyrion-lannister|Tyrion]] is wary of Theon for what he did at Winterfell and to the Starks; Theon insists that he has paid for it. Daenerys agrees to support the Iron Islands if the ironborn stop raiding, reaving and raping, and she and Yara seal the pact.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      {
+        it: 'L’ultima guardia nel parco degli dei',
+        en: 'The last guard in the godswood',
+      },
+      {
+        it: 'Nel parco degli dei Theon e i suoi uomini di ferro sorvegliano [[bran-stark|Bran]], che fa da esca per il [[night-king|Re della Notte]]. Quando il fossato prende fuoco, Theon comincia a chiedere perdono a Bran; Bran lo interrompe e gli dice che tutto ciò che Theon ha fatto ha riportato Theon a casa. I non morti irrompono nel parco degli dei, e Theon li abbatte con frecce di vetro di drago mentre i suoi uomini cadono uno dopo l’altro, finché resta solo e senza frecce. Arriva il Re della Notte con gli Estranei. Bran dice a Theon che è un brav’uomo e lo ringrazia. Theon carica il Re della Notte con una lancia; il Re della Notte la spezza e trafigge Theon con una delle due metà. Theon cade e muore.',
+        en: 'Theon and his ironborn guard [[bran-stark|Bran]] beneath the heart tree in the godswood, where Bran waits as bait for the [[night-king|Night King]]. When the trench is lit, Theon begins to apologise to Bran; Bran stops him, saying that everything Theon did brought Theon home. The wights break into the godswood, and Theon shoots them down with dragonglass arrows while his men fall one by one, until he alone is left and his arrows are spent. Then the Night King comes, the White Walkers behind him. Bran thanks Theon and calls him a good man. Theon charges the Night King with a spear; the Night King snaps it and drives one half through Theon, who falls and dies.',
       },
     ),
   ],
@@ -16229,6 +16370,15 @@ export const season1Chronicles = {
       {
         it: 'Spettro resta accanto ai confratelli leali quando gli ammutinati cercano di fare irruzione, finché non arrivano [[eddison-tollett|Edd]] e i bruti. Mentre [[melisandre|Melisandre]] tenta, a quanto pare senza successo, di riportare in vita [[jon-snow|Jon]], Spettro dorme sotto il tavolo su cui giace il corpo. Quando tutti hanno lasciato la stanza, qualcosa lo desta, e Spettro è il primo a vedere Jon risvegliarsi.',
         en: 'Ghost stands with the loyal brothers when the mutineers try to break in, until [[eddison-tollett|Edd]] and the wildlings arrive. While [[melisandre|Melisandre]] tries, and seems to fail, to revive [[jon-snow|Jon]], Ghost sleeps beneath the table where the body lies. When everyone has left the room, something rouses him, and Ghost is the first to see Jon wake.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'La carica nel buio', en: 'The charge into the dark' },
+      {
+        it: 'Spettro attende fuori da Grande Inverno con la cavalleria dothraki guidata da [[jorah-mormont|Jorah]], mentre [[jon-snow|Jon]] resta lontano dal castello con i draghi. [[melisandre|Melisandre]] arriva a cavallo dal buio e dà fuoco agli arakh dei cavalieri. Spettro corre accanto a Jorah quando i dothraki caricano l’esercito dei morti. A una a una le loro fiamme si spengono nell’oscurità, e solo pochi cavalieri, Jorah e Spettro riescono a tornare verso il castello. Spettro sopravvive alla notte, che finisce quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]].',
+        en: 'Ghost waits outside Winterfell with the Dothraki cavalry under [[jorah-mormont|Jorah]], while [[jon-snow|Jon]] keeps away from the castle with the dragons. [[melisandre|Melisandre]] rides out of the night and sets the riders’ arakhs alight. Ghost runs beside Jorah as the Dothraki ride at the dead. One by one their flames go out in the darkness, and only a handful of riders, Jorah and Ghost make it back towards the castle. Ghost lives through the night, which ends when [[arya-stark|Arya]] kills the [[night-king|Night King]].',
       },
     ),
   ],

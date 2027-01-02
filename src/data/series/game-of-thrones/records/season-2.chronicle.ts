@@ -326,6 +326,18 @@ export const season2Chronicles = {
         en: 'At the Dragonpit of King’s Landing everyone waits for [[daenerys-targaryen|Daenerys]], and [[cersei-lannister|Cersei]] asks where the other queen has got to. Daenerys comes last, riding Drogon as a show of strength, while [[rhaegal|Rhaegal]] circles above them. Drogon lands among the ruins of the pit, and Daenerys climbs down to take her place at the meeting with Cersei and [[jon-snow|Jon]].',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      {
+        it: 'Fuoco contro il Re della Notte',
+        en: 'Fire against the Night King',
+      },
+      {
+        it: 'Drogon porta [[daenerys-targaryen|Daenerys]] sopra la battaglia di Grande Inverno, e dopo la carica fallita dei dothraki i due bruciano i non morti a migliaia. Nella tormenta il [[night-king|Re della Notte]] li insegue in groppa a [[viserion|Viserion]], e Drogon sfugge. Sopra il castello Drogon si abbatte dall’alto su Viserion, fa cadere a terra il Re della Notte e azzanna Viserion al collo. Al comando di Daenerys, Drogon investe di fuoco il Re della Notte, che ne esce illeso, e Drogon schiva una lancia di ghiaccio. Brucia i non morti intorno a [[jon-snow|Jon]], ma resta a terra troppo a lungo: i morti gli si arrampicano addosso, e quando Drogon si alza in volo per il dolore, Daenerys cade. Dopo la battaglia Drogon torna e si avvolge intorno a Daenerys, che piange su [[jorah-mormont|Jorah]].',
+        en: 'Drogon carries [[daenerys-targaryen|Daenerys]] over the battle of Winterfell, and after the Dothraki charge is lost the two of them burn wights by the thousand. In the storm the [[night-king|Night King]] chases them on [[viserion|Viserion]], and Drogon escapes. Over the castle Drogon crashes down on Viserion from above, throwing the Night King to the ground, and bites into Viserion’s neck. At Daenerys’s command Drogon breathes fire on the Night King, who comes out of it unharmed, and Drogon dodges a spear of ice. He burns the wights around [[jon-snow|Jon]], but lingers on the ground too long: the dead swarm over him, and as Drogon takes off in pain, Daenerys falls. After the battle Drogon comes back and curls around Daenerys as she weeps over [[jorah-mormont|Jorah]].',
+      },
+    ),
   ],
   'rhaegal': [
     inBooks(
@@ -437,6 +449,15 @@ export const season2Chronicles = {
       {
         it: 'Rhaegal vola ad Approdo del Re con [[daenerys-targaryen|Daenerys]], che arriva all’incontro della Fossa del Drago in groppa a [[drogon|Drogon]]. Rhaegal volteggia sopra la fossa mentre Drogon atterra. Vedendo soltanto due draghi, [[cersei-lannister|Cersei]] capisce che al terzo è successo qualcosa, e quando [[jaime-lannister|Jaime]] ipotizza che il terzo drago sia a guardia della flotta, Cersei respinge l’idea.',
         en: 'Rhaegal flies to King’s Landing with [[daenerys-targaryen|Daenerys]], who comes to the meeting at the Dragonpit riding [[drogon|Drogon]]. Rhaegal circles above the pit while Drogon lands. Seeing only two dragons, [[cersei-lannister|Cersei]] works out that something has happened to the third, and when [[jaime-lannister|Jaime]] suggests that the third dragon may be guarding the fleet, Cersei dismisses the idea.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Fratello contro fratello', en: 'Brother against brother' },
+      {
+        it: '[[jon-snow|Jon]] cavalca Rhaegal nella battaglia di Grande Inverno. In attesa lontano dal castello con [[drogon|Drogon]], Rhaegal segue Drogon quando [[daenerys-targaryen|Daenerys]] si alza in volo per bruciare i morti, e i due draghi incendiano i non morti finché una tormenta non li acceca e per poco non li fa scontrare. Sopra Grande Inverno Jon lancia Rhaegal contro il [[night-king|Re della Notte]], e Rhaegal si avvinghia in volo al morto [[viserion|Viserion]]. Viserion lacera il ventre di Rhaegal, e Rhaegal strappa a Viserion parte della mascella. Quando Drogon colpisce Viserion dall’alto, Rhaegal, gravemente ferito, precipita nella neve fuori dalle mura, e Jon viene sbalzato di sella.',
+        en: '[[jon-snow|Jon]] rides Rhaegal in the battle of Winterfell. Waiting away from the castle with [[drogon|Drogon]], Rhaegal follows when [[daenerys-targaryen|Daenerys]] takes off to burn the dead, and the two dragons scorch the wights until a blizzard blinds them and nearly sends them into each other. Over Winterfell Jon turns Rhaegal on the [[night-king|Night King]], and Rhaegal grapples with the dead [[viserion|Viserion]] in the air. Viserion tears open Rhaegal’s belly, and Rhaegal bites away part of Viserion’s jaw. When Drogon strikes Viserion from above, the badly wounded Rhaegal comes down hard in the snow outside the walls, and Jon is thrown from his back.',
       },
     ),
   ],
@@ -558,6 +579,15 @@ export const season2Chronicles = {
       {
         it: 'L’esercito dei morti si raduna davanti alla Barriera a Forte Orientale, e si ferma. Poi scende in picchiata Viserion, ormai morto, con il [[night-king|Re della Notte]] in groppa. Il fuoco azzurro di Viserion distrugge le piattaforme in cima alla Barriera, poi si rivolge contro la Barriera stessa, mentre [[tormund|Tormund]] urla a tutti di scappare. L’estremità orientale della Barriera crolla in mare. I morti passano per il varco, e Viserion e il Re della Notte volano sopra di loro.',
         en: 'The army of the dead gathers before the Wall at Eastwatch, and stops short of it. Then Viserion swoops down, dead, with the [[night-king|Night King]] on Viserion’s back. Viserion’s blue flame wrecks the platforms on top of the Wall, then turns on the Wall itself, while [[tormund|Tormund]] shouts at everyone to run. The eastern end of the Wall crashes into the sea. The dead pour through the gap, with Viserion and the Night King flying over them.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'In volo contro Grande Inverno', en: 'Ridden against Winterfell' },
+      {
+        it: 'Ucciso oltre la Barriera e risvegliato dal Re della Notte, Viserion porta il [[night-king|Re della Notte]] sopra la battaglia di Grande Inverno. Insegue [[daenerys-targaryen|Daenerys]] e [[drogon|Drogon]] nella tormenta, poi squarcia uno dei muri del castello con il suo fuoco azzurro. Sopra Grande Inverno [[rhaegal|Rhaegal]], cavalcato da [[jon-snow|Jon]], lo affronta in volo: Viserion lacera il ventre di Rhaegal, e Rhaegal strappa a Viserion parte della mascella. Drogon piomba dall’alto su Viserion e disarciona il Re della Notte. Senza cavaliere, Viserion si schianta nel castello e continua a bruciare il cortile, con le fiamme che gli escono dalle ferite. Blocca Jon dietro un riparo e spalanca le fauci su di lui, ma nell’istante in cui il Re della Notte muore, Viserion crolla e non si muove più.',
+        en: 'Killed beyond the Wall and raised by the Night King, Viserion carries the [[night-king|Night King]] over the battle of Winterfell. He hunts [[daenerys-targaryen|Daenerys]] and [[drogon|Drogon]] through the storm, then tears open one of the castle’s walls with blue fire. Over Winterfell [[rhaegal|Rhaegal]], ridden by [[jon-snow|Jon]], grapples with him in the air: Viserion rakes Rhaegal’s belly, and Rhaegal rips away part of Viserion’s jaw. Drogon slams into Viserion from above and knocks the Night King off. Riderless, Viserion crashes into the castle and goes on burning the courtyard, fire spilling from his wounds. He pins Jon down behind cover and opens his jaws over him, but the moment the Night King dies, Viserion collapses and moves no more.',
       },
     ),
   ],
@@ -1241,6 +1271,15 @@ export const season2Chronicles = {
         en: 'On the cliffs of Dragonstone, [[varys|Varys]] asks Melisandre why she will not meet the King in the North. She answers that she parted badly from [[jon-snow|Jon]] and [[davos-seaworth|Davos]], because of terrible mistakes she made. Her work of uniting ice and fire is done, she says, so she will stop whispering in the ears of kings and leave for Volantis. Varys advises her to stay away from Westeros for good. She answers that she must come back once more, because she is destined to die there, as Varys is.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Prima dell’alba', en: 'Before dawn' },
+      {
+        it: 'Melisandre arriva a cavallo dal buio fino ai dothraki e chiede a [[jorah-mormont|Jorah]] di far alzare gli arakh ai cavalieri; alla sua preghiera al Signore della Luce, tutte le lame prendono fuoco. Dentro le mura [[davos-seaworth|Davos]] fa per ucciderla, ma Melisandre gli dice di non darsi pena: sarà morta prima dell’alba. Quando le frecce non riescono ad accendere il fossato, Melisandre vi posa le mani e prega finché il fossato non prende fuoco. Nella sala grande, dopo la morte di [[beric-dondarrion|Beric]], dice ad [[arya-stark|Arya]] che il dio aveva riportato in vita Beric per questo, le ricorda gli occhi azzurri e le chiede che cosa si dice al dio della morte. All’alba esce dalle porte, lascia cadere la collana, invecchia di colpo e si sgretola in polvere sotto gli occhi di Davos.',
+        en: 'Melisandre rides out of the dark to the Dothraki lines and asks [[jorah-mormont|Jorah]] to have the riders raise their arakhs; at her prayer to the Lord of Light, every blade catches fire. Inside the walls [[davos-seaworth|Davos]] comes to kill her, but she tells him not to bother: she will be dead before dawn. When the arrows fail to light the trench, Melisandre lays her hands on it and prays until it bursts into flame. In the great hall, after [[beric-dondarrion|Beric]] dies, she tells [[arya-stark|Arya]] that the god brought Beric back for this, reminds her of the blue eyes, and asks what one says to the god of death. At dawn she walks out of the gates, drops her necklace, turns old, and crumbles to dust as Davos watches.',
+      },
+    ),
   ],
   'davos-seaworth': [
     inBooks(
@@ -1595,6 +1634,15 @@ export const season2Chronicles = {
       {
         it: 'Davos arriva in nave ad Approdo del Re con [[jon-snow|Jon]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] e [[missandei|Missandei]], oltre la flotta di [[euron-greyjoy|Euron]]. Alla Fossa del Drago rappresenta il Nord con Jon e [[brienne-of-tarth|Brienne]]. Quando [[sandor-clegane|il Mastino]] taglia in due il non morto, Davos passa a Jon la torcia con cui Jon ne brucia la mano mozzata. [[cersei-lannister|Cersei]] se ne va quando Jon dichiara di aver giurato fedeltà a [[daenerys-targaryen|Daenerys]], poi torna dopo aver parlato con Tyrion, e promette il suo esercito contro i morti.',
         en: 'Davos sails into King’s Landing with [[jon-snow|Jon]], [[tyrion-lannister|Tyrion]], [[varys|Varys]] and [[missandei|Missandei]], past [[euron-greyjoy|Euron]]’s fleet. At the Dragonpit he stands for the North with Jon and [[brienne-of-tarth|Brienne]]. When [[sandor-clegane|the Hound]] cuts the wight in half, Davos hands Jon the torch with which he burns its severed hand. [[cersei-lannister|Cersei]] walks out when Jon says he has pledged himself to [[daenerys-targaryen|Daenerys]], then comes back after Tyrion talks with her, and promises her army against the dead.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Il segnale che nessuno vede', en: 'The signal no one sees' },
+      {
+        it: 'Davos comanda un tratto delle mura di Grande Inverno. Quando arriva [[melisandre|Melisandre]], fa per ucciderla per vendicare [[shireen-baratheon|Shireen]], ma la lascia passare quando lei dice che sarà morta prima dell’alba. Mentre l’esercito ripiega, Davos dà il segnale perché i draghi accendano il fossato, ma la tormenta lo nasconde a [[daenerys-targaryen|Daenerys]]; le frecce infuocate degli arcieri si spengono nel vento, e solo la preghiera di Melisandre incendia il fossato. Sugli spalti Davos guarda stupito [[arya-stark|Arya]] abbattere un non morto dopo l’altro. Sopravvive alla notte. All’alba segue Melisandre fuori dalle porte, pronto a ucciderla, e la vede togliersi la collana, invecchiare e cadere in polvere nella neve.',
+        en: 'Davos commands a stretch of Winterfell’s walls. When [[melisandre|Melisandre]] rides in, he moves to kill her for [[shireen-baratheon|Shireen]], but lets her pass when she says she will be dead before dawn. As the army falls back, Davos gives the signal for the dragons to light the trench, but the storm hides it from [[daenerys-targaryen|Daenerys]]; the archers’ burning arrows die in the wind, and only Melisandre’s prayer sets the trench ablaze. On the ramparts he watches, astonished, as [[arya-stark|Arya]] cuts down wight after wight. Davos lives through the night. At dawn he follows Melisandre out of the gates, ready to kill her, and watches her take off her necklace, grow old and fall to dust in the snow.',
       },
     ),
   ],
@@ -2303,6 +2351,15 @@ export const season2Chronicles = {
       {
         it: 'Brienne arriva ad Approdo del Re con [[podrick-payne|Podrick]] per l’incontro alla Fossa del Drago. Lungo la strada lei e [[sandor-clegane|Sandor]] riconoscono di essersi battuti solo per proteggere [[arya-stark|Arya]], e Brienne dice a Sandor che ora Arya non ha bisogno di protezione: ne ha bisogno chi le sbarra la strada. All’incontro Brienne sta con il seguito di [[jon-snow|Jon]]. Quando [[cersei-lannister|Cersei]] se ne va infuriata, Brienne implora [[jaime-lannister|Jaime]] di far capire alla sorella che la posta in gioco è più grande delle casate e dei troni. Jaime si allontana, senza sapere che cosa potrebbe dire a Cersei.',
         en: 'Brienne comes to King’s Landing with [[podrick-payne|Podrick]] for the meeting at the Dragonpit. On the way she and [[sandor-clegane|Sandor]] agree that each of them fought only to protect [[arya-stark|Arya]], and Brienne tells Sandor that Arya needs no protecting now: whoever gets in her way does. At the meeting Brienne is on [[jon-snow|Jon]]’s side. When [[cersei-lannister|Cersei]] storms out, Brienne begs [[jaime-lannister|Jaime]] to make his sister see that this is bigger than houses and thrones. Jaime walks away, unsure what he could say to Cersei.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Il fianco sinistro', en: 'Holding the left flank' },
+      {
+        it: 'Brienne comanda il fianco sinistro fuori da Grande Inverno, con [[jaime-lannister|Jaime]], [[podrick-payne|Podrick]] e i cavalieri della Valle. Dopo che la carica dei dothraki si spegne nel buio, i morti si abbattono sulle sue file, e nel primo assalto Jaime la salva. Sopraffatti, i vivi ripiegano dietro le mura, e Brienne continua a combattere per tenere i non morti lontani dagli spalti. Quando Jaime sta per essere sommerso da una dozzina di loro, Brienne si apre la strada fino a lui con la sua spada d’acciaio di Valyria e lo salva. Sta ancora combattendo quando [[arya-stark|Arya]] uccide il [[night-king|Re della Notte]] e i morti crollano.',
+        en: 'Brienne commands the left flank outside Winterfell, with [[jaime-lannister|Jaime]], [[podrick-payne|Podrick]] and the knights of the Vale. After the Dothraki charge dies in the dark, the dead fall on her lines, and in the first onslaught Jaime saves her. Overwhelmed, the living fall back behind the walls, and Brienne fights on to keep the wights off the battlements. When Jaime is nearly buried under a dozen of them, Brienne cuts her way to him with her Valyrian steel sword and saves him. She is still fighting when [[arya-stark|Arya]] kills the [[night-king|Night King]] and the dead fall.',
       },
     ),
   ],
@@ -4617,6 +4674,15 @@ export const season2Chronicles = {
         en: 'At the head of the Night’s Watch at Castle Black, Edd goes out with armed brothers to meet two strangers at the gate, and asks whether they are wildlings. [[meera-reed|Meera Reed]] gives her name and [[bran-stark|Bran]]’s, but Edd asks for proof. Bran knows that Edd was at Hardhome, and before that on the Fist of the First Men, and that Edd has seen the army of the dead. So Edd lets them in, with an uneasy look at the lands beyond the Wall.',
       },
     ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'Per salvare Sam', en: 'Saving Sam' },
+      {
+        it: 'Edd è in prima linea fuori da Grande Inverno con il fianco sinistro, e trova [[samwell-tarly|Sam]] tra le file accanto a lui. Dopo che la carica dei dothraki si spegne nel buio, i morti si abbattono sull’esercito, ed Edd combatte mentre i difensori vengono respinti verso il castello. Nella ritirata un non morto sta per uccidere Sam; Edd lo abbatte e salva Sam, ma un altro non morto colpisce Edd alle spalle, ed Edd muore sotto gli occhi di Sam. Più tardi, quando il [[night-king|Re della Notte]] risveglia i caduti, Edd si rialza tra i morti.',
+        en: 'Edd stands in the front line outside Winterfell with the left flank, and finds [[samwell-tarly|Sam]] in the ranks beside him. After the Dothraki charge dies in the dark, the dead fall on the army, and Edd fights as the defenders are driven back towards the castle. In the retreat a wight nearly kills Sam; Edd cuts it down and saves Sam, but another wight stabs Edd from behind, and Edd dies before Sam’s eyes. Later, when the [[night-king|Night King]] raises the fallen, Edd rises among the dead.',
+      },
+    ),
   ],
   'jarman-buckwell': [
     inBooks(
@@ -4953,6 +5019,15 @@ export const season2Chronicles = {
       {
         it: 'Di notte, a Vecchia Città, Gilly legge ad alta voce il diario di un Alto Septon del passato, un diario che [[samwell-tarly|Sam]] deve copiare. Legge con orgoglio i piccoli fatti che vi sono annotati, come il numero dei gradini della Cittadella e quello delle finestre del Grande Tempio di Baelor. Poi legge di un principe il cui matrimonio l’Alto Septon annullò perché il principe potesse risposarsi a Dorne, ma Sam è troppo arrabbiato con i maestri per ascoltare Gilly. Più tardi Gilly aspetta con il figlio su un carro nel cortile della Cittadella. Chiede a Sam se è sicuro di voler rinunciare agli studi, e partono insieme nella notte.',
         en: 'At night in Oldtown, Gilly reads aloud from a past High Septon’s diary, which [[samwell-tarly|Sam]] must copy. She proudly reads out the small facts it keeps, such as the Citadel’s steps and the Great Sept of Baelor’s windows, each one counted. Then she reads of a prince whose marriage the High Septon annulled so that the prince could wed again in Dorne, but Sam is too angry with the maesters to listen to Gilly. Later Gilly waits with her son in a wagon in the Citadel’s courtyard. She asks Sam whether he is sure he wants to give up his studies, and they ride off into the night.',
+      },
+    ),
+    // The Long Night (#2772).
+    onScreen(
+      [70, 344],
+      { it: 'I morti nelle cripte', en: 'The dead in the crypts' },
+      {
+        it: 'Gilly e il suo bambino si rifugiano nelle cripte di Grande Inverno con gli altri che non possono combattere, mentre sopra di loro infuria la battaglia. Quando il [[night-king|Re della Notte]] risveglia i caduti, il suo potere arriva anche nelle cripte: gli Stark morti escono dalle tombe e si avventano su chi vi ha trovato riparo. Gilly fugge nel buio con gli altri per sottrarsi ai cadaveri risvegliati. Quando [[arya-stark|Arya]] uccide il Re della Notte, i morti crollano, e Gilly e il bambino risalgono dalle cripte sani e salvi.',
+        en: 'Gilly and her young son shelter in Winterfell’s crypts with the others who cannot fight, while the battle goes on above them. When the [[night-king|Night King]] raises the fallen, his power reaches the crypts too: the dead Starks in their tombs break free and fall on the people sheltering there. Gilly flees with the others through the dark from the risen corpses. When [[arya-stark|Arya]] kills the Night King, the dead collapse, and Gilly and her son come up out of the crypts alive.',
       },
     ),
   ],

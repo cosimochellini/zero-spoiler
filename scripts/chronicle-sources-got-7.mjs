@@ -59,6 +59,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing, On Dragonstone and On the Narrow Sea synopses (GOT707): Daenerys’s entrance on Drogon with Rhaegal overhead, the Hound’s wight, Jon destroying it with fire and dragonglass, her count of at least 100,000, Cersei storming out after Jon declares for Daenerys, Tyrion going to Cersei, Jon questioning her infertility (only Mirri Maz Duur’s word), Cersei’s return and promise of the Lannister army; Jorah’s suggestion that she fly, her choice to sail with Jon, and Jon entering her cabin. Jon’s parentage, told at Winterfell in the same episode, stays out. Chapter 344 only orders it; her role step at 67 says she is bound for Winterfell with Jon.',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Daenerys Targaryen, Drogon and Night King pages: Daenerys and Jon waiting apart from the castle, her flight after the Dothraki are slaughtered, the blizzard, the Night King’s pursuit on Viserion, Drogon unseating him, the dragonfire that leaves him unharmed, the ice spear she escapes, Jon saved from the new wights, Drogon swarmed and Daenerys thrown, Jorah defending her and dying in her arms after the wights fall, and Drogon curling around them. Jorah’s deceased step is at 70. Chapter 344 only orders it (#852).',
+    },
   },
   'tyrion-lannister': {
     '61:344': {
@@ -89,6 +94,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing and On the Narrow Sea synopses (GOT707): sailing past Euron’s fleet, Bronn and Podrick greeted, Tyrion and Jon on the million people who would join the army of the dead, Jon’s declaration for Daenerys ending the truce, Tyrion’s advice to lie a little, his visit to Cersei escorted by Gregor, his dare that she have Gregor kill him, his service to Daenerys to curb her excesses, the realisation that Cersei is pregnant, Cersei’s agreement that the Lannister army will march north; Tyrion seeing Jon enter Daenerys’s cabin and walking away. Cersei’s later words to Jaime stay out: Tyrion does not hear them. Chapter 344 only orders it.',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), its opening and siege sections, with the Sansa Stark page: the wine casks taken from the provisions to the crypts, Tyrion’s wish to be on the battlements and his point that he and Varys could spot what others miss, as at the Blackwater, Sansa’s answer, the marriage exchange in indirect speech, Missandei’s defence of Daenerys, the dead rising in the crypts, the hiding place with Sansa behind a tomb, her dagger and his kiss on her hand, and the fall of the dead. Chapter 344 only orders it (#852).',
+    },
   },
   'varys': {
     '62:344': {
@@ -110,6 +120,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707): Varys in the party (Tyrion, Varys, Missandei, Jon, Davos) that nervously sails past Euron’s fleet, Daenerys’s court at the Dragonpit, the wight shown to Cersei, her exit after Jon declares for Daenerys, Tyrion’s visit, and her return with the promise that the Lannister army will march north. Chapter 344 only orders it.',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s siege synopsis (GOT803), with the Varys page: Varys among the non-combatants in the crypts, Tyrion’s remark that the two of them could still be of use as at the Blackwater, the dead rising from the tombs, Varys leading children into a shadowed alcove to hide them, and his survival. The girl who hides with him is Martha, whose record opens at 72, so she stays unnamed and out of the story. Chapter 344 only orders it (#852).',
     },
   },
   'missandei': {
@@ -133,6 +148,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707): Missandei in the party that sails past Euron’s fleet, Grey Worm and the Unsullied in formation outside the walls, Daenerys’s court at the Dragonpit, the Hound’s wight, Cersei’s exit after Jon declares for Daenerys, Tyrion’s visit and her return with the promise of the Lannister army. Chapter 344 only orders it.',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s siege synopsis (GOT803), with the Missandei page: Missandei in the crypts with the non-combatants, her irritated reply to Sansa that they would be dead without Daenerys, the dead rising in the crypts, and her survival. Her deceased step is at 71. Chapter 344 only orders it (#852).',
+    },
   },
   'grey-worm': {
     '61:344': {
@@ -151,6 +171,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing and On Dragonstone synopses (GOT707): a grim-faced Grey Worm leading the Unsullied in tight formation outside the walls, the Dothraki riding past while the Unsullied do not blink, Jaime and Bronn on the walls, Cersei’s promise at the Dragonpit, and the plan on Dragonstone for Jon and the Unsullied to cross by ship and meet the Dothraki at White Harbor. Chapter 344 only orders it.',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s battle synopsis (GOT803), with the Grey Worm, Unsullied and Battle of Winterfell pages: the Unsullied phalanxes in the centre, the longest to hold, the rearguard covering the retreat, Grey Worm’s order to fire the trench with his men still outside, the collapsed bridge and the soldiers left beyond it, Melisandre lighting the trench, the withdrawal through the gates, the wights crossing the smothered fire, and his fight inside the walls until the Night King falls. Chapter 344 only orders it (#852).',
+    },
   },
   'melisandre': {
     '62:344': {
@@ -160,6 +185,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '63:344': {
       source: EPISODE_63,
       note: 'Show: the On Dragonstone synopsis (GOT703): Melisandre and Varys on the cliffs, her reluctance to see the King in the North, parting on bad terms with Jon and Davos because of terrible mistakes, “brought ice and fire together”, no more “whispering in the ears of kings”, Volantis, Varys’s suggestion that she not return, her answer that she will return one last time, destined to die in Westeros, like Varys. Chapter 344 only orders it; her role step at 70 brings her back.',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Melisandre, Lord of Light and Battle of Winterfell pages: her lone ride to the Dothraki, Jorah asked to have the arakhs raised, the High Valyrian prayer and the burning blades, Davos about to kill her and her answer that she expects to die before dawn, the look at Arya, the failed fire arrows and the trench lit by her hands and prayer, the great hall after Beric’s death (his purpose fulfilled, the blue eyes, the question about the god of death), and at dawn the necklace dropped, her true age and her body turning to dust as Davos looks on. Her deceased step and her role step are at 70. Chapter 344 only orders it (#852).',
     },
   },
   'davos-seaworth': {
@@ -186,6 +216,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707): Davos in the party that sails past Euron’s fleet, Jon, Davos and Brienne representing the North at the Dragonpit, the Hound slicing the wight in half and cutting off its hand, Jon burning the hand with a torch provided by Davos, Cersei’s exit after Jon declares for Daenerys, Tyrion’s visit and her return with the promise of the Lannister army. Chapter 344 only orders it.',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Davos Seaworth, Arya Stark and Battle of Winterfell pages: Davos in command of a section of the wall, his move to kill Melisandre for Shireen and her answer about dying before dawn, the signal to light the trench unseen by Daenerys in the storm, the arrows put out by wind and cold, the trench lit by Melisandre, his surprise at Arya on the ramparts, his survival, and at dawn his pursuit of her out of the gates and the sight of her aging and crumbling in the snow. Melisandre’s deceased step is at 70. Chapter 344 only orders it (#852).',
     },
   },
   'jon-snow': {
@@ -216,6 +251,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing, On Dragonstone and On the Narrow Sea synopses (GOT707): the wight charging Cersei, Jon demonstrating fire and dragonglass, Cersei’s truce on condition that Jon stay out of her conflict with Daenerys, his answer that he cannot serve two queens and has declared for Daenerys, Cersei storming out, Tyrion’s advice to lie a little and Jon’s refusal, Cersei’s return and promise, Jon and Theon (both a Greyjoy and a Stark, forgiving what is his to forgive), and Jon entering Daenerys’s cabin. Jon’s parentage, told at Winterfell in the same episode, stays out. Chapter 344 only orders it.',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Jon Snow, Rhaegal and Longclaw pages: Jon and Daenerys holding back to wait for the Night King, Daenerys breaking away after the Dothraki are killed and Jon following, the snowstorm summoned by the White Walkers, the pursuit above the clouds, Jon’s attack on the Night King, Rhaegal’s forced landing and Jon thrown, the Night King raising the dead as Jon charges, Daenerys and Drogon burning the wights around him, Viserion cornering him in the courtyard, his defiant stand and Viserion’s collapse when Arya kills the Night King. Chapter 344 only orders it (#852).',
     },
   },
   // Dragonstone end.
@@ -270,6 +310,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the King’s Landing synopsis (GOT707): Jaime and Bronn on the walls watching the Unsullied and the Dothraki; at the Dragonpit Jaime ordering Euron to sit down, his horror at the wight, Cersei storming out and Brienne begging him to reconsider; Jaime meeting Tyrion on his way to Cersei, unable to convince her, wishing him luck; Cersei’s agreement to march north, then in the map room her revelation that Euron has gone for the Golden Company, Jaime’s resolve to honour the pledge, Gregor blocking his way, no order given, and Jaime riding out of the city as snow begins to fall. No book tells the season, so 344 orders it.',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Jaime Lannister, Brienne of Tarth and Widow’s Wail pages: Jaime in Brienne’s left flank, his rescue of her in the first onslaught, the many wights cut down with his Valyrian steel sword, the retreat inside the walls, Brienne saving him when a dozen wights close on him, and his survival to the Night King’s death. His deceased step is at 72. Chapter 344 only orders it (#852).',
     },
   },
   'bronn': {
@@ -358,6 +403,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the At Winterfell synopsis (GOT707): Petyr telling Sansa to ask herself Arya’s worst possible motive, Arya brought to the great hall before Stark and Arryn men, Sansa’s charges against Petyr (Lysa’s murder, his use of Lysa to murder Jon Arryn, the betrayal of Eddard), Bran recalling Petyr’s words with the knife at Ned’s throat, Royce refusing to take Petyr to safety, Petyr pleading on his knees, Sansa sentencing him, Arya slitting his throat with the Valyrian steel dagger; on the battlements their father’s saying about lone wolves and the pack. Petyr’s death is his status step at 67. Jon’s parentage, told at Winterfell in the same episode, stays out. No book tells the season, so 344 orders it.',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s siege and reinforcements synopsis (GOT803), with the Sansa Stark page: Sansa and Arya on the wall, the dragonglass dagger and the order to go below, the crypts with women, children and non-combatants, Tyrion’s frustration and Sansa’s answer about facing the truth, the marriage exchange told in indirect speech (the best of them, his loyalty to Daenerys), Missandei defending her queen, the dead Starks rising from their tombs, the hiding place behind a tomb, the dagger drawn and the kiss on her hand, and the survivors leaving the crypts when the dead fall. Chapter 344 only orders it (#852).',
+    },
   },
   'arya-stark': {
     '64:344': {
@@ -375,6 +425,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the At Winterfell synopsis (GOT707): Arya brought to the great hall, Sansa turning to Petyr with the charges, Bran using the Sight, Petyr pleading, Sansa’s sentence and Arya slitting his throat with the Valyrian steel dagger; the Petyr Baelish and Arya Stark pages (season 7) for Arya reminding him that he told their mother the dagger was Tyrion’s; on the battlements Arya telling Sansa she could not have survived what Sansa did, Sansa calling her the strongest person she knows, and their father’s saying about lone wolves and the pack. Petyr’s death is his status step at 67. No book tells the season, so 344 orders it.',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Arya Stark, Night King and Valyrian steel dagger pages: Arya on the wall with Sansa, the dragonglass dagger given to Sansa with the order to go to the crypts, the fire arrows that fail to light the trench, her fight on the ramparts with the weapon Gendry made, the head wound, the library and the wights she hides from, the rescue by Beric and the Hound, Beric’s death in the great hall, Melisandre’s reminder of the blue eyes and Arya’s two-word answer (the relationship cards quote it too), and the godswood: the leap, the Night King’s grip, the dagger switched to her free hand and driven into his chest, his shattering. Her role step at 70 says she killed the Night King. Chapter 344 only orders it (#852).',
     },
   },
   'bran-stark': {
@@ -397,6 +452,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the At Winterfell synopsis (GOT707): Sansa and Bran seated at the great table, Arya brought in, the charges turned on Petyr, Bran recalling Petyr’s words as he held the knife to Ned’s throat, Sansa’s sentence and Arya slitting Petyr’s throat. Bran’s talk with Sam and the vision of the wedding, in the same episode, stay out: Jon’s parentage is told in no season-7 story. No book tells the season, so 344 orders it.',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Bran Stark, Theon Greyjoy, Night King and Valyrian steel dagger pages: Bran taken to the godswood as bait, guarded by Theon and the ironborn, Theon’s apology cut short and Bran’s answer that it brought him home, Bran in the ravens spotting the Night King on Viserion, the guards killed, the Night King and the White Walkers, Bran’s thanks to Theon as a good man, Theon’s death, the Night King reaching for his sword, and Arya killing him with the dagger Bran had given her. Theon’s and the Night King’s deceased steps are at 70. Chapter 344 only orders it (#852).',
     },
   },
   'petyr-baelish': {
@@ -446,6 +506,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707): Podrick arrived earlier with Brienne, Brienne and Sandor agreeing that they fought only to protect Arya and her answer that Arya needs no looking out for, only whoever stands in her way; Brienne among those representing the North; Cersei storming out, Brienne begging Jaime to reconsider since this goes beyond houses, honour and thrones, and Jaime walking away, not knowing what he could say to his sister. The Brienne of Tarth page (season 7) has her stand with Jon’s party. No book tells the season, so 344 orders it.',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Brienne of Tarth, Podrick Payne and Oathkeeper pages: Brienne in command of the left flank with Jaime, Podrick and the Vale knights, the Dothraki lost, Jaime saving her in the first clash, the retreat behind the walls and the fight against the climbing wights, Brienne reaching Jaime with her Valyrian steel sword when a dozen wights close on him, and the end of the battle with the Night King’s death. Her knighting is told at 69. Chapter 344 only orders it (#852).',
+    },
   },
   'podrick-payne': {
     '61:344': {
@@ -459,6 +524,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707): Podrick arrived earlier with Brienne, Tyrion and Bronn greeting him, and Pod going off with Bronn; the Podrick Payne page (season 7) for his being glad to see his former lord again, not attending the discussions, and leaving with Bronn with Brienne’s approval. No book tells the season, so 344 orders it.',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the Podrick Payne page (GOT803), with the episode page’s synopsis: Podrick with Brienne, Jaime and the Vale knights on the left flank, the wights coming on after the Dothraki are lost, the head-on fight, the retreat behind the walls, his fighting on the walls and in the courtyard, the dead crumbling when Arya kills the Night King in the godswood, and his place among the few survivors. Chapter 344 only orders it (#852).',
     },
   },
   'meera-reed': {
@@ -476,6 +546,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_61,
       note: 'Show: the At the Wall synopsis (GOT701): Acting Lord Commander Eddison Tollett and several armed black brothers greeting Bran and Meera at the gate beneath Castle Black, Edd asking if they are wildlings and for proof, Bran recognising him from the Fist of the First Men and Hardhome and observing that he has seen the army of the dead, and Edd bringing them inside, glancing nervously at the lands beyond the Wall. Bran’s 61 relationship card names Edd the acting Lord Commander. No book tells the season, so 344 orders it.',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Eddison Tollett and Wight pages: Edd in the left flank with Sam among the infantry, the Dothraki lost, the fighting and the retreat toward the castle, Sam saved from a wight, Edd stabbed in the back and killed in front of Sam, and his body raised with the other fallen. His deceased step is at 70. Chapter 344 only orders it (#852).',
+    },
   },
   'lyanna-mormont': {
     '61:344': {
@@ -485,6 +560,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '62:344': {
       source: EPISODE_62,
       note: 'Show: the At Winterfell synopsis (GOT702): Jon announcing to the lords that he will sail to Dragonstone to meet Daenerys, Lyanna urging the King in the North to stay at home, Jon’s answer that the fight against the White Walkers needs Daenerys’s aid if the North is to be saved, and Sansa left to rule. The Lyanna Mormont page (season 7) has her say that with winter here the North needs its king. No book tells the season, so 344 orders it.',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s siege synopsis (GOT803), with the Lyanna Mormont, Wight and Battle of Winterfell pages: Lyanna in command of the main courtyard, the wight giant breaking the gate and knocking her aside, her charge with a dragonglass blade, the giant crushing her in its hand, her stab to its eye and its fall, her death from her wounds, and her rising as a wight when the Night King raises the fallen. Her deceased step is at 70. Chapter 344 only orders it (#852).',
     },
   },
   'yohn-royce': {
@@ -573,6 +653,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the Winterfell synopsis (GOT707) and the Samwell Tarly page, season 7: Sam and Gilly arriving at Winterfell, Sam calling on Bran on hearing he is back, their meeting at the Nightfort years earlier (the Samwell Tarly page: years before, Sam got Bran and the Reeds through the Wall), Bran glad but surprised to see him, Sam wanting to be of use to Jon in the fight with the Night King. Left out on purpose (#2763): everything Bran and Sam then say about Jon’s parents, the annulment and the vision of the wedding. No book tells the season, so 344 orders it.',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Samwell Tarly, Eddison Tollett and Heartsbane pages: the two dragonglass daggers, Sam in the left flank, Edd’s rescue in the retreat and his death in front of Sam, Jorah saving Sam with Heartsbane, which Sam lent him, Sam’s tears inside the walls as the dead gain ground, and his survival when the Night King dies. Edd’s and Jorah’s deceased steps are at 70. Chapter 344 only orders it (#852).',
+    },
   },
   'gilly': {
     '61:344': {
@@ -582,6 +667,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '65:344': {
       source: EPISODE_65,
       note: 'Show: the Oldtown synopsis (GOT705) and the Gilly page, season 7: Gilly reading the High Septon’s diary aloud, proudly giving the facts it records (the steps of the Citadel, the windows of the Great Sept of Baelor), the annulment for a prince so that he could marry again in Dorne, Sam too frustrated with the maesters to pay attention; Gilly and her son waiting in a wagon in the Citadel’s courtyard, her question whether he is sure he wants to give up his studies, and the ride into the night. Left out on purpose (#2763, Jon’s parentage is not told in season 7): the prince’s name (“Prince Ragger”, the card giSam65 quotes it) and any word on the bride; the High Septon’s name, Maynard, which is also a One Piece record’s name. No book tells the season, so 344 orders it.',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Gilly and Sam (her son) pages: Gilly and little Sam among those in the crypts, the Night King’s raising of the dead reaching the Stark tombs, the flight from the risen dead, and their survival and return above ground when Arya kills the Night King. Her son has no record, so he stays unnamed. Chapter 344 only orders it (#852).',
     },
   },
   'jorah-mormont': {
@@ -610,6 +700,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the On Dragonstone synopsis (GOT707), with the Season 7 section of the Jorah Mormont page: Jorah seated beside Daenerys at the Dragonpit and not speaking; at the Painted Table Jorah’s point that the North is not safer for her, anyone remembering Robert’s Rebellion could end her with a single crossbow bolt, his advice to fly to Winterfell, Jon’s case for sailing so the North sees her as an ally, her choice to sail with Jon, and the look Jorah gives her, which she notices and avoids. No book tells it; chapter 344 only orders it (#852).',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Jorah Mormont, Heartsbane and Battle of Winterfell pages: Jorah commanding the Dothraki, Melisandre asking for the arakhs to be raised and lighting them, the charge and his return among the few survivors, Sam saved with the Tarly sword Sam had lent him, Daenerys knocked from Drogon among the wights, Jorah fighting beside her and stabbed many times, and his death in her arms after the wights fall. His deceased step is at 70. Chapter 344 only orders it (#852).',
+    },
   },
   // Oldtown and the Citadel end.
   // Beyond the Wall (#2769).
@@ -630,6 +725,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707), with the Season 7 section of the Sandor Clegane page: Sandor checking the wight below decks, Brienne telling him Arya no longer needs looking out for (which amuses him), Sandor facing Gregor and promising he still intends to end him, bringing the crate, kicking it over, the wight charging Cersei, Sandor pulling it back on its chain, slicing it in half and cutting off a hand, and Jon using that hand and a torch to show fire stops them. No book tells it; chapter 344 only orders it (#852).',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Sandor Clegane, Beric Dondarrion and Arya Stark pages: Sandor in the infantry, the retreat, his fear of fire when the trench burns and his words to Beric about death, Beric pointing out Arya, the rescue of Arya in the corridors, Arya carried off as Beric falls, Beric’s death in the great hall, Sandor left there with Melisandre, and his sight of her leaving after the battle. Beric’s deceased step is at 70. Chapter 344 only orders it (#852).',
+    },
   },
   'beric-dondarrion': {
     '61:344': {
@@ -647,6 +747,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Beric Dondarrion page: Beric remaining at Eastwatch with Tormund, the two atop the Wall seeing the dead leave the Haunted Forest and halt, the Night King arriving on the undead Viserion, blue fire on the scouting platforms and then the Wall, Beric and Tormund running, and the eastern end collapsing into the sea. Their fate after the fall is not told here. No book tells it; chapter 344 only orders it (#852).',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Beric Dondarrion, Arya Stark and Sandor Clegane pages: Beric beside the Hound on the walls, Sandor frozen by the fire and saying death cannot be beaten, Beric pointing to Arya, the search through the castle, the flaming sword thrown into the wight on top of Arya, the leg wound, the many stab wounds as he holds the wights off, his death in the great hall, and Melisandre telling Arya his purpose is fulfilled. His book story at 70/268 is the books’ alone; for a show reader his deceased step is at 70. Chapter 344 only orders it (#852).',
     },
   },
   'thoros-of-myr': {
@@ -672,6 +777,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_66,
       note: 'Show: the Wight hunt synopsis (GOT706), with the Season 7 section of the Gendry Baratheon page: Gendry, who has never seen snow, asking Tormund about life as a wildling, telling Thoros he is still angry about being sold to Melisandre and accepting a drink, taking down wights with his hammer in the ambush, Jon sending him back to Eastwatch as the fastest, the hammer left with Tormund, and Gendry collapsing at Eastwatch’s gates and telling Davos to prepare a raven for Daenerys. No book tells it; chapter 344 only orders it (#852).',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Gendry Baratheon page: Gendry named among those joining Brienne’s left flank, the infantry watching the Dothraki flames go out, his fight in the front line with a mace against many wights, the retreat behind the walls, and his survival when the Night King dies. His legitimisation is told at 71 and stays out. Chapter 344 only orders it (#852).',
+    },
   },
   'benjen-stark': {
     '66:344': {
@@ -696,6 +806,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Tormund page: Tormund and Beric reviewing the defences atop the Wall, Tormund not yet used to the height, the dead emerging and halting, his relief, the Night King on the undead Viserion, the blue flame on the Wall, Tormund shouting for all to run, and the eastern end collapsing into the sea. His fate after the fall is not told. No book tells it; chapter 344 only orders it (#852).',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the Tormund page (GOT803), with the episode page’s synopsis: Tormund fighting in the defence of Winterfell, the army overrun outside, the trench crossed and the walls breached, the wights falling when Arya kills the Night King, and his survival among the living while Jorah, Lyanna Mormont, Beric and Theon die. Their deceased steps are all at 70. Chapter 344 only orders it (#852).',
+    },
   },
   'night-king': {
     '61:344': {
@@ -713,6 +828,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Night King page: the army out of the Haunted Forest gathering at Eastwatch-by-the-Sea, Tormund and Beric atop the Wall, the Night King on the reanimated Viserion, the blue fire bringing down the eastern end of the Wall into the sea, and the White Walkers leading the dead through while the Night King flies overhead. No book tells it; chapter 344 only orders it (#852).',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), its sections on the battle, the siege, the dragons and the final confrontation, with the Night King and Battle of Winterfell pages: he leads from Viserion’s back, the other White Walkers hold a mounted line at a distance, he has wights fill the burning trench until it goes out, Jon on Rhaegal engages him above the walls, Drogon rams Viserion and unseats him, Drogon’s fire leaves him untouched and he throws an ice spear as Daenerys escapes, he raises the fallen, walks into the godswood with the White Walkers, kills Theon with the broken spear and draws on Bran; Arya’s leap, his grip on her throat and arm, the dagger passed to her other hand, his shattering and the fall of the White Walkers and wights. His deceased step is at 70. Chapter 344 only orders it (#852).',
     },
   },
   'drogon': {
@@ -736,6 +856,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707), with the Season 7 section of the Drogon page: the parties waiting at the Dragonpit, Cersei demanding to know where her rival is, Daenerys making her entrance on Drogon’s back, a show of force, with Rhaegal flying overhead, and her joining the meeting with Cersei and Jon. No book tells it; chapter 344 only orders it (#852).',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Drogon, Viserion and Dragonrider pages: the strafing runs after the Dothraki are lost, the snowstorm and the Night King’s pursuit, Drogon dropping onto Viserion and unseating the Night King, the bite to Viserion’s neck, Daenerys’s order to burn the Night King and his survival, the ice spear dodged, the wights burned around Jon, Drogon swarmed on the ground and Daenerys thrown, and his return after the battle to wrap himself around her as she mourns Jorah. Jorah’s deceased step is at 70. Chapter 344 only orders it (#852).',
+    },
   },
   'viserion': {
     '63:344': {
@@ -750,6 +875,11 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
       source: EPISODE_67,
       note: 'Show: the At the Wall synopsis (GOT707), with the Season 7 section of the Viserion page: the army of the dead halting before the Wall at Eastwatch, the undead Viserion swooping down with the Night King on his back, blue flame destroying the scouting platforms and then the Wall, Tormund shouting to run, the eastern end crashing into the sea, and the dead marching through with Viserion and the Night King overhead. No book tells it; chapter 344 only orders it (#852).',
     },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), its dragon-battle and final sections, with the Viserion, Rhaegal and Night King pages: the Night King riding him, the pursuit of Daenerys in the snowstorm, his blue flame breaking a wall of Winterfell, the fight with Rhaegal (claws to Rhaegal’s belly, Rhaegal tearing off part of his jaw), Drogon dropping on him and the Night King falling, the riderless dragon loose in the courtyard with fire leaking from his wounds, Jon forced into hiding, and his collapse when Arya kills the Night King. His deceased step is at 66; the story tells the wight he became. Chapter 344 only orders it (#852).',
+    },
   },
   'rhaegal': {
     '66:344': {
@@ -759,6 +889,24 @@ export const GAME_OF_THRONES_STAGE_7_SOURCES = {
     '67:344': {
       source: EPISODE_67,
       note: 'Show: the In King’s Landing synopsis (GOT707), with the Season 7 section of the Rhaegal page: Daenerys arriving at the Dragonpit on Drogon with Rhaegal circling overhead, and Cersei spotting that Viserion is missing and guessing he has come to harm, dismissing Jaime’s idea that he is with the fleet. No book tells it; chapter 344 only orders it (#852).',
+    },
+    // The Long Night (#2772).
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), with the Rhaegal, Viserion and Dragonrider pages: Jon and Daenerys holding the two dragons back from the castle, Daenerys flying after the Dothraki are lost and Jon following, the strafing runs, the snowstorm that nearly makes the dragons collide, the clash with the undead Viserion above Winterfell (Rhaegal’s belly torn, part of Viserion’s jaw bitten off), Drogon’s strike from above, and Rhaegal’s forced landing in the snow, Jon thrown off. Rhaegal’s deceased step is at 71, so the story ends with him down and wounded. Chapter 344 only orders it (#852).',
+    },
+  },
+  // The Long Night (#2772).
+  'ghost-direwolf': {
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s cavalry-charge synopsis (GOT803), with the Ghost and Battle of Winterfell pages: the direwolf with the Dothraki under Jorah, Melisandre lighting the arakhs, the charge beside Jorah, the flames going out in the dark, and the few riders, Jorah and Ghost fleeing back; the Ghost page says he survives the battle, which ends with the Night King’s death. His ear wound is told at 71 and stays out. Chapter 344 only orders it (#852).',
+    },
+  },
+  'theon-greyjoy': {
+    '70:344': {
+      source: EPISODE_70,
+      note: 'Show: the episode page’s synopsis (GOT803), its opening, siege and final-confrontation sections, with the Theon Greyjoy, Bran Stark and Night King pages: Theon and the ironborn guarding Bran in the godswood, the lit trench, his attempted apology and Bran’s answer that it all led him home, Bran warging into ravens, the dragonglass arrows and his men killed until he is alone without arrows, the Night King and the White Walkers, Bran calling him a good man and thanking him, the spear charge, the spear broken and Theon impaled with it, and his death. His deceased step is at 70. Chapter 344 only orders it (#852).',
     },
   },
 }
