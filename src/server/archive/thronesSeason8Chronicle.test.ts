@@ -15,7 +15,59 @@ import {
  * Night (#2772), King's Landing (#2773), the road south and the fall (#2774)
  * and the aftermath (#2775).
  */
-const STORIES: ShowRow[] = []
+const STORIES: ShowRow[] = [
+  // Winterfell before the battle (#2771): no new character, so every story is
+  // a returning character's, in the module that first filed each one.
+  { id: 'jon-snow', episode: 68, title: 'Home with a queen' },
+  { id: 'daenerys-targaryen', episode: 68, title: 'A cold welcome' },
+  { id: 'sansa-stark', episode: 68, title: 'Stores for the winter' },
+  { id: 'arya-stark', episode: 68, title: 'Beneath the heart tree' },
+  { id: 'bran-stark', episode: 68, title: 'Waiting in the courtyard' },
+  { id: 'tyrion-lannister', episode: 68, title: 'An old marriage' },
+  { id: 'varys', episode: 68, title: 'Watching from a distance' },
+  { id: 'davos-seaworth', episode: 68, title: 'A match for the queen' },
+  { id: 'samwell-tarly', episode: 68, title: 'The truth in the crypts' },
+  { id: 'jorah-mormont', episode: 68, title: 'In the library' },
+  { id: 'gendry', episode: 68, title: 'A weapon to order' },
+  { id: 'sandor-clegane', episode: 68, title: 'The dragonglass axe' },
+  { id: 'lyanna-mormont', episode: 68, title: 'A king who knelt' },
+  { id: 'theon-greyjoy', episode: 68, title: 'Aboard the Silence' },
+  { id: 'tormund', episode: 68, title: 'The spiral at Last Hearth' },
+  { id: 'beric-dondarrion', episode: 68, title: 'The burning spiral' },
+  { id: 'eddison-tollett', episode: 68, title: 'South from Castle Black' },
+  { id: 'ned-umber', episode: 68, title: 'Back to Last Hearth' },
+  { id: 'jaime-lannister', episode: 68, title: 'The hooded rider' },
+  { id: 'missandei', episode: 68, title: 'Through the winter town' },
+  { id: 'grey-worm', episode: 68, title: 'Wary eyes' },
+  { id: 'drogon', episode: 68, title: 'Above the winter town' },
+  { id: 'rhaegal', episode: 68, title: 'A new rider' },
+  { id: 'yohn-royce', episode: 68, title: 'The Karstarks ride in' },
+  { id: 'jaime-lannister', episode: 69, title: 'Before the queen' },
+  { id: 'daenerys-targaryen', episode: 69, title: 'The statue in the crypts' },
+  { id: 'jon-snow', episode: 69, title: 'Lyanna’s son' },
+  { id: 'sansa-stark', episode: 69, title: 'What becomes of the North' },
+  { id: 'arya-stark', episode: 69, title: 'Three daggers' },
+  { id: 'bran-stark', episode: 69, title: 'Bait in the godswood' },
+  { id: 'tyrion-lannister', episode: 69, title: 'A song by the fire' },
+  { id: 'varys', episode: 69, title: 'A silent witness' },
+  { id: 'davos-seaworth', episode: 69, title: 'The signal for the trench' },
+  { id: 'samwell-tarly', episode: 69, title: 'The family sword' },
+  { id: 'jorah-mormont', episode: 69, title: 'A cousin’s choice' },
+  { id: 'gendry', episode: 69, title: 'A staff of dragonglass' },
+  { id: 'sandor-clegane', episode: 69, title: 'On the battlements' },
+  { id: 'beric-dondarrion', episode: 69, title: 'A sermon on the walls' },
+  { id: 'tormund', episode: 69, title: 'Giantsbane' },
+  { id: 'eddison-tollett', episode: 69, title: 'Three brothers on the walls' },
+  { id: 'brienne-of-tarth', episode: 69, title: 'Ser Brienne' },
+  { id: 'podrick-payne', episode: 69, title: 'A song before the battle' },
+  { id: 'theon-greyjoy', episode: 69, title: 'Back to fight' },
+  { id: 'lyanna-mormont', episode: 69, title: 'Her own choice' },
+  { id: 'grey-worm', episode: 69, title: 'The beaches of Naath' },
+  { id: 'missandei', episode: 69, title: 'Far from home' },
+  { id: 'gilly', episode: 69, title: 'Protectors for the crypts' },
+  { id: 'yohn-royce', episode: 69, title: 'The gates' },
+  { id: 'wolkan', episode: 69, title: 'Word of Theon' },
+]
 
 /** Each new character's first story, at its own gate. */
 const FIRST: FirstStory[] = []

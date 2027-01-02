@@ -379,6 +379,15 @@ export const season6Chronicles = {
         en: 'One morning Maester Wolkan tells [[sansa-stark|Sansa]] that a letter has come from Queen [[cersei-lannister|Cersei]]. Sansa decides not to go herself, and sends [[brienne-of-tarth|Brienne]] to King’s Landing to speak for her. Brienne warns against leaving Sansa alone with [[petyr-baelish|Littlefinger]], but Sansa insists that she can look after herself.',
       },
     ),
+    // Winterfell before the battle (#2771).
+    onScreen(
+      [69, 344],
+      { it: 'Notizie di Theon', en: 'Word of Theon' },
+      {
+        it: 'Il maestro Wolkan è a Grande Inverno mentre il castello si prepara all’arrivo dei morti. In biblioteca interrompe [[daenerys-targaryen|Daenerys]] e [[sansa-stark|Sansa]] subito dopo che Sansa ha chiesto che ne sarà del Nord a guerra finita, per annunciare che è arrivato [[theon-greyjoy|Theon]]. Nella sala grande Theon chiede di poter combattere per Grande Inverno, e Sansa lo abbraccia.',
+        en: 'Maester Wolkan is at Winterfell as the castle prepares for the dead. In the library he interrupts [[daenerys-targaryen|Daenerys]] and [[sansa-stark|Sansa]] just after Sansa has asked what will become of the North once the war is over, to tell them that [[theon-greyjoy|Theon]] has arrived. In the great hall Theon asks leave to fight for Winterfell, and Sansa embraces him.',
+      },
+    ),
   ],
   'harald-karstark': [
     onScreen(
@@ -493,6 +502,23 @@ export const season6Chronicles = {
       {
         it: 'Quando [[jon-snow|Jon]] annuncia ai lord, nella sala grande di Grande Inverno, che andrà per mare a Roccia del Drago per incontrare [[daenerys-targaryen|Daenerys]], Lyanna esorta il re a restare: l’inverno è arrivato, e il Nord ha bisogno del suo re a casa. Jon risponde che deve andare, se il Nord vuole sopravvivere, e affida a [[sansa-stark|Sansa]] il governo in sua vece.',
         en: 'When [[jon-snow|Jon]] tells the lords in Winterfell’s great hall that he will sail to Dragonstone to meet [[daenerys-targaryen|Daenerys]], Lyanna urges the king to stay: winter is here, and the North needs its king at home. Jon answers that he must go if the North is to survive, and leaves [[sansa-stark|Sansa]] to rule in his place.',
+      },
+    ),
+    // Winterfell before the battle (#2771).
+    onScreen(
+      [68, 344],
+      { it: 'Un re in ginocchio', en: 'A king who knelt' },
+      {
+        it: 'Lyanna Mormont è nel cortile di Grande Inverno quando [[jon-snow|Jon]] torna a casa con [[daenerys-targaryen|Daenerys]], e guarda la regina con aperta diffidenza. Nella sala grande Lyanna si fa voce dei molti lord irritati perché Jon si è inginocchiato a Daenerys dopo che loro lo avevano proclamato Re del Nord, e gli chiede che cosa sia diventato. Jon risponde di aver giurato di proteggere il Nord e di non poterlo fare senza alleati, che sia re o no. Lyanna torna a sedersi.',
+        en: 'Lyanna Mormont is in Winterfell’s courtyard when [[jon-snow|Jon]] comes home with [[daenerys-targaryen|Daenerys]], and she looks at the queen with open distrust. In the great hall Lyanna speaks for the many lords who are angry that Jon has knelt to Daenerys after they named him King in the North, and questions what Jon now is. Jon answers that he swore to protect the North and cannot do it without allies, whether or not he is king. Lyanna sits down.',
+      },
+    ),
+    onScreen(
+      [69, 344],
+      { it: 'Una scelta sua', en: 'Her own choice' },
+      {
+        it: 'Mentre Grande Inverno si prepara all’arrivo dei morti, [[jorah-mormont|Jorah]] trova la giovane cugina Lyanna nel cortile e la prega di restare nelle cripte con le donne e i bambini, perché è il futuro di casa Mormont. Lyanna rifiuta: vuole combattere insieme agli altri. Jorah cede e la lascia decidere da sola, e Lyanna gli augura buona fortuna e se ne va alla testa dei suoi uomini.',
+        en: 'As Winterfell prepares for the dead, [[jorah-mormont|Jorah]] finds his young cousin Lyanna in the courtyard and begs her to stay in the crypts with the women and children, since she is the future of House Mormont. Lyanna refuses: she means to fight alongside the rest. Jorah gives way and lets her decide for herself, and Lyanna wishes him luck and leads her men away.',
       },
     ),
   ],

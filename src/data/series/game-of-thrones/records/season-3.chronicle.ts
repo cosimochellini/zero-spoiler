@@ -309,6 +309,23 @@ export const season3Chronicles = {
         en: 'Missandei sails into King’s Landing with [[tyrion-lannister|Tyrion]], [[varys|Varys]], [[jon-snow|Jon]] and [[davos-seaworth|Davos]], past [[euron-greyjoy|Euron]]’s fleet, while [[grey-worm|Grey Worm]] and the Unsullied line up outside the walls. At the Dragonpit she stands with [[daenerys-targaryen|Daenerys]]’s court as [[sandor-clegane|the Hound]] shows [[cersei-lannister|Cersei]] a wight. Cersei walks out when Jon says he has pledged himself to Daenerys, then comes back after Tyrion talks with her, and promises to send her army north against the dead.',
       },
     ),
+    // Winterfell before the battle (#2771).
+    onScreen(
+      [68, 344],
+      { it: 'Attraverso il borgo', en: 'Through the winter town' },
+      {
+        it: 'Missandei attraversa il borgo accanto a [[grey-worm|Verme Grigio]], con l’esercito straniero di [[daenerys-targaryen|Daenerys]] diretto a Grande Inverno. La gente del Nord guarda passare gli Immacolati e i dothraki con diffidenza, e riserva a Missandei e a Verme Grigio gli sguardi più sospettosi. I due si scambiano un’occhiata di conforto prima di arrivare al castello.',
+        en: 'Missandei rides through the winter town beside [[grey-worm|Grey Worm]], with [[daenerys-targaryen|Daenerys]]’s foreign army on its way to Winterfell. The northerners watch the Unsullied and the Dothraki pass with distrust, and they give Missandei and Grey Worm the most suspicious looks of all. The two of them exchange a look of comfort before they reach the castle.',
+      },
+    ),
+    onScreen(
+      [69, 344],
+      { it: 'Lontano da casa', en: 'Far from home' },
+      {
+        it: 'A Grande Inverno Missandei saluta due bambine del Nord, che scappano via. [[grey-worm|Verme Grigio]] vede come la tratta la gente del posto, e le chiede se davvero vuole passare la vita in un luogo simile quando [[daenerys-targaryen|Daenerys]] avrà il trono. Quando le chiede dove andrebbe, Missandei dice che le piacerebbe rivedere le spiagge di Naath, e lui promette di portarcela. Quella notte Missandei bacia Verme Grigio per salutarlo prima che parta con gli Immacolati.',
+        en: 'At Winterfell Missandei greets two northern girls, who run away from her. [[grey-worm|Grey Worm]] sees how the northerners treat her, and asks whether she truly means to spend her life in such a place once [[daenerys-targaryen|Daenerys]] sits the throne. When he asks where she would go, Missandei says she longs to see Naath’s beaches once more, and he promises to take her there. That night she kisses Grey Worm goodbye before he leaves with the Unsullied.',
+      },
+    ),
   ],
   'kraznys-mo-nakloz': [
     inBooks(
@@ -525,6 +542,23 @@ export const season3Chronicles = {
       {
         it: 'Verme Grigio schiera gli Immacolati in formazione serrata fuori dalle mura di Approdo del Re, e nessuno di loro batte ciglio mentre centinaia di dothraki gli passano accanto a cavallo. Dalle mura, [[jaime-lannister|Jaime]] e [[bronn|Bronn]] li osservano. Alla Fossa del Drago [[daenerys-targaryen|Daenerys]] ottiene da [[cersei-lannister|Cersei]] la promessa dell’esercito Lannister contro i morti. A Roccia del Drago, poi, la regina stabilisce che gli Immacolati vadano per mare con [[jon-snow|Jon]] fino a Porto Bianco, mentre i dothraki cavalcano verso nord per raggiungerli lì.',
         en: 'Grey Worm draws up the Unsullied in close ranks before the walls of King’s Landing, and none of them blinks as the Dothraki ride past in their hundreds. From the walls, [[jaime-lannister|Jaime]] and [[bronn|Bronn]] watch them. At the Dragonpit [[daenerys-targaryen|Daenerys]] wins [[cersei-lannister|Cersei]]’s promise of the Lannister army against the dead. Back on Dragonstone the queen’s plan is for the Unsullied to sail with [[jon-snow|Jon]] to White Harbor, while the Dothraki ride north to meet them there.',
+      },
+    ),
+    // Winterfell before the battle (#2771).
+    onScreen(
+      [68, 344],
+      { it: 'Sguardi diffidenti', en: 'Wary eyes' },
+      {
+        it: 'Verme Grigio guida gli Immacolati attraverso il borgo sulla strada per Grande Inverno, accanto a [[missandei|Missandei]]. La gente del Nord guarda passare l’esercito di [[daenerys-targaryen|Daenerys]] con sospetto, e gli sguardi più freddi e severi cadono su Verme Grigio e Missandei. Prima di arrivare al castello, i due si scambiano un’occhiata rassicurante.',
+        en: 'Grey Worm rides at the head of the Unsullied through the winter town on the road to Winterfell, beside [[missandei|Missandei]]. The people of the North watch [[daenerys-targaryen|Daenerys]]’s army go by with suspicion, and the coldest, most judging looks fall on Grey Worm and Missandei. Before they reach the castle, the two share a glance of reassurance.',
+      },
+    ),
+    onScreen(
+      [69, 344],
+      { it: 'Le spiagge di Naath', en: 'The beaches of Naath' },
+      {
+        it: 'Dopo il processo di [[jaime-lannister|Jaime]], Verme Grigio restituisce a Jaime la spada. Vedendo l’ostilità della gente del Nord verso [[missandei|Missandei]], le dice che a guerra vinta non ci sarà posto per loro a Westeros, e le chiede dove vorrebbe andare. Lei nomina le spiagge di Naath, e Verme Grigio promette di portarcela, con gli Immacolati a proteggere il suo popolo. Quella notte si baciano prima che lui guidi gli Immacolati fuori dalle porte ad aspettare i morti.',
+        en: 'After [[jaime-lannister|Jaime]]’s trial, Grey Worm hands Jaime back his sword. Seeing the northerners’ hostility towards [[missandei|Missandei]], he tells her that there will be no place for them in Westeros once the war is won, and asks where she would like to go. She names the beaches of Naath, and Grey Worm promises to take her there, with the Unsullied to protect her people. That night they kiss before he leads the Unsullied out of the gates to await the dead.',
       },
     ),
   ],
@@ -2329,6 +2363,23 @@ export const season3Chronicles = {
       {
         it: 'Tormund e [[beric-dondarrion|Beric]] ispezionano le difese in cima alla Barriera a Forte Orientale; Tormund ammette che all’altezza non si è ancora abituato. L’esercito dei morti esce dalla foresta e si ferma prima della Barriera, e Tormund è sollevato, perché i morti non hanno modo di superare la Barriera. Poi arriva il [[night-king|Re della Notte]] in groppa a [[viserion|Viserion]], ormai morto, e il fuoco azzurro del drago si abbatte sulla Barriera. Tormund urla a tutti di scappare, e con Beric vede l’estremità orientale della Barriera crollare in mare.',
         en: 'Tormund and [[beric-dondarrion|Beric]] inspect the defences on top of the Wall at Eastwatch; Tormund admits that he is not yet used to the height. The army of the dead comes out of the forest and halts short of the Wall, and Tormund is relieved, since the dead have no way over the Wall. Then the [[night-king|Night King]] arrives on the dead [[viserion|Viserion]], and the dragon’s blue fire pours onto the Wall. Tormund shouts at everyone to run, and with Beric sees the eastern end of the Wall fall into the sea.',
+      },
+    ),
+    // Winterfell before the battle (#2771).
+    onScreen(
+      [68, 344],
+      { it: 'La spirale di Ultimo Focolare', en: 'The spiral at Last Hearth' },
+      {
+        it: 'Tormund e [[beric-dondarrion|Beric]] guidano a sud i superstiti del Forte Orientale fino a Ultimo Focolare, e trovano il castello degli Umber vuoto, pieno di sangue e senza cadaveri. Per poco non si scontrano con [[eddison-tollett|Edd]] e i suoi confratelli dei Guardiani della notte, e Edd scambia gli occhi azzurri di Tormund per quelli di un non morto. Nella sala trovano il giovane [[ned-umber|Ned Umber]] inchiodato a un muro al centro di una spirale di membra mozzate, che secondo Beric è un messaggio del [[night-king|Re della Notte]]. Tormund calcola che, mettendo insieme i cavalli, possono arrivare a Grande Inverno prima dei morti. Poi il ragazzo si risveglia come non morto e si avventa su Tormund, e Beric lo brucia.',
+        en: 'Tormund and [[beric-dondarrion|Beric]] lead the survivors of Eastwatch south to Last Hearth and find the Umbers’ castle empty, with blood everywhere and no bodies. They almost come to blows with [[eddison-tollett|Edd]] and his brothers of the Night’s Watch, and Edd takes Tormund’s blue eyes for a wight’s. In the hall they find young [[ned-umber|Ned Umber]] pinned to a wall inside a spiral of severed limbs, which Beric reads as a message from the [[night-king|Night King]]. Tormund reckons that with their horses together they can reach Winterfell ahead of the dead. Then the boy wakes as a wight and lunges at Tormund, and Beric burns him.',
+      },
+    ),
+    onScreen(
+      [69, 344],
+      { it: 'Veleno dei Giganti', en: 'Giantsbane' },
+      {
+        it: 'Tormund arriva a Grande Inverno con [[beric-dondarrion|Beric]] e [[eddison-tollett|Edd]], si butta addosso a [[jon-snow|Jon]] in un abbraccio pieno di gioia e lo avverte che i morti arriveranno prima dell’alba. Al consiglio di guerra dice che almeno moriranno tutti insieme. Quella notte raggiunge [[tyrion-lannister|Tyrion]], [[jaime-lannister|Jaime]], [[davos-seaworth|Davos]], [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]] davanti al fuoco, fa il galante con Brienne e racconta come si è guadagnato il suo nome: a dieci anni uccise un gigante e la moglie del gigante lo allattò per tre mesi. Scoperto che Brienne non è mai stata nominata cavaliere, Tormund dice che la nominerebbe cavaliere dieci volte, e applaude quando lo fa Jaime.',
+        en: 'Tormund reaches Winterfell with [[beric-dondarrion|Beric]] and [[eddison-tollett|Edd]], tackles [[jon-snow|Jon]] in a joyful embrace and warns him that the dead will arrive before sunrise. At the war council he says that at least they will all die together. That night he joins [[tyrion-lannister|Tyrion]], [[jaime-lannister|Jaime]], [[davos-seaworth|Davos]], [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] by the fire, flirts with Brienne, and tells how he earned his name: he killed a giant at ten and was nursed by the giant’s wife for three months. Learning that Brienne was never knighted, Tormund says he would knight her “ten times over”, and he cheers when Jaime does it.',
       },
     ),
   ],
