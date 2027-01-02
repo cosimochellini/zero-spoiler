@@ -1,5 +1,6 @@
 import type { LocalizedText, Timeline } from '~/data/types'
 
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { orderOfThePhoenixHogwarts } from './order-of-the-phoenix-hogwarts'
 import { orderOfThePhoenixLast } from './order-of-the-phoenix-last'
 import { orderOfThePhoenixMinistry } from './order-of-the-phoenix-ministry'
@@ -147,7 +148,10 @@ export const orderOfThePhoenix: PotterSaga = {
   dossiers: {
     'nymphadora-tonks': {
       chronicle: orderOfThePhoenixChronicles['nymphadora-tonks'],
-      relationships: phoenixLeadRelationships['nymphadora-tonks'],
+      relationships: [
+        ...phoenixLeadRelationships['nymphadora-tonks'],
+        ...princeReturningLaterRelationships['nymphadora-tonks'],
+      ],
       role: [
         ...AUROR_ROLE,
         {
@@ -168,7 +172,10 @@ export const orderOfThePhoenix: PotterSaga = {
     },
     'kingsley-shacklebolt': {
       chronicle: orderOfThePhoenixChronicles['kingsley-shacklebolt'],
-      relationships: phoenixLeadRelationships['kingsley-shacklebolt'],
+      relationships: [
+        ...phoenixLeadRelationships['kingsley-shacklebolt'],
+        ...princeReturningLaterRelationships['kingsley-shacklebolt'],
+      ],
       role: [
         ...AUROR_ROLE,
         {
@@ -189,7 +196,10 @@ export const orderOfThePhoenix: PotterSaga = {
     },
     'kreacher': {
       chronicle: orderOfThePhoenixChronicles.kreacher,
-      relationships: phoenixLeadRelationships.kreacher,
+      relationships: [
+        ...phoenixLeadRelationships.kreacher,
+        ...princeReturningLaterRelationships.kreacher,
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -253,7 +263,10 @@ export const orderOfThePhoenix: PotterSaga = {
     },
     'dolores-umbridge': {
       chronicle: orderOfThePhoenixChronicles['dolores-umbridge'],
-      relationships: phoenixLeadRelationships['dolores-umbridge'],
+      relationships: [
+        ...phoenixLeadRelationships['dolores-umbridge'],
+        ...princeReturningLaterRelationships['dolores-umbridge'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -353,7 +366,10 @@ export const orderOfThePhoenix: PotterSaga = {
     },
     'luna-lovegood': {
       chronicle: orderOfThePhoenixChronicles['luna-lovegood'],
-      relationships: phoenixLeadRelationships['luna-lovegood'],
+      relationships: [
+        ...phoenixLeadRelationships['luna-lovegood'],
+        ...princeReturningLaterRelationships['luna-lovegood'],
+      ],
       role: { en: 'Hogwarts student', it: 'Studentessa di Hogwarts' },
       affiliation: [
         {

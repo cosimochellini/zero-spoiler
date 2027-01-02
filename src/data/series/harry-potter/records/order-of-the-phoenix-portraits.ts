@@ -1,3 +1,4 @@
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixPortraitsRelationships } from './order-of-the-phoenix-portraits.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga } from './saga'
@@ -199,7 +200,10 @@ export const orderOfThePhoenixPortraits: Pick<
   dossiers: {
     'mrs-black': {
       chronicle: orderOfThePhoenixChronicles['mrs-black'],
-      relationships: phoenixPortraitsRelationships['mrs-black'],
+      relationships: [
+        ...phoenixPortraitsRelationships['mrs-black'],
+        ...princeReturningLaterRelationships['mrs-black'],
+      ],
       role: {
         en: 'Sirius’s mother, in a portrait',
         it: 'Madre di Sirius, in un ritratto',
@@ -256,7 +260,10 @@ export const orderOfThePhoenixPortraits: Pick<
     },
     'phineas-nigellus': {
       chronicle: orderOfThePhoenixChronicles['phineas-nigellus'],
-      relationships: phoenixPortraitsRelationships['phineas-nigellus'],
+      relationships: [
+        ...phoenixPortraitsRelationships['phineas-nigellus'],
+        ...princeReturningLaterRelationships['phineas-nigellus'],
+      ],
       role: [
         {
           ...NOT_SHOWN,

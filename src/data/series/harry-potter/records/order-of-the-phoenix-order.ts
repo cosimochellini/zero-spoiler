@@ -1,5 +1,6 @@
 import type { LocalizedText, PlaceDossier, Timeline } from '~/data/types'
 
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixOrderRelationships } from './order-of-the-phoenix-order.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -434,7 +435,10 @@ export const orderOfThePhoenixOrder: Pick<PotterSaga, 'dossiers' | 'entries'> =
       },
       'emmeline-vance': {
         chronicle: orderOfThePhoenixChronicles['emmeline-vance'],
-        relationships: phoenixOrderRelationships['emmeline-vance'],
+        relationships: [
+          ...phoenixOrderRelationships['emmeline-vance'],
+          ...princeReturningLaterRelationships['emmeline-vance'],
+        ],
         role: [
           {
             ...NOT_SHOWN,

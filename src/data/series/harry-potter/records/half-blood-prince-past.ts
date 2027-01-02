@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { princePastRelationships } from './half-blood-prince-past.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -352,6 +353,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
   ],
   dossiers: {
     'bob-ogden': {
+      relationships: princePastRelationships['bob-ogden'],
       role: {
         en: 'Head of the Magical Law Enforcement Squad',
         it: 'Capo della Squadra Speciale Magica',
@@ -370,6 +372,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 142, value: 'deceased' }],
     },
     'morfin-gaunt': {
+      relationships: princePastRelationships['morfin-gaunt'],
       role: [
         {
           ...NOT_SHOWN,
@@ -405,6 +408,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'cecilia': {
+      relationships: princePastRelationships.cecilia,
       role: {
         en: 'Companion of Tom Riddle’s father',
         it: 'Compagna del padre di Tom Riddle',
@@ -423,6 +427,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 142, value: 'unknown' }],
     },
     'caractacus-burke': {
+      relationships: princePastRelationships['caractacus-burke'],
       role: [
         {
           ...NOT_SHOWN,
@@ -455,6 +460,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 145, value: 'unknown' }],
     },
     'mrs-cole': {
+      relationships: princePastRelationships['mrs-cole'],
       role: {
         en: 'Matron of the orphanage',
         it: 'Direttrice dell’orfanotrofio',
@@ -474,6 +480,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 145, film: 6, value: 'unknown' }],
     },
     'martha': {
+      relationships: princePastRelationships.martha,
       role: { en: 'Helper at the orphanage', it: 'Aiutante dell’orfanotrofio' },
       affiliation: [
         {
@@ -489,6 +496,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 145, value: 'unknown' }],
     },
     'billy-stubbs': {
+      relationships: princePastRelationships['billy-stubbs'],
       role: { en: 'Child at the orphanage', it: 'Bambino dell’orfanotrofio' },
       affiliation: [
         {
@@ -504,6 +512,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 145, value: 'unknown' }],
     },
     'eric-whalley': {
+      relationships: princePastRelationships['eric-whalley'],
       role: { en: 'Child at the orphanage', it: 'Bambino dell’orfanotrofio' },
       affiliation: [
         {
@@ -519,6 +528,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 145, value: 'unknown' }],
     },
     'amy-benson': {
+      relationships: princePastRelationships['amy-benson'],
       role: { en: 'Child at the orphanage', it: 'Bambina dell’orfanotrofio' },
       affiliation: [
         {
@@ -534,6 +544,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 145, value: 'unknown' }],
     },
     'dennis-bishop': {
+      relationships: princePastRelationships['dennis-bishop'],
       role: { en: 'Child at the orphanage', it: 'Bambino dell’orfanotrofio' },
       affiliation: [
         {
@@ -549,6 +560,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 145, value: 'unknown' }],
     },
     'lestrange-riddles-year': {
+      relationships: princePastRelationships['lestrange-riddles-year'],
       role: {
         en: 'Hogwarts student in Tom Riddle’s time',
         it: 'Studente di Hogwarts ai tempi di Tom Riddle',
@@ -567,6 +579,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 149, value: 'unknown' }],
     },
     'avery-riddles-year': {
+      relationships: princePastRelationships['avery-riddles-year'],
       role: {
         en: 'Hogwarts student in Tom Riddle’s time',
         it: 'Studente di Hogwarts ai tempi di Tom Riddle',
@@ -585,6 +598,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 149, value: 'unknown' }],
     },
     'hokey': {
+      relationships: princePastRelationships.hokey,
       role: {
         en: 'Hepzibah Smith’s house-elf, blamed for her death',
         it: 'Elfa domestica di Hepzibah Smith, incolpata della sua morte',
@@ -603,6 +617,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 152, value: 'deceased' }],
     },
     'hepzibah-smith': {
+      relationships: princePastRelationships['hepzibah-smith'],
       role: {
         en: 'Collector, poisoned by Tom Riddle',
         it: 'Collezionista, avvelenata da Tom Riddle',
@@ -621,6 +636,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 152, value: 'deceased' }],
     },
     'rosier-riddles-circle': {
+      relationships: princePastRelationships['rosier-riddles-circle'],
       role: {
         en: 'Early follower of Lord Voldemort',
         it: 'Tra i primi seguaci di Lord Voldemort',
@@ -639,6 +655,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 152, value: 'unknown' }],
     },
     'mulciber-riddles-circle': {
+      relationships: princePastRelationships['mulciber-riddles-circle'],
       role: {
         en: 'Early follower of Lord Voldemort',
         it: 'Tra i primi seguaci di Lord Voldemort',
@@ -657,6 +674,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 152, value: 'unknown' }],
     },
     'eileen-prince': {
+      relationships: princePastRelationships['eileen-prince'],
       role: [
         {
           ...NOT_SHOWN,
@@ -691,6 +709,7 @@ export const halfBloodPrincePast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 157, value: 'unknown' }],
     },
     'tobias-snape': {
+      relationships: princePastRelationships['tobias-snape'],
       role: { en: 'Severus Snape’s father', it: 'Padre di Severus Piton' },
       affiliation: [
         {

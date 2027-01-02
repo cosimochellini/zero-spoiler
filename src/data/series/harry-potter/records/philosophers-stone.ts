@@ -9,6 +9,7 @@ import { returningRelationships } from './chamber-of-secrets-returning.relations
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningRelationships } from './goblet-of-fire-returning.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningRelationships } from './half-blood-prince-returning.relationships'
 import { phoenixReturningRelationships } from './order-of-the-phoenix-returning.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { philosophersStoneCreatures } from './philosophers-stone-creatures'
@@ -742,6 +743,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['albus-dumbledore'],
         ...gobletReturningRelationships['albus-dumbledore'],
         ...phoenixReturningRelationships['albus-dumbledore'],
+        ...princeReturningRelationships['albus-dumbledore'],
       ],
       role: [
         {
@@ -846,6 +848,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['minerva-mcgonagall'],
         ...gobletReturningRelationships['minerva-mcgonagall'],
         ...phoenixReturningRelationships['minerva-mcgonagall'],
+        ...princeReturningRelationships['minerva-mcgonagall'],
       ],
       role: [
         {
@@ -917,6 +920,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['rubeus-hagrid'],
         ...gobletReturningRelationships['rubeus-hagrid'],
         ...phoenixReturningRelationships['rubeus-hagrid'],
+        ...princeReturningRelationships['rubeus-hagrid'],
       ],
       role: [
         {
@@ -1047,6 +1051,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['harry-potter'],
         ...gobletReturningRelationships['harry-potter'],
         ...phoenixReturningRelationships['harry-potter'],
+        ...princeReturningRelationships['harry-potter'],
       ],
       role: [
         {
@@ -1215,6 +1220,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['lord-voldemort'],
         ...gobletReturningRelationships['lord-voldemort'],
         ...phoenixReturningRelationships['lord-voldemort'],
+        ...princeReturningRelationships['lord-voldemort'],
       ],
       role: [
         {
@@ -1290,6 +1296,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['petunia-dursley'],
         ...gobletReturningRelationships['petunia-dursley'],
         ...phoenixReturningRelationships['petunia-dursley'],
+        ...princeReturningRelationships['petunia-dursley'],
       ],
       role: { en: 'Harry Potter’s aunt', it: 'Zia di Harry Potter' },
       affiliation: [
@@ -1317,6 +1324,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['dudley-dursley'],
         ...gobletReturningRelationships['dudley-dursley'],
         ...phoenixReturningRelationships['dudley-dursley'],
+        ...princeReturningRelationships['dudley-dursley'],
       ],
       role: { en: 'Harry Potter’s cousin', it: 'Cugino di Harry Potter' },
       affiliation: [
@@ -1347,6 +1355,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['vernon-dursley'],
         ...gobletReturningRelationships['vernon-dursley'],
         ...phoenixReturningRelationships['vernon-dursley'],
+        ...princeReturningRelationships['vernon-dursley'],
       ],
       role: { en: 'Harry Potter’s uncle', it: 'Zio di Harry Potter' },
       affiliation: [
@@ -1371,6 +1380,7 @@ export const philosophersStone: PotterSaga = {
       relationships: [
         ...philosophersStoneRelationships.ollivander,
         ...gobletReturningRelationships.ollivander,
+        ...princeReturningRelationships.ollivander,
       ],
       role: [
         {
@@ -1485,6 +1495,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['ron-weasley'],
         ...gobletReturningRelationships['ron-weasley'],
         ...phoenixReturningRelationships['ron-weasley'],
+        ...princeReturningRelationships['ron-weasley'],
       ],
       role: [
         ...BOY_AT_HOGWARTS,
@@ -1579,6 +1590,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['hermione-granger'],
         ...gobletReturningRelationships['hermione-granger'],
         ...phoenixReturningRelationships['hermione-granger'],
+        ...princeReturningRelationships['hermione-granger'],
       ],
       role: [
         {
@@ -1698,6 +1710,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['neville-longbottom'],
         ...gobletReturningRelationships['neville-longbottom'],
         ...phoenixReturningRelationships['neville-longbottom'],
+        ...princeReturningRelationships['neville-longbottom'],
       ],
       role: [
         ...BOY_AT_HOGWARTS,
@@ -1758,6 +1771,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['draco-malfoy'],
         ...gobletReturningRelationships['draco-malfoy'],
         ...phoenixReturningRelationships['draco-malfoy'],
+        ...princeReturningRelationships['draco-malfoy'],
       ],
       role: [
         {
@@ -1893,6 +1907,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships.crabbe,
         ...gobletReturningRelationships.crabbe,
         ...phoenixReturningRelationships.crabbe,
+        ...princeReturningRelationships.crabbe,
       ],
       role: CRABBE_AND_GOYLE,
       affiliation: [
@@ -1924,6 +1939,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships.goyle,
         ...gobletReturningRelationships.goyle,
         ...phoenixReturningRelationships.goyle,
+        ...princeReturningRelationships.goyle,
       ],
       role: CRABBE_AND_GOYLE,
       affiliation: [
@@ -1954,6 +1970,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['percy-weasley'],
         ...gobletReturningRelationships['percy-weasley'],
         ...phoenixReturningRelationships['percy-weasley'],
+        ...princeReturningRelationships['percy-weasley'],
       ],
       role: [
         {
@@ -2019,6 +2036,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['fred-weasley'],
         ...gobletReturningRelationships['fred-weasley'],
         ...phoenixReturningRelationships['fred-weasley'],
+        ...princeReturningRelationships['fred-weasley'],
       ],
       role: [
         {
@@ -2086,6 +2104,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['george-weasley'],
         ...gobletReturningRelationships['george-weasley'],
         ...phoenixReturningRelationships['george-weasley'],
+        ...princeReturningRelationships['george-weasley'],
       ],
       role: [
         {
@@ -2151,6 +2170,7 @@ export const philosophersStone: PotterSaga = {
         ...returningRelationships['ginny-weasley'],
         ...gobletReturningRelationships['ginny-weasley'],
         ...phoenixReturningRelationships['ginny-weasley'],
+        ...princeReturningRelationships['ginny-weasley'],
       ],
       role: [
         {
@@ -2267,6 +2287,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships['severus-snape'],
         ...gobletReturningRelationships['severus-snape'],
         ...phoenixReturningRelationships['severus-snape'],
+        ...princeReturningRelationships['severus-snape'],
       ],
       role: [
         {
@@ -2382,6 +2403,7 @@ export const philosophersStone: PotterSaga = {
         ...azkabanReturningRelationships.filch,
         ...gobletReturningRelationships.filch,
         ...phoenixReturningRelationships.filch,
+        ...princeReturningRelationships.filch,
       ],
       role: [
         {
@@ -2426,6 +2448,7 @@ export const philosophersStone: PotterSaga = {
         ...returningRelationships.peeves,
         ...azkabanReturningRelationships.peeves,
         ...phoenixReturningRelationships.peeves,
+        ...princeReturningRelationships.peeves,
       ],
       role: { en: 'Poltergeist', it: 'Poltergeist' },
       affiliation: [
@@ -2446,6 +2469,7 @@ export const philosophersStone: PotterSaga = {
         ...philosophersStoneRelationships.flitwick,
         ...azkabanReturningRelationships.flitwick,
         ...phoenixReturningRelationships.flitwick,
+        ...princeReturningRelationships.flitwick,
       ],
       role: [
         {
@@ -2483,6 +2507,7 @@ export const philosophersStone: PotterSaga = {
       relationships: [
         ...philosophersStoneRelationships.firenze,
         ...phoenixReturningRelationships.firenze,
+        ...princeReturningRelationships.firenze,
       ],
       role: [
         {

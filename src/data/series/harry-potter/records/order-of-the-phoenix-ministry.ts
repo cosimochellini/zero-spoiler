@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixMinistryRelationships } from './order-of-the-phoenix-ministry.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -427,7 +428,10 @@ export const orderOfThePhoenixMinistry: Pick<
     },
     'rufus-scrimgeour': {
       chronicle: orderOfThePhoenixChronicles['rufus-scrimgeour'],
-      relationships: phoenixMinistryRelationships['rufus-scrimgeour'],
+      relationships: [
+        ...phoenixMinistryRelationships['rufus-scrimgeour'],
+        ...princeReturningLaterRelationships['rufus-scrimgeour'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -465,7 +469,10 @@ export const orderOfThePhoenixMinistry: Pick<
     },
     'amelia-bones': {
       chronicle: orderOfThePhoenixChronicles['amelia-bones'],
-      relationships: phoenixMinistryRelationships['amelia-bones'],
+      relationships: [
+        ...phoenixMinistryRelationships['amelia-bones'],
+        ...princeReturningLaterRelationships['amelia-bones'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -580,7 +587,10 @@ export const orderOfThePhoenixMinistry: Pick<
     },
     'dawlish': {
       chronicle: orderOfThePhoenixChronicles.dawlish,
-      relationships: phoenixMinistryRelationships.dawlish,
+      relationships: [
+        ...phoenixMinistryRelationships.dawlish,
+        ...princeReturningLaterRelationships.dawlish,
+      ],
       role: [
         {
           ...NOT_SHOWN,

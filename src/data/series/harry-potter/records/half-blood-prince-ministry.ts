@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { princeMinistryRelationships } from './half-blood-prince-ministry.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -373,6 +374,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
     ],
     dossiers: {
       'herbert-chorley': {
+        relationships: princeMinistryRelationships['herbert-chorley'],
         role: {
           en: 'Junior minister in the Muggle government',
           it: 'Sottosegretario del governo babbano',
@@ -391,6 +393,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 133, value: 'alive' }],
       },
       'dirk-cresswell': {
+        relationships: princeMinistryRelationships['dirk-cresswell'],
         role: {
           en: 'Head of the Goblin Liaison Office',
           it: 'Capo dell’Ufficio delle Relazioni con i Folletti',
@@ -409,6 +412,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 136, value: 'alive' }],
       },
       'barnabas-cuffe': {
+        relationships: princeMinistryRelationships['barnabas-cuffe'],
         role: {
           en: 'Editor of the Daily Prophet',
           it: 'Direttore della Gazzetta del Profeta',
@@ -427,6 +431,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 136, value: 'alive' }],
       },
       'ambrosius-flume': {
+        relationships: princeMinistryRelationships['ambrosius-flume'],
         role: { en: 'Owner of Honeydukes', it: 'Proprietario di Mielandia' },
         affiliation: [
           {
@@ -442,6 +447,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 136, value: 'alive' }],
       },
       'ciceron-harkiss': {
+        relationships: princeMinistryRelationships['ciceron-harkiss'],
         role: {
           en: 'Ambrosius Flume’s first employer',
           it: 'Primo datore di lavoro di Ambrosius Flume',
@@ -460,6 +466,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 136, value: 'unknown' }],
       },
       'arkie-philpott': {
+        relationships: princeMinistryRelationships['arkie-philpott'],
         role: { en: 'Customer of Gringotts', it: 'Cliente della Gringott' },
         affiliation: [
           {
@@ -475,6 +482,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 138, value: 'alive' }],
       },
       'verity': {
+        relationships: princeMinistryRelationships.verity,
         role: {
           en: 'Assistant at Weasleys’ Wizard Wheezes',
           it: 'Commessa dei Tiri Vispi Weasley',
@@ -493,6 +501,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 138, value: 'alive' }],
       },
       'damocles': {
+        relationships: princeMinistryRelationships.damocles,
         role: {
           en: 'Inventor of the Wolfsbane Potion',
           it: 'Inventore della Pozione Antilupo',
@@ -511,6 +520,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 139, value: 'alive' }],
       },
       'tiberius': {
+        relationships: princeMinistryRelationships.tiberius,
         role: { en: 'Cormac McLaggen’s uncle', it: 'Zio di Cormac McLaggen' },
         affiliation: [
           {
@@ -526,6 +536,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 139, value: 'alive' }],
       },
       'bertie-higgs': {
+        relationships: princeMinistryRelationships['bertie-higgs'],
         role: {
           en: 'Hunting companion of Tiberius and Scrimgeour',
           it: 'Compagno di caccia di Tiberius e Scrimgeour',
@@ -544,6 +555,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 139, value: 'alive' }],
       },
       'proudfoot': {
+        relationships: princeMinistryRelationships.proudfoot,
         role: {
           en: 'Auror posted in Hogsmeade',
           it: 'Auror di guardia a Hogsmeade',
@@ -562,6 +574,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 140, value: 'alive' }],
       },
       'savage': {
+        relationships: princeMinistryRelationships.savage,
         role: {
           en: 'Auror posted in Hogsmeade',
           it: 'Auror di guardia a Hogsmeade',
@@ -580,6 +593,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 140, value: 'alive' }],
       },
       'libatius-borage': {
+        relationships: princeMinistryRelationships['libatius-borage'],
         role: {
           en: 'Author of Advanced Potion-Making',
           it: 'Autore di Pozioni Avanzate',
@@ -598,6 +612,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 141, value: 'unknown' }],
       },
       'hector-dagworth-granger': {
+        relationships: princeMinistryRelationships['hector-dagworth-granger'],
         role: {
           en: 'Founder of a society of potion-makers',
           it: 'Fondatore di una società di pozionisti',
@@ -619,6 +634,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 141, value: 'unknown' }],
       },
       'abraxas-malfoy': {
+        relationships: princeMinistryRelationships['abraxas-malfoy'],
         role: { en: 'Draco Malfoy’s grandfather', it: 'Nonno di Draco Malfoy' },
         affiliation: [
           {
@@ -634,6 +650,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 141, value: 'deceased' }],
       },
       'humphrey-belcher': {
+        relationships: princeMinistryRelationships['humphrey-belcher'],
         role: {
           en: 'Wizard who believed in a cheese cauldron',
           it: 'Mago che credeva in un calderone di formaggio',
@@ -652,6 +669,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 142, value: 'unknown' }],
       },
       'auntie-muriel': {
+        relationships: princeMinistryRelationships['auntie-muriel'],
         role: {
           en: 'Relative of the Weasley family',
           it: 'Parente della famiglia Weasley',
@@ -670,6 +688,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 146, value: 'alive' }],
       },
       'gawain-robards': {
+        relationships: princeMinistryRelationships['gawain-robards'],
         role: { en: 'Head of the Auror Office', it: 'Capo dell’Ufficio Auror' },
         affiliation: [
           {
@@ -685,6 +704,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 148, value: 'alive' }],
       },
       'wilkie-twycross': {
+        relationships: princeMinistryRelationships['wilkie-twycross'],
         role: {
           en: 'Apparition instructor',
           it: 'Istruttore di Materializzazione',
@@ -703,6 +723,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 150, value: 'alive' }],
       },
       'octavius-pepper': {
+        relationships: princeMinistryRelationships['octavius-pepper'],
         role: { en: 'Missing wizard', it: 'Mago scomparso' },
         affiliation: [
           {
@@ -718,6 +739,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 153, value: 'unknown' }],
       },
       'odo': {
+        relationships: princeMinistryRelationships.odo,
         role: { en: 'Hero of a song', it: 'Eroe di una canzone' },
         affiliation: [
           {
@@ -734,6 +756,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 154, film: 6, value: 'deceased' }],
       },
       'rosalind-antigone-bungs': {
+        relationships: princeMinistryRelationships['rosalind-antigone-bungs'],
         role: {
           en: 'Witch with the initials R.A.B.',
           it: 'Strega con le iniziali R.A.B.',
@@ -752,6 +775,7 @@ export const halfBloodPrinceMinistry: Pick<PotterSaga, 'dossiers' | 'entries'> =
         status: [{ ...NOT_SHOWN, chapter: 162, value: 'unknown' }],
       },
       'rupert-brookstanton': {
+        relationships: princeMinistryRelationships['rupert-brookstanton'],
         role: {
           en: 'Wizard with the initials R.A.B.',
           it: 'Mago con le iniziali R.A.B.',

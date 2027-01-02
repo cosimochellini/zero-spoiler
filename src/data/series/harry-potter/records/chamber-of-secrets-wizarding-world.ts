@@ -4,6 +4,7 @@ import { wizardingWorldRelationships } from './chamber-of-secrets-wizarding-worl
 import { chamberOfSecretsChronicles } from './chamber-of-secrets.chronicle'
 import { gobletReturningLaterRelationships } from './goblet-of-fire-returning-later.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { azkabanReturningSecondRelationships } from './prisoner-of-azkaban-returning-second.relationships'
@@ -386,6 +387,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
         ...azkabanReturningSecondRelationships['molly-weasley'],
         ...gobletReturningLaterRelationships['molly-weasley'],
         ...phoenixReturningLaterRelationships['molly-weasley'],
+        ...princeReturningLaterRelationships['molly-weasley'],
       ],
       role: { en: 'Ron’s mother', it: 'Madre di Ron' },
       affiliation: [
@@ -423,6 +425,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
         ...azkabanReturningSecondRelationships['arthur-weasley'],
         ...gobletReturningLaterRelationships['arthur-weasley'],
         ...phoenixReturningLaterRelationships['arthur-weasley'],
+        ...princeReturningLaterRelationships['arthur-weasley'],
       ],
       role: [
         {
@@ -477,6 +480,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
         ...azkabanReturningSecondRelationships['lucius-malfoy'],
         ...gobletReturningLaterRelationships['lucius-malfoy'],
         ...phoenixReturningLaterRelationships['lucius-malfoy'],
+        ...princeReturningLaterRelationships['lucius-malfoy'],
       ],
       role: [
         {
@@ -622,6 +626,7 @@ export const chamberOfSecretsWizardingWorld: Pick<
         ...wizardingWorldRelationships['mundungus-fletcher'],
         ...gobletReturningLaterRelationships['mundungus-fletcher'],
         ...phoenixReturningLaterRelationships['mundungus-fletcher'],
+        ...princeReturningLaterRelationships['mundungus-fletcher'],
       ],
       role: [
         { ...NOT_SHOWN, chapter: 20, value: { en: 'Wizard', it: 'Mago' } },
@@ -670,7 +675,10 @@ export const chamberOfSecretsWizardingWorld: Pick<
     },
     'mr-borgin': {
       chronicle: chamberOfSecretsChronicles['mr-borgin'],
-      relationships: wizardingWorldRelationships['mr-borgin'],
+      relationships: [
+        ...wizardingWorldRelationships['mr-borgin'],
+        ...princeReturningLaterRelationships['mr-borgin'],
+      ],
       role: [
         {
           ...NOT_SHOWN,

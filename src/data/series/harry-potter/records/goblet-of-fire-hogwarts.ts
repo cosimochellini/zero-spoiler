@@ -2,6 +2,7 @@ import type { PlaceDossier } from '~/data/types'
 
 import { gobletHogwartsRelationships } from './goblet-of-fire-hogwarts.relationships'
 import { gobletOfFireChronicles } from './goblet-of-fire.chronicle'
+import { princeReturningLaterRelationships } from './half-blood-prince-returning-later.relationships'
 import { phoenixReturningLaterRelationships } from './order-of-the-phoenix-returning-later.relationships'
 import { orderOfThePhoenixChronicles } from './order-of-the-phoenix.chronicle'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
@@ -687,7 +688,10 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
     },
     'eloise-midgen': {
       chronicle: gobletOfFireChronicles['eloise-midgen'],
-      relationships: gobletHogwartsRelationships['eloise-midgen'],
+      relationships: [
+        ...gobletHogwartsRelationships['eloise-midgen'],
+        ...princeReturningLaterRelationships['eloise-midgen'],
+      ],
       role: [
         {
           ...NOT_SHOWN,
@@ -768,6 +772,7 @@ export const gobletOfFireHogwarts: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       relationships: [
         ...gobletHogwartsRelationships['padma-patil'],
         ...phoenixReturningLaterRelationships['padma-patil'],
+        ...princeReturningLaterRelationships['padma-patil'],
       ],
       role: [
         {

@@ -1,5 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
+import { princeLastRelationships } from './half-blood-prince-last.relationships'
 import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
 
 /**
@@ -112,6 +113,7 @@ export const halfBloodPrinceLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
   ],
   dossiers: {
     'yaxley': {
+      relationships: princeLastRelationships.yaxley,
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -127,6 +129,7 @@ export const halfBloodPrinceLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 134, value: 'alive' }],
     },
     'inferi': {
+      relationships: princeLastRelationships.inferi,
       role: [
         {
           ...NOT_SHOWN,
@@ -180,6 +183,7 @@ export const halfBloodPrinceLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'arnold': {
+      relationships: princeLastRelationships.arnold,
       role: { en: 'Ginny’s Pygmy Puff', it: 'Puffola Pigmea di Ginny' },
       affiliation: [
         {
@@ -195,6 +199,7 @@ export const halfBloodPrinceLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 139, value: 'alive' }],
     },
     'amycus-carrow': {
+      relationships: princeLastRelationships['amycus-carrow'],
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -211,6 +216,7 @@ export const halfBloodPrinceLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 159, film: 6, value: 'alive' }],
     },
     'alecto-carrow': {
+      relationships: princeLastRelationships['alecto-carrow'],
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {
@@ -227,6 +233,7 @@ export const halfBloodPrinceLast: Pick<PotterSaga, 'dossiers' | 'entries'> = {
       status: [{ ...NOT_SHOWN, chapter: 159, film: 6, value: 'alive' }],
     },
     'gibbon': {
+      relationships: princeLastRelationships.gibbon,
       role: { en: 'Death Eater', it: 'Mangiamorte' },
       affiliation: [
         {

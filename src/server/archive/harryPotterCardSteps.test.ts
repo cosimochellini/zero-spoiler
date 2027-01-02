@@ -18,7 +18,11 @@ import {
   RETURNING_CARD_PAGES,
   SECOND_STORY_CARD_PAGES,
 } from '~/test/harryPotterSecondCards'
-import { SIXTH_CAST } from '~/test/harryPotterSixthStory'
+import {
+  SIXTH_CARDLESS,
+  SIXTH_RETURNING_CARD_PAGES,
+  SIXTH_STORY_CARD_PAGES,
+} from '~/test/harryPotterSixthCards'
 import {
   THIRD_CARDLESS,
   THIRD_RETURNING_CARD_PAGES,
@@ -43,6 +47,7 @@ const PAGES: typeof HARRY_POTTER_CARD_PAGES = {
   ...THIRD_STORY_CARD_PAGES,
   ...FOURTH_STORY_CARD_PAGES,
   ...FIFTH_STORY_CARD_PAGES,
+  ...SIXTH_STORY_CARD_PAGES,
 }
 for (const [owner, first] of Object.entries(HARRY_POTTER_CARD_PAGES)) {
   const added = RETURNING_CARD_PAGES[owner]
@@ -56,6 +61,7 @@ for (const [owner, added] of [
   Object.entries(THIRD_RETURNING_CARD_PAGES),
   Object.entries(FOURTH_RETURNING_CARD_PAGES),
   Object.entries(FIFTH_RETURNING_CARD_PAGES),
+  Object.entries(SIXTH_RETURNING_CARD_PAGES),
 ].flat()) {
   const before = PAGES[owner]
   PAGES[owner] = {
@@ -96,7 +102,7 @@ describe('Harry Potter card pages', () => {
           && !THIRD_CARDLESS.has(id)
           && !FOURTH_CARDLESS.has(id)
           && !FIFTH_CARDLESS.has(id)
-          && !SIXTH_CAST.has(id),
+          && !SIXTH_CARDLESS.has(id),
       )
 
     expect(new Set(Object.keys(PAGES))).toStrictEqual(new Set(carded))

@@ -9,7 +9,7 @@ import { NOT_SHOWN } from './saga'
  * waits for an entry with no `film`. Facts and pinned revisions:
  * docs/content-provenance/harry-potter-relationships.json.
  */
-const links = {
+export const phoenixHogwartsLinks = {
   // anthony-goldstein
   anthonyGoldsteinPadma: {
     character: 'padma-patil',
@@ -1247,6 +1247,8 @@ const links = {
     },
   },
 } satisfies Record<string, Relationship>
+
+const links = phoenixHogwartsLinks
 
 export const phoenixHogwartsRelationships = {
   'anthony-goldstein': [
