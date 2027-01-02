@@ -108,7 +108,13 @@
       "mulciber-riddles-circle": "#2865",
       "eileen-prince": "#2865",
       "tobias-snape": "#2865",
-      "fenrir-greyback": "#2865"
+      "yaxley": "#2865",
+      "fenrir-greyback": "#2865",
+      "inferi": "#2865",
+      "arnold": "#2865",
+      "amycus-carrow": "#2865",
+      "alecto-carrow": "#2865",
+      "gibbon": "#2865"
     },
     "leadsNamed": {
       "the-half-blood-prince:harry-potter": "#2865",
@@ -128,7 +134,8 @@
       "amelia-bones": "#2860",
       "igor-karkaroff": "#2863",
       "marvolo": "#2862",
-      "morfin-gaunt": "#2862"
+      "morfin-gaunt": "#2862",
+      "inferi": "#2863"
     }
   }
 }

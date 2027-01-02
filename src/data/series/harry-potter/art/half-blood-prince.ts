@@ -26,6 +26,16 @@ const PLACE: Stroke[] = [
   shadow(80, 154, 40),
 ]
 
+/** The same for a creature: an empty hook on a stable door. */
+const CREATURE: Stroke[] = [
+  { d: 'M44 40 H116 V150 H44 Z' },
+  { d: 'M44 92 H116' },
+  { d: `${circle(80, 70, 4)} M80 74 Q80 84 88 84`, role: 'accent' },
+  { d: 'M62 92 V150 M80 92 V150 M98 92 V150', role: 'soft' },
+  { d: 'M30 150 H130', role: 'ambient' },
+  shadow(80, 156, 46),
+]
+
 /** The sixth story's drawings, placeholders until the issues above. */
 export const HALF_BLOOD_PRINCE_DRAWINGS = {
   'the-half-blood-prince': PLACE,
@@ -101,5 +111,12 @@ export const HALF_BLOOD_PRINCE_DRAWINGS = {
   'mulciber-riddles-circle': PERSON,
   'eileen-prince': PERSON,
   'tobias-snape': PERSON,
+  'yaxley': PERSON,
   'fenrir-greyback': PERSON,
+  'inferi': CREATURE,
+  'arnold': CREATURE,
+  'amycus-carrow': PERSON,
+  'alecto-carrow': PERSON,
+  'gibbon': PERSON,
+  'white-tomb': PLACE,
 } satisfies Record<string, Stroke[]>

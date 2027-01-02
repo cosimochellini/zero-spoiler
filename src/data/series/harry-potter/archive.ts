@@ -18,6 +18,7 @@ import { GOBLET_OF_FIRE_TOURNAMENT_PLACES } from './records/goblet-of-fire-tourn
 import { GOBLET_OF_FIRE_WORLD_CUP_PLACES } from './records/goblet-of-fire-world-cup'
 import { halfBloodPrince } from './records/half-blood-prince'
 import { HALF_BLOOD_PRINCE_HOGWARTS_PLACES } from './records/half-blood-prince-hogwarts'
+import { HALF_BLOOD_PRINCE_LAST_PLACES } from './records/half-blood-prince-last'
 import { HALF_BLOOD_PRINCE_MINISTRY_PLACES } from './records/half-blood-prince-ministry'
 import { HALF_BLOOD_PRINCE_PAST_PLACES } from './records/half-blood-prince-past'
 import { orderOfThePhoenix } from './records/order-of-the-phoenix'
@@ -66,6 +67,7 @@ const { core } = sagaArchive({
     ...CHAMBER_OF_SECRETS_WORLD_PLACES,
     ...CHAMBER_OF_SECRETS_HOGWARTS_PLACES,
     ...CHAMBER_OF_SECRETS_CREATURES_PLACES,
+    ...HALF_BLOOD_PRINCE_LAST_PLACES,
     ...HALF_BLOOD_PRINCE_PAST_PLACES,
     ...HALF_BLOOD_PRINCE_HOGWARTS_PLACES,
     ...HALF_BLOOD_PRINCE_MINISTRY_PLACES,

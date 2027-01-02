@@ -6087,5 +6087,82 @@
     "unverified": [
       "Neither the book nor the film was opened: every point is the wiki’s."
     ]
+  },
+  "yaxley": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Corban_Yaxley",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "inferi": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Inferius",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: whether the leaflet’s words on them are printed at 135, or only recalled at 136.",
+      "Film: whether anyone says the word; the leaflet is the book’s."
+    ]
+  },
+  "arnold": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Arnold_(Pygmy_Puff)",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: only the narration says his name at 139."
+    ]
+  },
+  "amycus-carrow": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Amycus_Carrow",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: nobody joins the first name to the surname; the film’s cast does."
+    ]
+  },
+  "alecto-carrow": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Alecto_Carrow",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: nobody joins the first name to the surname; the film’s cast does."
+    ]
+  },
+  "gibbon": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/Gibbon",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s."
+    ]
+  },
+  "white-tomb": {
+    "sources": [
+      "https://harrypotter.fandom.com/wiki/White_Tomb",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+      "https://harrypotter.fandom.com/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)",
+      "https://it.wikipedia.org/wiki/Harry_Potter_e_il_principe_mezzosangue"
+    ],
+    "unverified": [
+      "Neither the book nor the film was opened: every point is the wiki’s.",
+      "Book: nobody says the name; the narration speaks of a white marble tomb."
+    ]
   }
 }
